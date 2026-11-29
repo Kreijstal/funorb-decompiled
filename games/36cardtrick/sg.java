@@ -40,7 +40,7 @@ final class sg {
     }
 
     final static void a(byte param0) {
-        ua.field_F = null;
+        CheckboxWidget.field_F = null;
         if (param0 != -12) {
           return;
         }

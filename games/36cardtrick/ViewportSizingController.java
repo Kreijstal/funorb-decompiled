@@ -35,7 +35,7 @@ final class ViewportSizingController {
         }
         this.field_q.resizeViewport(-23603, this.field_p, this.field_v);
         QuickChatPhraseDefinition.field_w = false;
-        FullscreenFocusCanvas var2 = qa.createFullscreenCanvas(0, this.field_p, 0, 17651, jk.field_a, this.field_v);
+        FullscreenFocusCanvas var2 = LoginMethodPreference.createFullscreenCanvas(0, this.field_p, 0, 17651, AccountRequestText.field_a, this.field_v);
         if (var2 == null) {
           this.restoreWindowedSize((byte) 10);
         }
@@ -222,7 +222,7 @@ final class ViewportSizingController {
             } else {
               stackIn_22_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

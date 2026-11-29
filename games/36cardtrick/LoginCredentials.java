@@ -9,11 +9,11 @@ abstract class LoginCredentials {
 
     abstract LoginCredentialType getCredentialType(byte param0);
 
-    final static qa[] a(int param0) {
+    final static LoginMethodPreference[] a(int param0) {
         if (param0 != -21739) {
           field_a = 28L;
         }
-        return new qa[]{IntHashTable.field_c, oj.field_e, bf.field_c};
+        return new LoginMethodPreference[]{IntHashTable.field_c, oj.field_e, bf.field_c};
     }
 
     final static void b(int param0) {
@@ -21,7 +21,7 @@ abstract class LoginCredentials {
           field_b = -43;
         }
         String var2 = (String) null;
-        IndexedSpriteState.a(MenuSelectionState.field_c, -23804, (String) null);
+        IndexedSpriteState.replaceAccountContentWithLoginForm(MenuSelectionState.field_c, -23804, (String) null);
     }
 
     final static String normalizeAccountName(byte param0, CharSequence param1) {
@@ -47,14 +47,14 @@ abstract class LoginCredentials {
           var2_int = 0;
           var3 = param1.length();
           while (var2_int < var3) {
-            if (tg.a((byte) -63, param1.charAt(var2_int))) {
+            if (FlatCheckboxRenderer.isAccountNameSeparator((byte) -63, param1.charAt(var2_int))) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (tg.a((byte) -63, param1.charAt(var3 - 1))) {
+            if (FlatCheckboxRenderer.isAccountNameSeparator((byte) -63, param1.charAt(var3 - 1))) {
               var3--;
               continue;
             }
@@ -94,7 +94,7 @@ abstract class LoginCredentials {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
         }
     }
 

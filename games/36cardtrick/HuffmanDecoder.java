@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ue {
+final class HuffmanDecoder {
     private int[] field_c;
     static int field_d;
     static IntrusiveDeque field_b;
@@ -9,7 +9,7 @@ final class ue {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 4) {
-          ue.clearStaticReferences(-20);
+          HuffmanDecoder.clearStaticReferences(-20);
           field_b = null;
           field_a = null;
           return;
@@ -22,14 +22,14 @@ final class ue {
         if (param1 != -2694) {
           field_d = -63;
           TextJustification.field_c = param0;
-          dl.field_g = param2;
+          LeaderboardDataRequest.field_g = param2;
           return;
         }
         TextJustification.field_c = param0;
-        dl.field_g = param2;
+        LeaderboardDataRequest.field_g = param2;
     }
 
-    final int a(int param0, byte[] param1, byte[] param2, int param3, int param4, int param5) {
+    final int decodeBytes(int param0, byte[] param1, byte[] param2, int param3, int param4, int param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -231,11 +231,11 @@ final class ue {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
-    private ue() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 

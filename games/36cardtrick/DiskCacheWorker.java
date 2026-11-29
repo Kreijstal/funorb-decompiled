@@ -28,9 +28,9 @@ final class DiskCacheWorker implements Runnable {
           var9 = EmailFormatValidator.field_j;
           var2 = var9.readUnsignedByte(-128);
           if (var2 == 0) {
-            var8 = (pf) (ua.field_G.beginForward((byte) 74));
+            var8 = (pf) (CheckboxWidget.field_G.beginForward((byte) 74));
             if (var8 == null) {
-              mc.a((byte) -128);
+              mc.closeGameConnection((byte) -128);
               return;
             }
             var4 = var9.readUnsignedByte(24);
@@ -45,25 +45,25 @@ final class DiskCacheWorker implements Runnable {
               var8.unlink(96);
               return;
             }
-            mc.a((byte) -125);
+            mc.closeGameConnection((byte) -125);
             return;
           }
           if (var2 != 1) {
             DebouncedFieldValidator.a((Throwable) null, (byte) 41, "A1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
-            mc.a((byte) -126);
+            mc.closeGameConnection((byte) -126);
             return;
           }
           var3 = var9.readInt((byte) 124);
-          var4_ref_rh = (rh) (de.field_e.beginForward((byte) 74));
+          var4_ref_rh = (rh) (QuickChatDynamicCommand.field_e.beginForward((byte) 74));
           while (var4_ref_rh != null) {
             if (var4_ref_rh.field_i != var3) {
-              var4_ref_rh = (rh) (de.field_e.nextForward((byte) -120));
+              var4_ref_rh = (rh) (QuickChatDynamicCommand.field_e.nextForward((byte) -120));
               continue;
             }
             break;
           }
           if (var4_ref_rh == null) {
-            mc.a((byte) -128);
+            mc.closeGameConnection((byte) -128);
             return;
           }
           var4_ref_rh.unlink(122);
@@ -71,7 +71,7 @@ final class DiskCacheWorker implements Runnable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "gj.E(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "gj.E(" + param0 + ')');
         }
     }
 
@@ -105,7 +105,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -246,7 +246,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -307,7 +307,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -335,7 +335,7 @@ final class DiskCacheWorker implements Runnable {
           }
           this.field_d = (Thread) (var2.result);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "gj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "gj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

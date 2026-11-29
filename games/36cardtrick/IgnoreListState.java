@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sl {
+final class IgnoreListState {
     static String field_c;
     static SecondaryNodeHashTable field_b;
     static boolean field_a;
@@ -14,7 +14,7 @@ final class sl {
         field_c = null;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void applyPackedClientPreferences(byte param0, int param1) {
         ia.field_a = (59 & param1) >> 4;
         if (param0 <= 77) {
           field_c = (String) null;

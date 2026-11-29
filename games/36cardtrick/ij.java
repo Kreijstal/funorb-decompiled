@@ -10,7 +10,7 @@ final class ij {
     static int field_e;
     static int[] field_c;
     static String field_b;
-    static vg field_f;
+    static NineSliceFrame field_f;
 
     final static String a(byte param0) {
         if (ResizableModalDialog.field_P == AchievementNotification.field_g) {
@@ -19,18 +19,18 @@ final class ij {
         if (AchievementNotification.field_g == DirectByteArrayStore.field_d) {
           return dj.field_e;
         }
-        if (!wh.field_a.hasValidationResult(640)) {
+        if (!NameSuggestionSupport.field_a.hasValidationResult(640)) {
           return dj.field_e;
         }
         if (param0 > 109) {
           return StripedProgressWidget.field_y;
         }
         java.awt.Component var2 = (java.awt.Component) null;
-        ij.a(-89, (java.awt.Component) null, 47, 123);
+        ij.createComponentRasterBuffer(-89, (java.awt.Component) null, 47, 123);
         return StripedProgressWidget.field_y;
     }
 
-    final static AwtRasterBuffer a(int param0, java.awt.Component param1, int param2, int param3) {
+    final static AwtRasterBuffer createComponentRasterBuffer(int param0, java.awt.Component param1, int param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -73,7 +73,7 @@ final class ij {
             } else {
               stackIn_10_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -95,7 +95,7 @@ final class ij {
         }
     }
 
-    final static void a(RgbSprite param0, byte param1) {
+    final static void padSpriteDimensionsToMultipleOfFour(RgbSprite param0, byte param1) {
         int[] var4 = null;
         int var5 = 0;
         int var6 = 0;
@@ -134,7 +134,7 @@ final class ij {
           param0.field_o = var3;
           param0.field_q = param0.field_q & -4;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ij.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ij.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

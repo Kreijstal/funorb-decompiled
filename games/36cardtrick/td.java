@@ -6,7 +6,7 @@ final class td {
     static String field_a;
     static RgbSprite[] field_c;
 
-    final static void a(PacketBuffer param0, byte param1, int param2, PlatformTaskDispatcher param3) {
+    final static void decodeAndQueueReflectionCheck(PacketBuffer param0, byte param1, int param2, PlatformTaskDispatcher param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -36,7 +36,7 @@ final class td {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          fd var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           String var21 = null;
@@ -47,7 +47,7 @@ final class td {
             if (param1 >= -101) {
               return;
             }
-            var18 = new fd();
+            var18 = new ReflectionCheckRequest();
             var18.field_o = param0.readUnsignedByte(38);
             var18.field_j = param0.readInt((byte) 126);
             var18.field_l = new byte[var18.field_o][][];
@@ -87,10 +87,10 @@ final class td {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var17 < var9) {
-                      var12[var17] = t.resolveTypeDescriptor(var10[var17], -56);
+                      var12[var17] = ArchiveLoadStep.resolveTypeDescriptor(var10[var17], -56);
                       var17++;
                     }
-                    var18.field_r[var5] = param3.requestDeclaredMethod((byte) 99, t.resolveTypeDescriptor(var20, -122), var21, var12);
+                    var18.field_r[var5] = param3.requestDeclaredMethod((byte) 99, ArchiveLoadStep.resolveTypeDescriptor(var20, -122), var21, var12);
                     var18.field_l[var5] = var22;
                   }
                 } else {
@@ -104,7 +104,7 @@ final class td {
                   }
                   var18.field_k[var5] = var6_int;
                   var18.field_m[var5] = var9;
-                  var18.field_p[var5] = param3.requestDeclaredField(t.resolveTypeDescriptor(var15, -107), var16, 115);
+                  var18.field_p[var5] = param3.requestDeclaredField(ArchiveLoadStep.resolveTypeDescriptor(var15, -107), var16, 115);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
@@ -146,7 +146,7 @@ final class td {
             } else {
               stackIn_42_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

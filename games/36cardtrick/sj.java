@@ -36,7 +36,7 @@ final class sj {
           do {
             var4 = param2.nextInt();
           } while (var4 >= var3_int);
-          stackIn_11_0 = sk.a(param0 - 10970, param1, var4);
+          stackIn_11_0 = sk.positiveModulo(param0 - 10970, param1, var4);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -48,7 +48,7 @@ final class sj {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -90,7 +90,7 @@ final class sj {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -105,7 +105,7 @@ final class sj {
           var3[var5_int] = ImageProducerRasterBuffer.field_i[bc.bitwiseAnd(255, (int) var2[var5_int])];
         }
         RgbSprite var5 = new RgbSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[0], FullscreenNoticeType.field_b[0], NetworkArchiveRequest.field_q[0], hb.field_a[0], var3);
-        rh.d(-128);
+        rh.clearDecodedSpriteData(-128);
         return var5;
     }
 
@@ -117,7 +117,7 @@ final class sj {
         String stackIn_35_0 = null;
         boolean stackIn_40_0 = false;
         boolean stackIn_41_1 = false;
-        vg stackIn_46_0 = null;
+        NineSliceFrame stackIn_46_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -128,7 +128,7 @@ final class sj {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        vg var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -152,7 +152,7 @@ final class sj {
               var5 = ProgressMessageDialog.field_jb;
             } else {
               if (var4 == TextFieldValidator.field_e.field_k) {
-                var5 = ca.field_b;
+                var5 = CommonUiResources.field_b;
               } else {
                 var5 = wg.field_a;
               }
@@ -197,7 +197,7 @@ final class sj {
             stackIn_40_0 = false;
             stackIn_41_1 = !(var4 < 0);
             var7Lifetime1 = AccountNameAvailabilityValidator.a(stackIn_40_0, stackIn_41_1, var6);
-            var8Lifetime1 = dl.field_g - (var7Lifetime1 >> 1);
+            var8Lifetime1 = LeaderboardDataRequest.field_g - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
               var1_int = var1_int + e.field_i;
               if (TextFieldValidator.field_e.field_k == var4) {
@@ -207,7 +207,7 @@ final class sj {
               }
               var9 = stackIn_46_0;
               if (var9 != null) {
-                var9.a((byte) -122, var1_int, SocketConnector.field_b + (SocketArchiveNetworkClient.field_o << 1), var8Lifetime1 - tc.field_b, var7Lifetime1 + (tc.field_b << 1));
+                var9.draw((byte) -122, var1_int, SocketConnector.field_b + (SocketArchiveNetworkClient.field_o << 1), var8Lifetime1 - tc.field_b, var7Lifetime1 + (tc.field_b << 1));
               }
               var1_int = var1_int + SocketArchiveNetworkClient.field_o;
             }
@@ -223,7 +223,7 @@ final class sj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "sj.E(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "sj.E(" + param0 + ')');
         }
     }
 
@@ -295,7 +295,7 @@ final class sj {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -345,7 +345,7 @@ final class sj {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param3).append(')').toString());
         }
     }
 

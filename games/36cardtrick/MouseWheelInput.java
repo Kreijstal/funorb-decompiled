@@ -5,7 +5,7 @@ abstract class MouseWheelInput {
     static String field_b;
     static int field_a;
 
-    final static RgbSprite a(int param0, int param1, int param2) {
+    final static RgbSprite createSolidColorSquare(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = Main.field_T;
         RgbSprite var6 = new RgbSprite(param0, param0);
@@ -22,13 +22,13 @@ abstract class MouseWheelInput {
     public static void a(int param0) {
         field_b = null;
         if (param0 != 87) {
-          MouseWheelInput.a(64, 51, -77);
+          MouseWheelInput.createSolidColorSquare(64, 51, -77);
         }
     }
 
     abstract void detach(java.awt.Component param0, boolean param1);
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean hasInvalidPasswordLength(boolean param0, String param1) {
         RuntimeException var2 = null;
         String var3 = null;
         RuntimeException stackIn_10_0 = null;
@@ -38,7 +38,7 @@ abstract class MouseWheelInput {
         try {
           if (param0) {
             var3 = (String) null;
-            MouseWheelInput.a(false, (String) null);
+            MouseWheelInput.hasInvalidPasswordLength(false, (String) null);
           }
           if (param1 != null &&
             param1.length() >= Bzip2State.field_k &&
@@ -56,7 +56,7 @@ abstract class MouseWheelInput {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -140,7 +140,7 @@ abstract class MouseWheelInput {
           } else {
             stackIn_47_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_46_1).append(stackIn_47_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_46_1).append(stackIn_47_2).append(',').append(param3).append(')').toString());
         }
     }
 

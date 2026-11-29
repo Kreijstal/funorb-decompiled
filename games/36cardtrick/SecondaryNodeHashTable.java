@@ -60,30 +60,30 @@ final class SecondaryNodeHashTable {
 
     final static void c(int param0) {
         PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
-        if (tb.field_c != null) {
-          AccountCreationResultPanel.a(tb.field_c, (byte) -76);
+        if (MarkerSliderRenderer.field_c != null) {
+          AccountCreationResultPanel.detachCanvasInputListeners(MarkerSliderRenderer.field_c, (byte) -76);
           r.b((byte) 123);
           DelayedIncomingPacket.d(param0 ^ param0);
           DialogMessagePane.d((byte) -122);
           if (BoundedRandomAccessFile.b((byte) -112)) {
             NetworkArchiveRequest.field_r.writeCipheredByte(1, 0);
             LoginCredentialType.a((byte) -38, 0);
-            mc.a((byte) -126);
+            mc.closeGameConnection((byte) -126);
             return;
           }
-          mc.a((byte) -126);
+          mc.closeGameConnection((byte) -126);
           return;
         }
         r.b((byte) 123);
         DelayedIncomingPacket.d(param0 ^ param0);
         DialogMessagePane.d((byte) -122);
         if (!BoundedRandomAccessFile.b((byte) -112)) {
-          mc.a((byte) -126);
+          mc.closeGameConnection((byte) -126);
           return;
         }
         NetworkArchiveRequest.field_r.writeCipheredByte(1, 0);
         LoginCredentialType.a((byte) -38, 0);
-        mc.a((byte) -126);
+        mc.closeGameConnection((byte) -126);
     }
 
     final DualLinkNode findNextByKey(int param0) {
@@ -180,7 +180,7 @@ final class SecondaryNodeHashTable {
           param0.field_j = param1;
           param0.secondaryNext.secondaryPrevious = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ph.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ph.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -188,9 +188,9 @@ final class SecondaryNodeHashTable {
         int var2 = 35 / ((40 - param0) / 45);
         param1 = param1 & 8191;
         if (4096 > param1) {
-          return param1 < 2048 ? ad.field_g[param1] : ad.field_g[-param1 + 4096];
+          return param1 < 2048 ? PendingScoreSubmission.field_g[param1] : PendingScoreSubmission.field_g[-param1 + 4096];
         }
-        return param1 >= 6144 ? -ad.field_g[8192 - param1] : -ad.field_g[param1 - 4096];
+        return param1 >= 6144 ? -PendingScoreSubmission.field_g[8192 - param1] : -PendingScoreSubmission.field_g[param1 - 4096];
     }
 
     static {

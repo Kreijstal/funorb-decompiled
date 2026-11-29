@@ -93,9 +93,9 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             field_n[var1_intLifetime1] = 0L;
             var1_intLifetime1++;
           }
-          de.field_c = 0;
+          QuickChatDynamicCommand.field_c = 0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "hj.J(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "hj.J(" + param0 + ')');
         }
     }
 
@@ -127,7 +127,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -190,7 +190,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -243,7 +243,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
         }
     }
 

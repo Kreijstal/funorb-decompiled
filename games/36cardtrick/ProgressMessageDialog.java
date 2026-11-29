@@ -49,7 +49,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -59,11 +59,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             gh.a(3, 31888);
             this.closeDialog(13);
           } else {
-            ValidationStatusWidget.a(PasswordValidator.g(-125), "tochangedisplayname.ws", -61);
+            ValidationStatusWidget.openAppletRelativePage(PasswordValidator.g(-125), "tochangedisplayname.ws", -61);
           }
           int var6_int = -72 % ((-62 - param1) / 32);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "af.I(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "af.I(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -89,7 +89,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             } else {
               var6 = AccountNameAvailabilityValidator.a(false, true, me.field_a[var3_int]);
               var4 = var4 + e.field_i;
-              var7 = -(var6 >> 1) + dl.field_g;
+              var7 = -(var6 >> 1) + LeaderboardDataRequest.field_g;
               if (ProxyAuthenticationRequiredException.containsPoint(SocketConnector.field_b + (SocketArchiveNetworkClient.field_o << 1), param2, param0, var4, var7 - tc.field_b, 0, var6 + (tc.field_b << 1))) {
                 stackIn_8_0 = var5;
                 return stackIn_8_0;
@@ -106,7 +106,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var3), "af.VB(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var3), "af.VB(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -133,7 +133,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         return gh.field_k;
     }
 
-    final static java.awt.Container t(int param0) {
+    final static java.awt.Container getAppletContainer(int param0) {
         if (null != ProxySocketConnector.field_g) {
           return (java.awt.Container) ((Object) ProxySocketConnector.field_g);
         }
@@ -155,7 +155,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.field_kb.field_I = true;
           this.addChild(this.field_kb, (byte) 118);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "af.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "af.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -163,7 +163,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int var4 = 0;
         if (param0 < 33) {
           CharSequence var5 = (CharSequence) null;
-          ProgressMessageDialog.a(-80, (CharSequence) null, (byte) 110);
+          ProgressMessageDialog.parseIntWithRadix(-80, (CharSequence) null, (byte) 110);
         }
         if (param2) {
           var4 += 4;
@@ -177,7 +177,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         return sb.field_b[var4];
     }
 
-    final static void a(BitmapFont param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7, int param8, int param9, int param10, RgbSprite[] param11, int param12, RgbSprite[] param13, int param14, int param15, BitmapFont param16, int param17, int param18, int param19, RgbSprite[] param20) {
+    final static void configureMenuThemeFromSprites(BitmapFont param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7, int param8, int param9, int param10, RgbSprite[] param11, int param12, RgbSprite[] param13, int param14, int param15, BitmapFont param16, int param17, int param18, int param19, RgbSprite[] param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -194,7 +194,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException var21 = null;
         try {
           var21_int = 82 / ((-59 - param4) / 59);
-          me.a(param0, param5, param16, param8, param3, param14, param9, new vg(param13), param12, param10, param2, param15, -26024, param17, param6, param7, new vg(param20), param18, param19, param1, new vg(param11));
+          me.configureMenuTheme(param0, param5, param16, param8, param3, param14, param9, new NineSliceFrame(param13), param12, param10, param2, param15, -26024, param17, param6, param7, new NineSliceFrame(param20), param18, param19, param1, new NineSliceFrame(param11));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -230,11 +230,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
-    final static int a(int param0, CharSequence param1, byte param2) {
+    final static int parseIntWithRadix(int param0, CharSequence param1, byte param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -259,7 +259,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -332,7 +332,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

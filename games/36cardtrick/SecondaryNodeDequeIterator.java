@@ -36,7 +36,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
 
     final static void a(byte param0) {
         int var1 = 54 / ((param0 - 58) / 42);
-        StandardContentDialog.a((byte) -118, MenuSelectionState.field_c, ri.field_b, true);
+        StandardContentDialog.showLoginProgressForCredentials((byte) -118, MenuSelectionState.field_c, ri.field_b, true);
         ij.field_g = true;
     }
 
@@ -47,7 +47,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           this.nextNode = this.deque.sentinel.secondaryNext;
           this.lastReturned = null;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "rg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "rg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

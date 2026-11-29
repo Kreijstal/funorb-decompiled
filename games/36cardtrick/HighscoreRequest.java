@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class HighscoreRequest extends IntrusiveNode {
-    static de field_n;
+    static QuickChatDynamicCommand field_n;
     long[][] field_j;
     String[][] field_m;
     int field_h;
@@ -53,7 +53,7 @@ final class HighscoreRequest extends IntrusiveNode {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -65,13 +65,13 @@ final class HighscoreRequest extends IntrusiveNode {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!tc.a(param0, param2, param3 + 25552, param1)) {
+          if (!tc.decodeSpriteSheetFromArchive(param0, param2, param3 + 25552, param1)) {
             return null;
           }
           if (param3 != -73) {
-            field_n = (de) null;
+            field_n = (QuickChatDynamicCommand) null;
           }
-          stackIn_6_0 = FullscreenStatusDialog.s(-106);
+          stackIn_6_0 = FullscreenStatusDialog.createDecodedRgbOrArgbSprites(-106);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -83,7 +83,7 @@ final class HighscoreRequest extends IntrusiveNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -133,7 +133,7 @@ final class HighscoreRequest extends IntrusiveNode {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -218,7 +218,7 @@ final class HighscoreRequest extends IntrusiveNode {
             } else {
               stackIn_18_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -231,7 +231,7 @@ final class HighscoreRequest extends IntrusiveNode {
     }
 
     static {
-        field_n = new de(0, 2, 2, 1);
+        field_n = new QuickChatDynamicCommand(0, 2, 2, 1);
         field_l = new Random();
     }
 }

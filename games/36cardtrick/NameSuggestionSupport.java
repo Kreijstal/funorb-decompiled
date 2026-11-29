@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wh {
+final class NameSuggestionSupport {
     static AccountNameValidationResult field_a;
 
     final static boolean a(String param0, boolean param1) {
@@ -15,7 +15,7 @@ final class wh {
         try {
           if (param1) {
             var3 = (String) null;
-            wh.a((String) null, false);
+            NameSuggestionSupport.a((String) null, false);
           }
           stackIn_5_0 = (null != ImageProducerRasterBuffer.a(0, param0));
           return stackIn_5_0;
@@ -29,11 +29,11 @@ final class wh {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static int a(HighscoreRequest param0, int param1, int param2, ad param3) {
+    final static int findSubmittedScoreRow(HighscoreRequest param0, int param1, int param2, PendingScoreSubmission param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -97,19 +97,19 @@ final class wh {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 
-    final static void a(String[] args, int param1) {
+    final static void publishAccountNameSuggestions(String[] args, int param1) {
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != db.field_a) {
-            db.field_a.field_L.setNameSuggestions(param1 ^ -84, args);
+          if (null != CheckboxRenderer.field_a) {
+            CheckboxRenderer.field_a.field_L.setNameSuggestions(param1 ^ -84, args);
           }
           if (param1 != 61) {
             field_a = (AccountNameValidationResult) null;
@@ -128,7 +128,7 @@ final class wh {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -174,7 +174,7 @@ final class wh {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -183,7 +183,7 @@ final class wh {
         }
     }
 
-    final static void a(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         UsernameLoginCredentials.field_c[91] = 42;
         UsernameLoginCredentials.field_c[45] = 26;
         UsernameLoginCredentials.field_c[47] = 73;
@@ -198,7 +198,7 @@ final class wh {
         UsernameLoginCredentials.field_c[222] = 58;
     }
 
-    final static void a(byte[] param0, int param1, int param2, int[] param3, byte param4) {
+    final static void groupMeshFacesByPriority(byte[] param0, int param1, int param2, int[] param3, byte param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -218,7 +218,7 @@ final class wh {
         try {
           if (param4 <= 1) {
             var8 = (java.applet.Applet) null;
-            wh.reloadAppletPage((java.applet.Applet) null, -28);
+            NameSuggestionSupport.reloadAppletPage((java.applet.Applet) null, -28);
           }
           var5_int = 0;
           while (true) {
@@ -259,7 +259,7 @@ final class wh {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -272,7 +272,7 @@ final class wh {
 
     final static String a(byte param0) {
         if (param0 != -108) {
-          wh.a((byte) -115);
+          NameSuggestionSupport.a((byte) -115);
         }
         if (DebouncedFieldValidator.field_b) {
           return null;
@@ -283,7 +283,7 @@ final class wh {
         if (Main.field_G >= DefaultTextWidgetRenderer.field_e + ra.field_e) {
           return null;
         }
-        return t.field_e;
+        return ArchiveLoadStep.field_e;
     }
 
     static {

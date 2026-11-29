@@ -28,16 +28,16 @@ class UsernameLoginCredentials extends LoginCredentials {
           param1.writeLong(this.field_d, (byte) 98);
           param1.writeBase38String(this.field_e, 15045);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "mi.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "mi.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, PcmSample param1, int param2, int param3) {
+    final static void playSoundWithVolumeAndRate(int param0, PcmSample param1, int param2, int param3) {
         try {
           gh.addAudioPlaybackStream(RawPcmStream.createForPlaybackRate(param1, param2, param3), (byte) -111);
           int var4_int = 81 % ((31 - param0) / 46);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "mi.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "mi.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -46,7 +46,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           this.field_d = param0;
           this.field_e = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "mi.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "mi.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -14,11 +14,11 @@ final class QuickChatPhraseLoader {
         if (AchievementNotification.field_g == ResizableModalDialog.field_P) {
           return MenuSelectionState.field_c;
         }
-        if (!wh.field_a.hasValidationResult(640)) {
-          return wh.field_a.getRequestedName(640);
+        if (!NameSuggestionSupport.field_a.hasValidationResult(640)) {
+          return NameSuggestionSupport.field_a.getRequestedName(640);
         }
         if (AchievementNotification.field_g == DirectByteArrayStore.field_d) {
-          return wh.field_a.getRequestedName(640);
+          return NameSuggestionSupport.field_a.getRequestedName(640);
         }
         if (param0 == -7705) {
           return StripedProgressWidget.field_y;

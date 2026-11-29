@@ -56,7 +56,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -103,7 +103,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -130,7 +130,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var4 = param0;
           ((EditableTextField) ((Object) var3)).setText(var4, -18845, false);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "fh.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "fh.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -139,13 +139,13 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_E = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(me.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, ModalDialogHost.field_C.field_s, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(DialogMessagePane.field_F, var1, (WidgetEventListener) null);
-        this.field_F = new InteractiveWidget(bl.field_g, (WidgetEventListener) null);
+        this.field_F = new InteractiveWidget(HighscorePlayerEntry.field_g, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(cj.field_m, (WidgetEventListener) null);
         this.field_E.field_n = GameMenuScreen.field_h;
         this.field_E.setFieldValidator((byte) 68, new AccountNameAvailabilityValidator(this.field_E));
         this.field_F.field_B = false;
-        this.field_F.field_v = (WidgetRenderer) ((Object) new ki());
-        this.field_H.field_v = (WidgetRenderer) ((Object) new nb());
+        this.field_F.field_v = (WidgetRenderer) ((Object) new ButtonRenderer());
+        this.field_H.field_v = (WidgetRenderer) ((Object) new LinkButtonRenderer());
         this.field_E.field_v = (WidgetRenderer) ((Object) new r(10000536));
         int var3 = 20;
         int var4 = 4;
@@ -193,7 +193,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -213,7 +213,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           super.updatePointer(param0, param1, param2, param3);
           this.field_F.field_B = this.canSubmitDisplayName((byte) 68);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "fh.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "fh.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -281,7 +281,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) (stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) (stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -324,7 +324,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -358,7 +358,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 

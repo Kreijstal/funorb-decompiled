@@ -7,7 +7,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     private int field_H;
     private boolean field_E;
     private int field_G;
-    static de field_A;
+    static QuickChatDynamicCommand field_A;
     private int field_C;
     static String field_F;
     private int field_B;
@@ -53,7 +53,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -284,7 +284,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_146_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_145_0), ((StringBuilder) (Object) stackIn_145_1).append(stackIn_146_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_145_0), ((StringBuilder) (Object) stackIn_145_1).append(stackIn_146_2).append(')').toString());
         }
     }
 
@@ -311,7 +311,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -322,7 +322,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param4 == 2147483647) {
-            stackIn_4_0 = lf.a(param0, param3, param2, param1, (byte) -70, false);
+            stackIn_4_0 = lf.createResourceArchive(param0, param3, param2, param1, (byte) -70, false);
             return stackIn_4_0;
           }
           stackIn_2_0 = (ResourceArchive) null;
@@ -330,7 +330,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var5), "qi.GA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var5), "qi.GA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -343,7 +343,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         try {
           field_F = null;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "qi.I(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "qi.I(" + param0 + ')');
         }
     }
 
@@ -358,7 +358,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         try {
           var8_int = super.pointerPressed(param0, param1, param2, -54, param4, param5, param6) ? 1 : 0;
           if (param3 > -14) {
-            field_A = (de) null;
+            field_A = (QuickChatDynamicCommand) null;
           }
           if (var8_int != 0 &&
             this.field_J) {
@@ -385,7 +385,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -466,7 +466,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -477,7 +477,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           this.field_B = this.field_o;
           this.field_H = this.field_i;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "qi.H(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "qi.H(" + param0 + ')');
         }
     }
 
@@ -521,12 +521,12 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
     static {
         field_F = "This password contains your Player Name, and would be easy to guess";
-        field_A = new de(9, 0, 4, 1);
+        field_A = new QuickChatDynamicCommand(9, 0, 4, 1);
     }
 }

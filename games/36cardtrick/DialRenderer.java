@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ug implements WidgetRenderer {
+final class DialRenderer implements WidgetRenderer {
     private BitmapFont field_c;
     static int field_h;
     private int field_b;
@@ -12,20 +12,20 @@ final class ug implements WidgetRenderer {
     private int field_f;
     private int field_d;
 
-    final static void a(float param0, int param1, String param2) {
+    final static void setLoadingProgress(float param0, int param1, String param2) {
         try {
           if (param1 <= 51) {
             String var4 = (String) null;
-            ug.a(-0.46710100769996643f, 7, (String) null);
+            DialRenderer.setLoadingProgress(-0.46710100769996643f, 7, (String) null);
           }
           DualLinkNode.field_g = param0;
           LabeledWidgetContainer.field_G = param2;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ug.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ug.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static DelayedPcmStream a(PcmStream param0, int param1, int param2) {
+    final static DelayedPcmStream createDelayedPcmStream(PcmStream param0, int param1, int param2) {
         RuntimeException var3 = null;
         String var4 = null;
         DelayedPcmStream stackIn_3_0 = null;
@@ -36,7 +36,7 @@ final class ug implements WidgetRenderer {
         try {
           if (param1 != 1) {
             var4 = (String) null;
-            ug.a(-0.6929006576538086f, 125, (String) null);
+            DialRenderer.setLoadingProgress(-0.6929006576538086f, 125, (String) null);
           }
           stackIn_3_0 = new DelayedPcmStream(param0, AudioOutput.field_m * param2 / 1000);
           return stackIn_3_0;
@@ -50,11 +50,11 @@ final class ug implements WidgetRenderer {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
-    ug(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    DialRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_f = param4;
           this.field_g = param7;
@@ -65,7 +65,7 @@ final class ug implements WidgetRenderer {
           this.field_b = param3;
           this.field_i = param5;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ug.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ug.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
@@ -129,7 +129,7 @@ final class ug implements WidgetRenderer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

@@ -43,7 +43,7 @@ final class StripedProgressWidget extends UiWidget {
         if (65536 > this.field_J) {
           DefaultTextWidgetRenderer.a(var6, this.field_h + var5, (this.field_J * this.field_h >> 16) + var5, (byte) 74, this.field_q + var6);
           this.drawStripeTexture(this.field_K[1], var6, false, var5);
-          gg.a(14756);
+          gg.popRasterState(14756);
         }
     }
 
@@ -82,7 +82,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -110,23 +110,23 @@ final class StripedProgressWidget extends UiWidget {
             param0.draw(var6, param1);
             var6 = var6 + param0.field_p;
           }
-          gg.a(14756);
+          gg.popRasterState(14756);
           if (this.field_D.field_p + param3 >= SoftwareRasterizer.field_f) {
-            dl.a(80, this.field_F);
+            LeaderboardDataRequest.pushSpriteRasterTarget(80, this.field_F);
             param0.draw(-this.field_B, 0);
             param0.draw(this.field_G * 2 - this.field_B, 0);
             this.field_E.drawMultiply(0, 0);
-            gg.a(14756);
+            gg.popRasterState(14756);
             this.field_F.draw(param3, param1);
           }
           if (SoftwareRasterizer.field_a >= -this.field_D.field_p + var5_int) {
-            dl.a(-103, this.field_F);
+            LeaderboardDataRequest.pushSpriteRasterTarget(-103, this.field_F);
             for (var7 = this.field_h - this.field_D.field_p + this.field_B; var7 > 2 * this.field_G; var7 = var7 - 2 * this.field_G) {
             }
             param0.draw(-var7, 0);
             param0.draw(-var7 + this.field_G * 2, 0);
             this.field_D.drawMultiply(0, 0);
-            gg.a(14756);
+            gg.popRasterState(14756);
             this.field_F.draw(-this.field_D.field_p + var5_int, param1);
             return;
           }
@@ -141,7 +141,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -167,7 +167,7 @@ final class StripedProgressWidget extends UiWidget {
           discarded$0 = this.createStripeTexture(-57, 44, (byte) 37);
         }
         RgbSprite var3 = new RgbSprite(var2, this.field_q);
-        dl.a(-79, var3);
+        LeaderboardDataRequest.pushSpriteRasterTarget(-79, var3);
         for (var4 = 0; var4 < this.field_q; var4++) {
           for (var5 = 0; var2 > var5; var5++) {
             var6 = (double)var5 * (double)var5 / (double)(var4 * (-var4 + this.field_q));
@@ -179,7 +179,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 16 | (var8 << 8 | var8));
           }
         }
-        gg.a(14756);
+        gg.popRasterState(14756);
         return var3;
     }
 
@@ -196,7 +196,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        dl.a(102, var14);
+        LeaderboardDataRequest.pushSpriteRasterTarget(102, var14);
         if (param2 != 88) {
           return (RgbSprite) null;
         }
@@ -216,7 +216,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(this.field_G + var7, var6, this.field_G, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_G + var7, var6, this.field_G, var12Lifetime1);
         }
-        gg.a(param2 ^ 14844);
+        gg.popRasterState(param2 ^ 14844);
         return var14;
     }
 

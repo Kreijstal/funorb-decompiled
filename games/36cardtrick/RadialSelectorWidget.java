@@ -62,7 +62,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -87,7 +87,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         var4 = Main.field_T;
         try {
-          var5 = tb.field_h;
+          var5 = MarkerSliderRenderer.field_h;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;
@@ -109,7 +109,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1_ref), "se.D(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1_ref), "se.D(" + param0 + ')');
         }
     }
 

@@ -48,7 +48,7 @@ abstract class ByteArrayStore {
           sd.field_c.processPointerInput((byte) -116, Bzip2State.field_E, MouseWheelInput.field_a, true);
           sd.field_c.advanceDialogs(-2054);
           while (GzipInflater.b((byte) -114)) {
-            sd.field_c.processKeyInput(fd.field_n, 34, tb.field_d);
+            sd.field_c.processKeyInput(ReflectionCheckRequest.field_n, 34, MarkerSliderRenderer.field_d);
           }
           if (FullscreenNoticeType.field_a != -1) {
             var1_int = FullscreenNoticeType.field_a;
@@ -68,7 +68,7 @@ abstract class ByteArrayStore {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (!wh.field_a.hasValidationResult(640)) {
+          if (!NameSuggestionSupport.field_a.hasValidationResult(640)) {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }
@@ -81,7 +81,7 @@ abstract class ByteArrayStore {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "vf.F(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "vf.F(" + param0 + ')');
         }
     }
 
@@ -122,15 +122,15 @@ abstract class ByteArrayStore {
             break;
           }
           if (var3 == null) {
-            mc.a((byte) -125);
+            mc.closeGameConnection((byte) -125);
             return;
           }
           var4 = var14.readUnsignedByte(64);
           if (0 != var4) {
-            ad.field_i[0] = ri.field_c;
+            PendingScoreSubmission.field_i[0] = ri.field_c;
             var5 = var3.field_h;
             for (var6_int = 1; var4 > var6_int; var6_int++) {
-              ad.field_i[var6_int] = var14.readString(false);
+              PendingScoreSubmission.field_i[var6_int] = var14.readString(false);
             }
             wd.a((byte) 36, var5, var4);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
@@ -149,12 +149,12 @@ abstract class ByteArrayStore {
             var10 = 0;
             while (var9 < var8) {
               var11 = GameMenuScreen.field_c[var9];
-              var6[0][var10] = ad.field_i[var11];
+              var6[0][var10] = PendingScoreSubmission.field_i[var11];
               var18[0][4 * var10] = ConfirmedEmailAvailabilityValidator.field_n[var11];
               var18[0][1 + var10 * 4] = ProxySocketConnector.field_h[var11];
               var18[0][2 + 4 * var10] = TextLayout.field_b[var11];
               var18[0][var10 * 4 + 3] = ij.field_c[var11];
-              if (rc.a(true, ad.field_i[var11]) &&
+              if (rc.a(true, PendingScoreSubmission.field_i[var11]) &&
                 ij.field_c[var11] + ProxySocketConnector.field_h[var11] + TextLayout.field_b[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -167,12 +167,12 @@ abstract class ByteArrayStore {
             var10Lifetime1 = var13;
             while (var8 > var9Lifetime1) {
               var11Lifetime1 = GameMenuScreen.field_c[var5 + var9Lifetime1];
-              var6[1][var13] = ad.field_i[var11Lifetime1];
+              var6[1][var13] = PendingScoreSubmission.field_i[var11Lifetime1];
               var18[1][var13 * 4] = ConfirmedEmailAvailabilityValidator.field_n[var11Lifetime1];
               var18[1][1 + 4 * var13] = ProxySocketConnector.field_h[var11Lifetime1];
               var18[1][2 + 4 * var13] = TextLayout.field_b[var11Lifetime1];
               var18[1][4 * var13 + 3] = ij.field_c[var11Lifetime1];
-              if (rc.a(true, ad.field_i[var11Lifetime1]) &&
+              if (rc.a(true, PendingScoreSubmission.field_i[var11Lifetime1]) &&
                 ProxySocketConnector.field_h[var11Lifetime1] - (-TextLayout.field_b[var11Lifetime1] - ij.field_c[var11Lifetime1]) == 0) {
                 var6[1][var13] = null;
                 var13--;
@@ -188,7 +188,7 @@ abstract class ByteArrayStore {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "vf.B(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "vf.B(" + param0 + ')');
         }
     }
 

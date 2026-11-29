@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class i {
+final class LoginDialogState {
     static String field_b;
     static LoginPanel field_a;
 
-    final static void a(int param0) {
+    final static void consumeKeyboardQueue(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -43,7 +43,7 @@ final class i {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1_ref), "i.A(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1_ref), "i.A(" + param0 + ')');
         }
     }
 

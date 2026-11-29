@@ -12,11 +12,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         this.showAccountCreationResult(EmailValidationError.createAccountErrorResult(248, 0, ValidationStatusWidget.field_N), true, (byte) 117);
         if (param0 != -42) {
           java.awt.Canvas var3 = (java.awt.Canvas) null;
-          AccountCreationResultPanel.a((java.awt.Canvas) null, (byte) 92);
+          AccountCreationResultPanel.detachCanvasInputListeners((java.awt.Canvas) null, (byte) 92);
         }
     }
 
-    final static String a(byte param0, CharSequence[] param1) {
+    final static String joinCharSequences(byte param0, CharSequence[] param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String stackIn_1_0 = null;
@@ -38,7 +38,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
@@ -52,7 +52,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           SecondaryNodeDequeIterator.a((byte) 120);
           this.closeDialog(116);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "bg.I(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "bg.I(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -131,7 +131,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -140,7 +140,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_vb = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "bg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "bg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -153,7 +153,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         field_tb = null;
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         pk.detachKeyboardListeners((byte) -107, (java.awt.Component) ((Object) param0));
         ArchiveIndex.detachMouseListeners((java.awt.Component) ((Object) param0), 0);
         if (param1 >= -52) {
@@ -164,7 +164,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             Main.field_V.detach((java.awt.Component) ((Object) param0), true);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "bg.DB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "bg.DB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -200,9 +200,9 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         return super.advanceDialogAnimation(true);
     }
 
-    final static de[] v(int param0) {
+    final static QuickChatDynamicCommand[] getQuickChatDynamicCommands(int param0) {
         int var1 = 5 / ((param0 - 40) / 58);
-        return new de[]{HighscoreRequest.field_n, ArchiveSourceManager.field_l, NetworkGameClient.field_k, kg.field_b, RegistrationAgreementPane.field_H, RegistrationAgreementPane.field_J, nf.field_d, DraggableWidgetContainer.field_A, rc.field_g, MenuSelectionState.field_a, ra.field_a, ChatMessage.field_e, RichTextWidget.field_G, EmailLoginCredentials.field_g};
+        return new QuickChatDynamicCommand[]{HighscoreRequest.field_n, ArchiveSourceManager.field_l, NetworkGameClient.field_k, kg.field_b, RegistrationAgreementPane.field_H, RegistrationAgreementPane.field_J, nf.field_d, DraggableWidgetContainer.field_A, rc.field_g, MenuSelectionState.field_a, ra.field_a, ChatMessage.field_e, RichTextWidget.field_G, EmailLoginCredentials.field_g};
     }
 
     final static int a(int param0, int param1, IsaacRandom param2) {
@@ -227,7 +227,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           do {
             var4 = param2.nextInt(-1427);
           } while (var4 >= var3_int);
-          stackIn_11_0 = sk.a(124, param0, var4);
+          stackIn_11_0 = sk.positiveModulo(124, param0, var4);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -239,7 +239,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 

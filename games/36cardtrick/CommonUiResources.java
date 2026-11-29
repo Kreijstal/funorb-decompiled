@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ca {
+final class CommonUiResources {
     static int field_b;
     static int[] field_c;
     static int field_a;
     static int field_d;
 
-    final static void a(String param0, boolean param1, int param2) {
+    final static void showAccountProgressDialog(String param0, boolean param1, int param2) {
         try {
           ij.field_g = param1;
           r.field_p = true;
           if (param2 != 16777215) {
             PcmStreamMixer var4 = (PcmStreamMixer) null;
-            ca.a((ResourceArchive) null, (PcmStreamMixer) null, -27, -28);
+            CommonUiResources.a((ResourceArchive) null, (PcmStreamMixer) null, -27, -28);
           }
           Crc32Table.field_a = new ProgressMessageDialog(sd.field_c, QuickChatPhraseDefinition.field_p, param0, DirectByteArrayStore.field_e, ij.field_g);
           sd.field_c.showDialog(Crc32Table.field_a, (byte) -98);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ca.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ca.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -26,17 +26,17 @@ final class ca {
         try {
           IntrusiveNodeHashTable.field_b = SecondaryNodeDeque.a(22018) * param2 / 1000;
           ArchiveNetworkClient.a(-114, param0);
-          kk.a(-16998, param0);
+          kk.loadLogoMeshes(-16998, param0);
           DiskArchiveRequest.a(param0, 0);
-          pf.d(260);
+          pf.initializeSpecularTable(260);
           ri.a((byte) -124);
           MarkerSliderWidget.field_F = param3 - IntrusiveNodeHashTable.field_b;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ca.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ca.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
+    final static void loadCommonUiResources(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
         RgbSprite var17 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -59,17 +59,17 @@ final class ca {
           rc.field_k = ValidationStatusIcon.a("frame_bottom", param1, "commonui", param3 + 11944);
           PacketBuffer.field_k = DelegatingCanvas.a(param3 ^ 25118, "jagex_logo_grey", "commonui", param1);
           eg.field_c = ValidationStatusIcon.a("button", param1, "commonui", -13244);
-          gh.field_n = ProxyAuthenticationRequiredException.a("validation", "commonui", 0, param1);
+          gh.field_n = ProxyAuthenticationRequiredException.loadRgbSpritesByName("validation", "commonui", 0, param1);
           me.field_c = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo12", param1));
           ModalDialogHost.field_C = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo14", param1));
           QuickChatPhraseDefinition.field_p = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo14bold", param1));
-          var17 = new RgbSprite(param0.getFileByName((byte) 7, "", "button.gif"), (java.awt.Component) ((Object) tb.field_c));
+          var17 = new RgbSprite(param0.getFileByName((byte) 7, "", "button.gif"), (java.awt.Component) ((Object) MarkerSliderRenderer.field_c));
           MenuSelectionState.loadIndexedSpriteByName("dropdown", param1, "commonui", 105);
           var5 = UiWidget.a("screen_options", "commonui", (byte) 98, param1);
           ri.field_d = new IndexedSprite[4];
           fb.field_b = new IndexedSprite[4];
-          nb.field_d = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{nb.field_d, fb.field_b, ri.field_d};
+          LinkButtonRenderer.field_d = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{LinkButtonRenderer.field_d, fb.field_b, ri.field_d};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -88,7 +88,7 @@ final class ca {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var14.length > var11_int; var11_int++) {
-              var14[var11_int] = SocketArchiveNetworkClient.a(var5[var9], var19[var11_int], -88);
+              var14[var11_int] = SocketArchiveNetworkClient.copyIndexedSpriteWithPalette(var5[var9], var19[var11_int], -88);
             }
           }
           var9Lifetime1 = var17.field_o;
@@ -105,14 +105,14 @@ final class ca {
           var12 = new RgbSprite(-(2 * var9Lifetime1) + var17.field_p, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          gg.a(14756);
+          gg.popRasterState(14756);
           eg.field_c = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ca.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ca.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
-    final static FrameTimer a(boolean param0) {
+    final static FrameTimer createGameClock(boolean param0) {
         if (param0) {
           return (FrameTimer) null;
         }

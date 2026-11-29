@@ -13,11 +13,11 @@ final class mb {
             mb.clearStaticReferences(-72);
           }
           sd.field_c.closeAllDialogs(126);
-          i.field_a = new LoginPanel(StripedProgressWidget.field_y, (String) null, DirectByteArrayStore.field_e, param2, param3);
-          IntrusiveNodeHashTable.field_h = new StandardContentDialog(sd.field_c, i.field_a);
+          LoginDialogState.field_a = new LoginPanel(StripedProgressWidget.field_y, (String) null, DirectByteArrayStore.field_e, param2, param3);
+          IntrusiveNodeHashTable.field_h = new StandardContentDialog(sd.field_c, LoginDialogState.field_a);
           sd.field_c.showDialog(IntrusiveNodeHashTable.field_h, (byte) -34);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "mb.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "mb.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -28,7 +28,7 @@ final class mb {
             field_c = (int[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "mb.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ',' + param9 + ',' + param10 + ',' + (param11 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "mb.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ',' + param9 + ',' + param10 + ',' + (param11 != null ? "{...}" : "null") + ')');
         }
     }
 

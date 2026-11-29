@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class db implements WidgetRenderer {
+final class CheckboxRenderer implements WidgetRenderer {
     static AccountRegistrationPanel field_a;
     private BitmapFont field_n;
     private int field_k;
@@ -34,14 +34,14 @@ final class db implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        ua var11 = null;
+        CheckboxWidget var11 = null;
         try {
-          if (param1 instanceof ua) {
+          if (param1 instanceof CheckboxWidget) {
             stackIn_3_0 = (UiWidget) (param1);
           } else {
             stackIn_3_0 = null;
           }
-          var11 = (ua) (stackIn_3_0);
+          var11 = (CheckboxWidget) (stackIn_3_0);
           if (param2 != 11447) {
             return;
           }
@@ -76,11 +76,11 @@ final class db implements WidgetRenderer {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
-    final static void a(boolean param0, byte[] param1) {
+    final static void decodeSpriteSheet(boolean param0, byte[] param1) {
         byte dupTemp$0 = 0;
         byte dupTemp$1 = 0;
         int stackIn_37_0 = 0;
@@ -141,7 +141,7 @@ final class db implements WidgetRenderer {
           ConfirmedEmailAvailabilityValidator.field_l = var18.readUnsignedShort((byte) 72);
           if (!param0) {
             var16 = (byte[]) null;
-            db.a(false, (byte[]) null);
+            CheckboxRenderer.decodeSpriteSheet(false, (byte[]) null);
           }
           FrameTimer.field_a = var18.readUnsignedShort((byte) 72);
           var3 = 1 + (255 & var18.readUnsignedByte(27));
@@ -244,7 +244,7 @@ final class db implements WidgetRenderer {
           } else {
             stackIn_58_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_57_0), ((StringBuilder) (Object) stackIn_57_1).append(stackIn_58_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_57_0), ((StringBuilder) (Object) stackIn_57_1).append(stackIn_58_2).append(')').toString());
         }
     }
 
@@ -260,7 +260,7 @@ final class db implements WidgetRenderer {
         field_l = null;
     }
 
-    db(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_k = 1;
         this.field_s = 1;
         try {
@@ -275,7 +275,7 @@ final class db implements WidgetRenderer {
           this.field_h = param4;
           this.field_t = param6;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "db.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "db.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
         }
     }
 

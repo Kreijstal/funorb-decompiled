@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fd extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     int field_j;
     static int field_h;
     PlatformTask[] field_r;
@@ -15,7 +15,7 @@ final class fd extends IntrusiveNode {
     int[] field_m;
     int[] field_k;
 
-    final static boolean a(boolean param0, char param1) {
+    final static boolean isAllowedAccountNameCharacter(boolean param0, char param1) {
         if (Character.isISOControl(param1)) {
           return false;
         }
@@ -38,7 +38,7 @@ final class fd extends IntrusiveNode {
           return false;
         }
         PcmSample var3 = (PcmSample) null;
-        fd.a(-68, (PcmSample) null, false);
+        ReflectionCheckRequest.playSoundAtRate(-68, (PcmSample) null, false);
         return false;
     }
 
@@ -50,29 +50,29 @@ final class fd extends IntrusiveNode {
         return AccountRegistrationPanel.field_E;
     }
 
-    public static void b(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_q = null;
         if (param0 != 3) {
           PcmSample var2 = (PcmSample) null;
-          fd.a(21, (PcmSample) null, false);
+          ReflectionCheckRequest.playSoundAtRate(21, (PcmSample) null, false);
           field_g = null;
           return;
         }
         field_g = null;
     }
 
-    final static void a(int param0, PcmSample param1, boolean param2) {
+    final static void playSoundAtRate(int param0, PcmSample param1, boolean param2) {
         try {
           gh.addAudioPlaybackStream(RawPcmStream.createForPlaybackRate(param1, 100, param0), (byte) -109);
           if (param2) {
             field_h = 107;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "fd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "fd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    fd() {
+    ReflectionCheckRequest() {
     }
 
     static {

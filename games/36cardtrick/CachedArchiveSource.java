@@ -213,7 +213,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
           decompiledCaughtException = decompiledCaughtParameter2;
           var4 = (RuntimeException) (Object) decompiledCaughtException;
-          throw ma.wrapException((Throwable) (var4), "uc.E(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) (var4), "uc.E(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -311,7 +311,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
           decompiledCaughtException = decompiledCaughtParameter2;
           var2_ref = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2_ref), "uc.D(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2_ref), "uc.D(" + param0 + ')');
         }
     }
 
@@ -364,7 +364,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2_ref), "uc.G(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2_ref), "uc.G(" + param0 + ')');
         }
     }
 
@@ -509,7 +509,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref2 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2_ref2), "uc.F(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2_ref2), "uc.F(" + param0 + ')');
         }
     }
 
@@ -541,15 +541,15 @@ final class CachedArchiveSource extends ArchiveProvider {
         int var9Lifetime1;
         var10 = Main.field_T;
         try {
-          var7_int = qa.alignLengthToEightBytes(param2, 8);
-          if (null == bl.field_a) {
-            bl.field_a = new java.security.SecureRandom();
+          var7_int = LoginMethodPreference.alignLengthToEightBytes(param2, 8);
+          if (null == HighscorePlayerEntry.field_a) {
+            HighscorePlayerEntry.field_a = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
           var8 = var12;
           for (var9 = 0; var9 < 4; var9++) {
-            var8[var9] = bl.field_a.nextInt();
+            var8[var9] = HighscorePlayerEntry.field_a.nextInt();
           }
           if (ProxyAuthenticationRequiredException.field_b == null ||
             !(ProxyAuthenticationRequiredException.field_b.payload.length >= var7_int)) {
@@ -616,7 +616,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             stackIn_41_0 = stackIn_37_0;
             stackIn_41_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(')').toString());
         }
     }
 
@@ -628,7 +628,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             CachedArchiveSource.a((PacketBuffer) null, (java.math.BigInteger) null, 16, (byte) 108, 83, (java.math.BigInteger) null, (byte[]) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "uc.I(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "uc.I(" + param0 + ')');
         }
     }
 
@@ -651,7 +651,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var3_ref), "uc.B(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var3_ref), "uc.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -673,7 +673,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2), "uc.J(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2), "uc.J(" + param0 + ')');
         }
     }
 
@@ -697,7 +697,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var3_ref), "uc.C(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var3_ref), "uc.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -795,7 +795,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             stackIn_30_0 = stackIn_26_0;
             stackIn_30_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

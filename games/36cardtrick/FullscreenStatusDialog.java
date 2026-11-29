@@ -17,10 +17,10 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param3 != 505437496) {
             field_W = 25;
           }
-          if (!tc.a(param0, param2, param3 ^ 505429695, param1)) {
+          if (!tc.decodeSpriteSheetFromArchive(param0, param2, param3 ^ 505429695, param1)) {
             return null;
           }
-          stackIn_6_0 = SectorCacheStore.a(param3 - 502094224);
+          stackIn_6_0 = SectorCacheStore.createDecodedIndexedSprites(param3 - 502094224);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -32,7 +32,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -59,7 +59,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -81,7 +81,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var6 = (ResourceArchive) null;
             FullscreenStatusDialog.a(76, (ResourceArchive) null, 39, 118);
           }
-          var4.field_v = (WidgetRenderer) ((Object) new ki());
+          var4.field_v = (WidgetRenderer) ((Object) new ButtonRenderer());
           var5 = -6 + this.field_q;
           this.field_q = this.field_q + 38;
           var4.setBounds(30, var5, -14 + this.field_h - 16, 15, true);
@@ -105,7 +105,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -163,7 +163,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -177,7 +177,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         this.field_E = false;
     }
 
-    final static RgbSprite[] s(int param0) {
+    final static RgbSprite[] createDecodedRgbOrArgbSprites(int param0) {
         int var2 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -220,9 +220,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], hb.field_a[var2], var17));
           }
         }
-        rh.d(79);
+        rh.clearDecodedSpriteData(79);
         if (param0 >= -84) {
-          FullscreenStatusDialog.s(-125);
+          FullscreenStatusDialog.createDecodedRgbOrArgbSprites(-125);
         }
         return var1;
     }

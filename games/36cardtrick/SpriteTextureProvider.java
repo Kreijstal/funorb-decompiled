@@ -71,7 +71,7 @@ final class SpriteTextureProvider implements TextureProvider {
           DisplayNameSelectionPanel.field_G[4] = new int[]{17};
           param0.field_E[4] = new GameMenuScreen(param0, 4);
           if (ArchiveIndex.field_c > 0 &&
-            InteractiveWidget.a(jk.field_a, -1)) {
+            InteractiveWidget.a(AccountRequestText.field_a, -1)) {
             DisplayNameSelectionPanel.field_G[1] = new int[]{7, 3, 4, 8, 5, 10};
             param0.field_E[1] = new GameMenuScreen(param0, 1);
             return;
@@ -87,7 +87,7 @@ final class SpriteTextureProvider implements TextureProvider {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ final class SpriteTextureProvider implements TextureProvider {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 

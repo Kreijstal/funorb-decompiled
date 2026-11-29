@@ -40,7 +40,7 @@ final class RichTextLayout extends TextLayout {
           var8.field_a[param0.length()] = param4 + param2.stringWidth(param0);
           TextJustification.computeJustifiedCharacterOffsetsWithIntGuard(param2, 61, 0, var8, param0);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ub.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ub.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -72,7 +72,7 @@ final class RichTextLayout extends TextLayout {
           var9.field_a[param0.length()] = param4;
           TextJustification.computeJustifiedCharacterOffsetsWithIntGuard(param3, 61, 0, var9, param0);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ub.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ub.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -109,7 +109,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -117,7 +117,7 @@ final class RichTextLayout extends TextLayout {
         if (param0 != 0) {
           RichTextLayout.c(-117);
         }
-        IndexedSpriteState.a("", param0 - 23804, (String) null);
+        IndexedSpriteState.replaceAccountContentWithLoginForm("", param0 - 23804, (String) null);
     }
 
     public static void d(int param0) {
@@ -152,7 +152,7 @@ final class RichTextLayout extends TextLayout {
           var7.field_a[param2.length()] = param4 + (var8 >> 1);
           TextJustification.computeJustifiedCharacterOffsetsWithIntGuard(param0, 61, 0, var7, param2);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ub.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ub.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -288,7 +288,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_51_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_47_0), ((StringBuilder) (Object) stackIn_50_1).append(stackIn_51_2).append(',').append(param7).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_47_0), ((StringBuilder) (Object) stackIn_50_1).append(stackIn_51_2).append(',').append(param7).append(')').toString());
         }
     }
 

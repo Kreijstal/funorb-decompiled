@@ -9,7 +9,7 @@ final class MenuSelectionState {
     private int field_e;
     int field_i;
     private int field_j;
-    static de field_a;
+    static QuickChatDynamicCommand field_a;
     int field_k;
     private int field_f;
     static String field_c;
@@ -31,7 +31,7 @@ final class MenuSelectionState {
         }
         this.field_f = 0;
         if (this.field_j == 0) {
-          this.field_e = tb.field_d;
+          this.field_e = MarkerSliderRenderer.field_d;
         }
     }
 
@@ -54,13 +54,13 @@ final class MenuSelectionState {
         this.field_b = 0;
         this.field_f = 0;
         this.field_e = 0;
-        if (dl.field_h != 0) {
-          this.field_g = t.field_k;
-          this.field_j = dl.field_h;
+        if (LeaderboardDataRequest.field_h != 0) {
+          this.field_g = ArchiveLoadStep.field_k;
+          this.field_j = LeaderboardDataRequest.field_h;
           this.field_h = true;
           this.field_k = param2;
-          this.field_f = dl.field_h;
-          this.field_b = dl.field_h;
+          this.field_f = LeaderboardDataRequest.field_h;
+          this.field_b = LeaderboardDataRequest.field_h;
         }
         if (0 != this.field_j &&
           DebouncedFieldValidator.field_c != 0) {
@@ -70,7 +70,7 @@ final class MenuSelectionState {
           }
           this.field_g = this.field_g - 1;
         }
-        if (dl.field_h == 0 &&
+        if (LeaderboardDataRequest.field_h == 0 &&
           0 == DebouncedFieldValidator.field_c) {
           this.field_j = 0;
         }
@@ -98,10 +98,10 @@ final class MenuSelectionState {
         this.field_f = 0;
         this.field_e = 0;
         if (this.field_j == 0) {
-          this.field_e = tb.field_d;
+          this.field_e = MarkerSliderRenderer.field_d;
         }
         if (this.field_j == 0 &&
-          tb.field_d == 96) {
+          MarkerSliderRenderer.field_d == 96) {
           if (this.field_k <= 0) {
             this.field_k = this.field_i;
           }
@@ -109,7 +109,7 @@ final class MenuSelectionState {
           this.field_h = false;
         }
         if (this.field_j == 0 &&
-          97 == tb.field_d) {
+          97 == MarkerSliderRenderer.field_d) {
           this.field_k = this.field_k + 1;
           if (this.field_i <= this.field_k) {
             this.field_k = 0;
@@ -148,10 +148,10 @@ final class MenuSelectionState {
           return;
         }
         if (this.field_j == 0) {
-          this.field_e = tb.field_d;
+          this.field_e = MarkerSliderRenderer.field_d;
         }
         if (0 == this.field_j &&
-          tb.field_d == 98) {
+          MarkerSliderRenderer.field_d == 98) {
           if (this.field_k <= 0) {
             this.field_k = this.field_i;
           }
@@ -159,7 +159,7 @@ final class MenuSelectionState {
           this.field_h = false;
         }
         if (this.field_j == 0 &&
-          tb.field_d == 99) {
+          MarkerSliderRenderer.field_d == 99) {
           this.field_k = this.field_k + 1;
           this.field_h = false;
           if (this.field_i <= this.field_k) {
@@ -218,7 +218,7 @@ final class MenuSelectionState {
           jh.field_c = jh.field_c + 1;
           me.field_b[fieldTemp$1] = param1;
           if (param0 != 7743) {
-            field_a = (de) null;
+            field_a = (QuickChatDynamicCommand) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -231,7 +231,7 @@ final class MenuSelectionState {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -252,7 +252,7 @@ final class MenuSelectionState {
     final boolean hasNewMenuActivationInput(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != -85) {
-          field_a = (de) null;
+          field_a = (QuickChatDynamicCommand) null;
         }
         stackIn_8_0 = (this.field_b != 0) || (this.field_e == 84) || (83 == this.field_e);
         return stackIn_8_0;
@@ -324,7 +324,7 @@ final class MenuSelectionState {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -340,6 +340,6 @@ final class MenuSelectionState {
     }
 
     static {
-        field_a = new de(11, 0, 1, 2);
+        field_a = new QuickChatDynamicCommand(11, 0, 1, 2);
     }
 }

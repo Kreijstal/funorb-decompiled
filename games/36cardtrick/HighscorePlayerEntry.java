@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bl {
+final class HighscorePlayerEntry {
     static String field_b;
     String field_f;
     static java.security.SecureRandom field_a;
@@ -19,7 +19,7 @@ final class bl {
           field_c = null;
           return;
         }
-        bl.clearStaticReferences((byte) 50);
+        HighscorePlayerEntry.clearStaticReferences((byte) 50);
         field_b = null;
         field_g = null;
         field_a = null;

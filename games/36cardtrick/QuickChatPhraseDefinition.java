@@ -30,7 +30,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
-        de var8 = null;
+        QuickChatDynamicCommand var8 = null;
         int var10 = 0;
         var10 = Main.field_T;
         try {
@@ -77,7 +77,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -97,7 +97,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, long param3, int param4, int param5, String param6, int param7, int param8, int param9, int param10, int param11, PlatformTaskDispatcher param12, boolean param13) {
+    final static void initializeGameConnectionState(int param0, int param1, boolean param2, long param3, int param4, int param5, String param6, int param7, int param8, int param9, int param10, int param11, PlatformTaskDispatcher param12, boolean param13) {
         try {
           RuntimeException stackIn_16_0 = null;
           StringBuilder stackIn_16_1 = null;
@@ -150,7 +150,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param13).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param13).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -180,7 +180,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           }
           if (param0 < 29) {
             var5 = (PlatformTaskDispatcher) null;
-            QuickChatPhraseDefinition.a(73, -78, true, -52L, -55, -9, (String) null, -34, -78, -25, -16, 3, (PlatformTaskDispatcher) null, false);
+            QuickChatPhraseDefinition.initializeGameConnectionState(73, -78, true, -52L, -55, -9, (String) null, -34, -78, -25, -16, 3, (PlatformTaskDispatcher) null, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -193,7 +193,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 

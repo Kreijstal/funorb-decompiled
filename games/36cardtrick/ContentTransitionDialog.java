@@ -48,7 +48,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -62,7 +62,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
         if (null != this.field_Y) {
           if (AlternateUsernameLoginCredentials.field_h != this.field_Y) {
-            if (this.field_Y == jk.field_b) {
+            if (this.field_Y == AccountRequestText.field_b) {
               fieldTemp$6 = this.field_ab + 1;
               this.field_ab = this.field_ab + 1;
               if (this.field_X == fieldTemp$6) {
@@ -105,7 +105,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.addChild(this.field_W, (byte) 118);
           this.field_db = null;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ta.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ta.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -150,7 +150,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -158,7 +158,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (this.field_Y == AlternateUsernameLoginCredentials.field_h) {
           return;
         }
-        this.field_Y = jk.field_b;
+        this.field_Y = AccountRequestText.field_b;
         if (param0 > -29) {
           return;
         }
@@ -193,13 +193,13 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.field_cb = param2;
           this.installContent(0, param1);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ta.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ta.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
     final void finishResize(int param0) {
         if (null != this.field_Y) {
-          if (jk.field_b != this.field_Y) {
+          if (AccountRequestText.field_b != this.field_Y) {
             this.setCenteredSize(this.field_cb + (12 + this.field_db.field_q), this.field_db.field_h + 12, ~param0);
             this.installContent(0, this.field_db);
           }
@@ -240,7 +240,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 

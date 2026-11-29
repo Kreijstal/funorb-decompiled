@@ -14,7 +14,7 @@ abstract class IndexedSpriteState {
     public static void a(byte param0) {
         if (param0 < 3) {
           String var2 = (String) null;
-          IndexedSpriteState.a((String) null, -12, (String) null);
+          IndexedSpriteState.replaceAccountContentWithLoginForm((String) null, -12, (String) null);
         }
         field_d = null;
     }
@@ -23,7 +23,7 @@ abstract class IndexedSpriteState {
 
     abstract void draw(int param0, int param1);
 
-    final static void a(RgbSprite[] param0, byte param1, int param2, int param3, int param4, int param5) {
+    final static void drawNineSliceFrame(RgbSprite[] param0, byte param1, int param2, int param3, int param4, int param5) {
         int var21 = 0;
         int stackIn_10_0 = 0;
         int stackIn_13_0 = 0;
@@ -90,7 +90,7 @@ abstract class IndexedSpriteState {
             var11 = param2 + param3;
             if (param1 != -104) {
               var23 = (String) null;
-              IndexedSpriteState.a((String) null, 4, (String) null);
+              IndexedSpriteState.replaceAccountContentWithLoginForm((String) null, 4, (String) null);
             }
             var12 = param5 + var6_int;
             var13 = var10 - var7;
@@ -187,11 +187,11 @@ abstract class IndexedSpriteState {
           } else {
             stackIn_77_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
-    final static void a(String param0, int param1, String param2) {
+    final static void replaceAccountContentWithLoginForm(String param0, int param1, String param2) {
         if (param1 != -23804) {
           return;
         }
@@ -199,10 +199,10 @@ abstract class IndexedSpriteState {
           if (Crc32Table.field_a != null) {
             Crc32Table.field_a.closeDialog(-101);
           }
-          i.field_a = new LoginPanel(param0, param2, false, true, true);
-          IntrusiveNodeHashTable.field_h.replaceContent(i.field_a, (byte) 106);
+          LoginDialogState.field_a = new LoginPanel(param0, param2, false, true, true);
+          IntrusiveNodeHashTable.field_h.replaceContent(LoginDialogState.field_a, (byte) 106);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "uk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "uk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -223,7 +223,7 @@ abstract class IndexedSpriteState {
         java.awt.Graphics var10 = null;
         try {
           try {
-            var9 = tb.field_c.getGraphics();
+            var9 = MarkerSliderRenderer.field_c.getGraphics();
             if (hk.field_a == null) {
               hk.field_a = new java.awt.Font("Helvetica", 1, 13);
             }
@@ -235,10 +235,10 @@ abstract class IndexedSpriteState {
               param3 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (ua.field_F == null) {
-                ua.field_F = tb.field_c.createImage(304, 34);
+              if (CheckboxWidget.field_F == null) {
+                CheckboxWidget.field_F = MarkerSliderRenderer.field_c.createImage(304, 34);
               }
-              var10 = ua.field_F.getGraphics();
+              var10 = CheckboxWidget.field_F.getGraphics();
               var10.setColor(param3);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, param0 * 3, 30);
@@ -248,7 +248,7 @@ abstract class IndexedSpriteState {
               var10.setFont(hk.field_a);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param4, (-(param4.length() * 6) + 304) / 2, 22);
-              var9.drawImage(ua.field_F, -152 + gg.field_d / 2, AccountNameAvailabilityValidator.field_j / 2 - 18, (java.awt.image.ImageObserver) null);
+              var9.drawImage(CheckboxWidget.field_F, -152 + gg.field_d / 2, AccountNameAvailabilityValidator.field_j / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6_ref_Exception = (Exception) (Object) decompiledCaughtException;
@@ -273,7 +273,7 @@ abstract class IndexedSpriteState {
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var5 = (Exception) (Object) decompiledCaughtException;
-            tb.field_c.repaint();
+            MarkerSliderRenderer.field_c.repaint();
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
@@ -292,7 +292,7 @@ abstract class IndexedSpriteState {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 

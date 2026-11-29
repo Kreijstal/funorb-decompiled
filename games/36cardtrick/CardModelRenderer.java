@@ -29,13 +29,13 @@ final class CardModelRenderer {
         ResizableModalDialog.field_O.field_l[oj.field_c] = (short)(param0 >> 1);
         ResizableModalDialog.field_O.field_l[ArchiveSourceManager.field_d] = (short)(param0 >> 1);
         if (param1 == 24355) {
-          dupTemp$0 = 0 != bc.bitwiseAnd(param0, 1) ? StripedProgressWidget.field_H : db.field_p;
+          dupTemp$0 = 0 != bc.bitwiseAnd(param0, 1) ? StripedProgressWidget.field_H : CheckboxRenderer.field_p;
           ResizableModalDialog.field_O.field_O[ArchiveSourceManager.field_d] = dupTemp$0;
           ResizableModalDialog.field_O.field_O[oj.field_c] = dupTemp$0;
           return;
         }
         field_b = (String) null;
-        byte dupTemp$1 = 0 != bc.bitwiseAnd(param0, 1) ? StripedProgressWidget.field_H : db.field_p;
+        byte dupTemp$1 = 0 != bc.bitwiseAnd(param0, 1) ? StripedProgressWidget.field_H : CheckboxRenderer.field_p;
         ResizableModalDialog.field_O.field_O[ArchiveSourceManager.field_d] = dupTemp$1;
         ResizableModalDialog.field_O.field_O[oj.field_c] = dupTemp$1;
     }
@@ -85,23 +85,23 @@ final class CardModelRenderer {
           var19.addFace(var9, var10, var7, (byte) 1, (byte) -1, (short) 63, (short) -1);
           var19.addFace(var7, var10, var8, (byte) 1, (byte) -1, (short) 63, (short) -1);
           SpriteTextureProvider.field_d = var19.addTextureTriangle((short) var3, (short) var11, (short) var12);
-          db.field_p = var19.addTextureTriangle((short) var8, (short) var15, (short) var18);
+          CheckboxRenderer.field_p = var19.addTextureTriangle((short) var8, (short) var15, (short) var18);
           AccountRequestState.field_a = var19.addTextureTriangle((short) var13, (short) var16, (short) var5);
           StripedProgressWidget.field_H = var19.addTextureTriangle((short) var14, (short) var17, (short) var10);
           ModalDialog.field_F = var19.addFace(var3, var5, var7, (byte) 1, SpriteTextureProvider.field_d, (short) 0, (short) 0);
           if (param0 >= -87) {
             CardModelRenderer.clearStaticReferences(-42);
           }
-          od.field_a = var19.addFace(var7, var5, var9, (byte) 1, SpriteTextureProvider.field_d, (short) 0, (short) 0);
-          ArchiveSourceManager.field_d = var19.addFace(var4, var10, var6, (byte) 1, db.field_p, (short) 1, (short) 1);
-          oj.field_c = var19.addFace(var8, var10, var4, (byte) 1, db.field_p, (short) 1, (short) 1);
+          PendingScoreSubmissions.field_a = var19.addFace(var7, var5, var9, (byte) 1, SpriteTextureProvider.field_d, (short) 0, (short) 0);
+          ArchiveSourceManager.field_d = var19.addFace(var4, var10, var6, (byte) 1, CheckboxRenderer.field_p, (short) 1, (short) 1);
+          oj.field_c = var19.addFace(var8, var10, var4, (byte) 1, CheckboxRenderer.field_p, (short) 1, (short) 1);
           ResizableModalDialog.field_O = (SoftwareModelMesh) (var19.createModel(127, 65535, -1, 0, 0));
-          ResizableModalDialog.field_O.field_h = qa.a(-100, var19.field_d);
-          ResizableModalDialog.field_O.field_u = qa.a(-36, var19.field_B);
-          ResizableModalDialog.field_O.field_U = qa.a(-107, var19.field_z);
+          ResizableModalDialog.field_O.field_h = LoginMethodPreference.widenUnsignedShortArray(-100, var19.field_d);
+          ResizableModalDialog.field_O.field_u = LoginMethodPreference.widenUnsignedShortArray(-36, var19.field_B);
+          ResizableModalDialog.field_O.field_U = LoginMethodPreference.widenUnsignedShortArray(-107, var19.field_z);
           ResizableModalDialog.field_O.field_O = var19.field_c;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ji.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ji.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

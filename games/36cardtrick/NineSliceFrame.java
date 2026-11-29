@@ -1,25 +1,25 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg {
+final class NineSliceFrame {
     static String field_c;
     static boolean field_d;
     static cc field_a;
     private RgbSprite[] field_b;
 
-    final void a(byte param0, int param1, int param2, int param3, int param4) {
-        IndexedSpriteState.a(this.field_b, (byte) -104, param2, param1, param4, param3);
+    final void draw(byte param0, int param1, int param2, int param3, int param4) {
+        IndexedSpriteState.drawNineSliceFrame(this.field_b, (byte) -104, param2, param1, param4, param3);
         if (param0 > -69) {
           ChatMessage var7 = (ChatMessage) null;
-          vg.a((ChatMessage) null, 11);
+          NineSliceFrame.appendUniqueChatMessage((ChatMessage) null, 11);
         }
     }
 
-    vg(RgbSprite[] param0) {
+    NineSliceFrame(RgbSprite[] param0) {
         try {
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "vg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "vg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -31,7 +31,7 @@ final class vg {
         field_c = null;
     }
 
-    final static void a(ChatMessage param0, int param1) {
+    final static void appendUniqueChatMessage(ChatMessage param0, int param1) {
         int var2_int = 0;
         ChatMessage var3 = null;
         int var4 = 0;
@@ -70,7 +70,7 @@ final class vg {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
         }
     }
 

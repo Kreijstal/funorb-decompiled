@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tg implements WidgetRenderer {
+final class FlatCheckboxRenderer implements WidgetRenderer {
     final static String a(byte param0, String param1, String param2, ResourceArchive param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_3_0 = null;
@@ -56,11 +56,11 @@ final class tg implements WidgetRenderer {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
-    final static boolean a(int param0, PacketBuffer param1) {
+    final static boolean readBooleanByte(int param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -86,14 +86,14 @@ final class tg implements WidgetRenderer {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAccountNameSeparator(byte param0, char param1) {
         if (param0 != -63) {
           String var3 = (String) null;
-          tg.a((byte) 33, (String) null, (String) null, (ResourceArchive) null, (String) null);
+          FlatCheckboxRenderer.a((byte) 33, (String) null, (String) null, (ResourceArchive) null, (String) null);
           if (param1 == 160) {
             return true;
           }
@@ -140,7 +140,7 @@ final class tg implements WidgetRenderer {
           var8 = gh.field_n[1];
           if (param2 != 11447) {
             var9 = (PacketBuffer) null;
-            tg.a(65, (PacketBuffer) null);
+            FlatCheckboxRenderer.readBooleanByte(65, (PacketBuffer) null);
           }
           if (param1 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param1)).field_D) {
@@ -149,7 +149,7 @@ final class tg implements WidgetRenderer {
           if (!param1.isFocused(82)) {
             return;
           }
-          NetworkArchiveRequest.a(2 + var7, 71, -4 + param1.field_h, -4 + param1.field_q, var6_int + 2);
+          NetworkArchiveRequest.drawClippedDottedRectangle(2 + var7, 71, -4 + param1.field_h, -4 + param1.field_q, var6_int + 2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -161,7 +161,7 @@ final class tg implements WidgetRenderer {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

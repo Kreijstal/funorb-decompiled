@@ -12,7 +12,7 @@ final class ContactListEntry extends kj {
         super(0L, (kj) null);
     }
 
-    final static void a(ad param0, int param1, int param2) {
+    final static void a(PendingScoreSubmission param0, int param1, int param2) {
         BitPacketBuffer var7 = null;
         BitPacketBuffer var8 = null;
         int var4 = 0;
@@ -42,7 +42,7 @@ final class ContactListEntry extends kj {
           var8.appendCrc32(var4, (byte) 5);
           var8.backpatchByteLength(var8.position - var4, 8049);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "aa.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "aa.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -50,8 +50,8 @@ final class ContactListEntry extends kj {
         field_fb = null;
         field_db = null;
         if (param0 != -49) {
-          ad var2 = (ad) null;
-          ContactListEntry.a((ad) null, 19, 27);
+          PendingScoreSubmission var2 = (PendingScoreSubmission) null;
+          ContactListEntry.a((PendingScoreSubmission) null, 19, 27);
         }
     }
 

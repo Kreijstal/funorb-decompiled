@@ -58,16 +58,16 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_E = new InteractiveWidget(SoftwareMeshGeometry.field_K, (WidgetEventListener) null);
-        this.field_I = new InteractiveWidget(dl.field_j, (WidgetEventListener) null);
+        this.field_I = new InteractiveWidget(LeaderboardDataRequest.field_j, (WidgetEventListener) null);
         this.field_G = new InteractiveWidget(oa.field_b, (WidgetEventListener) null);
-        ki var1 = new ki();
+        ButtonRenderer var1 = new ButtonRenderer();
         this.field_E.field_v = (WidgetRenderer) ((Object) var1);
         this.field_I.field_v = (WidgetRenderer) ((Object) var1);
         this.field_G.field_v = (WidgetRenderer) ((Object) var1);
@@ -80,7 +80,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_I.field_k = (WidgetEventListener) (this);
         this.field_E.field_k = (WidgetEventListener) (this);
         this.field_G.field_k = (WidgetEventListener) (this);
-        this.field_E.field_n = bl.field_b;
+        this.field_E.field_n = HighscorePlayerEntry.field_b;
         this.field_G.field_n = BitPacketBuffer.field_m;
         this.addChild(this.field_I, (byte) 118);
         this.addChild(this.field_E, (byte) 118);
@@ -135,7 +135,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -156,7 +156,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           if (this.field_I != param3) {
             if (this.field_E == param3) {
-              jk.a(false);
+              AccountRequestText.showAccountCreationForm(false);
             } else {
               if (param3 == this.field_G) {
                 lc.a(4);
@@ -177,7 +177,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param4).append(')').toString());
         }
     }
 

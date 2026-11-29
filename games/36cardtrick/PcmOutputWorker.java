@@ -96,7 +96,7 @@ final class PcmOutputWorker implements Runnable {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -107,13 +107,13 @@ final class PcmOutputWorker implements Runnable {
         if (DiskCacheWorker.field_a == null) {
           return;
         }
-        AccountCreationResultPanel.a(DiskCacheWorker.field_a, (byte) -111);
-        DiskCacheWorker.field_a.exitFullscreen((byte) -81, jk.field_a);
+        AccountCreationResultPanel.detachCanvasInputListeners(DiskCacheWorker.field_a, (byte) -111);
+        DiskCacheWorker.field_a.exitFullscreen((byte) -81, AccountRequestText.field_a);
         DiskCacheWorker.field_a = null;
         if (null != DropTargetWidgetContainer.field_A) {
           DropTargetWidgetContainer.field_A.restoreWindowedSize((byte) 10);
         }
-        tb.field_c.requestFocus();
+        MarkerSliderRenderer.field_c.requestFocus();
     }
 
     public final void run() {

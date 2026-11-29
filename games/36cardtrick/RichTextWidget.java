@@ -6,7 +6,7 @@ class RichTextWidget extends InteractiveWidget {
     static boolean field_F;
     private IntrusiveDeque field_L;
     private String[] field_K;
-    static de field_G;
+    static QuickChatDynamicCommand field_G;
     static String field_E;
     static ArchiveNetworkClient field_H;
     static String[] field_I;
@@ -39,7 +39,7 @@ class RichTextWidget extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -91,7 +91,7 @@ class RichTextWidget extends InteractiveWidget {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -130,7 +130,7 @@ class RichTextWidget extends InteractiveWidget {
           var7 = var5.getTextOriginX(param0, (byte) 90, (UiWidget) (this));
           var8 = var5.getTextOriginY((UiWidget) (this), -1815612287, param1);
           do {
-            NetworkArchiveRequest.a(var8 + (var6.field_n - 2), 51, var6.field_j + 2, 2 + var6.field_k, -2 + (var7 + var6.field_i));
+            NetworkArchiveRequest.drawClippedDottedRectangle(var8 + (var6.field_n - 2), 51, var6.field_j + 2, 2 + var6.field_k, -2 + (var7 + var6.field_i));
             var6 = var6.field_m;
           } while (var6 != null);
         }
@@ -234,7 +234,7 @@ class RichTextWidget extends InteractiveWidget {
         try {
           this.field_v = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "dg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "dg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -265,7 +265,7 @@ class RichTextWidget extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -287,7 +287,7 @@ class RichTextWidget extends InteractiveWidget {
 
     static {
         field_E = "Connection restored.";
-        field_G = new de(14, 0, 4, 1);
+        field_G = new QuickChatDynamicCommand(14, 0, 4, 1);
         field_I = new String[]{"Loading text", "Lade Text", "Chargement du texte", "Carregando textos", "Tekst laden", "Cargando texto"};
     }
 }

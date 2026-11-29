@@ -25,7 +25,7 @@ class mh {
             DiskCacheWorker.field_a = DropTargetWidgetContainer.field_A.enterFullscreen(-1);
             QuickChatPhraseDefinition.notifyBrowserOfResize(2, -1);
           } else {
-            DiskCacheWorker.field_a = qa.createFullscreenCanvas(0, 480, 0, 17651, jk.field_a, 640);
+            DiskCacheWorker.field_a = LoginMethodPreference.createFullscreenCanvas(0, 480, 0, 17651, AccountRequestText.field_a, 640);
           }
           if (DiskCacheWorker.field_a != null) {
             BufferedRandomAccessFile.a(DiskCacheWorker.field_a, -1);
@@ -34,7 +34,7 @@ class mh {
             var2 = 3;
           }
         } else {
-          var2 = (!dl.d(0)) ? 1 : 0;
+          var2 = (!LeaderboardDataRequest.d(0)) ? 1 : 0;
         }
         if (null == DropTargetWidgetContainer.field_A &&
           SecondaryNodeDequeIterator.field_a) {
@@ -42,7 +42,7 @@ class mh {
         }
     }
 
-    final static int a(boolean param0, int param1, BitmapFont param2, String param3, String[] param4) {
+    final static int wrapTextIntoLines(boolean param0, int param1, BitmapFont param2, String param3, String[] param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -136,7 +136,7 @@ class mh {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
         }
     }
 
@@ -178,7 +178,7 @@ class mh {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 

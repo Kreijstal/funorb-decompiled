@@ -22,10 +22,10 @@ final class oa {
           if (ConfirmedEmailAvailabilityValidator.field_n[param1] > ConfirmedEmailAvailabilityValidator.field_n[param3]) {
             return false;
           }
-          if (db.field_l[param1] < db.field_l[param3]) {
+          if (CheckboxRenderer.field_l[param1] < CheckboxRenderer.field_l[param3]) {
             return true;
           }
-          if (db.field_l[param1] > db.field_l[param3]) {
+          if (CheckboxRenderer.field_l[param1] > CheckboxRenderer.field_l[param3]) {
             return false;
           }
           if (param0 != -29680) {
@@ -41,10 +41,10 @@ final class oa {
           }
           return !(param3 <= param1);
         }
-        if (db.field_l[param1] < db.field_l[param3]) {
+        if (CheckboxRenderer.field_l[param1] < CheckboxRenderer.field_l[param3]) {
           return true;
         }
-        if (db.field_l[param1] > db.field_l[param3]) {
+        if (CheckboxRenderer.field_l[param1] > CheckboxRenderer.field_l[param3]) {
           return false;
         }
         if (ConfirmedEmailAvailabilityValidator.field_n[param3] > ConfirmedEmailAvailabilityValidator.field_n[param1]) {
@@ -92,7 +92,7 @@ final class oa {
           sh.field_e = new PcmStreamMixer();
           wd.field_e.setRootStream(sh.field_e);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "oa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "oa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 

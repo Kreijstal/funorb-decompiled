@@ -7,7 +7,7 @@ final class f {
     public static void a(int param0) {
         if (param0 != -663255224) {
           String var2 = (String) null;
-          f.a((String) null, 6, (String) null);
+          f.passesPasswordRestrictions((String) null, 6, (String) null);
           field_a = null;
           return;
         }
@@ -20,7 +20,7 @@ final class f {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        dl var4 = null;
+        LeaderboardDataRequest var4 = null;
         int var4_int = 0;
         int var5 = 0;
         gh var5_ref_gh = null;
@@ -35,9 +35,9 @@ final class f {
           var2 = var9.readUnsignedByte(-98);
           var3 = var9.readUnsignedByte(92);
           if (param0 == ~var2) {
-            var4 = (dl) (StrongCacheEntry.field_q.beginForward((byte) 74));
+            var4 = (LeaderboardDataRequest) (StrongCacheEntry.field_q.beginForward((byte) 74));
             if (var4 == null) {
-              mc.a((byte) -126);
+              mc.closeGameConnection((byte) -126);
               return;
             }
             var5 = -var9.position + al.field_a;
@@ -55,7 +55,7 @@ final class f {
           }
           if (1 != var2) {
             DebouncedFieldValidator.a((Throwable) null, (byte) 79, "LR1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
-            mc.a((byte) -127);
+            mc.closeGameConnection((byte) -127);
             return;
           }
           var4_int = var9.readSignedSmart((byte) 59);
@@ -69,7 +69,7 @@ final class f {
             break;
           }
           if (var5_ref_gh == null) {
-            mc.a((byte) -128);
+            mc.closeGameConnection((byte) -128);
             return;
           }
           var5_ref_gh.unlink(param0 ^ -99);
@@ -77,11 +77,11 @@ final class f {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "f.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "f.C(" + param0 + ')');
         }
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean passesPasswordRestrictions(String param0, int param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
@@ -93,13 +93,13 @@ final class f {
           if (hi.a(param0, 0)) {
             return false;
           }
-          if (lc.a((byte) -33, param0)) {
+          if (lc.isRepeatedCharacterString((byte) -33, param0)) {
             return false;
           }
           if (param1 <= 86) {
             return true;
           }
-          if (MouseWheelInput.a(false, param0)) {
+          if (MouseWheelInput.hasInvalidPasswordLength(false, param0)) {
             return false;
           }
           if (param2.length() == 0) {
@@ -131,7 +131,7 @@ final class f {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(')').toString());
         }
     }
 

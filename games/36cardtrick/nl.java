@@ -17,7 +17,7 @@ final class nl {
           ti.a(DualLinkNode.field_g, (byte) 54, LabeledWidgetContainer.field_G, sg.field_b);
           ll.drawRasterToCanvas(0, (byte) 115, param0, 0);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "nl.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "nl.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -49,7 +49,7 @@ final class nl {
             if (TextFieldValidator.field_e.hasNewMenuActivationInput(-85)) {
               var1_int = 1;
             }
-            if (tb.field_d != 13) {
+            if (MarkerSliderRenderer.field_d != 13) {
               continue;
             }
             var2 = 1;
@@ -87,7 +87,7 @@ final class nl {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "nl.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "nl.C(" + param0 + ')');
         }
     }
 

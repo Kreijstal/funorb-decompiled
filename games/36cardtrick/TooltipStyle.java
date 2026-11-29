@@ -64,14 +64,14 @@ final class TooltipStyle {
             } else {
               var13 = var8;
             }
-            if (null == ma.field_d) {
-              ma.field_d = new String[16];
+            if (null == ClientExceptionFactory.field_d) {
+              ClientExceptionFactory.field_d = new String[16];
             }
-            var11Lifetime1 = this.field_o.wrapText(param1, new int[]{var13}, ma.field_d);
+            var11Lifetime1 = this.field_o.wrapText(param1, new int[]{var13}, ClientExceptionFactory.field_d);
             var9 = 0;
             var10 = var10 + (var11Lifetime1 - 1) * var7;
             for (var14Lifetime2 = 0; var14Lifetime2 < var11Lifetime1; var14Lifetime2++) {
-              var15 = this.field_o.stringWidth(ma.field_d[var14Lifetime2]);
+              var15 = this.field_o.stringWidth(ClientExceptionFactory.field_d[var14Lifetime2]);
               if (var15 > var9) {
                 var9 = var15;
               }
@@ -99,7 +99,7 @@ final class TooltipStyle {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -125,7 +125,7 @@ final class TooltipStyle {
         if (param0 != 1) {
           TooltipStyle.openStartupArchive(38, 2);
         }
-        return lf.a(true, false, 1, param1, (byte) -70, false);
+        return lf.createResourceArchive(true, false, 1, param1, (byte) -70, false);
     }
 
     private final void drawSingleLineTooltip(int param0, String param1, int param2, byte param3) {
@@ -149,7 +149,7 @@ final class TooltipStyle {
           SoftwareRasterizer.fillRectangle(1 + var7, var8 + 1, var5_int + 4, var6 + 4, this.field_d);
           this.field_o.drawString(param1, 3 + var7, this.field_o.field_q + 3 + var8, this.field_k, -1);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "aj.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "aj.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -162,8 +162,8 @@ final class TooltipStyle {
         int var7_int = 0;
         LayeredWidgetRenderer var6 = null;
         LayeredWidgetRenderer var7 = null;
-        ug discarded$0 = null;
-        tb discarded$1 = null;
+        DialRenderer discarded$0 = null;
+        MarkerSliderRenderer discarded$1 = null;
         LayeredWidgetRenderer var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
@@ -210,11 +210,11 @@ final class TooltipStyle {
           var6.field_i = 0;
           var7 = new LayeredWidgetRenderer(var4, true);
           var7.field_i = 0;
-          var7.setBackgroundSlicesForAllStyles(we.a(102, 8947848), -120);
-          var7.createStyleAtIndex((byte) -1, 1).setFrameSprites(we.a(param0 + 48, 11184810), true).setTextColor(2236962, (byte) 48);
-          this.field_m = (WidgetRenderer) ((Object) new db(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new ug(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new tb(param1, 16777215, param0, 125269879, 4473924, 3, 268435455);
+          var7.setBackgroundSlicesForAllStyles(we.createSolidCenterNineSlice(102, 8947848), -120);
+          var7.createStyleAtIndex((byte) -1, 1).setFrameSprites(we.createSolidCenterNineSlice(param0 + 48, 11184810), true).setTextColor(2236962, (byte) 48);
+          this.field_m = (WidgetRenderer) ((Object) new CheckboxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          discarded$0 = new DialRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$1 = new MarkerSliderRenderer(param1, 16777215, param0, 125269879, 4473924, 3, 268435455);
           var8 = new LayeredWidgetRenderer();
           var17.copyStyleTo(var8, (byte) -101);
           var8.createStyleAtIndex((byte) -1, 0).setFrameSprites(fb.a(18457, 15658734, 7829367, 10066329), true).setTextColor(1118481, (byte) 68).setTextShadowColor(-1, (byte) -118);
@@ -245,7 +245,7 @@ final class TooltipStyle {
           var19 = new LayeredWidgetRenderer(var4, true);
           var19.setOverlaySpriteForAllStyles(var13, (byte) 109);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "aj.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "aj.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -327,7 +327,7 @@ final class TooltipStyle {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 

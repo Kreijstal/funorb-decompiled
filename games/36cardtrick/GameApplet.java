@@ -34,7 +34,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -44,14 +44,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (this == jj.field_a &&
             !BufferedRandomAccessFile.field_q) {
-            t.field_h = 0L;
+            ArchiveLoadStep.field_h = 0L;
             return;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "fj.start()");
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "fj.start()");
         }
     }
 
@@ -74,7 +74,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -99,7 +99,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "fj.getAppletContext()");
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "fj.getAppletContext()");
         }
     }
 
@@ -130,18 +130,18 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             decompiledCaughtException = decompiledCaughtParameter0;
             exception = (Exception) (Object) decompiledCaughtException;
           }
-          if (null != tb.field_c) {
+          if (null != MarkerSliderRenderer.field_c) {
             try {
-              tb.field_c.removeFocusListener((java.awt.event.FocusListener) (this));
-              tb.field_c.getParent().remove((java.awt.Component) ((Object) tb.field_c));
+              MarkerSliderRenderer.field_c.removeFocusListener((java.awt.event.FocusListener) (this));
+              MarkerSliderRenderer.field_c.getParent().remove((java.awt.Component) ((Object) MarkerSliderRenderer.field_c));
             } catch (java.lang.Exception decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               exception = (Exception) (Object) decompiledCaughtException;
             }
           }
-          if (jk.field_a != null) {
+          if (AccountRequestText.field_a != null) {
             try {
-              jk.field_a.shutdown(0);
+              AccountRequestText.field_a.shutdown(0);
             } catch (java.lang.Exception decompiledCaughtParameter2) {
               decompiledCaughtException = decompiledCaughtParameter2;
               exception = (Exception) (Object) decompiledCaughtException;
@@ -161,7 +161,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter4) {
           decompiledCaughtException = decompiledCaughtParameter4;
           runtimeException = (RuntimeException) (Object) decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "fj.OB(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "fj.OB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -281,14 +281,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 ClientException.detectMaxHeapMegabytes(7400);
-                this.d(-1775094552);
-                ArchiveLoadProgress.field_e = ij.a(-114, (java.awt.Component) ((Object) tb.field_c), AccountNameAvailabilityValidator.field_j, gg.field_d);
+                this.recreateCanvas(-1775094552);
+                ArchiveLoadProgress.field_e = ij.createComponentRasterBuffer(-114, (java.awt.Component) ((Object) MarkerSliderRenderer.field_c), AccountNameAvailabilityValidator.field_j, gg.field_d);
                 this.initializeClient(4405028);
-                MouseInputHandler.field_b = ca.a(false);
+                MouseInputHandler.field_b = CommonUiResources.createGameClock(false);
                 do {
                   boolean decompiledFrameRemainder0 = true;
-                  if (t.field_h != 0L) {
-                    stackIn_102_0 = compareLongs(id.correctedCurrentTimeMillis(127), t.field_h);
+                  if (ArchiveLoadStep.field_h != 0L) {
+                    stackIn_102_0 = compareLongs(id.correctedCurrentTimeMillis(127), ArchiveLoadStep.field_h);
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_102_0 >= 0)) {
@@ -296,14 +296,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    de.field_c = MouseInputHandler.field_b.waitAndCountTicks(IntrusiveNode.field_f, -127);
+                    QuickChatDynamicCommand.field_c = MouseInputHandler.field_b.waitAndCountTicks(IntrusiveNode.field_f, -127);
                     stackIn_102_0 = 0;
                   }
                   var3 = stackIn_102_0;
                   do {
-                    if (!(de.field_c > var3)) {
+                    if (!(QuickChatDynamicCommand.field_c > var3)) {
                       this.renderAppletFrame(5);
-                      Main.postAwtWakeupEvent(tb.field_c, jk.field_a, (byte) 119);
+                      Main.postAwtWakeupEvent(MarkerSliderRenderer.field_c, AccountRequestText.field_a, (byte) 119);
                       break;
                     }
                     this.processClientTick(31);
@@ -322,7 +322,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             var1 = (RuntimeException) (Object) decompiledCaughtException;
-            throw ma.wrapException((Throwable) (var1), "fj.run()");
+            throw ClientExceptionFactory.wrapException((Throwable) (var1), "fj.run()");
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -340,12 +340,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          t.field_h = id.correctedCurrentTimeMillis(56);
+          ArchiveLoadStep.field_h = id.correctedCurrentTimeMillis(56);
           BoundedRandomAccessFile.sleepMillis((byte) -123, 5000L);
           Main.field_W = null;
           this.shutdownApplet(false, false);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "fj.destroy()");
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "fj.destroy()");
         }
     }
 
@@ -380,7 +380,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -425,7 +425,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } else {
               stackIn_16_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -436,17 +436,17 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     abstract void updateClient(boolean param0);
 
-    final synchronized void d(int param0) {
+    final synchronized void recreateCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         var4 = Main.field_T;
         try {
-          if (null != tb.field_c) {
-            tb.field_c.removeFocusListener((java.awt.event.FocusListener) (this));
-            tb.field_c.getParent().setBackground(java.awt.Color.black);
-            tb.field_c.getParent().remove((java.awt.Component) ((Object) tb.field_c));
+          if (null != MarkerSliderRenderer.field_c) {
+            MarkerSliderRenderer.field_c.removeFocusListener((java.awt.event.FocusListener) (this));
+            MarkerSliderRenderer.field_c.getParent().setBackground(java.awt.Color.black);
+            MarkerSliderRenderer.field_c.getParent().remove((java.awt.Component) ((Object) MarkerSliderRenderer.field_c));
           }
           boolean decompiledFrameRemainder0 = true;
           if (MatchingFieldValidator.field_n == null) {
@@ -472,24 +472,24 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             var2 = MatchingFieldValidator.field_n;
           }
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
-          tb.field_c = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
+          MarkerSliderRenderer.field_c = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           if (param0 != -1775094552) {
             return;
           }
-          ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) tb.field_c));
-          tb.field_c.setSize(gg.field_d, AccountNameAvailabilityValidator.field_j);
-          tb.field_c.setVisible(true);
+          ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) MarkerSliderRenderer.field_c));
+          MarkerSliderRenderer.field_c.setSize(gg.field_d, AccountNameAvailabilityValidator.field_j);
+          MarkerSliderRenderer.field_c.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == ProxySocketConnector.field_g);
           if (!decompiledSharedTail0) {
-            tb.field_c.setLocation(sk.field_d, rh.field_k);
+            MarkerSliderRenderer.field_c.setLocation(sk.field_d, rh.field_k);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
             var3 = ProxySocketConnector.field_g.getInsets();
-            tb.field_c.setLocation(var3.left + sk.field_d, var3.top + rh.field_k);
+            MarkerSliderRenderer.field_c.setLocation(var3.left + sk.field_d, var3.top + rh.field_k);
           }
-          tb.field_c.addFocusListener((java.awt.event.FocusListener) (this));
-          tb.field_c.requestFocus();
+          MarkerSliderRenderer.field_c.addFocusListener((java.awt.event.FocusListener) (this));
+          MarkerSliderRenderer.field_c.requestFocus();
           gh.field_j = true;
           r.field_q = true;
           ii.field_a = true;
@@ -499,7 +499,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) (var2), "fj.PB(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) (var2), "fj.PB(" + param0 + ')');
         }
     }
 
@@ -527,24 +527,24 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(-var4 + var2_long);
-            ma.field_c = ((var6_int >> 1) + 32000) / var6_int;
+            ClientExceptionFactory.field_c = ((var6_int >> 1) + 32000) / var6_int;
           }
           fieldTemp$1 = MouseInputHandler.field_f;
           MouseInputHandler.field_f = MouseInputHandler.field_f + 1;
           if (fieldTemp$1 > 50) {
             MouseInputHandler.field_f = MouseInputHandler.field_f - 50;
             ii.field_a = true;
-            tb.field_c.setSize(gg.field_d, AccountNameAvailabilityValidator.field_j);
-            tb.field_c.setVisible(true);
+            MarkerSliderRenderer.field_c.setSize(gg.field_d, AccountNameAvailabilityValidator.field_j);
+            MarkerSliderRenderer.field_c.setVisible(true);
             if (ProxySocketConnector.field_g != null &&
               MatchingFieldValidator.field_n == null) {
               var6 = ProxySocketConnector.field_g.getInsets();
-              tb.field_c.setLocation(var6.left + sk.field_d, rh.field_k + var6.top);
+              MarkerSliderRenderer.field_c.setLocation(var6.left + sk.field_d, rh.field_k + var6.top);
               if (Main.field_T != 0) {
-                tb.field_c.setLocation(sk.field_d, rh.field_k);
+                MarkerSliderRenderer.field_c.setLocation(sk.field_d, rh.field_k);
               }
             } else {
-              tb.field_c.setLocation(sk.field_d, rh.field_k);
+              MarkerSliderRenderer.field_c.setLocation(sk.field_d, rh.field_k);
             }
           }
           this.renderClientFrame((byte) 59);
@@ -552,7 +552,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "fj.VB(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "fj.VB(" + param0 + ')');
         }
     }
 
@@ -575,7 +575,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -606,9 +606,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          t.field_h = 4000L + id.correctedCurrentTimeMillis(30);
+          ArchiveLoadStep.field_h = 4000L + id.correctedCurrentTimeMillis(30);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "fj.stop()");
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "fj.stop()");
         }
     }
 
@@ -635,7 +635,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = (RuntimeException) (Object) decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "fj.TB(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "fj.TB(" + param0 + ')');
         }
     }
 
@@ -676,7 +676,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -690,11 +690,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2), "fj.MB(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2), "fj.MB(" + param0 + ',' + param1 + ')');
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearDeclaredStaticReferences(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -707,7 +707,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "fj.NB(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "fj.NB(" + param0 + ')');
         }
     }
 
@@ -731,7 +731,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -754,7 +754,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -781,7 +781,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "fj.getDocumentBase()");
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "fj.getDocumentBase()");
         }
     }
 
@@ -861,12 +861,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (null != var8.field_D &&
             1 < var8.field_E) {
             var9 = var8.field_D;
-            wh.a(var9, 0, 0, tb.field_h, (byte) 80);
+            NameSuggestionSupport.groupMeshFacesByPriority(var9, 0, 0, MarkerSliderRenderer.field_h, (byte) 80);
             if (var40 != 0) {
-              cc.b(124);
+              cc.compactFaceDepthBuckets(124);
             }
           } else {
-            cc.b(124);
+            cc.compactFaceDepthBuckets(124);
           }
           var8_array = new int[param6.field_c];
           var9_array = new int[param6.field_c];
@@ -1005,7 +1005,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           } else {
             stackIn_84_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_83_0), ((StringBuilder) (Object) stackIn_83_1).append(stackIn_84_2).append(',').append(param7).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_83_0), ((StringBuilder) (Object) stackIn_83_1).append(stackIn_84_2).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -1039,18 +1039,18 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               ChatMessage.field_b = param5;
               AccountNameAvailabilityValidator.field_j = param4;
               RegistrationAgreementPane.field_I = param4;
-              ca.field_d = param3;
+              CommonUiResources.field_d = param3;
               jj.field_a = this;
               sk.field_d = 0;
               rh.field_k = 0;
               BufferedRandomAccessFile.field_o = PasswordValidator.g(-118);
               dupTemp$0 = new PlatformTaskDispatcher(param6, param1, param2, true);
-              jk.field_a = dupTemp$0;
+              AccountRequestText.field_a = dupTemp$0;
               Main.field_W = dupTemp$0;
               if (param0 <= 38) {
                 this.clearClientResources(-62);
               }
-              var8 = jk.field_a.requestThreadStart(0, 1, (Runnable) (this));
+              var8 = AccountRequestText.field_a.requestThreadStart(0, 1, (Runnable) (this));
               while (true) {
                 if (var8.status == 0) {
                   BoundedRandomAccessFile.sleepMillis((byte) -94, 10L);
@@ -1077,7 +1077,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } else {
               stackIn_27_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

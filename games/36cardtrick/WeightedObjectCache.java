@@ -14,7 +14,7 @@ final class WeightedObjectCache {
 
     final static void a(boolean param0, int param1) {
         int var3 = 0;
-        ad var4 = null;
+        PendingScoreSubmission var4 = null;
         HighscoreRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -23,10 +23,10 @@ final class WeightedObjectCache {
           if (!param0) {
             WeightedObjectCache.a(false, 127);
           }
-          var4 = (ad) (od.field_b.beginForward((byte) 74));
+          var4 = (PendingScoreSubmission) (PendingScoreSubmissions.field_b.beginForward((byte) 74));
           while (var4 != null) {
             ContactListEntry.a(var4, 3298, param1);
-            var4 = (ad) (od.field_b.nextForward((byte) -103));
+            var4 = (PendingScoreSubmission) (PendingScoreSubmissions.field_b.nextForward((byte) -103));
           }
           var5 = (HighscoreRequest) (SocketConnector.field_a.beginForward((byte) 74));
           while (var5 != null) {
@@ -37,7 +37,7 @@ final class WeightedObjectCache {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2), "pg.C(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2), "pg.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -48,7 +48,7 @@ final class WeightedObjectCache {
             field_a = (Random) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "pg.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "pg.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -86,7 +86,7 @@ final class WeightedObjectCache {
           this.field_g.addLast(param2 - 112, var6);
           ((WeightedCacheEntry) ((Object) var6)).field_j = 0L;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "pg.H(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "pg.H(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -117,7 +117,7 @@ final class WeightedObjectCache {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -144,7 +144,7 @@ final class WeightedObjectCache {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

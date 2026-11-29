@@ -12,8 +12,8 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void a(int param0, int param1, int param2) {
-        ca.field_a = param2;
-        ug.field_h = param0;
+        CommonUiResources.field_a = param2;
+        DialRenderer.field_h = param0;
         if (param1 != -16923) {
           field_B = (MouseInputHandler) null;
         }
@@ -24,7 +24,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           this.field_y = param6;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "wc.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "wc.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -57,7 +57,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "wc.O(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "wc.O(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 

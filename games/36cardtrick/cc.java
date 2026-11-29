@@ -33,7 +33,7 @@ final class cc {
         return (char)var2;
     }
 
-    final static void b(int param0) {
+    final static void compactFaceDepthBuckets(int param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -55,7 +55,7 @@ final class cc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "cc.B(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "cc.B(" + param0 + ')');
         }
     }
 
@@ -64,7 +64,7 @@ final class cc {
         if (param0 != 0) {
           field_b = (String) null;
         }
-        stackIn_8_0 = (this == ProgressDialog.field_eb) || (vg.field_a == this) || (ad.field_q == this);
+        stackIn_8_0 = (this == ProgressDialog.field_eb) || (NineSliceFrame.field_a == this) || (PendingScoreSubmission.field_q == this);
         return stackIn_8_0;
     }
 

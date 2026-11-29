@@ -19,7 +19,7 @@ final class BitPacketBuffer extends PacketBuffer {
             this.setCipherSeed((int[]) null, 66);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "w.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "w.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -71,7 +71,7 @@ final class BitPacketBuffer extends PacketBuffer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -154,14 +154,14 @@ final class BitPacketBuffer extends PacketBuffer {
                         var18 = -var17 + (TriangleRasterizer.field_i - 1);
                       }
                       if (var17 >= 0) {
-                        SocketArchiveNetworkClient.a(var16Lifetime2 + var17, param1, var18, param0, -1483723263);
+                        SocketArchiveNetworkClient.drawHalfBlendedSpan(var16Lifetime2 + var17, param1, var18, param0, -1483723263);
                       } else {
-                        SocketArchiveNetworkClient.a(var16Lifetime2, param1, var17 + var18, param0, -1483723263);
+                        SocketArchiveNetworkClient.drawHalfBlendedSpan(var16Lifetime2, param1, var17 + var18, param0, -1483723263);
                       }
                     } else {
                       if (var17 >= 0 &&
                         var17 < TriangleRasterizer.field_i) {
-                        SocketArchiveNetworkClient.a(var16Lifetime2 + var17, param1, var18, param0, -1483723263);
+                        SocketArchiveNetworkClient.drawHalfBlendedSpan(var16Lifetime2 + var17, param1, var18, param0, -1483723263);
                       }
                     }
                   }
@@ -235,14 +235,14 @@ final class BitPacketBuffer extends PacketBuffer {
                     var17Lifetime1 = -1 + (TriangleRasterizer.field_i - var16Lifetime1);
                   }
                   if (0 <= var16Lifetime1) {
-                    SocketArchiveNetworkClient.a(var15Lifetime1 + var16Lifetime1, param1, var17Lifetime1, param0, -1483723263);
+                    SocketArchiveNetworkClient.drawHalfBlendedSpan(var15Lifetime1 + var16Lifetime1, param1, var17Lifetime1, param0, -1483723263);
                   } else {
-                    SocketArchiveNetworkClient.a(var15Lifetime1, param1, var17Lifetime1 + var16Lifetime1, param0, -1483723263);
+                    SocketArchiveNetworkClient.drawHalfBlendedSpan(var15Lifetime1, param1, var17Lifetime1 + var16Lifetime1, param0, -1483723263);
                   }
                 } else {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < TriangleRasterizer.field_i) {
-                    SocketArchiveNetworkClient.a(var16Lifetime1 + var15Lifetime1, param1, var17Lifetime1, param0, -1483723263);
+                    SocketArchiveNetworkClient.drawHalfBlendedSpan(var16Lifetime1 + var15Lifetime1, param1, var17Lifetime1, param0, -1483723263);
                   }
                 }
               }
@@ -267,7 +267,7 @@ final class BitPacketBuffer extends PacketBuffer {
           } else {
             stackIn_78_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

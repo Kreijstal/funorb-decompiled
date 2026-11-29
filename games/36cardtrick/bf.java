@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class bf {
-    static qa field_c;
+    static LoginMethodPreference field_c;
     static int field_a;
     static String field_b;
     static String[] field_d;
@@ -47,13 +47,13 @@ final class bf {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
     static {
         field_b = "If you do nothing the game will revert to normal view in <%0> seconds.";
-        field_c = new qa("");
+        field_c = new LoginMethodPreference("");
         field_d = new String[]{null, "Or click", "Or click", "Or click", "Or click", "Or click", "Or click", "Or click"};
     }
 }

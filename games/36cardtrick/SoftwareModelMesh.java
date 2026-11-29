@@ -691,7 +691,7 @@ final class SoftwareModelMesh extends m {
           }
         }
         if (field_y) {
-          nb.a((byte) -64, field_c, 0, field_S, var7 - 1);
+          LinkButtonRenderer.sortParallelIntArrays((byte) -64, field_c, 0, field_S, var7 - 1);
           if (this.field_Q == null) {
             for (var8Lifetime2 = 0; var8Lifetime2 < var7; var8Lifetime2++) {
               this.drawFace(field_c[var8Lifetime2]);

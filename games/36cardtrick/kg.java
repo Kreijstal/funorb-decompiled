@@ -3,7 +3,7 @@
  */
 final class kg {
     static cc field_c;
-    static de field_b;
+    static QuickChatDynamicCommand field_b;
     static int[] field_a;
 
     final static void b(byte param0) {
@@ -13,7 +13,7 @@ final class kg {
             return;
           }
           if (NanoFrameTimer.field_f >= 2) {
-            qa.field_b.drawString(AccountCreationResultPanel.a((byte) -124, (CharSequence[]) ((Object) new String[]{SecondaryLinkDeque.field_f, Integer.toString(ma.field_c)})), 20, 60, 16711680, -1);
+            LoginMethodPreference.field_b.drawString(AccountCreationResultPanel.joinCharSequences((byte) -124, (CharSequence[]) ((Object) new String[]{SecondaryLinkDeque.field_f, Integer.toString(ClientExceptionFactory.field_c)})), 20, 60, 16711680, -1);
             return;
           }
           return;
@@ -22,7 +22,7 @@ final class kg {
           return;
         }
         if (NanoFrameTimer.field_f >= 2) {
-          qa.field_b.drawString(AccountCreationResultPanel.a((byte) -124, (CharSequence[]) ((Object) new String[]{SecondaryLinkDeque.field_f, Integer.toString(ma.field_c)})), 20, 60, 16711680, -1);
+          LoginMethodPreference.field_b.drawString(AccountCreationResultPanel.joinCharSequences((byte) -124, (CharSequence[]) ((Object) new String[]{SecondaryLinkDeque.field_f, Integer.toString(ClientExceptionFactory.field_c)})), 20, 60, 16711680, -1);
           return;
         }
     }
@@ -41,6 +41,6 @@ final class kg {
     static {
         field_c = new cc();
         field_a = new int[4];
-        field_b = new de(4, 1, 1, 1);
+        field_b = new QuickChatDynamicCommand(4, 1, 1, 1);
     }
 }

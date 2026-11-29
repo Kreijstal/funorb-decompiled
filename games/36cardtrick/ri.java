@@ -24,11 +24,11 @@ final class ri {
         int var3Lifetime1;
         try {
           var1 = new RgbSprite(540, 140);
-          dl.a(-78, var1);
+          LeaderboardDataRequest.pushSpriteRasterTarget(-78, var1);
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
           MarkerSliderWidget.field_F = 0;
-          de.b(30);
+          QuickChatDynamicCommand.b(30);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -37,9 +37,9 @@ final class ri {
           rc.field_i.bindAsRenderTarget();
           var3Lifetime1 = -29 / ((param0 - 1) / 58);
           var1.drawHalfSize(0, 0);
-          gg.a(14756);
+          gg.popRasterState(14756);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ri.B(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ri.B(" + param0 + ')');
         }
     }
 

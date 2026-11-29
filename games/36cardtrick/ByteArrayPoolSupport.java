@@ -27,25 +27,25 @@ final class ByteArrayPoolSupport {
           return var3_ref_byte__;
         }
         if (5000 == param1 &&
-          0 < fd.field_h) {
-          fieldTemp$1 = fd.field_h - 1;
-          fd.field_h = fd.field_h - 1;
+          0 < ReflectionCheckRequest.field_h) {
+          fieldTemp$1 = ReflectionCheckRequest.field_h - 1;
+          ReflectionCheckRequest.field_h = ReflectionCheckRequest.field_h - 1;
           var3_ref_byte__Lifetime1 = SpriteTextureProvider.field_b[fieldTemp$1];
-          SpriteTextureProvider.field_b[fd.field_h] = null;
+          SpriteTextureProvider.field_b[ReflectionCheckRequest.field_h] = null;
           return var3_ref_byte__Lifetime1;
         }
         if (30000 == param1 &&
-          qa.field_c > 0) {
+          LoginMethodPreference.field_c > 0) {
           fieldTemp$2 = lf.field_c;
-          fieldTemp$3 = qa.field_c - 1;
-          qa.field_c = qa.field_c - 1;
+          fieldTemp$3 = LoginMethodPreference.field_c - 1;
+          LoginMethodPreference.field_c = LoginMethodPreference.field_c - 1;
           var3_ref_byte__Lifetime2 = fieldTemp$2[fieldTemp$3];
-          lf.field_c[qa.field_c] = null;
+          lf.field_c[LoginMethodPreference.field_c] = null;
           return var3_ref_byte__Lifetime2;
         }
         if (null != DialogMessagePane.field_H) {
-          for (var3 = 0; var3 < fd.field_q.length; var3++) {
-            if (param1 == fd.field_q[var3] &&
+          for (var3 = 0; var3 < ReflectionCheckRequest.field_q.length; var3++) {
+            if (param1 == ReflectionCheckRequest.field_q[var3] &&
               sg.field_f[var3] > 0) {
               dupTemp$4 = sg.field_f[var3] - 1;
               arrayValue$5 = DialogMessagePane.field_H[var3];

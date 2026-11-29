@@ -136,7 +136,7 @@ final class NodeHashTableIterator implements Iterator {
           this.table = param0;
           this.reset((byte) 64);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "il.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "il.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

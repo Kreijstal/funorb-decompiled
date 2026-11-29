@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jk {
+final class AccountRequestText {
     static td field_b;
     static ResourceArchive field_c;
     private boolean field_f;
@@ -9,27 +9,27 @@ final class jk {
     static PlatformTaskDispatcher field_a;
     static String[] field_d;
 
-    final String a(int param0) {
+    final String getText(int param0) {
         if (param0 != 0) {
-          jk.a(false);
+          AccountRequestText.showAccountCreationForm(false);
           return this.field_e;
         }
         return this.field_e;
     }
 
-    final static void a(boolean param0) {
-        db.field_a = new AccountRegistrationPanel();
-        IntrusiveNodeHashTable.field_h.replaceContent(db.field_a, (byte) 48);
+    final static void showAccountCreationForm(boolean param0) {
+        CheckboxRenderer.field_a = new AccountRegistrationPanel();
+        IntrusiveNodeHashTable.field_h.replaceContent(CheckboxRenderer.field_a, (byte) 48);
         if (param0) {
-          jk.clearStaticReferences((byte) 87);
+          AccountRequestText.clearStaticReferences((byte) 87);
         }
     }
 
-    jk(String param0) {
+    AccountRequestText(String param0) {
         this(param0, false);
     }
 
-    final boolean b(boolean param0) {
+    final boolean shouldSubmitText(boolean param0) {
         if (!param0) {
           this.field_f = false;
           return this.field_f;
@@ -49,7 +49,7 @@ final class jk {
         field_a = null;
     }
 
-    jk(String param0, boolean param1) {
+    AccountRequestText(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;
@@ -78,7 +78,7 @@ final class jk {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 

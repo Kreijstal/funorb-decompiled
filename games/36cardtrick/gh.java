@@ -47,7 +47,7 @@ final class gh extends IntrusiveNode {
           TooltipStyle.field_s.addLast(new SoundPlaybackNode(param0, param0), 27362);
           AccountCreationResultPanel.field_tb.addChildStream(param0);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "gh.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "gh.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

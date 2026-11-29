@@ -35,7 +35,7 @@ final class ha {
             if (var4 >= param0.length()) {
               return null;
             }
-            if (fd.a(true, param0.charAt(var4))) {
+            if (ReflectionCheckRequest.isAllowedAccountNameCharacter(true, param0.charAt(var4))) {
               var4++;
               continue;
             }
@@ -53,7 +53,7 @@ final class ha {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -96,9 +96,9 @@ final class ha {
             if (ByteArrayStore.field_a == ra.field_b) {
               if (param3) {
                 var10 = (String) null;
-                sh.field_k = AccountServiceResult.a(-108, false, SecondaryLinkDeque.field_a, (String) null, param1);
+                sh.field_k = AccountServiceResult.createLoginCredentials(-108, false, SecondaryLinkDeque.field_a, (String) null, param1);
               } else {
-                sh.field_k = tb.a(param1, param5, (byte) -18, false);
+                sh.field_k = MarkerSliderRenderer.createLoginCredentialsFromText(param1, param5, (byte) -18, false);
               }
               NetworkArchiveRequest.field_r.position = 0;
               NetworkArchiveRequest.field_r.writeByte(-9469, 14);
@@ -140,7 +140,7 @@ final class ha {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  mc.a((byte) -126);
+                  mc.closeGameConnection((byte) -126);
                   UiWidget.field_w = false;
                   stackIn_29_0 = var6_intLifetime1;
                   return stackIn_29_0;
@@ -148,11 +148,11 @@ final class ha {
               }
               if (decompiledFrameRemainder0) {
                 al.field_a = -1;
-                ra.field_b = vg.field_a;
+                ra.field_b = NineSliceFrame.field_a;
               }
             }
-            if (ra.field_b == vg.field_a &&
-              ValidationStatusIcon.a(false)) {
+            if (ra.field_b == NineSliceFrame.field_a &&
+              ValidationStatusIcon.readVariablePacketLength(false)) {
               SecondaryLinkDeque.field_a = EmailFormatValidator.field_j.readLong(true);
               NanoFrameTimer.field_f = EmailFormatValidator.field_j.readUnsignedByte(-109);
               EmailFormatValidator.field_j.readUnsignedByte(-103);
@@ -184,7 +184,7 @@ final class ha {
               var12 = (CharSequence) ((Object) ri.field_c);
               ContactListEntry.field_fb = LoginCredentials.normalizeAccountName((byte) 116, var12);
               IntrusiveNode.field_b = EmailFormatValidator.field_j.readUnsignedByte(-117);
-              ra.field_b = ad.field_q;
+              ra.field_b = PendingScoreSubmission.field_q;
               if (sh.field_k.getCredentialType((byte) -24) != StrongCacheEntry.field_o) {
                 if (sh.field_k.getCredentialType((byte) -24) == SectorCacheStore.field_h) {
                   oj.field_e.rememberLoginMethod(PasswordValidator.g(-120), 0);
@@ -224,8 +224,8 @@ final class ha {
               return stackIn_73_0;
             }
             if (field_a == ra.field_b &&
-              ValidationStatusIcon.a(false)) {
-              mc.a((byte) -125);
+              ValidationStatusIcon.readVariablePacketLength(false)) {
+              mc.closeGameConnection((byte) -125);
               if (7 == WeightedCacheEntry.field_l &&
                 !UiWidget.field_w) {
                 UiWidget.field_w = true;
@@ -277,7 +277,7 @@ final class ha {
             } else {
               stackIn_104_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

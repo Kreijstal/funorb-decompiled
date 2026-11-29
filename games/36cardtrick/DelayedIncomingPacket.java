@@ -38,7 +38,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             }
             if (IterableNodeHashTable.field_c == 1) {
               if (ArchiveIndex.field_a.status == 2) {
-                stackIn_14_0 = ma.a(2, -1);
+                stackIn_14_0 = ClientExceptionFactory.recordArchiveConnectionFailure(2, -1);
                 return stackIn_14_0;
               }
               if (1 == ArchiveIndex.field_a.status) {
@@ -58,13 +58,13 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             if (IterableNodeHashTable.field_c == 3) {
               if (StrongCacheEntry.field_r.availableBytes(-108) <= 0) {
                 if (id.correctedCurrentTimeMillis(120) > lc.field_b) {
-                  stackIn_29_0 = ma.a(2, -2);
+                  stackIn_29_0 = ClientExceptionFactory.recordArchiveConnectionFailure(2, -2);
                   return stackIn_29_0;
                 }
               } else {
                 var1_int = StrongCacheEntry.field_r.readSingleByte(0);
                 if (var1_int != 0) {
-                  stackIn_24_0 = ma.a(2, var1_int);
+                  stackIn_24_0 = ClientExceptionFactory.recordArchiveConnectionFailure(2, var1_int);
                   return stackIn_24_0;
                 }
                 IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
@@ -82,7 +82,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return ma.a(2, -3);
+            return ClientExceptionFactory.recordArchiveConnectionFailure(2, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -122,8 +122,8 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             stackIn_2_0 = (CoverageBitmapFont) null;
             return stackIn_2_0;
           }
-          if (tc.a(param2, param3, 25479, param0)) {
-            stackIn_7_0 = ValidationStatusWidget.a(param4.getFile(param2, (byte) -115, param3), -1);
+          if (tc.decodeSpriteSheetFromArchive(param2, param3, 25479, param0)) {
+            stackIn_7_0 = ValidationStatusWidget.createBitmapFontFromDecodedGlyphs(param4.getFile(param2, (byte) -115, param3), -1);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;
@@ -144,7 +144,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -161,7 +161,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
           this.field_i = param2;
           this.field_g = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "kf.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "kf.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

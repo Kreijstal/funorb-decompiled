@@ -5,9 +5,9 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
     private AccountCreationResultPanel field_K;
     private InteractiveWidget field_F;
     private RichTextWidget field_D;
-    static de field_J;
+    static QuickChatDynamicCommand field_J;
     static int field_E;
-    static de field_H;
+    static QuickChatDynamicCommand field_H;
     static int field_I;
 
     public static void clearStaticReferences(byte param0) {
@@ -52,7 +52,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -66,7 +66,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_K = param0;
           this.field_F = new InteractiveWidget(ViewportSizingController.field_b, (WidgetEventListener) null);
-          this.field_F.field_v = (WidgetRenderer) ((Object) new ki());
+          this.field_F.field_v = (WidgetRenderer) ((Object) new ButtonRenderer());
           var7 = GameMenuScreen.substituteIndexedPlaceholders(WhirlpoolHasher.field_h, new String[]{this.getAgreementLinkOpeningTag(1), this.getAgreementLinkClosingTag((byte) -110)}, (byte) -50);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(ModalDialogHost.field_C, 0, 0, 0, 0, 16777215, -1, 3, 0, ModalDialogHost.field_C.field_s, -1, 2147483647, true);
@@ -86,7 +86,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.addChild(this.field_F, (byte) 118);
           this.setBounds(var5 + (55 + var3), 0, 300, 0, true);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "qe.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "qe.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -139,7 +139,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             } else {
               stackIn_21_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -180,7 +180,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -228,12 +228,12 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
     static {
-        field_J = new de(7, 0, 1, 1);
-        field_H = new de(6, 0, 4, 2);
+        field_J = new QuickChatDynamicCommand(7, 0, 1, 1);
+        field_H = new QuickChatDynamicCommand(6, 0, 4, 2);
     }
 }

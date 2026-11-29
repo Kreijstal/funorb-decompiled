@@ -28,14 +28,14 @@ final class SectorCacheStore {
           IntrusiveDeque.field_c[3] = td.field_a;
           IntrusiveDeque.field_c[0] = GuestPlayConfirmationForm.field_J;
           IntrusiveDeque.field_c[5] = field_e;
-          IntrusiveDeque.field_c[15] = bl.field_g;
+          IntrusiveDeque.field_c[15] = HighscorePlayerEntry.field_g;
           IntrusiveDeque.field_c[12] = ii.field_f;
           IntrusiveDeque.field_c[9] = field_a;
           IntrusiveDeque.field_c[13] = WhirlpoolHasher.field_e;
           IntrusiveDeque.field_c[1] = sg.field_e;
           IntrusiveDeque.field_c[14] = gg.field_c;
           IntrusiveDeque.field_c[16] = ProxySocketConnector.field_f;
-          IntrusiveDeque.field_c[17] = db.field_b;
+          IntrusiveDeque.field_c[17] = CheckboxRenderer.field_b;
           IntrusiveDeque.field_c[10] = StrongCacheEntry.field_m;
           if (!param0) {
             return;
@@ -46,10 +46,10 @@ final class SectorCacheStore {
           IntrusiveDeque.field_c[8] = WeightedObjectCache.field_b;
           IntrusiveDeque.field_c[7] = id.field_f;
           IntrusiveDeque.field_c[6] = AlphaWidgetContainer.field_D;
-          IntrusiveDeque.field_c[20] = jk.field_d[2];
-          IntrusiveDeque.field_c[19] = jk.field_d[1];
+          IntrusiveDeque.field_c[20] = AccountRequestText.field_d[2];
+          IntrusiveDeque.field_c[19] = AccountRequestText.field_d[1];
           IntrusiveDeque.field_c[21] = AlphaWidgetContainer.field_D;
-          IntrusiveDeque.field_c[18] = jk.field_d[0];
+          IntrusiveDeque.field_c[18] = AccountRequestText.field_d[0];
           for (var1_int = 0; IntrusiveDeque.field_c.length > var1_int; var1_int++) {
             IntrusiveDeque.field_c[var1_int] = IntrusiveDeque.field_c[var1_int].toUpperCase();
           }
@@ -57,7 +57,7 @@ final class SectorCacheStore {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "hc.B(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "hc.B(" + param0 + ')');
         }
     }
 
@@ -100,18 +100,18 @@ final class SectorCacheStore {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static IndexedSprite[] a(int param0) {
+    final static IndexedSprite[] createDecodedIndexedSprites(int param0) {
         int var2 = 0;
         int var3 = Main.field_T;
         IndexedSprite[] var1 = new IndexedSprite[SpriteTextureProvider.field_c];
         for (var2 = 0; var2 < SpriteTextureProvider.field_c; var2++) {
           var1[var2] = new IndexedSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], hb.field_a[var2], EmailFormatValidator.field_k[var2], ImageProducerRasterBuffer.field_i);
         }
-        rh.d(param0 ^ -3343315);
+        rh.clearDecodedSpriteData(param0 ^ -3343315);
         if (param0 != 3343272) {
           return (IndexedSprite[]) null;
         }
@@ -143,7 +143,7 @@ final class SectorCacheStore {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -290,7 +290,7 @@ final class SectorCacheStore {
           this.field_i = param3;
           this.field_d = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "hc.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "hc.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -482,7 +482,7 @@ final class SectorCacheStore {
             } else {
               stackIn_75_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

@@ -24,26 +24,26 @@ final class pk {
             field_a = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "pk.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "pk.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static ad a(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, byte param7, int param8) {
-        ad var9 = null;
+    final static PendingScoreSubmission queueLeaderboardSubmission(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, byte param7, int param8) {
+        PendingScoreSubmission var9 = null;
         RuntimeException var9_ref = null;
-        ad stackIn_2_0 = null;
-        ad stackIn_4_0 = null;
+        PendingScoreSubmission stackIn_2_0 = null;
+        PendingScoreSubmission stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new ad(param0, param3, param6, param4, param5, param2, param1);
+          var9 = new PendingScoreSubmission(param0, param3, param6, param4, param5, param2, param1);
           if (param7 <= 50) {
-            stackIn_2_0 = (ad) null;
+            stackIn_2_0 = (PendingScoreSubmission) null;
             return stackIn_2_0;
           }
-          od.field_b.addLast(var9, 27362);
+          PendingScoreSubmissions.field_b.addLast(var9, 27362);
           ContactListEntry.a(var9, 3298, param8);
           stackIn_4_0 = var9;
           return stackIn_4_0;
@@ -57,7 +57,7 @@ final class pk {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

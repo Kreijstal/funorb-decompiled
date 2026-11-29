@@ -5,9 +5,9 @@ final class lc {
     static TrackerMusicPlayer[] field_a;
     static long field_b;
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 <= 75) {
-          lc.a((byte) -52);
+          lc.hasStartupDelayElapsed((byte) -52);
           field_a = null;
           return;
         }
@@ -19,15 +19,15 @@ final class lc {
         gh.a(param0, 31888);
     }
 
-    final static boolean a(byte param0) {
+    final static boolean hasStartupDelayElapsed(byte param0) {
         if (param0 <= -73) {
           return MarkerSliderWidget.field_F > 250 ? true : false;
         }
-        lc.b(-42);
+        lc.clearStaticReferences(-42);
         return MarkerSliderWidget.field_F > 250 ? true : false;
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean isRepeatedCharacterString(byte param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -58,11 +58,11 @@ final class lc {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
-    final static void a(int param0, int param1, vg param2, int param3, vg param4, int param5) {
+    final static void a(int param0, int param1, NineSliceFrame param2, int param3, NineSliceFrame param4, int param5) {
         e.field_i = param5;
         SocketArchiveNetworkClient.field_o = param3;
         if (param1 != 4) {
@@ -73,7 +73,7 @@ final class lc {
           SpriteGeometry.field_m = param2;
           wd.field_b = param4;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "lc.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "lc.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }
     }
 

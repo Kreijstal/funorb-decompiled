@@ -18,14 +18,14 @@ abstract class SocketConnector {
 
     abstract java.net.Socket openSocket(int param0) throws IOException;
 
-    final static void a(String param0, String param1, int param2) {
+    final static void submitLogin(String param0, String param1, int param2) {
         if (param2 <= 102) {
           return;
         }
         try {
-          StandardContentDialog.a((byte) -121, param0, param1, false);
+          StandardContentDialog.showLoginProgressForCredentials((byte) -121, param0, param1, false);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "tl.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "tl.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -80,7 +80,7 @@ abstract class SocketConnector {
         }
         if (!param1) {
           hi.field_b = DiskArchiveRequest.readHuffmanCompressedText(var8, param0 ^ 24921, 80);
-          bl.field_c = null;
+          HighscorePlayerEntry.field_c = null;
           return new ChatMessage(param1);
         }
         var5 = var8.readUnsignedShort((byte) 72);
@@ -92,12 +92,12 @@ abstract class SocketConnector {
           } else {
             stackIn_24_0 = null;
           }
-          bl.field_c = stackIn_24_0;
+          HighscorePlayerEntry.field_c = stackIn_24_0;
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
           DebouncedFieldValidator.a((Throwable) ((Object) var6), (byte) 111, "CC1");
-          bl.field_c = null;
+          HighscorePlayerEntry.field_c = null;
           hi.field_b = null;
           return new ChatMessage(param1);
         }

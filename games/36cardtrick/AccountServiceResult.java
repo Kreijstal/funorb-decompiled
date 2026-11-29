@@ -10,7 +10,7 @@ final class AccountServiceResult {
     static int[] field_a;
     static String[] field_f;
 
-    final static LoginCredentials a(int param0, boolean param1, long param2, String param3, String param4) {
+    final static LoginCredentials createLoginCredentials(int param0, boolean param1, long param2, String param3, String param4) {
         RuntimeException var6 = null;
         LoginCredentials stackIn_2_0 = null;
         EmailLoginCredentials stackIn_6_0 = null;
@@ -54,7 +54,7 @@ final class AccountServiceResult {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -88,7 +88,7 @@ final class AccountServiceResult {
                 param2 = jh.field_d;
               }
               param0 = 2;
-              i.field_a.setAccountAndClearPassword(StripedProgressWidget.field_y, -95);
+              LoginDialogState.field_a.setAccountAndClearPassword(StripedProgressWidget.field_y, -95);
             }
             var3_int = 1;
             if (param0 == 10) {
@@ -107,7 +107,7 @@ final class AccountServiceResult {
             if (param0 != 256 &&
               param0 != 10 &&
               !DirectByteArrayStore.field_e) {
-              i.field_a.clearCredentials(-31940);
+              LoginDialogState.field_a.clearCredentials(-31940);
             }
           }
           if (param1 == -9) {
@@ -125,7 +125,7 @@ final class AccountServiceResult {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 
@@ -133,7 +133,7 @@ final class AccountServiceResult {
         this.success = param0 ? true : false;
     }
 
-    final static AccountNameValidationResult a(boolean param0, String param1) {
+    final static AccountNameValidationResult createAccountNameValidationResult(boolean param0, String param1) {
         RuntimeException var2 = null;
         AccountNameValidationResult stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -156,7 +156,7 @@ final class AccountServiceResult {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

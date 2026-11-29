@@ -35,12 +35,12 @@ final class ProxySocketConnector extends SocketConnector {
             stackIn_12_1 = !(ok.field_c >= 13);
             StrongCacheEntry.field_s = NodeHashTableIterator.createAccountSuccessResult(stackIn_11_0, stackIn_12_1);
             var6 = (String[]) null;
-            wh.a((String[]) null, 61);
+            NameSuggestionSupport.publishAccountNameSuggestions((String[]) null, 61);
           } else {
             if (param1 >= 100 &&
               param1 <= 105) {
               var4 = args;
-              wh.a(var4, param2 + 167);
+              NameSuggestionSupport.publishAccountNameSuggestions(var4, param2 + 167);
               StrongCacheEntry.field_s = pf.createAccountSuggestionsResult(param2 ^ 28, args);
               return;
             }
@@ -63,7 +63,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -156,7 +156,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -359,7 +359,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -417,7 +417,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(')').toString());
         }
     }
 

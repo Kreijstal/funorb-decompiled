@@ -7,13 +7,13 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static TrackerMusicPlayer field_a;
     static PacketBuffer field_b;
 
-    final static IndexedSprite b(int param0) {
+    final static IndexedSprite takeFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = new IndexedSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[0], FullscreenNoticeType.field_b[param0], NetworkArchiveRequest.field_q[0], hb.field_a[0], EmailFormatValidator.field_k[0], ImageProducerRasterBuffer.field_i);
-        rh.d(-123);
+        rh.clearDecodedSpriteData(-123);
         return var1;
     }
 
-    final static RgbSprite[] a(String param0, String param1, int param2, ResourceArchive param3) {
+    final static RgbSprite[] loadRgbSpritesByName(String param0, String param1, int param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -58,7 +58,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -87,7 +87,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
 
     public static void a(int param0) {
         if (param0 != 0) {
-          ProxyAuthenticationRequiredException.b(123);
+          ProxyAuthenticationRequiredException.takeFirstDecodedIndexedSprite(123);
           field_a = null;
           field_b = null;
           return;

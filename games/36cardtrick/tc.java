@@ -13,13 +13,13 @@ final class tc {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        tc.a(51, -63, -35, (ResourceArchive) null);
+        tc.decodeSpriteSheetFromArchive(51, -63, -35, (ResourceArchive) null);
         field_a = null;
     }
 
-    final static void a(int param0, RgbSprite[] param1, int param2, int param3) {
+    final static void setOverlayFrameStyle(int param0, RgbSprite[] param1, int param2, int param3) {
         try {
-          ij.field_f = new vg(param1);
+          ij.field_f = new NineSliceFrame(param1);
           eg.field_d = param3;
           AchievementSubmission.field_k = param2;
           UiFontTextWidgetRenderer.updateOverlayFrameBounds(false);
@@ -27,11 +27,11 @@ final class tc {
             tc.a((byte) 82);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "tc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "tc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static boolean decodeSpriteSheetFromArchive(int param0, int param1, int param2, ResourceArchive param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;
@@ -48,7 +48,7 @@ final class tc {
           if (var5 == null) {
             return false;
           }
-          db.a(true, var5);
+          CheckboxRenderer.decodeSpriteSheet(true, var5);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -60,7 +60,7 @@ final class tc {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 

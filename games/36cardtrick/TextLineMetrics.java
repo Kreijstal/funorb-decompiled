@@ -7,7 +7,7 @@ final class TextLineMetrics {
     int[] field_a;
     int field_b;
 
-    final static byte[] a(byte[] param0, BitPacketBuffer param1, int param2, int param3) {
+    final static byte[] readPackedByteArray(byte[] param0, BitPacketBuffer param1, int param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -65,7 +65,7 @@ final class TextLineMetrics {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -163,7 +163,7 @@ final class TextLineMetrics {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -179,7 +179,7 @@ final class TextLineMetrics {
         }
     }
 
-    final static EmailValidationError a(String param0, int param1) {
+    final static EmailValidationError validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -221,11 +221,11 @@ final class TextLineMetrics {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != -1) {
           TextLineMetrics.b(-101);
         }
@@ -238,7 +238,7 @@ final class TextLineMetrics {
         this.field_c = param1;
     }
 
-    final static boolean a(byte param0, BitPacketBuffer param1) {
+    final static boolean readBooleanBit(byte param0, BitPacketBuffer param1) {
         RuntimeException var2 = null;
         IndexedSprite var3 = null;
         boolean stackIn_5_0 = false;
@@ -263,7 +263,7 @@ final class TextLineMetrics {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

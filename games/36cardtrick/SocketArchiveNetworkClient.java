@@ -8,11 +8,11 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     private BufferedSocket field_m;
     static sg field_n;
 
-    final static jk e(int param0) {
+    final static AccountRequestText getLoginNamePrefill(int param0) {
         if (param0 != 48) {
           field_n = (sg) null;
         }
-        return new jk(QuickChatPhraseLoader.a(-7705), oj.a(104));
+        return new AccountRequestText(QuickChatPhraseLoader.a(-7705), oj.a(104));
     }
 
     public static void resetStaticState(int param0) {
@@ -281,7 +281,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         ij.field_c[DirectByteArrayStore.field_f] = param5;
         int var6 = param5 + (param2 + param0);
         int var7 = var6 == 0 ? 0 : 1000 * param2 / var6;
-        db.field_l[DirectByteArrayStore.field_f] = var7;
+        CheckboxRenderer.field_l[DirectByteArrayStore.field_f] = var7;
         if (!(mf.field_g <= var7)) {
           mf.field_g = var7;
         }
@@ -373,7 +373,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             } else {
               stackIn_27_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(',').append(param2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -382,7 +382,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int[] param3, int param4) {
+    final static void drawHalfBlendedSpan(int param0, int param1, int param2, int[] param3, int param4) {
         int[] var5 = null;
         int var6 = 0;
         int var7 = 0;
@@ -420,7 +420,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -469,7 +469,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static IndexedSprite a(IndexedSprite param0, int[] param1, int param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(IndexedSprite param0, int[] param1, int param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -509,7 +509,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -557,7 +557,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         IntrusiveNodeHashTable.field_h.replaceContent(new GuestPlayConfirmationForm(), (byte) 35);
     }
 
-    final static void a(int param0, String param1, int param2, int param3, int param4, int param5) {
+    final static void drawTextWithGlow(int param0, String param1, int param2, int param3, int param4, int param5) {
         int var6_int = 0;
         int var7 = 0;
         int var8 = 0;
@@ -567,13 +567,13 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             for (var7 = -3; var7 <= 3; var7++) {
               var8 = (var6_int >= 0 ? var6_int : -var6_int) + (var7 >= 0 ? var7 : -var7);
               if (4 >= var8) {
-                qa.field_b.drawStringAlpha(param1, var6_int + param3, var7 + param5, param0, -1, 256 - var8 * 48);
+                LoginMethodPreference.field_b.drawStringAlpha(param1, var6_int + param3, var7 + param5, param0, -1, 256 - var8 * 48);
               }
             }
           }
-          qa.field_b.drawString(param1, param3, param5, param4, param2);
+          LoginMethodPreference.field_b.drawString(param1, param3, param5, param4, param2);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "a.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "a.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 

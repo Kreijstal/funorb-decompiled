@@ -56,7 +56,7 @@ final class AccountRequestState {
           gh.field_g = true;
           ValidatedTextField.field_R = param0;
           if (ValidatedTextField.field_R == 0) {
-            var3_int = mh.a(false, rc.field_o, mb.field_a, BufferedRandomAccessFile.field_l, ij.field_a);
+            var3_int = mh.wrapTextIntoLines(false, rc.field_o, mb.field_a, BufferedRandomAccessFile.field_l, ij.field_a);
             var4 = 3 + var3_int;
             me.field_a = new String[var4];
             wd.field_d = new int[var4];
@@ -75,7 +75,7 @@ final class AccountRequestState {
             wd.field_d[var4 - 1] = 1;
             WhirlpoolHasher.field_j[1] = 5;
           } else if (1 == ValidatedTextField.field_R) {
-            var3_int = mh.a(false, rc.field_o, mb.field_a, BufferedRandomAccessFile.field_l, ij.field_a);
+            var3_int = mh.wrapTextIntoLines(false, rc.field_o, mb.field_a, BufferedRandomAccessFile.field_l, ij.field_a);
             var4 = var3_int + 2;
             me.field_a = new String[var4];
             wd.field_d = new int[var4];
@@ -92,10 +92,10 @@ final class AccountRequestState {
             WhirlpoolHasher.field_j[0] = 5;
           } else if (2 != ValidatedTextField.field_R) {
             if (ValidatedTextField.field_R == 3) {
-              if (jk.field_a.privilegedTasksEnabled) {
-                var3_int = mh.a(false, rc.field_o, mb.field_a, oj.field_b, ij.field_a);
+              if (AccountRequestText.field_a.privilegedTasksEnabled) {
+                var3_int = mh.wrapTextIntoLines(false, rc.field_o, mb.field_a, oj.field_b, ij.field_a);
               } else {
-                var3_int = mh.a(false, rc.field_o, mb.field_a, ll.field_a, ij.field_a);
+                var3_int = mh.wrapTextIntoLines(false, rc.field_o, mb.field_a, ll.field_a, ij.field_a);
               }
               var4 = var3_int + 2;
               me.field_a = new String[var4];
@@ -112,7 +112,7 @@ final class AccountRequestState {
               wd.field_d[var4 - 1] = 0;
               WhirlpoolHasher.field_j[0] = 5;
             } else if (ValidatedTextField.field_R == 4) {
-              var3_int = mh.a(false, rc.field_o, mb.field_a, LoginCredentialType.field_d, ij.field_a);
+              var3_int = mh.wrapTextIntoLines(false, rc.field_o, mb.field_a, LoginCredentialType.field_d, ij.field_a);
               var4 = var3_int + 2;
               me.field_a = new String[var4];
               wd.field_d = new int[var4];
@@ -131,7 +131,7 @@ final class AccountRequestState {
               if (ValidatedTextField.field_R != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = mh.a(false, rc.field_o, mb.field_a, ij.field_b, ij.field_a);
+              var3_int = mh.wrapTextIntoLines(false, rc.field_o, mb.field_a, ij.field_b, ij.field_a);
               var4 = var3_int + 3;
               wd.field_d = new int[var4];
               me.field_a = new String[var4];
@@ -151,7 +151,7 @@ final class AccountRequestState {
               WhirlpoolHasher.field_j[1] = 5;
             }
           } else {
-            var3_int = mh.a(false, rc.field_o, mb.field_a, GameMenuScreen.substituteIndexedPlaceholders(AsyncUrlDownload.field_g, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
+            var3_int = mh.wrapTextIntoLines(false, rc.field_o, mb.field_a, GameMenuScreen.substituteIndexedPlaceholders(AsyncUrlDownload.field_g, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(ij.field_a[var5])) {
@@ -167,7 +167,7 @@ final class AccountRequestState {
             ArrayBlockSupport.copyObjectRange(ij.field_a, 0, ia.field_d, 0, var4);
             SoundCache.field_c = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(ij.field_a, 1 + var4, SoundCache.field_c, 0, -1 + (var3_int - var4));
-            var3_int = mh.a(false, rc.field_o, mb.field_a, GameMenuScreen.substituteIndexedPlaceholders(bf.field_b, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
+            var3_int = mh.wrapTextIntoLines(false, rc.field_o, mb.field_a, GameMenuScreen.substituteIndexedPlaceholders(bf.field_b, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(ij.field_a[var5])) {
@@ -267,9 +267,9 @@ final class AccountRequestState {
               }
             }
           }
-          cc.field_d = dl.field_g + var3_intLifetime1 - (var3_intLifetime1 >> 1);
+          cc.field_d = LeaderboardDataRequest.field_g + var3_intLifetime1 - (var3_intLifetime1 >> 1);
           cc.field_e = TextFieldValidator.field_e.field_i * (e.field_i + SocketArchiveNetworkClient.field_o << 1);
-          cb.field_i = dl.field_g - (var3_intLifetime1 >> 1);
+          cb.field_i = LeaderboardDataRequest.field_g - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; me.field_a.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_115_0 = cc.field_e;
             if (0 > wd.field_d[var4Lifetime2]) {
@@ -289,7 +289,7 @@ final class AccountRequestState {
             if (var7Lifetime2 >= 0) {
               var8Lifetime1 = AccountNameAvailabilityValidator.a(false, true, me.field_a[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + e.field_i;
-              var9 = dl.field_g - (var8Lifetime1 >> 1);
+              var9 = LeaderboardDataRequest.field_g - (var8Lifetime1 >> 1);
               ud.field_a[var4Lifetime3] = new int[4];
               ud.field_a[var4Lifetime3][0] = var9 - tc.field_b;
               ud.field_a[var4Lifetime3][1] = var5Lifetime3;
@@ -310,7 +310,7 @@ final class AccountRequestState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var3), "sc.C(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var3), "sc.C(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -327,11 +327,11 @@ final class AccountRequestState {
           ProgressDialog.a(true, param1, false);
           int var2_int = 57 % ((param0 + 15) / 39);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "sc.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "sc.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(byte param0) {
+    final static void advanceStartupFrame(byte param0) {
         if (param0 != 20) {
           field_c = (String) null;
         }

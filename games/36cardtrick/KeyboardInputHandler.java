@@ -38,7 +38,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             if (var2_int >= 0) {
               var3 = 1 + sa.field_b & 127;
               if (DiskArchiveRequest.field_t != var3) {
-                db.field_c[sa.field_b] = var2_int;
+                CheckboxRenderer.field_c[sa.field_b] = var2_int;
                 e.field_b[sa.field_b] = (char)0;
                 sa.field_b = var3;
               }
@@ -68,7 +68,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 
@@ -94,7 +94,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -136,7 +136,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -153,7 +153,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               TextFieldValidator.isSupportedCp1252KeyCharacter(111, (char) var2_int)) {
               var3 = sa.field_b + 1 & 127;
               if (var3 != DiskArchiveRequest.field_t) {
-                db.field_c[sa.field_b] = -1;
+                CheckboxRenderer.field_c[sa.field_b] = -1;
                 e.field_b[sa.field_b] = (char)var2_int;
                 sa.field_b = var3;
               }
@@ -161,7 +161,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           param0.consume();
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "be.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "be.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

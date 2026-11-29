@@ -85,11 +85,11 @@ final class GrowableIntArray {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          fd var13 = null;
+          ReflectionCheckRequest var13 = null;
           java.lang.reflect.Field var15 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          fd var17 = null;
+          ReflectionCheckRequest var17 = null;
           Object var18 = null;
           java.lang.reflect.Field var19 = null;
           Object var20 = null;
@@ -105,7 +105,7 @@ final class GrowableIntArray {
           var22 = null;
           var12 = Main.field_T;
           try {
-            var13 = (fd) (IntrusiveNodeHashTable.field_e.beginForward((byte) 74));
+            var13 = (ReflectionCheckRequest) (IntrusiveNodeHashTable.field_e.beginForward((byte) 74));
             var17 = var13;
             if (var17 == null) {
               return;
@@ -252,7 +252,7 @@ final class GrowableIntArray {
             } else {
               stackIn_67_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_66_0), ((StringBuilder) (Object) stackIn_66_1).append(stackIn_67_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_66_0), ((StringBuilder) (Object) stackIn_66_1).append(stackIn_67_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

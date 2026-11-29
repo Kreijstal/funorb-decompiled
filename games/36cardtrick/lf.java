@@ -42,7 +42,7 @@ final class lf {
         field_d = null;
     }
 
-    final static ResourceArchive a(boolean param0, boolean param1, int param2, int param3, byte param4, boolean param5) {
+    final static ResourceArchive createResourceArchive(boolean param0, boolean param1, int param2, int param3, byte param4, boolean param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -97,7 +97,7 @@ final class lf {
         try {
           CachedArchiveSource.a(param1, param2, param4.position, (byte) 0, 0, param0, param4.payload);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "lf.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "lf.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 

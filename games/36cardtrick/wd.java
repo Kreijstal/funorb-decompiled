@@ -4,7 +4,7 @@
 final class wd {
     static AudioOutput field_e;
     static java.math.BigInteger field_c;
-    static vg field_b;
+    static NineSliceFrame field_b;
     static String field_a;
     static int[] field_d;
 
@@ -17,7 +17,7 @@ final class wd {
           field_e = null;
           return;
         }
-        field_b = (vg) null;
+        field_b = (NineSliceFrame) null;
         field_a = null;
         field_e = null;
     }
@@ -49,27 +49,27 @@ final class wd {
             !(ij.field_c.length >= param2)) {
             ij.field_c = new int[2 * param2];
           }
-          if (null == db.field_l ||
-            !(param2 <= db.field_l.length)) {
-            db.field_l = new int[2 * param2];
+          if (null == CheckboxRenderer.field_l ||
+            !(param2 <= CheckboxRenderer.field_l.length)) {
+            CheckboxRenderer.field_l = new int[2 * param2];
           }
           if (GameMenuScreen.field_c == null) {
             GameMenuScreen.field_c = new int[(param2 + param1) * 2];
-            if (null == ma.field_a ||
-              !(param2 <= ma.field_a.length)) {
-              ma.field_a = new boolean[2 * param2];
+            if (null == ClientExceptionFactory.field_a ||
+              !(param2 <= ClientExceptionFactory.field_a.length)) {
+              ClientExceptionFactory.field_a = new boolean[2 * param2];
             }
           } else {
             if (GameMenuScreen.field_c.length >= param2 + param1) {
-              if (null == ma.field_a ||
-                !(param2 <= ma.field_a.length)) {
-                ma.field_a = new boolean[2 * param2];
+              if (null == ClientExceptionFactory.field_a ||
+                !(param2 <= ClientExceptionFactory.field_a.length)) {
+                ClientExceptionFactory.field_a = new boolean[2 * param2];
               }
             } else {
               GameMenuScreen.field_c = new int[(param2 + param1) * 2];
-              if (null == ma.field_a ||
-                !(param2 <= ma.field_a.length)) {
-                ma.field_a = new boolean[2 * param2];
+              if (null == ClientExceptionFactory.field_a ||
+                !(param2 <= ClientExceptionFactory.field_a.length)) {
+                ClientExceptionFactory.field_a = new boolean[2 * param2];
               }
             }
           }
@@ -82,17 +82,17 @@ final class wd {
                 !(ij.field_c.length >= param2)) {
                 ij.field_c = new int[2 * param2];
               }
-              if (null == db.field_l ||
-                !(param2 <= db.field_l.length)) {
-                db.field_l = new int[2 * param2];
+              if (null == CheckboxRenderer.field_l ||
+                !(param2 <= CheckboxRenderer.field_l.length)) {
+                CheckboxRenderer.field_l = new int[2 * param2];
               }
               if (GameMenuScreen.field_c == null ||
                 !(GameMenuScreen.field_c.length >= param2 + param1)) {
                 GameMenuScreen.field_c = new int[(param2 + param1) * 2];
               }
-              if (null == ma.field_a ||
-                !(param2 <= ma.field_a.length)) {
-                ma.field_a = new boolean[2 * param2];
+              if (null == ClientExceptionFactory.field_a ||
+                !(param2 <= ClientExceptionFactory.field_a.length)) {
+                ClientExceptionFactory.field_a = new boolean[2 * param2];
               }
             } else {
               if (TextLayout.field_b.length >= param2) {
@@ -100,17 +100,17 @@ final class wd {
                   !(ij.field_c.length >= param2)) {
                   ij.field_c = new int[2 * param2];
                 }
-                if (null == db.field_l ||
-                  !(param2 <= db.field_l.length)) {
-                  db.field_l = new int[2 * param2];
+                if (null == CheckboxRenderer.field_l ||
+                  !(param2 <= CheckboxRenderer.field_l.length)) {
+                  CheckboxRenderer.field_l = new int[2 * param2];
                 }
                 if (GameMenuScreen.field_c == null ||
                   !(GameMenuScreen.field_c.length >= param2 + param1)) {
                   GameMenuScreen.field_c = new int[(param2 + param1) * 2];
                 }
-                if (null == ma.field_a ||
-                  !(param2 <= ma.field_a.length)) {
-                  ma.field_a = new boolean[2 * param2];
+                if (null == ClientExceptionFactory.field_a ||
+                  !(param2 <= ClientExceptionFactory.field_a.length)) {
+                  ClientExceptionFactory.field_a = new boolean[2 * param2];
                 }
               } else {
                 TextLayout.field_b = new int[param2 * 2];
@@ -118,17 +118,17 @@ final class wd {
                   !(ij.field_c.length >= param2)) {
                   ij.field_c = new int[2 * param2];
                 }
-                if (null == db.field_l ||
-                  !(param2 <= db.field_l.length)) {
-                  db.field_l = new int[2 * param2];
+                if (null == CheckboxRenderer.field_l ||
+                  !(param2 <= CheckboxRenderer.field_l.length)) {
+                  CheckboxRenderer.field_l = new int[2 * param2];
                 }
                 if (GameMenuScreen.field_c == null ||
                   !(GameMenuScreen.field_c.length >= param2 + param1)) {
                   GameMenuScreen.field_c = new int[(param2 + param1) * 2];
                 }
-                if (null == ma.field_a ||
-                  !(param2 <= ma.field_a.length)) {
-                  ma.field_a = new boolean[2 * param2];
+                if (null == ClientExceptionFactory.field_a ||
+                  !(param2 <= ClientExceptionFactory.field_a.length)) {
+                  ClientExceptionFactory.field_a = new boolean[2 * param2];
                 }
               }
             }
@@ -139,27 +139,27 @@ final class wd {
                 !(ij.field_c.length >= param2)) {
                 ij.field_c = new int[2 * param2];
               }
-              if (null == db.field_l ||
-                !(param2 <= db.field_l.length)) {
-                db.field_l = new int[2 * param2];
+              if (null == CheckboxRenderer.field_l ||
+                !(param2 <= CheckboxRenderer.field_l.length)) {
+                CheckboxRenderer.field_l = new int[2 * param2];
               }
               if (GameMenuScreen.field_c == null) {
                 GameMenuScreen.field_c = new int[(param2 + param1) * 2];
-                if (null == ma.field_a ||
-                  !(param2 <= ma.field_a.length)) {
-                  ma.field_a = new boolean[2 * param2];
+                if (null == ClientExceptionFactory.field_a ||
+                  !(param2 <= ClientExceptionFactory.field_a.length)) {
+                  ClientExceptionFactory.field_a = new boolean[2 * param2];
                 }
               } else {
                 if (GameMenuScreen.field_c.length >= param2 + param1) {
-                  if (null == ma.field_a ||
-                    !(param2 <= ma.field_a.length)) {
-                    ma.field_a = new boolean[2 * param2];
+                  if (null == ClientExceptionFactory.field_a ||
+                    !(param2 <= ClientExceptionFactory.field_a.length)) {
+                    ClientExceptionFactory.field_a = new boolean[2 * param2];
                   }
                 } else {
                   GameMenuScreen.field_c = new int[(param2 + param1) * 2];
-                  if (null == ma.field_a ||
-                    !(param2 <= ma.field_a.length)) {
-                    ma.field_a = new boolean[2 * param2];
+                  if (null == ClientExceptionFactory.field_a ||
+                    !(param2 <= ClientExceptionFactory.field_a.length)) {
+                    ClientExceptionFactory.field_a = new boolean[2 * param2];
                   }
                 }
               }
@@ -169,27 +169,27 @@ final class wd {
                   !(ij.field_c.length >= param2)) {
                   ij.field_c = new int[2 * param2];
                 }
-                if (null == db.field_l ||
-                  !(param2 <= db.field_l.length)) {
-                  db.field_l = new int[2 * param2];
+                if (null == CheckboxRenderer.field_l ||
+                  !(param2 <= CheckboxRenderer.field_l.length)) {
+                  CheckboxRenderer.field_l = new int[2 * param2];
                 }
                 if (GameMenuScreen.field_c == null) {
                   GameMenuScreen.field_c = new int[(param2 + param1) * 2];
-                  if (null == ma.field_a ||
-                    !(param2 <= ma.field_a.length)) {
-                    ma.field_a = new boolean[2 * param2];
+                  if (null == ClientExceptionFactory.field_a ||
+                    !(param2 <= ClientExceptionFactory.field_a.length)) {
+                    ClientExceptionFactory.field_a = new boolean[2 * param2];
                   }
                 } else {
                   if (GameMenuScreen.field_c.length >= param2 + param1) {
-                    if (null == ma.field_a ||
-                      !(param2 <= ma.field_a.length)) {
-                      ma.field_a = new boolean[2 * param2];
+                    if (null == ClientExceptionFactory.field_a ||
+                      !(param2 <= ClientExceptionFactory.field_a.length)) {
+                      ClientExceptionFactory.field_a = new boolean[2 * param2];
                     }
                   } else {
                     GameMenuScreen.field_c = new int[(param2 + param1) * 2];
-                    if (null == ma.field_a ||
-                      !(param2 <= ma.field_a.length)) {
-                      ma.field_a = new boolean[2 * param2];
+                    if (null == ClientExceptionFactory.field_a ||
+                      !(param2 <= ClientExceptionFactory.field_a.length)) {
+                      ClientExceptionFactory.field_a = new boolean[2 * param2];
                     }
                   }
                 }
@@ -199,27 +199,27 @@ final class wd {
                   !(ij.field_c.length >= param2)) {
                   ij.field_c = new int[2 * param2];
                 }
-                if (null == db.field_l ||
-                  !(param2 <= db.field_l.length)) {
-                  db.field_l = new int[2 * param2];
+                if (null == CheckboxRenderer.field_l ||
+                  !(param2 <= CheckboxRenderer.field_l.length)) {
+                  CheckboxRenderer.field_l = new int[2 * param2];
                 }
                 if (GameMenuScreen.field_c == null) {
                   GameMenuScreen.field_c = new int[(param2 + param1) * 2];
-                  if (null == ma.field_a ||
-                    !(param2 <= ma.field_a.length)) {
-                    ma.field_a = new boolean[2 * param2];
+                  if (null == ClientExceptionFactory.field_a ||
+                    !(param2 <= ClientExceptionFactory.field_a.length)) {
+                    ClientExceptionFactory.field_a = new boolean[2 * param2];
                   }
                 } else {
                   if (GameMenuScreen.field_c.length >= param2 + param1) {
-                    if (null == ma.field_a ||
-                      !(param2 <= ma.field_a.length)) {
-                      ma.field_a = new boolean[2 * param2];
+                    if (null == ClientExceptionFactory.field_a ||
+                      !(param2 <= ClientExceptionFactory.field_a.length)) {
+                      ClientExceptionFactory.field_a = new boolean[2 * param2];
                     }
                   } else {
                     GameMenuScreen.field_c = new int[(param2 + param1) * 2];
-                    if (null == ma.field_a ||
-                      !(param2 <= ma.field_a.length)) {
-                      ma.field_a = new boolean[2 * param2];
+                    if (null == ClientExceptionFactory.field_a ||
+                      !(param2 <= ClientExceptionFactory.field_a.length)) {
+                      ClientExceptionFactory.field_a = new boolean[2 * param2];
                     }
                   }
                 }

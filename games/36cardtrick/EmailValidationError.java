@@ -6,7 +6,7 @@ final class EmailValidationError {
     static String field_a;
     static String field_c;
 
-    final static SocketConnector a(String param0, byte param1, int param2) {
+    final static SocketConnector createProxySocketConnector(String param0, byte param1, int param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketConnector stackIn_3_0 = null;
@@ -33,7 +33,7 @@ final class EmailValidationError {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -66,7 +66,7 @@ final class EmailValidationError {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -91,7 +91,7 @@ final class EmailValidationError {
             return false;
           }
           for (var3_int = 0; param1.length() > var3_int; var3_int++) {
-            if (!fd.a(true, param1.charAt(var3_int))) {
+            if (!ReflectionCheckRequest.isAllowedAccountNameCharacter(true, param1.charAt(var3_int))) {
               return false;
             }
           }
@@ -106,7 +106,7 @@ final class EmailValidationError {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(')').toString());
         }
     }
 

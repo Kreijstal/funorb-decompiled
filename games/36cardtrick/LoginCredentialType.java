@@ -67,7 +67,7 @@ final class LoginCredentialType {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -85,14 +85,14 @@ final class LoginCredentialType {
           boolean decompiledFrameRemainder0 = true;
           if (cb.field_j != null) {
             if (param1 >= 0) {
-              decompiledFrameRemainder0 = (ra.field_b == ad.field_q);
+              decompiledFrameRemainder0 = (ra.field_b == PendingScoreSubmission.field_q);
               if ((decompiledFrameRemainder0) && (NetworkArchiveRequest.field_r.position == 0 &&
-                id.correctedCurrentTimeMillis(90) > ua.field_E + 10000L)) {
+                id.correctedCurrentTimeMillis(90) > CheckboxWidget.field_E + 10000L)) {
                 NetworkArchiveRequest.field_r.writeCipheredByte(param1, 0);
               }
             } else {
               if (NetworkArchiveRequest.field_r.position == 0 &&
-                id.correctedCurrentTimeMillis(90) > ua.field_E + 10000L) {
+                id.correctedCurrentTimeMillis(90) > CheckboxWidget.field_E + 10000L) {
                 NetworkArchiveRequest.field_r.writeCipheredByte(param1, 0);
               }
             }
@@ -100,11 +100,11 @@ final class LoginCredentialType {
               if (NetworkArchiveRequest.field_r.position > 0) {
                 try {
                   cb.field_j.queueWrite(0, (byte) -89, NetworkArchiveRequest.field_r.position, NetworkArchiveRequest.field_r.payload);
-                  ua.field_E = id.correctedCurrentTimeMillis(125);
+                  CheckboxWidget.field_E = id.correctedCurrentTimeMillis(125);
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var2 = (IOException) (Object) decompiledCaughtException;
-                  mc.a((byte) -126);
+                  mc.closeGameConnection((byte) -126);
                 }
                 NetworkArchiveRequest.field_r.position = 0;
               }

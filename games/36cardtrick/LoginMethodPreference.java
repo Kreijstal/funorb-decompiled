@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa {
+final class LoginMethodPreference {
     static BinaryBitmapFont field_b;
     static int field_c;
     private String field_a;
 
     final static int a(boolean param0, String param1, String param2, int param3, String param4, boolean param5, int param6) {
-        jk var7 = null;
+        AccountRequestText var7 = null;
         RuntimeException var7_ref = null;
-        jk var8 = null;
+        AccountRequestText var8 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -20,11 +20,11 @@ final class qa {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new jk(param1);
+          var7 = new AccountRequestText(param1);
           if (!param5) {
             field_b = (BinaryBitmapFont) null;
           }
-          var8 = new jk(param2);
+          var8 = new AccountRequestText(param2);
           stackIn_3_0 = ValidationStatusWidget.a(param4, var7, var8, param6, param3, 18, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -49,7 +49,7 @@ final class qa {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -65,9 +65,9 @@ final class qa {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != 17651) {
-            qa.alignLengthToEightBytes(-42, -119);
+            LoginMethodPreference.alignLengthToEightBytes(-42, -119);
           }
-          var8 = StandardContentDialog.a(param2, -3428, param4, param5, param0, param1);
+          var8 = StandardContentDialog.tryEnterFullscreenMode(param2, -3428, param4, param5, param0, param1);
           var6 = var8;
           if (var8 == null) {
             return null;
@@ -90,19 +90,19 @@ final class qa {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param5).append(')').toString());
         }
     }
 
-    qa(String param0) {
+    LoginMethodPreference(String param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "qa.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "qa.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static int[] a(int param0, short[] param1) {
+    final static int[] widenUnsignedShortArray(int param0, short[] param1) {
         int var3 = 0;
         int[] var2 = null;
         RuntimeException var2_ref = null;
@@ -120,7 +120,7 @@ final class qa {
           var2 = var6;
           if (param0 > -32) {
             var5 = (String) null;
-            qa.a(false, (String) null, (String) null, -53, (String) null, true, -83);
+            LoginMethodPreference.a(false, (String) null, (String) null, -53, (String) null, true, -83);
           }
           for (var3 = 0; var3 < param1.length; var3++) {
             var6[var3] = bc.bitwiseAnd(65535, (int) param1[var3]);
@@ -137,7 +137,7 @@ final class qa {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -148,7 +148,7 @@ final class qa {
             this.field_a = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "qa.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "qa.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -159,7 +159,7 @@ final class qa {
         field_b = null;
     }
 
-    final boolean a(boolean param0, String param1) {
+    final boolean matchesLoginMethod(boolean param0, String param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -168,7 +168,7 @@ final class qa {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            qa.alignLengthToEightBytes(8, 57);
+            LoginMethodPreference.alignLengthToEightBytes(8, 57);
           }
           stackIn_3_0 = this.field_a.equals(param1);
           return stackIn_3_0;
@@ -182,7 +182,7 @@ final class qa {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -205,7 +205,7 @@ final class qa {
           param0.addMouseMotionListener(DropTargetWidgetContainer.field_B);
           param0.addFocusListener(DropTargetWidgetContainer.field_B);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "qa.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "qa.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

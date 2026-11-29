@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class t {
+final class ArchiveLoadStep {
     static String field_f;
     int field_c;
     String field_b;
@@ -46,7 +46,7 @@ final class t {
             return stackIn_2_0;
           }
           if (param1 > -54) {
-            t.a((byte) 20);
+            ArchiveLoadStep.a((byte) 20);
           }
           if (param0.equals("I")) {
             stackIn_8_0 = Integer.TYPE;
@@ -88,7 +88,7 @@ final class t {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -101,7 +101,7 @@ final class t {
         ContactListEntry.field_fb = LoginCredentials.normalizeAccountName((byte) 116, var2);
     }
 
-    private t() throws Throwable {
+    private ArchiveLoadStep() throws Throwable {
         throw new Error();
     }
 

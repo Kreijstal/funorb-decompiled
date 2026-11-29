@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ma {
+final class ClientExceptionFactory {
     static boolean[] field_a;
     static String field_b;
     static String[] field_d;
@@ -75,16 +75,16 @@ final class ma {
         return var10Lifetime1;
     }
 
-    final static qa readRememberedLoginMethod(java.applet.Applet param0, int param1) {
+    final static LoginMethodPreference readRememberedLoginMethod(java.applet.Applet param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        qa[] var3 = null;
+        LoginMethodPreference[] var3 = null;
         int var4 = 0;
-        qa var5 = null;
+        LoginMethodPreference var5 = null;
         int var6 = 0;
-        qa stackIn_4_0 = null;
-        qa stackIn_9_0 = null;
-        qa stackIn_14_0 = null;
+        LoginMethodPreference stackIn_4_0 = null;
+        LoginMethodPreference stackIn_9_0 = null;
+        LoginMethodPreference stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -107,7 +107,7 @@ final class ma {
               return stackIn_14_0;
             }
             var5 = var3[var4];
-            if (!var5.a(true, var2)) {
+            if (!var5.matchesLoginMethod(true, var2)) {
               var4++;
               continue;
             }
@@ -125,7 +125,7 @@ final class ma {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -149,7 +149,7 @@ final class ma {
         field_b = null;
     }
 
-    final static int a(int param0, int param1) {
+    final static int recordArchiveConnectionFailure(int param0, int param1) {
         int var2;
         int var3;
         var3 = Main.field_T;

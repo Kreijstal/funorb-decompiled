@@ -31,7 +31,7 @@ final class GzipInflater {
             }
             this.inflater.reset();
           } catch (RuntimeException runtimeException) {
-            throw ma.wrapException((Throwable) ((Object) runtimeException), "ge.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ge.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -85,11 +85,11 @@ final class GzipInflater {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
-    final static jk a(int param0) {
+    final static AccountRequestText a(int param0) {
         String var1 = null;
         String var1Lifetime1;
         if (param0 != -23339) {
@@ -99,19 +99,19 @@ final class GzipInflater {
             if (!(var1.indexOf('@') < 0)) {
               var1 = "";
             }
-            return new jk(ij.a((byte) 122), RichTextWidget.a(0));
+            return new AccountRequestText(ij.a((byte) 122), RichTextWidget.a(0));
           }
-          return new jk(ij.a((byte) 122), RichTextWidget.a(0));
+          return new AccountRequestText(ij.a((byte) 122), RichTextWidget.a(0));
         }
         var1Lifetime1 = ij.a((byte) 114);
         if (var1Lifetime1 == null) {
-          return new jk(ij.a((byte) 122), RichTextWidget.a(0));
+          return new AccountRequestText(ij.a((byte) 122), RichTextWidget.a(0));
         }
         if (var1Lifetime1.indexOf('@') >= 0) {
           var1Lifetime1 = "";
-          return new jk(ij.a((byte) 122), RichTextWidget.a(0));
+          return new AccountRequestText(ij.a((byte) 122), RichTextWidget.a(0));
         }
-        return new jk(ij.a((byte) 122), RichTextWidget.a(0));
+        return new AccountRequestText(ij.a((byte) 122), RichTextWidget.a(0));
     }
 
     final static boolean b(byte param0) {
@@ -125,8 +125,8 @@ final class GzipInflater {
           if (DelegatingCanvas.field_b == DiskArchiveRequest.field_t) {
             return false;
           }
-          tb.field_d = db.field_c[DiskArchiveRequest.field_t];
-          fd.field_n = e.field_b[DiskArchiveRequest.field_t];
+          MarkerSliderRenderer.field_d = CheckboxRenderer.field_c[DiskArchiveRequest.field_t];
+          ReflectionCheckRequest.field_n = e.field_b[DiskArchiveRequest.field_t];
           if (param0 != -114) {
             return false;
           }
@@ -177,7 +177,7 @@ final class GzipInflater {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 

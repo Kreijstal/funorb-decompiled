@@ -7,14 +7,14 @@ final class sb {
 
     public static void a(boolean param0) {
         if (param0) {
-          sb.a(-48);
+          sb.readIncomingString(-48);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final static String a(String param0, String param1, String param2, int param3) {
+    final static String replaceAllOccurrences(String param0, String param1, String param2, int param3) {
         int var4 = 0;
         int var5 = Main.field_T;
         int var4Lifetime1;
@@ -36,7 +36,7 @@ final class sb {
         return param0;
     }
 
-    final static String a(int param0) {
+    final static String readIncomingString(int param0) {
         if (param0 != -3871) {
           field_a = 86;
           return EmailFormatValidator.field_j.readString(false);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ad extends IntrusiveNode {
+final class PendingScoreSubmission extends IntrusiveNode {
     static cc field_q;
     int field_p;
     int field_m;
@@ -19,7 +19,7 @@ final class ad extends IntrusiveNode {
 
     final static void a(int param0) {
         if (param0 < 40) {
-          ad.clearStaticReferences(90);
+          PendingScoreSubmission.clearStaticReferences(90);
         }
     }
 
@@ -36,7 +36,7 @@ final class ad extends IntrusiveNode {
         field_t = null;
     }
 
-    ad(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    PendingScoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_n = param4;
@@ -50,7 +50,7 @@ final class ad extends IntrusiveNode {
           ViewportSizingController.field_h = ViewportSizingController.field_h + 1;
           this.field_p = 65535 & fieldTemp$0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ad.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ad.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -12,11 +12,11 @@ final class StandardContentDialog extends ContentTransitionDialog {
             field_jb = 54L;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ej.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ej.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static int r(int param0) {
+    final static int getCommonUiLoadPercent(int param0) {
         if (DequeWidgetContainer.field_A < 2) {
           return 0;
         }
@@ -32,10 +32,10 @@ final class StandardContentDialog extends ContentTransitionDialog {
               return 29;
             }
           }
-          if (!jk.field_c.ensureIndexLoaded(4)) {
+          if (!AccountRequestText.field_c.ensureIndexLoaded(4)) {
             return 43;
           }
-          if (!jk.field_c.tryLoadGroupByName(4, "commonui")) {
+          if (!AccountRequestText.field_c.tryLoadGroupByName(4, "commonui")) {
             return 57;
           }
           if (!ContactListEntry.field_db.ensureIndexLoaded(4)) {
@@ -51,10 +51,10 @@ final class StandardContentDialog extends ContentTransitionDialog {
             return 86;
           }
         } else {
-          if (!jk.field_c.ensureIndexLoaded(4)) {
+          if (!AccountRequestText.field_c.ensureIndexLoaded(4)) {
             return 20;
           }
-          if (!jk.field_c.tryLoadGroupByName(4, "commonui")) {
+          if (!AccountRequestText.field_c.tryLoadGroupByName(4, "commonui")) {
             return 40;
           }
           if (!ContactListEntry.field_db.ensureIndexLoaded(param0 ^ -6549)) {
@@ -80,7 +80,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         super(param0, param1, 33, 20, 30);
     }
 
-    final static java.awt.Frame a(int param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {
+    final static java.awt.Frame tryEnterFullscreenMode(int param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_29_0 = null;
         Object stackIn_39_0 = null;
@@ -151,21 +151,21 @@ final class StandardContentDialog extends ContentTransitionDialog {
           } else {
             stackIn_47_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_46_1).append(stackIn_47_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_46_1).append(stackIn_47_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
-    final static void a(byte param0, String param1, String param2, boolean param3) {
+    final static void showLoginProgressForCredentials(byte param0, String param1, String param2, boolean param3) {
         try {
           StripedProgressWidget.field_y = param1;
           QuickChatPhraseLoader.field_a = param2;
-          ca.a(kj.field_q, param3, 16777215);
+          CommonUiResources.showAccountProgressDialog(kj.field_q, param3, 16777215);
           if (param0 > -112) {
             String var5 = (String) null;
-            StandardContentDialog.a((byte) -128, (String) null, (String) null, false);
+            StandardContentDialog.showLoginProgressForCredentials((byte) -128, (String) null, (String) null, false);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ej.DB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ej.DB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

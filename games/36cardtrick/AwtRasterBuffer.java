@@ -27,9 +27,9 @@ abstract class AwtRasterBuffer {
         int var2 = -73 / ((param0 + 36) / 39);
         param1 = param1 & 8191;
         if (param1 >= 4096) {
-          return param1 < 6144 ? -ad.field_g[6144 - param1] : ad.field_g[param1 - 6144];
+          return param1 < 6144 ? -PendingScoreSubmission.field_g[6144 - param1] : PendingScoreSubmission.field_g[param1 - 6144];
         }
-        return param1 >= 2048 ? -ad.field_g[-2048 + param1] : ad.field_g[2048 - param1];
+        return param1 >= 2048 ? -PendingScoreSubmission.field_g[-2048 + param1] : PendingScoreSubmission.field_g[2048 - param1];
     }
 
     final void setAsRasterTarget(int param0) {

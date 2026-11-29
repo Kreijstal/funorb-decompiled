@@ -25,7 +25,7 @@ abstract class ArchiveNetworkClient {
           int var3 = -108 / ((param0 + 29) / 58);
           var2.decodeAllToPcm();
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ch.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ch.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -5,11 +5,11 @@ final class th {
     static int field_a;
     static String field_b;
 
-    final static void a(int param0, int param1) {
-        ResizableModalDialog.field_O.field_l[od.field_a] = (short)(param1 >> 1);
+    final static void setCardBackAppearance(int param0, int param1) {
+        ResizableModalDialog.field_O.field_l[PendingScoreSubmissions.field_a] = (short)(param1 >> 1);
         ResizableModalDialog.field_O.field_l[ModalDialog.field_F] = (short)(param1 >> 1);
         byte dupTemp$0 = bc.bitwiseAnd(param1, 1) != 0 ? AccountRequestState.field_a : SpriteTextureProvider.field_d;
-        ResizableModalDialog.field_O.field_O[od.field_a] = dupTemp$0;
+        ResizableModalDialog.field_O.field_O[PendingScoreSubmissions.field_a] = dupTemp$0;
         ResizableModalDialog.field_O.field_O[ModalDialog.field_F] = dupTemp$0;
         if (param0 > 82) {
           return;
@@ -48,16 +48,16 @@ final class th {
         SampledMusicTrack.field_p = SampledMusicTrack.field_p - ProgressMessageDialog.field_ob;
         ByteArrayStore.field_b = ByteArrayStore.field_b + ProgressMessageDialog.field_ob;
         int var3 = param1 << param2;
-        if ((var3 & db.field_m) != 0) {
+        if ((var3 & CheckboxRenderer.field_m) != 0) {
           return false;
         }
-        ue.field_d = ue.field_d | var3;
-        nb.field_e = nb.field_e | var3;
-        db.field_m = db.field_m | var3;
+        HuffmanDecoder.field_d = HuffmanDecoder.field_d | var3;
+        LinkButtonRenderer.field_e = LinkButtonRenderer.field_e | var3;
+        CheckboxRenderer.field_m = CheckboxRenderer.field_m | var3;
         if (ImageProducerRasterBuffer.field_n) {
           return true;
         }
-        if (!dl.d(0)) {
+        if (!LeaderboardDataRequest.d(0)) {
           HighscoreRequest.a(BufferedRandomAccessFile.field_a, (byte) 119, 4, param0, FullscreenStatusDialog.field_W, param2, EmailLoginCredentials.field_h, bc.field_a);
           return true;
         }

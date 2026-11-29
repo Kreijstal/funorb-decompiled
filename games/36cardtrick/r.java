@@ -243,9 +243,9 @@ class r extends DefaultTextWidgetRenderer {
               we.a((byte) 79) <= 30000L) {
               return false;
             }
-            mc.a((byte) -126);
+            mc.closeGameConnection((byte) -126);
           } catch (IOException iOException) {
-            mc.a((byte) -127);
+            mc.closeGameConnection((byte) -127);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -269,7 +269,7 @@ class r extends DefaultTextWidgetRenderer {
             r.b(-3);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "r.N(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + param10 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "r.N(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + param10 + ')');
         }
     }
 
@@ -280,7 +280,7 @@ class r extends DefaultTextWidgetRenderer {
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "r.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "r.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

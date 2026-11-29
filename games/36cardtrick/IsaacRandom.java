@@ -61,7 +61,7 @@ final class IsaacRandom {
         int var2Lifetime2;
         if (param0) {
           CharSequence var12 = (CharSequence) null;
-          IsaacRandom.a((CharSequence) null, (byte) 30);
+          IsaacRandom.normalizeBase37DisplayName((CharSequence) null, (byte) 30);
         }
         int var4 = -1640531527;
         int var3 = -1640531527;
@@ -180,7 +180,7 @@ final class IsaacRandom {
         this.field_a = 256;
     }
 
-    final static AccountNameValidationResult a(String param0, byte param1) {
+    final static AccountNameValidationResult getAccountNameValidationResult(String param0, byte param1) {
         RuntimeException var2 = null;
         AccountNameValidationResult stackIn_2_0 = null;
         AccountNameValidationResult stackIn_8_0 = null;
@@ -193,11 +193,11 @@ final class IsaacRandom {
             stackIn_2_0 = (AccountNameValidationResult) null;
             return stackIn_2_0;
           }
-          if (wh.field_a.hasValidationResult(640) &&
-            !param0.equals(wh.field_a.getRequestedName(640))) {
-            wh.field_a = AccountServiceResult.a(false, param0);
+          if (NameSuggestionSupport.field_a.hasValidationResult(640) &&
+            !param0.equals(NameSuggestionSupport.field_a.getRequestedName(640))) {
+            NameSuggestionSupport.field_a = AccountServiceResult.createAccountNameValidationResult(false, param0);
           }
-          stackIn_8_0 = wh.field_a;
+          stackIn_8_0 = NameSuggestionSupport.field_a;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -209,7 +209,7 @@ final class IsaacRandom {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -226,7 +226,7 @@ final class IsaacRandom {
         return this.field_d[fieldTemp$0];
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String normalizeBase37DisplayName(CharSequence param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -253,7 +253,7 @@ final class IsaacRandom {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -267,7 +267,7 @@ final class IsaacRandom {
           }
           this.initializeState(false);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "hg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "hg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

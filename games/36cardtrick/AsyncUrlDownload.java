@@ -72,7 +72,7 @@ final class AsyncUrlDownload implements Runnable {
             AsyncUrlDownload.clearStaticReferences(-41);
           }
           oa.field_d = false;
-          dl.field_h = kk.field_b;
+          LeaderboardDataRequest.field_h = kk.field_b;
           MouseInputHandler.field_a = nl.field_d;
           ResizableModalDialog.field_N = FrameTimer.field_b;
           kk.field_b = 0;
@@ -191,7 +191,7 @@ final class AsyncUrlDownload implements Runnable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2_ref), "rf.C(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2_ref), "rf.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -255,7 +255,7 @@ final class AsyncUrlDownload implements Runnable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2), "rf.E(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2), "rf.E(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -275,7 +275,7 @@ final class AsyncUrlDownload implements Runnable {
           this.field_f = param0;
           this.field_c = new PacketBuffer(param2);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "rf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "rf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

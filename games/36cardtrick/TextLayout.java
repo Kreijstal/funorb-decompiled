@@ -40,11 +40,11 @@ abstract class TextLayout {
           }
           return MatchingFieldValidator.field_j;
         }
-        if (!jk.field_c.ensureIndexLoaded(4)) {
+        if (!AccountRequestText.field_c.ensureIndexLoaded(4)) {
           return DelayedIncomingPacket.field_j;
         }
-        if (!jk.field_c.tryLoadGroupByName(4, "commonui")) {
-          return IntrusiveDeque.field_f + " - " + jk.field_c.getGroupLoadPercentByName("commonui", 0) + "%";
+        if (!AccountRequestText.field_c.tryLoadGroupByName(4, "commonui")) {
+          return IntrusiveDeque.field_f + " - " + AccountRequestText.field_c.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!ContactListEntry.field_db.ensureIndexLoaded(4)) {
           return LoginPanel.field_L;
@@ -53,7 +53,7 @@ abstract class TextLayout {
           return EmailValidationError.field_b + " - " + ContactListEntry.field_db.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!sg.field_a.ensureIndexLoaded(4)) {
-          return tb.field_e;
+          return MarkerSliderRenderer.field_e;
         }
         if (!sg.field_a.tryLoadAllGroups((byte) 88)) {
           return SampledMusicTrack.field_w + " - " + sg.field_a.getArchiveLoadPercent(2) + "%";
@@ -201,7 +201,7 @@ abstract class TextLayout {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
         }
     }
 

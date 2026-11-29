@@ -35,7 +35,7 @@ final class DisplayMode {
             return false;
           }
           dupTemp$1 = id.correctedCurrentTimeMillis(94);
-          ua.field_E = dupTemp$1;
+          CheckboxWidget.field_E = dupTemp$1;
           IndexedSpriteState.field_a = dupTemp$1;
           if (LoginCredentialType.field_c.status != 1) {
             ra.field_b = ProgressDialog.field_fb;

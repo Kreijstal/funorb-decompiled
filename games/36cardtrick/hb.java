@@ -34,7 +34,7 @@ final class hb {
         RuntimeException var2 = null;
         var6 = Main.field_T;
         try {
-          if (sl.field_b == null) {
+          if (IgnoreListState.field_b == null) {
             stackIn_3_0 = null;
             return (ContactListEntry) (stackIn_3_0);
           }
@@ -44,7 +44,7 @@ final class hb {
           if (var3 == null) {
             var3 = param1;
           }
-          var4 = (ContactListEntry) (sl.field_b.findFirstByKey(-126, (long)var3.hashCode()));
+          var4 = (ContactListEntry) (IgnoreListState.field_b.findFirstByKey(-126, (long)var3.hashCode()));
           while (var4 != null) {
             var8 = (CharSequence) ((Object) var4.field_gb);
             var5 = LoginCredentials.normalizeAccountName((byte) 116, var8);
@@ -55,7 +55,7 @@ final class hb {
               stackIn_15_0 = var4;
               return stackIn_15_0;
             }
-            var4 = (ContactListEntry) (sl.field_b.findNextByKey(26847));
+            var4 = (ContactListEntry) (IgnoreListState.field_b.findNextByKey(26847));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -68,7 +68,7 @@ final class hb {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

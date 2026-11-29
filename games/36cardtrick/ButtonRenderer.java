@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ki extends DefaultTextWidgetRenderer {
+final class ButtonRenderer extends DefaultTextWidgetRenderer {
     private int field_q;
     private int field_s;
     private int field_p;
     private RgbSprite[] field_r;
 
-    public ki() {
+    public ButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 
@@ -15,13 +15,13 @@ final class ki extends DefaultTextWidgetRenderer {
         if (param1 < -86) {
           wg.field_a = param0;
           ProgressMessageDialog.field_jb = param3;
-          ca.field_b = param2;
+          CommonUiResources.field_b = param2;
           return;
         }
-        ki.a(118, (byte) 95, 42, -10);
+        ButtonRenderer.a(118, (byte) 95, 42, -10);
         wg.field_a = param0;
         ProgressMessageDialog.field_jb = param3;
-        ca.field_b = param2;
+        CommonUiResources.field_b = param2;
     }
 
     public final void paintWidget(int param0, UiWidget param1, int param2, int param3, boolean param4) {
@@ -76,11 +76,11 @@ final class ki extends DefaultTextWidgetRenderer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
-    private ki(int param0, int param1, int param2) {
+    private ButtonRenderer(int param0, int param1, int param2) {
         this.field_s = param2;
         this.field_p = param0;
         this.field_c = QuickChatPhraseDefinition.field_p;

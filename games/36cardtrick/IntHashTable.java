@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class IntHashTable {
-    static qa field_c;
+    static LoginMethodPreference field_c;
     private int[] field_a;
     static String field_b;
 
@@ -75,7 +75,7 @@ final class IntHashTable {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(')').toString());
         }
     }
 
@@ -104,7 +104,7 @@ final class IntHashTable {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 > -6) {
-          field_c = (qa) null;
+          field_c = (LoginMethodPreference) null;
         }
         field_b = null;
         field_c = null;
@@ -119,7 +119,7 @@ final class IntHashTable {
           var5.position = var5.position + 1;
           var4 = var5.position;
           if (param2 != 21719) {
-            field_c = (qa) null;
+            field_c = (LoginMethodPreference) null;
           }
           var5.writeByte(param2 ^ -28716, 1);
           var5.writeByte(param2 ^ -28716, param0.field_n);
@@ -131,7 +131,7 @@ final class IntHashTable {
           var5.appendCrc32(var4, (byte) 5);
           var5.backpatchByteLength(-var4 + var5.position, param2 ^ 19366);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ke.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ke.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -173,12 +173,12 @@ final class IntHashTable {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
     static {
-        field_c = new qa("email");
+        field_c = new LoginMethodPreference("email");
         field_b = "Names should contain a maximum of 12 characters";
     }
 }

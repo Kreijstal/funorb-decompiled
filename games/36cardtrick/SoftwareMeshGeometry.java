@@ -95,14 +95,14 @@ final class SoftwareMeshGeometry {
         if (MarkerSliderWidget.field_F > 200) {
           var5 = (-MarkerSliderWidget.field_F + 250 << 8) / 50;
         }
-        dl.a(88, id.field_e);
+        LeaderboardDataRequest.pushSpriteRasterTarget(88, id.field_e);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
-        de.b(33);
+        QuickChatDynamicCommand.b(33);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_g, 0, 256 - var5);
         }
-        gg.a(14756);
+        gg.popRasterState(14756);
         if (MarkerSliderWidget.field_F < 150) {
           id.field_e.drawHalfSize(var3, var4);
         } else {
@@ -155,12 +155,12 @@ final class SoftwareMeshGeometry {
           DisplayNameSelectionPanel.field_G = new int[][]{new int[]{0, 5, 1, 3, 4, 8, 6, 9, 12}, new int[]{7, 3, 4, 5, 10}, new int[]{11}, new int[]{17}, new int[]{16, 17}, new int[]{16, 17}, new int[]{15}, new int[]{15}, new int[]{15}, new int[]{13, 14}, new int[]{21, 17}};
           kb.field_b = new int[]{36, 36, 64, 64, 36, 36, 36, 36, 36, 36, 36};
           ia.field_c = new RgbSprite[22];
-          var1_int = qa.field_b.stringWidth(IntrusiveDeque.field_c[3]);
-          var2 = qa.field_b.stringWidth(IntrusiveDeque.field_c[4]);
+          var1_int = LoginMethodPreference.field_b.stringWidth(IntrusiveDeque.field_c[3]);
+          var2 = LoginMethodPreference.field_b.stringWidth(IntrusiveDeque.field_c[4]);
           if (var1_int < var2) {
             var1_int = var2;
           }
-          t.field_i = -80 + (207 + var1_int) >> 1;
+          ArchiveLoadStep.field_i = -80 + (207 + var1_int) >> 1;
           for (var1_intLifetime1 = 0; var1_intLifetime1 <= 14; var1_intLifetime1++) {
             ia.field_c[var1_intLifetime1] = new RgbSprite(207, 34);
             ia.field_c[var1_intLifetime1].bindAsRenderTarget();
@@ -168,13 +168,13 @@ final class SoftwareMeshGeometry {
             SoftwareRasterizer.setClip(4, 4, 203, 30);
             field_j[4].drawOpaque(0, 0);
             var6 = IntrusiveDeque.field_c[var1_intLifetime1];
-            var3 = qa.field_b.stringWidth(var6);
+            var3 = LoginMethodPreference.field_b.stringWidth(var6);
             var4 = -var3 + 207 >> 1;
             if (var1_intLifetime1 == 3 ||
               4 == var1_intLifetime1) {
-              var4 = -var3 + t.field_i;
+              var4 = -var3 + ArchiveLoadStep.field_i;
             }
-            SocketArchiveNetworkClient.a(16777214, var6, -1, var4, 16777215, 23);
+            SocketArchiveNetworkClient.drawTextWithGlow(16777214, var6, -1, var4, 16777215, 23);
           }
           if (param0 != 96) {
             SoftwareMeshGeometry.a(-44, 89, -75);
@@ -186,13 +186,13 @@ final class SoftwareMeshGeometry {
             SoftwareRasterizer.setClip(2, 2, 118, 29);
             field_j[4].drawOpaque(0, 0);
             var7 = IntrusiveDeque.field_c[var1_intLifetime2];
-            var3Lifetime1 = qa.field_b.stringWidth(var7);
+            var3Lifetime1 = LoginMethodPreference.field_b.stringWidth(var7);
             var4Lifetime1 = 120 - var3Lifetime1 >> 1;
-            SocketArchiveNetworkClient.a(16777214, var7, param0 ^ -97, var4Lifetime1, 16777215, 23);
+            SocketArchiveNetworkClient.drawTextWithGlow(16777214, var7, param0 ^ -97, var4Lifetime1, 16777215, 23);
           }
           ArchiveLoadProgress.field_e.setAsRasterTarget(200);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "mg.B(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "mg.B(" + param0 + ')');
         }
     }
 
@@ -212,7 +212,7 @@ final class SoftwareMeshGeometry {
         long var4 = 0L;
         HighscoreRequest var4_ref_uh = null;
         int var5 = 0;
-        ad var6 = null;
+        PendingScoreSubmission var6 = null;
         int var6_int = 0;
         int var7 = 0;
         String[][] var8 = null;
@@ -254,7 +254,7 @@ final class SoftwareMeshGeometry {
               break;
             }
             if (var4_ref_uh == null) {
-              mc.a((byte) -127);
+              mc.closeGameConnection((byte) -127);
               return;
             }
             var5 = var27.readUnsignedByte(-120);
@@ -344,16 +344,16 @@ final class SoftwareMeshGeometry {
           if (1 == var2) {
             var3Lifetime1 = var27.readUnsignedShort((byte) 72);
             var4 = var27.readLong(true);
-            var6 = (ad) (od.field_b.beginForward((byte) 74));
+            var6 = (PendingScoreSubmission) (PendingScoreSubmissions.field_b.beginForward((byte) 74));
             while (var6 != null) {
               if (var6.field_p != var3Lifetime1) {
-                var6 = (ad) (od.field_b.nextForward((byte) -122));
+                var6 = (PendingScoreSubmission) (PendingScoreSubmissions.field_b.nextForward((byte) -122));
                 continue;
               }
               break;
             }
             if (var6 == null) {
-              mc.a((byte) -125);
+              mc.closeGameConnection((byte) -125);
               return;
             }
             var6.field_h = var4;
@@ -361,12 +361,12 @@ final class SoftwareMeshGeometry {
             return;
           }
           DebouncedFieldValidator.a((Throwable) null, (byte) -101, "HS1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
-          mc.a((byte) -126);
+          mc.closeGameConnection((byte) -126);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "mg.F(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "mg.F(" + param0 + ')');
         }
     }
 

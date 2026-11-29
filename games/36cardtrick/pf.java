@@ -10,7 +10,7 @@ final class pf extends IntrusiveNode {
         field_g = null;
     }
 
-    final static void d(int param0) {
+    final static void initializeSpecularTable(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -37,11 +37,11 @@ final class pf extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "pf.E(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "pf.E(" + param0 + ')');
         }
     }
 
-    final static RgbSprite[] a(int param0) {
+    final static RgbSprite[] createDecodedRgbSprites(int param0) {
         int var2 = 0;
         int var4 = 0;
         byte[] var5 = null;
@@ -59,7 +59,7 @@ final class pf extends IntrusiveNode {
           }
           var1[var2] = new RgbSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], hb.field_a[var2], var6);
         }
-        rh.d(77);
+        rh.clearDecodedSpriteData(77);
         return var1;
     }
 
@@ -81,7 +81,7 @@ final class pf extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param3) {
-            pf.a(3);
+            pf.createDecodedRgbSprites(3);
           }
           if (param0.ensureIndexLoaded(4)) {
             stackIn_6_0 = param2 + " - " + param0.getArchiveLoadPercent(2) + "%";
@@ -111,12 +111,12 @@ final class pf extends IntrusiveNode {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 
     final static void b(byte param0) {
-        if (!vg.field_d) {
+        if (!NineSliceFrame.field_d) {
           throw new IllegalStateException();
         }
         GuestPlayConfirmationForm.field_K = true;
@@ -153,7 +153,7 @@ final class pf extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

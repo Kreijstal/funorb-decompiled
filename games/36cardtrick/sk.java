@@ -8,7 +8,7 @@ final class sk {
     static int field_e;
     static RgbSprite field_c;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int positiveModulo(int param0, int param1, int param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (param0 > 17) {
@@ -43,7 +43,7 @@ final class sk {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -62,7 +62,7 @@ final class sk {
         rc var2 = null;
         if (param1 == 125) {
           var2 = new rc();
-          ue.field_b.addLast(var2, param1 + 27237);
+          HuffmanDecoder.field_b.addLast(var2, param1 + 27237);
           GrowableIntArray.b(1, param0);
           return var2;
         }

@@ -105,7 +105,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3.field_E = true;
           var3.takeFocus(115, (UiWidget) (this));
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "j.IA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "j.IA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

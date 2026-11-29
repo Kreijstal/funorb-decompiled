@@ -5,7 +5,7 @@ final class ArchiveSourceManager {
     private java.math.BigInteger field_a;
     private DiskCacheWorker field_j;
     private NetworkArchiveRequest field_k;
-    static de field_l;
+    static QuickChatDynamicCommand field_l;
     private ArchiveNetworkClient field_b;
     static int field_f;
     private PacketBuffer field_e;
@@ -124,7 +124,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -174,7 +174,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -227,7 +227,7 @@ final class ArchiveSourceManager {
           AccountRequestState.field_b = new DiskCacheWorker(param0);
           QuickChatPhraseLoader.field_b = new ArchiveSourceManager(RichTextWidget.field_H, AccountRequestState.field_b);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "eb.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "eb.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -284,12 +284,12 @@ final class ArchiveSourceManager {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
     static {
         field_i = new int[]{1, 1, 2, 3, 5, 2, 3, 5, 1, 2, 3, 5, 2, 2, 3};
-        field_l = new de(1, 2, 2, 0);
+        field_l = new QuickChatDynamicCommand(1, 2, 2, 0);
     }
 }

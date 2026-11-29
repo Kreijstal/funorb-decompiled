@@ -16,7 +16,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         if (param0 != 24988) {
           return;
         }
-        wh.field_a.setValidationResult(param0 - 8477, param1);
+        NameSuggestionSupport.field_a.setValidationResult(param0 - 8477, param1);
     }
 
     public static void clearStaticReferences(int param0) {

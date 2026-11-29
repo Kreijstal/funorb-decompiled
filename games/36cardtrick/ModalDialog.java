@@ -6,7 +6,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     private int field_H;
     static int field_F;
     boolean field_E;
-    static ue field_J;
+    static HuffmanDecoder field_J;
     static String[] field_I;
     static int field_G;
 
@@ -24,14 +24,14 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.field_E = false;
           this.field_H = 0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "qf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "qf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
     final void setCenteredSize(int param0, int param1, int param2) {
         this.setBounds(param0, -param0 + kb.field_d >> 1, param1, -param1 + AccountNameValidationResult.field_g >> 1, true);
         if (param2 != -1) {
-          field_J = (ue) null;
+          field_J = (HuffmanDecoder) null;
         }
     }
 
@@ -149,42 +149,42 @@ abstract class ModalDialog extends DequeWidgetContainer {
           super.drawWidget(param0, param1, -1, param3);
           return;
         }
-        if (null == ad.field_j) {
-          ad.field_j = new RgbSprite(this.field_h, this.field_q);
-          dl.a(param2 ^ -128, ad.field_j);
+        if (null == PendingScoreSubmission.field_j) {
+          PendingScoreSubmission.field_j = new RgbSprite(this.field_h, this.field_q);
+          LeaderboardDataRequest.pushSpriteRasterTarget(param2 ^ -128, PendingScoreSubmission.field_j);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -77, 0);
           super.drawWidget(-this.field_o - param0, -this.field_i - param1, -1, param3);
-          gg.a(14756);
-          ad.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
+          gg.popRasterState(14756);
+          PendingScoreSubmission.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
           return;
         }
-        if (this.field_h > ad.field_j.field_p) {
-          ad.field_j = new RgbSprite(this.field_h, this.field_q);
-          dl.a(param2 ^ -128, ad.field_j);
+        if (this.field_h > PendingScoreSubmission.field_j.field_p) {
+          PendingScoreSubmission.field_j = new RgbSprite(this.field_h, this.field_q);
+          LeaderboardDataRequest.pushSpriteRasterTarget(param2 ^ -128, PendingScoreSubmission.field_j);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -77, 0);
           super.drawWidget(-this.field_o - param0, -this.field_i - param1, -1, param3);
-          gg.a(14756);
-          ad.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
+          gg.popRasterState(14756);
+          PendingScoreSubmission.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
           return;
         }
-        if (ad.field_j.field_o < this.field_q) {
-          ad.field_j = new RgbSprite(this.field_h, this.field_q);
-          dl.a(param2 ^ -128, ad.field_j);
+        if (PendingScoreSubmission.field_j.field_o < this.field_q) {
+          PendingScoreSubmission.field_j = new RgbSprite(this.field_h, this.field_q);
+          LeaderboardDataRequest.pushSpriteRasterTarget(param2 ^ -128, PendingScoreSubmission.field_j);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -77, 0);
           super.drawWidget(-this.field_o - param0, -this.field_i - param1, -1, param3);
-          gg.a(14756);
-          ad.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
+          gg.popRasterState(14756);
+          PendingScoreSubmission.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
           return;
         }
-        dl.a(param2 ^ -128, ad.field_j);
+        LeaderboardDataRequest.pushSpriteRasterTarget(param2 ^ -128, PendingScoreSubmission.field_j);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, (byte) -77, 0);
         super.drawWidget(-this.field_o - param0, -this.field_i - param1, -1, param3);
-        gg.a(14756);
-        ad.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
+        gg.popRasterState(14756);
+        PendingScoreSubmission.field_j.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_H);
     }
 
     static {

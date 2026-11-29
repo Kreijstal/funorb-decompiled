@@ -15,7 +15,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             this.notifyTextChanged(25);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "v.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "v.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -68,7 +68,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             this.updatePointer(-14, 64, (UiWidget) null, 35);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "v.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "v.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

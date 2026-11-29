@@ -7,7 +7,7 @@ final class me {
     static String[] field_d;
     static BitmapFont field_c;
 
-    final static void a(boolean param0, boolean param1, int[] param2, boolean param3, SoftwareMeshGeometry param4, int[] param5, boolean param6) {
+    final static void projectMeshAndQueueFaces(boolean param0, boolean param1, int[] param2, boolean param3, SoftwareMeshGeometry param4, int[] param5, boolean param6) {
         int stackIn_67_0 = 0;
         int stackIn_67_1 = 0;
         RuntimeException stackIn_72_0 = null;
@@ -114,7 +114,7 @@ final class me {
                   Bzip2State.field_c[var23Lifetime2] = -2147483648;
                 }
                 if (param6) {
-                  fd.field_g[var23Lifetime2] = var27Lifetime1 >> th.field_a;
+                  ReflectionCheckRequest.field_g[var23Lifetime2] = var27Lifetime1 >> th.field_a;
                   ArchiveProvider.field_a[var23Lifetime2] = var28Lifetime1 >> th.field_a;
                   AlphaWidgetContainer.field_F[var23Lifetime2] = var29Lifetime1;
                 }
@@ -215,7 +215,7 @@ final class me {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -229,11 +229,11 @@ final class me {
           field_a = null;
           field_b = null;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "me.A(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "me.A(" + param0 + ')');
         }
     }
 
-    final static void a(BitmapFont param0, int param1, BitmapFont param2, int param3, int param4, int param5, int param6, vg param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, vg param16, int param17, int param18, int param19, vg param20) {
+    final static void configureMenuTheme(BitmapFont param0, int param1, BitmapFont param2, int param3, int param4, int param5, int param6, NineSliceFrame param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, NineSliceFrame param16, int param17, int param18, int param19, NineSliceFrame param20) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -250,13 +250,13 @@ final class me {
         try {
           StrongCacheEntry.a(param2, (byte) -114, param0, param9);
           kj.a(param15, param8, param10, -112, param11);
-          ue.a(param6, -2694, param19);
+          HuffmanDecoder.a(param6, -2694, param19);
           if (param12 != -26024) {
             return;
           }
           lc.a(param17, 4, param16, param14, param7, param5);
           ra.a(param3, param20, (byte) -106, param4);
-          ki.a(param13, (byte) -90, param18, param1);
+          ButtonRenderer.a(param13, (byte) -90, param18, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -292,7 +292,7 @@ final class me {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 

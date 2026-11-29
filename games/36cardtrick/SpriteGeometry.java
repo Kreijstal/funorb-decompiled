@@ -6,7 +6,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     int field_p;
     int field_q;
     int field_l;
-    static vg field_m;
+    static NineSliceFrame field_m;
     int field_o;
     int field_n;
 
@@ -17,7 +17,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           if (SecondaryLinkDeque.field_e < 10) {
             return false;
           }
-          if (!vg.field_d) {
+          if (!NineSliceFrame.field_d) {
             return !DequeWidgetContainer.j(param0 - 27) ? true : false;
           }
           return false;
@@ -25,7 +25,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         if (SecondaryLinkDeque.field_e < 10) {
           return false;
         }
-        if (!vg.field_d) {
+        if (!NineSliceFrame.field_d) {
           return !DequeWidgetContainer.j(param0 - 27) ? true : false;
         }
         return false;
@@ -44,7 +44,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           InterruptedException var3 = null;
           try {
             if (param0 != 10) {
-              field_m = (vg) null;
+              field_m = (NineSliceFrame) null;
             }
             Thread.sleep(param1);
           } catch (java.lang.InterruptedException decompiledCaughtParameter0) {
@@ -83,7 +83,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

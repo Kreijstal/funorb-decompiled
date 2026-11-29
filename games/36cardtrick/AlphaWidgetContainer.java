@@ -10,7 +10,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static int field_E;
 
     final static void a(String param0, byte param1) {
-        System.out.println("Error: " + sb.a(param0, "%0a", "\n", 127));
+        System.out.println("Error: " + sb.replaceAllOccurrences(param0, "%0a", "\n", 127));
         if (param1 < 105) {
           String var3 = (String) null;
           AlphaWidgetContainer.a((String) null, (byte) 75);
@@ -84,7 +84,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -95,7 +95,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           this.field_A = 256;
           this.field_y = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "n.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "n.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -119,9 +119,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         RgbSprite var6 = new RgbSprite(this.field_y.field_h, this.field_y.field_q);
-        dl.a(-27, var6);
+        LeaderboardDataRequest.pushSpriteRasterTarget(-27, var6);
         this.field_y.drawWidget(0, 0, param2 + 0, param3);
-        gg.a(14756);
+        gg.popRasterState(14756);
         var6.drawWithOpacity(param0 + this.field_o, param1 + this.field_i, this.field_A);
     }
 

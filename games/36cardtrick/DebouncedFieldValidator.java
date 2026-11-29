@@ -19,7 +19,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         TextFieldValidator.field_f = true;
         DirectByteArrayStore.field_e = true;
         sd.field_c.closeAllDialogs(117);
-        ca.a(ni.field_e, false, 16777215);
+        CommonUiResources.showAccountProgressDialog(ni.field_e, false, 16777215);
     }
 
     public final sg getValidationStatus(boolean param0) {
@@ -29,12 +29,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (!param0) {
           this.field_d = 73L;
           if (!(id.correctedCurrentTimeMillis(43) >= this.field_d + 350L)) {
-            return tb.field_b;
+            return MarkerSliderRenderer.field_b;
           }
           return this.evaluateValidationStatus(14);
         }
         if (!(id.correctedCurrentTimeMillis(43) >= this.field_d + 350L)) {
-          return tb.field_b;
+          return MarkerSliderRenderer.field_b;
         }
         return this.evaluateValidationStatus(14);
     }
@@ -74,10 +74,10 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             }
             AlphaWidgetContainer.a(var3, (byte) 120);
             var4 = 71 % ((param1 + 20) / 48);
-            var8 = sb.a(var3, ":", "%3a", 96);
-            var9 = sb.a(var8, "@", "%40", 118);
-            var10 = sb.a(var9, "&", "%26", 109);
-            var11 = sb.a(var10, "#", "%23", 90);
+            var8 = sb.replaceAllOccurrences(var3, ":", "%3a", 96);
+            var9 = sb.replaceAllOccurrences(var8, "@", "%40", 118);
+            var10 = sb.replaceAllOccurrences(var9, "&", "%26", 109);
+            var11 = sb.replaceAllOccurrences(var10, "#", "%23", 90);
             if (BufferedRandomAccessFile.field_o == null) {
               return;
             }
@@ -85,7 +85,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             stackIn_11_1 = null;
             stackIn_11_2 = null;
             stackIn_11_3 = BufferedRandomAccessFile.field_o.getCodeBase();
-            stackIn_11_4 = new StringBuilder().append("clienterror.ws?c=").append(ca.field_d).append("&u=");
+            stackIn_11_4 = new StringBuilder().append("clienterror.ws?c=").append(CommonUiResources.field_d).append("&u=");
             if (TextHotspotBounds.field_o == null) {
               stackIn_12_1 = null;
               stackIn_12_2 = null;

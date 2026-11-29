@@ -47,7 +47,7 @@ final class UiFontTextWidgetRenderer extends r {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -141,7 +141,7 @@ final class UiFontTextWidgetRenderer extends r {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -192,7 +192,7 @@ final class UiFontTextWidgetRenderer extends r {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -218,7 +218,7 @@ final class UiFontTextWidgetRenderer extends r {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
@@ -228,7 +228,7 @@ final class UiFontTextWidgetRenderer extends r {
           field_u = -103;
         }
         int var2 = ValidatedTextField.g((byte) -111);
-        ij.field_f.a((byte) -115, RegistrationAgreementPane.field_E - AchievementSubmission.field_k, var2 + (AchievementSubmission.field_k << 1), cb.field_i - eg.field_d, var1 + (eg.field_d << 1));
+        ij.field_f.draw((byte) -115, RegistrationAgreementPane.field_E - AchievementSubmission.field_k, var2 + (AchievementSubmission.field_k << 1), cb.field_i - eg.field_d, var1 + (eg.field_d << 1));
         sj.a((byte) -100);
     }
 

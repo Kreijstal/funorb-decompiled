@@ -9,13 +9,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static int[] field_n;
     private boolean field_m;
 
-    final static de a(int param0, int param1) {
+    final static QuickChatDynamicCommand a(int param0, int param1) {
         int var3 = 0;
-        de[] var2;
+        QuickChatDynamicCommand[] var2;
         int var4;
-        de[] var5;
+        QuickChatDynamicCommand[] var5;
         var4 = Main.field_T;
-        var5 = AccountCreationResultPanel.v(113);
+        var5 = AccountCreationResultPanel.getQuickChatDynamicCommands(113);
         var2 = var5;
         for (var3 = 0; var3 < var5.length; var3++) {
           if (~param1 == ~var5[var3].field_a) {
@@ -23,7 +23,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
         }
         if (param0 != -1) {
-          return (de) null;
+          return (QuickChatDynamicCommand) null;
         }
         return null;
     }
@@ -35,7 +35,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         try {
           this.field_o = new MatchingFieldValidator(param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "p.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "p.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -79,7 +79,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -102,7 +102,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (!param0.equals(this.field_j)) {
-            var3 = IsaacRandom.a(param0, (byte) -125);
+            var3 = IsaacRandom.getAccountNameValidationResult(param0, (byte) -125);
             if (!var3.hasValidationResult(640)) {
               stackIn_11_0 = SocketArchiveNetworkClient.field_n;
               return stackIn_11_0;
@@ -126,7 +126,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(')').toString());
         }
     }
 

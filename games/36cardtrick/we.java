@@ -5,13 +5,13 @@ final class we {
     final static void a(int param0, int param1, int param2, int param3, RgbSprite[] param4, int param5, int param6, int param7, int param8, BitmapFont param9, RgbSprite[] param10, int param11, boolean param12, boolean param13, BitmapFont param14) {
         try {
           RgbSprite[] var16 = (RgbSprite[]) null;
-          ProgressMessageDialog.a(param14, param5, param2, 0, (byte) -120, ProgressMessageDialog.field_jb, param3, param6, 0, param0, 480, (RgbSprite[]) null, param1, param10, param8, param11, param9, wg.field_a, param7, ca.field_b, param4);
+          ProgressMessageDialog.configureMenuThemeFromSprites(param14, param5, param2, 0, (byte) -120, ProgressMessageDialog.field_jb, param3, param6, 0, param0, 480, (RgbSprite[]) null, param1, param10, param8, param11, param9, wg.field_a, param7, CommonUiResources.field_b, param4);
           if (!param12) {
-            we.a(-28);
+            we.initializeDialogHost(-28);
           }
           mh.a(0, param13);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "we.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + (param10 != null ? "{...}" : "null") + ',' + param11 + ',' + param12 + ',' + param13 + ',' + (param14 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "we.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + (param10 != null ? "{...}" : "null") + ',' + param11 + ',' + param12 + ',' + param13 + ',' + (param14 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -109,18 +109,18 @@ final class we {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void setOptionalLoginText(int param0, String param1) {
         if (param0 > -91) {
           return;
         }
         try {
           ia.field_b = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "we.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "we.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -132,7 +132,7 @@ final class we {
     }
 
     final static void b(int param0) {
-        if (!vg.field_d) {
+        if (!NineSliceFrame.field_d) {
           throw new IllegalStateException();
         }
         if (param0 < -117) {
@@ -148,21 +148,21 @@ final class we {
         SecondaryLinkDeque.field_e = 0;
     }
 
-    final static void a(int param0) {
+    final static void initializeDialogHost(int param0) {
         pj.field_a = TextFieldValidator.b(true);
         sd.field_c = new ModalDialogHost();
         nf.a(true, (byte) -2, true);
         if (param0 != 0) {
           String var2 = (String) null;
-          we.a(27, (String) null);
+          we.setOptionalLoginText(27, (String) null);
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1) {
+    final static RgbSprite[] createSolidCenterNineSlice(int param0, int param1) {
         RgbSprite[] var4 = new RgbSprite[9];
         RgbSprite[] var2 = var4;
         int var3 = -115 / ((-7 - param0) / 45);
-        var4[4] = MouseWheelInput.a(64, -128, param1);
+        var4[4] = MouseWheelInput.createSolidColorSquare(64, -128, param1);
         return var2;
     }
 

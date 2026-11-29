@@ -9,7 +9,7 @@ final class rh extends IntrusiveNode {
     static ArchiveLoadProgress field_l;
     static int[] field_h;
 
-    final static void a(int param0) {
+    final static void handleContactListUpdate(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_14_0 = 0;
@@ -38,9 +38,9 @@ final class rh extends IntrusiveNode {
           var1 = EmailFormatValidator.field_j;
           var2 = var1.readUnsignedByte(-102);
           if (var2 == 0) {
-            if (sl.field_b == null) {
-              sl.field_b = new SecondaryNodeHashTable(128);
-              de.field_b = 0;
+            if (IgnoreListState.field_b == null) {
+              IgnoreListState.field_b = new SecondaryNodeHashTable(128);
+              QuickChatDynamicCommand.field_b = 0;
             }
             stackIn_14_0 = (var1.readUnsignedByte(15) != 1) ? 0 : 1;
             var3_int = stackIn_14_0;
@@ -57,14 +57,14 @@ final class rh extends IntrusiveNode {
             if (var5_ref == null) {
               var5_ref = hb.a((byte) -41, var6_ref);
               if (null != var5_ref) {
-                sl.field_b.put(var5_ref, (long)var7_ref.hashCode(), 6144);
+                IgnoreListState.field_b.put(var5_ref, (long)var7_ref.hashCode(), 6144);
               }
             }
             if (var5_ref == null) {
               var5_ref = new ContactListEntry();
-              sl.field_b.put(var5_ref, (long)var7_ref.hashCode(), 6144);
-              fieldTemp$1 = de.field_b;
-              de.field_b = de.field_b + 1;
+              IgnoreListState.field_b.put(var5_ref, (long)var7_ref.hashCode(), 6144);
+              fieldTemp$1 = QuickChatDynamicCommand.field_b;
+              QuickChatDynamicCommand.field_b = QuickChatDynamicCommand.field_b + 1;
               var5_ref.field_eb = fieldTemp$1;
               SecondaryLinkDeque.field_b.addLast(var5_ref, 27362);
             }
@@ -86,14 +86,14 @@ final class rh extends IntrusiveNode {
             }
             if (var2 != 4) {
               DebouncedFieldValidator.a((Throwable) null, (byte) -108, "F1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
-              mc.a((byte) -125);
+              mc.closeGameConnection((byte) -125);
               return;
             }
             ii.field_c = 1;
             var3 = var1.readString(false);
             bc.field_b = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(121);
-            sl.a((byte) 99, var4);
+            IgnoreListState.applyPackedClientPreferences((byte) 99, var4);
             return;
           }
           if (AsyncUrlDownload.field_d == null) {
@@ -148,11 +148,11 @@ final class rh extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1_ref), "rh.A(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1_ref), "rh.A(" + param0 + ')');
         }
     }
 
-    final static void d(int param0) {
+    final static void clearDecodedSpriteData(int param0) {
         try {
           FullscreenNoticeType.field_b = null;
           hb.field_a = null;
@@ -162,7 +162,7 @@ final class rh extends IntrusiveNode {
           int var1_int = 5 / ((-88 - param0) / 33);
           kb.field_c = null;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "rh.D(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "rh.D(" + param0 + ')');
         }
     }
 
@@ -174,7 +174,7 @@ final class rh extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "rh.<init>()");
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "rh.<init>()");
         }
     }
 
@@ -234,7 +234,7 @@ final class rh extends IntrusiveNode {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -247,7 +247,7 @@ final class rh extends IntrusiveNode {
           field_l = null;
           field_h = null;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "rh.E(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "rh.E(" + param0 + ')');
         }
     }
 
@@ -265,7 +265,7 @@ final class rh extends IntrusiveNode {
             stackIn_2_0 = (RgbSprite) null;
             return stackIn_2_0;
           }
-          if (!tc.a(param2, param0, 25479, param1)) {
+          if (!tc.decodeSpriteSheetFromArchive(param2, param0, 25479, param1)) {
             stackIn_7_0 = null;
             return (RgbSprite) (stackIn_7_0);
           }
@@ -281,7 +281,7 @@ final class rh extends IntrusiveNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

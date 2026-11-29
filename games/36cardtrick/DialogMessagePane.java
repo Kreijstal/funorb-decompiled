@@ -32,7 +32,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param2, param0);
-          var4.field_v = (WidgetRenderer) ((Object) new ki());
+          var4.field_v = (WidgetRenderer) ((Object) new ButtonRenderer());
           var5 = -2 + this.field_q;
           this.setBounds(this.field_q + 34, 0, this.field_h, 0, param1);
           var4.setBounds(30, var5, this.field_h - 14, 7, param1);
@@ -58,7 +58,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -102,7 +102,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
               }
             }
           } catch (RuntimeException runtimeException) {
-            throw ma.wrapException((Throwable) ((Object) runtimeException), "ui.D(" + param0 + ')');
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ui.D(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -122,7 +122,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var4_int = this.field_L != null ? this.field_J.textHeight(this.field_L, 260, this.field_J.field_s) : 0;
           this.setBounds(22 + var4_int, 0, 288, 0, true);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ui.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ui.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -159,7 +159,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           this.field_I[var4_int] = this.addListenerButton((WidgetEventListener) (this), true, param0);
           this.field_G[var4_int] = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ui.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ui.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -199,7 +199,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param4).append(')').toString());
         }
     }
 

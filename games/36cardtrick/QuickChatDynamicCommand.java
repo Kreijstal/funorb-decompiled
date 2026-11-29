@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class de {
+final class QuickChatDynamicCommand {
     int field_d;
     static IntrusiveDeque field_e;
     static int field_c;
@@ -93,7 +93,7 @@ final class de {
           var10 = 256.0 / Math.sqrt((double)(var7Lifetime1 * var7Lifetime1 - (-(var8Lifetime1 * var8Lifetime1) - var9Lifetime1 * var9Lifetime1)));
           var9Lifetime1 = (int)((double)var9Lifetime1 * var10);
           if (param0 < 17) {
-            de.a(93);
+            QuickChatDynamicCommand.a(93);
           }
           var8Lifetime1 = (int)((double)var8Lifetime1 * var10);
           var7Lifetime1 = (int)((double)var7Lifetime1 * var10);
@@ -117,25 +117,25 @@ final class de {
             for (var18 = 0; var18 < 3; var18++) {
               nl.field_c[var18] = nl.field_c[var18] + sk.field_b[var15][var18];
             }
-            me.a(false, false, nl.field_c, true, var17, rh.field_h, false);
+            me.projectMeshAndQueueFaces(false, false, nl.field_c, true, var17, rh.field_h, false);
             GameApplet.a(-102, var8Lifetime1, var12Lifetime1, var14, var9Lifetime1, var7Lifetime1, var17, var13Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "de.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "de.C(" + param0 + ')');
         }
     }
 
     final static int a(int param0) {
         if (param0 != 565192680) {
-          de.b(-60);
+          QuickChatDynamicCommand.b(-60);
         }
         return ok.field_c;
     }
 
-    de(int param0, int param1, int param2, int param3) {
+    QuickChatDynamicCommand(int param0, int param1, int param2, int param3) {
         this.field_d = param3;
         this.field_a = param0;
     }

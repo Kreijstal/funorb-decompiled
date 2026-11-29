@@ -21,7 +21,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2), "tf.A(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2), "tf.A(" + param0 + ')');
         }
     }
 
@@ -37,7 +37,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           mb.field_a = param0;
           rc.field_o = param3;
           NetworkGameClient.field_u = param2;
-          ue.a(SoftwareRasterizer.field_g / 2, -2694, SoftwareRasterizer.field_l / 2);
+          HuffmanDecoder.a(SoftwareRasterizer.field_g / 2, -2694, SoftwareRasterizer.field_l / 2);
           kj.a(param2.field_q, param0.field_x + param0.field_q, param2.field_x + param2.field_q, -88, param0.field_q);
           if (param1 != -114) {
             StrongCacheEntry.a((BitmapFont) null, (byte) -45, (BitmapFont) null, -84);
@@ -59,7 +59,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -166,7 +166,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                         if (param2.field_E > 0 &&
                           param2.field_D != null) {
                           dupTemp$0 = param2.field_D[var8];
-                          tb.field_h[dupTemp$0] = tb.field_h[dupTemp$0] + 1;
+                          MarkerSliderRenderer.field_h[dupTemp$0] = MarkerSliderRenderer.field_h[dupTemp$0] + 1;
                         }
                         FullscreenStatusDialog.field_X = FullscreenStatusDialog.field_X + 1;
                         break;
@@ -187,9 +187,9 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             param2.field_D != null) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(var9Lifetime1 >= tb.field_h.length)) {
-              var10Lifetime1 = tb.field_h[var9Lifetime1];
-              tb.field_h[var9Lifetime1] = var8Lifetime1;
+            while (!(var9Lifetime1 >= MarkerSliderRenderer.field_h.length)) {
+              var10Lifetime1 = MarkerSliderRenderer.field_h[var9Lifetime1];
+              MarkerSliderRenderer.field_h[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {
@@ -208,7 +208,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           } else {
             stackIn_70_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -225,7 +225,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2), "tf.B(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2), "tf.B(" + param0 + ')');
         }
     }
 
@@ -246,7 +246,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "tf.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "tf.C(" + param0 + ')');
         }
     }
 
@@ -270,7 +270,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -2,13 +2,13 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ra {
-    static de field_a;
+    static QuickChatDynamicCommand field_a;
     static int field_e;
     static rc field_d;
     static cc field_b;
     static int field_c;
 
-    final static void a(int param0, vg param1, byte param2, int param3) {
+    final static void a(int param0, NineSliceFrame param1, byte param2, int param3) {
         try {
           AchievementSubmission.field_k = param0;
           if (param2 != -106) {
@@ -17,7 +17,7 @@ final class ra {
           ij.field_f = param1;
           eg.field_d = param3;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ra.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ra.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -34,7 +34,7 @@ final class ra {
 
     static {
         field_e = 250;
-        field_a = new de(12, 0, 1, 0);
+        field_a = new QuickChatDynamicCommand(12, 0, 1, 0);
         field_c = 0;
     }
 }

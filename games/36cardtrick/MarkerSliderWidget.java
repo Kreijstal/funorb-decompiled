@@ -42,7 +42,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
             }
             GuestPlayConfirmationForm.a(true, param0);
           } catch (RuntimeException runtimeException) {
-            throw ma.wrapException((Throwable) ((Object) runtimeException), "h.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "h.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -87,7 +87,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
             }
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "h.HA(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "h.HA(" + param0 + ')');
         }
     }
 
@@ -112,18 +112,18 @@ final class MarkerSliderWidget extends InteractiveWidget {
     final static RgbSprite[] buildNineSliceFrameSprites(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
-        RgbSprite dupTemp$0 = MouseWheelInput.a(param0, -127, param1);
+        RgbSprite dupTemp$0 = MouseWheelInput.createSolidColorSquare(param0, -127, param1);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        RgbSprite dupTemp$1 = MouseWheelInput.a(param0, -126, param4);
+        RgbSprite dupTemp$1 = MouseWheelInput.createSolidColorSquare(param0, -126, param4);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param3 != 0) {
-          var6[4] = MouseWheelInput.a(64, -126, param3);
+          var6[4] = MouseWheelInput.createSolidColorSquare(64, -126, param3);
         }
         if (param2 != 15762) {
           return (RgbSprite[]) null;
@@ -192,7 +192,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 

@@ -27,7 +27,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         int var3 = 0;
         int var4 = 0;
         try {
-          var2 = new RgbSprite(param0.getFileByName((byte) 7, "", "final_frame.jpg"), (java.awt.Component) ((Object) tb.field_c));
+          var2 = new RgbSprite(param0.getFileByName((byte) 7, "", "final_frame.jpg"), (java.awt.Component) ((Object) MarkerSliderRenderer.field_c));
           var3 = var2.field_p;
           var4 = var2.field_o;
           CardModelRenderer.pushRasterState(true);
@@ -38,9 +38,9 @@ final class DiskArchiveRequest extends ArchiveRequest {
           SingleChildWidgetContainer.field_z.bindAsRenderTarget();
           var2.drawOpaque(0, -sg.field_d.field_o);
           SingleChildWidgetContainer.field_z.field_n = sg.field_d.field_o;
-          gg.a(14756);
+          gg.popRasterState(14756);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "ab.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "ab.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -85,7 +85,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             }
             var4 = new byte[var3_int];
             var5 = 54 % ((6 - param1) / 55);
-            param0.position = param0.position + ModalDialog.field_J.a(var3_int, var4, param0.payload, 0, 109, param0.position);
+            param0.position = param0.position + ModalDialog.field_J.decodeBytes(var3_int, var4, param0.payload, 0, 109, param0.position);
             var6 = NameSuggestionsPanel.decodeCp1252String(255, 0, var4, var3_int);
             stackIn_4_0 = var6;
             return stackIn_4_0;
@@ -105,7 +105,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

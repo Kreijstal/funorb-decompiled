@@ -144,7 +144,7 @@ final class hi {
             } else {
               stackIn_54_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_47_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_47_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param3).append(',').append(param4).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -165,16 +165,16 @@ final class hi {
         var3 = Main.field_T;
         try {
           Main.field_G = Main.field_G + 1;
-          if (ca.field_a == -1 &&
-            ug.field_h == -1) {
-            ca.field_a = eg.field_b;
-            ug.field_h = ij.field_e;
+          if (CommonUiResources.field_a == -1 &&
+            DialRenderer.field_h == -1) {
+            CommonUiResources.field_a = eg.field_b;
+            DialRenderer.field_h = ij.field_e;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param0 != null) {
-            decompiledFrameRemainder0 = !(param0.equals(t.field_e));
+            decompiledFrameRemainder0 = !(param0.equals(ArchiveLoadStep.field_e));
           } else {
-            decompiledFrameRemainder0 = (t.field_e == null);
+            decompiledFrameRemainder0 = (ArchiveLoadStep.field_e == null);
           }
           if (decompiledFrameRemainder0) {
             if (!DebouncedFieldValidator.field_b) {
@@ -196,8 +196,8 @@ final class hi {
             else {
               Main.field_G = 0;
             }
-            ti.field_a = ug.field_h;
-            ConfirmedEmailAvailabilityValidator.field_k = ca.field_a;
+            ti.field_a = DialRenderer.field_h;
+            ConfirmedEmailAvailabilityValidator.field_k = CommonUiResources.field_a;
             if (param0 == null) {
               if (var2_int != 0) {
                 DebouncedFieldValidator.field_b = true;
@@ -206,16 +206,16 @@ final class hi {
               DebouncedFieldValidator.field_b = false;
             }
           }
-          t.field_e = param0;
+          ArchiveLoadStep.field_e = param0;
           if (!DebouncedFieldValidator.field_b &&
             DefaultTextWidgetRenderer.field_e > Main.field_G &&
             ArchiveIndex.field_s) {
-            ti.field_a = ug.field_h;
+            ti.field_a = DialRenderer.field_h;
             Main.field_G = 0;
-            ConfirmedEmailAvailabilityValidator.field_k = ca.field_a;
+            ConfirmedEmailAvailabilityValidator.field_k = CommonUiResources.field_a;
           }
-          ca.field_a = -1;
-          ug.field_h = -1;
+          CommonUiResources.field_a = -1;
+          DialRenderer.field_h = -1;
           if (DebouncedFieldValidator.field_b &&
             id.field_b == Main.field_G) {
             Main.field_G = 0;
@@ -235,7 +235,7 @@ final class hi {
           } else {
             stackIn_40_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -375,7 +375,7 @@ final class hi {
           } else {
             stackIn_77_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -412,7 +412,7 @@ final class hi {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 

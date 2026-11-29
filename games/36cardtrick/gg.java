@@ -15,7 +15,7 @@ final class gg {
         }
     }
 
-    final static SampledMusicTrack a(String param0, SoundCache param1, ResourceArchive param2, int param3, String param4) {
+    final static SampledMusicTrack loadMusicTrackByName(String param0, SoundCache param1, ResourceArchive param2, int param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -68,11 +68,11 @@ final class gg {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
-    final static void a(int param0) {
+    final static void popRasterState(int param0) {
         RasterStateSnapshot var1 = (RasterStateSnapshot) (AgeValidator.field_k.removeLast(-114));
         if (var1 == null) {
           throw new IllegalStateException();
@@ -87,7 +87,7 @@ final class gg {
         field_a = false;
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openServerListPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;
@@ -120,7 +120,7 @@ final class gg {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

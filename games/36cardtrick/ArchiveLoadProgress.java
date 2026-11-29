@@ -10,9 +10,9 @@ final class ArchiveLoadProgress {
     static AwtRasterBuffer field_e;
     static String[] field_h;
     private int field_f;
-    private t[] field_c;
+    private ArchiveLoadStep[] field_c;
 
-    private final void updateDisplayedProgress(t param0, int param1, byte param2) {
+    private final void updateDisplayedProgress(ArchiveLoadStep param0, int param1, byte param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -41,7 +41,7 @@ final class ArchiveLoadProgress {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -53,10 +53,10 @@ final class ArchiveLoadProgress {
     }
 
     final boolean pollArchiveLoads(int param0) {
-        t var2;
+        ArchiveLoadStep var2;
         int var2_int;
         int var3;
-        t var4;
+        ArchiveLoadStep var4;
         var3 = Main.field_T;
         while (this.field_f < this.field_d) {
           var4 = this.field_c[this.field_f];
@@ -148,7 +148,7 @@ final class ArchiveLoadProgress {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 

@@ -6,7 +6,7 @@ final class rc extends IntrusiveNode {
     int[] field_p;
     int field_h;
     static int field_o;
-    static de field_g;
+    static QuickChatDynamicCommand field_g;
     static String field_n;
     static RgbSprite field_i;
     static FullscreenNoticeType field_l;
@@ -28,7 +28,7 @@ final class rc extends IntrusiveNode {
     }
 
     final static void a(byte param0, int param1) {
-        fd.a(ca.field_c[param1], BufferedSocket.field_c[param1], false);
+        ReflectionCheckRequest.playSoundAtRate(CommonUiResources.field_c[param1], BufferedSocket.field_c[param1], false);
         if (param0 != 111) {
           field_k = (RgbSprite[]) null;
         }
@@ -63,12 +63,12 @@ final class rc extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
     static {
-        field_g = new de(10, 2, 2, 0);
+        field_g = new QuickChatDynamicCommand(10, 2, 2, 0);
         field_n = "Select pairs of tiles to reveal them. If they match, they are removed from the<nbsp>game.<br><br>Remember the tiles you've revealed and track them as they move to clear the<nbsp>board.<br><br>Don't waste time, but think before you click, because the number of mistakes you can make is<nbsp>limited.";
         field_i = new RgbSprite(270, 70);
         field_l = new FullscreenNoticeType();

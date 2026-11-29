@@ -7,7 +7,7 @@ final class mc {
 
     public static void a(int param0) {
         if (param0 != 8192) {
-          mc.a((byte) 46);
+          mc.closeGameConnection((byte) 46);
           field_a = null;
           field_b = null;
           return;
@@ -16,7 +16,7 @@ final class mc {
         field_b = null;
     }
 
-    final static void a(byte param0) {
+    final static void closeGameConnection(byte param0) {
         if (cb.field_j != null) {
           cb.field_j.close(true);
           cb.field_j = null;

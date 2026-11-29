@@ -16,7 +16,7 @@ final class kk {
         try {
           if (param1 < 113) {
             var5 = (byte[]) null;
-            kk.a((IndexedSprite[]) null, (byte[]) null, -29, 88, 105);
+            kk.createOutlinedBitmapFont((IndexedSprite[]) null, (byte[]) null, -29, 88, 105);
           }
           var3_int = 0;
           while (param2 > 0) {
@@ -29,11 +29,11 @@ final class kk {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var3), "kk.C(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var3), "kk.C(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static PalettedBitmapFont a(IndexedSprite[] param0, byte[] param1, int param2, int param3, int param4) {
+    final static PalettedBitmapFont createOutlinedBitmapFont(IndexedSprite[] param0, byte[] param1, int param2, int param3, int param4) {
         int var11_int = 0;
         byte[] array$0 = null;
         int incrementValue$3 = 0;
@@ -177,7 +177,7 @@ final class kk {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -188,7 +188,7 @@ final class kk {
         field_a = null;
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadLogoMeshes(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
         SoftwareMeshGeometry var5 = null;
@@ -217,7 +217,7 @@ final class kk {
             return;
           }
           while (var3 > var4) {
-            NodeHashTableIterator.field_a[var4] = nb.a((byte) 119, var8);
+            NodeHashTableIterator.field_a[var4] = LinkButtonRenderer.decodePackedMesh((byte) 119, var8);
             var4++;
           }
           var10.endBitAccess(8);
@@ -243,7 +243,7 @@ final class kk {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 

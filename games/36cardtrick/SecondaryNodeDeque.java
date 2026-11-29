@@ -36,7 +36,7 @@ final class SecondaryNodeDeque implements Iterable {
           }
           param1.secondaryNext.secondaryPrevious = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "va.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "va.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

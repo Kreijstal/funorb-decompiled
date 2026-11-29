@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb implements WidgetRenderer {
+final class LinkButtonRenderer implements WidgetRenderer {
     static IndexedSprite[] field_d;
     private int field_c;
     private BitmapFont field_b;
@@ -58,7 +58,7 @@ final class nb implements WidgetRenderer {
             } else {
               var10 = var10 + (param1.field_q - var8);
             }
-            NetworkArchiveRequest.a(2 + var10, 51, 4 + var7, var8, var9 - 2);
+            NetworkArchiveRequest.drawClippedDottedRectangle(2 + var10, 51, 4 + var7, var8, var9 - 2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -71,11 +71,11 @@ final class nb implements WidgetRenderer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
-    final static void a(byte param0, int[] param1, int param2, int[] param3, int param4) {
+    final static void sortParallelIntArrays(byte param0, int[] param1, int param2, int[] param3, int param4) {
         int var10 = 0;
         int stackIn_5_0 = 0;
         RuntimeException stackIn_19_0 = null;
@@ -120,13 +120,13 @@ final class nb implements WidgetRenderer {
             param3[var6] = var7;
             param1[param4] = param1[var6];
             param1[var6] = var8;
-            nb.a((byte) -77, param1, param2, param3, -1 + var6);
-            nb.a((byte) -100, param1, 1 + var6, param3, param4);
+            LinkButtonRenderer.sortParallelIntArrays((byte) -77, param1, param2, param3, -1 + var6);
+            LinkButtonRenderer.sortParallelIntArrays((byte) -100, param1, 1 + var6, param3, param4);
           }
           if (param0 <= -25) {
             return;
           }
-          nb.clearStaticReferences(-21);
+          LinkButtonRenderer.clearStaticReferences(-21);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -144,27 +144,27 @@ final class nb implements WidgetRenderer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param4).append(')').toString());
         }
     }
 
-    public nb() {
+    public LinkButtonRenderer() {
         this.field_c = 1;
         this.field_b = ModalDialogHost.field_C;
         this.field_a = 1;
     }
 
-    nb(BitmapFont param0, int param1, int param2) {
+    LinkButtonRenderer(BitmapFont param0, int param1, int param2) {
         try {
           this.field_c = param1;
           this.field_a = param2;
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "nb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "nb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static SoftwareMeshGeometry a(byte param0, BitPacketBuffer param1) {
+    final static SoftwareMeshGeometry decodePackedMesh(byte param0, BitPacketBuffer param1) {
         int var7 = 0;
         SoftwareMeshGeometry stackIn_23_0 = null;
         RuntimeException stackIn_26_0 = null;
@@ -184,8 +184,8 @@ final class nb implements WidgetRenderer {
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = TextLineMetrics.a((byte) -115, param1) ? 1 : 0;
-          var4 = TextLineMetrics.a((byte) -117, param1) ? 1 : 0;
+          var3 = TextLineMetrics.readBooleanBit((byte) -115, param1) ? 1 : 0;
+          var4 = TextLineMetrics.readBooleanBit((byte) -117, param1) ? 1 : 0;
           var5 = new SoftwareMeshGeometry();
           var5.field_C = (short)param1.readBits(16, -1);
           var5.field_r = ResizableModalDialog.a(param1, 16, 21, var5.field_r);
@@ -215,11 +215,11 @@ final class nb implements WidgetRenderer {
           if (param0 < 105) {
             field_e = -87;
           }
-          if (TextLineMetrics.a((byte) -79, param1)) {
+          if (TextLineMetrics.readBooleanBit((byte) -79, param1)) {
             var5.field_N = ResizableModalDialog.a(param1, 16, 21, var5.field_N);
           }
-          if (TextLineMetrics.a((byte) -97, param1)) {
-            var5.field_D = TextLineMetrics.a(var5.field_D, param1, 17259, 16);
+          if (TextLineMetrics.readBooleanBit((byte) -97, param1)) {
+            var5.field_D = TextLineMetrics.readPackedByteArray(var5.field_D, param1, 17259, 16);
             var6 = 0;
             for (var7 = 0; var5.field_D.length > var7; var7++) {
               if (var6 < (255 & var5.field_D[var7])) {
@@ -244,7 +244,7 @@ final class nb implements WidgetRenderer {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 

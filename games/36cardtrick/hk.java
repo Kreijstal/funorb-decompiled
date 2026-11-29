@@ -40,7 +40,7 @@ final class hk {
           var5 = 0;
           var6 = -40 % ((12 - param0) / 38);
           while (var3 > var5) {
-            if (!TextLineMetrics.a((byte) -78, param1)) {
+            if (!TextLineMetrics.readBooleanBit((byte) -78, param1)) {
               var7 = param1.readBits(AccountNameAvailabilityValidator.b(-27571, -1 + var5), -1);
               var4[var5] = var4[var7];
             } else {
@@ -68,12 +68,12 @@ final class hk {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
     final static void playIndexedSoundEffect(byte param0, int param1, int param2) {
-        ValidationStatusIcon.a(param2, BufferedSocket.field_c[param1], ca.field_c[param1], 804);
+        ValidationStatusIcon.playDelayedSoundAtRate(param2, BufferedSocket.field_c[param1], CommonUiResources.field_c[param1], 804);
         if (param0 <= 121) {
           BitPacketBuffer var4 = (BitPacketBuffer) null;
           hk.a(-7, (BitPacketBuffer) null);
@@ -86,7 +86,7 @@ final class hk {
 
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void playIndexedSoundEffectWithIntGuard(int param0, int param1, int param2) {
-        ValidationStatusIcon.a(param2, BufferedSocket.field_c[param1], ca.field_c[param1], 804);
+        ValidationStatusIcon.playDelayedSoundAtRate(param2, BufferedSocket.field_c[param1], CommonUiResources.field_c[param1], 804);
         if (param0 <= 121) {
           BitPacketBuffer var4 = (BitPacketBuffer) null;
           hk.a(-7, (BitPacketBuffer) null);

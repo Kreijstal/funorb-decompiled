@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tb implements WidgetRenderer {
+final class MarkerSliderRenderer implements WidgetRenderer {
     private int field_f;
     static sg field_b;
     static int[] field_h;
@@ -64,7 +64,7 @@ final class tb implements WidgetRenderer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -82,21 +82,21 @@ final class tb implements WidgetRenderer {
             IntHashTable.a(var5, param0, 21719);
             var5 = (AchievementSubmission) (IntrusiveNodeHashTable.field_c.nextForward((byte) -104));
           }
-          var2 = ue.field_b.beginForward((byte) 74);
+          var2 = HuffmanDecoder.field_b.beginForward((byte) 74);
           var3 = -54 / ((param1 + 65) / 51);
           while (var2 != null) {
             GrowableIntArray.b(1, param0);
-            var2 = ue.field_b.nextForward((byte) -104);
+            var2 = HuffmanDecoder.field_b.nextForward((byte) -104);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var2_ref), "tb.A(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var2_ref), "tb.A(" + param0 + ',' + param1 + ')');
         }
     }
 
-    final static LoginCredentials a(String param0, String param1, byte param2, boolean param3) {
+    final static LoginCredentials createLoginCredentialsFromText(String param0, String param1, byte param2, boolean param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
@@ -122,7 +122,7 @@ final class tb implements WidgetRenderer {
           } else {
             var6 = param1;
           }
-          stackIn_7_0 = AccountServiceResult.a(-116, param3, var4_long, (String) (var6), param0);
+          stackIn_7_0 = AccountServiceResult.createLoginCredentials(-116, param3, var4_long, (String) (var6), param0);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -140,11 +140,11 @@ final class tb implements WidgetRenderer {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 == 128) {
           field_e = null;
           field_b = null;
@@ -153,14 +153,14 @@ final class tb implements WidgetRenderer {
           return;
         }
         String var2 = (String) null;
-        tb.a((String) null, (String) null, (byte) -86, false);
+        MarkerSliderRenderer.createLoginCredentialsFromText((String) null, (String) null, (byte) -86, false);
         field_e = null;
         field_b = null;
         field_h = null;
         field_c = null;
     }
 
-    tb(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    MarkerSliderRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_i = param2;
           this.field_l = param3;
@@ -170,7 +170,7 @@ final class tb implements WidgetRenderer {
           this.field_f = param4;
           this.field_g = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "tb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "tb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 

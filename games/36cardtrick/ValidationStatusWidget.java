@@ -8,7 +8,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     private RgbSprite field_Q;
     private String field_P;
 
-    final static void a(java.applet.Applet param0, String param1, int param2) {
+    final static void openAppletRelativePage(java.applet.Applet param0, String param1, int param2) {
         try {
           java.net.URL var3 = null;
           RuntimeException stackIn_8_0 = null;
@@ -49,7 +49,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             } else {
               stackIn_12_2 = "{...}";
             }
-            throw ma.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
+            throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -63,11 +63,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_R = this.field_R + 1;
           super.updatePointer(param0, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "pa.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "pa.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
-    final static int a(String param0, jk param1, jk param2, int param3, int param4, int param5, boolean param6) {
+    final static int a(String param0, AccountRequestText param1, AccountRequestText param2, int param3, int param4, int param5, boolean param6) {
         int var12 = 0;
         int stackIn_5_0 = 0;
         PacketBuffer stackIn_10_0 = null;
@@ -105,8 +105,8 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var9Lifetime3;
         var13 = Main.field_T;
         try {
-          var14 = param1.a(0);
-          var8 = param2.a(0);
+          var14 = param1.getText(0);
+          var8 = param2.getText(0);
           if (null == cb.field_j &&
             !DisplayMode.a(100, false)) {
             stackIn_5_0 = -1;
@@ -146,7 +146,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               gh.field_h.writeInt(param5 - 264, WeightedObjectCache.field_a.nextInt());
               stackIn_10_0 = gh.field_h;
               stackIn_10_1 = 744825352;
-              if (!param1.b(true)) {
+              if (!param1.shouldSubmitText(true)) {
                 stackIn_11_2 = "";
               } else {
                 stackIn_11_2 = var14;
@@ -154,7 +154,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               ((PacketBuffer) (Object) stackIn_10_0).writePrefixedString(stackIn_10_1, stackIn_11_2);
               stackIn_13_0 = gh.field_h;
               stackIn_13_1 = 744825352;
-              if (param2.b(true)) {
+              if (param2.shouldSubmitText(true)) {
                 stackIn_14_2 = var8;
               } else {
                 stackIn_14_2 = "";
@@ -181,7 +181,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               if (var9Lifetime1 == 248) {
                 wf.setAppletStartupMarker((byte) -83, PasswordValidator.g(-126));
                 e.field_a = ResourceArchive.field_i;
-                mc.a((byte) -127);
+                mc.closeGameConnection((byte) -127);
                 UiWidget.field_w = false;
                 stackIn_34_0 = var9Lifetime1;
                 return stackIn_34_0;
@@ -192,7 +192,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 WeightedCacheEntry.field_l = var9Lifetime1;
               } else {
                 r.a(ia.b(param5 - 23), (byte) 119);
-                ni.field_f = new Boolean(tg.a(-2, EmailFormatValidator.field_j));
+                ni.field_f = new Boolean(FlatCheckboxRenderer.readBooleanByte(-2, EmailFormatValidator.field_j));
                 EmailFormatValidator.field_j.position = 0;
               }
             }
@@ -207,7 +207,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 for (var12 = 0; var12 < var11; var12++) {
                   ll.field_f[var12] = EmailFormatValidator.field_j.readPrefixedString(-74);
                 }
-                mc.a((byte) -125);
+                mc.closeGameConnection((byte) -125);
                 UiWidget.field_w = false;
                 stackIn_43_0 = 100 + var11;
                 return stackIn_43_0;
@@ -215,7 +215,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           if (kb.field_a == ra.field_b &&
-            ValidationStatusIcon.a(false)) {
+            ValidationStatusIcon.readVariablePacketLength(false)) {
             if (255 != WeightedCacheEntry.field_l) {
               e.field_a = EmailFormatValidator.field_j.readString(false);
             } else {
@@ -224,7 +224,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 UiWidget.writeAppletSettingsCookie(PasswordValidator.g(param5 - 146), 0, var9_ref_String);
               }
             }
-            mc.a((byte) -128);
+            mc.closeGameConnection((byte) -128);
             UiWidget.field_w = false;
             stackIn_52_0 = WeightedCacheEntry.field_l;
             return stackIn_52_0;
@@ -272,11 +272,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_74_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
-    final static CoverageBitmapFont a(byte[] param0, int param1) {
+    final static CoverageBitmapFont createBitmapFontFromDecodedGlyphs(byte[] param0, int param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -294,7 +294,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             field_N = (String) null;
           }
           var2 = new CoverageBitmapFont(param0, kb.field_c, FullscreenNoticeType.field_b, NetworkArchiveRequest.field_q, hb.field_a, ImageProducerRasterBuffer.field_i, EmailFormatValidator.field_k);
-          rh.d(-41);
+          rh.clearDecodedSpriteData(-41);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -307,7 +307,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -318,7 +318,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_P = param1;
           this.setBounds(param5, param3, param4, param2, true);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "pa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "pa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -351,7 +351,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -389,9 +389,9 @@ final class ValidationStatusWidget extends RichTextWidget {
             for (var7 = 0; var7 < var6; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) 127);
             }
-            var13 = (rc) (ue.field_b.beginForward((byte) 74));
+            var13 = (rc) (HuffmanDecoder.field_b.beginForward((byte) 74));
             if (var13 == null) {
-              mc.a((byte) -127);
+              mc.closeGameConnection((byte) -127);
               return;
             }
             var13.field_p = var3;
@@ -403,18 +403,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var2 == 1) {
             var15 = (AchievementSubmission) (IntrusiveNodeHashTable.field_c.beginForward((byte) 74));
             if (var15 == null) {
-              mc.a((byte) -128);
+              mc.closeGameConnection((byte) -128);
               return;
             }
             var15.unlink(param0 ^ 121);
           } else {
             if (var2 != 2) {
               DebouncedFieldValidator.a((Throwable) null, (byte) 70, "A1: " + TooltipStyle.formatIncomingPacketDiagnostics((byte) 92));
-              mc.a((byte) -128);
+              mc.closeGameConnection((byte) -128);
             } else {
-              var14 = (rc) (ue.field_b.beginForward((byte) 74));
+              var14 = (rc) (HuffmanDecoder.field_b.beginForward((byte) 74));
               if (var14 == null) {
-                mc.a((byte) -126);
+                mc.closeGameConnection((byte) -126);
                 return;
               }
               var14.field_p = eg.a(85);
@@ -427,7 +427,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.wrapException((Throwable) ((Object) var1), "pa.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) var1), "pa.C(" + param0 + ')');
         }
     }
 
@@ -454,7 +454,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         sg var6Lifetime1;
         var13 = Main.field_T;
         var6 = this.field_O.getValidationStatus(true);
-        if (var6 != tb.field_b &&
+        if (var6 != MarkerSliderRenderer.field_b &&
           var6 != SocketArchiveNetworkClient.field_n) {
           var5 = this.field_O.getValidationMessage(param2 ^ -26767);
           if (var5 == null) {
@@ -476,7 +476,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var14 = (UiWidget) null;
           this.takeFocus(-10, (UiWidget) null);
         }
-        if (tb.field_b != var6Lifetime1 &&
+        if (MarkerSliderRenderer.field_b != var6Lifetime1 &&
           SocketArchiveNetworkClient.field_n != var6Lifetime1) {
           if (ArchiveProvider.field_b == var6Lifetime1) {
             var16 = gh.field_n[2];
@@ -492,14 +492,14 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (this.field_Q != null &&
             var11 <= this.field_Q.field_p &&
             var12 <= this.field_Q.field_o) {
-            dl.a(-60, this.field_Q);
+            LeaderboardDataRequest.pushSpriteRasterTarget(-60, this.field_Q);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_Q = new RgbSprite(var11, var12);
-            dl.a(-33, this.field_Q);
+            LeaderboardDataRequest.pushSpriteRasterTarget(-33, this.field_Q);
           }
           var17.drawRotatedAbout(112, 144, var17.field_l << 4, var17.field_k << 4, -this.field_R << 10, 4096);
-          gg.a(14756);
+          gg.popRasterState(14756);
           this.field_Q.drawAdditive(var9 - (var17.field_l >> 1), var10 - var17.field_k, 256);
         }
     }

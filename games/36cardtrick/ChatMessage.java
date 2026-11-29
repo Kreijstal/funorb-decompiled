@@ -12,7 +12,7 @@ final class ChatMessage {
     int field_k;
     static String field_j;
     private int field_l;
-    static de field_e;
+    static QuickChatDynamicCommand field_e;
     private boolean field_f;
 
     final int b(int param0) {
@@ -26,7 +26,7 @@ final class ChatMessage {
           if (ii.field_c != param0) {
             return 0;
           }
-          if (wh.a(this.field_g, false)) {
+          if (NameSuggestionSupport.a(this.field_g, false)) {
             return 1;
           }
           return 0;
@@ -40,7 +40,7 @@ final class ChatMessage {
         if (ii.field_c != param0) {
           return 0;
         }
-        if (!wh.a(this.field_g, false)) {
+        if (!NameSuggestionSupport.a(this.field_g, false)) {
           return 0;
         }
         return 1;
@@ -64,7 +64,7 @@ final class ChatMessage {
         if (!param0) {
           this.field_a = null;
         } else {
-          this.field_a = bl.field_c;
+          this.field_a = HighscorePlayerEntry.field_c;
         }
         this.field_k = IsaacRandom.field_b;
         this.field_g = GameApplet.field_c;
@@ -75,6 +75,6 @@ final class ChatMessage {
 
     static {
         field_j = "LEVEL";
-        field_e = new de(13, 0, 1, 0);
+        field_e = new QuickChatDynamicCommand(13, 0, 1, 0);
     }
 }

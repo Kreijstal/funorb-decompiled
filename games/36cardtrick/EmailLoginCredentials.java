@@ -7,7 +7,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     static IntrusiveDeque field_e;
     private String field_f;
     static long field_c;
-    static de field_g;
+    static QuickChatDynamicCommand field_g;
 
     public static void clearStaticReferences(byte param0) {
         field_e = null;
@@ -25,7 +25,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           param1.writePrefixedString(744825352, this.field_f);
           param1.writeBase38String(this.field_d, 15045);
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "jl.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "jl.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -78,15 +78,15 @@ final class EmailLoginCredentials extends LoginCredentials {
             var4 = LoginCredentials.normalizeAccountName((byte) 116, param1);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!tg.a((byte) -63, var4.charAt(0)) &&
-                !tg.a((byte) -63, var4.charAt(var4.length() - 1))) {
+              if (!FlatCheckboxRenderer.isAccountNameSeparator((byte) -63, var4.charAt(0)) &&
+                !FlatCheckboxRenderer.isAccountNameSeparator((byte) -63, var4.charAt(var4.length() - 1))) {
                 var5 = 0;
                 if (param0) {
                   EmailLoginCredentials.clearStaticReferences((byte) 94);
                 }
                 for (var6 = 0; var6 < param1.length(); var6++) {
                   var7 = param1.charAt(var6);
-                  if (!tg.a((byte) -63, (char) var7)) {
+                  if (!FlatCheckboxRenderer.isAccountNameSeparator((byte) -63, (char) var7)) {
                     var5 = 0;
                   } else {
                     var5++;
@@ -121,7 +121,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw ma.wrapException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -130,12 +130,12 @@ final class EmailLoginCredentials extends LoginCredentials {
           this.field_d = param1;
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.wrapException((Throwable) ((Object) runtimeException), "jl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "jl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
     static {
         field_h = 20971555;
-        field_g = new de(15, 0, 1, 0);
+        field_g = new QuickChatDynamicCommand(15, 0, 1, 0);
     }
 }
