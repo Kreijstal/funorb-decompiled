@@ -41,9 +41,9 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
         try {
           for (var1_int = 0; 32 > var1_int; var1_int++) {
-            vd.field_g[var1_int] = 0L;
+            EmailLoginCredentials.field_g[var1_int] = 0L;
           }
-          sg.field_k = 0;
+          WidgetThemeAndAccountAlphabet.field_k = 0;
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "tc.B(" + param0 + ')');
         }

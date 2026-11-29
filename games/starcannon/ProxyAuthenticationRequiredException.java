@@ -20,7 +20,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static void a(String param0, int param1, int param2, PlatformTaskDispatcher param3, boolean param4, int param5, long param6, boolean param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    final static void initializeGameConnectionState(String param0, int param1, int param2, PlatformTaskDispatcher param3, boolean param4, int param5, long param6, boolean param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         try {
           RuntimeException stackIn_16_0 = null;
           StringBuilder stackIn_16_1 = null;
@@ -36,22 +36,22 @@ final class ProxyAuthenticationRequiredException extends IOException {
             }
             RichTextLayout.field_p = new BitPacketBuffer(param11);
             d.field_b = new BitPacketBuffer(param2);
-            sj.field_I = param9;
+            CollisionAndStartupResources.field_I = param9;
             qa.field_e = param4;
             r.field_d = param10;
             ce.field_b = param8;
-            og.field_a = param3;
+            FullscreenAndMenuSpriteState.field_a = param3;
             gh.field_B = param6;
             bf.field_s = param12;
             kl.field_a = param0;
             ah.field_i = param7;
             ValidationStatusIcon.field_A = param1;
-            pe.field_c = param13;
-            if (null == og.field_a.field_c) {
+            AgeAndAchievementMenuResources.field_c = param13;
+            if (null == FullscreenAndMenuSpriteState.field_a.field_c) {
               return;
             }
             try {
-              mf.field_c = new BufferedRandomAccessFile(og.field_a.field_c, 64, 0);
+              mf.field_c = new BufferedRandomAccessFile(FullscreenAndMenuSpriteState.field_a.field_c, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -133,7 +133,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
         pk.field_c = param4;
         LoginPanel.field_D = param3;
-        sg.field_e = param1;
+        WidgetThemeAndAccountAlphabet.field_e = param1;
         SingleChildWidgetContainer.field_v = param2;
     }
 

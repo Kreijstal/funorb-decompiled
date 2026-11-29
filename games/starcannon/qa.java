@@ -18,7 +18,7 @@ final class qa {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          DualLinkNode.field_k = s.field_f;
+          DualLinkNode.field_k = LoginCredentialType.field_f;
           if (param0 == 255) {
             stackIn_9_0 = !(qb.field_a >= 13);
             MouseWheelSource.field_a = ConfirmedEmailAvailabilityValidator.createAccountSuccessResult(stackIn_9_0, false);
@@ -78,7 +78,7 @@ final class qa {
             qa.a((byte) 93, (String) null);
           }
           DisplayMode.field_b = param1;
-          fd.a(12, 0);
+          GraphicsAndResumeMenuLabels.a(12, 0);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "qa.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

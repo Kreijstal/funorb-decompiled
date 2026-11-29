@@ -72,7 +72,7 @@ final class RichTextLayout extends TextLayout {
         field_n = null;
     }
 
-    final static void a(boolean param0, hh param1, int param2, int param3, boolean param4) {
+    final static void a(boolean param0, LoginCredentials param1, int param2, int param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -85,15 +85,15 @@ final class RichTextLayout extends TextLayout {
           jl.field_b[param2] = AgeValidator.field_l.nextInt();
           jl.field_b[1] = AgeValidator.field_l.nextInt();
           PcmOutputWorker.field_g.position = 0;
-          jl.field_b[3] = (int)mi.field_o;
-          jl.field_b[2] = (int)(mi.field_o >> 32);
+          jl.field_b[3] = (int)WeightedCacheEntry.field_o;
+          jl.field_b[2] = (int)(WeightedCacheEntry.field_o >> 32);
           PcmOutputWorker.field_g.writeInt((byte) -113, jl.field_b[0]);
           PcmOutputWorker.field_g.writeInt((byte) -71, jl.field_b[1]);
           PcmOutputWorker.field_g.writeInt((byte) -109, jl.field_b[2]);
           PcmOutputWorker.field_g.writeInt((byte) -107, jl.field_b[3]);
-          fd.a(PcmOutputWorker.field_g, (byte) -111);
+          GraphicsAndResumeMenuLabels.a(PcmOutputWorker.field_g, (byte) -111);
           PcmOutputWorker.field_g.writeShort(param3, param2 - 306);
-          param1.a((byte) 69, PcmOutputWorker.field_g);
+          param1.writeCredentials((byte) 69, PcmOutputWorker.field_g);
           d.field_b.position = 0;
           if (!param0) {
             d.field_b.writeByte(16, -110);
@@ -114,7 +114,7 @@ final class RichTextLayout extends TextLayout {
           if (param4) {
             var6 = var6 | 8;
           }
-          if (lj.field_c != null) {
+          if (RegistrationAndArchiveErrorText.field_c != null) {
             var6 = var6 | 16;
           }
           d.field_b.writeByte(var6, param2 - 93);
@@ -123,10 +123,10 @@ final class RichTextLayout extends TextLayout {
             var7 = "";
           }
           d.field_b.writeString(false, var7);
-          if (null != lj.field_c) {
-            d.field_b.writePrefixedString(false, lj.field_c);
+          if (null != RegistrationAndArchiveErrorText.field_c) {
+            d.field_b.writePrefixedString(false, RegistrationAndArchiveErrorText.field_c);
           }
-          fc.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
+          DialogFrameAndLogoTiming.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
           d.field_b.backpatchShortLength((byte) 88, -var5_int + d.field_b.position);
           WhirlpoolHasher.a(-1, (byte) 95);
           return;
@@ -147,21 +147,21 @@ final class RichTextLayout extends TextLayout {
     final static boolean b(byte param0) {
         if (param0 != -91) {
           field_n = (String[]) null;
-          if (bl.field_a < 10) {
+          if (LoginScreenState.field_a < 10) {
             return false;
           }
           if (ai.field_c) {
             return false;
           }
-          return !fc.a((byte) 57) ? true : false;
+          return !DialogFrameAndLogoTiming.a((byte) 57) ? true : false;
         }
-        if (bl.field_a < 10) {
+        if (LoginScreenState.field_a < 10) {
           return false;
         }
         if (ai.field_c) {
           return false;
         }
-        return !fc.a((byte) 57) ? true : false;
+        return !DialogFrameAndLogoTiming.a((byte) 57) ? true : false;
     }
 
     final void layoutWrappedText(byte param0, BitmapFont param1, int param2, int param3, int param4, int param5, int param6, String param7) {

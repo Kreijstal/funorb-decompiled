@@ -47,7 +47,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             return stackIn_9_0 != 0;
           }
           if (1 == param6) {
-            il.field_k = this;
+            SpriteBackedWidgetStyle.field_k = this;
             this.field_A = param5 - (this.field_s + param2);
             this.field_x = param1 - this.field_j - param3;
           }
@@ -187,7 +187,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if ((!(this.field_t instanceof InteractiveWidget) ||
             ((InteractiveWidget) (this.field_t)).field_u) &&
             this.field_l == 1) {
-            var5_int = -this.field_A + (pe.field_d - param1);
+            var5_int = -this.field_A + (AgeAndAchievementMenuResources.field_d - param1);
             var6 = -param3 + (la.field_c - this.field_x);
             if (var5_int != this.field_s ||
               var6 != this.field_j) {
@@ -254,10 +254,10 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         IndexedSprite[] var1 = new IndexedSprite[bj.field_b];
         int var2Lifetime1;
         for (var2 = 0; var2 < bj.field_b; var2++) {
-          var1[var2] = new IndexedSprite(BufferedRandomAccessFile.field_m, gb.field_w, fc.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], og.field_c[var2], of.field_g);
+          var1[var2] = new IndexedSprite(BufferedRandomAccessFile.field_m, gb.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], FullscreenAndMenuSpriteState.field_c[var2], ArchiveDataAndUnreadMessageState.field_g);
         }
         var2Lifetime1 = -67 / ((-49 - param0) / 58);
-        rc.b((byte) 123);
+        UsernameAndConfirmationResources.b((byte) 123);
         return var1;
     }
 

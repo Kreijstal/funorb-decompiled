@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class na {
-    static og field_e;
+    static FullscreenAndMenuSpriteState field_e;
     static int field_d;
-    static s field_b;
+    static LoginCredentialType field_b;
     static int field_a;
     static volatile int field_c;
     static int field_f;
@@ -22,9 +22,9 @@ final class na {
 
     static {
         field_z = "na.A(";
-        field_e = new og();
+        field_e = new FullscreenAndMenuSpriteState();
         field_d = 0;
-        field_b = new s(2);
+        field_b = new LoginCredentialType(2);
         field_c = 0;
     }
 }

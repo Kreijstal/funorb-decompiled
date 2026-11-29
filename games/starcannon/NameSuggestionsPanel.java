@@ -160,7 +160,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
         BitmapFont var5 = nb.field_c;
         if (null != this.field_z) {
-          var5.drawParagraph(ca.field_X, this.field_s + param1, param3 + this.field_j, this.field_i, 20, 16777215, -1, 0, 0, var5.field_q + var5.field_p);
+          var5.drawParagraph(InheritableWidgetStyle.field_X, this.field_s + param1, param3 + this.field_j, this.field_i, 20, 16777215, -1, 0, 0, var5.field_q + var5.field_p);
         }
     }
 

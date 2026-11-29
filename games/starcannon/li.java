@@ -138,12 +138,12 @@ final class li {
         if (param0 != 1392) {
           field_a = (byte[][]) null;
         }
-        if (rc.field_d == null) {
+        if (UsernameAndConfirmationResources.field_d == null) {
           return;
         }
-        var1 = rc.field_d;
+        var1 = UsernameAndConfirmationResources.field_d;
         synchronized (var1) {
-          rc.field_d = null;
+          UsernameAndConfirmationResources.field_d = null;
         }
     }
 

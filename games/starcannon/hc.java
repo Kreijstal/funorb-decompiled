@@ -130,7 +130,7 @@ final class hc {
               }
               var3 = var3 + param1;
             }
-            ic.a((byte) -126, var3);
+            AppletWindowAndBenefitsState.a((byte) -126, var3);
             var6 = DelayedPcmStream.a(-1, var3, "%3a", ":");
             var7 = DelayedPcmStream.a(-1, var6, "%40", "@");
             var8 = DelayedPcmStream.a(-1, var7, "%26", "&");
@@ -143,7 +143,7 @@ final class hc {
             stackIn_14_2 = null;
             stackIn_14_3 = null;
             stackIn_14_4 = IterableNodeHashTable.field_b.getCodeBase();
-            stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(ac.field_f).append("&u=");
+            stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(PowerOrbAndMembershipResources.field_f).append("&u=");
             if (null == re.field_q) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
@@ -223,10 +223,10 @@ final class hc {
           if (param13 != -11) {
             field_e = (String) null;
           }
-          fc.a(param0, (byte) -102, param20);
+          DialogFrameAndLogoTiming.a(param0, (byte) -102, param20);
           jl.a(param12, param5, param2, -20, param18, param9);
           RadialSelectorWidget.a(param10, param11, param4, true);
-          eg.a(param14, param6, (byte) -68, param7);
+          eg.setMenuTextLayoutMetrics(param14, param6, (byte) -68, param7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

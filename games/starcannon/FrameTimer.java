@@ -23,8 +23,8 @@ abstract class FrameTimer {
             field_g = (Sprite[]) null;
           }
           var1 = new Sprite(540, 140);
-          bc.a(var1, 26095);
-          gl.b();
+          ScoreSubmissionAndVictoryText.a(var1, 26095);
+          RasterProjectionTables.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           qb.field_h = 0;
           GzipDecompressor.a(-1196777214);
@@ -42,9 +42,9 @@ abstract class FrameTimer {
     }
 
     final static int a(boolean param0, int param1, String param2, String param3, int param4, String param5, byte param6) {
-        ma var7 = null;
+        LoginIdentifier var7 = null;
         RuntimeException var7_ref = null;
-        ma var8 = null;
+        LoginIdentifier var8 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
         RuntimeException stackIn_7_0 = null;
@@ -56,8 +56,8 @@ abstract class FrameTimer {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new ma(param2);
-          var8 = new ma(param5);
+          var7 = new LoginIdentifier(param2);
+          var8 = new LoginIdentifier(param5);
           if (param6 == -3) {
             stackIn_4_0 = bf.a(param4, param0, param3, (byte) 6, var8, var7, param1);
             return stackIn_4_0;

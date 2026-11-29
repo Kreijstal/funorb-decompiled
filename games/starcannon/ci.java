@@ -31,7 +31,7 @@ final class ci implements WidgetRenderer {
         int var9 = 0;
         int var10 = 0;
         int var12 = 0;
-        sj var13 = null;
+        CollisionAndStartupResources var13 = null;
         UiWidget stackIn_4_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -39,12 +39,12 @@ final class ci implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         var12 = StarCannon.field_A;
         try {
-          if (!(param4 instanceof sj)) {
+          if (!(param4 instanceof CollisionAndStartupResources)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param4);
           }
-          var13 = (sj) (stackIn_4_0);
+          var13 = (CollisionAndStartupResources) (stackIn_4_0);
           SoftwareRasterizer.fillRectangle(param4.field_s + param0, param4.field_j + param3, param4.field_i, param4.field_f, this.field_a);
           var7 = 14 / ((2 - param2) / 54);
           if (var13 == null) {

@@ -23,7 +23,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != ic.field_d) {
+          if (null != AppletWindowAndBenefitsState.field_d) {
             stackIn_4_0 = null;
             return (String) (stackIn_4_0);
           }
@@ -64,7 +64,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           var9 = StarCannon.field_A;
           try {
             try {
-              if (null != ic.field_b) {
+              if (null != AppletWindowAndBenefitsState.field_b) {
                 pd.field_c = pd.field_c + 1;
                 if (pd.field_c < 3) {
                   this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
@@ -74,11 +74,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 return;
               }
               k.field_a = 0;
-              ac.field_f = param2;
+              PowerOrbAndMembershipResources.field_f = param2;
               ProgressDialog.field_ab = 0;
               ArchiveNetworkClient.field_n = param5;
               cg.field_b = param5;
-              ic.field_b = this;
+              AppletWindowAndBenefitsState.field_b = this;
               DiskCacheWorker.field_d = param4;
               AccountServiceResult.field_i = param4;
               IterableNodeHashTable.field_b = ll.b(125);
@@ -252,7 +252,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_64_0 = wc.isAsciiDigit(48, var2.charAt(var3));
+                      stackIn_64_0 = GameTitleAndFullscreenText.isAsciiDigit(48, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -309,7 +309,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
               }
               if (decompiledFrameRemainder3) {
-                var1 = ic.field_b;
+                var1 = AppletWindowAndBenefitsState.field_b;
                 if (oj.field_f != null) {
                   var1 = oj.field_f;
                 }
@@ -322,7 +322,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                mi.recordMaximumHeapMegabytes((byte) -6);
+                WeightedCacheEntry.recordMaximumHeapMegabytes((byte) -6);
                 this.e(-121);
                 DisplayNameSelectionPanel.field_y = mf.a(ArchiveNetworkClient.field_n, (java.awt.Component) ((Object) DialogMessagePane.field_E), DiskCacheWorker.field_d, -21880);
                 this.initializeClient(-108);
@@ -338,12 +338,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    sg.field_k = p.field_d.waitAndCountTicks(fd.field_c, 109);
+                    WidgetThemeAndAccountAlphabet.field_k = p.field_d.waitAndCountTicks(GraphicsAndResumeMenuLabels.field_c, 109);
                     stackIn_98_0 = 0;
                   }
                   var3 = stackIn_98_0;
                   do {
-                    if (!(sg.field_k > var3)) {
+                    if (!(WidgetThemeAndAccountAlphabet.field_k > var3)) {
                       this.renderAppletFrame((byte) -99);
                       ea.postAwtWakeupEvent(DialogMessagePane.field_E, -90, nb.field_e);
                       break;
@@ -383,9 +383,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.awt.Rectangle var2 = null;
         RuntimeException var2_ref = null;
         try {
-          if (ic.field_b == this &&
+          if (AppletWindowAndBenefitsState.field_b == this &&
             !NameSuggestionsPanel.field_E) {
-            v.field_b = true;
+            BossSpritesAndAccountHints.field_b = true;
             if (FrameTimer.field_b &&
               -TextLineMetrics.field_b + dd.correctedCurrentTimeMillis(82) > 1000L) {
               var2 = param0.getClipBounds();
@@ -461,7 +461,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             }
           }
           this.clearClientResources((byte) -127);
-          if (null != ic.field_d) {
+          if (null != AppletWindowAndBenefitsState.field_d) {
             try {
               System.exit(0);
             } catch (java.lang.Throwable decompiledCaughtParameter3) {
@@ -506,7 +506,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     public final java.net.URL getCodeBase() {
         RuntimeException var1;
-        if (null != ic.field_d) {
+        if (null != AppletWindowAndBenefitsState.field_d) {
           return null;
         }
         if (null != oj.field_f &&
@@ -552,12 +552,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ResourceArchive.field_f = ResourceArchive.field_f + 1;
           if (fieldTemp$1 > 50) {
             ResourceArchive.field_f = ResourceArchive.field_f - 50;
-            v.field_b = true;
+            BossSpritesAndAccountHints.field_b = true;
             DialogMessagePane.field_E.setSize(ArchiveNetworkClient.field_n, DiskCacheWorker.field_d);
             DialogMessagePane.field_E.setVisible(true);
-            if (ic.field_d != null &&
-              null == sg.field_i) {
-              var6 = ic.field_d.getInsets();
+            if (AppletWindowAndBenefitsState.field_d != null &&
+              null == WidgetThemeAndAccountAlphabet.field_i) {
+              var6 = AppletWindowAndBenefitsState.field_d.getInsets();
               DialogMessagePane.field_E.setLocation(k.field_a + var6.left, ProgressDialog.field_ab + var6.top);
               if (StarCannon.field_A != 0) {
                 DialogMessagePane.field_E.setLocation(k.field_a, ProgressDialog.field_ab);
@@ -579,7 +579,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     }
 
     public final void start() {
-        if (this != ic.field_b ||
+        if (this != AppletWindowAndBenefitsState.field_b ||
           NameSuggestionsPanel.field_E) {
           return;
         }
@@ -601,7 +601,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           WhirlpoolHasher.field_k = true;
-          v.field_b = true;
+          BossSpritesAndAccountHints.field_b = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -631,29 +631,29 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             DialogMessagePane.field_E.getParent().remove((java.awt.Component) ((Object) DialogMessagePane.field_E));
           }
           boolean decompiledFrameRemainder0 = true;
-          if (sg.field_i != null) {
-            var2 = sg.field_i;
+          if (WidgetThemeAndAccountAlphabet.field_i != null) {
+            var2 = WidgetThemeAndAccountAlphabet.field_i;
             decompiledFrameRemainder0 = (var4 != 0);
           }
           if (decompiledFrameRemainder0) {
-            if (null != ic.field_d) {
-              var2 = ic.field_d;
+            if (null != AppletWindowAndBenefitsState.field_d) {
+              var2 = AppletWindowAndBenefitsState.field_d;
               if (var4 != 0) {
                 if (null != oj.field_f) {
                   var2 = oj.field_f;
-                  var2 = ic.field_b;
+                  var2 = AppletWindowAndBenefitsState.field_b;
                 } else {
-                  var2 = ic.field_b;
+                  var2 = AppletWindowAndBenefitsState.field_b;
                 }
               }
             } else {
               if (null != oj.field_f) {
                 var2 = oj.field_f;
                 if (var4 != 0) {
-                  var2 = ic.field_b;
+                  var2 = AppletWindowAndBenefitsState.field_b;
                 }
               } else {
-                var2 = ic.field_b;
+                var2 = AppletWindowAndBenefitsState.field_b;
               }
             }
           }
@@ -662,8 +662,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DialogMessagePane.field_E));
           DialogMessagePane.field_E.setSize(ArchiveNetworkClient.field_n, DiskCacheWorker.field_d);
           DialogMessagePane.field_E.setVisible(true);
-          if (ic.field_d == var2) {
-            var3_ref_java_awt_Insets = ic.field_d.getInsets();
+          if (AppletWindowAndBenefitsState.field_d == var2) {
+            var3_ref_java_awt_Insets = AppletWindowAndBenefitsState.field_d.getInsets();
             DialogMessagePane.field_E.setLocation(k.field_a + var3_ref_java_awt_Insets.left, var3_ref_java_awt_Insets.top + ProgressDialog.field_ab);
             if (var4 != 0) {
               DialogMessagePane.field_E.setLocation(k.field_a, ProgressDialog.field_ab);
@@ -675,7 +675,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           DialogMessagePane.field_E.requestFocus();
           WhirlpoolHasher.field_k = true;
           IntHashTable.field_d = true;
-          v.field_b = true;
+          BossSpritesAndAccountHints.field_b = true;
           RegistrationAgreementPane.field_E = false;
           var3 = -95 / ((param0 + 36) / 45);
           TextLineMetrics.field_b = dd.correctedCurrentTimeMillis(63);
@@ -696,7 +696,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.applet.AppletContext stackIn_10_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ic.field_d != null) {
+          if (AppletWindowAndBenefitsState.field_d != null) {
             stackIn_2_0 = null;
             return (java.applet.AppletContext) (stackIn_2_0);
           }
@@ -750,7 +750,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.net.URL stackIn_10_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != ic.field_d) {
+          if (null != AppletWindowAndBenefitsState.field_d) {
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
@@ -769,7 +769,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     }
 
     public final void destroy() {
-        if (ic.field_b != this ||
+        if (AppletWindowAndBenefitsState.field_b != this ||
           NameSuggestionsPanel.field_E) {
           return;
         }
@@ -784,7 +784,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     }
 
     public final void stop() {
-        if (this != ic.field_b ||
+        if (this != AppletWindowAndBenefitsState.field_b ||
           NameSuggestionsPanel.field_E) {
           return;
         }
@@ -810,8 +810,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (param0 <= 40) {
             this.updateClient(29);
           }
-          var4 = vd.field_g[RegistrationAgreementPane.field_D];
-          vd.field_g[RegistrationAgreementPane.field_D] = var2_long;
+          var4 = EmailLoginCredentials.field_g[RegistrationAgreementPane.field_D];
+          EmailLoginCredentials.field_g[RegistrationAgreementPane.field_D] = var2_long;
           RegistrationAgreementPane.field_D = 31 & 1 + RegistrationAgreementPane.field_D;
           if (var4 != 0L &&
             var2_long > var4) {

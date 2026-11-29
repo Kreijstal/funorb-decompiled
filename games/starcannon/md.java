@@ -36,7 +36,7 @@ final class md {
             12 >= var3_int) {
             if (param2 != -81) {
               var9 = (String) null;
-              md.a(-31, (String) null);
+              md.hasInvalidPasswordLength(-31, (String) null);
             }
             var4 = ni.a(116, param1);
             if (var4 != null &&
@@ -53,17 +53,17 @@ final class md {
                   }
                   if (var5 >= 2 &&
                     !param0) {
-                    stackIn_29_0 = te.field_c;
+                    stackIn_29_0 = NameValidationAndMenuSelection.field_c;
                     return stackIn_29_0;
                   }
                 }
                 if (var5 <= 0) {
                   return null;
                 }
-                stackIn_34_0 = v.field_c;
+                stackIn_34_0 = BossSpritesAndAccountHints.field_c;
                 return stackIn_34_0;
               }
-              stackIn_20_0 = v.field_c;
+              stackIn_20_0 = BossSpritesAndAccountHints.field_c;
               return stackIn_20_0;
             }
             stackIn_15_0 = FullscreenStatusDialog.field_W;
@@ -92,7 +92,7 @@ final class md {
         field_b = null;
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasInvalidPasswordLength(int param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -104,7 +104,7 @@ final class md {
           }
           if (param1 != null &&
             param1.length() >= rj.field_j &&
-            param1.length() <= wc.field_a) {
+            param1.length() <= GameTitleAndFullscreenText.field_a) {
             return false;
           }
           return true;

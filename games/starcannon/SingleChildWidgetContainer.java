@@ -63,7 +63,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           }
           var5_int = param3;
           if (var5_int == 80) {
-            if (!wc.field_c[81]) {
+            if (!GameTitleAndFullscreenText.field_c[81]) {
               stackIn_11_0 = this.focusNextChild(0, param0);
             } else {
               stackIn_11_0 = this.focusPreviousChild(-91, param0);

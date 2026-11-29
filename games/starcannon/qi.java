@@ -20,15 +20,15 @@ final class qi {
           }
           if (a.field_e == -1 &&
             dg.field_n == -1) {
-            a.field_e = pe.field_d;
+            a.field_e = AgeAndAchievementMenuResources.field_d;
             dg.field_n = la.field_c;
           }
           boolean decompiledFrameRemainder0 = true;
           AgeValidator.field_m = AgeValidator.field_m + 1;
           if (param1 == null) {
-            decompiledFrameRemainder0 = (sc.field_c == null);
+            decompiledFrameRemainder0 = (AccountSessionAndAchievementIconState.field_c == null);
           } else {
-            decompiledFrameRemainder0 = !(param1.equals(sc.field_c));
+            decompiledFrameRemainder0 = !(param1.equals(AccountSessionAndAchievementIconState.field_c));
           }
           if (decompiledFrameRemainder0) {
             if (!eg.field_h) {
@@ -67,7 +67,7 @@ final class qi {
               eg.field_h = false;
             }
           }
-          sc.field_c = param1;
+          AccountSessionAndAchievementIconState.field_c = param1;
           if (!eg.field_h &&
             ProxyAuthenticationRequiredException.field_a > AgeValidator.field_m &&
             SectorCacheStore.field_d) {
@@ -98,8 +98,8 @@ final class qi {
     }
 
     final static IndexedSprite a(int param0) {
-        IndexedSprite var1 = new IndexedSprite(BufferedRandomAccessFile.field_m, gb.field_w, fc.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], gh.field_C[0], og.field_c[0], of.field_g);
-        rc.b((byte) 64);
+        IndexedSprite var1 = new IndexedSprite(BufferedRandomAccessFile.field_m, gb.field_w, DialogFrameAndLogoTiming.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], gh.field_C[0], FullscreenAndMenuSpriteState.field_c[0], ArchiveDataAndUnreadMessageState.field_g);
+        UsernameAndConfirmationResources.b((byte) 64);
         if (param0 == 14609) {
           return var1;
         }

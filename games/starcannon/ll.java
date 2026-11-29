@@ -29,13 +29,13 @@ final class ll {
             if (var4_ref_q != null &&
               var2_long > var4_ref_q.field_g) {
               var4_ref_q.unlink(4);
-              il.field_g = var4_ref_q.field_k.length;
+              SpriteBackedWidgetStyle.field_g = var4_ref_q.field_k.length;
               RichTextLayout.field_p.position = 0;
-              for (var5_int = 0; var5_int < il.field_g; var5_int++) {
+              for (var5_int = 0; var5_int < SpriteBackedWidgetStyle.field_g; var5_int++) {
                 RichTextLayout.field_p.payload[var5_int] = var4_ref_q.field_k[var5_int];
               }
-              wc.field_i = hh.field_a;
-              hh.field_a = SecondaryNodeDeque.field_d;
+              GameTitleAndFullscreenText.field_i = LoginCredentials.field_a;
+              LoginCredentials.field_a = SecondaryNodeDeque.field_d;
               SecondaryNodeDeque.field_d = SocketArchiveNetworkClient.field_t;
               SocketArchiveNetworkClient.field_t = var4_ref_q.field_f;
               return true;
@@ -52,28 +52,28 @@ final class ll {
               }
               CachedArchiveSource.field_C = RichTextLayout.field_p.readCipheredByte(255);
               RichTextLayout.field_p.position = 0;
-              il.field_g = param0[CachedArchiveSource.field_C];
+              SpriteBackedWidgetStyle.field_g = param0[CachedArchiveSource.field_C];
             }
             if (!Bzip2State.a(false)) {
               return false;
             }
             if (jl.field_h == 0) {
-              wc.field_i = hh.field_a;
-              hh.field_a = SecondaryNodeDeque.field_d;
+              GameTitleAndFullscreenText.field_i = LoginCredentials.field_a;
+              LoginCredentials.field_a = SecondaryNodeDeque.field_d;
               SecondaryNodeDeque.field_d = SocketArchiveNetworkClient.field_t;
               SocketArchiveNetworkClient.field_t = CachedArchiveSource.field_C;
               CachedArchiveSource.field_C = -1;
               return true;
             }
             var4 = jl.field_h;
-            if (fc.field_b != 0.0) {
-              var4 = (int)((double)var4 + AgeValidator.field_l.nextGaussian() * fc.field_b);
+            if (DialogFrameAndLogoTiming.field_b != 0.0) {
+              var4 = (int)((double)var4 + AgeValidator.field_l.nextGaussian() * DialogFrameAndLogoTiming.field_b);
               if (0 > var4) {
                 var4 = 0;
               }
             }
-            var5 = new q(var2_long + (long)var4, CachedArchiveSource.field_C, new byte[il.field_g]);
-            for (var6 = 0; var6 < il.field_g; var6++) {
+            var5 = new q(var2_long + (long)var4, CachedArchiveSource.field_C, new byte[SpriteBackedWidgetStyle.field_g]);
+            for (var6 = 0; var6 < SpriteBackedWidgetStyle.field_g; var6++) {
               var5.field_k[var6] = RichTextLayout.field_p.payload[var6];
             }
             ProxyAuthenticationRequiredException.field_e.addLast(80, var5);
@@ -100,15 +100,15 @@ final class ll {
         if (param0 < 67) {
           ll.b(8);
         }
-        return (java.applet.Applet) ((Object) ic.field_b);
+        return (java.applet.Applet) ((Object) AppletWindowAndBenefitsState.field_b);
     }
 
-    final static hh a(boolean param0, byte param1, String param2, String param3) {
+    final static LoginCredentials a(boolean param0, byte param1, String param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        hh stackIn_6_0 = null;
+        LoginCredentials stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -127,7 +127,7 @@ final class ll {
           } else {
             var6 = param2;
           }
-          stackIn_6_0 = ArchiveRequest.a(param3, -66, var4_long, (String) (var6), param0);
+          stackIn_6_0 = ArchiveRequest.createLoginCredentials(param3, -66, var4_long, (String) (var6), param0);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

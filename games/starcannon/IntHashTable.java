@@ -99,7 +99,7 @@ final class IntHashTable {
         }
     }
 
-    final static String b(boolean param0, boolean param1, boolean param2, boolean param3) {
+    final static String getSaveResultsLoginPrompt(boolean param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param3) {
           var4 += 4;

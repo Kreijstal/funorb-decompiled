@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class pb {
-    static ge field_a;
+    static AccountCreationPhaseAndText field_a;
 
     final static void b(int param0) {
         int var1 = -66 % ((param0 + 11) / 59);
@@ -22,7 +22,7 @@ final class pb {
         Exception var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
-        ff var9 = null;
+        QuickChatPhraseDefinition var9 = null;
         var7 = StarCannon.field_A;
         var8 = RichTextLayout.field_p;
         var2 = var8;
@@ -33,13 +33,13 @@ final class pb {
         AccountRequestState.field_e = var3 & 127;
         stackIn_5_0 = ((var3 & 128) != 0);
         ConfirmedEmailAvailabilityValidator.field_r = stackIn_5_0;
-        lj.field_i = var8.readUnsignedByte(7909);
+        RegistrationAndArchiveErrorText.field_i = var8.readUnsignedByte(7909);
         IndexedSpriteState.field_d = var8.readLong((byte) 5);
         if (AccountRequestState.field_e == 2) {
-          wc.field_f = var8.readUnsignedShort(-1174051992);
+          GameTitleAndFullscreenText.field_f = var8.readUnsignedShort(-1174051992);
           AwtRasterBuffer.field_e = var8.readUnsignedMedium(127);
         } else {
-          wc.field_f = 0;
+          GameTitleAndFullscreenText.field_f = 0;
           AwtRasterBuffer.field_e = 0;
         }
         stackIn_11_0 = (1 != var8.readUnsignedByte(7909)) ? 0 : 1;
@@ -60,14 +60,14 @@ final class pb {
           }
         }
         if (!param1) {
-          vd.field_e = ha.readHuffmanCompressedText(var8, 80, 0);
+          EmailLoginCredentials.field_e = ha.readHuffmanCompressedText(var8, 80, 0);
           RichTextLayout.field_o = null;
           return new fb(param1);
         }
         var5 = var8.readUnsignedShort(param0 - 1174065599);
         try {
           var9 = LabeledWidgetContainer.field_C.a(var5, -32769);
-          vd.field_e = var9.e(-95);
+          EmailLoginCredentials.field_e = var9.e(-95);
           if (fb.field_e.equals(we.field_i)) {
             stackIn_24_0 = null;
           } else {
@@ -79,7 +79,7 @@ final class pb {
           var6 = (Exception) (Object) decompiledCaughtException;
           hc.a((Throwable) ((Object) var6), "CC1", (byte) 81);
           RichTextLayout.field_o = null;
-          vd.field_e = null;
+          EmailLoginCredentials.field_e = null;
           return new fb(param1);
         }
         return new fb(param1);
@@ -88,11 +88,11 @@ final class pb {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 < 70) {
-          field_a = (ge) null;
+          field_a = (AccountCreationPhaseAndText) null;
         }
     }
 
     static {
-        field_a = new ge();
+        field_a = new AccountCreationPhaseAndText();
     }
 }

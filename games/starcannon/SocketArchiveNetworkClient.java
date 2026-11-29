@@ -34,38 +34,38 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (param1 < 85) {
             SocketArchiveNetworkClient.h((byte) 12);
           }
-          var3 = od.a(-2, param0) ? 1 : 0;
-          var4 = od.a(-2, param0) ? 1 : 0;
+          var3 = UsernameLoginCredentials.a(-2, param0) ? 1 : 0;
+          var4 = UsernameLoginCredentials.a(-2, param0) ? 1 : 0;
           var5 = new lb();
           var5.field_R = (short)param0.readBits(8, 16);
-          var5.field_J = fd.a(16, var5.field_J, -39, param0);
-          var5.field_x = fd.a(16, var5.field_x, -118, param0);
-          var5.field_q = fd.a(16, var5.field_q, 110, param0);
+          var5.field_J = GraphicsAndResumeMenuLabels.a(16, var5.field_J, -39, param0);
+          var5.field_x = GraphicsAndResumeMenuLabels.a(16, var5.field_x, -118, param0);
+          var5.field_q = GraphicsAndResumeMenuLabels.a(16, var5.field_q, 110, param0);
           var5.field_P = (short)param0.readBits(8, 16);
-          var5.field_z = fd.a(16, var5.field_z, 117, param0);
-          var5.field_c = fd.a(16, var5.field_c, 123, param0);
-          var5.field_y = fd.a(16, var5.field_y, -108, param0);
+          var5.field_z = GraphicsAndResumeMenuLabels.a(16, var5.field_z, 117, param0);
+          var5.field_c = GraphicsAndResumeMenuLabels.a(16, var5.field_c, 123, param0);
+          var5.field_y = GraphicsAndResumeMenuLabels.a(16, var5.field_y, -108, param0);
           if (var3 != 0) {
             var5.field_s = (short)param0.readBits(8, 16);
-            var5.field_N = fd.a(16, var5.field_N, -56, param0);
-            var5.field_a = fd.a(16, var5.field_a, -97, param0);
-            var5.field_o = fd.a(16, var5.field_o, 89, param0);
-            var5.field_Q = fd.a(16, var5.field_Q, 106, param0);
-            var5.field_e = fd.a(16, var5.field_e, 100, param0);
-            var5.field_m = fd.a(16, var5.field_m, -25, param0);
+            var5.field_N = GraphicsAndResumeMenuLabels.a(16, var5.field_N, -56, param0);
+            var5.field_a = GraphicsAndResumeMenuLabels.a(16, var5.field_a, -97, param0);
+            var5.field_o = GraphicsAndResumeMenuLabels.a(16, var5.field_o, 89, param0);
+            var5.field_Q = GraphicsAndResumeMenuLabels.a(16, var5.field_Q, 106, param0);
+            var5.field_e = GraphicsAndResumeMenuLabels.a(16, var5.field_e, 100, param0);
+            var5.field_m = GraphicsAndResumeMenuLabels.a(16, var5.field_m, -25, param0);
           }
           if (var4 != 0) {
             param0.readBits(8, 16);
-            var5.field_A = fd.a(16, var5.field_A, 116, param0);
-            var5.field_b = fd.a(16, var5.field_b, 104, param0);
-            var5.field_D = fd.a(16, var5.field_D, -45, param0);
-            var5.field_G = fd.a(16, var5.field_G, -119, param0);
-            var5.field_I = fd.a(16, var5.field_I, 89, param0);
+            var5.field_A = GraphicsAndResumeMenuLabels.a(16, var5.field_A, 116, param0);
+            var5.field_b = GraphicsAndResumeMenuLabels.a(16, var5.field_b, 104, param0);
+            var5.field_D = GraphicsAndResumeMenuLabels.a(16, var5.field_D, -45, param0);
+            var5.field_G = GraphicsAndResumeMenuLabels.a(16, var5.field_G, -119, param0);
+            var5.field_I = GraphicsAndResumeMenuLabels.a(16, var5.field_I, 89, param0);
           }
-          if (od.a(-2, param0)) {
-            var5.field_K = fd.a(16, var5.field_K, -82, param0);
+          if (UsernameLoginCredentials.a(-2, param0)) {
+            var5.field_K = GraphicsAndResumeMenuLabels.a(16, var5.field_K, -82, param0);
           }
-          if (od.a(-2, param0)) {
+          if (UsernameLoginCredentials.a(-2, param0)) {
             var5.field_u = fb.a(16, var5.field_u, param0, true);
             var6 = 0;
             var7 = 0;
@@ -399,7 +399,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             param2.field_u != null) {
             FullscreenNoticeType.a(-5607);
           }
-          wj.field_e = 0;
+          LoginAccountCreationResources.field_e = 0;
           var8 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var8 < param2.field_P)))) {
@@ -420,11 +420,11 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
               if (!stackIn_14_0 ||
                 !(-(var16 * var15) + var14 * var17 >= 0)) {
-                var12Lifetime1 = sc.field_d[var9];
+                var12Lifetime1 = AccountSessionAndAchievementIconState.field_d[var9];
                 if (-2147483648 != var12Lifetime1) {
-                  var13Lifetime1 = sc.field_d[var10];
+                  var13Lifetime1 = AccountSessionAndAchievementIconState.field_d[var10];
                   if (-2147483648 != var13Lifetime1) {
-                    var14 = sc.field_d[var11];
+                    var14 = AccountSessionAndAchievementIconState.field_d[var11];
                     if (var14 != -2147483648) {
                       var15 = var14 + (var13Lifetime1 + var12Lifetime1) - var6;
                       stackIn_30_0 = -1;
@@ -458,7 +458,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                           dupTemp$0 = param2.field_u[var8];
                           IsaacRandom.field_h[dupTemp$0] = IsaacRandom.field_h[dupTemp$0] + 1;
                         }
-                        wj.field_e = wj.field_e + 1;
+                        LoginAccountCreationResources.field_e = LoginAccountCreationResources.field_e + 1;
                         break;
                       }
                     }

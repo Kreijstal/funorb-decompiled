@@ -9,7 +9,7 @@ final class ProxySocketConnector extends SocketConnector {
     static Sprite[] field_f;
     static String field_i;
     private java.net.ProxySelector field_j;
-    static wd field_h;
+    static TrackerMusicPlayer field_h;
     static int[] field_e;
 
     final static boolean d(int param0) {
@@ -47,15 +47,15 @@ final class ProxySocketConnector extends SocketConnector {
         var19 = StarCannon.field_A;
         try {
           if (param0 >= 0 &&
-            param8 < gl.field_a) {
+            param8 < RasterProjectionTables.field_a) {
             if (param5 < 0 &&
               param1 < 0 &&
               param3 < 0) {
               return;
             }
-            if (param5 >= gl.field_f &&
-              param1 >= gl.field_f &&
-              gl.field_f <= param3) {
+            if (param5 >= RasterProjectionTables.field_f &&
+              param1 >= RasterProjectionTables.field_f &&
+              RasterProjectionTables.field_f <= param3) {
               return;
             }
             if (param7 != -43) {
@@ -120,14 +120,14 @@ final class ProxySocketConnector extends SocketConnector {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = gl.field_c[param8];
+                var16Lifetime2 = RasterProjectionTables.field_c[param8];
                 while (param8 < param4) {
                   var17 = var9_int >> 16;
-                  if (var17 < gl.field_f) {
+                  if (var17 < RasterProjectionTables.field_f) {
                     var18 = (var10 >> 16) - (var9_int >> 16);
                     if (var18 != 0) {
-                      if (var18 + var17 >= gl.field_f) {
-                        var18 = -1 + (gl.field_f - var17);
+                      if (var18 + var17 >= RasterProjectionTables.field_f) {
+                        var18 = -1 + (RasterProjectionTables.field_f - var17);
                       }
                       if (var17 < 0) {
                         ModalDialog.a(var17 + var18, 27, var16Lifetime2, param2, param6);
@@ -136,13 +136,13 @@ final class ProxySocketConnector extends SocketConnector {
                       }
                     } else {
                       if (0 <= var17 &&
-                        var17 < gl.field_f) {
+                        var17 < RasterProjectionTables.field_f) {
                         ModalDialog.a(var18, 125, var16Lifetime2 + var17, param2, param6);
                       }
                     }
                   }
                   param8++;
-                  if (param8 >= gl.field_a) {
+                  if (param8 >= RasterProjectionTables.field_a) {
                     return;
                   }
                   var16Lifetime2 = var16Lifetime2 + SoftwareRasterizer.field_j;
@@ -171,14 +171,14 @@ final class ProxySocketConnector extends SocketConnector {
               var10 = var10 + param8 * var12;
               param8 = 0;
             }
-            var15Lifetime1 = gl.field_c[param8];
+            var15Lifetime1 = RasterProjectionTables.field_c[param8];
             while (param8 < param0) {
               var16Lifetime1 = var9_int >> 16;
-              if (gl.field_f > var16Lifetime1) {
+              if (RasterProjectionTables.field_f > var16Lifetime1) {
                 var17Lifetime1 = (var10 >> 16) - (var9_int >> 16);
                 if (var17Lifetime1 != 0) {
-                  if (var16Lifetime1 + var17Lifetime1 >= gl.field_f) {
-                    var17Lifetime1 = gl.field_f - var16Lifetime1 - 1;
+                  if (var16Lifetime1 + var17Lifetime1 >= RasterProjectionTables.field_f) {
+                    var17Lifetime1 = RasterProjectionTables.field_f - var16Lifetime1 - 1;
                   }
                   if (var16Lifetime1 < 0) {
                     ModalDialog.a(var17Lifetime1 + var16Lifetime1, 25, var15Lifetime1, param2, param6);
@@ -187,13 +187,13 @@ final class ProxySocketConnector extends SocketConnector {
                   }
                 } else {
                   if (0 <= var16Lifetime1 &&
-                    var16Lifetime1 < gl.field_f) {
+                    var16Lifetime1 < RasterProjectionTables.field_f) {
                     ModalDialog.a(var17Lifetime1, param7 ^ -45, var15Lifetime1 + var16Lifetime1, param2, param6);
                   }
                 }
               }
               param8++;
-              if (gl.field_a <= param8) {
+              if (RasterProjectionTables.field_a <= param8) {
                 return;
               }
               var9_int = var9_int + var11;
@@ -363,7 +363,7 @@ final class ProxySocketConnector extends SocketConnector {
           System.setProperty("java.net.useSystemProxies", "true");
         }
         if (param0 > -3) {
-          field_h = (wd) null;
+          field_h = (TrackerMusicPlayer) null;
         }
         stackIn_7_0 = (this.field_d != 443) ? 0 : 1;
         var5 = stackIn_7_0;

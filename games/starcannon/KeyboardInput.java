@@ -13,14 +13,14 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (null != hj.field_c) {
+          if (null != LeaderboardFilterAndInputState.field_c) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               65535 != var2_int &&
               ua.isSupportedCp1252KeyCharacter((char) var2_int, 0)) {
               var3 = 127 & pd.field_b + 1;
               if (wg.field_b != var3) {
-                pe.field_e[pd.field_b] = -1;
+                AgeAndAchievementMenuResources.field_e[pd.field_b] = -1;
                 ArchiveRequest.field_s[pd.field_b] = (char)var2_int;
                 pd.field_b = var3;
               }
@@ -48,7 +48,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != hj.field_c) {
+          if (null != LeaderboardFilterAndInputState.field_c) {
             AlphaWidgetContainer.field_D = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
@@ -92,7 +92,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (hj.field_c != null) {
+          if (LeaderboardFilterAndInputState.field_c != null) {
             AlphaWidgetContainer.field_D = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -115,7 +115,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             if (var2_int >= 0) {
               var3 = 127 & pd.field_b + 1;
               if (wg.field_b != var3) {
-                pe.field_e[pd.field_b] = var2_int;
+                AgeAndAchievementMenuResources.field_e[pd.field_b] = var2_int;
                 ArchiveRequest.field_s[pd.field_b] = (char)0;
                 pd.field_b = var3;
               }
@@ -151,7 +151,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (null != hj.field_c) {
+          if (null != LeaderboardFilterAndInputState.field_c) {
             ah.field_c = -1;
           }
         } catch (RuntimeException runtimeException) {
@@ -254,7 +254,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               if (var4 == SoundCache.field_c.field_k) {
                 stackIn_45_0 = AlphaWidgetContainer.field_y;
               } else {
-                stackIn_45_0 = wj.field_d;
+                stackIn_45_0 = LoginAccountCreationResources.field_d;
               }
               var9 = stackIn_45_0;
               var1_int = var1_int + ByteArrayPoolSupport.field_h;
@@ -268,7 +268,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               var1_int = var1_int + (pk.field_c + (ResizableModalDialog.field_S + ByteArrayPoolSupport.field_h));
             } else {
               rh.field_h.drawString(var6, var8Lifetime1, SingleChildWidgetContainer.field_v + var1_int, var5, -1);
-              var1_int = var1_int + sg.field_e;
+              var1_int = var1_int + WidgetThemeAndAccountAlphabet.field_e;
             }
           }
           return;

@@ -22,12 +22,12 @@ class InteractiveWidget extends UiWidget {
         try {
           super.updatePointer(102, param1, param2, param3);
           if (0 != this.field_l &&
-            this.field_l != te.field_b) {
-            if (this.containsPointer(param3, param1, la.field_c, pe.field_d, -12790) &&
-              te.field_b == 0) {
-              this.activateFromInput(la.field_c - param3, 67, -param1 + pe.field_d, this.field_l);
+            this.field_l != NameValidationAndMenuSelection.field_b) {
+            if (this.containsPointer(param3, param1, la.field_c, AgeAndAchievementMenuResources.field_d, -12790) &&
+              NameValidationAndMenuSelection.field_b == 0) {
+              this.activateFromInput(la.field_c - param3, 67, -param1 + AgeAndAchievementMenuResources.field_d, this.field_l);
             }
-            this.pointerReleased(la.field_c, param3, param1, param2, (byte) -22, pe.field_d);
+            this.pointerReleased(la.field_c, param3, param1, param2, (byte) -22, AgeAndAchievementMenuResources.field_d);
           }
           if (param0 <= 27) {
             var6 = (UiWidget) null;

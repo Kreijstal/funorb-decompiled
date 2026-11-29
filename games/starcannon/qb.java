@@ -64,10 +64,10 @@ final class qb {
 
     final static void b(int param0) {
         ModalDialogHost.field_x = false;
-        s.field_c = false;
-        fd.a(param0, 0);
-        AlphaWidgetContainer.field_x = cl.field_k;
-        DualLinkNode.field_k = cl.field_k;
+        LoginCredentialType.field_c = false;
+        GraphicsAndResumeMenuLabels.a(param0, 0);
+        AlphaWidgetContainer.field_x = AlternateUsernameLoginCredentials.field_k;
+        DualLinkNode.field_k = AlternateUsernameLoginCredentials.field_k;
     }
 
     public static void resetStaticState(int param0) {

@@ -21,13 +21,13 @@ final class StripedProgressWidget extends UiWidget {
     private int field_F;
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
-        oh.field_c[DelayedPcmStream.field_p] = param1;
+        RankedRowsAndReconnectState.field_c[DelayedPcmStream.field_p] = param1;
         DisplayMode.field_c[DelayedPcmStream.field_p] = DelayedPcmStream.field_p;
         AwtRasterBuffer.field_f[DelayedPcmStream.field_p] = param2;
         if (param2 > lh.field_s) {
           EmailFormatValidator.field_j = param2;
         }
-        if (param2 < og.field_b) {
+        if (param2 < FullscreenAndMenuSpriteState.field_b) {
           CachedArchiveSource.field_u = param2;
         }
         WhirlpoolHasher.field_b[DelayedPcmStream.field_p] = param4;
@@ -57,7 +57,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = param3 + this.field_j;
         this.drawStripeTexture(this.field_y[0], var5, var6, -22917);
         if (this.field_x < 65536) {
-          cl.a(true, this.field_f + var6, (this.field_x * this.field_i >> 16) + var5, var6, var5 + this.field_i);
+          AlternateUsernameLoginCredentials.a(true, this.field_f + var6, (this.field_x * this.field_i >> 16) + var5, var6, var5 + this.field_i);
           this.drawStripeTexture(this.field_y[1], var5, var6, -22917);
           wf.a(-127);
         }
@@ -96,7 +96,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        bc.a(var13, 26095);
+        ScoreSubmissionAndVictoryText.a(var13, 26095);
         int var5 = this.field_f >> 1;
         for (var6 = param0; var6 < this.field_f; var6++) {
           var7 = (var6 >> 1) * (this.field_C * 2 - 1) % (2 * this.field_C);
@@ -138,7 +138,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8 = 0;
         int var2 = this.field_f >> 1;
         Sprite var3 = new Sprite(var2, this.field_f);
-        bc.a(var3, 26095);
+        ScoreSubmissionAndVictoryText.a(var3, 26095);
         if (!param0) {
           return (Sprite) null;
         }
@@ -218,7 +218,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = StarCannon.field_A;
         try {
           var5_int = this.field_i + param1;
-          cl.a(true, this.field_f + param2, this.field_v.field_u + param1, param2, var5_int - this.field_v.field_u);
+          AlternateUsernameLoginCredentials.a(true, this.field_f + param2, this.field_v.field_u + param1, param2, var5_int - this.field_v.field_u);
           for (var6 = -this.field_I + param1; var6 < var5_int; var6 = var6 + param0.field_u) {
             param0.draw(var6, param2);
           }
@@ -227,7 +227,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           wf.a(param3 + 22830);
           if (param1 + this.field_v.field_u >= SoftwareRasterizer.field_l) {
-            bc.a(this.field_H, 26095);
+            ScoreSubmissionAndVictoryText.a(this.field_H, 26095);
             param0.draw(-this.field_I, 0);
             param0.draw(-this.field_I + this.field_C * 2, 0);
             this.field_J.drawMultiply(0, 0);
@@ -235,7 +235,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_H.draw(param1, param2);
           }
           if (var5_int - this.field_v.field_u <= SoftwareRasterizer.field_g) {
-            bc.a(this.field_H, 26095);
+            ScoreSubmissionAndVictoryText.a(this.field_H, 26095);
             for (var7 = this.field_i + (-this.field_v.field_u + this.field_I); 2 * this.field_C < var7; var7 = var7 - 2 * this.field_C) {
             }
             param0.draw(-var7, 0);

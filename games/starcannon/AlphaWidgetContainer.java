@@ -30,7 +30,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         Sprite var6 = new Sprite(this.field_t.field_i, this.field_t.field_f);
-        bc.a(var6, 26095);
+        ScoreSubmissionAndVictoryText.a(var6, 26095);
         this.field_t.drawWidget(param0, 0, param2, 0);
         wf.a(-110);
         var6.drawWithOpacity(this.field_s + param1, this.field_j + param3, this.field_w);
@@ -73,7 +73,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          field_x = s.field_f;
+          field_x = LoginCredentialType.field_f;
           if (param0 > -99) {
             AlphaWidgetContainer.clearStaticReferences(-121);
           }

@@ -102,7 +102,7 @@ final class MenuSelectionInput {
                     } else {
                       var18 = SoftwareRasterizer.field_a[var8];
                       var19 = 16711935 & (16711935 & var18) * var16 + var15 * (16711935 & var17) >> 8;
-                      SoftwareRasterizer.field_a[var8] = w.bitwiseAnd(w.bitwiseAnd(var18, 65280) * var16 + w.bitwiseAnd(var17, 65280) * var15 >> 8, 65280) + var19;
+                      SoftwareRasterizer.field_a[var8] = StatefulWidgetTheme.bitwiseAnd(StatefulWidgetTheme.bitwiseAnd(var18, 65280) * var16 + StatefulWidgetTheme.bitwiseAnd(var17, 65280) * var15 >> 8, 65280) + var19;
                     }
                   }
                   var8++;
@@ -167,14 +167,14 @@ final class MenuSelectionInput {
         this.field_j = 0;
         if (kg.field_a == 0) {
           if (this.field_e != 0 &&
-            te.field_b != 0) {
+            NameValidationAndMenuSelection.field_b != 0) {
             if (this.field_d <= 0) {
               this.field_d = md.field_c;
               this.field_c = this.field_e;
             }
             this.field_d = this.field_d - 1;
             if (kg.field_a == 0 &&
-              te.field_b == 0) {
+              NameValidationAndMenuSelection.field_b == 0) {
               this.field_e = 0;
             }
             if (this.field_e != 0) {
@@ -186,7 +186,7 @@ final class MenuSelectionInput {
             }
           } else {
             if (kg.field_a == 0 &&
-              te.field_b == 0) {
+              NameValidationAndMenuSelection.field_b == 0) {
               this.field_e = 0;
               if (this.field_e != 0) {
                 return;
@@ -238,7 +238,7 @@ final class MenuSelectionInput {
         this.field_h = kg.field_a;
         if (this.field_e == 0) {
           if (kg.field_a == 0 &&
-            te.field_b == 0) {
+            NameValidationAndMenuSelection.field_b == 0) {
             this.field_e = 0;
             if (this.field_e != 0) {
               return;
@@ -281,11 +281,11 @@ final class MenuSelectionInput {
           }
           return;
         }
-        if (te.field_b != 0) {
+        if (NameValidationAndMenuSelection.field_b != 0) {
           if (this.field_d > 0) {
             this.field_d = this.field_d - 1;
             if (kg.field_a == 0 &&
-              te.field_b == 0) {
+              NameValidationAndMenuSelection.field_b == 0) {
               this.field_e = 0;
             }
             if (this.field_e != 0) {
@@ -311,7 +311,7 @@ final class MenuSelectionInput {
           this.field_c = this.field_e;
           this.field_d = this.field_d - 1;
           if (kg.field_a == 0 &&
-            te.field_b == 0) {
+            NameValidationAndMenuSelection.field_b == 0) {
             this.field_e = 0;
           }
           if (this.field_e != 0) {
@@ -323,7 +323,7 @@ final class MenuSelectionInput {
           }
         } else {
           if (kg.field_a == 0 &&
-            te.field_b == 0) {
+            NameValidationAndMenuSelection.field_b == 0) {
             this.field_e = 0;
           }
           if (this.field_e != 0) {

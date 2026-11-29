@@ -176,7 +176,7 @@ final class BufferedSocket implements Runnable {
             field_o = (String) null;
           }
           for (var5 = 0; var3 > var5; var5++) {
-            if (od.a(-2, param0)) {
+            if (UsernameLoginCredentials.a(-2, param0)) {
               var6 = new kl();
               param0.readBits(8, 24);
               param0.readBits(8, 24);

@@ -127,7 +127,7 @@ final class u {
         if (!param0) {
           return;
         }
-        mi.setAppletStartupMarker(1048576, ll.b(108));
+        WeightedCacheEntry.setAppletStartupMarker(1048576, ll.b(108));
     }
 
     static {

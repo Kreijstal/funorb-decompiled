@@ -48,11 +48,11 @@ final class PcmOutputWorker implements Runnable {
           int var1_int = 0;
           IOException var1 = null;
           PacketBuffer var2 = null;
-          if (jh.field_b.field_p >= 4) {
-            if (-1 == jh.field_b.field_d) {
+          if (LoginAndLeaderboardMenuState.field_b.field_p >= 4) {
+            if (-1 == LoginAndLeaderboardMenuState.field_b.field_d) {
               return 3;
             }
-            if (jh.field_b.field_d != -2) {
+            if (LoginAndLeaderboardMenuState.field_b.field_d != -2) {
               return 1;
             }
             return 4;
@@ -67,7 +67,7 @@ final class PcmOutputWorker implements Runnable {
             }
             if (KeyboardInput.field_a == 1) {
               if (2 == bj.field_d.status) {
-                stackIn_16_0 = ej.a(2, -1);
+                stackIn_16_0 = StrongCacheEntry.a(2, -1);
                 return stackIn_16_0;
               }
               if (bj.field_d.status == 1) {
@@ -77,9 +77,9 @@ final class PcmOutputWorker implements Runnable {
             if (KeyboardInput.field_a == 2) {
               AccountCreationResultPanel.field_sb = new BufferedSocket((java.net.Socket) (bj.field_d.result), DirectByteStorage.field_f);
               var2 = new PacketBuffer(13);
-              SocketConnector.a(wj.field_b, 32, var2, ResizableModalDialog.field_M, ld.field_fb);
+              SocketConnector.a(LoginAccountCreationResources.field_b, 32, var2, ResizableModalDialog.field_M, ContactListEntry.field_fb);
               var2.writeByte(15, -122);
-              var2.writeInt((byte) -113, ac.field_e);
+              var2.writeInt((byte) -113, PowerOrbAndMembershipResources.field_e);
               AccountCreationResultPanel.field_sb.enqueueWrite(0, var2.payload, (byte) 87, 13);
               KeyboardInput.field_a = KeyboardInput.field_a + 1;
               wf.field_f = dd.correctedCurrentTimeMillis(69) + 30000L;
@@ -87,13 +87,13 @@ final class PcmOutputWorker implements Runnable {
             if (KeyboardInput.field_a == 3) {
               if (0 >= AccountCreationResultPanel.field_sb.availableBytes(122)) {
                 if (wf.field_f < dd.correctedCurrentTimeMillis(63)) {
-                  stackIn_33_0 = ej.a(2, -2);
+                  stackIn_33_0 = StrongCacheEntry.a(2, -2);
                   return stackIn_33_0;
                 }
               } else {
                 var1_int = AccountCreationResultPanel.field_sb.readByteOrEof(488852616);
                 if (var1_int != 0) {
-                  stackIn_28_0 = ej.a(2, var1_int);
+                  stackIn_28_0 = StrongCacheEntry.a(2, var1_int);
                   return stackIn_28_0;
                 }
                 KeyboardInput.field_a = KeyboardInput.field_a + 1;
@@ -103,7 +103,7 @@ final class PcmOutputWorker implements Runnable {
               stackIn_38_0 = -1;
               return stackIn_38_0;
             }
-            jh.field_b.attachSocket(AccountCreationResultPanel.field_sb, 65, SecondaryNodeDeque.field_g);
+            LoginAndLeaderboardMenuState.field_b.attachSocket(AccountCreationResultPanel.field_sb, 65, SecondaryNodeDeque.field_g);
             KeyboardInput.field_a = 0;
             bj.field_d = null;
             AccountCreationResultPanel.field_sb = null;
@@ -112,7 +112,7 @@ final class PcmOutputWorker implements Runnable {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return ej.a(2, -3);
+            return StrongCacheEntry.a(2, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

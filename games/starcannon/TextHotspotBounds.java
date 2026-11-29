@@ -15,11 +15,11 @@ final class TextHotspotBounds extends IntrusiveNode {
 
     final static void a(java.awt.Canvas param0, byte param1) {
         try {
-          if (11 == bl.field_a) {
+          if (11 == LoginScreenState.field_a) {
             RichTextWidget.clearStaticReferences((byte) -114);
           }
           int var2_int = -70 / ((-59 - param1) / 54);
-          w.a(o.field_b, (byte) 86, kb.field_a, nb.field_a);
+          StatefulWidgetTheme.a(o.field_b, (byte) 86, kb.field_a, nb.field_a);
           dd.drawRasterToCanvas(param0, 0, 0, -23466);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "oi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -28,13 +28,13 @@ final class TextHotspotBounds extends IntrusiveNode {
 
     final static void attachMouseListeners(java.awt.Component param0, int param1) {
         try {
-          param0.addMouseListener(rc.field_d);
-          param0.addMouseMotionListener(rc.field_d);
+          param0.addMouseListener(UsernameAndConfirmationResources.field_d);
+          param0.addMouseMotionListener(UsernameAndConfirmationResources.field_d);
           if (param1 != 0) {
             java.awt.Component var3 = (java.awt.Component) null;
             TextHotspotBounds.attachMouseListeners((java.awt.Component) null, -115);
           }
-          param0.addFocusListener(rc.field_d);
+          param0.addFocusListener(UsernameAndConfirmationResources.field_d);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "oi.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -11,7 +11,7 @@ final class we extends IntrusiveNode {
 
     final static String a(int param0) {
         if (DualLinkNode.field_k == jl.field_a) {
-          return wj.field_c;
+          return LoginAccountCreationResources.field_c;
         }
         if (!qa.field_a.b(false)) {
           return qa.field_a.a((byte) 2);

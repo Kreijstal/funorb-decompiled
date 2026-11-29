@@ -105,16 +105,16 @@ final class mf {
         if (!ai.field_c) {
           throw new IllegalStateException();
         }
-        sh.field_t = true;
+        FullscreenNoticeResources.field_t = true;
         if (param0 == -58) {
-          ma.a(false, param0 + 58);
-          bl.field_a = 0;
+          LoginIdentifier.a(false, param0 + 58);
+          LoginScreenState.field_a = 0;
           return;
         }
         java.awt.Component var2 = (java.awt.Component) null;
         mf.a(24, (java.awt.Component) null, 34, 123);
-        ma.a(false, param0 + 58);
-        bl.field_a = 0;
+        LoginIdentifier.a(false, param0 + 58);
+        LoginScreenState.field_a = 0;
     }
 
     static {

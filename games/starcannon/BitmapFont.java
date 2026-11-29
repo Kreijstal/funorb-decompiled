@@ -181,7 +181,7 @@ abstract class BitmapFont extends DualLinkNode {
             if (var9 == -1) {
               if (var14 != 0) {
                 discarded$3 = field_w.append((char) var14);
-                var14 = (char)(ma.encodeCp1252Character(-127, (char) var14) & 255);
+                var14 = (char)(LoginIdentifier.encodeCp1252Character(-127, (char) var14) & 255);
                 var4 = var4 + this.field_v[var14];
                 if (this.field_H != null &&
                   var10 != 0) {
@@ -327,7 +327,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
             if ((decompiledFrameRemainder0) &&
               (var4 == -1)) {
-              var8 = (char)(ma.encodeCp1252Character(-128, (char) var8) & 255);
+              var8 = (char)(LoginIdentifier.encodeCp1252Character(-128, (char) var8) & 255);
               if (this.field_H != null &&
                 var5 != 0) {
                 param1 = param1 + this.field_H[(var5 << 8) + var8];
@@ -370,7 +370,7 @@ abstract class BitmapFont extends DualLinkNode {
     }
 
     final int charWidth(char param0) {
-        return this.field_v[ma.encodeCp1252Character(-127, param0) & 255];
+        return this.field_v[LoginIdentifier.encodeCp1252Character(-127, param0) & 255];
     }
 
     final int lineCount(String param0, int param1) {
@@ -618,7 +618,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 }
                               } else {
                                 var7 = (CharSequence) ((Object) param0.substring(5));
-                                field_I = oh.a(16, var7, 18097);
+                                field_I = RankedRowsAndReconnectState.a(16, var7, 18097);
                               }
                             } else {
                               field_C = -1;
@@ -628,7 +628,7 @@ abstract class BitmapFont extends DualLinkNode {
                           }
                         } else {
                           var6 = (CharSequence) ((Object) param0.substring(2));
-                          field_C = oh.a(16, var6, 18097);
+                          field_C = RankedRowsAndReconnectState.a(16, var6, 18097);
                         }
                       } else {
                         field_B = -1;
@@ -638,7 +638,7 @@ abstract class BitmapFont extends DualLinkNode {
                     }
                   } else {
                     var5 = (CharSequence) ((Object) param0.substring(4));
-                    field_B = oh.a(16, var5, 18097);
+                    field_B = RankedRowsAndReconnectState.a(16, var5, 18097);
                   }
                 } else {
                   field_z = field_o;
@@ -652,7 +652,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
           } else {
             var3 = (CharSequence) ((Object) param0.substring(4));
-            field_G = oh.a(16, var3, 18097);
+            field_G = RankedRowsAndReconnectState.a(16, var3, 18097);
           }
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -790,7 +790,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
             if ((decompiledFrameRemainder0) &&
               (var2 == -1)) {
-              var7 = (char)(ma.encodeCp1252Character(-128, (char) var7) & 255);
+              var7 = (char)(LoginIdentifier.encodeCp1252Character(-128, (char) var7) & 255);
               var4 = var4 + this.field_v[var7];
               if (this.field_H != null &&
                 var3 != 0) {

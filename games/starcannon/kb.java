@@ -143,16 +143,16 @@ final class kb {
           if (null != var45.field_u &&
             var45.field_O > 1) {
             var61 = var45.field_u;
-            fd.a(0, 0, var61, IsaacRandom.field_h, param1 ^ -65912);
+            GraphicsAndResumeMenuLabels.a(0, 0, var61, IsaacRandom.field_h, param1 ^ -65912);
           } else {
-            ValidatedTextField.j(1);
+            ValidatedTextField.compactFaceDepthBuckets(1);
           }
           var55 = new int[param3.field_s];
           var50 = var55;
           var41 = var50;
           var8 = var41;
           var65 = new int[param3.field_s];
-          var64 = rc.field_a;
+          var64 = UsernameAndConfirmationResources.field_a;
           var63 = fb.field_m;
           var62 = p.field_f;
           for (var13 = 0; var13 < param3.field_s; var13++) {
@@ -187,24 +187,24 @@ final class kb {
           }
           var44 = 0;
           var13Lifetime1 = var44;
-          while (var44 < wj.field_e) {
+          while (var44 < LoginAccountCreationResources.field_e) {
             var14Lifetime1 = IntrusiveNodeHashTable.field_d[var44];
             var15Lifetime1 = param3.field_z[var14Lifetime1];
             var16 = param3.field_c[var14Lifetime1];
             var17 = param3.field_y[var14Lifetime1];
-            if (param3.field_Q[var14Lifetime1] >= rc.field_a.length) {
+            if (param3.field_Q[var14Lifetime1] >= UsernameAndConfirmationResources.field_a.length) {
               stackIn_26_0 = -1;
             } else {
               stackIn_26_0 = param3.field_Q[var14Lifetime1];
             }
             var18 = stackIn_26_0;
-            if (rc.field_a.length <= param3.field_e[var14Lifetime1]) {
+            if (UsernameAndConfirmationResources.field_a.length <= param3.field_e[var14Lifetime1]) {
               stackIn_29_0 = -1;
             } else {
               stackIn_29_0 = param3.field_e[var14Lifetime1];
             }
             var19 = stackIn_29_0;
-            if (param3.field_m[var14Lifetime1] >= rc.field_a.length) {
+            if (param3.field_m[var14Lifetime1] >= UsernameAndConfirmationResources.field_a.length) {
               stackIn_32_0 = -1;
             } else {
               stackIn_32_0 = param3.field_m[var14Lifetime1];
@@ -290,7 +290,7 @@ final class kb {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (la.a((byte) 96, param1)) {
+          if (la.containsNonAsciiAlphanumeric((byte) 96, param1)) {
             return false;
           }
           if (GzipDecompressor.hasUniformCharacters(-100, param1)) {
@@ -299,13 +299,13 @@ final class kb {
           if (param2 != -28169) {
             return true;
           }
-          if (md.a(-1, param1)) {
+          if (md.hasInvalidPasswordLength(-1, param1)) {
             return false;
           }
           if (0 == param0.length()) {
             return true;
           }
-          if (k.a(param2 ^ -9537, param1, param0)) {
+          if (k.containsTextOrReverse(param2 ^ -9537, param1, param0)) {
             return false;
           }
           if (BitPacketBuffer.containsNameOrReverse(param1, (byte) -113, param0)) {

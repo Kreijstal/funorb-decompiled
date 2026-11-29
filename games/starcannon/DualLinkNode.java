@@ -61,18 +61,18 @@ class DualLinkNode extends IntrusiveNode {
         int var4_int = 0;
         int var5 = StarCannon.field_A;
         int var1 = AsyncUrlDownload.field_d[0] * gh.field_C[0];
-        byte[] var2 = og.field_c[0];
+        byte[] var2 = FullscreenAndMenuSpriteState.field_c[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var1 > var4_int; var4_int++) {
-          var3[var4_int] = of.field_g[w.bitwiseAnd(255, (int) var2[var4_int])];
+          var3[var4_int] = ArchiveDataAndUnreadMessageState.field_g[StatefulWidgetTheme.bitwiseAnd(255, (int) var2[var4_int])];
         }
-        Sprite var4 = new Sprite(BufferedRandomAccessFile.field_m, gb.field_w, fc.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], gh.field_C[0], var3);
+        Sprite var4 = new Sprite(BufferedRandomAccessFile.field_m, gb.field_w, DialogFrameAndLogoTiming.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], gh.field_C[0], var3);
         if (param0 >= 2) {
-          rc.b((byte) -121);
+          UsernameAndConfirmationResources.b((byte) -121);
           return var4;
         }
         field_i = 55;
-        rc.b((byte) -121);
+        UsernameAndConfirmationResources.b((byte) -121);
         return var4;
     }
 

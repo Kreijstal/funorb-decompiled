@@ -62,16 +62,16 @@ final class DelegatingCanvas extends java.awt.Canvas {
           hc.field_a = new boolean[bj.field_b];
           gh.field_C = new int[bj.field_b];
           AsyncUrlDownload.field_d = new int[bj.field_b];
-          ac.field_d = new byte[bj.field_b][];
-          og.field_c = new byte[bj.field_b][];
+          PowerOrbAndMembershipResources.field_d = new byte[bj.field_b][];
+          FullscreenAndMenuSpriteState.field_c = new byte[bj.field_b][];
           ModalDialog.field_H = new int[bj.field_b];
-          fc.field_d = new int[bj.field_b];
+          DialogFrameAndLogoTiming.field_d = new int[bj.field_b];
           var17.position = -(bj.field_b * 8) + (-7 + param0.length);
           BufferedRandomAccessFile.field_m = var17.readUnsignedShort(-1174051992);
           gb.field_w = var17.readUnsignedShort(-1174051992);
           var3 = 1 + (255 & var17.readUnsignedByte(7909));
           for (var4 = 0; bj.field_b > var4; var4++) {
-            fc.field_d[var4] = var16.readUnsignedShort(param1 - 1174051992);
+            DialogFrameAndLogoTiming.field_d[var4] = var16.readUnsignedShort(param1 - 1174051992);
           }
           for (var4Lifetime1 = 0; bj.field_b > var4Lifetime1; var4Lifetime1++) {
             ModalDialog.field_H[var4Lifetime1] = var17.readUnsignedShort(-1174051992);
@@ -83,11 +83,11 @@ final class DelegatingCanvas extends java.awt.Canvas {
             gh.field_C[var4Lifetime3] = var17.readUnsignedShort(-1174051992);
           }
           var17.position = -((-1 + var3) * 3) + (-7 + param0.length) - 8 * bj.field_b;
-          of.field_g = new int[var3];
+          ArchiveDataAndUnreadMessageState.field_g = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
-            of.field_g[var4Lifetime4] = var17.readUnsignedMedium(-115);
-            if (of.field_g[var4Lifetime4] == 0) {
-              of.field_g[var4Lifetime4] = 1;
+            ArchiveDataAndUnreadMessageState.field_g[var4Lifetime4] = var17.readUnsignedMedium(-115);
+            if (ArchiveDataAndUnreadMessageState.field_g[var4Lifetime4] == 0) {
+              ArchiveDataAndUnreadMessageState.field_g[var4Lifetime4] = 1;
             }
           }
           var17.position = 0;
@@ -98,11 +98,11 @@ final class DelegatingCanvas extends java.awt.Canvas {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            og.field_c[var4Lifetime5] = var20;
+            FullscreenAndMenuSpriteState.field_c[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
-            ac.field_d[var4Lifetime5] = var21;
+            PowerOrbAndMembershipResources.field_d[var4Lifetime5] = var21;
             var10 = 0;
             var11 = var17.readUnsignedByte(7909);
             if ((1 & var11) == 0) {
@@ -206,7 +206,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
               JavaScriptBridge.evaluate("document.cookie=\"" + var5 + "\"", param2, 790);
             } catch (Throwable throwable) {
             }
-            lj.a(816415832, param2);
+            RegistrationAndArchiveErrorText.a(816415832, param2);
           } catch (RuntimeException runtimeException) {
             throw sd.wrapClientException((Throwable) ((Object) runtimeException), "hi.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

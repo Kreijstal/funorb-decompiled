@@ -16,14 +16,14 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.getValidationStatus(param0, -26188) == BufferedSocket.field_n) {
-            stackIn_3_0 = il.field_f;
+            stackIn_3_0 = SpriteBackedWidgetStyle.field_f;
             return stackIn_3_0;
           }
           if (param1) {
             var4 = (String) null;
             this.getValidationMessage((String) null, false);
           }
-          stackIn_7_0 = wi.field_a;
+          stackIn_7_0 = EmailValidationAndDialogState.field_a;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -55,7 +55,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             var4 = (String) null;
             this.getValidationMessage((String) null, true);
           }
-          stackIn_5_0 = (null != ValidatedTextField.a((byte) 124, param0)) ? 0 : 1;
+          stackIn_5_0 = (null != ValidatedTextField.validateEmailAddress((byte) 124, param0)) ? 0 : 1;
           var3_int = stackIn_5_0;
           if (var3_int != 0) {
             stackIn_9_0 = bf.field_x;

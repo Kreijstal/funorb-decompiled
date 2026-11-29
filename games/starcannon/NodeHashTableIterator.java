@@ -12,17 +12,17 @@ final class NodeHashTableIterator implements Iterator {
 
     final static void b(int param0) {
         qb.b(-1);
-        ic.field_a = true;
+        AppletWindowAndBenefitsState.field_a = true;
         if (param0 > 63) {
           ModalDialogHost.field_x = true;
           ArchiveProvider.field_b.closeAllDialogs(26756);
-          sc.a(false, (byte) 118, SpriteState.field_n);
+          AccountSessionAndAchievementIconState.a(false, (byte) 118, SpriteState.field_n);
           return;
         }
         NodeHashTableIterator.a(false);
         ModalDialogHost.field_x = true;
         ArchiveProvider.field_b.closeAllDialogs(26756);
-        sc.a(false, (byte) 118, SpriteState.field_n);
+        AccountSessionAndAchievementIconState.a(false, (byte) 118, SpriteState.field_n);
     }
 
     public final boolean hasNext() {

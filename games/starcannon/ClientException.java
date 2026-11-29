@@ -7,11 +7,11 @@ final class ClientException extends RuntimeException {
     String field_b;
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
-        if (cl.field_k == DualLinkNode.field_k) {
+        if (AlternateUsernameLoginCredentials.field_k == DualLinkNode.field_k) {
           throw new IllegalStateException();
         }
-        if (s.field_f == DualLinkNode.field_k) {
-          DualLinkNode.field_k = cl.field_k;
+        if (LoginCredentialType.field_f == DualLinkNode.field_k) {
+          DualLinkNode.field_k = AlternateUsernameLoginCredentials.field_k;
           return MouseWheelSource.field_a;
         }
         if (param0 != -92) {

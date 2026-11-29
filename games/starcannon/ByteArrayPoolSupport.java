@@ -78,19 +78,19 @@ final class ByteArrayPoolSupport {
           ByteArrayPoolSupport.a((byte) 100);
         }
         if (5000 == param1 &&
-          sg.field_q > 0) {
-          fieldTemp$4 = sg.field_q - 1;
-          sg.field_q = sg.field_q - 1;
+          WidgetThemeAndAccountAlphabet.field_q > 0) {
+          fieldTemp$4 = WidgetThemeAndAccountAlphabet.field_q - 1;
+          WidgetThemeAndAccountAlphabet.field_q = WidgetThemeAndAccountAlphabet.field_q - 1;
           var2_ref_byte__Lifetime1 = we.field_h[fieldTemp$4];
-          we.field_h[sg.field_q] = null;
+          we.field_h[WidgetThemeAndAccountAlphabet.field_q] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param1 == 30000 &&
           pg.field_f > 0) {
           fieldTemp$5 = pg.field_f - 1;
           pg.field_f = pg.field_f - 1;
-          var2_ref_byte__Lifetime2 = sj.field_B[fieldTemp$5];
-          sj.field_B[pg.field_f] = null;
+          var2_ref_byte__Lifetime2 = CollisionAndStartupResources.field_B[fieldTemp$5];
+          CollisionAndStartupResources.field_B[pg.field_f] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (null != ResizableModalDialog.field_O) {

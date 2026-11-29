@@ -120,7 +120,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                   ec.a((byte) 27);
                   return;
                 }
-                var3.field_g = wa.a((byte) -109);
+                var3.field_g = wa.createScratchWords((byte) -109);
                 var3.field_k = var3.field_g[0];
                 var3.field_n = true;
                 var3.unlink(4);
@@ -139,7 +139,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if ((decompiledFrameRemainder0) &&
             (var2 == 0 ||
             var8 != 0)) {
-            var3_array = wa.a((byte) -77);
+            var3_array = wa.createScratchWords((byte) -77);
             var4 = var3_array;
             var5 = var1;
             var6 = ((PacketBuffer) ((Object) var5)).readUnsignedByte(7909);
@@ -580,7 +580,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final static void e(int param0) {
         try {
-          fd.a(4, 0);
+          GraphicsAndResumeMenuLabels.a(4, 0);
           if (param0 >= -18) {
             DequeWidgetContainer.openServerListPage((java.applet.Applet) null, 53);
           }
@@ -1062,7 +1062,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var6 != 80) {
             return false;
           }
-          if (!wc.field_c[81]) {
+          if (!GameTitleAndFullscreenText.field_c[81]) {
             stackIn_29_0 = this.focusNextChild((byte) -103, param0);
           } else {
             stackIn_29_0 = this.focusPreviousChild(-110, param0);
@@ -1095,12 +1095,12 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         Object var4 = null;
         String var5_ref_String = null;
         int var5 = 0;
-        ld var6 = null;
+        ContactListEntry var6 = null;
         String var6_ref = null;
         String var7 = null;
-        ld var7_ref = null;
+        ContactListEntry var7_ref = null;
         String var8 = null;
-        ld var8_ref = null;
+        ContactListEntry var8_ref = null;
         int var9 = 0;
         Object var4Lifetime1;
         String var5_ref_StringLifetime1;
@@ -1133,12 +1133,12 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               }
             }
             if (null == var6) {
-              var6 = new ld();
+              var6 = new ContactListEntry();
               BufferedRandomAccessFile.field_o.a(2, (long)var8.hashCode(), var6);
               fieldTemp$0 = DelegatingCanvas.field_b;
               DelegatingCanvas.field_b = DelegatingCanvas.field_b + 1;
               var6.field_hb = fieldTemp$0;
-              ma.field_c.addLast(122, var6);
+              LoginIdentifier.field_c.addLast(122, var6);
             }
             var6.field_kb = var5_ref_String;
             return;
@@ -1165,7 +1165,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             var4 = var1.readString(-72);
             wg.field_a = ((String) (var4)).intern();
             var5 = var1.readUnsignedByte(7909);
-            ej.b(true, var5);
+            StrongCacheEntry.b(true, var5);
             return;
           }
           if (m.field_d == null) {
@@ -1186,7 +1186,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             }
           }
           if (null == var7_ref) {
-            var7_ref = new ld();
+            var7_ref = new ContactListEntry();
             m.field_d.a(2, (long)ni.a(113, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), var7_ref);
             fieldTemp$1 = ec.field_b;
             ec.field_b = ec.field_b + 1;
@@ -1199,10 +1199,10 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           var7_ref.field_gb = (String) (var4Lifetime1);
           var7_ref.field_kb = var5_ref_StringLifetime1;
           var7_ref.unlink(4);
-          var8_ref = (ld) (ArchiveProvider.field_a.beginForward(-3905));
+          var8_ref = (ContactListEntry) (ArchiveProvider.field_a.beginForward(-3905));
           while (var8_ref != null) {
-            if (ff.a(80, var7_ref, var8_ref)) {
-              var8_ref = (ld) (ArchiveProvider.field_a.nextForward(-16913));
+            if (QuickChatPhraseDefinition.a(80, var7_ref, var8_ref)) {
+              var8_ref = (ContactListEntry) (ArchiveProvider.field_a.nextForward(-16913));
               if (var9 == 0) {
                 continue;
               }

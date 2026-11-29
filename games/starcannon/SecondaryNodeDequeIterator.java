@@ -18,10 +18,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
     final static void a(int param0) {
         int var1;
         var1 = -85 / ((54 - param0) / 61);
-        if (bl.field_a == 10 ||
+        if (LoginScreenState.field_a == 10 ||
           !PacketBuffer.alwaysTrue((byte) -72)) {
           NodeHashTableIterator.b(81);
-          bl.field_a = 11;
+          LoginScreenState.field_a = 11;
         }
         kb.field_a = true;
     }
@@ -104,8 +104,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
 
     final static String c(int param0) {
         String var1 = "";
-        if (null != wi.field_c) {
-          var1 = wi.field_c.getAccountIdentifier(190);
+        if (null != EmailValidationAndDialogState.field_c) {
+          var1 = EmailValidationAndDialogState.field_c.getAccountIdentifier(190);
         }
         if (param0 < 93) {
           field_a = (String) null;

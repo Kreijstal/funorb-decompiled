@@ -3,7 +3,7 @@
  */
 class PacketBuffer extends IntrusiveNode {
     int position;
-    static ge field_h;
+    static AccountCreationPhaseAndText field_h;
     byte[] payload;
     static int field_i;
 
@@ -118,7 +118,7 @@ class PacketBuffer extends IntrusiveNode {
         this.payload[fieldTemp$6] = (byte)(int)param1;
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         java.applet.Applet var3 = null;
@@ -130,7 +130,7 @@ class PacketBuffer extends IntrusiveNode {
         try {
           if (param1 != 65) {
             var3 = (java.applet.Applet) null;
-            PacketBuffer.a((java.applet.Applet) null, 75);
+            PacketBuffer.checkAppletUsernameParameter((java.applet.Applet) null, 75);
           }
           var2 = param0.getParameter("username");
           if (var2 != null) {
@@ -474,7 +474,7 @@ class PacketBuffer extends IntrusiveNode {
             this.payload[fieldTemp$0] = param0[var5_int];
           }
           if (param2 != -20144) {
-            field_h = (ge) null;
+            field_h = (AccountCreationPhaseAndText) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -717,6 +717,6 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     static {
-        field_h = new ge();
+        field_h = new AccountCreationPhaseAndText();
     }
 }

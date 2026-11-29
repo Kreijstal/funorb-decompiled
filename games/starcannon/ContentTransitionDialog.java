@@ -7,7 +7,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_ab;
     private int field_W;
     private int field_db;
-    private og field_Z;
+    private FullscreenAndMenuSpriteState field_Z;
     private UiWidget field_X;
     private int field_bb;
     static String field_V;
@@ -111,7 +111,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         this.field_ab = 0;
-        this.field_Z = w.field_w;
+        this.field_Z = StatefulWidgetTheme.field_w;
         if (param0 <= -74) {
           this.installContent(6, this.field_X);
           this.field_X = null;
@@ -177,7 +177,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           ContentTransitionDialog.clearStaticReferences(-17);
           return super.advanceDialogAnimation((byte) -124);
         }
-        if (this.field_Z == w.field_w) {
+        if (this.field_Z == StatefulWidgetTheme.field_w) {
           fieldTemp$1 = this.field_ab + 1;
           this.field_ab = this.field_ab + 1;
           if (fieldTemp$1 != this.field_bb) {
@@ -212,7 +212,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           return;
         }
-        if (w.field_w != this.field_Z) {
+        if (StatefulWidgetTheme.field_w != this.field_Z) {
           this.setCenteredSize(12 + this.field_X.field_i, (byte) 57, this.field_X.field_f + (this.field_db + 12));
           this.installContent(6, this.field_X);
         } else {

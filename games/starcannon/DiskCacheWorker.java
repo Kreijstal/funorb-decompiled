@@ -2,8 +2,8 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DiskCacheWorker implements Runnable {
-    static s field_e;
-    private jh field_a;
+    static LoginCredentialType field_e;
+    private LoginAndLeaderboardMenuState field_a;
     private Thread field_g;
     private boolean field_c;
     int field_h;
@@ -72,7 +72,7 @@ final class DiskCacheWorker implements Runnable {
           if (param0 == 6843) {
             return;
           }
-          field_e = (s) null;
+          field_e = (LoginCredentialType) null;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {
@@ -317,7 +317,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_a = new jh();
+        this.field_a = new LoginAndLeaderboardMenuState();
         this.field_h = 0;
         this.field_c = false;
         try {
@@ -335,7 +335,7 @@ final class DiskCacheWorker implements Runnable {
     }
 
     static {
-        field_e = new s(0);
+        field_e = new LoginCredentialType(0);
         field_f = new String[255];
     }
 }

@@ -20,12 +20,12 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return this.field_u;
     }
 
-    final static ma d(byte param0) {
+    final static LoginIdentifier d(byte param0) {
         if (param0 == 10) {
-          return new ma(we.a(29084), IterableNodeHashTable.a(-86));
+          return new LoginIdentifier(we.a(29084), IterableNodeHashTable.a(-86));
         }
         field_x = (sk) null;
-        return new ma(we.a(29084), IterableNodeHashTable.a(-86));
+        return new LoginIdentifier(we.a(29084), IterableNodeHashTable.a(-86));
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -65,15 +65,15 @@ final class DiskArchiveRequest extends ArchiveRequest {
             stackIn_5_0 = (AccountServiceResult) null;
             return stackIn_5_0;
           }
-          if (AlphaWidgetContainer.field_x == s.field_f &&
-            param1.equals(te.field_a)) {
-            AlphaWidgetContainer.field_x = cl.field_k;
+          if (AlphaWidgetContainer.field_x == LoginCredentialType.field_f &&
+            param1.equals(NameValidationAndMenuSelection.field_a)) {
+            AlphaWidgetContainer.field_x = AlternateUsernameLoginCredentials.field_k;
             stackIn_9_0 = mf.field_a;
             return stackIn_9_0;
           }
           mf.field_a = null;
           AlphaWidgetContainer.field_x = jl.field_a;
-          te.field_a = param1;
+          NameValidationAndMenuSelection.field_a = param1;
           stackIn_11_0 = null;
           return (AccountServiceResult) (stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

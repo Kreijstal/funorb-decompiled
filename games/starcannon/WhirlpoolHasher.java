@@ -39,13 +39,13 @@ final class WhirlpoolHasher {
           if (null != m.field_b && (0 > param0 ||
             pb.field_a == r.field_c)) {
             if (d.field_b.position == 0 &&
-              ca.field_Y + 10000L < dd.correctedCurrentTimeMillis(57)) {
+              InheritableWidgetStyle.field_Y + 10000L < dd.correctedCurrentTimeMillis(57)) {
               d.field_b.writeCipheredByte((byte) 88, param0);
             }
             if (d.field_b.position > 0) {
               try {
                 m.field_b.enqueueWrite(0, d.field_b.payload, (byte) 87, d.field_b.position);
-                ca.field_Y = dd.correctedCurrentTimeMillis(84);
+                InheritableWidgetStyle.field_Y = dd.correctedCurrentTimeMillis(84);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -75,7 +75,7 @@ final class WhirlpoolHasher {
         int var5 = 0;
         long var6 = 0L;
         try {
-          this.field_f[this.field_g] = (byte)cl.bitwiseOr((int) this.field_f[this.field_g], 128 >>> w.bitwiseAnd(7, this.field_j));
+          this.field_f[this.field_g] = (byte)AlternateUsernameLoginCredentials.bitwiseOr((int) this.field_f[this.field_g], 128 >>> StatefulWidgetTheme.bitwiseAnd(7, this.field_j));
           if (param1 != 494486752) {
             field_i = (int[]) null;
           }
@@ -180,7 +180,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_d[var3Lifetime1] = ba.bitwiseXor(this.field_d[var3Lifetime1], lj.field_e[var4][w.bitwiseAnd(255, (int)(this.field_n[w.bitwiseAnd(7, -var4 + var3Lifetime1)] >>> var5))]);
+              this.field_d[var3Lifetime1] = ba.bitwiseXor(this.field_d[var3Lifetime1], RegistrationAndArchiveErrorText.field_e[var4][StatefulWidgetTheme.bitwiseAnd(255, (int)(this.field_n[StatefulWidgetTheme.bitwiseAnd(7, -var4 + var3Lifetime1)] >>> var5))]);
               var5 -= 8;
               var4++;
             }
@@ -188,14 +188,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_n[var3Lifetime1Lifetime1] = this.field_d[var3Lifetime1Lifetime1];
           }
-          this.field_n[0] = ba.bitwiseXor(this.field_n[0], lj.field_b[var2Lifetime2]);
+          this.field_n[0] = ba.bitwiseXor(this.field_n[0], RegistrationAndArchiveErrorText.field_b[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_d[var3Lifetime1Lifetime2] = this.field_n[var3Lifetime1Lifetime2];
             var6 = 0;
             var4Lifetime1 = var6;
             var5Lifetime1 = 56;
             while (8 > var6) {
-              this.field_d[var3Lifetime1Lifetime2] = ba.bitwiseXor(this.field_d[var3Lifetime1Lifetime2], lj.field_e[var6][w.bitwiseAnd((int)(this.field_m[w.bitwiseAnd(var3Lifetime1Lifetime2 - var6, 7)] >>> var5Lifetime1), 255)]);
+              this.field_d[var3Lifetime1Lifetime2] = ba.bitwiseXor(this.field_d[var3Lifetime1Lifetime2], RegistrationAndArchiveErrorText.field_e[var6][StatefulWidgetTheme.bitwiseAnd((int)(this.field_m[StatefulWidgetTheme.bitwiseAnd(var3Lifetime1Lifetime2 - var6, 7)] >>> var5Lifetime1), 255)]);
               var5Lifetime1 -= 8;
               var6++;
             }
@@ -226,7 +226,7 @@ final class WhirlpoolHasher {
         String stackIn_24_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (DualLinkNode.field_k != cl.field_k) {
+          if (DualLinkNode.field_k != AlternateUsernameLoginCredentials.field_k) {
             return false;
           }
           if (param5 != 0) {
@@ -241,7 +241,7 @@ final class WhirlpoolHasher {
           DualLinkNode.field_k = jl.field_a;
           qb.field_a = param3;
           jl.field_c = param2;
-          wj.field_c = param4;
+          LoginAccountCreationResources.field_c = param4;
           MouseWheelSource.field_a = null;
           lh.field_D = param1;
           sk.field_b = param0;
@@ -311,7 +311,7 @@ final class WhirlpoolHasher {
             var8 = param2[var5_int] << var6 & 255 | (param2[1 + var5_int] & 255) >>> -var6 + 8;
             if (var8 >= 0 &&
               var8 < 256) {
-              this.field_f[this.field_g] = (byte)cl.bitwiseOr((int) this.field_f[this.field_g], var8 >>> var7);
+              this.field_f[this.field_g] = (byte)AlternateUsernameLoginCredentials.bitwiseOr((int) this.field_f[this.field_g], var8 >>> var7);
               this.field_g = this.field_g + 1;
               this.field_j = this.field_j + (8 - var7);
               if (this.field_j == 512) {
@@ -319,7 +319,7 @@ final class WhirlpoolHasher {
                 this.field_g = 0;
                 this.field_j = 0;
               }
-              this.field_f[this.field_g] = (byte)w.bitwiseAnd(255, var8 << -var7 + 8);
+              this.field_f[this.field_g] = (byte)StatefulWidgetTheme.bitwiseAnd(255, var8 << -var7 + 8);
               var5_int++;
               this.field_j = this.field_j + var7;
               param0 = param0 - 8L;
@@ -329,7 +329,7 @@ final class WhirlpoolHasher {
           }
           if (0L < param0) {
             var8Lifetime1 = param2[var5_int] << var6 & 255;
-            this.field_f[this.field_g] = (byte)cl.bitwiseOr((int) this.field_f[this.field_g], var8Lifetime1 >>> var7);
+            this.field_f[this.field_g] = (byte)AlternateUsernameLoginCredentials.bitwiseOr((int) this.field_f[this.field_g], var8Lifetime1 >>> var7);
           } else {
             var8Lifetime1 = 0;
           }
@@ -342,7 +342,7 @@ final class WhirlpoolHasher {
               this.field_j = 0;
               this.field_g = 0;
             }
-            this.field_f[this.field_g] = (byte)w.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
+            this.field_f[this.field_g] = (byte)StatefulWidgetTheme.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
             this.field_j = this.field_j + (int)param0;
           } else {
             this.field_j = (int)((long)this.field_j + param0);

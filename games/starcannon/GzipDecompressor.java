@@ -59,7 +59,7 @@ final class GzipDecompressor {
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_lb = ci.field_g[var3];
             var4_ref_lb.c((byte) -3);
-            lj.a(var3, 8710);
+            RegistrationAndArchiveErrorText.a(var3, 8710);
             var5 = var4_ref_lb.field_p + var4_ref_lb.field_M >> 1;
             var6 = var4_ref_lb.field_w + var4_ref_lb.field_F >> 1;
             var7 = var4_ref_lb.field_k + var4_ref_lb.field_v >> 1;
@@ -78,11 +78,11 @@ final class GzipDecompressor {
           var7Lifetime1 = 0;
           var8Lifetime1 = TextFieldValidator.sampleFixedPointSine(var6Lifetime1, (byte) -112) >> 8;
           var9Lifetime1 = ResourceArchive.cosineFixed16(var6Lifetime1, param0 ^ -1196777089) >> 8;
-          if (pe.field_d != -1 &&
+          if (AgeAndAchievementMenuResources.field_d != -1 &&
             la.field_c != -1) {
             var9Lifetime1 = -128;
             var8Lifetime1 = 240 - la.field_c;
-            var7Lifetime1 = -320 + pe.field_d;
+            var7Lifetime1 = -320 + AgeAndAchievementMenuResources.field_d;
           }
           var10 = 256.0 / Math.sqrt((double)(var7Lifetime1 * var7Lifetime1 + var8Lifetime1 * var8Lifetime1 + var9Lifetime1 * var9Lifetime1));
           var9Lifetime1 = (int)((double)var9Lifetime1 * var10);
@@ -104,11 +104,11 @@ final class GzipDecompressor {
             }
             var21[var16] = -2147483648;
             var17 = ci.field_g[var16];
-            lj.a(var16, 8710);
+            RegistrationAndArchiveErrorText.a(var16, 8710);
             for (var18 = 0; var18 < 3; var18++) {
               la.field_d[var18] = la.field_d[var18] + PcmOutputWorker.field_h[var15][var18];
             }
-            sh.a(false, false, 88, la.field_d, var17, fb.field_l, true);
+            FullscreenNoticeResources.a(false, false, 88, la.field_d, var17, fb.field_l, true);
             kb.a(var9Lifetime1, param0 ^ -1196711933, var12Lifetime1, var17, var14, var8Lifetime1, var7Lifetime1, var13Lifetime1);
           }
           return;
@@ -123,7 +123,7 @@ final class GzipDecompressor {
         this(-1, 1000000, 1000000);
     }
 
-    final static IndexedSprite a(byte param0, IndexedSprite param1, int[] param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(byte param0, IndexedSprite param1, int[] param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_3_0 = null;
@@ -246,31 +246,31 @@ final class GzipDecompressor {
             PcmOutputWorker.field_f = PcmOutputWorker.field_f - ByteStorage.field_e;
           }
           var2_int = -1;
-          if (og.field_d == null) {
+          if (FullscreenAndMenuSpriteState.field_d == null) {
             if (null != ValidationStatusWidget.field_I) {
               var2_int = ValidationStatusWidget.field_I.length;
             }
           } else {
-            var2_int = og.field_d.length;
+            var2_int = FullscreenAndMenuSpriteState.field_d.length;
           }
           if (param1 != ~var2_int) {
             boolean decompiledFrameRemainder0 = true;
             if (IntrusiveDeque.field_a < ByteStorage.field_c) {
               IntrusiveDeque.field_a = IntrusiveDeque.field_a + 1;
-              if (ByteStorage.field_a < IntrusiveDeque.field_a && (null == og.field_d ||
-                null == og.field_d[NetworkGameClient.field_o])) {
+              if (ByteStorage.field_a < IntrusiveDeque.field_a && (null == FullscreenAndMenuSpriteState.field_d ||
+                null == FullscreenAndMenuSpriteState.field_d[NetworkGameClient.field_o])) {
                 IntrusiveDeque.field_a = IntrusiveDeque.field_a - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (ByteStorage.field_c <= IntrusiveDeque.field_a &&
-                  null == og.field_d[(NetworkGameClient.field_o + 1) % var2_int]) {
+                  null == FullscreenAndMenuSpriteState.field_d[(NetworkGameClient.field_o + 1) % var2_int]) {
                   IntrusiveDeque.field_a = IntrusiveDeque.field_a - 1;
                 }
               }
             }
             if (IntrusiveDeque.field_a >= ByteStorage.field_c) {
-              od.field_i = NetworkGameClient.field_o;
+              UsernameLoginCredentials.field_i = NetworkGameClient.field_o;
               IntrusiveDeque.field_a = IntrusiveDeque.field_a - ByteStorage.field_c;
               if (PasswordValidator.field_j) {
                 NetworkGameClient.field_o = NetworkGameClient.field_o + 1;
@@ -288,20 +288,20 @@ final class GzipDecompressor {
               PasswordValidator.field_j = true;
             }
           }
-          if (ge.field_b != null) {
-            var3 = -(ge.field_b.field_q / 2) + 357;
+          if (AccountCreationPhaseAndText.field_b != null) {
+            var3 = -(AccountCreationPhaseAndText.field_b.field_q / 2) + 357;
             var4 = 0;
             if (kg.field_a != 0 &&
               var3 < ResizableModalDialog.field_Q &&
-              ge.field_b.field_v + var3 > ResizableModalDialog.field_Q) {
-              if (269 - ge.field_b.field_u < LoginPanel.field_B &&
+              AccountCreationPhaseAndText.field_b.field_v + var3 > ResizableModalDialog.field_Q) {
+              if (269 - AccountCreationPhaseAndText.field_b.field_u < LoginPanel.field_B &&
                 LoginPanel.field_B < 269) {
                 PasswordValidator.field_j = false;
                 var4 = 1;
                 IntrusiveDeque.field_a = ByteStorage.field_c;
               }
               if (LoginPanel.field_B > 586 &&
-                LoginPanel.field_B < 586 + ge.field_b.field_u) {
+                LoginPanel.field_B < 586 + AccountCreationPhaseAndText.field_b.field_u) {
                 PasswordValidator.field_j = true;
                 IntrusiveDeque.field_a = ByteStorage.field_c;
                 var4 = 1;
@@ -310,19 +310,19 @@ final class GzipDecompressor {
             if (var4 == 0 &&
               ByteStorage.field_a < IntrusiveDeque.field_a &&
               var3 < la.field_c &&
-              la.field_c < var3 + ge.field_b.field_v) {
-              if (269 - ge.field_b.field_u < pe.field_d &&
-                269 > pe.field_d) {
+              la.field_c < var3 + AccountCreationPhaseAndText.field_b.field_v) {
+              if (269 - AccountCreationPhaseAndText.field_b.field_u < AgeAndAchievementMenuResources.field_d &&
+                269 > AgeAndAchievementMenuResources.field_d) {
                 IntrusiveDeque.field_a = ByteStorage.field_a;
               }
-              if (pe.field_d > 586 &&
-                586 + ge.field_b.field_u > pe.field_d) {
+              if (AgeAndAchievementMenuResources.field_d > 586 &&
+                586 + AccountCreationPhaseAndText.field_b.field_u > AgeAndAchievementMenuResources.field_d) {
                 IntrusiveDeque.field_a = ByteStorage.field_a;
               }
             }
           }
           if (param0) {
-            ea.field_a.updatePointerSelection(BufferedRandomAccessFile.a(LoginPanel.field_B, ResizableModalDialog.field_Q, true), BufferedRandomAccessFile.a(pe.field_d, la.field_c, true), -104);
+            ea.field_a.updatePointerSelection(BufferedRandomAccessFile.a(LoginPanel.field_B, ResizableModalDialog.field_Q, true), BufferedRandomAccessFile.a(AgeAndAchievementMenuResources.field_d, la.field_c, true), -104);
             if (ea.field_a.isClickOrConfirmRequested(0)) {
               if (ea.field_a.field_k == 0) {
                 stackIn_62_0 = 3;
@@ -408,7 +408,7 @@ final class GzipDecompressor {
           return;
         }
         int var1 = ClientException.a(6940);
-        int var2 = wc.d(20);
+        int var2 = GameTitleAndFullscreenText.d(20);
         u.field_c.a(-TextFieldValidator.field_g + p.field_g, (TextFieldValidator.field_g << 1) + var1, 122, AccountNameAvailabilityValidator.field_m - FullscreenFocusCanvas.field_g, var2 + (FullscreenFocusCanvas.field_g << 1));
         KeyboardInput.b(1000);
     }

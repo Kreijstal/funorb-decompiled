@@ -166,7 +166,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(param3, param1, la.field_c, pe.field_d, -12790) ? 1 : 0;
+          var5_int = this.containsPointer(param3, param1, la.field_c, AgeAndAchievementMenuResources.field_d, -12790) ? 1 : 0;
           if (param0 < 27) {
             this.field_l = 90;
           }
@@ -471,7 +471,7 @@ class UiWidget extends IntrusiveNode {
         if (param1) {
           if (lh.field_I != 0 &&
             var5 != 0) {
-            this.handleWheel(param3, param2, lh.field_I, la.field_c, this, pe.field_d, -81);
+            this.handleWheel(param3, param2, lh.field_I, la.field_c, this, AgeAndAchievementMenuResources.field_d, -81);
           }
           if (kg.field_a != 0) {
             if (!this.pointerPressed(this, ResizableModalDialog.field_Q, param2, param3, (byte) -11, LoginPanel.field_B, kg.field_a)) {
@@ -482,15 +482,15 @@ class UiWidget extends IntrusiveNode {
               param1 = false;
             }
           }
-          if (te.field_b == 0 &&
-            of.field_f != 0) {
-            this.pointerReleased(la.field_c, param3, param2, this, (byte) -22, pe.field_d);
-            var6 = il.field_k;
+          if (NameValidationAndMenuSelection.field_b == 0 &&
+            ArchiveDataAndUnreadMessageState.field_f != 0) {
+            this.pointerReleased(la.field_c, param3, param2, this, (byte) -22, AgeAndAchievementMenuResources.field_d);
+            var6 = SpriteBackedWidgetStyle.field_k;
             if (var6 != null) {
               if (var6.field_g instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var6.field_g)).widgetDropped(var6, (DropTargetWidgetContainer) null, 119);
               }
-              il.field_k = null;
+              SpriteBackedWidgetStyle.field_k = null;
             }
           }
         } else {
@@ -499,7 +499,7 @@ class UiWidget extends IntrusiveNode {
             this.blur((byte) -104);
           }
         }
-        of.field_f = te.field_b;
+        ArchiveDataAndUnreadMessageState.field_f = NameValidationAndMenuSelection.field_b;
         qi.a((byte) -111, this.getTooltipText(12606));
         if (param0 > -96) {
           this.toString();

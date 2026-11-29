@@ -26,14 +26,14 @@ final class ee {
         try {
           if (IntrusiveDeque.field_d < 10) {
             var3_int = 0;
-            if (v.field_b) {
-              v.field_b = false;
+            if (BossSpritesAndAccountHints.field_b) {
+              BossSpritesAndAccountHints.field_b = false;
               var3_int = 1;
             }
             ci.drawStartupProgressBar(ec.b((byte) -128), nb.field_d, j.b(-127), var3_int != 0, param0 - 28066);
           } else {
             if (m.a(param0 - 436)) {
-              if (bl.field_a != 0) {
+              if (LoginScreenState.field_a != 0) {
                 TextHotspotBounds.a(param1, (byte) 67);
               } else {
                 ai.a(param2, false, (byte) 114);

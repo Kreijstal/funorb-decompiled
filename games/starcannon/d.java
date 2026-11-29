@@ -48,7 +48,7 @@ final class d {
         int var5Lifetime1;
         var7 = StarCannon.field_A;
         var2 = 61 % ((param0 - 15) / 43);
-        this.field_f = sh.b(43, 14);
+        this.field_f = FullscreenNoticeResources.b(43, 14);
         var6 = this.field_h;
         if (1 != var6 &&
           var6 != 2 &&
@@ -129,7 +129,7 @@ final class d {
               }
               if (var6 == 11) {
                 var8 = this;
-                v.a(new d((d) (var8), 13), -4001);
+                BossSpritesAndAccountHints.a(new d((d) (var8), 13), -4001);
                 var4 = -16;
                 var3 = -this.field_d + this.field_a;
                 var5 = (int)Math.sqrt((double)(var3 * var3 + var4 * var4));
@@ -206,17 +206,17 @@ final class d {
                   this.field_d = this.field_d - 1;
                   this.field_a = this.field_a - 1;
                   var9 = this;
-                  v.a(new d((d) (var9), 14), -4001);
+                  BossSpritesAndAccountHints.a(new d((d) (var9), 14), -4001);
                   this.field_d = this.field_d + 1;
                   this.field_a = this.field_a + 1;
                 }
                 var10 = this;
-                v.a(new d((d) (var10), 14), -4001);
+                BossSpritesAndAccountHints.a(new d((d) (var10), 14), -4001);
                 this.field_d = this.field_d + 1;
                 this.field_a = this.field_a + 1;
               }
               var11 = this;
-              v.a(new d((d) (var11), 14), -4001);
+              BossSpritesAndAccountHints.a(new d((d) (var11), 14), -4001);
               if (this.field_i > 1) {
                 this.field_a = this.field_a + 1;
                 this.field_d = this.field_d + 1;
@@ -224,12 +224,12 @@ final class d {
                   this.field_a = this.field_a + 1;
                   this.field_d = this.field_d + 1;
                   var12 = this;
-                  v.a(new d((d) (var12), 14), -4001);
+                  BossSpritesAndAccountHints.a(new d((d) (var12), 14), -4001);
                   this.field_a = this.field_a - 1;
                   this.field_d = this.field_d - 1;
                 }
                 var13 = this;
-                v.a(new d((d) (var13), 14), -4001);
+                BossSpritesAndAccountHints.a(new d((d) (var13), 14), -4001);
                 this.field_d = this.field_d - 1;
                 this.field_a = this.field_a - 1;
               }
@@ -395,13 +395,13 @@ final class d {
                         break regionExit1;
                       case 4:
                         var4 = this.field_d + (param0 >> 5);
-                        if (gd.field_d <= 8) {
-                          ea.field_b[gd.field_d].a(this.field_q, 0, -125, var4, 128);
+                        if (WeightedObjectCache.field_d <= 8) {
+                          ea.field_b[WeightedObjectCache.field_d].a(this.field_q, 0, -125, var4, 128);
                         }
-                        if (gd.field_d < 9) {
+                        if (WeightedObjectCache.field_d < 9) {
                           break regionExit1;
                         }
-                        DialogMessagePane.field_y[-9 + gd.field_d].a(this.field_q, 0, -122, var4, 128);
+                        DialogMessagePane.field_y[-9 + WeightedObjectCache.field_d].a(this.field_q, 0, -122, var4, 128);
                         break regionExit1;
                       case 5:
                         var4 = (param0 >> 4) + this.field_d;
@@ -419,7 +419,7 @@ final class d {
                       case 7:
                         var4 = (param0 >> 4) + this.field_d;
                         if (this.field_o < 24) {
-                          oh.field_d[this.field_o].drawScaledAdditive(var4 - 64, this.field_q - 64, 128, 128, 255);
+                          RankedRowsAndReconnectState.field_d[this.field_o].drawScaledAdditive(var4 - 64, this.field_q - 64, 128, 128, 255);
                         }
                         return;
                       case 8:
@@ -427,14 +427,14 @@ final class d {
                         if (24 <= this.field_o) {
                           break regionExit1;
                         }
-                        oh.field_d[this.field_o].drawScaledAdditive(var4 - 96, -96 + this.field_q, 192, 192, 255);
+                        RankedRowsAndReconnectState.field_d[this.field_o].drawScaledAdditive(var4 - 96, -96 + this.field_q, 192, 192, 255);
                         break regionExit1;
                       default:
                         return;
                       case 9:
                         var4 = (param0 >> 4) + this.field_d;
                         if (this.field_o < 24) {
-                          oh.field_d[this.field_o].drawScaledAdditive(var4 - 128, -128 + this.field_q, 256, 256, 255);
+                          RankedRowsAndReconnectState.field_d[this.field_o].drawScaledAdditive(var4 - 128, -128 + this.field_q, 256, 256, 255);
                         }
                         return;
                     }
@@ -596,7 +596,7 @@ final class d {
         this.field_g = 0;
         this.field_k = 0;
         if (param5 == 11) {
-          this.field_j = this.field_j + (-16 + sh.b(43, 32));
+          this.field_j = this.field_j + (-16 + FullscreenNoticeResources.b(43, 32));
         }
     }
 

@@ -3,7 +3,7 @@
  */
 abstract class DebouncedFieldValidator implements FieldValidator {
     private long field_c;
-    static ge field_a;
+    static AccountCreationPhaseAndText field_a;
     static IntrusiveDeque field_b;
     static kl[] field_d;
 
@@ -93,7 +93,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     }
 
     static {
-        field_a = new ge();
+        field_a = new AccountCreationPhaseAndText();
         field_b = new IntrusiveDeque();
     }
 }

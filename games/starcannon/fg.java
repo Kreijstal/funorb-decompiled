@@ -28,7 +28,7 @@ final class fg {
           stackIn_2_1 = (String) (param1);
           stackIn_3_2 = !(param3);
           var5 = ((ResourceArchive) (Object) stackIn_2_0).getFileIdByName(stackIn_2_1, stackIn_3_2, var4_int);
-          stackIn_7_0 = ji.a(!param3, param0, var5, var4_int);
+          stackIn_7_0 = ji.loadIndexedSpriteFramesById(!param3, param0, var5, var4_int);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

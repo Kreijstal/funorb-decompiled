@@ -90,12 +90,12 @@ final class PasswordValidator extends TextFieldValidator {
             field_k = (String) null;
           }
           var5 = var4;
-          if (md.a(-1, var5)) {
-            stackIn_7_0 = eb.field_g;
+          if (md.hasInvalidPasswordLength(-1, var5)) {
+            stackIn_7_0 = BenefitsScreenResources.field_g;
             return stackIn_7_0;
           }
-          if (la.a((byte) 96, var5)) {
-            stackIn_10_0 = wc.field_e;
+          if (la.containsNonAsciiAlphanumeric((byte) 96, var5)) {
+            stackIn_10_0 = GameTitleAndFullscreenText.field_e;
             return stackIn_10_0;
           }
           if (GzipDecompressor.hasUniformCharacters(-68, var5)) {
@@ -110,16 +110,16 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_19_0 = GzipDecompressor.field_a;
             return stackIn_19_0;
           }
-          if (k.a(19272, var5, var3)) {
+          if (k.containsTextOrReverse(19272, var5, var3)) {
             stackIn_22_0 = StripedProgressWidget.field_t;
             return stackIn_22_0;
           }
           if (BitPacketBuffer.containsNameOrReverse(var5, (byte) -16, var3)) {
-            stackIn_26_0 = pc.field_c;
+            stackIn_26_0 = PasswordHintAndPopupResources.field_c;
             return stackIn_26_0;
           }
           if (!bj.a(var5, var3, true)) {
-            stackIn_31_0 = eb.field_g;
+            stackIn_31_0 = BenefitsScreenResources.field_g;
             return stackIn_31_0;
           }
           stackIn_29_0 = StripedProgressWidget.field_t;

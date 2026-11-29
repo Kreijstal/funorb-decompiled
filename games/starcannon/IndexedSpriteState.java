@@ -22,7 +22,7 @@ abstract class IndexedSpriteState {
           }
           StandardContentDialog.field_hb = param2;
           sd.field_b = param1;
-          sc.a(param0, (byte) 93, bl.field_c);
+          AccountSessionAndAchievementIconState.a(param0, (byte) 93, LoginScreenState.field_c);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ne.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -90,7 +90,7 @@ abstract class IndexedSpriteState {
             return stackIn_3_0;
           }
           for (var4 = 0; var2_int > var4; var4++) {
-            var3 = ma.encodeCp1252Character(-128, param1.charAt(var4)) - var3 + (var3 << 5);
+            var3 = LoginIdentifier.encodeCp1252Character(-128, param1.charAt(var4)) - var3 + (var3 << 5);
           }
           stackIn_8_0 = var3;
           return stackIn_8_0;

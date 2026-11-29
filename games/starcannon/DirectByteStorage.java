@@ -11,7 +11,7 @@ final class DirectByteStorage extends ByteStorage {
         PcmOutputWorker.field_f = 0;
         Bzip2State.field_a = param0;
         ea.field_a = new MenuSelectionInput(2);
-        ea.field_a.initializeSelection(false, param1, -1, BufferedRandomAccessFile.a(pe.field_d, la.field_c, true));
+        ea.field_a.initializeSelection(false, param1, -1, BufferedRandomAccessFile.a(AgeAndAchievementMenuResources.field_d, la.field_c, true));
     }
 
     final void setBytes(int param0, byte[] param1) {
@@ -27,7 +27,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static qb a(String param0, byte param1) {
+    final static qb getOrStartEmailValidation(String param0, byte param1) {
         RuntimeException var2 = null;
         qb stackIn_5_0 = null;
         qb stackIn_7_0 = null;
@@ -88,7 +88,7 @@ final class DirectByteStorage extends ByteStorage {
           if (param0 != 18065) {
             field_f = (PlatformTaskDispatcher) null;
           }
-          wj.reloadAppletPage(param1, 0);
+          LoginAccountCreationResources.reloadAppletPage(param1, 0);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ij.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

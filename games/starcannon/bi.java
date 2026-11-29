@@ -15,13 +15,13 @@ final class bi {
         RuntimeException var1_ref = null;
         var4 = StarCannon.field_A;
         try {
-          var1 = hj.field_c;
+          var1 = LeaderboardFilterAndInputState.field_c;
           synchronized (var1) {
             AlphaWidgetContainer.field_D = AlphaWidgetContainer.field_D + 1;
             wg.field_b = hc.field_b;
             if (ah.field_c < 0) {
               for (var2 = 0; var2 < 112; var2++) {
-                wc.field_c[var2] = false;
+                GameTitleAndFullscreenText.field_c[var2] = false;
               }
               ah.field_c = ec.field_a;
             } else {
@@ -29,10 +29,10 @@ final class bi {
                 var2 = RichTextWidget.field_A[ec.field_a];
                 ec.field_a = 127 & 1 + ec.field_a;
                 if (var2 < 0) {
-                  wc.field_c[~var2] = false;
+                  GameTitleAndFullscreenText.field_c[~var2] = false;
                   continue;
                 }
-                wc.field_c[var2] = true;
+                GameTitleAndFullscreenText.field_c[var2] = true;
               }
             }
             hc.field_b = pd.field_b;

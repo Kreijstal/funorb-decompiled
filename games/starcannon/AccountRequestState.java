@@ -78,26 +78,26 @@ final class AccountRequestState {
         var1 = new Sprite[bj.field_b];
         for (var2 = 0; bj.field_b > var2; var2++) {
           var3 = AsyncUrlDownload.field_d[var2] * gh.field_C[var2];
-          var20 = og.field_c[var2];
+          var20 = FullscreenAndMenuSpriteState.field_c[var2];
           if (!hc.field_a[var2]) {
             var9 = new int[var3];
             var21 = var9;
             for (var6_int = 0; var6_int < var3; var6_int++) {
-              var9[var6_int] = of.field_g[w.bitwiseAnd((int) var20[var6_int], 255)];
+              var9[var6_int] = ArchiveDataAndUnreadMessageState.field_g[StatefulWidgetTheme.bitwiseAnd((int) var20[var6_int], 255)];
             }
-            var1[var2] = new Sprite(BufferedRandomAccessFile.field_m, gb.field_w, fc.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var21);
+            var1[var2] = new Sprite(BufferedRandomAccessFile.field_m, gb.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var21);
           } else {
-            var22 = ac.field_d[var2];
+            var22 = PowerOrbAndMembershipResources.field_d[var2];
             var16 = new int[var3];
             var13 = var16;
             var6 = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6[var7] = cl.bitwiseOr(w.bitwiseAnd(255, (int) var22[var7]) << 24, of.field_g[w.bitwiseAnd(255, (int) var20[var7])]);
+              var6[var7] = AlternateUsernameLoginCredentials.bitwiseOr(StatefulWidgetTheme.bitwiseAnd(255, (int) var22[var7]) << 24, ArchiveDataAndUnreadMessageState.field_g[StatefulWidgetTheme.bitwiseAnd(255, (int) var20[var7])]);
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(BufferedRandomAccessFile.field_m, gb.field_w, fc.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var16));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(BufferedRandomAccessFile.field_m, gb.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var16));
           }
         }
-        rc.b((byte) -104);
+        UsernameAndConfirmationResources.b((byte) -104);
         return var1;
     }
 

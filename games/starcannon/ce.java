@@ -53,10 +53,10 @@ final class ce {
           if (param1 >= -46) {
             ce.clearStaticReferences(55);
           }
-          var4 = (re) (s.field_e.beginForward(-3905));
+          var4 = (re) (LoginCredentialType.field_e.beginForward(-3905));
           while (var4 != null) {
             SocketArchiveNetworkClient.a(param0, var4, 0);
-            var4 = (re) (s.field_e.nextForward(-16913));
+            var4 = (re) (LoginCredentialType.field_e.nextForward(-16913));
           }
           var5 = (vc) (IndexedSpriteState.field_c.beginForward(-3905));
           while (var5 != null) {

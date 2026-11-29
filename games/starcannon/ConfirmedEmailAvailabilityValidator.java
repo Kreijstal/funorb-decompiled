@@ -71,7 +71,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (!param0.equals(this.field_n)) {
-            var3 = DirectByteStorage.a(param0, (byte) -51);
+            var3 = DirectByteStorage.getOrStartEmailValidation(param0, (byte) -51);
             if (!var3.b(false)) {
               stackIn_9_0 = cd.field_a;
               return stackIn_9_0;
@@ -100,7 +100,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final static void e(byte param0) {
-        jh.field_c[4] = new int[]{5};
+        LoginAndLeaderboardMenuState.field_c[4] = new int[]{5};
         if (param0 >= -64) {
           field_s = (String) null;
           fg.field_a[4] = new jl(4);
@@ -182,7 +182,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (this.getValidationStatus(param0, -26188) != BufferedSocket.field_n) {
-            stackIn_11_0 = wi.field_a;
+            stackIn_11_0 = EmailValidationAndDialogState.field_a;
             return stackIn_11_0;
           }
           stackIn_9_0 = DelegatingCanvas.field_e;

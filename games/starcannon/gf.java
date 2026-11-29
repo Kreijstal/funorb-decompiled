@@ -24,12 +24,12 @@ final class gf {
     final static void a(boolean param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = rc.field_d;
+        var1 = UsernameAndConfirmationResources.field_d;
         synchronized (var1) {
           pg.field_g = pg.field_g + 1;
-          te.field_b = DualLinkNode.field_i;
-          pe.field_d = hj.field_d;
-          la.field_c = wj.field_a;
+          NameValidationAndMenuSelection.field_b = DualLinkNode.field_i;
+          AgeAndAchievementMenuResources.field_d = LeaderboardFilterAndInputState.field_d;
+          la.field_c = LoginAccountCreationResources.field_a;
           SectorCacheStore.field_d = FullscreenStatusDialog.field_Y;
           FullscreenStatusDialog.field_Y = false;
           kg.field_a = na.field_c;

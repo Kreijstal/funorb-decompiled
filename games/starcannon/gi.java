@@ -50,7 +50,7 @@ final class gi {
           bi.field_a.field_B[var3] = var5 << 1;
         }
         RegistrationAgreementPane.field_A.bindAsRenderTarget();
-        sc.a(3, bi.field_a.field_B, 3, 30603);
+        AccountSessionAndAchievementIconState.a(3, bi.field_a.field_B, 3, 30603);
         DisplayNameSelectionPanel.field_y.setAsRasterTarget(33);
         if (param0 != 4) {
           return;
@@ -62,7 +62,7 @@ final class gi {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearHighscoreAndRenderReferences(int param0) {
         field_f = null;
         field_c = null;
         field_b = null;

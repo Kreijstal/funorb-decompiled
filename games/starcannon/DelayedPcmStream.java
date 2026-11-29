@@ -39,7 +39,7 @@ final class DelayedPcmStream extends PcmStream {
           int var11_int = -45 / ((param5 - 9) / 47);
           ResourceArchive.field_e = param0;
           AccountNameAvailabilityValidator.field_k = param2;
-          w.field_v = param6;
+          StatefulWidgetTheme.field_v = param6;
           BoundedRandomAccessFile.field_f = param9;
           gi.field_e = param7;
           BufferedRandomAccessFile.field_p = param1;

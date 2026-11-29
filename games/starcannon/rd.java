@@ -20,9 +20,9 @@ class rd extends DualLinkNode {
     final static PcmStreamMixer d(int param0) {
         if (param0 >= -8) {
           field_q = (String[]) null;
-          return hh.field_d;
+          return LoginCredentials.field_d;
         }
-        return hh.field_d;
+        return LoginCredentials.field_d;
     }
 
     rd() {

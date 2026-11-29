@@ -98,7 +98,7 @@ final class fb {
           if (param0 != 10) {
             return;
           }
-          while (ma.a(0)) {
+          while (LoginIdentifier.a(0)) {
             var1.writeCipheredByte((byte) 84, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
@@ -228,7 +228,7 @@ final class fb {
             var7_int = param0.indexOf("<%", var6);
             if (0 <= var7_int) {
               for (var6 = var7_int + 2; var3_int > var6; var6++) {
-                if (wc.isAsciiDigit(48, param0.charAt(var6))) {
+                if (GameTitleAndFullscreenText.isAsciiDigit(48, param0.charAt(var6))) {
                   continue;
                 }
                 break;
@@ -261,7 +261,7 @@ final class fb {
               return stackIn_23_0;
             }
             for (var6Lifetime1 = var9Lifetime1 + 2; var6Lifetime1 < var3_int; var6Lifetime1++) {
-              if (wc.isAsciiDigit(48, param0.charAt(var6Lifetime1))) {
+              if (GameTitleAndFullscreenText.isAsciiDigit(48, param0.charAt(var6Lifetime1))) {
                 continue;
               }
               break;
@@ -323,7 +323,7 @@ final class fb {
     }
 
     fb(boolean param0) {
-        this.field_o = lj.field_i;
+        this.field_o = RegistrationAndArchiveErrorText.field_i;
         this.field_k = ConfirmedEmailAvailabilityValidator.field_r;
         this.field_p = field_e;
         this.field_q = AccountRequestState.field_e;
@@ -333,9 +333,9 @@ final class fb {
           this.field_a = null;
         }
         this.field_s = IndexedSpriteState.field_d;
-        this.field_h = vd.field_e;
+        this.field_h = EmailLoginCredentials.field_e;
         this.field_b = AwtRasterBuffer.field_e;
-        this.field_i = wc.field_f;
+        this.field_i = GameTitleAndFullscreenText.field_f;
     }
 
     static {

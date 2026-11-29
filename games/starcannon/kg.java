@@ -12,12 +12,12 @@ final class kg {
           if (null != StripedProgressWidget.field_G) {
             StripedProgressWidget.field_G.closeDialog(-104);
           }
-          wi.field_c = new LoginPanel(param1, param0, false, true, true);
+          EmailValidationAndDialogState.field_c = new LoginPanel(param1, param0, false, true, true);
           if (param2 != 92) {
             String var4 = (String) null;
             kg.a((String) null, (String) null, (byte) 89);
           }
-          CachedArchiveSource.field_h.replaceContent(20317, wi.field_c);
+          CachedArchiveSource.field_h.replaceContent(20317, EmailValidationAndDialogState.field_c);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "kg.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -42,8 +42,8 @@ final class kg {
 
     final static void a(PcmStreamMixer param0, int param1, int param2, ResourceArchive param3) {
         try {
-          EmailFormatValidator.field_k = wc.a(-43) * param2 / 1000;
-          dh.a((byte) 115, param3);
+          EmailFormatValidator.field_k = GameTitleAndFullscreenText.getConfiguredTickRate(-43) * param2 / 1000;
+          ArchiveConnectionAndLogoAudioSupport.a((byte) 115, param3);
           nb.a(param3, (byte) 124);
           StandardContentDialog.a(false, param3);
           p.a((byte) -68);

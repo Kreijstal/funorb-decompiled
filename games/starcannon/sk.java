@@ -4,7 +4,7 @@
 final class sk {
     static String field_a;
     static boolean field_b;
-    static og field_c;
+    static FullscreenAndMenuSpriteState field_c;
 
     final static void a(int param0, int param1, int param2, boolean param3, int param4) {
         int var7 = 0;
@@ -58,6 +58,6 @@ final class sk {
 
     static {
         field_a = "Passwords must be between 5 and 20 letters and numbers";
-        field_c = new og();
+        field_c = new FullscreenAndMenuSpriteState();
     }
 }

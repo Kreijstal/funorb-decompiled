@@ -4,7 +4,7 @@
 final class k {
     static int field_a;
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean containsTextOrReverse(int param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_15_0 = false;
         RuntimeException stackIn_18_0 = null;

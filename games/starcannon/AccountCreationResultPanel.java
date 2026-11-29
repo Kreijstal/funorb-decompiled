@@ -5,12 +5,12 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     private AccountRegistrationPanel field_pb;
     static BufferedSocket field_sb;
     static String field_qb;
-    static hj[] field_rb;
+    static LeaderboardFilterAndInputState[] field_rb;
     static DelayedPcmStream field_tb;
     private boolean field_ob;
     private boolean field_ub;
 
-    final static int a(byte param0, ma param1, ma param2) {
+    final static int a(byte param0, LoginIdentifier param1, LoginIdentifier param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -68,7 +68,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             ba.a(true, false, 2);
             return;
           }
-          ej.f((byte) -80);
+          StrongCacheEntry.f((byte) -80);
           if (param2) {
             this.showAccountCreationConnectionFailure(108);
             this.closeDialog(-115);
@@ -167,7 +167,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, AwtRasterBuffer.field_a, ge.field_a, false, false);
+        super(param0, AwtRasterBuffer.field_a, AccountCreationPhaseAndText.field_a, false, false);
         try {
           this.field_pb = param1;
         } catch (RuntimeException runtimeException) {
@@ -192,17 +192,17 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           }
         }
         if (param0 != -124) {
-          field_rb = (hj[]) null;
+          field_rb = (LeaderboardFilterAndInputState[]) null;
         }
         return super.advanceDialogAnimation((byte) -124);
     }
 
     static {
         int var0 = 0;
-        field_rb = new hj[255];
+        field_rb = new LeaderboardFilterAndInputState[255];
         field_qb = "Names can only contain letters, numbers, spaces and underscores";
         for (var0 = 0; var0 < field_rb.length; var0++) {
-          field_rb[var0] = new hj();
+          field_rb[var0] = new LeaderboardFilterAndInputState();
         }
     }
 }

@@ -14,10 +14,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final static void a(int param0, boolean param1, int param2) {
         int var3 = 1 << param2;
-        if ((var3 & eb.field_c) != 0) {
+        if ((var3 & BenefitsScreenResources.field_c) != 0) {
           return;
         }
-        eb.field_c = eb.field_c | var3;
+        BenefitsScreenResources.field_c = BenefitsScreenResources.field_c | var3;
         if (param1) {
           ProgressMessageDialog.a(-49, false, 94);
           ValidationStatusIcon.field_H = ValidationStatusIcon.field_H | var3;
@@ -26,10 +26,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (!MouseInput.a(112)) {
-            rh.a(param0, rj.field_h, SoundCache.field_d, il.field_i, SocketConnector.field_a, -1893600464, 4, param2);
+            rh.a(param0, rj.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
             return;
           }
-          SecondaryNodeDeque.field_e.addLast(86, new hb(param2, param0, SoundCache.field_d, SocketConnector.field_a, il.field_i, rj.field_h));
+          SecondaryNodeDeque.field_e.addLast(86, new hb(param2, param0, SoundCache.field_d, SocketConnector.field_a, SpriteBackedWidgetStyle.field_i, rj.field_h));
           return;
         }
         ValidationStatusIcon.field_H = ValidationStatusIcon.field_H | var3;
@@ -38,17 +38,17 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         if (!MouseInput.a(112)) {
-          rh.a(param0, rj.field_h, SoundCache.field_d, il.field_i, SocketConnector.field_a, -1893600464, 4, param2);
+          rh.a(param0, rj.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
           return;
         }
-        SecondaryNodeDeque.field_e.addLast(86, new hb(param2, param0, SoundCache.field_d, SocketConnector.field_a, il.field_i, rj.field_h));
+        SecondaryNodeDeque.field_e.addLast(86, new hb(param2, param0, SoundCache.field_d, SocketConnector.field_a, SpriteBackedWidgetStyle.field_i, rj.field_h));
     }
 
     final void showConnectionFailure(int param0) {
         this.field_kb.setColours(2121792, 2, 4210752);
         DialogMessagePane var2 = new DialogMessagePane(this, this.field_fb, ConfirmedEmailAvailabilityValidator.field_p);
         if (param0 >= 121) {
-          var2.addActionButton(fd.field_b, 13759, 15);
+          var2.addActionButton(GraphicsAndResumeMenuLabels.field_b, 13759, 15);
           this.replaceContent(20317, var2);
           return;
         }
@@ -70,7 +70,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.field_G = false;
         int var2 = -21 / ((param0 + 47) / 42);
         if (this.field_ib) {
-          vg.a(32083);
+          InstructionsAndAchievementResources.a(32083);
           return;
         }
         if (this.field_lb) {
@@ -87,7 +87,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_hb) {
-            fd.a(3, 0);
+            GraphicsAndResumeMenuLabels.a(3, 0);
             this.closeDialog(125);
           } else {
             DiskCacheWorker.a("tochangedisplayname.ws", ll.b(90), 100);
@@ -170,20 +170,20 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             if (256 != param1) {
               stackIn_14_0 = var5;
               if (this.field_ib) {
-                stackIn_15_1 = ma.field_g;
+                stackIn_15_1 = LoginIdentifier.field_g;
               } else {
                 stackIn_15_1 = InteractiveWidget.field_t;
               }
               ((DialogMessagePane) (Object) stackIn_14_0).addActionButton(stackIn_15_1, 13759, -1);
             } else {
-              var5.addListenerButton((byte) 88, (WidgetEventListener) (this), ma.field_g);
+              var5.addListenerButton((byte) 88, (WidgetEventListener) (this), LoginIdentifier.field_g);
             }
           }
           if (3 == param1) {
             var5.addActionButton(SingleChildWidgetContainer.field_u, 13759, 7);
           } else {
             if (param1 == 4) {
-              var5.addActionButton(s.field_d, 13759, 8);
+              var5.addActionButton(LoginCredentialType.field_d, 13759, 8);
             } else {
               if (param1 != 6) {
                 if (param1 == 9) {

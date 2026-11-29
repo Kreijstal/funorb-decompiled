@@ -16,12 +16,12 @@ final class DisplayMode {
     static String field_a;
 
     final static void detachKeyboardListeners(boolean param0, java.awt.Component param1) {
-        param1.removeKeyListener(hj.field_c);
+        param1.removeKeyListener(LeaderboardFilterAndInputState.field_c);
         if (param0) {
           return;
         }
         try {
-          param1.removeFocusListener(hj.field_c);
+          param1.removeFocusListener(LeaderboardFilterAndInputState.field_c);
           ah.field_c = -1;
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "jk.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

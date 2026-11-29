@@ -36,7 +36,7 @@ final class re extends IntrusiveNode {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = oh.a(param5, param1, param2, param4, param0, -100);
+          var8 = RankedRowsAndReconnectState.a(param5, param1, param2, param4, param0, -100);
           var6 = var8;
           if (var8 == null) {
             return null;

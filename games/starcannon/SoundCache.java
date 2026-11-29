@@ -32,7 +32,7 @@ final class SoundCache {
           while (var3_int < DualLinkNode.field_h.length) {
             var5 = eg.field_a[var3_int];
             if (0 > var5) {
-              var4 = var4 + sg.field_e;
+              var4 = var4 + WidgetThemeAndAccountAlphabet.field_e;
             } else {
               var6 = fb.measureSelectedFontTextWidthWithIntGuard(DualLinkNode.field_h[var3_int], 26, true);
               var4 = var4 + ByteArrayPoolSupport.field_h;

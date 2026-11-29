@@ -59,7 +59,7 @@ final class AgeValidator extends TextFieldValidator {
           if (this.getValidationStatus(param0, -26188) != BufferedSocket.field_n) {
             return null;
           }
-          stackIn_5_0 = pe.field_f;
+          stackIn_5_0 = AgeAndAchievementMenuResources.field_f;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class r {
-    static ge field_c;
+    static AccountCreationPhaseAndText field_c;
     static int field_d;
     static lh field_b;
     static int field_a;

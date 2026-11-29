@@ -6,7 +6,7 @@ import java.util.*;
 final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.awt.image.ImageProducer, java.awt.image.ImageObserver {
     private java.awt.image.ImageConsumer field_l;
     static int field_h;
-    static ge field_i;
+    static AccountCreationPhaseAndText field_i;
     private java.awt.image.ColorModel field_j;
     static String field_k;
     static String field_m;
@@ -50,7 +50,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             var6 = (fb) null;
             ImageProducerRasterBuffer.a((byte) 71, (fb) null);
           }
-          for (var2_intLifetime1 = 0; var2_intLifetime1 < wi.field_b; var2_intLifetime1++) {
+          for (var2_intLifetime1 = 0; var2_intLifetime1 < EmailValidationAndDialogState.field_b; var2_intLifetime1++) {
             if (param1.field_q == ProgressDialog.field_bb[var2_intLifetime1].field_q) {
               dupTemp$3 = ProgressDialog.field_bb[var2_intLifetime1].b(-128);
               ByteStorage.field_b[dupTemp$3] = ByteStorage.field_b[dupTemp$3] + 1;
@@ -59,7 +59,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           dupTemp$0 = param1.b(-126);
           ByteStorage.field_b[dupTemp$0] = ByteStorage.field_b[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
-          for (var3 = 0; var3 < wi.field_b; var3++) {
+          for (var3 = 0; var3 < EmailValidationAndDialogState.field_b; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param1.field_q == ProgressDialog.field_bb[var3].field_q) {
               var4 = ProgressDialog.field_bb[var3].b(-126);
@@ -74,9 +74,9 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
               ProgressDialog.field_bb[incrementValue$2] = ProgressDialog.field_bb[var3];
             }
           }
-          wi.field_b = var2_intLifetime2;
-          fieldTemp$1 = wi.field_b;
-          wi.field_b = wi.field_b + 1;
+          EmailValidationAndDialogState.field_b = var2_intLifetime2;
+          fieldTemp$1 = EmailValidationAndDialogState.field_b;
+          EmailValidationAndDialogState.field_b = EmailValidationAndDialogState.field_b + 1;
           ProgressDialog.field_bb[fieldTemp$1] = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -208,23 +208,23 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         int stackIn_22_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
-          ArchiveProvider.field_b.processPointerInput((byte) -117, true, SecondaryNodeDequeIterator.field_h, cl.field_j);
+          ArchiveProvider.field_b.processPointerInput((byte) -117, true, SecondaryNodeDequeIterator.field_h, AlternateUsernameLoginCredentials.field_j);
           ArchiveProvider.field_b.advanceDialogs(-10597);
           while (LabeledWidgetContainer.e((byte) 107)) {
             ArchiveProvider.field_b.processKeyInput(lb.field_B, -119, StarCannon.field_E);
           }
           if (md.field_a != -1) {
             var1_int = md.field_a;
-            fd.a(-1, param0 + 78);
+            GraphicsAndResumeMenuLabels.a(-1, param0 + 78);
             stackIn_6_0 = var1_int;
             return stackIn_6_0;
           }
-          if (s.field_c) {
+          if (LoginCredentialType.field_c) {
             stackIn_9_0 = 3;
             return stackIn_9_0;
           }
           if (param0 != -78) {
-            field_i = (ge) null;
+            field_i = (AccountCreationPhaseAndText) null;
           }
           if (AlphaWidgetContainer.field_x == jl.field_a) {
             stackIn_14_0 = 1;
@@ -291,7 +291,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
 
     static {
         field_k = "LANCE LASER - Switches the Nova Ray to use the tight beam of the lance laser.";
-        field_i = new ge();
+        field_i = new AccountCreationPhaseAndText();
         field_m = "Fullscreen play is an option available to subscribing members only. For more details see the website.";
     }
 }

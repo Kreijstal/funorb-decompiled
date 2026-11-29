@@ -61,18 +61,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var10 = var16.field_q << 1;
           if (EditableTextField.field_H == null) {
             EditableTextField.field_H = new Sprite(var9, var10);
-            bc.a(EditableTextField.field_H, 26095);
+            ScoreSubmissionAndVictoryText.a(EditableTextField.field_H, 26095);
           } else {
             if (EditableTextField.field_H.field_u < var9) {
               EditableTextField.field_H = new Sprite(var9, var10);
-              bc.a(EditableTextField.field_H, 26095);
+              ScoreSubmissionAndVictoryText.a(EditableTextField.field_H, 26095);
             } else {
               if (EditableTextField.field_H.field_v >= var10) {
-                bc.a(EditableTextField.field_H, 26095);
+                ScoreSubmissionAndVictoryText.a(EditableTextField.field_H, 26095);
                 SoftwareRasterizer.clearRaster();
               } else {
                 EditableTextField.field_H = new Sprite(var9, var10);
-                bc.a(EditableTextField.field_H, 26095);
+                ScoreSubmissionAndVictoryText.a(EditableTextField.field_H, 26095);
               }
             }
           }
@@ -99,18 +99,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var10Lifetime1 = var15.field_q << 1;
         if (EditableTextField.field_H == null) {
           EditableTextField.field_H = new Sprite(var9Lifetime1, var10Lifetime1);
-          bc.a(EditableTextField.field_H, 26095);
+          ScoreSubmissionAndVictoryText.a(EditableTextField.field_H, 26095);
         } else {
           if (EditableTextField.field_H.field_u < var9Lifetime1) {
             EditableTextField.field_H = new Sprite(var9Lifetime1, var10Lifetime1);
-            bc.a(EditableTextField.field_H, 26095);
+            ScoreSubmissionAndVictoryText.a(EditableTextField.field_H, 26095);
           } else {
             if (EditableTextField.field_H.field_v >= var10Lifetime1) {
-              bc.a(EditableTextField.field_H, 26095);
+              ScoreSubmissionAndVictoryText.a(EditableTextField.field_H, 26095);
               SoftwareRasterizer.clearRaster();
             } else {
               EditableTextField.field_H = new Sprite(var9Lifetime1, var10Lifetime1);
-              bc.a(EditableTextField.field_H, 26095);
+              ScoreSubmissionAndVictoryText.a(EditableTextField.field_H, 26095);
             }
           }
         }

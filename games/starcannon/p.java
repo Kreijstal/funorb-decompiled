@@ -20,7 +20,7 @@ final class p {
         int var1_intLifetime1;
         var4 = StarCannon.field_A;
         try {
-          gl.b();
+          RasterProjectionTables.syncRasterClip();
           sd.field_e = new int[260];
           fb.field_r = 11;
           for (var1_int = 0; var1_int < 256; var1_int++) {

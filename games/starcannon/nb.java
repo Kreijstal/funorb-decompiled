@@ -130,13 +130,13 @@ final class nb {
         int var22Lifetime1Lifetime1;
         var25 = StarCannon.field_A;
         try {
-          if (w.field_r == null ||
-            !(param9 <= w.field_r.length)) {
+          if (StatefulWidgetTheme.field_r == null ||
+            !(param9 <= StatefulWidgetTheme.field_r.length)) {
             SpriteState.field_r = new int[param9];
-            w.field_r = new int[param9];
+            StatefulWidgetTheme.field_r = new int[param9];
             ByteArrayPoolSupport.field_j = new int[param9];
           }
-          var31 = w.field_r;
+          var31 = StatefulWidgetTheme.field_r;
           var27 = var31;
           var26 = var27;
           var34 = var26;
@@ -167,9 +167,9 @@ final class nb {
           while (var14 <= var16) {
             for (var19 = 0; param9 > var19; var19++) {
               param4 = param3[var15++];
-              var10[var19] = var10[var19] + (w.bitwiseAnd(param4, 16764195) >> 16);
-              var11[var19] = var11[var19] + (w.bitwiseAnd(65308, param4) >> 8);
-              var12[var19] = var12[var19] + w.bitwiseAnd(param4, 255);
+              var10[var19] = var10[var19] + (StatefulWidgetTheme.bitwiseAnd(param4, 16764195) >> 16);
+              var11[var19] = var11[var19] + (StatefulWidgetTheme.bitwiseAnd(65308, param4) >> 8);
+              var12[var19] = var12[var19] + StatefulWidgetTheme.bitwiseAnd(param4, 255);
             }
             var15 = var15 + param1;
             var14++;
@@ -194,9 +194,9 @@ final class nb {
             if (param0 + (var14Lifetime1 + param8) + param7 < SoftwareRasterizer.field_i) {
               for (var21 = 0; param9 > var21; var21++) {
                 param4 = param3[var15++];
-                var10[var21] = var10[var21] + (w.bitwiseAnd(16763401, param4) >> 16);
-                var11[var21] = var11[var21] + (w.bitwiseAnd(param4, 65395) >> 8);
-                var12[var21] = var12[var21] + w.bitwiseAnd(255, param4);
+                var10[var21] = var10[var21] + (StatefulWidgetTheme.bitwiseAnd(16763401, param4) >> 16);
+                var11[var21] = var11[var21] + (StatefulWidgetTheme.bitwiseAnd(param4, 65395) >> 8);
+                var12[var21] = var12[var21] + StatefulWidgetTheme.bitwiseAnd(255, param4);
               }
               var15 = var15 + param1;
               var18++;
@@ -252,9 +252,9 @@ final class nb {
             var20 = var20 + param1;
             for (var21Lifetime1Lifetime1 = 0; var21Lifetime1Lifetime1 < param9; var21Lifetime1Lifetime1++) {
               param4 = param3[var15++];
-              var10[var21Lifetime1Lifetime1] = var10[var21Lifetime1Lifetime1] + w.bitwiseAnd(255, param4 >> 16);
-              var11[var21Lifetime1Lifetime1] = var11[var21Lifetime1Lifetime1] + (w.bitwiseAnd(65511, param4) >> 8);
-              var12[var21Lifetime1Lifetime1] = var12[var21Lifetime1Lifetime1] + w.bitwiseAnd(param4, 255);
+              var10[var21Lifetime1Lifetime1] = var10[var21Lifetime1Lifetime1] + StatefulWidgetTheme.bitwiseAnd(255, param4 >> 16);
+              var11[var21Lifetime1Lifetime1] = var11[var21Lifetime1Lifetime1] + (StatefulWidgetTheme.bitwiseAnd(65511, param4) >> 8);
+              var12[var21Lifetime1Lifetime1] = var12[var21Lifetime1Lifetime1] + StatefulWidgetTheme.bitwiseAnd(param4, 255);
             }
             var15 = var15 + param1;
             for (var21Lifetime1Lifetime2 = 0; param9 > var21Lifetime1Lifetime2; var21Lifetime1Lifetime2++) {
@@ -280,9 +280,9 @@ final class nb {
           while (0 > var14Lifetime1) {
             for (var21Lifetime2 = 0; param9 > var21Lifetime2; var21Lifetime2++) {
               param4 = param3[var20++];
-              var10[var21Lifetime2] = var10[var21Lifetime2] - (w.bitwiseAnd(param4, 16753086) >> 16);
-              var11[var21Lifetime2] = var11[var21Lifetime2] - (w.bitwiseAnd(65505, param4) >> 8);
-              var12[var21Lifetime2] = var12[var21Lifetime2] - w.bitwiseAnd(255, param4);
+              var10[var21Lifetime2] = var10[var21Lifetime2] - (StatefulWidgetTheme.bitwiseAnd(param4, 16753086) >> 16);
+              var11[var21Lifetime2] = var11[var21Lifetime2] - (StatefulWidgetTheme.bitwiseAnd(65505, param4) >> 8);
+              var12[var21Lifetime2] = var12[var21Lifetime2] - StatefulWidgetTheme.bitwiseAnd(255, param4);
             }
             var18--;
             var20 = var20 + param1;

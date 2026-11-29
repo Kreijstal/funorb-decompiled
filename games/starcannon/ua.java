@@ -4,7 +4,7 @@
 final class ua {
     static o field_d;
     static int field_c;
-    static ge field_b;
+    static AccountCreationPhaseAndText field_b;
     static int field_a;
 
     public static void clearStaticReferences(int param0) {
@@ -56,7 +56,7 @@ final class ua {
 
     static {
         field_d = new o(9, 0, 4, 1);
-        field_b = new ge();
+        field_b = new AccountCreationPhaseAndText();
         field_a = -1;
     }
 }

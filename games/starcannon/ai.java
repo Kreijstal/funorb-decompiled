@@ -60,7 +60,7 @@ final class ai {
 
     final static boolean a(byte param0) {
         int var1 = 99 % ((41 - param0) / 50);
-        if (10 > bl.field_a) {
+        if (10 > LoginScreenState.field_a) {
           return false;
         }
         if (IntrusiveDeque.field_d >= 13) {
@@ -184,8 +184,8 @@ final class ai {
     }
 
     final static void a(int param0, boolean param1, int param2) {
-        if (null == oh.field_c) {
-          oh.field_c = new int[param2 * 2];
+        if (null == RankedRowsAndReconnectState.field_c) {
+          RankedRowsAndReconnectState.field_c = new int[param2 * 2];
           if (null == AwtRasterBuffer.field_f ||
             !(AwtRasterBuffer.field_f.length >= param2)) {
             AwtRasterBuffer.field_f = new int[param2 * 2];
@@ -276,7 +276,7 @@ final class ai {
             }
           }
         } else {
-          if (oh.field_c.length >= param2) {
+          if (RankedRowsAndReconnectState.field_c.length >= param2) {
             if (null == AwtRasterBuffer.field_f ||
               !(AwtRasterBuffer.field_f.length >= param2)) {
               AwtRasterBuffer.field_f = new int[param2 * 2];
@@ -367,7 +367,7 @@ final class ai {
               }
             }
           } else {
-            oh.field_c = new int[param2 * 2];
+            RankedRowsAndReconnectState.field_c = new int[param2 * 2];
             if (null == AwtRasterBuffer.field_f ||
               !(AwtRasterBuffer.field_f.length >= param2)) {
               AwtRasterBuffer.field_f = new int[param2 * 2];
@@ -471,7 +471,7 @@ final class ai {
         lh.field_s = -2147483648;
         CachedArchiveSource.field_u = 2147483647;
         DelayedPcmStream.field_p = 0;
-        og.field_b = 2147483647;
+        FullscreenAndMenuSpriteState.field_b = 2147483647;
         EmailFormatValidator.field_j = -2147483648;
     }
 

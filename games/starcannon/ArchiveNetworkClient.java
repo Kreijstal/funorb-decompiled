@@ -4,14 +4,14 @@
 import java.util.*;
 
 abstract class ArchiveNetworkClient {
-    jh field_m;
-    static sg field_j;
+    LoginAndLeaderboardMenuState field_m;
+    static WidgetThemeAndAccountAlphabet field_j;
     static int field_n;
     static int field_h;
     static String field_c;
-    jh field_i;
-    jh field_o;
-    jh field_k;
+    LoginAndLeaderboardMenuState field_i;
+    LoginAndLeaderboardMenuState field_o;
+    LoginAndLeaderboardMenuState field_k;
     PacketBuffer field_g;
     long field_e;
     int field_l;
@@ -27,7 +27,7 @@ abstract class ArchiveNetworkClient {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -79) {
-            this.field_o = (jh) null;
+            this.field_o = (LoginAndLeaderboardMenuState) null;
           }
           stackIn_4_0 = this.field_o.b((byte) 122) + this.field_k.b((byte) 126);
           return stackIn_4_0;
@@ -155,7 +155,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("idlemessage20min", -78);
                 if (null != var2) {
-                  sc.field_e = DualLinkNode.a(122, var2);
+                  AccountSessionAndAchievementIconState.field_e = DualLinkNode.a(122, var2);
                 }
                 if (param0 != 63) {
                   field_h = 25;
@@ -170,7 +170,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("error_js5connect_full", 97);
                 if (var2 != null) {
-                  lj.field_d = DualLinkNode.a(119, var2);
+                  RegistrationAndArchiveErrorText.field_d = DualLinkNode.a(119, var2);
                 }
                 var2 = rd.a("error_js5connect", -112);
                 if (var2 != null) {
@@ -178,7 +178,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("login_gameupdated", 88);
                 if (null != var2) {
-                  mi.field_n = DualLinkNode.a(param0 + 60, var2);
+                  WeightedCacheEntry.field_n = DualLinkNode.a(param0 + 60, var2);
                 }
                 var2 = rd.a("create_unable", param0 ^ 73);
                 if (null != var2) {
@@ -210,7 +210,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("ticketing_oneunread", -108);
                 if (null != var2) {
-                  of.field_j = DualLinkNode.a(117, var2);
+                  ArchiveDataAndUnreadMessageState.field_j = DualLinkNode.a(117, var2);
                 }
                 var2 = rd.a("ticketing_xunread", 90);
                 if (var2 != null) {
@@ -1138,7 +1138,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("playfreeversion", -70);
                 if (null != var2) {
-                  s.field_d = DualLinkNode.a(117, var2);
+                  LoginCredentialType.field_d = DualLinkNode.a(117, var2);
                 }
                 var2 = rd.a("reloadgame", -97);
                 if (var2 != null) {
@@ -1172,7 +1172,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("login", -126);
                 if (null != var2) {
-                  s.field_l = DualLinkNode.a(114, var2);
+                  LoginCredentialType.field_l = DualLinkNode.a(114, var2);
                 }
                 var2 = rd.a("goback", -124);
                 if (null != var2) {
@@ -1196,7 +1196,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("logging_in", -107);
                 if (var2 != null) {
-                  bl.field_c = DualLinkNode.a(121, var2);
+                  LoginScreenState.field_c = DualLinkNode.a(121, var2);
                 }
                 var2 = rd.a("reconnect", param0 ^ 118);
                 if (null != var2) {
@@ -1220,7 +1220,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("connectionlost_withreason", -104);
                 if (null != var2) {
-                  oh.field_b = DualLinkNode.a(param0 ^ 77, var2);
+                  RankedRowsAndReconnectState.field_b = DualLinkNode.a(param0 ^ 77, var2);
                 }
                 var2 = rd.a("passwordverificationrequired", -104);
                 if (null != var2) {
@@ -1232,7 +1232,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("retry", param0 ^ -124);
                 if (var2 != null) {
-                  ma.field_g = DualLinkNode.a(118, var2);
+                  LoginIdentifier.field_g = DualLinkNode.a(118, var2);
                 }
                 var2 = rd.a("back", -53);
                 if (null != var2) {
@@ -1340,7 +1340,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("checking", -76);
                 if (null != var2) {
-                  dh.field_b = DualLinkNode.a(113, var2);
+                  ArchiveConnectionAndLogoAudioSupport.field_b = DualLinkNode.a(113, var2);
                 }
                 var2 = rd.a("create_namealreadytaken", param0 - 180);
                 if (null != var2) {
@@ -1392,7 +1392,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("openinpopupwindow", param0 - 151);
                 if (null != var2) {
-                  pc.field_b = DualLinkNode.a(121, var2);
+                  PasswordHintAndPopupResources.field_b = DualLinkNode.a(121, var2);
                 }
                 var2 = rd.a("create", 74);
                 if (var2 != null) {
@@ -1412,7 +1412,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("creatingyouraccount", param0 ^ 73);
                 if (null != var2) {
-                  ge.field_a = DualLinkNode.a(116, var2);
+                  AccountCreationPhaseAndText.field_a = DualLinkNode.a(116, var2);
                 }
                 var2 = rd.a("create_youmustaccept", 100);
                 if (var2 != null) {
@@ -1516,7 +1516,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_email", -61);
                 if (null != var2) {
-                  ff.field_q = DualLinkNode.a(113, var2);
+                  QuickChatPhraseDefinition.field_q = DualLinkNode.a(113, var2);
                 }
                 var2 = rd.a("create_email_confirm", -56);
                 if (var2 != null) {
@@ -1524,7 +1524,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_age", 65);
                 if (var2 != null) {
-                  lj.field_f = DualLinkNode.a(127, var2);
+                  RegistrationAndArchiveErrorText.field_f = DualLinkNode.a(127, var2);
                 }
                 var2 = rd.a("create_u13_email", 88);
                 if (var2 != null) {
@@ -1552,7 +1552,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_suggestions", 111);
                 if (var2 != null) {
-                  ca.field_X = DualLinkNode.a(122, var2);
+                  InheritableWidgetStyle.field_X = DualLinkNode.a(122, var2);
                 }
                 var2 = rd.a("create_more_suggestions", 77);
                 if (null != var2) {
@@ -1580,11 +1580,11 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("login_username", param0 ^ -103);
                 if (var2 != null) {
-                  rc.field_c = DualLinkNode.a(param0 ^ 65, var2);
+                  UsernameAndConfirmationResources.field_c = DualLinkNode.a(param0 ^ 65, var2);
                 }
                 var2 = rd.a("login_email", -40);
                 if (null != var2) {
-                  v.field_a = DualLinkNode.a(126, var2);
+                  BossSpritesAndAccountHints.field_a = DualLinkNode.a(126, var2);
                 }
                 var2 = rd.a("login_username_tooltip", -52);
                 if (var2 != null) {
@@ -1600,11 +1600,11 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("login_create_tooltip", 66);
                 if (null != var2) {
-                  wj.field_f = DualLinkNode.a(126, var2);
+                  LoginAccountCreationResources.field_f = DualLinkNode.a(126, var2);
                 }
                 var2 = rd.a("login_justplay_tooltip", -109);
                 if (null != var2) {
-                  ej.field_t = DualLinkNode.a(param0 ^ 77, var2);
+                  StrongCacheEntry.field_t = DualLinkNode.a(param0 ^ 77, var2);
                 }
                 var2 = rd.a("login_back_tooltip", 122);
                 if (null != var2) {
@@ -1624,7 +1624,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_displayname_tooltip", param0 ^ 100);
                 if (var2 != null) {
-                  ld.field_jb = DualLinkNode.a(126, var2);
+                  ContactListEntry.field_jb = DualLinkNode.a(126, var2);
                 }
                 var2 = rd.a("create_displayname_hint", -77);
                 if (null != var2) {
@@ -1648,7 +1648,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_email_confirm_tooltip", 114);
                 if (var2 != null) {
-                  ca.field_M = DualLinkNode.a(120, var2);
+                  InheritableWidgetStyle.field_M = DualLinkNode.a(120, var2);
                 }
                 var2 = rd.a("create_age_tooltip", -33);
                 if (null != var2) {
@@ -1656,7 +1656,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_optin_news_tooltip", -75);
                 if (var2 != null) {
-                  ej.field_q = DualLinkNode.a(119, var2);
+                  StrongCacheEntry.field_q = DualLinkNode.a(119, var2);
                 }
                 var2 = rd.a("create_u13_email_tooltip", 85);
                 if (null != var2) {
@@ -1700,15 +1700,15 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_alert_nameleadingspace", -71);
                 if (var2 != null) {
-                  v.field_c = DualLinkNode.a(param0 + 63, var2);
+                  BossSpritesAndAccountHints.field_c = DualLinkNode.a(param0 + 63, var2);
                 }
                 var2 = rd.a("create_alert_doublespace", 86);
                 if (var2 != null) {
-                  te.field_c = DualLinkNode.a(115, var2);
+                  NameValidationAndMenuSelection.field_c = DualLinkNode.a(115, var2);
                 }
                 var2 = rd.a("create_alert_passchars", param0 - 180);
                 if (null != var2) {
-                  wc.field_e = DualLinkNode.a(113, var2);
+                  GameTitleAndFullscreenText.field_e = DualLinkNode.a(113, var2);
                 }
                 var2 = rd.a("create_alert_passrepeated", -77);
                 if (null != var2) {
@@ -1716,7 +1716,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_alert_passlength", -83);
                 if (var2 != null) {
-                  eb.field_g = DualLinkNode.a(123, var2);
+                  BenefitsScreenResources.field_g = DualLinkNode.a(123, var2);
                 }
                 var2 = rd.a("create_alert_passcontainsname", 66);
                 if (null != var2) {
@@ -1728,7 +1728,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_alert_passcontainsname_partial", 67);
                 if (null != var2) {
-                  pc.field_c = DualLinkNode.a(param0 + 57, var2);
+                  PasswordHintAndPopupResources.field_c = DualLinkNode.a(param0 + 57, var2);
                 }
                 var2 = rd.a("create_alert_checkname", 68);
                 if (null != var2) {
@@ -1736,7 +1736,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_alert_invalidemail", -96);
                 if (var2 != null) {
-                  il.field_f = DualLinkNode.a(param0 + 56, var2);
+                  SpriteBackedWidgetStyle.field_f = DualLinkNode.a(param0 + 56, var2);
                 }
                 var2 = rd.a("create_alert_email_unavailable", -67);
                 if (null != var2) {
@@ -1748,7 +1748,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_alert_invalidage", -84);
                 if (var2 != null) {
-                  pe.field_f = DualLinkNode.a(120, var2);
+                  AgeAndAchievementMenuResources.field_f = DualLinkNode.a(120, var2);
                 }
                 var2 = rd.a("create_alert_yearrange", -33);
                 if (var2 != null) {
@@ -1764,7 +1764,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("create_emailvalid", -107);
                 if (var2 != null) {
-                  wi.field_a = DualLinkNode.a(123, var2);
+                  EmailValidationAndDialogState.field_a = DualLinkNode.a(123, var2);
                 }
                 var2 = rd.a("create_account_success", 126);
                 if (null != var2) {
@@ -1872,7 +1872,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("waitingfor_fonts", 72);
                 if (var2 != null) {
-                  s.field_g = DualLinkNode.a(121, var2);
+                  LoginCredentialType.field_g = DualLinkNode.a(121, var2);
                 }
                 var2 = rd.a("waitingfor_soundeffects", 67);
                 if (null != var2) {
@@ -1916,7 +1916,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("loading_fonts", -127);
                 if (var2 != null) {
-                  sj.field_D = DualLinkNode.a(114, var2);
+                  CollisionAndStartupResources.field_D = DualLinkNode.a(114, var2);
                 }
                 var2 = rd.a("loading_soundeffects", param0 - 6);
                 if (var2 != null) {
@@ -1952,7 +1952,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("unpacking_graphics", param0 - 172);
                 if (null != var2) {
-                  sj.field_C = DualLinkNode.a(121, var2);
+                  CollisionAndStartupResources.field_C = DualLinkNode.a(121, var2);
                 }
                 var2 = rd.a("unpacking_models", -106);
                 if (var2 != null) {
@@ -1984,7 +1984,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("instructions", 101);
                 if (null != var2) {
-                  vg.field_c = DualLinkNode.a(121, var2);
+                  InstructionsAndAchievementResources.field_c = DualLinkNode.a(121, var2);
                 }
                 var2 = rd.a("tutorial", param0 ^ -110);
                 if (null != var2) {
@@ -2020,7 +2020,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("achievements", -49);
                 if (null != var2) {
-                  pe.field_b = DualLinkNode.a(126, var2);
+                  AgeAndAchievementMenuResources.field_b = DualLinkNode.a(126, var2);
                 }
                 var2 = rd.a("achievementsthisgame", -102);
                 if (var2 != null) {
@@ -2128,7 +2128,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("ok", -58);
                 if (var2 != null) {
-                  rc.field_b = DualLinkNode.a(118, var2);
+                  UsernameAndConfirmationResources.field_b = DualLinkNode.a(118, var2);
                 }
                 var2 = rd.a("on", 114);
                 if (null != var2) {
@@ -2170,7 +2170,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("returntogame", 99);
                 if (var2 != null) {
-                  fd.field_b = DualLinkNode.a(120, var2);
+                  GraphicsAndResumeMenuLabels.field_b = DualLinkNode.a(120, var2);
                 }
                 var2 = rd.a("endgameresign", param0 ^ -72);
                 if (null != var2) {
@@ -2374,7 +2374,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("orbpoints", 74);
                 if (var2 != null) {
-                  ma.field_f = DualLinkNode.a(param0 + 55, var2);
+                  LoginIdentifier.field_f = DualLinkNode.a(param0 + 55, var2);
                 }
                 var2 = rd.a("orbcoins", -42);
                 if (null != var2) {
@@ -2666,15 +2666,15 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("members_expansion_benefits,0", param0 + 4);
                 if (null != var2) {
-                  ac.field_b[0] = DualLinkNode.a(124, var2);
+                  PowerOrbAndMembershipResources.field_b[0] = DualLinkNode.a(124, var2);
                 }
                 var2 = rd.a("members_expansion_benefits,1", -83);
                 if (null != var2) {
-                  ac.field_b[1] = DualLinkNode.a(112, var2);
+                  PowerOrbAndMembershipResources.field_b[1] = DualLinkNode.a(112, var2);
                 }
                 var2 = rd.a("members_expansion_benefits,2", param0 + 11);
                 if (null != var2) {
-                  ac.field_b[2] = DualLinkNode.a(115, var2);
+                  PowerOrbAndMembershipResources.field_b[2] = DualLinkNode.a(115, var2);
                 }
                 var2 = rd.a("members_expansion_price_top", -106);
                 if (null != var2) {
@@ -2754,11 +2754,11 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("fs_button_accept", 61);
                 if (null != var2) {
-                  ac.field_g = DualLinkNode.a(param0 + 50, var2);
+                  PowerOrbAndMembershipResources.field_g = DualLinkNode.a(param0 + 50, var2);
                 }
                 var2 = rd.a("fs_accept_afteraccept", 70);
                 if (null != var2) {
-                  og.field_e = DualLinkNode.a(127, var2);
+                  FullscreenAndMenuSpriteState.field_e = DualLinkNode.a(127, var2);
                 }
                 var2 = rd.a("fs_button_cancel", param0 ^ -124);
                 if (var2 != null) {
@@ -2766,7 +2766,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("fs_accept_aftercancel", 74);
                 if (null != var2) {
-                  sh.field_s = DualLinkNode.a(param0 + 63, var2);
+                  FullscreenNoticeResources.field_s = DualLinkNode.a(param0 + 63, var2);
                 }
                 var2 = rd.a("fs_accept_countdown_sing", -80);
                 if (var2 != null) {
@@ -2794,7 +2794,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("fs_unavailable_try_signed_applet", -45);
                 if (null != var2) {
-                  wc.field_h = DualLinkNode.a(param0 ^ 77, var2);
+                  GameTitleAndFullscreenText.field_h = DualLinkNode.a(param0 ^ 77, var2);
                 }
                 var2 = rd.a("fs_focus", 111);
                 if (null != var2) {
@@ -2822,7 +2822,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("mb_including_gamename", 117);
                 if (var2 != null) {
-                  jh.field_f = DualLinkNode.a(param0 ^ 72, var2);
+                  LoginAndLeaderboardMenuState.field_f = DualLinkNode.a(param0 ^ 72, var2);
                 }
                 var2 = rd.a("mb_full_access_1", -114);
                 if (var2 != null) {
@@ -2830,7 +2830,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("mb_full_access_2", param0 - 100);
                 if (null != var2) {
-                  ic.field_c = DualLinkNode.a(119, var2);
+                  AppletWindowAndBenefitsState.field_c = DualLinkNode.a(119, var2);
                 }
                 var2 = rd.a("mb_achievement_count_1", 126);
                 if (null != var2) {
@@ -2838,7 +2838,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("mb_achievement_count_2", -62);
                 if (var2 != null) {
-                  vg.field_a = DualLinkNode.a(param0 + 53, var2);
+                  InstructionsAndAchievementResources.field_a = DualLinkNode.a(param0 + 53, var2);
                 }
                 var2 = rd.a("mb_exclusive_1", -110);
                 if (var2 != null) {
@@ -2846,7 +2846,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("mb_exclusive_2", -63);
                 if (null != var2) {
-                  lj.field_a = DualLinkNode.a(126, var2);
+                  RegistrationAndArchiveErrorText.field_a = DualLinkNode.a(126, var2);
                 }
                 var2 = rd.a("me_extra_benefits", 104);
                 if (null != var2) {
@@ -2862,23 +2862,23 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("hs_mode_name,0", 125);
                 if (null != var2) {
-                  hj.field_b[0] = DualLinkNode.a(126, var2);
+                  LeaderboardFilterAndInputState.field_b[0] = DualLinkNode.a(126, var2);
                 }
                 var2 = rd.a("hs_mode_name,1", -106);
                 if (var2 != null) {
-                  hj.field_b[1] = DualLinkNode.a(117, var2);
+                  LeaderboardFilterAndInputState.field_b[1] = DualLinkNode.a(117, var2);
                 }
                 var2 = rd.a("hs_mode_name,2", 83);
                 if (null != var2) {
-                  hj.field_b[2] = DualLinkNode.a(115, var2);
+                  LeaderboardFilterAndInputState.field_b[2] = DualLinkNode.a(115, var2);
                 }
                 var2 = rd.a("rating_mode_name,0", 108);
                 if (var2 != null) {
-                  bc.field_h[0] = DualLinkNode.a(param0 + 63, var2);
+                  ScoreSubmissionAndVictoryText.field_h[0] = DualLinkNode.a(param0 + 63, var2);
                 }
                 var2 = rd.a("rating_mode_name,1", -94);
                 if (null != var2) {
-                  bc.field_h[1] = DualLinkNode.a(123, var2);
+                  ScoreSubmissionAndVictoryText.field_h[1] = DualLinkNode.a(123, var2);
                 }
                 var2 = rd.a("rating_mode_long_name,0", param0 - 102);
                 if (var2 != null) {
@@ -2926,7 +2926,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("serviceunavailable", param0 ^ 103);
                 if (var2 != null) {
-                  w.field_q = DualLinkNode.a(param0 + 55, var2);
+                  StatefulWidgetTheme.field_q = DualLinkNode.a(param0 + 55, var2);
                 }
                 var2 = rd.a("createtouse", -107);
                 if (var2 != null) {
@@ -2946,7 +2946,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("mustlogin1", param0 - 134);
                 if (var2 != null) {
-                  jh.field_e = DualLinkNode.a(117, var2);
+                  LoginAndLeaderboardMenuState.field_e = DualLinkNode.a(117, var2);
                 }
                 var2 = rd.a("mustlogin2,1", -79);
                 if (null != var2) {
@@ -3226,7 +3226,7 @@ abstract class ArchiveNetworkClient {
             throw new IllegalArgumentException();
           }
           if (param0 != 2) {
-            field_j = (sg) null;
+            field_j = (WidgetThemeAndAccountAlphabet) null;
           }
           if (LabeledWidgetContainer.a(param2, 111)) {
             stackIn_10_0 = (int)((4294967295L & (long)param1.nextInt()) * (long)param2 >> 32);
@@ -3259,10 +3259,10 @@ abstract class ArchiveNetworkClient {
     }
 
     ArchiveNetworkClient() {
-        this.field_m = new jh();
-        this.field_i = new jh();
-        this.field_o = new jh();
-        this.field_k = new jh();
+        this.field_m = new LoginAndLeaderboardMenuState();
+        this.field_i = new LoginAndLeaderboardMenuState();
+        this.field_o = new LoginAndLeaderboardMenuState();
+        this.field_k = new LoginAndLeaderboardMenuState();
         this.field_g = new PacketBuffer(6);
         this.field_b = (byte) 0;
         this.field_p = 0;

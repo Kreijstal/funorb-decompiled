@@ -4,7 +4,7 @@
 class RichTextWidget extends InteractiveWidget {
     static IntrusiveDeque field_H;
     private String[] field_D;
-    static ge field_F;
+    static AccountCreationPhaseAndText field_F;
     private IntrusiveDeque field_C;
     static String field_B;
     static int[] field_G;
@@ -71,13 +71,13 @@ class RichTextWidget extends InteractiveWidget {
           SoftwareRasterizer.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
           var1_int = 34 % ((38 - param0) / 32);
-          if (og.field_d == null) {
+          if (FullscreenAndMenuSpriteState.field_d == null) {
             if (ah.field_d != null) {
               ah.field_d.drawParagraph(ValidationStatusWidget.field_J, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
-          var7 = og.field_d[NetworkGameClient.field_o];
+          var7 = FullscreenAndMenuSpriteState.field_d[NetworkGameClient.field_o];
           var8 = var7;
           var8Lifetime1 = var7;
           if (var7 == null) {
@@ -88,7 +88,7 @@ class RichTextWidget extends InteractiveWidget {
             var7.draw(245, 199);
           }
           if (IntrusiveDeque.field_a < ByteStorage.field_a) {
-            var8Lifetime2 = og.field_d[od.field_i];
+            var8Lifetime2 = FullscreenAndMenuSpriteState.field_d[UsernameLoginCredentials.field_i];
             if (var8Lifetime2 != null) {
               var3_int = (var8Lifetime2.field_x + 60) * IntrusiveDeque.field_a / ByteStorage.field_a;
               var4 = var3_int - 30;
@@ -103,8 +103,8 @@ class RichTextWidget extends InteractiveWidget {
             var3 = null;
             var6 = 0;
             var4Lifetime1 = var6;
-            while (og.field_d.length > var6) {
-              var9 = og.field_d[var6];
+            while (FullscreenAndMenuSpriteState.field_d.length > var6) {
+              var9 = FullscreenAndMenuSpriteState.field_d[var6];
               if (var9 != null && (var9.field_x != 365 ||
                 var9.field_q != 139)) {
                 if (var3 != null) {
@@ -168,7 +168,7 @@ class RichTextWidget extends InteractiveWidget {
           super.updatePointer(110, param1, param2, param3);
           this.field_E = null;
           if (this.field_h) {
-            var5_int = -this.field_s - param1 + pe.field_d;
+            var5_int = -this.field_s - param1 + AgeAndAchievementMenuResources.field_d;
             var6 = -param3 + la.field_c - this.field_j;
             this.field_E = this.findHotspotAt(var6, -256, var5_int);
           }
@@ -347,6 +347,6 @@ class RichTextWidget extends InteractiveWidget {
         field_H = new IntrusiveDeque();
         field_B = "Once these are at maximum power new powerups will only upgrade your lasers.";
         field_A = new int[128];
-        field_F = new ge();
+        field_F = new AccountCreationPhaseAndText();
     }
 }

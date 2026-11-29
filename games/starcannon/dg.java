@@ -28,7 +28,7 @@ final class dg extends IntrusiveNode {
         AgeValidator.field_m = 0;
         eg.field_h = false;
         ua.field_a = -1;
-        sc.field_c = null;
+        AccountSessionAndAchievementIconState.field_c = null;
     }
 
     public static void clearStaticReferences(int param0) {

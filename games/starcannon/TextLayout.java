@@ -78,22 +78,22 @@ abstract class TextLayout {
             }
             var2 = 1;
           }
-          SoundCache.field_c.updatePointerSelection(SoundCache.findMenuActionAt(ResizableModalDialog.field_Q, LoginPanel.field_B, 100), SoundCache.findMenuActionAt(la.field_c, pe.field_d, param0 - 31284), -113);
+          SoundCache.field_c.updatePointerSelection(SoundCache.findMenuActionAt(ResizableModalDialog.field_Q, LoginPanel.field_B, 100), SoundCache.findMenuActionAt(la.field_c, AgeAndAchievementMenuResources.field_d, param0 - 31284), -113);
           if (SoundCache.field_c.isClickOrConfirmRequested(0)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
             SoundCache.field_c.field_k >= 0) {
-            var3 = od.field_h[SoundCache.field_c.field_k];
+            var3 = UsernameLoginCredentials.field_h[SoundCache.field_c.field_k];
             if (var3 == 2 ||
               var3 == 5) {
-              od.c((byte) 104);
+              UsernameLoginCredentials.c((byte) 104);
             }
           } else {
             if (var2 != 0 &&
               SecondaryNodeDeque.field_a != 2) {
-              od.c((byte) 104);
+              UsernameLoginCredentials.c((byte) 104);
             }
           }
           if (var3 == 0 &&

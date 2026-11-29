@@ -157,12 +157,12 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (param1 == oj.field_j) {
-            var3 = wc.field_h;
+            var3 = GameTitleAndFullscreenText.field_h;
           } else {
             if (BoundedRandomAccessFile.field_d == param1) {
               var3 = NameSuggestionsPanel.field_D;
               this.field_f = this.field_f + 10;
-              if (wi.a(-10214)) {
+              if (EmailValidationAndDialogState.a(-10214)) {
                 var3 = ConfirmedEmailAvailabilityValidator.field_m;
                 this.field_f = this.field_f + 20;
               }

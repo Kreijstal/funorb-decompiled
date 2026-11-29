@@ -52,7 +52,7 @@ final class hb extends IntrusiveNode {
           }
           var4_int = param2.getGroupIdByName(param1, false);
           var5 = param2.getFileIdByName(param3, true, var4_int);
-          stackIn_3_0 = ge.a(9, var4_int, param2, var5);
+          stackIn_3_0 = AccountCreationPhaseAndText.loadRgbSpriteFramesById(9, var4_int, param2, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -111,7 +111,7 @@ final class hb extends IntrusiveNode {
             var13 = param4;
             var14 = param3;
             var15 = 8355711 & var17[var11] >> 1;
-            var10[var11] = var15 + w.bitwiseAnd(var12 >> 1, 16711680) + ((w.bitwiseAnd(var13, 33423790) >> 9) + (w.bitwiseAnd(var14, 33500947) >> 17));
+            var10[var11] = var15 + StatefulWidgetTheme.bitwiseAnd(var12 >> 1, 16711680) + ((StatefulWidgetTheme.bitwiseAnd(var13, 33423790) >> 9) + (StatefulWidgetTheme.bitwiseAnd(var14, 33500947) >> 17));
             param3 = param3 + param0;
             param1++;
             param8 = param8 + param2;

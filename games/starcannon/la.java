@@ -7,7 +7,7 @@ final class la {
     static int field_c;
     static int[] field_d;
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean containsNonAsciiAlphanumeric(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -21,7 +21,7 @@ final class la {
           for (var2_int = 0; var2_int < param1.length(); var2_int++) {
             var3 = param1.charAt(var2_int);
             if (!ArchiveNetworkClient.a((char) var3, false) &&
-              !wc.isAsciiDigit(48, (char) var3)) {
+              !GameTitleAndFullscreenText.isAsciiDigit(48, (char) var3)) {
               return true;
             }
           }
@@ -57,7 +57,7 @@ final class la {
         if (DialogMessagePane.field_E != null) {
           wf.a(DialogMessagePane.field_E, false);
         }
-        te.a((byte) 98);
+        NameValidationAndMenuSelection.a((byte) 98);
         li.a(1392);
         vf.a(79);
         if (IsaacRandom.b(param0 - 127)) {

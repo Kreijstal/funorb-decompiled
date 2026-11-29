@@ -390,10 +390,10 @@ final class ArchiveIndex {
           if (var3 == 1) {
             var4Lifetime1 = var2.readUnsignedShort(-1174051992);
             var5_long = var2.readLong((byte) 5);
-            var7_ref_re = (re) (s.field_e.beginForward(-3905));
+            var7_ref_re = (re) (LoginCredentialType.field_e.beginForward(-3905));
             while (var7_ref_re != null) {
               if (var7_ref_re.field_g != var4Lifetime1) {
-                var7_ref_re = (re) (s.field_e.nextForward(-16913));
+                var7_ref_re = (re) (LoginCredentialType.field_e.nextForward(-16913));
                 continue;
               }
               break;
@@ -464,15 +464,15 @@ final class ArchiveIndex {
         var43 = StarCannon.field_A;
         try {
           if (param2 >= 0 &&
-            param0 < gl.field_a) {
+            param0 < RasterProjectionTables.field_a) {
             if (param1 < 0 &&
               param13 < 0 &&
               param12 < 0) {
               return;
             }
-            if (gl.field_f <= param1 &&
-              gl.field_f <= param13 &&
-              gl.field_f <= param12) {
+            if (RasterProjectionTables.field_f <= param1 &&
+              RasterProjectionTables.field_f <= param13 &&
+              RasterProjectionTables.field_f <= param12) {
               return;
             }
             var35 = 3 % ((2 - param5) / 40);
@@ -607,22 +607,22 @@ final class ArchiveIndex {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var37Lifetime2 = gl.field_c[param0];
+                var37Lifetime2 = RasterProjectionTables.field_c[param0];
                 while (param0 < param4) {
                   var38 = var17_int >> 16;
-                  if (gl.field_f > var38) {
+                  if (RasterProjectionTables.field_f > var38) {
                     var39 = -(var17_int >> 16) + (var18 >> 16);
                     if (var39 == 0) {
                       if (var38 >= 0 &&
-                        var38 < gl.field_f) {
+                        var38 < RasterProjectionTables.field_f) {
                         hb.a(0, var38 + var37Lifetime2, 0, var29, var25, 68, var39, param6, var21, 0);
                       }
                     } else {
                       var40 = (-var21 + var22) / var39;
                       var41 = (-var25 + var26) / var39;
                       var42 = (-var29 + var30) / var39;
-                      if (gl.field_f <= var39 + var38) {
-                        var39 = gl.field_f - var38 - 1;
+                      if (RasterProjectionTables.field_f <= var39 + var38) {
+                        var39 = RasterProjectionTables.field_f - var38 - 1;
                       }
                       if (var38 >= 0) {
                         hb.a(var42, var37Lifetime2 + var38, var40, var29, var25, -18, var39, param6, var21, var41);
@@ -632,7 +632,7 @@ final class ArchiveIndex {
                     }
                   }
                   param0++;
-                  if (param0 >= gl.field_a) {
+                  if (param0 >= RasterProjectionTables.field_a) {
                     return;
                   }
                   var29 = var29 + var31;
@@ -694,22 +694,22 @@ final class ArchiveIndex {
               var18 = var18 + var20 * param0;
               param0 = 0;
             }
-            var36Lifetime1 = gl.field_c[param0];
+            var36Lifetime1 = RasterProjectionTables.field_c[param0];
             while (param0 < param2) {
               var37Lifetime1 = var17_int >> 16;
-              if (gl.field_f > var37Lifetime1) {
+              if (RasterProjectionTables.field_f > var37Lifetime1) {
                 var38Lifetime1 = (var18 >> 16) - (var17_int >> 16);
                 if (var38Lifetime1 == 0) {
                   if (var37Lifetime1 >= 0 &&
-                    gl.field_f > var37Lifetime1) {
+                    RasterProjectionTables.field_f > var37Lifetime1) {
                     hb.a(0, var37Lifetime1 + var36Lifetime1, 0, var29, var25, 77, var38Lifetime1, param6, var21, 0);
                   }
                 } else {
                   var39Lifetime1 = (var22 - var21) / var38Lifetime1;
                   var40Lifetime1 = (-var25 + var26) / var38Lifetime1;
                   var41Lifetime1 = (-var29 + var30) / var38Lifetime1;
-                  if (var37Lifetime1 + var38Lifetime1 >= gl.field_f) {
-                    var38Lifetime1 = gl.field_f - var37Lifetime1 - 1;
+                  if (var37Lifetime1 + var38Lifetime1 >= RasterProjectionTables.field_f) {
+                    var38Lifetime1 = RasterProjectionTables.field_f - var37Lifetime1 - 1;
                   }
                   if (var37Lifetime1 >= 0) {
                     hb.a(var41Lifetime1, var36Lifetime1 + var37Lifetime1, var39Lifetime1, var29, var25, -22, var38Lifetime1, param6, var21, var40Lifetime1);
@@ -719,7 +719,7 @@ final class ArchiveIndex {
                 }
               }
               param0++;
-              if (param0 >= gl.field_a) {
+              if (param0 >= RasterProjectionTables.field_a) {
                 return;
               }
               var36Lifetime1 = var36Lifetime1 + SoftwareRasterizer.field_j;

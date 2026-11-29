@@ -204,7 +204,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           ri.field_c = param0;
           var2 = BoundedRandomAccessFile.a("gamename", (byte) -124);
           if (null != var2) {
-            wc.field_g = DualLinkNode.a(121, var2);
+            GameTitleAndFullscreenText.field_g = DualLinkNode.a(121, var2);
           }
           var2Lifetime1 = BoundedRandomAccessFile.a("achievement_names,0", (byte) -124);
           if (null != var2Lifetime1) {
@@ -268,63 +268,63 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime16 = BoundedRandomAccessFile.a("achievement_criteria,0", (byte) -124);
           if (null != var2Lifetime16) {
-            vd.field_h[0] = DualLinkNode.a(116, var2Lifetime16);
+            EmailLoginCredentials.field_h[0] = DualLinkNode.a(116, var2Lifetime16);
           }
           var2Lifetime17 = BoundedRandomAccessFile.a("achievement_criteria,1", (byte) -124);
           if (null != var2Lifetime17) {
-            vd.field_h[1] = DualLinkNode.a(dg.bitwiseXor(param1, 30850), var2Lifetime17);
+            EmailLoginCredentials.field_h[1] = DualLinkNode.a(dg.bitwiseXor(param1, 30850), var2Lifetime17);
           }
           var2Lifetime18 = BoundedRandomAccessFile.a("achievement_criteria,2", (byte) -124);
           if (null != var2Lifetime18) {
-            vd.field_h[2] = DualLinkNode.a(123, var2Lifetime18);
+            EmailLoginCredentials.field_h[2] = DualLinkNode.a(123, var2Lifetime18);
           }
           var2Lifetime19 = BoundedRandomAccessFile.a("achievement_criteria,3", (byte) -124);
           if (var2Lifetime19 != null) {
-            vd.field_h[3] = DualLinkNode.a(dg.bitwiseXor(param1, 30850), var2Lifetime19);
+            EmailLoginCredentials.field_h[3] = DualLinkNode.a(dg.bitwiseXor(param1, 30850), var2Lifetime19);
           }
           var2Lifetime20 = BoundedRandomAccessFile.a("achievement_criteria,4", (byte) -124);
           if (var2Lifetime20 != null) {
-            vd.field_h[4] = DualLinkNode.a(120, var2Lifetime20);
+            EmailLoginCredentials.field_h[4] = DualLinkNode.a(120, var2Lifetime20);
           }
           var2Lifetime21 = BoundedRandomAccessFile.a("achievement_criteria,5", (byte) -124);
           if (var2Lifetime21 != null) {
-            vd.field_h[5] = DualLinkNode.a(120, var2Lifetime21);
+            EmailLoginCredentials.field_h[5] = DualLinkNode.a(120, var2Lifetime21);
           }
           var2Lifetime22 = BoundedRandomAccessFile.a("achievement_criteria,6", (byte) -124);
           if (var2Lifetime22 != null) {
-            vd.field_h[6] = DualLinkNode.a(param1 - 30843, var2Lifetime22);
+            EmailLoginCredentials.field_h[6] = DualLinkNode.a(param1 - 30843, var2Lifetime22);
           }
           var2Lifetime23 = BoundedRandomAccessFile.a("achievement_criteria,7", (byte) -124);
           if (null != var2Lifetime23) {
-            vd.field_h[7] = DualLinkNode.a(116, var2Lifetime23);
+            EmailLoginCredentials.field_h[7] = DualLinkNode.a(116, var2Lifetime23);
           }
           var2Lifetime24 = BoundedRandomAccessFile.a("achievement_criteria,8", (byte) -124);
           if (var2Lifetime24 != null) {
-            vd.field_h[8] = DualLinkNode.a(117, var2Lifetime24);
+            EmailLoginCredentials.field_h[8] = DualLinkNode.a(117, var2Lifetime24);
           }
           var2Lifetime25 = BoundedRandomAccessFile.a("achievement_criteria,9", (byte) -124);
           if (null != var2Lifetime25) {
-            vd.field_h[9] = DualLinkNode.a(127, var2Lifetime25);
+            EmailLoginCredentials.field_h[9] = DualLinkNode.a(127, var2Lifetime25);
           }
           var2Lifetime26 = BoundedRandomAccessFile.a("achievement_criteria,10", (byte) -124);
           if (var2Lifetime26 != null) {
-            vd.field_h[10] = DualLinkNode.a(param1 - 30840, var2Lifetime26);
+            EmailLoginCredentials.field_h[10] = DualLinkNode.a(param1 - 30840, var2Lifetime26);
           }
           var2Lifetime27 = BoundedRandomAccessFile.a("achievement_criteria,11", (byte) -124);
           if (null != var2Lifetime27) {
-            vd.field_h[11] = DualLinkNode.a(120, var2Lifetime27);
+            EmailLoginCredentials.field_h[11] = DualLinkNode.a(120, var2Lifetime27);
           }
           var2Lifetime28 = BoundedRandomAccessFile.a("achievement_criteria,12", (byte) -124);
           if (var2Lifetime28 != null) {
-            vd.field_h[12] = DualLinkNode.a(117, var2Lifetime28);
+            EmailLoginCredentials.field_h[12] = DualLinkNode.a(117, var2Lifetime28);
           }
           var2Lifetime29 = BoundedRandomAccessFile.a("achievement_criteria,13", (byte) -124);
           if (var2Lifetime29 != null) {
-            vd.field_h[13] = DualLinkNode.a(123, var2Lifetime29);
+            EmailLoginCredentials.field_h[13] = DualLinkNode.a(123, var2Lifetime29);
           }
           var2Lifetime30 = BoundedRandomAccessFile.a("achievement_criteria,14", (byte) -124);
           if (var2Lifetime30 != null) {
-            vd.field_h[14] = DualLinkNode.a(121, var2Lifetime30);
+            EmailLoginCredentials.field_h[14] = DualLinkNode.a(121, var2Lifetime30);
           }
           var2Lifetime31 = BoundedRandomAccessFile.a("optionscaps", (byte) -124);
           if (null != var2Lifetime31) {
@@ -332,7 +332,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime32 = BoundedRandomAccessFile.a("bosshealthcaps", (byte) -124);
           if (var2Lifetime32 != null) {
-            s.field_h = DualLinkNode.a(112, var2Lifetime32);
+            LoginCredentialType.field_h = DualLinkNode.a(112, var2Lifetime32);
           }
           var2Lifetime33 = BoundedRandomAccessFile.a("lev7a", (byte) -124);
           if (var2Lifetime33 != null) {
@@ -356,7 +356,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime38 = BoundedRandomAccessFile.a("lev5a", (byte) -124);
           if (var2Lifetime38 != null) {
-            bc.field_l = DualLinkNode.a(126, var2Lifetime38);
+            ScoreSubmissionAndVictoryText.field_l = DualLinkNode.a(126, var2Lifetime38);
           }
           var2Lifetime39 = BoundedRandomAccessFile.a("lev4a", (byte) -124);
           if (null != var2Lifetime39) {
@@ -436,7 +436,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime58 = BoundedRandomAccessFile.a("gfxmed", (byte) -124);
           if (var2Lifetime58 != null) {
-            fd.field_d = DualLinkNode.a(param1 - 30850, var2Lifetime58);
+            GraphicsAndResumeMenuLabels.field_d = DualLinkNode.a(param1 - 30850, var2Lifetime58);
           }
           var2Lifetime59 = BoundedRandomAccessFile.a("gfxlow", (byte) -124);
           if (var2Lifetime59 != null) {
@@ -492,7 +492,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime72 = BoundedRandomAccessFile.a("con7", (byte) -124);
           if (null != var2Lifetime72) {
-            eb.field_e = DualLinkNode.a(127, var2Lifetime72);
+            BenefitsScreenResources.field_e = DualLinkNode.a(127, var2Lifetime72);
           }
           var2Lifetime73 = BoundedRandomAccessFile.a("con6", (byte) -124);
           if (var2Lifetime73 != null) {
@@ -508,7 +508,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime76 = BoundedRandomAccessFile.a("con3", (byte) -124);
           if (null != var2Lifetime76) {
-            ac.field_c = DualLinkNode.a(120, var2Lifetime76);
+            PowerOrbAndMembershipResources.field_c = DualLinkNode.a(120, var2Lifetime76);
           }
           var2Lifetime77 = BoundedRandomAccessFile.a("con2", (byte) -124);
           if (null != var2Lifetime77) {
@@ -516,7 +516,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime78 = BoundedRandomAccessFile.a("con1", (byte) -124);
           if (null != var2Lifetime78) {
-            s.field_a = DualLinkNode.a(param1 - 30840, var2Lifetime78);
+            LoginCredentialType.field_a = DualLinkNode.a(param1 - 30840, var2Lifetime78);
           }
           var2Lifetime79 = BoundedRandomAccessFile.a("controlcaps", (byte) -124);
           if (null != var2Lifetime79) {
@@ -524,7 +524,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime80 = BoundedRandomAccessFile.a("storytext", (byte) -124);
           if (var2Lifetime80 != null) {
-            ff.field_p = DualLinkNode.a(123, var2Lifetime80);
+            QuickChatPhraseDefinition.field_p = DualLinkNode.a(123, var2Lifetime80);
           }
           var2Lifetime81 = BoundedRandomAccessFile.a("storycaps", (byte) -124);
           if (null != var2Lifetime81) {

@@ -239,7 +239,7 @@ class EditableTextField extends InteractiveWidget {
               }
               if (param3 == 96) {
                 if (0 < this.field_B) {
-                  if (!wc.field_c[82]) {
+                  if (!GameTitleAndFullscreenText.field_c[82]) {
                     stackIn_53_1 = -1 + this.field_B;
                   } else {
                     stackIn_53_1 = this.findPreviousWordBoundary((byte) 122);
@@ -261,24 +261,24 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText(false);
                     return true;
                   }
-                  if (wc.field_c[82] &&
+                  if (GameTitleAndFullscreenText.field_c[82] &&
                     param3 == 65) {
                     this.cutSelection(false);
                     return true;
                   }
-                  if (wc.field_c[82] &&
+                  if (GameTitleAndFullscreenText.field_c[82] &&
                     param3 == 66) {
                     this.copySelection(true);
                     return true;
                   }
-                  if (wc.field_c[82] &&
+                  if (GameTitleAndFullscreenText.field_c[82] &&
                     param3 == 67) {
                     this.pasteClipboardText(param2 + 89);
                     return true;
                   }
                 } else {
                   if (this.field_B < this.field_k.length()) {
-                    if (!wc.field_c[82]) {
+                    if (!GameTitleAndFullscreenText.field_c[82]) {
                       stackIn_25_1 = this.field_B + 1;
                     } else {
                       stackIn_25_1 = this.findNextWordBoundary(param2 ^ 89);
@@ -448,7 +448,7 @@ class EditableTextField extends InteractiveWidget {
 
     private final void moveCaret(int param0, int param1) {
         this.field_B = param0;
-        if (!wc.field_c[81]) {
+        if (!GameTitleAndFullscreenText.field_c[81]) {
           this.field_D = this.field_B;
         }
         if (param1 == 101) {
@@ -532,7 +532,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_l == 1) {
             if (this.field_o instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_o);
-              var6 = var7.findTextOffsetAtScreenPosition(pe.field_d, la.field_c, (UiWidget) (this), param1, param3, true);
+              var6 = var7.findTextOffsetAtScreenPosition(AgeAndAchievementMenuResources.field_d, la.field_c, (UiWidget) (this), param1, param3, true);
               if (var6 != -1) {
                 if (this.field_G && var6 < this.field_C &&
                   this.field_D < var6) {
@@ -565,7 +565,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_o instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_o)).findTextOffsetAtScreenPosition(pe.field_d, la.field_c, (UiWidget) (this), param2, param3, true);
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_o)).findTextOffsetAtScreenPosition(AgeAndAchievementMenuResources.field_d, la.field_c, (UiWidget) (this), param2, param3, true);
           if (var8_int == -1) {
             stackIn_7_1 = 0;
           } else {

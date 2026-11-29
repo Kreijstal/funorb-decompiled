@@ -110,7 +110,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == this.field_y) {
-            ej.f((byte) -80);
+            StrongCacheEntry.f((byte) -80);
             this.field_z.closeDialog(-94);
           }
           if (!param2) {
@@ -226,8 +226,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var4 = new DefaultTextWidgetRenderer(nb.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, nb.field_c.field_p, -1, 2147483647, true);
           this.field_H = new RichTextWidget(var7, var4);
           this.field_H.field_p = "";
-          this.field_H.setHotspotTooltip(pc.field_b, -5, 0);
-          this.field_H.setHotspotTooltip(pc.field_b, -103, 1);
+          this.field_H.setHotspotTooltip(PasswordHintAndPopupResources.field_b, -5, 0);
+          this.field_H.setHotspotTooltip(PasswordHintAndPopupResources.field_b, -103, 1);
           this.field_H.field_g = (WidgetEventListener) (this);
           this.field_H.field_i = -40 + this.field_i;
           this.field_H.setTextBounds(26, 95, var3, this.field_i - 40);

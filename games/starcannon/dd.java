@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class dd {
-    static ge field_b;
+    static AccountCreationPhaseAndText field_b;
     static PacketBuffer field_a;
 
     final synchronized static long correctedCurrentTimeMillis(int param0) {
@@ -69,12 +69,12 @@ final class dd {
     final static boolean a(byte param0) {
         if (param0 <= 25) {
           dd.a((byte) 121);
-          return sc.isAppletStartupMarkerSet(ll.b(116), true);
+          return AccountSessionAndAchievementIconState.isAppletStartupMarkerSet(ll.b(116), true);
         }
-        return sc.isAppletStartupMarkerSet(ll.b(116), true);
+        return AccountSessionAndAchievementIconState.isAppletStartupMarkerSet(ll.b(116), true);
     }
 
     static {
-        field_b = new ge();
+        field_b = new AccountCreationPhaseAndText();
     }
 }

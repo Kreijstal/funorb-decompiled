@@ -114,14 +114,14 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         return var5;
     }
 
-    final static ld a(int param0, String param1) {
+    final static ContactListEntry a(int param0, String param1) {
         String var2 = null;
-        ld var3 = null;
+        ContactListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        ld stackIn_19_0 = null;
+        ContactListEntry stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -146,7 +146,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (var2 == null) {
             return null;
           }
-          var3 = (ld) (m.field_d.a((long)var2.hashCode(), 26));
+          var3 = (ContactListEntry) (m.field_d.a((long)var2.hashCode(), 26));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_kb);
             var4 = ni.a(108, var7);
@@ -154,7 +154,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (ld) (m.field_d.b(param0 ^ 121));
+            var3 = (ContactListEntry) (m.field_d.b(param0 ^ 121));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -239,14 +239,14 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_A = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(nb.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, nb.field_c.field_p, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(IntrusiveNodeHashTable.field_f, var1, (WidgetEventListener) null);
-        this.field_E = new InteractiveWidget(rc.field_b, (WidgetEventListener) null);
+        this.field_E = new InteractiveWidget(UsernameAndConfirmationResources.field_b, (WidgetEventListener) null);
         this.field_C = new InteractiveWidget(ta.field_d, (WidgetEventListener) null);
-        this.field_A.field_p = ld.field_jb;
+        this.field_A.field_p = ContactListEntry.field_jb;
         this.field_A.setFieldValidator(new AccountNameAvailabilityValidator(this.field_A), 0);
         this.field_E.field_u = false;
         this.field_E.field_o = (WidgetRenderer) ((Object) new gb());
         this.field_C.field_o = (WidgetRenderer) ((Object) new wa());
-        this.field_A.field_o = (WidgetRenderer) ((Object) new fh(10000536));
+        this.field_A.field_o = (WidgetRenderer) ((Object) new LoginFieldRenderer(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;

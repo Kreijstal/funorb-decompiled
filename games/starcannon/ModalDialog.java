@@ -38,7 +38,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (ProxyAuthenticationRequiredException.field_c == null) {
           ProxyAuthenticationRequiredException.field_c = new Sprite(this.field_i, this.field_f);
-          bc.a(ProxyAuthenticationRequiredException.field_c, 26095);
+          ScoreSubmissionAndVictoryText.a(ProxyAuthenticationRequiredException.field_c, 26095);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 73, 0);
           super.drawWidget(param0, -param1 - this.field_s, param2, -this.field_j - param3);
@@ -48,7 +48,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (ProxyAuthenticationRequiredException.field_c.field_u < this.field_i) {
           ProxyAuthenticationRequiredException.field_c = new Sprite(this.field_i, this.field_f);
-          bc.a(ProxyAuthenticationRequiredException.field_c, 26095);
+          ScoreSubmissionAndVictoryText.a(ProxyAuthenticationRequiredException.field_c, 26095);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 73, 0);
           super.drawWidget(param0, -param1 - this.field_s, param2, -this.field_j - param3);
@@ -57,7 +57,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         if (ProxyAuthenticationRequiredException.field_c.field_v >= this.field_f) {
-          bc.a(ProxyAuthenticationRequiredException.field_c, 26095);
+          ScoreSubmissionAndVictoryText.a(ProxyAuthenticationRequiredException.field_c, 26095);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 73, 0);
           super.drawWidget(param0, -param1 - this.field_s, param2, -this.field_j - param3);
@@ -66,7 +66,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         ProxyAuthenticationRequiredException.field_c = new Sprite(this.field_i, this.field_f);
-        bc.a(ProxyAuthenticationRequiredException.field_c, 26095);
+        ScoreSubmissionAndVictoryText.a(ProxyAuthenticationRequiredException.field_c, 26095);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, (byte) 73, 0);
         super.drawWidget(param0, -param1 - this.field_s, param2, -this.field_j - param3);
@@ -75,7 +75,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     final static void setTargetFrameRate(int param0, int param1) {
-        fd.field_c = 1000000000L / (long)param1;
+        GraphicsAndResumeMenuLabels.field_c = 1000000000L / (long)param1;
         if (param0 != 1) {
           ModalDialog.setTargetFrameRate(-81, -48);
         }
@@ -152,7 +152,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             var5 = var9;
             var6 = param2;
             var7 = param3;
-            var9[var6] = w.bitwiseAnd(var9[var6] >> 1, 8355711) + var7;
+            var9[var6] = StatefulWidgetTheme.bitwiseAnd(var9[var6] >> 1, 8355711) + var7;
             param2++;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -303,8 +303,8 @@ abstract class ModalDialog extends DequeWidgetContainer {
             return null;
           }
           var2_int = -11 % ((29 - param1) / 41);
-          var3 = new BinaryBitmapFont(param0, fc.field_d, field_H, AsyncUrlDownload.field_d, gh.field_C, og.field_c);
-          rc.b((byte) -49);
+          var3 = new BinaryBitmapFont(param0, DialogFrameAndLogoTiming.field_d, field_H, AsyncUrlDownload.field_d, gh.field_C, FullscreenAndMenuSpriteState.field_c);
+          UsernameAndConfirmationResources.b((byte) -49);
           stackIn_4_0 = var3;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

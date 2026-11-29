@@ -96,7 +96,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
             var7 = this.field_z[var6_int];
             if (var7 != -1) {
-              fd.a(this.field_z[var6_int], 0);
+              GraphicsAndResumeMenuLabels.a(this.field_z[var6_int], 0);
             } else {
               this.field_C.closeDialog(-122);
             }

@@ -3,7 +3,7 @@
  */
 final class ta {
     private ResourceArchive field_b;
-    private gd field_f;
+    private WeightedObjectCache field_f;
     static String field_a;
     static String field_c;
     static String field_d;
@@ -25,11 +25,11 @@ final class ta {
         throw new Error();
     }
 
-    final ff a(int param0, int param1) {
-        ff var3;
+    final QuickChatPhraseDefinition a(int param0, int param1) {
+        QuickChatPhraseDefinition var3;
         byte[] var4;
-        ff var3Lifetime1;
-        var3 = (ff) (this.field_f.a((long)param0, 106));
+        QuickChatPhraseDefinition var3Lifetime1;
+        var3 = (QuickChatPhraseDefinition) (this.field_f.get((long)param0, 106));
         if (var3 != null) {
           return var3;
         }
@@ -38,7 +38,7 @@ final class ta {
         } else {
           var4 = this.field_b.getFile(1, true, param0);
         }
-        var3Lifetime1 = new ff();
+        var3Lifetime1 = new QuickChatPhraseDefinition();
         if (var4 != null) {
           var3Lifetime1.a(new PacketBuffer(var4), 125);
         }

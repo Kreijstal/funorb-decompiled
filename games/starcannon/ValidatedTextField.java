@@ -19,7 +19,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final static void h(byte param0) {
         int var1 = -66 / ((param0 - 23) / 56);
         String var2 = (String) null;
-        kg.a((String) null, wj.field_c, (byte) 92);
+        kg.a((String) null, LoginAccountCreationResources.field_c, (byte) 92);
     }
 
     final String getTooltipText(int param0) {
@@ -29,7 +29,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_p == null) {
           return null;
         }
-        vc.a(la.field_c, pe.field_d - this.field_K + this.field_i, 1);
+        vc.a(la.field_c, AgeAndAchievementMenuResources.field_d - this.field_K + this.field_i, 1);
         if (param0 != 12606) {
           return (String) null;
         }
@@ -55,13 +55,13 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
         try {
           super.updatePointer(90, param1, param2, param3);
-          this.field_K = -param1 + pe.field_d - this.field_s;
+          this.field_K = -param1 + AgeAndAchievementMenuResources.field_d - this.field_s;
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ng.U(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
-    final static void j(int param0) {
+    final static void compactFaceDepthBuckets(int param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -96,7 +96,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static sk a(byte param0, String param1) {
+    final static sk validateEmailAddress(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;

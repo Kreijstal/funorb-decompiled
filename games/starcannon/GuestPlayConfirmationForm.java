@@ -65,8 +65,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_A.field_g = (WidgetEventListener) (this);
         this.field_y.field_g = (WidgetEventListener) (this);
         this.field_z.field_g = (WidgetEventListener) (this);
-        this.field_y.field_p = wj.field_f;
-        this.field_z.field_p = ej.field_t;
+        this.field_y.field_p = LoginAccountCreationResources.field_f;
+        this.field_z.field_p = StrongCacheEntry.field_t;
         this.addChild(true, this.field_A);
         this.addChild(true, this.field_y);
         this.addChild(true, this.field_z);

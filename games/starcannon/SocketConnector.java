@@ -58,14 +58,14 @@ abstract class SocketConnector {
         int var2Lifetime2;
         String var1Lifetime1;
         var5 = StarCannon.field_A;
-        var6 = "(" + wc.field_i + " " + hh.field_a + " " + SecondaryNodeDeque.field_d + ") " + SocketArchiveNetworkClient.field_t;
+        var6 = "(" + GameTitleAndFullscreenText.field_i + " " + LoginCredentials.field_a + " " + SecondaryNodeDeque.field_d + ") " + SocketArchiveNetworkClient.field_t;
         var1 = var6;
-        if (il.field_g <= 0) {
+        if (SpriteBackedWidgetStyle.field_g <= 0) {
           var2 = 37 % ((param0 - 3) / 43);
           return var1;
         }
         var1Lifetime1 = var6 + ":";
-        for (var2Lifetime1 = 0; il.field_g > var2Lifetime1; var2Lifetime1++) {
+        for (var2Lifetime1 = 0; SpriteBackedWidgetStyle.field_g > var2Lifetime1; var2Lifetime1++) {
           var7 = var1Lifetime1 + ' ';
           var1Lifetime1 = var7;
           var3 = 255 & RichTextLayout.field_p.payload[var2Lifetime1];
@@ -177,12 +177,12 @@ abstract class SocketConnector {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param1, fc.field_d, ModalDialog.field_H, AsyncUrlDownload.field_d, gh.field_C, of.field_g, og.field_c);
+          var2 = new CoverageBitmapFont(param1, DialogFrameAndLogoTiming.field_d, ModalDialog.field_H, AsyncUrlDownload.field_d, gh.field_C, ArchiveDataAndUnreadMessageState.field_g, FullscreenAndMenuSpriteState.field_c);
           if (param0 != 5) {
             stackIn_5_0 = (CoverageBitmapFont) null;
             return stackIn_5_0;
           }
-          rc.b((byte) 105);
+          UsernameAndConfirmationResources.b((byte) 105);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -199,27 +199,27 @@ abstract class SocketConnector {
         }
     }
 
-    final static sg c(int param0) {
-        if (s.field_i == null) {
-          s.field_i = new sg();
-          s.field_i.a((byte) 123, nb.field_c);
-          s.field_i.field_u = 0;
-          s.field_i.field_m = 4;
-          s.field_i.field_h = 7697781;
-          s.field_i.field_l = nb.field_b;
-          s.field_i.field_g = 5;
-          s.field_i.field_s = 2763306;
-          s.field_i.field_r = 6;
-          s.field_i.field_b = 14;
+    final static WidgetThemeAndAccountAlphabet c(int param0) {
+        if (LoginCredentialType.field_i == null) {
+          LoginCredentialType.field_i = new WidgetThemeAndAccountAlphabet();
+          LoginCredentialType.field_i.a((byte) 123, nb.field_c);
+          LoginCredentialType.field_i.field_u = 0;
+          LoginCredentialType.field_i.field_m = 4;
+          LoginCredentialType.field_i.field_h = 7697781;
+          LoginCredentialType.field_i.field_l = nb.field_b;
+          LoginCredentialType.field_i.field_g = 5;
+          LoginCredentialType.field_i.field_s = 2763306;
+          LoginCredentialType.field_i.field_r = 6;
+          LoginCredentialType.field_i.field_b = 14;
           if (param0 == -5671) {
-            return s.field_i;
+            return LoginCredentialType.field_i;
           }
-          return (sg) null;
+          return (WidgetThemeAndAccountAlphabet) null;
         }
         if (param0 == -5671) {
-          return s.field_i;
+          return LoginCredentialType.field_i;
         }
-        return (sg) null;
+        return (WidgetThemeAndAccountAlphabet) null;
     }
 
     public static void b(int param0) {

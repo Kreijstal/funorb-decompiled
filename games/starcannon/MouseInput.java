@@ -7,9 +7,9 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     final static void detachMouseListeners(java.awt.Component param0, byte param1) {
         try {
-          param0.removeMouseListener(rc.field_d);
-          param0.removeMouseMotionListener(rc.field_d);
-          param0.removeFocusListener(rc.field_d);
+          param0.removeMouseListener(UsernameAndConfirmationResources.field_d);
+          param0.removeMouseMotionListener(UsernameAndConfirmationResources.field_d);
+          param0.removeFocusListener(UsernameAndConfirmationResources.field_d);
           DualLinkNode.field_i = 0;
           if (param1 != -64) {
             field_a = (String) null;
@@ -26,10 +26,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (rc.field_d != null) {
+          if (UsernameAndConfirmationResources.field_d != null) {
             pg.field_g = 0;
-            hj.field_d = param0.getX();
-            wj.field_a = param0.getY();
+            LeaderboardFilterAndInputState.field_d = param0.getX();
+            LoginAccountCreationResources.field_a = param0.getY();
             FullscreenStatusDialog.field_Y = true;
           }
           return;
@@ -55,7 +55,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (rc.field_d != null) {
+          if (UsernameAndConfirmationResources.field_d != null) {
             pg.field_g = 0;
             fb.field_j = param0.getX();
             TextHotspotBounds.field_f = param0.getY();
@@ -110,7 +110,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != rc.field_d) {
+          if (null != UsernameAndConfirmationResources.field_d) {
             pg.field_g = 0;
             DualLinkNode.field_i = 0;
             FullscreenStatusDialog.field_Y = true;
@@ -287,10 +287,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
-          if (null != rc.field_d) {
+          if (null != UsernameAndConfirmationResources.field_d) {
             pg.field_g = 0;
-            hj.field_d = param0.getX();
-            wj.field_a = param0.getY();
+            LeaderboardFilterAndInputState.field_d = param0.getX();
+            LoginAccountCreationResources.field_a = param0.getY();
             FullscreenStatusDialog.field_Y = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -318,15 +318,15 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static ld a(String param0, int param1) {
+    final static ContactListEntry a(String param0, int param1) {
         String var2 = null;
-        ld var3 = null;
+        ContactListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        ld stackIn_9_0 = null;
-        ld stackIn_18_0 = null;
+        ContactListEntry stackIn_9_0 = null;
+        ContactListEntry stackIn_18_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -342,9 +342,9 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (ld) (BufferedRandomAccessFile.field_o.a((long)var2.hashCode(), 55));
+          var3 = (ContactListEntry) (BufferedRandomAccessFile.field_o.a((long)var2.hashCode(), 55));
           if (param1 < 44) {
-            stackIn_9_0 = (ld) null;
+            stackIn_9_0 = (ContactListEntry) null;
             return stackIn_9_0;
           }
           while (var3 != null) {
@@ -357,7 +357,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
               stackIn_18_0 = var3;
               return stackIn_18_0;
             }
-            var3 = (ld) (BufferedRandomAccessFile.field_o.b(1));
+            var3 = (ContactListEntry) (BufferedRandomAccessFile.field_o.b(1));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -376,10 +376,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
-          if (null != rc.field_d) {
+          if (null != UsernameAndConfirmationResources.field_d) {
             pg.field_g = 0;
-            hj.field_d = -1;
-            wj.field_a = -1;
+            LeaderboardFilterAndInputState.field_d = -1;
+            LoginAccountCreationResources.field_a = -1;
             FullscreenStatusDialog.field_Y = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -394,10 +394,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != rc.field_d) {
+          if (null != UsernameAndConfirmationResources.field_d) {
             pg.field_g = 0;
-            hj.field_d = param0.getX();
-            wj.field_a = param0.getY();
+            LeaderboardFilterAndInputState.field_d = param0.getX();
+            LoginAccountCreationResources.field_a = param0.getY();
             FullscreenStatusDialog.field_Y = true;
           }
           return;
@@ -417,7 +417,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (rc.field_d != null) {
+          if (UsernameAndConfirmationResources.field_d != null) {
             DualLinkNode.field_i = 0;
           }
         } catch (RuntimeException runtimeException) {

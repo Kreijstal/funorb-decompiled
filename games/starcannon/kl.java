@@ -19,7 +19,7 @@ final class kl {
 
     final static void a(String param0, int param1) {
         try {
-          lj.field_c = param0;
+          RegistrationAndArchiveErrorText.field_c = param0;
           if (param1 != 8192) {
             field_d = -99;
           }
@@ -43,7 +43,7 @@ final class kl {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = fh.getCookieValue("jagex-last-login-method", param0, (byte) 120);
+          var2 = LoginFieldRenderer.getCookieValue("jagex-last-login-method", param0, (byte) 120);
           if (var2 == null) {
             stackIn_2_0 = IntrusiveNodeHashTable.field_c;
             return stackIn_2_0;
@@ -52,7 +52,7 @@ final class kl {
             var6 = (java.applet.Applet) null;
             kl.readRememberedLoginMethod((java.applet.Applet) null, (byte) -97);
           }
-          var3 = ge.b((byte) 35);
+          var3 = AccountCreationPhaseAndText.listLoginMethodPreferences((byte) 35);
           var4 = 0;
           while (true) {
             if (var4 >= var3.length) {

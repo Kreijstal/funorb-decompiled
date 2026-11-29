@@ -166,9 +166,9 @@ final class BoundedRandomAccessFile {
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               o.a(-20954, var15);
               if (var6_intLifetime1 != 0) {
-                StripedProgressWidget.a(ByteArrayPoolSupport.field_f, var6_intLifetime1, og.field_f, PacketBuffer.field_i, ta.field_e, -106);
+                StripedProgressWidget.a(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, ta.field_e, -106);
               } else {
-                StripedProgressWidget.a(ByteArrayPoolSupport.field_f, var6_intLifetime1, og.field_f, PacketBuffer.field_i, ta.field_e, 12);
+                StripedProgressWidget.a(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, ta.field_e, 12);
               }
             }
             ByteStorage.a(var5, 42);

@@ -78,8 +78,8 @@ final class FullscreenNoticeType {
           return;
         }
         try {
-          wi.field_c = new LoginPanel(StandardContentDialog.field_hb, (String) null, ModalDialogHost.field_x, param1, param3);
-          CachedArchiveSource.field_h = new StandardContentDialog(ArchiveProvider.field_b, wi.field_c);
+          EmailValidationAndDialogState.field_c = new LoginPanel(StandardContentDialog.field_hb, (String) null, ModalDialogHost.field_x, param1, param3);
+          CachedArchiveSource.field_h = new StandardContentDialog(ArchiveProvider.field_b, EmailValidationAndDialogState.field_c);
           ArchiveProvider.field_b.showDialog((byte) 102, (UiWidget) (CachedArchiveSource.field_h));
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ae.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');

@@ -21,7 +21,7 @@ final class ec {
         if (2 > IntrusiveDeque.field_d) {
           return 0;
         }
-        if (vg.field_b == 0) {
+        if (InstructionsAndAchievementResources.field_b == 0) {
           if (!bf.field_y.ensureIndexLoaded((byte) 99)) {
             return 20;
           }

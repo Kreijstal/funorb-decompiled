@@ -23,7 +23,7 @@ final class ea {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        of var4_ref_of = null;
+        ArchiveDataAndUnreadMessageState var4_ref_of = null;
         Object var5 = null;
         int var6 = 0;
         pg var8 = null;
@@ -58,10 +58,10 @@ final class ea {
           } else {
             if (1 == var2) {
               var3 = var9.readInt((byte) -91);
-              var4_ref_of = (of) (FrameTimer.field_c.beginForward(-3905));
+              var4_ref_of = (ArchiveDataAndUnreadMessageState) (FrameTimer.field_c.beginForward(-3905));
               while (var4_ref_of != null) {
                 if (var4_ref_of.field_h != var3) {
-                  var4_ref_of = (of) (FrameTimer.field_c.nextForward(-16913));
+                  var4_ref_of = (ArchiveDataAndUnreadMessageState) (FrameTimer.field_c.nextForward(-16913));
                   continue;
                 }
                 break;
@@ -87,7 +87,7 @@ final class ea {
     final static void a(int param0) {
         ArchiveProvider.field_b.closeAllDialogs(26756);
         if (null == GrowableIntArray.field_f) {
-          GrowableIntArray.field_f = new ProgressDialog(ArchiveProvider.field_b, sg.field_n);
+          GrowableIntArray.field_f = new ProgressDialog(ArchiveProvider.field_b, WidgetThemeAndAccountAlphabet.field_n);
         }
         ArchiveProvider.field_b.showDialog((byte) 81, (UiWidget) (GrowableIntArray.field_f));
         if (param0 > -19) {

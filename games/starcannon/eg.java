@@ -12,7 +12,7 @@ final class eg implements WidgetRenderer {
     private int field_c;
     static boolean field_h;
     private int field_j;
-    static wd field_f;
+    static TrackerMusicPlayer field_f;
     private int field_g;
     private int field_b;
 
@@ -133,7 +133,7 @@ final class eg implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3) {
+    final static void setMenuTextLayoutMetrics(int param0, int param1, byte param2, int param3) {
         if (param2 < -47) {
           AccountServiceResult.field_b = param1;
           BufferedSocket.field_m = param3;

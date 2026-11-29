@@ -66,9 +66,9 @@ final class o {
           ByteArrayPoolSupport.field_f = ByteArrayPoolSupport.field_f + (var2_int >> 6);
           PacketBuffer.field_i = PacketBuffer.field_i + (param1.readUnsignedByte(7909) << 7);
           var2_int = param1.readUnsignedByte(7909);
-          og.field_f = (var2_int & 1) << 16;
+          FullscreenAndMenuSpriteState.field_f = (var2_int & 1) << 16;
           PacketBuffer.field_i = PacketBuffer.field_i + (var2_int >> 1);
-          og.field_f = og.field_f + param1.readUnsignedShort(param0 - 1174031038);
+          FullscreenAndMenuSpriteState.field_f = FullscreenAndMenuSpriteState.field_f + param1.readUnsignedShort(param0 - 1174031038);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "o.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -84,7 +84,7 @@ final class o {
         mj.field_c[12] = vc.field_f;
         mj.field_c[6] = StarCannon.field_C;
         mj.field_c[2] = gi.field_c;
-        mj.field_c[14] = pe.field_b;
+        mj.field_c[14] = AgeAndAchievementMenuResources.field_b;
         mj.field_c[5] = StarCannon.field_C;
         mj.field_c[1] = rd.field_n;
         mj.field_c[4] = GzipDecompressor.field_e;
@@ -93,23 +93,23 @@ final class o {
         mj.field_c[13] = ta.field_g;
         mj.field_c[7] = mf.field_b;
         mj.field_c[0] = ProxySocketConnector.field_i;
-        mj.field_c[3] = vg.field_c;
+        mj.field_c[3] = InstructionsAndAchievementResources.field_c;
         if (!param0) {
           mj.field_c[16] = qb.field_l;
           mj.field_c[17] = MatchingFieldValidator.field_j;
-          mj.field_c[8] = hj.field_b[0];
-          mj.field_c[10] = hj.field_b[2];
+          mj.field_c[8] = LeaderboardFilterAndInputState.field_b[0];
+          mj.field_c[10] = LeaderboardFilterAndInputState.field_b[2];
           mj.field_c[18] = PcmOutputWorker.field_b;
-          mj.field_c[9] = hj.field_b[1];
+          mj.field_c[9] = LeaderboardFilterAndInputState.field_b[1];
           return;
         }
         field_b = (String) null;
         mj.field_c[16] = qb.field_l;
         mj.field_c[17] = MatchingFieldValidator.field_j;
-        mj.field_c[8] = hj.field_b[0];
-        mj.field_c[10] = hj.field_b[2];
+        mj.field_c[8] = LeaderboardFilterAndInputState.field_b[0];
+        mj.field_c[10] = LeaderboardFilterAndInputState.field_b[2];
         mj.field_c[18] = PcmOutputWorker.field_b;
-        mj.field_c[9] = hj.field_b[1];
+        mj.field_c[9] = LeaderboardFilterAndInputState.field_b[1];
     }
 
     public static void clearStaticReferences(int param0) {

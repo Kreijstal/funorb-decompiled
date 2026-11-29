@@ -62,11 +62,11 @@ final class vf {
           IOException var2 = null;
           var3 = StarCannon.field_A;
           try {
-            if (null != jh.field_b) {
-              jh.field_b.close(-4628);
+            if (null != LoginAndLeaderboardMenuState.field_b) {
+              LoginAndLeaderboardMenuState.field_b.close(-4628);
             }
-            if (bc.field_j != null) {
-              bc.field_j.shutdown(6843);
+            if (ScoreSubmissionAndVictoryText.field_j != null) {
+              ScoreSubmissionAndVictoryText.field_j.shutdown(6843);
             }
             if (param0 < 52) {
               var4 = (String) null;

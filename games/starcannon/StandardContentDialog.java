@@ -43,7 +43,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           var2 = new Sprite(param1.getFileByName("final_frame.jpg", (byte) -76, ""), (java.awt.Component) ((Object) DialogMessagePane.field_E));
           var3 = var2.field_u;
           var4 = var2.field_v;
-          wj.b(true);
+          LoginAccountCreationResources.b(true);
           m.field_a = new Sprite(var3, var4 * 3 / 4);
           m.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, 0);

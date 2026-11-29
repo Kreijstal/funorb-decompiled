@@ -136,7 +136,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.getValidationMessage((String) null, false);
           }
           var6 = (CharSequence) ((Object) param0);
-          var3 = lj.a((byte) -5, var6);
+          var3 = RegistrationAndArchiveErrorText.a((byte) -5, var6);
           if (var3 != null) {
             stackIn_5_0 = var3;
             return stackIn_5_0;
@@ -175,7 +175,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     final static boolean b(boolean param0) {
         DefaultTextWidgetRenderer.field_p = param0 ? true : false;
         wa.field_a = 15000L + dd.correctedCurrentTimeMillis(109);
-        return bl.field_a == 11 ? true : false;
+        return LoginScreenState.field_a == 11 ? true : false;
     }
 
     final static int reverseLowBits(boolean param0, int param1, int param2) {
@@ -207,7 +207,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     final static void b(int param0, byte param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        of var4 = null;
+        ArchiveDataAndUnreadMessageState var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = StarCannon.field_A;
@@ -215,14 +215,14 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (param1 != -66) {
             field_p = (ResourceArchive) null;
           }
-          var4 = (of) (FrameTimer.field_c.beginForward(param1 - 3839));
+          var4 = (ArchiveDataAndUnreadMessageState) (FrameTimer.field_c.beginForward(param1 - 3839));
           while (var4 != null) {
             ViewportSizingController.writeServiceRequestPacket(param1 + 68, param0, var4);
-            var4 = (of) (FrameTimer.field_c.nextForward(param1 ^ 16977));
+            var4 = (ArchiveDataAndUnreadMessageState) (FrameTimer.field_c.nextForward(param1 ^ 16977));
           }
           var2 = RichTextWidget.field_H.beginForward(param1 - 3839);
           while (var2 != null) {
-            sc.a(param1 ^ -32459, param0);
+            AccountSessionAndAchievementIconState.a(param1 ^ -32459, param0);
             var2 = RichTextWidget.field_H.nextForward(-16913);
           }
           return;

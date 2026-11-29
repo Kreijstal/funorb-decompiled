@@ -94,13 +94,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         Throwable var3 = null;
         boolean stackIn_6_0 = false;
         Throwable decompiledCaughtException = null;
-        var1 = hj.field_c;
+        var1 = LeaderboardFilterAndInputState.field_c;
         synchronized (var1) {
           if (wg.field_b == hc.field_b) {
             return false;
           }
           var2 = -107 % ((11 - param0) / 48);
-          lb.field_B = pe.field_e[wg.field_b];
+          lb.field_B = AgeAndAchievementMenuResources.field_e[wg.field_b];
           StarCannon.field_E = ArchiveRequest.field_s[wg.field_b];
           wg.field_b = 127 & wg.field_b + 1;
           stackIn_6_0 = true;
@@ -152,7 +152,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         int var6Lifetime1;
         var10 = StarCannon.field_A;
         try {
-          jh.field_c[param0] = param1;
+          LoginAndLeaderboardMenuState.field_c[param0] = param1;
           var3_int = 0;
           var4 = a.field_b;
           var5_ref_int__ = param1;
@@ -184,7 +184,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 if (var3_int < var9) {
                   var3_int = var9;
                 }
-                var9 = var4.stringWidth(fd.field_d);
+                var9 = var4.stringWidth(GraphicsAndResumeMenuLabels.field_d);
                 if (var3_int < var9) {
                   var3_int = var9;
                 }
@@ -288,7 +288,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 return stackIn_19_0;
               }
             } else {
-              if (sg.field_o.indexOf(var4) == -1) {
+              if (WidgetThemeAndAccountAlphabet.field_o.indexOf(var4) == -1) {
                 stackIn_22_0 = NetworkArchiveRequest.field_t;
                 return stackIn_22_0;
               }

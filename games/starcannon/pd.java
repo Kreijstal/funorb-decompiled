@@ -9,8 +9,8 @@ final class pd {
 
     final static void a(String param0, int param1, byte param2) {
         int var3_int = 0;
-        s.field_c = false;
-        ic.field_a = false;
+        LoginCredentialType.field_c = false;
+        AppletWindowAndBenefitsState.field_a = false;
         if (param2 != -77) {
           return;
         }
@@ -27,15 +27,15 @@ final class pd {
               } else {
                 param0 = pk.field_b;
               }
-              wi.field_c.setAccountAndClearPassword((byte) -79, StandardContentDialog.field_hb);
+              EmailValidationAndDialogState.field_c.setAccountAndClearPassword((byte) -79, StandardContentDialog.field_hb);
             }
             if (10 == param1) {
               FullscreenFocusCanvas.a(false);
               var3_int = 0;
             }
             if (var3_int != 0) {
-              if (ic.field_a) {
-                param0 = fb.substituteIndexedPlaceholders(oh.field_b, param2 ^ -50, new String[]{param0});
+              if (AppletWindowAndBenefitsState.field_a) {
+                param0 = fb.substituteIndexedPlaceholders(RankedRowsAndReconnectState.field_b, param2 ^ -50, new String[]{param0});
               }
               if (FullscreenStatusDialog.field_V) {
                 param0 = jl.field_k;
@@ -47,7 +47,7 @@ final class pd {
                 return;
               }
               if (!ModalDialogHost.field_x) {
-                wi.field_c.clearCredentials(false);
+                EmailValidationAndDialogState.field_c.clearCredentials(false);
                 return;
               }
             }

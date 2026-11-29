@@ -29,17 +29,17 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         int var2Lifetime1;
         for (var2 = 0; bj.field_b > var2; var2++) {
           var3 = gh.field_C[var2] * AsyncUrlDownload.field_d[var2];
-          var10 = og.field_c[var2];
+          var10 = FullscreenAndMenuSpriteState.field_c[var2];
           var11 = new int[var3];
           var9 = var11;
           var5 = var9;
           for (var6 = 0; var6 < var3; var6++) {
-            var5[var6] = of.field_g[w.bitwiseAnd(255, (int) var10[var6])];
+            var5[var6] = ArchiveDataAndUnreadMessageState.field_g[StatefulWidgetTheme.bitwiseAnd(255, (int) var10[var6])];
           }
-          var1[var2] = new Sprite(BufferedRandomAccessFile.field_m, gb.field_w, fc.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var11);
+          var1[var2] = new Sprite(BufferedRandomAccessFile.field_m, gb.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var11);
         }
         var2Lifetime1 = 57 / ((47 - param0) / 46);
-        rc.b((byte) -82);
+        UsernameAndConfirmationResources.b((byte) -82);
         return var1;
     }
 
@@ -122,11 +122,11 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           this.field_I = (EditableTextField) ((Object) new ValidatedTextField(param0, (WidgetEventListener) (this), 100));
           this.field_G = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_z) {
-            this.field_C = new InteractiveWidget(ma.field_g, (WidgetEventListener) null);
+            this.field_C = new InteractiveWidget(LoginIdentifier.field_g, (WidgetEventListener) null);
             this.field_F = new InteractiveWidget(KeyboardInput.field_b, (WidgetEventListener) null);
             this.field_I.field_u = false;
           } else {
-            this.field_C = new InteractiveWidget(s.field_l, (WidgetEventListener) null);
+            this.field_C = new InteractiveWidget(LoginCredentialType.field_l, (WidgetEventListener) null);
             stackIn_17_1 = null;
             stackIn_17_2 = null;
             if (this.field_A) {
@@ -143,8 +143,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_y = new InteractiveWidget(ContentTransitionDialog.field_V, (WidgetEventListener) (this));
             }
           }
-          this.field_I.field_o = (WidgetRenderer) ((Object) new fh(10000536));
-          this.field_G.field_o = (WidgetRenderer) ((Object) new sh(10000536));
+          this.field_I.field_o = (WidgetRenderer) ((Object) new LoginFieldRenderer(10000536));
+          this.field_G.field_o = (WidgetRenderer) ((Object) new FullscreenNoticeResources(10000536));
           var6 = new gb();
           this.field_C.field_o = (WidgetRenderer) ((Object) var6);
           if (this.field_F != null) {
@@ -155,7 +155,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_y.field_o = (WidgetRenderer) ((Object) var6);
           }
           if (null != this.field_y) {
-            this.field_y.field_p = wj.field_f;
+            this.field_y.field_p = LoginAccountCreationResources.field_f;
           }
           if (this.field_z) {
             this.field_F.field_p = ModalDialog.field_B;
@@ -163,7 +163,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (!this.field_A) {
               this.field_F.field_o = (WidgetRenderer) ((Object) new wa());
             } else {
-              this.field_F.field_p = ej.field_t;
+              this.field_F.field_p = StrongCacheEntry.field_t;
               this.field_F.field_o = (WidgetRenderer) ((Object) new wa());
             }
           }
@@ -176,10 +176,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var9 = kl.readRememberedLoginMethod(ll.b(95), (byte) 84);
           if (var9 != p.field_a) {
             if (SecondaryNodeDeque.field_b == var9) {
-              var8 = rc.field_c;
+              var8 = UsernameAndConfirmationResources.field_c;
             }
           } else {
-            var8 = v.field_a;
+            var8 = BossSpritesAndAccountHints.field_a;
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_j, -20 + this.field_i, 25, this.field_I, false, 80, 3, var7, 16777215, var8);
           var11 = dupTemp$0;

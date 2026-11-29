@@ -15,9 +15,9 @@ abstract class ArchiveProvider {
     final static int b(int param0, int param1) {
         if (param1 != 2047) {
           field_f = (PcmStreamMixer) null;
-          return gl.field_b[param0 & 2047];
+          return RasterProjectionTables.field_b[param0 & 2047];
         }
-        return gl.field_b[param0 & 2047];
+        return RasterProjectionTables.field_b[param0 & 2047];
     }
 
     public static void a(byte param0) {

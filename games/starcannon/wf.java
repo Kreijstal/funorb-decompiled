@@ -49,7 +49,7 @@ final class wf extends IntrusiveNode {
     }
 
     final static void a(int param0) {
-        bc var1 = (bc) (gi.field_a.removeLast(46));
+        ScoreSubmissionAndVictoryText var1 = (ScoreSubmissionAndVictoryText) (gi.field_a.removeLast(46));
         if (var1 == null) {
           throw new IllegalStateException();
         }

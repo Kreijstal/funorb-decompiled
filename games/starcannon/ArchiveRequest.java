@@ -9,11 +9,11 @@ abstract class ArchiveRequest extends DualLinkNode {
     static char[] field_s;
     static long field_p;
 
-    final static hh a(String param0, int param1, long param2, String param3, boolean param4) {
+    final static LoginCredentials createLoginCredentials(String param0, int param1, long param2, String param3, boolean param4) {
         RuntimeException var6 = null;
-        cl stackIn_6_0 = null;
-        vd stackIn_8_0 = null;
-        od stackIn_12_0 = null;
+        AlternateUsernameLoginCredentials stackIn_6_0 = null;
+        EmailLoginCredentials stackIn_8_0 = null;
+        UsernameLoginCredentials stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -23,18 +23,18 @@ abstract class ArchiveRequest extends DualLinkNode {
         try {
           if (0L == param2 &&
             param3 != null) {
-            stackIn_8_0 = new vd(param3, param0);
-            return (hh) ((Object) stackIn_8_0);
+            stackIn_8_0 = new EmailLoginCredentials(param3, param0);
+            return (LoginCredentials) ((Object) stackIn_8_0);
           }
           if (param4) {
-            stackIn_6_0 = new cl(param2, param0);
-            return (hh) ((Object) stackIn_6_0);
+            stackIn_6_0 = new AlternateUsernameLoginCredentials(param2, param0);
+            return (LoginCredentials) ((Object) stackIn_6_0);
           }
           if (param1 != -66) {
             ArchiveRequest.g(-104);
           }
-          stackIn_12_0 = new od(param2, param0);
-          return (hh) ((Object) stackIn_12_0);
+          stackIn_12_0 = new UsernameLoginCredentials(param2, param0);
+          return (LoginCredentials) ((Object) stackIn_12_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
@@ -58,7 +58,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     abstract int getProgressPercent(int param0);
 
     final static void g(int param0) {
-        fd.a(param0, 0);
+        GraphicsAndResumeMenuLabels.a(param0, 0);
     }
 
     final static long encodeBase37AccountName(CharSequence param0, byte param1) {

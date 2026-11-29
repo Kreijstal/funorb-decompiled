@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class j {
-    static s field_d;
+    static LoginCredentialType field_d;
     static int[] field_b;
     static Sprite[] field_c;
     static vc field_a;
@@ -35,10 +35,10 @@ final class j {
           return FullscreenNoticeType.field_a + " - " + bf.field_y.getGroupLoadPercentByName("commonui", (byte) 98) + "%";
         }
         if (!Bzip2State.field_k.ensureIndexLoaded((byte) 106)) {
-          return s.field_g;
+          return LoginCredentialType.field_g;
         }
         if (!Bzip2State.field_k.tryLoadGroupByName("commonui", -9883)) {
-          return sj.field_D + " - " + Bzip2State.field_k.getGroupLoadPercentByName("commonui", (byte) 116) + "%";
+          return CollisionAndStartupResources.field_D + " - " + Bzip2State.field_k.getGroupLoadPercentByName("commonui", (byte) 116) + "%";
         }
         if (!li.field_b.ensureIndexLoaded((byte) 105)) {
           return q.field_i;
@@ -53,7 +53,7 @@ final class j {
     }
 
     static {
-        field_d = new s(3);
+        field_d = new LoginCredentialType(3);
         field_b = new int[4];
     }
 }

@@ -22,19 +22,19 @@ final class pk {
         ea.a(-123);
         if (param0 != -64) {
           pk.a((byte) 86);
-          fd.a(4, 0);
+          GraphicsAndResumeMenuLabels.a(4, 0);
           return;
         }
-        fd.a(4, 0);
+        GraphicsAndResumeMenuLabels.a(4, 0);
     }
 
     final static void b(int param0) {
         if (!ai.field_c) {
           throw new IllegalStateException();
         }
-        sh.field_t = true;
-        ma.a(true, 0);
-        bl.field_a = param0;
+        FullscreenNoticeResources.field_t = true;
+        LoginIdentifier.a(true, 0);
+        LoginScreenState.field_a = param0;
     }
 
     static {

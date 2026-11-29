@@ -68,7 +68,7 @@ final class wa implements WidgetRenderer {
         }
     }
 
-    final static int[] a(byte param0) {
+    final static int[] createScratchWords(byte param0) {
         if (param0 >= -74) {
           return (int[]) null;
         }
@@ -107,12 +107,12 @@ final class wa implements WidgetRenderer {
           }
           var7 = param5.getParameter("currency");
           if (var7 == null) {
-            fc.field_c = 2;
+            DialogFrameAndLogoTiming.field_c = 2;
           } else {
             if (ba.a(6, (CharSequence) ((Object) var7))) {
-              fc.field_c = pd.a((CharSequence) ((Object) var7), 10);
+              DialogFrameAndLogoTiming.field_c = pd.a((CharSequence) ((Object) var7), 10);
             } else {
-              fc.field_c = 2;
+              DialogFrameAndLogoTiming.field_c = 2;
             }
           }
           DisplayMode.field_l = param3;
@@ -166,12 +166,12 @@ final class wa implements WidgetRenderer {
           var2 = var9.readUnsignedByte(7909);
           var3 = var9.readUnsignedByte(7909);
           if (var2 == 0) {
-            var4_ref_we = (we) (ma.field_h.beginForward(param0 - 3804));
+            var4_ref_we = (we) (LoginIdentifier.field_h.beginForward(param0 - 3804));
             if (var4_ref_we == null) {
               ec.a((byte) 27);
               return;
             }
-            var5_int = -var9.position + il.field_g;
+            var5_int = -var9.position + SpriteBackedWidgetStyle.field_g;
             var11 = var4_ref_we.field_j;
             var10 = var11;
             var6 = var10;
@@ -179,7 +179,7 @@ final class wa implements WidgetRenderer {
               var5_int = var11.length << 2;
             }
             for (var7 = 0; var5_int > var7; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(7909) << (w.bitwiseAnd(var7, 3) << 8));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(7909) << (StatefulWidgetTheme.bitwiseAnd(var7, 3) << 8));
             }
             var4_ref_we.unlink(4);
           } else {
