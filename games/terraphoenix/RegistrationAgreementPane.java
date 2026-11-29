@@ -93,14 +93,14 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         }
     }
 
-    final static eg a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, byte param7) {
+    final static eg queueAndSendAchievementUpdate(int param0, int param1, int param2, int param3, int param4, int param5, int param6, byte param7) {
         if (param7 != 43) {
           Sprite var9 = (Sprite) null;
           RegistrationAgreementPane.a(-72, 87, (byte) 30, (Sprite) null, -31, 97);
         }
         eg var8 = new eg(param3, param6, param1, param4, param2, param5);
         ic.field_s.addFirst(var8, -16611);
-        qc.a(param0, var8, (byte) -7);
+        qc.writeAchievementUpdate(param0, var8, (byte) -7);
         return var8;
     }
 

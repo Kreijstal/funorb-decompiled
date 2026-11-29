@@ -22,11 +22,11 @@ final class rj {
         field_b = null;
         if (param0 != 0) {
           int[] var2 = (int[]) null;
-          rj.a(26, (int[]) null);
+          rj.pollIncomingGamePacket(26, (int[]) null);
         }
     }
 
-    final static boolean a(int param0, int[] param1) {
+    final static boolean pollIncomingGamePacket(int param0, int[] param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_40_0 = null;
@@ -115,7 +115,7 @@ final class rj {
         }
     }
 
-    final static void a(int param0) {
+    final static void readIntegerRecordResponse(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -138,7 +138,7 @@ final class rj {
           var3 = var10.readUnsignedByte(-16384);
           if (param0 < 72) {
             var9 = (int[]) null;
-            rj.a(-113, (int[]) null);
+            rj.pollIncomingGamePacket(-113, (int[]) null);
           }
           if (0 == var2) {
             var4 = (me) (SquadMemberProfile.field_r.beginBackward(9272));
@@ -187,7 +187,7 @@ final class rj {
         }
     }
 
-    final static void a(int param0, int param1, me param2) {
+    final static void writeIntegerRecordRequest(int param0, int param1, me param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = TextFieldValidator.field_l;

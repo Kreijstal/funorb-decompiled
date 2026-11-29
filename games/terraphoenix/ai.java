@@ -8,7 +8,7 @@ final class ai {
     static volatile boolean field_h;
     static String field_e;
     static int field_c;
-    static vb field_f;
+    static SecondaryNodeHashTable field_f;
     static rh field_b;
     static int[] field_a;
     private static String field_z;

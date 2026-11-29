@@ -14,7 +14,7 @@ final class QuickChatPhrase extends DualLinkNode {
         if (param0 <= 59) {
           field_u = (String) null;
         }
-        return null == a.field_b ? DisplayNameSelectionPanel.field_G : (java.awt.Canvas) ((Object) a.field_b);
+        return null == ClientSharedState.field_b ? DisplayNameSelectionPanel.field_G : (java.awt.Canvas) ((Object) ClientSharedState.field_b);
     }
 
     final void markRelatedPhrasesAsGlobal(int param0) {
@@ -62,7 +62,7 @@ final class QuickChatPhrase extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          gj.a(new bm(param4), new bm(param13), 0, param3, param1, param11, param17, param12, param8, param20, param19, param9, param10, param5, new bm(param6), param18, param0, param16, param14, param2, param15);
+          gj.a(new NineSliceFrame(param4), new NineSliceFrame(param13), 0, param3, param1, param11, param17, param12, param8, param20, param19, param9, param10, param5, new NineSliceFrame(param6), param18, param0, param16, param14, param2, param15);
           if (param7 != 77) {
             QuickChatPhrase.getActiveGameCanvas(-5);
           }

@@ -5,7 +5,7 @@ final class ViewportSizingController {
     static int[] field_l;
     private int field_u;
     private int field_p;
-    static bm field_q;
+    static NineSliceFrame field_q;
     private int field_o;
     private int field_k;
     private float field_r;
@@ -169,7 +169,7 @@ final class ViewportSizingController {
 
     final void updateViewport(byte param0) {
         int fieldTemp$0 = 0;
-        if (a.field_b != null) {
+        if (ClientSharedState.field_b != null) {
           return;
         }
         if (me.field_o <= 0) {

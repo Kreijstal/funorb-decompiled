@@ -323,7 +323,7 @@ final class GrowableIntArray {
     final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = a.mouseHandler;
+        var1 = ClientSharedState.mouseHandler;
         synchronized (var1) {
           EquipmentInstance.field_f = wa.field_p;
           ng.field_t = ng.field_t + 1;

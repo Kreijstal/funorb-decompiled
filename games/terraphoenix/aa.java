@@ -55,11 +55,11 @@ final class aa extends IntrusiveNode {
         var5.field_n = param4;
         BattleUnit.field_Q.addFirst(var5, -16611);
         if (param0 == 8166) {
-          WidgetContainer.a((byte) 15, var5, param3);
+          WidgetContainer.writeHighscoreQuery((byte) 15, var5, param3);
           return var5;
         }
         aa.getOrRequestHighscores(2, 40, -127, -46, 80);
-        WidgetContainer.a((byte) 15, var5, param3);
+        WidgetContainer.writeHighscoreQuery((byte) 15, var5, param3);
         return var5;
     }
 

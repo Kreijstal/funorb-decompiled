@@ -48,7 +48,7 @@ final class ie {
     }
 
     final static void a(int param0) {
-        bm.a(param0, (byte) 1);
+        NineSliceFrame.setAccountWorkflowState(param0, (byte) 1);
     }
 
     static {

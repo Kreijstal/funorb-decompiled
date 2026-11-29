@@ -54,7 +54,7 @@ final class dm {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (q) (ai.field_f.a(param0 + 203, (long)var2.hashCode()));
+          var3 = (q) (ai.field_f.get(param0 + 203, (long)var2.hashCode()));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_Lb);
             var4 = StripedProgressWidget.a((byte) 65, var8);
@@ -65,7 +65,7 @@ final class dm {
               stackIn_16_0 = var3;
               return stackIn_16_0;
             }
-            var3 = (q) (ai.field_f.c((byte) -92));
+            var3 = (q) (ai.field_f.findNextByKey((byte) -92));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -301,7 +301,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 } else {
                   if (DisplayMode.field_j > 586) {
                     if (DisplayMode.field_j >= ig.field_a.field_r + 586) {
-                      mh.a((byte) -85);
+                      mh.drawBenefitsScreenshotPreview((byte) -85);
                       wg.field_l[vi.field_q].draw(269, 340);
                       return;
                     }
@@ -314,7 +314,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               }
             }
           }
-          mh.a((byte) -85);
+          mh.drawBenefitsScreenshotPreview((byte) -85);
           wg.field_l[vi.field_q].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -325,7 +325,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, k.a(60));
+        super(param1, DequeCursor.getDefaultLabelPainter(60));
         try {
           this.field_X = param0;
           this.field_V = param1;

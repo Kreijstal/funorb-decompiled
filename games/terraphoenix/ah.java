@@ -54,7 +54,7 @@ final class ah extends ng {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingLeaderboardRequests(int param0, int param1) {
         int var3 = 0;
         ji var4 = null;
         RuntimeException decompiledCaughtException = null;

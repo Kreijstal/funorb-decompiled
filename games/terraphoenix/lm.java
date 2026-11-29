@@ -95,7 +95,7 @@ final class lm {
           var8 = var41;
           var65 = new int[param0.field_o];
           var63 = PasswordValidator.field_m;
-          var62 = k.field_e;
+          var62 = DequeCursor.field_e;
           var64 = MatchingFieldValidator.field_p;
           for (var13 = 0; param0.field_o > var13; var13++) {
             var14 = param6 * var62[var13] + (var63[var13] * param2 + var64[var13] * param4) >> 8;

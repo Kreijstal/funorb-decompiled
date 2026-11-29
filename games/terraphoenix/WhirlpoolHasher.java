@@ -58,7 +58,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_a[var2] = fb.bitwiseXor(fb.bitwiseXor(fb.bitwiseXor(fb.bitwiseXor(GameLoginFlow.bitwiseAnd(255L, (long)this.field_b[4 + var3]) << 24, fb.bitwiseXor(GameLoginFlow.bitwiseAnd((long)this.field_b[var3 + 3] << 32, 1095216660480L), fb.bitwiseXor(GameLoginFlow.bitwiseAnd((long)this.field_b[2 + var3] << 40, 280375465082880L), fb.bitwiseXor(GameLoginFlow.bitwiseAnd((long)this.field_b[1 + var3], 255L) << 48, (long)this.field_b[var3] << 56)))), GameLoginFlow.bitwiseAnd((long)this.field_b[var3 + 5], 255L) << 16), GameLoginFlow.bitwiseAnd(65280L, (long)this.field_b[6 + var3] << 8)), GameLoginFlow.bitwiseAnd(255L, (long)this.field_b[var3 + 7]));
+          this.field_a[var2] = ScoreSubmission.bitwiseXor(ScoreSubmission.bitwiseXor(ScoreSubmission.bitwiseXor(ScoreSubmission.bitwiseXor(GameLoginFlow.bitwiseAnd(255L, (long)this.field_b[4 + var3]) << 24, ScoreSubmission.bitwiseXor(GameLoginFlow.bitwiseAnd((long)this.field_b[var3 + 3] << 32, 1095216660480L), ScoreSubmission.bitwiseXor(GameLoginFlow.bitwiseAnd((long)this.field_b[2 + var3] << 40, 280375465082880L), ScoreSubmission.bitwiseXor(GameLoginFlow.bitwiseAnd((long)this.field_b[1 + var3], 255L) << 48, (long)this.field_b[var3] << 56)))), GameLoginFlow.bitwiseAnd((long)this.field_b[var3 + 5], 255L) << 16), GameLoginFlow.bitwiseAnd(65280L, (long)this.field_b[6 + var3] << 8)), GameLoginFlow.bitwiseAnd(255L, (long)this.field_b[var3 + 7]));
           var2++;
           var3 += 8;
         }
@@ -66,7 +66,7 @@ final class WhirlpoolHasher {
           dupTemp$0 = this.field_k[var2Lifetime1];
           arrayValue$1 = this.field_a[var2Lifetime1];
           this.field_j[var2Lifetime1] = dupTemp$0;
-          this.field_g[var2Lifetime1] = fb.bitwiseXor(arrayValue$1, dupTemp$0);
+          this.field_g[var2Lifetime1] = ScoreSubmission.bitwiseXor(arrayValue$1, dupTemp$0);
         }
         for (var2Lifetime2 = 1; var2Lifetime2 <= 10; var2Lifetime2++) {
           for (var3Lifetime1 = 0; var3Lifetime1 < 8; var3Lifetime1++) {
@@ -74,7 +74,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_d[var3Lifetime1] = fb.bitwiseXor(this.field_d[var3Lifetime1], fb.field_n[var4][dg.bitwiseAnd(255, (int)(this.field_j[dg.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
+              this.field_d[var3Lifetime1] = ScoreSubmission.bitwiseXor(this.field_d[var3Lifetime1], ScoreSubmission.field_n[var4][dg.bitwiseAnd(255, (int)(this.field_j[dg.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
               var5 -= 8;
               var4++;
             }
@@ -82,14 +82,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_j[var3Lifetime1Lifetime1] = this.field_d[var3Lifetime1Lifetime1];
           }
-          this.field_j[0] = fb.bitwiseXor(this.field_j[0], fb.field_m[var2Lifetime2]);
+          this.field_j[0] = ScoreSubmission.bitwiseXor(this.field_j[0], ScoreSubmission.field_m[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_d[var3Lifetime1Lifetime2] = this.field_j[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_d[var3Lifetime1Lifetime2] = fb.bitwiseXor(this.field_d[var3Lifetime1Lifetime2], fb.field_n[var7][dg.bitwiseAnd(255, (int)(this.field_g[dg.bitwiseAnd(7, -var7 + var3Lifetime1Lifetime2)] >>> var5Lifetime1))]);
+              this.field_d[var3Lifetime1Lifetime2] = ScoreSubmission.bitwiseXor(this.field_d[var3Lifetime1Lifetime2], ScoreSubmission.field_n[var7][dg.bitwiseAnd(255, (int)(this.field_g[dg.bitwiseAnd(7, -var7 + var3Lifetime1Lifetime2)] >>> var5Lifetime1))]);
               var7++;
               var5Lifetime1 -= 8;
             }
@@ -100,7 +100,7 @@ final class WhirlpoolHasher {
         }
         var3Lifetime2 = 102 / ((param0 - 85) / 38);
         for (var2Lifetime3 = 0; var2Lifetime3 < 8; var2Lifetime3++) {
-          this.field_k[var2Lifetime3] = fb.bitwiseXor(this.field_k[var2Lifetime3], fb.bitwiseXor(this.field_g[var2Lifetime3], this.field_a[var2Lifetime3]));
+          this.field_k[var2Lifetime3] = ScoreSubmission.bitwiseXor(this.field_k[var2Lifetime3], ScoreSubmission.bitwiseXor(this.field_g[var2Lifetime3], this.field_a[var2Lifetime3]));
         }
     }
 

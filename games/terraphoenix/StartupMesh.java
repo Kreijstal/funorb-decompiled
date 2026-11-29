@@ -263,7 +263,7 @@ final class StartupMesh {
           var2 = var1.readUnsignedByte(-16384);
           if (0 == var2) {
             if (null == ai.field_f) {
-              ai.field_f = new vb(128);
+              ai.field_f = new SecondaryNodeHashTable(128);
               DraggableWidgetContainer.field_I = 0;
             }
             stackIn_12_0 = (var1.readUnsignedByte(-16384) != 1) ? 0 : 1;
@@ -281,12 +281,12 @@ final class StartupMesh {
             if (null == var5_ref) {
               var5_ref = dm.a((byte) -85, var6_ref);
               if (var5_ref != null) {
-                ai.field_f.a(false, var5_ref, (long)var7_ref.hashCode());
+                ai.field_f.put(false, var5_ref, (long)var7_ref.hashCode());
               }
             }
             if (var5_ref == null) {
               var5_ref = new q();
-              ai.field_f.a(false, var5_ref, (long)var7_ref.hashCode());
+              ai.field_f.put(false, var5_ref, (long)var7_ref.hashCode());
               fieldTemp$1 = DraggableWidgetContainer.field_I;
               DraggableWidgetContainer.field_I = DraggableWidgetContainer.field_I + 1;
               var5_ref.field_Mb = fieldTemp$1;
@@ -324,7 +324,7 @@ final class StartupMesh {
             return;
           }
           if (WidgetContainer.field_z == null) {
-            WidgetContainer.field_z = new vb(128);
+            WidgetContainer.field_z = new SecondaryNodeHashTable(128);
             gj.field_a = 0;
           }
           var3Lifetime1 = var1.readString(-1);
@@ -337,12 +337,12 @@ final class StartupMesh {
           if (var6 == null) {
             var6 = ValidationStatusIcon.a((byte) 104, var5);
             if (null != var6) {
-              WidgetContainer.field_z.a(false, var6, (long)StripedProgressWidget.a((byte) 92, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+              WidgetContainer.field_z.put(false, var6, (long)StripedProgressWidget.a((byte) 92, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }
           }
           if (var6 == null) {
             var6 = new q();
-            WidgetContainer.field_z.a(false, var6, (long)StripedProgressWidget.a((byte) -121, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+            WidgetContainer.field_z.put(false, var6, (long)StripedProgressWidget.a((byte) -121, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$0 = gj.field_a;
             gj.field_a = gj.field_a + 1;
             var6.field_Mb = fieldTemp$0;

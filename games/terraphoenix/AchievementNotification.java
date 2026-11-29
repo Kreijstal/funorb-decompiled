@@ -3,7 +3,7 @@
  */
 final class AchievementNotification extends IntrusiveNode {
     static String field_j;
-    static fb field_q;
+    static ScoreSubmission field_q;
     static Sprite field_l;
     int field_n;
     static String field_k;

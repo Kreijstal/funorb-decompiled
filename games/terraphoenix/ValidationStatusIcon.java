@@ -86,7 +86,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             stackIn_10_0 = null;
             return (q) (stackIn_10_0);
           }
-          var3 = (q) (WidgetContainer.field_z.a(71, (long)var2.hashCode()));
+          var3 = (q) (WidgetContainer.field_z.get(71, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Lb);
             var4 = StripedProgressWidget.a((byte) 124, var7);
@@ -94,7 +94,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (q) (WidgetContainer.field_z.c((byte) -66));
+            var3 = (q) (WidgetContainer.field_z.findNextByKey((byte) -66));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

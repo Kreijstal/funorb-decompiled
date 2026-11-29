@@ -2897,7 +2897,7 @@ final class LevelMap {
           if (null != u.field_a) {
             u.field_a.bindAsRenderTarget();
             SoftwareRasterizer.fillRectangle(0, 0, 128, 160, 0);
-            k.field_f.setAsRasterTarget(0);
+            DequeCursor.field_f.setAsRasterTarget(0);
           }
           IntrusiveNode.field_c = -1;
           vf.field_a = -1;
@@ -2994,7 +2994,7 @@ final class LevelMap {
                             if (!param1) {
                               u.field_a.bindAsRenderTarget();
                               SoftwareRasterizer.fillRectangle(0, 0, 128, 160, 0);
-                              k.field_f.setAsRasterTarget(0);
+                              DequeCursor.field_f.setAsRasterTarget(0);
                             } else {
                               var16 = DialogMessagePane.field_J;
                               ((Sprite) (var16)).bindAsRenderTarget();
@@ -3006,7 +3006,7 @@ final class LevelMap {
                               SoftwareRasterizer.setPixel(64, 108, 16777215);
                               SoftwareRasterizer.setPixel(64, 139, 16777215);
                               SoftwareRasterizer.setPixel(95, 124, 16777215);
-                              k.field_f.setAsRasterTarget(0);
+                              DequeCursor.field_f.setAsRasterTarget(0);
                               u.field_a.bindAsRenderTarget();
                               ((Sprite) (var16)).drawOpaque(0, 0);
                               if (this.state != null &&
@@ -3024,7 +3024,7 @@ final class LevelMap {
                                 NodeHashTableIterator.a((byte) -86, u.field_a, 16384);
                               }
                               ((Sprite) (var16)).drawSilhouette(0, 0, 0);
-                              k.field_f.setAsRasterTarget(0);
+                              DequeCursor.field_f.setAsRasterTarget(0);
                               ug.field_b = -64 + var5;
                               NumericNameCredentials.field_n = -(48 * eg.field_p) + (-124 + var6);
                               ((Sprite) (var16)).draw(-64 + var5, -124 + var6);
@@ -3072,7 +3072,7 @@ final class LevelMap {
                       stackIn_89_0Lifetime2 = this.tiles[var11][var12];
                       while (true) {
                         if (stackIn_89_0Lifetime2 == null) {
-                          bm.a(var6, var5, (byte) 127);
+                          NineSliceFrame.drawTileTargetMarker(var6, var5, (byte) 127);
                         } else {
                           stackIn_104_0 = this.tiles[var11][var12];
                           stackIn_104_1 = var5;
@@ -3137,7 +3137,7 @@ final class LevelMap {
                             if (!param1) {
                               u.field_a.bindAsRenderTarget();
                               SoftwareRasterizer.fillRectangle(0, 0, 128, 160, 0);
-                              k.field_f.setAsRasterTarget(0);
+                              DequeCursor.field_f.setAsRasterTarget(0);
                             } else {
                               var16Lifetime2 = DialogMessagePane.field_J;
                               ((Sprite) (var16Lifetime2)).bindAsRenderTarget();
@@ -3149,7 +3149,7 @@ final class LevelMap {
                               SoftwareRasterizer.setPixel(64, 108, 16777215);
                               SoftwareRasterizer.setPixel(64, 139, 16777215);
                               SoftwareRasterizer.setPixel(95, 124, 16777215);
-                              k.field_f.setAsRasterTarget(0);
+                              DequeCursor.field_f.setAsRasterTarget(0);
                               u.field_a.bindAsRenderTarget();
                               ((Sprite) (var16Lifetime2)).drawOpaque(0, 0);
                               if (this.state != null &&
@@ -3167,7 +3167,7 @@ final class LevelMap {
                                 NodeHashTableIterator.a((byte) -86, u.field_a, 16384);
                               }
                               ((Sprite) (var16Lifetime2)).drawSilhouette(0, 0, 0);
-                              k.field_f.setAsRasterTarget(0);
+                              DequeCursor.field_f.setAsRasterTarget(0);
                               ug.field_b = -64 + var5;
                               NumericNameCredentials.field_n = -(48 * eg.field_p) + (-124 + var6);
                               ((Sprite) (var16Lifetime2)).draw(-64 + var5, -124 + var6);
@@ -3237,7 +3237,7 @@ final class LevelMap {
                           if (!param1) {
                             u.field_a.bindAsRenderTarget();
                             SoftwareRasterizer.fillRectangle(0, 0, 128, 160, 0);
-                            k.field_f.setAsRasterTarget(0);
+                            DequeCursor.field_f.setAsRasterTarget(0);
                           } else {
                             var16Lifetime1 = DialogMessagePane.field_J;
                             ((Sprite) (var16Lifetime1)).bindAsRenderTarget();
@@ -3249,7 +3249,7 @@ final class LevelMap {
                             SoftwareRasterizer.setPixel(64, 108, 16777215);
                             SoftwareRasterizer.setPixel(64, 139, 16777215);
                             SoftwareRasterizer.setPixel(95, 124, 16777215);
-                            k.field_f.setAsRasterTarget(0);
+                            DequeCursor.field_f.setAsRasterTarget(0);
                             u.field_a.bindAsRenderTarget();
                             ((Sprite) (var16Lifetime1)).drawOpaque(0, 0);
                             if (this.state != null &&
@@ -3267,7 +3267,7 @@ final class LevelMap {
                               NodeHashTableIterator.a((byte) -86, u.field_a, 16384);
                             }
                             ((Sprite) (var16Lifetime1)).drawSilhouette(0, 0, 0);
-                            k.field_f.setAsRasterTarget(0);
+                            DequeCursor.field_f.setAsRasterTarget(0);
                             ug.field_b = -64 + var5;
                             NumericNameCredentials.field_n = -(48 * eg.field_p) + (-124 + var6);
                             ((Sprite) (var16Lifetime1)).draw(-64 + var5, -124 + var6);
@@ -3373,8 +3373,8 @@ final class LevelMap {
             SoftwareRasterizer.drawRectangleOutline(-11 + var6, 49, 172, 322, 6645093);
             SoftwareRasterizer.fillRectangle(-10 + var6, 50, 170, 320, 0);
             var16_int = 20;
-            AccountRequestState.field_f.drawString(vb.field_e, var6, var7, 16777215, -1);
-            AccountRequestState.field_f.drawString(vb.field_e, 1 + var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(SecondaryNodeHashTable.field_e, var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(SecondaryNodeHashTable.field_e, 1 + var6, var7, 16777215, -1);
             var7 = var7 + (6 + var16_int);
             AccountRequestState.field_f.drawString(kj.field_a, var6, var7, 16777215, -1);
             var7 = var7 + (var16_int + 6);
@@ -3391,7 +3391,7 @@ final class LevelMap {
             AccountRequestState.field_f.drawString(mm.field_g, var6, var7, 16777215, -1);
             var7 = var7 + (var16_int + 6);
             SoftwareRasterizer.fillRectangle(var6, var7 - 11, 12, 12, var11);
-            AccountRequestState.field_f.drawString(bm.field_c, var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(NineSliceFrame.field_c, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             SoftwareRasterizer.fillRectangle(var6, var7 - 11, 12, 12, var12);
             AccountRequestState.field_f.drawString(NameSuggestionsPanel.field_H, var6, var7, 16777215, -1);

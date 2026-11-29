@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb extends IntrusiveNode {
+final class ScoreSubmission extends IntrusiveNode {
     static long field_i;
     int field_q;
     int field_l;
@@ -104,7 +104,7 @@ final class fb extends IntrusiveNode {
         }
     }
 
-    fb(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    ScoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_o = param5;
@@ -162,7 +162,7 @@ final class fb extends IntrusiveNode {
         var0 = var15;
         while (var15 <= 10) {
             var1 = 8 * var15 - 8;
-            field_m[var15] = fb.bitwiseXor(fb.bitwiseXor(GameLoginFlow.bitwiseAnd(field_n[6][6 + var1], 65280L), fb.bitwiseXor(GameLoginFlow.bitwiseAnd(16711680L, field_n[5][5 + var1]), fb.bitwiseXor(GameLoginFlow.bitwiseAnd(4278190080L, field_n[4][4 + var1]), fb.bitwiseXor(fb.bitwiseXor(fb.bitwiseXor(GameLoginFlow.bitwiseAnd(field_n[1][1 + var1], 71776119061217280L), GameLoginFlow.bitwiseAnd(-72057594037927936L, field_n[0][var1])), GameLoginFlow.bitwiseAnd(280375465082880L, field_n[2][var1 + 2])), GameLoginFlow.bitwiseAnd(field_n[3][var1 + 3], 1095216660480L))))), GameLoginFlow.bitwiseAnd(field_n[7][var1 + 7], 255L));
+            field_m[var15] = ScoreSubmission.bitwiseXor(ScoreSubmission.bitwiseXor(GameLoginFlow.bitwiseAnd(field_n[6][6 + var1], 65280L), ScoreSubmission.bitwiseXor(GameLoginFlow.bitwiseAnd(16711680L, field_n[5][5 + var1]), ScoreSubmission.bitwiseXor(GameLoginFlow.bitwiseAnd(4278190080L, field_n[4][4 + var1]), ScoreSubmission.bitwiseXor(ScoreSubmission.bitwiseXor(ScoreSubmission.bitwiseXor(GameLoginFlow.bitwiseAnd(field_n[1][1 + var1], 71776119061217280L), GameLoginFlow.bitwiseAnd(-72057594037927936L, field_n[0][var1])), GameLoginFlow.bitwiseAnd(280375465082880L, field_n[2][var1 + 2])), GameLoginFlow.bitwiseAnd(field_n[3][var1 + 3], 1095216660480L))))), GameLoginFlow.bitwiseAnd(field_n[7][var1 + 7], 255L));
             var15++;
         }
     }

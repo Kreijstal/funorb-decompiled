@@ -69,31 +69,31 @@ final class BattleProjectile {
           var2 = (int)((double)(-sj.field_b) + ((this.field_y / 100.0 + (double)this.field_c) * 32.0 - ((double)this.field_m + this.field_p / 100.0) * 32.0)) + 320;
           if (this.field_s == 0 &&
             this.field_f < 4) {
-            RasterBuffer.a((byte) 99, 12 - this.field_f * 3, var2, var3, var4, 16777215, false);
+            RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 12 - this.field_f * 3, var2, var3, var4, 16777215, false);
           }
           if (2 == this.field_s &&
             this.field_f < 16) {
-            RasterBuffer.a((byte) 99, 8 - this.field_f / 2, var2, var3, var4, 16777215, false);
+            RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 8 - this.field_f / 2, var2, var3, var4, 16777215, false);
           }
           if (this.field_s == 3) {
             if (this.field_f < 6) {
-              RasterBuffer.a((byte) 99, 4 * this.field_f, var2, var3, var4, 65535, false);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 4 * this.field_f, var2, var3, var4, 65535, false);
             }
             if (32 > this.field_f) {
-              RasterBuffer.a((byte) 99, 8 - this.field_f / 4, var2, var3, var4, 65535, false);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 8 - this.field_f / 4, var2, var3, var4, 65535, false);
             }
           }
           if (this.field_s == 4) {
             if (this.field_f < 6) {
-              RasterBuffer.a((byte) 99, this.field_f * 4, var2, var3, var4, 16711680, false);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, this.field_f * 4, var2, var3, var4, 16711680, false);
             }
             if (this.field_f < 32) {
-              RasterBuffer.a((byte) 99, 16 - this.field_f / 2, var2, var3, var4, 16711680, false);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 16 - this.field_f / 2, var2, var3, var4, 16711680, false);
             }
             if (this.field_f >= 8) {
               return;
             }
-            RasterBuffer.a((byte) 99, 16 - this.field_f * 2, var2, var3, var4, 16777215, false);
+            RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 16 - this.field_f * 2, var2, var3, var4, 16777215, false);
           }
           return;
         }
@@ -106,21 +106,21 @@ final class BattleProjectile {
           var9 = -this.field_k * 48.0 * (double)this.field_o / 1600.0;
           if (this.field_d < 5) {
             for (var11 = 0; var11 < 16; var11++) {
-              RasterBuffer.a((byte) 99, -(var11 / 2) + 8, (int)((double)var2Lifetime1 - var5 * (double)var11 / 10.0), var3Lifetime1, (int)((double)var4Lifetime1 + (double)var11 * var7 / 10.0 - var9 * (double)var11 / 10.0), 16776960, false);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, -(var11 / 2) + 8, (int)((double)var2Lifetime1 - var5 * (double)var11 / 10.0), var3Lifetime1, (int)((double)var4Lifetime1 + (double)var11 * var7 / 10.0 - var9 * (double)var11 / 10.0), 16776960, false);
             }
             for (var11 = 0; var11 < 12; var11++) {
-              RasterBuffer.a((byte) 99, -(var11 / 2) + 6, (int)((double)var2Lifetime1 - var5 * (double)var11 / 10.0), var3Lifetime1, (int)((double)var11 * var7 / 10.0 + (double)var4Lifetime1 - (double)var11 * var9 / 10.0), 16777215, true);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, -(var11 / 2) + 6, (int)((double)var2Lifetime1 - var5 * (double)var11 / 10.0), var3Lifetime1, (int)((double)var11 * var7 / 10.0 + (double)var4Lifetime1 - (double)var11 * var9 / 10.0), 16777215, true);
             }
           } else {
             for (var11 = 0; var11 < 10; var11++) {
               if (var11 < 8) {
-                RasterBuffer.a((byte) 99, 3, (int)((double)var2Lifetime1 + (double)var11 * var5 / 10.0), (int)(var7 * (double)var11 / 10.0 + (double)var3Lifetime1), (int)((double)var4Lifetime1 + (double)var11 * var9 / 10.0), 16776960, false);
+                RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 3, (int)((double)var2Lifetime1 + (double)var11 * var5 / 10.0), (int)(var7 * (double)var11 / 10.0 + (double)var3Lifetime1), (int)((double)var4Lifetime1 + (double)var11 * var9 / 10.0), 16776960, false);
               } else {
-                RasterBuffer.a((byte) 99, 3, (int)((double)var11 * var5 / 10.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7 * (double)var11 / 10.0), (int)((double)var4Lifetime1 + (double)var11 * var9 / 10.0), 16744448, false);
+                RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 3, (int)((double)var11 * var5 / 10.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7 * (double)var11 / 10.0), (int)((double)var4Lifetime1 + (double)var11 * var9 / 10.0), 16744448, false);
               }
             }
             for (var11 = 0; 8 > var11; var11++) {
-              RasterBuffer.a((byte) 99, 2, (int)((double)var2Lifetime1 + var5 * (double)var11 / 10.0), (int)((double)var3Lifetime1 + var7 * (double)var11 / 10.0), (int)((double)var4Lifetime1 + var9 * (double)var11 / 10.0), 16777215, true);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 2, (int)((double)var2Lifetime1 + var5 * (double)var11 / 10.0), (int)((double)var3Lifetime1 + var7 * (double)var11 / 10.0), (int)((double)var4Lifetime1 + var9 * (double)var11 / 10.0), 16777215, true);
             }
           }
         }
@@ -128,9 +128,9 @@ final class BattleProjectile {
           var5Lifetime1 = (this.field_b + -this.field_i) * 32.0 / 100.0;
           var7Lifetime1 = (-this.field_b + -this.field_i) * 16.0 / 100.0;
           var9Lifetime1 = -this.field_k * 48.0 / 100.0;
-          RasterBuffer.a((byte) 99, 6, (int)((double)var2Lifetime1 + var5Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime1), (int)(var9Lifetime1 + (double)var4Lifetime1), 16777215, true);
-          RasterBuffer.a((byte) 99, 6, (int)(var5Lifetime1 / 2.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime1 / 2.0), (int)(var9Lifetime1 / 2.0 + (double)var4Lifetime1), 16777215, true);
-          RasterBuffer.a((byte) 99, 3, var2Lifetime1, var3Lifetime1, var4Lifetime1, 0, true);
+          RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 6, (int)((double)var2Lifetime1 + var5Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime1), (int)(var9Lifetime1 + (double)var4Lifetime1), 16777215, true);
+          RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 6, (int)(var5Lifetime1 / 2.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime1 / 2.0), (int)(var9Lifetime1 / 2.0 + (double)var4Lifetime1), 16777215, true);
+          RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 3, var2Lifetime1, var3Lifetime1, var4Lifetime1, 0, true);
         }
         if (2 == this.field_s) {
           var5Lifetime2 = (-this.field_i + this.field_b) * 32.0 / 100.0;
@@ -138,18 +138,18 @@ final class BattleProjectile {
           var9Lifetime2 = 48.0 * -this.field_k / 100.0;
           if (this.field_d >= 5) {
             for (var11Lifetime1 = 0; var11Lifetime1 < 25; var11Lifetime1++) {
-              RasterBuffer.a((byte) 99, 3, (int)(-(var5Lifetime2 * (double)var11Lifetime1 / 5.0) + (double)var2Lifetime1), (int)(-(var7Lifetime2 * (double)var11Lifetime1 / 5.0) + (double)var3Lifetime1), (int)(-((double)var11Lifetime1 * var9Lifetime2 / 5.0) + (double)var4Lifetime1), 255, false);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 3, (int)(-(var5Lifetime2 * (double)var11Lifetime1 / 5.0) + (double)var2Lifetime1), (int)(-(var7Lifetime2 * (double)var11Lifetime1 / 5.0) + (double)var3Lifetime1), (int)(-((double)var11Lifetime1 * var9Lifetime2 / 5.0) + (double)var4Lifetime1), 255, false);
             }
             for (var11Lifetime1Lifetime1 = 0; var11Lifetime1Lifetime1 < 25; var11Lifetime1Lifetime1++) {
-              RasterBuffer.a((byte) 99, 2, (int)(-(var5Lifetime2 * (double)var11Lifetime1Lifetime1 / 5.0) + (double)var2Lifetime1), (int)(-(var7Lifetime2 * (double)var11Lifetime1Lifetime1 / 5.0) + (double)var3Lifetime1), (int)(-(var9Lifetime2 * (double)var11Lifetime1Lifetime1 / 5.0) + (double)var4Lifetime1), 65280, false);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 2, (int)(-(var5Lifetime2 * (double)var11Lifetime1Lifetime1 / 5.0) + (double)var2Lifetime1), (int)(-(var7Lifetime2 * (double)var11Lifetime1Lifetime1 / 5.0) + (double)var3Lifetime1), (int)(-(var9Lifetime2 * (double)var11Lifetime1Lifetime1 / 5.0) + (double)var4Lifetime1), 65280, false);
             }
             for (var11Lifetime1Lifetime2 = 0; var11Lifetime1Lifetime2 < 25; var11Lifetime1Lifetime2++) {
-              RasterBuffer.a((byte) 99, 1, (int)((double)var2Lifetime1 - (double)var11Lifetime1Lifetime2 * var5Lifetime2 / 5.0), (int)((double)var3Lifetime1 - var7Lifetime2 * (double)var11Lifetime1Lifetime2 / 5.0), (int)((double)var4Lifetime1 - (double)var11Lifetime1Lifetime2 * var9Lifetime2 / 5.0), 16777215, true);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 1, (int)((double)var2Lifetime1 - (double)var11Lifetime1Lifetime2 * var5Lifetime2 / 5.0), (int)((double)var3Lifetime1 - var7Lifetime2 * (double)var11Lifetime1Lifetime2 / 5.0), (int)((double)var4Lifetime1 - (double)var11Lifetime1Lifetime2 * var9Lifetime2 / 5.0), 16777215, true);
             }
           } else {
-            RasterBuffer.a((byte) 99, 10, (int)(-(var5Lifetime2 / 2.0) + (double)var2Lifetime1), var3Lifetime1, (int)((double)var4Lifetime1 + var7Lifetime2 / 2.0 - var9Lifetime2 / 2.0), 255, false);
-            RasterBuffer.a((byte) 99, 8, (int)((double)var2Lifetime1 - var5Lifetime2 / 5.0), var3Lifetime1, (int)(-(var9Lifetime2 / 5.0) + ((double)var4Lifetime1 + var7Lifetime2 / 5.0)), 65535, false);
-            RasterBuffer.a((byte) 99, 6, var2Lifetime1, var3Lifetime1, var4Lifetime1, 16777215, true);
+            RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 10, (int)(-(var5Lifetime2 / 2.0) + (double)var2Lifetime1), var3Lifetime1, (int)((double)var4Lifetime1 + var7Lifetime2 / 2.0 - var9Lifetime2 / 2.0), 255, false);
+            RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 8, (int)((double)var2Lifetime1 - var5Lifetime2 / 5.0), var3Lifetime1, (int)(-(var9Lifetime2 / 5.0) + ((double)var4Lifetime1 + var7Lifetime2 / 5.0)), 65535, false);
+            RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 6, var2Lifetime1, var3Lifetime1, var4Lifetime1, 16777215, true);
           }
         }
         if (this.field_s == 3) {
@@ -157,10 +157,10 @@ final class BattleProjectile {
           var7Lifetime3 = 16.0 * (-this.field_b + -this.field_i) / 100.0;
           var9Lifetime3 = 48.0 * -this.field_k / 100.0;
           for (var11Lifetime2 = 0; var11Lifetime2 < 8; var11Lifetime2++) {
-            RasterBuffer.a((byte) 99, -var11Lifetime2 + 8, (int)(var5Lifetime3 * (double)var11Lifetime2 / 10.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime3 * (double)var11Lifetime2 / 10.0), (int)((double)var4Lifetime1 + var9Lifetime3 * (double)var11Lifetime2 / 10.0), 33023, false);
+            RasterBuffer.drawDepthTestedImpactSphere((byte) 99, -var11Lifetime2 + 8, (int)(var5Lifetime3 * (double)var11Lifetime2 / 10.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime3 * (double)var11Lifetime2 / 10.0), (int)((double)var4Lifetime1 + var9Lifetime3 * (double)var11Lifetime2 / 10.0), 33023, false);
           }
           for (var11Lifetime2Lifetime1 = 0; var11Lifetime2Lifetime1 < 6; var11Lifetime2Lifetime1++) {
-            RasterBuffer.a((byte) 99, -var11Lifetime2Lifetime1 + 6, (int)((double)var11Lifetime2Lifetime1 * var5Lifetime3 / 10.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime3 * (double)var11Lifetime2Lifetime1 / 10.0), (int)((double)var11Lifetime2Lifetime1 * var9Lifetime3 / 10.0 + (double)var4Lifetime1), 65535, true);
+            RasterBuffer.drawDepthTestedImpactSphere((byte) 99, -var11Lifetime2Lifetime1 + 6, (int)((double)var11Lifetime2Lifetime1 * var5Lifetime3 / 10.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime3 * (double)var11Lifetime2Lifetime1 / 10.0), (int)((double)var11Lifetime2Lifetime1 * var9Lifetime3 / 10.0 + (double)var4Lifetime1), 65535, true);
           }
         }
         if (4 == this.field_s) {
@@ -169,28 +169,28 @@ final class BattleProjectile {
           var9Lifetime4 = 48.0 * -this.field_k * (double)this.field_o / 5200.0;
           if (5 > this.field_d) {
             for (var11Lifetime3 = 0; var11Lifetime3 < 16; var11Lifetime3++) {
-              RasterBuffer.a((byte) 99, 10 - var11Lifetime3 * 2 / 3, (int)((double)var2Lifetime1 - var5Lifetime4 * (double)var11Lifetime3 / 10.0), var3Lifetime1, (int)((double)var4Lifetime1 + var7Lifetime4 * (double)var11Lifetime3 / 10.0 - var9Lifetime4 * (double)var11Lifetime3 / 10.0), 16711680, false);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 10 - var11Lifetime3 * 2 / 3, (int)((double)var2Lifetime1 - var5Lifetime4 * (double)var11Lifetime3 / 10.0), var3Lifetime1, (int)((double)var4Lifetime1 + var7Lifetime4 * (double)var11Lifetime3 / 10.0 - var9Lifetime4 * (double)var11Lifetime3 / 10.0), 16711680, false);
             }
             for (var11Lifetime3 = 0; 12 > var11Lifetime3; var11Lifetime3++) {
-              RasterBuffer.a((byte) 99, 8 - var11Lifetime3 * 2 / 3, (int)(-((double)var11Lifetime3 * var5Lifetime4 / 10.0) + (double)var2Lifetime1), var3Lifetime1, (int)(-(var9Lifetime4 * (double)var11Lifetime3 / 10.0) + ((double)var11Lifetime3 * var7Lifetime4 / 10.0 + (double)var4Lifetime1)), 16777215, true);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 8 - var11Lifetime3 * 2 / 3, (int)(-((double)var11Lifetime3 * var5Lifetime4 / 10.0) + (double)var2Lifetime1), var3Lifetime1, (int)(-(var9Lifetime4 * (double)var11Lifetime3 / 10.0) + ((double)var11Lifetime3 * var7Lifetime4 / 10.0 + (double)var4Lifetime1)), 16777215, true);
             }
           } else {
             for (var11Lifetime3 = 0; var11Lifetime3 < 10; var11Lifetime3++) {
               if (8 <= var11Lifetime3) {
-                RasterBuffer.a((byte) 99, 4, (int)((double)var11Lifetime3 * var5Lifetime4 / 10.0 + (double)var2Lifetime1), (int)((double)var11Lifetime3 * var7Lifetime4 / 10.0 + (double)var3Lifetime1), (int)((double)var4Lifetime1 + (double)var11Lifetime3 * var9Lifetime4 / 10.0), 16711680, false);
+                RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 4, (int)((double)var11Lifetime3 * var5Lifetime4 / 10.0 + (double)var2Lifetime1), (int)((double)var11Lifetime3 * var7Lifetime4 / 10.0 + (double)var3Lifetime1), (int)((double)var4Lifetime1 + (double)var11Lifetime3 * var9Lifetime4 / 10.0), 16711680, false);
               } else {
-                RasterBuffer.a((byte) 99, 4, (int)(var5Lifetime4 * (double)var11Lifetime3 / 10.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime4 * (double)var11Lifetime3 / 10.0), (int)((double)var4Lifetime1 + var9Lifetime4 * (double)var11Lifetime3 / 10.0), 16744576, false);
+                RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 4, (int)(var5Lifetime4 * (double)var11Lifetime3 / 10.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime4 * (double)var11Lifetime3 / 10.0), (int)((double)var4Lifetime1 + var9Lifetime4 * (double)var11Lifetime3 / 10.0), 16744576, false);
               }
             }
             for (var11Lifetime3 = 0; 8 > var11Lifetime3; var11Lifetime3++) {
-              RasterBuffer.a((byte) 99, 3, (int)(var5Lifetime4 * (double)var11Lifetime3 / 10.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime4 * (double)var11Lifetime3 / 10.0), (int)((double)var11Lifetime3 * var9Lifetime4 / 10.0 + (double)var4Lifetime1), 16777215, true);
+              RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 3, (int)(var5Lifetime4 * (double)var11Lifetime3 / 10.0 + (double)var2Lifetime1), (int)((double)var3Lifetime1 + var7Lifetime4 * (double)var11Lifetime3 / 10.0), (int)((double)var11Lifetime3 * var9Lifetime4 / 10.0 + (double)var4Lifetime1), 16777215, true);
             }
           }
         }
         if (this.field_s == 5) {
-          RasterBuffer.a((byte) 99, 8, var2Lifetime1, var3Lifetime1, var4Lifetime1, 255, false);
-          RasterBuffer.a((byte) 99, 7, var2Lifetime1, var3Lifetime1, var4Lifetime1, 65535, false);
-          RasterBuffer.a((byte) 99, 6, var2Lifetime1, var3Lifetime1, var4Lifetime1, 16777215, false);
+          RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 8, var2Lifetime1, var3Lifetime1, var4Lifetime1, 255, false);
+          RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 7, var2Lifetime1, var3Lifetime1, var4Lifetime1, 65535, false);
+          RasterBuffer.drawDepthTestedImpactSphere((byte) 99, 6, var2Lifetime1, var3Lifetime1, var4Lifetime1, 16777215, false);
         }
         if (this.field_s == 6) {
           var3Lifetime2 = (int)((double)(-lg.field_c) + (-(((double)(this.field_x * 100) + this.field_t) / 100.0 * 48.0) + (16.0 * ((double)this.field_m + this.field_p / 100.0) + 16.0 * ((double)this.field_c + this.field_y / 100.0)))) + 240;
@@ -374,13 +374,13 @@ final class BattleProjectile {
                       this.field_e.field_q = this.field_e.field_q + 1;
                     }
                     if (this.field_e.field_B >= 90) {
-                      mh.a((byte) 117, 0, 255);
+                      mh.recordAchievementUnlock((byte) 117, 0, 255);
                     }
                     if (this.field_e.field_e >= 10) {
-                      mh.a((byte) 126, 2, 253);
+                      mh.recordAchievementUnlock((byte) 126, 2, 253);
                     }
                     if (25 <= this.field_e.field_e) {
-                      mh.a((byte) 127, 3, 252);
+                      mh.recordAchievementUnlock((byte) 127, 3, 252);
                     }
                   }
                 }
@@ -713,13 +713,13 @@ final class BattleProjectile {
         }
         if (this.field_e != null) {
           if (this.field_e.field_B >= 90) {
-            mh.a((byte) 112, 0, 255);
+            mh.recordAchievementUnlock((byte) 112, 0, 255);
           }
           if (this.field_e.field_e >= 10) {
-            mh.a((byte) 113, 2, 253);
+            mh.recordAchievementUnlock((byte) 113, 2, 253);
           }
           if (this.field_e.field_e >= 25) {
-            mh.a((byte) 126, 3, 252);
+            mh.recordAchievementUnlock((byte) 126, 3, 252);
           }
         }
         this.resolveProjectileImpact((byte) -6, false);
@@ -868,7 +868,7 @@ final class BattleProjectile {
         long var5_long = 0L;
         int var6 = 0;
         int var7 = 0;
-        fb var7_ref_fb = null;
+        ScoreSubmission var7_ref_fb = null;
         int var8 = 0;
         String[][] var9 = null;
         String[][] var10 = null;
@@ -997,10 +997,10 @@ final class BattleProjectile {
           if (var2 == 1) {
             var4Lifetime1 = var28.readUnsignedShort(-25578);
             var5_long = var28.readLong((byte) 78);
-            var7_ref_fb = (fb) (AchievementNotification.field_p.beginBackward(9272));
+            var7_ref_fb = (ScoreSubmission) (AchievementNotification.field_p.beginBackward(9272));
             while (var7_ref_fb != null) {
               if (var7_ref_fb.field_s != var4Lifetime1) {
-                var7_ref_fb = (fb) (AchievementNotification.field_p.nextBackward((byte) -119));
+                var7_ref_fb = (ScoreSubmission) (AchievementNotification.field_p.nextBackward((byte) -119));
                 continue;
               }
               break;

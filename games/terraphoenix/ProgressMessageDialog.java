@@ -110,7 +110,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             nl.a((byte) 8, "tochangedisplayname.ws", dg.a(false));
             return;
           }
-          bm.a(3, (byte) 1);
+          NineSliceFrame.setAccountWorkflowState(3, (byte) 1);
           this.closeDialog((byte) -126);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -159,7 +159,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     }
 
     final static void m(int param0) {
-        bm.a(17, (byte) 1);
+        NineSliceFrame.setAccountWorkflowState(17, (byte) 1);
         if (param0 > -54) {
           field_gb = false;
         }

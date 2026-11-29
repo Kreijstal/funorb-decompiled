@@ -1,34 +1,34 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bm {
+final class NineSliceFrame {
     private Sprite[] field_a;
     static String field_b;
     static String field_c;
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
         AlphaWidgetContainer.drawNineSliceFrame(this.field_a, param2, param4, param0, (byte) -123, param1);
         if (param3 != 0) {
-          this.a(104, -42, -62, 0, 118);
+          this.drawFrame(104, -42, -62, 0, 118);
         }
     }
 
     final static void a(int param0) {
         RichTextWidget.a(-24517);
         int var1 = -35 / ((-83 - param0) / 35);
-        bm.a(4, (byte) 1);
+        NineSliceFrame.setAccountWorkflowState(4, (byte) 1);
     }
 
-    final static void a(int param0, byte param1) {
+    final static void setAccountWorkflowState(int param0, byte param1) {
         if (param1 != 1) {
-          bm.a(0, (byte) -88);
+          NineSliceFrame.setAccountWorkflowState(0, (byte) -88);
           SquadMemberProfile.field_c = param0;
           return;
         }
         SquadMemberProfile.field_c = param0;
     }
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void drawTileTargetMarker(int param0, int param1, byte param2) {
         SoftwareRasterizer.fillCircle(param1, param0, 16, 0);
         if (param2 >= 126) {
           SoftwareRasterizer.fillCircle(param1, param0, 12, 16777215);
@@ -37,7 +37,7 @@ final class bm {
         }
     }
 
-    final static dc a(boolean param0, int param1) {
+    final static dc decodeChatMessagePacket(boolean param0, int param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -112,7 +112,7 @@ final class bm {
         return new dc(param0);
     }
 
-    bm(Sprite[] param0) {
+    NineSliceFrame(Sprite[] param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
@@ -120,10 +120,10 @@ final class bm {
         }
     }
 
-    final static fb a(int param0, int param1, int[] param2, int param3, byte param4, int param5, int param6, int param7, int param8) {
-        fb var9 = null;
+    final static ScoreSubmission queueAndSendScoreSubmission(int param0, int param1, int[] param2, int param3, byte param4, int param5, int param6, int param7, int param8) {
+        ScoreSubmission var9 = null;
         RuntimeException var9_ref = null;
-        fb stackIn_3_0 = null;
+        ScoreSubmission stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -132,9 +132,9 @@ final class bm {
           if (param4 < 74) {
             field_b = (String) null;
           }
-          var9 = new fb(param1, param5, param0, param6, param8, param7, param2);
+          var9 = new ScoreSubmission(param1, param5, param0, param6, param8, param7, param2);
           AchievementNotification.field_p.addFirst(var9, -16611);
-          mh.a(var9, param3, 0);
+          mh.writeScoreSubmission(var9, param3, 0);
           stackIn_3_0 = var9;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -151,9 +151,9 @@ final class bm {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearFrameSharedText(byte param0) {
         if (param0 <= 68) {
-          bm.a(36, -120, (byte) -40);
+          NineSliceFrame.drawTileTargetMarker(36, -120, (byte) -40);
           field_b = null;
           field_c = null;
           return;

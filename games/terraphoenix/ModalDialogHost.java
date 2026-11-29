@@ -14,14 +14,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void closeAllDialogs(boolean param0) {
         int var4 = Terraphoenix.field_V;
-        k var2 = new k(this.field_A);
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) -13));
+        DequeCursor var2 = new DequeCursor(this.field_A);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) -13));
         if (param0) {
           field_N = (IndexedSprite[]) null;
         }
         while (var3 != null) {
           var3.field_J = false;
-          var3 = (ModalDialog) (var2.c(55));
+          var3 = (ModalDialog) (var2.nextBackward(55));
         }
         this.field_F = null;
     }
@@ -31,11 +31,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (null != this.listener) {
           this.listener.paintWidget(param3, (UiWidget) (this), param0, -24381, true);
         }
-        k var5 = new k(this.field_A);
-        UiWidget var6 = (UiWidget) (var5.b(94));
+        DequeCursor var5 = new DequeCursor(this.field_A);
+        UiWidget var6 = (UiWidget) (var5.beginForward(94));
         while (var6 != null) {
           var6.drawWidget(param0 + this.x, -122, param2, param3 + this.y);
-          var6 = (UiWidget) (var5.d(-96));
+          var6 = (UiWidget) (var5.nextForward(-96));
         }
         if (param1 > -106) {
           field_H = false;
@@ -44,8 +44,8 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void advanceDialogs(byte param0) {
         int var4 = Terraphoenix.field_V;
-        k var2 = new k(this.field_A);
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) -13));
+        DequeCursor var2 = new DequeCursor(this.field_A);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) -13));
         if (param0 < 122) {
           field_I = (PcmPlayerService) null;
         }
@@ -53,19 +53,19 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.advanceDialogAnimation((byte) -121)) {
             var3.unlink((byte) 12);
           }
-          var3 = (ModalDialog) (var2.c(101));
+          var3 = (ModalDialog) (var2.nextBackward(101));
         }
         this.field_F = (UiWidget) ((Object) this.getTopOpenDialog(true));
     }
 
     final ModalDialog getTopOpenDialog(boolean param0) {
-        k var2;
+        DequeCursor var2;
         ModalDialog var3;
         int var4;
         UiWidget var5;
         var4 = Terraphoenix.field_V;
-        var2 = new k(this.field_A);
-        var3 = (ModalDialog) (var2.a((byte) -13));
+        var2 = new DequeCursor(this.field_A);
+        var3 = (ModalDialog) (var2.beginBackward((byte) -13));
         if (!param0) {
           var5 = (UiWidget) null;
           this.showDialog((UiWidget) null, (byte) -108);
@@ -74,7 +74,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.field_J) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.c(42));
+          var3 = (ModalDialog) (var2.nextBackward(42));
         }
         return null;
     }
@@ -86,32 +86,32 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void snapAndPruneDialogs(byte param0) {
         int var5 = Terraphoenix.field_V;
-        k var2 = new k(this.field_A);
+        DequeCursor var2 = new DequeCursor(this.field_A);
         int var4 = -99 % ((param0 - 39) / 45);
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) -13));
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) -13));
         while (var3 != null) {
           if (var3.snapDialogAnimation(113)) {
             var3.unlink((byte) 12);
           }
-          var3 = (ModalDialog) (var2.c(8));
+          var3 = (ModalDialog) (var2.nextBackward(8));
         }
     }
 
     final UiWidget getFocusedChild(byte param0) {
-        k var2;
+        DequeCursor var2;
         ModalDialog var3;
         int var4;
         var4 = Terraphoenix.field_V;
         if (param0 != 82) {
           this.drawWidget(-6, -54, -122, -16);
         }
-        var2 = new k(this.field_A);
-        var3 = (ModalDialog) (var2.a((byte) -13));
+        var2 = new DequeCursor(this.field_A);
+        var3 = (ModalDialog) (var2.beginBackward((byte) -13));
         while (var3 != null) {
           if (var3.field_J) {
             return var3.getFocusedChild((byte) -116);
           }
-          var3 = (ModalDialog) (var2.c(74));
+          var3 = (ModalDialog) (var2.nextBackward(74));
         }
         return null;
     }

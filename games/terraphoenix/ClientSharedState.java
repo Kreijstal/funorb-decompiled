@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class a {
+final class ClientSharedState {
     static MouseInputHandler mouseHandler;
     static FullscreenFocusCanvas field_b;
     static String field_a;
     static int[] field_c;
     static String field_e;
 
-    final static int[] b(int param0) {
+    final static int[] createAchievementStateWords(int param0) {
         if (param0 != 3922) {
           return (int[]) null;
         }
         return new int[8];
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectStartupLoadingMessages(int param0, int param1) {
         NodeHashTableIterator.field_i = BattleMessage.field_c[param0];
         ProgressMessageDialog.field_hb = SingleChildWidgetContainer.field_C[param0];
         qb.field_e = LevelMap.field_h[param0];
@@ -29,7 +29,7 @@ final class a {
         return PcmResampler.a(1);
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsNameOrReverseIgnoringUnderscores(String param0, int param1, String param2) {
         int var3_int = 0;
         String var4 = null;
         boolean stackIn_5_0 = false;

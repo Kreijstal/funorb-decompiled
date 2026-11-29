@@ -88,7 +88,7 @@ final class fl {
         String[] var7 = null;
         var5 = Terraphoenix.field_V;
         try {
-          pe.field_a = k.field_b;
+          pe.field_a = DequeCursor.field_b;
           if (param3 == 255) {
             stackIn_10_0 = 4;
             stackIn_11_1 = !(wf.field_q >= 13);

@@ -764,7 +764,7 @@ final class BattleUnit {
             NodeHashTableIterator.a((byte) -86, var12, 16384);
           }
         }
-        k.field_f.setAsRasterTarget(0);
+        DequeCursor.field_f.setAsRasterTarget(0);
         return var12;
     }
 
@@ -1203,7 +1203,7 @@ final class BattleUnit {
         if (7 == this.field_U) {
           GrowableIntArray.field_i[5 * this.field_nb.field_g + 2].drawFlippedHorizontal(0, var4);
         }
-        k.field_f.setAsRasterTarget(param0 - 2);
+        DequeCursor.field_f.setAsRasterTarget(param0 - 2);
         return var2;
     }
 
@@ -1396,7 +1396,7 @@ final class BattleUnit {
           NodeHashTableIterator.a((byte) -86, GameShell.field_p, 4194304);
         }
         this.a(var3, 0, param0 + 25285, GameShell.field_p, 0);
-        k.field_f.setAsRasterTarget(0);
+        DequeCursor.field_f.setAsRasterTarget(0);
         return var2;
     }
 
@@ -1863,7 +1863,7 @@ final class BattleUnit {
         if (7 == var6) {
           me.field_l[2 + 5 * this.field_nb.field_g].copyFlippedHorizontal().draw(0, var4);
         }
-        k.field_f.setAsRasterTarget(0);
+        DequeCursor.field_f.setAsRasterTarget(0);
         return var2;
     }
 

@@ -54,7 +54,7 @@ final class MusicPatchNode extends IntrusiveNode {
         String stackIn_34_0 = null;
         int stackIn_39_0 = 0;
         boolean stackIn_40_1 = false;
-        bm stackIn_45_0 = null;
+        NineSliceFrame stackIn_45_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -65,7 +65,7 @@ final class MusicPatchNode extends IntrusiveNode {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        bm var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -144,7 +144,7 @@ final class MusicPatchNode extends IntrusiveNode {
               var9 = stackIn_45_0;
               var1_int = var1_int + FullscreenStatusDialog.field_ab;
               if (var9 != null) {
-                var9.a(var7Lifetime1 + (se.field_j << 1), var8Lifetime1 - se.field_j, lm.field_d + (dc.field_b << 1), 0, var1_int);
+                var9.drawFrame(var7Lifetime1 + (se.field_j << 1), var8Lifetime1 - se.field_j, lm.field_d + (dc.field_b << 1), 0, var1_int);
               }
               var1_int = var1_int + dc.field_b;
             }

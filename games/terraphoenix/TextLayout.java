@@ -297,7 +297,7 @@ abstract class TextLayout {
         RuntimeException decompiledCaughtException = null;
         try {
           fg.field_e = param1;
-          bm.a(12, (byte) 1);
+          NineSliceFrame.setAccountWorkflowState(12, (byte) 1);
           if (param0 != -29) {
             TextLayout.selectLegalDocument((byte) 95, (String) null);
           }

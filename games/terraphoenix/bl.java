@@ -140,7 +140,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 82, "impassableterr");
                 if (null != var2) {
-                  bm.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  NineSliceFrame.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 120, "thlevel");
                 if (var2 != null) {
@@ -164,7 +164,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 115, "mapkey");
                 if (var2 != null) {
-                  vb.field_e = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_e = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 122, "achievement_criteria,0");
                 if (var2 != null) {
@@ -268,7 +268,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 108, "youcannotsave");
                 if (var2 != null) {
-                  vb.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 78, "savegame");
                 if (null != var2) {
@@ -372,7 +372,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 75, "clicktocollectob");
                 if (var2 != null) {
-                  bm.field_b = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 96, var2);
+                  NineSliceFrame.field_b = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 75, "clicktofacedest");
                 if (null != var2) {
@@ -1274,27 +1274,27 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 95, "instructions6,0");
                 if (null != var2) {
-                  k.field_d[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DequeCursor.field_d[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 72, "instructions6,1");
                 if (var2 != null) {
-                  k.field_d[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DequeCursor.field_d[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 76, "instructions6,2");
                 if (null != var2) {
-                  k.field_d[2] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  DequeCursor.field_d[2] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 117, "instructions6,3");
                 if (null != var2) {
-                  k.field_d[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DequeCursor.field_d[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 105, "instructions6,4");
                 if (null != var2) {
-                  k.field_d[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DequeCursor.field_d[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 114, "instructions6,5");
                 if (var2 != null) {
-                  k.field_d[5] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  DequeCursor.field_d[5] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 85, "instructions7,0");
                 if (null != var2) {
@@ -1322,79 +1322,79 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 99, "instructions8,0");
                 if (null != var2) {
-                  vb.field_f[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 113, "instructions8,1");
                 if (null != var2) {
-                  vb.field_f[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 113, "instructions8,2");
                 if (null != var2) {
-                  vb.field_f[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 118, "instructions8,3");
                 if (null != var2) {
-                  vb.field_f[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 80, "instructions8,4");
                 if (var2 != null) {
-                  vb.field_f[4] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  SecondaryNodeHashTable.field_f[4] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 91, "instructions8,5");
                 if (var2 != null) {
-                  vb.field_f[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 106, "instructions8,6");
                 if (var2 != null) {
-                  vb.field_f[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 111, "instructions8,7");
                 if (var2 != null) {
-                  vb.field_f[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 108, "instructions8,8");
                 if (null != var2) {
-                  vb.field_f[8] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[8] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 110, "instructions8,9");
                 if (var2 != null) {
-                  vb.field_f[9] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[9] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 90, "instructions8,10");
                 if (null != var2) {
-                  vb.field_f[10] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[10] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 105, "instructions8,11");
                 if (var2 != null) {
-                  vb.field_f[11] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[11] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 107, "instructions8,12");
                 if (var2 != null) {
-                  vb.field_f[12] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[12] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 112, "instructions8,13");
                 if (null != var2) {
-                  vb.field_f[13] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  SecondaryNodeHashTable.field_f[13] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 97, "instructions8,14");
                 if (var2 != null) {
-                  vb.field_f[14] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[14] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 85, "instructions8,15");
                 if (null != var2) {
-                  vb.field_f[15] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  SecondaryNodeHashTable.field_f[15] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 100, "instructions8,16");
                 if (var2 != null) {
-                  vb.field_f[16] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[16] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 80, "instructions8,17");
                 if (var2 != null) {
-                  vb.field_f[17] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[17] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 87, "instructions8,18");
                 if (var2 != null) {
-                  vb.field_f[18] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_f[18] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 125, "noresearchfac");
                 if (var2 != null) {
@@ -1562,7 +1562,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 74, "MODELNAME_RPG");
                 if (null != var2) {
-                  k.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DequeCursor.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 121, "MODELNAME_GRENADE");
                 if (var2 != null) {

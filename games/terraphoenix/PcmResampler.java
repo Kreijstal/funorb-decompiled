@@ -35,7 +35,7 @@ final class PcmResampler {
           }
           if (SquadMemberProfile.field_c != -1) {
             var1_int = SquadMemberProfile.field_c;
-            bm.a(-1, (byte) 1);
+            NineSliceFrame.setAccountWorkflowState(-1, (byte) 1);
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
           }

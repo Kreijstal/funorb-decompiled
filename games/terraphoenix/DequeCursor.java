@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class k {
+final class DequeCursor {
     static String[] field_d;
     static String field_a;
     static AccountRequestState field_b;
@@ -10,7 +10,7 @@ final class k {
     private IntrusiveDeque field_c;
     static RasterBuffer field_f;
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode nextBackward(int param0) {
         IntrusiveNode var2 = this.field_g;
         if (param0 < 1) {
           return (IntrusiveNode) null;
@@ -23,7 +23,7 @@ final class k {
         return var2;
     }
 
-    final static void a(int param0, String param1, boolean param2) {
+    final static void showLoginResult(int param0, String param1, boolean param2) {
         int var3_int = 0;
         try {
           dj.field_d = false;
@@ -87,7 +87,7 @@ final class k {
         field_f = null;
     }
 
-    final IntrusiveNode a(byte param0, IntrusiveNode param1) {
+    final IntrusiveNode beginBackwardAt(byte param0, IntrusiveNode param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         IntrusiveNode var4 = null;
@@ -126,7 +126,7 @@ final class k {
         }
     }
 
-    final static DefaultTextWidgetRenderer a(int param0) {
+    final static DefaultTextWidgetRenderer getDefaultLabelPainter(int param0) {
         if (qb.field_b == null) {
           qb.field_b = new DefaultTextWidgetRenderer(ra.field_l, 20, 0, 0, 0, 11579568, -1, 0, 0, ra.field_l.field_s, -1, 2147483647, true);
           if (param0 < 26) {
@@ -142,7 +142,7 @@ final class k {
         return qb.field_b;
     }
 
-    final IntrusiveNode b(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = this.field_c.sentinel.next;
         if (var2 == this.field_c.sentinel) {
           this.field_g = null;
@@ -157,7 +157,7 @@ final class k {
         return var2;
     }
 
-    final IntrusiveNode a(int param0, IntrusiveNode param1) {
+    final IntrusiveNode beginForwardAt(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         IntrusiveNode stackIn_2_0 = null;
@@ -199,7 +199,7 @@ final class k {
         }
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode beginBackward(byte param0) {
         IntrusiveNode var2 = this.field_c.sentinel.previous;
         if (param0 != -13) {
           field_b = (AccountRequestState) null;
@@ -218,7 +218,7 @@ final class k {
         return null;
     }
 
-    k(IntrusiveDeque param0) {
+    DequeCursor(IntrusiveDeque param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
@@ -226,7 +226,7 @@ final class k {
         }
     }
 
-    final IntrusiveNode d(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 > -78) {

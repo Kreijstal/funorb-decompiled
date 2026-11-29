@@ -15,7 +15,7 @@ final class BattleMessage {
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
         lk.field_a[pb.field_b] = param0;
         pf.field_b[pb.field_b] = pb.field_b;
-        a.field_c[pb.field_b] = param4;
+        ClientSharedState.field_c[pb.field_b] = param4;
         if (!(param4 >= StripedProgressWidget.field_L)) {
           WidgetStyleLayer.field_a = param4;
         }

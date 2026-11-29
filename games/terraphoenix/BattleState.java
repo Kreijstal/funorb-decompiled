@@ -661,7 +661,7 @@ final class BattleState {
                     var3 = wg.field_k;
                     if (null != var5 &&
                       var5.field_w) {
-                      var3 = bm.field_b;
+                      var3 = NineSliceFrame.field_b;
                     }
                   }
                   if (this.field_w) {
@@ -1436,7 +1436,7 @@ final class BattleState {
               }
             }
             if (var3_int >= ge.field_b &&
-              var3_int < vb.field_i + ge.field_b &&
+              var3_int < SecondaryNodeHashTable.field_i + ge.field_b &&
               var4 >= 9 &&
               var4 < 84 && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 10)) {
@@ -3155,7 +3155,7 @@ final class BattleState {
           ProxyAuthenticationRequiredException.field_g = 20;
           TextHotspotBounds.field_m.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
-          k.field_f.setAsRasterTarget(0);
+          DequeCursor.field_f.setAsRasterTarget(0);
           var4 = -88 % ((-66 - param0) / 59);
           var3_int = 0;
           var5 = 0;
@@ -3413,25 +3413,25 @@ final class BattleState {
             }
             if (!param1.field_db) {
               if (param1.field_Bb == 2) {
-                mh.a((byte) 117, 9, 246);
+                mh.recordAchievementUnlock((byte) 117, 9, 246);
               }
               if (param1.field_Bb == 6) {
-                mh.a((byte) 123, 10, 245);
+                mh.recordAchievementUnlock((byte) 123, 10, 245);
               }
               if (param1.field_Bb == 10) {
-                mh.a((byte) 113, 11, 244);
+                mh.recordAchievementUnlock((byte) 113, 11, 244);
               }
               if (param1.field_Bb == 13) {
-                mh.a((byte) 127, 12, 243);
+                mh.recordAchievementUnlock((byte) 127, 12, 243);
                 if (param1.field_fb) {
-                  mh.a((byte) 119, 13, 242);
+                  mh.recordAchievementUnlock((byte) 119, 13, 242);
                 }
                 if (param1.field_ob &&
                   Archive.field_a == 1) {
-                  mh.a((byte) 117, 14, 241);
+                  mh.recordAchievementUnlock((byte) 117, 14, 241);
                 }
                 if (Archive.field_a == 2) {
-                  mh.a((byte) 121, 15, 240);
+                  mh.recordAchievementUnlock((byte) 121, 15, 240);
                 }
               }
             }
@@ -3440,7 +3440,7 @@ final class BattleState {
               param1.field_Fb = param1.field_Fb + 1;
               qc.field_c = qc.field_c + 1;
               if (QuickChatPhrase.hasGameFeatureFlag(0, -64)) {
-                mh.a((byte) 120, 16, 239);
+                mh.recordAchievementUnlock((byte) 120, 16, 239);
               }
             }
             this.field_f = 1;
@@ -3682,10 +3682,10 @@ final class BattleState {
                       }
                     }
                     if (this.units[var6].field_Z.field_B >= 90) {
-                      mh.a((byte) 121, 0, 255);
+                      mh.recordAchievementUnlock((byte) 121, 0, 255);
                     }
                     if (this.units[var6].field_Z.field_t >= 90) {
-                      mh.a((byte) 125, 1, 254);
+                      mh.recordAchievementUnlock((byte) 125, 1, 254);
                     }
                   }
                   decompiledFrameRemainder1 = false;
@@ -3762,7 +3762,7 @@ final class BattleState {
                 }
               } else {
                 this.units[var10Lifetime2].field_Z.field_h = 3;
-                mh.a((byte) 118, 4, 251);
+                mh.recordAchievementUnlock((byte) 118, 4, 251);
                 var9++;
               }
               break;
@@ -3771,16 +3771,16 @@ final class BattleState {
           }
           if (5 != this.field_i) {
             if (param1.field_Y) {
-              mh.a((byte) 125, 5, 250);
+              mh.recordAchievementUnlock((byte) 125, 5, 250);
             }
             if (param1.field_E) {
-              mh.a((byte) 124, 6, 249);
+              mh.recordAchievementUnlock((byte) 124, 6, 249);
             }
             if (param1.field_Ab) {
-              mh.a((byte) 112, 7, 248);
+              mh.recordAchievementUnlock((byte) 112, 7, 248);
             }
             if (param1.field_H) {
-              mh.a((byte) 113, 8, 247);
+              mh.recordAchievementUnlock((byte) 113, 8, 247);
             }
           }
           DraggableWidgetContainer.a(false, this.field_i);
@@ -4851,10 +4851,10 @@ final class BattleState {
             FrameTimer.field_f.drawParagraph(this.field_K, -(var8 / 2) + 320, 24 + (240 - var9 / 2), var8, var9, 16777215, 0, 1, 0, FrameTimer.field_f.field_s);
             AccountRequestState.field_f.drawCentred(SingleChildWidgetContainer.field_B, 320, 24 + (var9 / 2 + 240), 16777215, -1);
           }
-          vb.field_i = 25;
+          SecondaryNodeHashTable.field_i = 25;
           ge.field_b = 610;
           if (this.field_J) {
-            BufferedSocket.a(vb.field_i, (byte) 29, 390, ge.field_b, true, 89);
+            BufferedSocket.a(SecondaryNodeHashTable.field_i, (byte) 29, 390, ge.field_b, true, 89);
           }
           boolean decompiledFrameCompleted0 = true;
           if (!this.field_w ||

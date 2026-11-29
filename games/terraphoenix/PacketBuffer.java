@@ -247,7 +247,7 @@ class PacketBuffer extends IntrusiveNode {
     final static void g(byte param0) {
         ArchiveSourceManager.field_b = false;
         DefaultTextWidgetRenderer.field_k = false;
-        bm.a(-1, (byte) 1);
+        NineSliceFrame.setAccountWorkflowState(-1, (byte) 1);
         if (param0 != -124) {
           return;
         }

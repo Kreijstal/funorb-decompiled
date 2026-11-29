@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.event.FocusListener {
-    static bm field_a;
+    static NineSliceFrame field_a;
     static String field_c;
     static int[] field_f;
     volatile boolean field_d;

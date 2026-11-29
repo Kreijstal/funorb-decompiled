@@ -15,7 +15,7 @@ final class qc {
         if (param0 > -125) {
           return true;
         }
-        return a.field_b == null ? uk.field_c : true;
+        return ClientSharedState.field_b == null ? uk.field_c : true;
     }
 
     final static void a(int[] param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
@@ -103,7 +103,7 @@ final class qc {
           if (BufferedRandomAccessFile.a(param1, param2, false)) {
             return false;
           }
-          if (a.a(param1, param0 - 136, param2)) {
+          if (ClientSharedState.containsNameOrReverseIgnoringUnderscores(param1, param0 - 136, param2)) {
             return false;
           }
           if (!EquipmentInstance.containsNameOrReverseWithoutUnderscores((byte) -88, param2, param1)) {
@@ -140,12 +140,12 @@ final class qc {
           return;
         }
         eg var2 = (eg) null;
-        qc.a(-108, (eg) null, (byte) -24);
+        qc.writeAchievementUpdate(-108, (eg) null, (byte) -24);
         field_a = null;
         field_d = null;
     }
 
-    final static void a(int param0, eg param1, byte param2) {
+    final static void writeAchievementUpdate(int param0, eg param1, byte param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {

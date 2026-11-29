@@ -55,7 +55,7 @@ final class jh extends IntrusiveNode {
           }
           var5 = (me) (SquadMemberProfile.field_r.beginBackward(9272));
           while (var5 != null) {
-            rj.a(param0, -119, var5);
+            rj.writeIntegerRecordRequest(param0, -119, var5);
             var5 = (me) (SquadMemberProfile.field_r.nextBackward((byte) -119));
           }
           return;

@@ -79,7 +79,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 this.field_G.closeDialog((byte) -126);
                 break;
               }
-              bm.a(this.field_L[var6_int], (byte) 1);
+              NineSliceFrame.setAccountWorkflowState(this.field_L[var6_int], (byte) 1);
               break;
             }
           }

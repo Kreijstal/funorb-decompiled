@@ -7,7 +7,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     IntrusiveDeque field_C;
     static o field_B;
     static String field_A;
-    static vb field_z;
+    static SecondaryNodeHashTable field_z;
     static PcmStreamMixer field_E;
     static String field_D;
 
@@ -25,7 +25,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         UiWidget var6 = null;
         int var8 = 0;
         UiWidget var9 = null;
-        k var10 = null;
+        DequeCursor var10 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -35,8 +35,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException var5 = null;
         var8 = Terraphoenix.field_V;
         try {
-          var10 = new k(this.field_C);
-          var6 = (UiWidget) (var10.a((byte) -13));
+          var10 = new DequeCursor(this.field_C);
+          var6 = (UiWidget) (var10.beginBackward((byte) -13));
           if (param1 != 81) {
             var9 = (UiWidget) null;
             this.takeFocus((byte) 44, (UiWidget) null);
@@ -47,7 +47,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
               discarded$4 = param2.append(' ');
             }
             var6.appendDebugTree(34, param2, param3 + 1, param0);
-            var6 = (UiWidget) (var10.c(30));
+            var6 = (UiWidget) (var10.nextBackward(30));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -71,7 +71,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final boolean takeFocus(byte param0, UiWidget param1) {
-        k var3 = null;
+        DequeCursor var3 = null;
         RuntimeException var3_ref = null;
         UiWidget var4 = null;
         int var5 = 0;
@@ -81,8 +81,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var5 = Terraphoenix.field_V;
         try {
-          var3 = new k(this.field_C);
-          var4 = (UiWidget) (var3.a((byte) -13));
+          var3 = new DequeCursor(this.field_C);
+          var4 = (UiWidget) (var3.beginBackward((byte) -13));
           while (true) {
             if (var4 == null) {
               if (param0 >= 2) {
@@ -92,7 +92,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
               return false;
             }
             if (!var4.takeFocus((byte) 90, param1)) {
-              var4 = (UiWidget) (var3.c(81));
+              var4 = (UiWidget) (var3.nextBackward(81));
               continue;
             }
             break;
@@ -123,7 +123,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(byte param0, HighscoreQuery param1, int param2) {
+    final static void writeHighscoreQuery(byte param0, HighscoreQuery param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = TextFieldValidator.field_l;
@@ -143,7 +143,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final static void g(int param0) {
         if (param0 != -17464) {
-          field_z = (vb) null;
+          field_z = (SecondaryNodeHashTable) null;
         }
         if (null != ig.field_e) {
           ig.field_e.close((byte) -126);
@@ -153,20 +153,20 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final int getMaximumRenderLayer(byte param0) {
         int var2;
-        k var3;
+        DequeCursor var3;
         UiWidget var4;
         int var5;
         int var6;
         var6 = Terraphoenix.field_V;
         var2 = 0;
-        var3 = new k(this.field_C);
-        var4 = (UiWidget) (var3.a((byte) -13));
+        var3 = new DequeCursor(this.field_C);
+        var4 = (UiWidget) (var3.beginBackward((byte) -13));
         while (var4 != null) {
           var5 = var4.getMaximumRenderLayer((byte) 107);
           if (var5 > var2) {
             var2 = var5;
           }
-          var4 = (UiWidget) (var3.c(76));
+          var4 = (UiWidget) (var3.nextBackward(76));
         }
         if (param0 < 23) {
           this.field_C = (IntrusiveDeque) null;
@@ -178,21 +178,21 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException var8 = null;
         UiWidget var9 = null;
         int var10 = 0;
-        k var11 = null;
+        DequeCursor var11 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         var10 = Terraphoenix.field_V;
         try {
-          var11 = new k(this.field_C);
-          var9 = (UiWidget) (var11.a((byte) -13));
+          var11 = new DequeCursor(this.field_C);
+          var9 = (UiWidget) (var11.beginBackward((byte) -13));
           while (var9 != null) {
             if (var9.isLinked((byte) -109)) {
               if (var9.pointerPressed(false, param1, param2 + this.y, param3 + this.x, param4, param5, param6)) {
                 return true;
               }
-              var9 = (UiWidget) (var11.c(102));
+              var9 = (UiWidget) (var11.nextBackward(102));
               continue;
             }
             break;
@@ -218,7 +218,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final void pointerReleased(int param0, int param1, int param2, int param3, int param4, UiWidget param5) {
         RuntimeException runtimeException = null;
-        k var7 = null;
+        DequeCursor var7 = null;
         UiWidget var8 = null;
         int var9 = 0;
         RuntimeException stackIn_10_0 = null;
@@ -227,15 +227,15 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var9 = Terraphoenix.field_V;
         try {
-          var7 = new k(this.field_C);
+          var7 = new DequeCursor(this.field_C);
           if (param0 < 36) {
             this.getFocusedChild((byte) -50);
           }
-          var8 = (UiWidget) (var7.a((byte) -13));
+          var8 = (UiWidget) (var7.beginBackward((byte) -13));
           while (var8 != null) {
             if (var8.isLinked((byte) -111)) {
               var8.pointerReleased(97, param1, this.y + param2, this.x + param3, param4, param5);
-              var8 = (UiWidget) (var7.c(45));
+              var8 = (UiWidget) (var7.nextBackward(45));
               continue;
             }
             break;
@@ -257,7 +257,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     void updatePointer(UiWidget param0, int param1, int param2, int param3) {
         RuntimeException runtimeException = null;
-        k var5 = null;
+        DequeCursor var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
         RuntimeException stackIn_10_0 = null;
@@ -267,15 +267,15 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var7 = Terraphoenix.field_V;
         try {
           if (param3 <= 25) {
-            field_z = (vb) null;
+            field_z = (SecondaryNodeHashTable) null;
           }
           super.updatePointer(param0, param1, param2, 101);
-          var5 = new k(this.field_C);
-          var6 = (UiWidget) (var5.a((byte) -13));
+          var5 = new DequeCursor(this.field_C);
+          var6 = (UiWidget) (var5.beginBackward((byte) -13));
           while (var6 != null) {
             if (var6.isLinked((byte) -117)) {
               var6.updatePointer(param0, this.y + param1, this.x + param2, 73);
-              var6 = (UiWidget) (var5.c(66));
+              var6 = (UiWidget) (var5.nextBackward(66));
               continue;
             }
             break;
@@ -359,11 +359,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param0) {
           field_D = (String) null;
         }
-        k var2 = new k(this.field_C);
-        UiWidget var3 = (UiWidget) (var2.a((byte) -13));
+        DequeCursor var2 = new DequeCursor(this.field_C);
+        UiWidget var3 = (UiWidget) (var2.beginBackward((byte) -13));
         while (var3 != null) {
           var3.refreshLayout(0);
-          var3 = (UiWidget) (var2.c(85));
+          var3 = (UiWidget) (var2.nextBackward(85));
         }
     }
 
@@ -397,11 +397,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final void blur(int param0) {
         int var4 = Terraphoenix.field_V;
-        k var2 = new k(this.field_C);
-        UiWidget var3 = (UiWidget) (var2.a((byte) -13));
+        DequeCursor var2 = new DequeCursor(this.field_C);
+        UiWidget var3 = (UiWidget) (var2.beginBackward((byte) -13));
         while (var3 != null) {
           var3.blur(-59);
-          var3 = (UiWidget) (var2.c(101));
+          var3 = (UiWidget) (var2.nextBackward(101));
         }
         if (param0 >= 0) {
           this.getMaximumRenderLayer((byte) 24);
@@ -409,7 +409,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final boolean handleWheel(UiWidget param0, int param1, int param2, int param3, int param4, int param5, byte param6) {
-        k var8 = null;
+        DequeCursor var8 = null;
         RuntimeException var8_ref = null;
         UiWidget var9 = null;
         int var10 = 0;
@@ -422,15 +422,15 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param6 < 6) {
             field_D = (String) null;
           }
-          var8 = new k(this.field_C);
-          var9 = (UiWidget) (var8.a((byte) -13));
+          var8 = new DequeCursor(this.field_C);
+          var9 = (UiWidget) (var8.beginBackward((byte) -13));
           while (var9 != null) {
             if (var9.isLinked((byte) -59)) {
               if (var9.isFocused(-105) &&
                 var9.handleWheel(param0, param1, param2, param3, param4, param5, (byte) 9)) {
                 return true;
               }
-              var9 = (UiWidget) (var8.c(92));
+              var9 = (UiWidget) (var8.nextBackward(92));
               continue;
             }
             break;
@@ -453,11 +453,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     final boolean focusNextChild(UiWidget param0, byte param1) {
         RuntimeException var3 = null;
         UiWidget var4 = null;
-        k var5 = null;
+        DequeCursor var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
         HighscoreQuery var8 = null;
-        k var9 = null;
+        DequeCursor var9 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -467,26 +467,26 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (this.field_C.isEmpty((byte) -51)) {
             return false;
           }
-          var9 = new k(this.field_C);
-          var4 = (UiWidget) (var9.a((byte) -13));
+          var9 = new DequeCursor(this.field_C);
+          var4 = (UiWidget) (var9.beginBackward((byte) -13));
           while (var4 != null) {
             if (var4.isFocused(-126)) {
-              var5 = new k(this.field_C);
-              var5.a((byte) -113, (IntrusiveNode) (var4));
-              var6 = (UiWidget) (var5.c(23));
+              var5 = new DequeCursor(this.field_C);
+              var5.beginBackwardAt((byte) -113, (IntrusiveNode) (var4));
+              var6 = (UiWidget) (var5.nextBackward(23));
               while (var6 != null) {
                 if (!var6.takeFocus((byte) 52, param0)) {
-                  var6 = (UiWidget) (var5.c(15));
+                  var6 = (UiWidget) (var5.nextBackward(15));
                   continue;
                 }
                 return true;
               }
             }
-            var4 = (UiWidget) (var9.c(112));
+            var4 = (UiWidget) (var9.nextBackward(112));
           }
           if (param1 < 77) {
             var8 = (HighscoreQuery) null;
-            WidgetContainer.a((byte) 71, (HighscoreQuery) null, 117);
+            WidgetContainer.writeHighscoreQuery((byte) 71, (HighscoreQuery) null, 117);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -509,14 +509,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           this.listener != null) {
           this.listener.paintWidget(param3, (UiWidget) (this), param0, -24381, true);
         }
-        k var5 = new k(this.field_C);
+        DequeCursor var5 = new DequeCursor(this.field_C);
         if (param1 >= -106) {
           return;
         }
-        UiWidget var6 = (UiWidget) (var5.b(59));
+        UiWidget var6 = (UiWidget) (var5.beginForward(59));
         while (var6 != null) {
           var6.drawWidget(param0 + this.x, -128, param2, param3 + this.y);
-          var6 = (UiWidget) (var5.d(-119));
+          var6 = (UiWidget) (var5.nextForward(-119));
         }
     }
 
@@ -528,10 +528,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     final boolean focusPreviousChild(int param0, UiWidget param1) {
         RuntimeException var3 = null;
         UiWidget var4 = null;
-        k var5 = null;
+        DequeCursor var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
-        k var8 = null;
+        DequeCursor var8 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -544,22 +544,22 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (this.field_C.isEmpty((byte) -75)) {
             return false;
           }
-          var8 = new k(this.field_C);
-          var4 = (UiWidget) (var8.b(81));
+          var8 = new DequeCursor(this.field_C);
+          var4 = (UiWidget) (var8.beginForward(81));
           while (var4 != null) {
             if (var4.isFocused(-109)) {
-              var5 = new k(this.field_C);
-              var5.a(98, var4);
-              var6 = (UiWidget) (var5.d(-81));
+              var5 = new DequeCursor(this.field_C);
+              var5.beginForwardAt(98, var4);
+              var6 = (UiWidget) (var5.nextForward(-81));
               while (var6 != null) {
                 if (!var6.takeFocus((byte) 35, param1)) {
-                  var6 = (UiWidget) (var5.d(-114));
+                  var6 = (UiWidget) (var5.nextForward(-114));
                   continue;
                 }
                 return true;
               }
             }
-            var4 = (UiWidget) (var8.d(-111));
+            var4 = (UiWidget) (var8.nextForward(-111));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -581,7 +581,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         UiWidget var6_ref_gl = null;
         int var6 = 0;
         int var7 = 0;
-        k var8 = null;
+        DequeCursor var8 = null;
         boolean stackIn_16_0 = false;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -589,8 +589,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var7 = Terraphoenix.field_V;
         try {
-          var8 = new k(this.field_C);
-          var6_ref_gl = (UiWidget) (var8.a((byte) -13));
+          var8 = new DequeCursor(this.field_C);
+          var6_ref_gl = (UiWidget) (var8.beginBackward((byte) -13));
           if (param2 != 30) {
             return false;
           }
@@ -600,7 +600,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 var6_ref_gl.handleKey(param0, param1, param2 ^ 0, param3)) {
                 return true;
               }
-              var6_ref_gl = (UiWidget) (var8.c(108));
+              var6_ref_gl = (UiWidget) (var8.nextBackward(108));
               continue;
             }
             break;
@@ -630,35 +630,35 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final String getTooltipText(int param0) {
-        k var2;
+        DequeCursor var2;
         UiWidget var3;
         String var4;
         int var5;
         var5 = Terraphoenix.field_V;
-        var2 = new k(this.field_C);
+        var2 = new DequeCursor(this.field_C);
         if (param0 < 70) {
           this.isFocused(-26);
         }
-        var3 = (UiWidget) (var2.a((byte) -13));
+        var3 = (UiWidget) (var2.beginBackward((byte) -13));
         while (var3 != null) {
           var4 = var3.getTooltipText(71);
           if (var4 != null) {
             return var4;
           }
-          var3 = (UiWidget) (var2.c(32));
+          var3 = (UiWidget) (var2.nextBackward(32));
         }
         return null;
     }
 
     UiWidget getFocusedChild(byte param0) {
         int var4 = Terraphoenix.field_V;
-        k var2 = new k(this.field_C);
-        UiWidget var3 = (UiWidget) (var2.a((byte) -13));
+        DequeCursor var2 = new DequeCursor(this.field_C);
+        UiWidget var3 = (UiWidget) (var2.beginBackward((byte) -13));
         while (var3 != null) {
           if (var3.isFocused(-108)) {
             return var3;
           }
-          var3 = (UiWidget) (var2.c(param0 ^ -10));
+          var3 = (UiWidget) (var2.nextBackward(param0 ^ -10));
         }
         if (param0 == -116) {
           return null;

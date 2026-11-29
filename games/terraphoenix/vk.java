@@ -14,8 +14,8 @@ final class vk {
         var2 = Terraphoenix.field_V;
         try {
           if (!ProgressMessageDialog.o(param0 + 8187)) {
-            if (null != a.field_b &&
-              a.field_b.field_d) {
+            if (null != ClientSharedState.field_b &&
+              ClientSharedState.field_b.field_d) {
               SquadMemberProfile.exitFullscreen((byte) 82);
               RegistrationAgreementPane.field_J.showDialog((UiWidget) (new FullscreenStatusDialog(RegistrationAgreementPane.field_J, ProxySocketConnector.field_e)), (byte) -1);
             }

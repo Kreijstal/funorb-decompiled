@@ -76,7 +76,7 @@ final class bi {
             var6 = (java.awt.Component) null;
             bi.a(-13, 13, 17, (java.awt.Component) null);
           }
-          IsaacCipher.field_f = k.field_b;
+          IsaacCipher.field_f = DequeCursor.field_b;
           if (param0 != 255) {
             if (param0 < 100) {
               MidiPcmStream.field_Q = aj.createAccountErrorResult(param0, (byte) 113, param1);

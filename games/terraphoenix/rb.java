@@ -25,10 +25,10 @@ final class rb {
         int var5Lifetime1;
         int var6Lifetime1;
         if (param1) {
-          if (a.field_c[param0] < a.field_c[param3]) {
+          if (ClientSharedState.field_c[param0] < ClientSharedState.field_c[param3]) {
             return true;
           }
-          if (a.field_c[param0] > a.field_c[param3]) {
+          if (ClientSharedState.field_c[param0] > ClientSharedState.field_c[param3]) {
             return false;
           }
           if (ContentTransitionDialog.field_bb[param3] > ContentTransitionDialog.field_bb[param0]) {
@@ -54,10 +54,10 @@ final class rb {
         if (ContentTransitionDialog.field_bb[param0] > ContentTransitionDialog.field_bb[param3]) {
           return false;
         }
-        if (a.field_c[param3] > a.field_c[param0]) {
+        if (ClientSharedState.field_c[param3] > ClientSharedState.field_c[param0]) {
           return true;
         }
-        if (a.field_c[param0] > a.field_c[param3]) {
+        if (ClientSharedState.field_c[param0] > ClientSharedState.field_c[param3]) {
           return false;
         }
         var4Lifetime1 = oa.field_a[param0] - (-oa.field_c[param0] - ValidationStatusIcon.field_L[param0]);

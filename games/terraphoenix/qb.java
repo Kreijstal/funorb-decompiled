@@ -139,7 +139,7 @@ final class qb {
             }
             AgeValidator.a(var4, var5, false);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              fb.a(-20936, var15);
+              ScoreSubmission.a(-20936, var15);
               if (0 != var6_intLifetime1) {
                 BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, dc.field_a, lb.field_d);
               } else {
@@ -155,7 +155,7 @@ final class qb {
             while (var8 > var9) {
               var11 = pf.field_b[var9];
               var6[0][var10] = GameApplet.field_k[var11];
-              var19[0][4 * var10] = a.field_c[var11];
+              var19[0][4 * var10] = ClientSharedState.field_c[var11];
               var19[0][var10 * 4 + 1] = oa.field_a[var11];
               var19[0][2 + var10 * 4] = oa.field_c[var11];
               var19[0][3 + 4 * var10] = ValidationStatusIcon.field_L[var11];
@@ -173,7 +173,7 @@ final class qb {
             while (var8 > var9Lifetime1) {
               var11Lifetime1 = pf.field_b[var9Lifetime1 + var5];
               var6[1][var14] = GameApplet.field_k[var11Lifetime1];
-              var19[1][4 * var14] = a.field_c[var11Lifetime1];
+              var19[1][4 * var14] = ClientSharedState.field_c[var11Lifetime1];
               var19[1][1 + var14 * 4] = oa.field_a[var11Lifetime1];
               var19[1][2 + var14 * 4] = oa.field_c[var11Lifetime1];
               var19[1][3 + var14 * 4] = ValidationStatusIcon.field_L[var11Lifetime1];

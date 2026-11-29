@@ -1770,7 +1770,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_alert_passchars", false);
                 if (null != var2) {
-                  a.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ClientSharedState.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_alert_passrepeated", false);
                 if (var2 != null) {
@@ -1934,7 +1934,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("waitingfor_fonts", false);
                 if (var2 != null) {
-                  vb.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeHashTable.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("waitingfor_soundeffects", false);
                 if (null != var2) {
@@ -2046,7 +2046,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("instructions", false);
                 if (null != var2) {
-                  a.field_e = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
+                  ClientSharedState.field_e = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.a("tutorial", false);
                 if (null != var2) {

@@ -228,7 +228,7 @@ final class HighscoreQuery extends IntrusiveNode {
                   var20 = param0.field_P[var18];
                   var21Lifetime2 = param0.field_u[var18];
                   PasswordValidator.field_m[var18] = var15 * var21Lifetime2 + (var20 * var12 + var9 * var19) >> 16;
-                  k.field_e[var18] = var16 * var21Lifetime2 + var20 * var13 + var19 * var10 >> 16;
+                  DequeCursor.field_e[var18] = var16 * var21Lifetime2 + var20 * var13 + var19 * var10 >> 16;
                   MatchingFieldValidator.field_p[var18] = var21Lifetime2 * var17 + var14 * var20 + var11 * var19 >> 16;
                   var18++;
                 }

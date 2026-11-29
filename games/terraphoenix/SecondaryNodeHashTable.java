@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vb {
+final class SecondaryNodeHashTable {
     private DualLinkNode field_d;
     static int field_i;
     static String field_c;
@@ -12,7 +12,7 @@ final class vb {
     private int field_g;
     static String field_a;
 
-    final DualLinkNode c(byte param0) {
+    final DualLinkNode findNextByKey(byte param0) {
         DualLinkNode var2 = null;
         DualLinkNode var3 = null;
         int var4 = Terraphoenix.field_V;
@@ -22,7 +22,7 @@ final class vb {
           return null;
         }
         if (param0 >= -9) {
-          this.a(true, (DualLinkNode) null, -18L);
+          this.put(true, (DualLinkNode) null, -18L);
           var2 = this.field_h[(int)(this.field_b & (long)(-1 + this.field_g))];
           while (var2 != this.field_d) {
             if (~this.field_d.secondaryKey == ~this.field_b) {
@@ -48,12 +48,12 @@ final class vb {
         return null;
     }
 
-    final static String b(byte param0) {
+    final static String getStartupLoadingMessage(byte param0) {
         if (LoginPanel.field_H < 2) {
           return NodeHashTableIterator.field_i;
         }
         if (param0 != -27) {
-          vb.a(-69);
+          SecondaryNodeHashTable.pollMasterArchiveIndex(-69);
         }
         if (bl.field_a != null) {
           if (!bl.field_a.ensureIndexLoaded(0)) {
@@ -82,14 +82,14 @@ final class vb {
         return li.field_b + " - " + ResearchScreen.field_g.getArchiveLoadPercent((byte) 127) + "%";
     }
 
-    final static boolean a(int param0) {
+    final static boolean pollMasterArchiveIndex(int param0) {
         if (param0 != -353) {
           return false;
         }
         return i.field_a.loadMasterIndex(true);
     }
 
-    final DualLinkNode a(int param0, long param1) {
+    final DualLinkNode get(int param0, long param1) {
         DualLinkNode var5 = null;
         int var6 = Terraphoenix.field_V;
         this.field_b = param1;
@@ -112,7 +112,7 @@ final class vb {
         return null;
     }
 
-    final void a(boolean param0, DualLinkNode param1, long param2) {
+    final void put(boolean param0, DualLinkNode param1, long param2) {
         DualLinkNode var5 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -405,7 +405,7 @@ final class vb {
         return (byte) var2Lifetime3;
     }
 
-    vb(int param0) {
+    SecondaryNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;

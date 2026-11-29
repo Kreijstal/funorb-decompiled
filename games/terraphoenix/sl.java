@@ -25,7 +25,7 @@ final class sl {
               var3_int = 1;
               IntrusiveNodeHashTable.field_e = false;
             }
-            sa.drawStartupProgressBar(-26, vb.b((byte) -27), GrowableIntArray.getStartupLoadingPercent(-1), DialogMessagePane.field_H, var3_int != 0);
+            sa.drawStartupProgressBar(-26, SecondaryNodeHashTable.getStartupLoadingMessage((byte) -27), GrowableIntArray.getStartupLoadingPercent(-1), DialogMessagePane.field_H, var3_int != 0);
           } else {
             if (!sl.a((byte) -40)) {
               SoftwareRasterizer.clearRaster();

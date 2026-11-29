@@ -28,13 +28,13 @@ final class GameLoginFlow {
           var2 = (bk.isOfflineInterfaceActive(-25704)) ? 0 : 1;
         } else {
           if (null == ab.field_b) {
-            a.field_b = MouseWheelInput.a(480, 640, 0, 0, (byte) 112, DirectByteStorage.field_l);
+            ClientSharedState.field_b = MouseWheelInput.a(480, 640, 0, 0, (byte) 112, DirectByteStorage.field_l);
           } else {
-            a.field_b = ab.field_b.enterFullscreen(0);
+            ClientSharedState.field_b = ab.field_b.enterFullscreen(0);
             ig.notifyBrowserOfWindowResize(2, 12);
           }
-          if (null != a.field_b) {
-            NameSuggestionsPanel.a((byte) -114, a.field_b);
+          if (null != ClientSharedState.field_b) {
+            NameSuggestionsPanel.a((byte) -114, ClientSharedState.field_b);
             var2 = 2;
           } else {
             var2 = 3;

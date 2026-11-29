@@ -91,7 +91,7 @@ final class dc {
     final int a(int param0) {
         if (!this.field_g && (this.field_l != 2 ||
           this.field_m <= 0)) {
-          if (~this.field_k == ~fb.field_i) {
+          if (~this.field_k == ~ScoreSubmission.field_i) {
             return 1;
           }
           if (param0 != 2) {

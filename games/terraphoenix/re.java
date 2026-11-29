@@ -93,7 +93,7 @@ final class re {
             for (var11 = param5; var11 < param0; var11++) {
               var12 = pf.field_b[var11];
               if (param4) {
-                stackIn_25_0 = a.field_c[var12];
+                stackIn_25_0 = ClientSharedState.field_c[var12];
               } else {
                 stackIn_25_0 = ContentTransitionDialog.field_bb[var12];
               }
@@ -295,7 +295,7 @@ final class re {
                   this.field_n = 66;
                 } else {
                   if (var2 == 4) {
-                    this.field_r = k.field_a;
+                    this.field_r = DequeCursor.field_a;
                     this.field_l = 100;
                     this.field_o = 1;
                     this.field_g[0] = 150;

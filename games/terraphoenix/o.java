@@ -17,25 +17,25 @@ final class o {
         }
     }
 
-    final static void b(int param0, byte param1) {
+    final static void resendHighscoreSubmissionsAndQueries(int param0, byte param1) {
         int var3 = 0;
-        fb var4 = null;
+        ScoreSubmission var4 = null;
         HighscoreQuery var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Terraphoenix.field_V;
         try {
-          var4 = (fb) (AchievementNotification.field_p.beginBackward(9272));
+          var4 = (ScoreSubmission) (AchievementNotification.field_p.beginBackward(9272));
           while (var4 != null) {
-            mh.a(var4, param0, 0);
-            var4 = (fb) (AchievementNotification.field_p.nextBackward((byte) -119));
+            mh.writeScoreSubmission(var4, param0, 0);
+            var4 = (ScoreSubmission) (AchievementNotification.field_p.nextBackward((byte) -119));
           }
           if (param1 >= -38) {
-            o.b(48, (byte) 24);
+            o.resendHighscoreSubmissionsAndQueries(48, (byte) 24);
           }
           var5 = (HighscoreQuery) (BattleUnit.field_Q.beginBackward(9272));
           while (var5 != null) {
-            WidgetContainer.a((byte) 15, var5, param0);
+            WidgetContainer.writeHighscoreQuery((byte) 15, var5, param0);
             var5 = (HighscoreQuery) (BattleUnit.field_Q.nextBackward((byte) -119));
           }
           return;

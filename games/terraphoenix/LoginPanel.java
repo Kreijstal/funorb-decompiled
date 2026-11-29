@@ -24,7 +24,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static void a(bm param0, bm param1, int param2, int param3, int param4, int param5) {
+    final static void a(NineSliceFrame param0, NineSliceFrame param1, int param2, int param3, int param4, int param5) {
         FullscreenStatusDialog.field_ab = param3;
         if (param4 >= -125) {
           return;
@@ -244,8 +244,8 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     public static void a(int param0) {
         field_L = null;
         if (param0 != 8) {
-          bm var2 = (bm) null;
-          LoginPanel.a((bm) null, (bm) null, 103, -96, 28, 84);
+          NineSliceFrame var2 = (NineSliceFrame) null;
+          LoginPanel.a((NineSliceFrame) null, (NineSliceFrame) null, 103, -96, 28, 84);
         }
         field_J = null;
     }

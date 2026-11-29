@@ -305,7 +305,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 oa.recordMaximumHeapMegabytes((byte) -119);
                 this.d(0);
-                k.field_f = bi.a(ClientScreenState.field_j, -126, WeightedCacheEntry.field_p, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
+                DequeCursor.field_f = bi.a(ClientScreenState.field_j, -126, WeightedCacheEntry.field_p, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
                 this.initializeClient(-120);
                 ea.field_k = qc.a(-1);
                 do {

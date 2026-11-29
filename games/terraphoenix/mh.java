@@ -13,7 +13,7 @@ final class mh {
         field_b = null;
     }
 
-    final static void a(fb param0, int param1, int param2) {
+    final static void writeScoreSubmission(ScoreSubmission param0, int param1, int param2) {
         BitPacketBuffer var7 = null;
         BitPacketBuffer var8 = null;
         int var4 = 0;
@@ -44,7 +44,7 @@ final class mh {
         }
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void recordAchievementUnlock(byte param0, int param1, int param2) {
         if (param0 <= 111) {
           return;
         }
@@ -57,14 +57,14 @@ final class mh {
         SquadMemberProfile.field_k.addFirst(new AchievementNotification(param1), -16611);
         if (!SocketArchiveNetworkClient.field_q) {
           if (!bk.isOfflineInterfaceActive(-25704)) {
-            RegistrationAgreementPane.a(4, -ge.field_e + oe.field_c, EquipmentInstance.field_e, param1, ArchiveIndex.field_e, AsyncUrlDownload.field_a, param2, (byte) 43);
+            RegistrationAgreementPane.queueAndSendAchievementUpdate(4, -ge.field_e + oe.field_c, EquipmentInstance.field_e, param1, ArchiveIndex.field_e, AsyncUrlDownload.field_a, param2, (byte) 43);
           } else {
             u.field_c.addFirst(new eg(param1, param2, -ge.field_e + oe.field_c, ArchiveIndex.field_e, EquipmentInstance.field_e, AsyncUrlDownload.field_a), -16611);
           }
         }
     }
 
-    final static void a(byte param0) {
+    final static void drawBenefitsScreenshotPreview(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2_int = 0;
@@ -127,7 +127,7 @@ final class mh {
             }
           }
           if (param0 > -52) {
-            mh.a((byte) -23);
+            mh.drawBenefitsScreenshotPreview((byte) -23);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

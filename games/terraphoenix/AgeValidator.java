@@ -70,8 +70,8 @@ final class AgeValidator extends TextFieldValidator {
           !(param0 <= lk.field_a.length)) {
           lk.field_a = new int[2 * param0];
         }
-        if (null != a.field_c &&
-          param0 <= a.field_c.length) {
+        if (null != ClientSharedState.field_c &&
+          param0 <= ClientSharedState.field_c.length) {
           if (null == oa.field_a ||
             !(oa.field_a.length >= param0)) {
             oa.field_a = new int[2 * param0];
@@ -173,7 +173,7 @@ final class AgeValidator extends TextFieldValidator {
           ok.field_j = -2147483648;
           return;
         }
-        a.field_c = new int[2 * param0];
+        ClientSharedState.field_c = new int[2 * param0];
         if (null == oa.field_a ||
           !(oa.field_a.length >= param0)) {
           oa.field_a = new int[2 * param0];

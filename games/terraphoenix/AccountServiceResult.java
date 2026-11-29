@@ -29,7 +29,7 @@ final class AccountServiceResult {
         if (param0 != -352) {
           return (AccountServiceResult) null;
         }
-        if (k.field_b == IsaacCipher.field_f) {
+        if (DequeCursor.field_b == IsaacCipher.field_f) {
           IsaacCipher.field_f = AccountRequestState.field_a;
           return MidiPcmStream.field_Q;
         }
@@ -193,13 +193,13 @@ final class AccountServiceResult {
     }
 
     final static void detachMouseListeners(int param0, java.awt.Component param1) {
-        param1.removeMouseListener(a.mouseHandler);
+        param1.removeMouseListener(ClientSharedState.mouseHandler);
         if (param0 > -2) {
           return;
         }
         try {
-          param1.removeMouseMotionListener(a.mouseHandler);
-          param1.removeFocusListener(a.mouseHandler);
+          param1.removeMouseMotionListener(ClientSharedState.mouseHandler);
+          param1.removeFocusListener(ClientSharedState.mouseHandler);
           wa.field_p = 0;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "pd.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

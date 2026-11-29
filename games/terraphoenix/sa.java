@@ -5,7 +5,7 @@ final class sa {
     static String field_b;
     static int field_d;
     private int[] field_e;
-    static bm field_c;
+    static NineSliceFrame field_c;
     static String field_a;
     static String field_f;
 

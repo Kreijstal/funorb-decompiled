@@ -342,13 +342,13 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     final static void attachMouseListeners(java.awt.Component param0, int param1) {
         try {
-          param0.addMouseListener(a.mouseHandler);
+          param0.addMouseListener(ClientSharedState.mouseHandler);
           if (param1 != -24289) {
             String var3 = (String) null;
             ResizableModalDialog.a(-4, (String) null);
           }
-          param0.addMouseMotionListener(a.mouseHandler);
-          param0.addFocusListener(a.mouseHandler);
+          param0.addMouseMotionListener(ClientSharedState.mouseHandler);
+          param0.addFocusListener(ClientSharedState.mouseHandler);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ei.HB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

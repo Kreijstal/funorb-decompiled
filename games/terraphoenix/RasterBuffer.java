@@ -10,7 +10,7 @@ abstract class RasterBuffer {
     java.awt.Image field_d;
     static kf field_g;
 
-    final static void a(byte param0) {
+    final static void readAchievementProgressReply(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -36,7 +36,7 @@ abstract class RasterBuffer {
           }
           var2 = var12.readUnsignedByte(-16384);
           if (0 == var2) {
-            var10 = a.b(3922);
+            var10 = ClientSharedState.createAchievementStateWords(3922);
             var16 = var10;
             var14 = var16;
             var3 = var14;
@@ -75,7 +75,7 @@ abstract class RasterBuffer {
                 WidgetContainer.g(param0 - 17531);
                 return;
               }
-              var13.field_l = a.b(3922);
+              var13.field_l = ClientSharedState.createAchievementStateWords(3922);
               var13.field_k = true;
               var13.field_m = var13.field_l[0];
               var13.unlink((byte) 12);
@@ -132,7 +132,7 @@ abstract class RasterBuffer {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4, int param5, boolean param6) {
+    final static void drawDepthTestedImpactSphere(byte param0, int param1, int param2, int param3, int param4, int param5, boolean param6) {
         int incrementValue$4 = 0;
         int incrementValue$3 = 0;
         int incrementValue$5 = 0;

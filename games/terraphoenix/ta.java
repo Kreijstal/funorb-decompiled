@@ -45,7 +45,7 @@ final class ta {
             stackIn_5_0 = (AccountServiceResult) null;
             return stackIn_5_0;
           }
-          if (pe.field_a == k.field_b &&
+          if (pe.field_a == DequeCursor.field_b &&
             param1.equals(DualLinkNode.field_l)) {
             pe.field_a = AccountRequestState.field_a;
             stackIn_9_0 = ArchiveNetworkClient.field_c;

@@ -47,16 +47,16 @@ abstract class ArchiveRequest extends DualLinkNode {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
-        if (null == a.mouseHandler) {
+        if (null == ClientSharedState.mouseHandler) {
           if (param0 >= 81) {
             return;
           }
           field_y = (String) null;
           return;
         }
-        var1 = a.mouseHandler;
+        var1 = ClientSharedState.mouseHandler;
         synchronized (var1) {
-          a.mouseHandler = null;
+          ClientSharedState.mouseHandler = null;
         }
         if (param0 < 81) {
           field_y = (String) null;

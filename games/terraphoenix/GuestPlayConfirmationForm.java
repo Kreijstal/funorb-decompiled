@@ -78,7 +78,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               oe.a(-47);
             } else {
               if (this.field_J == param0) {
-                bm.a(-126);
+                NineSliceFrame.a(-126);
               }
             }
           } else {

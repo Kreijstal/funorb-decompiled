@@ -337,7 +337,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, bm param1, int param2, int param3) {
+    final static void a(int param0, NineSliceFrame param1, int param2, int param3) {
         try {
           FullscreenFocusCanvas.field_a = param1;
           LoginCredentials.field_e = param0;
@@ -382,7 +382,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (NameSuggestionsPanel.a(var5, true)) {
-            stackIn_9_0 = a.field_a;
+            stackIn_9_0 = ClientSharedState.field_a;
             return stackIn_9_0;
           }
           if (DisplayMode.isRepeatedCharacterString((byte) -102, var5)) {
@@ -402,7 +402,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_21_0 = NanoFrameTimer.field_i;
             return stackIn_21_0;
           }
-          if (a.a(var5, -19, var7)) {
+          if (ClientSharedState.containsNameOrReverseIgnoringUnderscores(var5, -19, var7)) {
             stackIn_25_0 = SecondaryNodeDeque.field_b;
             return stackIn_25_0;
           }
@@ -431,7 +431,7 @@ final class PasswordValidator extends TextFieldValidator {
         int var5 = 0;
         String var6 = null;
         String var7 = null;
-        bm var8 = null;
+        NineSliceFrame var8 = null;
         String var9 = null;
         boolean stackIn_14_0 = false;
         RuntimeException stackIn_19_0 = null;
@@ -440,8 +440,8 @@ final class PasswordValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -1) {
-            var8 = (bm) null;
-            PasswordValidator.a(-49, (bm) null, -94, 122);
+            var8 = (NineSliceFrame) null;
+            PasswordValidator.a(-49, (NineSliceFrame) null, -94, 122);
           }
           var9 = this.field_s.text.toLowerCase();
           var4 = param0.toLowerCase();
