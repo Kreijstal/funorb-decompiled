@@ -163,7 +163,7 @@ final class ViewportSizingController {
         this.field_t.resizeViewport(this.field_A, -77, this.field_u);
         if (param0 < -74) {
           LoadingStatusAndSavePackets.field_c = false;
-          var2 = ImageProducerRasterBuffer.a(0, ArchiveRequest.field_u, 124, this.field_u, 0, this.field_A);
+          var2 = ImageProducerRasterBuffer.openFullscreenCanvas(0, ArchiveRequest.field_u, 124, this.field_u, 0, this.field_A);
           if (var2 == null) {
             this.restoreWindowedSize(-1);
           }

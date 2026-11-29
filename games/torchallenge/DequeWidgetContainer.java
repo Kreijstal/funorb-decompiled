@@ -75,7 +75,7 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
         Throwable var3 = null;
         boolean stackIn_6_0 = false;
         Throwable decompiledCaughtException = null;
-        var1 = hl.field_d;
+        var1 = ClientClockAndInterfaceSupport.field_d;
         synchronized (var1) {
           if (ConfirmedEmailAvailabilityValidator.field_n == DisplayMode.field_f) {
             return false;

@@ -126,7 +126,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           MenuFontResources.field_e[4] = ua.field_d[5];
           MenuFontResources.field_e[7] = ua.field_d[4];
           MenuFontResources.field_e[5] = EditableTextField.field_V[0];
-          e.field_p = new int[8][];
+          SoundEffectPlayback.field_p = new int[8][];
           wc.field_d = new int[8];
           MenuFontResources.field_e[6] = EditableTextField.field_V[1];
           for (var1_int = 0; var1_int < 8; var1_int++) {
@@ -134,9 +134,9 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             if (var1_int == 0 ||
               var1_int == 5) {
               array$0 = new int[MenuFontResources.field_e[var1_int].field_l.length];
-              e.field_p[var1_int] = array$0;
-              for (var2 = 0; var2 < e.field_p[var1_int].length; var2++) {
-                e.field_p[var1_int][var2] = MenuFontResources.field_e[var1_int].field_l[var2];
+              SoundEffectPlayback.field_p[var1_int] = array$0;
+              for (var2 = 0; var2 < SoundEffectPlayback.field_p[var1_int].length; var2++) {
+                SoundEffectPlayback.field_p[var1_int][var2] = MenuFontResources.field_e[var1_int].field_l[var2];
               }
             }
           }

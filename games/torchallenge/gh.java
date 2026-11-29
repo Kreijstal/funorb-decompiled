@@ -41,7 +41,7 @@ final class gh extends IntrusiveNode {
     final static void a(byte param0, String param1, boolean param2) {
         try {
           HighscoreQuery.field_C = param2;
-          hl.field_e = true;
+          ClientClockAndInterfaceSupport.field_e = true;
           IntrusiveNode.field_c = new ProgressMessageDialog(LoginCredentials.field_b, MusicPatchNode.field_H, param1, SavedGameLoadRequest.field_m, HighscoreQuery.field_C);
           LoginCredentials.field_b.showDialog((byte) 73, (UiComponent) (IntrusiveNode.field_c));
           if (param0 != -116) {

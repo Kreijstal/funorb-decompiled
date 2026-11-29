@@ -94,13 +94,13 @@ final class WhirlpoolHasher {
         field_c = null;
         field_m = null;
         if (param0 != 0) {
-          WhirlpoolHasher.b((byte) 9);
+          WhirlpoolHasher.buildStartupLogoGlowSprite((byte) 9);
         }
         field_j = (int[][]) null;
         field_o = null;
     }
 
-    final static void b(byte param0) {
+    final static void buildStartupLogoGlowSprite(byte param0) {
         Sprite var1 = null;
         Sprite var2 = null;
         int var3 = 0;
@@ -111,7 +111,7 @@ final class WhirlpoolHasher {
           TriangleRasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           IndexedSpriteState.field_c = 0;
-          AccountServiceResult.a(3);
+          AccountServiceResult.drawStartupLogoMeshes(3);
           var2 = var1.copy();
           for (var3 = 0; 15 > var3; var3++) {
             var2.drawMask(-2, -2, 16777215);
@@ -346,7 +346,7 @@ final class WhirlpoolHasher {
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_16_0).requestUrl(new java.net.URL(stackIn_16_3, ((StringBuilder) (Object) stackIn_16_4).append(stackIn_17_5).append("&v1=").append(PlatformTaskDispatcher.field_j).append("&v2=").append(PlatformTaskDispatcher.field_n).append("&e=").append(var7).toString()), -123);
             while (var4.status == 0) {
-              c.sleepMillis(51, 1L);
+              LoadingDialogAndSpriteEffects.sleepMillis(51, 1L);
             }
             if (var4.status == 1) {
               var5 = (DataInputStream) (var4.result);

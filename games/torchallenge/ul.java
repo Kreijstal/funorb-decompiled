@@ -268,7 +268,7 @@ final class ul extends IntrusiveNode {
 
     final static void a(ResourceArchive param0, int param1, ResourceArchive param2) {
         try {
-          sf.field_a = param2;
+          QuickChatPhraseArchive.field_a = param2;
           IterableNodeHashTable.field_c = param0;
           if (param1 != -1656370552) {
             TriangleMesh var4 = (TriangleMesh) null;

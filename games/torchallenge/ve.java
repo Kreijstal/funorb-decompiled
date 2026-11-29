@@ -38,7 +38,7 @@ final class ve {
             if (1 != param1) {
               return;
             }
-            nb.b(param2, -1);
+            ConnectionAndVolumeSupport.setMusicVolume(param2, -1);
             return;
           }
           var4 = var3 % (param2 >> 3);
@@ -54,7 +54,7 @@ final class ve {
           if (param1 != 1) {
             return;
           }
-          nb.b(var5, -1);
+          ConnectionAndVolumeSupport.setMusicVolume(var5, -1);
           return;
         }
         ve.a(34, 8, 89);
@@ -68,7 +68,7 @@ final class ve {
             if (1 != param1) {
               return;
             }
-            nb.b(param2, -1);
+            ConnectionAndVolumeSupport.setMusicVolume(param2, -1);
             return;
           }
           var4Lifetime1 = var3Lifetime1 % (param2 >> 3);
@@ -84,7 +84,7 @@ final class ve {
           if (param1 != 1) {
             return;
           }
-          nb.b(var5Lifetime1, -1);
+          ConnectionAndVolumeSupport.setMusicVolume(var5Lifetime1, -1);
           return;
         }
         if (1 != param1) {
@@ -99,7 +99,7 @@ final class ve {
           if (1 != param1) {
             return;
           }
-          nb.b(param2, -1);
+          ConnectionAndVolumeSupport.setMusicVolume(param2, -1);
           return;
         }
         var4Lifetime2 = var3Lifetime2 % (param2 >> 3);
@@ -115,7 +115,7 @@ final class ve {
         if (param1 != 1) {
           return;
         }
-        nb.b(var5Lifetime2, -1);
+        ConnectionAndVolumeSupport.setMusicVolume(var5Lifetime2, -1);
         return;
     }
 

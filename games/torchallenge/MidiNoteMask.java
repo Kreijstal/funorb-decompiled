@@ -95,8 +95,8 @@ final class MidiNoteMask extends IntrusiveNode {
               ul.field_j = stackIn_11_0;
               RadialSelectorWidget.field_X = stackIn_11_0;
               NodeHashTableIterator.field_i = stackIn_11_0;
-              hl.writeUpdateServerHandshake(TooltipAndWidgetTheme.field_s, 12, ph.field_e, NetworkArchiveRequest.field_y, mh.field_a);
-              nb.a(-1, -1);
+              ClientClockAndInterfaceSupport.writeUpdateServerHandshake(TooltipAndWidgetTheme.field_s, 12, ph.field_e, NetworkArchiveRequest.field_y, mh.field_a);
+              ConnectionAndVolumeSupport.flushOutgoingGamePackets(-1, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;

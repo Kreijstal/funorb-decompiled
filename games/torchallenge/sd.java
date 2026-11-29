@@ -25,8 +25,8 @@ final class sd {
     }
 
     final static void a(int param0) {
-        hc.field_Q = false;
-        lh.field_s = -1;
+        CheckboxWidget.field_Q = false;
+        QuickChatPhrase.field_s = -1;
         if (param0 <= 120) {
           java.awt.Component var2 = (java.awt.Component) null;
           sd.detachKeyboardListeners((byte) -66, (java.awt.Component) null);
@@ -65,12 +65,12 @@ final class sd {
 
     final static void detachKeyboardListeners(byte param0, java.awt.Component param1) {
         try {
-          param1.removeKeyListener(hl.field_d);
+          param1.removeKeyListener(ClientClockAndInterfaceSupport.field_d);
           if (param0 != 69) {
             java.awt.Component var3 = (java.awt.Component) null;
             sd.detachKeyboardListeners((byte) 28, (java.awt.Component) null);
           }
-          param1.removeFocusListener(hl.field_d);
+          param1.removeFocusListener(ClientClockAndInterfaceSupport.field_d);
           RichTextWidget.field_Q = -1;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "sd.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

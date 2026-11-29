@@ -28,7 +28,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(int param0, LevelEntity param1) {
+    final static void registerLevelEntity(int param0, LevelEntity param1) {
         int var2_int = 0;
         LevelEntity[] var3 = null;
         int var4 = 0;
@@ -119,14 +119,14 @@ final class AccountServiceResult {
         field_j = null;
         if (param0 >= -82) {
           LevelEntity var2 = (LevelEntity) null;
-          AccountServiceResult.a(-3, (LevelEntity) null);
+          AccountServiceResult.registerLevelEntity(-3, (LevelEntity) null);
         }
         field_l = null;
         field_a = null;
         field_d = null;
     }
 
-    final static void c(int param0) {
+    final static void clearMeshPriorityBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -161,7 +161,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -201,7 +201,7 @@ final class AccountServiceResult {
         int var13Lifetime1;
         var19 = TorChallenge.field_F ? 1 : 0;
         try {
-          sf.field_b = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          QuickChatPhraseArchive.field_b = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var1_int = qc.field_a.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -215,20 +215,20 @@ final class AccountServiceResult {
             var5 = var4_ref_vg.field_p + var4_ref_vg.field_e >> 1;
             var6 = var4_ref_vg.field_K + var4_ref_vg.field_N >> 1;
             var7 = var4_ref_vg.field_B + var4_ref_vg.field_h >> 1;
-            var8 = sf.field_b[9] >> 2;
-            var9 = sf.field_b[10] >> 2;
-            var10_int = sf.field_b[11] >> 2;
+            var8 = QuickChatPhraseArchive.field_b[9] >> 2;
+            var9 = QuickChatPhraseArchive.field_b[10] >> 2;
+            var10_int = QuickChatPhraseArchive.field_b[11] >> 2;
             var11 = PacketBuffer.field_n[3] * var8 + var9 * PacketBuffer.field_n[4] + PacketBuffer.field_n[5] * var10_int >> 14;
             var12 = PacketBuffer.field_n[7] * var9 + (var8 * PacketBuffer.field_n[6] + var10_int * PacketBuffer.field_n[8]) >> 14;
             var13 = PacketBuffer.field_n[9] * var8 + var9 * PacketBuffer.field_n[10] + var10_int * PacketBuffer.field_n[11] >> 14;
             var2[var3] = var6 * var12 + (var11 * var5 + var7 * var13) >> 16;
           }
-          var3Lifetime1 = sf.field_b[9] >> 8;
-          var4 = sf.field_b[10] >> 8;
+          var3Lifetime1 = QuickChatPhraseArchive.field_b[9] >> 8;
+          var4 = QuickChatPhraseArchive.field_b[10] >> 8;
           if (param0 != 3) {
             field_f = (String) null;
           }
-          var5Lifetime1 = sf.field_b[11] >> 8;
+          var5Lifetime1 = QuickChatPhraseArchive.field_b[11] >> 8;
           var6Lifetime1 = IndexedSpriteState.field_c << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = ai.sampleFixedPointSine(true, var6Lifetime1) >> 8;
@@ -263,7 +263,7 @@ final class AccountServiceResult {
             for (var18 = 0; var18 < 3; var18++) {
               PacketBuffer.field_n[var18] = PacketBuffer.field_n[var18] + ok.field_d[var15][var18];
             }
-            FieldValidationStatus.projectMeshAndBucketFaces((byte) -77, false, PacketBuffer.field_n, var17Lifetime1, true, false, sf.field_b);
+            FieldValidationStatus.projectMeshAndBucketFaces((byte) -77, false, PacketBuffer.field_n, var17Lifetime1, true, false, QuickChatPhraseArchive.field_b);
             ul.drawLitMeshFaces(var7Lifetime1, var8Lifetime1, var13Lifetime1, var14, var12Lifetime1, var17Lifetime1, var9Lifetime1, -16711780);
           }
           return;
@@ -326,7 +326,7 @@ final class AccountServiceResult {
           try {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "quit.ws");
-              param1.getAppletContext().showDocument(mc.a(var2, -1, param1), "_top");
+              param1.getAppletContext().showDocument(CheckboxRenderer.applySessionOverridesToUrl(var2, -1, param1), "_top");
               if (param0 != -93) {
                 field_l = (MouseWheelInput) null;
               }

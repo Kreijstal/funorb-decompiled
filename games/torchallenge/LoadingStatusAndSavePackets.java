@@ -43,7 +43,7 @@ final class LoadingStatusAndSavePackets {
         if (!FrameTimer.field_b.tryLoadAllGroups((byte) 79)) {
           return LevelResultSubmission.field_l + " - " + FrameTimer.field_b.getArchiveLoadPercent(126) + "%";
         }
-        return lh.field_y;
+        return QuickChatPhrase.field_y;
     }
 
     public static void clearStaticReferences(byte param0) {

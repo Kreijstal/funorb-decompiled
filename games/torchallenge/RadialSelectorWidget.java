@@ -14,7 +14,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     int field_W;
     static int field_U;
 
-    final static void a(MusicTrack param0, int param1, boolean param2, int param3) {
+    final static void playMusicTrack(MusicTrack param0, int param1, boolean param2, int param3) {
         Object var4 = null;
         MusicTrack var6 = null;
         RuntimeException stackIn_22_0 = null;
@@ -43,7 +43,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           }
           if (param1 != -3560) {
             var6 = (MusicTrack) null;
-            RadialSelectorWidget.a((MusicTrack) null, 88, true, 73);
+            RadialSelectorWidget.playMusicTrack((MusicTrack) null, 88, true, 73);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -93,7 +93,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           }
           var8 = param1.requestDisplayModes(5);
           while (var8.status == 0) {
-            c.sleepMillis(46, 10L);
+            LoadingDialogAndSpriteEffects.sleepMillis(46, 10L);
           }
           if (param0 >= -75) {
             RadialSelectorWidget.clearDeclaredStaticReferences(-124);
@@ -191,16 +191,16 @@ final class RadialSelectorWidget extends InteractiveWidget {
           sd.a(127);
           return;
         }
-        if (!hc.field_Q) {
-          hc.field_Q = true;
+        if (!CheckboxWidget.field_Q) {
+          CheckboxWidget.field_Q = true;
           var12 = TextHotspotBounds.field_i[param4][AccountRegistrationPanel.field_T[4]][0];
           var12.field_l = var12.field_k.length;
           ki.field_d = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(var12, 100, var10, var11);
           ki.field_d.setLoopCount(-1);
           ki.field_d.setLoopBounds(0, var12.field_k.length);
-          AsyncUrlDownload.a(ki.field_d, 6222);
+          AsyncUrlDownload.registerSoundEffectStream(ki.field_d, 6222);
           IntrusiveDequeCursor.field_g = var10;
-          lh.field_s = param0;
+          QuickChatPhrase.field_s = param0;
           ub.field_n = param9;
         }
     }

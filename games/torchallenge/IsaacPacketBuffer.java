@@ -63,7 +63,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
           String var4 = null;
           String var8 = null;
           String var5 = null;
-          e.field_i = param0;
+          SoundEffectPlayback.field_i = param0;
           try {
             var7 = param2.getParameter("cookieprefix");
             var4 = param2.getParameter("cookiehost");

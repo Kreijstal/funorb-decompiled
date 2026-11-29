@@ -3,10 +3,10 @@
  */
 import java.io.*;
 
-final class nb {
+final class ConnectionAndVolumeSupport {
     static Sprite field_a;
 
-    final static void a(int param0, boolean param1) {
+    final static void notifyBrowserResizing(int param0, boolean param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
@@ -26,7 +26,7 @@ final class nb {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean shouldReconnectGameSocket(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 != -26375) {
           field_a = (Sprite) null;
@@ -176,9 +176,9 @@ final class nb {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void setMusicVolume(int param0, int param1) {
         if (param1 != -1) {
-          nb.a(127, (byte) -24);
+          ConnectionAndVolumeSupport.a(127, (byte) -24);
         }
         nk.field_h = param0;
         if (null != SectorCacheStore.field_a) {
@@ -189,7 +189,7 @@ final class nb {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void flushOutgoingGamePackets(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
@@ -206,7 +206,7 @@ final class nb {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                ob.b(-125);
+                ob.closeGameSocket(-125);
               }
               TooltipAndWidgetTheme.field_s.position = 0;
             }

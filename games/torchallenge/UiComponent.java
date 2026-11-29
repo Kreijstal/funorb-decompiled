@@ -663,7 +663,7 @@ class UiComponent extends IntrusiveNode {
           if (param6 != 0) {
             return;
           }
-          hl.a(param14, param12, 67, param11);
+          ClientClockAndInterfaceSupport.configureOverlayFonts(param14, param12, 67, param11);
           qc.a((byte) -118, param5, param18, param15, param16);
           ok.a(param9, param7, (byte) -126);
           LevelProgressRequest.a(param19, param17, (byte) 27, param20, param0, param8);

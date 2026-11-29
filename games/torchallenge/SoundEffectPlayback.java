@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class e extends IntrusiveNode {
+final class SoundEffectPlayback extends IntrusiveNode {
     RawPcmStream field_n;
     int field_l;
     static int[][] field_p;
@@ -15,7 +15,7 @@ final class e extends IntrusiveNode {
 
     final static int b(byte param0, int param1) {
         if (param0 != 57) {
-          e.b((byte) -85);
+          SoundEffectPlayback.b((byte) -85);
         }
         return ArchiveSourceManager.a((byte) -126, param1, pl.field_d);
     }
@@ -25,7 +25,7 @@ final class e extends IntrusiveNode {
         Sprite var3 = new Sprite(param1, param1);
         int var4 = 0;
         if (param2 > -44) {
-          e.b((byte) -104, 50);
+          SoundEffectPlayback.b((byte) -104, 50);
         }
         while (var4 < var3.pixels.length) {
           var3.pixels[var4] = param0;
@@ -45,7 +45,7 @@ final class e extends IntrusiveNode {
         try {
           CommonInterfaceAssets.field_d = new Sprite[3];
           if (param0 > -20) {
-            e.b((byte) 64);
+            SoundEffectPlayback.b((byte) 64);
           }
           var2_int = 0;
           var3 = 0;
@@ -79,7 +79,7 @@ final class e extends IntrusiveNode {
         }
     }
 
-    e(RawPcmStream param0, IntrusiveNode param1) {
+    SoundEffectPlayback(RawPcmStream param0, IntrusiveNode param1) {
         try {
           this.field_n = param0;
           this.field_l = param0.getTargetVolume();
@@ -158,7 +158,7 @@ final class e extends IntrusiveNode {
           }
         }
         if (param3 != 1065) {
-          e.a(32, -20, -114, -96, -32, 54, -99, -97, 73);
+          SoundEffectPlayback.a(32, -20, -114, -96, -32, 54, -99, -97, 73);
         }
         for (var11Lifetime2 = 0; param0 > var11Lifetime2; var11Lifetime2++) {
           for (var12Lifetime3 = 0; var12Lifetime3 < param2; var12Lifetime3++) {
@@ -182,7 +182,7 @@ final class e extends IntrusiveNode {
     public static void b(byte param0) {
         field_p = (int[][]) null;
         if (param0 != -83) {
-          e.a(-61, 114, -62, 9, 74, -72, 46, -127, -48);
+          SoundEffectPlayback.a(-61, 114, -62, 9, 74, -72, 46, -127, -48);
         }
         field_j = null;
         field_i = null;

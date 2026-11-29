@@ -186,7 +186,7 @@ final class TowerLevelSession {
           stackIn_6_0 = 1;
         }
         var2 = stackIn_6_0;
-        sf.a(16);
+        QuickChatPhraseArchive.a(16);
         ch.b(false);
         AccountServiceResult.field_k = AccountServiceResult.field_k + 1;
         AccountInputValue.field_h = AccountInputValue.field_h + 1;
@@ -205,13 +205,13 @@ final class TowerLevelSession {
         if (0 < fh.field_d) {
           fh.field_d = fh.field_d - 1;
         }
-        if (hc.field_S % 32 == 0) {
-          hc.field_S = 0;
+        if (CheckboxWidget.field_S % 32 == 0) {
+          CheckboxWidget.field_S = 0;
         }
         if (SpriteDecodeAndPreviewSupport.field_d >= 8) {
           SpriteDecodeAndPreviewSupport.field_d = 0;
         }
-        hc.field_S = hc.field_S + 1;
+        CheckboxWidget.field_S = CheckboxWidget.field_S + 1;
         if (SocketConnector.field_k <= 0) {
           this.field_j = this.field_j + 1;
           if (this.field_j > 100) {
@@ -655,7 +655,7 @@ final class TowerLevelSession {
           StandardContentDialog.m(104);
         }
         if (ResourceArchive.field_j == null) {
-          hl.initializeFixedPointReciprocals((byte) 50);
+          ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
         }
         ve.field_a = this;
         vk.field_i = null;
@@ -676,8 +676,8 @@ final class TowerLevelSession {
         }
         MenuAndAccountSupport.field_b = false;
         for (var7 = 0; 3 > var7; var7++) {
-          vd.field_d[var7] = new Sprite(lh.field_C[var7], lh.field_q[var7]);
-          FrameTimer.field_a[var7] = new Sprite(lh.field_C[var7], lh.field_q[var7]);
+          vd.field_d[var7] = new Sprite(QuickChatPhrase.field_C[var7], QuickChatPhrase.field_q[var7]);
+          FrameTimer.field_a[var7] = new Sprite(QuickChatPhrase.field_C[var7], QuickChatPhrase.field_q[var7]);
         }
         for (var7Lifetime1 = 0; var7Lifetime1 < 256; var7Lifetime1++) {
           LevelEntity.field_A[var7Lifetime1] = 65793 * var7Lifetime1;

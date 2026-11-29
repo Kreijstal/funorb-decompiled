@@ -158,9 +158,9 @@ class rc extends DualLinkNode {
           var32 = var17;
           var27Lifetime2 = 1;
           while (3 > var27Lifetime2) {
-            var28Lifetime1 = e.b((byte) 57, 32);
-            var29 = e.b((byte) 57, 32);
-            var30 = e.b((byte) 57, 6);
+            var28Lifetime1 = SoundEffectPlayback.b((byte) 57, 32);
+            var29 = SoundEffectPlayback.b((byte) 57, 32);
+            var30 = SoundEffectPlayback.b((byte) 57, 6);
             var17Lifetime1 = var29 + var32 - 16;
             ol.field_c[var22][var27Lifetime2][4] = var30 + 24;
             var16Lifetime1 = -16 + var31 + var28Lifetime1;
@@ -269,7 +269,7 @@ class rc extends DualLinkNode {
             }
             if (var2 != 4) {
               WhirlpoolHasher.a("F1: " + ck.a(-13299), (Throwable) null, (byte) -70);
-              ob.b(-128);
+              ob.closeGameSocket(-128);
               return;
             }
             oj.field_f = 1;
@@ -606,7 +606,7 @@ class rc extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == -2) {
-            stackIn_4_0 = lh.e(0);
+            stackIn_4_0 = QuickChatPhrase.pollAccountDialogAction(0);
             return stackIn_4_0;
           }
           stackIn_2_0 = 89;

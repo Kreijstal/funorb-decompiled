@@ -39,7 +39,7 @@ final class SecondaryNodeDeque implements Iterable {
         var2 = TorChallenge.field_F ? 1 : 0;
         try {
           if (AsyncUrlDownload.b(false)) {
-            TorChallenge.field_H.processPointerInput(e.field_m, param0, AccountInputValue.field_b, true);
+            TorChallenge.field_H.processPointerInput(SoundEffectPlayback.field_m, param0, AccountInputValue.field_b, true);
             TorChallenge.field_H.advanceDialogs(-86);
             while (DequeWidgetContainer.e((byte) -124)) {
               TorChallenge.field_H.processKeyInput(CachedArchiveSource.field_m, ModalDialog.field_J, -58);

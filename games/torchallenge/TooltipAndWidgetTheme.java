@@ -224,7 +224,7 @@ final class TooltipAndWidgetTheme {
           var7.field_e = 0;
           var7.setFrameSpritesForAllStates((byte) 107, FieldValidationStatus.createSolidCenterFrame(39, 8947848));
           var7.createAppearanceForState(1, -27140).setFrameSprites((byte) -76, FieldValidationStatus.createSolidCenterFrame(54, 11184810)).setTextColor(-764, 2236962);
-          this.field_l = (WidgetRenderer) ((Object) new mc(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          this.field_l = (WidgetRenderer) ((Object) new CheckboxRenderer(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new RadialSelectorRenderer(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new ph(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetStyle();

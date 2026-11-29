@@ -508,7 +508,7 @@ final class SectorCacheStore {
             }
             var15 = (AchievementStateRequest) (HighscoreSubmission.field_q.first((byte) 119));
             if (var15 == null) {
-              ob.b(-100);
+              ob.closeGameSocket(-100);
               return;
             }
             var15.field_m = var17[0];
@@ -520,11 +520,11 @@ final class SectorCacheStore {
           if (1 != var2) {
             if (var2 != 2) {
               WhirlpoolHasher.a("A1: " + ck.a(-13299), (Throwable) null, (byte) -74);
-              ob.b(-87);
+              ob.closeGameSocket(-87);
             } else {
               var16_ref = (AchievementStateRequest) (HighscoreSubmission.field_q.first((byte) 125));
               if (var16_ref == null) {
-                ob.b(-107);
+                ob.closeGameSocket(-107);
                 return;
               }
               var16_ref.field_o = jj.createAchievementStateWords((byte) -24);
@@ -535,7 +535,7 @@ final class SectorCacheStore {
           } else {
             var12 = (AchievementSubmission) (PcmOutputWorker.field_d.first((byte) 113));
             if (var12 == null) {
-              ob.b(-93);
+              ob.closeGameSocket(-93);
               return;
             }
             var12.unlink(true);

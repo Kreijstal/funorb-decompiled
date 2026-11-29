@@ -2059,7 +2059,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("next", false);
                 if (null != var2) {
-                  hl.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  ClientClockAndInterfaceSupport.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("graphics_colon", false);
                 if (var2 != null) {
@@ -2763,7 +2763,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("hs_friend_tip", false);
                 if (var2 != null) {
-                  e.field_j = StrongCacheEntry.decodeCp1252Bytes(param0 + 22788, var2);
+                  SoundEffectPlayback.field_j = StrongCacheEntry.decodeCp1252Bytes(param0 + 22788, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("hs_friend_tip_multi", false);
                 if (null != var2) {
@@ -2831,7 +2831,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("pleasewait_dotdotdot", false);
                 if (null != var2) {
-                  lh.field_y = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  QuickChatPhrase.field_y = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("serviceunavailable", false);
                 if (var2 != null) {

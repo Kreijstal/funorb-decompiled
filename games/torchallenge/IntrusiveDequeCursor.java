@@ -185,10 +185,10 @@ final class IntrusiveDequeCursor {
 
     final static k[] a(byte param0) {
         if (param0 >= 86) {
-          return new k[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, lh.field_w, oh.field_d, hc.field_P, StripedProgressWidget.field_C, bf.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
+          return new k[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, oh.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, bf.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
         }
         IntrusiveDequeCursor.a((byte) 105);
-        return new k[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, lh.field_w, oh.field_d, hc.field_P, StripedProgressWidget.field_C, bf.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
+        return new k[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, oh.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, bf.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
     }
 
     IntrusiveDequeCursor(IntrusiveDeque param0) {

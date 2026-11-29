@@ -28,7 +28,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (10 <= NameSuggestionsPanel.field_K) {
             if (!SavedGameUpdate.hasStartupIntroFinished(param1 ^ 43)) {
               SoftwareRasterizer.clearRaster();
-              ResizableModalDialog.e(240, 320, 101);
+              ResizableModalDialog.drawStartupLogoSequence(240, 320, 101);
               IntrusiveDequeCursor.drawRasterToCanvas(0, 0, param0, 0);
             } else {
               if (WidgetStyleLayer.field_c != 0) {
@@ -509,14 +509,14 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         try {
           ProgressMessageDialog.field_rb[0] = ClientTimingAndPacketState.field_a.nextInt();
           ProgressMessageDialog.field_rb[1] = ClientTimingAndPacketState.field_a.nextInt();
-          ProgressMessageDialog.field_rb[2] = (int)(lh.field_u >> 32);
-          ProgressMessageDialog.field_rb[3] = (int)lh.field_u;
+          ProgressMessageDialog.field_rb[2] = (int)(QuickChatPhrase.field_u >> 32);
+          ProgressMessageDialog.field_rb[3] = (int)QuickChatPhrase.field_u;
           DelegatingCanvas.field_e.position = 0;
           DelegatingCanvas.field_e.writeInt(ProgressMessageDialog.field_rb[0], param1);
           DelegatingCanvas.field_e.writeInt(ProgressMessageDialog.field_rb[1], false);
           DelegatingCanvas.field_e.writeInt(ProgressMessageDialog.field_rb[2], false);
           DelegatingCanvas.field_e.writeInt(ProgressMessageDialog.field_rb[3], param1);
-          hc.a(DelegatingCanvas.field_e, (byte) -13);
+          CheckboxWidget.a(DelegatingCanvas.field_e, (byte) -13);
           DelegatingCanvas.field_e.writeShort(param0, (byte) 106);
           param3.writeCredentials(DelegatingCanvas.field_e, -76);
           TooltipAndWidgetTheme.field_s.position = 0;
@@ -553,7 +553,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           LoginAndClientSupport.writeEncryptedCredentialPayload(mb.field_a, (byte) -105, DelegatingCanvas.field_e, FrameTimer.field_f, TooltipAndWidgetTheme.field_s);
           TooltipAndWidgetTheme.field_s.patchShortLength(-var5_int + TooltipAndWidgetTheme.field_s.position, (byte) -40);
-          nb.a(-1, -1);
+          ConnectionAndVolumeSupport.flushOutgoingGamePackets(-1, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

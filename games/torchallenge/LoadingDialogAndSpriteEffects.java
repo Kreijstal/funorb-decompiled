@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class c {
+final class LoadingDialogAndSpriteEffects {
     static IndexedSprite[] field_d;
     static volatile boolean field_a;
     static Sprite field_b;
     static Sprite[][][] field_c;
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite param4, int param5) {
+    final static void drawSpriteWithHorizontalAlphaGradient(int param0, int param1, int param2, int param3, Sprite param4, int param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_34_0 = null;
         StringBuilder stackIn_34_1 = null;
@@ -120,17 +120,17 @@ final class c {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
           Sprite var2 = (Sprite) null;
-          c.a(93, -47, -27, 44, (Sprite) null, 19);
+          LoadingDialogAndSpriteEffects.drawSpriteWithHorizontalAlphaGradient(93, -47, -27, 44, (Sprite) null, 19);
         }
         field_b = null;
         field_c = (Sprite[][][]) null;
         field_d = null;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int floorDivideByPositiveDivisor(int param0, int param1, int param2) {
         if (param1 != 1067751487) {
           field_b = (Sprite) null;
         }
@@ -138,7 +138,7 @@ final class c {
         return -var3 + (param2 + var3) / param0;
     }
 
-    final static void a(int param0) {
+    final static void refreshLevelUnlockFlags(int param0) {
         int var4 = 0;
         int stackIn_7_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -222,14 +222,14 @@ final class c {
         int var3 = 70 % ((param0 + 35) / 61);
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void drawDialogLayers(boolean param0, boolean param1) {
         LoginCredentials.field_b.drawAllLayers(0, 0, 0);
         if (param1) {
           field_b = (Sprite) null;
         }
     }
 
-    final static void a(String param0, int param1, boolean param2, float param3) {
+    final static void showLoadingProgressDialog(String param0, int param1, boolean param2, float param3) {
         try {
           if (null == ArchiveSourceManager.field_k) {
             ArchiveSourceManager.field_k = new ProgressDialog(LoginCredentials.field_b, jh.field_a);
@@ -238,7 +238,7 @@ final class c {
           ArchiveSourceManager.field_k.setProgress(param2, param0, param3, false);
           SoftwareRasterizer.clearRaster();
           int var4_int = -58 / ((-64 - param1) / 51);
-          c.a(true, false);
+          LoadingDialogAndSpriteEffects.drawDialogLayers(true, false);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "c.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

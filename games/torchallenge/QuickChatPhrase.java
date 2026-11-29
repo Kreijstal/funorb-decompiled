@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lh extends DualLinkNode {
+final class QuickChatPhrase extends DualLinkNode {
     static int field_s;
     int[] field_x;
     static int[] field_C;
@@ -17,7 +17,7 @@ final class lh extends DualLinkNode {
     static Sprite field_v;
     static String field_y;
 
-    final static int e(int param0) {
+    final static int pollAccountDialogAction(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -41,7 +41,7 @@ final class lh extends DualLinkNode {
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }
-          if (hl.field_e) {
+          if (ClientClockAndInterfaceSupport.field_e) {
             stackIn_11_0 = 3;
             return stackIn_11_0;
           }
@@ -80,7 +80,7 @@ final class lh extends DualLinkNode {
         field_B = null;
     }
 
-    final void d(int param0) {
+    final void markExtendedPhraseLinks(int param0) {
         int var2 = 0;
         int var3 = TorChallenge.field_F ? 1 : 0;
         if (null != this.field_x) {
@@ -93,13 +93,13 @@ final class lh extends DualLinkNode {
         }
     }
 
-    final String b(boolean param0) {
+    final String getPhrasePreviewText(boolean param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
         int var4 = TorChallenge.field_F ? 1 : 0;
         if (!param0) {
-          lh.clearStaticReferences(-86);
+          QuickChatPhrase.clearStaticReferences(-86);
         }
         StringBuilder var5 = new StringBuilder(80);
         StringBuilder var2 = var5;
@@ -114,10 +114,10 @@ final class lh extends DualLinkNode {
         return var2.toString();
     }
 
-    lh() {
+    QuickChatPhrase() {
     }
 
-    private final void a(int param0, PacketBuffer param1, int param2) {
+    private final void decodePhraseField(int param0, PacketBuffer param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         k stackIn_19_0 = null;
@@ -184,13 +184,13 @@ final class lh extends DualLinkNode {
         }
     }
 
-    final static void f(int param0) {
+    final static void readShortValueResponse(int param0) {
         if (param0 <= 44) {
           return;
         }
         o var1 = (o) (ve.field_c.first((byte) 116));
         if (var1 == null) {
-          ob.b(-103);
+          ob.closeGameSocket(-103);
           return;
         }
         IsaacPacketBuffer var2 = ClientTimingAndPacketState.field_b;
@@ -201,7 +201,7 @@ final class lh extends DualLinkNode {
         var1.unlink(true);
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void decodePhraseDefinition(PacketBuffer param0, byte param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -219,7 +219,7 @@ final class lh extends DualLinkNode {
             if (0 == var3_int) {
               return;
             }
-            this.a(var3_int, param0, -817);
+            this.decodePhraseField(var3_int, param0, -817);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -216,7 +216,7 @@ class PacketBuffer extends IntrusiveNode {
               TooltipAndWidgetTheme.field_s.position = 0;
               TooltipAndWidgetTheme.field_s.writeByte(14, (byte) 122);
               TooltipAndWidgetTheme.field_s.writeByte(TextLineMetrics.field_c.getCredentialKind(true).field_a, (byte) 122);
-              nb.a(-1, -1);
+              ConnectionAndVolumeSupport.flushOutgoingGamePackets(-1, -1);
               AccountAndRankingSupport.field_c = TextLineMetrics.field_a;
             }
             if (TextLineMetrics.field_a == AccountAndRankingSupport.field_c &&
@@ -237,7 +237,7 @@ class PacketBuffer extends IntrusiveNode {
             }
             if (AccountAndRankingSupport.field_c == BufferedCacheFile.field_n &&
               ProgressDialog.a((byte) 105, 8)) {
-              lh.field_u = ClientTimingAndPacketState.field_b.readLong(-125);
+              QuickChatPhrase.field_u = ClientTimingAndPacketState.field_b.readLong(-125);
               ClientTimingAndPacketState.field_b.position = 0;
               DisplayNameSelectionPanel.a(param2, false, param1, TextLineMetrics.field_c, param0);
               AccountAndRankingSupport.field_c = ViewportSizingController.field_s;
@@ -257,7 +257,7 @@ class PacketBuffer extends IntrusiveNode {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  ob.b(-86);
+                  ob.closeGameSocket(-86);
                   ck.field_b = false;
                   stackIn_34_0 = var6_intLifetime1;
                   return stackIn_34_0;
@@ -311,7 +311,7 @@ class PacketBuffer extends IntrusiveNode {
               }
               ck.field_b = false;
               if (var11 != null) {
-                hl.writeAppletSettingsCookie(110, gi.b(12476), var11);
+                ClientClockAndInterfaceSupport.writeAppletSettingsCookie(110, gi.b(12476), var11);
               }
               if (0 >= UiComponent.field_o &&
                 !me.field_b) {
@@ -342,7 +342,7 @@ class PacketBuffer extends IntrusiveNode {
             }
             if (AccountAndRankingSupport.field_c == qc.field_f &&
               NodeHashTableIterator.readIncomingPacketPayloadIfReady((byte) 90)) {
-              ob.b(-92);
+              ob.closeGameSocket(-92);
               if (7 == TowerPassageAndCombatState.field_g &&
                 !ck.field_b) {
                 ck.field_b = true;

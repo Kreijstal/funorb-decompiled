@@ -17,7 +17,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
     static int[][] field_q;
     static int[] field_t;
 
-    final static FullscreenFocusCanvas a(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5) {
+    final static FullscreenFocusCanvas openFullscreenCanvas(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5) {
         java.awt.Frame var6 = null;
         RuntimeException var6_ref = null;
         FullscreenFocusCanvas var7 = null;
@@ -29,7 +29,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var6 = ResizableModalDialog.a(param5, param4, param0, 80, param1, param3);
+          var6 = ResizableModalDialog.openFullscreenFrame(param5, param4, param0, 80, param1, param3);
           if (null == var6) {
             stackIn_2_0 = null;
             return (FullscreenFocusCanvas) (stackIn_2_0);
@@ -298,7 +298,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               StandardContentDialog.m(96);
             }
             if (ResourceArchive.field_j == null) {
-              hl.initializeFixedPointReciprocals((byte) 50);
+              ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
             }
             var2 = WeightedLruCache.field_c[ea.field_e];
             if (null == WeightedLruCache.field_c[ea.field_e]) {
@@ -348,7 +348,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
                 StandardContentDialog.m(106);
               }
               if (ResourceArchive.field_j == null) {
-                hl.initializeFixedPointReciprocals((byte) 50);
+                ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
               }
               ol.field_g = ba.field_i;
               ea.field_g = null;

@@ -12,7 +12,7 @@ final class qb {
     static volatile int mouseY;
     static int field_h;
 
-    final static void a(byte param0, Sprite[] param1) {
+    final static void trimSpriteTransparentBorders(byte param0, Sprite[] param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException stackIn_8_0 = null;

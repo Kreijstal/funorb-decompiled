@@ -109,7 +109,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           try {
             if (FullscreenStatusDialog.field_jb == 0) {
-              ContentTransitionDialog.field_cb = rc.field_t.requestSocket(BufferedSocket.field_d, mc.field_o, 431890200);
+              ContentTransitionDialog.field_cb = rc.field_t.requestSocket(BufferedSocket.field_d, CheckboxRenderer.field_o, 431890200);
               FullscreenStatusDialog.field_jb = FullscreenStatusDialog.field_jb + 1;
             }
             if (FullscreenStatusDialog.field_jb == 1) {
@@ -124,7 +124,7 @@ class RichTextWidget extends InteractiveWidget {
             if (FullscreenStatusDialog.field_jb == 2) {
               MarkerSliderWidget.field_V = new BufferedSocket((java.net.Socket) (ContentTransitionDialog.field_cb.result), rc.field_t);
               var2 = new PacketBuffer(13);
-              hl.writeUpdateServerHandshake(var2, 12, vk.field_j, MouseInputHandler.field_d, ArchiveNetworkClient.field_r);
+              ClientClockAndInterfaceSupport.writeUpdateServerHandshake(var2, 12, vk.field_j, MouseInputHandler.field_d, ArchiveNetworkClient.field_r);
               var2.writeByte(15, (byte) 122);
               var2.writeInt(mg.field_e, false);
               MarkerSliderWidget.field_V.enqueueWrite(13, 0, (byte) 120, var2.payload);

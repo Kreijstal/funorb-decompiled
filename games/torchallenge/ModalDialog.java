@@ -25,42 +25,42 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (param2) {
           this.setCenteredSize(-50, 9, 119);
         }
-        if (null == nb.field_a) {
-          nb.field_a = new Sprite(this.field_p, this.field_l);
-          FullscreenFocusCanvas.a(-15, nb.field_a);
+        if (null == ConnectionAndVolumeSupport.field_a) {
+          ConnectionAndVolumeSupport.field_a = new Sprite(this.field_p, this.field_l);
+          FullscreenFocusCanvas.a(-15, ConnectionAndVolumeSupport.field_a);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(103, 0, 0);
           super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
           ie.b((byte) -9);
-          nb.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
+          ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
           return;
         }
-        if (this.field_p > nb.field_a.storedWidth) {
-          nb.field_a = new Sprite(this.field_p, this.field_l);
-          FullscreenFocusCanvas.a(-15, nb.field_a);
+        if (this.field_p > ConnectionAndVolumeSupport.field_a.storedWidth) {
+          ConnectionAndVolumeSupport.field_a = new Sprite(this.field_p, this.field_l);
+          FullscreenFocusCanvas.a(-15, ConnectionAndVolumeSupport.field_a);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(103, 0, 0);
           super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
           ie.b((byte) -9);
-          nb.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
+          ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
           return;
         }
-        if (nb.field_a.storedHeight >= this.field_l) {
-          FullscreenFocusCanvas.a(-15, nb.field_a);
+        if (ConnectionAndVolumeSupport.field_a.storedHeight >= this.field_l) {
+          FullscreenFocusCanvas.a(-15, ConnectionAndVolumeSupport.field_a);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(103, 0, 0);
           super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
           ie.b((byte) -9);
-          nb.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
+          ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
           return;
         }
-        nb.field_a = new Sprite(this.field_p, this.field_l);
-        FullscreenFocusCanvas.a(-15, nb.field_a);
+        ConnectionAndVolumeSupport.field_a = new Sprite(this.field_p, this.field_l);
+        FullscreenFocusCanvas.a(-15, ConnectionAndVolumeSupport.field_a);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(103, 0, 0);
         super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
         ie.b((byte) -9);
-        nb.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
+        ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
     }
 
     final void setCenteredSize(int param0, int param1, int param2) {

@@ -17,7 +17,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     final static void i(int param0) {
         SavedGameLoadRequest.field_m = false;
-        hl.field_e = false;
+        ClientClockAndInterfaceSupport.field_e = false;
         fk.a(true, -1);
         SavedGameUpdate.field_p = mg.field_c;
         WidgetStyleLayer.field_a = mg.field_c;

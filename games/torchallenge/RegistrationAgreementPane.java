@@ -62,7 +62,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var3 = TowerWallArtwork.field_f[1];
         var5 = TowerWallArtwork.field_f[3];
         var4 = TowerWallArtwork.field_f[2];
-        sf.a(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3, var5, var2, var4, (byte) -55);
+        QuickChatPhraseArchive.drawNineSliceIntoSprite(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3, var5, var2, var4, (byte) -55);
         if (param0 != 0 &&
           param0 != 1) {
           if (param0 == 2) {
@@ -70,14 +70,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             var5Lifetime1 = IsaacRandom.field_i[3];
             var4Lifetime1 = IsaacRandom.field_i[2];
             var2Lifetime1 = IsaacRandom.field_i[0];
-            sf.a(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3Lifetime1, var5Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -55);
+            QuickChatPhraseArchive.drawNineSliceIntoSprite(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3Lifetime1, var5Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -55);
           }
         } else {
           var4Lifetime1 = ob.field_b[2];
           var3Lifetime1 = ob.field_b[1];
           var2Lifetime1 = ob.field_b[0];
           var5Lifetime1 = ob.field_b[3];
-          sf.a(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3Lifetime1, var5Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -55);
+          QuickChatPhraseArchive.drawNineSliceIntoSprite(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3Lifetime1, var5Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -55);
         }
         var4Lifetime2 = oj.field_e[2];
         if (!param1) {
@@ -87,7 +87,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var5Lifetime2 = oj.field_e[3];
         var3Lifetime2 = oj.field_e[1];
         var10 = new Sprite(1 + var4Lifetime2 / 2, var5Lifetime2);
-        sf.a(var10, ph.field_h, 0, var5Lifetime2, 0, var4Lifetime2 / 2 + 1, (byte) -55);
+        QuickChatPhraseArchive.drawNineSliceIntoSprite(var10, ph.field_h, 0, var5Lifetime2, 0, var4Lifetime2 / 2 + 1, (byte) -55);
         DraggableWidgetContainer.field_N.bindAsRenderTarget();
         var10.drawTransparent(var2Lifetime2, var3Lifetime2);
         var10.drawFlippedHorizontal(var2Lifetime2 + var4Lifetime2 / 2 - 2, var3Lifetime2);
@@ -102,7 +102,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             var2Lifetime3 = ArchiveSourceManager.field_a[0];
             var4Lifetime3 = ArchiveSourceManager.field_a[2];
             var5Lifetime3 = ArchiveSourceManager.field_a[3];
-            sf.a(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3Lifetime3, var5Lifetime3, var2Lifetime3, var4Lifetime3, (byte) -55);
+            QuickChatPhraseArchive.drawNineSliceIntoSprite(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3Lifetime3, var5Lifetime3, var2Lifetime3, var4Lifetime3, (byte) -55);
           }
         } else {
           var3Lifetime3 = ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][1];

@@ -65,7 +65,7 @@ abstract class LoginCredentials {
         AsyncUrlDownload.field_c[17] = new String[]{ik.field_e};
         AsyncUrlDownload.field_c[20] = new String[]{wf.field_f, rc.field_q};
         AsyncUrlDownload.field_c[31] = new String[]{gh.field_i, o.field_n};
-        AsyncUrlDownload.field_c[18] = new String[]{hl.field_a};
+        AsyncUrlDownload.field_c[18] = new String[]{ClientClockAndInterfaceSupport.field_a};
         AsyncUrlDownload.field_c[19] = new String[]{DebouncedFieldValidator.field_d};
         AsyncUrlDownload.field_c[36] = new String[]{MenuAndAccountSupport.field_a};
         AsyncUrlDownload.field_c[29] = new String[]{me.field_a[1]};
@@ -89,7 +89,7 @@ abstract class LoginCredentials {
         return kg.field_P;
     }
 
-    final static void c(int param0) {
+    final static void advanceStartupIntroTick(int param0) {
         if (0 - vk.field_h != IndexedSpriteState.field_c &&
           IndexedSpriteState.field_c == 250 - vk.field_h) {
         }

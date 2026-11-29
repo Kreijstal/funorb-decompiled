@@ -71,7 +71,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (var2 == 0) {
             var9 = (SavedGameLoadRequest) (StatefulWidgetStyle.field_w.first((byte) -71));
             if (var9 == null) {
-              ob.b(-128);
+              ob.closeGameSocket(-128);
               return;
             }
             var4 = var10.readUnsignedByte(-119);
@@ -86,7 +86,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             }
             var10.position = var10.position + 4;
             if (!var10.verifyCrc32(0)) {
-              ob.b(-90);
+              ob.closeGameSocket(-90);
               return;
             }
             var9.field_j = true;
@@ -108,13 +108,13 @@ final class NetworkArchiveRequest extends ArchiveRequest {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                ob.b(-114);
+                ob.closeGameSocket(-114);
                 return;
               }
             }
             if (decompiledFrameRemainder0) {
               WhirlpoolHasher.a("A1: " + ck.a(-13299), (Throwable) null, (byte) -85);
-              ob.b(-96);
+              ob.closeGameSocket(-96);
             }
           }
           var3Lifetime1 = -65 % ((param0 + 75) / 32);

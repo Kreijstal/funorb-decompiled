@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sf {
+final class QuickChatPhraseArchive {
     private ResourceArchive field_g;
     private WeightedLruCache field_e;
     static int[] field_b;
@@ -10,17 +10,17 @@ final class sf {
     static ResourceArchive field_a;
     static Sprite[][][] field_d;
 
-    final lh a(int param0, byte param1) {
-        lh var3 = null;
+    final QuickChatPhrase getPhraseDefinition(int param0, byte param1) {
+        QuickChatPhrase var3 = null;
         byte[] var4 = null;
-        lh stackIn_2_0 = null;
-        lh stackIn_14_0 = null;
-        lh stackIn_16_0 = null;
+        QuickChatPhrase stackIn_2_0 = null;
+        QuickChatPhrase stackIn_14_0 = null;
+        QuickChatPhrase stackIn_16_0 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
-        lh var3Lifetime1;
+        QuickChatPhrase var3Lifetime1;
         try {
-          var3 = (lh) (this.field_e.getValueAndRefreshRecency((long)param0, 0));
+          var3 = (QuickChatPhrase) (this.field_e.getValueAndRefreshRecency((long)param0, 0));
           if (var3 != null) {
             stackIn_2_0 = var3;
             return stackIn_2_0;
@@ -30,15 +30,15 @@ final class sf {
           } else {
             var4 = this.field_f.getFile(1, param0, 0);
           }
-          var3Lifetime1 = new lh();
+          var3Lifetime1 = new QuickChatPhrase();
           if (var4 != null) {
-            var3Lifetime1.a(new PacketBuffer(var4), (byte) -113);
+            var3Lifetime1.decodePhraseDefinition(new PacketBuffer(var4), (byte) -113);
           }
           if (param0 >= 32768) {
-            var3Lifetime1.d(0);
+            var3Lifetime1.markExtendedPhraseLinks(0);
           }
           if (param1 > -8) {
-            stackIn_14_0 = (lh) null;
+            stackIn_14_0 = (QuickChatPhrase) null;
             return stackIn_14_0;
           }
           this.field_e.putValue(var3Lifetime1, (byte) 96, (long)param0);
@@ -51,7 +51,7 @@ final class sf {
         }
     }
 
-    final static void a(Sprite param0, Sprite[] param1, int param2, int param3, int param4, int param5, byte param6) {
+    final static void drawNineSliceIntoSprite(Sprite param0, Sprite[] param1, int param2, int param3, int param4, int param5, byte param6) {
         int var7_int = 0;
         RuntimeException var7 = null;
         int var8 = 0;
@@ -255,7 +255,7 @@ final class sf {
         }
     }
 
-    private sf() throws Throwable {
+    private QuickChatPhraseArchive() throws Throwable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

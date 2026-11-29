@@ -29,10 +29,10 @@ final class ik {
           var2 = 1;
         } else {
           if (ArchiveIndex.field_h == null) {
-            gi.field_d = ImageProducerRasterBuffer.a(0, ArchiveRequest.field_u, param1 + 27137, 640, 0, 480);
+            gi.field_d = ImageProducerRasterBuffer.openFullscreenCanvas(0, ArchiveRequest.field_u, param1 + 27137, 640, 0, 480);
           } else {
             gi.field_d = ArchiveIndex.field_h.enterFullscreen((byte) -88);
-            nb.a(2, true);
+            ConnectionAndVolumeSupport.notifyBrowserResizing(2, true);
           }
           if (null == gi.field_d) {
             var2 = 3;

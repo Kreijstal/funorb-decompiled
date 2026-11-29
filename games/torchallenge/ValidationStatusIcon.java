@@ -278,18 +278,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var12 = ub.field_f[0];
           var9 = var12.fullWidth << 1;
           var10 = var12.fullHeight << 1;
-          if (lh.field_v != null &&
-            var9 <= lh.field_v.storedWidth &&
-            var10 <= lh.field_v.storedHeight) {
-            FullscreenFocusCanvas.a(-50, lh.field_v);
+          if (QuickChatPhrase.field_v != null &&
+            var9 <= QuickChatPhrase.field_v.storedWidth &&
+            var10 <= QuickChatPhrase.field_v.storedHeight) {
+            FullscreenFocusCanvas.a(-50, QuickChatPhrase.field_v);
             SoftwareRasterizer.clearRaster();
           } else {
-            lh.field_v = new Sprite(var9, var10);
-            FullscreenFocusCanvas.a(120, lh.field_v);
+            QuickChatPhrase.field_v = new Sprite(var9, var10);
+            FullscreenFocusCanvas.a(120, QuickChatPhrase.field_v);
           }
           var12.drawRotatedAbout(112, 144, var12.fullWidth << 4, var12.fullHeight << 4, -this.field_S << 10, 4096);
           ie.b((byte) -9);
-          lh.field_v.drawAdditiveWithIntensity(var5 - var12.fullWidth, var6 - var12.fullHeight, 256);
+          QuickChatPhrase.field_v.drawAdditiveWithIntensity(var5 - var12.fullWidth, var6 - var12.fullHeight, 256);
         }
     }
 

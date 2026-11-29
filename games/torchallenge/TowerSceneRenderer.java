@@ -50,16 +50,16 @@ final class TowerSceneRenderer {
           SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
           SoftwareRasterizer.intersectClip(var9, param1, var10, param4);
           if ((1 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[param0][param2]][param5]) > 0) {
-            sf.field_d[param6][param2][var11].drawOpaque(var9, param1);
+            QuickChatPhraseArchive.field_d[param6][param2][var11].drawOpaque(var9, param1);
           }
           if ((2 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[param0][param2]][param5]) > 0) {
-            sf.field_d[param6][param2][var11].drawOpaque(var9, param1 + 16);
+            QuickChatPhraseArchive.field_d[param6][param2][var11].drawOpaque(var9, param1 + 16);
           }
           if ((SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[param0][param2]][param5] & 4) > 0) {
-            sf.field_d[param6][param2][var11].drawOpaque(var9, 32 + param1);
+            QuickChatPhraseArchive.field_d[param6][param2][var11].drawOpaque(var9, 32 + param1);
           }
           if ((8 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[param0][param2]][param5]) > 0) {
-            sf.field_d[param6][param2][var11].drawOpaque(var9, 48 + param1);
+            QuickChatPhraseArchive.field_d[param6][param2][var11].drawOpaque(var9, 48 + param1);
           }
           SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
         }
@@ -746,7 +746,7 @@ final class TowerSceneRenderer {
             this.drawTowerScene(false, 6, false, (Sprite) null, 26, -8, -26, -57, 72);
           }
           if (param4 == 3) {
-            nb.a((byte) 42, this.field_n);
+            ConnectionAndVolumeSupport.a((byte) 42, this.field_n);
           }
           if (param4 == 6 &&
             ub.field_i) {
@@ -1000,7 +1000,7 @@ final class TowerSceneRenderer {
         int var20Lifetime1;
         int var12Lifetime1;
         var21 = TorChallenge.field_F ? 1 : 0;
-        var2 = e.b((byte) 57, 16);
+        var2 = SoundEffectPlayback.b((byte) 57, 16);
         if (var2 < 2) {
           var2 = 2;
         }
@@ -1032,7 +1032,7 @@ final class TowerSceneRenderer {
         var12 = 0;
         for (var19 = 0; var19 < IntrusiveNode.field_e; var19++) {
           var12Lifetime1 = 0;
-          var11Lifetime1 = e.b((byte) 57, 16);
+          var11Lifetime1 = SoundEffectPlayback.b((byte) 57, 16);
           var10Lifetime2 = 0;
           for (var20 = 0; var20 < 1; var20++) {
             var10Lifetime2 = var10Lifetime2 + var24[var20];
@@ -1044,22 +1044,22 @@ final class TowerSceneRenderer {
           }
           if (var12Lifetime1 != 0) {
             wc.field_e[var19] = new int[var12Lifetime1][3];
-            var13 = e.b((byte) 57, var4);
-            var14 = e.b((byte) 57, var5);
+            var13 = SoundEffectPlayback.b((byte) 57, var4);
+            var14 = SoundEffectPlayback.b((byte) 57, var5);
             var15 = 32 * var13 + 16;
             var16 = 16 + var14 * 32;
             var22 = 0;
             var20Lifetime1 = var22;
             while (var12Lifetime1 > var22) {
-              var17 = e.b((byte) 57, 33);
-              var18 = e.b((byte) 57, 33);
+              var17 = SoundEffectPlayback.b((byte) 57, 33);
+              var18 = SoundEffectPlayback.b((byte) 57, 33);
               var17 = -16 + var17;
               var17 = var15 + var17;
               var18 = -16 + var18;
               var18 = var16 + var18;
               wc.field_e[var19][var22][0] = var17;
               wc.field_e[var19][var22][1] = var18;
-              wc.field_e[var19][var22][2] = e.b((byte) 57, 5);
+              wc.field_e[var19][var22][2] = SoundEffectPlayback.b((byte) 57, 5);
               var22++;
             }
           }
@@ -1116,19 +1116,19 @@ final class TowerSceneRenderer {
         this.field_r = new int[64][this.field_a];
         for (var3_intLifetime2 = 0; var3_intLifetime2 < 64; var3_intLifetime2++) {
           for (var4Lifetime1 = 0; this.field_a > var4Lifetime1; var4Lifetime1++) {
-            this.field_r[var3_intLifetime2][var4Lifetime1] = e.b((byte) 57, 2);
+            this.field_r[var3_intLifetime2][var4Lifetime1] = SoundEffectPlayback.b((byte) 57, 2);
           }
         }
         this.field_u = new int[32][this.field_a];
         for (var3_intLifetime3 = 0; var3_intLifetime3 < 32; var3_intLifetime3++) {
           for (var4Lifetime2 = 0; this.field_a > var4Lifetime2; var4Lifetime2++) {
-            this.field_u[var3_intLifetime3][var4Lifetime2] = e.b((byte) 57, 3);
+            this.field_u[var3_intLifetime3][var4Lifetime2] = SoundEffectPlayback.b((byte) 57, 3);
           }
         }
         this.field_c = new int[32][this.field_a];
         for (var3_intLifetime4 = 0; var3_intLifetime4 < 32; var3_intLifetime4++) {
           for (var4Lifetime3 = 0; var4Lifetime3 < this.field_a; var4Lifetime3++) {
-            this.field_c[var3_intLifetime4][var4Lifetime3] = e.b((byte) 57, 10);
+            this.field_c[var3_intLifetime4][var4Lifetime3] = SoundEffectPlayback.b((byte) 57, 10);
           }
         }
         var3 = 1.2217304763960306;

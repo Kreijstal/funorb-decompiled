@@ -11,7 +11,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (null != hl.field_d) {
+          if (null != ClientClockAndInterfaceSupport.field_d) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               var2_int != 65535 &&
@@ -108,7 +108,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (null != hl.field_d) {
+          if (null != ClientClockAndInterfaceSupport.field_d) {
             MouseInputHandler.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -173,7 +173,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (hl.field_d != null) {
+          if (ClientClockAndInterfaceSupport.field_d != null) {
             MouseInputHandler.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -209,7 +209,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (hl.field_d != null) {
+          if (ClientClockAndInterfaceSupport.field_d != null) {
             RichTextWidget.field_Q = -1;
           }
         } catch (RuntimeException runtimeException) {

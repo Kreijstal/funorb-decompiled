@@ -34,7 +34,7 @@ final class bf {
         if (param1 <= 30) {
           return (Sprite[]) null;
         }
-        return e.a(3, param2, 1, 1065, 1, param4, param3, param0, 1);
+        return SoundEffectPlayback.a(3, param2, 1, 1065, 1, param4, param3, param0, 1);
     }
 
     final int a(byte param0) {
@@ -88,13 +88,13 @@ final class bf {
             vk.a(var6, (byte) 74);
           } else {
             if (param1 == 1) {
-              nb.b(var6, -1);
+              ConnectionAndVolumeSupport.setMusicVolume(var6, -1);
             }
           }
         } else {
           if (param1 != 0) {
             if (param1 == 1) {
-              nb.b(0, -1);
+              ConnectionAndVolumeSupport.setMusicVolume(0, -1);
             }
           } else {
             vk.a(0, (byte) 81);
@@ -104,7 +104,7 @@ final class bf {
 
     bf(boolean param0) {
         this.field_e = ik.field_b;
-        this.field_k = hc.field_O;
+        this.field_k = CheckboxWidget.field_O;
         this.field_b = DraggableWidgetContainer.field_L;
         this.field_a = SpriteLoader.field_b;
         if (!param0) {

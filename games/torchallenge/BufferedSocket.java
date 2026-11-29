@@ -89,7 +89,7 @@ final class BufferedSocket implements Runnable {
     }
 
     final static void b(byte param0) {
-        kd var1 = (kd) (mc.field_k.pollLast((byte) -119));
+        kd var1 = (kd) (CheckboxRenderer.field_k.pollLast((byte) -119));
         if (var1 == null) {
           var1 = new kd();
         }
@@ -294,7 +294,7 @@ final class BufferedSocket implements Runnable {
           }
           if (this.field_h != null) {
             while (this.field_h.status == 0) {
-              c.sleepMillis(115, 1L);
+              LoadingDialogAndSpriteEffects.sleepMillis(115, 1L);
             }
             if (this.field_h.status == 1) {
               try {

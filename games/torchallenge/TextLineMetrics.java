@@ -64,7 +64,7 @@ final class TextLineMetrics {
         }
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, String param1, ResourceArchive param2, String param3, int param4) {
+    final static CoverageBitmapFont loadBitmapFontByName(ResourceArchive param0, String param1, ResourceArchive param2, String param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -84,7 +84,7 @@ final class TextLineMetrics {
           var5_int = param2.getGroupIdByName(param1, -89);
           if (param4 != 0) {
             var7 = (String) null;
-            TextLineMetrics.a((ResourceArchive) null, (String) null, (ResourceArchive) null, (String) null, 9);
+            TextLineMetrics.loadBitmapFontByName((ResourceArchive) null, (String) null, (ResourceArchive) null, (String) null, 9);
           }
           var6 = param2.getFileIdByName(var5_int, param3, (byte) 123);
           stackIn_3_0 = AccountRegistrationPanel.a(var5_int, param2, var6, param0, (byte) 69);

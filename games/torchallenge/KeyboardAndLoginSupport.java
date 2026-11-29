@@ -29,7 +29,7 @@ final class KeyboardAndLoginSupport {
         RuntimeException var3 = null;
         try {
           StatefulWidgetStyle.field_y = false;
-          hl.field_e = false;
+          ClientClockAndInterfaceSupport.field_e = false;
           if (param0 != -1) {
             return;
           }
@@ -90,7 +90,7 @@ final class KeyboardAndLoginSupport {
         RuntimeException var1_ref = null;
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
-          var1 = hl.field_d;
+          var1 = ClientClockAndInterfaceSupport.field_d;
           synchronized (var1) {
             DisplayMode.field_f = ConfirmedEmailAvailabilityValidator.field_n;
             if (param0 != -11) {

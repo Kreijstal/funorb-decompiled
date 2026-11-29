@@ -25,10 +25,10 @@ abstract class TextLayout {
           while (true) {
             var3 = param0.requestFullscreenExit(-3816, param2);
             while (var3.status == 0) {
-              c.sleepMillis(-112, 10L);
+              LoadingDialogAndSpriteEffects.sleepMillis(-112, 10L);
             }
             if (1 != var3.status) {
-              c.sleepMillis(-108, 100L);
+              LoadingDialogAndSpriteEffects.sleepMillis(-108, 100L);
               continue;
             }
             break;
@@ -278,7 +278,7 @@ abstract class TextLayout {
           if (param1 != -79) {
             field_e = (int[]) null;
           }
-          RadialSelectorWidget.a(param2, param1 - 3481, param0, 256);
+          RadialSelectorWidget.playMusicTrack(param2, param1 - 3481, param0, 256);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "lg.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

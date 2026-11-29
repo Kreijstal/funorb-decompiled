@@ -575,7 +575,7 @@ final class LevelEntity {
             this.field_eb = false;
           }
           var2 = new LevelEntity(this.x, this.y, 7, this.variant);
-          AccountServiceResult.a(0, var2);
+          AccountServiceResult.registerLevelEntity(0, var2);
           var2.field_u = this.field_u - 192;
           if (this.field_a > 0) {
             var2.field_B = this.field_B + 256 * (this.field_I >> 1) / 32;
@@ -594,7 +594,7 @@ final class LevelEntity {
           var2.field_m = true;
           var2.field_e = var2.x * 32 + 32 * var2.field_B / 256;
           this.field_S = true;
-          hc.playPositionalSoundEffect(54, BufferedSocket.field_p.y, this.variant, 6, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[this.type], this.y, this.x);
+          CheckboxWidget.playPositionalSoundEffect(54, BufferedSocket.field_p.y, this.variant, 6, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[this.type], this.y, this.x);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1237,7 +1237,7 @@ final class LevelEntity {
                     BufferedSocket.field_p.field_db = BufferedSocket.field_p.field_db - 1;
                     if (BufferedSocket.field_p.field_db <= 0) {
                       if (!(BufferedSocket.field_p.field_db > 0)) {
-                        wh.a(CommonInterfaceAssets.field_c, 10, -125);
+                        wh.playIndexedTowerSound(CommonInterfaceAssets.field_c, 10, -125);
                         if (var11 != 0) {
                           Bzip2State.a((byte) 66, BufferedSocket.field_p.field_db % 3 + 11, CommonInterfaceAssets.field_c);
                         }
@@ -1347,7 +1347,7 @@ final class LevelEntity {
                 if (this.field_L == 2) {
                   this.field_eb = true;
                   if (this.type == 0) {
-                    wh.a(CommonInterfaceAssets.field_c, 1, -113);
+                    wh.playIndexedTowerSound(CommonInterfaceAssets.field_c, 1, -113);
                   } else {
                     if (28 != this.type) {
                       if (!(!TriangleMesh.isTileIndexedEnemyType(this.type, -1))) {
@@ -1635,7 +1635,7 @@ final class LevelEntity {
           var7.field_u = 256 * (var7.field_z % 64) / 64;
           var7.y = var7.field_z / 64;
           var7.x = var7.field_e / 32;
-          AccountServiceResult.a(0, var7);
+          AccountServiceResult.registerLevelEntity(0, var7);
           sd.field_d = 350;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2210,7 +2210,7 @@ final class LevelEntity {
                           IndexedSpriteState.b(fh.field_e, 1, 0);
                         }
                       } else {
-                        wh.a(CommonInterfaceAssets.field_c, 0, param0 - 82);
+                        wh.playIndexedTowerSound(CommonInterfaceAssets.field_c, 0, param0 - 82);
                       }
                       this.field_D = 0;
                     }
@@ -2777,7 +2777,7 @@ final class LevelEntity {
               this.field_nb = false;
               wj.field_a = wj.field_a + 1;
               var2 = new LevelEntity(this.x, this.y, 8 + this.variant, 0);
-              AccountServiceResult.a(0, var2);
+              AccountServiceResult.registerLevelEntity(0, var2);
               var2.field_B = this.field_B;
               var2.field_u = this.field_u;
               var2.field_L = 1;
@@ -3151,7 +3151,7 @@ final class LevelEntity {
                 if ((decompiledFrameRemainder1) &&
                   (decompiledFrameRemainder1 = ((AccountServiceResult.field_k - this.field_p) % PcmOutputWorker.field_k[AccountNameAvailabilityValidator.field_r][var3_int] == 0)) &&
                   (decompiledFrameRemainder1 = !(!DisplayMode.field_e[var3_int][ContentTransitionDialog.field_jb]))) {
-                  wh.a(CommonInterfaceAssets.field_c, 3, -103);
+                  wh.playIndexedTowerSound(CommonInterfaceAssets.field_c, 3, -103);
                   decompiledFrameRemainder1 = (var7 != 0);
                 }
               }
@@ -3163,7 +3163,7 @@ final class LevelEntity {
                 if ((AccountNameAvailabilityValidator.field_r == 17) &&
                   (0 == this.field_D) &&
                   (cg.field_h[var3_int][ContentTransitionDialog.field_jb])) {
-                  wh.a(CommonInterfaceAssets.field_c, 4, -114);
+                  wh.playIndexedTowerSound(CommonInterfaceAssets.field_c, 4, -114);
                   if (var7 != 0) {
                     if (AccountServiceResult.field_k + (-this.field_p - PcmOutputWorker.field_k[AccountNameAvailabilityValidator.field_r][var3_int]) <= 0) {
                       ContentTransitionDialog.field_jb = 0;
@@ -3597,33 +3597,33 @@ final class LevelEntity {
             }
             var17 = stackIn_58_0;
           }
-          if (null == c.field_c) {
+          if (null == LoadingDialogAndSpriteEffects.field_c) {
             return;
           }
           if (0 > var14 ||
-            !(c.field_c.length > var14)) {
+            !(LoadingDialogAndSpriteEffects.field_c.length > var14)) {
             var14 = 0;
           }
-          if (c.field_c.length != 0 &&
-            null != c.field_c[var14]) {
+          if (LoadingDialogAndSpriteEffects.field_c.length != 0 &&
+            null != LoadingDialogAndSpriteEffects.field_c[var14]) {
             if (var9_int < 0 ||
-              !(c.field_c[var14].length > var9_int)) {
+              !(LoadingDialogAndSpriteEffects.field_c[var14].length > var9_int)) {
               var9_int = 0;
             }
-            if (c.field_c[var14].length != 0 &&
-              null != c.field_c[var14][var9_int]) {
+            if (LoadingDialogAndSpriteEffects.field_c[var14].length != 0 &&
+              null != LoadingDialogAndSpriteEffects.field_c[var14][var9_int]) {
               if (var15 < 0 ||
-                !(var15 < c.field_c[var14][var9_int].length)) {
+                !(var15 < LoadingDialogAndSpriteEffects.field_c[var14][var9_int].length)) {
                 var15 = 0;
               }
-              if (c.field_c[var14][var9_int].length != 0 &&
-                null != c.field_c[var14][var9_int]) {
+              if (LoadingDialogAndSpriteEffects.field_c[var14][var9_int].length != 0 &&
+                null != LoadingDialogAndSpriteEffects.field_c[var14][var9_int]) {
                 if (var10 != 0 &&
                   9 != var14 &&
                   10 != var14) {
                   ArchiveSourceManager.field_e.bindAsRenderTarget();
                   SoftwareRasterizer.clearRaster();
-                  c.field_c[var14][var9_int][var15].drawFlippedHorizontal(0, 0);
+                  LoadingDialogAndSpriteEffects.field_c[var14][var9_int][var15].drawFlippedHorizontal(0, 0);
                   if (var17 != 0) {
                     ByteStorage.field_b.bindAsRenderTarget();
                     SoftwareRasterizer.clearRaster();
@@ -3655,7 +3655,7 @@ final class LevelEntity {
                       var10 == 0) {
                       if (null == param0 &&
                         2 == param7) {
-                        SpriteRasterEffects.drawAdditiveWithShiftIntensity(var11, var13, 0, var16, 0, c.field_c[var14][var9_int][var15]);
+                        SpriteRasterEffects.drawAdditiveWithShiftIntensity(var11, var13, 0, var16, 0, LoadingDialogAndSpriteEffects.field_c[var14][var9_int][var15]);
                         if (var17 != 0) {
                           SpriteRasterEffects.drawAdditiveWithShiftIntensity(var11, var13, 0, var16, 0, PacketBuffer.field_o[var14][var9_int][var15]);
                         }
@@ -3736,7 +3736,7 @@ final class LevelEntity {
                               }
                             }
                             if (var18 != 0) {
-                              c.field_c[var14][var9_int][var15].drawScaled(param6 + param4, param1, var20, var19);
+                              LoadingDialogAndSpriteEffects.field_c[var14][var9_int][var15].drawScaled(param6 + param4, param1, var20, var19);
                             }
                             if (0 < this.field_l ||
                               !(SocketConnector.field_k > 0)) {
@@ -3756,7 +3756,7 @@ final class LevelEntity {
                           }
                           param0.bindAsRenderTarget();
                           SoftwareRasterizer.clearRaster();
-                          c.field_c[var14][var9_int][var15].drawScaled(param4 + param6, param1, var20, var19);
+                          LoadingDialogAndSpriteEffects.field_c[var14][var9_int][var15].drawScaled(param4 + param6, param1, var20, var19);
                           if (var17 != 0) {
                             SpriteRasterEffects.drawAdditiveWithShiftIntensity(param4 + param6, param1, 0, var16, 0, PacketBuffer.field_o[var14][var9_int][var15]);
                           }
@@ -3770,7 +3770,7 @@ final class LevelEntity {
                         }
                         param0.bindAsRenderTarget();
                         SoftwareRasterizer.clearRaster();
-                        c.field_c[var14][var9_int][var15].drawMask(var11, var13, var16);
+                        LoadingDialogAndSpriteEffects.field_c[var14][var9_int][var15].drawMask(var11, var13, var16);
                         if (var27 == 0) {
                           return;
                         }
@@ -3828,7 +3828,7 @@ final class LevelEntity {
                   SpriteLoader.field_e.bindAsRenderTarget();
                   SoftwareRasterizer.clearRaster();
                   if (var10 == 0) {
-                    c.field_c[var14][var9_int][var15].drawScaled(0, 0, var20, var19);
+                    LoadingDialogAndSpriteEffects.field_c[var14][var9_int][var15].drawScaled(0, 0, var20, var19);
                   }
                   if (var10 != 0 ||
                     var27 != 0) {
@@ -3885,7 +3885,7 @@ final class LevelEntity {
                 if (var14 == 10) {
                   var16 = 255 - var16;
                 }
-                c.field_c[var14][var9_int][var15].drawTransparentWithOpacity(param4 + param6, param1, var16);
+                LoadingDialogAndSpriteEffects.field_c[var14][var9_int][var15].drawTransparentWithOpacity(param4 + param6, param1, var16);
                 return;
               }
               return;
@@ -4645,7 +4645,7 @@ final class LevelEntity {
           var8 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var8 > 1))) {
-            var7 = lh.field_r[fh.field_e][var6][this.field_kb][var8];
+            var7 = QuickChatPhrase.field_r[fh.field_e][var6][this.field_kb][var8];
             var9 = var7[0] + var4;
             var10 = var5 + var7[1];
             var11 = var7[2];
@@ -5338,8 +5338,8 @@ final class LevelEntity {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          this.field_I = lh.field_B[fh.field_e];
-          this.field_w = lh.field_p[fh.field_e];
+          this.field_I = QuickChatPhrase.field_B[fh.field_e];
+          this.field_w = QuickChatPhrase.field_p[fh.field_e];
           this.field_db = ah.field_f[fh.field_e];
           this.field_K = FieldValidationStatus.field_e[fh.field_e];
           if (fh.field_e == 2 &&
@@ -5457,12 +5457,12 @@ final class LevelEntity {
               if (TriangleMesh.isTileIndexedEnemyType(param5, param6 ^ -2658)) {
                 var20 = HighscoreQuery.field_s[AccountRegistrationPanel.field_T[param5]];
                 if (var21 != 0) {
-                  var20 = lh.field_q[fh.field_e];
+                  var20 = QuickChatPhrase.field_q[fh.field_e];
                   var20 = 96;
                 }
               }
             } else {
-              var20 = lh.field_q[fh.field_e];
+              var20 = QuickChatPhrase.field_q[fh.field_e];
               if (var21 != 0) {
                 var20 = 96;
               }
@@ -6136,7 +6136,7 @@ final class LevelEntity {
               }
               if ((decompiledSharedTail0) &&
                 (BufferedSocket.field_p.field_db <= 0)) {
-                wh.a(CommonInterfaceAssets.field_c, 10, -81);
+                wh.playIndexedTowerSound(CommonInterfaceAssets.field_c, 10, -81);
               }
             }
             BufferedSocket.field_p.field_Q = this.field_Q + this.field_a * 64;
@@ -6994,7 +6994,7 @@ final class LevelEntity {
             this.type != 7) {
             return;
           }
-          hc.playPositionalSoundEffect(35, BufferedSocket.field_p.y, this.variant, 4, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[this.type], this.y, this.x);
+          CheckboxWidget.playPositionalSoundEffect(35, BufferedSocket.field_p.y, this.variant, 4, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[this.type], this.y, this.x);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -7235,7 +7235,7 @@ final class LevelEntity {
                   stackIn_157_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
                   AchievementSubmission.drawRadialGlowParticles(stackIn_156_0, stackIn_156_1, stackIn_156_2, stackIn_156_3, stackIn_157_4, 4, -1012815519, ec.field_a[4].fullWidth, var4_int, 2);
                   if (var19 != 0) {
-                    stackIn_163_0 = p.field_f[e.b((byte) 57, 10)];
+                    stackIn_163_0 = p.field_f[SoundEffectPlayback.b((byte) 57, 10)];
                     stackIn_163_1 = var6 + (ec.field_a[5].fullWidth >> 2);
                     stackIn_163_2 = ec.field_a[5].fullHeight >> 1;
                     stackIn_163_3 = 4;
@@ -7244,7 +7244,7 @@ final class LevelEntity {
                   }
                 }
               } else {
-                stackIn_163_0 = p.field_f[e.b((byte) 57, 10)];
+                stackIn_163_0 = p.field_f[SoundEffectPlayback.b((byte) 57, 10)];
                 stackIn_163_1 = var6 + (ec.field_a[5].fullWidth >> 2);
                 stackIn_163_2 = ec.field_a[5].fullHeight >> 1;
                 stackIn_163_3 = 4;
@@ -7339,7 +7339,7 @@ final class LevelEntity {
               }
             }
             if (var14Lifetime1 < 16) {
-              var11Lifetime1 = c.field_c[0][0][0];
+              var11Lifetime1 = LoadingDialogAndSpriteEffects.field_c[0][0][0];
               var12Lifetime1 = -(var5 - var4_int);
               var6 -= 32;
               ((Sprite) (var11Lifetime1)).drawTransparent(var4_int + var12Lifetime1, var6);
@@ -7437,7 +7437,7 @@ final class LevelEntity {
           if (param0) {
             this.applyBossAttackFrameMotion((byte) -42);
           }
-          var8Lifetime1 = mc.field_g[fh.field_e][var3_int][this.field_kb] - 1;
+          var8Lifetime1 = CheckboxRenderer.field_g[fh.field_e][var3_int][this.field_kb] - 1;
           var9 = ByteStorage.field_a[fh.field_e][var3_int][this.field_kb] ? 1 : 0;
           me.field_g = hk.field_a[fh.field_e][var3_int][this.field_kb][0];
           stackIn_34_0 = (var8Lifetime1 > this.field_D) ? 0 : 1;
@@ -7461,9 +7461,9 @@ final class LevelEntity {
                       LevelResultSubmission.field_w = true;
                     }
                     this.field_L = 0;
-                    sf.field_c = sf.field_c + 1;
-                    if (WeightedCacheEntry.field_p[fh.field_e] <= sf.field_c) {
-                      sf.field_c = 0;
+                    QuickChatPhraseArchive.field_c = QuickChatPhraseArchive.field_c + 1;
+                    if (WeightedCacheEntry.field_p[fh.field_e] <= QuickChatPhraseArchive.field_c) {
+                      QuickChatPhraseArchive.field_c = 0;
                     }
                     lc.field_r = false;
                     ni.field_b = false;
@@ -7704,7 +7704,7 @@ final class LevelEntity {
             decompiledSharedTail0 = (var3 != 0);
           }
           if ((decompiledSharedTail0) && (this.type == 4 &&
-            !hc.field_Q)) {
+            !CheckboxWidget.field_Q)) {
             TowerPassageAndCombatState.updateNearestRocketeerActivity(25, BufferedSocket.field_p.y, (byte) 125, BufferedSocket.field_p.x);
           }
           return false;
@@ -8123,7 +8123,7 @@ final class LevelEntity {
             this.y = -10;
           }
           var2 = new LevelEntity(this.x, this.y, 22, this.variant);
-          AccountServiceResult.a(0, var2);
+          AccountServiceResult.registerLevelEntity(0, var2);
           boolean decompiledSharedTail0 = !(this.field_a > 0);
           if (!decompiledSharedTail0) {
             var2.field_B = this.field_B + 384 * this.field_a;
@@ -8141,7 +8141,7 @@ final class LevelEntity {
           var2.field_i = false;
           var2.field_e = 32 * var2.x + var2.field_B * 32 / 256;
           var2.field_z = 64 * var2.field_u / 256 + var2.y * 64;
-          hc.playPositionalSoundEffect(44, BufferedSocket.field_p.y, this.variant, 6, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[this.type], this.y, this.x);
+          CheckboxWidget.playPositionalSoundEffect(44, BufferedSocket.field_p.y, this.variant, 6, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[this.type], this.y, this.x);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -8196,7 +8196,7 @@ final class LevelEntity {
           var5.y = var5.field_z / 64;
           var5.field_B = var5.field_e % 32 * 256 / 32;
           var5.field_cb = true;
-          AccountServiceResult.a(0, var5);
+          AccountServiceResult.registerLevelEntity(0, var5);
           var5.field_D = 125;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -9139,9 +9139,9 @@ final class LevelEntity {
           if (var5 != 0) {
             var10 = ArchiveLoadProgress.field_i[var2_int][var3][this.field_kb] ? 1 : 0;
             if (var10 != 0) {
-              var11 = 6 + e.b((byte) 57, 3);
+              var11 = 6 + SoundEffectPlayback.b((byte) 57, 3);
               if (GameKeyHandler.field_b) {
-                var11 = 6 + e.b((byte) 57, 4);
+                var11 = 6 + SoundEffectPlayback.b((byte) 57, 4);
               }
               if (var11 >= 0 &&
                 var11 < 14) {
@@ -9324,7 +9324,7 @@ final class LevelEntity {
                       }
                       if (decompiledFrameRemainder1) {
                         this.field_L = 1;
-                        wh.a(CommonInterfaceAssets.field_c, 0, -75);
+                        wh.playIndexedTowerSound(CommonInterfaceAssets.field_c, 0, -75);
                         this.field_h = -this.field_M;
                         this.resetPlayerAttackSequence(9);
                         decompiledFrameRemainder1 = (var15 != 0);
@@ -9667,11 +9667,11 @@ final class LevelEntity {
                 (param0.type == 28)) {
                 IndexedSpriteState.b(fh.field_e, 1, 7);
                 if (var12 != 0) {
-                  hc.playPositionalSoundEffect(91, BufferedSocket.field_p.y, param0.variant, 0, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[param0.type], param0.y, param0.x);
+                  CheckboxWidget.playPositionalSoundEffect(91, BufferedSocket.field_p.y, param0.variant, 0, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[param0.type], param0.y, param0.x);
                 }
               }
             } else {
-              hc.playPositionalSoundEffect(91, BufferedSocket.field_p.y, param0.variant, 0, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[param0.type], param0.y, param0.x);
+              CheckboxWidget.playPositionalSoundEffect(91, BufferedSocket.field_p.y, param0.variant, 0, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[param0.type], param0.y, param0.x);
             }
             param0.field_G = param0.field_G + 10;
             if (GameKeyHandler.field_b) {
@@ -10189,8 +10189,8 @@ final class LevelEntity {
         try {
           stackIn_5_0 = (this.field_a >= 0) ? 0 : 1;
           var6_int = stackIn_5_0;
-          var7 = lh.field_q[fh.field_e];
-          var8 = lh.field_C[fh.field_e];
+          var7 = QuickChatPhrase.field_q[fh.field_e];
+          var8 = QuickChatPhrase.field_C[fh.field_e];
           if (AsyncUrlDownload.field_j < 0) {
             AsyncUrlDownload.field_j = 0;
           }

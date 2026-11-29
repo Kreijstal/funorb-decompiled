@@ -228,7 +228,7 @@ final class IsaacRandom {
               }
             }
           }
-          if (hc.field_Q &&
+          if (CheckboxWidget.field_Q &&
             ub.field_n >= 0) {
             ub.field_n = ub.field_n - 1;
             TowerPassageAndCombatState.updateNearestRocketeerActivity(25, BufferedSocket.field_p.y, (byte) 93, BufferedSocket.field_p.x);

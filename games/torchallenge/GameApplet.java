@@ -73,11 +73,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           LabeledWidgetContainer.field_P.addFocusListener((java.awt.event.FocusListener) (this));
           LabeledWidgetContainer.field_P.requestFocus();
-          c.field_a = true;
+          LoadingDialogAndSpriteEffects.field_a = true;
           GrowableIntArray.field_d = true;
           WeightedLruCache.field_f = true;
           LoadingStatusAndSavePackets.field_c = false;
-          hc.field_R = ol.correctedCurrentTimeMillis(256);
+          CheckboxWidget.field_R = ol.correctedCurrentTimeMillis(256);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -215,7 +215,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.recreateGameCanvas(-87);
                 SectorCacheStore.field_f = TooltipAndWidgetTheme.createComponentRasterBuffer(SocketArchiveNetworkClient.field_v, (java.awt.Component) ((Object) LabeledWidgetContainer.field_P), -124, sd.field_c);
                 this.initializeGame(-117);
-                hl.field_b = LoginAndClientSupport.createGameClock(true);
+                ClientClockAndInterfaceSupport.field_b = LoginAndClientSupport.createGameClock(true);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (vd.field_a != 0L) {
@@ -227,7 +227,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    k.field_g = hl.field_b.waitAndCountTicks((byte) -12, cj.field_i);
+                    k.field_g = ClientClockAndInterfaceSupport.field_b.waitAndCountTicks((byte) -12, cj.field_i);
                     stackIn_100_0 = 0;
                   }
                   var3 = stackIn_100_0;
@@ -322,7 +322,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             !StandardContentDialog.field_rb) {
             WeightedLruCache.field_f = true;
             if (ah.field_h &&
-              -hc.field_R + ol.correctedCurrentTimeMillis(256) > 1000L) {
+              -CheckboxWidget.field_R + ol.correctedCurrentTimeMillis(256) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (var2.width < kd.field_r) {
@@ -498,7 +498,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          c.field_a = false;
+          LoadingDialogAndSpriteEffects.field_a = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -554,7 +554,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var9 = ArchiveRequest.field_u.requestThread((Runnable) (this), true, 1);
               while (true) {
                 if (var9.status == 0) {
-                  c.sleepMillis(-123, 10L);
+                  LoadingDialogAndSpriteEffects.sleepMillis(-123, 10L);
                   if (var10 == 0) {
                     continue;
                   }
@@ -605,7 +605,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           var7 = this;
           synchronized (var7) {
-            GrowableIntArray.field_d = c.field_a;
+            GrowableIntArray.field_d = LoadingDialogAndSpriteEffects.field_a;
           }
           this.tickGame((byte) 119);
           return;
@@ -901,7 +901,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          c.field_a = true;
+          LoadingDialogAndSpriteEffects.field_a = true;
           WeightedLruCache.field_f = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -942,7 +942,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (GameKeyHandler.field_c == this &&
             !StandardContentDialog.field_rb) {
             vd.field_a = ol.correctedCurrentTimeMillis(256);
-            c.sleepMillis(79, 5000L);
+            LoadingDialogAndSpriteEffects.sleepMillis(79, 5000L);
             SoundCache.field_a = null;
             this.shutdownApplet(0, false);
             return;

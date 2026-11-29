@@ -239,10 +239,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             FullscreenNoticeType.pressY = param0.getY();
             ol.correctedCurrentTimeMillis(256);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              e.field_o = 1;
+              SoundEffectPlayback.field_o = 1;
               IndexedSpriteState.field_h = 1;
             } else {
-              e.field_o = 2;
+              SoundEffectPlayback.field_o = 2;
               IndexedSpriteState.field_h = 2;
             }
             var2_int = param0.getModifiers();

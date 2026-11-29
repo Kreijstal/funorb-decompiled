@@ -286,7 +286,7 @@ class AudioOutput {
           if (var1 != 0) {
             field_n.field_e = true;
             while (field_n.field_f) {
-              c.sleepMillis(-105, 50L);
+              LoadingDialogAndSpriteEffects.sleepMillis(-105, 50L);
             }
             field_n = null;
           }

@@ -145,9 +145,9 @@ class DualLinkNode extends IntrusiveNode {
               var2 = (60 + var7Lifetime2.fullWidth) * FullscreenNoticeType.field_d / SavedGameUpdate.field_k;
               var3 = var2 - 30;
               if (!PasswordValidator.field_r) {
-                c.a(-256 * var3 / 30, 199, 245, 256 * (var7Lifetime2.fullWidth - var3) / 30, var7Lifetime2, 107);
+                LoadingDialogAndSpriteEffects.drawSpriteWithHorizontalAlphaGradient(-256 * var3 / 30, 199, 245, 256 * (var7Lifetime2.fullWidth - var3) / 30, var7Lifetime2, 107);
               } else {
-                c.a((var7Lifetime2.fullWidth - var3) * 256 / 30, 199, 245, var3 * -256 / 30, var7Lifetime2, 121);
+                LoadingDialogAndSpriteEffects.drawSpriteWithHorizontalAlphaGradient((var7Lifetime2.fullWidth - var3) * 256 / 30, 199, 245, var3 * -256 / 30, var7Lifetime2, 121);
               }
             }
           }

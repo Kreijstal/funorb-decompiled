@@ -107,7 +107,7 @@ final class gb {
         }
     }
 
-    final static int b(int param0) {
+    final static int getAudioBufferDurationMillis(int param0) {
         int var1 = 82 / ((-2 - param0) / 38);
         return ea.field_f;
     }

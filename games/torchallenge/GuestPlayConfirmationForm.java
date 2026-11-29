@@ -138,7 +138,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         vd.field_b = true;
         kf.field_d = 0;
         ea.field_h = null;
-        sf.field_c = 0;
+        QuickChatPhraseArchive.field_c = 0;
         AchievementStateRequest.field_n = 0;
         GameKeyHandler.field_b = false;
         wh.field_b = false;

@@ -21,13 +21,13 @@ final class TowerPassageAndCombatState {
           ph.field_d = qb.mouseY;
           StripedProgressWidget.field_P = ua.field_c;
           ua.field_c = false;
-          ArchiveNetworkClient.field_n = e.field_o;
+          ArchiveNetworkClient.field_n = SoundEffectPlayback.field_o;
           ik.field_a = DualLinkNodeHashTable.pressX;
           if (param0 != 30210) {
             TowerPassageAndCombatState.updateNearestRocketeerActivity(71, 118, (byte) -25, 29);
           }
           AgeValidator.field_m = FullscreenNoticeType.pressY;
-          e.field_o = 0;
+          SoundEffectPlayback.field_o = 0;
         }
     }
 
@@ -57,11 +57,11 @@ final class TowerPassageAndCombatState {
         try {
           var4 = null;
           var5 = -1;
-          if (ea.field_g.length <= lh.field_s) {
-            lh.field_s = -1;
+          if (ea.field_g.length <= QuickChatPhrase.field_s) {
+            QuickChatPhrase.field_s = -1;
           }
-          if (lh.field_s > 0) {
-            var4 = ea.field_g[lh.field_s];
+          if (QuickChatPhrase.field_s > 0) {
+            var4 = ea.field_g[QuickChatPhrase.field_s];
           }
           if (param2 <= 87) {
             field_f = (Sprite) null;
@@ -79,21 +79,21 @@ final class TowerPassageAndCombatState {
                   var5 > var6 &&
                   0 < var5) {
                   var5 = var6;
-                  lh.field_s = var10.field_y;
+                  QuickChatPhrase.field_s = var10.field_y;
                 }
               }
             }
           }
-          if (lh.field_s < 0) {
+          if (QuickChatPhrase.field_s < 0) {
             sd.a(126);
             return;
           }
-          if (!hc.field_Q) {
-            if (ea.field_g.length <= lh.field_s) {
+          if (!CheckboxWidget.field_Q) {
+            if (ea.field_g.length <= QuickChatPhrase.field_s) {
               sd.a(121);
               return;
             }
-            var9 = ea.field_g[lh.field_s];
+            var9 = ea.field_g[QuickChatPhrase.field_s];
             var11 = var9;
             if (var11 != null &&
               var11.type == 4) {
@@ -103,14 +103,14 @@ final class TowerPassageAndCombatState {
             sd.a(122);
             return;
           }
-          if (!hc.field_Q) {
+          if (!CheckboxWidget.field_Q) {
             return;
           }
-          if (ea.field_g.length <= lh.field_s) {
+          if (ea.field_g.length <= QuickChatPhrase.field_s) {
             sd.a(123);
             return;
           }
-          var4 = ea.field_g[lh.field_s];
+          var4 = ea.field_g[QuickChatPhrase.field_s];
           if (var4 != null &&
             ((LevelEntity) (var4)).type == 4) {
             AccountRegistrationPanel.a(((LevelEntity) (var4)).x, AccountRegistrationPanel.field_T[((LevelEntity) (var4)).type], ((LevelEntity) (var4)).variant, 1, param0, ((LevelEntity) (var4)).field_y, ((LevelEntity) (var4)).y, param1, (byte) -72, param3);

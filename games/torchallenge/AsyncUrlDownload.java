@@ -50,16 +50,16 @@ final class AsyncUrlDownload implements Runnable {
         this.field_n = null;
     }
 
-    final static e a(RawPcmStream param0, int param1) {
-        e var2 = null;
+    final static SoundEffectPlayback registerSoundEffectStream(RawPcmStream param0, int param1) {
+        SoundEffectPlayback var2 = null;
         RuntimeException var2_ref = null;
-        e stackIn_3_0 = null;
+        SoundEffectPlayback stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = new e(param0, param0);
+          var2 = new SoundEffectPlayback(param0, param0);
           tj.field_e.addLast(var2, param1 - 6300);
           if (param1 != 6222) {
             AsyncUrlDownload.b(false);

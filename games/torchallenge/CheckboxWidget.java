@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class hc extends InteractiveWidget {
+final class CheckboxWidget extends InteractiveWidget {
     static Sprite[] field_T;
     static boolean field_Q;
     static volatile long field_R;
@@ -11,7 +11,7 @@ final class hc extends InteractiveWidget {
     static k field_P;
     static int field_O;
 
-    hc(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_D = param2 ? true : false;
@@ -24,7 +24,7 @@ final class hc extends InteractiveWidget {
         PcmSample var8 = TextHotspotBounds.field_i[param3][param5][param2];
         int var9 = ContactEntry.getDistanceAttenuatedVolume(param3, param7, param6, param2, 125, param1, param5, param4);
         if (param0 < 20) {
-          hc.readHighscoreResponse((byte) -55);
+          CheckboxWidget.readHighscoreResponse((byte) -55);
         }
         if (var9 <= 0) {
           return;
@@ -162,7 +162,7 @@ final class hc extends InteractiveWidget {
           var28 = ClientTimingAndPacketState.field_b;
           var2 = var28.readUnsignedByte(-105);
           if (param0 != -117) {
-            hc.c((byte) -46);
+            CheckboxWidget.c((byte) -46);
           }
           if (var2 == 0) {
             var3 = var28.readUnsignedShort(false);
@@ -175,7 +175,7 @@ final class hc extends InteractiveWidget {
               break;
             }
             if (var4_ref_ae == null) {
-              ob.b(-127);
+              ob.closeGameSocket(-127);
               return;
             }
             var5 = var28.readUnsignedByte(-127);
@@ -274,7 +274,7 @@ final class hc extends InteractiveWidget {
               break;
             }
             if (var6 == null) {
-              ob.b(-99);
+              ob.closeGameSocket(-99);
               return;
             }
             var6.field_x = var4;
@@ -282,7 +282,7 @@ final class hc extends InteractiveWidget {
             return;
           }
           WhirlpoolHasher.a("HS1: " + ck.a(param0 - 13182), (Throwable) null, (byte) -92);
-          ob.b(-89);
+          ob.closeGameSocket(-89);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -291,7 +291,7 @@ final class hc extends InteractiveWidget {
         }
     }
 
-    private hc(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, ArchiveProvider.field_e.field_f, param1);
         try {
           this.field_q = ArchiveProvider.field_e.field_l;
@@ -325,7 +325,7 @@ final class hc extends InteractiveWidget {
         return stackIn_7_0;
     }
 
-    private hc(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_q = ArchiveProvider.field_e.field_l;

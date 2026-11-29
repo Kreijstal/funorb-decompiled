@@ -247,7 +247,7 @@ final class StripedProgressWidget extends UiComponent {
               var5 = var5 + var3.substring(var4);
             }
             var6 = new java.net.URL(param1.getCodeBase(), var5);
-            param1.getAppletContext().showDocument(mc.a(var6, -1, param1), "_self");
+            param1.getAppletContext().showDocument(CheckboxRenderer.applySessionOverridesToUrl(var6, -1, param1), "_self");
           } catch (Exception exception) {
             exception.printStackTrace();
           }

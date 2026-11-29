@@ -17,7 +17,7 @@ abstract class FrameTimer {
           this.advanceTicks(69L, 62);
         }
         if (var4 > 0L) {
-          c.sleepMillis(-127, var4);
+          LoadingDialogAndSpriteEffects.sleepMillis(-127, var4);
         }
         return this.advanceTicks(param1, param0 ^ -24);
     }

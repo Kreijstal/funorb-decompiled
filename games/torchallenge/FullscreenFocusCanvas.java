@@ -97,8 +97,8 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             field_b = (int[][][]) null;
           }
           param0.setFocusTraversalKeysEnabled(false);
-          param0.addKeyListener(hl.field_d);
-          param0.addFocusListener(hl.field_d);
+          param0.addKeyListener(ClientClockAndInterfaceSupport.field_d);
+          param0.addFocusListener(ClientClockAndInterfaceSupport.field_d);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ad.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

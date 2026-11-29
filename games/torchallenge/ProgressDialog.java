@@ -138,9 +138,9 @@ final class ProgressDialog extends ResizableModalDialog {
               ProxySocketConnector.e(106) <= 30000L) {
               return false;
             }
-            ob.b(-111);
+            ob.closeGameSocket(-111);
           } catch (IOException iOException) {
-            ob.b(-93);
+            ob.closeGameSocket(-93);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

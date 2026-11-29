@@ -15,31 +15,31 @@ final class vk {
     static int field_j;
 
     final static void a(int param0, byte param1) {
-        e var2 = null;
+        SoundEffectPlayback var2 = null;
         int var3 = 0;
         boolean stackIn_15_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
-        e var2Lifetime1;
+        SoundEffectPlayback var2Lifetime1;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
           ArchiveRequest.field_r = param0;
           if (param1 < 66) {
             return;
           }
-          var2 = (e) (tj.field_e.first((byte) 107));
+          var2 = (SoundEffectPlayback) (tj.field_e.first((byte) 107));
           while (var2 != null) {
             if (var2.field_k.isLinked(11163)) {
               var2.field_n.setVolume(128 + ArchiveRequest.field_r * var2.field_l >> 8);
             } else {
               var2.unlink(true);
             }
-            var2 = (e) (tj.field_e.next(-270));
+            var2 = (SoundEffectPlayback) (tj.field_e.next(-270));
           }
           if (null == TorChallenge.field_I) {
             return;
           }
-          var2Lifetime1 = (e) (TorChallenge.field_I.first((byte) 119));
+          var2Lifetime1 = (SoundEffectPlayback) (TorChallenge.field_I.first((byte) 119));
           while (var2Lifetime1 != null) {
             stackIn_15_0 = var2Lifetime1.field_k.isLinked(11163);
             if (stackIn_15_0) {
@@ -47,7 +47,7 @@ final class vk {
             } else {
               var2Lifetime1.unlink(true);
             }
-            var2Lifetime1 = (e) (TorChallenge.field_I.next(-270));
+            var2Lifetime1 = (SoundEffectPlayback) (TorChallenge.field_I.next(-270));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

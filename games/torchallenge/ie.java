@@ -8,7 +8,7 @@ final class ie {
     static String field_c;
     static String field_g;
     static Sprite[][] field_f;
-    static sf field_a;
+    static QuickChatPhraseArchive field_a;
 
     final static void b(byte param0) {
         kd var1 = (kd) (ValidatedTextField.field_db.pollLast((byte) -112));
@@ -21,7 +21,7 @@ final class ie {
           field_c = (String) null;
         }
         var1.field_j = null;
-        mc.field_k.addLast(var1, param0 - 26);
+        CheckboxRenderer.field_k.addLast(var1, param0 - 26);
     }
 
     public static void a(byte param0) {

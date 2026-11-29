@@ -33,7 +33,7 @@ final class ah {
           StandardContentDialog.m(115);
         }
         if (null == ResourceArchive.field_j) {
-          hl.initializeFixedPointReciprocals((byte) 50);
+          ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
         }
         if (null != WeightedLruCache.field_c[param0] &&
           !ol.field_a) {

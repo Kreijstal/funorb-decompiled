@@ -5,7 +5,7 @@ class IntrusiveNode {
     static String field_a;
     long key;
     static int field_e;
-    static e[] field_g;
+    static SoundEffectPlayback[] field_g;
     IntrusiveNode previous;
     static Sprite field_b;
     static ProgressMessageDialog field_c;
@@ -61,7 +61,7 @@ class IntrusiveNode {
     }
 
     static {
-        field_g = new e[2];
+        field_g = new SoundEffectPlayback[2];
         field_a = "Not yet achieved";
     }
 }

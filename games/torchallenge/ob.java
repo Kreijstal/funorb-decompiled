@@ -36,7 +36,7 @@ final class ob {
               if (param2 != 43) {
                 field_a = (String[]) null;
               }
-              var3 = mc.a(var3, param2 ^ -44, param1);
+              var3 = CheckboxRenderer.applySessionOverridesToUrl(var3, param2 ^ -44, param1);
               SoundCache.openExternalUrl(param1, true, -107, var3.toString());
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -79,7 +79,7 @@ final class ob {
         field_c = (int[][]) null;
     }
 
-    final static void b(int param0) {
+    final static void closeGameSocket(int param0) {
         if (param0 > -85) {
           return;
         }

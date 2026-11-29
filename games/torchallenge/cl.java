@@ -28,12 +28,12 @@ final class cl extends DefaultTextWidgetRenderer {
 
     final static void b(byte param0) {
         int var1_int = 0;
-        e var2 = null;
+        SoundEffectPlayback var2 = null;
         int var3 = 0;
         boolean stackIn_17_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        e var2Lifetime1;
+        SoundEffectPlayback var2Lifetime1;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
           PasswordValidator.field_o.serviceOutput();
@@ -42,20 +42,20 @@ final class cl extends DefaultTextWidgetRenderer {
           var1_int = 120 % ((param0 + 61) / 54);
           if (qb.field_b == 0) {
             qb.field_b = 200;
-            var2 = (e) (tj.field_e.first((byte) 112));
+            var2 = (SoundEffectPlayback) (tj.field_e.first((byte) 112));
             while (var2 != null) {
               if (!var2.field_k.isLinked(11163)) {
                 var2.unlink(true);
               }
-              var2 = (e) (tj.field_e.next(-270));
+              var2 = (SoundEffectPlayback) (tj.field_e.next(-270));
             }
             if (TorChallenge.field_I != null) {
-              var2Lifetime1 = (e) (TorChallenge.field_I.first((byte) -118));
+              var2Lifetime1 = (SoundEffectPlayback) (TorChallenge.field_I.first((byte) -118));
               while (var2Lifetime1 != null) {
                 if (!var2Lifetime1.field_k.isLinked(11163)) {
                   var2Lifetime1.unlink(true);
                 }
-                var2Lifetime1 = (e) (TorChallenge.field_I.next(-270));
+                var2Lifetime1 = (SoundEffectPlayback) (TorChallenge.field_I.next(-270));
               }
             }
           }

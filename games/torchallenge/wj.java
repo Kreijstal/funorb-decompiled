@@ -47,7 +47,7 @@ final class wj {
           if (0 == var2) {
             var4_ref_tc = (LevelProgressRequest) (MatchingFieldValidator.field_q.first((byte) -79));
             if (var4_ref_tc == null) {
-              ob.b(-100);
+              ob.closeGameSocket(-100);
               return;
             }
             var5_int = PcmOutputWorker.field_i - var10.position;
@@ -66,7 +66,7 @@ final class wj {
           }
           if (1 != var2) {
             WhirlpoolHasher.a("LR1: " + ck.a(-13299), (Throwable) null, (byte) -80);
-            ob.b(param0 ^ -363);
+            ob.closeGameSocket(param0 ^ -363);
             return;
           }
           var4 = var10.readSignedSmart((byte) -92);
@@ -80,7 +80,7 @@ final class wj {
             break;
           }
           if (var5 == null) {
-            ob.b(param0 ^ -357);
+            ob.closeGameSocket(param0 ^ -357);
             return;
           }
           var5.unlink(true);

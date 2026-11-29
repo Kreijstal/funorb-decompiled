@@ -148,7 +148,7 @@ final class AccountAndRankingSupport {
             break;
           }
           if (var3 == null) {
-            ob.b(param0 ^ -5466);
+            ob.closeGameSocket(param0 ^ -5466);
             return;
           }
           var4 = var15.readUnsignedByte(-90);
@@ -167,7 +167,7 @@ final class AccountAndRankingSupport {
                 ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, param0 ^ 31088, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, LogoMeshMaterial.field_e);
               }
             }
-            hl.a((byte) -44, var5);
+            ClientClockAndInterfaceSupport.a((byte) -44, var5);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = PcmOutputWorker.field_c;

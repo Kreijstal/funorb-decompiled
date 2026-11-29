@@ -17,7 +17,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private ValidatedTextField field_S;
     static Sprite[] field_J;
     private ValidatedTextField field_P;
-    private hc field_W;
+    private CheckboxWidget field_W;
     private ValidatedTextField field_cb;
     static String field_Y;
     static Sprite field_R;
@@ -151,7 +151,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
         ki.field_d.rampScaledVolumeAndPan(param4, var10, var11);
         IntrusiveDequeCursor.field_g = var10;
-        lh.field_s = param5;
+        QuickChatPhrase.field_s = param5;
     }
 
     private final int addLabeledFieldWithDefaultValidationMessage(boolean param0, UiComponent param1, int param2, String param3, int param4, String param5) {
@@ -467,7 +467,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_K = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_S = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_W = new hc("", (WidgetEventListener) null, var1 != 0);
+        this.field_W = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_Z = new InteractiveWidget(ClientTimingAndPacketState.field_c, (WidgetEventListener) null);
         this.field_V = new InteractiveWidget(DraggableWidgetContainer.field_Q, (WidgetEventListener) null);
         this.field_Q.field_r = AgeValidator.field_o;

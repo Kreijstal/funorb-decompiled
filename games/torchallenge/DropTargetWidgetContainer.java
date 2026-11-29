@@ -139,8 +139,8 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           var6 = 8;
           if (null == AchievementStateRequest.field_l) {
             AchievementStateRequest.field_l = new int[2];
-            var3 = e.b((byte) 57, 3);
-            var4 = e.b((byte) 57, 2);
+            var3 = SoundEffectPlayback.b((byte) 57, 3);
+            var4 = SoundEffectPlayback.b((byte) 57, 2);
             var8 = -1;
             AchievementStateRequest.field_l[0] = var3;
             for (var9 = 0; var9 < 3; var9++) {
@@ -168,7 +168,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
           }
           if (var8Lifetime1 != 0) {
-            e.a((byte) -99, var6);
+            SoundEffectPlayback.a((byte) -99, var6);
           }
           var3Lifetime1 = AchievementStateRequest.field_l[0];
           var13 = CommonInterfaceAssets.field_d[var3Lifetime1];

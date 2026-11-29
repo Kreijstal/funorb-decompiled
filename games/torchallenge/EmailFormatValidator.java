@@ -191,7 +191,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           return;
         }
         try {
-          c.a(LoadingStatusAndSavePackets.field_b, 127, hk.field_d, LabeledWidgetContainer.field_G);
+          LoadingDialogAndSpriteEffects.showLoadingProgressDialog(LoadingStatusAndSavePackets.field_b, 127, hk.field_d, LabeledWidgetContainer.field_G);
           IntrusiveDequeCursor.drawRasterToCanvas(0, 0, param1, param0 + 20895);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "il.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

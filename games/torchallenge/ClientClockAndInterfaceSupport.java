@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hl {
+final class ClientClockAndInterfaceSupport {
     static boolean field_e;
     static GameKeyHandler field_d;
     static FrameTimer field_b;
@@ -108,7 +108,7 @@ final class hl {
               var5Lifetime2 = var4;
               var5Lifetime3 = var4;
               if (param0 < 104) {
-                hl.a((byte) -50, -58);
+                ClientClockAndInterfaceSupport.a((byte) -50, -58);
               }
               var7 = var6 + "settings=" + param2 + "; version=1; path=/; domain=" + var4;
               var5Lifetime4 = var7;
@@ -152,7 +152,7 @@ final class hl {
           wc.a(true, true, TextHotspotBounds.field_q, 0, ol.field_d, param1, PcmOutputWorker.field_c);
           var2_int = 0;
           if (param0 != -44) {
-            hl.initializeFixedPointReciprocals((byte) 99);
+            ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 99);
           }
           while (var2_int < PcmOutputWorker.field_c) {
             AlphaWidgetContainer.field_G[param1 + var2_int] = var2_int;
@@ -187,7 +187,7 @@ final class hl {
           WidgetStyleLayer.field_a = hf.field_b;
           if (param0 != 0) {
             var6 = (IndexedSprite) null;
-            hl.a((IndexedSprite) null, true, -103);
+            ClientClockAndInterfaceSupport.a((IndexedSprite) null, true, -103);
           }
           if (255 == param1) {
             stackIn_10_0 = -114;
@@ -234,7 +234,7 @@ final class hl {
         }
     }
 
-    final static void a(BitmapFont param0, BitmapFont param1, int param2, int param3) {
+    final static void configureOverlayFonts(BitmapFont param0, BitmapFont param1, int param2, int param3) {
         try {
           int var4_int = -83 % ((param2 + 5) / 60);
           ec.field_c = param1;

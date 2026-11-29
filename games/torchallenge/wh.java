@@ -18,7 +18,7 @@ final class wh {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void playIndexedTowerSound(int param0, int param1, int param2) {
         if (param2 > -49) {
           return;
         }

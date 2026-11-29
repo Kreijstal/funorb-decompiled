@@ -227,9 +227,9 @@ final class MenuSelectionInput {
           IsaacPacketBuffer.closeArchiveAndCacheServices((byte) 109);
           if (WhirlpoolHasher.a(20422)) {
             TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, 1);
-            nb.a(0, -1);
+            ConnectionAndVolumeSupport.flushOutgoingGamePackets(0, -1);
           }
-          ob.b(-95);
+          ob.closeGameSocket(-95);
           return;
         }
         BufferedCacheFile.detachCanvasInputListeners((byte) -100, LabeledWidgetContainer.field_P);
@@ -239,9 +239,9 @@ final class MenuSelectionInput {
         IsaacPacketBuffer.closeArchiveAndCacheServices((byte) 109);
         if (WhirlpoolHasher.a(20422)) {
           TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, 1);
-          nb.a(0, -1);
+          ConnectionAndVolumeSupport.flushOutgoingGamePackets(0, -1);
         }
-        ob.b(-95);
+        ob.closeGameSocket(-95);
     }
 
     final void captureCurrentKey(int param0) {

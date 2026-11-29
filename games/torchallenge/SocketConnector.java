@@ -32,7 +32,7 @@ abstract class SocketConnector {
                 return;
               }
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-              param0.getAppletContext().showDocument(mc.a(var2, param1 ^ -18, param0), "_top");
+              param0.getAppletContext().showDocument(CheckboxRenderer.applySessionOverridesToUrl(var2, param1 ^ -18, param0), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

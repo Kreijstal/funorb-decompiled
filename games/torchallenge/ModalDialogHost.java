@@ -267,7 +267,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var7 = 64;
           for (var9 = 0; 2 > var9; var9++) {
             for (var10 = 0; var10 <= 1; var10++) {
-              sf.field_d[var9][param2][var10].bindAsRenderTarget();
+              QuickChatPhraseArchive.field_d[var9][param2][var10].bindAsRenderTarget();
               SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
               var6_int = param3[param2][var10][1] - param3[param2][var10][0];
               if (var6_int > 0) {

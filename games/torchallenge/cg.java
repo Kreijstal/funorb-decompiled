@@ -31,16 +31,16 @@ final class cg {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
-        if (null == hl.field_d) {
+        if (null == ClientClockAndInterfaceSupport.field_d) {
           if (param0 == -102) {
             return;
           }
           field_f = (int[][]) null;
           return;
         }
-        var1 = hl.field_d;
+        var1 = ClientClockAndInterfaceSupport.field_d;
         synchronized (var1) {
-          hl.field_d = null;
+          ClientClockAndInterfaceSupport.field_d = null;
         }
         if (param0 != -102) {
           field_f = (int[][]) null;

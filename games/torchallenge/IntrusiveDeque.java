@@ -123,9 +123,9 @@ final class IntrusiveDeque {
           if (IterableNodeHashTable.field_c != null &&
             IterableNodeHashTable.field_c.ensureIndexLoaded(-7957) &&
             IterableNodeHashTable.field_c.tryLoadGroupByName(5, "benefits") &&
-            null != sf.field_a &&
-            sf.field_a.ensureIndexLoaded(-7957) &&
-            sf.field_a.tryLoadGroupByName(5, "benefits")) {
+            null != QuickChatPhraseArchive.field_a &&
+            QuickChatPhraseArchive.field_a.ensureIndexLoaded(-7957) &&
+            QuickChatPhraseArchive.field_a.tryLoadGroupByName(5, "benefits")) {
             IntrusiveNode.field_b = ContactEntry.loadRgbSpriteByName("benefits", "headline", IterableNodeHashTable.field_c, 0);
             me.field_e = ContactEntry.loadRgbSpriteByName("benefits", "blurbpane", IterableNodeHashTable.field_c, 0);
             NodeHashTableIterator.field_b = ContactEntry.loadRgbSpriteByName("benefits", "button", IterableNodeHashTable.field_c, 0);
@@ -133,8 +133,8 @@ final class IntrusiveDeque {
             SocketConnector.field_h = ContactEntry.loadRgbSpriteByName("benefits", "menu_text", IterableNodeHashTable.field_c, 0);
             ub.field_e = ContactEntry.loadRgbSpriteByName("benefits", "button_frame", IterableNodeHashTable.field_c, 0);
             le.field_e = ContactEntry.loadRgbSpriteByName("benefits", "arrow", IterableNodeHashTable.field_c, 0);
-            ValidationStatusIcon.field_R = (BitmapFont) ((Object) FullscreenFocusCanvas.a(IterableNodeHashTable.field_c, sf.field_a, "benefits", "large_font", false));
-            StripedProgressWidget.field_G = (BitmapFont) ((Object) FullscreenFocusCanvas.a(IterableNodeHashTable.field_c, sf.field_a, "benefits", "small_font", false));
+            ValidationStatusIcon.field_R = (BitmapFont) ((Object) FullscreenFocusCanvas.a(IterableNodeHashTable.field_c, QuickChatPhraseArchive.field_a, "benefits", "large_font", false));
+            StripedProgressWidget.field_G = (BitmapFont) ((Object) FullscreenFocusCanvas.a(IterableNodeHashTable.field_c, QuickChatPhraseArchive.field_a, "benefits", "small_font", false));
             var28 = SoftwareRasterizer.pixels;
             var2 = SoftwareRasterizer.width;
             var3 = SoftwareRasterizer.height;

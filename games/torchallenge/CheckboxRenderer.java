@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc implements WidgetRenderer {
+final class CheckboxRenderer implements WidgetRenderer {
     private int field_h;
     private BitmapFont field_b;
     static IntrusiveDeque field_k;
@@ -18,16 +18,16 @@ final class mc implements WidgetRenderer {
     static int[][][] field_g;
     private int field_m;
 
-    final static void a(int param0, int param1) {
+    final static void processAccountDialogInput(int param0, int param1) {
         int var2 = 64 / ((24 - param1) / 57);
-        lh.e(0);
+        QuickChatPhrase.pollAccountDialogAction(0);
     }
 
-    final static void a(int param0) {
+    final static void showConnectionFailure(int param0) {
         int var1;
         int var2;
         var2 = TorChallenge.field_F ? 1 : 0;
-        hl.field_e = false;
+        ClientClockAndInterfaceSupport.field_e = false;
         if (param0 <= 86) {
           return;
         }
@@ -49,7 +49,7 @@ final class mc implements WidgetRenderer {
         }
     }
 
-    final static java.net.URL a(java.net.URL param0, int param1, java.applet.Applet param2) {
+    final static java.net.URL applySessionOverridesToUrl(java.net.URL param0, int param1, java.applet.Applet param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_2_0 = null;
@@ -73,9 +73,9 @@ final class mc implements WidgetRenderer {
             var4 = var3;
             var4 = var3;
           }
-          if (e.field_i != null &&
-            !e.field_i.equals(param2.getParameter("session"))) {
-            var4 = e.field_i;
+          if (SoundEffectPlayback.field_i != null &&
+            !SoundEffectPlayback.field_i.equals(param2.getParameter("session"))) {
+            var4 = SoundEffectPlayback.field_i;
           }
           stackIn_11_0 = BufferedCacheFile.rewriteAppletUrlContext((String) (var4), -1, (String) (var3), -1, param0);
           return stackIn_11_0;
@@ -110,14 +110,14 @@ final class mc implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        hc var11 = null;
+        CheckboxWidget var11 = null;
         try {
-          if (param0 instanceof hc) {
+          if (param0 instanceof CheckboxWidget) {
             stackIn_3_0 = (UiComponent) (param0);
           } else {
             stackIn_3_0 = null;
           }
-          var11 = (hc) (stackIn_3_0);
+          var11 = (CheckboxWidget) (stackIn_3_0);
           if (var11 != null) {
             param4 = param4 & var11.field_F;
           }
@@ -161,11 +161,11 @@ final class mc implements WidgetRenderer {
         field_g = (int[][][]) null;
         field_k = null;
         if (param0) {
-          mc.a(103);
+          CheckboxRenderer.showConnectionFailure(103);
         }
     }
 
-    mc(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_e = 1;
         this.field_i = 1;
         try {

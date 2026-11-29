@@ -103,7 +103,7 @@ final class ArchiveSourceManager {
         int var7 = 0;
         Random var8 = null;
         IsaacPacketBuffer var9 = null;
-        lh var10 = null;
+        QuickChatPhrase var10 = null;
         var7 = TorChallenge.field_F ? 1 : 0;
         var9 = ClientTimingAndPacketState.field_b;
         var3 = var9.readUnsignedByte(-98);
@@ -113,10 +113,10 @@ final class ArchiveSourceManager {
         GuestPlayConfirmationForm.field_K = var9.readUnsignedByte(-85);
         ik.field_b = var9.readLong(-123);
         if (DraggableWidgetContainer.field_L != 2) {
-          hc.field_O = 0;
+          CheckboxWidget.field_O = 0;
           hf.field_e = 0;
         } else {
-          hc.field_O = var9.readUnsignedShort(false);
+          CheckboxWidget.field_O = var9.readUnsignedShort(false);
           hf.field_e = var9.readUnsignedMedium(0);
         }
         if (!param1) {
@@ -147,8 +147,8 @@ final class ArchiveSourceManager {
         }
         var5 = var9.readUnsignedShort(false);
         try {
-          var10 = ie.field_a.a(var5, (byte) -104);
-          WhirlpoolHasher.field_q = var10.b(true);
+          var10 = ie.field_a.getPhraseDefinition(var5, (byte) -104);
+          WhirlpoolHasher.field_q = var10.getPhrasePreviewText(true);
           if (SpriteLoader.field_b.equals(LevelDecoder.field_a)) {
             stackIn_24_0 = null;
           } else {

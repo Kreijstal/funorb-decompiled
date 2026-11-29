@@ -4,7 +4,7 @@
 final class ok {
     static int field_b;
     static int field_e;
-    static e field_a;
+    static SoundEffectPlayback field_a;
     static int[][] field_c;
     static int field_f;
     static int[][] field_d;
@@ -44,7 +44,7 @@ final class ok {
           try {
             try {
               var5 = param0.getCodeBase();
-              var3 = mc.a(var5, param1 ^ 0, param0).getFile();
+              var3 = CheckboxRenderer.applySessionOverridesToUrl(var5, param1 ^ 0, param0).getFile();
               JavaScriptBridge.callWithArguments("updatelinks", new Object[]{"home", var3 + "home.ws"}, param0, -29585);
               JavaScriptBridge.callWithArguments("updatelinks", new Object[]{"gamelist", var3 + "togamelist.ws"}, param0, -29585);
               JavaScriptBridge.callWithArguments("updatelinks", new Object[]{"serverlist", var3 + "toserverlist.ws"}, param0, -29585);

@@ -165,7 +165,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return false;
     }
 
-    final static void e(int param0, int param1, int param2) {
+    final static void drawStartupLogoSequence(int param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -191,14 +191,14 @@ abstract class ResizableModalDialog extends ModalDialog {
         FullscreenFocusCanvas.a(123, NanoFrameTimer.field_t);
         TriangleRasterViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
-        AccountServiceResult.a(3);
+        AccountServiceResult.drawStartupLogoMeshes(3);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.width, SoftwareRasterizer.height, 0, -var5 + 256);
         }
         ie.b((byte) -9);
         if (param2 < 40) {
           var9 = (ResourceArchive) null;
-          ResizableModalDialog.a((String) null, 32, (String) null, (ResourceArchive) null);
+          ResizableModalDialog.loadTrimmedNineSliceFramesByName((String) null, 32, (String) null, (ResourceArchive) null);
         }
         if (IndexedSpriteState.field_c >= 150) {
           hf.field_a.drawTransparentWithOpacity(var3 + 15, var4 + 10, var5);
@@ -278,7 +278,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
         if (param0 != 1) {
           PlatformTaskDispatcher var6 = (PlatformTaskDispatcher) null;
-          ResizableModalDialog.a(-22, -2, 27, 60, (PlatformTaskDispatcher) null, 20);
+          ResizableModalDialog.openFullscreenFrame(-22, -2, 27, 60, (PlatformTaskDispatcher) null, 20);
         }
         return super.advanceDialogAnimation(1);
     }
@@ -320,7 +320,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.field_Q = 0;
     }
 
-    final static Sprite[] a(String param0, int param1, String param2, ResourceArchive param3) {
+    final static Sprite[] loadTrimmedNineSliceFramesByName(String param0, int param1, String param2, ResourceArchive param3) {
         Sprite[] var4 = null;
         RuntimeException var4_ref = null;
         Sprite[] var5 = null;
@@ -335,7 +335,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < 25) {
-            ResizableModalDialog.e(-94, -6, -17);
+            ResizableModalDialog.drawStartupLogoSequence(-94, -6, -17);
           }
           var5 = SpriteLoader.loadSpriteFramesByName(-128, param0, param2, param3);
           var4 = var5;
@@ -415,14 +415,14 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static void a(byte param0, PcmStreamMixer param1, int param2, ResourceArchive param3) {
+    final static void prepareStartupLogoSequence(byte param0, PcmStreamMixer param1, int param2, ResourceArchive param3) {
         try {
           vk.field_h = param2 * ol.getConfiguredTickRate(-128) / 1000;
           GameApplet.decodeStartupLogoAudio(0, param3);
           TowerLevelSession.loadStartupLogoMeshesAndMaterials(-2681, param3);
           SoundCache.splitSpriteIntoVerticalPanels(true, param3);
           AccountRegistrationPanel.k(-50);
-          WhirlpoolHasher.b((byte) 112);
+          WhirlpoolHasher.buildStartupLogoGlowSprite((byte) 112);
           if (param0 != 127) {
             ResizableModalDialog.a(30, -88, 66, -60);
           }
@@ -444,7 +444,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.resizeCompleted(0);
     }
 
-    final static java.awt.Frame a(int param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
+    final static java.awt.Frame openFullscreenFrame(int param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
         int var9 = 0;
         Object stackIn_7_0 = null;
         Object stackIn_35_0 = null;
@@ -491,7 +491,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           var12 = param4.requestFullscreenEnter(param5, param0, param2, param1, -2);
           while (var12.status == 0) {
-            c.sleepMillis(127, 10L);
+            LoadingDialogAndSpriteEffects.sleepMillis(127, 10L);
           }
           var8 = (java.awt.Frame) (var12.result);
           if (var8 == null) {

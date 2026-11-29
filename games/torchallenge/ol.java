@@ -31,10 +31,10 @@ final class ol {
         }
     }
 
-    final static e playSoundEffectAtRate(int param0, PcmSample param1, int param2) {
+    final static SoundEffectPlayback playSoundEffectAtRate(int param0, PcmSample param1, int param2) {
         RuntimeException var3 = null;
         PcmSample var4 = null;
-        e stackIn_3_0 = null;
+        SoundEffectPlayback stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -44,7 +44,7 @@ final class ol {
             var4 = (PcmSample) null;
             ol.playSoundEffectAtRate(-70, (PcmSample) null, -27);
           }
-          stackIn_3_0 = AsyncUrlDownload.a(RawPcmStream.createForPlaybackRate(param1, 100, param2), 6222);
+          stackIn_3_0 = AsyncUrlDownload.registerSoundEffectStream(RawPcmStream.createForPlaybackRate(param1, 100, param2), 6222);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

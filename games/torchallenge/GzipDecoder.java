@@ -25,7 +25,7 @@ final class GzipDecoder {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(mc.a(var2, -1, param0), "_top");
+              param0.getAppletContext().showDocument(CheckboxRenderer.applySessionOverridesToUrl(var2, -1, param0), "_top");
               var3 = -101 % ((40 - param1) / 46);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -70,7 +70,7 @@ final class GzipDecoder {
           }
           for (var3_int = 0; var3_int < 50; var3_int++) {
             if (param1.field_p.peekEvent() != null) {
-              c.sleepMillis(40, 1L);
+              LoadingDialogAndSpriteEffects.sleepMillis(40, 1L);
               continue;
             }
             break;
@@ -326,13 +326,13 @@ final class GzipDecoder {
         return cj.field_d;
     }
 
-    final static void a(int param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7, PlatformTaskDispatcher param8) {
+    final static void initializeArchiveServices(int param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7, PlatformTaskDispatcher param8) {
         rc.field_t = param8;
         ArchiveNetworkClient.field_r = param6;
         mg.field_e = param3;
         vk.field_j = param5;
         MusicPatchPcmStream.field_m = param2;
-        mc.field_o = param1;
+        CheckboxRenderer.field_o = param1;
         MouseInputHandler.field_d = param7;
         BufferedSocket.field_d = param4;
         gb.field_d = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());

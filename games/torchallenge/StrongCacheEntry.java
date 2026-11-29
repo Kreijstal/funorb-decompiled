@@ -179,7 +179,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "subscribe.ws");
-              param0.getAppletContext().showDocument(mc.a(var2, -1, param0), "_top");
+              param0.getAppletContext().showDocument(CheckboxRenderer.applySessionOverridesToUrl(var2, -1, param0), "_top");
               if (param1 != 7184) {
                 field_B = (AudioOutput) null;
               }

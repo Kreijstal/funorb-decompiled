@@ -23,7 +23,7 @@ final class FieldValidationStatus {
             FieldValidationStatus.projectMeshAndBucketFaces((byte) -37, false, (int[]) null, (TriangleMesh) null, false, true, (int[]) null);
           }
           var2 = new Sprite[9];
-          var2[4] = e.createSolidColorSquare(param1, 64, (byte) -95);
+          var2[4] = SoundEffectPlayback.createSolidColorSquare(param1, 64, (byte) -95);
           stackIn_4_0 = var2;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

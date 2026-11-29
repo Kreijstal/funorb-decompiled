@@ -124,17 +124,17 @@ final class FullscreenNoticeType {
           if (1 == param1 ||
             param1 == 2) {
             if (1 == var13) {
-              if (var14 >= c.field_b.storedWidth >> 1) {
-                c.field_b.drawTransparent(param11 - (c.field_b.fullWidth >> 1), param7);
+              if (var14 >= LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1) {
+                LoadingDialogAndSpriteEffects.field_b.drawTransparent(param11 - (LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1), param7);
               } else {
-                c.field_b.drawScaled(-(var14 * (c.field_b.fullWidth >> 1) / (c.field_b.storedWidth >> 1)) + param11, param7, var14 * c.field_b.fullWidth / (c.field_b.storedWidth >> 1), c.field_b.fullHeight);
+                LoadingDialogAndSpriteEffects.field_b.drawScaled(-(var14 * (LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1) / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1)) + param11, param7, var14 * LoadingDialogAndSpriteEffects.field_b.fullWidth / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1), LoadingDialogAndSpriteEffects.field_b.fullHeight);
               }
             }
             if (2 == var13) {
-              if (c.field_b.storedWidth >> 1 <= var14) {
-                c.field_b.drawTransparent(param2 - (c.field_b.fullWidth >> 1), param7);
+              if (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1 <= var14) {
+                LoadingDialogAndSpriteEffects.field_b.drawTransparent(param2 - (LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1), param7);
               } else {
-                c.field_b.drawScaled(-((c.field_b.fullWidth >> 1) * var14 / (c.field_b.storedWidth >> 1)) + param2, param7, c.field_b.fullWidth * var14 / (c.field_b.storedWidth >> 1), c.field_b.fullHeight);
+                LoadingDialogAndSpriteEffects.field_b.drawScaled(-((LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1) * var14 / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1)) + param2, param7, LoadingDialogAndSpriteEffects.field_b.fullWidth * var14 / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1), LoadingDialogAndSpriteEffects.field_b.fullHeight);
               }
             }
           }
@@ -201,17 +201,17 @@ final class FullscreenNoticeType {
           if (1 == param1 ||
             param1 == 2) {
             if (1 == var13) {
-              if (var14 >= c.field_b.storedWidth >> 1) {
-                c.field_b.drawTransparent(param11 - (c.field_b.fullWidth >> 1), param7);
+              if (var14 >= LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1) {
+                LoadingDialogAndSpriteEffects.field_b.drawTransparent(param11 - (LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1), param7);
               } else {
-                c.field_b.drawScaled(-(var14 * (c.field_b.fullWidth >> 1) / (c.field_b.storedWidth >> 1)) + param11, param7, var14 * c.field_b.fullWidth / (c.field_b.storedWidth >> 1), c.field_b.fullHeight);
+                LoadingDialogAndSpriteEffects.field_b.drawScaled(-(var14 * (LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1) / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1)) + param11, param7, var14 * LoadingDialogAndSpriteEffects.field_b.fullWidth / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1), LoadingDialogAndSpriteEffects.field_b.fullHeight);
               }
             }
             if (2 == var13) {
-              if (c.field_b.storedWidth >> 1 <= var14) {
-                c.field_b.drawTransparent(param2 - (c.field_b.fullWidth >> 1), param7);
+              if (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1 <= var14) {
+                LoadingDialogAndSpriteEffects.field_b.drawTransparent(param2 - (LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1), param7);
               } else {
-                c.field_b.drawScaled(-((c.field_b.fullWidth >> 1) * var14 / (c.field_b.storedWidth >> 1)) + param2, param7, c.field_b.fullWidth * var14 / (c.field_b.storedWidth >> 1), c.field_b.fullHeight);
+                LoadingDialogAndSpriteEffects.field_b.drawScaled(-((LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1) * var14 / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1)) + param2, param7, LoadingDialogAndSpriteEffects.field_b.fullWidth * var14 / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1), LoadingDialogAndSpriteEffects.field_b.fullHeight);
               }
             }
           }
@@ -278,17 +278,17 @@ final class FullscreenNoticeType {
         if (1 == param1 ||
           param1 == 2) {
           if (1 == var13) {
-            if (var14 < c.field_b.storedWidth >> 1) {
-              c.field_b.drawScaled(-(var14 * (c.field_b.fullWidth >> 1) / (c.field_b.storedWidth >> 1)) + param11, param7, var14 * c.field_b.fullWidth / (c.field_b.storedWidth >> 1), c.field_b.fullHeight);
+            if (var14 < LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1) {
+              LoadingDialogAndSpriteEffects.field_b.drawScaled(-(var14 * (LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1) / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1)) + param11, param7, var14 * LoadingDialogAndSpriteEffects.field_b.fullWidth / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1), LoadingDialogAndSpriteEffects.field_b.fullHeight);
             } else {
-              c.field_b.drawTransparent(param11 - (c.field_b.fullWidth >> 1), param7);
+              LoadingDialogAndSpriteEffects.field_b.drawTransparent(param11 - (LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1), param7);
             }
           }
           if (2 == var13) {
-            if (c.field_b.storedWidth >> 1 <= var14) {
-              c.field_b.drawTransparent(param2 - (c.field_b.fullWidth >> 1), param7);
+            if (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1 <= var14) {
+              LoadingDialogAndSpriteEffects.field_b.drawTransparent(param2 - (LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1), param7);
             } else {
-              c.field_b.drawScaled(-((c.field_b.fullWidth >> 1) * var14 / (c.field_b.storedWidth >> 1)) + param2, param7, c.field_b.fullWidth * var14 / (c.field_b.storedWidth >> 1), c.field_b.fullHeight);
+              LoadingDialogAndSpriteEffects.field_b.drawScaled(-((LoadingDialogAndSpriteEffects.field_b.fullWidth >> 1) * var14 / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1)) + param2, param7, LoadingDialogAndSpriteEffects.field_b.fullWidth * var14 / (LoadingDialogAndSpriteEffects.field_b.storedWidth >> 1), LoadingDialogAndSpriteEffects.field_b.fullHeight);
             }
           }
         }
@@ -320,19 +320,19 @@ final class FullscreenNoticeType {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.width, SoftwareRasterizer.height, 0, 192);
           if (param0 != 0) {
             FullscreenNoticeType.a(80, true, false);
-            c.a(param1, false);
+            LoadingDialogAndSpriteEffects.drawDialogLayers(param1, false);
             return;
           }
-          c.a(param1, false);
+          LoadingDialogAndSpriteEffects.drawDialogLayers(param1, false);
           return;
         }
         SoftwareRasterizer.clearRaster();
         if (param0 != 0) {
           FullscreenNoticeType.a(80, true, false);
-          c.a(param1, false);
+          LoadingDialogAndSpriteEffects.drawDialogLayers(param1, false);
           return;
         }
-        c.a(param1, false);
+        LoadingDialogAndSpriteEffects.drawDialogLayers(param1, false);
     }
 
     public static void clearStaticReferences(int param0) {
