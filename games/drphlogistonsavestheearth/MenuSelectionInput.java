@@ -21,10 +21,10 @@ final class MenuSelectionInput {
         this.field_j = 0;
         boolean decompiledFrameRemainder0 = true;
         if (this.field_a == 0) {
-          if (di.field_c != 96) {
+          if (AchievementArtwork.field_c != 96) {
             if (this.field_a != 0) {
               if (this.field_a == 0 &&
-                di.field_c == 97) {
+                AchievementArtwork.field_c == 97) {
                 this.field_f = this.field_f + 1;
                 if (this.field_f >= this.field_e) {
                   this.field_f = 0;
@@ -32,8 +32,8 @@ final class MenuSelectionInput {
                 this.field_g = false;
               }
               if (0 == this.field_a) {
-                if (di.field_c != 98 &&
-                  di.field_c != 99) {
+                if (AchievementArtwork.field_c != 98 &&
+                  AchievementArtwork.field_c != 99) {
                   return;
                 }
                 this.field_g = false;
@@ -43,11 +43,11 @@ final class MenuSelectionInput {
               }
               return;
             }
-            this.field_h = di.field_c;
+            this.field_h = AchievementArtwork.field_c;
             if (this.field_a != 0) {
               if (0 == this.field_a) {
-                if (di.field_c != 98 &&
-                  di.field_c != 99) {
+                if (AchievementArtwork.field_c != 98 &&
+                  AchievementArtwork.field_c != 99) {
                   return;
                 }
                 this.field_g = false;
@@ -57,7 +57,7 @@ final class MenuSelectionInput {
               }
               return;
             }
-            if (di.field_c == 97) {
+            if (AchievementArtwork.field_c == 97) {
               this.field_f = this.field_f + 1;
               if (this.field_f >= this.field_e) {
                 this.field_f = 0;
@@ -67,9 +67,9 @@ final class MenuSelectionInput {
             if (0 != this.field_a) {
               return;
             }
-            decompiledFrameRemainder0 = (di.field_c != 98);
+            decompiledFrameRemainder0 = (AchievementArtwork.field_c != 98);
             if (decompiledFrameRemainder0) {
-              if (di.field_c != 99) {
+              if (AchievementArtwork.field_c != 99) {
                 return;
               }
               this.field_g = false;
@@ -89,10 +89,10 @@ final class MenuSelectionInput {
         }
         if (decompiledFrameRemainder0) {
           if (this.field_a == 0) {
-            this.field_h = di.field_c;
+            this.field_h = AchievementArtwork.field_c;
           }
           if (this.field_a == 0 &&
-            di.field_c == 97) {
+            AchievementArtwork.field_c == 97) {
             this.field_f = this.field_f + 1;
             if (this.field_f >= this.field_e) {
               this.field_f = 0;
@@ -102,8 +102,8 @@ final class MenuSelectionInput {
           if (0 != this.field_a) {
             return;
           }
-          if (di.field_c != 98 &&
-            di.field_c != 99) {
+          if (AchievementArtwork.field_c != 98 &&
+            AchievementArtwork.field_c != 99) {
             return;
           }
         }
@@ -119,10 +119,10 @@ final class MenuSelectionInput {
         this.field_c = 0;
         this.field_h = 0;
         if (this.field_a == 0) {
-          this.field_h = di.field_c;
+          this.field_h = AchievementArtwork.field_c;
         }
         if (0 == this.field_a &&
-          96 == di.field_c) {
+          96 == AchievementArtwork.field_c) {
           if (this.field_f <= 0) {
             this.field_f = this.field_e;
           }
@@ -132,7 +132,7 @@ final class MenuSelectionInput {
         if (param0 != ~this.field_a) {
           return;
         }
-        if (97 != di.field_c) {
+        if (97 != AchievementArtwork.field_c) {
           return;
         }
         this.field_f = this.field_f + 1;
@@ -149,7 +149,7 @@ final class MenuSelectionInput {
         if (param0 == 50) {
           this.field_j = 0;
           if (this.field_a == 0) {
-            this.field_h = di.field_c;
+            this.field_h = AchievementArtwork.field_c;
           }
           return;
         }
@@ -163,10 +163,10 @@ final class MenuSelectionInput {
         this.field_c = 0;
         if (this.field_a != 0) {
           if (0 == this.field_a) {
-            this.field_h = di.field_c;
+            this.field_h = AchievementArtwork.field_c;
           }
           if (this.field_a == 0 &&
-            99 == di.field_c) {
+            99 == AchievementArtwork.field_c) {
             this.field_f = this.field_f + 1;
             this.field_g = false;
             if (this.field_f >= this.field_e) {
@@ -174,12 +174,12 @@ final class MenuSelectionInput {
             }
           }
         } else {
-          if (di.field_c != 98) {
+          if (AchievementArtwork.field_c != 98) {
             if (0 == this.field_a) {
-              this.field_h = di.field_c;
+              this.field_h = AchievementArtwork.field_c;
             }
             if (this.field_a == 0 &&
-              99 == di.field_c) {
+              99 == AchievementArtwork.field_c) {
               this.field_f = this.field_f + 1;
               this.field_g = false;
               if (this.field_f >= this.field_e) {
@@ -191,10 +191,10 @@ final class MenuSelectionInput {
               this.field_f = this.field_f - 1;
               this.field_g = false;
               if (0 == this.field_a) {
-                this.field_h = di.field_c;
+                this.field_h = AchievementArtwork.field_c;
               }
               if (this.field_a == 0 &&
-                99 == di.field_c) {
+                99 == AchievementArtwork.field_c) {
                 this.field_f = this.field_f + 1;
                 this.field_g = false;
                 if (this.field_f < this.field_e) {
@@ -208,10 +208,10 @@ final class MenuSelectionInput {
               this.field_f = this.field_f - 1;
               this.field_g = false;
               if (0 == this.field_a) {
-                this.field_h = di.field_c;
+                this.field_h = AchievementArtwork.field_c;
               }
               if (this.field_a == 0 &&
-                99 == di.field_c) {
+                99 == AchievementArtwork.field_c) {
                 this.field_f = this.field_f + 1;
                 this.field_g = false;
                 if (this.field_f >= this.field_e) {
@@ -465,7 +465,7 @@ final class MenuSelectionInput {
           this.field_f = param1;
           return;
         }
-        this.field_d = eg.field_e;
+        this.field_d = ClientSocketSupport.field_e;
         this.field_j = this.field_a;
         this.field_d = this.field_d - 1;
         if (mh.field_f != 0) {

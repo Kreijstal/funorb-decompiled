@@ -19,7 +19,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         field_I = null;
     }
 
-    final static int b(int param0, int param1) {
+    final static int sampleFixedPointSine(int param0, int param1) {
         if (param0 != 0) {
           return 45;
         }
@@ -113,7 +113,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, di.field_a, BufferedSocket.field_l, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, AchievementArtwork.field_a, BufferedSocket.field_l, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_K = new IntrusiveDeque();
     }
 

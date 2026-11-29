@@ -131,7 +131,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
             var15 = (GameProgressQuery) (MenuSelectionInput.field_i.beginForward(param0 - 11148));
             if (var15 == null) {
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
               return;
             }
             var15.field_l = true;
@@ -141,9 +141,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           if (1 == var2) {
-            var11 = (AchievementSubmission) (aa.field_e.beginForward(-11151));
+            var11 = (AchievementSubmission) (GameSoundArchive.field_e.beginForward(-11151));
             if (var11 == null) {
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
               return;
             }
             var11.unlink(-16175);
@@ -151,7 +151,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             if (var2 == 2) {
               var13 = (GameProgressQuery) (MenuSelectionInput.field_i.beginForward(-11151));
               if (var13 == null) {
-                eg.closeClientSocket((byte) 126);
+                ClientSocketSupport.closeClientSocket((byte) 126);
                 return;
               }
               var13.field_k = UsernameLoginCredentials.allocateProgressSectionArray((byte) 8);
@@ -160,7 +160,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               var13.unlink(-16175);
             } else {
               ArchiveNetworkClient.reportClientError((Throwable) null, "A1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-99), 10);
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
             }
           }
           return;
@@ -175,7 +175,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         if (param0 <= 0) {
           return;
         }
-        kf.drawDialogScene(param1, true, (byte) -122);
+        GameResourceArchive.drawDialogScene(param1, true, (byte) -122);
     }
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {
@@ -200,19 +200,19 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         return var3;
     }
 
-    final static void a(int param0, int param1) {
+    final static void unpackChatFilterSettings(int param0, int param1) {
         SocketArchiveNetworkClient.field_o = 3 & param0 >> 4;
         FullscreenFocusCanvas.field_c = (12 & param0) >> 2;
         if (SocketArchiveNetworkClient.field_o > 2) {
           SocketArchiveNetworkClient.field_o = 2;
         }
         int var2 = -12 % ((-62 - param1) / 40);
-        pa.field_f = 3 & param0;
+        DisplayNameSupport.field_f = 3 & param0;
         if (!(FullscreenFocusCanvas.field_c <= 2)) {
           FullscreenFocusCanvas.field_c = 2;
         }
-        if (!(pa.field_f <= 2)) {
-          pa.field_f = 2;
+        if (!(DisplayNameSupport.field_f <= 2)) {
+          DisplayNameSupport.field_f = 2;
         }
     }
 
@@ -224,7 +224,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (ClientDisplaySupport.field_b == 11) {
             LoginPanel.a((byte) -43);
           }
-          ValidationStatusIcon.drawLoadingProgressDialog((byte) 32, oe.field_d, DequeCursor.field_d, EditableTextField.field_S);
+          ValidationStatusIcon.drawLoadingProgressDialog((byte) 32, ClientInterfaceState.field_d, DequeCursor.field_d, EditableTextField.field_S);
           DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, -118, param1, 0);
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "dh.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -241,6 +241,6 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         if (param0 <= 0) {
           return;
         }
-        kf.drawDialogScene(param1, true, (byte) -122);
+        GameResourceArchive.drawDialogScene(param1, true, (byte) -122);
     }
 }

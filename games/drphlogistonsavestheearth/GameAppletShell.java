@@ -30,7 +30,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     }
 
     public final void start() {
-        if (hh.field_e != this ||
+        if (ActCompletionArtwork.field_e != this ||
           QuickChatPhrase.field_B) {
           return;
         }
@@ -51,8 +51,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.awt.Insets var6 = null;
         try {
           var2_long = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
-          var4 = ph.field_g[lf.field_a];
-          ph.field_g[lf.field_a] = var2_long;
+          var4 = TitleScreenResources.field_g[lf.field_a];
+          TitleScreenResources.field_g[lf.field_a] = var2_long;
           lf.field_a = 31 & lf.field_a + 1;
           if (var4 != 0L &&
             var2_long > var4) {
@@ -148,7 +148,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (ContentTransitionDialog.a((CharSequence) ((Object) var4), 7552) &&
-                        !(hh.parseDecimalInteger(10, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(ActCompletionArtwork.parseDecimalInteger(10, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(-51, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -191,7 +191,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
               }
               if (decompiledFrameRemainder3) {
-                var1 = hh.field_e;
+                var1 = ActCompletionArtwork.field_e;
                 if (null != AccountAndArchiveServices.field_d) {
                   var1 = AccountAndArchiveServices.field_d;
                 }
@@ -258,7 +258,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     public final void windowClosed(java.awt.event.WindowEvent param0) {
     }
 
-    final static void b(int param0) {
+    final static void requestGameProgressLoad(int param0) {
         try {
           int var1_int = 127 % ((param0 + 31) / 32);
           ParticleTrail.queueProgressLoadRequest(0, 5, 1, true);
@@ -380,7 +380,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.awt.Rectangle var2 = null;
         RuntimeException var2_ref = null;
         try {
-          if (hh.field_e == this &&
+          if (ActCompletionArtwork.field_e == this &&
             !QuickChatPhrase.field_B) {
             IndexedSpriteLoader.field_a = true;
             if (MidiPcmStream.field_x &&
@@ -417,7 +417,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException runtimeException = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (hh.field_e == this &&
+          if (ActCompletionArtwork.field_e == this &&
             !QuickChatPhrase.field_B) {
             TooltipAndWidgetTheme.field_j = 4000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
             return;
@@ -463,11 +463,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               if (incrementValue$0 != 0) {
                 incrementValue$1 = var6;
                 var6++;
-                param3 = p.field_c[incrementValue$1];
+                param3 = Cp1252TextSupport.field_c[incrementValue$1];
                 dupTemp$2 = param0[param3];
                 dupTemp$3 = param2[dupTemp$2];
                 param2[dupTemp$2] = dupTemp$3 + 1;
-                p.field_c[dupTemp$3] = param3;
+                Cp1252TextSupport.field_c[dupTemp$3] = param3;
                 continue;
               }
               break;
@@ -500,7 +500,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     abstract void clearClientResources(boolean param0);
 
-    final static void b(byte param0) {
+    final static void snapshotKeyboardInputForFrame(byte param0) {
         RuntimeException runtimeException = null;
         Object var1 = null;
         int var2 = 0;
@@ -519,7 +519,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             boolean decompiledFrameCompleted0 = true;
             boolean decompiledFrameRemainder0 = true;
             rc.field_g = HighscoreTableRequest.field_l;
-            dk.field_c = dk.field_c + 1;
+            ClientInputAndLoginState.field_c = ClientInputAndLoginState.field_c + 1;
             if (ValidationStatusIcon.field_O < 0) {
               var2 = 0;
               while (true) {
@@ -681,11 +681,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               if (AccountAndArchiveServices.field_d != null) {
                 var2 = AccountAndArchiveServices.field_d;
                 if (var4 != 0) {
-                  var2 = hh.field_e;
+                  var2 = ActCompletionArtwork.field_e;
                   var2 = AccountCreationResultPanel.field_Gb;
                 }
               } else {
-                var2 = hh.field_e;
+                var2 = ActCompletionArtwork.field_e;
                 if (var4 != 0) {
                   var2 = AccountCreationResultPanel.field_Gb;
                 }
@@ -792,7 +792,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               field_d = (String) null;
             }
             try {
-              JavaScriptBridge.callWithoutArguments("loggedout", nb.getActiveApplet(param0 - 64), true);
+              JavaScriptBridge.callWithoutArguments("loggedout", AppletAccess.getActiveApplet(param0 - 64), true);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
@@ -837,7 +837,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (0L != var4 &&
             var4 < var2_long) {
             var6_int = (int)(-var4 + var2_long);
-            qj.field_c = ((var6_int >> 1) + 32000) / var6_int;
+            OutgoingClientTraffic.field_c = ((var6_int >> 1) + 32000) / var6_int;
           }
           BufferedRandomAccessFile.field_f = 31 & 1 + BufferedRandomAccessFile.field_f;
           var6 = this;
@@ -857,7 +857,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     }
 
     public final void destroy() {
-        if (this != hh.field_e ||
+        if (this != ActCompletionArtwork.field_e ||
           QuickChatPhrase.field_B) {
           return;
         }
@@ -889,9 +889,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           var9 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
           try {
             try {
-              if (null != hh.field_e) {
-                wl.field_a = wl.field_a + 1;
-                if (wl.field_a < 3) {
+              if (null != ActCompletionArtwork.field_e) {
+                MenuTransitionState.field_a = MenuTransitionState.field_a + 1;
+                if (MenuTransitionState.field_a < 3) {
                   this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                   return;
                 }
@@ -903,13 +903,13 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               HighscoreTableRequest.field_o = param2;
               ByteStorage.field_a = param4;
               IsaacRandom.field_c = param4;
-              hh.field_e = this;
+              ActCompletionArtwork.field_e = this;
               if (param0 != -4) {
                 field_i = (RgbSprite) null;
               }
               ChatMessage.field_h = param6;
               WidgetStyleLayer.field_a = param6;
-              LevelSession.field_K = nb.getActiveApplet(-84);
+              LevelSession.field_K = AppletAccess.getActiveApplet(-84);
               dupTemp$0 = new PlatformTaskDispatcher(param3, param5, param1, true);
               ResourceLoadingProgress.field_d = dupTemp$0;
               DiskCacheWorker.field_h = dupTemp$0;

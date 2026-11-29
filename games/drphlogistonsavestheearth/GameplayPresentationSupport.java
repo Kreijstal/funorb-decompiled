@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cj {
+final class GameplayPresentationSupport {
     static BitmapFont field_a;
     static int[][] field_f;
     static boolean[] field_c;
@@ -18,13 +18,13 @@ final class cj {
         }
         if (param0 == 8227) {
           ValidationStatusIcon.field_M = true;
-          AccountRequestState.a(param0 ^ 8258, true);
+          AccountRequestState.openLoginDialog(param0 ^ 8258, true);
           ClientDisplaySupport.field_b = 0;
           return;
         }
         field_c = (boolean[]) null;
         ValidationStatusIcon.field_M = true;
-        AccountRequestState.a(param0 ^ 8258, true);
+        AccountRequestState.openLoginDialog(param0 ^ 8258, true);
         ClientDisplaySupport.field_b = 0;
     }
 

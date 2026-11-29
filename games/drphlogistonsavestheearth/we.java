@@ -32,18 +32,18 @@ final class we {
           if (param0) {
             field_a = (char[]) null;
           }
-          PacketBuffer.a(-1630758008, PcmSampleStream.createForPlaybackRate(param1, 100, 96));
+          PacketBuffer.queueSoundSamplePlayback(-1630758008, PcmSampleStream.createForPlaybackRate(param1, 100, 96));
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "we.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(String param0, int param1, float param2) {
+    final static void setLoadingProgress(String param0, int param1, float param2) {
         try {
           if (param1 >= -75) {
             field_b = (IndexedSprite[]) null;
           }
-          oe.field_d = param2;
+          ClientInterfaceState.field_d = param2;
           DequeCursor.field_d = param0;
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "we.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

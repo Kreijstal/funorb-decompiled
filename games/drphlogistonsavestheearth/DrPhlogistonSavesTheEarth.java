@@ -60,14 +60,14 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         RuntimeException decompiledCaughtException = null;
         var3 = field_D ? 1 : 0;
         try {
-          we.a(RichTextWidget.field_O, -106, 82.0f);
-          ModalDialog.field_P = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "weapongattlinggun", true);
-          le.field_d = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "weapongattlinggun2", true);
-          IntHashTable.field_b = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "weapongattlinggun3", param0);
-          BitPacketBuffer.field_p = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "weaponhomingmissile", true);
-          CheckboxWidget.field_K = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "weaponbomb", true);
-          GameProgressQuery.field_i = SocketArchiveNetworkClient.a("", kf.field_d, -116, "weaponmegacannonshot");
-          oj.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("bulletspark", (byte) 96, kf.field_d, "");
+          we.setLoadingProgress(RichTextWidget.field_O, -106, 82.0f);
+          ModalDialog.field_P = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "weapongattlinggun", true);
+          le.field_d = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "weapongattlinggun2", true);
+          IntHashTable.field_b = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "weapongattlinggun3", param0);
+          BitPacketBuffer.field_p = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "weaponhomingmissile", true);
+          CheckboxWidget.field_K = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "weaponbomb", true);
+          GameProgressQuery.field_i = SocketArchiveNetworkClient.loadRgbSpriteFramesByName("", GameResourceArchive.field_d, -116, "weaponmegacannonshot");
+          ClientLookupTables.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("bulletspark", (byte) 96, GameResourceArchive.field_d, "");
           CheckboxPainter.field_a = new RgbSprite(15, 15);
           CheckboxPainter.field_a.bindAsRenderTarget();
           SoftwareRasterizer.fillCircle(7, 7, 7, 8388608);
@@ -147,10 +147,10 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           SectorCacheStore.field_b.bindAsRenderTarget();
           SoftwareRasterizer.fillCircle(1, 1, 1, 65408);
           ArchiveRequest.field_C.setAsRasterTarget(105);
-          cj.field_d = new RgbSprite(256, 256);
+          GameplayPresentationSupport.field_d = new RgbSprite(256, 256);
           ArchiveRequest.field_C.setAsRasterTarget(111);
           LoginPacketMethod.field_e = new RgbSprite(1, 1);
-          PlayerSpawnAnimationAssets.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("playerfxspawn", (byte) 78, kf.field_d, "");
+          PlayerSpawnAnimationAssets.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("playerfxspawn", (byte) 78, GameResourceArchive.field_d, "");
           ub.initializeMenuSpriteTable(0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -251,7 +251,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           }
           boolean decompiledFrameRemainder0 = true;
           if (!this.field_C) {
-            ui.pollAccountDialog(ProgressMessageDialog.field_sb, param0 - 34);
+            StartupLogoSupport.pollAccountDialog(ProgressMessageDialog.field_sb, param0 - 34);
             decompiledFrameRemainder0 = !(!this.pollGameResourceInitialization(true, param0 ^ -88));
             if (decompiledFrameRemainder0) {
               this.field_C = true;
@@ -261,7 +261,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           if (decompiledFrameRemainder0) {
             boolean decompiledSharedTail0 = !(AccountCredentialValue.a(param0 ^ -27336));
             if (!decompiledSharedTail0) {
-              if (BoundedRandomAccessFile.a((byte) 97)) {
+              if (BoundedRandomAccessFile.isClientPopupOpen((byte) 97)) {
                 var2_int = (int)(32.0 * ji.sampleSine(65535, (double)EmailFormatValidator.field_x / 25.0) + 224.0);
                 var3 = 3 * var2_int / 4;
                 DequeWidgetContainer.field_E = var2_int + ((var3 << 16) + (var3 << 8));
@@ -275,7 +275,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                     default:
                       break;
                     case 4:
-                      wl.a(-2, 0, 108);
+                      MenuTransitionState.startMenuPageTransition(-2, 0, 108);
                       if (var5 == 0) {
                         break;
                       }
@@ -289,8 +289,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                 } else {
                   this.advanceGameScreenTransition(-8755);
                 }
-                if (!BoundedRandomAccessFile.a((byte) 97)) {
-                  th.field_a[CursorBackedSecondaryDeque.field_f].initializeMenuPageSelection(true, (byte) 98);
+                if (!BoundedRandomAccessFile.isClientPopupOpen((byte) 97)) {
+                  ClientFrameQueues.field_a[CursorBackedSecondaryDeque.field_f].initializeMenuPageSelection(true, (byte) 98);
                 }
                 decompiledFrameRemainder0 = (var5 != 0);
               }
@@ -311,7 +311,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                       ArchiveSourceManager.field_l = null;
                     }
                     if (var2_int == 2) {
-                      DrPhlogistonSavesTheEarth.openQuitPage(nb.getActiveApplet(-106), -117);
+                      DrPhlogistonSavesTheEarth.openQuitPage(AppletAccess.getActiveApplet(-106), -117);
                     }
                   }
                   decompiledSharedTail0 = (var5 != 0);
@@ -325,7 +325,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                 ByteStorage.finishAccountDialogTransitions(-95);
                 LevelProjectile.initializeMenuPageLayouts((byte) 86);
                 if (CursorBackedSecondaryDeque.field_f == 9 &&
-                  ej.field_h == 0) {
+                  StartupMeshMaterial.field_h == 0) {
                   CursorBackedSecondaryDeque.field_f = 2;
                   RasterStateSnapshot.switchGameMenuPage(-114, false, 2);
                 }
@@ -348,7 +348,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             }
           }
           if (decompiledFrameCompleted1) {
-            while (th.pollIncomingGamePacket(false, EmailValidationError.field_a)) {
+            while (ClientFrameQueues.pollIncomingGamePacket(false, EmailValidationError.field_a)) {
               this.dispatchCommonPacket(true);
               if (var5 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -356,7 +356,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               }
             }
             if (decompiledFrameCompleted0) {
-              qj.flushOutgoingClientPackets(0, 14656);
+              OutgoingClientTraffic.flushOutgoingClientPackets(0, 14656);
             }
           }
           if (ResourceLoadingProgress.canAttemptAutomaticReconnect(-11)) {
@@ -394,77 +394,77 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         RuntimeException decompiledCaughtException = null;
         var3 = field_D ? 1 : 0;
         try {
-          we.a(RichTextWidget.field_O, -89, 88.0f);
-          of.field_x = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -61, kf.field_d, "poweruplife");
-          PacketBuffer.field_k = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -66, kf.field_d, "poweruppoints100");
-          qc.field_a = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -56, kf.field_d, "poweruppoints1000");
-          p.field_e = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -31, kf.field_d, "poweruppoints5000");
-          MultiplierPickupSprites.field_a[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -47, kf.field_d, "powerupx2");
-          MultiplierPickupSprites.field_a[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -23, kf.field_d, "powerupx3");
-          MultiplierPickupSprites.field_a[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -96, kf.field_d, "powerupx4");
-          MultiplierPickupSprites.field_a[3] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -92, kf.field_d, "powerupx5");
-          MultiplierPickupSprites.field_a[4] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -55, kf.field_d, "powerupx6");
-          MusicPatchEnvelope.field_b = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -71, kf.field_d, "powerupshield");
-          NodeHashTableIterator.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -110, kf.field_d, "powerupweapon");
+          we.setLoadingProgress(RichTextWidget.field_O, -89, 88.0f);
+          of.field_x = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -61, GameResourceArchive.field_d, "poweruplife");
+          PacketBuffer.field_k = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -66, GameResourceArchive.field_d, "poweruppoints100");
+          MenuLabelResources.field_a = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -56, GameResourceArchive.field_d, "poweruppoints1000");
+          Cp1252TextSupport.field_e = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -31, GameResourceArchive.field_d, "poweruppoints5000");
+          MultiplierPickupSprites.field_a[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -47, GameResourceArchive.field_d, "powerupx2");
+          MultiplierPickupSprites.field_a[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -23, GameResourceArchive.field_d, "powerupx3");
+          MultiplierPickupSprites.field_a[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -96, GameResourceArchive.field_d, "powerupx4");
+          MultiplierPickupSprites.field_a[3] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -92, GameResourceArchive.field_d, "powerupx5");
+          MultiplierPickupSprites.field_a[4] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -55, GameResourceArchive.field_d, "powerupx6");
+          MusicPatchEnvelope.field_b = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -71, GameResourceArchive.field_d, "powerupshield");
+          NodeHashTableIterator.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -110, GameResourceArchive.field_d, "powerupweapon");
           SingleChildWidgetContainer.initializePickupSpriteTable(10);
-          di.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("awardarray_big", (byte) 63, kf.field_d, "");
+          AchievementArtwork.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("awardarray_big", (byte) 63, GameResourceArchive.field_d, "");
           var2_int = 0;
           do {
-            if (!(di.field_b.length > var2_int)) {
-              MarkerSliderWidget.field_P = IndexedSpriteLoader.loadIndexedSpriteByName("basic", (byte) -53, ph.field_b, "unachieved");
-              ce.field_b = IndexedSpriteLoader.loadIndexedSpriteByName("basic", (byte) -39, ph.field_b, "orbcoin");
-              BufferedRandomAccessFile.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("basic", (byte) -55, ph.field_b, "locked");
+            if (!(AchievementArtwork.field_b.length > var2_int)) {
+              MarkerSliderWidget.field_P = IndexedSpriteLoader.loadIndexedSpriteByName("basic", (byte) -53, TitleScreenResources.field_b, "unachieved");
+              ArchiveContainerDecoder.field_b = IndexedSpriteLoader.loadIndexedSpriteByName("basic", (byte) -39, TitleScreenResources.field_b, "orbcoin");
+              BufferedRandomAccessFile.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("basic", (byte) -55, TitleScreenResources.field_b, "locked");
               WeightedReferenceCache.collectGameSpriteFrameSets(false);
               break;
             }
-            di.field_b[var2_int].normalizeCanvas();
+            AchievementArtwork.field_b[var2_int].normalizeCanvas();
             var2_int++;
           } while (var3 == 0);
           var2_int = 0;
           while (9 > var2_int) {
-            eb.field_e[var2_int] = new RgbSprite(64, 64);
+            AccountLoginSupport.field_e[var2_int] = new RgbSprite(64, 64);
             var2_int++;
             if (var3 != 0) {
               return;
             }
           }
-          eb.field_e[0].bindAsRenderTarget();
+          AccountLoginSupport.field_e[0].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 10836, 21672);
           MouseWheelInput.field_f.drawScaled(0, 0, 256, 64);
-          eb.field_e[1].bindAsRenderTarget();
+          AccountLoginSupport.field_e[1].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 262656, 11754240);
           AppletSessionSupport.field_e.drawScaled(0, 0, 256, 64);
-          eb.field_e[2].bindAsRenderTarget();
+          AccountLoginSupport.field_e[2].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 258, 13932);
           HyperlinkPainter.field_h.drawScaled(0, 0, 256, 64);
-          eb.field_e[3].bindAsRenderTarget();
-          nb.field_b.drawOpaque(0, 0);
+          AccountLoginSupport.field_e[3].bindAsRenderTarget();
+          AppletAccess.field_b.drawOpaque(0, 0);
           EditableTextField.field_R[0].draw(0, 0);
-          eb.field_e[4].bindAsRenderTarget();
-          nb.field_b.drawOpaque(0, 0);
-          sh.field_b.draw(-715, -185);
+          AccountLoginSupport.field_e[4].bindAsRenderTarget();
+          AppletAccess.field_b.drawOpaque(0, 0);
+          ClientOverlayState.field_b.draw(-715, -185);
           PacketBuffer.field_i[0].draw(10, 5);
-          eb.field_e[5].bindAsRenderTarget();
-          nb.field_b.drawOpaque(0, 0);
-          SpriteAndRasterEffects.drawGreenChannelMask(sh.field_b, -715, -75);
-          eb.field_e[6].bindAsRenderTarget();
+          AccountLoginSupport.field_e[5].bindAsRenderTarget();
+          AppletAccess.field_b.drawOpaque(0, 0);
+          SpriteAndRasterEffects.drawGreenChannelMask(ClientOverlayState.field_b, -715, -75);
+          AccountLoginSupport.field_e[6].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 7091712, 131328);
           EmailValidationError.field_g.drawScaled(0, 0, 256, 64);
           var2_int = -13 % ((param0 - 56) / 56);
-          eb.field_e[7].bindAsRenderTarget();
+          AccountLoginSupport.field_e[7].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 27648, 512);
           EmailValidationError.field_g.drawScaled(0, 0, 256, 64);
-          eb.field_e[8].bindAsRenderTarget();
+          AccountLoginSupport.field_e[8].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 27648, 512);
           EmailValidationError.field_g.drawScaled(-30, 0, 256, 64);
           md.field_f = new RgbSprite(64, 64);
           md.field_f.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 2897296, 0);
-          cb.field_b.drawCentred("?", 32, 32, 16777215, 1);
+          ScriptFontResources.field_b.drawCentred("?", 32, 32, 16777215, 1);
           AccountAndArchiveServices.field_a = new RgbSprite(64, 64);
           AccountAndArchiveServices.field_a.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 64, 64, 2897296, 0);
-          cb.field_b.drawCentred("?", 32, 32, 16777215, 1);
+          ScriptFontResources.field_b.drawCentred("?", 32, 32, 16777215, 1);
           BufferedRandomAccessFile.field_d.drawQuarterSizeAveraged(32, 32);
           ArchiveRequest.field_C.setAsRasterTarget(103);
           return;
@@ -481,8 +481,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         try {
           DrPhlogistonSavesTheEarth.clearGameStaticResources(-16387);
           IntrusiveDeque.clearStaticReferences(true);
-          dk.clearStaticReferences(24);
-          tb.clearStaticReferences((byte) 35);
+          ClientInputAndLoginState.clearStaticReferences(24);
+          KeyboardListenerRemoval.clearStaticReferences((byte) 35);
           GameMenuLayout.clearStaticReferences((byte) 8);
           rk.clearStaticReferences((byte) 52);
           gd.clearStaticReferences(-27770);
@@ -503,9 +503,9 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           InterfaceThemeAndRosterSupport.clearThemeSupportSprite((byte) 0);
           lf.clearStaticReferences(-127);
           le.clearStaticReferences(param0);
-          oe.clearStaticReferences(5);
-          kf.clearStaticReferences(23050);
-          th.clearStaticReferences((byte) 111);
+          ClientInterfaceState.clearStaticReferences(5);
+          GameResourceArchive.clearStaticReferences(23050);
+          ClientFrameQueues.clearStaticReferences((byte) 111);
           ClientResourceFactories.clearStaticReferences(false);
           GuestSessionSupport.clearStaticReferences(false);
           ProgressPacketAndFixedPointSupport.clearProgressPacketStatics(true);
@@ -521,14 +521,14 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           SoundCache.clearStaticReferences(-127);
           LevelDefinition.clearStaticReferences(0);
           LevelSession.clearStaticReferences(24342);
-          nb.clearStaticReferences((byte) 76);
+          AppletAccess.clearStaticReferences((byte) 76);
           ClientPacketSupport.clearStaticReferences((byte) -118);
           ArchiveNetworkClient.clearStaticReferences(6);
           DiskCacheWorker.b(-31553);
           ArchiveSourceManager.clearStaticReferences(110);
           BufferedRandomAccessFile.clearStaticReferences(false);
           BufferedSocket.clearStaticReferences(0);
-          oj.clearStaticReferences(false);
+          ClientLookupTables.clearStaticReferences(false);
           AchievementNotification.clearDeclaredStaticReferences(57);
           LevelProjectile.clearStaticReferences(param0);
           PowerUpPickup.clearStaticReferences(9);
@@ -543,21 +543,21 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           MusicPatchPcmStream.clearDeclaredStaticReferences(-112);
           TrackedSoundEffect.clearStaticReferences(!param0);
           AudioOutput.clearStaticReferences();
-          eb.clearStaticReferences(5);
+          AccountLoginSupport.clearStaticReferences(5);
           MenuSelectionInput.clearStaticReferences((byte) -114);
           of.clearDeclaredStaticReferences(1024);
           NineSliceFrame.clearFrameSharedReferences(false);
           d.clearStaticReferences((byte) 39);
           BitmapFont.clearStaticReferences();
-          ui.clearStaticReferences(-19662);
-          rg.clearStaticReferences((byte) -20);
-          di.clearStaticReferences((byte) 27);
+          StartupLogoSupport.clearStaticReferences(-19662);
+          PunctuationKeyMappings.clearStaticReferences((byte) -20);
+          AchievementArtwork.clearStaticReferences((byte) 27);
           GameplayHudResources.clearStaticReferences(0);
           ArchiveIndex.clearStaticReferences((byte) -63);
           GzipDecompressor.clearStaticReferences((byte) 5);
           ArchiveProvider.clearStaticReferences(99);
-          eg.clearStaticReferences(-1);
-          qj.clearStaticReferences((byte) -126);
+          ClientSocketSupport.clearStaticReferences(-1);
+          OutgoingClientTraffic.clearStaticReferences((byte) -126);
           ModalDialogHost.clearStaticReferences((byte) 52);
           AccountCreationResultPanel.releaseDeclaredStaticReferences(9791);
           ProgressDialog.resetStaticState(false);
@@ -572,7 +572,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ub.clearStaticReferences((byte) -119);
           StartupPresentation.clearStaticReferences(7);
           PcmOutputWorker.clearStaticReferences(256);
-          cb.clearStaticReferences((byte) 122);
+          ScriptFontResources.clearStaticReferences((byte) 122);
           SpriteGeometry.g(-62);
           DualLinkNode.d(-24338);
           BitPacketBuffer.releaseDeclaredStaticReferences(0);
@@ -581,16 +581,16 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           AppletSessionSupport.clearStaticReferences((byte) -57);
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
-          ha.clearStaticReferences((byte) 69);
+          AlienBackgroundArtwork.clearStaticReferences((byte) 69);
           IndexedSpriteState.clearStaticReferences(0);
           SpriteAndRasterEffects.clearStaticReferences();
           ActorParticleTrail.resetStaticState(109);
-          aa.clearStaticReferences(1);
+          GameSoundArchive.clearStaticReferences(1);
           ee.resetStaticState(1);
           PlayerSpawnAnimationAssets.clearStaticReferences(110);
           LoginPacketMethod.clearStaticReferences((byte) 89);
           LoginCredentials.clearStaticReferences((byte) 50);
-          t.a((byte) -114);
+          StartupProgressPainter.a((byte) -114);
           IsaacRandom.clearStaticReferences(1441320386);
           SocketArchiveNetworkClient.clearDeclaredStaticReferences(0);
           CursorBackedSecondaryDeque.clearDequeSharedReferences(108);
@@ -602,20 +602,20 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           MultiplierPickupSprites.clearStaticReferences((byte) -58);
           ArchiveRequest.clearDeclaredStaticReferences(30);
           DisplayMode.resetStaticState(118);
-          qc.clearStaticReferences(24937);
+          MenuLabelResources.clearStaticReferences(24937);
           FullscreenStatusDialog.clearGameArtworkReferences(1);
           CommonInterfaceResources.clearStaticReferences((byte) 44);
           DefaultTextWidgetRenderer.clearStaticReferences(0);
           RasterProjectionViewport.clearStaticReferences();
-          sh.clearStaticReferences((byte) 119);
-          ej.clearStaticReferences(12018);
+          ClientOverlayState.clearStaticReferences((byte) 119);
+          StartupMeshMaterial.clearStaticReferences(12018);
           MutableModelMesh.clearStaticReferences(93);
           fc.clearStaticReferences(-60);
           ClientDisplaySupport.clearStaticReferences(4);
-          pd.clearStaticReferences(false);
+          EmailDomainValidator.clearStaticReferences(false);
           mh.clearStaticReferences((byte) -9);
-          r.clearStaticReferences((byte) 11);
-          ce.clearStaticReferences(-105);
+          GouraudRasterizer.clearStaticReferences((byte) 11);
+          ArchiveContainerDecoder.clearStaticReferences(-105);
           WidgetStyle.clearStaticReferences((byte) -98);
           SecondaryNodeHashTable.clearHashTableSharedReference(-99);
           DelegatingCanvas.clearStaticReferences((byte) 50);
@@ -624,29 +624,29 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ByteStorage.clearStaticReferences(67);
           Bzip2Decompressor.clearStaticReferences();
           PendingReflectionCheck.resetStaticState((byte) 111);
-          ByteArrayPoolSupport.a(-63);
-          ki.clearStaticReferences(true);
+          ByteArrayPoolSupport.clearSharedSoundAndMenuAssets(-63);
+          DelimiterTextSupport.clearStaticReferences(true);
           CheckboxPainter.clearStaticReferences((byte) 101);
           StatefulWidgetStyle.clearStaticReferences((byte) 94);
           DialPainter.resetStaticState((byte) -119);
           TickMarkSliderPainter.clearStaticReferences(-109);
           UiWidget.clearDeclaredStaticReferences((byte) -102);
           InteractiveWidget.clearDeclaredStaticReferences(7966);
-          SingleChildWidgetContainer.g(6714);
+          SingleChildWidgetContainer.clearPickupAndAccountResources(6714);
           ResizableModalDialog.m(-2110416344);
           ModalDialog.releaseDeclaredStaticReferences((byte) -120);
           DequeWidgetContainer.clearDeclaredStaticReferences(-86);
           DequeCursor.clearStaticReferences(-2);
           ob.clearStaticReferences((byte) 52);
-          cj.clearStaticReferences(-95);
+          GameplayPresentationSupport.clearStaticReferences(-95);
           QuickChatPhrase.clearQuickChatPhraseStatics(-30463);
-          p.clearStaticReferences(-29912);
+          Cp1252TextSupport.clearStaticReferences(-29912);
           QuickChatPhraseRepository.clearStaticReferences((byte) -91);
           WeightedReferenceCache.clearCacheAndDialogStatics((byte) -116);
           IndexedSpriteLoader.clearStaticReferences((byte) -84);
           AccountAndArchiveServices.clearStaticReferences(2);
           ji.clearStaticReferences(true);
-          ph.clearStaticReferences(1);
+          TitleScreenResources.clearStaticReferences(1);
           SocketConnector.clearStaticReferences(-20385);
           ProxyAuthenticationRequiredException.clearStaticReferences(65280);
           NanoFrameTimer.clearStaticReferences(66);
@@ -673,7 +673,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           RadialSelectorWidget.resetStaticState(true);
           MarkerSliderWidget.clearStaticReferences((byte) -39);
           SoundFilter.clearStaticReferences();
-          hh.a(false);
+          ActCompletionArtwork.a(false);
           RichTextLayout.clearStaticReferences((byte) 99);
           DirectByteStorage.resetStaticState((byte) 56);
           GrowableIntArray.clearStaticReferences(0);
@@ -685,7 +685,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           WeightedCacheEntry.clearCacheEntrySharedReferences((byte) -86);
           StrongCacheEntry.clearRasterAndCacheEntryStatics(-125);
           ProxySocketConnector.clearDeclaredStaticReferences(26713);
-          pa.resetStaticState(-1);
+          DisplayNameSupport.resetStaticState(-1);
           NodeHashTableIterator.clearStaticReferences(967);
           SecondaryNodeDequeIterator.a(71);
           HighscoreTableRequest.resetStaticState(4);
@@ -764,16 +764,16 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             ArchiveSourceManager.field_m = null;
             IterableNodeHashTable.resetFrameTimingAndInputHistory((byte) 86);
           }
-          kf.field_d = ClientResourceFactories.createGameArchive(3, 1);
-          aa.field_b = ClientResourceFactories.createGameArchive(3, 2);
+          GameResourceArchive.field_d = ClientResourceFactories.createGameArchive(3, 1);
+          GameSoundArchive.field_b = ClientResourceFactories.createGameArchive(3, 2);
           DelegatingCanvas.field_b = ClientResourceFactories.createGameArchive(3, 3);
-          ui.field_a = ClientResourceFactories.createGameArchive(3, 4);
+          StartupLogoSupport.field_a = ClientResourceFactories.createGameArchive(3, 4);
           ArchiveSourceManager.field_a = ClientResourceFactories.createGameArchive(3, 5);
           mh.field_a = ClientResourceFactories.createGameArchive(3, 6);
           GuestPlayConfirmationForm.field_P = ClientResourceFactories.createGameArchive(3, 7);
           StartupPresentation.initializeMenuOptionLabels((byte) 126);
           var2_int = -107 % ((-65 - param0) / 41);
-          gd.setMembershipBenefitsArchives(SingleChildWidgetContainer.field_E, 255, ph.field_b);
+          gd.setMembershipBenefitsArchives(SingleChildWidgetContainer.field_E, 255, TitleScreenResources.field_b);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -912,7 +912,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             } else {
               stackIn_12_0 = true;
             }
-            RichTextLayout.a(stackIn_12_0, 320, (java.awt.Canvas) (var2));
+            RichTextLayout.drawClientStartupFrame(stackIn_12_0, 320, (java.awt.Canvas) (var2));
             return;
           }
           if (!this.field_C) {
@@ -920,25 +920,25 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             return;
           }
           if (!AccountCredentialValue.a(-27365)) {
-            we.a(FullscreenNoticeType.field_b, -119, 100.0f);
+            we.setLoadingProgress(FullscreenNoticeType.field_b, -119, 100.0f);
             LabeledWidgetContainer.drawAccountInterfaceToCanvas(21, (java.awt.Canvas) (var2));
             return;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (r.field_d == CursorBackedSecondaryDeque.field_f) {
+          if (GouraudRasterizer.field_d == CursorBackedSecondaryDeque.field_f) {
             if (CursorBackedSecondaryDeque.field_f == -1) {
               LoginMethod.field_a.drawLevelFrame(6212);
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
-              th.field_a[CursorBackedSecondaryDeque.field_f].drawMenuPage(-8448);
+              ClientFrameQueues.field_a[CursorBackedSecondaryDeque.field_f].drawMenuPage(-8448);
               decompiledFrameRemainder0 = (var4 != 0);
             }
           }
           if (decompiledFrameRemainder0) {
             if (16 > ValidationIndicatorPainter.field_b) {
               if (CursorBackedSecondaryDeque.field_f != -1) {
-                th.field_a[CursorBackedSecondaryDeque.field_f].drawMenuPage(-8448);
+                ClientFrameQueues.field_a[CursorBackedSecondaryDeque.field_f].drawMenuPage(-8448);
                 if (var4 != 0) {
                   LoginMethod.field_a.drawLevelFrame(6212);
                 }
@@ -949,8 +949,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 14713896, ValidationIndicatorPainter.field_b * 10);
               if (var4 != 0) {
                 lf.field_b = 0;
-                if (r.field_d != -1) {
-                  th.field_a[r.field_d].drawMenuPage(-8448);
+                if (GouraudRasterizer.field_d != -1) {
+                  ClientFrameQueues.field_a[GouraudRasterizer.field_d].drawMenuPage(-8448);
                   LoginMethod.field_a.drawLevelFrame(6212);
                 } else {
                   LoginMethod.field_a.drawLevelFrame(6212);
@@ -960,8 +960,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               }
             } else {
               lf.field_b = 0;
-              if (r.field_d != -1) {
-                th.field_a[r.field_d].drawMenuPage(-8448);
+              if (GouraudRasterizer.field_d != -1) {
+                ClientFrameQueues.field_a[GouraudRasterizer.field_d].drawMenuPage(-8448);
                 if (var4 != 0) {
                   LoginMethod.field_a.drawLevelFrame(6212);
                 }
@@ -972,11 +972,11 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 22070844, -(10 * ValidationIndicatorPainter.field_b) + 320);
             }
             if (ValidationIndicatorPainter.field_b == 0 &&
-              r.field_d == 11) {
+              GouraudRasterizer.field_d == 11) {
               ti.initializeMembershipOfferSelection(true, 0);
             }
           }
-          if (BoundedRandomAccessFile.a((byte) 97)) {
+          if (BoundedRandomAccessFile.isClientPopupOpen((byte) 97)) {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c);
             MidiPcmStream.setMenuFrameStyle(ResizableModalDialog.field_W[0].field_y, ResizableModalDialog.field_W[0].field_w, ResizableModalDialog.field_W, 37);
           }
@@ -987,11 +987,11 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             }
           }
           if (!ClientConnectionPhase.isLoginScreenActive((byte) -103) ||
-            BoundedRandomAccessFile.a((byte) 97)) {
-            if ((DisplayMode.b(73)) &&
-              (!BoundedRandomAccessFile.a((byte) 97))) {
+            BoundedRandomAccessFile.isClientPopupOpen((byte) 97)) {
+            if ((DisplayMode.isGameOverlayOpen(73)) &&
+              (!BoundedRandomAccessFile.isClientPopupOpen((byte) 97))) {
               SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c);
-              BufferedSocket.a(ResizableModalDialog.field_W[0].field_y, ResizableModalDialog.field_W[0].field_w, ResizableModalDialog.field_W, (byte) -76);
+              BufferedSocket.configureMembershipBadge(ResizableModalDialog.field_W[0].field_y, ResizableModalDialog.field_W[0].field_w, ResizableModalDialog.field_W, (byte) -76);
               if (var4 != 0) {
                 stackIn_86_0 = 91;
                 if (ArchiveSourceManager.field_l != null) {
@@ -1012,7 +1012,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             LabeledWidgetContainer.drawModalOverlayWithIntGuard(stackIn_86_0, stackIn_87_1);
           }
           if (WhirlpoolHasher.field_j >= 2) {
-            AccountCredentialValue.field_g.drawString(qj.field_c + " lps", 15, 15, 16777215, 65793);
+            AccountCredentialValue.field_g.drawString(OutgoingClientTraffic.field_c + " lps", 15, 15, 16777215, 65793);
           }
           DrPhlogistonSavesTheEarth.drawRasterToCanvas(param0, -74, (java.awt.Canvas) (var2), 0);
           return;
@@ -1033,7 +1033,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             field_F = (IntrusiveDeque) null;
           }
           if (GameMenuLayout.field_a == 0) {
-            if (~r.field_d != ~CursorBackedSecondaryDeque.field_f) {
+            if (~GouraudRasterizer.field_d != ~CursorBackedSecondaryDeque.field_f) {
               ValidationIndicatorPainter.field_b = ValidationIndicatorPainter.field_b + 1;
               if (ValidationIndicatorPainter.field_b != 32) {
                 return;
@@ -1041,7 +1041,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               if (CursorBackedSecondaryDeque.field_f == 2) {
                 ob.field_b = null;
               }
-              CursorBackedSecondaryDeque.field_f = r.field_d;
+              CursorBackedSecondaryDeque.field_f = GouraudRasterizer.field_d;
               ValidationIndicatorPainter.field_b = 0;
               if (var3 == 0) {
                 return;
@@ -1053,7 +1053,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                 return;
               }
             }
-            th.field_a[CursorBackedSecondaryDeque.field_f].updateMenuPage(-14689);
+            ClientFrameQueues.field_a[CursorBackedSecondaryDeque.field_f].updateMenuPage(-14689);
             if (var3 == 0) {
               return;
             }
@@ -1063,8 +1063,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             if (ValidationIndicatorPainter.field_b != 32) {
               return;
             }
-            if (!BoundedRandomAccessFile.a((byte) 97)) {
-              cj.b(8227);
+            if (!BoundedRandomAccessFile.isClientPopupOpen((byte) 97)) {
+              GameplayPresentationSupport.b(8227);
               if (var3 != 0) {
                 AccountServiceResult.a((byte) 78);
               }
@@ -1091,8 +1091,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               LevelActor.field_h = LoginMethod.field_a.buildRunScoreSubmission((byte) -68);
             }
             CursorBackedSecondaryDeque.field_f = SocialContact.field_sb;
-            eb.sendDeferredProgressAndQueueLoad((byte) 20);
-            GameAppletShell.b(param0 + 8638);
+            AccountLoginSupport.sendDeferredProgressAndQueueLoad((byte) 20);
+            GameAppletShell.requestGameProgressLoad(param0 + 8638);
             if (CursorBackedSecondaryDeque.field_f == -2) {
               CursorBackedSecondaryDeque.field_f = 0;
               StartupPresentation.configureStartupMenuPresentation(false, (byte) -122);
@@ -1121,52 +1121,52 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         RuntimeException decompiledCaughtException = null;
         var4 = field_D ? 1 : 0;
         try {
-          we.a(RichTextWidget.field_O, -80, 68.0f);
-          LevelDefinition.field_g[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -66, kf.field_d, "act_screen_intro_1_part_1");
-          LevelDefinition.field_g[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -90, kf.field_d, "act_screen_intro_1_part_2");
-          LevelDefinition.field_g[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -99, kf.field_d, "act_screen_intro_1_part_3");
-          LevelDefinition.field_g[3] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -90, kf.field_d, "act_screen_intro_1_part_4");
-          LevelDefinition.field_g[4] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -110, kf.field_d, "act_screen_intro_1_part_5");
-          LevelDefinition.field_g[5] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -75, kf.field_d, "act_screen_intro_1_part_6");
-          LevelDefinition.field_g[6] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -23, kf.field_d, "act_screen_intro_1_part_7");
-          LevelDefinition.field_g[7] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -65, kf.field_d, "act_screen_intro_1_part_8");
-          MembershipOfferSupport.field_a[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -92, kf.field_d, "act_screen_intro_2");
-          ClientException.field_b[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -127, kf.field_d, "act_screen_intro_3");
-          AccountFormSupport.field_b[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -35, kf.field_d, "act_screen_intro_4_part_1");
-          AccountFormSupport.field_b[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -102, kf.field_d, "act_screen_intro_4_part_2");
-          AccountFormSupport.field_b[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -61, kf.field_d, "act_screen_intro_4_part_3");
-          BufferedRandomAccessFile.field_p[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -93, kf.field_d, "act_screen_intro_5");
-          th.field_b[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -31, kf.field_d, "act_screen_intro_6");
-          AccountRegistrationPanel.field_W[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -100, kf.field_d, "act_screen_intro_7_part_1");
-          AccountRegistrationPanel.field_W[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -75, kf.field_d, "act_screen_intro_7_part_2");
-          AccountRegistrationPanel.field_W[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -50, kf.field_d, "act_screen_intro_7_part_3");
-          TextButtonPainter.field_x[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -122, kf.field_d, "act_screen_intro_8");
-          rg.field_c[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -84, kf.field_d, "act_screen_intro_9");
+          we.setLoadingProgress(RichTextWidget.field_O, -80, 68.0f);
+          LevelDefinition.field_g[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -66, GameResourceArchive.field_d, "act_screen_intro_1_part_1");
+          LevelDefinition.field_g[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -90, GameResourceArchive.field_d, "act_screen_intro_1_part_2");
+          LevelDefinition.field_g[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -99, GameResourceArchive.field_d, "act_screen_intro_1_part_3");
+          LevelDefinition.field_g[3] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -90, GameResourceArchive.field_d, "act_screen_intro_1_part_4");
+          LevelDefinition.field_g[4] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -110, GameResourceArchive.field_d, "act_screen_intro_1_part_5");
+          LevelDefinition.field_g[5] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -75, GameResourceArchive.field_d, "act_screen_intro_1_part_6");
+          LevelDefinition.field_g[6] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -23, GameResourceArchive.field_d, "act_screen_intro_1_part_7");
+          LevelDefinition.field_g[7] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -65, GameResourceArchive.field_d, "act_screen_intro_1_part_8");
+          MembershipOfferSupport.field_a[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -92, GameResourceArchive.field_d, "act_screen_intro_2");
+          ClientException.field_b[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -127, GameResourceArchive.field_d, "act_screen_intro_3");
+          AccountFormSupport.field_b[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -35, GameResourceArchive.field_d, "act_screen_intro_4_part_1");
+          AccountFormSupport.field_b[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -102, GameResourceArchive.field_d, "act_screen_intro_4_part_2");
+          AccountFormSupport.field_b[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -61, GameResourceArchive.field_d, "act_screen_intro_4_part_3");
+          BufferedRandomAccessFile.field_p[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -93, GameResourceArchive.field_d, "act_screen_intro_5");
+          ClientFrameQueues.field_b[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -31, GameResourceArchive.field_d, "act_screen_intro_6");
+          AccountRegistrationPanel.field_W[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -100, GameResourceArchive.field_d, "act_screen_intro_7_part_1");
+          AccountRegistrationPanel.field_W[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -75, GameResourceArchive.field_d, "act_screen_intro_7_part_2");
+          AccountRegistrationPanel.field_W[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -50, GameResourceArchive.field_d, "act_screen_intro_7_part_3");
+          TextButtonPainter.field_x[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -122, GameResourceArchive.field_d, "act_screen_intro_8");
+          PunctuationKeyMappings.field_c[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -84, GameResourceArchive.field_d, "act_screen_intro_9");
           if (param0 != 22) {
             return;
           }
-          DefaultTextWidgetRenderer.field_f[0][0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -78, kf.field_d, "act_screen_death_1");
+          DefaultTextWidgetRenderer.field_f[0][0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -78, GameResourceArchive.field_d, "act_screen_death_1");
           DefaultTextWidgetRenderer.field_f[1][0] = DefaultTextWidgetRenderer.field_f[0][0];
           DefaultTextWidgetRenderer.field_f[2][0] = DefaultTextWidgetRenderer.field_f[0][0];
-          DefaultTextWidgetRenderer.field_f[3][0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -105, kf.field_d, "act_screen_death_4");
+          DefaultTextWidgetRenderer.field_f[3][0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -105, GameResourceArchive.field_d, "act_screen_death_4");
           DefaultTextWidgetRenderer.field_f[4][0] = DefaultTextWidgetRenderer.field_f[3][0];
           DefaultTextWidgetRenderer.field_f[5][0] = DefaultTextWidgetRenderer.field_f[3][0];
-          DefaultTextWidgetRenderer.field_f[6][0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -49, kf.field_d, "act_screen_death_7");
+          DefaultTextWidgetRenderer.field_f[6][0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -49, GameResourceArchive.field_d, "act_screen_death_7");
           DefaultTextWidgetRenderer.field_f[7][0] = DefaultTextWidgetRenderer.field_f[6][0];
           DefaultTextWidgetRenderer.field_f[8][0] = DefaultTextWidgetRenderer.field_f[6][0];
-          DefaultTextWidgetRenderer.field_f[0][1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -101, kf.field_d, "act_screen_death_boss_123");
+          DefaultTextWidgetRenderer.field_f[0][1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -101, GameResourceArchive.field_d, "act_screen_death_boss_123");
           DefaultTextWidgetRenderer.field_f[1][1] = DefaultTextWidgetRenderer.field_f[0][1];
           DefaultTextWidgetRenderer.field_f[2][1] = DefaultTextWidgetRenderer.field_f[0][1];
-          DefaultTextWidgetRenderer.field_f[3][1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -96, kf.field_d, "act_screen_death_boss_456");
+          DefaultTextWidgetRenderer.field_f[3][1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -96, GameResourceArchive.field_d, "act_screen_death_boss_456");
           DefaultTextWidgetRenderer.field_f[4][1] = DefaultTextWidgetRenderer.field_f[3][1];
           DefaultTextWidgetRenderer.field_f[5][1] = DefaultTextWidgetRenderer.field_f[3][1];
-          DefaultTextWidgetRenderer.field_f[6][1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -34, kf.field_d, "act_screen_death_boss_789");
+          DefaultTextWidgetRenderer.field_f[6][1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -34, GameResourceArchive.field_d, "act_screen_death_boss_789");
           DefaultTextWidgetRenderer.field_f[7][1] = DefaultTextWidgetRenderer.field_f[6][1];
           DefaultTextWidgetRenderer.field_f[8][1] = DefaultTextWidgetRenderer.field_f[6][1];
-          hh.field_d[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -114, kf.field_d, "act_screen_completion_1");
-          hh.field_d[5] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -83, kf.field_d, "act_screen_completion_2");
-          hh.field_d[8] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -111, kf.field_d, "act_screen_completion_3");
-          ClientResourceFactories.field_c = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -95, kf.field_d, "act_screen_completion_4");
+          ActCompletionArtwork.field_d[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -114, GameResourceArchive.field_d, "act_screen_completion_1");
+          ActCompletionArtwork.field_d[5] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -83, GameResourceArchive.field_d, "act_screen_completion_2");
+          ActCompletionArtwork.field_d[8] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -111, GameResourceArchive.field_d, "act_screen_completion_3");
+          ClientResourceFactories.field_c = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -95, GameResourceArchive.field_d, "act_screen_completion_4");
           var2_int = 0;
           while (9 > var2_int) {
             if (var4 != 0) {
@@ -1185,7 +1185,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           DebouncedFieldValidator.field_a.bindAsRenderTarget();
           ClientResourceFactories.field_c.drawQuarterSizeAveraged(0, 0);
           ArchiveRequest.field_C.setAsRasterTarget(98);
-          DequeCursor.field_h = hh.field_d[2];
+          DequeCursor.field_h = ActCompletionArtwork.field_d[2];
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1331,238 +1331,238 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         SynthesizedSoundEffect var2Lifetime50;
         SynthesizedSoundEffect var2Lifetime51;
         try {
-          we.a(GameClientShell.field_s, -79, 50.0f);
+          we.setLoadingProgress(GameClientShell.field_s, -79, 50.0f);
           this.renderClientFrame(0);
-          GameProgressUpdate.field_r[0] = SynthesizedSoundEffect.loadByName(aa.field_b, "", "menu_select").toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
-          var2 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_1_gatling_gun_fire");
+          GameProgressUpdate.field_r[0] = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "menu_select").toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+          var2 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_1_gatling_gun_fire");
           if (null != var2) {
             GameProgressUpdate.field_r[1] = var2.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime1 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_2_drop_bomb");
+          var2Lifetime1 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_2_drop_bomb");
           if (var2Lifetime1 != null) {
             GameProgressUpdate.field_r[2] = var2Lifetime1.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime2 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_3_sonic_canon_fire");
+          var2Lifetime2 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_3_sonic_canon_fire");
           if (null != var2Lifetime2) {
             GameProgressUpdate.field_r[3] = var2Lifetime2.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime3 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_4_homing_missile_fire");
+          var2Lifetime3 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_4_homing_missile_fire");
           if (var2Lifetime3 != null) {
             GameProgressUpdate.field_r[4] = var2Lifetime3.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[5] = AccountAndArchiveServices.generateSineWaveSample(2205, 100, 100);
-          var2Lifetime4 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_6_mega_canon_fire");
+          var2Lifetime4 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_6_mega_canon_fire");
           if (var2Lifetime4 != null) {
             GameProgressUpdate.field_r[6] = var2Lifetime4.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime5 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_7_loose_life");
+          var2Lifetime5 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_7_loose_life");
           if (var2Lifetime5 != null) {
             GameProgressUpdate.field_r[7] = var2Lifetime5.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[8] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_8_respawn").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime6 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_9_final_death");
+          var2Lifetime6 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_9_final_death");
           if (null != var2Lifetime6) {
             GameProgressUpdate.field_r[9] = var2Lifetime6.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime7 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_10_tripod_hit");
+          var2Lifetime7 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_10_tripod_hit");
           if (null != var2Lifetime7) {
             GameProgressUpdate.field_r[10] = var2Lifetime7.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime8 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_11_tripod_fire");
+          var2Lifetime8 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_11_tripod_fire");
           if (var2Lifetime8 != null) {
             GameProgressUpdate.field_r[11] = var2Lifetime8.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime9 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_12_probes_hit");
+          var2Lifetime9 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_12_probes_hit");
           if (var2Lifetime9 != null) {
             GameProgressUpdate.field_r[12] = var2Lifetime9.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[13] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_13_probes_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime10 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_14_glider_fire");
+          var2Lifetime10 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_14_glider_fire");
           if (null != var2Lifetime10) {
             GameProgressUpdate.field_r[14] = var2Lifetime10.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime11 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_15_glider_die");
+          var2Lifetime11 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_15_glider_die");
           if (var2Lifetime11 != null) {
             GameProgressUpdate.field_r[15] = var2Lifetime11.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime12 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_16_shredder_hit");
+          var2Lifetime12 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_16_shredder_hit");
           if (null != var2Lifetime12) {
             GameProgressUpdate.field_r[16] = var2Lifetime12.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime13 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_17_shredder_die");
+          var2Lifetime13 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_17_shredder_die");
           if (var2Lifetime13 != null) {
             GameProgressUpdate.field_r[17] = var2Lifetime13.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime14 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_18_as_bot_hit");
+          var2Lifetime14 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_18_as_bot_hit");
           if (var2Lifetime14 != null) {
             GameProgressUpdate.field_r[18] = var2Lifetime14.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime15 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_19_as_bot_fire");
+          var2Lifetime15 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_19_as_bot_fire");
           if (null != var2Lifetime15) {
             GameProgressUpdate.field_r[19] = var2Lifetime15.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[20] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_20_as_bot_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           GameProgressUpdate.field_r[21] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_21_dropship_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           GameProgressUpdate.field_r[22] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_22_dropship_chrg").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime16 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_23_dropship_spawn");
+          var2Lifetime16 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_23_dropship_spawn");
           if (var2Lifetime16 != null) {
             GameProgressUpdate.field_r[23] = var2Lifetime16.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime17 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_24_dropship_fire");
+          var2Lifetime17 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_24_dropship_fire");
           if (var2Lifetime17 != null) {
             GameProgressUpdate.field_r[24] = var2Lifetime17.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime18 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_25_dropship_hit");
+          var2Lifetime18 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_25_dropship_hit");
           if (null != var2Lifetime18) {
             GameProgressUpdate.field_r[25] = var2Lifetime18.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[26] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_26_dropship_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime19 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_27_spacemine_exp");
+          var2Lifetime19 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_27_spacemine_exp");
           if (null != var2Lifetime19) {
             GameProgressUpdate.field_r[27] = var2Lifetime19.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime20 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_28_miner_hit");
+          var2Lifetime20 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_28_miner_hit");
           if (var2Lifetime20 != null) {
             GameProgressUpdate.field_r[28] = var2Lifetime20.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[29] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_29_miner_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime21 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_30_miner_die");
+          var2Lifetime21 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_30_miner_die");
           if (null != var2Lifetime21) {
             GameProgressUpdate.field_r[30] = var2Lifetime21.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime22 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_31_asteroid_hit");
+          var2Lifetime22 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_31_asteroid_hit");
           if (var2Lifetime22 != null) {
             GameProgressUpdate.field_r[31] = var2Lifetime22.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime23 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_32b_asteroid_dest");
+          var2Lifetime23 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_32b_asteroid_dest");
           if (null != var2Lifetime23) {
             GameProgressUpdate.field_r[32] = var2Lifetime23.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[33] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_33_battlecarr_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           GameProgressUpdate.field_r[34] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_34_battlecarr_charge").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime24 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_35_battlecarr_fire");
+          var2Lifetime24 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_35_battlecarr_fire");
           if (var2Lifetime24 != null) {
             GameProgressUpdate.field_r[35] = var2Lifetime24.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime25 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_36_battlecarr_spawn");
+          var2Lifetime25 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_36_battlecarr_spawn");
           if (null != var2Lifetime25) {
             GameProgressUpdate.field_r[36] = var2Lifetime25.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime26 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_37_battlecarr_hit");
+          var2Lifetime26 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_37_battlecarr_hit");
           if (var2Lifetime26 != null) {
             GameProgressUpdate.field_r[37] = var2Lifetime26.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[38] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_38_battlecarr_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           GameProgressUpdate.field_r[39] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_39_bunkers_hit").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime27 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_40_bunkers_die");
+          var2Lifetime27 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_40_bunkers_die");
           if (null != var2Lifetime27) {
             GameProgressUpdate.field_r[40] = var2Lifetime27.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime28 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_41_combtank_fire");
+          var2Lifetime28 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_41_combtank_fire");
           if (var2Lifetime28 != null) {
             GameProgressUpdate.field_r[41] = var2Lifetime28.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime29 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_42_combtank_hit");
+          var2Lifetime29 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_42_combtank_hit");
           if (var2Lifetime29 != null) {
             GameProgressUpdate.field_r[42] = var2Lifetime29.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime30 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_43_combtank_die");
+          var2Lifetime30 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_43_combtank_die");
           if (var2Lifetime30 != null) {
             GameProgressUpdate.field_r[43] = var2Lifetime30.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime31 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_44_battank_fire");
+          var2Lifetime31 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_44_battank_fire");
           if (var2Lifetime31 != null) {
             GameProgressUpdate.field_r[44] = var2Lifetime31.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime32 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_45_battank_hit");
+          var2Lifetime32 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_45_battank_hit");
           if (var2Lifetime32 != null) {
             GameProgressUpdate.field_r[45] = var2Lifetime32.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime33 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_46_battank_die");
+          var2Lifetime33 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_46_battank_die");
           if (var2Lifetime33 != null) {
             GameProgressUpdate.field_r[46] = var2Lifetime33.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[47] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_47_attackcop_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime34 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_48_attackcop_fire");
+          var2Lifetime34 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_48_attackcop_fire");
           if (null != var2Lifetime34) {
             GameProgressUpdate.field_r[48] = var2Lifetime34.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime35 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_49_attackcop_hit");
+          var2Lifetime35 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_49_attackcop_hit");
           if (var2Lifetime35 != null) {
             GameProgressUpdate.field_r[49] = var2Lifetime35.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[50] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_50_attackcop_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           GameProgressUpdate.field_r[51] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_51_doomcop_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime36 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_52_doomcop_fire");
+          var2Lifetime36 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_52_doomcop_fire");
           if (var2Lifetime36 != null) {
             GameProgressUpdate.field_r[52] = var2Lifetime36.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime37 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_53_doomcop_hit");
+          var2Lifetime37 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_53_doomcop_hit");
           if (null != var2Lifetime37) {
             GameProgressUpdate.field_r[53] = var2Lifetime37.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[54] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_54_doomcop_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime38 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_55_floatbat_move");
+          var2Lifetime38 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_55_floatbat_move");
           if (null != var2Lifetime38) {
             GameProgressUpdate.field_r[55] = var2Lifetime38.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[56] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_56_floatbat_chrg").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime39 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_57_floatbat_fire");
+          var2Lifetime39 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_57_floatbat_fire");
           if (null != var2Lifetime39) {
             GameProgressUpdate.field_r[57] = var2Lifetime39.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime40 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_58_floatbat_spawn");
+          var2Lifetime40 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_58_floatbat_spawn");
           if (null != var2Lifetime40) {
             GameProgressUpdate.field_r[58] = var2Lifetime40.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime41 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_59_floatbat_hit");
+          var2Lifetime41 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_59_floatbat_hit");
           if (null != var2Lifetime41) {
             GameProgressUpdate.field_r[59] = var2Lifetime41.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[60] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_60_floatbat_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime42 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_61_alcomship_move");
+          var2Lifetime42 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_61_alcomship_move");
           if (var2Lifetime42 != null) {
             GameProgressUpdate.field_r[61] = var2Lifetime42.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[62] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_62_alcomship_chrg").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime43 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_63_alcomship_fire");
+          var2Lifetime43 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_63_alcomship_fire");
           if (null != var2Lifetime43) {
             GameProgressUpdate.field_r[63] = var2Lifetime43.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime44 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_64_alcomship_spawn");
+          var2Lifetime44 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_64_alcomship_spawn");
           if (null != var2Lifetime44) {
             GameProgressUpdate.field_r[64] = var2Lifetime44.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime45 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_65_alcomship_fire2");
+          var2Lifetime45 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_65_alcomship_fire2");
           if (var2Lifetime45 != null) {
             GameProgressUpdate.field_r[65] = var2Lifetime45.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime46 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_66_alcomship_hit");
+          var2Lifetime46 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_66_alcomship_hit");
           if (null != var2Lifetime46) {
             GameProgressUpdate.field_r[66] = var2Lifetime46.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           GameProgressUpdate.field_r[67] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_67_alcomship_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          var2Lifetime47 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_68_humbuild_hit");
+          var2Lifetime47 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_68_humbuild_hit");
           if (var2Lifetime47 != null) {
             GameProgressUpdate.field_r[68] = var2Lifetime47.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           if (var2Lifetime47 != null) {
             GameProgressUpdate.field_r[69] = var2Lifetime47.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime48 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_70_allpowerups");
+          var2Lifetime48 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_70_allpowerups");
           if (var2Lifetime48 != null) {
             GameProgressUpdate.field_r[70] = var2Lifetime48.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime49 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_32c_asteroid_dest");
+          var2Lifetime49 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_32c_asteroid_dest");
           var3 = 47 / ((param0 - 19) / 45);
           if (var2Lifetime49 != null) {
             GameProgressUpdate.field_r[71] = var2Lifetime49.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime50 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_32a_asteroid_dest");
+          var2Lifetime50 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "DrP_32a_asteroid_dest");
           if (var2Lifetime50 != null) {
             GameProgressUpdate.field_r[72] = var2Lifetime50.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          var2Lifetime51 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "drp_71_tesla_coil");
+          var2Lifetime51 = SynthesizedSoundEffect.loadByName(GameSoundArchive.field_b, "", "drp_71_tesla_coil");
           if (var2Lifetime51 != null) {
             GameProgressUpdate.field_r[73] = var2Lifetime51.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
@@ -1616,15 +1616,15 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
     }
 
     private final void loadGameFonts(byte param0) {
-        we.a(RichTextWidget.field_O, -77, 60.0f);
-        EmailFormatValidator.field_q = ProgressQuery.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, kf.field_d, "", param0 ^ -116, "font");
+        we.setLoadingProgress(RichTextWidget.field_O, -77, 60.0f);
+        EmailFormatValidator.field_q = ProgressQuery.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, GameResourceArchive.field_d, "", param0 ^ -116, "font");
         if (param0 != -83) {
           return;
         }
         try {
-          AccountCredentialValue.field_g = ProgressQuery.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, kf.field_d, "", 85, "small_font");
-          ji.field_d = ProgressQuery.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, kf.field_d, "", -101, "bottomheavy32");
-          cb.field_b = ProgressQuery.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, kf.field_d, "", -95, "scriptfont");
+          AccountCredentialValue.field_g = ProgressQuery.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, GameResourceArchive.field_d, "", 85, "small_font");
+          ji.field_d = ProgressQuery.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, GameResourceArchive.field_d, "", -101, "bottomheavy32");
+          ScriptFontResources.field_b = ProgressQuery.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, GameResourceArchive.field_d, "", -95, "scriptfont");
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "DrPhlogistonSavesTheEarth.NB(" + param0 + ')');
         }
@@ -1634,25 +1634,25 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          we.a(RichTextWidget.field_O, -111, 95.0f);
-          CheckboxWidget.field_M = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_foreground", true);
-          eb.field_g = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_logo", true);
-          ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_transparency_layer", true);
-          ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_signup_button_frame", true);
-          AccountRegistrationPanel.field_Y = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_price_background", true);
-          ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_menu_button_frame", true);
+          we.setLoadingProgress(RichTextWidget.field_O, -111, 95.0f);
+          CheckboxWidget.field_M = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_foreground", true);
+          AccountLoginSupport.field_g = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_logo", true);
+          ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_transparency_layer", true);
+          ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_signup_button_frame", true);
+          AccountRegistrationPanel.field_Y = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_price_background", true);
+          ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_menu_button_frame", true);
           NetworkArchiveRequest.field_R = new RgbSprite[8];
-          NetworkArchiveRequest.field_R[0] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_screenshot_1", true);
-          NetworkArchiveRequest.field_R[1] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_screenshot_2", true);
-          NetworkArchiveRequest.field_R[2] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_screenshot_3", true);
-          NetworkArchiveRequest.field_R[3] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_screenshot_4", true);
-          NetworkArchiveRequest.field_R[4] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_screenshot_5", true);
+          NetworkArchiveRequest.field_R[0] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_screenshot_1", true);
+          NetworkArchiveRequest.field_R[1] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_screenshot_2", true);
+          NetworkArchiveRequest.field_R[2] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_screenshot_3", true);
+          NetworkArchiveRequest.field_R[3] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_screenshot_4", true);
+          NetworkArchiveRequest.field_R[4] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_screenshot_5", true);
           if (param0 != -23796) {
             this.loadMembershipAndMenuAssets(-63);
           }
-          NetworkArchiveRequest.field_R[5] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_screenshot_6", true);
-          NetworkArchiveRequest.field_R[6] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_screenshot_7", true);
-          NetworkArchiveRequest.field_R[7] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "mb_screenshot_8", true);
+          NetworkArchiveRequest.field_R[5] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_screenshot_6", true);
+          NetworkArchiveRequest.field_R[6] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_screenshot_7", true);
+          NetworkArchiveRequest.field_R[7] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "mb_screenshot_8", true);
           AppletSessionSupport.field_e.encodeTransparentRuns();
           HyperlinkPainter.field_h.encodeTransparentRuns();
           MouseWheelInput.field_f.encodeTransparentRuns();
@@ -1776,58 +1776,58 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
 
     private final void loadHudAndInterfaceAssets(int param0) {
         try {
-          we.a(RichTextWidget.field_O, -126, 62.0f);
-          GameplayHudResources.field_c = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -92, kf.field_d, "gameinterface");
-          TextHotspotBounds.field_m = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -78, kf.field_d, "get_ready_window");
-          ph.field_h = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -40, kf.field_d, "title_screen");
-          qj.field_f = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -126, kf.field_d, "title_screen_chars");
-          rk.field_a = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -99, kf.field_d, "slider_background");
-          MouseWheelInput.field_h = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -100, kf.field_d, "slider_foreground");
-          BranchingArcEffect.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -84, kf.field_d, "title_text_highscore_screen");
-          we.field_g = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -61, kf.field_d, "title_text_instructions_screen");
-          BufferedSocket.field_k = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -87, kf.field_d, "title_text_achievements_screen");
-          StandardContentDialog.field_ub = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -23, kf.field_d, "title_text_achievements_this_game_screen");
-          DropTargetWidgetContainer.field_L = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -100, kf.field_d, "title_text_level_select_screen");
-          cj.field_g = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -24, kf.field_d, "title_text_world_complete");
-          IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -91, kf.field_d, "title_text_members_benefits");
-          oj.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -54, kf.field_d, "title_text_log_in");
-          DraggableWidgetContainer.field_S = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("numbers", (byte) 111, kf.field_d, "");
-          t.field_a = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -65, kf.field_d, "claw");
-          ClientConnectionPhase.field_b = t.field_a.copy();
+          we.setLoadingProgress(RichTextWidget.field_O, -126, 62.0f);
+          GameplayHudResources.field_c = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -92, GameResourceArchive.field_d, "gameinterface");
+          TextHotspotBounds.field_m = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -78, GameResourceArchive.field_d, "get_ready_window");
+          TitleScreenResources.field_h = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -40, GameResourceArchive.field_d, "title_screen");
+          OutgoingClientTraffic.field_f = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -126, GameResourceArchive.field_d, "title_screen_chars");
+          rk.field_a = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -99, GameResourceArchive.field_d, "slider_background");
+          MouseWheelInput.field_h = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -100, GameResourceArchive.field_d, "slider_foreground");
+          BranchingArcEffect.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -84, GameResourceArchive.field_d, "title_text_highscore_screen");
+          we.field_g = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -61, GameResourceArchive.field_d, "title_text_instructions_screen");
+          BufferedSocket.field_k = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -87, GameResourceArchive.field_d, "title_text_achievements_screen");
+          StandardContentDialog.field_ub = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -23, GameResourceArchive.field_d, "title_text_achievements_this_game_screen");
+          DropTargetWidgetContainer.field_L = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -100, GameResourceArchive.field_d, "title_text_level_select_screen");
+          GameplayPresentationSupport.field_g = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -24, GameResourceArchive.field_d, "title_text_world_complete");
+          IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -91, GameResourceArchive.field_d, "title_text_members_benefits");
+          ClientLookupTables.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -54, GameResourceArchive.field_d, "title_text_log_in");
+          DraggableWidgetContainer.field_S = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("numbers", (byte) 111, GameResourceArchive.field_d, "");
+          StartupProgressPainter.field_a = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -65, GameResourceArchive.field_d, "claw");
+          ClientConnectionPhase.field_b = StartupProgressPainter.field_a.copy();
           ClientConnectionPhase.field_b.flipHorizontally();
-          InterfaceThemeAndRosterSupport.field_a = t.field_a.copy();
+          InterfaceThemeAndRosterSupport.field_a = StartupProgressPainter.field_a.copy();
           InterfaceThemeAndRosterSupport.field_a.flipVertically();
           MusicPatchEnvelope.field_o = ClientConnectionPhase.field_b.copy();
           MusicPatchEnvelope.field_o.flipVertically();
-          RasterStateSnapshot.field_m = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -115, kf.field_d, "claw_h_bar");
-          SocketArchiveNetworkClient.field_t = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -57, kf.field_d, "claw_v_bar");
-          tb.field_d = SocketArchiveNetworkClient.field_t.copy();
-          tb.field_d.flipHorizontally();
-          jl.field_h = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -89, kf.field_d, "help_key_shift");
-          ViewportSizingController.field_c = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -49, kf.field_d, "help_key_ctrl");
-          AwtRasterBuffer.field_c = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -33, kf.field_d, "help_key_space");
-          GameMenuLayout.field_h = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -82, kf.field_d, "help_key_z");
-          AccountRequestState.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -72, kf.field_d, "help_key_x");
-          UsernameLoginCredentials.field_k = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -98, kf.field_d, "help_key_c");
-          ArchiveRequest.field_D = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -69, kf.field_d, "help_key_v");
-          ki.field_b = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -40, kf.field_d, "help_key_up");
-          SingleChildWidgetContainer.field_D = ki.field_b.copy();
+          RasterStateSnapshot.field_m = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -115, GameResourceArchive.field_d, "claw_h_bar");
+          SocketArchiveNetworkClient.field_t = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -57, GameResourceArchive.field_d, "claw_v_bar");
+          KeyboardListenerRemoval.field_d = SocketArchiveNetworkClient.field_t.copy();
+          KeyboardListenerRemoval.field_d.flipHorizontally();
+          jl.field_h = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -89, GameResourceArchive.field_d, "help_key_shift");
+          ViewportSizingController.field_c = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -49, GameResourceArchive.field_d, "help_key_ctrl");
+          AwtRasterBuffer.field_c = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -33, GameResourceArchive.field_d, "help_key_space");
+          GameMenuLayout.field_h = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -82, GameResourceArchive.field_d, "help_key_z");
+          AccountRequestState.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -72, GameResourceArchive.field_d, "help_key_x");
+          UsernameLoginCredentials.field_k = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -98, GameResourceArchive.field_d, "help_key_c");
+          ArchiveRequest.field_D = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -69, GameResourceArchive.field_d, "help_key_v");
+          DelimiterTextSupport.field_b = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -40, GameResourceArchive.field_d, "help_key_up");
+          SingleChildWidgetContainer.field_D = DelimiterTextSupport.field_b.copy();
           SingleChildWidgetContainer.field_D.rotateClockwise();
           TextHotspotBounds.field_l = SingleChildWidgetContainer.field_D.copy();
           TextHotspotBounds.field_l.rotateClockwise();
           PendingReflectionCheck.field_s = TextHotspotBounds.field_l.copy();
           PendingReflectionCheck.field_s.rotateClockwise();
-          LabeledWidgetContainer.field_R[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -66, kf.field_d, "game_interface_weapon_gatling_gun");
-          LabeledWidgetContainer.field_R[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -33, kf.field_d, "game_interface_weapon_bomb");
-          LabeledWidgetContainer.field_R[param0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -45, kf.field_d, "game_interface_weapon_sonic");
-          LabeledWidgetContainer.field_R[3] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -25, kf.field_d, "game_interface_weapon_missile");
-          ClientResourceFactories.field_a[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -48, kf.field_d, "tutorial_dp_happy");
-          ClientResourceFactories.field_a[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -27, kf.field_d, "tutorial_dp_det");
-          ClientResourceFactories.field_a[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -103, kf.field_d, "tutorial_cp_happy");
-          ClientResourceFactories.field_a[3] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -113, kf.field_d, "tutorial_cp_det");
-          ResizableModalDialog.field_W = InterfaceThemeAndRosterSupport.loadTrimmedNineSliceFramesByName("", kf.field_d, "frame", -82);
-          StatefulWidgetStyle.field_z = InterfaceThemeAndRosterSupport.loadTrimmedNineSliceFramesByName("", kf.field_d, "frame_button", -53);
-          ee.field_c = InterfaceThemeAndRosterSupport.loadTrimmedNineSliceFramesByName("", kf.field_d, "frame_button_dn", -54);
+          LabeledWidgetContainer.field_R[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -66, GameResourceArchive.field_d, "game_interface_weapon_gatling_gun");
+          LabeledWidgetContainer.field_R[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -33, GameResourceArchive.field_d, "game_interface_weapon_bomb");
+          LabeledWidgetContainer.field_R[param0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -45, GameResourceArchive.field_d, "game_interface_weapon_sonic");
+          LabeledWidgetContainer.field_R[3] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -25, GameResourceArchive.field_d, "game_interface_weapon_missile");
+          ClientResourceFactories.field_a[0] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -48, GameResourceArchive.field_d, "tutorial_dp_happy");
+          ClientResourceFactories.field_a[1] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -27, GameResourceArchive.field_d, "tutorial_dp_det");
+          ClientResourceFactories.field_a[2] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -103, GameResourceArchive.field_d, "tutorial_cp_happy");
+          ClientResourceFactories.field_a[3] = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -113, GameResourceArchive.field_d, "tutorial_cp_det");
+          ResizableModalDialog.field_W = InterfaceThemeAndRosterSupport.loadTrimmedNineSliceFramesByName("", GameResourceArchive.field_d, "frame", -82);
+          StatefulWidgetStyle.field_z = InterfaceThemeAndRosterSupport.loadTrimmedNineSliceFramesByName("", GameResourceArchive.field_d, "frame_button", -53);
+          ee.field_c = InterfaceThemeAndRosterSupport.loadTrimmedNineSliceFramesByName("", GameResourceArchive.field_d, "frame_button_dn", -54);
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "DrPhlogistonSavesTheEarth.BB(" + param0 + ')');
         }
@@ -1840,46 +1840,46 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         RuntimeException decompiledCaughtException = null;
         var3 = field_D ? 1 : 0;
         try {
-          we.a(RichTextWidget.field_O, -105, 78.0f);
-          ph.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alientripod", (byte) 69, kf.field_d, "");
-          ClientDisplaySupport.field_e = new IndexedSprite[ph.field_a.length];
+          we.setLoadingProgress(RichTextWidget.field_O, -105, 78.0f);
+          TitleScreenResources.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alientripod", (byte) 69, GameResourceArchive.field_d, "");
+          ClientDisplaySupport.field_e = new IndexedSprite[TitleScreenResources.field_a.length];
           var2_int = 0;
           do {
-            if (!(ph.field_a.length > var2_int)) {
-              PowerUpPickup.field_u = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienprobe", (byte) 77, kf.field_d, "");
-              HighscoreSubmissionRequest.field_t = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliendeathprobe", (byte) 73, kf.field_d, "");
-              LabeledWidgetContainer.field_S = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliendeathglider", (byte) 113, kf.field_d, "");
+            if (!(TitleScreenResources.field_a.length > var2_int)) {
+              PowerUpPickup.field_u = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienprobe", (byte) 77, GameResourceArchive.field_d, "");
+              HighscoreSubmissionRequest.field_t = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliendeathprobe", (byte) 73, GameResourceArchive.field_d, "");
+              LabeledWidgetContainer.field_S = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliendeathglider", (byte) 113, GameResourceArchive.field_d, "");
               BeveledTextFieldPainter.field_w = this.copyHorizontallyFlippedFrames((byte) -105, LabeledWidgetContainer.field_S);
-              ArchiveProvider.field_f = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliendoomglider", (byte) 114, kf.field_d, "");
-              ImageProducerRasterBuffer.field_n = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienshredder", (byte) 118, kf.field_d, "");
-              t.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienassaultbot", (byte) 127, kf.field_d, "");
-              NetworkArchiveRequest.field_Q = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliendropship", (byte) 58, kf.field_d, "");
-              PacketBuffer.field_i = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienspacemine", (byte) 101, kf.field_d, "");
-              ResourceLoadingStep.field_j = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienspacemineseeking", (byte) 89, kf.field_d, "");
-              PcmResampler.field_f = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienparamine", (byte) 112, kf.field_d, "");
-              NameSuggestionsPanel.field_M = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienminer", (byte) 77, kf.field_d, "");
-              IntrusiveDeque.field_g = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienminer_door", (byte) 63, kf.field_d, "");
-              we.field_b = SpriteAndRasterEffects.buildRotatedSpriteFrames(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -36, kf.field_d, "alienasteroid_1"), 64);
-              ee.field_b = SpriteAndRasterEffects.buildRotatedSpriteFrames(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -92, kf.field_d, "alienasteroid_2"), 64);
-              FullscreenStatusDialog.field_lb = SpriteAndRasterEffects.buildRotatedSpriteFrames(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -81, kf.field_d, "alienasteroid_3"), 64);
-              PasswordValidator.field_s = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbattlecarrier", (byte) 54, kf.field_d, "");
-              PowerUpPickup.field_r = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbattlecarrier_side_arms", (byte) 85, kf.field_d, "");
-              TextLineMetrics.field_i = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbattlecarrier_middle_arms", (byte) 90, kf.field_d, "");
-              ImageProducerRasterBuffer.field_k = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbunker", (byte) 123, kf.field_d, "");
-              ub.field_a = SpriteAndRasterEffects.repeatSpriteReference(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -111, kf.field_d, "alienbunker_rubble"), ImageProducerRasterBuffer.field_k.length);
+              ArchiveProvider.field_f = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliendoomglider", (byte) 114, GameResourceArchive.field_d, "");
+              ImageProducerRasterBuffer.field_n = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienshredder", (byte) 118, GameResourceArchive.field_d, "");
+              StartupProgressPainter.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienassaultbot", (byte) 127, GameResourceArchive.field_d, "");
+              NetworkArchiveRequest.field_Q = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliendropship", (byte) 58, GameResourceArchive.field_d, "");
+              PacketBuffer.field_i = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienspacemine", (byte) 101, GameResourceArchive.field_d, "");
+              ResourceLoadingStep.field_j = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienspacemineseeking", (byte) 89, GameResourceArchive.field_d, "");
+              PcmResampler.field_f = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienparamine", (byte) 112, GameResourceArchive.field_d, "");
+              NameSuggestionsPanel.field_M = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienminer", (byte) 77, GameResourceArchive.field_d, "");
+              IntrusiveDeque.field_g = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienminer_door", (byte) 63, GameResourceArchive.field_d, "");
+              we.field_b = SpriteAndRasterEffects.buildRotatedSpriteFrames(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -36, GameResourceArchive.field_d, "alienasteroid_1"), 64);
+              ee.field_b = SpriteAndRasterEffects.buildRotatedSpriteFrames(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -92, GameResourceArchive.field_d, "alienasteroid_2"), 64);
+              FullscreenStatusDialog.field_lb = SpriteAndRasterEffects.buildRotatedSpriteFrames(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -81, GameResourceArchive.field_d, "alienasteroid_3"), 64);
+              PasswordValidator.field_s = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbattlecarrier", (byte) 54, GameResourceArchive.field_d, "");
+              PowerUpPickup.field_r = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbattlecarrier_side_arms", (byte) 85, GameResourceArchive.field_d, "");
+              TextLineMetrics.field_i = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbattlecarrier_middle_arms", (byte) 90, GameResourceArchive.field_d, "");
+              ImageProducerRasterBuffer.field_k = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbunker", (byte) 123, GameResourceArchive.field_d, "");
+              ub.field_a = SpriteAndRasterEffects.repeatSpriteReference(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -111, GameResourceArchive.field_d, "alienbunker_rubble"), ImageProducerRasterBuffer.field_k.length);
               PowerUpPickup.field_j = new IndexedSprite[ImageProducerRasterBuffer.field_k.length];
               DequeCursor.field_l = new IndexedSprite[ImageProducerRasterBuffer.field_k.length];
               break;
             }
-            ph.field_a[var2_int].normalizeCanvas();
-            ClientDisplaySupport.field_e[var2_int] = ph.field_a[var2_int].copyFlippedHorizontal();
+            TitleScreenResources.field_a[var2_int].normalizeCanvas();
+            ClientDisplaySupport.field_e[var2_int] = TitleScreenResources.field_a[var2_int].copyFlippedHorizontal();
             var2_int++;
           } while (var3 == 0);
           var2_int = 0;
           do {
             if (!(var2_int < PowerUpPickup.field_j.length)) {
               ArchiveRequest.field_C.setAsRasterTarget(100);
-              DeferredGamePacket.field_m = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbunker_big", (byte) 123, kf.field_d, "");
+              DeferredGamePacket.field_m = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbunker_big", (byte) 123, GameResourceArchive.field_d, "");
               this.normalizeSpriteFrameCanvases(99, DeferredGamePacket.field_m);
               break;
             }
@@ -1894,15 +1894,15 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           if (param0 >= -110) {
             this.field_C = false;
           }
-          AccountRequestState.field_a = SpriteAndRasterEffects.repeatSpriteReference(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -80, kf.field_d, "alienbunker_big_rubble"), DeferredGamePacket.field_m.length);
+          AccountRequestState.field_a = SpriteAndRasterEffects.repeatSpriteReference(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -80, GameResourceArchive.field_d, "alienbunker_big_rubble"), DeferredGamePacket.field_m.length);
           this.normalizeSpriteFrameCanvases(85, AccountRequestState.field_a);
-          HyperlinkPainter.field_b = SpriteAndRasterEffects.repeatSpriteReference(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -34, kf.field_d, "alienbunker_big_fire_mask"), DeferredGamePacket.field_m.length);
+          HyperlinkPainter.field_b = SpriteAndRasterEffects.repeatSpriteReference(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -34, GameResourceArchive.field_d, "alienbunker_big_fire_mask"), DeferredGamePacket.field_m.length);
           this.normalizeSpriteFrameCanvases(99, HyperlinkPainter.field_b);
-          LevelSession.field_db = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliencombattank", (byte) 105, kf.field_d, "");
+          LevelSession.field_db = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliencombattank", (byte) 105, GameResourceArchive.field_d, "");
           var2_int = 0;
           do {
             if (!(LevelSession.field_db.length > var2_int)) {
-              jj.field_a = SpriteAndRasterEffects.repeatSpriteReference(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -110, kf.field_d, "aliencombattank_rubble"), LevelSession.field_db.length);
+              jj.field_a = SpriteAndRasterEffects.repeatSpriteReference(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -110, GameResourceArchive.field_d, "aliencombattank_rubble"), LevelSession.field_db.length);
               break;
             }
             LevelSession.field_db[var2_int].normalizeCanvas();
@@ -1911,7 +1911,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           var2_int = 0;
           do {
             if (!(var2_int < jj.field_a.length)) {
-              LevelDefinition.field_e = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbattletank", (byte) 62, kf.field_d, "");
+              LevelDefinition.field_e = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienbattletank", (byte) 62, GameResourceArchive.field_d, "");
               break;
             }
             jj.field_a[var2_int].normalizeCanvas();
@@ -1920,7 +1920,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           var2_int = 0;
           do {
             if (!(var2_int < LevelDefinition.field_e.length)) {
-              CheckboxWidget.field_I = SpriteAndRasterEffects.repeatSpriteReference(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -42, kf.field_d, "alienbattletank_rubble"), LevelDefinition.field_e.length);
+              CheckboxWidget.field_I = SpriteAndRasterEffects.repeatSpriteReference(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -42, GameResourceArchive.field_d, "alienbattletank_rubble"), LevelDefinition.field_e.length);
               break;
             }
             LevelDefinition.field_e[var2_int].normalizeCanvas();
@@ -1934,55 +1934,55 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               return;
             }
           }
-          BoundedRandomAccessFile.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienattackcopter", (byte) 113, kf.field_d, "");
-          ArchiveProvider.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliendoomcopter", (byte) 118, kf.field_d, "");
-          LoginMethod.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienflyingbattlestation", (byte) 111, kf.field_d, "");
-          GuestPlayConfirmationForm.field_R = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienalienbattleship", (byte) 84, kf.field_d, "");
-          WhirlpoolHasher.field_d = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alien_meteor", (byte) 82, kf.field_d, "");
-          AccountAndArchiveServices.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alien_abductor", (byte) 94, kf.field_d, "");
-          LoginPanel.field_O = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_tesla_coil", (byte) 64, kf.field_d, "");
-          LoginCredentials.field_a = this.repeatIndexedSpriteFrames(-1745, 2, IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -55, kf.field_d, "scenery_tile_tesla_coil_broken"));
+          BoundedRandomAccessFile.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienattackcopter", (byte) 113, GameResourceArchive.field_d, "");
+          ArchiveProvider.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("aliendoomcopter", (byte) 118, GameResourceArchive.field_d, "");
+          LoginMethod.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienflyingbattlestation", (byte) 111, GameResourceArchive.field_d, "");
+          GuestPlayConfirmationForm.field_R = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alienalienbattleship", (byte) 84, GameResourceArchive.field_d, "");
+          WhirlpoolHasher.field_d = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alien_meteor", (byte) 82, GameResourceArchive.field_d, "");
+          AccountAndArchiveServices.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alien_abductor", (byte) 94, GameResourceArchive.field_d, "");
+          LoginPanel.field_O = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_tesla_coil", (byte) 64, GameResourceArchive.field_d, "");
+          LoginCredentials.field_a = this.repeatIndexedSpriteFrames(-1745, 2, IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -55, GameResourceArchive.field_d, "scenery_tile_tesla_coil_broken"));
           this.normalizeSpriteFrameCanvases(122, LoginCredentials.field_a);
           DropTargetWidgetContainer.field_H = this.copyVerticallyFlippedFrames(LoginPanel.field_O, 65793);
           SingleChildWidgetContainer.field_G = this.copyVerticallyFlippedFrames(LoginCredentials.field_a, 65793);
-          IndexedSpriteLoader.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alien_cargo_ship", (byte) 101, kf.field_d, "");
-          DequeWidgetContainer.field_B[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_girder_1", (byte) 89, kf.field_d, "");
-          DequeWidgetContainer.field_B[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_girder_2", (byte) 110, kf.field_d, "");
-          DequeWidgetContainer.field_B[2] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_girder_3", (byte) 116, kf.field_d, "");
-          GameProgressUpdate.field_n[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_background_1", (byte) 72, kf.field_d, "");
-          GameProgressUpdate.field_n[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_window", (byte) 78, kf.field_d, "");
-          GameProgressUpdate.field_n[2] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_background_3", (byte) 107, kf.field_d, "");
-          ProgressQuery.field_l = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_yagi", (byte) 54, kf.field_d, "");
-          IsaacRandom.field_d = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_parabolic", (byte) 109, kf.field_d, "");
-          FrameTimer.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_yagi_broken", (byte) 90, kf.field_d, "");
-          ki.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_parabolic_broken", (byte) 83, kf.field_d, "");
-          WidgetStyle.field_M[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_platform_1", (byte) 110, kf.field_d, "");
-          WidgetStyle.field_M[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_platform_2", (byte) 102, kf.field_d, "");
-          WidgetStyle.field_M[2] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_platform_3", (byte) 72, kf.field_d, "");
-          CommonInterfaceResources.field_b[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_scenery_1", (byte) 64, kf.field_d, "");
-          CommonInterfaceResources.field_b[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_scenery_2", (byte) 82, kf.field_d, "");
-          lf.field_e[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_scenery_1_broken", (byte) 118, kf.field_d, "");
-          lf.field_e[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_scenery_2_broken", (byte) 68, kf.field_d, "");
+          IndexedSpriteLoader.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("alien_cargo_ship", (byte) 101, GameResourceArchive.field_d, "");
+          DequeWidgetContainer.field_B[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_girder_1", (byte) 89, GameResourceArchive.field_d, "");
+          DequeWidgetContainer.field_B[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_girder_2", (byte) 110, GameResourceArchive.field_d, "");
+          DequeWidgetContainer.field_B[2] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_girder_3", (byte) 116, GameResourceArchive.field_d, "");
+          GameProgressUpdate.field_n[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_background_1", (byte) 72, GameResourceArchive.field_d, "");
+          GameProgressUpdate.field_n[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_window", (byte) 78, GameResourceArchive.field_d, "");
+          GameProgressUpdate.field_n[2] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_background_3", (byte) 107, GameResourceArchive.field_d, "");
+          ProgressQuery.field_l = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_yagi", (byte) 54, GameResourceArchive.field_d, "");
+          IsaacRandom.field_d = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_parabolic", (byte) 109, GameResourceArchive.field_d, "");
+          FrameTimer.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_yagi_broken", (byte) 90, GameResourceArchive.field_d, "");
+          DelimiterTextSupport.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_parabolic_broken", (byte) 83, GameResourceArchive.field_d, "");
+          WidgetStyle.field_M[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_platform_1", (byte) 110, GameResourceArchive.field_d, "");
+          WidgetStyle.field_M[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_platform_2", (byte) 102, GameResourceArchive.field_d, "");
+          WidgetStyle.field_M[2] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_platform_3", (byte) 72, GameResourceArchive.field_d, "");
+          CommonInterfaceResources.field_b[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_scenery_1", (byte) 64, GameResourceArchive.field_d, "");
+          CommonInterfaceResources.field_b[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_scenery_2", (byte) 82, GameResourceArchive.field_d, "");
+          lf.field_e[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_scenery_1_broken", (byte) 118, GameResourceArchive.field_d, "");
+          lf.field_e[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_scenery_2_broken", (byte) 68, GameResourceArchive.field_d, "");
           this.padFramesAgainstReferenceHeights(CommonInterfaceResources.field_b[0], 0, lf.field_e[0]);
           this.padFramesAgainstReferenceHeights(CommonInterfaceResources.field_b[1], 0, lf.field_e[1]);
-          ResizableModalDialog.field_bb = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_docking_platform", (byte) 82, kf.field_d, "");
-          TooltipAndWidgetTheme.field_m = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_gun_turret_base", (byte) 83, kf.field_d, "");
+          ResizableModalDialog.field_bb = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_docking_platform", (byte) 82, GameResourceArchive.field_d, "");
+          TooltipAndWidgetTheme.field_m = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_gun_turret_base", (byte) 83, GameResourceArchive.field_d, "");
           TooltipAndWidgetTheme.field_m[0].normalizeCanvas();
-          PendingReflectionCheck.field_i = SpriteAndRasterEffects.buildRotatedSpriteFrames(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -26, kf.field_d, "scenery_tile_mothership_gun_turret"), 32);
+          PendingReflectionCheck.field_i = SpriteAndRasterEffects.buildRotatedSpriteFrames(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -26, GameResourceArchive.field_d, "scenery_tile_mothership_gun_turret"), 32);
           ByteStorage.field_b = new IndexedSprite[1];
           ByteStorage.field_b[0] = TooltipAndWidgetTheme.field_m[0].copy();
           ByteStorage.field_b[0].flipVertically();
           ByteStorage.field_b[0].normalizeCanvas();
           HighscoreDisplayName.field_f = TooltipAndWidgetTheme.field_m;
-          DropTargetWidgetContainer.field_I = SpriteAndRasterEffects.buildRotatedSpriteFrames(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -47, kf.field_d, "scenery_tile_mothership_missile_launcher"), 32);
-          IntHashTable.field_g = this.repeatIndexedSpriteFrames(-1745, 4, IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -78, kf.field_d, "scenery_tile_mothership_docking_platform_broken"));
-          ValidatedTextField.field_W = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_gun_turret_broken", (byte) 114, kf.field_d, "");
+          DropTargetWidgetContainer.field_I = SpriteAndRasterEffects.buildRotatedSpriteFrames(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -47, GameResourceArchive.field_d, "scenery_tile_mothership_missile_launcher"), 32);
+          IntHashTable.field_g = this.repeatIndexedSpriteFrames(-1745, 4, IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -78, GameResourceArchive.field_d, "scenery_tile_mothership_docking_platform_broken"));
+          ValidatedTextField.field_W = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_gun_turret_broken", (byte) 114, GameResourceArchive.field_d, "");
           MarkerSliderWidget.field_I = new IndexedSprite[1];
           MarkerSliderWidget.field_I[0] = ValidatedTextField.field_W[0].copy();
           MarkerSliderWidget.field_I[0].flipVertically();
-          eg.field_f = ValidatedTextField.field_W;
-          le.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_smokestack", (byte) 114, kf.field_d, "");
-          ParticleTrail.field_k = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_smokestack_broken", (byte) 59, kf.field_d, "");
+          ClientSocketSupport.field_f = ValidatedTextField.field_W;
+          le.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_smokestack", (byte) 114, GameResourceArchive.field_d, "");
+          ParticleTrail.field_k = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_smokestack_broken", (byte) 59, GameResourceArchive.field_d, "");
           le.field_b[0].normalizeCanvas();
           ParticleTrail.field_k[0].normalizeCanvas();
           PasswordValidator.field_v = new IndexedSprite[1];
@@ -1998,22 +1998,22 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           this.normalizeSpriteFrameCanvases(118, ProgressQuery.field_l);
           this.normalizeSpriteFrameCanvases(99, IsaacRandom.field_d);
           this.normalizeSpriteFrameCanvases(107, FrameTimer.field_a);
-          this.normalizeSpriteFrameCanvases(121, ki.field_a);
+          this.normalizeSpriteFrameCanvases(121, DelimiterTextSupport.field_a);
           this.normalizeSpriteFrameCanvases(82, WidgetStyle.field_M[0]);
           this.normalizeSpriteFrameCanvases(98, WidgetStyle.field_M[1]);
           this.normalizeSpriteFrameCanvases(127, WidgetStyle.field_M[2]);
-          this.normalizeSpriteFrameCanvases(95, ph.field_c[0]);
-          this.normalizeSpriteFrameCanvases(98, ph.field_c[1]);
-          this.normalizeSpriteFrameCanvases(82, ph.field_c[2]);
+          this.normalizeSpriteFrameCanvases(95, TitleScreenResources.field_c[0]);
+          this.normalizeSpriteFrameCanvases(98, TitleScreenResources.field_c[1]);
+          this.normalizeSpriteFrameCanvases(82, TitleScreenResources.field_c[2]);
           this.normalizeSpriteFrameCanvases(102, ResizableModalDialog.field_bb);
           this.normalizeSpriteFrameCanvases(86, TooltipAndWidgetTheme.field_m);
           this.normalizeSpriteFrameCanvases(107, HighscoreDisplayName.field_f);
           this.normalizeSpriteFrameCanvases(81, IntHashTable.field_g);
           this.normalizeSpriteFrameCanvases(99, ValidatedTextField.field_W);
-          this.normalizeSpriteFrameCanvases(98, eg.field_f);
-          MouseWheelInput.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("human_abductee_male", (byte) 67, kf.field_d, "");
-          MusicPatchNode.field_y = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("human_abductee_female", (byte) 87, kf.field_d, "");
-          AccountServiceResult.field_e = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("human_abductee_baby", (byte) 95, kf.field_d, "");
+          this.normalizeSpriteFrameCanvases(98, ClientSocketSupport.field_f);
+          MouseWheelInput.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("human_abductee_male", (byte) 67, GameResourceArchive.field_d, "");
+          MusicPatchNode.field_y = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("human_abductee_female", (byte) 87, GameResourceArchive.field_d, "");
+          AccountServiceResult.field_e = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("human_abductee_baby", (byte) 95, GameResourceArchive.field_d, "");
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2040,55 +2040,55 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         int var10 = 0;
         var10 = field_D ? 1 : 0;
         try {
-          if (null != aa.field_b) {
-            if (aa.field_b.ensureIndexLoaded(0) &&
-              aa.field_b.tryLoadAllGroups((byte) 79)) {
+          if (null != GameSoundArchive.field_b) {
+            if (GameSoundArchive.field_b.ensureIndexLoaded(0) &&
+              GameSoundArchive.field_b.tryLoadAllGroups((byte) 79)) {
               if (DelegatingCanvas.field_b.ensureIndexLoaded(0) &&
                 DelegatingCanvas.field_b.tryLoadAllGroups((byte) 21)) {
-                if (ui.field_a.ensureIndexLoaded(0) &&
-                  ui.field_a.tryLoadAllGroups((byte) 56)) {
+                if (StartupLogoSupport.field_a.ensureIndexLoaded(0) &&
+                  StartupLogoSupport.field_a.tryLoadAllGroups((byte) 56)) {
                   if (ArchiveSourceManager.field_a.ensureIndexLoaded(0) &&
                     ArchiveSourceManager.field_a.tryLoadAllGroups((byte) 53)) {
-                    if (kf.field_d.ensureIndexLoaded(0) &&
-                      kf.field_d.tryLoadAllGroups((byte) 84)) {
+                    if (GameResourceArchive.field_d.ensureIndexLoaded(0) &&
+                      GameResourceArchive.field_d.tryLoadAllGroups((byte) 84)) {
                       if (mh.field_a.ensureIndexLoaded(0) &&
                         mh.field_a.tryLoadAllGroups((byte) 64)) {
                         if (GuestPlayConfirmationForm.field_P.ensureIndexLoaded(0) &&
                           GuestPlayConfirmationForm.field_P.tryLoadAllGroups((byte) 109)) {
-                          if (ph.field_b.ensureIndexLoaded(0) &&
-                            ph.field_b.tryLoadGroupByName(255, "basic")) {
+                          if (TitleScreenResources.field_b.ensureIndexLoaded(0) &&
+                            TitleScreenResources.field_b.tryLoadGroupByName(255, "basic")) {
                             if (!param0) {
                               return false;
                             }
                             ByteStorage.finishAccountDialogTransitions(77);
-                            SoundCache.field_c = new SoundCache(aa.field_b, DelegatingCanvas.field_b);
+                            SoundCache.field_c = new SoundCache(GameSoundArchive.field_b, DelegatingCanvas.field_b);
                             ProxyAuthenticationRequiredException.field_g = new PcmResampler(22050, AudioOutput.field_d);
                             this.loadGameSoundEffects((byte) -30);
-                            aa.field_b = null;
+                            GameSoundArchive.field_b = null;
                             return false;
                           }
-                          we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(LevelImpactEffect.field_o, QuickChatParameterType.field_b, 34, "basic", ph.field_b), -118, 48.0f);
+                          we.setLoadingProgress(ValidatedTextField.formatArchiveGroupLoadingProgress(LevelImpactEffect.field_o, QuickChatParameterType.field_b, 34, "basic", TitleScreenResources.field_b), -118, 48.0f);
                           return false;
                         }
-                        we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(ByteStorage.field_d, IndexedSpriteFrameLoader.field_a, 34, "", GuestPlayConfirmationForm.field_P), -127, 45.0f);
+                        we.setLoadingProgress(ValidatedTextField.formatArchiveGroupLoadingProgress(ByteStorage.field_d, IndexedSpriteFrameLoader.field_a, 34, "", GuestPlayConfirmationForm.field_P), -127, 45.0f);
                         return false;
                       }
-                      we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(DefaultTextWidgetRenderer.field_s, CursorBackedSecondaryDeque.field_e, 34, "", mh.field_a), -115, 40.0f);
+                      we.setLoadingProgress(ValidatedTextField.formatArchiveGroupLoadingProgress(DefaultTextWidgetRenderer.field_s, CursorBackedSecondaryDeque.field_e, 34, "", mh.field_a), -115, 40.0f);
                       return false;
                     }
-                    we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(LevelImpactEffect.field_o, QuickChatParameterType.field_b, 34, "", kf.field_d), -118, 18.0f);
+                    we.setLoadingProgress(ValidatedTextField.formatArchiveGroupLoadingProgress(LevelImpactEffect.field_o, QuickChatParameterType.field_b, 34, "", GameResourceArchive.field_d), -118, 18.0f);
                     return false;
                   }
-                  we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(AccountCreationResultPanel.field_Fb, r.field_a, 34, "", ArchiveSourceManager.field_a), -105, 13.0f);
+                  we.setLoadingProgress(ValidatedTextField.formatArchiveGroupLoadingProgress(AccountCreationResultPanel.field_Fb, GouraudRasterizer.field_a, 34, "", ArchiveSourceManager.field_a), -105, 13.0f);
                   return false;
                 }
-                we.a(SocketConnector.formatArchiveGroupProgressById(AccountCreationResultPanel.field_Fb, ui.field_a, r.field_a, 0, 17733), -83, 10.0f);
+                we.setLoadingProgress(SocketConnector.formatArchiveGroupProgressById(AccountCreationResultPanel.field_Fb, StartupLogoSupport.field_a, GouraudRasterizer.field_a, 0, 17733), -83, 10.0f);
                 return false;
               }
-              we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(AccountAndArchiveServices.field_h, MusicPatch.field_o, 34, "", DelegatingCanvas.field_b), -105, 8.0f);
+              we.setLoadingProgress(ValidatedTextField.formatArchiveGroupLoadingProgress(AccountAndArchiveServices.field_h, MusicPatch.field_o, 34, "", DelegatingCanvas.field_b), -105, 8.0f);
               return false;
             }
-            we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(AccountAndArchiveServices.field_h, MusicPatch.field_o, 34, "", aa.field_b), -88, 5.0f);
+            we.setLoadingProgress(ValidatedTextField.formatArchiveGroupLoadingProgress(AccountAndArchiveServices.field_h, MusicPatch.field_o, 34, "", GameSoundArchive.field_b), -88, 5.0f);
             return false;
           }
           if (null != DelegatingCanvas.field_b) {
@@ -2098,29 +2098,29 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             return false;
           }
           if (null != ArchiveSourceManager.field_a) {
-            we.a(QuickChatPhrase.field_x, -83, 55.0f);
+            we.setLoadingProgress(QuickChatPhrase.field_x, -83, 55.0f);
             this.renderClientFrame(0);
             PasswordValidator.field_q = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Title");
-            StartupPresentation.field_a.prepareTrackSamples(0, ui.field_a, 0, PasswordValidator.field_q, SoundCache.field_c);
-            ki.field_c = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Earth");
-            StartupPresentation.field_a.prepareTrackSamples(0, ui.field_a, 0, ki.field_c, SoundCache.field_c);
+            StartupPresentation.field_a.prepareTrackSamples(0, StartupLogoSupport.field_a, 0, PasswordValidator.field_q, SoundCache.field_c);
+            DelimiterTextSupport.field_c = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Earth");
+            StartupPresentation.field_a.prepareTrackSamples(0, StartupLogoSupport.field_a, 0, DelimiterTextSupport.field_c, SoundCache.field_c);
             ActorParticleTrail.field_l = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Space");
-            StartupPresentation.field_a.prepareTrackSamples(0, ui.field_a, 0, ActorParticleTrail.field_l, SoundCache.field_c);
+            StartupPresentation.field_a.prepareTrackSamples(0, StartupLogoSupport.field_a, 0, ActorParticleTrail.field_l, SoundCache.field_c);
             le.field_e = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Alien");
-            StartupPresentation.field_a.prepareTrackSamples(0, ui.field_a, 0, le.field_e, SoundCache.field_c);
+            StartupPresentation.field_a.prepareTrackSamples(0, StartupLogoSupport.field_a, 0, le.field_e, SoundCache.field_c);
             BitPacketBuffer.field_l = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Boss_Break");
             MaskedTextFieldPainter.field_x = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_GameOver_jingle");
-            StartupPresentation.field_a.prepareTrackSamples(0, ui.field_a, 0, MaskedTextFieldPainter.field_x, SoundCache.field_c);
+            StartupPresentation.field_a.prepareTrackSamples(0, StartupLogoSupport.field_a, 0, MaskedTextFieldPainter.field_x, SoundCache.field_c);
             TrackedSoundEffect.field_l = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_GameComplete_jingle");
-            StartupPresentation.field_a.prepareTrackSamples(0, ui.field_a, 0, TrackedSoundEffect.field_l, SoundCache.field_c);
+            StartupPresentation.field_a.prepareTrackSamples(0, StartupLogoSupport.field_a, 0, TrackedSoundEffect.field_l, SoundCache.field_c);
             StartupPresentation.field_a.releasePatchSampleIds((byte) 47);
             SoundCache.field_c = null;
             ArchiveSourceManager.field_a = null;
-            ui.field_a = null;
+            StartupLogoSupport.field_a = null;
             IterableNodeHashTable.resetFrameTimingAndInputHistory((byte) 86);
             return false;
           }
-          if (null != kf.field_d) {
+          if (null != GameResourceArchive.field_d) {
             if (this.field_H == 0) {
               this.loadGameFonts((byte) -83);
             }
@@ -2146,7 +2146,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               this.loadMembershipAndMenuAssets(-23796);
             }
             if (this.field_H == 8) {
-              kf.field_d = null;
+              GameResourceArchive.field_d = null;
             }
             this.field_H = this.field_H + 1;
             IterableNodeHashTable.resetFrameTimingAndInputHistory((byte) 86);
@@ -2173,7 +2173,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               var3_int = 3072;
               break;
             }
-            th.field_a[var3_int] = new GameMenuPage(var3_int);
+            ClientFrameQueues.field_a[var3_int] = new GameMenuPage(var3_int);
             var3_int++;
           } while (var10 == 0);
           var4 = 30;
@@ -2184,12 +2184,12 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           var9 = AccountRegistrationPanel.field_Y.field_w - 20;
           ClientException.a(var9, var8, (byte) -96, var5, var4, AccountRegistrationPanel.field_Y, var7, var6, var3_int);
           BranchingArcEffect.setMembershipSlideshowSprites(1000, NetworkArchiveRequest.field_R);
-          DiskArchiveRequest.a(TrackedSoundEffect.field_j, 121, CheckboxWidget.field_M);
+          DiskArchiveRequest.setMembershipForeground(TrackedSoundEffect.field_j, 121, CheckboxWidget.field_M);
           if (param1 > -91) {
             field_L = (String) null;
           }
-          DraggableWidgetContainer.a(eb.field_g, 21914);
-          MembershipOfferSupport.configureMembershipOffers((java.applet.Applet) (this), 2, 1052688, 150, ej.field_e, 15488514);
+          DraggableWidgetContainer.setMembershipLogoSprite(AccountLoginSupport.field_g, 21914);
+          MembershipOfferSupport.configureMembershipOffers((java.applet.Applet) (this), 2, 1052688, 150, StartupMeshMaterial.field_e, 15488514);
           DisplayNameSelectionPanel.a((byte) 109, 50);
           ModalDialogHost.setTargetFrameRate(0, 50);
           if (!GuestSessionSupport.isGuestSession(0)) {
@@ -2216,7 +2216,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         RuntimeException decompiledCaughtException = null;
         var6 = field_D ? 1 : 0;
         try {
-          we.a(RichTextWidget.field_O, -103, 73.0f);
+          we.setLoadingProgress(RichTextWidget.field_O, -103, 73.0f);
           EmailAddressValidator.field_d = new RgbSprite(50, 300);
           FullscreenFocusCanvas.field_f = new IndexedSprite(50, 300, 2);
           var2_int = FullscreenFocusCanvas.field_f.field_d * 260;
@@ -2238,14 +2238,14 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               var5 = 0;
               break;
             }
-            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(var4, param0 + 11670, pd.field_c)] = 65793 * (ActorParticleTrail.nextBoundedRandomInt(254, 4, pd.field_c) + 1);
+            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(var4, param0 + 11670, EmailDomainValidator.field_c)] = 65793 * (ActorParticleTrail.nextBoundedRandomInt(254, 4, EmailDomainValidator.field_c) + 1);
             var5++;
           } while (var6 == 0);
           do {
             if (430 <= var5) {
               ArchiveRequest.field_C.setAsRasterTarget(125);
-              nb.field_b = new RgbSprite(640, 430);
-              nb.field_b.bindAsRenderTarget();
+              AppletAccess.field_b = new RgbSprite(640, 430);
+              AppletAccess.field_b.bindAsRenderTarget();
               break;
             }
             SoftwareRasterizer.drawHorizontalLineAlpha(0, var5, 640, 258 * ((9 + var5) / 7), (var5 + 435) / 3);
@@ -2257,7 +2257,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               var5 = 0;
               break;
             }
-            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(SoftwareRasterizer.field_l.length, ProxyAuthenticationRequiredException.bitwiseXor(param0, -11670), pd.field_c)] = ActorParticleTrail.nextBoundedRandomInt(256, 4, pd.field_c) * 65793;
+            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(SoftwareRasterizer.field_l.length, ProxyAuthenticationRequiredException.bitwiseXor(param0, -11670), EmailDomainValidator.field_c)] = ActorParticleTrail.nextBoundedRandomInt(256, 4, EmailDomainValidator.field_c) * 65793;
             var5++;
           } while (var6 == 0);
           do {
@@ -2265,158 +2265,158 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               var5 = 0;
               break;
             }
-            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(SoftwareRasterizer.field_l.length, 4, pd.field_c)] = 131329 * ActorParticleTrail.nextBoundedRandomInt(128, 4, pd.field_c);
+            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(SoftwareRasterizer.field_l.length, 4, EmailDomainValidator.field_c)] = 131329 * ActorParticleTrail.nextBoundedRandomInt(128, 4, EmailDomainValidator.field_c);
             var5++;
           } while (var6 == 0);
           do {
             if (var5 >= 500) {
               ArchiveRequest.field_C.setAsRasterTarget(96);
-              AppletSessionSupport.field_e = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -103, kf.field_d, "background_bath");
-              HyperlinkPainter.field_h = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -52, kf.field_d, "background_london");
-              MouseWheelInput.field_f = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -121, kf.field_d, "background_brighton");
-              WhirlpoolHasher.field_o = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -97, kf.field_d, "midground_earth");
-              WidgetStyle.field_K = SocketArchiveNetworkClient.a("", kf.field_d, -116, "background_space");
+              AppletSessionSupport.field_e = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -103, GameResourceArchive.field_d, "background_bath");
+              HyperlinkPainter.field_h = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -52, GameResourceArchive.field_d, "background_london");
+              MouseWheelInput.field_f = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -121, GameResourceArchive.field_d, "background_brighton");
+              WhirlpoolHasher.field_o = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -97, GameResourceArchive.field_d, "midground_earth");
+              WidgetStyle.field_K = SocketArchiveNetworkClient.loadRgbSpriteFramesByName("", GameResourceArchive.field_d, -116, "background_space");
               dupTemp$1 = WidgetStyle.field_K[1];
               dupTemp$1.field_D = dupTemp$1.field_D + 800;
               break;
             }
-            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(SoftwareRasterizer.field_l.length, 4, pd.field_c)] = ActorParticleTrail.nextBoundedRandomInt(128, 4, pd.field_c) * 65794;
+            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(SoftwareRasterizer.field_l.length, 4, EmailDomainValidator.field_c)] = ActorParticleTrail.nextBoundedRandomInt(128, 4, EmailDomainValidator.field_c) * 65794;
             var5++;
           } while (var6 == 0);
           if (param0 != -11666) {
             return;
           }
-          sh.field_b = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "midground_space", true);
-          EmailValidationError.field_g = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -111, kf.field_d, "background_alien");
-          ArchiveNetworkClient.field_e = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -79, kf.field_d, "background_alien_8");
-          ha.field_b = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -112, kf.field_d, "background_alien_9");
-          FullscreenFocusCanvas.field_e = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "scenery_earth_background_clouds_lit", true);
-          EditableTextField.field_R[0] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "scenery_space_background_asteroid_1", true);
-          EditableTextField.field_R[1] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "scenery_space_background_asteroid_2", true);
-          EditableTextField.field_R[2] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "scenery_space_background_asteroid_3", true);
-          EditableTextField.field_R[3] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "scenery_space_background_asteroid_4", true);
-          EditableTextField.field_R[4] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "scenery_space_background_asteroid_5", true);
-          SingleChildWidgetContainer.field_F = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "background_space_comet", true);
-          MusicPatchNode.field_w = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -89, kf.field_d, "midground_alien");
-          RankingQuery.field_k = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -45, kf.field_d, "midground_alien_8");
-          MatchingFieldValidator.field_v = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -77, kf.field_d, "midground_alien_9");
-          ArchiveIndex.field_e = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -116, kf.field_d, "playership");
+          ClientOverlayState.field_b = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "midground_space", true);
+          EmailValidationError.field_g = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -111, GameResourceArchive.field_d, "background_alien");
+          ArchiveNetworkClient.field_e = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -79, GameResourceArchive.field_d, "background_alien_8");
+          AlienBackgroundArtwork.field_b = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -112, GameResourceArchive.field_d, "background_alien_9");
+          FullscreenFocusCanvas.field_e = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "scenery_earth_background_clouds_lit", true);
+          EditableTextField.field_R[0] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "scenery_space_background_asteroid_1", true);
+          EditableTextField.field_R[1] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "scenery_space_background_asteroid_2", true);
+          EditableTextField.field_R[2] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "scenery_space_background_asteroid_3", true);
+          EditableTextField.field_R[3] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "scenery_space_background_asteroid_4", true);
+          EditableTextField.field_R[4] = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "scenery_space_background_asteroid_5", true);
+          SingleChildWidgetContainer.field_F = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", GameResourceArchive.field_d, "background_space_comet", true);
+          MusicPatchNode.field_w = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -89, GameResourceArchive.field_d, "midground_alien");
+          RankingQuery.field_k = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -45, GameResourceArchive.field_d, "midground_alien_8");
+          MatchingFieldValidator.field_v = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -77, GameResourceArchive.field_d, "midground_alien_9");
+          ArchiveIndex.field_e = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -116, GameResourceArchive.field_d, "playership");
           ArchiveIndex.field_e.padWithinSpriteCanvas(3);
           MusicPatchEnvelope.field_e = ArchiveIndex.field_e.field_k;
           MusicPatchPcmStream.field_l = ArchiveIndex.field_e.field_d;
           MusicPatchPcmStream.field_p = MusicPatchPcmStream.field_l / 2;
           MusicPatchEnvelope.field_q = MusicPatchEnvelope.field_e / 2;
-          ArchiveSourceManager.field_f = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -85, kf.field_d, "scenery_tile_earth_1"), (byte) 88);
-          DisplayNameSelectionPanel.field_L = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -118, kf.field_d, "scenery_tile_earth_2"), (byte) 103);
-          LevelDefinition.field_f = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -120, kf.field_d, "scenery_tile_earth_3"), (byte) -60);
-          ValidatedTextField.field_U = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -126, kf.field_d, "scenery_tile_earth_4"), (byte) 24);
-          LevelActor.field_v = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -106, kf.field_d, "scenery_tile_earth_5"), (byte) 113);
-          UiWidget.field_h = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -55, kf.field_d, "scenery_tile_earth_6"), (byte) -124);
-          rg.field_a = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -29, kf.field_d, "scenery_tile_earth_7"), (byte) 120);
-          AsyncUrlDownload.field_e = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -127, kf.field_d, "scenery_tile_earth_8"), (byte) -29);
-          NameSuggestionsPanel.field_Q = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -82, kf.field_d, "scenery_tile_earth_9"), (byte) 118);
-          r.field_e = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -49, kf.field_d, "scenery_tile_earth_10"), (byte) 127);
-          MatchingFieldValidator.field_s = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_11", (byte) 99, kf.field_d, "");
+          ArchiveSourceManager.field_f = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -85, GameResourceArchive.field_d, "scenery_tile_earth_1"), (byte) 88);
+          DisplayNameSelectionPanel.field_L = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -118, GameResourceArchive.field_d, "scenery_tile_earth_2"), (byte) 103);
+          LevelDefinition.field_f = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -120, GameResourceArchive.field_d, "scenery_tile_earth_3"), (byte) -60);
+          ValidatedTextField.field_U = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -126, GameResourceArchive.field_d, "scenery_tile_earth_4"), (byte) 24);
+          LevelActor.field_v = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -106, GameResourceArchive.field_d, "scenery_tile_earth_5"), (byte) 113);
+          UiWidget.field_h = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -55, GameResourceArchive.field_d, "scenery_tile_earth_6"), (byte) -124);
+          PunctuationKeyMappings.field_a = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -29, GameResourceArchive.field_d, "scenery_tile_earth_7"), (byte) 120);
+          AsyncUrlDownload.field_e = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -127, GameResourceArchive.field_d, "scenery_tile_earth_8"), (byte) -29);
+          NameSuggestionsPanel.field_Q = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -82, GameResourceArchive.field_d, "scenery_tile_earth_9"), (byte) 118);
+          GouraudRasterizer.field_e = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -49, GameResourceArchive.field_d, "scenery_tile_earth_10"), (byte) 127);
+          MatchingFieldValidator.field_s = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_11", (byte) 99, GameResourceArchive.field_d, "");
           MatchingFieldValidator.field_s[0].normalizeCanvas();
           AccountFormSupport.field_c = new IndexedSprite[1];
           AccountFormSupport.field_c[0] = MatchingFieldValidator.field_s[0].copy();
           AccountFormSupport.field_c[0].flipHorizontally();
-          DequeCursor.field_f = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -109, kf.field_d, "scenery_tile_earth_1_rubble"), (byte) -34);
-          LoginMethod.field_d = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -112, kf.field_d, "scenery_tile_earth_2_rubble"), (byte) 110);
-          tb.field_b = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -78, kf.field_d, "scenery_tile_earth_3_rubble"), (byte) -20);
-          IntHashTable.field_e = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -36, kf.field_d, "scenery_tile_earth_4_rubble"), (byte) -48);
-          MaskedTextFieldPainter.field_z = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -76, kf.field_d, "scenery_tile_earth_5_rubble"), (byte) -23);
-          AccountCreationResultPanel.field_Cb = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -107, kf.field_d, "scenery_tile_earth_6_rubble"), (byte) 90);
-          ValidationStatusIcon.field_L = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -77, kf.field_d, "scenery_tile_earth_7_rubble"), (byte) -97);
-          GrowableIntArray.field_c = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -57, kf.field_d, "scenery_tile_earth_8_rubble"), (byte) -40);
-          ByteArrayPoolSupport.field_a = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -61, kf.field_d, "scenery_tile_earth_9_rubble"), (byte) 103);
-          StrongCacheEntry.field_A = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -29, kf.field_d, "scenery_tile_earth_10_rubble"), (byte) -77);
-          NodeHashTableIterator.field_i = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_11_rubble", (byte) 84, kf.field_d, "");
+          DequeCursor.field_f = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -109, GameResourceArchive.field_d, "scenery_tile_earth_1_rubble"), (byte) -34);
+          LoginMethod.field_d = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -112, GameResourceArchive.field_d, "scenery_tile_earth_2_rubble"), (byte) 110);
+          KeyboardListenerRemoval.field_b = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -78, GameResourceArchive.field_d, "scenery_tile_earth_3_rubble"), (byte) -20);
+          IntHashTable.field_e = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -36, GameResourceArchive.field_d, "scenery_tile_earth_4_rubble"), (byte) -48);
+          MaskedTextFieldPainter.field_z = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -76, GameResourceArchive.field_d, "scenery_tile_earth_5_rubble"), (byte) -23);
+          AccountCreationResultPanel.field_Cb = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -107, GameResourceArchive.field_d, "scenery_tile_earth_6_rubble"), (byte) 90);
+          ValidationStatusIcon.field_L = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -77, GameResourceArchive.field_d, "scenery_tile_earth_7_rubble"), (byte) -97);
+          GrowableIntArray.field_c = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -57, GameResourceArchive.field_d, "scenery_tile_earth_8_rubble"), (byte) -40);
+          ByteArrayPoolSupport.field_a = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -61, GameResourceArchive.field_d, "scenery_tile_earth_9_rubble"), (byte) 103);
+          StrongCacheEntry.field_A = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -29, GameResourceArchive.field_d, "scenery_tile_earth_10_rubble"), (byte) -77);
+          NodeHashTableIterator.field_i = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_11_rubble", (byte) 84, GameResourceArchive.field_d, "");
           NodeHashTableIterator.field_i[0].normalizeCanvas();
           NodeHashTableIterator.field_h = new IndexedSprite[1];
           NodeHashTableIterator.field_h[0] = NodeHashTableIterator.field_i[0].copy();
           NodeHashTableIterator.field_h[0].flipHorizontally();
-          MaskedTextFieldPainter.field_y = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -69, kf.field_d, "scenery_tile_earth_1_fire_mask"), (byte) 105);
-          WeightedCacheEntry.field_u = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -31, kf.field_d, "scenery_tile_earth_2_fire_mask"), (byte) -120);
-          PcmResampler.field_b = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -68, kf.field_d, "scenery_tile_earth_3_fire_mask"), (byte) 17);
-          AgeValidator.field_q = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -70, kf.field_d, "scenery_tile_earth_4_fire_mask"), (byte) -124);
-          DequeWidgetContainer.field_z = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -123, kf.field_d, "scenery_tile_earth_5_fire_mask"), (byte) 98);
-          MarkerSliderWidget.field_Q = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -108, kf.field_d, "scenery_tile_earth_6_fire_mask"), (byte) -7);
-          GameMenuPage.field_d = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -71, kf.field_d, "scenery_tile_earth_7_fire_mask"), (byte) 1);
-          eb.field_c = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -61, kf.field_d, "scenery_tile_earth_8_fire_mask"), (byte) -28);
-          MusicPatchEnvelope.field_h = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -53, kf.field_d, "scenery_tile_earth_9_fire_mask"), (byte) 119);
-          StandardContentDialog.field_vb = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -25, kf.field_d, "scenery_tile_earth_10_fire_mask"), (byte) -126);
-          NanoFrameTimer.field_j = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_11_fire_mask", (byte) 73, kf.field_d, "");
+          MaskedTextFieldPainter.field_y = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -69, GameResourceArchive.field_d, "scenery_tile_earth_1_fire_mask"), (byte) 105);
+          WeightedCacheEntry.field_u = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -31, GameResourceArchive.field_d, "scenery_tile_earth_2_fire_mask"), (byte) -120);
+          PcmResampler.field_b = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -68, GameResourceArchive.field_d, "scenery_tile_earth_3_fire_mask"), (byte) 17);
+          AgeValidator.field_q = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -70, GameResourceArchive.field_d, "scenery_tile_earth_4_fire_mask"), (byte) -124);
+          DequeWidgetContainer.field_z = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -123, GameResourceArchive.field_d, "scenery_tile_earth_5_fire_mask"), (byte) 98);
+          MarkerSliderWidget.field_Q = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -108, GameResourceArchive.field_d, "scenery_tile_earth_6_fire_mask"), (byte) -7);
+          GameMenuPage.field_d = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -71, GameResourceArchive.field_d, "scenery_tile_earth_7_fire_mask"), (byte) 1);
+          AccountLoginSupport.field_c = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -61, GameResourceArchive.field_d, "scenery_tile_earth_8_fire_mask"), (byte) -28);
+          MusicPatchEnvelope.field_h = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -53, GameResourceArchive.field_d, "scenery_tile_earth_9_fire_mask"), (byte) 119);
+          StandardContentDialog.field_vb = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -25, GameResourceArchive.field_d, "scenery_tile_earth_10_fire_mask"), (byte) -126);
+          NanoFrameTimer.field_j = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_11_fire_mask", (byte) 73, GameResourceArchive.field_d, "");
           NanoFrameTimer.field_j[0].normalizeCanvas();
           SectorCacheStore.field_f = new IndexedSprite[1];
           SectorCacheStore.field_f[0] = NanoFrameTimer.field_j[0].copy();
           SectorCacheStore.field_f[0].flipHorizontally();
-          ImageProducerRasterBuffer.field_m = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -30, kf.field_d, "scenery_tile_earth_bath_01"), (byte) -35);
-          we.field_c = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -107, kf.field_d, "scenery_tile_earth_bath_02"), (byte) -7);
-          d.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_03", (byte) 115, kf.field_d, "");
+          ImageProducerRasterBuffer.field_m = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -30, GameResourceArchive.field_d, "scenery_tile_earth_bath_01"), (byte) -35);
+          we.field_c = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -107, GameResourceArchive.field_d, "scenery_tile_earth_bath_02"), (byte) -7);
+          d.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_03", (byte) 115, GameResourceArchive.field_d, "");
           d.field_c[0].normalizeCanvas();
-          RasterStateSnapshot.field_l = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -89, kf.field_d, "scenery_tile_earth_bath_04"), (byte) -110);
-          oj.field_g = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -117, kf.field_d, "scenery_tile_earth_bath_05"), (byte) -24);
-          mh.field_g = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -58, kf.field_d, "scenery_tile_earth_bath_06"), (byte) 101);
-          LoginCredentials.field_c = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -93, kf.field_d, "scenery_tile_earth_bath_07"), (byte) 112);
-          QuickChatPhrase.field_y = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -43, kf.field_d, "scenery_tile_earth_bath_08"), (byte) 117);
-          NanoFrameTimer.field_d = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -80, kf.field_d, "scenery_tile_earth_bath_09"), (byte) 23);
-          RasterStateSnapshot.field_t = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -59, kf.field_d, "scenery_tile_earth_bath_10"), (byte) 103);
-          hh.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_11", (byte) 71, kf.field_d, "");
-          hh.field_c[0].normalizeCanvas();
+          RasterStateSnapshot.field_l = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -89, GameResourceArchive.field_d, "scenery_tile_earth_bath_04"), (byte) -110);
+          ClientLookupTables.field_g = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -117, GameResourceArchive.field_d, "scenery_tile_earth_bath_05"), (byte) -24);
+          mh.field_g = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -58, GameResourceArchive.field_d, "scenery_tile_earth_bath_06"), (byte) 101);
+          LoginCredentials.field_c = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -93, GameResourceArchive.field_d, "scenery_tile_earth_bath_07"), (byte) 112);
+          QuickChatPhrase.field_y = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -43, GameResourceArchive.field_d, "scenery_tile_earth_bath_08"), (byte) 117);
+          NanoFrameTimer.field_d = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -80, GameResourceArchive.field_d, "scenery_tile_earth_bath_09"), (byte) 23);
+          RasterStateSnapshot.field_t = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -59, GameResourceArchive.field_d, "scenery_tile_earth_bath_10"), (byte) 103);
+          ActCompletionArtwork.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_11", (byte) 71, GameResourceArchive.field_d, "");
+          ActCompletionArtwork.field_c[0].normalizeCanvas();
           UsernameLoginCredentials.field_m = new IndexedSprite[1];
-          UsernameLoginCredentials.field_m[0] = hh.field_c[0].copy();
+          UsernameLoginCredentials.field_m[0] = ActCompletionArtwork.field_c[0].copy();
           UsernameLoginCredentials.field_m[0].flipHorizontally();
-          IntrusiveNode.field_d = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_01_broken", (byte) 108, kf.field_d, "");
+          IntrusiveNode.field_d = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_01_broken", (byte) 108, GameResourceArchive.field_d, "");
           IntrusiveNode.field_d[0].normalizeCanvas();
-          PendingReflectionCheck.field_q = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_02_broken", (byte) 92, kf.field_d, "");
+          PendingReflectionCheck.field_q = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_02_broken", (byte) 92, GameResourceArchive.field_d, "");
           PendingReflectionCheck.field_q[0].normalizeCanvas();
-          ResizableModalDialog.field_V = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_03_broken", (byte) 86, kf.field_d, "");
+          ResizableModalDialog.field_V = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_03_broken", (byte) 86, GameResourceArchive.field_d, "");
           ResizableModalDialog.field_V[0].normalizeCanvas();
-          QuickChatPhraseRepository.field_g = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_04_broken", (byte) 109, kf.field_d, "");
+          QuickChatPhraseRepository.field_g = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_04_broken", (byte) 109, GameResourceArchive.field_d, "");
           QuickChatPhraseRepository.field_g[0].normalizeCanvas();
-          ArchiveSourceManager.field_k = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -59, kf.field_d, "scenery_tile_earth_bath_05_broken"), (byte) -88);
-          GameClientShell.field_x = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_06_broken", (byte) 80, kf.field_d, "");
+          ArchiveSourceManager.field_k = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -59, GameResourceArchive.field_d, "scenery_tile_earth_bath_05_broken"), (byte) -88);
+          GameClientShell.field_x = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_06_broken", (byte) 80, GameResourceArchive.field_d, "");
           GameClientShell.field_x[0].normalizeCanvas();
-          qj.field_a = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -81, kf.field_d, "scenery_tile_earth_bath_07_broken"), (byte) 102);
-          AccountServiceResult.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_08_broken", (byte) 120, kf.field_d, "");
+          OutgoingClientTraffic.field_a = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -81, GameResourceArchive.field_d, "scenery_tile_earth_bath_07_broken"), (byte) 102);
+          AccountServiceResult.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_08_broken", (byte) 120, GameResourceArchive.field_d, "");
           AccountServiceResult.field_c[0].normalizeCanvas();
-          ParticleTrail.field_d = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -39, kf.field_d, "scenery_tile_earth_bath_09_broken"), (byte) 89);
-          field_G = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -71, kf.field_d, "scenery_tile_earth_bath_10_broken"), (byte) 7);
-          RichTextWidget.field_S = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_11_broken", (byte) 61, kf.field_d, "");
+          ParticleTrail.field_d = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -39, GameResourceArchive.field_d, "scenery_tile_earth_bath_09_broken"), (byte) 89);
+          field_G = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -71, GameResourceArchive.field_d, "scenery_tile_earth_bath_10_broken"), (byte) 7);
+          RichTextWidget.field_S = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_11_broken", (byte) 61, GameResourceArchive.field_d, "");
           RichTextWidget.field_S[0].normalizeCanvas();
           MatchingFieldValidator.field_p = new IndexedSprite[1];
-          MatchingFieldValidator.field_p[0] = hh.field_c[0].copy();
+          MatchingFieldValidator.field_p[0] = ActCompletionArtwork.field_c[0].copy();
           MatchingFieldValidator.field_p[0].flipHorizontally();
-          eb.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_01_fire_mask", (byte) 121, kf.field_d, "");
-          eb.field_a[0].normalizeCanvas();
-          MembershipOfferSupport.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_02_fire_mask", (byte) 108, kf.field_d, "");
+          AccountLoginSupport.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_01_fire_mask", (byte) 121, GameResourceArchive.field_d, "");
+          AccountLoginSupport.field_a[0].normalizeCanvas();
+          MembershipOfferSupport.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_02_fire_mask", (byte) 108, GameResourceArchive.field_d, "");
           MembershipOfferSupport.field_b[0].normalizeCanvas();
-          NetworkArchiveRequest.field_L = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_03_fire_mask", (byte) 75, kf.field_d, "");
+          NetworkArchiveRequest.field_L = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_03_fire_mask", (byte) 75, GameResourceArchive.field_d, "");
           NetworkArchiveRequest.field_L[0].normalizeCanvas();
-          ResizableModalDialog.field_Y = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_04_fire_mask", (byte) 106, kf.field_d, "");
+          ResizableModalDialog.field_Y = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_04_fire_mask", (byte) 106, GameResourceArchive.field_d, "");
           ResizableModalDialog.field_Y[0].normalizeCanvas();
-          oj.field_f = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_05_fire_mask", (byte) 114, kf.field_d, "");
-          oj.field_f[0].normalizeCanvas();
-          GameMenuPage.field_f = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_06_fire_mask", (byte) 60, kf.field_d, "");
+          ClientLookupTables.field_f = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_05_fire_mask", (byte) 114, GameResourceArchive.field_d, "");
+          ClientLookupTables.field_f[0].normalizeCanvas();
+          GameMenuPage.field_f = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_06_fire_mask", (byte) 60, GameResourceArchive.field_d, "");
           GameMenuPage.field_f[0].normalizeCanvas();
-          SoundCache.field_g = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -48, kf.field_d, "scenery_tile_earth_bath_07_fire_mask"), (byte) 101);
+          SoundCache.field_g = this.buildMirroredSceneryFrame(IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -48, GameResourceArchive.field_d, "scenery_tile_earth_bath_07_fire_mask"), (byte) 101);
           SoundCache.field_g[0].normalizeCanvas();
-          MusicPatchEnvelope.field_r = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_08_fire_mask", (byte) 62, kf.field_d, "");
+          MusicPatchEnvelope.field_r = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_08_fire_mask", (byte) 62, GameResourceArchive.field_d, "");
           MusicPatchEnvelope.field_r[0].normalizeCanvas();
-          SocketArchiveNetworkClient.field_n = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_09_fire_mask", (byte) 102, kf.field_d, "");
+          SocketArchiveNetworkClient.field_n = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_09_fire_mask", (byte) 102, GameResourceArchive.field_d, "");
           SocketArchiveNetworkClient.field_n[0].normalizeCanvas();
-          WidgetStyleLayer.field_g = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_10_fire_mask", (byte) 120, kf.field_d, "");
+          WidgetStyleLayer.field_g = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_10_fire_mask", (byte) 120, GameResourceArchive.field_d, "");
           WidgetStyleLayer.field_g[0].normalizeCanvas();
-          TextFieldValidator.field_k = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_11_fire_mask", (byte) 125, kf.field_d, "");
+          TextFieldValidator.field_k = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_earth_bath_11_fire_mask", (byte) 125, GameResourceArchive.field_d, "");
           TextFieldValidator.field_k[0].normalizeCanvas();
           IndexedSpriteFrameLoader.field_e = new IndexedSprite[1];
           IndexedSpriteFrameLoader.field_e[0] = TextFieldValidator.field_k[0].copy();
           IndexedSpriteFrameLoader.field_e[0].flipHorizontally();
-          EmailAvailabilityQuery.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_alien_1", (byte) 107, kf.field_d, "");
-          IndexedSpriteFrameLoader.field_d = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_alien_2", (byte) 103, kf.field_d, "");
-          LoginPacketMethod.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_alien_3", (byte) 112, kf.field_d, "");
-          kf.field_e = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_alien_4", (byte) 72, kf.field_d, "");
+          EmailAvailabilityQuery.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_alien_1", (byte) 107, GameResourceArchive.field_d, "");
+          IndexedSpriteFrameLoader.field_d = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_alien_2", (byte) 103, GameResourceArchive.field_d, "");
+          LoginPacketMethod.field_b = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_alien_3", (byte) 112, GameResourceArchive.field_d, "");
+          GameResourceArchive.field_e = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_alien_4", (byte) 72, GameResourceArchive.field_d, "");
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -4,7 +4,7 @@
 final class MaskedTextFieldPainter extends BeveledTextFieldPainter {
     static IndexedSprite[] field_z;
     static MusicTrack field_x;
-    static ej[] field_B;
+    static StartupMeshMaterial[] field_B;
     static EmailValidationError field_A;
     static IndexedSprite[] field_y;
 
@@ -19,7 +19,7 @@ final class MaskedTextFieldPainter extends BeveledTextFieldPainter {
           if (param0 > -101) {
             MaskedTextFieldPainter.clearStaticReferences((byte) 96);
           }
-          stackIn_3_0 = qj.repeatCharacter(param1.field_p.length(), '*', -77);
+          stackIn_3_0 = OutgoingClientTraffic.repeatCharacter(param1.field_p.length(), '*', -77);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -95,7 +95,7 @@ final class MaskedTextFieldPainter extends BeveledTextFieldPainter {
         if (param0 >= -18) {
           return -62;
         }
-        if (!p.field_a.pollNetwork(false)) {
+        if (!Cp1252TextSupport.field_a.pollNetwork(false)) {
           return ResourceArchive.pollArchiveConnection((byte) -95);
         }
         return 0;

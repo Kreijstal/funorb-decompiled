@@ -59,7 +59,7 @@ final class PowerUpPickup {
         }
         this.field_g = 6;
         this.field_m = 5000;
-        this.field_n = p.field_e;
+        this.field_n = Cp1252TextSupport.field_e;
         if (param0 == 65) {
           return;
         }
@@ -309,7 +309,7 @@ final class PowerUpPickup {
         }
         if (0 < param2) {
           this.field_g = param2;
-          this.field_n = cj.field_h[this.field_g];
+          this.field_n = GameplayPresentationSupport.field_h[this.field_g];
           this.field_m = RadialSelectorWidget.field_R[this.field_g];
           if (this.field_g == 7) {
             this.refreshSpecialPickupSprite((byte) 65);
@@ -396,7 +396,7 @@ final class PowerUpPickup {
             }
           }
         }
-        this.field_n = cj.field_h[this.field_g];
+        this.field_n = GameplayPresentationSupport.field_h[this.field_g];
         this.field_m = RadialSelectorWidget.field_R[this.field_g];
         if (this.field_g == 7) {
           this.refreshSpecialPickupSprite((byte) 65);

@@ -170,7 +170,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         var9 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           NodeHashTableIterator.field_g = param2;
-          sh.field_e = true;
+          ClientOverlayState.field_e = true;
           if (NodeHashTableIterator.field_g == 0) {
             var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, ProgressQuery.field_j, DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
             var4 = 3 + var3_int;
@@ -322,7 +322,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             DialPainter.field_a[1] = 0;
             AppletSessionSupport.field_f[1] = DeferredGamePacket.field_h;
             AppletSessionSupport.field_f[4] = GameClientShell.field_B;
-            AppletSessionSupport.field_f[2] = ph.field_d;
+            AppletSessionSupport.field_f[2] = TitleScreenResources.field_d;
             DialPainter.field_a[3] = 1;
             AppletSessionSupport.field_f[3] = GuestPlayConfirmationForm.field_K;
             TextLineMetrics.field_g[0] = 5;
@@ -352,7 +352,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               }
               stackIn_73_0[stackIn_73_1] = stackIn_76_2;
             }
-            aa.field_d = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
+            GameSoundArchive.field_d = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
           }
           ViewportSizingController.field_k.field_e = TextLineMetrics.field_g.length;
           var3_intLifetime1 = 0;
@@ -399,7 +399,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           if (param0 != 49) {
             return;
           }
-          cj.field_f = new int[AppletSessionSupport.field_f.length][];
+          GameplayPresentationSupport.field_f = new int[AppletSessionSupport.field_f.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = NameSuggestionsPanel.field_N;
           while (var4Lifetime3 < AppletSessionSupport.field_f.length) {
@@ -408,12 +408,12 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var7Lifetime2 = LoginCredentials.measureMenuTextWidth(AppletSessionSupport.field_f[var4Lifetime3], true, true);
               var8Lifetime1 = -(var7Lifetime2 >> 1) + ji.field_f;
               var5Lifetime3 = var5Lifetime3 + MusicPatch.field_h;
-              cj.field_f[var4Lifetime3] = new int[4];
-              cj.field_f[var4Lifetime3][0] = -SecondaryNodeDeque.field_d + var8Lifetime1;
-              cj.field_f[var4Lifetime3][1] = var5Lifetime3;
-              cj.field_f[var4Lifetime3][2] = var7Lifetime2 + (SecondaryNodeDeque.field_d << 1);
+              GameplayPresentationSupport.field_f[var4Lifetime3] = new int[4];
+              GameplayPresentationSupport.field_f[var4Lifetime3][0] = -SecondaryNodeDeque.field_d + var8Lifetime1;
+              GameplayPresentationSupport.field_f[var4Lifetime3][1] = var5Lifetime3;
+              GameplayPresentationSupport.field_f[var4Lifetime3][2] = var7Lifetime2 + (SecondaryNodeDeque.field_d << 1);
               var5Lifetime3 = var5Lifetime3 + (EmailFormatValidator.field_p + (LoginPanel.field_N << 1) + MusicPatch.field_h);
-              cj.field_f[var4Lifetime3][3] = (LoginPanel.field_N << 1) + EmailFormatValidator.field_p;
+              GameplayPresentationSupport.field_f[var4Lifetime3][3] = (LoginPanel.field_N << 1) + EmailFormatValidator.field_p;
             } else {
               var5Lifetime3 = var5Lifetime3 + StartupPresentation.field_g;
             }
@@ -507,7 +507,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     private final static void b(byte param0, String param1) {
         try {
           int var2_int = -65 % ((-30 - param0) / 62);
-          cj.field_i = param1;
+          GameplayPresentationSupport.field_i = param1;
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "jk.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

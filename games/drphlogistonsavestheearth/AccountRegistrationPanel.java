@@ -359,17 +359,17 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             this.field_V = (NameSuggestionsPanel) null;
           }
           if (0 == param0) {
-            RadialSelectorWidget.a(-1, "terms.ws");
+            RadialSelectorWidget.queueAppletPageNavigation(-1, "terms.ws");
             return;
           }
           if (param0 == 1) {
-            RadialSelectorWidget.a(-1, "privacy.ws");
+            RadialSelectorWidget.queueAppletPageNavigation(-1, "privacy.ws");
             return;
           }
           if (param0 != 2) {
             return;
           }
-          RadialSelectorWidget.a(-1, "conduct.ws");
+          RadialSelectorWidget.queueAppletPageNavigation(-1, "conduct.ws");
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -456,7 +456,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var1 = 1;
         this.field_T = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_R = new InteractiveWidget(IntrusiveDeque.field_d, (WidgetEventListener) null);
-        this.field_L = new InteractiveWidget(ej.field_c, (WidgetEventListener) null);
+        this.field_L = new InteractiveWidget(StartupMeshMaterial.field_c, (WidgetEventListener) null);
         this.field_K.field_v = ProgressPacketAndFixedPointSupport.field_c;
         this.field_P.field_v = TickMarkSliderPainter.field_i;
         this.field_J.field_v = PasswordValidator.field_r;

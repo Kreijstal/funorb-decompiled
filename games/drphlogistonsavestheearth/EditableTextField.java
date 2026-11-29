@@ -471,7 +471,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static String a(String param0, ResourceArchive param1, int param2, String param3) {
+    final static String formatArchiveLoadStatus(String param0, ResourceArchive param1, int param2, String param3) {
         RuntimeException var4 = null;
         String stackIn_2_0 = null;
         String stackIn_6_0 = null;

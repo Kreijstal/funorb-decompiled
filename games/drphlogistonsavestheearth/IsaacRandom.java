@@ -38,7 +38,7 @@ final class IsaacRandom {
           if (var2 == 0) {
             var8 = (uj) (md.field_e.beginForward(param0 ^ -11147));
             if (var8 == null) {
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
               return;
             }
             var4 = var9.readUnsignedByte(31760);
@@ -50,7 +50,7 @@ final class IsaacRandom {
             }
             var9.position = var9.position + 4;
             if (!var9.verifyCrc32(0)) {
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
               return;
             }
             var8.unlink(-16175);
@@ -70,13 +70,13 @@ final class IsaacRandom {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                eg.closeClientSocket((byte) 126);
+                ClientSocketSupport.closeClientSocket((byte) 126);
                 return;
               }
             }
             if (decompiledFrameRemainder0) {
               ArchiveNetworkClient.reportClientError((Throwable) null, "A1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-46), 10);
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
             }
           }
           if (param0 != 4) {
@@ -102,8 +102,8 @@ final class IsaacRandom {
         for (var4_int = 0; var1 > var4_int; var4_int++) {
           var3[var4_int] = MouseInput.field_a[rk.bitwiseAnd((int) var2[var4_int], 255)];
         }
-        RgbSprite var4 = new RgbSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], EmailValidationError.field_b[0], LevelProjectile.field_o[0], RichTextWidget.field_J[0], var3);
-        Bzip2State.a((byte) -21);
+        RgbSprite var4 = new RgbSprite(ClientInterfaceState.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], EmailValidationError.field_b[0], LevelProjectile.field_o[0], RichTextWidget.field_J[0], var3);
+        Bzip2State.clearDecodedSpriteWorkspace((byte) -21);
         return var4;
     }
 

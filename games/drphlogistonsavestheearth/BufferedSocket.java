@@ -257,7 +257,7 @@ final class BufferedSocket implements Runnable {
           }
           if (param1 != -30537) {
             var9 = (RgbSprite[]) null;
-            BufferedSocket.a(-98, -28, (RgbSprite[]) null, (byte) 55);
+            BufferedSocket.configureMembershipBadge(-98, -28, (RgbSprite[]) null, (byte) 55);
           }
           var5 = this;
           synchronized (var5) {
@@ -288,7 +288,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(int param0, int param1, RgbSprite[] param2, byte param3) {
+    final static void configureMembershipBadge(int param0, int param1, RgbSprite[] param2, byte param3) {
         try {
           FullscreenNoticeType.field_a = new NineSliceFrame(param2);
           if (param3 > -65) {

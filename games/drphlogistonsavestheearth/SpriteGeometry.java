@@ -31,7 +31,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         field_A = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawTransformedAboutCenter(int param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var7 = 0;
         int var6Lifetime1;
@@ -56,12 +56,12 @@ abstract class SpriteGeometry extends DualLinkNode {
         int var1;
         int var2;
         var2 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        cj.field_e = null;
+        GameplayPresentationSupport.field_e = null;
         ValidationStatusIcon.field_J = 0;
         GameMenuLayout.field_d = 0;
         ParticleTrail.field_j = new LevelImpactEffect[3];
         if (param0 == -8372) {
-          pa.field_c = -100;
+          DisplayNameSupport.field_c = -100;
           LoginMethod.field_a.setPlayerShieldStrength(255, 0);
           LoginMethod.field_a.field_N = (double)(-MusicPatchPcmStream.field_l);
           LoginMethod.field_a.field_D = 190.0;
@@ -77,17 +77,17 @@ abstract class SpriteGeometry extends DualLinkNode {
           if (var1 != 0 &&
             var1 != 3 &&
             var1 != 6) {
-            r.field_d = 7;
+            GouraudRasterizer.field_d = 7;
             IterableNodeHashTable.field_d = -1;
           } else {
             IterableNodeHashTable.field_d = -1;
-            r.field_d = 6;
+            GouraudRasterizer.field_d = 6;
           }
           LoginMethod.field_a.field_X = 0;
           var1 = LoginMethod.field_a.levelNumber;
           switch (var1) {
             case 0:
-              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, DelimiterTextSupport.field_c);
               break;
             case 3:
               ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
@@ -130,10 +130,10 @@ abstract class SpriteGeometry extends DualLinkNode {
               ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
               break;
             case 2:
-              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, DelimiterTextSupport.field_c);
               break;
             case 1:
-              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, DelimiterTextSupport.field_c);
               break;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -187,7 +187,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           }
         } else {
           SpriteGeometry.advanceToNextLevel(85);
-          pa.field_c = -100;
+          DisplayNameSupport.field_c = -100;
           LoginMethod.field_a.setPlayerShieldStrength(255, 0);
           LoginMethod.field_a.field_N = (double)(-MusicPatchPcmStream.field_l);
           LoginMethod.field_a.field_D = 190.0;
@@ -203,17 +203,17 @@ abstract class SpriteGeometry extends DualLinkNode {
           if (var1 != 0 &&
             var1 != 3 &&
             var1 != 6) {
-            r.field_d = 7;
+            GouraudRasterizer.field_d = 7;
             IterableNodeHashTable.field_d = -1;
           } else {
             IterableNodeHashTable.field_d = -1;
-            r.field_d = 6;
+            GouraudRasterizer.field_d = 6;
           }
           LoginMethod.field_a.field_X = 0;
           var1 = LoginMethod.field_a.levelNumber;
           switch (var1) {
             case 0:
-              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, DelimiterTextSupport.field_c);
               break;
             case 3:
               ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
@@ -315,10 +315,10 @@ abstract class SpriteGeometry extends DualLinkNode {
               ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
               break;
             case 2:
-              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, DelimiterTextSupport.field_c);
               break;
             case 1:
-              ByteArrayPoolSupport.switchMusicTrack(-1, true, ki.field_c);
+              ByteArrayPoolSupport.switchMusicTrack(-1, true, DelimiterTextSupport.field_c);
               break;
           }
           if (LoginMethod.field_a.levelNumber >= 3) {

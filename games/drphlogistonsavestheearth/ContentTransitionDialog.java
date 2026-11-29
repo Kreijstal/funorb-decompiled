@@ -107,7 +107,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         UiWidget var4Lifetime2;
         UiWidget var4Lifetime3;
         if (null != this.field_ob) {
-          if (this.field_ob != oe.field_c) {
+          if (this.field_ob != ClientInterfaceState.field_c) {
             if (this.field_ob != ArchiveIndex.field_h) {
               if (param0 != 2968) {
                 var4 = (UiWidget) null;
@@ -182,7 +182,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(int param0) {
-        if (oe.field_c == this.field_ob) {
+        if (ClientInterfaceState.field_c == this.field_ob) {
           return;
         }
         this.field_pb = 0;
@@ -218,8 +218,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.resizeDialog(this.field_mb, 12 + this.field_jb + this.field_hb.field_k, 12 + this.field_hb.field_w, (byte) 66);
             this.field_pb = 0;
           } else {
-            if (oe.field_c != this.field_ob) {
-              this.field_ob = oe.field_c;
+            if (ClientInterfaceState.field_c != this.field_ob) {
+              this.field_ob = ClientInterfaceState.field_c;
               this.field_pb = 0;
             }
           }

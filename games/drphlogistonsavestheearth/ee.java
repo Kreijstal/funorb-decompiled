@@ -30,22 +30,22 @@ final class ee {
           SoftwareRasterizer.intersectClip(var9_int, 0, var10, var11 + param1);
           param8.drawAdditive(param3 - 1, param2 - 1, param0);
           param8.drawAdditive(-1 + param3, param2 + 1, param0);
-          SoftwareRasterizer.restoreClip(ha.field_d);
+          SoftwareRasterizer.restoreClip(AlienBackgroundArtwork.field_d);
           SoftwareRasterizer.intersectClip(var9_int + 1, 0, var10 + 1, var11 + param1);
           param8.drawAdditive(1 + param3, -1 + param2, param0);
           param8.drawAdditive(param3 + 1, 1 + param2, param0);
           int var12 = 93 / ((31 - param4) / 59);
-          SoftwareRasterizer.restoreClip(ha.field_d);
+          SoftwareRasterizer.restoreClip(AlienBackgroundArtwork.field_d);
           var9_intLifetime1 = -param7 + param3 + (param8.field_D + param8.field_y) - param6;
           var10Lifetime1 = param8.field_D + param8.field_y + param3 - (param7 + param5);
           SoftwareRasterizer.intersectClip(var9_intLifetime1, -param1 + var11, var10Lifetime1, 480);
           param8.drawAdditive(-1 + param3, param2 - 1, param0);
           param8.drawAdditive(param3 - 1, 1 + param2, param0);
-          SoftwareRasterizer.restoreClip(ha.field_d);
+          SoftwareRasterizer.restoreClip(AlienBackgroundArtwork.field_d);
           SoftwareRasterizer.intersectClip(1 + var9_intLifetime1, -param1 + var11, 1 + var10Lifetime1, 480);
           param8.drawAdditive(1 + param3, -1 + param2, param0);
           param8.drawAdditive(param3 + 1, 1 + param2, param0);
-          SoftwareRasterizer.restoreClip(ha.field_d);
+          SoftwareRasterizer.restoreClip(AlienBackgroundArtwork.field_d);
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ee.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }

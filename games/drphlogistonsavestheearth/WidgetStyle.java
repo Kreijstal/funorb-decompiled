@@ -206,7 +206,7 @@ class WidgetStyle extends of {
               MusicPatchEnvelope.field_f = BufferedRandomAccessFile.queueAndSendGameProgressQuery(4, (byte) -109);
             }
             if (MusicPatchEnvelope.field_f.field_l) {
-              ej.field_h = ej.field_h & ~MusicPatchEnvelope.field_f.field_j;
+              StartupMeshMaterial.field_h = StartupMeshMaterial.field_h & ~MusicPatchEnvelope.field_f.field_j;
               ActorParticleTrail.field_j = ActorParticleTrail.field_j | MusicPatchEnvelope.field_f.field_j;
               MusicPatchEnvelope.field_f = null;
               MouseInput.field_e = true;

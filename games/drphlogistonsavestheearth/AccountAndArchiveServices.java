@@ -26,8 +26,8 @@ final class AccountAndArchiveServices {
         try {
           PcmResampler.field_c.processPointerInput(GameProgressUpdate.field_m, MusicPatchEnvelope.field_d, true, 0);
           PcmResampler.field_c.advanceDialogs(false);
-          while (th.pollKeyboardEvent(param0 - 94)) {
-            PcmResampler.field_c.processKeyInput(di.field_c, HighscoreDisplayName.field_g, 127);
+          while (ClientFrameQueues.pollKeyboardEvent(param0 - 94)) {
+            PcmResampler.field_c.processKeyInput(AchievementArtwork.field_c, HighscoreDisplayName.field_g, 127);
           }
           if (param0 != IndexedSpriteState.field_b) {
             var1_int = IndexedSpriteState.field_b;
@@ -152,7 +152,7 @@ final class AccountAndArchiveServices {
         try {
           MouseWheelInput.field_e = param6;
           LevelSession.field_ib = param0;
-          tb.field_a = param1;
+          KeyboardListenerRemoval.field_a = param1;
           IntrusiveNode.field_c = param7;
           TextLineMetrics.field_j = param3;
           AgeValidator.field_r = param4;
@@ -161,15 +161,15 @@ final class AccountAndArchiveServices {
           if (param8 < 48) {
             AccountAndArchiveServices.generateSineWaveSample(88, 114, -72);
           }
-          p.field_a = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
-          pd.field_d = new DiskCacheWorker(param6);
-          DisplayMode.field_a = new ArchiveSourceManager(p.field_a, pd.field_d);
+          Cp1252TextSupport.field_a = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+          EmailDomainValidator.field_d = new DiskCacheWorker(param6);
+          DisplayMode.field_a = new ArchiveSourceManager(Cp1252TextSupport.field_a, EmailDomainValidator.field_d);
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "wi.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 
-    final int a(int param0, byte[] param1, int param2, int param3, int param4, byte[] param5) {
+    final int decodeHuffmanBytes(int param0, byte[] param1, int param2, int param3, int param4, byte[] param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;

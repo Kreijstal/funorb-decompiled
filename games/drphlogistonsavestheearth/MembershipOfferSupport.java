@@ -33,7 +33,7 @@ final class MembershipOfferSupport {
           var6 = param0.getParameter("currency");
           if (var6 != null &&
             ContentTransitionDialog.a((CharSequence) ((Object) var6), 7552)) {
-            gd.field_a = hh.parseDecimalInteger(10, (CharSequence) ((Object) var6));
+            gd.field_a = ActCompletionArtwork.parseDecimalInteger(10, (CharSequence) ((Object) var6));
           } else {
             gd.field_a = 2;
           }
@@ -71,7 +71,7 @@ final class MembershipOfferSupport {
           return;
         }
         CursorBackedSecondaryDeque.field_d = false;
-        r.field_d = 8;
+        GouraudRasterizer.field_d = 8;
     }
 
     public static void clearMembershipOfferReferences(int param0) {
@@ -84,7 +84,7 @@ final class MembershipOfferSupport {
     }
 
     final static void queueAndSendAchievementSubmission(boolean param0, int param1, AchievementSubmission param2) {
-        aa.field_e.addLast(param2, 255);
+        GameSoundArchive.field_e.addLast(param2, 255);
         if (!param0) {
           return;
         }

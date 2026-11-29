@@ -45,9 +45,9 @@ final class TooltipAndWidgetTheme {
         this.field_n = 3;
         this.field_c = 3;
         this.field_t = 3;
-        var4.createAppearanceForState((byte) 63, 0).setTextColor(256, 15658734).setFrameSprites(eg.createDefaultNineSliceFrame((byte) 126, 10066329, 7829367, 8947848), -61);
-        var4.createAppearanceForState((byte) 112, 1).setFrameSprites(eg.createDefaultNineSliceFrame((byte) 70, 10066329, 13421772, 11184810), -123);
-        var4.createAppearanceForState((byte) 74, 3).setFrameSprites(eg.createDefaultNineSliceFrame((byte) 98, 7829367, 10066329, 8947848), -87).setHorizontalContentOffset((byte) 92, 1).setVerticalContentOffset(-4130, 1);
+        var4.createAppearanceForState((byte) 63, 0).setTextColor(256, 15658734).setFrameSprites(ClientSocketSupport.createDefaultNineSliceFrame((byte) 126, 10066329, 7829367, 8947848), -61);
+        var4.createAppearanceForState((byte) 112, 1).setFrameSprites(ClientSocketSupport.createDefaultNineSliceFrame((byte) 70, 10066329, 13421772, 11184810), -123);
+        var4.createAppearanceForState((byte) 74, 3).setFrameSprites(ClientSocketSupport.createDefaultNineSliceFrame((byte) 98, 7829367, 10066329, 8947848), -87).setHorizontalContentOffset((byte) 92, 1).setVerticalContentOffset(-4130, 1);
         RgbSprite[] var5 = new RgbSprite[9];
         ArgbSprite var16 = new ArgbSprite(32, 32);
         ArgbSprite var18 = var16;
@@ -69,7 +69,7 @@ final class TooltipAndWidgetTheme {
         TickMarkSliderPainter discarded$1 = new TickMarkSliderPainter(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
         StatefulWidgetStyle var8 = new StatefulWidgetStyle();
         var17.copyStyleTo(var8, -54);
-        var8.createAppearanceForState((byte) 69, 0).setFrameSprites(eg.createDefaultNineSliceFrame((byte) 96, 7829367, 10066329, 15658734), -100).setTextColor(256, 1118481).setTextShadowColor(-1, 85);
+        var8.createAppearanceForState((byte) 69, 0).setFrameSprites(ClientSocketSupport.createDefaultNineSliceFrame((byte) 96, 7829367, 10066329, 15658734), -100).setTextColor(256, 1118481).setTextShadowColor(-1, 85);
         var8.createAppearanceForState((byte) 106, 4).setDrawBaseBeforeOverrides((byte) 117, true).setFrameSprites(var5, -63);
         this.field_f = (WidgetRenderer) ((Object) var8);
         RgbSprite[] var9 = new RgbSprite[9];
@@ -296,7 +296,7 @@ final class TooltipAndWidgetTheme {
               break;
             }
             if (var4_ref_vb == null) {
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
               return;
             }
             var5 = var27.readUnsignedByte(31760);
@@ -395,7 +395,7 @@ final class TooltipAndWidgetTheme {
               break;
             }
             if (var6 == null) {
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
               return;
             }
             var6.field_n = var4;
@@ -403,7 +403,7 @@ final class TooltipAndWidgetTheme {
             return;
           }
           ArchiveNetworkClient.reportClientError((Throwable) null, "HS1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-71), param0 + 14);
-          eg.closeClientSocket((byte) 126);
+          ClientSocketSupport.closeClientSocket((byte) 126);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

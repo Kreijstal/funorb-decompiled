@@ -15,7 +15,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_L = new InteractiveWidget(QuickChatPhrase.field_v, (WidgetEventListener) null);
-        this.field_M = new InteractiveWidget(ej.field_c, (WidgetEventListener) null);
+        this.field_M = new InteractiveWidget(StartupMeshMaterial.field_c, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(TrackedSoundEffect.field_m, (WidgetEventListener) null);
         TextButtonPainter var1 = new TextButtonPainter();
         this.field_L.field_l = (WidgetRenderer) ((Object) var1);

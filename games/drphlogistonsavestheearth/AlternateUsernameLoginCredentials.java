@@ -27,7 +27,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
 
     final static void printDecodedErrorMessage(int param0, String param1) {
         if (param0 == -1054) {
-          System.out.println("Error: " + AccountRequestState.a("%0a", (byte) 127, "\n", param1));
+          System.out.println("Error: " + AccountRequestState.replaceTextOccurrences("%0a", (byte) 127, "\n", param1));
           return;
         }
     }

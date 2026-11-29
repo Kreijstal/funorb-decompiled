@@ -13,7 +13,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
 
     final static void showLoginDialog(byte param0, boolean param1, boolean param2) {
         try {
-          eb.showAccountLoginDialog((String) null, param1, param2, 10);
+          AccountLoginSupport.showAccountLoginDialog((String) null, param1, param2, 10);
           int var3_int = 57 / ((param0 - 23) / 43);
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "q.D(" + param0 + ',' + param1 + ',' + param2 + ')');
@@ -189,35 +189,35 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           RichTextLayout.field_l = param0;
           var2 = NodeHashTableIterator.readNamedGameTextBytes("members_benefits_captions,0", 125);
           if (null != var2) {
-            ej.field_e[0] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 26, var2);
+            StartupMeshMaterial.field_e[0] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 26, var2);
           }
           var2Lifetime1 = NodeHashTableIterator.readNamedGameTextBytes("members_benefits_captions,1", 126);
           if (null != var2Lifetime1) {
-            ej.field_e[1] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 86, var2Lifetime1);
+            StartupMeshMaterial.field_e[1] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 86, var2Lifetime1);
           }
           var2Lifetime2 = NodeHashTableIterator.readNamedGameTextBytes("members_benefits_captions,2", 122);
           if (null != var2Lifetime2) {
-            ej.field_e[2] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 38, var2Lifetime2);
+            StartupMeshMaterial.field_e[2] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 38, var2Lifetime2);
           }
           var2Lifetime3 = NodeHashTableIterator.readNamedGameTextBytes("members_benefits_captions,3", 125);
           if (null != var2Lifetime3) {
-            ej.field_e[3] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -102, var2Lifetime3);
+            StartupMeshMaterial.field_e[3] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -102, var2Lifetime3);
           }
           var2Lifetime4 = NodeHashTableIterator.readNamedGameTextBytes("members_benefits_captions,4", 126);
           if (null != var2Lifetime4) {
-            ej.field_e[4] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -19, var2Lifetime4);
+            StartupMeshMaterial.field_e[4] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -19, var2Lifetime4);
           }
           var2Lifetime5 = NodeHashTableIterator.readNamedGameTextBytes("members_benefits_captions,5", 124);
           if (null != var2Lifetime5) {
-            ej.field_e[5] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 5, var2Lifetime5);
+            StartupMeshMaterial.field_e[5] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 5, var2Lifetime5);
           }
           var2Lifetime6 = NodeHashTableIterator.readNamedGameTextBytes("members_benefits_captions,6", 122);
           if (null != var2Lifetime6) {
-            ej.field_e[6] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -108, var2Lifetime6);
+            StartupMeshMaterial.field_e[6] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -108, var2Lifetime6);
           }
           var2Lifetime7 = NodeHashTableIterator.readNamedGameTextBytes("members_benefits_captions,7", 122);
           if (var2Lifetime7 != null) {
-            ej.field_e[7] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 101, var2Lifetime7);
+            StartupMeshMaterial.field_e[7] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 101, var2Lifetime7);
           }
           var2Lifetime8 = NodeHashTableIterator.readNamedGameTextBytes("WORLD_TEXT,0", 125);
           if (var2Lifetime8 != null) {
@@ -329,11 +329,11 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime35 = NodeHashTableIterator.readNamedGameTextBytes("HELP_TEXT,0", 122);
           if (null != var2Lifetime35) {
-            di.field_e[0] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -112, var2Lifetime35);
+            AchievementArtwork.field_e[0] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -112, var2Lifetime35);
           }
           var2Lifetime36 = NodeHashTableIterator.readNamedGameTextBytes("HELP_TEXT,1", 124);
           if (var2Lifetime36 != null) {
-            di.field_e[1] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -125, var2Lifetime36);
+            AchievementArtwork.field_e[1] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -125, var2Lifetime36);
           }
           var2Lifetime37 = NodeHashTableIterator.readNamedGameTextBytes("SHORT_TUTORIAL_TEXT,0", 126);
           if (var2Lifetime37 != null) {
@@ -476,7 +476,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime71 = NodeHashTableIterator.readNamedGameTextBytes("SOUND", param1 ^ 132);
           if (var2Lifetime71 != null) {
-            sh.field_d = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -105, var2Lifetime71);
+            ClientOverlayState.field_d = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -105, var2Lifetime71);
           }
           var2Lifetime72 = NodeHashTableIterator.readNamedGameTextBytes("MUSIC", param1 ^ 131);
           if (var2Lifetime72 != null) {
@@ -708,7 +708,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime129 = NodeHashTableIterator.readNamedGameTextBytes("LOGIN_OR_CREATE_FREE_ACCOUNT", 122);
           if (var2Lifetime129 != null) {
-            ph.field_i = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -96, var2Lifetime129);
+            TitleScreenResources.field_i = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -96, var2Lifetime129);
           }
           var2Lifetime130 = NodeHashTableIterator.readNamedGameTextBytes("INVITE_LOGIN_ALT_CLICK", 126);
           if (var2Lifetime130 != null) {
@@ -760,7 +760,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           if (!param1) {
             return;
           }
-          ce.exitFullscreenFrame(param0, this.fullscreenFrame, (byte) -104);
+          ArchiveContainerDecoder.exitFullscreenFrame(param0, this.fullscreenFrame, (byte) -104);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

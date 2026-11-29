@@ -73,35 +73,35 @@ final class ChatMessage {
 
     final static TooltipAndWidgetTheme getAccountWidgetTheme(int param0) {
         if (param0 == 1) {
-          if (null == th.field_c) {
-            th.field_c = new TooltipAndWidgetTheme();
-            th.field_c.initializeWidgetTheme(42, DualLinkNode.field_i);
-            th.field_c.field_n = 5;
-            th.field_c.field_g = LoginCredentials.field_d;
-            th.field_c.field_s = 6;
-            th.field_c.field_k = 2763306;
-            th.field_c.field_t = 4;
-            th.field_c.field_c = 0;
-            th.field_c.field_r = 7697781;
-            th.field_c.field_q = 14;
+          if (null == ClientFrameQueues.field_c) {
+            ClientFrameQueues.field_c = new TooltipAndWidgetTheme();
+            ClientFrameQueues.field_c.initializeWidgetTheme(42, DualLinkNode.field_i);
+            ClientFrameQueues.field_c.field_n = 5;
+            ClientFrameQueues.field_c.field_g = LoginCredentials.field_d;
+            ClientFrameQueues.field_c.field_s = 6;
+            ClientFrameQueues.field_c.field_k = 2763306;
+            ClientFrameQueues.field_c.field_t = 4;
+            ClientFrameQueues.field_c.field_c = 0;
+            ClientFrameQueues.field_c.field_r = 7697781;
+            ClientFrameQueues.field_c.field_q = 14;
           }
-          return th.field_c;
+          return ClientFrameQueues.field_c;
         }
         CharSequence var2 = (CharSequence) null;
         ChatMessage.normalizeRegistrationPassword((CharSequence) null, 84);
-        if (null == th.field_c) {
-          th.field_c = new TooltipAndWidgetTheme();
-          th.field_c.initializeWidgetTheme(42, DualLinkNode.field_i);
-          th.field_c.field_n = 5;
-          th.field_c.field_g = LoginCredentials.field_d;
-          th.field_c.field_s = 6;
-          th.field_c.field_k = 2763306;
-          th.field_c.field_t = 4;
-          th.field_c.field_c = 0;
-          th.field_c.field_r = 7697781;
-          th.field_c.field_q = 14;
+        if (null == ClientFrameQueues.field_c) {
+          ClientFrameQueues.field_c = new TooltipAndWidgetTheme();
+          ClientFrameQueues.field_c.initializeWidgetTheme(42, DualLinkNode.field_i);
+          ClientFrameQueues.field_c.field_n = 5;
+          ClientFrameQueues.field_c.field_g = LoginCredentials.field_d;
+          ClientFrameQueues.field_c.field_s = 6;
+          ClientFrameQueues.field_c.field_k = 2763306;
+          ClientFrameQueues.field_c.field_t = 4;
+          ClientFrameQueues.field_c.field_c = 0;
+          ClientFrameQueues.field_c.field_r = 7697781;
+          ClientFrameQueues.field_c.field_q = 14;
         }
-        return th.field_c;
+        return ClientFrameQueues.field_c;
     }
 
     ChatMessage(boolean param0) {

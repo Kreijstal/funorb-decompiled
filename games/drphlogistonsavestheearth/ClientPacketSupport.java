@@ -31,13 +31,13 @@ final class ClientPacketSupport {
         RuntimeException var2_ref = null;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var4 = (AchievementSubmission) (aa.field_e.beginForward(-11151));
+          var4 = (AchievementSubmission) (GameSoundArchive.field_e.beginForward(-11151));
           if (param1 != 0) {
             field_c = (int[]) null;
           }
           while (var4 != null) {
             CursorBackedSecondaryDeque.writeScoreSubmissionPacket(var4, 122, param0);
-            var4 = (AchievementSubmission) (aa.field_e.nextForward(param1 ^ 0));
+            var4 = (AchievementSubmission) (GameSoundArchive.field_e.nextForward(param1 ^ 0));
           }
           var2 = MenuSelectionInput.field_i.beginForward(-11151);
           while (var2 != null) {

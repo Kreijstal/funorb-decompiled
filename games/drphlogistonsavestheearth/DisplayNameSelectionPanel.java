@@ -106,12 +106,12 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             return;
           }
           ArchiveProvider.field_e = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
-          var1_int = r.field_c.length;
+          var1_int = GouraudRasterizer.field_c.length;
           var21 = new int[var1_int];
           var20 = var21;
           var2 = var20;
           for (var3 = 0; var1_int > var3; var3++) {
-            var4_ref_ja = r.field_c[var3];
+            var4_ref_ja = GouraudRasterizer.field_c[var3];
             var4_ref_ja.computeMeshBoundsIfNeeded(32767);
             ValidationIndicatorPainter.updateStartupLogoRotation(var3, (byte) 65);
             var5 = var4_ref_ja.field_s + var4_ref_ja.field_I >> 1;
@@ -149,15 +149,15 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var13Lifetime1 = (int)((double)var13Lifetime1 * var10Lifetime1);
           var14 = (int)((double)var14 * var10Lifetime1);
           var12Lifetime1 = (int)((double)var12Lifetime1 * var10Lifetime1);
-          for (var15 = 0; var15 < r.field_c.length; var15++) {
+          for (var15 = 0; var15 < GouraudRasterizer.field_c.length; var15++) {
             var16 = 0;
-            for (var17_int = 1; r.field_c.length > var17_int; var17_int++) {
+            for (var17_int = 1; GouraudRasterizer.field_c.length > var17_int; var17_int++) {
               if (var21[var17_int] > var21[var16]) {
                 var16 = var17_int;
               }
             }
             var2[var16] = -2147483648;
-            var17 = r.field_c[var16];
+            var17 = GouraudRasterizer.field_c[var16];
             ValidationIndicatorPainter.updateStartupLogoRotation(var16, (byte) 93);
             for (var18 = 0; var18 < 3; var18++) {
               PendingReflectionCheck.field_u[var18] = PendingReflectionCheck.field_u[var18] + FullscreenFocusCanvas.field_b[var15][var18];
@@ -262,7 +262,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param1 != 11) {
             this.field_O = (NameSuggestionsPanel) null;
           }
-          stackIn_8_0 = (ce.field_e == var4);
+          stackIn_8_0 = (ArchiveContainerDecoder.field_e == var4);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -342,7 +342,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           return;
         }
         try {
-          PacketBuffer.a(-1630758008, PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(param0, 100, 96, param1));
+          PacketBuffer.queueSoundSamplePlayback(-1630758008, PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(param0, 100, 96, param1));
           if (param2 != -1321705304) {
             field_L = (IndexedSprite[]) null;
           }

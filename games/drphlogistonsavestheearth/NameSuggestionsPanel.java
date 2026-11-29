@@ -67,7 +67,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("error_js5connect_full", 0);
                 if (null != var2) {
-                  ce.field_d = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -105, var2);
+                  ArchiveContainerDecoder.field_d = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -105, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("error_js5connect", param0 - 7);
                 if (var2 != null) {
@@ -671,7 +671,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("loading", 0);
                 if (var2 != null) {
-                  ha.field_e = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -109, var2);
+                  AlienBackgroundArtwork.field_e = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -109, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("offline", 0);
                 if (null != var2) {
@@ -1029,7 +1029,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("pleasetryagain", 0);
                 if (null != var2) {
-                  eg.field_b = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -127, var2);
+                  ClientSocketSupport.field_b = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -127, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("pleasereenterpass", 0);
                 if (null != var2) {
@@ -1053,7 +1053,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("changedisplayname", 0);
                 if (var2 != null) {
-                  eg.field_g = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 34, var2);
+                  ClientSocketSupport.field_g = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 34, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("returntohomepage", param0 ^ 7);
                 if (null != var2) {
@@ -1073,7 +1073,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("goback", param0 - 7);
                 if (var2 != null) {
-                  ej.field_c = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -121, var2);
+                  StartupMeshMaterial.field_c = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -121, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("otheroptions", 0);
                 if (null != var2) {
@@ -1589,7 +1589,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_alert_namelength", 0);
                 if (var2 != null) {
-                  p.field_b = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 74, var2);
+                  Cp1252TextSupport.field_b = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 74, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_alert_namechars", 0);
                 if (var2 != null) {
@@ -1609,7 +1609,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_alert_passrepeated", 0);
                 if (var2 != null) {
-                  rg.field_b = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 15, var2);
+                  PunctuationKeyMappings.field_b = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 15, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_alert_passlength", 0);
                 if (var2 != null) {
@@ -1637,7 +1637,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_alert_email_unavailable", param0 ^ 7);
                 if (var2 != null) {
-                  ce.field_c = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 78, var2);
+                  ArchiveContainerDecoder.field_c = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 78, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_alert_invaliddate", 0);
                 if (null != var2) {
@@ -1821,7 +1821,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("loading_music", 0);
                 if (var2 != null) {
-                  r.field_a = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 109, var2);
+                  GouraudRasterizer.field_a = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 109, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("loading_instruments", 0);
                 if (null != var2) {
@@ -2559,19 +2559,19 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("benefits_price", 0);
                 if (null != var2) {
-                  rg.field_d = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -109, var2);
+                  PunctuationKeyMappings.field_d = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -109, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("members_expansion_benefits,0", 0);
                 if (var2 != null) {
-                  kf.field_b[0] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -116, var2);
+                  GameResourceArchive.field_b[0] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -116, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("members_expansion_benefits,1", 0);
                 if (null != var2) {
-                  kf.field_b[1] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -107, var2);
+                  GameResourceArchive.field_b[1] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -107, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("members_expansion_benefits,2", 0);
                 if (null != var2) {
-                  kf.field_b[2] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 111, var2);
+                  GameResourceArchive.field_b[2] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 111, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("members_expansion_price_top", param0 ^ 7);
                 if (null != var2) {
@@ -2655,7 +2655,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("fs_accept_afteraccept", 0);
                 if (var2 != null) {
-                  ph.field_d = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 59, var2);
+                  TitleScreenResources.field_d = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 59, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("fs_button_cancel", 0);
                 if (null != var2) {
@@ -2715,7 +2715,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mb_caption_title", 0);
                 if (null != var2) {
-                  ej.field_b = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 0, var2);
+                  StartupMeshMaterial.field_b = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 0, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mb_including_gamename", param0 ^ 7);
                 if (null != var2) {
@@ -2743,7 +2743,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mb_exclusive_2", 0);
                 if (var2 != null) {
-                  nb.field_c = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -12, var2);
+                  AppletAccess.field_c = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -12, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("me_extra_benefits", 0);
                 if (null != var2) {
@@ -2875,31 +2875,31 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin3,1", param0 ^ 7);
                 if (null != var2) {
-                  aa.field_a[1] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -125, var2);
+                  GameSoundArchive.field_a[1] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -125, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin3,2", param0 ^ 7);
                 if (null != var2) {
-                  aa.field_a[2] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -105, var2);
+                  GameSoundArchive.field_a[2] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -105, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin3,3", 0);
                 if (null != var2) {
-                  aa.field_a[3] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -120, var2);
+                  GameSoundArchive.field_a[3] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -120, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin3,4", 0);
                 if (var2 != null) {
-                  aa.field_a[4] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -94, var2);
+                  GameSoundArchive.field_a[4] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -94, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin3,5", param0 - 7);
                 if (var2 != null) {
-                  aa.field_a[5] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -20, var2);
+                  GameSoundArchive.field_a[5] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -20, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin3,6", param0 - 7);
                 if (null != var2) {
-                  aa.field_a[6] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 31, var2);
+                  GameSoundArchive.field_a[6] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 31, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin3,7", 0);
                 if (var2 != null) {
-                  aa.field_a[7] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 124, var2);
+                  GameSoundArchive.field_a[7] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 124, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("discard", 0);
                 if (var2 != null) {
@@ -3103,9 +3103,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
 
     final static void a(byte param0, int param1) {
         try {
-          AccountCredentialValue.field_c = eb.field_d[param1];
+          AccountCredentialValue.field_c = AccountLoginSupport.field_d[param1];
           int var2_int = 55 % ((param0 - 57) / 55);
-          TextLineMetrics.field_d = ph.field_f[param1];
+          TextLineMetrics.field_d = TitleScreenResources.field_f[param1];
           LabeledWidgetContainer.field_J = IntrusiveNodeHashTable.field_c[param1];
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "jd.E(" + param0 + ',' + param1 + ')');
@@ -3239,12 +3239,12 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               }
               if (var2_int < 0 ||
                 !(of.a((byte) -47) <= 30000L)) {
-                eg.closeClientSocket((byte) 126);
+                ClientSocketSupport.closeClientSocket((byte) 126);
               }
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (IOException) (Object) decompiledCaughtException;
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
             }
             return false;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

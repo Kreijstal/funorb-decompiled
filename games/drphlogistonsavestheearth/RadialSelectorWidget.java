@@ -51,7 +51,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var8_int = param4 - param5 + (-this.field_o - this.field_O);
           var9 = param0 - param6 - this.field_m - this.field_S;
           if (this.field_J * this.field_J > var9 * var9 + var8_int * var8_int) {
-            var10 = Math.atan2((double)var9, (double)var8_int) - pd.field_a;
+            var10 = Math.atan2((double)var9, (double)var8_int) - EmailDomainValidator.field_a;
             if (var10 < 0.0) {
               var10 = var10 - 3.141592653589793 / (double)this.field_T;
             } else {
@@ -82,12 +82,12 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void queueAppletPageNavigation(int param0, String param1) {
         try {
           DraggableWidgetContainer.field_J = param1;
           if (param0 != -1) {
             String var3 = (String) null;
-            RadialSelectorWidget.a(100, (String) null);
+            RadialSelectorWidget.queueAppletPageNavigation(100, (String) null);
           }
           TooltipAndWidgetTheme.setPendingDialogAction(12, 11649);
         } catch (RuntimeException runtimeException) {

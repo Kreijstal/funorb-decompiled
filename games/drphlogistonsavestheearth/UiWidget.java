@@ -129,7 +129,7 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var5 = InteractiveWidget.g(~param1);
+        var5 = InteractiveWidget.getVisibleTooltipText(~param1);
         if (var5 == null) {
           return;
         }
@@ -922,21 +922,21 @@ class UiWidget extends IntrusiveNode {
           var9 = var8;
           var3 = var9.readUnsignedByte(31760);
           var9.beginBitAccess((byte) 65);
-          MaskedTextFieldPainter.field_B = FrameTimer.a(103, var9);
+          MaskedTextFieldPainter.field_B = FrameTimer.readStartupMeshMaterials(103, var9);
           FullscreenFocusCanvas.field_b = new int[var3][];
-          r.field_c = new MutableModelMesh[var3];
+          GouraudRasterizer.field_c = new MutableModelMesh[var3];
           var4 = 0;
           do {
             if (var3 <= var4) {
               var9.endBitAccess(-124);
               break;
             }
-            r.field_c[var4] = MarkerSliderWidget.a(var8, (byte) 105);
+            GouraudRasterizer.field_c[var4] = MarkerSliderWidget.readPackedTriangleMesh(var8, (byte) 105);
             var4++;
           } while (var7 == 0);
           var4 = 0;
           while (var4 < var3) {
-            var5 = r.field_c[var4];
+            var5 = GouraudRasterizer.field_c[var4];
             var5.scaleVertices(6, 6, 6, (byte) -65, 1);
             var5.computeMeshBoundsIfNeeded(32767);
             var6 = new int[]{var5.field_I + var5.field_s >> 1, var5.field_N + var5.field_d >> 1, var5.field_j + var5.field_C >> 1};

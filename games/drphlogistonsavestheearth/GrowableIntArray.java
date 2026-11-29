@@ -95,22 +95,22 @@ final class GrowableIntArray {
           PendingReflectionCheck.field_h = ViewportSizingController.field_u;
           if (param0 == 255) {
             stackIn_7_0 = !(13 <= StrongCacheEntry.field_z);
-            kf.field_a = RankingQuery.createAccountSuccessResult(stackIn_7_0, 93);
+            GameResourceArchive.field_a = RankingQuery.createAccountSuccessResult(stackIn_7_0, 93);
             var6 = (String[]) null;
-            DraggableWidgetContainer.a(true, (String[]) null);
+            DraggableWidgetContainer.publishAccountNameSuggestions(true, (String[]) null);
             return;
           }
           if (100 > param0) {
-            kf.field_a = WidgetStyleLayer.createAccountErrorResult(param0, 4, param2);
+            GameResourceArchive.field_a = WidgetStyleLayer.createAccountErrorResult(param0, 4, param2);
             return;
           }
           if (param0 > 105) {
-            kf.field_a = WidgetStyleLayer.createAccountErrorResult(param0, 4, param2);
+            GameResourceArchive.field_a = WidgetStyleLayer.createAccountErrorResult(param0, 4, param2);
             return;
           }
           var4 = param1;
-          DraggableWidgetContainer.a(true, var4);
-          kf.field_a = QuickChatParameterType.createAccountSuggestionsResult((byte) 3, param1);
+          DraggableWidgetContainer.publishAccountNameSuggestions(true, var4);
+          GameResourceArchive.field_a = QuickChatParameterType.createAccountSuggestionsResult((byte) 3, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -132,7 +132,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static void a(byte param0) {
+    final static void resetTooltipState(byte param0) {
         DraggableWidgetContainer.field_Q = -1;
         TextLayout.field_c = false;
         EmailLoginCredentials.field_l = 0;

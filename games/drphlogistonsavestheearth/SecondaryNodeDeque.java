@@ -113,7 +113,7 @@ final class SecondaryNodeDeque implements Iterable {
             stackIn_6_0 = SpriteGeometry.field_A;
             return stackIn_6_0;
           }
-          var3 = eg.getSupportedLoginMethods((byte) -128);
+          var3 = ClientSocketSupport.getSupportedLoginMethods((byte) -128);
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
             if (var5.matchesLoginMethod(var2, 125)) {

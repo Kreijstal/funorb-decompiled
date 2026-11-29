@@ -246,8 +246,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_m = this.field_m + (var7.textHeight(this.field_J, -40 + this.field_w, var7.field_x) + 5);
           }
           var8 = IndexedSpriteFrameLoader.field_b;
-          var9 = SecondaryNodeDeque.readRememberedLoginMethod(nb.getActiveApplet(-117), (byte) -87);
-          if (var9 == p.field_d) {
+          var9 = SecondaryNodeDeque.readRememberedLoginMethod(AppletAccess.getActiveApplet(-117), (byte) -87);
+          if (var9 == Cp1252TextSupport.field_d) {
             var8 = rc.field_c;
           } else {
             if (var9 == ProxySocketConnector.field_q) {
@@ -521,7 +521,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 return stackIn_65_0;
               }
             }
-            while (th.pollKeyboardEvent(83)) {
+            while (ClientFrameQueues.pollKeyboardEvent(83)) {
               ArchiveRequest.field_w.handleArrowNavigation(0, (byte) 123);
               if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
                 if (ArchiveRequest.field_w.field_f == 0) {
@@ -533,7 +533,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   return stackIn_75_0;
                 }
               }
-              if (di.field_c != 13) {
+              if (AchievementArtwork.field_c != 13) {
                 continue;
               }
               stackIn_79_0 = 1;
@@ -680,7 +680,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 return stackIn_65_0;
               }
             }
-            while (th.pollKeyboardEvent(83)) {
+            while (ClientFrameQueues.pollKeyboardEvent(83)) {
               ArchiveRequest.field_w.handleArrowNavigation(0, (byte) 123);
               if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
                 if (ArchiveRequest.field_w.field_f == 0) {
@@ -692,7 +692,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   return stackIn_75_0;
                 }
               }
-              if (di.field_c != 13) {
+              if (AchievementArtwork.field_c != 13) {
                 continue;
               }
               stackIn_79_0 = 1;

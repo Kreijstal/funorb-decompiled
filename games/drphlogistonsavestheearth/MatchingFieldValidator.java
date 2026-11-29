@@ -26,7 +26,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_r instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_r)).getFieldValidator((byte) 87);
             if (var3 != null &&
-              var3.getValidationStatus(-12317) != ce.field_e) {
+              var3.getValidationStatus(-12317) != ArchiveContainerDecoder.field_e) {
               stackIn_4_0 = LoginCredentials.field_b;
               return stackIn_4_0;
             }
@@ -38,7 +38,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!param1.equals(this.field_r.field_p)) {
             stackIn_11_0 = LoginCredentials.field_b;
           } else {
-            stackIn_11_0 = ce.field_e;
+            stackIn_11_0 = ArchiveContainerDecoder.field_e;
           }
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -67,9 +67,9 @@ final class MatchingFieldValidator extends TextFieldValidator {
     final static int getKeyboardIdleTicks(boolean param0) {
         if (param0) {
           field_x = (IntrusiveDeque) null;
-          return dk.field_c;
+          return ClientInputAndLoginState.field_c;
         }
-        return dk.field_c;
+        return ClientInputAndLoginState.field_c;
     }
 
     final static String getCurrentEmailIdentifier(byte param0) {
@@ -104,7 +104,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_r instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_r)).getFieldValidator((byte) 74);
             if (var3 != null) {
-              if (var3.getValidationStatus(-12317) == ce.field_e &&
+              if (var3.getValidationStatus(-12317) == ArchiveContainerDecoder.field_e &&
                 !param1.equals(this.field_r.field_p)) {
                 stackIn_6_0 = RegistrationAgreementPane.field_N;
                 return stackIn_6_0;
@@ -156,12 +156,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         if (param0) {
           field_v = (IndexedSprite) null;
           if (null == ClientConnectionPhase.field_a) {
-            return (java.awt.Container) ((Object) nb.getActiveApplet(119));
+            return (java.awt.Container) ((Object) AppletAccess.getActiveApplet(119));
           }
           return (java.awt.Container) ((Object) ClientConnectionPhase.field_a);
         }
         if (null == ClientConnectionPhase.field_a) {
-          return (java.awt.Container) ((Object) nb.getActiveApplet(119));
+          return (java.awt.Container) ((Object) AppletAccess.getActiveApplet(119));
         }
         return (java.awt.Container) ((Object) ClientConnectionPhase.field_a);
     }

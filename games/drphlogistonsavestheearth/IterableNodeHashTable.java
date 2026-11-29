@@ -24,7 +24,7 @@ final class IterableNodeHashTable implements Iterable {
         field_b = null;
     }
 
-    final static CoverageBitmapFont a(int param0, ResourceArchive param1, int param2, ResourceArchive param3, int param4) {
+    final static CoverageBitmapFont loadBitmapFontById(int param0, ResourceArchive param1, int param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         CoverageBitmapFont stackIn_5_0 = null;
@@ -116,7 +116,7 @@ final class IterableNodeHashTable implements Iterable {
         try {
           BufferedSocket.field_e.resetTiming(false);
           for (var1_int = 0; var1_int < 32; var1_int++) {
-            ph.field_g[var1_int] = 0L;
+            TitleScreenResources.field_g[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             AccountAndArchiveServices.field_b[var1_intLifetime1] = 0L;

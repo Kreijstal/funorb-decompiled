@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class r {
+final class GouraudRasterizer {
     static RgbSprite field_b;
     static MutableModelMesh[] field_c;
     static String field_a;

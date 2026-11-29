@@ -108,7 +108,7 @@ final class CheckboxPainter implements WidgetRenderer {
         int var9Lifetime1;
         var10 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var7_int = eg.alignLengthToEightBytes(-17077, param4);
+          var7_int = ClientSocketSupport.alignLengthToEightBytes(-17077, param4);
           if (null == MembershipOfferSupport.field_c) {
             MembershipOfferSupport.field_c = new java.security.SecureRandom();
           }
@@ -180,7 +180,7 @@ final class CheckboxPainter implements WidgetRenderer {
     }
 
     final static void detachCanvasInputListeners(int param0, java.awt.Canvas param1) {
-        tb.detachKeyboardListeners(param0 ^ 4, (java.awt.Component) ((Object) param1));
+        KeyboardListenerRemoval.detachKeyboardListeners(param0 ^ 4, (java.awt.Component) ((Object) param1));
         DraggableWidgetContainer.detachMouseListeners((java.awt.Component) ((Object) param1), 1);
         if (param0 != -5) {
           return;

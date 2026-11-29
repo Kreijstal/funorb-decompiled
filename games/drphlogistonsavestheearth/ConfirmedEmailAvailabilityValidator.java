@@ -12,38 +12,38 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           PcmResampler.field_c.snapAndPruneDialogs((byte) -20);
           if (null == ClientDisplaySupport.field_g) {
             if (param0 == -20480) {
-              GrowableIntArray.a((byte) -102);
+              GrowableIntArray.resetTooltipState((byte) -102);
               return;
             }
             field_q = 79;
-            GrowableIntArray.a((byte) -102);
+            GrowableIntArray.resetTooltipState((byte) -102);
             return;
           }
           ClientDisplaySupport.field_g.freezeNormalProgressAnimation((byte) 23);
           if (param0 != -20480) {
             field_q = 79;
-            GrowableIntArray.a((byte) -102);
+            GrowableIntArray.resetTooltipState((byte) -102);
             return;
           }
-          GrowableIntArray.a((byte) -102);
+          GrowableIntArray.resetTooltipState((byte) -102);
           return;
         }
         if (null != ClientDisplaySupport.field_g) {
           ClientDisplaySupport.field_g.freezeNormalProgressAnimation((byte) 23);
           if (param0 == -20480) {
-            GrowableIntArray.a((byte) -102);
+            GrowableIntArray.resetTooltipState((byte) -102);
             return;
           }
           field_q = 79;
-          GrowableIntArray.a((byte) -102);
+          GrowableIntArray.resetTooltipState((byte) -102);
           return;
         }
         if (param0 == -20480) {
-          GrowableIntArray.a((byte) -102);
+          GrowableIntArray.resetTooltipState((byte) -102);
           return;
         }
         field_q = 79;
-        GrowableIntArray.a((byte) -102);
+        GrowableIntArray.resetTooltipState((byte) -102);
     }
 
     ConfirmedEmailAvailabilityValidator(EditableTextField param0, EditableTextField param1) {
@@ -92,7 +92,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!this.field_s) {
             stackIn_13_0 = LoginCredentials.field_b;
           } else {
-            stackIn_13_0 = ce.field_e;
+            stackIn_13_0 = ArchiveContainerDecoder.field_e;
           }
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -130,7 +130,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.getValidationStatus(8192, param1) != LoginCredentials.field_b) {
             return DisplayMode.field_e;
           }
-          stackIn_10_0 = ce.field_c;
+          stackIn_10_0 = ArchiveContainerDecoder.field_c;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ha {
+final class AlienBackgroundArtwork {
     static IndexedSprite field_b;
     static int field_a;
     static int[] field_d;

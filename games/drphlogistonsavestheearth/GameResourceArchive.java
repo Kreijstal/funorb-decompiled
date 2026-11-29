@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kf {
+final class GameResourceArchive {
     static IndexedSprite[] field_e;
     static int[] field_c;
     static ResourceArchive field_d;
@@ -44,7 +44,7 @@ final class kf {
         field_d = null;
         field_e = null;
         if (param0 != 23050) {
-          kf.clearStaticReferences(-121);
+          GameResourceArchive.clearStaticReferences(-121);
         }
     }
 

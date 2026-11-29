@@ -8,7 +8,7 @@ final class AccountRequestState {
     static IndexedSprite[] field_b;
     static IndexedSprite field_d;
 
-    final static void a(int param0, boolean param1) {
+    final static void openLoginDialog(int param0, boolean param1) {
         FullscreenFocusCanvas.showLoginDialog((byte) -50, param1, false);
         int var2 = -4 / ((-61 - param0) / 60);
     }
@@ -17,7 +17,7 @@ final class AccountRequestState {
         throw new IllegalStateException();
     }
 
-    final static String a(String param0, byte param1, String param2, String param3) {
+    final static String replaceTextOccurrences(String param0, byte param1, String param2, String param3) {
         int var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param1 != 127) {
           field_e = (long[]) null;
@@ -42,7 +42,7 @@ final class AccountRequestState {
           var1_int = of.field_w[param0];
           for (var2 = 1; of.field_w.length > var2; var2++) {
             var3 = of.field_w[var2];
-            ArrayBlockSupport.copyIntRange(p.field_c, var2 << 4, p.field_c, var1_int, var3);
+            ArrayBlockSupport.copyIntRange(Cp1252TextSupport.field_c, var2 << 4, Cp1252TextSupport.field_c, var1_int, var3);
             var1_int = var1_int + var3;
           }
           return;

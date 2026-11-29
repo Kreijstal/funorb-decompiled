@@ -21,18 +21,18 @@ abstract class FrameTimer {
 
     abstract void resetTiming(boolean param0);
 
-    final static ej[] a(int param0, BitPacketBuffer param1) {
+    final static StartupMeshMaterial[] readStartupMeshMaterials(int param0, BitPacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        ej[] var4 = null;
-        ej var6_ref_ej = null;
+        StartupMeshMaterial[] var4 = null;
+        StartupMeshMaterial var6_ref_ej = null;
         int var6 = 0;
         int var7 = 0;
         Object stackIn_3_0 = null;
-        ej[] stackIn_6_0 = null;
-        ej[] stackIn_14_0 = null;
+        StartupMeshMaterial[] stackIn_6_0 = null;
+        StartupMeshMaterial[] stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -42,20 +42,20 @@ abstract class FrameTimer {
           var2_int = param1.readBits(8, (byte) 48);
           if (var2_int > 0) {
             stackIn_3_0 = null;
-            return (ej[]) (stackIn_3_0);
+            return (StartupMeshMaterial[]) (stackIn_3_0);
           }
           if (param0 < 13) {
-            stackIn_6_0 = (ej[]) null;
+            stackIn_6_0 = (StartupMeshMaterial[]) null;
             return stackIn_6_0;
           }
           var3 = param1.readBits(12, (byte) -123);
-          var4 = new ej[var3];
+          var4 = new StartupMeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!ti.readBooleanBit(param1, false)) {
               var6 = param1.readBits(jl.measureIntegerBitLength(109, var5 - 1), (byte) 53);
               var4[var5] = var4[var6];
             } else {
-              var6_ref_ej = new ej();
+              var6_ref_ej = new StartupMeshMaterial();
               param1.readBits(24, (byte) 40);
               param1.readBits(24, (byte) 95);
               var6_ref_ej.field_d = param1.readBits(24, (byte) 114);

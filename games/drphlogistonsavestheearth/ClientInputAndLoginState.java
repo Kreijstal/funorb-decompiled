@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dk {
+final class ClientInputAndLoginState {
     static int[] field_a;
     static volatile int field_c;
     static boolean field_b;

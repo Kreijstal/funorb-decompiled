@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pa {
+final class DisplayNameSupport {
     static int field_a;
     static int field_f;
     static AccountAndArchiveServices field_e;
@@ -90,7 +90,7 @@ final class pa {
         try {
           if (param0 != 64) {
             var3 = (ResourceArchive) null;
-            pa.tryLoadAllArchiveGroups((byte) -21, (ResourceArchive) null);
+            DisplayNameSupport.tryLoadAllArchiveGroups((byte) -21, (ResourceArchive) null);
           }
           stackIn_3_0 = param1.tryLoadAllGroups((byte) 18);
           return stackIn_3_0;
@@ -126,7 +126,7 @@ final class pa {
           return true;
         }
         var3 = (ResourceArchive) null;
-        pa.tryLoadAllArchiveGroups((byte) -44, (ResourceArchive) null);
+        DisplayNameSupport.tryLoadAllArchiveGroups((byte) -44, (ResourceArchive) null);
         if (Character.isISOControl(param1)) {
           return false;
         }
@@ -160,7 +160,7 @@ final class pa {
             return false;
           }
           for (var3_int = param2; param0.length() > var3_int; var3_int++) {
-            if (!pa.isAllowedDisplayNameCharacter((byte) 83, param0.charAt(var3_int))) {
+            if (!DisplayNameSupport.isAllowedDisplayNameCharacter((byte) 83, param0.charAt(var3_int))) {
               return false;
             }
           }

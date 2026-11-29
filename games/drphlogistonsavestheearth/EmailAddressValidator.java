@@ -49,14 +49,14 @@ final class EmailAddressValidator {
               return stackIn_7_0;
             }
             if (var2_int == -1) {
-              stackIn_10_0 = qj.field_e;
+              stackIn_10_0 = OutgoingClientTraffic.field_e;
               return stackIn_10_0;
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
             var5 = ValidatedTextField.validateEmailLocalPart((byte) 71, var3);
             if (var5 == null) {
-              stackIn_15_0 = pd.validateEmailDomain(var4, param1 ^ 3302);
+              stackIn_15_0 = EmailDomainValidator.validateEmailDomain(var4, param1 ^ 3302);
               return stackIn_15_0;
             }
             stackIn_13_0 = var5;

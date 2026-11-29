@@ -111,8 +111,8 @@ final class ArchiveSourceManager {
     }
 
     final static void resetArchiveNetworkState(byte param0) {
-        p.field_a.field_c = 0;
-        p.field_a.field_h = 0;
+        Cp1252TextSupport.field_a.field_c = 0;
+        Cp1252TextSupport.field_a.field_h = 0;
         int var1 = 19 % ((54 - param0) / 39);
     }
 

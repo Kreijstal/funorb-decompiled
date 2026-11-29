@@ -21,16 +21,16 @@ final class GameProgressUpdate extends IntrusiveNode {
         int var2Lifetime1;
         if (param0 == -1321745375) {
           var1 = TextButtonPainter.getAccountDialogInnerHeight(false);
-          var2 = MusicPatch.a((byte) 115);
-          cb.field_a.drawFrame(var2 + (di.field_d << 1), -ArchiveSourceManager.field_h + SingleChildWidgetContainer.field_B, var1 + (ArchiveSourceManager.field_h << 1), NameSuggestionsPanel.field_N - di.field_d, 7453);
-          ProgressDialog.n(17077);
+          var2 = MusicPatch.getAccountDialogInnerWidth((byte) 115);
+          ScriptFontResources.field_a.drawFrame(var2 + (AchievementArtwork.field_d << 1), -ArchiveSourceManager.field_h + SingleChildWidgetContainer.field_B, var1 + (ArchiveSourceManager.field_h << 1), NameSuggestionsPanel.field_N - AchievementArtwork.field_d, 7453);
+          ProgressDialog.drawClientNoticeRows(17077);
           return;
         }
         GameProgressUpdate.resetStaticState((byte) -105);
         var1Lifetime1 = TextButtonPainter.getAccountDialogInnerHeight(false);
-        var2Lifetime1 = MusicPatch.a((byte) 115);
-        cb.field_a.drawFrame(var2Lifetime1 + (di.field_d << 1), -ArchiveSourceManager.field_h + SingleChildWidgetContainer.field_B, var1Lifetime1 + (ArchiveSourceManager.field_h << 1), NameSuggestionsPanel.field_N - di.field_d, 7453);
-        ProgressDialog.n(17077);
+        var2Lifetime1 = MusicPatch.getAccountDialogInnerWidth((byte) 115);
+        ScriptFontResources.field_a.drawFrame(var2Lifetime1 + (AchievementArtwork.field_d << 1), -ArchiveSourceManager.field_h + SingleChildWidgetContainer.field_B, var1Lifetime1 + (ArchiveSourceManager.field_h << 1), NameSuggestionsPanel.field_N - AchievementArtwork.field_d, 7453);
+        ProgressDialog.drawClientNoticeRows(17077);
     }
 
     public static void resetStaticState(byte param0) {

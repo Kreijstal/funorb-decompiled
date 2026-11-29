@@ -36,7 +36,7 @@ final class LevelDefinition {
           for (var2_int = 0; BranchingArcEffect.field_b > var2_int; var2_int++) {
             ProgressPacketAndFixedPointSupport.field_a[var2_int + param1] = var2_int;
           }
-          FullscreenStatusDialog.sortRankingRowIndices(1, mh.field_b, ha.field_c, BranchingArcEffect.field_b + param1, false, param1, param1 + param1);
+          FullscreenStatusDialog.sortRankingRowIndices(1, mh.field_b, AlienBackgroundArtwork.field_c, BranchingArcEffect.field_b + param1, false, param1, param1 + param1);
           if (BranchingArcEffect.field_b > param1) {
             BranchingArcEffect.field_b = param1;
           }

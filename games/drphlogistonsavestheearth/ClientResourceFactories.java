@@ -81,12 +81,12 @@ final class ClientResourceFactories {
     final static void refreshStoryMenuOptions(byte param0) {
         int var1 = 2 != LevelProjectile.field_b ? 24 : 23;
         GameMenuLayout.field_j[3] = new int[]{6, var1};
-        int var2 = th.field_a[3].field_e.field_f;
-        th.field_a[3] = new GameMenuPage(3);
+        int var2 = ClientFrameQueues.field_a[3].field_e.field_f;
+        ClientFrameQueues.field_a[3] = new GameMenuPage(3);
         if (param0 >= -24) {
           field_f = 16;
         }
-        th.field_a[3].field_e.field_f = var2;
+        ClientFrameQueues.field_a[3].field_e.field_f = var2;
     }
 
     final static String formatInboundPacketDiagnostic(int param0) {
@@ -99,7 +99,7 @@ final class ClientResourceFactories {
         String var7;
         String var8;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        var6 = "(" + DefaultTextWidgetRenderer.field_q + " " + BranchingArcEffect.field_l + " " + RasterStateSnapshot.field_h + ") " + t.field_b;
+        var6 = "(" + DefaultTextWidgetRenderer.field_q + " " + BranchingArcEffect.field_l + " " + RasterStateSnapshot.field_h + ") " + StartupProgressPainter.field_b;
         var1 = var6;
         if (param0 > -43) {
           field_d = (IndexedSprite[]) null;

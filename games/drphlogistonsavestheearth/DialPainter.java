@@ -40,8 +40,8 @@ final class DialPainter implements WidgetRenderer {
           }
           SocialContact.field_S.processPointerInput(NameSuggestionsPanel.field_P, DisplayMode.field_f, true, 0);
           SocialContact.field_S.advanceDialogs(false);
-          while (th.pollKeyboardEvent(-109)) {
-            SocialContact.field_S.processKeyInput(di.field_c, HighscoreDisplayName.field_g, 121);
+          while (ClientFrameQueues.pollKeyboardEvent(-109)) {
+            SocialContact.field_S.processKeyInput(AchievementArtwork.field_c, HighscoreDisplayName.field_g, 121);
           }
           if (param0 == 2) {
             return;

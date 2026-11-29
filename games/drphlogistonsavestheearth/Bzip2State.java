@@ -37,7 +37,7 @@ final class Bzip2State {
     byte[][] field_v;
     private static String field_H;
 
-    final static void a(byte param0) {
+    final static void clearDecodedSpriteWorkspace(byte param0) {
         RichTextWidget.field_J = null;
         ArchiveIndex.field_i = null;
         LevelProjectile.field_o = null;

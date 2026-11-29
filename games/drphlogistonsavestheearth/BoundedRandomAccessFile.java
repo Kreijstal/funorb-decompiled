@@ -133,7 +133,7 @@ final class BoundedRandomAccessFile {
     public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 > -73) {
-          BoundedRandomAccessFile.a((byte) 42);
+          BoundedRandomAccessFile.isClientPopupOpen((byte) 42);
         }
     }
 
@@ -178,11 +178,11 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isClientPopupOpen(byte param0) {
         if (param0 != 97) {
           field_c = (IndexedSprite[]) null;
         }
-        return sh.field_e;
+        return ClientOverlayState.field_e;
     }
 
     final long length(int param0) throws IOException {

@@ -70,13 +70,13 @@ final class CursorBackedSecondaryDeque {
               var9 = stackIn_15_0;
               var2 = var2 + SpriteGeometry.field_F;
               if (var9 != null) {
-                var9.drawFrame((pd.field_b << 1) + pa.field_a, var8 - gd.field_c, var7 + (gd.field_c << 1), var2, param0 + 7453);
+                var9.drawFrame((EmailDomainValidator.field_b << 1) + DisplayNameSupport.field_a, var8 - gd.field_c, var7 + (gd.field_c << 1), var2, param0 + 7453);
               }
-              var2 = var2 + pd.field_b;
+              var2 = var2 + EmailDomainValidator.field_b;
             }
             if (0 <= var4) {
               GameClientShell.field_o.drawString(var6, var8, FullscreenStatusDialog.field_kb + var2, var5, -1);
-              var2 = var2 + (pa.field_a + (SpriteGeometry.field_F + pd.field_b));
+              var2 = var2 + (DisplayNameSupport.field_a + (SpriteGeometry.field_F + EmailDomainValidator.field_b));
             } else {
               ModalDialogHost.field_H.drawString(var6, var8, var2 + DialogTransitionPhase.field_b, var5, -1);
               var2 = var2 + LoginPanel.field_R;

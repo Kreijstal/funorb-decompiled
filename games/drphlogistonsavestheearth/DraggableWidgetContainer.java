@@ -21,7 +21,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     static LoginPanel field_O;
     static String field_R;
 
-    final static void a(boolean param0, String[] param1) {
+    final static void publishAccountNameSuggestions(boolean param0, String[] param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -131,7 +131,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(RgbSprite param0, int param1) {
+    final static void setMembershipLogoSprite(RgbSprite param0, int param1) {
         try {
           QuickChatParameterType.field_e = param0;
           if (param1 != 21914) {

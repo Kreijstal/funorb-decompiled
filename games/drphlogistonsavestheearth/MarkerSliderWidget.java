@@ -114,7 +114,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
         return this.field_N;
     }
 
-    final static MutableModelMesh a(BitPacketBuffer param0, byte param1) {
+    final static MutableModelMesh readPackedTriangleMesh(BitPacketBuffer param0, byte param1) {
         int var7 = 0;
         MutableModelMesh stackIn_25_0 = null;
         RuntimeException stackIn_28_0 = null;

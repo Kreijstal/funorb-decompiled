@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class th {
+final class ClientFrameQueues {
     static boolean[] field_d;
     static volatile int field_e;
     static GameMenuPage[] field_a;
@@ -16,7 +16,7 @@ final class th {
           return;
         }
         try {
-          PacketBuffer.a(-1630758008, PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(param3, 100, param1, param2));
+          PacketBuffer.queueSoundSamplePlayback(-1630758008, PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(param3, 100, param1, param2));
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "th.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -220,8 +220,8 @@ final class th {
               }
               DefaultTextWidgetRenderer.field_q = BranchingArcEffect.field_l;
               BranchingArcEffect.field_l = RasterStateSnapshot.field_h;
-              RasterStateSnapshot.field_h = t.field_b;
-              t.field_b = var4_ref_wk.field_n;
+              RasterStateSnapshot.field_h = StartupProgressPainter.field_b;
+              StartupProgressPainter.field_b = var4_ref_wk.field_n;
               return true;
             }
           }
@@ -241,8 +241,8 @@ final class th {
             if (PendingReflectionCheck.field_v == 0) {
               DefaultTextWidgetRenderer.field_q = BranchingArcEffect.field_l;
               BranchingArcEffect.field_l = RasterStateSnapshot.field_h;
-              RasterStateSnapshot.field_h = t.field_b;
-              t.field_b = DialogMessagePane.field_N;
+              RasterStateSnapshot.field_h = StartupProgressPainter.field_b;
+              StartupProgressPainter.field_b = DialogMessagePane.field_N;
               DialogMessagePane.field_N = -1;
               return true;
             }
@@ -287,7 +287,7 @@ final class th {
             return false;
           }
           var2 = 96 / ((param0 + 57) / 37);
-          di.field_c = QuickChatPhraseRepository.field_f[rc.field_g];
+          AchievementArtwork.field_c = QuickChatPhraseRepository.field_f[rc.field_g];
           HighscoreDisplayName.field_g = AwtRasterBuffer.field_a[rc.field_g];
           rc.field_g = rc.field_g + 1 & 127;
           stackIn_5_0 = true;

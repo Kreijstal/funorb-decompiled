@@ -81,7 +81,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = hh.parseDecimalInteger(10, var13);
+                                  var10 = ActCompletionArtwork.parseDecimalInteger(10, var13);
                                   var11_ref_pe = this.field_N[var10];
                                   if (this.field_I == null) {
                                     stackIn_27_0 = var11_ref_pe.field_c;
@@ -130,7 +130,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
             if ((decompiledFrameRemainder0) &&
               (var4 == -1)) {
-              var8 = (char)(oj.encodeCp1252Character((byte) 124, (char) var8) & 255);
+              var8 = (char)(ClientLookupTables.encodeCp1252Character((byte) 124, (char) var8) & 255);
               if (this.field_A != null &&
                 var5 != 0) {
                 param1 = param1 + this.field_A[(var5 << 8) + var8];
@@ -275,7 +275,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = hh.parseDecimalInteger(10, var18);
+                                    var16_int = ActCompletionArtwork.parseDecimalInteger(10, var18);
                                     var4 = var4 + this.field_N[var16_int].field_h;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -360,7 +360,7 @@ abstract class BitmapFont extends DualLinkNode {
             if (var9 == -1) {
               if (var14 != 0) {
                 discarded$3 = field_Q.append((char) var14);
-                var14 = (char)(oj.encodeCp1252Character((byte) 127, (char) var14) & 255);
+                var14 = (char)(ClientLookupTables.encodeCp1252Character((byte) 127, (char) var14) & 255);
                 var4 = var4 + this.field_u[var14];
                 if (this.field_A != null &&
                   var10 != 0) {
@@ -434,7 +434,7 @@ abstract class BitmapFont extends DualLinkNode {
     }
 
     final int charWidth(char param0) {
-        return this.field_u[oj.encodeCp1252Character((byte) 127, param0) & 255];
+        return this.field_u[ClientLookupTables.encodeCp1252Character((byte) 127, param0) & 255];
     }
 
     private final static int computeKerning(byte[][] param0, byte[][] param1, int[] param2, int[] param3, int[] param4, int param5, int param6) {
@@ -519,7 +519,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 }
                               } else {
                                 var7 = (CharSequence) ((Object) param0.substring(5));
-                                field_P = eg.parseIntInRadix(16, 74, var7);
+                                field_P = ClientSocketSupport.parseIntInRadix(16, 74, var7);
                               }
                             } else {
                               field_K = -1;
@@ -529,7 +529,7 @@ abstract class BitmapFont extends DualLinkNode {
                           }
                         } else {
                           var6 = (CharSequence) ((Object) param0.substring(2));
-                          field_K = eg.parseIntInRadix(16, 83, var6);
+                          field_K = ClientSocketSupport.parseIntInRadix(16, 83, var6);
                         }
                       } else {
                         field_D = -1;
@@ -539,21 +539,21 @@ abstract class BitmapFont extends DualLinkNode {
                     }
                   } else {
                     var5 = (CharSequence) ((Object) param0.substring(4));
-                    field_D = eg.parseIntInRadix(16, 116, var5);
+                    field_D = ClientSocketSupport.parseIntInRadix(16, 116, var5);
                   }
                 } else {
                   field_z = field_O;
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_z = hh.parseDecimalInteger(10, var4);
+                field_z = ActCompletionArtwork.parseDecimalInteger(10, var4);
               }
             } else {
               field_y = field_w;
             }
           } else {
             var3 = (CharSequence) ((Object) param0.substring(4));
-            field_y = eg.parseIntInRadix(16, 97, var3);
+            field_y = ClientSocketSupport.parseIntInRadix(16, 97, var3);
           }
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -751,7 +751,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = hh.parseDecimalInteger(10, var10);
+                                  var9_int = ActCompletionArtwork.parseDecimalInteger(10, var10);
                                   var4 = var4 + this.field_N[var9_int].field_h;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -788,7 +788,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
             if ((decompiledFrameRemainder0) &&
               (var2 == -1)) {
-              var7 = (char)(oj.encodeCp1252Character((byte) 125, (char) var7) & 255);
+              var7 = (char)(ClientLookupTables.encodeCp1252Character((byte) 125, (char) var7) & 255);
               var4 = var4 + this.field_u[var7];
               if (this.field_A != null &&
                 var3 != 0) {

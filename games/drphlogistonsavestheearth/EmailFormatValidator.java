@@ -73,7 +73,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_5_0 = (EmailAddressValidator.validateEmailAddress(param1, -3303) != null) ? 0 : 1;
           var3_int = stackIn_5_0;
           if (var3_int != 0) {
-            return ce.field_e;
+            return ArchiveContainerDecoder.field_e;
           }
           stackIn_8_0 = LoginCredentials.field_b;
           return stackIn_8_0;

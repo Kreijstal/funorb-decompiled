@@ -35,7 +35,7 @@ final class CommonInterfaceResources {
           if (param2 != 4767999) {
             field_c = (String[]) null;
           }
-          stackIn_10_0 = th.rewriteAppletUrlContext((String) (var3), -1, param0, -1, (String) (var4Lifetime1));
+          stackIn_10_0 = ClientFrameQueues.rewriteAppletUrlContext((String) (var3), -1, param0, -1, (String) (var4Lifetime1));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -87,10 +87,10 @@ final class CommonInterfaceResources {
         int var9Lifetime1;
         int var11Lifetime1;
         try {
-          ob.field_f = SocketArchiveNetworkClient.a("commonui", param1, -125, "frame_top");
-          ProgressQuery.field_i = SocketArchiveNetworkClient.a("commonui", param1, -115, "frame_bottom");
+          ob.field_f = SocketArchiveNetworkClient.loadRgbSpriteFramesByName("commonui", param1, -125, "frame_top");
+          ProgressQuery.field_i = SocketArchiveNetworkClient.loadRgbSpriteFramesByName("commonui", param1, -115, "frame_bottom");
           ParticleTrail.field_l = ProxyAuthenticationRequiredException.loadRgbSpriteByName("commonui", param1, "jagex_logo_grey", true);
-          rk.field_d = SocketArchiveNetworkClient.a("commonui", param1, -120, "button");
+          rk.field_d = SocketArchiveNetworkClient.loadRgbSpriteFramesByName("commonui", param1, -120, "button");
           MutableModelMesh.field_n = GameplayHudResources.loadRgbSpriteFramesByName("validation", "commonui", 0, param1);
           LoginCredentials.field_d = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo12", "commonui", param1, 126));
           DualLinkNode.field_i = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo14", "commonui", param1, -100));
@@ -135,7 +135,7 @@ final class CommonInterfaceResources {
           var13 = new RgbSprite(var18.field_y - var9Lifetime1 * 2, var9Lifetime1);
           var13.bindAsRenderTarget();
           var18.drawOpaque(-var9Lifetime1, 0);
-          SocketArchiveNetworkClient.d((byte) -73);
+          SocketArchiveNetworkClient.popRasterState((byte) -73);
           rk.field_d = new RgbSprite[]{var16, var13, var12};
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "kk.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

@@ -134,7 +134,7 @@ final class WhirlpoolHasher {
               }
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param0, true));
-              var4 = ki.splitOnCharacter((byte) -95, ';', var3);
+              var4 = DelimiterTextSupport.splitOnCharacter((byte) -95, ';', var3);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -302,7 +302,7 @@ final class WhirlpoolHasher {
             return null;
           }
           if (param1 == 0) {
-            var10 = eb.enumerateDisplayModes(param2, true);
+            var10 = AccountLoginSupport.enumerateDisplayModes(param2, true);
             var6 = var10;
             if (var6 == null) {
               stackIn_8_0 = null;
@@ -339,7 +339,7 @@ final class WhirlpoolHasher {
             stackIn_39_0 = var7;
             return stackIn_39_0;
           }
-          ce.exitFullscreenFrame(param2, var7, (byte) -47);
+          ArchiveContainerDecoder.exitFullscreenFrame(param2, var7, (byte) -47);
           stackIn_37_0 = null;
           return (java.awt.Frame) (stackIn_37_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

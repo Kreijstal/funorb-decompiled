@@ -93,11 +93,11 @@ abstract class MouseWheelInput {
           IOException var3 = null;
           var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
           try {
-            if (p.field_a != null) {
-              p.field_a.close((byte) -82);
+            if (Cp1252TextSupport.field_a != null) {
+              Cp1252TextSupport.field_a.close((byte) -82);
             }
-            if (pd.field_d != null) {
-              pd.field_d.shutdown((byte) 104);
+            if (EmailDomainValidator.field_d != null) {
+              EmailDomainValidator.field_d.shutdown((byte) 104);
             }
             var1_int = 35 / ((param0 + 45) / 48);
             if (null != uj.field_h) {

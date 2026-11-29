@@ -664,13 +664,13 @@ class PacketBuffer extends IntrusiveNode {
         return -32768 + this.readUnsignedShort(-788751192);
     }
 
-    final static void a(int param0, PcmSampleStream param1) {
+    final static void queueSoundSamplePlayback(int param0, PcmSampleStream param1) {
         if (param0 != -1630758008) {
           return;
         }
         try {
           GuestPlayConfirmationForm.field_O.addLast(new TrackedSoundEffect(param1, param1), 255);
-          ej.field_a.addChildStream(param1);
+          StartupMeshMaterial.field_a.addChildStream(param1);
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "od.AB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -713,7 +713,7 @@ class PacketBuffer extends IntrusiveNode {
         } while (this.payload[fieldTemp$0] != 0);
         var3 = -1 + (-var2 + this.position);
         if (var3 != 0) {
-          return p.decodeCp1252String(var3, (byte) 79, this.payload, var2);
+          return Cp1252TextSupport.decodeCp1252String(var3, (byte) 79, this.payload, var2);
         }
         return "";
     }
@@ -739,7 +739,7 @@ class PacketBuffer extends IntrusiveNode {
         } while (this.payload[fieldTemp$1] != 0);
         var4 = this.position + (-var3 - 1);
         if (var4 != 0) {
-          return p.decodeCp1252String(var4, (byte) 79, this.payload, var3);
+          return Cp1252TextSupport.decodeCp1252String(var4, (byte) 79, this.payload, var3);
         }
         return "";
     }

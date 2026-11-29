@@ -130,7 +130,7 @@ abstract class LoginCredentials {
             stackIn_6_0 = uj.field_i.stringWidth(param0);
             return stackIn_6_0;
           }
-          stackIn_4_0 = cj.field_a.stringWidth(param0);
+          stackIn_4_0 = GameplayPresentationSupport.field_a.stringWidth(param0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

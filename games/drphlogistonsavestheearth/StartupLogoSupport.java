@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ui {
+final class StartupLogoSupport {
     static ResourceArchive field_a;
 
     final static void pollAccountDialog(int param0, int param1) {
         AccountAndArchiveServices.pollAccountDialogAction(-1);
         if (param1 != 1) {
           ResourceArchive var3 = (ResourceArchive) null;
-          ui.initializeStartupLogoAnimation((PcmStreamMixer) null, (byte) 78, 8, (ResourceArchive) null);
+          StartupLogoSupport.initializeStartupLogoAnimation((PcmStreamMixer) null, (byte) 78, 8, (ResourceArchive) null);
         }
     }
 
@@ -40,11 +40,11 @@ final class ui {
         var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param1 == null) {
-            stackIn_3_0 = p.field_b;
+            stackIn_3_0 = Cp1252TextSupport.field_b;
             return stackIn_3_0;
           }
           if (param2 != -3) {
-            ui.pollAccountDialog(116, 53);
+            StartupLogoSupport.pollAccountDialog(116, 53);
           }
           var3_int = param1.length();
           if (1 <= var3_int &&
@@ -77,10 +77,10 @@ final class ui {
               stackIn_20_0 = IntrusiveDeque.field_a;
               return stackIn_20_0;
             }
-            stackIn_15_0 = p.field_b;
+            stackIn_15_0 = Cp1252TextSupport.field_b;
             return stackIn_15_0;
           }
-          stackIn_10_0 = p.field_b;
+          stackIn_10_0 = Cp1252TextSupport.field_b;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -98,7 +98,7 @@ final class ui {
 
     final static void initializeStartupLogoAnimation(PcmStreamMixer param0, byte param1, int param2, ResourceArchive param3) {
         try {
-          DeferredGamePacket.field_i = AccountNameAvailabilityValidator.d((byte) 9) * param2 / 1000;
+          DeferredGamePacket.field_i = AccountNameAvailabilityValidator.getConfiguredTickRate((byte) 9) * param2 / 1000;
           MultiplierPickupSprites.loadStartupLogoAudio(false, param3);
           int var4_int = 17 / ((28 - param1) / 32);
           UiWidget.loadStartupLogoMeshes(param3, false);

@@ -12,7 +12,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
     static int field_R;
     private InteractiveWidget field_L;
 
-    final static IndexedSprite[] k(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != 24782) {
@@ -20,9 +20,9 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
         IndexedSprite[] var1 = new IndexedSprite[ModalDialog.field_M];
         for (var2 = 0; var2 < ModalDialog.field_M; var2++) {
-          var1[var2] = new IndexedSprite(oe.field_b, field_K, ArchiveIndex.field_i[var2], EmailValidationError.field_b[var2], LevelProjectile.field_o[var2], RichTextWidget.field_J[var2], AccountCredentialValue.field_e[var2], MouseInput.field_a);
+          var1[var2] = new IndexedSprite(ClientInterfaceState.field_b, field_K, ArchiveIndex.field_i[var2], EmailValidationError.field_b[var2], LevelProjectile.field_o[var2], RichTextWidget.field_J[var2], AccountCredentialValue.field_e[var2], MouseInput.field_a);
         }
-        Bzip2State.a((byte) -21);
+        Bzip2State.clearDecodedSpriteWorkspace((byte) -21);
         return var1;
     }
 
@@ -151,14 +151,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           }
           if (0 != param0) {
             if (param0 == 1) {
-              RadialSelectorWidget.a(-1, "privacy.ws");
+              RadialSelectorWidget.queueAppletPageNavigation(-1, "privacy.ws");
             } else {
               if (2 == param0) {
-                RadialSelectorWidget.a(-1, "conduct.ws");
+                RadialSelectorWidget.queueAppletPageNavigation(-1, "conduct.ws");
               }
             }
           } else {
-            RadialSelectorWidget.a(-1, "terms.ws");
+            RadialSelectorWidget.queueAppletPageNavigation(-1, "terms.ws");
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

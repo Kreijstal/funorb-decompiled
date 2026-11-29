@@ -76,7 +76,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         int stackIn_26_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
-        ej stackIn_39_0 = null;
+        StartupMeshMaterial stackIn_39_0 = null;
         int stackIn_44_0 = 0;
         int stackIn_48_0 = 0;
         RuntimeException stackIn_53_0 = null;
@@ -93,7 +93,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        ej var21 = null;
+        StartupMeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -175,8 +175,8 @@ final class EmailLoginCredentials extends LoginCredentials {
             var54[var13] = var14Lifetime2;
             var64[var13] = var15Lifetime2;
           }
-          for (var13Lifetime1 = 0; eg.field_i > var13Lifetime1; var13Lifetime1++) {
-            var14Lifetime1 = p.field_c[var13Lifetime1];
+          for (var13Lifetime1 = 0; ClientSocketSupport.field_i > var13Lifetime1; var13Lifetime1++) {
+            var14Lifetime1 = Cp1252TextSupport.field_c[var13Lifetime1];
             var15Lifetime1 = param7.field_h[var14Lifetime1];
             var16 = param7.field_a[var14Lifetime1];
             var17 = param7.field_K[var14Lifetime1];

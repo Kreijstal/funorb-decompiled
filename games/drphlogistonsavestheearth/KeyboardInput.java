@@ -60,7 +60,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           if (null == ji.field_c) {
             return;
           }
-          dk.field_c = 0;
+          ClientInputAndLoginState.field_c = 0;
           var2_int = param0.getKeyCode();
           if (var2_int >= 0 &&
             d.field_d.length > var2_int) {
@@ -127,7 +127,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         RuntimeException var2 = null;
         try {
           if (null != ji.field_c) {
-            dk.field_c = 0;
+            ClientInputAndLoginState.field_c = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               d.field_d.length > var2_int) {

@@ -28,7 +28,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (param1 == ResourceLoadingStep.field_a) {
               var3 = RichTextLayout.field_f;
               this.field_k = this.field_k + 10;
-              if (DefaultTextWidgetRenderer.b(-1)) {
+              if (DefaultTextWidgetRenderer.canUseAdaptiveCanvasSize(-1)) {
                 this.field_k = this.field_k + 20;
                 var3 = TextFieldValidator.field_j;
               }
@@ -145,7 +145,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             for (var11 = param5; var11 < param3; var11++) {
               var12 = ProgressPacketAndFixedPointSupport.field_a[var11];
               if (!param4) {
-                stackIn_24_0 = kf.field_c[var12];
+                stackIn_24_0 = GameResourceArchive.field_c[var12];
               } else {
                 stackIn_24_0 = rc.field_i[var12];
               }
@@ -172,7 +172,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             for (var8Lifetime1 = param5; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
               var9Lifetime1 = ProgressPacketAndFixedPointSupport.field_a[var8Lifetime1];
               var10Lifetime1 = ProgressPacketAndFixedPointSupport.field_a[1 + var8Lifetime1];
-              if (SecondaryNodeDequeIterator.a((byte) 123, var10Lifetime1, var9Lifetime1, param4)) {
+              if (SecondaryNodeDequeIterator.rankingRowPrecedes((byte) 123, var10Lifetime1, var9Lifetime1, param4)) {
                 ProgressPacketAndFixedPointSupport.field_a[var8Lifetime1] = var10Lifetime1;
                 ProgressPacketAndFixedPointSupport.field_a[1 + var8Lifetime1] = var9Lifetime1;
               }

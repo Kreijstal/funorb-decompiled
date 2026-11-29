@@ -22,10 +22,10 @@ final class ji {
 
     final static double sampleSine(int param0, double param1) {
         if (param0 == 65535) {
-          return oj.field_a[(int)(param1 * 32768.0 / 3.141592653589793) & 65535];
+          return ClientLookupTables.field_a[(int)(param1 * 32768.0 / 3.141592653589793) & 65535];
         }
         field_c = (KeyboardInput) null;
-        return oj.field_a[(int)(param1 * 32768.0 / 3.141592653589793) & 65535];
+        return ClientLookupTables.field_a[(int)(param1 * 32768.0 / 3.141592653589793) & 65535];
     }
 
     final static byte[] extractBytes(int param0, Object param1, boolean param2) {

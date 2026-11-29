@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class pd {
+final class EmailDomainValidator {
     static double field_a;
     static Random field_c;
     static int field_b;
@@ -41,16 +41,16 @@ final class pd {
         try {
           var2_int = param0.length();
           if (~var2_int == param1) {
-            stackIn_4_0 = qj.field_e;
+            stackIn_4_0 = OutgoingClientTraffic.field_e;
             return stackIn_4_0;
           }
           if (255 < var2_int) {
-            stackIn_7_0 = ej.field_f;
+            stackIn_7_0 = StartupMeshMaterial.field_f;
             return stackIn_7_0;
           }
-          var3 = ki.splitOnCharacter((byte) -97, '.', param0);
+          var3 = DelimiterTextSupport.splitOnCharacter((byte) -97, '.', param0);
           if (2 > var3.length) {
-            stackIn_10_0 = qj.field_e;
+            stackIn_10_0 = OutgoingClientTraffic.field_e;
             return stackIn_10_0;
           }
           var4 = var3;

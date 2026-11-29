@@ -24,18 +24,18 @@ final class RasterStateSnapshot extends IntrusiveNode {
           return;
         }
         ValidationIndicatorPainter.field_b = 0;
-        r.field_d = param2;
-        if (r.field_d >= 0) {
-          th.field_a[r.field_d].initializeMenuPageSelection(param1, (byte) 89);
+        GouraudRasterizer.field_d = param2;
+        if (GouraudRasterizer.field_d >= 0) {
+          ClientFrameQueues.field_a[GouraudRasterizer.field_d].initializeMenuPageSelection(param1, (byte) 89);
         }
-        if (0 == r.field_d) {
+        if (0 == GouraudRasterizer.field_d) {
           ByteArrayPoolSupport.switchMusicTrack(-1, true, PasswordValidator.field_q);
         } else {
-          if (r.field_d == -2) {
+          if (GouraudRasterizer.field_d == -2) {
             ByteArrayPoolSupport.switchMusicTrack(-1, true, PasswordValidator.field_q);
           }
         }
-        if (r.field_d != 11) {
+        if (GouraudRasterizer.field_d != 11) {
           return;
         }
         ProxyAuthenticationRequiredException.field_c = false;
@@ -71,9 +71,9 @@ final class RasterStateSnapshot extends IntrusiveNode {
               BranchingArcEffect.field_l = stackIn_10_0;
               field_h = stackIn_10_0;
               var5.position = 0;
-              MarkerSliderWidget.field_O = hh.field_b;
+              MarkerSliderWidget.field_O = ActCompletionArtwork.field_b;
               FullscreenFocusCanvas.writeClientVersionHeader(ValidationStatusWidget.field_W, ArchiveRequest.field_v, 26800, DebouncedFieldValidator.field_e, WhirlpoolHasher.field_p);
-              qj.flushOutgoingClientPackets(-1, 14656);
+              OutgoingClientTraffic.flushOutgoingClientPackets(-1, 14656);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tb {
+final class KeyboardListenerRemoval {
     static IndexedSprite field_d;
     static int field_c;
     static IndexedSprite[] field_b;

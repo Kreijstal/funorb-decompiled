@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aa {
+final class GameSoundArchive {
     static String[] field_a;
     static IntrusiveDeque field_e;
     static ResourceArchive field_b;

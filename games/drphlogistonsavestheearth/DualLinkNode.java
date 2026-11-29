@@ -27,8 +27,8 @@ class DualLinkNode extends IntrusiveNode {
     }
 
     final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
-        IndexedSprite var1 = new IndexedSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], EmailValidationError.field_b[0], LevelProjectile.field_o[0], RichTextWidget.field_J[0], AccountCredentialValue.field_e[0], MouseInput.field_a);
-        Bzip2State.a((byte) -21);
+        IndexedSprite var1 = new IndexedSprite(ClientInterfaceState.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], EmailValidationError.field_b[0], LevelProjectile.field_o[0], RichTextWidget.field_J[0], AccountCredentialValue.field_e[0], MouseInput.field_a);
+        Bzip2State.clearDecodedSpriteWorkspace((byte) -21);
         if (param0 != 7786) {
           return (IndexedSprite) null;
         }

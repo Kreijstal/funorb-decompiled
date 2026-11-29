@@ -15,7 +15,7 @@ final class ClientException extends RuntimeException {
           if (param2 > -91) {
             field_e = (RgbSprite[]) null;
           }
-          ph.field_e = param6;
+          TitleScreenResources.field_e = param6;
           ClientDisplaySupport.field_d = param0;
           InteractiveWidget.field_z = param5;
           ResizableModalDialog.field_db = param1;

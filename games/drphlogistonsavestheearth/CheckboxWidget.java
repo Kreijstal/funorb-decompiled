@@ -274,11 +274,11 @@ final class CheckboxWidget extends InteractiveWidget {
             field_L = (int[]) null;
           }
           if (var2_int == 0) {
-            stackIn_5_0 = qj.field_e;
+            stackIn_5_0 = OutgoingClientTraffic.field_e;
             return stackIn_5_0;
           }
           if (var2_int > 63) {
-            stackIn_8_0 = ej.field_f;
+            stackIn_8_0 = StartupMeshMaterial.field_f;
             return stackIn_8_0;
           }
           for (var3 = 0; var3 < var2_int; var3++) {

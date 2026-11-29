@@ -111,12 +111,12 @@ final class LevelSession {
             boolean decompiledFrameRemainder1 = true;
             boolean decompiledFrameRemainder0 = true;
             if (3 == var11) {
-              nb.field_b.drawOpaque(0, 0);
+              AppletAccess.field_b.drawOpaque(0, 0);
               var3 = 2 * WidgetStyle.field_K[0].field_z;
               var2 = 0;
               do {
                 if (var2 >= 2) {
-                  SpriteAndRasterEffects.drawRedChannelMask(sh.field_b, (int)((double)((-640 + var3) * -var9) / var7), 0);
+                  SpriteAndRasterEffects.drawRedChannelMask(ClientOverlayState.field_b, (int)((double)((-640 + var3) * -var9) / var7), 0);
                   break;
                 }
                 WidgetStyle.field_K[var2].drawAdditive((int)((double)((var3 - 640) * -var9) / var7), 0, 450);
@@ -142,13 +142,13 @@ final class LevelSession {
               (decompiledFrameRemainder3) &&
               (decompiledFrameRemainder2) &&
               (decompiledFrameRemainder1)) {
-              nb.field_b.drawOpaque(0, 0);
+              AppletAccess.field_b.drawOpaque(0, 0);
               var3 = WidgetStyle.field_K[0].field_z * 2;
               var10 = (int)((double)((-640 + var3) * -var9) / var7);
               var2 = 0;
               do {
                 if (var2 >= 2) {
-                  sh.field_b.draw(var10, 0);
+                  ClientOverlayState.field_b.draw(var10, 0);
                   break;
                 }
                 WidgetStyle.field_K[var2].drawAdditive(var10, 0, 450);
@@ -167,8 +167,8 @@ final class LevelSession {
                 var12 = LoginPanel.field_Q[var2] - var9 / md.field_c[var2];
                 var13 = we.field_e[var2];
                 var14 = ContentTransitionDialog.field_ib[var2];
-                var15 = hh.field_a[var2];
-                EditableTextField.field_R[var11].a(5, var13, var15, var14, var12);
+                var15 = ActCompletionArtwork.field_a[var2];
+                EditableTextField.field_R[var11].drawTransformedAboutCenter(5, var13, var15, var14, var12);
                 var2++;
               } while (var16 == 0);
               if (var16 == 0) {
@@ -178,7 +178,7 @@ final class LevelSession {
             if ((decompiledFrameRemainder4) &&
               (decompiledFrameRemainder3) &&
               (decompiledFrameRemainder2)) {
-              nb.field_b.drawOpaque(0, 0);
+              AppletAccess.field_b.drawOpaque(0, 0);
               var3 = 2 * WidgetStyle.field_K[0].field_z;
               var2 = 0;
               while (true) {
@@ -189,7 +189,7 @@ final class LevelSession {
                     continue;
                   }
                 } else {
-                  SpriteAndRasterEffects.drawGreenChannelMask(sh.field_b, (int)((double)(-var9 * (var3 - 640)) / var7), 0);
+                  SpriteAndRasterEffects.drawGreenChannelMask(ClientOverlayState.field_b, (int)((double)(-var9 * (var3 - 640)) / var7), 0);
                 }
                 break;
               }
@@ -221,8 +221,8 @@ final class LevelSession {
               }
             }
             SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 430, 27648, 512);
-            var3 = ha.field_b.field_d;
-            ha.field_b.drawAlpha((int)((double)((var3 - 640) * -var9) / var7), 0, 128);
+            var3 = AlienBackgroundArtwork.field_b.field_d;
+            AlienBackgroundArtwork.field_b.drawAlpha((int)((double)((var3 - 640) * -var9) / var7), 0, 128);
             var3 = 2 * MatchingFieldValidator.field_v.field_d;
             MatchingFieldValidator.field_v.draw((int)((double)((var3 - 640) * -var9) / var7), 0);
             MatchingFieldValidator.field_v.drawFlippedHorizontal((int)((double)(var3 / 2) - (double)((-640 + var3) * var9) / var7), 0);
@@ -339,7 +339,7 @@ final class LevelSession {
         if (this.field_z.isSamplePositionOutOfRange() &&
           this.field_z.getSamplePosition() == ((PcmSample) (this.field_z.field_i)).field_i.length) {
           this.field_z.setSamplePosition(-1);
-          th.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(105, (int)this.field_N), GameProgressUpdate.field_r[8]);
+          ClientFrameQueues.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(105, (int)this.field_N), GameProgressUpdate.field_r[8]);
         }
     }
 
@@ -350,7 +350,7 @@ final class LevelSession {
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         stackIn_3_0 = (CheckboxPainter.field_g > 0) ? 0 : 11;
         IterableNodeHashTable.field_d = stackIn_3_0;
-        if (ej.field_h != 0) {
+        if (StartupMeshMaterial.field_h != 0) {
           RasterStateSnapshot.switchGameMenuPage(-76, false, 9);
           if (var3 != 0) {
             if (0 == this.field_H) {
@@ -374,7 +374,7 @@ final class LevelSession {
           this.integratePlayerMovement(-104);
         }
         if (this.requiresLoginForRunResults(31578)) {
-          r.field_d = 5;
+          GouraudRasterizer.field_d = 5;
         }
         if (!GuestSessionSupport.isGuestSession(0)) {
           LevelActor.field_h = this.buildRunScoreSubmission((byte) -68);
@@ -419,7 +419,7 @@ final class LevelSession {
             if (param1 > -115) {
               this.advanceImpactEffects(-90);
             }
-            if (!cj.field_c[param0.field_Q]) {
+            if (!GameplayPresentationSupport.field_c[param0.field_Q]) {
               this.field_c = -(var3_double / 2.0) + param0.field_l;
               this.field_j = param0.field_j - var5 / 2.0;
               if (DrPhlogistonSavesTheEarth.field_D) {
@@ -521,7 +521,7 @@ final class LevelSession {
         IntrusiveNode.field_f = 0;
         this.field_S = 0;
         CursorBackedSecondaryDeque.field_d = false;
-        cj.field_b = 0;
+        GameplayPresentationSupport.field_b = 0;
         return;
     }
 
@@ -585,7 +585,7 @@ final class LevelSession {
           break;
         }
         var3 = 68 % ((16 - param0) / 58);
-        if (null != cj.field_e) {
+        if (null != GameplayPresentationSupport.field_e) {
           var2Lifetime1 = 0;
           while (!(ParticleTrail.field_j.length <= var2Lifetime1)) {
             if (var4 != 0) {
@@ -738,7 +738,7 @@ final class LevelSession {
             }
             ByteArrayPoolSupport.switchMusicTrack(param0 + 6110, false, MaskedTextFieldPainter.field_x);
             this.field_eb = true;
-            th.playSoundEffectAtVolumeAndPan(-27610, 64, var2, GameProgressUpdate.field_r[9]);
+            ClientFrameQueues.playSoundEffectAtVolumeAndPan(-27610, 64, var2, GameProgressUpdate.field_r[9]);
             this.checkLevelPerformanceAchievements(param0 ^ -6049);
             break;
           }
@@ -749,7 +749,7 @@ final class LevelSession {
         }
         this.queueImpactEffect(9, MusicPatchEnvelope.field_q + (int)this.field_D, -1, (int)this.field_N + MusicPatchPcmStream.field_p, param0 ^ -31963);
         this.field_z.setScaledVolume(64);
-        PacketBuffer.a(param0 ^ 1630761897, this.field_z);
+        PacketBuffer.queueSoundSamplePlayback(param0 ^ 1630761897, this.field_z);
         return;
     }
 
@@ -855,8 +855,8 @@ final class LevelSession {
         LabeledWidgetContainer.field_R[DisplayNameSelectionPanel.field_J].draw(408, 429);
         SoftwareRasterizer.saveClip(this.field_t);
         SoftwareRasterizer.setClip(400, 425, 515, 475);
-        if (this.field_J - pa.field_c <= 10) {
-          LabeledWidgetContainer.field_R[PowerUpPickup.field_t].draw(408, -((-pa.field_c + this.field_J) * 5) + 479);
+        if (this.field_J - DisplayNameSupport.field_c <= 10) {
+          LabeledWidgetContainer.field_R[PowerUpPickup.field_t].draw(408, -((-DisplayNameSupport.field_c + this.field_J) * 5) + 479);
           if (var17 != 0) {
             LabeledWidgetContainer.field_R[PowerUpPickup.field_t].draw(408, 429);
           }
@@ -865,7 +865,7 @@ final class LevelSession {
         }
         SoftwareRasterizer.restoreClip(this.field_t);
         var10 = "x" + this.field_A;
-        var11 = cb.field_b;
+        var11 = ScriptFontResources.field_b;
         var12 = new RgbSprite(var11.stringWidth(var10), var11.field_x + var11.field_S);
         var12.bindAsRenderTarget();
         if (param0 != -2639) {
@@ -877,7 +877,7 @@ final class LevelSession {
         if (this.field_Z > 0) {
           stackIn_40_0 = (this.field_Z % 20 < 10) ? 16711680 : 0;
           var13_int = stackIn_40_0;
-          cb.field_b.drawRightAligned(AwtRasterBuffer.field_b, 620, cb.field_b.field_x + 10, var13_int, 0);
+          ScriptFontResources.field_b.drawRightAligned(AwtRasterBuffer.field_b, 620, ScriptFontResources.field_b.field_x + 10, var13_int, 0);
         }
         var4Lifetime1 = 551;
         var5Lifetime1 = 464;
@@ -1183,14 +1183,14 @@ final class LevelSession {
           }
         }
         while (true) {
-          if (th.pollKeyboardEvent(-114)) {
+          if (ClientFrameQueues.pollKeyboardEvent(-114)) {
             stackIn_66_0 = 150;
             stackIn_66_1 = ValidationStatusIcon.field_J;
             if (var4 == 0) {
               if (stackIn_66_0 < stackIn_66_1) {
                 ValidationStatusIcon.field_J = 500;
               }
-              if (di.field_c != 13) {
+              if (AchievementArtwork.field_c != 13) {
                 continue;
               }
               if (null != DequeCursor.field_b) {
@@ -1255,7 +1255,7 @@ final class LevelSession {
                       if (var7.a(false) ||
                         WeightedCacheEntry.field_v[var5.field_Q] ||
                         !(0 < var7.field_H)) {
-                        if (!(!cj.field_c[var5.field_Q])) {
+                        if (!(!GameplayPresentationSupport.field_c[var5.field_Q])) {
                           var7.field_o = var7.field_o + 1.0;
                         }
                         decompiledFrameRemainder0 = false;
@@ -1379,7 +1379,7 @@ final class LevelSession {
               if (var3.a(false)) {
               }
               this.spawnActorDestructionEffects(114, (LevelProjectile) null, var3);
-              if (!th.field_d[var3.field_Q]) {
+              if (!ClientFrameQueues.field_d[var3.field_Q]) {
                 this.field_n[var2].detachActorAudio(7769);
                 this.field_n[var2] = null;
               }
@@ -1417,7 +1417,7 @@ final class LevelSession {
           this.field_w > 0) {
           this.unlockAchievement(8, 247, (byte) -90);
         }
-        if ((1 & cj.field_b >> this.levelNumber) == 0 &&
+        if ((1 & GameplayPresentationSupport.field_b >> this.levelNumber) == 0 &&
           0 < this.field_w) {
           this.unlockAchievement(9, 246, (byte) -99);
         }
@@ -1496,10 +1496,10 @@ final class LevelSession {
           if (this.field_gb < 0) {
             this.losePlayerLife(-6111);
             if (DrPhlogistonSavesTheEarth.field_D) {
-              this.field_r = oj.field_e[this.field_gb];
+              this.field_r = ClientLookupTables.field_e[this.field_gb];
             }
           } else {
-            this.field_r = oj.field_e[this.field_gb];
+            this.field_r = ClientLookupTables.field_e[this.field_gb];
           }
         }
     }
@@ -1583,7 +1583,7 @@ final class LevelSession {
         do {
           if (var5_int > 3) {
             SoftwareRasterizer.resetClip();
-            cb.field_b.drawCentred(AccountCredentialValue.field_f, 320, 45 + var4, 16777215, 0);
+            ScriptFontResources.field_b.drawCentred(AccountCredentialValue.field_f, 320, 45 + var4, 16777215, 0);
             break;
           }
           DraggableWidgetContainer.field_S[var5_int].drawOpaque(var3 + 94, -var2 + (48 + (var4 + 53 - DraggableWidgetContainer.field_S[0].field_c * -var5_int)));
@@ -1593,7 +1593,7 @@ final class LevelSession {
           return;
         }
         var5 = ResourceLoadingStep.field_d + (this.levelNumber / 3 + 1) + "-" + (this.levelNumber % 3 + 1);
-        cb.field_b.drawCentred(var5, 320, cb.field_b.field_E + (var4 + 45), 16777215, 0);
+        ScriptFontResources.field_b.drawCentred(var5, 320, ScriptFontResources.field_b.field_E + (var4 + 45), 16777215, 0);
         return;
     }
 
@@ -1622,7 +1622,7 @@ final class LevelSession {
         }
         if (ParticleTrail.field_f[81] &&
           this.field_O) {
-          pa.field_c = this.field_J;
+          DisplayNameSupport.field_c = this.field_J;
           DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
           scanLoop1: while (true) {
             PowerUpPickup.field_t = (PowerUpPickup.field_t + 1) % 4;
@@ -1648,12 +1648,12 @@ final class LevelSession {
           if (!CheckboxWidget.field_J[this.levelNumber][0]) {
             this.field_Z = 50;
             if (var3 != 0) {
-              pa.field_c = this.field_J;
+              DisplayNameSupport.field_c = this.field_J;
               DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
               PowerUpPickup.field_t = 0;
             }
           } else {
-            pa.field_c = this.field_J;
+            DisplayNameSupport.field_c = this.field_J;
             DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
             PowerUpPickup.field_t = 0;
           }
@@ -1668,7 +1668,7 @@ final class LevelSession {
               (decompiledFrameRemainder3 = !(!ParticleTrail.field_f[lf.field_c])) &&
               (decompiledFrameRemainder3 = (PowerUpPickup.field_t != 3))) {
               if (CheckboxWidget.field_J[this.levelNumber][3]) {
-                pa.field_c = this.field_J;
+                DisplayNameSupport.field_c = this.field_J;
                 DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
                 PowerUpPickup.field_t = 3;
                 if (var3 != 0) {
@@ -1684,19 +1684,19 @@ final class LevelSession {
               if (!CheckboxWidget.field_J[this.levelNumber][2]) {
                 this.field_Z = 50;
                 if (var3 != 0) {
-                  pa.field_c = this.field_J;
+                  DisplayNameSupport.field_c = this.field_J;
                   DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
                   PowerUpPickup.field_t = 2;
                 }
               } else {
-                pa.field_c = this.field_J;
+                DisplayNameSupport.field_c = this.field_J;
                 DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
                 PowerUpPickup.field_t = 2;
               }
               StartupPresentation.field_e = true;
               if (var3 != 0) {
                 if (CheckboxWidget.field_J[this.levelNumber][1]) {
-                  pa.field_c = this.field_J;
+                  DisplayNameSupport.field_c = this.field_J;
                   DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
                   PowerUpPickup.field_t = 1;
                   this.field_Z = 50;
@@ -1708,7 +1708,7 @@ final class LevelSession {
             }
           } else {
             if (CheckboxWidget.field_J[this.levelNumber][1]) {
-              pa.field_c = this.field_J;
+              DisplayNameSupport.field_c = this.field_J;
               DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
               PowerUpPickup.field_t = 1;
               if (var3 != 0) {
@@ -1738,7 +1738,7 @@ final class LevelSession {
           if (this.field_u > 50) {
             this.firePlayerWeapon(23, (byte) 113);
             this.field_E = 0;
-            nb.field_d = true;
+            AppletAccess.field_d = true;
             this.field_u = 0;
             decompiledFrameRemainder2 = (var3 != 0);
           }
@@ -1749,7 +1749,7 @@ final class LevelSession {
         }
         if (decompiledFrameRemainder2) {
           if (this.field_u == 0) {
-            PacketBuffer.a(-1630758008, this.field_M);
+            PacketBuffer.queueSoundSamplePlayback(-1630758008, this.field_M);
           }
           this.field_M.setSampleStepMagnitude(this.field_u + 196);
           this.field_M.setScaledVolume((int)((25.0 + (double)this.field_u / 2.0) * (double)SecondaryNodeDeque.field_e / 80.0));
@@ -2266,7 +2266,7 @@ final class LevelSession {
               StandardContentDialog.field_tb = StandardContentDialog.field_tb + 1;
             }
             if (StandardContentDialog.field_tb == 4 &&
-              nb.field_d) {
+              AppletAccess.field_d) {
               StandardContentDialog.field_tb = StandardContentDialog.field_tb + 1;
             }
             if (5 == StandardContentDialog.field_tb &&
@@ -2524,7 +2524,7 @@ final class LevelSession {
               DialPainter.field_g = true;
               StartupPresentation.field_e = true;
               EmailFormatValidator.field_w = true;
-              nb.field_d = true;
+              AppletAccess.field_d = true;
               MembershipOfferSupport.a(34);
             }
             break;
@@ -2593,15 +2593,15 @@ final class LevelSession {
             if (var3 > 255) {
               var3 = 255;
             }
-            cb.field_b.drawCentredAlpha(TextValidationStatus.field_d, 320, 200, 16777215, -1, var2Lifetime1);
+            ScriptFontResources.field_b.drawCentredAlpha(TextValidationStatus.field_d, 320, 200, 16777215, -1, var2Lifetime1);
             if (0 > var3) {
               var3 = 0;
             }
             var4 = QuickChatParameterType.field_g + this.field_H;
-            cb.field_b.drawCentredAlpha(var4, 320, 250, 16777215, -1, var2Lifetime1);
+            ScriptFontResources.field_b.drawCentredAlpha(var4, 320, 250, 16777215, -1, var2Lifetime1);
             if (0 < this.field_R) {
               var5 = ArchiveIndex.field_o + this.field_T + ClientDisplaySupport.field_c + this.field_X + DefaultTextWidgetRenderer.field_h + this.field_R;
-              cb.field_b.drawCentredAlpha(var5, 320, 255 + cb.field_b.field_x, 16777215, -1, var2Lifetime1);
+              ScriptFontResources.field_b.drawCentredAlpha(var5, 320, 255 + ScriptFontResources.field_b.field_x, 16777215, -1, var2Lifetime1);
               if (var2Lifetime1 > 200) {
                 if (this.field_R <= 29) {
                   this.addDifficultyScaledScore((byte) -100, this.field_R);
@@ -2616,7 +2616,7 @@ final class LevelSession {
                 }
               }
             }
-            cb.field_b.drawCentredAlpha(ProgressPacketAndFixedPointSupport.field_b, 320, 320, 16711680, -1, var3);
+            ScriptFontResources.field_b.drawCentredAlpha(ProgressPacketAndFixedPointSupport.field_b, 320, 320, 16711680, -1, var3);
             if (var6 != 0) {
               SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 430, 22070844, ValidationStatusIcon.field_J * 5);
             }
@@ -2693,7 +2693,7 @@ final class LevelSession {
           } else {
             var4 = var5 / 2 - 32;
           }
-          di.field_b[var7.field_h].drawQuarterSizeAveraged(8, var4);
+          AchievementArtwork.field_b[var7.field_h].drawQuarterSizeAveraged(8, var4);
           AccountCredentialValue.field_g.drawString(ByteArrayPoolSupport.field_b[var7.field_h], 48, AccountCredentialValue.field_g.field_x + var4, 16777215, -1);
         }
     }
@@ -2753,7 +2753,7 @@ final class LevelSession {
             if (var19 == 0) {
               if (var6 != null &&
                 !var6.field_s &&
-                !cj.field_c[var6.field_Q] &&
+                !GameplayPresentationSupport.field_c[var6.field_Q] &&
                 var6.field_Q != 40) {
                 var3 = var6.field_I + ((int)var6.field_o + this.field_J);
                 var8 = (int)var6.field_o;
@@ -2801,7 +2801,7 @@ final class LevelSession {
                 while (var9 < 1600) {
                   var10Lifetime1 = this.field_n[var9];
                   if (var10Lifetime1 != null &&
-                    cj.field_c[var10Lifetime1.field_Q] &&
+                    GameplayPresentationSupport.field_c[var10Lifetime1.field_Q] &&
                     !var10Lifetime1.field_s &&
                     SpritePixelCollision.overlapsOpaquePixels(var10Lifetime1.getCurrentActorSprite((byte) 55), (int)var10Lifetime1.field_o, (int)var10Lifetime1.field_N, var7.field_n, (int)var7.field_d, (int)var7.field_k)) {
                     var11 = 0.0;
@@ -3119,12 +3119,12 @@ final class LevelSession {
                       this.field_o = 5 + ActorParticleTrail.nextBoundedRandomInt(10, 4, this.field_l);
                       var34 = Math.abs(RichTextWidget.field_I[var40.field_Q]);
                       while (var34 > 0) {
-                        this.spawnPowerUpPickup(121, var42.field_N + (double)ActorParticleTrail.nextBoundedRandomInt(var42.field_O / 2, 4, this.field_l), var42.field_o + (double)ActorParticleTrail.nextBoundedRandomInt(var42.field_m, 4, this.field_l), false, cj.field_c[var40.field_Q]);
+                        this.spawnPowerUpPickup(121, var42.field_N + (double)ActorParticleTrail.nextBoundedRandomInt(var42.field_O / 2, 4, this.field_l), var42.field_o + (double)ActorParticleTrail.nextBoundedRandomInt(var42.field_m, 4, this.field_l), false, GameplayPresentationSupport.field_c[var40.field_Q]);
                         var34--;
                       }
                     }
                     this.spawnActorDestructionEffects(116, (LevelProjectile) null, var40);
-                    if (!th.field_d[var40.field_Q]) {
+                    if (!ClientFrameQueues.field_d[var40.field_Q]) {
                       this.field_n[var23].detachActorAudio(7769);
                       this.field_n[var23] = null;
                     }
@@ -3396,7 +3396,7 @@ final class LevelSession {
         int var4 = 0;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          cj.field_e = param0.getCurrentActorSprite((byte) 55);
+          GameplayPresentationSupport.field_e = param0.getCurrentActorSprite((byte) 55);
           ti.field_a = (int)param0.field_N;
           PendingReflectionCheck.field_m = (int)param0.field_o;
           var3_int = 0;
@@ -3405,7 +3405,7 @@ final class LevelSession {
               this.field_U = false;
               break;
             }
-            ParticleTrail.field_j[var3_int] = new LevelImpactEffect(ActorParticleTrail.nextBoundedRandomInt(6, param1 + 4, this.field_l), PendingReflectionCheck.field_m + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_h, 4, this.field_l), ti.field_a + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_c, 4, this.field_l), -1);
+            ParticleTrail.field_j[var3_int] = new LevelImpactEffect(ActorParticleTrail.nextBoundedRandomInt(6, param1 + 4, this.field_l), PendingReflectionCheck.field_m + ActorParticleTrail.nextBoundedRandomInt(GameplayPresentationSupport.field_e.field_h, 4, this.field_l), ti.field_a + ActorParticleTrail.nextBoundedRandomInt(GameplayPresentationSupport.field_e.field_c, 4, this.field_l), -1);
             var3_int++;
           } while (var4 == 0);
           var3_int = param1;
@@ -3469,7 +3469,7 @@ final class LevelSession {
           this.updateBackgroundGlowTexture(-74);
         }
         if (this.field_W) {
-          cb.field_b.drawCentredAlpha("Cheating!", 270, 465, 16777215, -1, (int)(ji.sampleSine(65535, (double)this.field_J / 50.0) * 128.0 + 128.0));
+          ScriptFontResources.field_b.drawCentredAlpha("Cheating!", 270, 465, 16777215, -1, (int)(ji.sampleSine(65535, (double)this.field_J / 50.0) * 128.0 + 128.0));
         }
     }
 
@@ -3634,12 +3634,12 @@ final class LevelSession {
                         this.field_o = ActorParticleTrail.nextBoundedRandomInt(10, 4, this.field_l) + 5;
                         var8 = Math.abs(RichTextWidget.field_I[var4.field_Q]);
                         while (var8 > 0) {
-                          this.spawnPowerUpPickup(123, var4.field_N + (double)ActorParticleTrail.nextBoundedRandomInt(var4.field_O / 2, 4, this.field_l), var4.field_o + (double)ActorParticleTrail.nextBoundedRandomInt(var4.field_m, 4, this.field_l), false, cj.field_c[var4.field_Q]);
+                          this.spawnPowerUpPickup(123, var4.field_N + (double)ActorParticleTrail.nextBoundedRandomInt(var4.field_O / 2, 4, this.field_l), var4.field_o + (double)ActorParticleTrail.nextBoundedRandomInt(var4.field_m, 4, this.field_l), false, GameplayPresentationSupport.field_c[var4.field_Q]);
                           var8--;
                         }
                       }
                       this.spawnActorDestructionEffects(102, var10, var4);
-                      if (!th.field_d[var4.field_Q]) {
+                      if (!ClientFrameQueues.field_d[var4.field_Q]) {
                         this.field_n[var5].detachActorAudio(7769);
                         this.field_n[var5] = null;
                       }
@@ -3723,7 +3723,7 @@ final class LevelSession {
                       this.queueImpactEffect(GameMenuPage.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                       if (var6Lifetime2.applyDamageAndCheckDestruction(var3.field_t, 10)) {
                         this.spawnActorDestructionEffects(120, var3, var6Lifetime2);
-                        if (!cj.field_c[var6Lifetime2.field_Q]) {
+                        if (!GameplayPresentationSupport.field_c[var6Lifetime2.field_Q]) {
                           this.field_n[var5Lifetime2].detachActorAudio(7769);
                           this.field_n[var5Lifetime2] = null;
                         }
@@ -3767,7 +3767,7 @@ final class LevelSession {
                     this.queueImpactEffect(GameMenuPage.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                     if (var6Lifetime1.applyDamageAndCheckDestruction(var3.field_t, 10)) {
                       this.spawnActorDestructionEffects(120, var3, var6Lifetime1);
-                      if (!cj.field_c[var6Lifetime1.field_Q]) {
+                      if (!GameplayPresentationSupport.field_c[var6Lifetime1.field_Q]) {
                         this.field_n[var5Lifetime1].detachActorAudio(7769);
                         this.field_n[var5Lifetime1] = null;
                       }
@@ -3846,7 +3846,7 @@ final class LevelSession {
                 if (IndexedSpriteState.field_e.field_j) {
                   ParticleTrail.field_j[var2] = null;
                 }
-                ParticleTrail.field_j[var2] = new LevelImpactEffect(ActorParticleTrail.nextBoundedRandomInt(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), PendingReflectionCheck.field_m + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_h, 4, this.field_l), ti.field_a + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
+                ParticleTrail.field_j[var2] = new LevelImpactEffect(ActorParticleTrail.nextBoundedRandomInt(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), PendingReflectionCheck.field_m + ActorParticleTrail.nextBoundedRandomInt(GameplayPresentationSupport.field_e.field_h, 4, this.field_l), ti.field_a + ActorParticleTrail.nextBoundedRandomInt(GameplayPresentationSupport.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
               }
               var2++;
               return;
@@ -3862,7 +3862,7 @@ final class LevelSession {
           }
           break;
         }
-        if (null == cj.field_e) {
+        if (null == GameplayPresentationSupport.field_e) {
           return;
         }
         var2Lifetime1 = 0;
@@ -3880,7 +3880,7 @@ final class LevelSession {
             if (IndexedSpriteState.field_e.field_j) {
               ParticleTrail.field_j[var2Lifetime1] = null;
             } else {
-              ParticleTrail.field_j[var2Lifetime1] = new LevelImpactEffect(ActorParticleTrail.nextBoundedRandomInt(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), PendingReflectionCheck.field_m + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_h, 4, this.field_l), ti.field_a + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
+              ParticleTrail.field_j[var2Lifetime1] = new LevelImpactEffect(ActorParticleTrail.nextBoundedRandomInt(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), PendingReflectionCheck.field_m + ActorParticleTrail.nextBoundedRandomInt(GameplayPresentationSupport.field_e.field_h, 4, this.field_l), ti.field_a + ActorParticleTrail.nextBoundedRandomInt(GameplayPresentationSupport.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
             }
           }
           var2Lifetime1++;
@@ -3998,7 +3998,7 @@ final class LevelSession {
                 var3.field_Q != 8 &&
                 var3.field_Q != 9 &&
                 var3.field_Q != 10) {
-                cj.field_b = cj.field_b | 1 << this.levelNumber;
+                GameplayPresentationSupport.field_b = GameplayPresentationSupport.field_b | 1 << this.levelNumber;
               }
               var4 = var3.field_Q;
               if (WeightedCacheEntry.field_x[var4] < 0) {
@@ -4087,7 +4087,7 @@ final class LevelSession {
           this.drawCloudSilhouetteAndLightning((byte) 45, -85);
         }
         boolean decompiledFrameRemainder0 = true;
-        if (GuestSessionSupport.isGuestSession(param0 ^ 31578) && (0 != ej.field_h ||
+        if (GuestSessionSupport.isGuestSession(param0 ^ 31578) && (0 != StartupMeshMaterial.field_h ||
           LoginMethod.field_a.field_H != 0 ||
           LoginMethod.field_a.levelNumber != 0)) {
           stackIn_9_0 = true;
@@ -4119,17 +4119,17 @@ final class LevelSession {
           if ((3 == this.levelNumber) &&
             (!(ValidationStatusIcon.field_J > 0)) &&
             (!(WeightedReferenceCache.field_i.length <= StandardContentDialog.field_tb))) {
-            cb.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
+            ScriptFontResources.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, ScriptFontResources.field_b.field_x);
             ClientResourceFactories.field_a[1].draw(-ClientResourceFactories.field_a[1].field_h + var2 + 640, 430 - ClientResourceFactories.field_a[1].field_c);
             if ((DrPhlogistonSavesTheEarth.field_D) &&
               ((-1 + WeightedReferenceCache.field_i.length) > StandardContentDialog.field_tb)) {
-              cb.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
+              ScriptFontResources.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, ScriptFontResources.field_b.field_x);
               ClientResourceFactories.field_a[0].draw(var2 + 640 - ClientResourceFactories.field_a[0].field_h, -ClientResourceFactories.field_a[0].field_c + 430);
             }
           }
         } else {
           if ((-1 + WeightedReferenceCache.field_i.length) > StandardContentDialog.field_tb) {
-            cb.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
+            ScriptFontResources.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, ScriptFontResources.field_b.field_x);
             ClientResourceFactories.field_a[0].draw(var2 + 640 - ClientResourceFactories.field_a[0].field_h, -ClientResourceFactories.field_a[0].field_c + 430);
           }
         }
@@ -4144,7 +4144,7 @@ final class LevelSession {
           return;
         }
         ActorParticleTrail.field_j = ActorParticleTrail.field_j | var4;
-        ej.field_h = ej.field_h | var4;
+        StartupMeshMaterial.field_h = StartupMeshMaterial.field_h | var4;
         this.field_I.addLast(new AchievementNotification(param0), 255);
         if (!this.field_W) {
           MatchingFieldValidator.field_x.addLast(new AchievementSubmission(param0, param1, this.field_Q, this.field_P, this.field_p, this.field_C), 255);
@@ -4247,7 +4247,7 @@ final class LevelSession {
         this.field_J = 0;
         PowerUpPickup.field_t = 0;
         ProxyAuthenticationRequiredException.field_c = true;
-        ej.field_h = 0;
+        StartupMeshMaterial.field_h = 0;
         this.field_l = new Random(9416L);
         var2 = 0;
         do {
@@ -4304,7 +4304,7 @@ final class LevelSession {
           LoginPanel.field_Q[var2] = ActorParticleTrail.nextBoundedRandomInt(1280, 4, this.field_l);
           we.field_e[var2] = 107 + ActorParticleTrail.nextBoundedRandomInt(215, 4, this.field_l);
           ContentTransitionDialog.field_ib[var2] = ActorParticleTrail.nextBoundedRandomInt(65535, 4, this.field_l);
-          hh.field_a[var2] = ActorParticleTrail.nextBoundedRandomInt(4096, 4, this.field_l) * ActorParticleTrail.nextBoundedRandomInt(2048, 4, this.field_l) >> 12;
+          ActCompletionArtwork.field_a[var2] = ActorParticleTrail.nextBoundedRandomInt(4096, 4, this.field_l) * ActorParticleTrail.nextBoundedRandomInt(2048, 4, this.field_l) >> 12;
           AccountAndArchiveServices.field_f[var2] = ActorParticleTrail.nextBoundedRandomInt(5, 4, this.field_l);
           md.field_c[var2] = 15 + ActorParticleTrail.nextBoundedRandomInt(10, 4, this.field_l);
           var2++;

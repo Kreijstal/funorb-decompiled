@@ -27,7 +27,7 @@ final class AchievementNotification extends IntrusiveNode {
         try {
           WeightedReferenceCache.field_h = param0;
           uj.field_i = param3;
-          cj.field_a = param1;
+          GameplayPresentationSupport.field_a = param1;
           if (param2 <= 104) {
             field_i = (String[]) null;
           }

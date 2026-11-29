@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb {
+final class AppletAccess {
     static boolean field_d;
     static LevelDefinition field_a;
     static String field_c;
@@ -12,7 +12,7 @@ final class nb {
           return AccountAndArchiveServices.field_d;
         }
         int var1 = 37 / ((3 - param0) / 62);
-        return (java.applet.Applet) ((Object) hh.field_e);
+        return (java.applet.Applet) ((Object) ActCompletionArtwork.field_e);
     }
 
     public static void clearStaticReferences(byte param0) {

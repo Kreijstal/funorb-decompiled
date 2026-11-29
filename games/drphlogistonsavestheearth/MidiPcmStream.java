@@ -435,9 +435,9 @@ final class MidiPcmStream extends PcmStream {
           if (param3 != 37) {
             MidiPcmStream.createEmailAvailabilityQuery((String) null, -50);
           }
-          cb.field_a = new NineSliceFrame(param2);
+          ScriptFontResources.field_a = new NineSliceFrame(param2);
           ArchiveSourceManager.field_h = param0;
-          di.field_d = param1;
+          AchievementArtwork.field_d = param1;
           GameProgressUpdate.d(-1321745375);
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ug.KA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -1528,7 +1528,7 @@ final class MidiPcmStream extends PcmStream {
         if (param0 != -23) {
           field_m = (Random) null;
         }
-        return new QuickChatParameterType[]{GuestSessionSupport.field_c, TextFieldValidator.field_n, DialogTransitionPhase.field_c, DraggableWidgetContainer.field_N, HighscoreTableRequest.field_q, qj.field_b, LoginPacketMethod.field_d, RankingQuery.field_i, ArchiveProvider.field_d, ByteArrayPoolSupport.field_d, NetworkArchiveRequest.field_P, ArchiveRequest.field_z, EmailAddressValidator.field_a, ResourceArchive.field_d};
+        return new QuickChatParameterType[]{GuestSessionSupport.field_c, TextFieldValidator.field_n, DialogTransitionPhase.field_c, DraggableWidgetContainer.field_N, HighscoreTableRequest.field_q, OutgoingClientTraffic.field_b, LoginPacketMethod.field_d, RankingQuery.field_i, ArchiveProvider.field_d, ByteArrayPoolSupport.field_d, NetworkArchiveRequest.field_P, ArchiveRequest.field_z, EmailAddressValidator.field_a, ResourceArchive.field_d};
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

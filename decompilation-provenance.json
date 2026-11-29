@@ -10708,17 +10708,17 @@
       "inputTreeSha256": "589b39701d1699b248c655935c4ffefa2dfb12984c3d5e9d58b09a0213f88c4b",
       "sources": {
         "files": 306,
-        "sha256": "0db493f7caff7f0c937bb2f17156e4207e7c70eab71ec99606dbac646bbdc3f0"
+        "sha256": "deab6e5d9af317ad413a3a6e7319a0dbfb1148fc89bd5084978e9b4621a29c19"
       },
       "dictionary": {
         "path": "decompilation/drphlogistonsavestheearth-naming.json",
-        "sha256": "450f5581012a0577b75fd6828ded4e156577ba9aaa4cccbd6aae07bd6ea5038a"
+        "sha256": "222674beb69468e76027f55613ff405c1ab5dcbe855f75388931c0932261f233"
       },
       "readingGuide": {
         "path": "games/drphlogistonsavestheearth/README.md",
-        "sha256": "18d05f03a0fa9a9eeb61dce44de97c640f9a2f5eaf44cf9b71c8e2948a09371a"
+        "sha256": "df49b5fc0c8ac898a4e4c4fbc128ede83e981b93569ea89e692734031931d3c2"
       },
-      "rulesSha256": "e355fd0b35f4d5eedead9e495fe051b233570a4f606f67212731734d24930734",
+      "rulesSha256": "c3e133d4f69b5997b95ebb8ddb5be638186fa1b34a10668b4b4a058117d83ad5",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -12136,7 +12136,7 @@
         },
         "publishedSources": {
           "files": 306,
-          "sha256": "0db493f7caff7f0c937bb2f17156e4207e7c70eab71ec99606dbac646bbdc3f0"
+          "sha256": "deab6e5d9af317ad413a3a6e7319a0dbfb1148fc89bd5084978e9b4621a29c19"
         }
       },
       "dungeonassault": {

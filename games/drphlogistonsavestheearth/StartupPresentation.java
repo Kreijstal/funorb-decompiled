@@ -55,7 +55,7 @@ final class StartupPresentation {
           if (param0 <= 38) {
             field_c = -37L;
           }
-          SocketArchiveNetworkClient.d((byte) -91);
+          SocketArchiveNetworkClient.popRasterState((byte) -91);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -76,7 +76,7 @@ final class StartupPresentation {
             ArchiveSourceManager.field_l = DiskCacheWorker.createFullscreenCanvas(0, ResourceLoadingProgress.field_d, 640, 9764, 480, 0);
             if (ArchiveSourceManager.field_l != null) {
               var2_int = 2;
-              ej.attachCanvasInputListeners(ArchiveSourceManager.field_l, (byte) 57);
+              StartupMeshMaterial.attachCanvasInputListeners(ArchiveSourceManager.field_l, (byte) 57);
               decompiledFrameRemainder0 = (var3 != 0);
             }
             if (decompiledFrameRemainder0) {
@@ -100,7 +100,7 @@ final class StartupPresentation {
               var2_int = 1;
             }
           }
-          InterfaceThemeAndRosterSupport.configureMenuThemeFromSprites(cb.field_b, cb.field_b.field_E, param0, 240, (byte) -38, EmailFormatValidator.field_q.field_E, 18, StatefulWidgetStyle.field_z, var2_int, ee.field_c, EmailFormatValidator.field_q.field_E, 320, 2, 8, EmailFormatValidator.field_q, 30);
+          InterfaceThemeAndRosterSupport.configureMenuThemeFromSprites(ScriptFontResources.field_b, ScriptFontResources.field_b.field_E, param0, 240, (byte) -38, EmailFormatValidator.field_q.field_E, 18, StatefulWidgetStyle.field_z, var2_int, ee.field_c, EmailFormatValidator.field_q.field_E, 320, 2, 8, EmailFormatValidator.field_q, 30);
           if (param1 >= -117) {
             StartupPresentation.projectMeshAndBucketFaces(false, (int[]) null, true, (int[]) null, true, (MutableModelMesh) null, -15);
           }
@@ -376,7 +376,7 @@ final class StartupPresentation {
         SocialContact.field_ob[6] = rk.field_c;
         SocialContact.field_ob[17] = DualLinkNode.field_q;
         SocialContact.field_ob[3] = FullscreenFocusCanvas.field_d;
-        SocialContact.field_ob[10] = sh.field_d;
+        SocialContact.field_ob[10] = ClientOverlayState.field_d;
         SocialContact.field_ob[7] = StripedProgressWidget.field_L;
         SocialContact.field_ob[13] = AccountCreationResultPanel.field_Db;
         SocialContact.field_ob[2] = HighscoreSubmissionRequest.field_p;

@@ -104,7 +104,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           RichTextWidget.field_J = new int[ModalDialog.field_M];
           LevelProjectile.field_o = new int[ModalDialog.field_M];
           var17.position = -(ModalDialog.field_M * 8) + (-7 + param0.length);
-          oe.field_b = var17.readUnsignedShort(-788751192);
+          ClientInterfaceState.field_b = var17.readUnsignedShort(-788751192);
           RegistrationAgreementPane.field_K = var17.readUnsignedShort(-788751192);
           var3 = (var17.readUnsignedByte(31760) & 255) + 1;
           for (var4 = 0; ModalDialog.field_M > var4; var4++) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eb {
+final class AccountLoginSupport {
     static IndexedSprite[] field_c;
     static String[] field_d;
     static int[] field_b;
@@ -16,7 +16,7 @@ final class eb {
         field_c = null;
         if (param0 != 5) {
           String var2 = (String) null;
-          eb.showAccountLoginDialog((String) null, false, true, -94);
+          AccountLoginSupport.showAccountLoginDialog((String) null, false, true, -94);
         }
         field_d = null;
         field_b = null;

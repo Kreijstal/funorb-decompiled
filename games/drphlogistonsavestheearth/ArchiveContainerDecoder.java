@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ce {
+final class ArchiveContainerDecoder {
     static IndexedSprite field_b;
     static String field_d;
     static String field_c;
@@ -209,7 +209,7 @@ final class ce {
         try {
           var9 = new PacketBuffer(param1);
           if (param0 != 1) {
-            ce.drawClippedDottedRectangle(76, 80, 93, -121, -34);
+            ArchiveContainerDecoder.drawClippedDottedRectangle(76, 80, 93, -121, -34);
           }
           var3 = var9.readUnsignedByte(31760);
           var4 = var9.readInt(-4);

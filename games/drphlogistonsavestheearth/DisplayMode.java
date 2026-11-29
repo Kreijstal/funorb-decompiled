@@ -35,7 +35,7 @@ final class DisplayMode {
         field_d = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isGameOverlayOpen(int param0) {
         if (param0 < 6) {
           field_a = (ArchiveSourceManager) null;
           return ProgressQuery.field_k;

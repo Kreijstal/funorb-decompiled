@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ph {
+final class TitleScreenResources {
     static String field_i;
     static IndexedSprite field_h;
     static String[] field_f;

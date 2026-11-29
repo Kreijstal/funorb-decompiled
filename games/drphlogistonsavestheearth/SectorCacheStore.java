@@ -97,7 +97,7 @@ final class SectorCacheStore {
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c, 0, -var5 + 256);
         }
-        SocketArchiveNetworkClient.d((byte) -106);
+        SocketArchiveNetworkClient.popRasterState((byte) -106);
         if (150 <= HighscoreTableRequest.field_n) {
           ji.field_b.drawWithOpacity(var3 + 15, var4 + 10, var5);
         } else {
@@ -464,7 +464,7 @@ final class SectorCacheStore {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= -106) {
-            stackIn_6_0 = (null != pa.findFriendByName(param0, (byte) 67));
+            stackIn_6_0 = (null != DisplayNameSupport.findFriendByName(param0, (byte) 67));
             return stackIn_6_0;
           }
           return false;

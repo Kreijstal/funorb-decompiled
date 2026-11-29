@@ -56,7 +56,7 @@ final class GameProgressQuery extends IntrusiveNode {
               return stackIn_4_0;
             }
             var6_int = -105 % ((param1 - 4) / 34);
-            if (hh.field_b == MarkerSliderWidget.field_O) {
+            if (ActCompletionArtwork.field_b == MarkerSliderWidget.field_O) {
               if (param2) {
                 var11 = (String) null;
                 AlphaWidgetContainer.field_H = IterableNodeHashTable.createLoginCredentials(GameMenuPage.field_b, param3, (String) null, 0, false);
@@ -66,7 +66,7 @@ final class GameProgressQuery extends IntrusiveNode {
               WhirlpoolHasher.field_p.position = 0;
               WhirlpoolHasher.field_p.writeByte(14, (byte) -107);
               WhirlpoolHasher.field_p.writeByte(AlphaWidgetContainer.field_H.getLoginMethod((byte) -98).field_c, (byte) -115);
-              qj.flushOutgoingClientPackets(-1, 14656);
+              OutgoingClientTraffic.flushOutgoingClientPackets(-1, 14656);
               MarkerSliderWidget.field_O = ClientPacketSupport.field_b;
             }
             if (ClientPacketSupport.field_b == MarkerSliderWidget.field_O &&
@@ -75,7 +75,7 @@ final class GameProgressQuery extends IntrusiveNode {
               if (var7 == 0) {
                 MarkerSliderWidget.field_O = ModalDialog.field_T;
               } else {
-                t.field_b = var7;
+                StartupProgressPainter.field_b = var7;
                 LevelProjectile.field_C = -1;
                 MarkerSliderWidget.field_O = ProgressDialog.field_qb;
               }
@@ -93,8 +93,8 @@ final class GameProgressQuery extends IntrusiveNode {
               NameSuggestionsPanel.pollIncomingBytes(1, 5929)) {
               var7Lifetime1 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               LabeledWidgetContainer.field_N.position = 0;
-              cj.field_i = null;
-              t.field_b = var7Lifetime1;
+              GameplayPresentationSupport.field_i = null;
+              StartupProgressPainter.field_b = var7Lifetime1;
               if (0 != var7Lifetime1 &&
                 var7Lifetime1 != 1) {
                 if (var7Lifetime1 != 8) {
@@ -103,8 +103,8 @@ final class GameProgressQuery extends IntrusiveNode {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  eg.closeClientSocket((byte) 126);
-                  dk.field_b = false;
+                  ClientSocketSupport.closeClientSocket((byte) 126);
+                  ClientInputAndLoginState.field_b = false;
                   stackIn_31_0 = var7Lifetime1;
                   return stackIn_31_0;
                 }
@@ -149,27 +149,27 @@ final class GameProgressQuery extends IntrusiveNode {
               DequeCursor.field_a = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               MarkerSliderWidget.field_O = SectorCacheStore.field_d;
               if (AlphaWidgetContainer.field_H.getLoginMethod((byte) -98) == AlternateUsernameLoginCredentials.field_p) {
-                p.field_d.rememberLoginMethod(nb.getActiveApplet(108), (byte) -50);
+                Cp1252TextSupport.field_d.rememberLoginMethod(AppletAccess.getActiveApplet(108), (byte) -50);
               } else {
                 if (AlphaWidgetContainer.field_H.getLoginMethod((byte) -98) == SingleChildWidgetContainer.field_A) {
-                  ProxySocketConnector.field_q.rememberLoginMethod(nb.getActiveApplet(124), (byte) -50);
+                  ProxySocketConnector.field_q.rememberLoginMethod(AppletAccess.getActiveApplet(124), (byte) -50);
                 }
               }
-              dk.field_b = false;
+              ClientInputAndLoginState.field_b = false;
               if (var7_ref_String != null) {
-                MouseInput.writeAppletSettingsCookie(nb.getActiveApplet(113), 110, var7_ref_String);
+                MouseInput.writeAppletSettingsCookie(AppletAccess.getActiveApplet(113), 110, var7_ref_String);
               }
               if (CheckboxPainter.field_g <= 0 &&
                 !ProxySocketConnector.field_r) {
                 try {
-                  JavaScriptBridge.callWithoutArguments("unzap", nb.getActiveApplet(-114), true);
+                  JavaScriptBridge.callWithoutArguments("unzap", AppletAccess.getActiveApplet(-114), true);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var9_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(nb.getActiveApplet(-128), -11455, new Object[]{lf.decodeBase37DisplayName(GameMenuPage.field_b, (byte) 105)}, "zap");
+                  JavaScriptBridge.callWithArguments(AppletAccess.getActiveApplet(-128), -11455, new Object[]{lf.decodeBase37DisplayName(GameMenuPage.field_b, (byte) 105)}, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
@@ -183,40 +183,40 @@ final class GameProgressQuery extends IntrusiveNode {
                 PcmOutputWorker.field_b[var9Lifetime1] = PcmOutputWorker.field_b[var9Lifetime1] + 50;
               }
               LabeledWidgetContainer.field_N.setCipherSeed((byte) -105, PcmOutputWorker.field_b);
-              stackIn_75_0 = t.field_b;
+              stackIn_75_0 = StartupProgressPainter.field_b;
               return stackIn_75_0;
             }
             if (MarkerSliderWidget.field_O == ProgressDialog.field_qb &&
               GameAppletShell.pollLengthPrefixedAccountPacket(-29427)) {
-              eg.closeClientSocket((byte) 126);
-              if (t.field_b == 7 &&
-                !dk.field_b) {
-                dk.field_b = true;
+              ClientSocketSupport.closeClientSocket((byte) 126);
+              if (StartupProgressPainter.field_b == 7 &&
+                !ClientInputAndLoginState.field_b) {
+                ClientInputAndLoginState.field_b = true;
                 stackIn_87_0 = -1;
                 return stackIn_87_0;
               }
-              if (t.field_b == 7) {
-                t.field_b = 3;
+              if (StartupProgressPainter.field_b == 7) {
+                StartupProgressPainter.field_b = 3;
               }
               MusicPatchNode.field_p = LabeledWidgetContainer.field_N.readString((byte) -107);
-              dk.field_b = false;
-              stackIn_85_0 = t.field_b;
+              ClientInputAndLoginState.field_b = false;
+              stackIn_85_0 = StartupProgressPainter.field_b;
               return stackIn_85_0;
             }
             if (null == uj.field_j) {
-              if (dk.field_b) {
+              if (ClientInputAndLoginState.field_b) {
                 if (30000L < of.a((byte) -96)) {
                   MusicPatchNode.field_p = SecondaryNodeDeque.field_a;
                 } else {
                   MusicPatchNode.field_p = lf.field_f;
                 }
-                dk.field_b = false;
+                ClientInputAndLoginState.field_b = false;
                 stackIn_96_0 = 3;
                 return stackIn_96_0;
               }
               var7Lifetime2 = TextFieldValidator.field_o;
               TextFieldValidator.field_o = FullscreenNoticeType.field_c;
-              dk.field_b = true;
+              ClientInputAndLoginState.field_b = true;
               FullscreenNoticeType.field_c = var7Lifetime2;
             }
             stackIn_98_0 = -1;

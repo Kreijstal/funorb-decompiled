@@ -273,8 +273,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           return;
         }
         ParticleTrail.field_l.draw(-90 + (param2 + this.field_w), 10 + param0);
-        IndexedSpriteState.a(ob.field_f, 110, 5 + param2, this.field_w - 10, param0 + 35);
-        IndexedSpriteState.a(ProgressQuery.field_i, 90, param2, this.field_w, -22 + (this.field_k + param0));
+        IndexedSpriteState.drawHorizontalThreeSliceFrame(ob.field_f, 110, 5 + param2, this.field_w - 10, param0 + 35);
+        IndexedSpriteState.drawHorizontalThreeSliceFrame(ProgressQuery.field_i, 90, param2, this.field_w, -22 + (this.field_k + param0));
         var4Lifetime2 = -79 + this.field_k;
         var6Lifetime2 = 127;
         var5Lifetime2 = 169;

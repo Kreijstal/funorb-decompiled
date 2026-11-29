@@ -43,7 +43,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             return stackIn_2_0;
           }
           if (DisplayMode.decodeSpriteSheetFromArchive(param0, param3, param2, (byte) -98)) {
-            return RegistrationAgreementPane.k(24782);
+            return RegistrationAgreementPane.buildDecodedIndexedSpriteFrames(24782);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -14,8 +14,8 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
         if (param2 >= ProxySocketConnector.field_o &&
           param2 < ProxySocketConnector.field_o + DualLinkNode.field_r.field_y &&
-          tb.field_c <= param0 &&
-          DualLinkNode.field_r.field_w + tb.field_c > param0) {
+          KeyboardListenerRemoval.field_c <= param0 &&
+          DualLinkNode.field_r.field_w + KeyboardListenerRemoval.field_c > param0) {
           return 0;
         }
         if (param2 >= StatefulWidgetStyle.field_A &&

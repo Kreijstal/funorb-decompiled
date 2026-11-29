@@ -78,7 +78,7 @@ final class AccountServiceResult {
           throw new IllegalStateException();
         }
         ValidationStatusIcon.field_M = true;
-        AccountRequestState.a(-127, false);
+        AccountRequestState.openLoginDialog(-127, false);
         if (param0 >= 55) {
           ClientDisplaySupport.field_b = 0;
           return;

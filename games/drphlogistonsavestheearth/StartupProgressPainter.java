@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class t {
+final class StartupProgressPainter {
     static IndexedSprite[] field_c;
     static int field_b;
     static IndexedSprite field_a;
@@ -105,7 +105,7 @@ final class t {
           return;
         }
         java.awt.Color var2 = (java.awt.Color) null;
-        t.drawStartupProgressBar(true, -56, (String) null, 9, (java.awt.Color) null);
+        StartupProgressPainter.drawStartupProgressBar(true, -56, (String) null, 9, (java.awt.Color) null);
         field_d = null;
         field_c = null;
         field_a = null;

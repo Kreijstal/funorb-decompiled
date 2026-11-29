@@ -50,7 +50,7 @@ final class FullscreenNoticeType {
         var1 = DequeWidgetContainer.field_G;
         synchronized (var1) {
           LoginPacketMethod.field_a = ProgressDialog.field_mb;
-          th.field_e = th.field_e + 1;
+          ClientFrameQueues.field_e = ClientFrameQueues.field_e + 1;
           ParticleTrail.field_c = ConfirmedEmailAvailabilityValidator.field_q;
           ob.field_g = BeveledTextFieldPainter.field_u;
           var2 = -96 / ((27 - param0) / 56);
@@ -65,12 +65,12 @@ final class FullscreenNoticeType {
 
     final static void a(NineSliceFrame param0, int param1, int param2, int param3) {
         ArchiveSourceManager.field_h = param2;
-        cb.field_a = param0;
+        ScriptFontResources.field_a = param0;
         if (param1 != 0) {
           return;
         }
         try {
-          di.field_d = param3;
+          AchievementArtwork.field_d = param3;
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ia.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

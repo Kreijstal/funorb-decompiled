@@ -54,7 +54,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void n(int param0) {
+    final static void drawClientNoticeRows(int param0) {
         int var3 = 0;
         int stackIn_20_0 = 0;
         String stackIn_26_0 = null;
@@ -82,7 +82,7 @@ final class ProgressDialog extends ResizableModalDialog {
           var1_int = NameSuggestionsPanel.field_N;
           var2 = 0;
           if (NodeHashTableIterator.field_g == 2) {
-            var3_long = -aa.field_d + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
+            var3_long = -GameSoundArchive.field_d + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -157,10 +157,10 @@ final class ProgressDialog extends ResizableModalDialog {
               var1_int = var1_int + LoginPanel.field_N;
             }
             if (var4 >= 0) {
-              cj.field_a.drawString(var6, var8Lifetime1, var1_int + ActorParticleTrail.field_g, var5, -1);
+              GameplayPresentationSupport.field_a.drawString(var6, var8Lifetime1, var1_int + ActorParticleTrail.field_g, var5, -1);
               var1_int = var1_int + (LoginPanel.field_N + MusicPatch.field_h + EmailFormatValidator.field_p);
             } else {
-              uj.field_i.drawString(var6, var8Lifetime1, ha.field_a + var1_int, var5, -1);
+              uj.field_i.drawString(var6, var8Lifetime1, AlienBackgroundArtwork.field_a + var1_int, var5, -1);
               var1_int = var1_int + StartupPresentation.field_g;
             }
           }
@@ -201,14 +201,14 @@ final class ProgressDialog extends ResizableModalDialog {
         this.field_fb.field_E = false;
     }
 
-    final static void a(IntrusiveNode param0, int param1, IntrusiveNode param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, int param1, IntrusiveNode param2) {
         try {
           if (null != param0.previous) {
             param0.unlink(param1 ^ -32364);
           }
           if (param1 != 16709) {
             IntrusiveNode var4 = (IntrusiveNode) null;
-            ProgressDialog.a((IntrusiveNode) null, 103, (IntrusiveNode) null);
+            ProgressDialog.insertNodeBefore((IntrusiveNode) null, 103, (IntrusiveNode) null);
           }
           param0.previous = param2.previous;
           param0.next = param2;

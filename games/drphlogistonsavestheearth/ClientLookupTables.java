@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oj {
+final class ClientLookupTables {
     static int[] field_e;
     static char[] field_h;
     static IndexedSprite[] field_f;
@@ -23,7 +23,7 @@ final class oj {
           field_f = null;
           return;
         }
-        oj.clearStaticReferences(false);
+        ClientLookupTables.clearStaticReferences(false);
         field_g = null;
         field_b = null;
         field_f = null;

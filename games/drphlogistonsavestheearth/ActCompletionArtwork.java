@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hh {
+final class ActCompletionArtwork {
     static ClientConnectionPhase field_b;
     static IndexedSprite[] field_d;
     static IndexedSprite[] field_c;
@@ -17,7 +17,7 @@ final class hh {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        hh.parseDecimalInteger(-87, (CharSequence) null);
+        ActCompletionArtwork.parseDecimalInteger(-87, (CharSequence) null);
         field_c = null;
     }
 

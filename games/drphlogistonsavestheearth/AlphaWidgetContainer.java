@@ -57,7 +57,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
                 param0 = AccountCredentialValue.substituteIndexedPlaceholders(5044, field_J, new String[]{param0});
               }
               if (CursorBackedSecondaryDeque.field_b) {
-                param0 = eg.field_b;
+                param0 = ClientSocketSupport.field_b;
               }
               WeightedReferenceCache.field_a.showResult(param1, param0, -5485);
             }
@@ -170,7 +170,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var5 = new RgbSprite(this.field_z.field_w, this.field_z.field_k);
           MouseInput.pushSpriteRasterTarget(var5, (byte) 47);
           this.field_z.drawWidget(0, param1, param2, 0);
-          SocketArchiveNetworkClient.d((byte) -81);
+          SocketArchiveNetworkClient.popRasterState((byte) -81);
           var5.drawWithOpacity(this.field_o + param0, this.field_m + param3, this.field_K);
           return;
         }

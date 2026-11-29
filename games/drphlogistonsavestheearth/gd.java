@@ -22,7 +22,7 @@ final class gd {
           if (param1 != 255) {
             field_b = (IndexedSprite[]) null;
           }
-          ce.field_a = param2;
+          ArchiveContainerDecoder.field_a = param2;
           ResourceLoadingProgress.field_g = param0;
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "gd.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');

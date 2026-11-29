@@ -18,7 +18,7 @@ final class InterfaceThemeAndRosterSupport {
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var4 = SocketArchiveNetworkClient.a(param0, param1, -124, param2);
+          var4 = SocketArchiveNetworkClient.loadRgbSpriteFramesByName(param0, param1, -124, param2);
           var4[3].field_C = var4[3].field_w;
           var4[1].field_z = var4[1].field_y;
           var4[7].field_z = var4[7].field_y;
@@ -116,7 +116,7 @@ final class InterfaceThemeAndRosterSupport {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var16 = null;
         try {
-          SecondaryNodeHashTable.configureInterfaceTheme(param3, param10, cb.field_a, AccountCredentialValue.field_i, param11, param14, DequeWidgetContainer.field_E, 480, param5, new NineSliceFrame(param9), di.field_d, new NineSliceFrame(param7), param0, ArchiveSourceManager.field_h, false, param15, param12, param13, param6, RankingQuery.field_h, param1);
+          SecondaryNodeHashTable.configureInterfaceTheme(param3, param10, ScriptFontResources.field_a, AccountCredentialValue.field_i, param11, param14, DequeWidgetContainer.field_E, 480, param5, new NineSliceFrame(param9), AchievementArtwork.field_d, new NineSliceFrame(param7), param0, ArchiveSourceManager.field_h, false, param15, param12, param13, param6, RankingQuery.field_h, param1);
           DropTargetWidgetContainer.showClientPopupMenu((byte) 49, param2, param8);
           if (param4 >= -36) {
             InterfaceThemeAndRosterSupport.handleContactRosterPacket(-76);
@@ -164,10 +164,10 @@ final class InterfaceThemeAndRosterSupport {
             field_b = 108;
           }
           var1_long = System.currentTimeMillis();
-          if (var1_long < ce.field_f) {
-            StartupPresentation.field_b = StartupPresentation.field_b + (ce.field_f - var1_long);
+          if (var1_long < ArchiveContainerDecoder.field_f) {
+            StartupPresentation.field_b = StartupPresentation.field_b + (ArchiveContainerDecoder.field_f - var1_long);
           }
-          ce.field_f = var1_long;
+          ArchiveContainerDecoder.field_f = var1_long;
           stackIn_8_0 = StartupPresentation.field_b + var1_long;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -254,14 +254,14 @@ final class InterfaceThemeAndRosterSupport {
             }
             if (var2 != 4) {
               ArchiveNetworkClient.reportClientError((Throwable) null, "F1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-56), 10);
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
               return;
             }
             of.field_v = 1;
             var3 = var1.readString((byte) -101);
             rc.field_e = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(31760);
-            LabeledWidgetContainer.a(var4, 57);
+            LabeledWidgetContainer.unpackChatFilterSettings(var4, 57);
             return;
           }
           if (LevelProjectile.field_r == null) {
@@ -274,9 +274,9 @@ final class InterfaceThemeAndRosterSupport {
           }
           var4_ref_StringLifetime1 = var1.readString((byte) -29);
           var5_ref = var1.readString((byte) -118);
-          var6_ref = pa.findFriendByName(var4_ref_StringLifetime1, (byte) 67);
+          var6_ref = DisplayNameSupport.findFriendByName(var4_ref_StringLifetime1, (byte) 67);
           if (var6_ref == null) {
-            var6_ref = pa.findFriendByName(var5_ref, (byte) 67);
+            var6_ref = DisplayNameSupport.findFriendByName(var5_ref, (byte) 67);
             if (var6_ref != null) {
               LevelProjectile.field_r.put((long)DequeCursor.normalizeDisplayName(param0 + 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 126, var6_ref);
             }
@@ -287,7 +287,7 @@ final class InterfaceThemeAndRosterSupport {
             fieldTemp$1 = ClientResourceFactories.field_f;
             ClientResourceFactories.field_f = ClientResourceFactories.field_f + 1;
             var6_ref.field_tb = fieldTemp$1;
-            sh.field_a.addLast(var6_ref, 255);
+            ClientOverlayState.field_a.addLast(var6_ref, 255);
           }
           if (null != var3Lifetime1) {
             var3Lifetime1 = ((String) (var3Lifetime1)).intern();
@@ -295,7 +295,7 @@ final class InterfaceThemeAndRosterSupport {
           var6_ref.field_V = var4_ref_StringLifetime1;
           var6_ref.field_qb = (String) (var3Lifetime1);
           var6_ref.unlink(param0 - 16176);
-          var7_ref = (SocialContact) (sh.field_a.beginForward(param0 ^ -11152));
+          var7_ref = (SocialContact) (ClientOverlayState.field_a.beginForward(param0 ^ -11152));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7_ref != null) {
@@ -305,7 +305,7 @@ final class InterfaceThemeAndRosterSupport {
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
                 (AwtRasterBuffer.shouldAdvancePastRosterEntryWithIntGuard(stackIn_58_0, stackIn_58_1, stackIn_58_2))) {
-                var7_ref = (SocialContact) (sh.field_a.nextForward(0));
+                var7_ref = (SocialContact) (ClientOverlayState.field_a.nextForward(0));
                 continue;
               }
             }
@@ -317,13 +317,13 @@ final class InterfaceThemeAndRosterSupport {
               stackIn_58_1 = 16709;
               stackIn_58_2 = var7_ref;
             }
-            ProgressDialog.a(stackIn_58_0, stackIn_58_1, stackIn_58_2);
+            ProgressDialog.insertNodeBefore(stackIn_58_0, stackIn_58_1, stackIn_58_2);
             if (var8 == 0) {
               return;
             }
             break;
           }
-          sh.field_a.addLast(var6_ref, 255);
+          ClientOverlayState.field_a.addLast(var6_ref, 255);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

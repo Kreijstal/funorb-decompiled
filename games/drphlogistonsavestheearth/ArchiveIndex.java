@@ -70,7 +70,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var17 = new PacketBuffer(ce.decompressArchiveContainer(1, param1));
+          var17 = new PacketBuffer(ArchiveContainerDecoder.decompressArchiveContainer(1, param1));
           var4 = var17.readUnsignedByte(31760);
           if (var4 >= 5 &&
             var4 <= 7) {
@@ -288,7 +288,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_p = th.computeCrc32Prefix(param0, (byte) 127, param0.length);
+          this.field_p = ClientFrameQueues.computeCrc32Prefix(param0, (byte) 127, param0.length);
           if (this.field_p != param1) {
             throw new RuntimeException();
           }

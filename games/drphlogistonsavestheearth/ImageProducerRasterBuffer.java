@@ -149,7 +149,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         if (param0) {
           ImageProducerRasterBuffer.a(false);
         }
-        ha.field_a = param4;
+        AlienBackgroundArtwork.field_a = param4;
         EmailFormatValidator.field_p = param3;
     }
 

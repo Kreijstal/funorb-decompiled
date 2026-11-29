@@ -18,26 +18,26 @@ final class QuickChatPhrase extends DualLinkNode {
         ProgressPacketAndFixedPointSupport.field_a[BranchingArcEffect.field_b] = BranchingArcEffect.field_b;
         rc.field_i[BranchingArcEffect.field_b] = param2;
         if (!(param2 >= MusicPatchNode.field_B)) {
-          ha.field_c = param2;
+          AlienBackgroundArtwork.field_c = param2;
         }
         if (param2 > BoundedRandomAccessFile.field_f) {
           mh.field_b = param2;
         }
         AsyncUrlDownload.field_h[BranchingArcEffect.field_b] = param0;
         CommonInterfaceResources.field_a[BranchingArcEffect.field_b] = param4;
-        qj.field_d[BranchingArcEffect.field_b] = param5;
+        OutgoingClientTraffic.field_d[BranchingArcEffect.field_b] = param5;
         int var6 = param4 + param0 + param5;
         if (param1 > -60) {
           QuickChatPhrase.getSharedAudioMixer(-61);
         }
         int var7 = 0 == var6 ? 0 : 1000 * param0 / var6;
-        kf.field_c[BranchingArcEffect.field_b] = var7;
+        GameResourceArchive.field_c[BranchingArcEffect.field_b] = var7;
         if (!(var7 <= mh.field_b)) {
           mh.field_b = var7;
         }
         BranchingArcEffect.field_b = BranchingArcEffect.field_b + 1;
-        if (var7 < ha.field_c) {
-          ha.field_c = var7;
+        if (var7 < AlienBackgroundArtwork.field_c) {
+          AlienBackgroundArtwork.field_c = var7;
         }
     }
 
@@ -108,7 +108,7 @@ final class QuickChatPhrase extends DualLinkNode {
               }
             }
           } else {
-            this.field_z = ki.splitOnCharacter((byte) -123, '<', param0.readString((byte) -56));
+            this.field_z = DelimiterTextSupport.splitOnCharacter((byte) -123, '<', param0.readString((byte) -56));
           }
           if (param1 >= -6) {
             var10 = (PacketBuffer) null;

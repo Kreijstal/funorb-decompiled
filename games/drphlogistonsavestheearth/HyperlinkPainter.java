@@ -33,9 +33,9 @@ final class HyperlinkPainter implements WidgetRenderer {
           var2 = var9.readUnsignedByte(31760);
           var3 = var9.readUnsignedByte(31760);
           if (0 == var2) {
-            var4 = (ProgressLoadRequest) (eg.field_c.beginForward(-11151));
+            var4 = (ProgressLoadRequest) (ClientSocketSupport.field_c.beginForward(-11151));
             if (var4 == null) {
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
               return;
             }
             var5 = LevelProjectile.field_C - var9.position;
@@ -63,7 +63,7 @@ final class HyperlinkPainter implements WidgetRenderer {
                 break;
               }
               if (var5_ref_nl == null) {
-                eg.closeClientSocket((byte) 126);
+                ClientSocketSupport.closeClientSocket((byte) 126);
                 return;
               }
               var5_ref_nl.unlink(-16175);
@@ -71,7 +71,7 @@ final class HyperlinkPainter implements WidgetRenderer {
             }
             else {
               ArchiveNetworkClient.reportClientError((Throwable) null, "LR1: " + ClientResourceFactories.formatInboundPacketDiagnostic(param0 ^ 31183), 10);
-              eg.closeClientSocket((byte) 126);
+              ClientSocketSupport.closeClientSocket((byte) 126);
             }
           }
           if (param0 != -31114) {
@@ -139,7 +139,7 @@ final class HyperlinkPainter implements WidgetRenderer {
             } else {
               var10 = var10 + (-var8 + param2.field_k);
             }
-            ce.drawClippedDottedRectangle(var8, -2 + var9, -16579, var7 + 4, 2 + var10);
+            ArchiveContainerDecoder.drawClippedDottedRectangle(var8, -2 + var9, -16579, var7 + 4, 2 + var10);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

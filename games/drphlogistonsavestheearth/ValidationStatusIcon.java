@@ -89,9 +89,9 @@ final class ValidationStatusIcon extends InteractiveWidget {
               var3_int = param2;
             }
             var4 = new byte[var3_int];
-            param1.position = param1.position + pa.field_e.a(var3_int, param1.payload, 0, param1.position, 0, var4);
+            param1.position = param1.position + DisplayNameSupport.field_e.decodeHuffmanBytes(var3_int, param1.payload, 0, param1.position, 0, var4);
             var6 = 88 / ((param0 - 18) / 39);
-            var5 = p.decodeCp1252String(var3_int, (byte) 79, var4, 0);
+            var5 = Cp1252TextSupport.decodeCp1252String(var3_int, (byte) 79, var4, 0);
             stackIn_3_0 = var5;
             return stackIn_3_0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -147,7 +147,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (LoginCredentials.field_b == var8) {
             var14 = MutableModelMesh.field_n[2];
             var14.drawAdditive(var5 - (var14.field_y >> 1), -(var14.field_w >> 1) + var6, 256);
-          } else if (var8 == ce.field_e) {
+          } else if (var8 == ArchiveContainerDecoder.field_e) {
             var13 = MutableModelMesh.field_n[1];
             var13.drawAdditive(var5 - (var13.field_y >> 1), var6 - (var13.field_w >> 1), 256);
           }
@@ -165,7 +165,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             MouseInput.pushSpriteRasterTarget(BeveledTextFieldPainter.field_v, (byte) 125);
           }
           var12.drawRotatedAboutBilinear(112, 144, var12.field_z << 4, var12.field_C << 4, -this.field_N << 10, 4096);
-          SocketArchiveNetworkClient.d((byte) -80);
+          SocketArchiveNetworkClient.popRasterState((byte) -80);
           BeveledTextFieldPainter.field_v.drawAdditive(var5 - var12.field_z, -var12.field_C + var6, 256);
         }
     }

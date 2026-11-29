@@ -186,7 +186,7 @@ final class BufferedRandomAccessFile {
         RuntimeException var3_ref = null;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var3 = ui.getDisplayNameFormatError(param1, param2, -3);
+          var3 = StartupLogoSupport.getDisplayNameFormatError(param1, param2, -3);
           if (var3 != null) {
             stackIn_4_0 = var3;
             return stackIn_4_0;
@@ -200,7 +200,7 @@ final class BufferedRandomAccessFile {
             if (param2.length() <= var4) {
               return null;
             }
-            if (pa.isAllowedDisplayNameCharacter((byte) 58, param2.charAt(var4))) {
+            if (DisplayNameSupport.isAllowedDisplayNameCharacter((byte) 58, param2.charAt(var4))) {
               var4++;
               continue;
             }

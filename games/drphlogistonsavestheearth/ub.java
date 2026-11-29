@@ -75,7 +75,7 @@ final class ub {
     }
 
     final static void initializeMenuSpriteTable(int param0) {
-        FullscreenStatusDialog.field_hb = new RgbSprite[]{CheckboxPainter.field_a, PasswordValidator.field_t, MouseWheelInput.field_d, SocketArchiveNetworkClient.field_p, GameAppletShell.field_i, ClientResourceFactories.field_b, ProgressQuery.field_p, rk.field_e, SocketConnector.field_e, SocketArchiveNetworkClient.field_s, ProgressQuery.field_q, RichTextWidget.field_M, RadialSelectorWidget.field_L, QuickChatParameterType.field_c, mh.field_c, DrPhlogistonSavesTheEarth.field_J, jj.field_c, MusicPatchPcmStream.field_o, SectorCacheStore.field_b, ModalDialog.field_P, CheckboxWidget.field_K, null, BitPacketBuffer.field_p, GameProgressQuery.field_i[param0], le.field_d, IntHashTable.field_b, cj.field_d, ProgressQuery.field_p, LoginPacketMethod.field_e, BitPacketBuffer.field_p};
+        FullscreenStatusDialog.field_hb = new RgbSprite[]{CheckboxPainter.field_a, PasswordValidator.field_t, MouseWheelInput.field_d, SocketArchiveNetworkClient.field_p, GameAppletShell.field_i, ClientResourceFactories.field_b, ProgressQuery.field_p, rk.field_e, SocketConnector.field_e, SocketArchiveNetworkClient.field_s, ProgressQuery.field_q, RichTextWidget.field_M, RadialSelectorWidget.field_L, QuickChatParameterType.field_c, mh.field_c, DrPhlogistonSavesTheEarth.field_J, jj.field_c, MusicPatchPcmStream.field_o, SectorCacheStore.field_b, ModalDialog.field_P, CheckboxWidget.field_K, null, BitPacketBuffer.field_p, GameProgressQuery.field_i[param0], le.field_d, IntHashTable.field_b, GameplayPresentationSupport.field_d, ProgressQuery.field_p, LoginPacketMethod.field_e, BitPacketBuffer.field_p};
     }
 
     static {

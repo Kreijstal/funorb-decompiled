@@ -105,7 +105,7 @@ final class MusicPatch extends IntrusiveNode {
         return param0 & 255;
     }
 
-    final static int a(byte param0) {
+    final static int getAccountDialogInnerWidth(byte param0) {
         if (param0 <= 77) {
           return -29;
         }

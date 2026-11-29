@@ -26,7 +26,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, IndexedSpriteState.a(2147483647));
+        super(param1, IndexedSpriteState.getDefaultLabelPainter(2147483647));
         try {
           this.field_V = param0;
           this.field_Y = param1;
@@ -118,7 +118,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var20.drawAdditive(var9, var10 - (var20.field_w >> 1), 256);
               return;
             }
-            if (ce.field_e != var6) {
+            if (ArchiveContainerDecoder.field_e != var6) {
               return;
             }
             var19 = MutableModelMesh.field_n[1];
@@ -146,7 +146,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var21.drawRotatedAboutBilinear(112, 144, var21.field_z << 4, var21.field_C << 4, -this.field_X << 10, 4096);
-          SocketArchiveNetworkClient.d((byte) -94);
+          SocketArchiveNetworkClient.popRasterState((byte) -94);
           this.field_Z.drawAdditive(-(var21.field_z >> 1) + var9, -var21.field_C + var10, 256);
           return;
         }
@@ -168,7 +168,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var25.drawAdditive(var9Lifetime1, var10Lifetime1 - (var25.field_w >> 1), 256);
               return;
             }
-            if (ce.field_e != var6) {
+            if (ArchiveContainerDecoder.field_e != var6) {
               return;
             }
             var24 = MutableModelMesh.field_n[1];
@@ -196,7 +196,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var26.drawRotatedAboutBilinear(112, 144, var26.field_z << 4, var26.field_C << 4, -this.field_X << 10, 4096);
-          SocketArchiveNetworkClient.d((byte) -94);
+          SocketArchiveNetworkClient.popRasterState((byte) -94);
           this.field_Z.drawAdditive(-(var26.field_z >> 1) + var9Lifetime1, -var26.field_C + var10Lifetime1, 256);
           return;
         }
@@ -219,7 +219,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var35.drawAdditive(var9Lifetime2, var10Lifetime2 - (var35.field_w >> 1), 256);
               return;
             }
-            if (ce.field_e != var6Lifetime1) {
+            if (ArchiveContainerDecoder.field_e != var6Lifetime1) {
               return;
             }
             var34 = MutableModelMesh.field_n[1];
@@ -244,7 +244,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
           }
           var36.drawRotatedAboutBilinear(112, 144, var36.field_z << 4, var36.field_C << 4, -this.field_X << 10, 4096);
-          SocketArchiveNetworkClient.d((byte) -94);
+          SocketArchiveNetworkClient.popRasterState((byte) -94);
           this.field_Z.drawAdditive(-(var36.field_z >> 1) + var9Lifetime2, -var36.field_C + var10Lifetime2, 256);
           return;
         }
@@ -264,7 +264,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var30.drawAdditive(var9Lifetime3, var10Lifetime3 - (var30.field_w >> 1), 256);
             return;
           }
-          if (ce.field_e != var6Lifetime2) {
+          if (ArchiveContainerDecoder.field_e != var6Lifetime2) {
             return;
           }
           var29 = MutableModelMesh.field_n[1];
@@ -292,7 +292,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var31.drawRotatedAboutBilinear(112, 144, var31.field_z << 4, var31.field_C << 4, -this.field_X << 10, 4096);
-        SocketArchiveNetworkClient.d((byte) -94);
+        SocketArchiveNetworkClient.popRasterState((byte) -94);
         this.field_Z.drawAdditive(-(var31.field_z >> 1) + var9Lifetime3, -var31.field_C + var10Lifetime3, 256);
     }
 

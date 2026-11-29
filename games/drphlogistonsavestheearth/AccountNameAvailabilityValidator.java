@@ -12,7 +12,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.nameAvailable = false;
     }
 
-    final static void e(int param0) {
+    final static void increaseMusicVolume(int param0) {
         int var1 = -27 / ((param0 + 25) / 53);
         if (SecondaryNodeDequeIterator.field_b >= 70) {
           DeferredGamePacket.setMusicVolume(80, 80);
@@ -39,7 +39,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (param0 != 8192) {
-            AccountNameAvailabilityValidator.e(69);
+            AccountNameAvailabilityValidator.increaseMusicVolume(69);
           }
           if (!param1.equals(this.checkedName)) {
             var3 = PcmResampler.pollAccountNameCheck(param1, param0 ^ 11774);
@@ -55,7 +55,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (!this.nameAvailable) {
             stackIn_16_0 = LoginCredentials.field_b;
           } else {
-            stackIn_16_0 = ce.field_e;
+            stackIn_16_0 = ArchiveContainerDecoder.field_e;
           }
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -72,7 +72,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static int d(byte param0) {
+    final static int getConfiguredTickRate(byte param0) {
         if (param0 != 9) {
           return -67;
         }
@@ -93,7 +93,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 47) {
-            AccountNameAvailabilityValidator.d((byte) -100);
+            AccountNameAvailabilityValidator.getConfiguredTickRate((byte) -100);
           }
           var5 = (CharSequence) ((Object) param1);
           var3 = ResourceArchive.getAccountNameValidationError(true, var5);

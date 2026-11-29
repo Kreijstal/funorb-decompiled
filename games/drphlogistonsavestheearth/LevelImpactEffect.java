@@ -125,14 +125,14 @@ final class LevelImpactEffect {
           this.field_c = 5;
           this.field_e = 1;
           this.field_h = 5;
-          this.field_d = oj.field_c;
+          this.field_d = ClientLookupTables.field_c;
         }
         if (param3 == -1) {
           this.field_b = null;
         } else {
           var8Lifetime1 = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(104, param1);
-          this.field_b = PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(GameProgressUpdate.field_r[param3], 100, dk.field_a[this.field_n], var8Lifetime1);
-          PacketBuffer.a(-1630758008, this.field_b);
+          this.field_b = PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(GameProgressUpdate.field_r[param3], 100, ClientInputAndLoginState.field_a[this.field_n], var8Lifetime1);
+          PacketBuffer.queueSoundSamplePlayback(-1630758008, this.field_b);
         }
     }
 

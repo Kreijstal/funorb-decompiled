@@ -23,7 +23,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + di.field_a >> 1, BufferedSocket.field_l - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(-param1 + AchievementArtwork.field_a >> 1, BufferedSocket.field_l - param2 >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_Q = false;
           this.field_R = param0;
@@ -80,7 +80,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, param2 ^ -68, 0);
           super.drawWidget(-param0 - this.field_o, param1, param2, -this.field_m - param3);
-          SocketArchiveNetworkClient.d((byte) -106);
+          SocketArchiveNetworkClient.popRasterState((byte) -106);
           HyperlinkPainter.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
           return;
         }
@@ -90,7 +90,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, param2 ^ -68, 0);
           super.drawWidget(-param0 - this.field_o, param1, param2, -this.field_m - param3);
-          SocketArchiveNetworkClient.d((byte) -106);
+          SocketArchiveNetworkClient.popRasterState((byte) -106);
           HyperlinkPainter.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
           return;
         }
@@ -100,7 +100,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, param2 ^ -68, 0);
           super.drawWidget(-param0 - this.field_o, param1, param2, -this.field_m - param3);
-          SocketArchiveNetworkClient.d((byte) -106);
+          SocketArchiveNetworkClient.popRasterState((byte) -106);
           HyperlinkPainter.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
           return;
         }
@@ -108,7 +108,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, param2 ^ -68, 0);
         super.drawWidget(-param0 - this.field_o, param1, param2, -this.field_m - param3);
-        SocketArchiveNetworkClient.d((byte) -106);
+        SocketArchiveNetworkClient.popRasterState((byte) -106);
         HyperlinkPainter.field_f.drawWithOpacity(param0 + this.field_o, param3 + this.field_m, this.field_J);
     }
 
@@ -123,11 +123,11 @@ abstract class ModalDialog extends DequeWidgetContainer {
 
     final void setCenteredSize(int param0, int param1, int param2) {
         if (param1 == 1688990433) {
-          this.setBounds(BufferedSocket.field_l - param2 >> 1, param2, -param0 + di.field_a >> 1, 16535, param0);
+          this.setBounds(BufferedSocket.field_l - param2 >> 1, param2, -param0 + AchievementArtwork.field_a >> 1, 16535, param0);
           return;
         }
         field_K = (char[]) null;
-        this.setBounds(BufferedSocket.field_l - param2 >> 1, param2, -param0 + di.field_a >> 1, 16535, param0);
+        this.setBounds(BufferedSocket.field_l - param2 >> 1, param2, -param0 + AchievementArtwork.field_a >> 1, 16535, param0);
     }
 
     boolean advanceDialogAnimation(int param0) {

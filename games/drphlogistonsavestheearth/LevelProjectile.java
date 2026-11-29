@@ -268,21 +268,21 @@ final class LevelProjectile {
         }
         RegistrationAgreementPane.field_O[10] = 56;
         AlphaWidgetContainer.defineMenuPageLayout(new int[]{5}, 390, 275, 4, 455, 30, (byte) 123);
-        th.field_a[4] = new GameMenuPage(4);
+        ClientFrameQueues.field_a[4] = new GameMenuPage(4);
         GameMenuLayout.field_j[9] = new int[]{2, 5};
-        th.field_a[9] = new GameMenuPage(9);
+        ClientFrameQueues.field_a[9] = new GameMenuPage(9);
         AlphaWidgetContainer.defineMenuPageLayout(new int[]{35, 36, 37, 6}, 385, 200, 2, 540, 30, (byte) 124);
-        th.field_a[2] = new GameMenuPage(2);
+        ClientFrameQueues.field_a[2] = new GameMenuPage(2);
         AlphaWidgetContainer.defineMenuPageLayout(new int[]{5}, 390, 200, 12, 455, 30, (byte) 119);
-        th.field_a[12] = new GameMenuPage(12);
+        ClientFrameQueues.field_a[12] = new GameMenuPage(12);
         GameMenuLayout.field_b[10] = GameMenuLayout.field_b[4];
         GameMenuLayout.field_j[10] = new int[]{5, 26, 27, 28, 29, 30, 31, 32, 33, 34};
-        GameMenuLayout.field_i[10] = GameMenuLayout.field_b[10] + cb.field_b.stringWidth(SocialContact.field_ob[10]);
-        th.field_a[10] = new GameMenuPage(10);
+        GameMenuLayout.field_i[10] = GameMenuLayout.field_b[10] + ScriptFontResources.field_b.stringWidth(SocialContact.field_ob[10]);
+        ClientFrameQueues.field_a[10] = new GameMenuPage(10);
         if (0 < CheckboxPainter.field_g &&
           GameplayHudResources.isFullscreenAvailable(ResourceLoadingProgress.field_d, 0)) {
           AlphaWidgetContainer.defineMenuPageLayout(new int[]{1, 3, 10, 11, 4, 19, 7}, 200, 200, 1, 540, 30, (byte) 122);
-          th.field_a[1] = new GameMenuPage(1);
+          ClientFrameQueues.field_a[1] = new GameMenuPage(1);
         }
     }
 
@@ -428,9 +428,9 @@ final class LevelProjectile {
         this.field_a = this.field_v[this.field_I];
         this.field_d = param5;
         this.field_F = param6;
-        if (ej.field_g[this.field_I] != -1) {
+        if (StartupMeshMaterial.field_g[this.field_I] != -1) {
           var15 = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(127, (int)param1);
-          th.playSoundEffectAtVolumeAndPan(-27610, DualLinkNode.field_s[this.field_I], var15, GameProgressUpdate.field_r[ej.field_g[this.field_I]]);
+          ClientFrameQueues.playSoundEffectAtVolumeAndPan(-27610, DualLinkNode.field_s[this.field_I], var15, GameProgressUpdate.field_r[StartupMeshMaterial.field_g[this.field_I]]);
         }
         var15Lifetime1 = this.field_I;
         if (var15Lifetime1 != 5 &&

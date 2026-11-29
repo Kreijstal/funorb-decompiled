@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oe {
+final class ClientInterfaceState {
     static DialogTransitionPhase field_c;
     static float field_d;
     static Boolean field_a;

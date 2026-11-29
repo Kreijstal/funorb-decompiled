@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ki {
+final class DelimiterTextSupport {
     static MusicTrack field_c;
     static IndexedSprite field_b;
     static IndexedSprite[] field_a;

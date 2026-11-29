@@ -85,26 +85,26 @@ final class uj extends IntrusiveNode {
         IterableNodeHashTable.field_e = null;
         var2 = LevelSession.field_ib;
         LevelSession.field_ib = EmailAvailabilityQuery.field_e;
-        p.field_a.field_c = p.field_a.field_c + 1;
+        Cp1252TextSupport.field_a.field_c = Cp1252TextSupport.field_a.field_c + 1;
         EmailAvailabilityQuery.field_e = var2;
         if (param1 == 51) {
-          p.field_a.field_h = 2;
+          Cp1252TextSupport.field_a.field_h = 2;
         } else {
           if (param1 != 50) {
-            p.field_a.field_h = 1;
+            Cp1252TextSupport.field_a.field_h = 1;
           } else {
-            p.field_a.field_h = 5;
+            Cp1252TextSupport.field_a.field_h = 5;
           }
         }
-        if (p.field_a.field_c >= 2 &&
+        if (Cp1252TextSupport.field_a.field_c >= 2 &&
           param1 == 51) {
           return 2;
         }
-        if (p.field_a.field_c >= 2 &&
+        if (Cp1252TextSupport.field_a.field_c >= 2 &&
           param1 == 50) {
           return 5;
         }
-        if (p.field_a.field_c >= 4) {
+        if (Cp1252TextSupport.field_a.field_c >= 4) {
           return 1;
         }
         if (param0 != 85) {

@@ -59,7 +59,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
     }
 
     final static void resetMenuAndDialogState(int param0) {
-        sh.field_e = false;
+        ClientOverlayState.field_e = false;
         ViewportSizingController.field_h = null;
         if (param0 != 3) {
           field_B = 33;
@@ -219,7 +219,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             var10 = (RgbSprite[]) null;
             this.setFrameSpritesForState((RgbSprite[]) null, -43, 125);
           }
-          SocketArchiveNetworkClient.d((byte) -110);
+          SocketArchiveNetworkClient.popRasterState((byte) -110);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

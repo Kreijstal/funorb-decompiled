@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ej {
+final class StartupMeshMaterial {
     int field_d;
     static String field_c;
     static String field_b;
@@ -18,7 +18,7 @@ final class ej {
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          qj.attachKeyboardListeners(-53, (java.awt.Component) ((Object) param0));
+          OutgoingClientTraffic.attachKeyboardListeners(-53, (java.awt.Component) ((Object) param0));
           if (param1 < 50) {
             return;
           }

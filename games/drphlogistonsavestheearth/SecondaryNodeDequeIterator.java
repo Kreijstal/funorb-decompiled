@@ -35,7 +35,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return this.nextNode != this.deque.sentinel;
     }
 
-    final static boolean a(byte param0, int param1, int param2, boolean param3) {
+    final static boolean rankingRowPrecedes(byte param0, int param1, int param2, boolean param3) {
         int var4;
         int var5;
         int var4Lifetime1;
@@ -47,14 +47,14 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (rc.field_i[param1] < rc.field_i[param2]) {
             return false;
           }
-          if (kf.field_c[param1] > kf.field_c[param2]) {
+          if (GameResourceArchive.field_c[param1] > GameResourceArchive.field_c[param2]) {
             return true;
           }
-          if (kf.field_c[param1] < kf.field_c[param2]) {
+          if (GameResourceArchive.field_c[param1] < GameResourceArchive.field_c[param2]) {
             return false;
           }
-          var4 = qj.field_d[param2] + AsyncUrlDownload.field_h[param2] + CommonInterfaceResources.field_a[param2];
-          var5 = qj.field_d[param1] + (AsyncUrlDownload.field_h[param1] + CommonInterfaceResources.field_a[param1]);
+          var4 = OutgoingClientTraffic.field_d[param2] + AsyncUrlDownload.field_h[param2] + CommonInterfaceResources.field_a[param2];
+          var5 = OutgoingClientTraffic.field_d[param1] + (AsyncUrlDownload.field_h[param1] + CommonInterfaceResources.field_a[param1]);
           if (var5 > var4) {
             return true;
           }
@@ -66,10 +66,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
           }
           return !(param2 >= param1);
         }
-        if (kf.field_c[param2] < kf.field_c[param1]) {
+        if (GameResourceArchive.field_c[param2] < GameResourceArchive.field_c[param1]) {
           return true;
         }
-        if (kf.field_c[param1] < kf.field_c[param2]) {
+        if (GameResourceArchive.field_c[param1] < GameResourceArchive.field_c[param2]) {
           return false;
         }
         if (rc.field_i[param1] > rc.field_i[param2]) {
@@ -78,8 +78,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
         if (rc.field_i[param2] > rc.field_i[param1]) {
           return false;
         }
-        var4Lifetime1 = qj.field_d[param2] + AsyncUrlDownload.field_h[param2] + CommonInterfaceResources.field_a[param2];
-        var5Lifetime1 = qj.field_d[param1] + (AsyncUrlDownload.field_h[param1] + CommonInterfaceResources.field_a[param1]);
+        var4Lifetime1 = OutgoingClientTraffic.field_d[param2] + AsyncUrlDownload.field_h[param2] + CommonInterfaceResources.field_a[param2];
+        var5Lifetime1 = OutgoingClientTraffic.field_d[param1] + (AsyncUrlDownload.field_h[param1] + CommonInterfaceResources.field_a[param1]);
         if (var5Lifetime1 > var4Lifetime1) {
           return true;
         }
@@ -101,7 +101,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           field_c = null;
           return;
         }
-        SecondaryNodeDequeIterator.a((byte) -83, -53, 50, true);
+        SecondaryNodeDequeIterator.rankingRowPrecedes((byte) -83, -53, 50, true);
         field_d = null;
         field_c = null;
     }

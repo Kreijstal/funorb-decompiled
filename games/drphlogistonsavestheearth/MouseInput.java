@@ -18,7 +18,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException var2 = null;
         try {
           if (DequeWidgetContainer.field_G != null) {
-            th.field_e = 0;
+            ClientFrameQueues.field_e = 0;
             ProgressDialog.field_mb = 0;
             UsernameLoginCredentials.field_j = true;
             var2_int = param0.getModifiers();
@@ -136,7 +136,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException var2 = null;
         try {
           if (null != DequeWidgetContainer.field_G) {
-            th.field_e = 0;
+            ClientFrameQueues.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = param0.getX();
             BeveledTextFieldPainter.field_u = param0.getY();
             UsernameLoginCredentials.field_j = true;
@@ -164,7 +164,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException var2 = null;
         try {
           if (DequeWidgetContainer.field_G != null) {
-            th.field_e = 0;
+            ClientFrameQueues.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = param0.getX();
             BeveledTextFieldPainter.field_u = param0.getY();
             UsernameLoginCredentials.field_j = true;
@@ -187,7 +187,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (DequeWidgetContainer.field_G != null) {
-            th.field_e = 0;
+            ClientFrameQueues.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = param0.getX();
             BeveledTextFieldPainter.field_u = param0.getY();
             UsernameLoginCredentials.field_j = true;
@@ -255,7 +255,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (null != DequeWidgetContainer.field_G) {
-            th.field_e = 0;
+            ClientFrameQueues.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = -1;
             BeveledTextFieldPainter.field_u = -1;
             UsernameLoginCredentials.field_j = true;
@@ -277,7 +277,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException var2 = null;
         try {
           if (null != DequeWidgetContainer.field_G) {
-            th.field_e = 0;
+            ClientFrameQueues.field_e = 0;
             ee.field_d = param0.getX();
             AchievementNotification.field_j = param0.getY();
             InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);

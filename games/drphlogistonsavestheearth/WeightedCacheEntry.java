@@ -13,7 +13,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            stackIn_4_0 = WhirlpoolHasher.isAppletStartupMarkerSet(nb.getActiveApplet(73), 8);
+            stackIn_4_0 = WhirlpoolHasher.isAppletStartupMarkerSet(AppletAccess.getActiveApplet(73), 8);
             return stackIn_4_0;
           }
           return true;
@@ -109,7 +109,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             null != param3.field_O) {
             GuestPlayConfirmationForm.clearMeshDepthBucketCounts((byte) -2);
           }
-          eg.field_i = 0;
+          ClientSocketSupport.field_i = 0;
           var8 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var8 < param3.field_m)))) {
@@ -159,14 +159,14 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                         stackIn_43_0Lifetime1 = var16 << 4;
                         stackIn_43_1Lifetime1 = -var17;
                         var18 = stackIn_43_0Lifetime1 - stackIn_43_1Lifetime1;
-                        p.field_c[var18] = var8;
+                        Cp1252TextSupport.field_c[var18] = var8;
                         of.field_w[var16] = 1 + var17;
                         if (param3.field_G > 0 &&
                           param3.field_O != null) {
                           dupTemp$0 = param3.field_O[var8];
                           DualLinkNode.field_h[dupTemp$0] = DualLinkNode.field_h[dupTemp$0] + 1;
                         }
-                        eg.field_i = eg.field_i + 1;
+                        ClientSocketSupport.field_i = ClientSocketSupport.field_i + 1;
                         break;
                       }
                     }

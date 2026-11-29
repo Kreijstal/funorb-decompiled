@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class qj {
+final class OutgoingClientTraffic {
     static IndexedSprite[] field_a;
     static EmailValidationError field_e;
     static QuickChatParameterType field_b;
@@ -25,8 +25,8 @@ final class qj {
     }
 
     final static Boolean takeEmailAvailabilityResult(int param0) {
-        Boolean var1 = oe.field_a;
-        oe.field_a = null;
+        Boolean var1 = ClientInterfaceState.field_a;
+        ClientInterfaceState.field_a = null;
         if (param0 != -11) {
           return (Boolean) null;
         }
@@ -52,7 +52,7 @@ final class qj {
           ee.drawAdditiveSpriteHighlightBand(80, 0, param1, param2, -99, 0, 30, var4, DualLinkNode.field_r);
         }
         if (!param3) {
-          qj.flushOutgoingClientPackets(-67, -81);
+          OutgoingClientTraffic.flushOutgoingClientPackets(-67, -81);
         }
     }
 
@@ -76,7 +76,7 @@ final class qj {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                eg.closeClientSocket((byte) 126);
+                ClientSocketSupport.closeClientSocket((byte) 126);
               }
               WhirlpoolHasher.field_p.position = 0;
             }

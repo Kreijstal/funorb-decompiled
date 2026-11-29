@@ -27,7 +27,7 @@ abstract class ArchiveProvider {
 
     abstract byte[] takeGroupData(int param0, int param1);
 
-    final static void b(int param0) {
+    final static void drawMembershipScreenshotPreview(int param0) {
         RuntimeException decompiledCaughtException = null;
         RgbSprite var1 = null;
         RuntimeException var1_ref = null;
@@ -46,7 +46,7 @@ abstract class ArchiveProvider {
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
           if (null == ClientException.field_e) {
             if (ByteArrayPoolSupport.field_f != null) {
-              ByteArrayPoolSupport.field_f.drawParagraph(ha.field_e, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              ByteArrayPoolSupport.field_f.drawParagraph(AlienBackgroundArtwork.field_e, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
@@ -59,7 +59,7 @@ abstract class ArchiveProvider {
             var6.draw(245, 199);
           } else {
             if (null != ByteArrayPoolSupport.field_f) {
-              ByteArrayPoolSupport.field_f.drawParagraph(ha.field_e, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              ByteArrayPoolSupport.field_f.drawParagraph(AlienBackgroundArtwork.field_e, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           }
           if (InterfaceThemeAndRosterSupport.field_b < StrongCacheEntry.field_F) {

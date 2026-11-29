@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qc {
+final class MenuLabelResources {
     static DefaultTextWidgetRenderer field_b;
     static IndexedSprite field_a;
     private static String field_z;

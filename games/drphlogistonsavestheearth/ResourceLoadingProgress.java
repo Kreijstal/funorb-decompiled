@@ -119,42 +119,42 @@ final class ResourceLoadingProgress {
         ClientDisplaySupport.exitFullscreen(6);
         if (DiskCacheWorker.field_g != null) {
           CheckboxPainter.detachCanvasInputListeners(param0 ^ -72, DiskCacheWorker.field_g);
-          oe.clearSharedKeyboardHandler(-19495);
+          ClientInterfaceState.clearSharedKeyboardHandler(-19495);
           CachedArchiveSource.clearMouseInputHandler(-86);
           MouseWheelInput.closeArchiveAndCacheServices((byte) -120);
           if (param0 != 67) {
             field_d = (PlatformTaskDispatcher) null;
             if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
               WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
-              qj.flushOutgoingClientPackets(0, param0 + 14589);
+              OutgoingClientTraffic.flushOutgoingClientPackets(0, param0 + 14589);
             }
-            eg.closeClientSocket((byte) 126);
+            ClientSocketSupport.closeClientSocket((byte) 126);
             return;
           }
           if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
             WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
-            qj.flushOutgoingClientPackets(0, param0 + 14589);
+            OutgoingClientTraffic.flushOutgoingClientPackets(0, param0 + 14589);
           }
-          eg.closeClientSocket((byte) 126);
+          ClientSocketSupport.closeClientSocket((byte) 126);
           return;
         }
-        oe.clearSharedKeyboardHandler(-19495);
+        ClientInterfaceState.clearSharedKeyboardHandler(-19495);
         CachedArchiveSource.clearMouseInputHandler(-86);
         MouseWheelInput.closeArchiveAndCacheServices((byte) -120);
         if (param0 == 67) {
           if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
             WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
-            qj.flushOutgoingClientPackets(0, param0 + 14589);
+            OutgoingClientTraffic.flushOutgoingClientPackets(0, param0 + 14589);
           }
-          eg.closeClientSocket((byte) 126);
+          ClientSocketSupport.closeClientSocket((byte) 126);
           return;
         }
         field_d = (PlatformTaskDispatcher) null;
         if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
           WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
-          qj.flushOutgoingClientPackets(0, param0 + 14589);
+          OutgoingClientTraffic.flushOutgoingClientPackets(0, param0 + 14589);
         }
-        eg.closeClientSocket((byte) 126);
+        ClientSocketSupport.closeClientSocket((byte) 126);
     }
 
     static {

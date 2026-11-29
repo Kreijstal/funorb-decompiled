@@ -210,7 +210,7 @@ final class ResourceArchive {
             var9 = ji.extractBytes(23436, this.field_h[param2], false);
           }
           try {
-            var36 = ce.decompressArchiveContainer(1, var9);
+            var36 = ArchiveContainerDecoder.decompressArchiveContainer(1, var9);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -220,7 +220,7 @@ final class ResourceArchive {
             stackIn_35_0 = var11_ref_RuntimeException;
             stackIn_35_1 = new StringBuilder();
             stackIn_36_2 = (param3 != null);
-            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(th.computeCrc32Prefix(var9, (byte) 127, var9.length)).append(" ").append(th.computeCrc32Prefix(var9, (byte) 125, -2 + var9.length)).append(" ").append(this.field_b.field_j[param2]).append(" ").append(this.field_b.field_p).toString());
+            throw TextButtonPainter.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(ClientFrameQueues.computeCrc32Prefix(var9, (byte) 127, var9.length)).append(" ").append(ClientFrameQueues.computeCrc32Prefix(var9, (byte) 125, -2 + var9.length)).append(" ").append(this.field_b.field_j[param2]).append(" ").append(this.field_b.field_p).toString());
           }
           if (this.field_c) {
             this.field_h[param2] = null;
@@ -695,7 +695,7 @@ final class ResourceArchive {
     }
 
     final static void showFullscreenFocusWarningIfDialogActive(byte param0) {
-        if (!BoundedRandomAccessFile.a((byte) 97)) {
+        if (!BoundedRandomAccessFile.isClientPopupOpen((byte) 97)) {
           return;
         }
         int var1 = 91 % ((param0 + 32) / 61);
@@ -941,11 +941,11 @@ final class ResourceArchive {
           IOException var1 = null;
           CharSequence var2 = null;
           PacketBuffer var3 = null;
-          if (4 <= p.field_a.field_c) {
-            if (p.field_a.field_h == -1) {
+          if (4 <= Cp1252TextSupport.field_a.field_c) {
+            if (Cp1252TextSupport.field_a.field_h == -1) {
               return 3;
             }
-            if (-2 == p.field_a.field_h) {
+            if (-2 == Cp1252TextSupport.field_a.field_h) {
               return 4;
             }
             return 1;
@@ -967,7 +967,7 @@ final class ResourceArchive {
             if (InteractiveWidget.field_C == 2) {
               GameplayHudResources.field_a = new BufferedSocket((java.net.Socket) (IterableNodeHashTable.field_e.result), MouseWheelInput.field_e);
               var3 = new PacketBuffer(13);
-              FullscreenFocusCanvas.writeClientVersionHeader(tb.field_a, IntrusiveNode.field_c, 26800, AccountNameAvailabilityValidator.field_q, var3);
+              FullscreenFocusCanvas.writeClientVersionHeader(KeyboardListenerRemoval.field_a, IntrusiveNode.field_c, 26800, AccountNameAvailabilityValidator.field_q, var3);
               var3.writeByte(15, (byte) -92);
               var3.writeInt(TextLineMetrics.field_j, (byte) 107);
               GameplayHudResources.field_a.queueWrite(13, -30537, var3.payload, 0);
@@ -996,7 +996,7 @@ final class ResourceArchive {
             if (InteractiveWidget.field_C != 4) {
               return -1;
             }
-            p.field_a.attachSocket(GameplayHudResources.field_a, ResourceLoadingStep.field_i, (byte) -102);
+            Cp1252TextSupport.field_a.attachSocket(GameplayHudResources.field_a, ResourceLoadingStep.field_i, (byte) -102);
             GameplayHudResources.field_a = null;
             InteractiveWidget.field_C = 0;
             IterableNodeHashTable.field_e = null;

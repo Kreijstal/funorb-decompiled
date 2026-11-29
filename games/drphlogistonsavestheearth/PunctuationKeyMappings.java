@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rg {
+final class PunctuationKeyMappings {
     static String field_b;
     static String field_d;
     static IndexedSprite[] field_a;

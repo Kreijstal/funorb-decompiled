@@ -15,7 +15,7 @@ final class RichTextLayout extends TextLayout {
     private BitmapFont field_o;
     private int field_h;
 
-    final static void a(boolean param0, int param1, java.awt.Canvas param2) {
+    final static void drawClientStartupFrame(boolean param0, int param1, java.awt.Canvas param2) {
         int var4 = 0;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
@@ -31,7 +31,7 @@ final class RichTextLayout extends TextLayout {
               var3_int = 1;
               IndexedSpriteLoader.field_a = false;
             }
-            t.drawStartupProgressBar(var3_int != 0, GzipDecompressor.getAssetLoadingProgress(true), tb.b((byte) -81), 2, BufferedSocket.field_g);
+            StartupProgressPainter.drawStartupProgressBar(var3_int != 0, GzipDecompressor.getAssetLoadingProgress(true), KeyboardListenerRemoval.b((byte) -81), 2, BufferedSocket.field_g);
           } else {
             if (!StartupPresentation.hasStartupLogoFinished((byte) -81)) {
               SoftwareRasterizer.clearRaster();
@@ -41,7 +41,7 @@ final class RichTextLayout extends TextLayout {
               if (ClientDisplaySupport.field_b != 0) {
                 LabeledWidgetContainer.drawAccountInterfaceToCanvas(107, param2);
               } else {
-                kf.drawDialogScene(param0, false, (byte) -125);
+                GameResourceArchive.drawDialogScene(param0, false, (byte) -125);
                 DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, -120, param2, 0);
               }
             }

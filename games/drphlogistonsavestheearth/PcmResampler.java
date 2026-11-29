@@ -122,10 +122,10 @@ final class PcmResampler {
           if (ViewportSizingController.field_u == PendingReflectionCheck.field_h &&
             param0.equals(NetworkArchiveRequest.field_I)) {
             PendingReflectionCheck.field_h = DequeWidgetContainer.field_D;
-            stackIn_9_0 = kf.field_a;
+            stackIn_9_0 = GameResourceArchive.field_a;
             return stackIn_9_0;
           }
-          kf.field_a = null;
+          GameResourceArchive.field_a = null;
           NetworkArchiveRequest.field_I = param0;
           PendingReflectionCheck.field_h = SocialContact.field_ub;
           stackIn_11_0 = null;

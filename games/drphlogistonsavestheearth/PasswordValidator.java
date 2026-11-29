@@ -113,7 +113,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_11_0;
           }
           if (AgeValidator.hasUniformCharacters((byte) 111, var5)) {
-            stackIn_15_0 = rg.field_b;
+            stackIn_15_0 = PunctuationKeyMappings.field_b;
             return stackIn_15_0;
           }
           if (this.containsEmailComponent(-113, param1)) {
@@ -239,7 +239,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_7_0;
           }
           if (!this.containsEmailComponent(116, param1)) {
-            return ce.field_e;
+            return ArchiveContainerDecoder.field_e;
           }
           stackIn_11_0 = LoginCredentials.field_b;
           return stackIn_11_0;

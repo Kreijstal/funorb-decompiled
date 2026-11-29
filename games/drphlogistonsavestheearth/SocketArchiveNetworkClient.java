@@ -12,7 +12,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     static IndexedSprite[] field_n;
     static IndexedSprite field_t;
 
-    final static RgbSprite[] a(String param0, ResourceArchive param1, int param2, String param3) {
+    final static RgbSprite[] loadRgbSpriteFramesByName(String param0, ResourceArchive param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -149,7 +149,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void d(byte param0) {
+    final static void popRasterState(byte param0) {
         RasterStateSnapshot var1 = (RasterStateSnapshot) (CursorBackedSecondaryDeque.field_c.removeLast((byte) -106));
         if (var1 == null) {
           throw new IllegalStateException();
@@ -245,7 +245,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             }
             if (param0) {
               var17 = (String) null;
-              SocketArchiveNetworkClient.a((String) null, (ResourceArchive) null, 114, (String) null);
+              SocketArchiveNetworkClient.loadRgbSpriteFramesByName((String) null, (ResourceArchive) null, 114, (String) null);
             }
             for (var2_int = 0; var2_int < 100; var2_int++) {
               var3_int = this.field_r.availableBytes((byte) -122);

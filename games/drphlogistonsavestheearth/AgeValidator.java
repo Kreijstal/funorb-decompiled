@@ -199,10 +199,10 @@ final class AgeValidator extends TextFieldValidator {
             field_s = (int[]) null;
           }
           var5 = (CharSequence) ((Object) param1);
-          var3_int = hh.parseDecimalInteger(10, var5);
+          var3_int = ActCompletionArtwork.parseDecimalInteger(10, var5);
           if (var3_int > 0 &&
             var3_int <= 130) {
-            return ce.field_e;
+            return ArchiveContainerDecoder.field_e;
           }
           stackIn_9_0 = LoginCredentials.field_b;
           return stackIn_9_0;

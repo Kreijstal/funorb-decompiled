@@ -86,33 +86,33 @@ final class GzipDecompressor {
           param0 <= AsyncUrlDownload.field_h.length) {
           if (CommonInterfaceResources.field_a == null) {
             CommonInterfaceResources.field_a = new int[param0 * 2];
-            if (null == qj.field_d ||
-              !(param0 <= qj.field_d.length)) {
-              qj.field_d = new int[param0 * 2];
+            if (null == OutgoingClientTraffic.field_d ||
+              !(param0 <= OutgoingClientTraffic.field_d.length)) {
+              OutgoingClientTraffic.field_d = new int[param0 * 2];
             }
-            if (null == kf.field_c ||
-              !(param0 <= kf.field_c.length)) {
-              kf.field_c = new int[2 * param0];
+            if (null == GameResourceArchive.field_c ||
+              !(param0 <= GameResourceArchive.field_c.length)) {
+              GameResourceArchive.field_c = new int[2 * param0];
             }
             if (null == ProgressPacketAndFixedPointSupport.field_a) {
               ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
-              if (null == cb.field_c ||
-                !(cb.field_c.length >= param0)) {
-                cb.field_c = new boolean[param0 * 2];
+              if (null == ScriptFontResources.field_c ||
+                !(ScriptFontResources.field_c.length >= param0)) {
+                ScriptFontResources.field_c = new boolean[param0 * 2];
               }
             } else {
               if (ProgressPacketAndFixedPointSupport.field_a.length < param2 + param0) {
                 ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
-                if (null == cb.field_c ||
-                  !(cb.field_c.length >= param0)) {
-                  cb.field_c = new boolean[param0 * 2];
+                if (null == ScriptFontResources.field_c ||
+                  !(ScriptFontResources.field_c.length >= param0)) {
+                  ScriptFontResources.field_c = new boolean[param0 * 2];
                 }
               } else {
-                if (null == cb.field_c) {
-                  cb.field_c = new boolean[param0 * 2];
+                if (null == ScriptFontResources.field_c) {
+                  ScriptFontResources.field_c = new boolean[param0 * 2];
                 } else {
-                  if (cb.field_c.length < param0) {
-                    cb.field_c = new boolean[param0 * 2];
+                  if (ScriptFontResources.field_c.length < param0) {
+                    ScriptFontResources.field_c = new boolean[param0 * 2];
                   }
                 }
               }
@@ -120,26 +120,26 @@ final class GzipDecompressor {
           } else {
             if (CommonInterfaceResources.field_a.length < param0) {
               CommonInterfaceResources.field_a = new int[param0 * 2];
-              if (null == qj.field_d ||
-                !(param0 <= qj.field_d.length)) {
-                qj.field_d = new int[param0 * 2];
+              if (null == OutgoingClientTraffic.field_d ||
+                !(param0 <= OutgoingClientTraffic.field_d.length)) {
+                OutgoingClientTraffic.field_d = new int[param0 * 2];
               }
-              if (null == kf.field_c ||
-                !(param0 <= kf.field_c.length)) {
-                kf.field_c = new int[2 * param0];
+              if (null == GameResourceArchive.field_c ||
+                !(param0 <= GameResourceArchive.field_c.length)) {
+                GameResourceArchive.field_c = new int[2 * param0];
               }
               if (null == ProgressPacketAndFixedPointSupport.field_a ||
                 !(ProgressPacketAndFixedPointSupport.field_a.length >= param2 + param0)) {
                 ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
               }
             } else {
-              if (null == qj.field_d ||
-                !(param0 <= qj.field_d.length)) {
-                qj.field_d = new int[param0 * 2];
+              if (null == OutgoingClientTraffic.field_d ||
+                !(param0 <= OutgoingClientTraffic.field_d.length)) {
+                OutgoingClientTraffic.field_d = new int[param0 * 2];
               }
-              if (null == kf.field_c ||
-                !(param0 <= kf.field_c.length)) {
-                kf.field_c = new int[2 * param0];
+              if (null == GameResourceArchive.field_c ||
+                !(param0 <= GameResourceArchive.field_c.length)) {
+                GameResourceArchive.field_c = new int[2 * param0];
               }
               if (null == ProgressPacketAndFixedPointSupport.field_a) {
                 ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
@@ -149,16 +149,16 @@ final class GzipDecompressor {
                 }
               }
             }
-            if (null == cb.field_c) {
-              cb.field_c = new boolean[param0 * 2];
+            if (null == ScriptFontResources.field_c) {
+              ScriptFontResources.field_c = new boolean[param0 * 2];
             } else {
-              if (cb.field_c.length < param0) {
-                cb.field_c = new boolean[param0 * 2];
+              if (ScriptFontResources.field_c.length < param0) {
+                ScriptFontResources.field_c = new boolean[param0 * 2];
               }
             }
           }
           BoundedRandomAccessFile.field_f = -2147483648;
-          ha.field_c = 2147483647;
+          AlienBackgroundArtwork.field_c = 2147483647;
           mh.field_b = -2147483648;
           BranchingArcEffect.field_b = 0;
           MusicPatchNode.field_B = 2147483647;
@@ -167,68 +167,68 @@ final class GzipDecompressor {
         AsyncUrlDownload.field_h = new int[param0 * 2];
         if (CommonInterfaceResources.field_a == null) {
           CommonInterfaceResources.field_a = new int[param0 * 2];
-          if (null == qj.field_d ||
-            !(param0 <= qj.field_d.length)) {
-            qj.field_d = new int[param0 * 2];
+          if (null == OutgoingClientTraffic.field_d ||
+            !(param0 <= OutgoingClientTraffic.field_d.length)) {
+            OutgoingClientTraffic.field_d = new int[param0 * 2];
           }
-          if (null == kf.field_c ||
-            !(param0 <= kf.field_c.length)) {
-            kf.field_c = new int[2 * param0];
+          if (null == GameResourceArchive.field_c ||
+            !(param0 <= GameResourceArchive.field_c.length)) {
+            GameResourceArchive.field_c = new int[2 * param0];
           }
           if (null == ProgressPacketAndFixedPointSupport.field_a ||
             !(ProgressPacketAndFixedPointSupport.field_a.length >= param2 + param0)) {
             ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
           }
-          if (null == cb.field_c ||
-            !(cb.field_c.length >= param0)) {
-            cb.field_c = new boolean[param0 * 2];
+          if (null == ScriptFontResources.field_c ||
+            !(ScriptFontResources.field_c.length >= param0)) {
+            ScriptFontResources.field_c = new boolean[param0 * 2];
           }
         } else {
           if (CommonInterfaceResources.field_a.length >= param0) {
-            if (null == qj.field_d ||
-              !(param0 <= qj.field_d.length)) {
-              qj.field_d = new int[param0 * 2];
+            if (null == OutgoingClientTraffic.field_d ||
+              !(param0 <= OutgoingClientTraffic.field_d.length)) {
+              OutgoingClientTraffic.field_d = new int[param0 * 2];
             }
-            if (null == kf.field_c ||
-              !(param0 <= kf.field_c.length)) {
-              kf.field_c = new int[2 * param0];
+            if (null == GameResourceArchive.field_c ||
+              !(param0 <= GameResourceArchive.field_c.length)) {
+              GameResourceArchive.field_c = new int[2 * param0];
             }
             if (null == ProgressPacketAndFixedPointSupport.field_a ||
               !(ProgressPacketAndFixedPointSupport.field_a.length >= param2 + param0)) {
               ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
             }
-            if (null == cb.field_c ||
-              !(cb.field_c.length >= param0)) {
-              cb.field_c = new boolean[param0 * 2];
+            if (null == ScriptFontResources.field_c ||
+              !(ScriptFontResources.field_c.length >= param0)) {
+              ScriptFontResources.field_c = new boolean[param0 * 2];
             }
           } else {
             CommonInterfaceResources.field_a = new int[param0 * 2];
-            if (null == qj.field_d ||
-              !(param0 <= qj.field_d.length)) {
-              qj.field_d = new int[param0 * 2];
+            if (null == OutgoingClientTraffic.field_d ||
+              !(param0 <= OutgoingClientTraffic.field_d.length)) {
+              OutgoingClientTraffic.field_d = new int[param0 * 2];
             }
-            if (null == kf.field_c ||
-              !(param0 <= kf.field_c.length)) {
-              kf.field_c = new int[2 * param0];
+            if (null == GameResourceArchive.field_c ||
+              !(param0 <= GameResourceArchive.field_c.length)) {
+              GameResourceArchive.field_c = new int[2 * param0];
             }
             if (null == ProgressPacketAndFixedPointSupport.field_a ||
               !(ProgressPacketAndFixedPointSupport.field_a.length >= param2 + param0)) {
               ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
             }
-            if (null != cb.field_c &&
-              cb.field_c.length >= param0) {
+            if (null != ScriptFontResources.field_c &&
+              ScriptFontResources.field_c.length >= param0) {
               BoundedRandomAccessFile.field_f = -2147483648;
-              ha.field_c = 2147483647;
+              AlienBackgroundArtwork.field_c = 2147483647;
               mh.field_b = -2147483648;
               BranchingArcEffect.field_b = 0;
               MusicPatchNode.field_B = 2147483647;
               return;
             }
-            cb.field_c = new boolean[param0 * 2];
+            ScriptFontResources.field_c = new boolean[param0 * 2];
           }
         }
         BoundedRandomAccessFile.field_f = -2147483648;
-        ha.field_c = 2147483647;
+        AlienBackgroundArtwork.field_c = 2147483647;
         mh.field_b = -2147483648;
         BranchingArcEffect.field_b = 0;
         MusicPatchNode.field_B = 2147483647;

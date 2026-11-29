@@ -153,7 +153,7 @@ final class LevelActor {
                     break;
                   }
                 }
-                th.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param0 + 115, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
+                ClientFrameQueues.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param0 + 115, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
                 break;
               }
             }
@@ -193,7 +193,7 @@ final class LevelActor {
             }
           }
           if (var2_int != -1) {
-            th.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(116, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
+            ClientFrameQueues.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(116, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -236,7 +236,7 @@ final class LevelActor {
         try {
           if (this.field_e == 0 &&
             this.field_q != null) {
-            PacketBuffer.a(-1630758008, this.field_q);
+            PacketBuffer.queueSoundSamplePlayback(-1630758008, this.field_q);
           }
           if (param0 < 35) {
             this.field_y = (IndexedSprite[]) null;
@@ -325,7 +325,7 @@ final class LevelActor {
           if (8 != this.field_Q &&
             this.field_Q != 9 &&
             this.field_Q != 10) {
-            if (cj.field_c[this.field_Q] ||
+            if (GameplayPresentationSupport.field_c[this.field_Q] ||
               6 == this.field_Q ||
               this.field_Q == 0 ||
               this.field_Q == 35) {
@@ -478,7 +478,7 @@ final class LevelActor {
             return true;
           }
           if (this.field_s &&
-            th.field_d[this.field_Q]) {
+            ClientFrameQueues.field_d[this.field_Q]) {
             return true;
           }
           return false;
@@ -545,7 +545,7 @@ final class LevelActor {
             (var2_int != 15 ||
             var3 != 0)) && (16 != var2_int &&
             0.0 > this.field_N &&
-            !cj.field_c[this.field_Q])) {
+            !GameplayPresentationSupport.field_c[this.field_Q])) {
             this.field_j = 0.0;
             this.field_N = 0.0;
           }
@@ -1788,7 +1788,7 @@ final class LevelActor {
               }
               var8 = 0.0;
               var10 = 0.0;
-              this.field_G = (int)(aa.field_c[this.field_Q] - 128.0);
+              this.field_G = (int)(GameSoundArchive.field_c[this.field_Q] - 128.0);
               if (var24 == 0) {
                 break regionExit1;
               }
@@ -1799,7 +1799,7 @@ final class LevelActor {
               var8 = (double)(-(15 + ActorParticleTrail.nextBoundedRandomInt(5, 4, this.field_T)));
               var10 = (double)(ActorParticleTrail.nextBoundedRandomInt(40, 4, this.field_T) - 20);
               var4 = var4 + (double)(ActorParticleTrail.nextBoundedRandomInt(100, 4, this.field_T) - 50);
-              this.field_G = (int)(aa.field_c[this.field_Q] - 128.0);
+              this.field_G = (int)(GameSoundArchive.field_c[this.field_Q] - 128.0);
               if (var24 == 0) {
                 break regionExit1;
               }
@@ -1912,7 +1912,7 @@ final class LevelActor {
             if (MidiNoteMask.field_j[this.field_Q] != -1) {
               var3_int = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param1 + 104, this.field_I + (int)this.field_o);
               if (MidiNoteMask.field_j[this.field_Q] != 69) {
-                th.playSoundEffectAtVolumeAndPan(-27610, 48, var3_int, GameProgressUpdate.field_r[MidiNoteMask.field_j[this.field_Q]]);
+                ClientFrameQueues.playSoundEffectAtVolumeAndPan(-27610, 48, var3_int, GameProgressUpdate.field_r[MidiNoteMask.field_j[this.field_Q]]);
               }
             }
             boolean decompiledFrameRemainder1 = true;
@@ -1955,7 +1955,7 @@ final class LevelActor {
               }
             }
             if (decompiledFrameCompleted0) {
-              decompiledFrameRemainder1 = !(!th.field_d[this.field_Q]);
+              decompiledFrameRemainder1 = !(!ClientFrameQueues.field_d[this.field_Q]);
             }
             if (decompiledFrameRemainder1) {
               this.field_f = this.getCurrentActorSprite((byte) 55).toRgbSprite();
@@ -2046,10 +2046,10 @@ final class LevelActor {
               return stackIn_37_0;
             }
             if (!this.allowsAttackAtPlayerDistance((byte) -78)) {
-              stackIn_42_0 = sh.field_c[this.field_Q][0];
+              stackIn_42_0 = ClientOverlayState.field_c[this.field_Q][0];
               return stackIn_42_0;
             }
-            stackIn_40_0 = sh.field_c[this.field_Q][1];
+            stackIn_40_0 = ClientOverlayState.field_c[this.field_Q][1];
             return stackIn_40_0;
           }
           if (!this.field_s) {
@@ -2152,7 +2152,7 @@ final class LevelActor {
             LoginMethod.field_a.spawnLevelActor((int)((double)this.field_t + this.field_N), true, 4, (int)((double)this.field_I + this.field_o), 0, true);
           }
           if (var2_int != -1) {
-            th.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(112, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
+            ClientFrameQueues.playSoundEffectAtVolumeAndPan(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(112, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2250,7 +2250,7 @@ final class LevelActor {
           }
           if (Math.abs((double)(-this.field_g) + this.field_o) < (double)this.field_P &&
             Math.abs(this.field_N - (double)this.field_M) < (double)this.field_P) {
-            if (!(aa.field_c[this.field_Q] > (double)this.field_G)) {
+            if (!(GameSoundArchive.field_c[this.field_Q] > (double)this.field_G)) {
               this.field_G = 0;
               this.field_l = -1.0;
               this.field_j = 0.0;
@@ -2376,7 +2376,7 @@ final class LevelActor {
               this.field_n = ByteStorage.field_e;
               this.field_F = PasswordValidator.field_v;
             } else {
-              this.field_F = sh.field_c[this.field_Q];
+              this.field_F = ClientOverlayState.field_c[this.field_Q];
               this.field_n = ResourceArchive.field_g[this.field_Q];
             }
             decompiledFrameRemainder1 = false;
@@ -2386,7 +2386,7 @@ final class LevelActor {
           if ((decompiledFrameRemainder1) &&
             (decompiledFrameRemainder0)) {
             if (this.field_J == 0) {
-              this.field_F = sh.field_c[this.field_Q];
+              this.field_F = ClientOverlayState.field_c[this.field_Q];
               this.field_n = ResourceArchive.field_g[this.field_Q];
               decompiledFrameRemainder1 = (var11 != 0);
             }
@@ -2397,7 +2397,7 @@ final class LevelActor {
             }
           }
           if (decompiledFrameRemainder1) {
-            this.field_F = sh.field_c[this.field_Q];
+            this.field_F = ClientOverlayState.field_c[this.field_Q];
             this.field_n = ResourceArchive.field_g[this.field_Q];
           }
           var7 = this.getCurrentActorSprite((byte) 55);
@@ -2414,7 +2414,7 @@ final class LevelActor {
           if (decompiledSharedTail0) {
             this.field_P = (int)((double)field_S[this.field_Q] / DialogTransitionPhase.getDifficultyScale((byte) 121));
           }
-          if (cj.field_c[this.field_Q]) {
+          if (GameplayPresentationSupport.field_c[this.field_Q]) {
             this.field_l = -MouseWheelInput.field_b[this.field_Q];
           }
           if (QuickChatPhraseRepository.field_j[this.field_Q] != -1 &&

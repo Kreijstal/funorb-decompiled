@@ -146,7 +146,7 @@ final class AccountCredentialValue {
                 continue;
               }
               var5++;
-              var8 = hh.parseDecimalInteger(10, (CharSequence) ((Object) var7_ref_String));
+              var8 = ActCompletionArtwork.parseDecimalInteger(10, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (param2[var8].length() + (var6_int - var5));
               continue;
             }
@@ -179,7 +179,7 @@ final class AccountCredentialValue {
               continue;
             }
             var5Lifetime1++;
-            var10 = hh.parseDecimalInteger(param0 - 5034, (CharSequence) ((Object) var9));
+            var10 = ActCompletionArtwork.parseDecimalInteger(param0 - 5034, (CharSequence) ((Object) var9));
             discarded$1 = var6.append(param1.substring(var7, var8Lifetime1));
             discarded$2 = var6.append(param2[var10]);
             var7 = var5Lifetime1;

@@ -25,7 +25,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             ProgressMessageDialog.resetStaticState(30);
           }
           if (!this.field_Bb) {
-            GuestPlayConfirmationForm.openAppletRelativePage(-27, "tochangedisplayname.ws", nb.getActiveApplet(71));
+            GuestPlayConfirmationForm.openAppletRelativePage(-27, "tochangedisplayname.ws", AppletAccess.getActiveApplet(71));
             return;
           }
           TooltipAndWidgetTheme.setPendingDialogAction(3, 11649);
@@ -137,7 +137,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 var6.addActionButton(false, ClientConnectionPhase.field_d, 9);
               } else {
                 if (9 == param0) {
-                  var6.addListenerButton(eg.field_g, false, (WidgetEventListener) (this));
+                  var6.addListenerButton(ClientSocketSupport.field_g, false, (WidgetEventListener) (this));
                 }
               }
             } else {

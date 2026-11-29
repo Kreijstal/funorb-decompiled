@@ -14,7 +14,7 @@ class InteractiveWidget extends UiWidget {
     boolean field_A;
     static int[] field_G;
 
-    final static String g(int param0) {
+    final static String getVisibleTooltipText(int param0) {
         if (param0 != -1) {
           field_D = (RgbSprite) null;
           if (TextLayout.field_c) {
@@ -209,7 +209,7 @@ class InteractiveWidget extends UiWidget {
           if (param3 >= 63) {
             return false;
           }
-          InteractiveWidget.g(37);
+          InteractiveWidget.getVisibleTooltipText(37);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

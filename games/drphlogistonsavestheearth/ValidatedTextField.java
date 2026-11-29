@@ -49,12 +49,12 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           var1_int = 0;
           var2 = 0;
-          while (th.pollKeyboardEvent(46)) {
+          while (ClientFrameQueues.pollKeyboardEvent(46)) {
             ViewportSizingController.field_k.handleVerticalNavigation(param0 - 5);
             if (ViewportSizingController.field_k.isClickOrConfirmRequested((byte) -82)) {
               var1_int = 1;
             }
-            if (di.field_c != 13) {
+            if (AchievementArtwork.field_c != 13) {
               continue;
             }
             var2 = 1;
@@ -82,7 +82,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           if (var3 == 0 &&
             2 == NodeHashTableIterator.field_g) {
-            var4 = -aa.field_d + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
+            var4 = -GameSoundArchive.field_d + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
               var3 = 2;
@@ -118,7 +118,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           var6 = -127 / ((param4 - 40) / 53);
           var5_int = param3.getGroupIdByName(param2, (byte) -104);
           var7 = param3.getFileIdByName((byte) -66, param1, var5_int);
-          stackIn_1_0 = IterableNodeHashTable.a(var7, param3, var5_int, param0, 65245);
+          stackIn_1_0 = IterableNodeHashTable.loadBitmapFontById(var7, param3, var5_int, param0, 65245);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -348,11 +348,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           var2_int = param1.length();
           if (var2_int == 0) {
-            stackIn_6_0 = qj.field_e;
+            stackIn_6_0 = OutgoingClientTraffic.field_e;
             return stackIn_6_0;
           }
           if (var2_int > 64) {
-            stackIn_10_0 = ej.field_f;
+            stackIn_10_0 = StartupMeshMaterial.field_f;
             return stackIn_10_0;
           }
           if (param1.charAt(0) == 34) {
@@ -416,11 +416,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static int m(int param0) {
+    final static int getMouseIdleTicks(int param0) {
         if (param0 != 12484) {
           field_W = (IndexedSprite[]) null;
         }
-        return th.field_e;
+        return ClientFrameQueues.field_e;
     }
 
     final void notifyTextChanged(byte param0) {

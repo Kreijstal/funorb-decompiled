@@ -41,7 +41,7 @@ final class AccountFormSupport {
           if (param0 >= -114) {
             field_b = (IndexedSprite[]) null;
           }
-          param1 = ph.replaceCharacter(param1, (byte) 123, '_', "");
+          param1 = TitleScreenResources.replaceCharacter(param1, (byte) 123, '_', "");
           var3 = ResourceArchive.reverseStringCodeUnits(param1, -113);
           stackIn_7_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_7_0;

@@ -23,7 +23,7 @@ final class QuickChatPhraseRepository {
           field_f = null;
           return;
         }
-        QuickChatPhraseRepository.a(115);
+        QuickChatPhraseRepository.getLogoTimingOffset(115);
         field_g = null;
         field_f = null;
     }
@@ -71,7 +71,7 @@ final class QuickChatPhraseRepository {
         return (QuickChatPhrase) null;
     }
 
-    final static int a(int param0) {
+    final static int getLogoTimingOffset(int param0) {
         if (param0 != -1) {
           field_h = (java.awt.Image) null;
           return ub.field_b;

@@ -25,7 +25,7 @@ final class ClientDisplaySupport {
             return null;
           }
           var3 = new CoverageBitmapFont(param1, ArchiveIndex.field_i, EmailValidationError.field_b, LevelProjectile.field_o, RichTextWidget.field_J, MouseInput.field_a, AccountCredentialValue.field_e);
-          Bzip2State.a((byte) -21);
+          Bzip2State.clearDecodedSpriteWorkspace((byte) -21);
           stackIn_4_0 = var3;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -87,7 +87,7 @@ final class ClientDisplaySupport {
     final static void a(byte param0) {
         ProgressQuery var1 = (ProgressQuery) (StrongCacheEntry.field_C.beginForward(-11151));
         if (var1 == null) {
-          eg.closeClientSocket((byte) 126);
+          ClientSocketSupport.closeClientSocket((byte) 126);
           return;
         }
         BitPacketBuffer var2 = LabeledWidgetContainer.field_N;

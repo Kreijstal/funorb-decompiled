@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sh {
+final class ClientOverlayState {
     static boolean field_e;
     static IntrusiveDeque field_a;
     static IndexedSprite[][] field_c;

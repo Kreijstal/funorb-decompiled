@@ -94,7 +94,7 @@ final class ParticleTrail {
         ProgressLoadRequest var4 = new ProgressLoadRequest();
         var4.field_h = param0;
         var4.field_j = new int[param2];
-        eg.field_c.addLast(var4, 255);
+        ClientSocketSupport.field_c.addLast(var4, 255);
         if (!param3) {
           return (ProgressLoadRequest) null;
         }

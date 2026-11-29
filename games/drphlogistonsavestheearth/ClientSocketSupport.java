@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eg {
+final class ClientSocketSupport {
     static int field_i;
     static ClientConnectionPhase field_h;
     static PcmSampleStream field_a;
@@ -27,10 +27,10 @@ final class eg {
 
     final static LoginMethod[] getSupportedLoginMethods(byte param0) {
         if (param0 < -103) {
-          return new LoginMethod[]{p.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
+          return new LoginMethod[]{Cp1252TextSupport.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
         }
-        eg.alignLengthToEightBytes(99, 71);
-        return new LoginMethod[]{p.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
+        ClientSocketSupport.alignLengthToEightBytes(99, 71);
+        return new LoginMethod[]{Cp1252TextSupport.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
     }
 
     final static int parseIntInRadix(int param0, int param1, CharSequence param2) {
@@ -81,7 +81,7 @@ final class eg {
           uj.field_j = null;
         }
         if (param0 != 126) {
-          eg.getSupportedLoginMethods((byte) 72);
+          ClientSocketSupport.getSupportedLoginMethods((byte) 72);
           return;
         }
     }
@@ -90,7 +90,7 @@ final class eg {
         if (param0 >= 66) {
           return ClientDisplaySupport.buildSolidNineSliceFrame(param1, 1, param2, (byte) 32, param3);
         }
-        eg.getSupportedLoginMethods((byte) 0);
+        ClientSocketSupport.getSupportedLoginMethods((byte) 0);
         return ClientDisplaySupport.buildSolidNineSliceFrame(param1, 1, param2, (byte) 32, param3);
     }
 
