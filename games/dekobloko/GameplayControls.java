@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class GameplayControls {
-    static MixedSupport106 mixedSupport106State0013;
+    static QuickChatParameterKind mixedSupport106State0013;
     static int integerState0859;
     static String stringState0595;
     static byte[][] byteArrayArrayState0011;
@@ -99,26 +99,26 @@ final class GameplayControls {
               integerLocal24 = integerLocal13 * integerArgument1 / (integerLocal13 + integerLocal14) + integerArgument5;
               integerLocal23 = integerLocal13 * integerArgument1 / (integerLocal13 + integerLocal14) + integerArgument5;
             }
-            SoftwareRaster.saveClip(MixedSupport056.integerArrayState0064);
+            SoftwareRaster.saveClip(ChatMessage.integerArrayState0064);
             if (null != rgbSpriteArrayArgument3[0]) {
               SoftwareRaster.intersectClip(integerArgument6, integerArgument5, integerLocal21, integerLocal23);
               rgbSpriteArrayArgument3[0].draw(integerArgument6, integerArgument5);
-              SoftwareRaster.restoreClip(MixedSupport056.integerArrayState0064);
+              SoftwareRaster.restoreClip(ChatMessage.integerArrayState0064);
             }
             if (null != rgbSpriteArrayArgument3[2]) {
               SoftwareRaster.intersectClip(integerLocal22, integerArgument5, integerLocal15, integerLocal23);
               rgbSpriteArrayArgument3[2].draw(integerLocal18, integerArgument5);
-              SoftwareRaster.restoreClip(MixedSupport056.integerArrayState0064);
+              SoftwareRaster.restoreClip(ChatMessage.integerArrayState0064);
             }
             if (null != rgbSpriteArrayArgument3[6]) {
               SoftwareRaster.intersectClip(integerArgument6, integerLocal24, integerLocal21, integerLocal16);
               rgbSpriteArrayArgument3[6].draw(integerArgument6, integerLocal20);
-              SoftwareRaster.restoreClip(MixedSupport056.integerArrayState0064);
+              SoftwareRaster.restoreClip(ChatMessage.integerArrayState0064);
             }
             if (rgbSpriteArrayArgument3[8] != null) {
               SoftwareRaster.intersectClip(integerLocal22, integerLocal24, integerLocal15, integerLocal16);
               rgbSpriteArrayArgument3[8].draw(integerLocal18, integerLocal20);
-              SoftwareRaster.restoreClip(MixedSupport056.integerArrayState0064);
+              SoftwareRaster.restoreClip(ChatMessage.integerArrayState0064);
             }
             if (null != rgbSpriteArrayArgument3[1] &&
               rgbSpriteArrayArgument3[1].integerState0254 != 0) {
@@ -126,7 +126,7 @@ final class GameplayControls {
               for (integerLocal25 = integerLocal17; integerLocal25 < integerLocal18; integerLocal25 = integerLocal25 + rgbSpriteArrayArgument3[1].integerState0254) {
                 rgbSpriteArrayArgument3[1].draw(integerLocal25, integerArgument5);
               }
-              SoftwareRaster.restoreClip(MixedSupport056.integerArrayState0064);
+              SoftwareRaster.restoreClip(ChatMessage.integerArrayState0064);
             }
             if (null != rgbSpriteArrayArgument3[7] &&
               rgbSpriteArrayArgument3[7].integerState0254 != 0) {
@@ -134,7 +134,7 @@ final class GameplayControls {
               for (integerLocal27 = integerLocal17; integerLocal27 < integerLocal18; integerLocal27 = integerLocal27 + rgbSpriteArrayArgument3[7].integerState0254) {
                 rgbSpriteArrayArgument3[7].draw(integerLocal27, integerLocal20);
               }
-              SoftwareRaster.restoreClip(MixedSupport056.integerArrayState0064);
+              SoftwareRaster.restoreClip(ChatMessage.integerArrayState0064);
             }
             if (rgbSpriteArrayArgument3[3] != null &&
               rgbSpriteArrayArgument3[3].integerState0260 != 0) {
@@ -142,7 +142,7 @@ final class GameplayControls {
               for (integerLocal28 = integerLocal19; integerLocal20 > integerLocal28; integerLocal28 = integerLocal28 + rgbSpriteArrayArgument3[3].integerState0260) {
                 rgbSpriteArrayArgument3[3].draw(integerArgument6, integerLocal28);
               }
-              SoftwareRaster.restoreClip(MixedSupport056.integerArrayState0064);
+              SoftwareRaster.restoreClip(ChatMessage.integerArrayState0064);
             }
             if (null != rgbSpriteArrayArgument3[5] &&
               rgbSpriteArrayArgument3[5].integerState0260 != 0) {
@@ -150,7 +150,7 @@ final class GameplayControls {
               for (integerLocal29 = integerLocal19; integerLocal29 < integerLocal20; integerLocal29 = integerLocal29 + rgbSpriteArrayArgument3[5].integerState0260) {
                 rgbSpriteArrayArgument3[5].draw(integerLocal18, integerLocal29);
               }
-              SoftwareRaster.restoreClip(MixedSupport056.integerArrayState0064);
+              SoftwareRaster.restoreClip(ChatMessage.integerArrayState0064);
             }
             if (rgbSpriteArrayArgument3[4] != null &&
               0 != rgbSpriteArrayArgument3[4].integerState0254) {
@@ -163,7 +163,7 @@ final class GameplayControls {
                   rgbSpriteArrayArgument3[4].draw(integerLocal1, integerLocal30);
                 }
               }
-              SoftwareRaster.restoreClip(MixedSupport056.integerArrayState0064);
+              SoftwareRaster.restoreClip(ChatMessage.integerArrayState0064);
             }
             return;
           }
@@ -267,7 +267,7 @@ final class GameplayControls {
           for (integerLocal6 = 0; integerLocal4 > integerLocal6; integerLocal6++) {
             mixedSupport138Local7 = ContextualClientException.mixedSupport138ArrayState0001[integerLocal6];
             mixedSupport138Local7.computeVertexBounds(integerArgument1 - 14200);
-            MixedSupport068.performAction0842(8192, integerLocal6);
+            HighscoreTableRequest.performAction0842(8192, integerLocal6);
             integerLocal9 = mixedSupport138Local7.integerState0849 + mixedSupport138Local7.integerState0851 >> 1;
             integerLocal10 = mixedSupport138Local7.integerState0852 + mixedSupport138Local7.integerState0850 >> 1;
             integerLocal11 = mixedSupport138Local7.integerState0854 + mixedSupport138Local7.integerState0853 >> 1;
@@ -312,7 +312,7 @@ final class GameplayControls {
             }
             integerArrayLocal24[integerLocal20] = -2147483648;
             mixedSupport138Local21 = ContextualClientException.mixedSupport138ArrayState0001[integerLocal20];
-            MixedSupport068.performAction0842(8192, integerLocal20);
+            HighscoreTableRequest.performAction0842(8192, integerLocal20);
             for (integerLocal3 = 0; 3 > integerLocal3; integerLocal3++) {
               MixedSupport088.integerArrayState0171[integerLocal3] = MixedSupport088.integerArrayState0171[integerLocal3] + NameSuggestionsPanel.integerArrayArrayState0006[integerLocal1][integerLocal3];
             }
@@ -370,7 +370,7 @@ final class GameplayControls {
             return stackStringLocal7;
           }
           if (integerArgument2 == 11) {
-            stackStringLocal8 = MixedSupport023.stringState0106;
+            stackStringLocal8 = DisplayMode.stringState0106;
             return stackStringLocal8;
           }
           if (integerArgument2 != 14) {
@@ -425,7 +425,7 @@ final class GameplayControls {
     }
 
     static {
-        mixedSupport106State0013 = new MixedSupport106(9, 0, 4, 1);
+        mixedSupport106State0013 = new QuickChatParameterKind(9, 0, 4, 1);
         stringState0595 = "This game is full.";
         byteArrayArrayState0011 = new byte[250][];
         stringArrayState0056 = new String[]{"Move left:", "Move right:", "Rotate left:", "Rotate right:", "or", "Drop shape:", "Leaderboard:"};

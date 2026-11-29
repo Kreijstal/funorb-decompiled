@@ -26,7 +26,7 @@ final class Js5ArchiveManager {
         if (integerArgument1 != 255) {
           return -17;
         }
-        return MixedSupport106.computeInteger1383((byte) 57);
+        return QuickChatParameterKind.computeInteger1383((byte) 57);
     }
 
     final boolean pollMasterIndex(boolean booleanArgument1) {
@@ -150,7 +150,7 @@ final class Js5ArchiveManager {
           byteArrayState0017 = (byte[]) null;
         }
         BirthDateInput.booleanState0198 = true;
-        SceneWidgetPart012.booleanState0188 = true;
+        LobbyPlayerRow.booleanState0188 = true;
         MixedSupport005.uiComponentPart016State0001.closeAllDialogs(true);
         MixedSupport147.performAction1811(false, integerArgument1 ^ 49, MixedSupport006.stringState0027);
     }
@@ -159,7 +159,7 @@ final class Js5ArchiveManager {
         if (integerArgument1 > -25) {
           Js5ArchiveManager.clearStaticReferences((byte) 18);
         }
-        return null != MixedSupport020.fullscreenCanvasState0001 ? (java.awt.Canvas) ((Object) MixedSupport020.fullscreenCanvasState0001) : GameDomainSupport004.canvasState0001;
+        return null != MultiplayerRankingTable.fullscreenCanvasState0001 ? (java.awt.Canvas) ((Object) MultiplayerRankingTable.fullscreenCanvasState0001) : GameDomainSupport004.canvasState0001;
     }
 
     Js5ArchiveManager(ArchiveNetworkClient networkSupport003Argument1, CacheWorkQueue cacheWorkQueueArgument2) {
@@ -212,7 +212,7 @@ final class Js5ArchiveManager {
     }
 
     final static void performAction1101(int integerArgument1) {
-        MixedSupport144.booleanState0221 = false;
+        RasterStateSnapshot.booleanState0221 = false;
         PacketBuffer.booleanState0228 = 0 == LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -96) ? true : false;
         if (integerArgument1 != 27721) {
           Js5ArchiveManager.clearStaticReferences((byte) 94);

@@ -4,7 +4,7 @@
 final class MixedSupport131 {
     static String stringState0567;
     static int integerState0819;
-    static MixedSupport106 mixedSupport106State0012;
+    static QuickChatParameterKind mixedSupport106State0012;
     static long longState0051;
     static RawSound rawSoundState0021;
     static String stringState0568;
@@ -18,7 +18,7 @@ final class MixedSupport131 {
         RuntimeException caughtExceptionLocal3 = null;
         RuntimeException runtimeExceptionLocal4 = null;
         int integerLocal5 = 0;
-        MixedSupport020 mixedSupport020Local6 = null;
+        MultiplayerRankingTable mixedSupport020Local6 = null;
         int integerLocal7 = 0;
         int integerLocal8 = 0;
         int integerLocal9 = 0;
@@ -39,10 +39,10 @@ final class MixedSupport131 {
         try {
           cipherPacketBufferLocal18 = LabeledWidgetContainer.cipherPacketBufferState0001;
           integerLocal5 = cipherPacketBufferLocal18.readUnsignedByte((byte) -110);
-          mixedSupport020Local6 = (MixedSupport020) (ArrayWidgetContainer.nodeDequeState0022.beginBackward((byte) -54));
+          mixedSupport020Local6 = (MultiplayerRankingTable) (ArrayWidgetContainer.nodeDequeState0022.beginBackward((byte) -54));
           while (mixedSupport020Local6 != null) {
             if (integerLocal5 != mixedSupport020Local6.integerState0115) {
-              mixedSupport020Local6 = (MixedSupport020) (ArrayWidgetContainer.nodeDequeState0022.nextBackward(true));
+              mixedSupport020Local6 = (MultiplayerRankingTable) (ArrayWidgetContainer.nodeDequeState0022.nextBackward(true));
               continue;
             }
             break;
@@ -64,11 +64,11 @@ final class MixedSupport131 {
               if (integerLocal19 == 0) {
                 mixedSupport020Local6.integerState0119 = IntHashTable.integerState0549;
                 mixedSupport020Local6.integerState0120 = DialogMessagePane.integerState0144;
-                mixedSupport020Local6.integerState0118 = SceneWidgetPart012.integerState0783;
+                mixedSupport020Local6.integerState0118 = LobbyPlayerRow.integerState0783;
                 mixedSupport020Local6.integerState0117 = ReturnedShapeUpdate.integerState0877;
-                DisplayModeController.appendPlayerResult(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, SceneWidgetPart012.integerState0783, IntHashTable.integerState0549);
+                DisplayModeController.appendPlayerResult(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, LobbyPlayerRow.integerState0783, IntHashTable.integerState0549);
               } else {
-                DisplayModeController.appendPlayerResult(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, SceneWidgetPart012.integerState0783, IntHashTable.integerState0549);
+                DisplayModeController.appendPlayerResult(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, LobbyPlayerRow.integerState0783, IntHashTable.integerState0549);
               }
             }
             MixedSupport097.performAction1215(integerLocal8, (byte) 6);
@@ -155,7 +155,7 @@ final class MixedSupport131 {
 
     final static void performAction1671(int integerArgument1, int integerArgument2) {
         if (integerArgument2 != 4) {
-          mixedSupport106State0012 = (MixedSupport106) null;
+          mixedSupport106State0012 = (QuickChatParameterKind) null;
         }
         CipherPacketBuffer cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
         cipherPacketBufferLocal1.writeCipheredByte(integerArgument1, -4);
@@ -165,7 +165,7 @@ final class MixedSupport131 {
 
     static {
         stringState0567 = "Challenge Highscores";
-        mixedSupport106State0012 = new MixedSupport106(6, 0, 4, 2);
+        mixedSupport106State0012 = new QuickChatParameterKind(6, 0, 4, 2);
         longState0051 = 20000000L;
         stringState0568 = "Respect";
         stringState0569 = "Clan";

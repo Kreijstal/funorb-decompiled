@@ -56,7 +56,7 @@ final class MixedSupport079 {
           objectLocal6 = ArchiveNetworkClient.computeString0351(stringLocal2, 127, integerArgument3);
         }
         if (ArchiveProvider.integerState0555 == 3) {
-          objectLocal6 = InputAdapter003.computeString1491(stringLocal2, stringLocal2, integerArgument3, (byte) 125);
+          objectLocal6 = HighscorePlayerNameEntry.computeString1491(stringLocal2, stringLocal2, integerArgument3, (byte) 125);
         }
         if (objectLocal6 == null) {
           MixedSupport139.sceneWidgetPart004State0001 = null;
@@ -93,7 +93,7 @@ final class MixedSupport079 {
         return true;
     }
 
-    final static QuickChatMenu computeSceneWidgetPart0051001(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, MixedSupport003 mixedSupport003Argument3, SceneWidget sceneWidgetArgument4, int integerArgument5) {
+    final static QuickChatMenu computeSceneWidgetPart0051001(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, QuickChatCategory mixedSupport003Argument3, SceneWidget sceneWidgetArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         Object stackObjectLocal2 = null;
         int stackIntegerLocal3 = 0;
@@ -119,10 +119,10 @@ final class MixedSupport079 {
         int[] integerArrayLocal23 = null;
         QuickChatMenu[] sceneWidgetPart005ArrayLocal24 = null;
         int integerLocal25 = 0;
-        MixedSupport003 mixedSupport003Local26 = null;
+        QuickChatCategory mixedSupport003Local26 = null;
         int integerLocal27 = 0;
         int integerLocal28 = 0;
-        NetworkSupport007 networkSupport007Local29 = null;
+        QuickChatPhrase networkSupport007Local29 = null;
         int integerLocal30 = 0;
         int[] integerArrayLocal31 = null;
         char[] characterArrayLocal32 = null;
@@ -162,7 +162,7 @@ final class MixedSupport079 {
           sceneWidgetPart005ArrayLocal24 = new QuickChatMenu[integerLocal20];
           if (null != mixedSupport003Argument3.integerArrayState0004) {
             for (integerLocal25 = 0; mixedSupport003Argument3.integerArrayState0004.length > integerLocal25; integerLocal25++) {
-              mixedSupport003Local26 = ReturnedShapeCache.mixedSupport032State0001.computeMixedSupport0030473(-126, mixedSupport003Argument3.integerArrayState0004[integerLocal25]);
+              mixedSupport003Local26 = ReturnedShapeCache.mixedSupport032State0001.getQuickChatCategory(-126, mixedSupport003Argument3.integerArrayState0004[integerLocal25]);
               stringArrayLocal21[integerLocal25] = mixedSupport003Local26.stringState0008;
               characterArrayLocal22[integerLocal25] = mixedSupport003Argument3.characterArrayState0001[integerLocal25];
               sceneWidgetPart005ArrayLocal24[integerLocal25] = MixedSupport079.computeSceneWidgetPart0051001(sceneWidgetArgument1, sceneWidgetArgument2, mixedSupport003Local26, sceneWidgetArgument4, 0);
@@ -178,8 +178,8 @@ final class MixedSupport079 {
                 characterArrayLocal22[integerLocal35 + integerLocal1] = mixedSupport003Argument3.characterArrayState0002[integerLocal1];
                 integerArrayLocal23[integerLocal35 + integerLocal1] = mixedSupport003Argument3.integerArrayState0005[integerLocal1];
               } else {
-                networkSupport007Local29 = AccountCreationResultPanel.networkSupport012State0001.computeNetworkSupport0071535(126, integerLocal28);
-                stringArrayLocal21[integerLocal1 + integerLocal35] = networkSupport007Local29.computeString1043((byte) -81);
+                networkSupport007Local29 = AccountCreationResultPanel.networkSupport012State0001.getQuickChatPhrase(126, integerLocal28);
+                stringArrayLocal21[integerLocal1 + integerLocal35] = networkSupport007Local29.getPhrasePreviewText((byte) -81);
                 characterArrayLocal22[integerLocal35 + integerLocal1] = mixedSupport003Argument3.characterArrayState0002[integerLocal1];
                 if (characterArrayLocal22[integerLocal35 + integerLocal1] <= 0) {
                   integerLocal27 = (char)(integerLocal27 + 1);

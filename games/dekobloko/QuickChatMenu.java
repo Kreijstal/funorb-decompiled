@@ -44,7 +44,7 @@ final class QuickChatMenu extends SceneWidget {
               integerLocal2 = this.integerArrayState0101[integerArgument2] | 32768;
               integerLocal3 = TextHotspotBounds.integerState0585;
               if (integerLocal3 == 0 &&
-                null != MixedSupport016.sceneWidgetPart013State0001) {
+                null != AccountValidationResult.sceneWidgetPart013State0001) {
                 integerLocal3 = 1;
               }
               if (ReturnedShape.computeInteger1429(0, integerLocal3) == 2) {
@@ -379,7 +379,7 @@ final class QuickChatMenu extends SceneWidget {
         if (!booleanArgument1) {
           rawSoundState0012 = (RawSound) null;
         }
-        return MixedSupport127.longState0050 == MixedSupport016.sceneWidgetPart013State0001.longState0053 ? true : false;
+        return MixedSupport127.longState0050 == AccountValidationResult.sceneWidgetPart013State0001.longState0053 ? true : false;
     }
 
     static {

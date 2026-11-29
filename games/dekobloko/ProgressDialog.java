@@ -68,7 +68,7 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           mixedSupport129Local2 = (MixedSupport129) (RichTextWidget.nodeDequeState0026.beginBackward((byte) 125));
           while (mixedSupport129Local2 != null) {
-            RenderingSupport006.performAction0748(mixedSupport129Local2, (byte) -70, integerArgument2);
+            AnimatedTextPopup.performAction0748(mixedSupport129Local2, (byte) -70, integerArgument2);
             mixedSupport129Local2 = (MixedSupport129) (RichTextWidget.nodeDequeState0026.nextBackward(true));
           }
           return;
@@ -184,14 +184,14 @@ final class ProgressDialog extends ResizableModalDialog {
           String stringLocal26 = null;
           String stringLocal27 = null;
           int integerLocal28 = 0;
-          MixedSupport071 mixedSupport071Local29 = null;
+          ReflectionCheckRequest mixedSupport071Local29 = null;
           byte[][] byteArrayArrayLocal30 = null;
           String stringLocal31 = null;
           byte[][] byteArrayArrayLocal32 = null;
           int integerLocal33;
           integerLocal25 = DekoBlokoClient.obfuscationControl ? 1 : 0;
           try {
-            mixedSupport071Local29 = new MixedSupport071();
+            mixedSupport071Local29 = new ReflectionCheckRequest();
             mixedSupport071Local29.integerState0407 = packetBufferArgument4.readUnsignedByte((byte) -116);
             mixedSupport071Local29.integerState0406 = packetBufferArgument4.readInt(7553);
             mixedSupport071Local29.integerArrayState0136 = new int[mixedSupport071Local29.integerState0407];

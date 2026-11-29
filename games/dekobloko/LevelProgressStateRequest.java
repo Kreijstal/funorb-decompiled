@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport113 extends HashNode {
+final class LevelProgressStateRequest extends HashNode {
     static String stringState0490;
     int integerState0731;
     static MusicTrack[][] musicTrackArrayArrayState0001;
@@ -24,15 +24,15 @@ final class MixedSupport113 extends HashNode {
 
     final static void performAction1473(byte byteArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
-        SceneWidgetPart012 sceneWidgetPart012Local2 = null;
+        LobbyPlayerRow sceneWidgetPart012Local2 = null;
         LobbyRoomRow sceneWidgetPart013Local3 = null;
         RuntimeException runtimeExceptionLocal4 = null;
         int integerLocal5 = 0;
         String stringLocal6 = null;
-        SceneWidgetPart012 sceneWidgetPart012Local7;
+        LobbyPlayerRow sceneWidgetPart012Local7;
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          sceneWidgetPart012Local2 = (SceneWidgetPart012) (MixedSupport057.nodeDequeState0010.beginBackward((byte) -53));
+          sceneWidgetPart012Local2 = (LobbyPlayerRow) (MixedSupport057.nodeDequeState0010.beginBackward((byte) -53));
           while (sceneWidgetPart012Local2 != null) {
             if (sceneWidgetPart012Local2.integerState0785 > 0) {
               sceneWidgetPart012Local2.integerState0785 = sceneWidgetPart012Local2.integerState0785 - 1;
@@ -43,7 +43,7 @@ final class MixedSupport113 extends HashNode {
                 }
               }
             }
-            sceneWidgetPart012Local2 = (SceneWidgetPart012) (MixedSupport057.nodeDequeState0010.nextBackward(true));
+            sceneWidgetPart012Local2 = (LobbyPlayerRow) (MixedSupport057.nodeDequeState0010.nextBackward(true));
           }
           sceneWidgetPart013Local3 = (LobbyRoomRow) (MixedSupport051.nodeDequeState0009.beginBackward((byte) 26));
           while (sceneWidgetPart013Local3 != null) {
@@ -58,7 +58,7 @@ final class MixedSupport113 extends HashNode {
             }
             sceneWidgetPart013Local3 = (LobbyRoomRow) (MixedSupport051.nodeDequeState0009.nextBackward(true));
           }
-          sceneWidgetPart012Local7 = (SceneWidgetPart012) (IntHashTable.nodeDequeState0021.beginBackward((byte) 50));
+          sceneWidgetPart012Local7 = (LobbyPlayerRow) (IntHashTable.nodeDequeState0021.beginBackward((byte) 50));
           while (sceneWidgetPart012Local7 != null) {
             if (0 < sceneWidgetPart012Local7.integerState0785) {
               sceneWidgetPart012Local7.integerState0785 = sceneWidgetPart012Local7.integerState0785 - 1;
@@ -69,13 +69,13 @@ final class MixedSupport113 extends HashNode {
                 }
               }
             }
-            sceneWidgetPart012Local7 = (SceneWidgetPart012) (IntHashTable.nodeDequeState0021.nextBackward(true));
+            sceneWidgetPart012Local7 = (LobbyPlayerRow) (IntHashTable.nodeDequeState0021.nextBackward(true));
           }
           if (byteArgument1 == 123) {
             return;
           }
           stringLocal6 = (String) null;
-          MixedSupport113.createLoginCredentialPayload(-113L, (String) null, false, (String) null, 29);
+          LevelProgressStateRequest.createLoginCredentialPayload(-113L, (String) null, false, (String) null, 29);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal1 = caughtParameterLocal8;
@@ -127,7 +127,7 @@ final class MixedSupport113 extends HashNode {
         }
     }
 
-    MixedSupport113() {
+    LevelProgressStateRequest() {
     }
 
     static {

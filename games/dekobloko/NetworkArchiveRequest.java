@@ -52,7 +52,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
 
     final static int computeInteger1250(int integerArgument1) {
         int integerLocal1 = -62 % ((integerArgument1 - 81) / 40);
-        return MixedSupport003.integerState0018;
+        return QuickChatCategory.integerState0018;
     }
 
     final static void performAction1249(LobbyRoomRow sceneWidgetPart013Argument1, byte byteArgument2) {

@@ -95,8 +95,8 @@ final class NodeHashTable implements Iterable {
     final static void performAction1507(int integerArgument1) {
         String stringLocal1 = null;
         String stringLocal2;
-        if (MixedSupport020.uiComponentPart012State0001 != null) {
-          MixedSupport020.uiComponentPart012State0001.closeDialog(22);
+        if (MultiplayerRankingTable.uiComponentPart012State0001 != null) {
+          MultiplayerRankingTable.uiComponentPart012State0001.closeDialog(22);
           WidgetStateStyle.uiComponentPart005State0001 = new DisplayNameSelectionPanel();
           if (integerArgument1 != -31842) {
             stringLocal1 = (String) null;
@@ -182,7 +182,7 @@ final class NodeHashTable implements Iterable {
           rgbSpriteArrayLocal5 = new RgbSprite[rgbSpriteArrayArgument3.length];
           rgbSpriteArrayLocal2 = rgbSpriteArrayLocal5;
           for (integerLocal1 = 0; rgbSpriteArrayArgument3.length > integerLocal1; integerLocal1++) {
-            rgbSpriteArrayLocal5[integerLocal1] = NetworkSupport007.computeRgbSprite1040(rgbSpriteArrayArgument3[integerLocal1], booleanArgument4, (byte) -87, booleanArgument2);
+            rgbSpriteArrayLocal5[integerLocal1] = QuickChatPhrase.computeRgbSprite1040(rgbSpriteArrayArgument3[integerLocal1], booleanArgument4, (byte) -87, booleanArgument2);
           }
           stackRgbSpriteArrayLocal7 = rgbSpriteArrayLocal2;
           return stackRgbSpriteArrayLocal7;

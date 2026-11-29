@@ -67,7 +67,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackStringLocal11 = MixedSupport107.stringState0463;
             return stackStringLocal11;
           }
-          if (MixedSupport061.computeBoolean0732(stringLocal3, stringLocal5, (byte) -126)) {
+          if (RememberedLoginMethod.computeBoolean0732(stringLocal3, stringLocal5, (byte) -126)) {
             stackStringLocal12 = IntrusiveNodeHashTable.stringState0364;
             return stackStringLocal12;
           }
@@ -281,7 +281,7 @@ final class PasswordValidator extends TextFieldValidator {
             integerState0774 = -71;
           }
           if (!this.containsEmailPart(stringArgument1, (byte) 14)) {
-            stackValidationStatusLocal7 = MixedSupport023.validationStatusState0001;
+            stackValidationStatusLocal7 = DisplayMode.validationStatusState0001;
             return stackValidationStatusLocal7;
           }
           stackValidationStatusLocal6 = ReturnedShapeUpdate.validationStatusState0005;

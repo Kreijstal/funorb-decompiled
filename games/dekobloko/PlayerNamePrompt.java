@@ -319,7 +319,7 @@ final class PlayerNamePrompt extends SceneWidget {
           }
           StrongObjectCacheEntry.performAction1619(46, resourceArchiveArgument16, booleanArgument11, resourceArchiveArgument4);
           RenderingSupport003.performAction0568((byte) 123);
-          SceneWidgetPart012.performAction1612((byte) -27);
+          LobbyPlayerRow.performAction1612((byte) -27);
           MixedSupport033.performAction0499(18);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal34) {

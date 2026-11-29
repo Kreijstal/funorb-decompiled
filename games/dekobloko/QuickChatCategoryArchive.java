@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport032 {
+final class QuickChatCategoryArchive {
     private WeightedObjectCache mixedSupport074State0001;
     static String stringState0157;
     private ResourceArchive resourceArchiveState0006;
@@ -12,7 +12,7 @@ final class MixedSupport032 {
         RuntimeException runtimeExceptionLocal2 = null;
         try {
           if (byteArgument1 != 82) {
-            MixedSupport032.performAction0470((byte) 15);
+            QuickChatCategoryArchive.performAction0470((byte) 15);
           }
           stringState0157 = null;
           return;
@@ -60,17 +60,17 @@ final class MixedSupport032 {
         }
     }
 
-    final MixedSupport003 computeMixedSupport0030473(int integerArgument1, int integerArgument2) {
-        MixedSupport003 mixedSupport003Local1 = null;
+    final QuickChatCategory getQuickChatCategory(int integerArgument1, int integerArgument2) {
+        QuickChatCategory mixedSupport003Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         byte[] byteArrayLocal3 = null;
         int integerLocal4 = 0;
-        MixedSupport003 stackMixedSupport003Local5 = null;
-        MixedSupport003 stackMixedSupport003Local6 = null;
+        QuickChatCategory stackMixedSupport003Local5 = null;
+        QuickChatCategory stackMixedSupport003Local6 = null;
         RuntimeException caughtExceptionLocal7 = null;
-        MixedSupport003 mixedSupport003Local8;
+        QuickChatCategory mixedSupport003Local8;
         try {
-          mixedSupport003Local1 = (MixedSupport003) (this.mixedSupport074State0001.get((long)integerArgument2, (byte) -30));
+          mixedSupport003Local1 = (QuickChatCategory) (this.mixedSupport074State0001.get((long)integerArgument2, (byte) -30));
           if (null != mixedSupport003Local1) {
             stackMixedSupport003Local5 = mixedSupport003Local1;
             return stackMixedSupport003Local5;
@@ -83,12 +83,12 @@ final class MixedSupport032 {
             DekoBlokoClient.obfuscationControl) {
             byteArrayLocal3 = this.resourceArchiveState0006.getFile(32767 & integerArgument2, 49, 0);
           }
-          mixedSupport003Local8 = new MixedSupport003();
+          mixedSupport003Local8 = new QuickChatCategory();
           if (byteArrayLocal3 != null) {
-            mixedSupport003Local8.performAction0038((byte) -4, new PacketBuffer(byteArrayLocal3));
+            mixedSupport003Local8.decodeCategory((byte) -4, new PacketBuffer(byteArrayLocal3));
           }
           if (integerArgument2 >= 32768) {
-            mixedSupport003Local8.performAction0041(-1);
+            mixedSupport003Local8.markCategoryLinksGlobal(-1);
           }
           this.mixedSupport074State0001.put(mixedSupport003Local8, (long)integerArgument2, 69);
           stackMixedSupport003Local6 = mixedSupport003Local8;
@@ -137,7 +137,7 @@ final class MixedSupport032 {
         int integerLocal34;
         integerLocal27 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          integerLocal12 = SceneWidgetPart010.bitLength((byte) 127, (-integerArgument5 + integerArgument3) * 3);
+          integerLocal12 = LobbyListPane.bitLength((byte) 127, (-integerArgument5 + integerArgument3) * 3);
           integerLocal14 = integerArgument5 * 3;
           integerLocal15 = integerLocal12 - 10;
           NodeDequeCursor.performAction1422(0);
@@ -157,10 +157,10 @@ final class MixedSupport032 {
             stackBooleanLocal2 = stackOut_9_0;
             if (integerLocal27 == 0) {
               if (stackBooleanLocal2) {
-                integerLocal20 = MixedSupport071.integerArrayState0137[integerLocal17];
+                integerLocal20 = ReflectionCheckRequest.integerArrayState0137[integerLocal17];
                 integerLocal21 = MixedSupport111.integerArrayState0200[integerLocal17];
-                integerLocal22 = -integerLocal20 + MixedSupport071.integerArrayState0137[integerLocal18];
-                integerLocal23 = MixedSupport071.integerArrayState0137[integerLocal19] - integerLocal20;
+                integerLocal22 = -integerLocal20 + ReflectionCheckRequest.integerArrayState0137[integerLocal18];
+                integerLocal23 = ReflectionCheckRequest.integerArrayState0137[integerLocal19] - integerLocal20;
                 integerLocal24 = -integerLocal21 + MixedSupport111.integerArrayState0200[integerLocal18];
                 integerLocal25 = MixedSupport111.integerArrayState0200[integerLocal19] - integerLocal21;
               }
@@ -263,7 +263,7 @@ final class MixedSupport032 {
         RuntimeException caughtExceptionLocal11 = null;
         try {
           if (byteArgument3 != 90) {
-            MixedSupport032.computeIntegerArray0474(107, 61, (byte) -72);
+            QuickChatCategoryArchive.computeIntegerArray0474(107, 61, (byte) -72);
           }
           integerLocal1 = MenuSelectionInput.lookupFixedPointSine(integerArgument2, -104);
           integerLocal3 = MixedSupport128.computeInteger1634(integerArgument2, 92);
@@ -303,7 +303,7 @@ final class MixedSupport032 {
           MarkerSliderPainter.rgbSpriteState0046.bindAsRenderTarget();
           rgbSpriteLocal2.drawOpaque(0, -MatchingFieldValidator.rgbSpriteState0051.integerState0255);
           if (byteArgument1 != -113) {
-            MixedSupport032.computeIntegerArray0474(16, 35, (byte) 0);
+            QuickChatCategoryArchive.computeIntegerArray0474(16, 35, (byte) 0);
           }
           MarkerSliderPainter.rgbSpriteState0046.integerState0256 = MatchingFieldValidator.rgbSpriteState0051.integerState0255;
           ByteStorage.performAction1060((byte) -5);
@@ -322,7 +322,7 @@ final class MixedSupport032 {
         }
     }
 
-    MixedSupport032(int integerArgument1, ResourceArchive resourceArchiveArgument2, ResourceArchive resourceArchiveArgument3) {
+    QuickChatCategoryArchive(int integerArgument1, ResourceArchive resourceArchiveArgument2, ResourceArchive resourceArchiveArgument3) {
         RuntimeException runtimeException = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;

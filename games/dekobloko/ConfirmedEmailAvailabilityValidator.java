@@ -55,7 +55,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.booleanState0190 = mixedSupport119Local1.computeBoolean1567(-3348);
           }
           if (this.booleanState0190) {
-            stackValidationStatusLocal5 = MixedSupport023.validationStatusState0001;
+            stackValidationStatusLocal5 = DisplayMode.validationStatusState0001;
           } else {
             stackValidationStatusLocal5 = ReturnedShapeUpdate.validationStatusState0005;
           }

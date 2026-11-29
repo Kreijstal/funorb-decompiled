@@ -31,7 +31,7 @@ final class MixedSupport077 {
               integerLocal1 = integerArgument1;
             }
             byteArrayLocal4 = new byte[integerLocal1];
-            packetBufferArgument3.position = packetBufferArgument3.position + NetworkSupport007.huffmanCodecState0001.decompress(packetBufferArgument3.position, (byte) 91, integerArgument2, byteArrayLocal4, packetBufferArgument3.payload, integerLocal1);
+            packetBufferArgument3.position = packetBufferArgument3.position + QuickChatPhrase.huffmanCodecState0001.decompress(packetBufferArgument3.position, (byte) 91, integerArgument2, byteArrayLocal4, packetBufferArgument3.payload, integerLocal1);
             stringLocal5 = MixedSupport133.decodeCp1252(byteArrayLocal4, 0, 0, integerLocal1);
             stackStringLocal6 = stringLocal5;
             return stackStringLocal6;

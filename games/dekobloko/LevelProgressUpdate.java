@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport038 extends HashNode {
+final class LevelProgressUpdate extends HashNode {
     int integerState0225;
     int integerState0226;
     int integerState0227;
@@ -34,7 +34,7 @@ final class MixedSupport038 extends HashNode {
         bitmapFontState0013 = (BitmapFont) null;
     }
 
-    MixedSupport038(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    LevelProgressUpdate(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         this.integerState0227 = integerArgument2;
         this.integerState0226 = integerArgument4;
         this.integerState0229 = integerArgument5;

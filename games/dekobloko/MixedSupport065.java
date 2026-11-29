@@ -35,9 +35,9 @@ final class MixedSupport065 {
             }
           } else {
             integerLocal1 = 0;
-            if (MixedSupport016.booleanState0016) {
+            if (AccountValidationResult.booleanState0016) {
               integerLocal1 = 1;
-              MixedSupport016.booleanState0016 = false;
+              AccountValidationResult.booleanState0016 = false;
             }
             DelayedInboundPacket.drawStartupProgressBar(DisplayNameSelectionPanel.computeInteger0320(true), integerLocal1 != 0, 6, TextLayout.computeString0231(-11777), MixedSupport035.colorState0001);
           }

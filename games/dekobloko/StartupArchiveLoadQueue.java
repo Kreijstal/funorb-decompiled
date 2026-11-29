@@ -98,7 +98,7 @@ final class StartupArchiveLoadQueue {
         if (byteArgument1 != -128) {
           CharSequence charSequenceLocal1 = (CharSequence) null;
           StartupArchiveLoadQueue.computeInteger0191((byte) 49, (CharSequence) null);
-          if (!MixedSupport016.computeBoolean0203(8192)) {
+          if (!AccountValidationResult.computeBoolean0203(8192)) {
             return false;
           }
           if ((8 & CipherPacketBuffer.integerState0799) == 0) {
@@ -106,7 +106,7 @@ final class StartupArchiveLoadQueue {
           }
           return false;
         }
-        if (!MixedSupport016.computeBoolean0203(8192)) {
+        if (!AccountValidationResult.computeBoolean0203(8192)) {
           return false;
         }
         if ((8 & CipherPacketBuffer.integerState0799) == 0) {
@@ -157,7 +157,7 @@ final class StartupArchiveLoadQueue {
         }
     }
 
-    final static void performAction0193(MixedSupport056 mixedSupport056Argument1, boolean booleanArgument2) {
+    final static void performAction0193(ChatMessage mixedSupport056Argument1, boolean booleanArgument2) {
         String stackStringLocal1;
         Object stackObjectLocal2;
         int stackIntegerLocal3;
@@ -200,7 +200,7 @@ final class StartupArchiveLoadQueue {
           MixedSupport117.performAction1526(stackStringLocal1, (int[]) (stackObjectLocal2), stackIntegerLocal3, (VerticalScrollPane) (stackObjectLocal4), stackSceneWidgetLocal5, stackStringLocal6, stackLongLocal7, stackIntegerLocal8, stackIntegerLocal9);
           if (0 == mixedSupport056Argument1.integerState0290 &&
             !Js5ArchiveManager.computeBoolean1100(-18163) &&
-            MixedSupport016.sceneWidgetPart013State0001 == null &&
+            AccountValidationResult.sceneWidgetPart013State0001 == null &&
             null == ValidationStatusIcon.sceneWidgetPart013State0002) {
             if (!PacketBuffer.booleanState0228) {
               mixedSupport099Local17 = SceneWidget.mixedSupport099State0001;
@@ -213,15 +213,15 @@ final class StartupArchiveLoadQueue {
           }
           if (mixedSupport056Argument1.integerState0290 == 1 &&
             !Js5ArchiveManager.computeBoolean1100(-18163) &&
-            null != MixedSupport016.sceneWidgetPart013State0001 &&
-            mixedSupport056Argument1.integerState0287 == MixedSupport016.sceneWidgetPart013State0001.getRoomId(125)) {
+            null != AccountValidationResult.sceneWidgetPart013State0001 &&
+            mixedSupport056Argument1.integerState0287 == AccountValidationResult.sceneWidgetPart013State0001.getRoomId(125)) {
             if (!PacketBuffer.booleanState0228) {
               mixedSupport099Local21 = SceneWidget.mixedSupport099State0001;
               stringLocal22 = EmailLoginCredentials.stringState0376;
               mixedSupport099Local21.sceneWidgetPart002State0002.addTextAction(stringLocal22, 14, 121);
             }
             mixedSupport099Local23 = SceneWidget.mixedSupport099State0001;
-            stringLocal24 = MixedSupport028.stringState0139;
+            stringLocal24 = GameBoardSet.stringState0139;
             mixedSupport099Local23.sceneWidgetPart002State0002.addTextAction(stringLocal24, 20, -57);
           }
           SceneWidget.mixedSupport099State0001.performAction1233(-92);
@@ -329,10 +329,10 @@ final class StartupArchiveLoadQueue {
 
     final static void performAction0199(byte byteArgument1) {
         int integerLocal1;
-        MixedSupport056 mixedSupport056Local2;
-        MixedSupport056 mixedSupport056Local3;
-        MixedSupport056 mixedSupport056Local4;
-        MixedSupport056 mixedSupport056Local5;
+        ChatMessage mixedSupport056Local2;
+        ChatMessage mixedSupport056Local3;
+        ChatMessage mixedSupport056Local4;
+        ChatMessage mixedSupport056Local5;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (MixedSupport049.integerState0264 < 0) {
           DelayedInboundPacket.integerState0065 = DelayedInboundPacket.integerState0065 - (MixedSupport049.integerState0264 >> 1);
@@ -354,8 +354,8 @@ final class StartupArchiveLoadQueue {
             TextLineMetrics.integerState0534 = TextLineMetrics.integerState0534 + (-TextLineMetrics.integerState0534 >> 4);
           }
           if (byteArgument1 != 71) {
-            mixedSupport056Local2 = (MixedSupport056) null;
-            StartupArchiveLoadQueue.performAction0193((MixedSupport056) null, false);
+            mixedSupport056Local2 = (ChatMessage) null;
+            StartupArchiveLoadQueue.performAction0193((ChatMessage) null, false);
           }
           if (TextLineMetrics.integerState0534 > 0) {
             if (MouseInput.integerState0929 > 0) {
@@ -375,8 +375,8 @@ final class StartupArchiveLoadQueue {
             TextLineMetrics.integerState0534 = TextLineMetrics.integerState0534 + (-TextLineMetrics.integerState0534 >> 4);
           }
           if (byteArgument1 != 71) {
-            mixedSupport056Local3 = (MixedSupport056) null;
-            StartupArchiveLoadQueue.performAction0193((MixedSupport056) null, false);
+            mixedSupport056Local3 = (ChatMessage) null;
+            StartupArchiveLoadQueue.performAction0193((ChatMessage) null, false);
           }
           if (TextLineMetrics.integerState0534 > 0) {
             if (MouseInput.integerState0929 > 0) {
@@ -391,8 +391,8 @@ final class StartupArchiveLoadQueue {
         if (TextLineMetrics.integerState0534 >= 0) {
           TextLineMetrics.integerState0534 = TextLineMetrics.integerState0534 + (-TextLineMetrics.integerState0534 >> 4);
           if (byteArgument1 != 71) {
-            mixedSupport056Local4 = (MixedSupport056) null;
-            StartupArchiveLoadQueue.performAction0193((MixedSupport056) null, false);
+            mixedSupport056Local4 = (ChatMessage) null;
+            StartupArchiveLoadQueue.performAction0193((ChatMessage) null, false);
           }
           if (TextLineMetrics.integerState0534 > 0) {
             if (MouseInput.integerState0929 > 0) {
@@ -412,8 +412,8 @@ final class StartupArchiveLoadQueue {
           }
           return;
         }
-        mixedSupport056Local5 = (MixedSupport056) null;
-        StartupArchiveLoadQueue.performAction0193((MixedSupport056) null, false);
+        mixedSupport056Local5 = (ChatMessage) null;
+        StartupArchiveLoadQueue.performAction0193((ChatMessage) null, false);
         if (TextLineMetrics.integerState0534 > 0) {
           if (MouseInput.integerState0929 > 0) {
             MouseInput.integerState0929 = -MouseInput.integerState0929;
@@ -433,7 +433,7 @@ final class StartupArchiveLoadQueue {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           integerLocal1 = 96 % ((3 - byteArgument1) / 35);
-          stackIntegerLocal3 = SceneWidgetPart010.parseIntInRadix(true, 4, 10, charSequenceArgument2);
+          stackIntegerLocal3 = LobbyListPane.parseIntInRadix(true, 4, 10, charSequenceArgument2);
           return stackIntegerLocal3;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

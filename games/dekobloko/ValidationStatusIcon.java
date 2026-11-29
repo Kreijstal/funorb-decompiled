@@ -45,18 +45,18 @@ final class ValidationStatusIcon extends InteractiveComponent {
             rgbSpriteLocal8 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[0];
             integerLocal4 = rgbSpriteLocal8.integerState0254 << 1;
             integerLocal5 = rgbSpriteLocal8.integerState0260 << 1;
-            if (MixedSupport071.rgbSpriteState0027 != null &&
-              integerLocal4 <= MixedSupport071.rgbSpriteState0027.integerState0258 &&
-              integerLocal5 <= MixedSupport071.rgbSpriteState0027.integerState0255) {
-              ValidationStatus.performAction1570(true, MixedSupport071.rgbSpriteState0027);
+            if (ReflectionCheckRequest.rgbSpriteState0027 != null &&
+              integerLocal4 <= ReflectionCheckRequest.rgbSpriteState0027.integerState0258 &&
+              integerLocal5 <= ReflectionCheckRequest.rgbSpriteState0027.integerState0255) {
+              ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
               SoftwareRaster.clearRaster();
             } else {
-              MixedSupport071.rgbSpriteState0027 = new RgbSprite(integerLocal4, integerLocal5);
-              ValidationStatus.performAction1570(true, MixedSupport071.rgbSpriteState0027);
+              ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal4, integerLocal5);
+              ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
             }
             rgbSpriteLocal8.drawRotatedAbout(112, 144, rgbSpriteLocal8.integerState0254 << 4, rgbSpriteLocal8.integerState0260 << 4, -this.integerState0239 << 10, 4096);
             ByteStorage.performAction1060((byte) -5);
-            MixedSupport071.rgbSpriteState0027.drawAdditive(integerLocal1 - rgbSpriteLocal8.integerState0254, -rgbSpriteLocal8.integerState0260 + integerLocal2, 256);
+            ReflectionCheckRequest.rgbSpriteState0027.drawAdditive(integerLocal1 - rgbSpriteLocal8.integerState0254, -rgbSpriteLocal8.integerState0260 + integerLocal2, 256);
             return;
           }
           if (ContextualClientException.validationStatusState0002 != validationStatusLocal3) {
@@ -65,7 +65,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
               rgbSpriteLocal10.drawAdditive(integerLocal1 - (rgbSpriteLocal10.integerState0258 >> 1), integerLocal2 - (rgbSpriteLocal10.integerState0255 >> 1), 256);
               return;
             }
-            if (validationStatusLocal3 != MixedSupport023.validationStatusState0001) {
+            if (validationStatusLocal3 != DisplayMode.validationStatusState0001) {
               return;
             }
             rgbSpriteLocal11 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[1];
@@ -76,26 +76,26 @@ final class ValidationStatusIcon extends InteractiveComponent {
           rgbSpriteLocal7 = rgbSpriteLocal9;
           integerLocal17 = rgbSpriteLocal9.integerState0254 << 1;
           integerLocal18 = rgbSpriteLocal9.integerState0260 << 1;
-          if (MixedSupport071.rgbSpriteState0027 == null) {
-            MixedSupport071.rgbSpriteState0027 = new RgbSprite(integerLocal17, integerLocal18);
-            ValidationStatus.performAction1570(true, MixedSupport071.rgbSpriteState0027);
+          if (ReflectionCheckRequest.rgbSpriteState0027 == null) {
+            ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal17, integerLocal18);
+            ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
           } else {
-            if (integerLocal17 > MixedSupport071.rgbSpriteState0027.integerState0258) {
-              MixedSupport071.rgbSpriteState0027 = new RgbSprite(integerLocal17, integerLocal18);
-              ValidationStatus.performAction1570(true, MixedSupport071.rgbSpriteState0027);
+            if (integerLocal17 > ReflectionCheckRequest.rgbSpriteState0027.integerState0258) {
+              ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal17, integerLocal18);
+              ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
             } else {
-              if (integerLocal18 <= MixedSupport071.rgbSpriteState0027.integerState0255) {
-                ValidationStatus.performAction1570(true, MixedSupport071.rgbSpriteState0027);
+              if (integerLocal18 <= ReflectionCheckRequest.rgbSpriteState0027.integerState0255) {
+                ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
                 SoftwareRaster.clearRaster();
               } else {
-                MixedSupport071.rgbSpriteState0027 = new RgbSprite(integerLocal17, integerLocal18);
-                ValidationStatus.performAction1570(true, MixedSupport071.rgbSpriteState0027);
+                ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal17, integerLocal18);
+                ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
               }
             }
           }
           rgbSpriteLocal9.drawRotatedAbout(112, 144, rgbSpriteLocal9.integerState0254 << 4, rgbSpriteLocal9.integerState0260 << 4, -this.integerState0239 << 10, 4096);
           ByteStorage.performAction1060((byte) -5);
-          MixedSupport071.rgbSpriteState0027.drawAdditive(integerLocal1 - rgbSpriteLocal9.integerState0254, -rgbSpriteLocal9.integerState0260 + integerLocal2, 256);
+          ReflectionCheckRequest.rgbSpriteState0027.drawAdditive(integerLocal1 - rgbSpriteLocal9.integerState0254, -rgbSpriteLocal9.integerState0260 + integerLocal2, 256);
           return;
         }
         validationStatusLocal19 = this.callbackContract011State0001.getValidationStatus(20350);
@@ -106,7 +106,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
             rgbSpriteLocal12.drawAdditive(integerLocal1 - (rgbSpriteLocal12.integerState0258 >> 1), integerLocal2 - (rgbSpriteLocal12.integerState0255 >> 1), 256);
             return;
           }
-          if (validationStatusLocal19 != MixedSupport023.validationStatusState0001) {
+          if (validationStatusLocal19 != DisplayMode.validationStatusState0001) {
             return;
           }
           rgbSpriteLocal13 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[1];
@@ -116,26 +116,26 @@ final class ValidationStatusIcon extends InteractiveComponent {
         rgbSpriteLocal14 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[0];
         integerLocal15 = rgbSpriteLocal14.integerState0254 << 1;
         integerLocal16 = rgbSpriteLocal14.integerState0260 << 1;
-        if (MixedSupport071.rgbSpriteState0027 == null) {
-          MixedSupport071.rgbSpriteState0027 = new RgbSprite(integerLocal15, integerLocal16);
-          ValidationStatus.performAction1570(true, MixedSupport071.rgbSpriteState0027);
+        if (ReflectionCheckRequest.rgbSpriteState0027 == null) {
+          ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal15, integerLocal16);
+          ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
         } else {
-          if (integerLocal15 > MixedSupport071.rgbSpriteState0027.integerState0258) {
-            MixedSupport071.rgbSpriteState0027 = new RgbSprite(integerLocal15, integerLocal16);
-            ValidationStatus.performAction1570(true, MixedSupport071.rgbSpriteState0027);
+          if (integerLocal15 > ReflectionCheckRequest.rgbSpriteState0027.integerState0258) {
+            ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal15, integerLocal16);
+            ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
           } else {
-            if (integerLocal16 <= MixedSupport071.rgbSpriteState0027.integerState0255) {
-              ValidationStatus.performAction1570(true, MixedSupport071.rgbSpriteState0027);
+            if (integerLocal16 <= ReflectionCheckRequest.rgbSpriteState0027.integerState0255) {
+              ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
               SoftwareRaster.clearRaster();
             } else {
-              MixedSupport071.rgbSpriteState0027 = new RgbSprite(integerLocal15, integerLocal16);
-              ValidationStatus.performAction1570(true, MixedSupport071.rgbSpriteState0027);
+              ReflectionCheckRequest.rgbSpriteState0027 = new RgbSprite(integerLocal15, integerLocal16);
+              ValidationStatus.performAction1570(true, ReflectionCheckRequest.rgbSpriteState0027);
             }
           }
         }
         rgbSpriteLocal14.drawRotatedAbout(112, 144, rgbSpriteLocal14.integerState0254 << 4, rgbSpriteLocal14.integerState0260 << 4, -this.integerState0239 << 10, 4096);
         ByteStorage.performAction1060((byte) -5);
-        MixedSupport071.rgbSpriteState0027.drawAdditive(integerLocal1 - rgbSpriteLocal14.integerState0254, -rgbSpriteLocal14.integerState0260 + integerLocal2, 256);
+        ReflectionCheckRequest.rgbSpriteState0027.drawAdditive(integerLocal1 - rgbSpriteLocal14.integerState0254, -rgbSpriteLocal14.integerState0260 + integerLocal2, 256);
     }
 
     final void updatePointer(UiComponent uiComponentArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {

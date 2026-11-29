@@ -74,11 +74,11 @@ final class NanoFrameTimer extends FrameTimer {
         return 0L;
     }
 
-    final static MixedSupport003 computeMixedSupport0030383(byte byteArgument1) {
+    final static QuickChatCategory computeMixedSupport0030383(byte byteArgument1) {
         int integerLocal1 = 0;
-        MixedSupport003 mixedSupport003Local2 = null;
+        QuickChatCategory mixedSupport003Local2 = null;
         int integerLocal3 = 0;
-        MixedSupport003 stackMixedSupport003Local4 = null;
+        QuickChatCategory stackMixedSupport003Local4 = null;
         Throwable caughtExceptionLocal5 = null;
         IllegalArgumentException illegalArgumentExceptionLocal6 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -88,7 +88,7 @@ final class NanoFrameTimer extends FrameTimer {
           }
           integerLocal1 = 0;
           while (true) {
-            mixedSupport003Local2 = ReturnedShapeCache.mixedSupport032State0001.computeMixedSupport0030473(-39, integerLocal1);
+            mixedSupport003Local2 = ReturnedShapeCache.mixedSupport032State0001.getQuickChatCategory(-39, integerLocal1);
             if (!mixedSupport003Local2.booleanState0002) {
               integerLocal1++;
               continue;

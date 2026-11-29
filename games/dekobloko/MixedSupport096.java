@@ -46,7 +46,7 @@ final class MixedSupport096 {
           }
           boolean frameRemainderLocal9 = true;
           if (integerArrayArgument5 != null && (integerArgument1 != 2 ||
-            InputAdapter003.computeBoolean1490(stringArgument4, 120, longArgument3))) {
+            HighscorePlayerNameEntry.computeBoolean1490(stringArgument4, 120, longArgument3))) {
             stackBooleanLocal2 = true;
             frameRemainderLocal9 = false;
           }

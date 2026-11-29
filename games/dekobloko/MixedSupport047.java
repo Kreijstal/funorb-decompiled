@@ -5,7 +5,7 @@ final class MixedSupport047 {
     static boolean booleanState0057;
     static RgbSprite rgbSpriteState0018;
     static LoginCredentialKind mixedSupport048State0001;
-    static MixedSupport106 mixedSupport106State0002;
+    static QuickChatParameterKind mixedSupport106State0002;
     static NineSliceSprite mixedSupport015State0002;
     static IndexedSprite[] indexedSpriteArrayState0003;
     static SceneWidget sceneWidgetState0038;
@@ -40,7 +40,7 @@ final class MixedSupport047 {
           if (MixedSupport087.computeBoolean1135(false, stringArgument2, stringArgument3)) {
             return false;
           }
-          if (MixedSupport061.computeBoolean0732(stringArgument3, stringArgument2, (byte) -117)) {
+          if (RememberedLoginMethod.computeBoolean0732(stringArgument3, stringArgument2, (byte) -117)) {
             return false;
           }
           if (!LoginPanel.computeBoolean0627(stringArgument2, (byte) 126, stringArgument3)) {
@@ -80,7 +80,7 @@ final class MixedSupport047 {
           if (booleanArgument2) {
             integerLocal1++;
           }
-          return NetworkSupport005.stringArrayState0019[integerLocal1];
+          return AchievementSubmission.stringArrayState0019[integerLocal1];
         }
         return (String) null;
     }
@@ -155,7 +155,7 @@ final class MixedSupport047 {
 
     static {
         mixedSupport048State0001 = new LoginCredentialKind(0);
-        mixedSupport106State0002 = new MixedSupport106(4, 1, 1, 1);
+        mixedSupport106State0002 = new QuickChatParameterKind(4, 1, 1, 1);
         stringState0200 = "<%0> has declined the invitation.";
         stringState0201 = "Hide lobby chat";
     }

@@ -21,7 +21,7 @@ public final class DekoBlokoClient extends FunOrbClient {
             NodeDeque.performAction1737(true);
           }
           MixedSupport123.performAction1616((byte) -81);
-          MixedSupport020.resourceArchiveState0003 = VertexMesh.computeResourceArchive1719(3, 21);
+          MultiplayerRankingTable.resourceArchiveState0003 = VertexMesh.computeResourceArchive1719(3, 21);
           BirthDateInput.resourceArchiveState0024 = VertexMesh.computeResourceArchive1719(4, 44);
           EmailFormatValidator.resourceArchiveState0008 = VertexMesh.computeResourceArchive1719(6, 39);
           MixedSupport031.resourceArchiveState0005 = VertexMesh.computeResourceArchive1719(11, 102);
@@ -46,7 +46,7 @@ public final class DekoBlokoClient extends FunOrbClient {
           GameAssets.mixedSupport014State0001.enqueueNamedArchiveGroup("", EmailFormatValidator.resourceArchiveState0008, MixedSupport013.stringState0064, (byte) 102, IntrusiveNodeHashTable.stringState0365);
           GameAssets.mixedSupport014State0001.enqueueNamedArchiveGroup("", StandardContentDialog.resourceArchiveState0015, MixedSupport133.stringState0574, (byte) -107, Js5ArchiveManager.stringState0361);
           GameAssets.mixedSupport014State0001.enqueueWholeArchive(AlternateUsernameLoginCredentials.stringState0436, (byte) -121, MixedSupport031.resourceArchiveState0005, MixedSupport045.stringState0192);
-          GameAssets.mixedSupport014State0001.enqueueWholeArchive(SceneWidgetPart001.stringState0058, (byte) 114, MixedSupport020.resourceArchiveState0003, MixedSupport010.stringState0048);
+          GameAssets.mixedSupport014State0001.enqueueWholeArchive(SceneWidgetPart001.stringState0058, (byte) 114, MultiplayerRankingTable.resourceArchiveState0003, MixedSupport010.stringState0048);
           GameAssets.mixedSupport014State0001.enqueueWholeArchive(SceneWidgetPart001.stringState0058, (byte) -45, BirthDateInput.resourceArchiveState0024, MixedSupport010.stringState0048);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal3) {
@@ -198,17 +198,17 @@ public final class DekoBlokoClient extends FunOrbClient {
           }
           MixedSupport042.computeInteger0533((byte) -108);
           MixedSupport101.integerState0589 = Js5ArchiveManager.computeInteger1099((byte) -40);
-          if (MixedSupport112.booleanState0166 &&
+          if (ScorePopup.booleanState0166 &&
             null != AccountCreationResultPanel.midiSynthesizerState0001) {
             AccountCreationResultPanel.midiSynthesizerState0001.setMasterVolume(DefaultTextWidgetRenderer.integerState0011 * 50 / 128);
-            MixedSupport112.booleanState0166 = false;
+            ScorePopup.booleanState0166 = false;
           }
-          if (MixedSupport020.fullscreenCanvasState0001 != null &&
-            MixedSupport020.fullscreenCanvasState0001.booleanState0156) {
+          if (MultiplayerRankingTable.fullscreenCanvasState0001 != null &&
+            MultiplayerRankingTable.fullscreenCanvasState0001.booleanState0156) {
             WidgetStateStyle.performAction1548(false);
             VerticalScrollPane.performAction1128(54);
           }
-          stackBooleanLocal2 = (null != MixedSupport020.fullscreenCanvasState0001);
+          stackBooleanLocal2 = (null != MultiplayerRankingTable.fullscreenCanvasState0001);
           this.serviceFramework(stackBooleanLocal2, -11);
           if (ArchiveProvider.booleanState0127) {
             this.initializeAssetArchives(24903);
@@ -254,11 +254,11 @@ public final class DekoBlokoClient extends FunOrbClient {
                   }
                 }
                 if (frameRemainderLocal52) {
-                  stackBooleanLocal3 = (null != MixedSupport020.fullscreenCanvasState0001);
+                  stackBooleanLocal3 = (null != MultiplayerRankingTable.fullscreenCanvasState0001);
                   integerLocal25 = this.computeInteger0109(stackBooleanLocal3, (byte) 102);
                   if (1 == integerLocal25 ||
                     2 == integerLocal25) {
-                    if (MixedSupport020.fullscreenCanvasState0001 != null) {
+                    if (MultiplayerRankingTable.fullscreenCanvasState0001 != null) {
                       WidgetStateStyle.performAction1548(false);
                     }
                     if (integerLocal25 == 2) {
@@ -292,32 +292,32 @@ public final class DekoBlokoClient extends FunOrbClient {
                   }
                   this.updateScreensAndTransitions(30661, true);
                   if (integerLocal51 != 0) {
-                    MixedSupport023.performAction0338(-60);
+                    DisplayMode.performAction0338(-60);
                   }
                 }
               }
             } else {
-              MixedSupport023.performAction0338(-60);
+              DisplayMode.performAction0338(-60);
             }
           }
           if (!StandardContentDialog.computeBoolean1242(-30146)) {
             scanLoop1: while (true) {
-              objectLocal26 = (NetworkSupport005) (NodeHashTable.nodeDequeState0031.removeLast(4));
+              objectLocal26 = (AchievementSubmission) (NodeHashTable.nodeDequeState0031.removeLast(4));
               if (objectLocal26 != null) {
-                UiComponent.performAction0216(4, (NetworkSupport005) (objectLocal26), -697);
+                UiComponent.enqueueAchievementSubmission(4, (AchievementSubmission) (objectLocal26), -697);
                 if (integerLocal51 != 0) {
                   break;
                 }
                 continue;
               }
               do {
-                objectLocal26 = (MixedSupport038) (PlayerNameAvailabilityValidator.nodeDequeState0011.removeLast(4));
+                objectLocal26 = (LevelProgressUpdate) (PlayerNameAvailabilityValidator.nodeDequeState0011.removeLast(4));
                 if (objectLocal26 == null) {
                   if (integerLocal51 == 0) {
                     break scanLoop1;
                   }
                 } else {
-                  UsernameLoginCredentials.performAction1824(3, 5, (MixedSupport038) (objectLocal26));
+                  UsernameLoginCredentials.performAction1824(3, 5, (LevelProgressUpdate) (objectLocal26));
                 }
               } while (integerLocal51 == 0);
               break scanLoop1;
@@ -343,7 +343,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                   }
                   if (HashNode.integerState0070 == 14) {
                     SocketFactory.performAction1792((byte) 66);
-                    MixedSupport016.performAction0205(true);
+                    AccountValidationResult.performAction0205(true);
                     SecondaryNodeHashTable.performAction1119(DropTargetWidgetContainer.computeSceneWidget0706(8192), NodeDequeCursor.computeSceneWidget1421(-95), 0, 5, ArrayWidgetContainer.roundUpPowerOfTwo(-10498, 2000), RichTextWidget.computeSceneWidget1365((byte) 117), Bzip2State.byteArrayState0040, 150, ArrayWidgetContainer.roundUpPowerOfTwo(-10498, 8), 1024);
                     SecondaryNodeDequeIterator.performAction0362(21014, TabbedPane.computeSceneWidget1575((byte) 98), MixedSupport073.computeSceneWidget0919(-126));
                     ProgressMessageDialog.booleanState0059 = true;
@@ -362,7 +362,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                       GameDomainSupport001.performAction0097(true);
                       SectorCacheStore.performAction0903(true);
                       ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, false, 32357, false, false);
-                      MixedSupport023.performAction0341(false, 126);
+                      DisplayMode.performAction0341(false, 126);
                       MixedSupport133.performAction1677((byte) -124);
                       LoginCredentialPayload.booleanState0049 = false;
                       MixedSupport034.booleanState0042 = false;
@@ -407,7 +407,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                         while (integerLocal27 < 31) {
                           stackBooleanLocal4 = MixedSupport107.computeBoolean1404(-18, integerLocal27, (int[]) (objectLocal26));
                           if (stackBooleanLocal4) {
-                            ComponentContainer.gameSessionState0002.mixedSupport028State0001.bucketBoardArrayState0001[ComponentContainer.gameSessionState0002.integerState0612].nodeDequeState0017.addFirst(new MixedSupport136(integerLocal27), 2777);
+                            ComponentContainer.gameSessionState0002.mixedSupport028State0001.bucketBoardArrayState0001[ComponentContainer.gameSessionState0002.integerState0612].nodeDequeState0017.addFirst(new AchievementPopupEntry(integerLocal27), 2777);
                           }
                           integerLocal27++;
                         }
@@ -465,10 +465,10 @@ public final class DekoBlokoClient extends FunOrbClient {
                     gameSessionLocal47.booleanState0143 = integerLocal38 != 0;
                     if (integerLocal38 == 0) {
                       if (integerLocal40 != 0) {
-                        gameSessionLocal47.nodeDequeState0024.addFirst(new RenderingSupport006(TextLayout.stringState0083, 10, true), 2777);
+                        gameSessionLocal47.nodeDequeState0024.addFirst(new AnimatedTextPopup(TextLayout.stringState0083, 10, true), 2777);
                       }
                     } else {
-                      gameSessionLocal47.nodeDequeState0024.addFirst(new RenderingSupport006(MixedSupport013.stringState0062, 8, true), 2777);
+                      gameSessionLocal47.nodeDequeState0024.addFirst(new AnimatedTextPopup(MixedSupport013.stringState0062, 8, true), 2777);
                     }
                     integerLocal48 = 0;
                     integerLocal49 = 0;
@@ -508,12 +508,12 @@ public final class DekoBlokoClient extends FunOrbClient {
                     } else {
                       ComponentContainer.gameSessionState0002 = gameSessionLocal47;
                       LoginCredentialPayload.booleanState0049 = true;
-                      MixedSupport028.performAction0400(58);
+                      GameBoardSet.performAction0400(58);
                     }
                     UsernameLoginCredentials.booleanState0227 = false;
                     MixedSupport007.booleanState0005 = true;
                     if (integerLocal27 != 10) {
-                      musicTrackArrayLocal50 = MixedSupport113.musicTrackArrayArrayState0001[integerLocal42];
+                      musicTrackArrayLocal50 = LevelProgressStateRequest.musicTrackArrayArrayState0001[integerLocal42];
                     } else {
                       musicTrackArrayLocal50 = IsaacRandom.musicTrackArrayState0001;
                     }
@@ -526,7 +526,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                       LoginCredentialPayload.booleanState0049 = false;
                       MixedSupport007.booleanState0005 = false;
                       MixedSupport034.booleanState0042 = false;
-                      MixedSupport016.performAction0205(true);
+                      AccountValidationResult.performAction0205(true);
                       MixedSupport133.performAction1677((byte) -125);
                       LoginCredentials.performAction0788(-111);
                     }
@@ -588,7 +588,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                       ((GameSession) (objectLocal26)).mixedSupport028State0001.integerState0168 = ((GameSession) (objectLocal26)).mixedSupport028State0001.integerState0168 - 1;
                       stackIntegerLocal15 = ((GameSession) (objectLocal26)).integerState0612;
                       if (stackIntegerLocal15 == integerLocal27) {
-                        MixedSupport016.performAction0205(true);
+                        AccountValidationResult.performAction0205(true);
                         EmailLoginCredentials.booleanState0124 = true;
                         ((GameSession) (objectLocal26)).performAction1314(MixedSupport110.musicTrackState0006, 0);
                       }
@@ -603,7 +603,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                     if (HashNode.integerState0070 == 63) {
                       integerLocal27 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -53);
                       integerLocal30 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -118);
-                      integerLocal31 = NetworkSupport012.integerState0759 - LabeledWidgetContainer.cipherPacketBufferState0001.position;
+                      integerLocal31 = QuickChatPhraseArchive.integerState0759 - LabeledWidgetContainer.cipherPacketBufferState0001.position;
                       if (0 > integerLocal31) {
                         NetworkArchiveRequestManager.performAction1289((Throwable) null, 16408, "T8: " + integerLocal27 + " " + integerLocal30 + " " + integerLocal31);
                         NodeHashTable.performAction1498(65);
@@ -696,7 +696,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                       if (~integerLocal27 != ~((GameSession) (objectLocal26)).integerState0612) {
                         continue scanLoop2;
                       }
-                      ((GameSession) (objectLocal26)).nodeDequeState0024.addFirst(new RenderingSupport006(StartupArchiveLoadQueue.stringState0070, 13, true), 2777);
+                      ((GameSession) (objectLocal26)).nodeDequeState0024.addFirst(new AnimatedTextPopup(StartupArchiveLoadQueue.stringState0070, 13, true), 2777);
                       ((GameSession) (objectLocal26)).booleanState0142 = true;
                       continue scanLoop2;
                     }
@@ -719,13 +719,13 @@ public final class DekoBlokoClient extends FunOrbClient {
                     }
                     if (HashNode.integerState0070 == 68) {
                       ((GameSession) (objectLocal26)).integerState0607 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -35);
-                      ((GameSession) (objectLocal26)).nodeDequeState0024.addFirst(new RenderingSupport006(MixedSupport028.stringState0140, 12, false), 2777);
+                      ((GameSession) (objectLocal26)).nodeDequeState0024.addFirst(new AnimatedTextPopup(GameBoardSet.stringState0140, 12, false), 2777);
                       continue scanLoop2;
                     }
                     if (HashNode.integerState0070 == 69) {
                       ((GameSession) (objectLocal26)).integerState0607 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -78);
                       ((GameSession) (objectLocal26)).booleanState0143 = true;
-                      ((GameSession) (objectLocal26)).nodeDequeState0024.addFirst(new RenderingSupport006(MixedSupport013.stringState0062, 8, false), 2777);
+                      ((GameSession) (objectLocal26)).nodeDequeState0024.addFirst(new AnimatedTextPopup(MixedSupport013.stringState0062, 8, false), 2777);
                       continue scanLoop2;
                     }
                     if (HashNode.integerState0070 == 76) {
@@ -749,7 +749,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                       ((GameSession) (objectLocal26)).mixedSupport028State0001.performAction0401(integerLocal27, (byte) -70);
                       ((GameSession) (objectLocal26)).queueMatchResultBanner(100);
                       if (((GameSession) (objectLocal26)).integerState0612 >= 0) {
-                        MixedSupport016.performAction0205(true);
+                        AccountValidationResult.performAction0205(true);
                       }
                       if (integerLocal27 < 0 ||
                         ((GameSession) (objectLocal26)).booleanState0142) {
@@ -819,7 +819,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                         AccountCreationResultPanel.performAction1814(1, -99, false, 0, true, MixedSupport004.stringState0017);
                       }
                       ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, false, 32357, false, false);
-                      MixedSupport023.performAction0341(false, 96);
+                      DisplayMode.performAction0341(false, 96);
                       IterableNodeCollection.booleanState0193 = false;
                       LoginCredentialPayload.booleanState0049 = false;
                       MixedSupport034.booleanState0042 = false;
@@ -907,10 +907,10 @@ public final class DekoBlokoClient extends FunOrbClient {
           if (null != MixedSupport019.pcmPlayerState0001) {
             MixedSupport019.pcmPlayerState0001.dispose();
           }
-          if (null != MixedSupport020.fullscreenCanvasState0001) {
+          if (null != MultiplayerRankingTable.fullscreenCanvasState0001) {
             WidgetStateStyle.performAction1548(false);
           }
-          SceneWidgetPart010.performAction1468((byte) 88);
+          LobbyListPane.performAction1468((byte) 88);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal3) {
           caughtExceptionLocal1 = caughtParameterLocal3;
@@ -977,20 +977,20 @@ public final class DekoBlokoClient extends FunOrbClient {
             boolean frameRemainderLocal21 = true;
             if (!StandardContentDialog.computeBoolean1242(-30146)) {
               if (null != LoginCredentialKind.mixedSupport072State0001) {
-                NetworkArchiveRequestManager.performAction1287(3, (byte) 85, LoginCredentialKind.mixedSupport072State0001);
+                NetworkArchiveRequestManager.enqueueHighscoreSubmission(3, (byte) 85, LoginCredentialKind.mixedSupport072State0001);
               }
               InteractiveComponent.performAction0465(integerArgument1 - 31870);
               if (1 != MixedSupport037.integerState0224) {
                 if (2 != MixedSupport037.integerState0224) {
                   if (MixedSupport037.integerState0224 != 3) {
                     if (MixedSupport037.integerState0224 == 4) {
-                      MixedSupport023.performAction0341(false, integerArgument1 - 30547);
+                      DisplayMode.performAction0341(false, integerArgument1 - 30547);
                       frameRemainderLocal21 = (integerLocal17 != 0);
                     }
                     if (frameRemainderLocal21) {
                       if (MixedSupport037.integerState0224 != 5) {
                         if (MixedSupport037.integerState0224 == 6) {
-                          MixedSupport020.renderingSupport007State0003 = MarkerSliderPainter.createChallengeHighscoresMenu(-44, false);
+                          MultiplayerRankingTable.renderingSupport007State0003 = MarkerSliderPainter.createChallengeHighscoresMenu(-44, false);
                           frameRemainderLocal21 = (integerLocal17 != 0);
                         }
                         if (frameRemainderLocal21) {
@@ -1075,7 +1075,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                               ((GameMenuPanel) (Object) stackRenderingSupport007Local1).resetMenuPointerSelection(stackIntegerLocal2, stackBooleanLocal3);
                             }
                             if (3 == integerLocal13) {
-                              NetworkSupport012.openSubscriptionPage((byte) -65, DraggableWidgetContainer.computeApplet1485(25144));
+                              QuickChatPhraseArchive.openSubscriptionPage((byte) -65, DraggableWidgetContainer.computeApplet1485(25144));
                             }
                             frameRemainderLocal23 = (integerLocal17 != 0);
                           }
@@ -1092,7 +1092,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                     }
                   }
                   if (frameRemainderLocal23) {
-                    MixedSupport020.renderingSupport007State0003.updateChallengeHighscoresMenu((byte) -63);
+                    MultiplayerRankingTable.renderingSupport007State0003.updateChallengeHighscoresMenu((byte) -63);
                     frameRemainderLocal23 = (integerLocal17 != 0);
                   }
                 }
@@ -1242,7 +1242,7 @@ public final class DekoBlokoClient extends FunOrbClient {
           integerLocal14 = CheckboxWidget.integerState0149 * CheckboxWidget.integerState0149;
           integerLocal15 = -(AlphaWidgetContainer.integerState0188 * AlphaWidgetContainer.integerState0188) + integerLocal14;
           integerLocal16 = RichTextLayout.integerState0157 + 120 * integerLocal15 / integerLocal14;
-          MixedSupport061.performAction0728(integerLocal16, -32);
+          RememberedLoginMethod.performAction0728(integerLocal16, -32);
           if (MixedSupport128.rgbSpriteState0060 == GameDomainSupport003.rgbSpriteState0020 &&
             DualNodeDeque.computeInteger0037(integerArgument1 - 58860) == 0) {
             if (MixedSupport007.booleanState0005) {
@@ -1293,7 +1293,7 @@ public final class DekoBlokoClient extends FunOrbClient {
 
     final void releaseGameResources(int integerArgument1) {
         DekoBlokoClient.clearDekoBlokoGlobals((byte) -56);
-        MixedSupport136.clearStaticReferences((byte) 101);
+        AchievementPopupEntry.clearStaticReferences((byte) 101);
         NodeDeque.clearStaticReferences((byte) 79);
         MixedSupport011.clearStaticReferences(112);
         SceneWidgetNode.clearStaticReferences(710);
@@ -1319,7 +1319,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         MixedSupport088.resetStaticState(false);
         MixedSupport073.resetStaticState(126);
         MixedSupport124.resetStaticState(23358);
-        MixedSupport056.clearStaticReferences(-21128);
+        ChatMessage.clearStaticReferences(-21128);
         MixedSupport096.clearStaticReferences((byte) -46);
         GameAssets.performAction1493((byte) -105);
         MixedSupport078.clearStaticReferences(89);
@@ -1354,7 +1354,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         SceneWidget.clearDeclaredStaticReferences((byte) 77);
         LobbyRoomRow.performAction1712((byte) 116);
         SecondaryNodeHashTable.clearStaticReferences(-121);
-        SceneWidgetPart012.discardDeclaredStaticReferences(-18263);
+        LobbyPlayerRow.discardDeclaredStaticReferences(-18263);
         AbstractSprite.clearStaticReferences(0);
         DualNode.releaseDeclaredStaticReferences(-106);
         MixedSupport139.clearStaticReferences(true);
@@ -1394,7 +1394,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         LabeledCheckboxWidget.discardDeclaredStaticReferences(3);
         VerticalScrollbar.discardDeclaredStaticReferences(32);
         PopupActionMenu.resetStaticState(-2);
-        SceneWidgetPart010.clearStaticReferences((byte) -94);
+        LobbyListPane.clearStaticReferences((byte) -94);
         MixedSupport099.clearStaticReferences((byte) -103);
         SceneWidgetPart007.discardDeclaredStaticReferences(256);
         MixedSupport006.performAction0063((byte) -112);
@@ -1411,9 +1411,9 @@ public final class DekoBlokoClient extends FunOrbClient {
         MixedSupport027.performAction0387(-22811);
         MixedSupport098.performAction1216(-1);
         MixedSupport039.clearStaticReferences(0);
-        MixedSupport028.clearStaticReferences(92);
+        GameBoardSet.clearStaticReferences(92);
         ReturnedShapeCache.clearStaticReferences(2);
-        MixedSupport112.clearStaticReferences((byte) -82);
+        ScorePopup.clearStaticReferences((byte) -82);
         AnimatedTileRegion.clearStaticReferences(127);
         MixedSupport117.resetStaticState((byte) 110);
         CipherPacketBuffer.resetStaticState((byte) 120);
@@ -1425,7 +1425,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         IsaacRandom.clearStaticReferences((byte) -78);
         MixedSupport054.performAction0634((byte) 126);
         ReturnedShape.performAction1433(false);
-        RenderingSupport006.clearStaticReferences(123);
+        AnimatedTextPopup.clearStaticReferences(123);
         ReturnedShapeUpdate.resetStaticState(121);
         MixedSupport031.clearStaticReferences(10140);
         MixedSupport101.clearStaticReferences(62);
@@ -1465,7 +1465,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         try {
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(true);
-          MixedSupport071.clearStaticReferences(true);
+          ReflectionCheckRequest.clearStaticReferences(true);
           ByteArrayPoolSupport.clearStaticReferences((byte) 111);
           MixedSupport083.clearStaticReferences(-117);
           MixedSupport070.clearStaticReferences((byte) -117);
@@ -1486,10 +1486,10 @@ public final class DekoBlokoClient extends FunOrbClient {
           MixedSupport045.clearStaticReferences((byte) -52);
           MixedSupport019.clearStaticReferences(-48);
           QuickChatMenu.clearStaticReferences((byte) 34);
-          MixedSupport032.performAction0470((byte) 82);
-          NetworkSupport012.resetStaticState(30553);
-          MixedSupport003.clearStaticReferences((byte) -17);
-          NetworkSupport007.resetStaticState(0);
+          QuickChatCategoryArchive.performAction0470((byte) 82);
+          QuickChatPhraseArchive.resetStaticState(30553);
+          QuickChatCategory.clearStaticReferences((byte) -17);
+          QuickChatPhrase.resetStaticState(0);
           WeightedObjectCache.performAction0922((byte) 92);
           MixedSupport035.performAction0501((byte) 117);
           ThemeTips.clearStaticReferences(false);
@@ -1498,7 +1498,7 @@ public final class DekoBlokoClient extends FunOrbClient {
           NanoFrameTimer.performAction0386(72);
           SoftwareFramebuffer.clearDeclaredStaticReferences(-119);
           MixedSupport049.clearStaticReferences(79);
-          MixedSupport023.clearStaticReferences(true);
+          DisplayMode.clearStaticReferences(true);
           WhirlpoolHasher.clearStaticReferences(-20007);
           SynthesizerVoice.clearStaticReferences();
           MixedSupport040.clearStaticReferences(25988);
@@ -1535,16 +1535,16 @@ public final class DekoBlokoClient extends FunOrbClient {
           NodeHashTable.clearStaticReferences(0);
           IterableNodeCollection.performAction1659((byte) 73);
           ObjectCacheEntry.performAction1730((byte) 46);
-          MixedSupport106.clearStaticReferences(2);
+          QuickChatParameterKind.clearStaticReferences(2);
           StrongObjectCacheEntry.clearStaticReferences(8);
           ProxySocketFactory.clearStaticReferences(false);
           AudioFilter.clearStaticReferences();
           MixedSupport147.performAction1809(0);
           NodeHashTableIterator.clearStaticReferences(1714134600);
           SecondaryNodeDequeIterator.clearStaticReferences(8);
-          MixedSupport068.clearStaticReferences(93);
-          MixedSupport072.clearStaticReferences(-1);
-          InputAdapter003.performAction1489(3);
+          HighscoreTableRequest.clearStaticReferences(93);
+          HighscoreSubmission.clearStaticReferences(-1);
+          HighscorePlayerNameEntry.performAction1489(3);
           MixedSupport129.performAction1651(-21771);
           FramedButtonPainter.clearDeclaredStaticReferences(8);
           LinkWidgetPainter.performAction1198((byte) 6);
@@ -1553,21 +1553,21 @@ public final class DekoBlokoClient extends FunOrbClient {
           MixedSupport121.clearStaticReferences(false);
           AlphaWidgetContainer.clearStaticReferences(0);
           SceneWidgetPart014.discardDeclaredStaticReferences(-78);
-          MixedSupport020.clearStaticReferences((byte) -39);
+          MultiplayerRankingTable.clearStaticReferences((byte) -39);
           StartupArchiveLoadStep.clearStaticReferences((byte) 78);
           PlayerBoardUpdateQueue.clearStaticReferences(-19893);
           MixedSupport033.performAction0498(30061);
-          NetworkSupport005.performAction0908((byte) 22);
-          MixedSupport113.clearStaticReferences(13820388);
-          MixedSupport038.clearStaticReferences(-45);
+          AchievementSubmission.performAction0908((byte) 22);
+          LevelProgressStateRequest.clearStaticReferences(13820388);
+          LevelProgressUpdate.clearStaticReferences(-45);
           MixedSupport119.clearStaticReferences(false);
           MixedSupport132.clearStaticReferences(0);
           DelayedInboundPacket.clearStaticReferences(-73);
           MixedSupport004.clearStaticReferences((byte) -47);
-          MixedSupport016.clearStaticReferences((byte) 121);
+          AccountValidationResult.clearStaticReferences((byte) 121);
           DialogMessagePane.clearStaticReferences(true);
-          MixedSupport144.performAction1787(2);
-          MixedSupport061.performAction0727(-85);
+          RasterStateSnapshot.performAction1787(2);
+          RememberedLoginMethod.performAction0727(-85);
           UsernameLoginCredentials.performAction1826(7751);
           AlternateUsernameLoginCredentials.performAction1285(-30349);
           EmailLoginCredentials.performAction1141((byte) 121);
@@ -1615,7 +1615,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         try {
           canvasLocal8 = Js5ArchiveManager.getActiveCanvas(-86);
           if (MixedSupport119.computeBoolean1560((byte) -56)) {
-            MixedSupport065.performAction0786(canvasLocal8, MixedSupport016.computeBoolean0203(integerArgument1 ^ 8512), -6351);
+            MixedSupport065.performAction0786(canvasLocal8, AccountValidationResult.computeBoolean0203(integerArgument1 ^ 8512), -6351);
             return;
           }
           if (!GameAssets.booleanState0176) {
@@ -1628,7 +1628,7 @@ public final class DekoBlokoClient extends FunOrbClient {
             return;
           }
           boolean frameRemainderLocal18 = true;
-          ProgressDialog.performAction1390(AgeValidator.rgbSpriteState0026, MixedSupport106.rgbSpriteState0047, (byte) -109);
+          ProgressDialog.performAction1390(AgeValidator.rgbSpriteState0026, QuickChatParameterKind.rgbSpriteState0047, (byte) -109);
           if (ComponentContainer.renderingSupport007State0006 == null &&
             !RichTextLayout.computeBoolean0399((byte) 111) && (!LoginCredentialPayload.booleanState0049 ||
             !LoginCredentials.booleanState0085)) {
@@ -1645,10 +1645,10 @@ public final class DekoBlokoClient extends FunOrbClient {
           if (ContentTransitionDialog.integerState0095 <= 1) {
             ContextualClientException.booleanState0082 = false;
             if (integerLocal16 != 0) {
-              InputAdapter003.rgbSpriteState0054.bindAsRenderTarget();
+              HighscorePlayerNameEntry.rgbSpriteState0054.bindAsRenderTarget();
             }
           } else {
-            InputAdapter003.rgbSpriteState0054.bindAsRenderTarget();
+            HighscorePlayerNameEntry.rgbSpriteState0054.bindAsRenderTarget();
           }
           while (true) {
             if (MixedSupport107.integerState0681 == 0) {
@@ -1672,10 +1672,10 @@ public final class DekoBlokoClient extends FunOrbClient {
           if (1 < ContentTransitionDialog.integerState0095) {
             if (MixedSupport107.integerState0681 >= ContentTransitionDialog.integerState0095) {
               rgbSpriteLocal11 = AccountFieldStatusIndicator.rgbSpriteState0038;
-              AccountFieldStatusIndicator.rgbSpriteState0038 = InputAdapter003.rgbSpriteState0054;
+              AccountFieldStatusIndicator.rgbSpriteState0038 = HighscorePlayerNameEntry.rgbSpriteState0054;
               ContextualClientException.booleanState0082 = true;
               MixedSupport107.integerState0681 = 0;
-              InputAdapter003.rgbSpriteState0054 = rgbSpriteLocal11;
+              HighscorePlayerNameEntry.rgbSpriteState0054 = rgbSpriteLocal11;
             }
             CachedArchiveSource.framebufferState0001.performAction0420((byte) -113);
             AccountFieldStatusIndicator.rgbSpriteState0038.drawOpaque(0, 0);
@@ -1698,8 +1698,8 @@ public final class DekoBlokoClient extends FunOrbClient {
               integerLocal12 = 1;
               MixedSupport051.renderingSupport007State0005.drawAchievementsMenu((byte) 99);
             }
-            if (null != MixedSupport020.renderingSupport007State0003) {
-              MixedSupport020.renderingSupport007State0003.drawChallengeHighscoresMenu((byte) -48);
+            if (null != MultiplayerRankingTable.renderingSupport007State0003) {
+              MultiplayerRankingTable.renderingSupport007State0003.drawChallengeHighscoresMenu((byte) -48);
               integerLocal12 = 1;
             }
             if (null != MixedSupport007.renderingSupport007State0001) {
@@ -1753,22 +1753,22 @@ public final class DekoBlokoClient extends FunOrbClient {
           if (!DialWidget.computeBoolean0059((byte) 94)) {
             if (TextHotspotBounds.computeBoolean1256(67)) {
               stackIntegerLocal5 = 112;
-              if (MixedSupport020.fullscreenCanvasState0001 != null) {
+              if (MultiplayerRankingTable.fullscreenCanvasState0001 != null) {
                 stackBooleanLocal6 = true;
               } else {
                 stackBooleanLocal6 = GameSession.booleanState0141;
               }
               ResizableModalDialog.performAction1553(stackIntegerLocal5, stackBooleanLocal6);
               if (integerLocal16 != 0) {
-                SoftwareRaster.fillRectangleAlpha(-34 - MixedSupport136.computeInteger1705(480) / 2 + 320, -24 + (-(DialogMessagePane.computeInteger0369(110) / 2) + 240), 68 + MixedSupport136.computeInteger1705(480), 48 + DialogMessagePane.computeInteger0369(110), 0, 200);
-                GameplayControls.performAction1749(DialogMessagePane.computeInteger0369(113) + 60, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 80 + MixedSupport136.computeInteger1705(480), 210 - DialogMessagePane.computeInteger0369(108) / 2, 320 - (MixedSupport136.computeInteger1705(integerArgument1 ^ 160) / 2 + 40));
-                MixedSupport020.performAction0299(true);
+                SoftwareRaster.fillRectangleAlpha(-34 - AchievementPopupEntry.getNoticeContentWidth(480) / 2 + 320, -24 + (-(DialogMessagePane.computeInteger0369(110) / 2) + 240), 68 + AchievementPopupEntry.getNoticeContentWidth(480), 48 + DialogMessagePane.computeInteger0369(110), 0, 200);
+                GameplayControls.performAction1749(DialogMessagePane.computeInteger0369(113) + 60, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 80 + AchievementPopupEntry.getNoticeContentWidth(480), 210 - DialogMessagePane.computeInteger0369(108) / 2, 320 - (AchievementPopupEntry.getNoticeContentWidth(integerArgument1 ^ 160) / 2 + 40));
+                MultiplayerRankingTable.performAction0299(true);
               }
             }
           } else {
-            SoftwareRaster.fillRectangleAlpha(-34 - MixedSupport136.computeInteger1705(480) / 2 + 320, -24 + (-(DialogMessagePane.computeInteger0369(110) / 2) + 240), 68 + MixedSupport136.computeInteger1705(480), 48 + DialogMessagePane.computeInteger0369(110), 0, 200);
-            GameplayControls.performAction1749(DialogMessagePane.computeInteger0369(113) + 60, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 80 + MixedSupport136.computeInteger1705(480), 210 - DialogMessagePane.computeInteger0369(108) / 2, 320 - (MixedSupport136.computeInteger1705(integerArgument1 ^ 160) / 2 + 40));
-            MixedSupport020.performAction0299(true);
+            SoftwareRaster.fillRectangleAlpha(-34 - AchievementPopupEntry.getNoticeContentWidth(480) / 2 + 320, -24 + (-(DialogMessagePane.computeInteger0369(110) / 2) + 240), 68 + AchievementPopupEntry.getNoticeContentWidth(480), 48 + DialogMessagePane.computeInteger0369(110), 0, 200);
+            GameplayControls.performAction1749(DialogMessagePane.computeInteger0369(113) + 60, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 80 + AchievementPopupEntry.getNoticeContentWidth(480), 210 - DialogMessagePane.computeInteger0369(108) / 2, 320 - (AchievementPopupEntry.getNoticeContentWidth(integerArgument1 ^ 160) / 2 + 40));
+            MultiplayerRankingTable.performAction0299(true);
           }
           if (PopupActionMenu.integerState0249 != PopupActionMenu.integerState0241) {
             integerLocal13 = 256 * ReturnedShape.integerState0694 / 16;
@@ -1896,7 +1896,7 @@ public final class DekoBlokoClient extends FunOrbClient {
           ByteStorage.integerArrayState0158[61] = -2;
           ByteStorage.integerArrayState0158[67] = -1;
           AccountFieldStatusIndicator.rgbSpriteState0038 = new RgbSprite(640, 480);
-          InputAdapter003.rgbSpriteState0054 = new RgbSprite(640, 480);
+          HighscorePlayerNameEntry.rgbSpriteState0054 = new RgbSprite(640, 480);
           MixedSupport006.integerState0039 = 1;
           MixedSupport107.integerState0681 = 0;
           ContentTransitionDialog.integerState0095 = 1;
@@ -2022,7 +2022,7 @@ public final class DekoBlokoClient extends FunOrbClient {
           stackIntegerLocal7 = 2 * (ComponentContainer.integerState0377 + 2);
           stackIntegerLocal8 = (ComponentContainer.integerState0377 * 4 + 8) * integerArgument1;
           stackIntegerLocal9 = -15230;
-          stackBooleanLocal10 = (NetworkSupport005.sceneWidgetPart008State0004 == MixedSupport047.sceneWidgetPart008State0003);
+          stackBooleanLocal10 = (AchievementSubmission.sceneWidgetPart008State0004 == MixedSupport047.sceneWidgetPart008State0003);
           integerLocal41 = ((VerticalScrollPane) (Object) stackSceneWidgetPart008Local6).pollScrollPaneInput(stackIntegerLocal7, stackIntegerLocal8, stackIntegerLocal9, stackBooleanLocal10, 2, booleanArgument3) ? 1 : 0;
           nodeDequeLocal43 = MixedSupport047.sceneWidgetPart008State0003.sceneWidgetState0090.nodeDequeState0034;
           if (byteArgument7 > -48) {
@@ -2232,7 +2232,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                 sceneWidgetPart013Local46.booleanState0200) {
                 sceneWidgetPart013Local46.sceneWidgetState0140.stringState0598 = PopupActionMenu.stringState0193;
               } else if (sceneWidgetPart013Local46.booleanState0199) {
-                sceneWidgetPart013Local46.sceneWidgetState0131.stringState0598 = MixedSupport016.stringState0077;
+                sceneWidgetPart013Local46.sceneWidgetState0131.stringState0598 = AccountValidationResult.stringState0077;
               } else {
                 sceneWidgetPart013Local46.sceneWidgetState0131.stringState0598 = MixedSupport096.stringState0408;
               }
@@ -2492,11 +2492,11 @@ public final class DekoBlokoClient extends FunOrbClient {
               } else {
                 stringLocal72 = HashNode.stringState0052;
               }
-              MixedSupport117.stringState0515 = MixedSupport056.stringState0240 + " - " + stringLocal72;
+              MixedSupport117.stringState0515 = ChatMessage.stringState0240 + " - " + stringLocal72;
             }
             if (sceneWidgetPart013Local46.sceneWidgetState0136.booleanState0218) {
               if (sceneWidgetPart013Local46.booleanState0208) {
-                stackStringLocal37 = MixedSupport020.stringState0094;
+                stackStringLocal37 = MultiplayerRankingTable.stringState0094;
               } else {
                 stackStringLocal37 = NodeHashTable.stringState0508;
               }
@@ -2621,11 +2621,11 @@ public final class DekoBlokoClient extends FunOrbClient {
             MixedSupport039.rawSoundState0007 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_group_shape_land", 0);
             MouseWheelInput.rawSoundState0009 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "fruit_move", 0);
             MixedSupport145.rawSoundState0023 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_loose_tiles_pop", 0);
-            MixedSupport112.rawSoundState0020 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_solid_tiles_pop2", 0);
+            ScorePopup.rawSoundState0020 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_solid_tiles_pop2", 0);
             PlayerNameAvailabilityValidator.rawSoundArrayState0002[0] = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_combo_1", 0);
             PlayerNameAvailabilityValidator.rawSoundArrayState0002[1] = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_combo_2", integerArgument1 + 0);
-            PlayerNameAvailabilityValidator.rawSoundArrayState0002[2] = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_combo_3", MixedSupport106.bitwiseXor(integerArgument1, 0));
-            PlayerNameAvailabilityValidator.rawSoundArrayState0002[3] = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_combo_4", MixedSupport106.bitwiseXor(integerArgument1, 0));
+            PlayerNameAvailabilityValidator.rawSoundArrayState0002[2] = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_combo_3", QuickChatParameterKind.bitwiseXor(integerArgument1, 0));
+            PlayerNameAvailabilityValidator.rawSoundArrayState0002[3] = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_combo_4", QuickChatParameterKind.bitwiseXor(integerArgument1, 0));
             DelayedInboundPacket.rawSoundState0002 = ModalDialogHost.networkSupport011State0001.getSoundEffectByName("", "db_simultaneous_bonus2", 0);
             EmailLoginCredentials.rawSoundState0015 = ModalDialogHost.networkSupport011State0001.getMusicSampleByName((byte) 101, "", "db_loose_drill");
             MixedSupport040.rawSoundState0008 = ModalDialogHost.networkSupport011State0001.getMusicSampleByName((byte) 101, "", "db_bucket_water_capsule2");
@@ -2656,38 +2656,38 @@ public final class DekoBlokoClient extends FunOrbClient {
             RichTextWidget.performAction1359(75.0f, -96, MixedSupport134.stringState0577);
             this.renderFrame(320);
             LoginCredentials.musicTrackState0004 = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko Bloko Titlescreen");
-            MixedSupport113.musicTrackArrayArrayState0001[0][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_NORMAL");
-            MixedSupport113.musicTrackArrayArrayState0001[0][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[0][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_REALLY_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[0][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_FINISH_THEM");
-            MixedSupport113.musicTrackArrayArrayState0001[1][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_NORMAL");
-            MixedSupport113.musicTrackArrayArrayState0001[1][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[1][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_REALLY_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[1][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_FINISH_THEM");
-            MixedSupport113.musicTrackArrayArrayState0001[2][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_NORMAL");
-            MixedSupport113.musicTrackArrayArrayState0001[2][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[2][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_REALLY_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[2][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_FINISH_THEM");
-            MixedSupport113.musicTrackArrayArrayState0001[6][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_NORMAL");
-            MixedSupport113.musicTrackArrayArrayState0001[6][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[6][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_REALLY_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[6][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_FINISH_THEM");
-            MixedSupport113.musicTrackArrayArrayState0001[7][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_NORMAL");
-            MixedSupport113.musicTrackArrayArrayState0001[7][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[7][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_REALLY_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[7][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_FINISH_THEM");
-            MixedSupport113.musicTrackArrayArrayState0001[4][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_NORMAL");
-            MixedSupport113.musicTrackArrayArrayState0001[4][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[4][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_REALLY_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[4][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_FINISH_THEM");
-            MixedSupport113.musicTrackArrayArrayState0001[3][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_NORMAL");
-            MixedSupport113.musicTrackArrayArrayState0001[3][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[3][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_REALLY_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[3][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_FINISH_THEM");
-            MixedSupport113.musicTrackArrayArrayState0001[5][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_NORMAL");
-            MixedSupport113.musicTrackArrayArrayState0001[5][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[5][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_REALLY_PANIC");
-            MixedSupport113.musicTrackArrayArrayState0001[5][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[0][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Ant_and_Deko_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[1][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Art_Deko_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[2][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Bokonosis!_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[6][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Deko_Rating_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[7][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/double_deko_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[4][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/making_connections_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[3][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Oh No Boko!_remix_FINISH_THEM");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_NORMAL");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_REALLY_PANIC");
+            LevelProgressStateRequest.musicTrackArrayArrayState0001[5][3] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/Swab the Deks!_remix_FINISH_THEM");
             IsaacRandom.musicTrackArrayState0001[0] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_NORMAL");
             IsaacRandom.musicTrackArrayState0001[1] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_PANIC");
             IsaacRandom.musicTrackArrayState0001[2] = AsyncUrlDownload.computeMusicTrack1173(MouseInput.resourceArchiveState0026, 91, "", ModalDialogHost.networkSupport011State0001, "music/momentum_remix_REALLY_PANIC");
@@ -2699,9 +2699,9 @@ public final class DekoBlokoClient extends FunOrbClient {
             return false;
           }
           if (null == StandardContentDialog.resourceArchiveState0015) {
-            if (MixedSupport020.resourceArchiveState0003 != null) {
-              RenderingSupport003.performAction0570((byte) -93, new HuffmanCodec(MixedSupport020.resourceArchiveState0003.getFileByName(0, "huffman", "")));
-              MixedSupport020.resourceArchiveState0003 = null;
+            if (MultiplayerRankingTable.resourceArchiveState0003 != null) {
+              RenderingSupport003.performAction0570((byte) -93, new HuffmanCodec(MultiplayerRankingTable.resourceArchiveState0003.getFileByName(0, "huffman", "")));
+              MultiplayerRankingTable.resourceArchiveState0003 = null;
               NodeDeque.performAction1737(true);
               return false;
             }
@@ -2715,16 +2715,16 @@ public final class DekoBlokoClient extends FunOrbClient {
             NodeDeque.performAction1737(true);
             return true;
           }
-          RichTextWidget.performAction1359(90.0f, 96, MixedSupport136.stringState0582);
+          RichTextWidget.performAction1359(90.0f, 96, AchievementPopupEntry.stringState0582);
           this.renderFrame(320);
-          DraggableWidgetContainer.renderingSupport009State0005 = MixedSupport016.computeRenderingSupport0090204("", GameSession.resourceArchiveState0019, MixedSupport005.resourceArchiveState0002, (byte) 108, "arial13");
+          DraggableWidgetContainer.renderingSupport009State0005 = AccountValidationResult.loadBitmapFontByName("", GameSession.resourceArchiveState0019, MixedSupport005.resourceArchiveState0002, (byte) 108, "arial13");
           indexedSpriteArrayLocal25 = ResizableModalDialog.computeIndexedSpriteArray1554("", MixedSupport005.resourceArchiveState0002, false, "arialbold14");
           byteArrayLocal26 = GameSession.resourceArchiveState0019.getFileByName(0, "", "arialbold14");
           SceneWidget.renderingSupport009State0007 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal25, 55, byteArrayLocal26);
           SceneWidgetNode.renderingSupport010State0002 = RenderingSupport003.computeRenderingSupport0100569((byte) -49, 16777215, 1, indexedSpriteArrayLocal25, byteArrayLocal26, 1);
           indexedSpriteArrayLocal27 = ResizableModalDialog.computeIndexedSpriteArray1554("tinybloko", EmailFormatValidator.resourceArchiveState0008, false, "");
           byteArrayLocal28 = StandardContentDialog.resourceArchiveState0015.getFileByName(integerArgument1 ^ 0, "tinybloko", "");
-          RenderingSupport006.renderingSupport009State0003 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal27, integerArgument1 ^ 111, byteArrayLocal28);
+          AnimatedTextPopup.renderingSupport009State0003 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal27, integerArgument1 ^ 111, byteArrayLocal28);
           integerLocal29 = 0;
           while (true) {
             stackIntegerLocal11 = ~indexedSpriteArrayLocal27.length;
@@ -2851,8 +2851,8 @@ public final class DekoBlokoClient extends FunOrbClient {
               MixedSupport047.indexedSpriteArrayState0003 = ResizableModalDialog.computeIndexedSpriteArray1554("solid_mask", EmailFormatValidator.resourceArchiveState0008, false, "");
               MixedSupport089.rgbSpriteArrayState0019 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "pop");
               BirthDateValidator.rgbSpriteArrayState0022 = NodeHashTable.computeRgbSpriteArray1501(integerArgument1 ^ 25972, false, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "explode"), false);
-              MixedSupport106.rgbSpriteState0047 = NetworkSupport007.computeRgbSprite1040(DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "wildcard", "", 8192), false, (byte) -28, false);
-              AgeValidator.rgbSpriteState0026 = MixedSupport106.rgbSpriteState0047.copy();
+              QuickChatParameterKind.rgbSpriteState0047 = QuickChatPhrase.computeRgbSprite1040(DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "wildcard", "", 8192), false, (byte) -28, false);
+              AgeValidator.rgbSpriteState0026 = QuickChatParameterKind.rgbSpriteState0047.copy();
               rgbSpriteArrayLocal33 = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "specialitems");
               integerLocal35 = 0;
               scanLoop1: while (true) {
@@ -2863,7 +2863,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                   }
                   integerLocal36 = stackIntegerLocal15;
                   while (4 > integerLocal36) {
-                    MixedSupport062.rgbSpriteArrayArrayState0008[integerLocal35][integerLocal36] = NetworkSupport007.computeRgbSprite1040(rgbSpriteArrayLocal33[integerLocal35 * 4 + integerLocal36], false, (byte) -55, false);
+                    MixedSupport062.rgbSpriteArrayArrayState0008[integerLocal35][integerLocal36] = QuickChatPhrase.computeRgbSprite1040(rgbSpriteArrayLocal33[integerLocal35 * 4 + integerLocal36], false, (byte) -55, false);
                     integerLocal36++;
                   }
                   integerLocal35++;
@@ -2883,7 +2883,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                   if (frameRemainderLocal58) {
                     integerLocal36 = stackIntegerLocal20;
                     while (7 > integerLocal36) {
-                      MixedSupport035.rgbSpriteArrayArrayState0006[integerLocal35][integerLocal36] = NetworkSupport007.computeRgbSprite1040(rgbSpriteArrayLocal33[integerLocal36], false, (byte) -63, false);
+                      MixedSupport035.rgbSpriteArrayArrayState0006[integerLocal35][integerLocal36] = QuickChatPhrase.computeRgbSprite1040(rgbSpriteArrayLocal33[integerLocal36], false, (byte) -63, false);
                       integerLocal36++;
                     }
                     MixedSupport035.rgbSpriteArrayArrayState0006[integerLocal35][7] = AgeValidator.rgbSpriteState0026;
@@ -2891,7 +2891,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                     scanLoop2: while (true) {
                       stackIntegerLocal17 = -8;
                       if (stackIntegerLocal17 < ~integerLocal36) {
-                        rgbSpriteLocal39 = NetworkSupport007.computeRgbSprite1040(rgbSpriteArrayLocal33[integerLocal36 + 7], true, (byte) -124, true);
+                        rgbSpriteLocal39 = QuickChatPhrase.computeRgbSprite1040(rgbSpriteArrayLocal33[integerLocal36 + 7], true, (byte) -124, true);
                         stackIntegerLocal16 = 0;
                         integerLocal41 = stackIntegerLocal16;
                         scanLoop3: while (true) {
@@ -2937,8 +2937,8 @@ public final class DekoBlokoClient extends FunOrbClient {
                       }
                       break;
                     }
-                    SceneWidgetPart010.rgbSpriteArrayState0025[integerLocal35] = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, DisplayModeController.stringArrayState0038[integerLocal35] + "_bucketback", "", 8192);
-                    SceneWidgetPart010.rgbSpriteArrayState0025[integerLocal35].normalizeCanvas();
+                    LobbyListPane.rgbSpriteArrayState0025[integerLocal35] = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, DisplayModeController.stringArrayState0038[integerLocal35] + "_bucketback", "", 8192);
+                    LobbyListPane.rgbSpriteArrayState0025[integerLocal35].normalizeCanvas();
                     integerLocal35++;
                     continue;
                   }
@@ -2992,23 +2992,23 @@ public final class DekoBlokoClient extends FunOrbClient {
                     TextFieldValidator.rgbSpriteState0076 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_r", "", 8192);
                     VertexMesh.rgbSpriteState0064 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_bl", "", 8192);
                     MixedSupport100.rgbSpriteState0041 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_b", "", 8192);
-                    MixedSupport144.rgbSpriteState0071 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_br", "", integerArgument1 ^ 8192);
+                    RasterStateSnapshot.rgbSpriteState0071 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_br", "", integerArgument1 ^ 8192);
                     UsernameLoginCredentials.rgbSpriteState0075 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_menu_title", "", 8192);
                     LobbyRoomRow.rgbSpriteState0062 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_lobby_logo", "", 8192);
-                    MixedSupport061.rgbSpriteState0021 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, MixedSupport131.stringState0567, RenderingSupport006.renderingSupport009State0003, 6, 0, (byte) 107);
-                    MixedSupport146.rgbSpriteState0074 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, MixedSupport006.stringState0028, RenderingSupport006.renderingSupport009State0003, 6, 0, (byte) 120);
-                    rgbSpriteArrayState0007[0] = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, BirthDateChatEnableForm.stringState0350, RenderingSupport006.renderingSupport009State0003, 6, 0, (byte) 120);
-                    rgbSpriteArrayState0007[1] = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, BirthDateValidator.stringState0447, RenderingSupport006.renderingSupport009State0003, 6, 0, (byte) 114);
-                    rgbSpriteArrayState0007[2] = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, ArchiveIndex.stringState0013, RenderingSupport006.renderingSupport009State0003, 6, 0, (byte) 104);
-                    IntrusiveNodeHashTable.rgbSpriteState0036 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, LabeledWidgetContainer.stringState0109, RenderingSupport006.renderingSupport009State0003, 6, 0, (byte) 102);
-                    MixedSupport073.rgbSpriteState0029 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, CacheWorkQueue.stringState0265, RenderingSupport006.renderingSupport009State0003, 6, 0, (byte) 99);
-                    ArchiveIndex.rgbSpriteState0004 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, MixedSupport124.stringState0542, RenderingSupport006.renderingSupport009State0003, 6, 0, (byte) 88);
+                    RememberedLoginMethod.rgbSpriteState0021 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, MixedSupport131.stringState0567, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 107);
+                    MixedSupport146.rgbSpriteState0074 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, MixedSupport006.stringState0028, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 120);
+                    rgbSpriteArrayState0007[0] = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, BirthDateChatEnableForm.stringState0350, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 120);
+                    rgbSpriteArrayState0007[1] = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, BirthDateValidator.stringState0447, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 114);
+                    rgbSpriteArrayState0007[2] = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, ArchiveIndex.stringState0013, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 104);
+                    IntrusiveNodeHashTable.rgbSpriteState0036 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, LabeledWidgetContainer.stringState0109, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 102);
+                    MixedSupport073.rgbSpriteState0029 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, CacheWorkQueue.stringState0265, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 99);
+                    ArchiveIndex.rgbSpriteState0004 = SceneWidgetPart007.computeRgbSprite1049(16776192, 16743168, MixedSupport124.stringState0542, AnimatedTextPopup.renderingSupport009State0003, 6, 0, (byte) 88);
                     LobbyRoomRow.rgbSpriteArrayArrayState0013[0] = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_buckettop");
                     ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[0] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_lefttex"), true);
                     GameDomainSupport001.rgbSpriteArrayArrayState0002[0] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_leftsidetex"), true);
                     NineSliceSprite.indexedSpriteArrayArrayState0001[0] = ResizableModalDialog.computeIndexedSpriteArray1554("fruit_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     MixedSupport107.rgbSpriteArrayArrayState0009[0] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_righttex"), true);
-                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[0] = NodeHashTable.computeRgbSpriteArray1501(MixedSupport106.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_rightsidetex"), true);
+                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[0] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_rightsidetex"), true);
                     ProxySocketFactory.indexedSpriteArrayArrayState0003[0] = ResizableModalDialog.computeIndexedSpriteArray1554("fruit_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     ArchiveIndex.rgbSpriteArrayArrayState0001[0] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "fruit_bottomtex"), true);
                     FramedButtonPainter.indexedSpriteArrayArrayState0002[0] = ResizableModalDialog.computeIndexedSpriteArray1554("fruit_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
@@ -3023,7 +3023,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                     GameDomainSupport001.rgbSpriteArrayArrayState0002[2] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_leftsidetex"), true);
                     NineSliceSprite.indexedSpriteArrayArrayState0001[2] = ResizableModalDialog.computeIndexedSpriteArray1554("breakfast_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     MixedSupport107.rgbSpriteArrayArrayState0009[2] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_righttex"), true);
-                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[2] = NodeHashTable.computeRgbSpriteArray1501(MixedSupport106.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_rightsidetex"), true);
+                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[2] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_rightsidetex"), true);
                     ProxySocketFactory.indexedSpriteArrayArrayState0003[2] = ResizableModalDialog.computeIndexedSpriteArray1554("breakfast_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     ArchiveIndex.rgbSpriteArrayArrayState0001[2] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "breakfast_bottomtex"), true);
                     FramedButtonPainter.indexedSpriteArrayArrayState0002[2] = ResizableModalDialog.computeIndexedSpriteArray1554("breakfast_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
@@ -3031,13 +3031,13 @@ public final class DekoBlokoClient extends FunOrbClient {
                     cachedRgbSpriteArrayLocal2 = NodeHashTable.computeRgbSpriteArray1501(25972, false, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "bugs_sidespr"), true);
                     MixedSupport107.rgbSpriteArrayArrayState0010[3] = cachedRgbSpriteArrayLocal2;
                     BoundedRandomAccessFile.rgbSpriteArrayArrayState0007[3] = cachedRgbSpriteArrayLocal2;
-                    HashNode.rgbSpriteArrayArrayState0004[3] = NodeHashTable.computeRgbSpriteArray1501(MixedSupport106.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "bugs_bottomspecial"), false);
+                    HashNode.rgbSpriteArrayArrayState0004[3] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "bugs_bottomspecial"), false);
                     FramedButtonPainter.indexedSpriteArrayArrayState0002[3] = ResizableModalDialog.computeIndexedSpriteArray1554("bugs_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    LobbyRoomRow.rgbSpriteArrayArrayState0013[4] = MixedSupport011.computeRgbSpriteArray0154(MixedSupport106.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "flowers_buckettop");
+                    LobbyRoomRow.rgbSpriteArrayArrayState0013[4] = MixedSupport011.computeRgbSpriteArray0154(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "flowers_buckettop");
                     ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[4] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_lefttex"), true);
-                    GameDomainSupport001.rgbSpriteArrayArrayState0002[4] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(MixedSupport106.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "flowers_leftsidetex"), true);
+                    GameDomainSupport001.rgbSpriteArrayArrayState0002[4] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "flowers_leftsidetex"), true);
                     NineSliceSprite.indexedSpriteArrayArrayState0001[4] = ResizableModalDialog.computeIndexedSpriteArray1554("flowers_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    MixedSupport107.rgbSpriteArrayArrayState0009[4] = NodeHashTable.computeRgbSpriteArray1501(MixedSupport106.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_righttex"), true);
+                    MixedSupport107.rgbSpriteArrayArrayState0009[4] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_righttex"), true);
                     SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[4] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_rightsidetex"), true);
                     ProxySocketFactory.indexedSpriteArrayArrayState0003[4] = ResizableModalDialog.computeIndexedSpriteArray1554("flowers_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     ArchiveIndex.rgbSpriteArrayArrayState0001[4] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "flowers_bottomtex"), true);
@@ -3046,14 +3046,14 @@ public final class DekoBlokoClient extends FunOrbClient {
                     cachedRgbSpriteArrayLocal3 = NodeHashTable.computeRgbSpriteArray1501(25972, false, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "undersea_sidespr"), true);
                     MixedSupport107.rgbSpriteArrayArrayState0010[5] = cachedRgbSpriteArrayLocal3;
                     BoundedRandomAccessFile.rgbSpriteArrayArrayState0007[5] = cachedRgbSpriteArrayLocal3;
-                    HashNode.rgbSpriteArrayArrayState0004[5] = NodeHashTable.computeRgbSpriteArray1501(MixedSupport106.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "undersea_bottomspecial"), false);
+                    HashNode.rgbSpriteArrayArrayState0004[5] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "undersea_bottomspecial"), false);
                     FramedButtonPainter.indexedSpriteArrayArrayState0002[5] = ResizableModalDialog.computeIndexedSpriteArray1554("undersea_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     LobbyRoomRow.rgbSpriteArrayArrayState0013[6] = MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "city_buckettop");
                     ByteArrayPoolSupport.rgbSpriteArrayArrayState0012[6] = NodeHashTable.computeRgbSpriteArray1501(integerArgument1 + 25972, true, MixedSupport011.computeRgbSpriteArray0154(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "city_lefttex"), true);
                     GameDomainSupport001.rgbSpriteArrayArrayState0002[6] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "city_leftsidetex"), true);
                     NineSliceSprite.indexedSpriteArrayArrayState0001[6] = ResizableModalDialog.computeIndexedSpriteArray1554("city_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     MixedSupport107.rgbSpriteArrayArrayState0009[6] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "city_righttex"), true);
-                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[6] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(MixedSupport106.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "city_rightsidetex"), true);
+                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[6] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "city_rightsidetex"), true);
                     ProxySocketFactory.indexedSpriteArrayArrayState0003[6] = ResizableModalDialog.computeIndexedSpriteArray1554("city_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     ArchiveIndex.rgbSpriteArrayArrayState0001[6] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "city_bottomtex"), true);
                     FramedButtonPainter.indexedSpriteArrayArrayState0002[6] = ResizableModalDialog.computeIndexedSpriteArray1554("city_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
@@ -3062,9 +3062,9 @@ public final class DekoBlokoClient extends FunOrbClient {
                     GameDomainSupport001.rgbSpriteArrayArrayState0002[7] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(integerArgument1 + 112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_leftsidetex"), true);
                     NineSliceSprite.indexedSpriteArrayArrayState0001[7] = ResizableModalDialog.computeIndexedSpriteArray1554("eightbit_leftmask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     MixedSupport107.rgbSpriteArrayArrayState0009[7] = NodeHashTable.computeRgbSpriteArray1501(25972, true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_righttex"), true);
-                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[7] = NodeHashTable.computeRgbSpriteArray1501(MixedSupport106.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(MixedSupport106.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "eightbit_rightsidetex"), true);
+                    SecondaryNodeDequeIterator.rgbSpriteArrayArrayState0005[7] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(QuickChatParameterKind.bitwiseXor(integerArgument1, 112), EmailFormatValidator.resourceArchiveState0008, "", "eightbit_rightsidetex"), true);
                     ProxySocketFactory.indexedSpriteArrayArrayState0003[7] = ResizableModalDialog.computeIndexedSpriteArray1554("eightbit_rightmask", EmailFormatValidator.resourceArchiveState0008, false, "");
-                    ArchiveIndex.rgbSpriteArrayArrayState0001[7] = NodeHashTable.computeRgbSpriteArray1501(MixedSupport106.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_bottomtex"), true);
+                    ArchiveIndex.rgbSpriteArrayArrayState0001[7] = NodeHashTable.computeRgbSpriteArray1501(QuickChatParameterKind.bitwiseXor(integerArgument1, 25972), true, MixedSupport011.computeRgbSpriteArray0154(112, EmailFormatValidator.resourceArchiveState0008, "", "eightbit_bottomtex"), true);
                     FramedButtonPainter.indexedSpriteArrayArrayState0002[7] = ResizableModalDialog.computeIndexedSpriteArray1554("eightbit_bottommask", EmailFormatValidator.resourceArchiveState0008, false, "");
                     break;
                   }
@@ -3096,7 +3096,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                   }
                   CipherPacketBuffer.rgbSpriteState0061 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_buttons1", "", 8192);
                   MixedSupport013.rgbSpriteState0007 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_front", "", integerArgument1 ^ 8192);
-                  MixedSupport016.rgbSpriteState0010 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_glass", "", 8192);
+                  AccountValidationResult.rgbSpriteState0010 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_glass", "", 8192);
                   MixedSupport027.rgbSpriteState0014 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_glasslit", "", integerArgument1 ^ 8192);
                   ContentTransitionDialog.rgbSpriteState0009 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_lights1", "", 8192);
                   FullscreenNoticeType.rgbSpriteState0033 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "machine_mouth", "", 8192);
@@ -3138,7 +3138,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                 MixedSupport010.performAction0143(Bzip2State.byteArrayState0040, MixedSupport085.integerArrayState0166, NodeHashTable.stringArrayState0045, MixedSupport099.byteArrayState0020, 8, IconLabelWidget.stringArrayArrayState0007, MixedSupport005.resourceArchiveState0002, 5, 25150, GameSession.resourceArchiveState0019, rgbSpriteArrayArrayLocal42, rgbSpriteArrayArrayLocal45, true, BirthDateInput.resourceArchiveState0024, MixedSupport121.stringArrayArrayState0008);
                 MixedSupport050.performAction0596(-3504, 200);
                 BirthDateValidator.performAction1354(MixedSupport005.resourceArchiveState0002, GameSession.resourceArchiveState0019, -96);
-                ReturnedShape.performAction1434(MixedSupport003.stringArrayState0001, 0, 180, -94, 16694016, (java.applet.Applet) (this));
+                ReturnedShape.performAction1434(QuickChatCategory.stringArrayState0001, 0, 180, -94, 16694016, (java.applet.Applet) (this));
                 GameSession.resourceArchiveState0019 = null;
                 StandardContentDialog.resourceArchiveState0015 = null;
                 NodeDeque.performAction1737(true);

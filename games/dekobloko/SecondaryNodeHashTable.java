@@ -12,7 +12,7 @@ final class SecondaryNodeHashTable {
     static int integerState0543;
     private DualNode[] dualNodeArrayState0001;
     private long longState0039;
-    static MixedSupport106 mixedSupport106State0006;
+    static QuickChatParameterKind mixedSupport106State0006;
     static int[] integerArrayState0169;
     static String[][] stringArrayArrayState0006;
     static volatile int integerState0544;
@@ -145,7 +145,7 @@ final class SecondaryNodeHashTable {
           MixedSupport070.byteArrayState0011 = new byte[(MixedSupport054.integerState0277 + 7) / 8];
           MixedSupport040.booleanState0047 = false;
           ValidationStatusIcon.sceneWidgetPart013State0002 = null;
-          MixedSupport016.sceneWidgetPart013State0001 = null;
+          AccountValidationResult.sceneWidgetPart013State0001 = null;
           integerLocal12 = integerArgument3;
           for (integerLocal1 = 0; integerLocal1 < MixedSupport107.byteArrayState0026.length; integerLocal1++) {
             integerLocal12 = integerLocal12 + (255 & MixedSupport107.byteArrayState0026[integerLocal1]);
@@ -317,7 +317,7 @@ final class SecondaryNodeHashTable {
         stringState0367 = "The wildcard special item can be used in place of any other colour.";
         integerArrayState0169 = new int[8];
         stringArrayArrayState0006 = new String[][]{new String[]{"Earthquake", "Causes stacks of loose pieces to collapse."}, new String[]{"Drill", "Individually pops every piece in its path."}, new String[]{"Bomb", "When you pop a shape touching a bomb, everything in your bucket of the same colour will explode."}, new String[]{"Power Drill", "Pops every entire shape, loose or solid, in its path. Loose shapes take touching solid shapes with them!"}, new String[]{"Water Capsule", "Turns every solid shape in your bucket into loose pieces. Can be quite spectacular."}, new String[]{"Poison", "Turns all the loose pieces in your bucket into solid shapes. Not good!"}, new String[]{"Wildcard", "Can be used in place of any other loose piece."}};
-        mixedSupport106State0006 = new MixedSupport106(8, 0, 4, 1);
+        mixedSupport106State0006 = new QuickChatParameterKind(8, 0, 4, 1);
         integerState0544 = 0;
         booleanState0122 = false;
     }

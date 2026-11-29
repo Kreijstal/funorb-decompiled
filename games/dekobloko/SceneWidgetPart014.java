@@ -16,7 +16,7 @@ final class SceneWidgetPart014 extends SceneWidget {
     String stringState0606;
     static String[] stringArrayState0057;
 
-    final static void performAction1783(MixedSupport068 mixedSupport068Argument1, int integerArgument2, int integerArgument3) {
+    final static void writeHighscoreTableRequest(HighscoreTableRequest mixedSupport068Argument1, int integerArgument2, int integerArgument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = null;
         try {
           cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
@@ -175,8 +175,8 @@ final class SceneWidgetPart014 extends SceneWidget {
           integerLocal1 = integerLocal1 | integerLocal1 >>> 16;
           return integerArgument2 & ~integerLocal1;
         }
-        MixedSupport068 mixedSupport068Local2 = (MixedSupport068) null;
-        SceneWidgetPart014.performAction1783((MixedSupport068) null, -48, 106);
+        HighscoreTableRequest mixedSupport068Local2 = (HighscoreTableRequest) null;
+        SceneWidgetPart014.writeHighscoreTableRequest((HighscoreTableRequest) null, -48, 106);
         integerLocal1 = integerLocal1 | integerLocal1 >>> 2;
         integerLocal1 = integerLocal1 | integerLocal1 >>> 4;
         integerLocal1 = integerLocal1 | integerLocal1 >>> 8;

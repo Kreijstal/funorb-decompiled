@@ -52,7 +52,7 @@ final class MixedSupport070 implements WidgetRenderer {
         return BufferedSocket.stringArrayState0036[integerLocal2];
     }
 
-    final static void performAction0912(int integerArgument1, int integerArgument2, NetworkSupport005 networkSupport005Argument3) {
+    final static void performAction0912(int integerArgument1, int integerArgument2, AchievementSubmission networkSupport005Argument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
         cipherPacketBufferLocal1.writeCipheredByte(integerArgument1, -4);
         cipherPacketBufferLocal1.position = cipherPacketBufferLocal1.position + 1;

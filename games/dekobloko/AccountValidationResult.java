@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport016 {
+final class AccountValidationResult {
     String stringState0075;
     boolean booleanState0013;
     int integerState0101;
@@ -17,7 +17,7 @@ final class MixedSupport016 {
     static String stringState0077;
     static volatile boolean booleanState0016;
 
-    final static BinaryBitmapFont computeRenderingSupport0090204(String stringArgument1, ResourceArchive resourceArchiveArgument2, ResourceArchive resourceArchiveArgument3, byte byteArgument4, String stringArgument5) {
+    final static BinaryBitmapFont loadBitmapFontByName(String stringArgument1, ResourceArchive resourceArchiveArgument2, ResourceArchive resourceArchiveArgument3, byte byteArgument4, String stringArgument5) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -75,9 +75,9 @@ final class MixedSupport016 {
     final static boolean computeBoolean0203(int integerArgument1) {
         if (integerArgument1 != 8192) {
           nodeDequeState0003 = (NodeDeque) null;
-          return MixedSupport020.fullscreenCanvasState0001 != null ? true : GameSession.booleanState0141;
+          return MultiplayerRankingTable.fullscreenCanvasState0001 != null ? true : GameSession.booleanState0141;
         }
-        return MixedSupport020.fullscreenCanvasState0001 != null ? true : GameSession.booleanState0141;
+        return MultiplayerRankingTable.fullscreenCanvasState0001 != null ? true : GameSession.booleanState0141;
     }
 
     final static void performAction0205(boolean booleanArgument1) {
@@ -88,7 +88,7 @@ final class MixedSupport016 {
         MixedSupport097.renderingSupport007State0007 = null;
         ContentTransitionDialog.renderingSupport007State0002 = null;
         ComponentContainer.renderingSupport007State0006 = null;
-        MixedSupport020.renderingSupport007State0003 = null;
+        MultiplayerRankingTable.renderingSupport007State0003 = null;
         if (!booleanArgument1) {
           sceneWidgetPart013State0001 = (LobbyRoomRow) null;
         }
@@ -106,7 +106,7 @@ final class MixedSupport016 {
         stringState0076 = null;
     }
 
-    MixedSupport016(boolean booleanArgument1) {
+    AccountValidationResult(boolean booleanArgument1) {
         this.booleanState0014 = booleanArgument1 ? true : false;
     }
 

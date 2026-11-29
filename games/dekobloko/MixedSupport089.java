@@ -13,7 +13,7 @@ final class MixedSupport089 {
         if (integerArgument1 <= 125) {
           return;
         }
-        InputAdapter003.integerArrayState0206 = null;
+        HighscorePlayerNameEntry.integerArrayState0206 = null;
         TabbedPane.byteArrayArrayState0008 = (byte[][]) null;
         MixedSupport052.integerArrayState0054 = null;
         MixedSupport123.integerArrayState0208 = null;
@@ -38,7 +38,7 @@ final class MixedSupport089 {
               JavaScriptBridge.evaluate((byte) -51, appletArgument1, "document.cookie=\"" + stringLocal3 + "\"");
             } catch (Throwable throwable) {
             }
-            NetworkSupport007.performAction1037((byte) 121, appletArgument1);
+            QuickChatPhrase.performAction1037((byte) 121, appletArgument1);
           } catch (RuntimeException runtimeException) {
             throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "oa.A(" + (appletArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
           }

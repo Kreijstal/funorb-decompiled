@@ -11,7 +11,7 @@ final class BucketBoard {
     private int verticalParity;
     String stringState0335;
     private int integerState0442;
-    MixedSupport112 mixedSupport112State0001;
+    ScorePopup mixedSupport112State0001;
     private int deepestPieceCenterY2;
     int integerState0444;
     private boolean booleanState0103;
@@ -250,7 +250,7 @@ final class BucketBoard {
             if (integerLocal7 > this.integerState0446) {
               integerLocal7 = this.integerState0446;
             }
-            RenderingSupport003.performAction0571(this.integerState0458, integerLocal7, (byte) 127, MixedSupport112.rawSoundState0020);
+            RenderingSupport003.performAction0571(this.integerState0458, integerLocal7, (byte) 127, ScorePopup.rawSoundState0020);
           }
         }
         return;
@@ -468,7 +468,7 @@ final class BucketBoard {
                 LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal28;
                 MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + integerLocal28;
                 this.integerState0475 = this.integerState0475 + integerLocal27;
-                this.nodeDequeState0018.addFirst(new MixedSupport112(false, this.computeInteger0982(0, integerLocal23, 81), this.computeInteger0977(true, integerLocal23, 0), integerLocal27, DefaultTextWidgetRenderer.integerArrayState0002, -1 + integerLocal23, 8 | 7 & integerLocal19, new String[]{" <times> ", Integer.toString(integerLocal23), " = <b>", Integer.toString(integerLocal27)}), 2777);
+                this.nodeDequeState0018.addFirst(new ScorePopup(false, this.computeInteger0982(0, integerLocal23, 81), this.computeInteger0977(true, integerLocal23, 0), integerLocal27, DefaultTextWidgetRenderer.integerArrayState0002, -1 + integerLocal23, 8 | 7 & integerLocal19, new String[]{" <times> ", Integer.toString(integerLocal23), " = <b>", Integer.toString(integerLocal27)}), 2777);
               } else {
                 if (this.nodeDequeState0018 != null) {
                   integerLocal27 = AccountFieldStatusIndicator.computeInteger1205(integerLocal26, 65);
@@ -482,9 +482,9 @@ final class BucketBoard {
                   MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + integerLocal33;
                   LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal33;
                   if (0 < integerLocal28) {
-                    this.nodeDequeState0018.addFirst(new MixedSupport112(false, this.computeInteger0982(integerLocal26, integerLocal23, 65), this.computeInteger0977(true, integerLocal23, integerLocal26), integerLocal28, DefaultTextWidgetRenderer.integerArrayState0002, integerLocal23 - integerLocal26 - 1, 8 | 7 & integerLocal19, new String[]{" <times> ", Integer.toString(integerLocal23 - integerLocal26), " = <b>", Integer.toString(integerLocal28)}), 2777);
+                    this.nodeDequeState0018.addFirst(new ScorePopup(false, this.computeInteger0982(integerLocal26, integerLocal23, 65), this.computeInteger0977(true, integerLocal23, integerLocal26), integerLocal28, DefaultTextWidgetRenderer.integerArrayState0002, integerLocal23 - integerLocal26 - 1, 8 | 7 & integerLocal19, new String[]{" <times> ", Integer.toString(integerLocal23 - integerLocal26), " = <b>", Integer.toString(integerLocal28)}), 2777);
                   }
-                  this.nodeDequeState0018.addFirst(new MixedSupport112(false, this.computeInteger0982(0, integerLocal26, 112), this.computeInteger0977(true, integerLocal26, 0), integerLocal27, StatefulWidgetPainter.integerArrayState0015, -4 + integerLocal26, 16 | 7 & integerLocal19, new String[]{" <times> ", Integer.toString(integerLocal26), " = <b>", Integer.toString(integerLocal27)}), 2777);
+                  this.nodeDequeState0018.addFirst(new ScorePopup(false, this.computeInteger0982(0, integerLocal26, 112), this.computeInteger0977(true, integerLocal26, 0), integerLocal27, StatefulWidgetPainter.integerArrayState0015, -4 + integerLocal26, 16 | 7 & integerLocal19, new String[]{" <times> ", Integer.toString(integerLocal26), " = <b>", Integer.toString(integerLocal27)}), 2777);
                 }
               }
             }
@@ -1325,13 +1325,13 @@ final class BucketBoard {
                 if (0 < integerLocal17) {
                   integerLocal1 = AbstractSprite.integerState0257;
                   AbstractSprite.integerState0257 = AbstractSprite.integerState0257 - 1;
-                  this.nodeDequeState0018.addFirst(new MixedSupport112(true, this.boardWidth * 128, -384 + integerLocal1 * 256, integerLocal17, LoginCredentials.integerArrayState0115, -2 + integerLocal16, 0, new String[]{NodeHashTableIterator.substituteIndexedPlaceholders(85, LinkWidgetPainter.stringState0395, new String[]{Integer.toString(integerLocal16)}), " = <b>", Integer.toString(integerLocal17)}), 2777);
+                  this.nodeDequeState0018.addFirst(new ScorePopup(true, this.boardWidth * 128, -384 + integerLocal1 * 256, integerLocal17, LoginCredentials.integerArrayState0115, -2 + integerLocal16, 0, new String[]{NodeHashTableIterator.substituteIndexedPlaceholders(85, LinkWidgetPainter.stringState0395, new String[]{Integer.toString(integerLocal16)}), " = <b>", Integer.toString(integerLocal17)}), 2777);
                 }
                 integerLocal18 = CachedArchiveSource.computeInteger0952(32085, this.integerState0491);
                 if (0 < integerLocal18) {
                   integerLocal2 = AbstractSprite.integerState0257;
                   AbstractSprite.integerState0257 = AbstractSprite.integerState0257 - 1;
-                  this.mixedSupport112State0001 = new MixedSupport112(true, 128 * this.boardWidth, -384 + integerLocal2 * 256, integerLocal18, TextLineMetrics.integerArrayState0167, this.integerState0491 - 2, 0, new String[]{NodeHashTableIterator.substituteIndexedPlaceholders(115, MixedSupport027.stringState0132, new String[]{Integer.toString(this.integerState0491)}), " = <b>", Integer.toString(integerLocal18)});
+                  this.mixedSupport112State0001 = new ScorePopup(true, 128 * this.boardWidth, -384 + integerLocal2 * 256, integerLocal18, TextLineMetrics.integerArrayState0167, this.integerState0491 - 2, 0, new String[]{NodeHashTableIterator.substituteIndexedPlaceholders(115, MixedSupport027.stringState0132, new String[]{Integer.toString(this.integerState0491)}), " = <b>", Integer.toString(integerLocal18)});
                 }
               }
               integerLocal14 = 1;
@@ -1494,7 +1494,7 @@ final class BucketBoard {
                 LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal47;
                 MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + integerLocal47;
                 this.integerState0475 = this.integerState0475 + integerLocal18;
-                this.nodeDequeState0018.addFirst(new MixedSupport112(true, this.boardWidth * 128, this.boardWidth * -32, integerLocal18, AsyncUrlDownload.integerArrayState0176, -1 + MixedSupport051.countSetBits(integerLocal16, 63), 26, new String[]{" = <b>", Integer.toString(integerLocal18)}), 2777);
+                this.nodeDequeState0018.addFirst(new ScorePopup(true, this.boardWidth * 128, this.boardWidth * -32, integerLocal18, AsyncUrlDownload.integerArrayState0176, -1 + MixedSupport051.countSetBits(integerLocal16, 63), 26, new String[]{" = <b>", Integer.toString(integerLocal18)}), 2777);
               }
             }
           }
@@ -1506,7 +1506,7 @@ final class BucketBoard {
                 integerLocal17 >> 3 == 1 ||
                 this.booleanState0105 &&
                 integerLocal17 >> 3 == 2)) {
-                this.settledCells[integerLocal16] = MixedSupport106.bitwiseXor(24, integerLocal17);
+                this.settledCells[integerLocal16] = QuickChatParameterKind.bitwiseXor(24, integerLocal17);
               }
             }
             if (this.booleanState0103) {
@@ -1788,7 +1788,7 @@ final class BucketBoard {
               LoginPanel.integerState0275 = LoginPanel.integerState0275 + 2000;
               MixedSupport035.integerState0220 = MixedSupport035.integerState0220 + 2000;
               this.integerState0494 = this.integerState0494 + 2000;
-              this.nodeDequeState0018.addFirst(new MixedSupport112(true, 128 + 256 * (integerArgument2 % this.boardWidth), integerArgument2 / this.boardWidth * 256 + 128, 2000, (int[]) null, 13684944, integerLocal1, new String[]{" = <b>", Integer.toString(2000)}), 2777);
+              this.nodeDequeState0018.addFirst(new ScorePopup(true, 128 + 256 * (integerArgument2 % this.boardWidth), integerArgument2 / this.boardWidth * 256 + 128, 2000, (int[]) null, 13684944, integerLocal1, new String[]{" = <b>", Integer.toString(2000)}), 2777);
             }
           }
         }
@@ -2133,7 +2133,7 @@ final class BucketBoard {
           MixedSupport093.integerState0568 = integerArgument4;
           MixedSupport010.bitmapFontState0005 = bitmapFontArgument1;
           NetworkArchiveRequest.performAction1247(31004, SoftwareRaster.integerState0285 / 2, SoftwareRaster.integerState0284 / 2);
-          SceneWidgetPart010.performAction1460(bitmapFontArgument3.integerState0517, bitmapFontArgument1.integerState0523 + bitmapFontArgument1.integerState0517, (byte) -91, bitmapFontArgument1.integerState0517, bitmapFontArgument3.integerState0517 + bitmapFontArgument3.integerState0523);
+          LobbyListPane.performAction1460(bitmapFontArgument3.integerState0517, bitmapFontArgument1.integerState0523 + bitmapFontArgument1.integerState0517, (byte) -91, bitmapFontArgument1.integerState0517, bitmapFontArgument3.integerState0517 + bitmapFontArgument3.integerState0523);
           if (!booleanArgument2) {
             stringState0336 = (String) null;
           }

@@ -330,11 +330,11 @@ final class NodeDeque {
         this.hashNodeState0009.previous = this.hashNodeState0009;
     }
 
-    final static MixedSupport106[] computeMixedSupport106Array1746(int integerArgument1) {
+    final static QuickChatParameterKind[] computeMixedSupport106Array1746(int integerArgument1) {
         if (integerArgument1 != -23521) {
           NodeDeque.performAction1737(false);
         }
-        return new MixedSupport106[]{BufferedFile.mixedSupport106State0005, MixedSupport119.mixedSupport106State0011, FrameTimer.mixedSupport106State0004, MixedSupport047.mixedSupport106State0002, MixedSupport131.mixedSupport106State0012, ReturnedShapeCache.mixedSupport106State0007, SecondaryNodeHashTable.mixedSupport106State0006, GameplayControls.mixedSupport106State0013, MixedSupport109.mixedSupport106State0010, MouseInput.mixedSupport106State0014, LabeledWidgetContainer.mixedSupport106State0001, MixedSupport106.mixedSupport106State0008, ReturnedShape.mixedSupport106State0009, LoginCredentialKind.mixedSupport106State0003};
+        return new QuickChatParameterKind[]{BufferedFile.mixedSupport106State0005, MixedSupport119.mixedSupport106State0011, FrameTimer.mixedSupport106State0004, MixedSupport047.mixedSupport106State0002, MixedSupport131.mixedSupport106State0012, ReturnedShapeCache.mixedSupport106State0007, SecondaryNodeHashTable.mixedSupport106State0006, GameplayControls.mixedSupport106State0013, MixedSupport109.mixedSupport106State0010, MouseInput.mixedSupport106State0014, LabeledWidgetContainer.mixedSupport106State0001, QuickChatParameterKind.mixedSupport106State0008, ReturnedShape.mixedSupport106State0009, LoginCredentialKind.mixedSupport106State0003};
     }
 
     static {

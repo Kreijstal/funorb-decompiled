@@ -100,11 +100,11 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           Object objectLocal25 = null;
           ObjectInputStream objectInputStreamLocal26 = null;
           int integerLocal27 = 0;
-          MixedSupport071 mixedSupport071Local28 = null;
+          ReflectionCheckRequest mixedSupport071Local28 = null;
           java.lang.reflect.Field fieldLocal29 = null;
           Object objectLocal30 = null;
           java.lang.reflect.Field fieldLocal31 = null;
-          MixedSupport071 mixedSupport071Local32 = null;
+          ReflectionCheckRequest mixedSupport071Local32 = null;
           Object objectLocal33 = null;
           java.lang.reflect.Field fieldLocal34 = null;
           Object objectLocal35 = null;
@@ -120,7 +120,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           objectLocal36 = null;
           integerLocal27 = DekoBlokoClient.obfuscationControl ? 1 : 0;
           try {
-            mixedSupport071Local28 = (MixedSupport071) (MixedSupport002.nodeDequeState0001.beginBackward((byte) -54));
+            mixedSupport071Local28 = (ReflectionCheckRequest) (MixedSupport002.nodeDequeState0001.beginBackward((byte) -54));
             mixedSupport071Local32 = mixedSupport071Local28;
             if (mixedSupport071Local32 == null) {
               return;
@@ -281,7 +281,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final ValidationStatus getValidationStatus(int integerArgument1) {
         if (this.hasMissingInput((byte) 119)) {
-          return NetworkSupport005.validationStatusState0003;
+          return AchievementSubmission.validationStatusState0003;
         }
         if (integerArgument1 != 20350) {
           DebouncedFieldValidator.performAction0085(-21, -85, -33);

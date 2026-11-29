@@ -140,7 +140,7 @@ final class VerticalScrollbar extends SceneWidget {
     final static void performAction0778(int integerArgument1) {
         RuntimeException runtimeExceptionLocal1 = null;
         int integerLocal2 = 0;
-        SceneWidgetPart012 sceneWidgetPart012Local3 = null;
+        LobbyPlayerRow sceneWidgetPart012Local3 = null;
         RuntimeException caughtExceptionLocal4 = null;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
@@ -148,7 +148,7 @@ final class VerticalScrollbar extends SceneWidget {
             return;
           }
           MixedSupport040.booleanState0047 = false;
-          MixedSupport016.sceneWidgetPart013State0001 = null;
+          AccountValidationResult.sceneWidgetPart013State0001 = null;
           ValidationStatusIcon.sceneWidgetPart013State0002 = null;
           if (null != MixedSupport057.nodeDequeState0010) {
             MixedSupport057.nodeDequeState0010.clear(120);
@@ -168,10 +168,10 @@ final class VerticalScrollbar extends SceneWidget {
           if (EmailLoginCredentials.secondaryNodeHashTableState0004 == null) {
             return;
           }
-          sceneWidgetPart012Local3 = (SceneWidgetPart012) (EmailLoginCredentials.secondaryNodeHashTableState0004.first(-9443));
+          sceneWidgetPart012Local3 = (LobbyPlayerRow) (EmailLoginCredentials.secondaryNodeHashTableState0004.first(-9443));
           while (sceneWidgetPart012Local3 != null) {
             sceneWidgetPart012Local3.unlinkSecondary((byte) 69);
-            sceneWidgetPart012Local3 = (SceneWidgetPart012) (EmailLoginCredentials.secondaryNodeHashTableState0004.next(-123));
+            sceneWidgetPart012Local3 = (LobbyPlayerRow) (EmailLoginCredentials.secondaryNodeHashTableState0004.next(-123));
           }
           EmailLoginCredentials.secondaryNodeHashTableState0004 = null;
           return;

@@ -107,17 +107,17 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
         integerLocal14 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           charSequenceLocal19 = (CharSequence) ((Object) stringArgument2);
-          if (!MixedSupport023.computeBoolean0340(charSequenceLocal19, (byte) -70)) {
+          if (!DisplayMode.computeBoolean0340(charSequenceLocal19, (byte) -70)) {
             stackStringLocal1 = RenderingSupport003.stringState0199;
             return stackStringLocal1;
           }
           if (2 != ThemeTips.integerState0351) {
-            stackStringLocal2 = MixedSupport071.stringState0316;
+            stackStringLocal2 = ReflectionCheckRequest.stringState0316;
             return stackStringLocal2;
           }
           sceneWidgetPart014Local17 = MixedSupport029.computeSceneWidgetPart0140408(stringArgument2, (byte) -94);
           if (sceneWidgetPart014Local17 == null) {
-            stackStringLocal3 = NodeHashTableIterator.substituteIndexedPlaceholders(94, MixedSupport144.stringState0607, new String[]{stringArgument2});
+            stackStringLocal3 = NodeHashTableIterator.substituteIndexedPlaceholders(94, RasterStateSnapshot.stringState0607, new String[]{stringArgument2});
             return stackStringLocal3;
           }
           RichTextWidget.nodeDequeState0027.beginBackwardFrom(64, sceneWidgetPart014Local17);
@@ -221,7 +221,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
           if (interactiveComponentArgument3 != this.interactiveComponentState0010) {
             return;
           }
-          RenderingSupport006.performAction0749((byte) -51);
+          AnimatedTextPopup.performAction0749((byte) -51);
           this.uiComponentPart033State0001.closeDialog(69);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {

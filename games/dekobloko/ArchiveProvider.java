@@ -77,15 +77,15 @@ abstract class ArchiveProvider {
     final static void performAction1165(boolean booleanArgument1, int integerArgument2) {
         HashNode hashNodeLocal1 = null;
         int integerLocal2 = 0;
-        NetworkSupport005 networkSupport005Local3 = null;
+        AchievementSubmission networkSupport005Local3 = null;
         RuntimeException caughtExceptionLocal4 = null;
         RuntimeException runtimeExceptionLocal5 = null;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          networkSupport005Local3 = (NetworkSupport005) (RenderingSupport002.nodeDequeState0004.beginBackward((byte) -112));
+          networkSupport005Local3 = (AchievementSubmission) (RenderingSupport002.nodeDequeState0004.beginBackward((byte) -112));
           while (networkSupport005Local3 != null) {
             MixedSupport070.performAction0912(integerArgument2, -15016, networkSupport005Local3);
-            networkSupport005Local3 = (NetworkSupport005) (RenderingSupport002.nodeDequeState0004.nextBackward(true));
+            networkSupport005Local3 = (AchievementSubmission) (RenderingSupport002.nodeDequeState0004.nextBackward(true));
           }
           if (booleanArgument1) {
             ArchiveProvider.performAction1165(true, -48);

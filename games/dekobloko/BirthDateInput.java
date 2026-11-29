@@ -91,20 +91,20 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           }
           BirthDateValidator.performAction1350(stackIntegerLocal3, 97);
           PcmResampler.mixedSupport006State0002.performAction0066(-42 + IsaacRandom.sceneWidgetState0023.integerState0915, IsaacRandom.sceneWidgetState0023.integerState0896, 0, integerArgument2 + 117, 0);
-          LoginPanel.sceneWidgetState0048.performAction1764(RenderingSupport006.sceneWidgetState0056.integerState0896, integerArgument2 ^ -2, 0, ComponentContainer.integerState0377, 0);
-          stackSceneWidgetLocal4 = MixedSupport071.sceneWidgetState0070;
-          stackIntegerLocal5 = RenderingSupport006.sceneWidgetState0056.integerState0896;
+          LoginPanel.sceneWidgetState0048.performAction1764(AnimatedTextPopup.sceneWidgetState0056.integerState0896, integerArgument2 ^ -2, 0, ComponentContainer.integerState0377, 0);
+          stackSceneWidgetLocal4 = ReflectionCheckRequest.sceneWidgetState0070;
+          stackIntegerLocal5 = AnimatedTextPopup.sceneWidgetState0056.integerState0896;
           if (!MixedSupport097.booleanState0133) {
             stackIntegerLocal6 = 0;
           } else {
             stackIntegerLocal6 = 2 + (40 + MixedSupport139.integerState0855 + 2);
           }
           ((SceneWidget) (Object) stackSceneWidgetLocal4).performAction1764(stackIntegerLocal5 - stackIntegerLocal6, 0, 2 + ComponentContainer.integerState0377, 18, 0);
-          RichTextLayout.sceneWidgetState0020.performAction1764(42 + MixedSupport139.integerState0855, 0, ComponentContainer.integerState0377 - integerArgument2, 18, -40 + (-2 + RenderingSupport006.sceneWidgetState0056.integerState0896 - MixedSupport139.integerState0855));
-          ValidationStatus.sceneWidgetPart008State0006.setScrollPaneBounds(6, ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 0, -2 + (-ComponentContainer.integerState0377 + RenderingSupport006.sceneWidgetState0056.integerState0915) - 20, RenderingSupport006.sceneWidgetState0056.integerState0896, 2);
+          RichTextLayout.sceneWidgetState0020.performAction1764(42 + MixedSupport139.integerState0855, 0, ComponentContainer.integerState0377 - integerArgument2, 18, -40 + (-2 + AnimatedTextPopup.sceneWidgetState0056.integerState0896 - MixedSupport139.integerState0855));
+          ValidationStatus.sceneWidgetPart008State0006.setScrollPaneBounds(6, ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 0, -2 + (-ComponentContainer.integerState0377 + AnimatedTextPopup.sceneWidgetState0056.integerState0915) - 20, AnimatedTextPopup.sceneWidgetState0056.integerState0896, 2);
           ComponentDecorator.sceneWidgetState0078.performAction1764(IsaacRandom.sceneWidgetState0023.integerState0896, 0, -40 + IsaacRandom.sceneWidgetState0023.integerState0915, 40, 0);
           MixedSupport042.sceneWidgetState0033.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 0, 30, 0);
-          MixedSupport106.sceneWidgetState0102.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 30, -2 + AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 70, 0);
+          QuickChatParameterKind.sceneWidgetState0102.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 30, -2 + AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 70, 0);
           integerLocal9 = MixedSupport063.integerState0336 + 3;
           if (MarkerSliderWidget.integerArrayState0014.length < 2) {
             integerLocal9--;
@@ -112,15 +112,15 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           if (booleanArgument1) {
             integerLocal9--;
           }
-          integerLocal11 = (-10 + (-5 + (MixedSupport106.sceneWidgetState0102.integerState0915 - 5) + 2 + (integerLocal9 + 1) / 2)) / (1 + integerLocal9) - 2;
+          integerLocal11 = (-10 + (-5 + (QuickChatParameterKind.sceneWidgetState0102.integerState0915 - 5) + 2 + (integerLocal9 + 1) / 2)) / (1 + integerLocal9) - 2;
           if (integerLocal11 > 30) {
             integerLocal11 = 30;
           }
-          integerLocal12 = -((2 + integerLocal11) * integerLocal9) - 5 + MixedSupport106.sceneWidgetState0102.integerState0915 - 5;
+          integerLocal12 = -((2 + integerLocal11) * integerLocal9) - 5 + QuickChatParameterKind.sceneWidgetState0102.integerState0915 - 5;
           if (integerLocal12 > 40) {
             integerLocal12 = 40;
           }
-          MixedSupport077.sceneWidgetState0075.performAction1764(-5 + MixedSupport106.sceneWidgetState0102.integerState0896 - 5, 0, 5, integerLocal12, 5);
+          MixedSupport077.sceneWidgetState0075.performAction1764(-5 + QuickChatParameterKind.sceneWidgetState0102.integerState0896 - 5, 0, 5, integerLocal12, 5);
           integerLocal13 = integerLocal12 + 5 + 2;
           for (integerLocal1 = 0; integerLocal1 < 4 + MixedSupport063.integerState0336; integerLocal1++) {
             if ((1 != integerLocal1 ||
@@ -202,10 +202,10 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           }
           MixedSupport083.sceneWidgetState0087.performAction1764(360, integerArgument2 ^ -2, 10, -10 + (-120 + SoftwareRaster.integerState0284 - 14), SoftwareRaster.integerState0285 - 360 >> 1);
           FrameTimer.sceneWidgetState0054.performAction1764(MixedSupport083.sceneWidgetState0087.integerState0896, 0, 0, 24, 0);
-          MixedSupport020.sceneWidgetState0013.performAction1764(MixedSupport083.sceneWidgetState0087.integerState0896, 0, 24, MixedSupport083.sceneWidgetState0087.integerState0915 - 24, 0);
-          MixedSupport020.sceneWidgetState0013.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, MixedSupport020.sceneWidgetState0013.integerState0915, 8421504, 11579568);
-          AbstractSprite.sceneWidgetState0039.performAction1764(-10 + MixedSupport020.sceneWidgetState0013.integerState0896, 0, 5, -10 + MixedSupport020.sceneWidgetState0013.integerState0915 - 24 - 2, 5);
-          GameSession.sceneWidgetState0099.performAction1764(80, 0, -29 + MixedSupport020.sceneWidgetState0013.integerState0915, 24, (-80 + MixedSupport020.sceneWidgetState0013.integerState0896) / 2);
+          MultiplayerRankingTable.sceneWidgetState0013.performAction1764(MixedSupport083.sceneWidgetState0087.integerState0896, 0, 24, MixedSupport083.sceneWidgetState0087.integerState0915 - 24, 0);
+          MultiplayerRankingTable.sceneWidgetState0013.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, MultiplayerRankingTable.sceneWidgetState0013.integerState0915, 8421504, 11579568);
+          AbstractSprite.sceneWidgetState0039.performAction1764(-10 + MultiplayerRankingTable.sceneWidgetState0013.integerState0896, 0, 5, -10 + MultiplayerRankingTable.sceneWidgetState0013.integerState0915 - 24 - 2, 5);
+          GameSession.sceneWidgetState0099.performAction1764(80, 0, -29 + MultiplayerRankingTable.sceneWidgetState0013.integerState0915, 24, (-80 + MultiplayerRankingTable.sceneWidgetState0013.integerState0896) / 2);
           DelayedInboundPacket.performAction0139((byte) -81);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal25) {

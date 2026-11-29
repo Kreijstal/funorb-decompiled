@@ -45,7 +45,7 @@ final class MixedSupport053 extends HashNode {
           if (booleanArgument2) {
             if (SceneWidget.mixedSupport099State0001.integerState0581 != MixedSupport119.integerState0772) {
               mixedSupport099Local14 = SceneWidget.mixedSupport099State0001;
-              stringLocal15 = NodeHashTableIterator.substituteIndexedPlaceholders(86, MixedSupport113.stringState0492, new String[]{stringArgument4});
+              stringLocal15 = NodeHashTableIterator.substituteIndexedPlaceholders(86, LevelProgressStateRequest.stringState0492, new String[]{stringArgument4});
               mixedSupport099Local14.sceneWidgetPart002State0002.addTextAction(stringLocal15, 15, integerArgument1 ^ 91);
             } else {
               mixedSupport099Local12 = SceneWidget.mixedSupport099State0001;

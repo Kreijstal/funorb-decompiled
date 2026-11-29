@@ -6,7 +6,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
     static StandardContentDialog uiComponentPart023State0001;
     private BitmapFont bitmapFontState0009;
     private int integerState0134;
-    static MixedSupport106 mixedSupport106State0001;
+    static QuickChatParameterKind mixedSupport106State0001;
     static String stringState0108;
     private boolean booleanState0026;
     static String stringState0109;
@@ -126,7 +126,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
           MixedSupport070.integerState0395 = integerArgument4;
           stringLocal17 = stringArgument3;
           if (!booleanArgument5) {
-            stackStringLocal1 = NetworkSupport007.stringState0345;
+            stackStringLocal1 = QuickChatPhrase.stringState0345;
           } else {
             stackStringLocal1 = ProgressDialog.stringState0461;
           }
@@ -189,19 +189,19 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             }
             integerLocal20++;
           }
-          MixedSupport003.integerState0018 = (PcmResampler.integerState0344 + CachedArchiveSource.integerState0433 << 1) * AccountCreationResultPanel.mixedSupport116State0004.integerState0756;
+          QuickChatCategory.integerState0018 = (PcmResampler.integerState0344 + CachedArchiveSource.integerState0433 << 1) * AccountCreationResultPanel.mixedSupport116State0004.integerState0756;
           MixedSupport035.integerState0219 = -(integerLocal18 >> 1) + (MixedSupport004.integerState0029 + integerLocal18);
           ArchiveIndex.integerState0021 = MixedSupport004.integerState0029 - (integerLocal18 >> 1);
           for (integerLocal21 = 0; integerLocal21 < AlphaWidgetContainer.stringArrayState0012.length; integerLocal21++) {
-            stackIntegerLocal5 = MixedSupport003.integerState0018;
+            stackIntegerLocal5 = QuickChatCategory.integerState0018;
             if (MixedSupport129.integerArrayState0211[integerLocal21] < 0) {
               stackIntegerLocal6 = ComponentDecorator.integerState0497;
             } else {
               stackIntegerLocal6 = BirthDateInput.integerState0835;
             }
-            MixedSupport003.integerState0018 = stackIntegerLocal5 + stackIntegerLocal6;
+            QuickChatCategory.integerState0018 = stackIntegerLocal5 + stackIntegerLocal6;
           }
-          MixedSupport111.integerState0721 = MixedSupport070.integerState0402 - (MixedSupport003.integerState0018 >> 1);
+          MixedSupport111.integerState0721 = MixedSupport070.integerState0402 - (QuickChatCategory.integerState0018 >> 1);
           AccountCreationResultPanel.mixedSupport116State0004.initializeSelection(0, 0, MixedSupport101.computeInteger1269(MixedSupport101.integerState0590, -2141435999, HashNode.integerState0069), booleanArgument1);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal22) {
@@ -247,7 +247,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
           for (integerLocal5 = 0; integerLocal5 < integerLocal2; integerLocal5++) {
             integerArrayLocal4[integerLocal5] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal3[integerLocal5], 255)];
           }
-          rgbSpriteArrayLocal7[integerLocal1] = new RgbSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, InputAdapter003.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], integerArrayLocal4);
+          rgbSpriteArrayLocal7[integerLocal1] = new RgbSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], integerArrayLocal4);
         }
         MixedSupport089.performAction1138(126);
         if (booleanArgument1) {
@@ -268,6 +268,6 @@ final class LabeledWidgetContainer extends ComponentDecorator {
         stringState0108 = "If you do nothing the game will revert to normal view in <%0> second.";
         stringState0109 = "Instructions";
         booleanState0027 = false;
-        mixedSupport106State0001 = new MixedSupport106(12, 0, 1, 0);
+        mixedSupport106State0001 = new QuickChatParameterKind(12, 0, 1, 0);
     }
 }

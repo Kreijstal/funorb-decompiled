@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class NetworkSupport007 extends DualNode {
+final class QuickChatPhrase extends DualNode {
     int[] integerArrayState0154;
     static long longState0030;
     static String stringState0345;
@@ -15,7 +15,7 @@ final class NetworkSupport007 extends DualNode {
     static HuffmanCodec huffmanCodecState0001;
     static int[] integerArrayState0156;
 
-    final void performAction1038(byte byteArgument1, PacketBuffer packetBufferArgument2) {
+    final void decodePhrase(byte byteArgument1, PacketBuffer packetBufferArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -29,14 +29,14 @@ final class NetworkSupport007 extends DualNode {
           while (true) {
             integerLocal1 = packetBufferArgument2.readUnsignedByte((byte) -88);
             if (integerLocal1 != 0) {
-              this.performAction1039(integerLocal1, byteArgument1 ^ 2598, packetBufferArgument2);
+              this.decodePhraseTag(integerLocal1, byteArgument1 ^ 2598, packetBufferArgument2);
               continue;
             }
             break;
           }
           if (byteArgument1 != 80) {
             packetBufferLocal8 = (PacketBuffer) null;
-            this.performAction1038((byte) 71, (PacketBuffer) null);
+            this.decodePhrase((byte) 71, (PacketBuffer) null);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
@@ -53,7 +53,7 @@ final class NetworkSupport007 extends DualNode {
         }
     }
 
-    final String computeString1043(byte byteArgument1) {
+    final String getPhrasePreviewText(byte byteArgument1) {
         int integerLocal1 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -62,7 +62,7 @@ final class NetworkSupport007 extends DualNode {
         StringBuilder stringBuilderLocal6 = stringBuilderLocal5;
         if (byteArgument1 > -57) {
           PacketBuffer packetBufferLocal7 = (PacketBuffer) null;
-          this.performAction1038((byte) 104, (PacketBuffer) null);
+          this.decodePhrase((byte) 104, (PacketBuffer) null);
         }
         if (null == this.stringArrayState0022) {
           return "";
@@ -75,11 +75,11 @@ final class NetworkSupport007 extends DualNode {
         return stringBuilderLocal6.toString();
     }
 
-    final void performAction1042(int integerArgument1) {
+    final void markPhraseLinksGlobal(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument1 != 19423) {
-          NetworkSupport007.resetStaticState(-120);
+          QuickChatPhrase.resetStaticState(-120);
         }
         if (this.integerArrayState0154 != null) {
           for (integerLocal1 = 0; integerLocal1 < this.integerArrayState0154.length; integerLocal1++) {
@@ -100,7 +100,7 @@ final class NetworkSupport007 extends DualNode {
         }
     }
 
-    private final void performAction1039(int integerArgument1, int integerArgument2, PacketBuffer packetBufferArgument3) {
+    private final void decodePhraseTag(int integerArgument1, int integerArgument2, PacketBuffer packetBufferArgument3) {
         int[] integerArrayLocal1 = null;
         int integerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -111,7 +111,7 @@ final class NetworkSupport007 extends DualNode {
         RuntimeException runtimeExceptionLocal8 = null;
         int integerLocal9 = 0;
         int integerLocal10 = 0;
-        MixedSupport106 mixedSupport106Local11 = null;
+        QuickChatParameterKind mixedSupport106Local11 = null;
         int integerLocal12 = 0;
         integerLocal12 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
@@ -139,7 +139,7 @@ final class NetworkSupport007 extends DualNode {
                   integerArrayLocal1 = new int[mixedSupport106Local11.integerState0672];
                   this.integerArrayArrayState0016[integerLocal9] = integerArrayLocal1;
                   for (integerLocal2 = 0; integerLocal2 < mixedSupport106Local11.integerState0672; integerLocal2++) {
-                    this.integerArrayArrayState0016[integerLocal9][integerLocal2] = packetBufferArgument3.readUnsignedShort(MixedSupport106.bitwiseXor(integerArgument2, 2677));
+                    this.integerArrayArrayState0016[integerLocal9][integerLocal2] = packetBufferArgument3.readUnsignedShort(QuickChatParameterKind.bitwiseXor(integerArgument2, 2677));
                   }
                 }
               }
@@ -210,7 +210,7 @@ final class NetworkSupport007 extends DualNode {
         }
     }
 
-    NetworkSupport007() {
+    QuickChatPhrase() {
     }
 
     final static RgbSprite computeRgbSprite1040(RgbSprite rgbSpriteArgument1, boolean booleanArgument2, byte byteArgument3, boolean booleanArgument4) {

@@ -242,11 +242,11 @@ class UiComponent extends HashNode {
             cipherPacketBufferLocal2.writeNullTerminatedString(0, stringArgument4);
           }
           if (stringArgument6 != null) {
-            MixedSupport061.computeInteger0730(-20539, cipherPacketBufferLocal2, stringArgument6);
+            RememberedLoginMethod.writeCompressedChatText(-20539, cipherPacketBufferLocal2, stringArgument6);
           } else {
             cipherPacketBufferLocal2.writeShort(-1, integerArgument5);
             if (DekoBlokoClient.obfuscationControl) {
-              MixedSupport061.computeInteger0730(-20539, cipherPacketBufferLocal2, stringArgument6);
+              RememberedLoginMethod.writeCompressedChatText(-20539, cipherPacketBufferLocal2, stringArgument6);
             }
           }
           cipherPacketBufferLocal2.writeLengthByte(cipherPacketBufferLocal2.position - integerLocal1, true);
@@ -271,7 +271,7 @@ class UiComponent extends HashNode {
         }
     }
 
-    final static void performAction0216(int integerArgument1, NetworkSupport005 networkSupport005Argument2, int integerArgument3) {
+    final static void enqueueAchievementSubmission(int integerArgument1, AchievementSubmission networkSupport005Argument2, int integerArgument3) {
         if (integerArgument3 != -697) {
           return;
         }
@@ -476,7 +476,7 @@ class UiComponent extends HashNode {
             this.integerState0104 = 110;
           }
           MixedSupport123.integerState0787 = DualNode.integerState0062;
-          MixedSupport112.performAction1470(this.getTooltipText((byte) 113), -1);
+          ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
         if (HuffmanCodec.integerState0353 == 0) {
@@ -498,7 +498,7 @@ class UiComponent extends HashNode {
               this.integerState0104 = 110;
             }
             MixedSupport123.integerState0787 = DualNode.integerState0062;
-            MixedSupport112.performAction1470(this.getTooltipText((byte) 113), -1);
+            ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
             return booleanArgument2;
           }
           if (MixedSupport123.integerState0787 == 0) {
@@ -506,7 +506,7 @@ class UiComponent extends HashNode {
               this.integerState0104 = 110;
             }
             MixedSupport123.integerState0787 = DualNode.integerState0062;
-            MixedSupport112.performAction1470(this.getTooltipText((byte) 113), -1);
+            ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
             return booleanArgument2;
           }
           this.pointerReleased(MixedSupport101.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
@@ -526,7 +526,7 @@ class UiComponent extends HashNode {
             this.integerState0104 = 110;
           }
           MixedSupport123.integerState0787 = DualNode.integerState0062;
-          MixedSupport112.performAction1470(this.getTooltipText((byte) 113), -1);
+          ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
         if (integerLocal1 == 0) {
@@ -541,7 +541,7 @@ class UiComponent extends HashNode {
               this.integerState0104 = 110;
             }
             MixedSupport123.integerState0787 = DualNode.integerState0062;
-            MixedSupport112.performAction1470(this.getTooltipText((byte) 113), -1);
+            ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
             return booleanArgument2;
           }
           if (MixedSupport123.integerState0787 == 0) {
@@ -549,7 +549,7 @@ class UiComponent extends HashNode {
               this.integerState0104 = 110;
             }
             MixedSupport123.integerState0787 = DualNode.integerState0062;
-            MixedSupport112.performAction1470(this.getTooltipText((byte) 113), -1);
+            ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
             return booleanArgument2;
           }
           this.pointerReleased(MixedSupport101.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
@@ -569,7 +569,7 @@ class UiComponent extends HashNode {
             this.integerState0104 = 110;
           }
           MixedSupport123.integerState0787 = DualNode.integerState0062;
-          MixedSupport112.performAction1470(this.getTooltipText((byte) 113), -1);
+          ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
         this.handleWheel(MixedSupport101.integerState0590, integerArgument1, HashNode.integerState0069, this, HuffmanCodec.integerState0353, integerArgument3, false);
@@ -588,7 +588,7 @@ class UiComponent extends HashNode {
             this.integerState0104 = 110;
           }
           MixedSupport123.integerState0787 = DualNode.integerState0062;
-          MixedSupport112.performAction1470(this.getTooltipText((byte) 113), -1);
+          ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
         if (MixedSupport123.integerState0787 == 0) {
@@ -596,7 +596,7 @@ class UiComponent extends HashNode {
             this.integerState0104 = 110;
           }
           MixedSupport123.integerState0787 = DualNode.integerState0062;
-          MixedSupport112.performAction1470(this.getTooltipText((byte) 113), -1);
+          ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
         this.pointerReleased(MixedSupport101.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
@@ -616,7 +616,7 @@ class UiComponent extends HashNode {
           this.integerState0104 = 110;
         }
         MixedSupport123.integerState0787 = DualNode.integerState0062;
-        MixedSupport112.performAction1470(this.getTooltipText((byte) 113), -1);
+        ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
         return booleanArgument2;
     }
 
@@ -776,34 +776,34 @@ class UiComponent extends HashNode {
         RgbSprite[] rgbSpriteArrayLocal3 = new RgbSprite[9];
         RgbSprite[] rgbSpriteArrayLocal4 = rgbSpriteArrayLocal3;
         if (integerArgument2 < -10) {
-          cachedRgbSpriteLocal1 = NetworkSupport012.createSolidColorSquare((byte) -125, integerArgument1, integerArgument4);
+          cachedRgbSpriteLocal1 = QuickChatPhraseArchive.createSolidColorSquare((byte) -125, integerArgument1, integerArgument4);
           rgbSpriteArrayLocal3[6] = cachedRgbSpriteLocal1;
           rgbSpriteArrayLocal4[3] = cachedRgbSpriteLocal1;
           rgbSpriteArrayLocal4[2] = cachedRgbSpriteLocal1;
           rgbSpriteArrayLocal4[1] = cachedRgbSpriteLocal1;
           rgbSpriteArrayLocal4[0] = cachedRgbSpriteLocal1;
-          cachedRgbSpriteLocal2 = NetworkSupport012.createSolidColorSquare((byte) -109, integerArgument1, integerArgument3);
+          cachedRgbSpriteLocal2 = QuickChatPhraseArchive.createSolidColorSquare((byte) -109, integerArgument1, integerArgument3);
           rgbSpriteArrayLocal3[8] = cachedRgbSpriteLocal2;
           rgbSpriteArrayLocal4[7] = cachedRgbSpriteLocal2;
           rgbSpriteArrayLocal4[5] = cachedRgbSpriteLocal2;
           if (0 != integerArgument5) {
-            rgbSpriteArrayLocal3[4] = NetworkSupport012.createSolidColorSquare((byte) -121, 64, integerArgument5);
+            rgbSpriteArrayLocal3[4] = QuickChatPhraseArchive.createSolidColorSquare((byte) -121, 64, integerArgument5);
           }
           return rgbSpriteArrayLocal4;
         }
         stringState0079 = (String) null;
-        RgbSprite cachedRgbSpriteLocal5 = NetworkSupport012.createSolidColorSquare((byte) -125, integerArgument1, integerArgument4);
+        RgbSprite cachedRgbSpriteLocal5 = QuickChatPhraseArchive.createSolidColorSquare((byte) -125, integerArgument1, integerArgument4);
         rgbSpriteArrayLocal3[6] = cachedRgbSpriteLocal5;
         rgbSpriteArrayLocal4[3] = cachedRgbSpriteLocal5;
         rgbSpriteArrayLocal4[2] = cachedRgbSpriteLocal5;
         rgbSpriteArrayLocal4[1] = cachedRgbSpriteLocal5;
         rgbSpriteArrayLocal4[0] = cachedRgbSpriteLocal5;
-        RgbSprite cachedRgbSpriteLocal6 = NetworkSupport012.createSolidColorSquare((byte) -109, integerArgument1, integerArgument3);
+        RgbSprite cachedRgbSpriteLocal6 = QuickChatPhraseArchive.createSolidColorSquare((byte) -109, integerArgument1, integerArgument3);
         rgbSpriteArrayLocal3[8] = cachedRgbSpriteLocal6;
         rgbSpriteArrayLocal4[7] = cachedRgbSpriteLocal6;
         rgbSpriteArrayLocal4[5] = cachedRgbSpriteLocal6;
         if (0 != integerArgument5) {
-          rgbSpriteArrayLocal3[4] = NetworkSupport012.createSolidColorSquare((byte) -121, 64, integerArgument5);
+          rgbSpriteArrayLocal3[4] = QuickChatPhraseArchive.createSolidColorSquare((byte) -121, 64, integerArgument5);
         }
         return rgbSpriteArrayLocal4;
     }

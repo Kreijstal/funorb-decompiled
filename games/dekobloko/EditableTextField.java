@@ -245,7 +245,7 @@ class EditableTextField extends InteractiveComponent {
     }
 
     final static void performAction1445(boolean booleanArgument1) {
-        MixedSupport032.performAction0472(-1199770620);
+        QuickChatCategoryArchive.performAction0472(-1199770620);
         if (booleanArgument1) {
           return;
         }

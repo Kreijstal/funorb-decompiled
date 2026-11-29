@@ -6,7 +6,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     static String stringState0619;
     static RgbSprite rgbSpriteState0072;
     static ResourceArchive resourceArchiveState0026;
-    static MixedSupport106 mixedSupport106State0014;
+    static QuickChatParameterKind mixedSupport106State0014;
     static RgbSprite rgbSpriteState0073;
     static int integerState0929;
     static boolean booleanState0223;
@@ -422,6 +422,6 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     static {
         stringState0619 = "Find opponents";
-        mixedSupport106State0014 = new MixedSupport106(11, 0, 1, 2);
+        mixedSupport106State0014 = new QuickChatParameterKind(11, 0, 1, 2);
     }
 }

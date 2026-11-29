@@ -218,9 +218,9 @@ final class MixedSupport127 {
                   integerLocal18 = stackIntegerLocal6;
                 } else {
                   if (integerArgument3 != -1) {
-                    stackIntegerLocal5 = (integerLocal17 != (255 & MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032[integerArgument3])) ? 0 : 1;
+                    stackIntegerLocal5 = (integerLocal17 != (255 & AccountValidationResult.sceneWidgetPart013State0001.byteArrayState0032[integerArgument3])) ? 0 : 1;
                   } else {
-                    stackIntegerLocal5 = (MixedSupport016.sceneWidgetPart013State0001.integerState0840 != MarkerSliderWidget.integerArrayState0014[integerLocal17]) ? 0 : 1;
+                    stackIntegerLocal5 = (AccountValidationResult.sceneWidgetPart013State0001.integerState0840 != MarkerSliderWidget.integerArrayState0014[integerLocal17]) ? 0 : 1;
                   }
                   integerLocal18 = stackIntegerLocal5;
                 }

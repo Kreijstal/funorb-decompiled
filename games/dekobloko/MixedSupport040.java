@@ -57,7 +57,7 @@ final class MixedSupport040 {
         if (integerArgument3 <= -7) {
           VertexMesh.rgbSpriteState0064.drawWithIntensity(integerArgument1, 445 + integerArgument4, integerArgument2);
           MixedSupport100.rgbSpriteState0041.drawWithIntensity(integerArgument1 + 35, integerArgument4 + 445, integerArgument2);
-          MixedSupport144.rgbSpriteState0071.drawWithIntensity(integerArgument1 + 605, integerArgument4 + 445, integerArgument2);
+          RasterStateSnapshot.rgbSpriteState0071.drawWithIntensity(integerArgument1 + 605, integerArgument4 + 445, integerArgument2);
           return;
         }
     }

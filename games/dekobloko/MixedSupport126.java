@@ -70,20 +70,20 @@ final class MixedSupport126 {
         MixedSupport126.computeInteger1627(-56, (byte) 45, 35);
     }
 
-    final static MixedSupport113 computeMixedSupport1131628(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
-        MixedSupport113 mixedSupport113Local1 = new MixedSupport113();
+    final static LevelProgressStateRequest requestLevelProgressState(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+        LevelProgressStateRequest mixedSupport113Local1 = new LevelProgressStateRequest();
         if (integerArgument4 > 95) {
           mixedSupport113Local1.integerArrayState0202 = new int[integerArgument1];
           mixedSupport113Local1.integerState0731 = integerArgument3;
           AlphaWidgetContainer.nodeDequeState0008.addFirst(mixedSupport113Local1, 2777);
-          ReturnedShapeCache.performAction1177(-102, integerArgument2, mixedSupport113Local1);
+          ReturnedShapeCache.writeLevelProgressStateRequest(-102, integerArgument2, mixedSupport113Local1);
           return mixedSupport113Local1;
         }
         stringState0549 = (String) null;
         mixedSupport113Local1.integerArrayState0202 = new int[integerArgument1];
         mixedSupport113Local1.integerState0731 = integerArgument3;
         AlphaWidgetContainer.nodeDequeState0008.addFirst(mixedSupport113Local1, 2777);
-        ReturnedShapeCache.performAction1177(-102, integerArgument2, mixedSupport113Local1);
+        ReturnedShapeCache.writeLevelProgressStateRequest(-102, integerArgument2, mixedSupport113Local1);
         return mixedSupport113Local1;
     }
 

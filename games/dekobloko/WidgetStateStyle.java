@@ -233,7 +233,7 @@ final class WidgetStateStyle {
             if (DebouncedFieldValidator.mixedSupport132State0001 == StandardContentDialog.mixedSupport132State0009) {
               if (booleanArgument6) {
                 stringLocal26 = (String) null;
-                SceneWidgetPart014.mixedSupport043State0001 = MixedSupport113.createLoginCredentialPayload(GameAssets.longState0046, stringArgument3, false, (String) null, 0);
+                SceneWidgetPart014.mixedSupport043State0001 = LevelProgressStateRequest.createLoginCredentialPayload(GameAssets.longState0046, stringArgument3, false, (String) null, 0);
               } else {
                 SceneWidgetPart014.mixedSupport043State0001 = MouseWheelInput.createLoginPayloadForIdentifier(false, stringArgument3, stringArgument1, 9507);
               }
@@ -249,7 +249,7 @@ final class WidgetStateStyle {
               if (integerLocal19 != 0) {
                 HashNode.integerState0070 = integerLocal19;
                 StandardContentDialog.mixedSupport132State0009 = HashNode.mixedSupport132State0002;
-                NetworkSupport012.integerState0759 = -1;
+                QuickChatPhraseArchive.integerState0759 = -1;
               } else {
                 StandardContentDialog.mixedSupport132State0009 = MixedSupport070.mixedSupport132State0004;
               }
@@ -276,7 +276,7 @@ final class WidgetStateStyle {
               if (integerLocal28 != 0 &&
                 integerLocal28 != 1) {
                 if (8 != integerLocal28) {
-                  NetworkSupport012.integerState0759 = -1;
+                  QuickChatPhraseArchive.integerState0759 = -1;
                   StandardContentDialog.mixedSupport132State0009 = HashNode.mixedSupport132State0002;
                   frameRemainderLocal31 = false;
                 }
@@ -288,7 +288,7 @@ final class WidgetStateStyle {
                 }
               }
               if (frameRemainderLocal31) {
-                NetworkSupport012.integerState0759 = -1;
+                QuickChatPhraseArchive.integerState0759 = -1;
                 StandardContentDialog.mixedSupport132State0009 = ArchiveProvider.mixedSupport132State0008;
               }
             }
@@ -306,12 +306,12 @@ final class WidgetStateStyle {
               }
               if (!booleanArgument6) {
                 stackBooleanLocal4 = (0 != (8 & integerLocal22));
-                MixedSupport144.booleanState0221 = stackBooleanLocal4;
+                RasterStateSnapshot.booleanState0221 = stackBooleanLocal4;
                 stackBooleanLocal5 = ((4 & integerLocal22) != 0);
                 LinkWidgetPainter.booleanState0132 = stackBooleanLocal5;
                 stackBooleanLocal6 = ((integerLocal22 & 2) != 0);
                 PacketBuffer.booleanState0228 = stackBooleanLocal6;
-                if (MixedSupport144.booleanState0221) {
+                if (RasterStateSnapshot.booleanState0221) {
                   PacketBuffer.booleanState0228 = true;
                 }
               }
@@ -532,12 +532,12 @@ final class WidgetStateStyle {
     }
 
     final static void performAction1548(boolean booleanArgument1) {
-        if (MixedSupport020.fullscreenCanvasState0001 == null) {
+        if (MultiplayerRankingTable.fullscreenCanvasState0001 == null) {
           return;
         }
-        SceneWidgetPart012.performAction1609(booleanArgument1, MixedSupport020.fullscreenCanvasState0001);
-        MixedSupport020.fullscreenCanvasState0001.exitFullscreen(GzipDecompressor.platformServiceState0003, 115);
-        MixedSupport020.fullscreenCanvasState0001 = null;
+        LobbyPlayerRow.performAction1609(booleanArgument1, MultiplayerRankingTable.fullscreenCanvasState0001);
+        MultiplayerRankingTable.fullscreenCanvasState0001.exitFullscreen(GzipDecompressor.platformServiceState0003, 115);
+        MultiplayerRankingTable.fullscreenCanvasState0001 = null;
         if (null != MixedSupport077.displayModeControllerState0001) {
           MixedSupport077.displayModeControllerState0001.restorePreviousSize((byte) -110);
         }

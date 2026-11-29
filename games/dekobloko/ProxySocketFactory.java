@@ -300,14 +300,14 @@ final class ProxySocketFactory extends SocketFactory {
 
     final static boolean computeBoolean1478(byte byteArgument1) {
         int integerLocal1 = 0;
-        MixedSupport071 mixedSupport071Local2 = null;
+        ReflectionCheckRequest mixedSupport071Local2 = null;
         RuntimeException runtimeExceptionLocal3 = null;
         int integerLocal4 = 0;
-        MixedSupport071 mixedSupport071Local5 = null;
+        ReflectionCheckRequest mixedSupport071Local5 = null;
         RuntimeException caughtExceptionLocal6 = null;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          mixedSupport071Local5 = (MixedSupport071) (MixedSupport002.nodeDequeState0001.beginBackward((byte) -95));
+          mixedSupport071Local5 = (ReflectionCheckRequest) (MixedSupport002.nodeDequeState0001.beginBackward((byte) -95));
           mixedSupport071Local2 = mixedSupport071Local5;
           if (mixedSupport071Local2 == null) {
             return false;

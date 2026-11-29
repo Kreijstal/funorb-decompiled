@@ -30,7 +30,7 @@ final class GrowableIntArray {
           ArchiveRequestManager.longState0011 = cachedLongLocal1;
           MixedSupport095.longState0040 = cachedLongLocal1;
           if (MixedSupport066.asyncTaskState0004.integerState0510 != 1) {
-            StandardContentDialog.mixedSupport132State0009 = MixedSupport071.mixedSupport132State0005;
+            StandardContentDialog.mixedSupport132State0009 = ReflectionCheckRequest.mixedSupport132State0005;
           } else {
             try {
               GameSession.bufferedSocketState0002 = new BufferedSocket((java.net.Socket) (MixedSupport066.asyncTaskState0004.objectState0004), GzipDecompressor.platformServiceState0002);
@@ -47,7 +47,7 @@ final class GrowableIntArray {
             } catch (java.io.IOException caughtParameterLocal7) {
               caughtExceptionLocal6 = caughtParameterLocal7;
               iOExceptionLocal4 = (IOException) (Object) caughtExceptionLocal6;
-              StandardContentDialog.mixedSupport132State0009 = MixedSupport071.mixedSupport132State0005;
+              StandardContentDialog.mixedSupport132State0009 = ReflectionCheckRequest.mixedSupport132State0005;
               MixedSupport066.asyncTaskState0004 = null;
               integerLocal2 = 79 / ((integerArgument2 - 21) / 48);
               return true;
@@ -68,7 +68,7 @@ final class GrowableIntArray {
         return this.integerState0498 + 1;
     }
 
-    final static String computeString1023(int integerArgument1, MixedSupport056 mixedSupport056Argument2) {
+    final static String computeString1023(int integerArgument1, ChatMessage mixedSupport056Argument2) {
         String stackStringLocal1 = null;
         Object stackObjectLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;

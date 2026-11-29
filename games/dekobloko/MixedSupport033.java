@@ -250,11 +250,11 @@ final class MixedSupport033 extends HashNode {
         }
     }
 
-    final static MixedSupport016 pollPlayerNameAvailability(int integerArgument1, String stringArgument2) {
+    final static AccountValidationResult pollPlayerNameAvailability(int integerArgument1, String stringArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         Object stackObjectLocal2 = null;
         Object stackObjectLocal3 = null;
-        MixedSupport016 stackMixedSupport016Local4 = null;
+        AccountValidationResult stackMixedSupport016Local4 = null;
         RuntimeException stackRuntimeExceptionLocal5 = null;
         StringBuilder stackStringBuilderLocal6 = null;
         String stackStringLocal7 = null;
@@ -265,9 +265,9 @@ final class MixedSupport033 extends HashNode {
           }
           if (AccountFieldStatusIndicator.mixedSupport004State0003 == ModalDialogHost.mixedSupport004State0001) {
             stackObjectLocal2 = null;
-            return (MixedSupport016) (stackObjectLocal2);
+            return (AccountValidationResult) (stackObjectLocal2);
           }
-          if (ModalDialogHost.mixedSupport004State0001 == MixedSupport071.mixedSupport004State0002 &&
+          if (ModalDialogHost.mixedSupport004State0001 == ReflectionCheckRequest.mixedSupport004State0002 &&
             stringArgument2.equals(BirthDateTextFields.stringState0435)) {
             ModalDialogHost.mixedSupport004State0001 = MixedSupport127.mixedSupport004State0005;
             stackMixedSupport016Local4 = PcmResampler.mixedSupport016State0002;
@@ -277,7 +277,7 @@ final class MixedSupport033 extends HashNode {
           ModalDialogHost.mixedSupport004State0001 = AccountFieldStatusIndicator.mixedSupport004State0003;
           BirthDateTextFields.stringState0435 = stringArgument2;
           stackObjectLocal3 = null;
-          return (MixedSupport016) (stackObjectLocal3);
+          return (AccountValidationResult) (stackObjectLocal3);
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal8 = caughtParameterLocal9;
           runtimeExceptionLocal1 = caughtExceptionLocal8;

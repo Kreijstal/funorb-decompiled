@@ -68,7 +68,7 @@ abstract class Framebuffer {
           packetBufferLocal26.position = -2 + byteArrayArgument2.length;
           GameMenuOption.integerState0177 = packetBufferLocal26.readUnsignedShort(3);
           MixedSupport022.booleanArrayState0004 = new boolean[GameMenuOption.integerState0177];
-          InputAdapter003.integerArrayState0206 = new int[GameMenuOption.integerState0177];
+          HighscorePlayerNameEntry.integerArrayState0206 = new int[GameMenuOption.integerState0177];
           MixedSupport039.integerArrayState0047 = new int[GameMenuOption.integerState0177];
           MixedSupport123.integerArrayState0208 = new int[GameMenuOption.integerState0177];
           MixedSupport052.integerArrayState0054 = new int[GameMenuOption.integerState0177];
@@ -79,10 +79,10 @@ abstract class Framebuffer {
           MixedSupport057.integerState0297 = packetBufferLocal26.readUnsignedShort(3);
           integerLocal12 = 1 + (packetBufferLocal26.readUnsignedByte((byte) -104) & 255);
           for (integerLocal13 = 0; integerLocal13 < GameMenuOption.integerState0177; integerLocal13++) {
-            InputAdapter003.integerArrayState0206[integerLocal13] = packetBufferLocal25.readUnsignedShort(MixedSupport106.bitwiseXor((int) byteArgument1, -69));
+            HighscorePlayerNameEntry.integerArrayState0206[integerLocal13] = packetBufferLocal25.readUnsignedShort(QuickChatParameterKind.bitwiseXor((int) byteArgument1, -69));
           }
           for (integerLocal31 = 0; GameMenuOption.integerState0177 > integerLocal31; integerLocal31++) {
-            MixedSupport039.integerArrayState0047[integerLocal31] = packetBufferLocal26.readUnsignedShort(MixedSupport106.bitwiseXor((int) byteArgument1, -69));
+            MixedSupport039.integerArrayState0047[integerLocal31] = packetBufferLocal26.readUnsignedShort(QuickChatParameterKind.bitwiseXor((int) byteArgument1, -69));
           }
           for (integerLocal32 = 0; integerLocal32 < GameMenuOption.integerState0177; integerLocal32++) {
             MixedSupport123.integerArrayState0208[integerLocal32] = packetBufferLocal26.readUnsignedShort(3);

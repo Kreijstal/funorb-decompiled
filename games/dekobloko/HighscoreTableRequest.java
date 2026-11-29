@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class MixedSupport068 extends HashNode {
+final class HighscoreTableRequest extends HashNode {
     int integerState0357;
     String[][] stringArrayArrayState0004;
     int integerState0358;
@@ -80,7 +80,7 @@ final class MixedSupport068 extends HashNode {
             integerLocal3 = 1;
             integerLocal4 = 1;
           }
-          MixedSupport088.integerArrayState0171 = MixedSupport032.computeIntegerArray0474(integerLocal4 * integerLocal1, integerLocal1 * integerLocal3, (byte) 90);
+          MixedSupport088.integerArrayState0171 = QuickChatCategoryArchive.computeIntegerArray0474(integerLocal4 * integerLocal1, integerLocal1 * integerLocal3, (byte) 90);
           return;
         }
         if (integerLocal2 < 105) {
@@ -132,7 +132,7 @@ final class MixedSupport068 extends HashNode {
             integerLocal6 = 1;
             integerLocal8 = 1;
           }
-          MixedSupport088.integerArrayState0171 = MixedSupport032.computeIntegerArray0474(integerLocal8 * integerLocal1, integerLocal1 * integerLocal6, (byte) 90);
+          MixedSupport088.integerArrayState0171 = QuickChatCategoryArchive.computeIntegerArray0474(integerLocal8 * integerLocal1, integerLocal1 * integerLocal6, (byte) 90);
           return;
         }
         if (120 > integerLocal2) {
@@ -186,7 +186,7 @@ final class MixedSupport068 extends HashNode {
           integerLocal7 = 1;
           integerLocal9 = 1;
         }
-        MixedSupport088.integerArrayState0171 = MixedSupport032.computeIntegerArray0474(integerLocal9 * integerLocal1, integerLocal1 * integerLocal7, (byte) 90);
+        MixedSupport088.integerArrayState0171 = QuickChatCategoryArchive.computeIntegerArray0474(integerLocal9 * integerLocal1, integerLocal1 * integerLocal7, (byte) 90);
         return;
     }
 
@@ -238,7 +238,7 @@ final class MixedSupport068 extends HashNode {
         }
     }
 
-    MixedSupport068() {
+    HighscoreTableRequest() {
     }
 
     public static void clearStaticReferences(int integerArgument1) {

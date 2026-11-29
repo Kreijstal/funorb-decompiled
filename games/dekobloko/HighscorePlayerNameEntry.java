@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class InputAdapter003 {
+final class HighscorePlayerNameEntry {
     static String[] stringArrayState0042;
     static String stringState0498;
     String stringState0499;
@@ -36,7 +36,7 @@ final class InputAdapter003 {
             return stackStringLocal6;
           }
           charSequenceLocal5 = (CharSequence) ((Object) stringArgument1);
-          if (!MixedSupport023.computeBoolean0340(charSequenceLocal5, (byte) -70)) {
+          if (!DisplayMode.computeBoolean0340(charSequenceLocal5, (byte) -70)) {
             stackStringLocal7 = RenderingSupport003.stringState0199;
             return stackStringLocal7;
           }
@@ -93,7 +93,7 @@ final class InputAdapter003 {
           return;
         }
         String stringLocal1 = (String) null;
-        InputAdapter003.computeString1491((String) null, (String) null, 114, (byte) 124);
+        HighscorePlayerNameEntry.computeString1491((String) null, (String) null, 114, (byte) 124);
         stringArrayState0042 = null;
         stringArrayState0044 = null;
         stringArrayState0043 = null;
@@ -115,7 +115,7 @@ final class InputAdapter003 {
         try {
           if (integerArgument5 < 54) {
             platformServiceLocal4 = (PlatformService) null;
-            InputAdapter003.createFullscreenCanvas(-76, (PlatformService) null, 0, 22, 26, 93);
+            HighscorePlayerNameEntry.createFullscreenCanvas(-76, (PlatformService) null, 0, 22, 26, 93);
           }
           frameLocal5 = GameDomainSupport004.createFullscreenFrame(integerArgument6, platformServiceArgument2, integerArgument1, integerArgument3, false, integerArgument4);
           frameLocal1 = frameLocal5;
@@ -179,7 +179,7 @@ final class InputAdapter003 {
         String[] stringArrayLocal32 = null;
         try {
           if (byteArgument6 > -2) {
-            InputAdapter003.computeBoolean1490((String) null, 4, -122L);
+            HighscorePlayerNameEntry.computeBoolean1490((String) null, 4, -122L);
           }
           stringArrayLocal32 = (String[]) null;
           PlayerNamePrompt.performAction0615(byteArrayArgument10, 1, indexedSpriteArrayArgument11, resourceArchiveArgument4, stringArrayArgument8, 3, integerArgument13, resourceArchiveArgument14, stringArrayArrayArgument7, rgbSpriteArrayArrayArgument18, booleanArgument2, integerArrayArgument5, rgbSpriteArrayArrayArgument17, byteArrayArgument3, stringArrayArrayArgument1, resourceArchiveArgument16, integerArgument19, stringArrayArgument15, integerArrayArgument12, (String[]) null);
@@ -293,7 +293,7 @@ final class InputAdapter003 {
             sceneWidgetPart014Local1.stringState0604 != null) {
             return true;
           }
-          stackBooleanLocal3 = (MixedSupport016.sceneWidgetPart013State0001 != null) && (MixedSupport011.computeSceneWidgetPart0120156(longArgument3, (byte) 50) != null);
+          stackBooleanLocal3 = (AccountValidationResult.sceneWidgetPart013State0001 != null) && (MixedSupport011.computeSceneWidgetPart0120156(longArgument3, (byte) 50) != null);
           return stackBooleanLocal3;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

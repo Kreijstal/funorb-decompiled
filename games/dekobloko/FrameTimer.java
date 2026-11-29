@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class FrameTimer {
-    static MixedSupport106 mixedSupport106State0004;
+    static QuickChatParameterKind mixedSupport106State0004;
     static SceneWidget sceneWidgetState0054;
     static int integerState0320;
     static RawSound rawSoundState0011;
@@ -105,6 +105,6 @@ abstract class FrameTimer {
     }
 
     static {
-        mixedSupport106State0004 = new MixedSupport106(2, 4, 4, 0);
+        mixedSupport106State0004 = new QuickChatParameterKind(2, 4, 4, 0);
     }
 }

@@ -4,8 +4,8 @@
 final class ReturnedShapeCache {
     private ReturnedShape[] returnedShapeArrayState0002;
     static String stringState0385;
-    static MixedSupport106 mixedSupport106State0007;
-    static MixedSupport032 mixedSupport032State0001;
+    static QuickChatParameterKind mixedSupport106State0007;
+    static QuickChatCategoryArchive mixedSupport032State0001;
     static String stringState0386;
 
     final static int computeInteger1176(int integerArgument1, int integerArgument2, int integerArgument3) {
@@ -13,8 +13,8 @@ final class ReturnedShapeCache {
         if (integerArgument2 >= 76) {
           return integerLocal1 + (integerArgument3 + (integerArgument3 >>> 31)) % integerArgument1;
         }
-        MixedSupport113 mixedSupport113Local2 = (MixedSupport113) null;
-        ReturnedShapeCache.performAction1177(106, 18, (MixedSupport113) null);
+        LevelProgressStateRequest mixedSupport113Local2 = (LevelProgressStateRequest) null;
+        ReturnedShapeCache.writeLevelProgressStateRequest(106, 18, (LevelProgressStateRequest) null);
         return integerLocal1 + (integerArgument3 + (integerArgument3 >>> 31)) % integerArgument1;
     }
 
@@ -55,7 +55,7 @@ final class ReturnedShapeCache {
         integerLocal11 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (!booleanArgument1) {
-            mixedSupport032State0001 = (MixedSupport032) null;
+            mixedSupport032State0001 = (QuickChatCategoryArchive) null;
           }
           integerLocal8 = cipherPacketBufferArgument3.readVarInt(118);
           returnedShapeLocal12 = this.returnedShapeArrayState0002[integerLocal8 % this.returnedShapeArrayState0002.length];
@@ -179,7 +179,7 @@ final class ReturnedShapeCache {
         }
     }
 
-    final static void performAction1177(int integerArgument1, int integerArgument2, MixedSupport113 mixedSupport113Argument3) {
+    final static void writeLevelProgressStateRequest(int integerArgument1, int integerArgument2, LevelProgressStateRequest mixedSupport113Argument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = null;
         try {
           cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
@@ -197,7 +197,7 @@ final class ReturnedShapeCache {
 
     static {
         stringState0385 = "Winner!";
-        mixedSupport106State0007 = new MixedSupport106(7, 0, 1, 1);
+        mixedSupport106State0007 = new QuickChatParameterKind(7, 0, 1, 1);
         stringState0386 = "Drawn";
     }
 }

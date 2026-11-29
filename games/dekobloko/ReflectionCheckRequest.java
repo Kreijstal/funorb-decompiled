@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport071 extends HashNode {
+final class ReflectionCheckRequest extends HashNode {
     int integerState0406;
     AsyncTask[] asyncTaskArrayState0001;
     int[] integerArrayState0135;
@@ -35,16 +35,16 @@ final class MixedSupport071 extends HashNode {
 
     final static void performAction0914(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (integerArgument1 != 11024) {
-          MixedSupport071.performAction0914(-96, 40, 17);
+          ReflectionCheckRequest.performAction0914(-96, 40, 17);
           MixedSupport124.integerState0790 = integerArgument3;
-          MixedSupport112.integerState0726 = integerArgument2;
+          ScorePopup.integerState0726 = integerArgument2;
           return;
         }
         MixedSupport124.integerState0790 = integerArgument3;
-        MixedSupport112.integerState0726 = integerArgument2;
+        ScorePopup.integerState0726 = integerArgument2;
     }
 
-    MixedSupport071() {
+    ReflectionCheckRequest() {
     }
 
     static {

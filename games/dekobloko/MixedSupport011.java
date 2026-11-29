@@ -127,11 +127,11 @@ final class MixedSupport011 {
         }
     }
 
-    final static SceneWidgetPart012 computeSceneWidgetPart0120156(long longArgument1, byte byteArgument2) {
+    final static LobbyPlayerRow computeSceneWidgetPart0120156(long longArgument1, byte byteArgument2) {
         if (byteArgument2 < 47) {
-          return (SceneWidgetPart012) null;
+          return (LobbyPlayerRow) null;
         }
-        return (SceneWidgetPart012) (GameApplet.secondaryNodeHashTableState0002.get(24710, longArgument1));
+        return (LobbyPlayerRow) (GameApplet.secondaryNodeHashTableState0002.get(24710, longArgument1));
     }
 
     static {

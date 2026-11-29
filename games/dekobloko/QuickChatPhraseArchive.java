@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class NetworkSupport012 {
+final class QuickChatPhraseArchive {
     static int integerState0758;
     private ResourceArchive resourceArchiveState0022;
     private WeightedObjectCache mixedSupport074State0002;
@@ -130,7 +130,7 @@ final class NetworkSupport012 {
         return TextLayout.booleanState0019;
     }
 
-    NetworkSupport012(int integerArgument1, ResourceArchive resourceArchiveArgument2, ResourceArchive resourceArchiveArgument3, CallbackContract007 callbackContract007Argument4) {
+    QuickChatPhraseArchive(int integerArgument1, ResourceArchive resourceArchiveArgument2, ResourceArchive resourceArchiveArgument3, CallbackContract007 callbackContract007Argument4) {
         RuntimeException runtimeExceptionLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -178,9 +178,9 @@ final class NetworkSupport012 {
         }
     }
 
-    final NetworkSupport007 computeNetworkSupport0071535(int integerArgument1, int integerArgument2) {
+    final QuickChatPhrase getQuickChatPhrase(int integerArgument1, int integerArgument2) {
         byte[] byteArrayLocal1 = null;
-        NetworkSupport007 networkSupport007Local2 = (NetworkSupport007) (this.mixedSupport074State0002.get((long)integerArgument2, (byte) -63));
+        QuickChatPhrase networkSupport007Local2 = (QuickChatPhrase) (this.mixedSupport074State0002.get((long)integerArgument2, (byte) -63));
         if (networkSupport007Local2 != null) {
           return networkSupport007Local2;
         }
@@ -189,15 +189,15 @@ final class NetworkSupport012 {
         } else {
           byteArrayLocal1 = this.resourceArchiveState0023.getFile(32767 & integerArgument2, -112, 1);
         }
-        networkSupport007Local2 = new NetworkSupport007();
+        networkSupport007Local2 = new QuickChatPhrase();
         if (byteArrayLocal1 != null) {
-          networkSupport007Local2.performAction1038((byte) 80, new PacketBuffer(byteArrayLocal1));
+          networkSupport007Local2.decodePhrase((byte) 80, new PacketBuffer(byteArrayLocal1));
         }
         if (32768 <= integerArgument2) {
-          networkSupport007Local2.performAction1042(19423);
+          networkSupport007Local2.markPhraseLinksGlobal(19423);
           this.mixedSupport074State0002.put(networkSupport007Local2, (long)integerArgument2, 125);
           if (integerArgument1 < 123) {
-            NetworkSupport012.computeInteger1531((byte) 69);
+            QuickChatPhraseArchive.computeInteger1531((byte) 69);
             return networkSupport007Local2;
           }
           return networkSupport007Local2;
@@ -206,7 +206,7 @@ final class NetworkSupport012 {
         if (integerArgument1 >= 123) {
           return networkSupport007Local2;
         }
-        NetworkSupport012.computeInteger1531((byte) 69);
+        QuickChatPhraseArchive.computeInteger1531((byte) 69);
         return networkSupport007Local2;
     }
 

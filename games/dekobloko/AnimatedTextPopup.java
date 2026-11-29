@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class RenderingSupport006 extends HashNode {
+final class AnimatedTextPopup extends HashNode {
     boolean booleanState0081;
     static String stringState0267;
     static SceneWidget sceneWidgetState0056;
@@ -268,7 +268,7 @@ final class RenderingSupport006 extends HashNode {
         return;
     }
 
-    RenderingSupport006(String stringArgument1, int integerArgument2, boolean booleanArgument3) {
+    AnimatedTextPopup(String stringArgument1, int integerArgument2, boolean booleanArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int previousIntegerLocal3 = 0;
@@ -493,10 +493,10 @@ final class RenderingSupport006 extends HashNode {
 
     final static void performAction0749(byte byteArgument1) {
         ProxyAuthenticationRequiredException.performAction0332(byteArgument1 - 76, PasswordValidator.stringState0527, LobbyRoomRow.stringState0586, true);
-        MixedSupport023.booleanState0025 = true;
+        DisplayMode.booleanState0025 = true;
         if (byteArgument1 != -51) {
           MixedSupport129 mixedSupport129Local1 = (MixedSupport129) null;
-          RenderingSupport006.performAction0748((MixedSupport129) null, (byte) 121, -105);
+          AnimatedTextPopup.performAction0748((MixedSupport129) null, (byte) 121, -105);
         }
     }
 
@@ -525,7 +525,7 @@ final class RenderingSupport006 extends HashNode {
           cipherPacketBufferLocal1.writeCipheredByte(integerArgument3, byteArgument2 ^ 70);
           if (byteArgument2 != -70) {
             MixedSupport129 mixedSupport129Local2 = (MixedSupport129) null;
-            RenderingSupport006.performAction0748((MixedSupport129) null, (byte) -31, 108);
+            AnimatedTextPopup.performAction0748((MixedSupport129) null, (byte) -31, 108);
           }
           cipherPacketBufferLocal1.writeByte(true, mixedSupport129Argument1.integerState0800);
           cipherPacketBufferLocal1.writeShort(-1, mixedSupport129Argument1.integerState0801);

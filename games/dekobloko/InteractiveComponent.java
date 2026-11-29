@@ -319,7 +319,7 @@ class InteractiveComponent extends UiComponent {
         gameDomainSupport002Local4.integerState0178 = 400;
         renderingSupport007Local2.integerState0375 = 96;
         renderingSupport007Local2.initializeMenuSelection(1, booleanArgument1, integerArgument3 ^ -513);
-        MixedSupport003.performAction0042((byte) -119);
+        QuickChatCategory.performAction0042((byte) -119);
         return renderingSupport007Local2;
     }
 

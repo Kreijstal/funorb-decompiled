@@ -105,7 +105,7 @@ final class DelayedInboundPacket extends HashNode {
         }
     }
 
-    final static int findSubmittedHighscoreRow(byte byteArgument1, MixedSupport072 mixedSupport072Argument2, int integerArgument3, MixedSupport068 mixedSupport068Argument4) {
+    final static int findSubmittedHighscoreRow(byte byteArgument1, HighscoreSubmission mixedSupport072Argument2, int integerArgument3, HighscoreTableRequest mixedSupport068Argument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -191,7 +191,7 @@ final class DelayedInboundPacket extends HashNode {
     final static void performAction0139(byte byteArgument1) {
         LoginCredentialKind.sceneWidgetState0041.performAction1764(AbstractSprite.sceneWidgetState0039.integerState0896 - (!MixedSupport097.booleanState0133 ? 0 : 44 + MixedSupport139.integerState0855), 0, 0, 18, 0);
         int integerLocal1 = 44 / ((-28 - byteArgument1) / 43);
-        MixedSupport072.sceneWidgetState0071.performAction1764(MixedSupport139.integerState0855 + 42, 0, 0, 18, -2 + AbstractSprite.sceneWidgetState0039.integerState0896 - MixedSupport139.integerState0855 - 40);
+        HighscoreSubmission.sceneWidgetState0071.performAction1764(MixedSupport139.integerState0855 + 42, 0, 0, 18, -2 + AbstractSprite.sceneWidgetState0039.integerState0896 - MixedSupport139.integerState0855 - 40);
         GameMenuOption.sceneWidgetPart008State0002.setScrollPaneBounds(6, 20, MixedSupport139.integerState0855, 0, -20 + AbstractSprite.sceneWidgetState0039.integerState0915, AbstractSprite.sceneWidgetState0039.integerState0896, 2);
     }
 

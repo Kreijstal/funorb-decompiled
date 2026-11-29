@@ -16,7 +16,7 @@ final class MixedSupport143 {
         char[] characterArrayLocal4 = null;
         QuickChatMenu[] sceneWidgetPart005ArrayLocal5 = null;
         int integerLocal6 = 0;
-        NetworkSupport007 networkSupport007Local7 = null;
+        QuickChatPhrase networkSupport007Local7 = null;
         int integerLocal8 = 0;
         char[] characterArrayLocal9 = null;
         char[] characterArrayLocal10 = null;
@@ -50,8 +50,8 @@ final class MixedSupport143 {
           integerLocal6 = 49;
           try {
             for (integerLocal1 = 0; integerLocal2 > integerLocal1; integerLocal1++) {
-              networkSupport007Local7 = AccountCreationResultPanel.networkSupport012State0001.computeNetworkSupport0071535(126, integerArrayArgument1[integerLocal1]);
-              stringArrayLocal3[integerLocal1] = networkSupport007Local7.computeString1043((byte) -92);
+              networkSupport007Local7 = AccountCreationResultPanel.networkSupport012State0001.getQuickChatPhrase(126, integerArrayArgument1[integerLocal1]);
+              stringArrayLocal3[integerLocal1] = networkSupport007Local7.getPhrasePreviewText((byte) -92);
               integerLocal6 = (char)(integerLocal6 + 1);
               characterArrayLocal4[integerLocal1] = (char)integerLocal6;
               sceneWidgetPart005ArrayLocal5[integerLocal1] = null;
@@ -96,26 +96,26 @@ final class MixedSupport143 {
         }
     }
 
-    final static void performAction1777(int integerArgument1, int integerArgument2) {
+    final static void resendPendingLevelProgressRequests(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
-        MixedSupport038 mixedSupport038Local2 = null;
-        MixedSupport113 mixedSupport113Local3 = null;
+        LevelProgressUpdate mixedSupport038Local2 = null;
+        LevelProgressStateRequest mixedSupport113Local3 = null;
         RuntimeException caughtExceptionLocal4 = null;
         RuntimeException runtimeExceptionLocal5 = null;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          mixedSupport038Local2 = (MixedSupport038) (MixedSupport016.nodeDequeState0003.beginBackward((byte) 119));
+          mixedSupport038Local2 = (LevelProgressUpdate) (AccountValidationResult.nodeDequeState0003.beginBackward((byte) 119));
           while (mixedSupport038Local2 != null) {
-            MixedSupport081.performAction1031(true, mixedSupport038Local2, integerArgument2);
-            mixedSupport038Local2 = (MixedSupport038) (MixedSupport016.nodeDequeState0003.nextBackward(true));
+            MixedSupport081.writeLevelProgressUpdate(true, mixedSupport038Local2, integerArgument2);
+            mixedSupport038Local2 = (LevelProgressUpdate) (AccountValidationResult.nodeDequeState0003.nextBackward(true));
           }
           if (integerArgument1 != 3) {
             return;
           }
-          mixedSupport113Local3 = (MixedSupport113) (AlphaWidgetContainer.nodeDequeState0008.beginBackward((byte) 80));
+          mixedSupport113Local3 = (LevelProgressStateRequest) (AlphaWidgetContainer.nodeDequeState0008.beginBackward((byte) 80));
           while (mixedSupport113Local3 != null) {
-            ReturnedShapeCache.performAction1177(integerArgument1 ^ -87, integerArgument2, mixedSupport113Local3);
-            mixedSupport113Local3 = (MixedSupport113) (AlphaWidgetContainer.nodeDequeState0008.nextBackward(true));
+            ReturnedShapeCache.writeLevelProgressStateRequest(integerArgument1 ^ -87, integerArgument2, mixedSupport113Local3);
+            mixedSupport113Local3 = (LevelProgressStateRequest) (AlphaWidgetContainer.nodeDequeState0008.nextBackward(true));
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
@@ -172,7 +172,7 @@ final class MixedSupport143 {
           stringState0601 = null;
           return;
         }
-        MixedSupport143.performAction1777(-113, -90);
+        MixedSupport143.resendPendingLevelProgressRequests(-113, -90);
         sceneWidgetState0146 = null;
         integerArrayState0256 = null;
         stringState0602 = null;

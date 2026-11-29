@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SceneWidgetPart010 extends SceneWidget {
+final class LobbyListPane extends SceneWidget {
     SceneWidget sceneWidgetState0106;
     static RgbSprite[] rgbSpriteArrayState0025;
     static int integerState0722;
@@ -9,7 +9,7 @@ final class SceneWidgetPart010 extends SceneWidget {
     VerticalScrollPane sceneWidgetPart008State0005;
     SceneWidget sceneWidgetState0108;
 
-    final void performAction1462(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
+    final void setLobbyPaneBounds(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
         this.integerState0903 = integerArgument4;
         this.integerState0896 = integerArgument7;
         this.integerState0890 = integerArgument1;
@@ -17,7 +17,7 @@ final class SceneWidgetPart010 extends SceneWidget {
         if (integerArgument2 != 1) {
           this.sceneWidgetState0107 = (SceneWidget) null;
         }
-        this.performAction1461(integerArgument5, integerArgument8, integerArgument6, 16);
+        this.layoutLobbyPaneContents(integerArgument5, integerArgument8, integerArgument6, 16);
     }
 
     final static int parseIntInRadix(boolean booleanArgument1, int integerArgument2, int integerArgument3, CharSequence charSequenceArgument4) {
@@ -43,7 +43,7 @@ final class SceneWidgetPart010 extends SceneWidget {
             integerLocal9 = 0;
             integerLocal10 = 0;
             if (integerArgument2 != 4) {
-              SceneWidgetPart010.performAction1466(true);
+              LobbyListPane.performAction1466(true);
             }
             integerLocal11 = charSequenceArgument4.length();
             for (integerLocal1 = 0; integerLocal11 > integerLocal1; integerLocal1++) {
@@ -107,7 +107,7 @@ final class SceneWidgetPart010 extends SceneWidget {
         DefaultTextWidgetRenderer.integerState0013 = integerArgument4;
         MixedSupport085.integerState0531 = integerArgument1;
         if (byteArgument3 != -91) {
-          SceneWidgetPart010.bitLength((byte) 18, 119);
+          LobbyListPane.bitLength((byte) 18, 119);
         }
         GameMenuPanel.integerState0362 = integerArgument5;
         NineSliceSprite.integerState0100 = integerArgument2;
@@ -116,7 +116,7 @@ final class SceneWidgetPart010 extends SceneWidget {
     final static void performAction1468(byte byteArgument1) {
         WidgetStateStyle.performAction1548(false);
         if (null != GameDomainSupport004.canvasState0001) {
-          SceneWidgetPart012.performAction1609(false, GameDomainSupport004.canvasState0001);
+          LobbyPlayerRow.performAction1609(false, GameDomainSupport004.canvasState0001);
         }
         SoftwareFramebuffer.performAction1801(90);
         ReturnedShape.performAction1428((byte) 0);
@@ -128,7 +128,7 @@ final class SceneWidgetPart010 extends SceneWidget {
         NodeHashTable.performAction1498(80);
         if (byteArgument1 <= 69) {
           ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
-          SceneWidgetPart010.performAction1463(-57, -79, (RgbSprite[][]) null, (byte[]) null, (RgbSprite[][]) null, -19, false, (String[][]) null, (int[]) null, (byte[]) null, (ResourceArchive) null, (int[]) null, (ResourceArchive) null, (IndexedSprite[]) null, (String[]) null, (String[][]) null, (ResourceArchive) null);
+          LobbyListPane.performAction1463(-57, -79, (RgbSprite[][]) null, (byte[]) null, (RgbSprite[][]) null, -19, false, (String[][]) null, (int[]) null, (byte[]) null, (ResourceArchive) null, (int[]) null, (ResourceArchive) null, (IndexedSprite[]) null, (String[]) null, (String[][]) null, (ResourceArchive) null);
         }
     }
 
@@ -137,7 +137,7 @@ final class SceneWidgetPart010 extends SceneWidget {
         rgbSpriteArrayState0025 = null;
     }
 
-    SceneWidgetPart010(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, VerticalScrollbar sceneWidgetPart006Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, String stringArgument7) {
+    LobbyListPane(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, VerticalScrollbar sceneWidgetPart006Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, String stringArgument7) {
         super(longArgument1, sceneWidgetArgument2);
         try {
           this.sceneWidgetState0108 = new SceneWidget(0L, (SceneWidget) null);
@@ -154,7 +154,7 @@ final class SceneWidgetPart010 extends SceneWidget {
         }
     }
 
-    final void performAction1461(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final void layoutLobbyPaneContents(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = (this.integerState0896 + integerArgument3) / 2;
         int integerLocal2 = this.integerState0915 - integerArgument2;
         this.sceneWidgetPart008State0005.setScrollPaneBounds(6, 0, integerArgument1, 0, -integerArgument3 + integerLocal2, this.integerState0896, integerArgument3);
@@ -209,7 +209,7 @@ final class SceneWidgetPart010 extends SceneWidget {
         return integerLocal1 + integerArgument2;
     }
 
-    SceneWidgetPart010(long longArgument1, SceneWidgetPart010 sceneWidgetPart010Argument2, String stringArgument3, String stringArgument4) {
+    LobbyListPane(long longArgument1, LobbyListPane sceneWidgetPart010Argument2, String stringArgument3, String stringArgument4) {
         this(longArgument1, sceneWidgetPart010Argument2, sceneWidgetPart010Argument2.sceneWidgetPart008State0005.sceneWidgetState0089, sceneWidgetPart010Argument2.sceneWidgetPart008State0005.sceneWidgetPart006State0001, sceneWidgetPart010Argument2.sceneWidgetState0106, stringArgument3, stringArgument4);
     }
 
@@ -230,7 +230,7 @@ final class SceneWidgetPart010 extends SceneWidget {
           NodeHashTable.nodeDequeState0031 = new NodeDeque();
           if (!booleanArgument1) {
             CharSequence charSequenceLocal9 = (CharSequence) null;
-            SceneWidgetPart010.parseIntInRadix(true, -23, -56, (CharSequence) null);
+            LobbyListPane.parseIntInRadix(true, -23, -56, (CharSequence) null);
           }
           PlayerNameAvailabilityValidator.nodeDequeState0011 = new NodeDeque();
           integerArrayLocal1 = MixedSupport088.integerArrayState0172;
@@ -285,7 +285,7 @@ final class SceneWidgetPart010 extends SceneWidget {
         String[] stringArrayLocal30 = null;
         try {
           stringArrayLocal30 = (String[]) null;
-          InputAdapter003.performAction1492(stringArrayArrayArgument16, booleanArgument7, byteArrayArgument10, resourceArchiveArgument17, integerArrayArgument12, (byte) -57, stringArrayArrayArgument8, stringArrayArgument15, 1, byteArrayArgument4, indexedSpriteArrayArgument14, integerArrayArgument9, integerArgument2, resourceArchiveArgument13, (String[]) null, resourceArchiveArgument11, rgbSpriteArrayArrayArgument5, rgbSpriteArrayArrayArgument3, integerArgument6);
+          HighscorePlayerNameEntry.performAction1492(stringArrayArrayArgument16, booleanArgument7, byteArrayArgument10, resourceArchiveArgument17, integerArrayArgument12, (byte) -57, stringArrayArrayArgument8, stringArrayArgument15, 1, byteArrayArgument4, indexedSpriteArrayArgument14, integerArrayArgument9, integerArgument2, resourceArchiveArgument13, (String[]) null, resourceArchiveArgument11, rgbSpriteArrayArrayArgument5, rgbSpriteArrayArrayArgument3, integerArgument6);
           if (integerArgument1 < 66) {
             integerState0722 = 77;
           }

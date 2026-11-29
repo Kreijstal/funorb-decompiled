@@ -312,7 +312,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
           stackIntegerLocal2 = ComponentContainer.integerState0377 + 2;
           stackIntegerLocal3 = (ComponentContainer.integerState0377 + 2) * (3 * integerArgument1);
           stackIntegerLocal4 = -15230;
-          stackBooleanLocal5 = (MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005 == NetworkSupport005.sceneWidgetPart008State0004);
+          stackBooleanLocal5 = (MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005 == AchievementSubmission.sceneWidgetPart008State0004);
           boolean frameRemainderLocal36 = true;
           integerLocal16 = ((VerticalScrollPane) (Object) stackSceneWidgetPart008Local1).pollScrollPaneInput(stackIntegerLocal2, stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 2, booleanArgument2) ? 1 : 0;
           nodeDequeLocal18 = MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108.nodeDequeState0034;
@@ -422,7 +422,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                       objectLocal19 = sceneWidgetPart014Local21;
                       if (sceneWidgetPart014Local21.stringState0604 != null &&
                         !MixedSupport147.computeBoolean1810(-103, SceneWidget.mixedSupport099State0001.stringState0418) &&
-                        !MixedSupport144.booleanState0221) {
+                        !RasterStateSnapshot.booleanState0221) {
                         if (!PacketBuffer.booleanState0228) {
                           mixedSupport099Local31 = SceneWidget.mixedSupport099State0001;
                           stringLocal32 = NodeHashTableIterator.substituteIndexedPlaceholders(111, DialWidget.stringState0024, new String[]{stringLocal30});
@@ -596,15 +596,15 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         }
     }
 
-    final static SceneWidgetPart012 computeSceneWidgetPart0121012(int integerArgument1, long longArgument2) {
+    final static LobbyPlayerRow computeSceneWidgetPart0121012(int integerArgument1, long longArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
-        SceneWidgetPart012 stackSceneWidgetPart012Local2 = null;
+        LobbyPlayerRow stackSceneWidgetPart012Local2 = null;
         RuntimeException caughtExceptionLocal3 = null;
         try {
           if (integerArgument1 >= -98) {
             sceneWidgetState0078 = (SceneWidget) null;
           }
-          stackSceneWidgetPart012Local2 = (SceneWidgetPart012) (EmailLoginCredentials.secondaryNodeHashTableState0004.get(24710, longArgument2));
+          stackSceneWidgetPart012Local2 = (LobbyPlayerRow) (EmailLoginCredentials.secondaryNodeHashTableState0004.get(24710, longArgument2));
           return stackSceneWidgetPart012Local2;
         } catch (java.lang.RuntimeException caughtParameterLocal4) {
           caughtExceptionLocal3 = caughtParameterLocal4;

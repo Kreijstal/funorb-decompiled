@@ -15,7 +15,7 @@ final class MixedSupport054 {
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (booleanArgument1 ||
-            null == MixedSupport016.sceneWidgetPart013State0001) {
+            null == AccountValidationResult.sceneWidgetPart013State0001) {
             NanoFrameTimer.booleanState0028 = false;
           }
           if (booleanArgument1) {
@@ -31,7 +31,7 @@ final class MixedSupport054 {
               }
             }
           } else {
-            if (null == MixedSupport016.sceneWidgetPart013State0001) {
+            if (null == AccountValidationResult.sceneWidgetPart013State0001) {
               if (null == ValidationStatusIcon.sceneWidgetPart013State0002) {
                 NanoFrameTimer.booleanState0028 = false;
                 if (DelayedInboundPacket.integerState0064 > 0) {
@@ -42,7 +42,7 @@ final class MixedSupport054 {
                   } else {
                     if (CheckboxWidget.integerState0149 > GuestPlayConfirmationForm.integerState0437) {
                       if (GuestPlayConfirmationForm.integerState0437 == 0) {
-                        SceneWidgetPart012.performAction1612((byte) -40);
+                        LobbyPlayerRow.performAction1612((byte) -40);
                       }
                       GuestPlayConfirmationForm.integerState0437 = GuestPlayConfirmationForm.integerState0437 + 1;
                     }

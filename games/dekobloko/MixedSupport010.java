@@ -54,7 +54,7 @@ final class MixedSupport010 {
           if (integerArgument1 > -113) {
             MixedSupport010.performAction0141(-59);
           }
-          NetworkSupport007.integerState0503 = 11;
+          QuickChatPhrase.integerState0503 = 11;
           for (integerLocal1 = 0; 256 > integerLocal1; integerLocal1++) {
             doubleLocal2 = 15.0;
             MixedSupport017.integerArrayState0023[integerLocal1] = (int)(255.0 * Math.pow((double)((float)integerLocal1 / 256.0f), doubleLocal2));
@@ -100,7 +100,7 @@ final class MixedSupport010 {
         RuntimeException caughtExceptionLocal24 = null;
         RuntimeException runtimeExceptionLocal25 = null;
         try {
-          SceneWidgetPart010.performAction1463(integerArgument9 ^ 25206, integerArgument5, rgbSpriteArrayArrayArgument12, byteArrayArgument4, rgbSpriteArrayArrayArgument11, integerArgument8, booleanArgument13, stringArrayArrayArgument15, integerArrayArgument2, byteArrayArgument1, resourceArchiveArgument7, (int[]) null, resourceArchiveArgument10, (IndexedSprite[]) null, stringArrayArgument3, stringArrayArrayArgument6, resourceArchiveArgument14);
+          LobbyListPane.performAction1463(integerArgument9 ^ 25206, integerArgument5, rgbSpriteArrayArrayArgument12, byteArrayArgument4, rgbSpriteArrayArrayArgument11, integerArgument8, booleanArgument13, stringArrayArrayArgument15, integerArrayArgument2, byteArrayArgument1, resourceArchiveArgument7, (int[]) null, resourceArchiveArgument10, (IndexedSprite[]) null, stringArrayArgument3, stringArrayArrayArgument6, resourceArchiveArgument14);
           if (integerArgument9 != 25150) {
             MixedSupport010.clearStaticReferences((byte) 118);
           }

@@ -145,7 +145,7 @@ final class DisplayModeController {
           this.integerState0702 = LabeledWidgetContainer.integerState0133;
           this.callbackContract017State0001.resizeViewport(-4328, this.integerState0709, this.integerState0699);
           LoginCredentials.booleanState0086 = false;
-          fullscreenCanvasLocal1 = InputAdapter003.createFullscreenCanvas(this.integerState0699, GzipDecompressor.platformServiceState0003, 0, 0, 67, this.integerState0709);
+          fullscreenCanvasLocal1 = HighscorePlayerNameEntry.createFullscreenCanvas(this.integerState0699, GzipDecompressor.platformServiceState0003, 0, 0, 67, this.integerState0709);
           if (fullscreenCanvasLocal1 == null) {
             this.restorePreviousSize((byte) -60);
           }
@@ -156,7 +156,7 @@ final class DisplayModeController {
         this.integerState0702 = LabeledWidgetContainer.integerState0133;
         this.callbackContract017State0001.resizeViewport(-4328, this.integerState0709, this.integerState0699);
         LoginCredentials.booleanState0086 = false;
-        fullscreenCanvasLocal2 = InputAdapter003.createFullscreenCanvas(this.integerState0699, GzipDecompressor.platformServiceState0003, 0, 0, 67, this.integerState0709);
+        fullscreenCanvasLocal2 = HighscorePlayerNameEntry.createFullscreenCanvas(this.integerState0699, GzipDecompressor.platformServiceState0003, 0, 0, 67, this.integerState0709);
         if (fullscreenCanvasLocal2 == null) {
           this.restorePreviousSize((byte) -60);
         }
@@ -165,7 +165,7 @@ final class DisplayModeController {
 
     final void updateSize(boolean booleanArgument1) {
         int integerLocal1 = 0;
-        if (null != MixedSupport020.fullscreenCanvasState0001) {
+        if (null != MultiplayerRankingTable.fullscreenCanvasState0001) {
           return;
         }
         if (Framebuffer.integerState0192 <= 0) {

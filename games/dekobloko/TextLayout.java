@@ -160,7 +160,7 @@ abstract class TextLayout {
           if (!NodeDeque.resourceArchiveState0025.ensureIndexLoaded((byte) 121)) {
             return MixedSupport037.stringState0174;
           }
-          return MixedSupport028.stringState0137;
+          return GameBoardSet.stringState0137;
         }
         if (!MenuSelectionInput.resourceArchiveState0021.ensureIndexLoaded((byte) 121)) {
           return IntrusiveNodeHashTable.stringState0365;

@@ -85,7 +85,7 @@ final class ModalDialogHost extends ComponentDecorator {
     }
 
     public ModalDialogHost() {
-        super(0, 0, TextLayout.integerState0111, MixedSupport136.integerState0836, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, TextLayout.integerState0111, AchievementPopupEntry.integerState0836, (WidgetRenderer) null, (WidgetEventListener) null);
         this.nodeDequeState0012 = new NodeDeque();
     }
 
@@ -106,12 +106,12 @@ final class ModalDialogHost extends ComponentDecorator {
         boolean stackBooleanLocal14;
         int stackIntegerLocal15;
         boolean stackBooleanLocal16;
-        MixedSupport113.performAction1473((byte) 123);
+        LevelProgressStateRequest.performAction1473((byte) 123);
         if (GameDomainSupport003.rgbSpriteState0020 == TabbedPane.rgbSpriteState0058) {
           NetworkSupport004.performAction0600(integerArgument2 - 26499);
         } else {
-          if (MixedSupport016.sceneWidgetPart013State0001 != null) {
-            stackIntegerLocal3 = (SceneWidgetNode.computeBoolean0916(MixedSupport016.sceneWidgetPart013State0001.integerState0843, -8222)) ? 1 : 0;
+          if (AccountValidationResult.sceneWidgetPart013State0001 != null) {
+            stackIntegerLocal3 = (SceneWidgetNode.computeBoolean0916(AccountValidationResult.sceneWidgetPart013State0001.integerState0843, -8222)) ? 1 : 0;
           } else {
             stackIntegerLocal3 = 0;
           }

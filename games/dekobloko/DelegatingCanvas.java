@@ -45,7 +45,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         int[] integerArrayLocal13 = null;
         MixedSupport033 mixedSupport033Local14 = null;
         MixedSupport033 mixedSupport033Local15 = null;
-        NetworkSupport005 networkSupport005Local16 = null;
+        AchievementSubmission networkSupport005Local16 = null;
         CipherPacketBuffer cipherPacketBufferLocal17 = null;
         integerLocal12 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
@@ -70,7 +70,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             mixedSupport033Local15.unlink((byte) 112);
           } else {
             if (integerLocal5 == 1) {
-              networkSupport005Local16 = (NetworkSupport005) (RenderingSupport002.nodeDequeState0004.beginBackward((byte) -66));
+              networkSupport005Local16 = (AchievementSubmission) (RenderingSupport002.nodeDequeState0004.beginBackward((byte) -66));
               if (networkSupport005Local16 == null) {
                 NodeHashTable.performAction1498(127);
                 return;

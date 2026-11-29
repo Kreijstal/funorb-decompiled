@@ -9,7 +9,7 @@ final class MixedSupport050 extends MixedSupport024 {
     final static void performAction0596(int integerArgument1, int integerArgument2) {
         FullscreenCanvas.integerArrayState0198 = new int[3];
         ComponentContainer.integerState0376 = integerArgument2;
-        MixedSupport097.mixedSupport056ArrayState0001 = new MixedSupport056[integerArgument2 * 15];
+        MixedSupport097.mixedSupport056ArrayState0001 = new ChatMessage[integerArgument2 * 15];
         if (integerArgument1 == -3504) {
           MixedSupport058.integerState0317 = 0;
           return;

@@ -40,15 +40,15 @@ final class NodeHashTableIterator implements Iterator {
         return hashNodeLocal2;
     }
 
-    final static void performAction0312(byte byteArgument1) {
+    final static void readLevelProgressResponse(byte byteArgument1) {
         int integerLocal1 = 0;
         RuntimeException caughtExceptionLocal2 = null;
         RuntimeException runtimeExceptionLocal3 = null;
         int integerLocal4 = 0;
         int integerLocal5 = 0;
         int integerLocal6 = 0;
-        MixedSupport113 mixedSupport113Local7 = null;
-        MixedSupport038 mixedSupport038Local8 = null;
+        LevelProgressStateRequest mixedSupport113Local7 = null;
+        LevelProgressUpdate mixedSupport038Local8 = null;
         int integerLocal9 = 0;
         int[] integerArrayLocal10 = null;
         int integerLocal11 = 0;
@@ -64,12 +64,12 @@ final class NodeHashTableIterator implements Iterator {
           integerLocal4 = cipherPacketBufferLocal12.readUnsignedByte((byte) -44);
           integerLocal5 = cipherPacketBufferLocal12.readUnsignedByte((byte) -117);
           if (integerLocal4 == 0) {
-            mixedSupport113Local7 = (MixedSupport113) (AlphaWidgetContainer.nodeDequeState0008.beginBackward((byte) -68));
+            mixedSupport113Local7 = (LevelProgressStateRequest) (AlphaWidgetContainer.nodeDequeState0008.beginBackward((byte) -68));
             if (mixedSupport113Local7 == null) {
               NodeHashTable.performAction1498(78);
               return;
             }
-            integerLocal9 = NetworkSupport012.integerState0759 - cipherPacketBufferLocal12.position;
+            integerLocal9 = QuickChatPhraseArchive.integerState0759 - cipherPacketBufferLocal12.position;
             integerArrayLocal14 = mixedSupport113Local7.integerArrayState0202;
             integerArrayLocal13 = integerArrayLocal14;
             integerArrayLocal10 = integerArrayLocal13;
@@ -85,11 +85,11 @@ final class NodeHashTableIterator implements Iterator {
           }
           if (integerLocal4 == 1) {
             integerLocal6 = cipherPacketBufferLocal12.readSignedSmart((byte) -2);
-            mixedSupport038Local8 = (MixedSupport038) (MixedSupport016.nodeDequeState0003.beginBackward((byte) -124));
+            mixedSupport038Local8 = (LevelProgressUpdate) (AccountValidationResult.nodeDequeState0003.beginBackward((byte) -124));
             while (mixedSupport038Local8 != null) {
               if (integerLocal5 != mixedSupport038Local8.integerState0230 ||
                 integerLocal6 != mixedSupport038Local8.integerState0227) {
-                mixedSupport038Local8 = (MixedSupport038) (MixedSupport016.nodeDequeState0003.nextBackward(true));
+                mixedSupport038Local8 = (LevelProgressUpdate) (AccountValidationResult.nodeDequeState0003.nextBackward(true));
                 continue;
               }
               break;
@@ -221,7 +221,7 @@ final class NodeHashTableIterator implements Iterator {
           stringBuilderLocal16 = new StringBuilder(integerLocal13);
           integerLocal23 = 0;
           if (byteArgument1 <= 80) {
-            NodeHashTableIterator.performAction0312((byte) -121);
+            NodeHashTableIterator.readLevelProgressResponse((byte) -121);
           }
           integerLocal18 = 0;
           while (true) {
@@ -378,7 +378,7 @@ final class NodeHashTableIterator implements Iterator {
           stringBuilderLocal16 = new StringBuilder(integerLocal13);
           integerLocal23 = 0;
           if (integerArgument1 <= 80) {
-            NodeHashTableIterator.performAction0312((byte) -121);
+            NodeHashTableIterator.readLevelProgressResponse((byte) -121);
           }
           integerLocal18 = 0;
           while (true) {

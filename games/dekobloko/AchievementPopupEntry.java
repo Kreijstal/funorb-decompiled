@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport136 extends HashNode {
+final class AchievementPopupEntry extends HashNode {
     static int integerState0836;
     static SceneWidget sceneWidgetState0128;
     static String stringState0582;
@@ -9,7 +9,7 @@ final class MixedSupport136 extends HashNode {
     static String stringState0584;
     int integerState0837;
 
-    final static int computeInteger1705(int integerArgument1) {
+    final static int getNoticeContentWidth(int integerArgument1) {
         if (integerArgument1 != 480) {
           return 53;
         }
@@ -24,7 +24,7 @@ final class MixedSupport136 extends HashNode {
         stringState0582 = null;
     }
 
-    MixedSupport136(int integerArgument1) {
+    AchievementPopupEntry(int integerArgument1) {
         this.integerState0837 = integerArgument1;
     }
 

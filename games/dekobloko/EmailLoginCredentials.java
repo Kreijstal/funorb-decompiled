@@ -13,7 +13,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
 
     final static LoginCredentials computeLoginCredentials1145(byte byteArgument1) {
         int integerLocal1 = 82 % ((byteArgument1 + 59) / 56);
-        return new LoginCredentials(MixedSupport033.computeString0493(116), MixedSupport032.computeBoolean0476((byte) -126));
+        return new LoginCredentials(MixedSupport033.computeString0493(116), QuickChatCategoryArchive.computeBoolean0476((byte) -126));
     }
 
     final void writeLoginCredentials(PacketBuffer packetBufferArgument1, byte byteArgument2) {
@@ -40,14 +40,14 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         RgbSprite[] rgbSpriteArrayLocal3 = new RgbSprite[9];
         RgbSprite[] rgbSpriteArrayLocal4 = rgbSpriteArrayLocal3;
-        rgbSpriteArrayLocal3[0] = NetworkSupport012.createSolidColorSquare((byte) -99, integerArgument4, integerArgument1);
+        rgbSpriteArrayLocal3[0] = QuickChatPhraseArchive.createSolidColorSquare((byte) -99, integerArgument4, integerArgument1);
         for (integerLocal1 = 1; integerLocal1 < 9; integerLocal1++) {
           rgbSpriteArrayLocal3[integerLocal1] = rgbSpriteArrayLocal3[0];
         }
         if (integerArgument3 != -3932) {
           EmailLoginCredentials.performAction1141((byte) 72);
         }
-        rgbSpriteArrayLocal4[4] = NetworkSupport012.createSolidColorSquare((byte) -122, 64, integerArgument2);
+        rgbSpriteArrayLocal4[4] = QuickChatPhraseArchive.createSolidColorSquare((byte) -122, 64, integerArgument2);
         return rgbSpriteArrayLocal4;
     }
 

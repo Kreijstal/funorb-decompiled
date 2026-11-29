@@ -37,7 +37,7 @@ abstract class ArchiveNetworkClient {
         CharSequence charSequenceLocal16 = null;
         try {
           charSequenceLocal16 = (CharSequence) ((Object) stringArgument1);
-          if (!MixedSupport023.computeBoolean0340(charSequenceLocal16, (byte) -70)) {
+          if (!DisplayMode.computeBoolean0340(charSequenceLocal16, (byte) -70)) {
             stackStringLocal1 = RenderingSupport003.stringState0199;
             return stackStringLocal1;
           }
@@ -104,10 +104,10 @@ abstract class ArchiveNetworkClient {
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
         try {
-          SceneWidgetPart012.booleanState0188 = false;
+          LobbyPlayerRow.booleanState0188 = false;
           SceneWidgetPart007.booleanState0113 = false;
-          if (MixedSupport020.uiComponentPart012State0001 != null &&
-            MixedSupport020.uiComponentPart012State0001.booleanState0011) {
+          if (MultiplayerRankingTable.uiComponentPart012State0001 != null &&
+            MultiplayerRankingTable.uiComponentPart012State0001.booleanState0011) {
             integerLocal1 = 1;
             if (integerArgument3 == 8) {
               integerArgument3 = 2;
@@ -123,13 +123,13 @@ abstract class ArchiveNetworkClient {
               NodeHashTable.performAction1507(-31842);
             }
             if (integerLocal1 != 0) {
-              if (SceneWidgetPart012.booleanState0188) {
+              if (LobbyPlayerRow.booleanState0188) {
                 stringArgument1 = NodeHashTableIterator.substituteIndexedPlaceholders(103, NodeHashTableIterator.stringState0099, new String[]{stringArgument1});
               }
-              if (MixedSupport023.booleanState0025) {
+              if (DisplayMode.booleanState0025) {
                 stringArgument1 = MixedSupport109.stringState0477;
               }
-              MixedSupport020.uiComponentPart012State0001.showResult((byte) 48, stringArgument1, integerArgument3);
+              MultiplayerRankingTable.uiComponentPart012State0001.showResult((byte) 48, stringArgument1, integerArgument3);
             }
             if (integerArgument3 != 256 &&
               integerArgument3 != 10 &&

@@ -47,7 +47,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           numberFormatExceptionLocal2 = (NumberFormatException) (Object) caughtExceptionLocal10;
           return ReturnedShapeUpdate.validationStatusState0005;
         }
-        return MixedSupport023.validationStatusState0001;
+        return DisplayMode.validationStatusState0001;
     }
 
     final String evaluateValidationMessage(byte byteArgument1) {
@@ -116,8 +116,8 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
 
     final static void performAction1352(String stringArgument1, int integerArgument2, String stringArgument3) {
         try {
-          if (MixedSupport020.uiComponentPart012State0001 != null) {
-            MixedSupport020.uiComponentPart012State0001.closeDialog(-120);
+          if (MultiplayerRankingTable.uiComponentPart012State0001 != null) {
+            MultiplayerRankingTable.uiComponentPart012State0001.closeDialog(-120);
           }
           if (integerArgument2 >= -10) {
             stringState0445 = (String) null;
@@ -209,8 +209,8 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
     final static void performAction1355(boolean booleanArgument1) {
         String stringLocal1 = null;
         if (BirthDateInput.booleanState0198) {
-          if (MixedSupport020.uiComponentPart012State0001 != null) {
-            MixedSupport020.uiComponentPart012State0001.closeDialog(8);
+          if (MultiplayerRankingTable.uiComponentPart012State0001 != null) {
+            MultiplayerRankingTable.uiComponentPart012State0001.closeDialog(8);
           }
           stringLocal1 = WhirlpoolHasher.computeString1341((byte) 103);
           MixedSupport025.uiComponentPart013State0001 = new LoginPanel(stringLocal1, (String) null, booleanArgument1, false, false);
@@ -229,7 +229,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
 
     final static void performAction1354(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, int integerArgument3) {
         try {
-          MixedSupport028.resourceArchiveState0004 = resourceArchiveArgument2;
+          GameBoardSet.resourceArchiveState0004 = resourceArchiveArgument2;
           if (integerArgument3 >= -46) {
             BirthDateValidator.clearStaticReferences(8);
           }
@@ -254,7 +254,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         RuntimeException caughtExceptionLocal12 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          ModalDialogHost.mixedSupport004State0001 = MixedSupport071.mixedSupport004State0002;
+          ModalDialogHost.mixedSupport004State0001 = ReflectionCheckRequest.mixedSupport004State0002;
           if (integerArgument4 != -677) {
             BirthDateValidator.performAction1355(false);
           }

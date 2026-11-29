@@ -87,9 +87,9 @@ final class AlphaWidgetContainer extends ComponentDecorator {
     }
 
     final static void performAction0416(byte byteArgument1) {
-        if (MixedSupport003.integerState0017 != CachedArchiveSource.framebufferState0001.integerState0191) {
-          GameSession.integerState0618 = GameSession.integerState0618 + (CachedArchiveSource.framebufferState0001.integerState0191 - MixedSupport003.integerState0017);
-          MixedSupport003.integerState0017 = CachedArchiveSource.framebufferState0001.integerState0191;
+        if (QuickChatCategory.integerState0017 != CachedArchiveSource.framebufferState0001.integerState0191) {
+          GameSession.integerState0618 = GameSession.integerState0618 + (CachedArchiveSource.framebufferState0001.integerState0191 - QuickChatCategory.integerState0017);
+          QuickChatCategory.integerState0017 = CachedArchiveSource.framebufferState0001.integerState0191;
           if (!(0 >= ModalDialog.integerState0073)) {
             ModalDialog.integerState0073 = ModalDialog.integerState0073 - 1;
           }

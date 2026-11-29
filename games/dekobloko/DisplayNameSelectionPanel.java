@@ -308,7 +308,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
             DisplayNameSelectionPanel.clearStaticReferences(8);
           }
           validationStatusLocal3 = callbackContract011Local1.getValidationStatus(20350);
-          stackBooleanLocal4 = (validationStatusLocal3 == MixedSupport023.validationStatusState0001);
+          stackBooleanLocal4 = (validationStatusLocal3 == DisplayMode.validationStatusState0001);
           return stackBooleanLocal4;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal8 = caughtParameterLocal9;
@@ -400,7 +400,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         int integerLocal5 = 200;
         integerLocal3 += 50;
         this.addChild(uiComponentLocal2, (byte) -55);
-        integerLocal3 = integerLocal3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(integerLocal3, 170, -107, MixedSupport109.stringState0476, this.uiComponentPart021State0001, MixedSupport061.stringState0260));
+        integerLocal3 = integerLocal3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(integerLocal3, 170, -107, MixedSupport109.stringState0476, this.uiComponentPart021State0001, RememberedLoginMethod.stringState0260));
         this.interactiveComponentState0002.setBounds(40, integerLocal5, -integerLocal5 + 496 >> 1, integerLocal3, -16555);
         this.interactiveComponentState0001.setBounds(40, 60, 3 + integerLocal4, integerLocal3 + 15, -16555);
         this.interactiveComponentState0001.callbackContract006State0001 = (WidgetEventListener) (this);

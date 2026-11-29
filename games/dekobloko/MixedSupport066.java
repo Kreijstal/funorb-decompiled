@@ -9,7 +9,7 @@ final class MixedSupport066 {
     static String stringState0295;
     static int[] integerArrayState0119;
     static AsyncTask asyncTaskState0004;
-    static SceneWidgetPart010 sceneWidgetPart010State0003;
+    static LobbyListPane sceneWidgetPart010State0003;
 
     public static void clearStaticReferences(int integerArgument1) {
         stringState0293 = null;
@@ -23,7 +23,7 @@ final class MixedSupport066 {
           mixedSupport116State0001 = null;
           return;
         }
-        sceneWidgetPart010State0003 = (SceneWidgetPart010) null;
+        sceneWidgetPart010State0003 = (LobbyListPane) null;
         integerArrayState0119 = null;
         stringState0294 = null;
         asyncTaskState0004 = null;

@@ -282,7 +282,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             } else {
               if (integerLocal39 == 248) {
                 LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.computeApplet1485(25144), 0);
-                EditableTextField.stringState0483 = SceneWidgetPart012.stringState0533;
+                EditableTextField.stringState0483 = LobbyPlayerRow.stringState0533;
                 NodeHashTable.performAction1498(89);
                 VerticalScrollbar.booleanState0083 = false;
                 stackIntegerLocal9 = integerLocal39;
@@ -293,7 +293,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                 SceneWidgetPart014.booleanState0220 = new Boolean(MixedSupport033.computeBoolean0496(LabeledWidgetContainer.cipherPacketBufferState0001, 19));
                 LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               } else {
-                NetworkSupport012.integerState0759 = -1;
+                QuickChatPhraseArchive.integerState0759 = -1;
                 HashNode.integerState0070 = integerLocal39;
                 StandardContentDialog.mixedSupport132State0009 = MixedSupport107.mixedSupport132State0010;
               }
@@ -479,7 +479,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                 this.bufferedSocketState0001.readFully(integerLocal13, this.resourceSupport004State0001.packetBufferState0007.position, (byte) 17, this.resourceSupport004State0001.packetBufferState0007.payload);
                 if (0 != this.byteState0001) {
                   for (integerLocal14 = 0; integerLocal14 < integerLocal13; integerLocal14++) {
-                    this.resourceSupport004State0001.packetBufferState0007.payload[integerLocal14 + this.resourceSupport004State0001.packetBufferState0007.position] = (byte)MixedSupport106.bitwiseXor((int) this.resourceSupport004State0001.packetBufferState0007.payload[integerLocal14 + this.resourceSupport004State0001.packetBufferState0007.position], (int) this.byteState0001);
+                    this.resourceSupport004State0001.packetBufferState0007.payload[integerLocal14 + this.resourceSupport004State0001.packetBufferState0007.position] = (byte)QuickChatParameterKind.bitwiseXor((int) this.resourceSupport004State0001.packetBufferState0007.payload[integerLocal14 + this.resourceSupport004State0001.packetBufferState0007.position], (int) this.byteState0001);
                   }
                 }
                 this.resourceSupport004State0001.integerState0582 = this.resourceSupport004State0001.integerState0582 + integerLocal13;
@@ -501,7 +501,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                 this.bufferedSocketState0001.readFully(integerLocal12, this.packetBufferState0003.position, (byte) 17, this.packetBufferState0003.payload);
                 if (this.byteState0001 != 0) {
                   for (integerLocal13 = 0; integerLocal12 > integerLocal13; integerLocal13++) {
-                    this.packetBufferState0003.payload[this.packetBufferState0003.position + integerLocal13] = (byte)MixedSupport106.bitwiseXor((int) this.packetBufferState0003.payload[this.packetBufferState0003.position + integerLocal13], (int) this.byteState0001);
+                    this.packetBufferState0003.payload[this.packetBufferState0003.position + integerLocal13] = (byte)QuickChatParameterKind.bitwiseXor((int) this.packetBufferState0003.payload[this.packetBufferState0003.position + integerLocal13], (int) this.byteState0001);
                   }
                 }
                 this.packetBufferState0003.position = this.packetBufferState0003.position + integerLocal12;
@@ -652,7 +652,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
         }
     }
 
-    final static void performAction1287(int integerArgument1, byte byteArgument2, MixedSupport072 mixedSupport072Argument3) {
+    final static void enqueueHighscoreSubmission(int integerArgument1, byte byteArgument2, HighscoreSubmission mixedSupport072Argument3) {
         try {
           StartupArchiveLoadStep.nodeDequeState0023.addFirst(mixedSupport072Argument3, 2777);
           if (byteArgument2 != 85) {

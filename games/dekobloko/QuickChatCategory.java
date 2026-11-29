@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport003 extends DualNode {
+final class QuickChatCategory extends DualNode {
     int[] integerArrayState0004;
     String stringState0008;
     static String[] stringArrayState0001;
@@ -15,7 +15,7 @@ final class MixedSupport003 extends DualNode {
 
     final static void performAction0042(byte byteArgument1) {
         if (byteArgument1 > -68) {
-          MixedSupport003.performAction0042((byte) 55);
+          QuickChatCategory.performAction0042((byte) 55);
         }
         MixedSupport070.integerState0396 = 0;
         RenderingSupport002.performAction0247(true);
@@ -38,7 +38,7 @@ final class MixedSupport003 extends DualNode {
           integerLocal1 = resourceArchiveArgument4.getGroupIdByName(-1, stringArgument2);
           integerLocal3 = resourceArchiveArgument4.getFileIdByName(integerLocal1, 13030, stringArgument3);
           if (integerArgument1 != 0) {
-            MixedSupport003.clearStaticReferences((byte) 24);
+            QuickChatCategory.clearStaticReferences((byte) 24);
           }
           stackRgbSpriteArrayLocal4 = NodeHashTable.computeRgbSpriteArray1499(integerLocal3, integerLocal1, resourceArchiveArgument4, (byte) -46);
           return stackRgbSpriteArrayLocal4;
@@ -68,7 +68,7 @@ final class MixedSupport003 extends DualNode {
         }
     }
 
-    final void performAction0038(byte byteArgument1, PacketBuffer packetBufferArgument2) {
+    final void decodeCategory(byte byteArgument1, PacketBuffer packetBufferArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -86,7 +86,7 @@ final class MixedSupport003 extends DualNode {
             if (integerLocal1 == 0) {
               return;
             }
-            this.performAction0040(integerLocal1, packetBufferArgument2, -127);
+            this.decodeCategoryTag(integerLocal1, packetBufferArgument2, -127);
           }
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal6 = caughtParameterLocal8;
@@ -104,12 +104,12 @@ final class MixedSupport003 extends DualNode {
 
     public static void clearStaticReferences(byte byteArgument1) {
         if (byteArgument1 != -17) {
-          MixedSupport003.clearStaticReferences((byte) -64);
+          QuickChatCategory.clearStaticReferences((byte) -64);
         }
         stringArrayState0001 = null;
     }
 
-    private final void performAction0040(int integerArgument1, PacketBuffer packetBufferArgument2, int integerArgument3) {
+    private final void decodeCategoryTag(int integerArgument1, PacketBuffer packetBufferArgument2, int integerArgument3) {
         char[] stackCharacterArrayLocal1 = null;
         int stackIntegerLocal2 = 0;
         char stackCharacterLocal3 = 0;
@@ -187,7 +187,7 @@ final class MixedSupport003 extends DualNode {
         }
     }
 
-    final void performAction0041(int integerArgument1) {
+    final void markCategoryLinksGlobal(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -210,7 +210,7 @@ final class MixedSupport003 extends DualNode {
         }
     }
 
-    MixedSupport003() {
+    QuickChatCategory() {
         this.booleanState0002 = false;
     }
 

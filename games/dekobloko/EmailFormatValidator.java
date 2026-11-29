@@ -72,7 +72,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             return stackValidationStatusLocal4;
           }
           if (byteArgument2 == -40) {
-            stackValidationStatusLocal6 = MixedSupport023.validationStatusState0001;
+            stackValidationStatusLocal6 = DisplayMode.validationStatusState0001;
             return stackValidationStatusLocal6;
           }
           stackValidationStatusLocal5 = (ValidationStatus) null;

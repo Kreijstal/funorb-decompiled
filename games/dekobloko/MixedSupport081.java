@@ -9,7 +9,7 @@ final class MixedSupport081 {
     static String stringState0341;
     static String stringState0342;
 
-    final static void performAction1031(boolean booleanArgument1, MixedSupport038 mixedSupport038Argument2, int integerArgument3) {
+    final static void writeLevelProgressUpdate(boolean booleanArgument1, LevelProgressUpdate mixedSupport038Argument2, int integerArgument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = null;
         int integerLocal2 = 0;
         try {
@@ -200,7 +200,7 @@ final class MixedSupport081 {
             }
             if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][2].booleanState0211) {
               if (!QuickChatMenu.computeBoolean0716(true)) {
-                MixedSupport117.stringState0515 = NodeHashTableIterator.substituteIndexedPlaceholders(82, HashNode.stringState0050, new String[]{MixedSupport016.sceneWidgetPart013State0001.stringState0585});
+                MixedSupport117.stringState0515 = NodeHashTableIterator.substituteIndexedPlaceholders(82, HashNode.stringState0050, new String[]{AccountValidationResult.sceneWidgetPart013State0001.stringState0585});
               } else {
                 MixedSupport117.stringState0515 = ComponentContainer.stringState0309;
               }
@@ -244,7 +244,7 @@ final class MixedSupport081 {
                         MixedSupport070.byteArrayState0011[integerLocal67] = (byte) 0;
                       }
                     } else {
-                      MixedSupport070.byteArrayState0011[integerLocal63 / 8] = (byte)MixedSupport106.bitwiseXor((int) MixedSupport070.byteArrayState0011[integerLocal63 / 8], 1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal63, 7));
+                      MixedSupport070.byteArrayState0011[integerLocal63 / 8] = (byte)QuickChatParameterKind.bitwiseXor((int) MixedSupport070.byteArrayState0011[integerLocal63 / 8], 1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal63, 7));
                     }
                   }
                 } else {
@@ -476,7 +476,7 @@ final class MixedSupport081 {
                       MixedSupport134.byteArrayState0029[integerLocal76 / 8] = (byte)PlayerBoardUpdateQueue.bitwiseAnd((int) MixedSupport134.byteArrayState0029[integerLocal76 / 8], ~(1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal76, 7)));
                     }
                   } else {
-                    MixedSupport134.byteArrayState0029[(integerLocal99 + integerLocal67) / 8] = (byte)MixedSupport106.bitwiseXor((int) MixedSupport134.byteArrayState0029[(integerLocal99 + integerLocal67) / 8], 1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal67 + integerLocal99, 7));
+                    MixedSupport134.byteArrayState0029[(integerLocal99 + integerLocal67) / 8] = (byte)QuickChatParameterKind.bitwiseXor((int) MixedSupport134.byteArrayState0029[(integerLocal99 + integerLocal67) / 8], 1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal67 + integerLocal99, 7));
                   }
                 }
               }
@@ -529,7 +529,7 @@ final class MixedSupport081 {
                     if (integerLocal69 != 0) {
                       integerLocal82 = -ReturnedShape.integerState0693 + MixedSupport062.integerArrayArrayState0012[integerLocal63][integerLocal67];
                       if (integerLocal82 != 1) {
-                        objectLocal80 = NodeHashTableIterator.substituteIndexedPlaceholders(81, MixedSupport028.stringState0138, new String[]{Integer.toString(integerLocal82)});
+                        objectLocal80 = NodeHashTableIterator.substituteIndexedPlaceholders(81, GameBoardSet.stringState0138, new String[]{Integer.toString(integerLocal82)});
                       } else {
                         objectLocal80 = SoundCache.stringState0432;
                       }

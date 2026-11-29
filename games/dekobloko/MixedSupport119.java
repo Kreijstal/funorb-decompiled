@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MixedSupport119 {
-    static MixedSupport106 mixedSupport106State0011;
+    static QuickChatParameterKind mixedSupport106State0011;
     static boolean booleanState0182;
     private String stringState0521;
     private boolean booleanState0183;
@@ -183,7 +183,7 @@ final class MixedSupport119 {
         gameAppletState0001 = null;
         stringState0522 = "Fullscreen mode";
         integerState0771 = 0;
-        mixedSupport106State0011 = new MixedSupport106(1, 2, 2, 0);
+        mixedSupport106State0011 = new QuickChatParameterKind(1, 2, 2, 0);
         stringState0523 = "Auto-respond to <%0>";
     }
 }

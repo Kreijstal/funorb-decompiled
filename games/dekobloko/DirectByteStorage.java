@@ -40,7 +40,7 @@ final class DirectByteStorage extends ByteStorage {
           ValidationStatusIcon.rgbSpriteArrayState0013 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument1, "commonui", "frame_bottom");
           PlayerNameAvailabilityValidator.rgbSpriteState0025 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument1, "jagex_logo_grey", "commonui", 8192);
           MixedSupport110.rgbSpriteArrayState0024 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument1, "commonui", "button");
-          ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028 = MixedSupport003.computeRgbSpriteArray0039(0, "commonui", "validation", resourceArchiveArgument1);
+          ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028 = QuickChatCategory.computeRgbSpriteArray0039(0, "commonui", "validation", resourceArchiveArgument1);
           MixedSupport011.bitmapFontState0006 = (BitmapFont) ((Object) ObjectCacheEntry.computeRenderingSupport0111727(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 110, "arezzo12"));
           GameDomainSupport003.bitmapFontState0015 = (BitmapFont) ((Object) ObjectCacheEntry.computeRenderingSupport0111727(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 93, "arezzo14"));
           GameMenuOption.bitmapFontState0012 = (BitmapFont) ((Object) ObjectCacheEntry.computeRenderingSupport0111727(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) -121, "arezzo14bold"));

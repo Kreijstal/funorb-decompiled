@@ -6,7 +6,7 @@ import java.io.*;
 final class AccountCreationResultPanel extends ProgressMessageDialog implements WidgetActivationListener {
     static MidiSynthesizer midiSynthesizerState0001;
     static SceneWidget sceneWidgetState0150;
-    static NetworkSupport012 networkSupport012State0001;
+    static QuickChatPhraseArchive networkSupport012State0001;
     private boolean booleanState0225;
     private AccountRegistrationPanel uiComponentPart031State0002;
     static String stringState0623;
@@ -15,7 +15,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     static int integerState0934;
 
     final boolean advanceDialogAnimation(byte byteArgument1) {
-        MixedSupport016 mixedSupport016Local1 = null;
+        AccountValidationResult mixedSupport016Local1 = null;
         if (byteArgument1 <= 15) {
           this.uiComponentPart031State0002 = (AccountRegistrationPanel) null;
         }
@@ -44,7 +44,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          RenderingSupport006.performAction0749((byte) -51);
+          AnimatedTextPopup.performAction0749((byte) -51);
           this.closeDialog(-128);
           if (byteArgument1 != 67) {
             mixedSupport116State0004 = (MenuSelectionInput) null;
@@ -176,7 +176,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    private final void showAccountCreationResult(boolean booleanArgument1, MixedSupport016 mixedSupport016Argument2, boolean booleanArgument3) {
+    private final void showAccountCreationResult(boolean booleanArgument1, AccountValidationResult mixedSupport016Argument2, boolean booleanArgument3) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -277,16 +277,16 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         return stackBooleanLocal1;
     }
 
-    final static MixedSupport056 computeMixedSupport0561813(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static ChatMessage computeMixedSupport0561813(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         boolean stackBooleanLocal1 = false;
         Object objectLocal2;
         int integerLocal3;
         int integerLocal4;
         int integerLocal5;
         int integerLocal6;
-        MixedSupport056 mixedSupport056Local7;
+        ChatMessage mixedSupport056Local7;
         int integerLocal8;
-        MixedSupport056 mixedSupport056Local9;
+        ChatMessage mixedSupport056Local9;
         int integerLocal10;
         String stringLocal11;
         String stringLocal12;
@@ -303,10 +303,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         for (integerLocal5 = MixedSupport058.integerState0317 - 1; integerLocal5 >= 0; integerLocal5--) {
           mixedSupport056Local7 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal5];
           integerLocal8 = 0;
-          if (!MixedSupport144.booleanState0221 &&
+          if (!RasterStateSnapshot.booleanState0221 &&
             integerLocal3 < ComponentContainer.integerState0376) {
             integerLocal10 = ReturnedShape.computeInteger1429(0, mixedSupport056Local7.integerState0290);
-            if (mixedSupport056Local7.computeInteger0669((byte) 94) >= integerLocal10 && (mixedSupport056Local7.booleanState0070 ||
+            if (mixedSupport056Local7.getChatMessageVisibilityLevel((byte) 94) >= integerLocal10 && (mixedSupport056Local7.booleanState0070 ||
               !MixedSupport062.computeBoolean0736(mixedSupport056Local7.stringState0238, (byte) -118))) {
               integerLocal8 = 1;
             }
@@ -322,7 +322,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               integerLocal13 = TabbedPane.computeInteger1572(byteArgument1 ^ 4651, mixedSupport056Local7);
               mixedSupport056Local7.sceneWidgetState0049 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032, stringLocal12);
               integerLocal4 = integerLocal4 + integerArgument2;
-              mixedSupport056Local7.sceneWidgetState0049.bitmapFontState0020 = MixedSupport038.bitmapFontState0013;
+              mixedSupport056Local7.sceneWidgetState0049.bitmapFontState0020 = LevelProgressUpdate.bitmapFontState0013;
               mixedSupport056Local7.sceneWidgetState0049.integerState0899 = integerLocal13 - ((16711422 & integerLocal13) >> 1) + ((MixedSupport040.sceneWidgetState0032.integerState0899 & 16711422) >> 1);
               mixedSupport056Local7.sceneWidgetState0049.integerState0910 = integerLocal13;
               mixedSupport056Local7.sceneWidgetState0049.integerState0889 = ((16711423 & MixedSupport040.sceneWidgetState0032.integerState0889) >> 1) - ((16711423 & integerLocal13) >> 1) + integerLocal13;
@@ -335,7 +335,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         integerLocal15 = 0;
         integerLocal6 = 0;
         if (byteArgument1 != 55) {
-          return (MixedSupport056) null;
+          return (ChatMessage) null;
         }
         while (integerLocal6 < MixedSupport058.integerState0317) {
           mixedSupport056Local9 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal6];
@@ -373,7 +373,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         NanoFrameTimer.sceneWidgetPart008State0001.updateScrollOffset(2 * integerArgument2 * integerArgument3, true, true, integerArgument2);
         stackBooleanLocal1 = (integerLocal17 == NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0903 + NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0904);
         ProxySocketFactory.booleanState0169 = stackBooleanLocal1;
-        return (MixedSupport056) (objectLocal2);
+        return (ChatMessage) (objectLocal2);
     }
 
     final static void performAction1815(RgbSprite rgbSpriteArgument1, int integerArgument2) {

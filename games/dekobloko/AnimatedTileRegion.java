@@ -121,19 +121,19 @@ final class AnimatedTileRegion extends HashNode {
             }
             integerLocal48 = integerLocal11 * this.integerState0817;
             for (integerLocal49 = 0; integerLocal12 > integerLocal49; integerLocal49++) {
-              animatedTileRegionLocal25.indexedSpriteArrayState0005[integerLocal48 + integerLocal49] = NetworkSupport007.indexedSpriteState0002;
+              animatedTileRegionLocal25.indexedSpriteArrayState0005[integerLocal48 + integerLocal49] = QuickChatPhrase.indexedSpriteState0002;
             }
             for (integerLocal50 = integerLocal12; integerLocal13 > integerLocal50; integerLocal50++) {
               indexedSpriteLocal17 = this.indexedSpriteArrayState0005[integerLocal48 + integerLocal50];
               if (indexedSpriteLocal17 != null &&
-                NetworkSupport007.indexedSpriteState0002 != indexedSpriteLocal17) {
+                QuickChatPhrase.indexedSpriteState0002 != indexedSpriteLocal17) {
                 indexedSpriteLocal17 = indexedSpriteLocal17.copy();
               }
               animatedTileRegionLocal25.indexedSpriteArrayState0005[integerLocal50 + integerLocal48] = indexedSpriteLocal17;
             }
             for (integerLocal51 = integerLocal13; this.integerState0817 > integerLocal51; integerLocal51++) {
               animatedTileRegionLocal25.indexedSpriteArrayState0005[integerLocal48 + integerLocal51] = this.indexedSpriteArrayState0005[integerLocal51 + integerLocal48];
-              this.indexedSpriteArrayState0005[integerLocal51 + integerLocal48] = NetworkSupport007.indexedSpriteState0002;
+              this.indexedSpriteArrayState0005[integerLocal51 + integerLocal48] = QuickChatPhrase.indexedSpriteState0002;
             }
             integerLocal52 = 0;
             while (true) {
@@ -153,7 +153,7 @@ final class AnimatedTileRegion extends HashNode {
                       break scanLoop1;
                     }
                     stackIndexedSpriteLocal1 = indexedSpriteLocal22;
-                    stackIndexedSpriteLocal2 = NetworkSupport007.indexedSpriteState0002;
+                    stackIndexedSpriteLocal2 = QuickChatPhrase.indexedSpriteState0002;
                     if (stackIndexedSpriteLocal1 != stackIndexedSpriteLocal2) {
                       if (indexedSpriteLocal22 == null) {
                         indexedSpriteLocal26 = new IndexedSprite(this.integerState0816, this.integerState0811, 0);
@@ -175,7 +175,7 @@ final class AnimatedTileRegion extends HashNode {
               while (integerLocal19 < integerLocal13) {
                 indexedSpriteLocal46 = this.indexedSpriteArrayState0005[integerLocal19 + this.integerState0817 * integerLocal11];
                 while (this.integerState0816 > integerLocal20) {
-                  if (NetworkSupport007.indexedSpriteState0002 != indexedSpriteLocal46) {
+                  if (QuickChatPhrase.indexedSpriteState0002 != indexedSpriteLocal46) {
                     if (indexedSpriteLocal46 == null) {
                       indexedSpriteLocal27 = new IndexedSprite(this.integerState0816, this.integerState0811, 0);
                       indexedSpriteLocal46 = indexedSpriteLocal27;
@@ -228,14 +228,14 @@ final class AnimatedTileRegion extends HashNode {
             integerLocal53 = integerLocal36;
             integerLocal54 = this.integerState0817 * integerLocal37;
             while (integerLocal53 < integerLocal54) {
-              animatedTileRegionLocal25.indexedSpriteArrayState0005[integerLocal53] = NetworkSupport007.indexedSpriteState0002;
+              animatedTileRegionLocal25.indexedSpriteArrayState0005[integerLocal53] = QuickChatPhrase.indexedSpriteState0002;
               integerLocal53 = integerLocal53 + this.integerState0817;
             }
             integerLocal55 = this.integerState0817 * integerLocal38;
             while (integerLocal53 < integerLocal55) {
               indexedSpriteLocal45 = this.indexedSpriteArrayState0005[integerLocal53];
               if (indexedSpriteLocal45 != null &&
-                NetworkSupport007.indexedSpriteState0002 != indexedSpriteLocal45) {
+                QuickChatPhrase.indexedSpriteState0002 != indexedSpriteLocal45) {
                 indexedSpriteLocal45 = indexedSpriteLocal45.copy();
               }
               animatedTileRegionLocal25.indexedSpriteArrayState0005[integerLocal53] = indexedSpriteLocal45;
@@ -244,7 +244,7 @@ final class AnimatedTileRegion extends HashNode {
             integerLocal56 = this.integerState0817 * this.integerState0815;
             while (integerLocal56 > integerLocal53) {
               animatedTileRegionLocal25.indexedSpriteArrayState0005[integerLocal53] = this.indexedSpriteArrayState0005[integerLocal53];
-              this.indexedSpriteArrayState0005[integerLocal53] = NetworkSupport007.indexedSpriteState0002;
+              this.indexedSpriteArrayState0005[integerLocal53] = QuickChatPhrase.indexedSpriteState0002;
               integerLocal53 = integerLocal53 + this.integerState0817;
             }
             integerLocal41 = 0;
@@ -264,7 +264,7 @@ final class AnimatedTileRegion extends HashNode {
                     if (integerLocal42 <= integerLocal43) {
                       break scanLoop2;
                     }
-                    stackIndexedSpriteLocal3 = NetworkSupport007.indexedSpriteState0002;
+                    stackIndexedSpriteLocal3 = QuickChatPhrase.indexedSpriteState0002;
                     stackIndexedSpriteLocal4 = indexedSpriteLocal23;
                     if (stackIndexedSpriteLocal3 != stackIndexedSpriteLocal4) {
                       if (indexedSpriteLocal23 == null) {
@@ -287,7 +287,7 @@ final class AnimatedTileRegion extends HashNode {
               while (integerLocal38 > integerLocal44) {
                 indexedSpriteLocal47 = this.indexedSpriteArrayState0005[integerLocal36 + this.integerState0817 * integerLocal44];
                 while (this.integerState0811 > integerLocal21) {
-                  if (indexedSpriteLocal47 != NetworkSupport007.indexedSpriteState0002) {
+                  if (indexedSpriteLocal47 != QuickChatPhrase.indexedSpriteState0002) {
                     if (indexedSpriteLocal47 == null) {
                       indexedSpriteLocal29 = new IndexedSprite(this.integerState0816, this.integerState0811, 0);
                       indexedSpriteLocal47 = indexedSpriteLocal29;
@@ -373,7 +373,7 @@ final class AnimatedTileRegion extends HashNode {
             if (integerLocal9 >= integerLocal6) {
               continue scanLoop1;
             }
-            if (this.indexedSpriteArrayState0005[integerLocal8 * this.integerState0817 + integerLocal9] == NetworkSupport007.indexedSpriteState0002) {
+            if (this.indexedSpriteArrayState0005[integerLocal8 * this.integerState0817 + integerLocal9] == QuickChatPhrase.indexedSpriteState0002) {
               integerLocal9++;
               continue;
             }
@@ -386,7 +386,7 @@ final class AnimatedTileRegion extends HashNode {
         scanLoop2: while (true) {
           if (integerLocal8 > integerLocal7) {
             for (integerLocal10 = integerLocal5; integerLocal10 < integerLocal6; integerLocal10++) {
-              if (NetworkSupport007.indexedSpriteState0002 != this.indexedSpriteArrayState0005[integerLocal7 * this.integerState0817 + integerLocal10]) {
+              if (QuickChatPhrase.indexedSpriteState0002 != this.indexedSpriteArrayState0005[integerLocal7 * this.integerState0817 + integerLocal10]) {
                 break scanLoop2;
               }
             }
@@ -402,7 +402,7 @@ final class AnimatedTileRegion extends HashNode {
             if (integerLocal15 >= integerLocal8) {
               continue scanLoop3;
             }
-            if (this.indexedSpriteArrayState0005[integerLocal6 + this.integerState0817 * integerLocal15] == NetworkSupport007.indexedSpriteState0002) {
+            if (this.indexedSpriteArrayState0005[integerLocal6 + this.integerState0817 * integerLocal15] == QuickChatPhrase.indexedSpriteState0002) {
               integerLocal15++;
               continue;
             }
@@ -414,7 +414,7 @@ final class AnimatedTileRegion extends HashNode {
         scanLoop4: while (true) {
           if (integerLocal5 < integerLocal6) {
             for (integerLocal16 = integerLocal7; integerLocal16 < integerLocal8; integerLocal16++) {
-              stackIndexedSpriteLocal3 = NetworkSupport007.indexedSpriteState0002;
+              stackIndexedSpriteLocal3 = QuickChatPhrase.indexedSpriteState0002;
               stackIndexedSpriteLocal4 = this.indexedSpriteArrayState0005[integerLocal5 + this.integerState0817 * integerLocal16];
               if (stackIndexedSpriteLocal3 != stackIndexedSpriteLocal4) {
                 break scanLoop4;

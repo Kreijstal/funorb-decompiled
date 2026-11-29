@@ -95,16 +95,16 @@ final class IterableNodeCollection implements Iterable {
     }
 
     final static void performAction1656(int integerArgument1) {
-        MixedSupport144 cachedMixedSupport144Local1 = (MixedSupport144) (WidgetStateStyle.nodeDequeState0032.removeFirst(-89));
-        MixedSupport144 mixedSupport144Local2 = cachedMixedSupport144Local1;
-        MixedSupport144 mixedSupport144Local3 = cachedMixedSupport144Local1;
+        RasterStateSnapshot cachedMixedSupport144Local1 = (RasterStateSnapshot) (WidgetStateStyle.nodeDequeState0032.removeFirst(-89));
+        RasterStateSnapshot mixedSupport144Local2 = cachedMixedSupport144Local1;
+        RasterStateSnapshot mixedSupport144Local3 = cachedMixedSupport144Local1;
         if (integerArgument1 != -9074) {
           return;
         }
         if (mixedSupport144Local2 == null) {
-          mixedSupport144Local3 = new MixedSupport144();
+          mixedSupport144Local3 = new RasterStateSnapshot();
         }
-        mixedSupport144Local3.performAction1786((byte) 37, SoftwareRaster.integerState0284, SoftwareRaster.integerArrayState0063, SoftwareRaster.integerState0285, SoftwareRaster.integerState0281, SoftwareRaster.integerState0282, SoftwareRaster.integerState0280, SoftwareRaster.integerState0283);
+        mixedSupport144Local3.captureRasterState((byte) 37, SoftwareRaster.integerState0284, SoftwareRaster.integerArrayState0063, SoftwareRaster.integerState0285, SoftwareRaster.integerState0281, SoftwareRaster.integerState0282, SoftwareRaster.integerState0280, SoftwareRaster.integerState0283);
         MixedSupport018.nodeDequeState0005.addFirst(mixedSupport144Local3, 2777);
     }
 
@@ -151,7 +151,7 @@ final class IterableNodeCollection implements Iterable {
             IterableNodeCollection.performAction1658((IndexedSprite[]) null, (byte) 12);
           }
           MixedSupport035.integerState0219 = ArchiveIndex.integerState0021 + integerLocal7;
-          MixedSupport111.integerState0721 = -(MixedSupport003.integerState0018 >> 1) + MixedSupport070.integerState0402;
+          MixedSupport111.integerState0721 = -(QuickChatCategory.integerState0018 >> 1) + MixedSupport070.integerState0402;
           integerLocal9 = MixedSupport111.integerState0721;
           for (integerLocal1 = 0; integerLocal1 < AlphaWidgetContainer.stringArrayState0012.length; integerLocal1++) {
             integerLocal10 = MixedSupport129.integerArrayState0211[integerLocal1];

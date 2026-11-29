@@ -33,7 +33,7 @@ final class ClientException {
           ReturnedShapeUpdate.performAction1758(mixedSupport015Argument5, integerArgument12, integerArgument2, -11);
           ByteStorage.performAction1061(integerArgument10, integerArgument16, (byte) -118, mixedSupport015Argument6, integerArgument3, mixedSupport015Argument4);
           ValidationStatus.performAction1568(integerArgument8, -25073, integerArgument19);
-          MixedSupport106.performAction1385(integerArgument17, -115, integerArgument7, integerArgument13);
+          QuickChatParameterKind.performAction1385(integerArgument17, -115, integerArgument7, integerArgument13);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal14) {
           caughtExceptionLocal12 = caughtParameterLocal14;

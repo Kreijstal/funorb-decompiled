@@ -95,7 +95,7 @@ final class VorbisFloor {
         integerLocal9 = this.integerArrayState0107.length;
         System.arraycopy(this.integerArrayState0107, 0, integerArrayState0105, 0, integerLocal9);
         integerLocal10 = integerArrayState0109[this.integerState0331 - 1];
-        integerLocal11 = SceneWidgetPart010.bitLength((byte) 6, integerLocal10 - 1);
+        integerLocal11 = LobbyListPane.bitLength((byte) 6, integerLocal10 - 1);
         integerArrayState0102[0] = VorbisSample.readBits(integerLocal11);
         integerArrayState0102[1] = VorbisSample.readBits(integerLocal11);
         integerLocal12 = 2;

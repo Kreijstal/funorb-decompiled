@@ -66,7 +66,7 @@ final class AgeValidator extends TextFieldValidator {
           integerLocal1 = StartupArchiveLoadQueue.computeInteger0191((byte) -106, charSequenceLocal4);
           if (integerLocal1 > 0 &&
             integerLocal1 <= 130) {
-            return MixedSupport023.validationStatusState0001;
+            return DisplayMode.validationStatusState0001;
           }
           stackValidationStatusLocal6 = ReturnedShapeUpdate.validationStatusState0005;
           return stackValidationStatusLocal6;

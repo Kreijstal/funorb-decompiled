@@ -3,11 +3,11 @@
  */
 final class RenderingSupport003 {
     static int integerState0251;
-    static SceneWidgetPart010 sceneWidgetPart010State0001;
+    static LobbyListPane sceneWidgetPart010State0001;
     static String stringState0199;
     static boolean booleanState0054;
     static RgbSprite rgbSpriteState0017;
-    static MixedSupport061 mixedSupport061State0002;
+    static RememberedLoginMethod mixedSupport061State0002;
     static int integerState0252;
     static volatile int integerState0253;
     static volatile boolean booleanState0055;
@@ -279,7 +279,7 @@ final class RenderingSupport003 {
             byte[] byteArrayLocal1 = (byte[]) null;
             RenderingSupport003.computeRenderingSupport0100569((byte) -116, -89, -66, (IndexedSprite[]) null, (byte[]) null, 119);
           }
-          NetworkSupport007.huffmanCodecState0001 = huffmanCodecArgument2;
+          QuickChatPhrase.huffmanCodecState0001 = huffmanCodecArgument2;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ge.G(" + byteArgument1 + ',' + (huffmanCodecArgument2 != null ? "{...}" : "null") + ')');
         }
@@ -288,7 +288,7 @@ final class RenderingSupport003 {
     static {
         booleanState0054 = false;
         stringState0199 = "Invalid name";
-        mixedSupport061State0002 = new MixedSupport061("usename");
+        mixedSupport061State0002 = new RememberedLoginMethod("usename");
         integerState0253 = 0;
         booleanState0055 = true;
     }

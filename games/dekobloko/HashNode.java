@@ -36,14 +36,14 @@ class HashNode {
           if (integerArgument2 > -116) {
             return;
           }
-          objectLocal1 = (MixedSupport034) (MixedSupport112.nodeDequeState0030.beginBackward((byte) -114));
+          objectLocal1 = (MixedSupport034) (ScorePopup.nodeDequeState0030.beginBackward((byte) -114));
           do {
             if (objectLocal1 == null) {
               objectLocal1 = NetworkSupport002.nodeDequeState0002.beginBackward((byte) 99);
               break;
             }
             SceneWidget.performAction1765(124, integerArgument1, (MixedSupport034) (objectLocal1));
-            objectLocal1 = (MixedSupport034) (MixedSupport112.nodeDequeState0030.nextBackward(true));
+            objectLocal1 = (MixedSupport034) (ScorePopup.nodeDequeState0030.nextBackward(true));
           } while (integerLocal2 == 0);
           while (true) {
             if (objectLocal1 == null) {
@@ -151,7 +151,7 @@ class HashNode {
           if (booleanArgument2) {
             stringState0050 = (String) null;
           }
-          stackIntegerLocal2 = SceneWidgetPart010.parseIntInRadix(true, 4, integerArgument1, charSequenceArgument3);
+          stackIntegerLocal2 = LobbyListPane.parseIntInRadix(true, 4, integerArgument1, charSequenceArgument3);
           return stackIntegerLocal2;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal6 = caughtParameterLocal7;

@@ -16,7 +16,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
     }
 
     final ValidationStatus getValidationStatus(String stringArgument1, byte byteArgument2) {
-        MixedSupport016 mixedSupport016Local1 = null;
+        AccountValidationResult mixedSupport016Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         String stringLocal3 = null;
         CharSequence charSequenceLocal4 = null;
@@ -49,7 +49,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (this.booleanState0089) {
-            stackValidationStatusLocal7 = MixedSupport023.validationStatusState0001;
+            stackValidationStatusLocal7 = DisplayMode.validationStatusState0001;
           } else {
             stackValidationStatusLocal7 = ReturnedShapeUpdate.validationStatusState0005;
           }
@@ -102,7 +102,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
     final String getValidationMessage(String stringArgument1, byte byteArgument2) {
         String stringLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
-        MixedSupport016 mixedSupport016Local3 = null;
+        AccountValidationResult mixedSupport016Local3 = null;
         CharSequence charSequenceLocal4 = null;
         String stackStringLocal5 = null;
         String stackStringLocal6 = null;
@@ -113,7 +113,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException caughtExceptionLocal11 = null;
         try {
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument1);
-          stringLocal1 = MixedSupport061.getPlayerNameValidationMessage(5, charSequenceLocal4);
+          stringLocal1 = RememberedLoginMethod.getPlayerNameValidationMessage(5, charSequenceLocal4);
           if (stringLocal1 != null) {
             stackStringLocal5 = stringLocal1;
             return stackStringLocal5;

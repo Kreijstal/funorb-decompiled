@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport056 {
+final class ChatMessage {
     int integerState0286;
     int integerState0287;
     static int[] integerArrayState0064;
@@ -21,7 +21,7 @@ final class MixedSupport056 {
     String stringState0244;
     long longState0021;
 
-    final int computeInteger0669(byte byteArgument1) {
+    final int getChatMessageVisibilityLevel(byte byteArgument1) {
         if (!this.booleanState0070 && (2 != this.integerState0290 ||
           this.integerState0288 <= 0)) {
           if (~MixedSupport127.longState0050 == ~this.longState0021) {
@@ -44,7 +44,7 @@ final class MixedSupport056 {
         if (byteArgument1 != -53) {
           return false;
         }
-        return InputAdapter003.computeBoolean1490(TextLayout.stringState0081, 113, LoginCredentialPayload.longState0017);
+        return HighscorePlayerNameEntry.computeBoolean1490(TextLayout.stringState0081, 113, LoginCredentialPayload.longState0017);
     }
 
     final static void performAction0668(java.awt.Canvas canvasArgument1, byte byteArgument2) {
@@ -58,7 +58,7 @@ final class MixedSupport056 {
           ProxyAuthenticationRequiredException.attachKeyboardListeners((java.awt.Component) ((Object) canvasArgument1), false);
           if (byteArgument2 >= -29) {
             canvasLocal1 = (java.awt.Canvas) null;
-            MixedSupport056.performAction0668((java.awt.Canvas) null, (byte) -79);
+            ChatMessage.performAction0668((java.awt.Canvas) null, (byte) -79);
           }
           DialWidgetPainter.attachMouseListeners(-2204, (java.awt.Component) ((Object) canvasArgument1));
           if (MixedSupport127.mouseWheelInputState0001 != null) {
@@ -82,17 +82,17 @@ final class MixedSupport056 {
     public static void clearStaticReferences(int integerArgument1) {
         stringState0240 = null;
         if (integerArgument1 != -21128) {
-          MixedSupport056.clearStaticReferences(-128);
+          ChatMessage.clearStaticReferences(-128);
         }
         integerArrayState0064 = null;
         stringState0242 = null;
         stringState0239 = null;
     }
 
-    MixedSupport056(boolean booleanArgument1) {
+    ChatMessage(boolean booleanArgument1) {
         this.integerState0291 = Bzip2State.integerState0873;
         this.longState0021 = MixedSupport036.longState0015;
-        this.stringState0244 = MixedSupport106.stringState0456;
+        this.stringState0244 = QuickChatParameterKind.stringState0456;
         this.stringState0243 = ArchiveIndex.stringState0012;
         this.integerState0286 = MixedSupport058.integerState0318;
         this.integerState0288 = MixedSupport121.integerState0777;
@@ -105,10 +105,10 @@ final class MixedSupport056 {
         this.booleanState0070 = LoginCredentialPayload.booleanState0050;
         this.integerState0287 = ClientException.integerState0141;
         this.stringState0241 = FullscreenStatusDialog.stringState0248;
-        this.stringState0238 = MixedSupport112.stringState0489;
+        this.stringState0238 = ScorePopup.stringState0489;
     }
 
-    MixedSupport056(int integerArgument1, String stringArgument2, int integerArgument3, String stringArgument4, String stringArgument5) {
+    ChatMessage(int integerArgument1, String stringArgument2, int integerArgument3, String stringArgument4, String stringArgument5) {
         try {
           this.integerState0291 = 0;
           this.integerState0286 = 0;

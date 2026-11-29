@@ -136,7 +136,7 @@ final class VerticalScrollPane extends SceneWidget {
           integerArrayLocal5[integerLocal1] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd(255, (int) byteArrayLocal4[integerLocal1])];
         }
         integerLocal6 = -8 % ((byteArgument1 + 40) / 42);
-        RgbSprite rgbSpriteLocal7 = new RgbSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, InputAdapter003.integerArrayState0206[0], MixedSupport039.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], integerArrayLocal5);
+        RgbSprite rgbSpriteLocal7 = new RgbSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MixedSupport039.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], integerArrayLocal5);
         MixedSupport089.performAction1138(127);
         return rgbSpriteLocal7;
     }
@@ -187,7 +187,7 @@ final class VerticalScrollPane extends SceneWidget {
           integerLocal2 = 0;
         }
         if (2 == TextHotspotBounds.integerState0585 &&
-          !MixedSupport056.computeBoolean0666((byte) -53)) {
+          !ChatMessage.computeBoolean0666((byte) -53)) {
           integerLocal2 = 0;
         }
         if (MixedSupport146.integerState0931 == 84) {
@@ -213,7 +213,7 @@ final class VerticalScrollPane extends SceneWidget {
               } else {
                 integerLocal5 = TextHotspotBounds.integerState0585;
                 if (integerLocal5 == 0 &&
-                  null != MixedSupport016.sceneWidgetPart013State0001) {
+                  null != AccountValidationResult.sceneWidgetPart013State0001) {
                   integerLocal5 = 1;
                 }
                 if (ReturnedShape.computeInteger1429(0, integerLocal5) == 2) {
@@ -255,8 +255,8 @@ final class VerticalScrollPane extends SceneWidget {
             charSequenceLocal21 = (CharSequence) ((Object) MixedSupport029.stringState0149);
             stringLocal19 = NodeHashTableIterator.substituteIndexedPlaceholders(94, NetworkSupport009.stringState0388, new String[]{StrongObjectCacheEntry.computeString1621(charSequenceLocal21, true)});
             stringLocal7 = NodeHashTableIterator.substituteIndexedPlaceholders(108, CacheWorkQueue.stringState0266, new String[]{stringLocal15});
-            integerLocal8 = MixedSupport038.bitmapFontState0013.stringWidth(stringLocal19);
-            integerLocal9 = MixedSupport038.bitmapFontState0013.stringWidth(stringLocal7);
+            integerLocal8 = LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal19);
+            integerLocal9 = LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal7);
             if (integerLocal8 <= integerLocal9) {
               integerLocal22 = integerLocal22 - integerLocal9;
             } else {
@@ -265,23 +265,23 @@ final class VerticalScrollPane extends SceneWidget {
           } else {
             stringLocal30 = "";
             if (TextHotspotBounds.integerState0585 == 0) {
-              if (MixedSupport016.sceneWidgetPart013State0001 == null &&
+              if (AccountValidationResult.sceneWidgetPart013State0001 == null &&
                 EmailFormatValidator.booleanState0077) {
                 stringLocal30 = "[" + MixedSupport127.stringState0554 + "] ";
               }
-              if (null != MixedSupport016.sceneWidgetPart013State0001) {
+              if (null != AccountValidationResult.sceneWidgetPart013State0001) {
                 if (MixedSupport146.booleanState0224 &&
                   null != MixedSupport033.stringState0158) {
                   stringLocal30 = "[" + MixedSupport033.stringState0158 + "] ";
                 } else {
-                  stringLocal30 = "[" + NodeHashTableIterator.substituteIndexedPlaceholders(125, BoundedRandomAccessFile.stringState0232, new String[]{MixedSupport016.sceneWidgetPart013State0001.stringState0585}) + "] ";
+                  stringLocal30 = "[" + NodeHashTableIterator.substituteIndexedPlaceholders(125, BoundedRandomAccessFile.stringState0232, new String[]{AccountValidationResult.sceneWidgetPart013State0001.stringState0585}) + "] ";
                 }
               }
             }
             stringLocal18 = stringLocal30 + stringLocal17 + ": ";
-            integerLocal22 = integerLocal22 - MixedSupport038.bitmapFontState0013.stringWidth(stringLocal18);
+            integerLocal22 = integerLocal22 - LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal18);
           }
-          if (MixedSupport038.bitmapFontState0013.stringWidth(DialogMessagePane.stringBuilderState0001.toString()) > integerLocal22) {
+          if (LevelProgressUpdate.bitmapFontState0013.stringWidth(DialogMessagePane.stringBuilderState0001.toString()) > integerLocal22) {
             MixedSupport137.resizeBuilderWithPadding(DialogMessagePane.stringBuilderState0001, -23510, DialogMessagePane.stringBuilderState0001.length() - 1, ' ');
           }
         }

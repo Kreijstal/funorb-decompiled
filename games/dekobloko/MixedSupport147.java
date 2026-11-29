@@ -35,10 +35,10 @@ final class MixedSupport147 {
         }
     }
 
-    final static MixedSupport016 computeMixedSupport0161812(String[] args, int integerArgument2) {
-        MixedSupport016 mixedSupport016Local1 = null;
+    final static AccountValidationResult computeMixedSupport0161812(String[] args, int integerArgument2) {
+        AccountValidationResult mixedSupport016Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
-        MixedSupport016 stackMixedSupport016Local3 = null;
+        AccountValidationResult stackMixedSupport016Local3 = null;
         RuntimeException stackRuntimeExceptionLocal4 = null;
         StringBuilder stackStringBuilderLocal5 = null;
         String stackStringLocal6 = null;
@@ -47,7 +47,7 @@ final class MixedSupport147 {
           if (integerArgument2 != -3) {
             integerState0933 = 29;
           }
-          mixedSupport016Local1 = new MixedSupport016(false);
+          mixedSupport016Local1 = new AccountValidationResult(false);
           mixedSupport016Local1.stringArrayState0003 = args;
           stackMixedSupport016Local3 = mixedSupport016Local1;
           return stackMixedSupport016Local3;
@@ -110,10 +110,10 @@ final class MixedSupport147 {
 
     final static void performAction1811(boolean booleanArgument1, int integerArgument2, String stringArgument3) {
         try {
-          MixedSupport023.booleanState0025 = booleanArgument1;
+          DisplayMode.booleanState0025 = booleanArgument1;
           SceneWidgetPart007.booleanState0113 = true;
-          MixedSupport020.uiComponentPart012State0001 = new ProgressMessageDialog(MixedSupport005.uiComponentPart016State0001, GameMenuOption.bitmapFontState0012, stringArgument3, BirthDateInput.booleanState0198, MixedSupport023.booleanState0025);
-          MixedSupport005.uiComponentPart016State0001.showDialog((byte) -115, MixedSupport020.uiComponentPart012State0001);
+          MultiplayerRankingTable.uiComponentPart012State0001 = new ProgressMessageDialog(MixedSupport005.uiComponentPart016State0001, GameMenuOption.bitmapFontState0012, stringArgument3, BirthDateInput.booleanState0198, DisplayMode.booleanState0025);
+          MixedSupport005.uiComponentPart016State0001.showDialog((byte) -115, MultiplayerRankingTable.uiComponentPart012State0001);
           if (integerArgument2 > -20) {
             integerState0933 = -117;
           }

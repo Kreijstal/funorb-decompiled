@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SceneWidgetPart012 extends SceneWidget {
+final class LobbyPlayerRow extends SceneWidget {
     long longState0047;
     static String stringState0531;
     boolean booleanState0186;
@@ -55,7 +55,7 @@ final class SceneWidgetPart012 extends SceneWidget {
         }
     }
 
-    final boolean computeBoolean1607(int integerArgument1, SceneWidgetPart012 sceneWidgetPart012Argument2) {
+    final boolean computeBoolean1607(int integerArgument1, LobbyPlayerRow sceneWidgetPart012Argument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         int stackIntegerLocal2 = 0;
         boolean stackBooleanLocal3 = false;
@@ -106,15 +106,15 @@ final class SceneWidgetPart012 extends SceneWidget {
         ProxySocketFactory.integerState0732 = 0;
         if (integerArgument2 >= 97) {
           MixedSupport107.integerState0682 = 0;
-          MixedSupport003.integerState0019 = DelegatingCanvas.integerState0147;
+          QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
           MixedSupport146.integerState0930 = 0;
           MixedSupport109.mixedSupport116State0003 = new MenuSelectionInput(2);
           MixedSupport109.mixedSupport116State0003.initializeSelection(-1, 0, MixedSupport006.computeInteger0065(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), booleanArgument1);
           return;
         }
-        SceneWidgetPart012.discardDeclaredStaticReferences(-61);
+        LobbyPlayerRow.discardDeclaredStaticReferences(-61);
         MixedSupport107.integerState0682 = 0;
-        MixedSupport003.integerState0019 = DelegatingCanvas.integerState0147;
+        QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
         MixedSupport146.integerState0930 = 0;
         MixedSupport109.mixedSupport116State0003 = new MenuSelectionInput(2);
         MixedSupport109.mixedSupport116State0003.initializeSelection(-1, 0, MixedSupport006.computeInteger0065(HashNode.integerState0069, MixedSupport101.integerState0590, (byte) 7), booleanArgument1);
@@ -159,23 +159,23 @@ final class SceneWidgetPart012 extends SceneWidget {
         NetworkSupport001.sceneWidgetState0003 = new SceneWidget(0L, (SceneWidget) null);
         if (!MixedSupport097.booleanState0133) {
           NetworkSupport001.sceneWidgetState0003.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
-          MixedSupport023.mixedSupport006State0001 = new MixedSupport006(MixedSupport127.stringState0554, NetworkSupport001.sceneWidgetState0003);
+          DisplayMode.mixedSupport006State0001 = new MixedSupport006(MixedSupport127.stringState0554, NetworkSupport001.sceneWidgetState0003);
           ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
-          ValidationStatusIcon.sceneWidgetState0035.performAction1768(MixedSupport023.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
+          ValidationStatusIcon.sceneWidgetState0035.performAction1768(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
           ValidationStatusIcon.sceneWidgetState0035.performAction1768(IterableNodeCollection.sceneWidgetState0126, -16834);
           BirthDateChatEnableForm.performAction1048(5);
           return;
         }
         NetworkSupport001.sceneWidgetState0003.performAction1768(DirectByteStorage.sceneWidgetState0034, -16834);
         NetworkSupport001.sceneWidgetState0003.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
-        MixedSupport023.mixedSupport006State0001 = new MixedSupport006(MixedSupport127.stringState0554, NetworkSupport001.sceneWidgetState0003);
+        DisplayMode.mixedSupport006State0001 = new MixedSupport006(MixedSupport127.stringState0554, NetworkSupport001.sceneWidgetState0003);
         ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
-        ValidationStatusIcon.sceneWidgetState0035.performAction1768(MixedSupport023.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
+        ValidationStatusIcon.sceneWidgetState0035.performAction1768(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
         ValidationStatusIcon.sceneWidgetState0035.performAction1768(IterableNodeCollection.sceneWidgetState0126, -16834);
         BirthDateChatEnableForm.performAction1048(5);
     }
 
-    SceneWidgetPart012(String stringArgument1, String stringArgument2, long longArgument3) {
+    LobbyPlayerRow(String stringArgument1, String stringArgument2, long longArgument3) {
         super(0L, (SceneWidget) null);
         CharSequence charSequenceLocal1 = null;
         try {
@@ -189,7 +189,7 @@ final class SceneWidgetPart012 extends SceneWidget {
         }
     }
 
-    final void performAction1605(byte byteArgument1, String stringArgument2, String stringArgument3) {
+    final void setLobbyPlayerNames(byte byteArgument1, String stringArgument2, String stringArgument3) {
         CharSequence charSequenceLocal1 = null;
         try {
           this.stringState0532 = stringArgument3;

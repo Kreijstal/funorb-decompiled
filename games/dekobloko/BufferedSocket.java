@@ -100,9 +100,9 @@ final class BufferedSocket implements Runnable {
         if (byteArgument1 < 14) {
           return (String) null;
         }
-        if (NetworkSupport012.integerState0759 > 0) {
+        if (QuickChatPhraseArchive.integerState0759 > 0) {
           stringLocal2 = stringLocal6 + ":";
-          for (integerLocal1 = 0; integerLocal1 < NetworkSupport012.integerState0759; integerLocal1++) {
+          for (integerLocal1 = 0; integerLocal1 < QuickChatPhraseArchive.integerState0759; integerLocal1++) {
             stringLocal7 = stringLocal2 + ' ';
             integerLocal3 = LabeledWidgetContainer.cipherPacketBufferState0001.payload[integerLocal1] & 255;
             integerLocal4 = integerLocal3 >> 4;

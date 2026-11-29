@@ -70,24 +70,24 @@ final class SecondaryNodeDequeIterator implements Iterator {
 
     final static void performAction0361(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
-        MixedSupport072 mixedSupport072Local2 = null;
-        MixedSupport068 mixedSupport068Local3 = null;
+        HighscoreSubmission mixedSupport072Local2 = null;
+        HighscoreTableRequest mixedSupport068Local3 = null;
         RuntimeException caughtExceptionLocal4 = null;
         RuntimeException runtimeExceptionLocal5 = null;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          mixedSupport072Local2 = (MixedSupport072) (StartupArchiveLoadStep.nodeDequeState0023.beginBackward((byte) -80));
+          mixedSupport072Local2 = (HighscoreSubmission) (StartupArchiveLoadStep.nodeDequeState0023.beginBackward((byte) -80));
           while (mixedSupport072Local2 != null) {
             LoginCredentialPayload.performAction0541((byte) -125, integerArgument2, mixedSupport072Local2);
-            mixedSupport072Local2 = (MixedSupport072) (StartupArchiveLoadStep.nodeDequeState0023.nextBackward(true));
+            mixedSupport072Local2 = (HighscoreSubmission) (StartupArchiveLoadStep.nodeDequeState0023.nextBackward(true));
           }
           if (integerArgument1 > -47) {
             integerState0138 = 100;
           }
-          mixedSupport068Local3 = (MixedSupport068) (nodeDequeState0007.beginBackward((byte) -121));
+          mixedSupport068Local3 = (HighscoreTableRequest) (nodeDequeState0007.beginBackward((byte) -121));
           while (mixedSupport068Local3 != null) {
-            SceneWidgetPart014.performAction1783(mixedSupport068Local3, integerArgument2, 60);
-            mixedSupport068Local3 = (MixedSupport068) (nodeDequeState0007.nextBackward(true));
+            SceneWidgetPart014.writeHighscoreTableRequest(mixedSupport068Local3, integerArgument2, 60);
+            mixedSupport068Local3 = (HighscoreTableRequest) (nodeDequeState0007.nextBackward(true));
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {

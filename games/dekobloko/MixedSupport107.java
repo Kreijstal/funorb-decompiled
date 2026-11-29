@@ -100,7 +100,7 @@ final class MixedSupport107 {
         try {
           MixedSupport034.stringState0164 = stringArgument2;
           AlternateUsernameLoginCredentials.integerState0596 = integerArgument4;
-          MixedSupport016.integerState0102 = integerArgument5;
+          AccountValidationResult.integerState0102 = integerArgument5;
           if (integerArgument3 > -21) {
             stringState0464 = (String) null;
           }
@@ -189,7 +189,7 @@ final class MixedSupport107 {
         RuntimeException caughtExceptionLocal16 = null;
         try {
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
-          if (!MixedSupport023.computeBoolean0340(charSequenceLocal4, (byte) -70)) {
+          if (!DisplayMode.computeBoolean0340(charSequenceLocal4, (byte) -70)) {
             stackStringLocal5 = RenderingSupport003.stringState0199;
             return stackStringLocal5;
           }
@@ -241,7 +241,7 @@ final class MixedSupport107 {
         }
     }
 
-    final static void performAction1406(MixedSupport056 mixedSupport056Argument1, int integerArgument2) {
+    final static void performAction1406(ChatMessage mixedSupport056Argument1, int integerArgument2) {
         int cachedIntegerLocal1 = 0;
         int cachedIntegerLocal2 = 0;
         int integerLocal3 = 0;
@@ -267,17 +267,17 @@ final class MixedSupport107 {
           }
           for (integerLocal14 = 0; MixedSupport058.integerState0317 > integerLocal14; integerLocal14++) {
             if (MixedSupport097.mixedSupport056ArrayState0001[integerLocal14].integerState0290 == mixedSupport056Argument1.integerState0290) {
-              cachedIntegerLocal1 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal14].computeInteger0669((byte) 94);
+              cachedIntegerLocal1 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal14].getChatMessageVisibilityLevel((byte) 94);
               FullscreenCanvas.integerArrayState0198[cachedIntegerLocal1] = FullscreenCanvas.integerArrayState0198[cachedIntegerLocal1] + 1;
             }
           }
-          cachedIntegerLocal2 = mixedSupport056Argument1.computeInteger0669((byte) 94);
+          cachedIntegerLocal2 = mixedSupport056Argument1.getChatMessageVisibilityLevel((byte) 94);
           FullscreenCanvas.integerArrayState0198[cachedIntegerLocal2] = FullscreenCanvas.integerArrayState0198[cachedIntegerLocal2] + 1;
           integerLocal15 = 0;
           for (integerLocal3 = 0; MixedSupport058.integerState0317 > integerLocal3; integerLocal3++) {
             boolean frameRemainderLocal16 = true;
             if (mixedSupport056Argument1.integerState0290 == MixedSupport097.mixedSupport056ArrayState0001[integerLocal3].integerState0290) {
-              integerLocal12 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal3].computeInteger0669((byte) 94);
+              integerLocal12 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal3].getChatMessageVisibilityLevel((byte) 94);
               if (FullscreenCanvas.integerArrayState0198[integerLocal12] > ComponentContainer.integerState0376) {
                 FullscreenCanvas.integerArrayState0198[integerLocal12] = FullscreenCanvas.integerArrayState0198[integerLocal12] - 1;
                 frameRemainderLocal16 = false;

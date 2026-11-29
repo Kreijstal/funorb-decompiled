@@ -21,7 +21,7 @@ final class RichTextLayout extends TextLayout {
     private int integerState0164;
     static String stringState0135;
     static String stringState0136;
-    static MixedSupport016 mixedSupport016State0001;
+    static AccountValidationResult mixedSupport016State0001;
 
     final void layoutSingleLineCentered(int integerArgument1, int integerArgument2, String stringArgument3, byte byteArgument4, BitmapFont bitmapFontArgument5) {
         RuntimeException stackRuntimeExceptionLocal1 = null;

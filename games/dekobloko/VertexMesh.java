@@ -179,7 +179,7 @@ final class VertexMesh {
             sceneWidgetLocal20 = MixedSupport121.sceneWidgetState0117;
             MixedSupport121.sceneWidgetState0117.integerState0915 = 0;
             sceneWidgetLocal20.integerState0896 = 0;
-            MixedSupport042.sceneWidgetState0033.stringState0598 = MixedSupport020.stringState0094.toUpperCase();
+            MixedSupport042.sceneWidgetState0033.stringState0598 = MultiplayerRankingTable.stringState0094.toUpperCase();
             integerLocal21 = (2 + AsyncUrlDownload.sceneWidgetState0093.integerState0896) / 2;
             MixedSupport121.sceneWidgetState0117.performAction1764(-2 + integerLocal21, integerArgument4 ^ 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, 0);
             MixedSupport087.sceneWidgetState0091.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896 - integerLocal21, integerArgument4 - 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, integerLocal21);
@@ -215,7 +215,7 @@ final class VertexMesh {
             MixedSupport087.sceneWidgetState0091.booleanState0212 = true;
             if (MixedSupport040.booleanState0047) {
               ComponentDecorator.sceneWidgetState0078.booleanState0212 = false;
-              MixedSupport020.sceneWidgetState0012.stringState0598 = CacheWorkQueue.stringState0263;
+              MultiplayerRankingTable.sceneWidgetState0012.stringState0598 = CacheWorkQueue.stringState0263;
               if (integerLocal22 == 0) {
                 stackStringLocal7 = UsernameLoginCredentials.stringState0626;
               } else {
@@ -247,7 +247,7 @@ final class VertexMesh {
                 stackStringLocal3 = AgeValidator.stringState0304;
               }
               stackSceneWidgetLocal2.stringState0598 = ((String) (Object) stackStringLocal3).toUpperCase();
-              stackSceneWidgetLocal4 = MixedSupport020.sceneWidgetState0012;
+              stackSceneWidgetLocal4 = MultiplayerRankingTable.sceneWidgetState0012;
               stackIntegerLocal5 = 94;
               if (integerLocal22 == 0) {
                 stackStringLocal6 = MixedSupport145.stringState0610;
@@ -350,7 +350,7 @@ final class VertexMesh {
         if (integerArgument2 <= 20) {
           integerArrayState0248 = (int[]) null;
         }
-        return MixedSupport068.computeResourceArchive0841(true, 1, integerArgument1, false, false, false);
+        return HighscoreTableRequest.computeResourceArchive0841(true, 1, integerArgument1, false, false, false);
     }
 
     final void translateVertices(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {

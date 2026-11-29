@@ -195,18 +195,18 @@ final class DialWidget extends InteractiveComponent {
         throw new Error();
     }
 
-    final static MixedSupport020 computeMixedSupport0200055(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4) {
-        MixedSupport020 mixedSupport020Local1 = null;
+    final static MultiplayerRankingTable getOrRequestMultiplayerRankingTable(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4) {
+        MultiplayerRankingTable mixedSupport020Local1 = null;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        MixedSupport020 mixedSupport020Local3 = (MixedSupport020) (ArrayWidgetContainer.nodeDequeState0022.beginBackward((byte) 19));
+        MultiplayerRankingTable mixedSupport020Local3 = (MultiplayerRankingTable) (ArrayWidgetContainer.nodeDequeState0022.beginBackward((byte) 19));
         while (mixedSupport020Local3 != null) {
           if (integerArgument4 == mixedSupport020Local3.integerState0115) {
             return mixedSupport020Local3;
           }
-          mixedSupport020Local3 = (MixedSupport020) (ArrayWidgetContainer.nodeDequeState0022.nextBackward(true));
+          mixedSupport020Local3 = (MultiplayerRankingTable) (ArrayWidgetContainer.nodeDequeState0022.nextBackward(true));
         }
         if (byteArgument3 == -111) {
-          mixedSupport020Local1 = new MixedSupport020();
+          mixedSupport020Local1 = new MultiplayerRankingTable();
           mixedSupport020Local1.integerState0116 = integerArgument2;
           mixedSupport020Local1.integerState0115 = integerArgument4;
           ArrayWidgetContainer.nodeDequeState0022.addFirst(mixedSupport020Local1, byteArgument3 + 2888);
@@ -214,7 +214,7 @@ final class DialWidget extends InteractiveComponent {
           return mixedSupport020Local1;
         }
         stringState0024 = (String) null;
-        MixedSupport020 mixedSupport020Local4 = new MixedSupport020();
+        MultiplayerRankingTable mixedSupport020Local4 = new MultiplayerRankingTable();
         mixedSupport020Local4.integerState0116 = integerArgument2;
         mixedSupport020Local4.integerState0115 = integerArgument4;
         ArrayWidgetContainer.nodeDequeState0022.addFirst(mixedSupport020Local4, byteArgument3 + 2888);

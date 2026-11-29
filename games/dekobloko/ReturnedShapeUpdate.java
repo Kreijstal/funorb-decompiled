@@ -172,9 +172,9 @@ final class ReturnedShapeUpdate extends HashNode {
     final static String computeString1760(int integerArgument1) {
         if (integerArgument1 != -30185) {
           integerState0877 = 3;
-          return MixedSupport056.stringState0242;
+          return ChatMessage.stringState0242;
         }
-        return MixedSupport056.stringState0242;
+        return ChatMessage.stringState0242;
     }
 
     ReturnedShapeUpdate() {

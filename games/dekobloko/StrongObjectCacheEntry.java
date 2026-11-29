@@ -84,11 +84,11 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
 
     final static void performAction1619(int integerArgument1, ResourceArchive resourceArchiveArgument2, boolean booleanArgument3, ResourceArchive resourceArchiveArgument4) {
         try {
-          MatchingFieldValidator.performAction1426(MixedSupport036.sceneWidgetState0028, NameSuggestionsPanel.sceneWidgetState0019, sceneWidgetState0125, NodeDequeCursor.sceneWidgetState0104, InputAdapter003.sceneWidgetState0110, booleanArgument3, MixedSupport143.sceneWidgetState0146, ProxyAuthenticationRequiredException.sceneWidgetState0017, TextLineMetrics.renderingSupport009State0004, AsyncUrlDownload.sceneWidgetState0094, (byte) 103, MixedSupport123.sceneWidgetPart006State0002);
+          MatchingFieldValidator.performAction1426(MixedSupport036.sceneWidgetState0028, NameSuggestionsPanel.sceneWidgetState0019, sceneWidgetState0125, NodeDequeCursor.sceneWidgetState0104, HighscorePlayerNameEntry.sceneWidgetState0110, booleanArgument3, MixedSupport143.sceneWidgetState0146, ProxyAuthenticationRequiredException.sceneWidgetState0017, TextLineMetrics.renderingSupport009State0004, AsyncUrlDownload.sceneWidgetState0094, (byte) 103, MixedSupport123.sceneWidgetPart006State0002);
           AlphaWidgetContainer.rgbSpriteArrayState0010 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "chatfilter");
-          InputAdapter003.stringArrayState0044[2] = MixedSupport081.stringState0341;
-          InputAdapter003.stringArrayState0044[0] = MarkerSliderPainter.stringState0452;
-          InputAdapter003.stringArrayState0044[1] = DialWidgetPainter.stringState0033;
+          HighscorePlayerNameEntry.stringArrayState0044[2] = MixedSupport081.stringState0341;
+          HighscorePlayerNameEntry.stringArrayState0044[0] = MarkerSliderPainter.stringState0452;
+          HighscorePlayerNameEntry.stringArrayState0044[1] = DialWidgetPainter.stringState0033;
           GameDomainSupport004.performAction0796((byte) 116, MixedSupport121.renderingSupport009State0006, resourceArchiveArgument4);
           int integerLocal1 = 74 / ((-31 - integerArgument1) / 46);
         } catch (RuntimeException runtimeException) {

@@ -146,17 +146,17 @@ final class MixedSupport013 {
         }
     }
 
-    final static MixedSupport016 computeMixedSupport0160173(boolean booleanArgument1, boolean booleanArgument2) {
-        MixedSupport016 mixedSupport016Local1 = null;
-        MixedSupport016 mixedSupport016Local2;
+    final static AccountValidationResult computeMixedSupport0160173(boolean booleanArgument1, boolean booleanArgument2) {
+        AccountValidationResult mixedSupport016Local1 = null;
+        AccountValidationResult mixedSupport016Local2;
         if (!booleanArgument1) {
-          mixedSupport016Local1 = new MixedSupport016(true);
+          mixedSupport016Local1 = new AccountValidationResult(true);
           mixedSupport016Local1.booleanState0013 = booleanArgument2 ? true : false;
           return mixedSupport016Local1;
         }
         RgbSprite rgbSpriteLocal3 = (RgbSprite) null;
         MixedSupport013.performAction0171((byte) 42, -57, 101, -103, (RgbSprite) null, 71);
-        mixedSupport016Local2 = new MixedSupport016(true);
+        mixedSupport016Local2 = new AccountValidationResult(true);
         mixedSupport016Local2.booleanState0013 = booleanArgument2 ? true : false;
         return mixedSupport016Local2;
     }

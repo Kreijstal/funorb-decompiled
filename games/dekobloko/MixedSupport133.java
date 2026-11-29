@@ -12,17 +12,17 @@ final class MixedSupport133 {
         UiComponent.gameSessionState0001 = null;
     }
 
-    final static MixedSupport016 computeMixedSupport0161680(int integerArgument1, String stringArgument2, int integerArgument3) {
-        MixedSupport016 mixedSupport016Local1 = null;
+    final static AccountValidationResult computeMixedSupport0161680(int integerArgument1, String stringArgument2, int integerArgument3) {
+        AccountValidationResult mixedSupport016Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
-        MixedSupport016 stackMixedSupport016Local4 = null;
+        AccountValidationResult stackMixedSupport016Local4 = null;
         RuntimeException stackRuntimeExceptionLocal5 = null;
         StringBuilder stackStringBuilderLocal6 = null;
         String stackStringLocal7 = null;
         RuntimeException caughtExceptionLocal8 = null;
         try {
-          mixedSupport016Local1 = new MixedSupport016(false);
+          mixedSupport016Local1 = new AccountValidationResult(false);
           mixedSupport016Local1.stringState0075 = stringArgument2;
           integerLocal3 = -78 % ((integerArgument3 - 59) / 32);
           mixedSupport016Local1.integerState0101 = integerArgument1;

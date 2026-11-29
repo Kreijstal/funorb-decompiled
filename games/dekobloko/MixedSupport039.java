@@ -61,13 +61,13 @@ final class MixedSupport039 {
     }
 
     final static void performAction0528(byte byteArgument1) {
-        SceneWidgetPart010.performAction1467((byte) -115);
+        LobbyListPane.performAction1467((byte) -115);
         if (byteArgument1 > -122) {
           MixedSupport039.performAction0526(-67);
         }
     }
 
-    final static void performAction0525(byte byteArgument1, MixedSupport020 mixedSupport020Argument2, int integerArgument3) {
+    final static void performAction0525(byte byteArgument1, MultiplayerRankingTable mixedSupport020Argument2, int integerArgument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = null;
         try {
           cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
@@ -82,21 +82,21 @@ final class MixedSupport039 {
 
     final static boolean pollInboundPacketPayload(byte byteArgument1) {
         int integerLocal1 = 114 % ((byteArgument1 - 70) / 46);
-        if (NetworkSupport012.integerState0759 == -1) {
+        if (QuickChatPhraseArchive.integerState0759 == -1) {
           if (!MixedSupport098.computeBoolean1219(25973, 1)) {
             return false;
           }
-          NetworkSupport012.integerState0759 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -64);
+          QuickChatPhraseArchive.integerState0759 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -64);
           LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
         }
-        if (NetworkSupport012.integerState0759 == -2) {
+        if (QuickChatPhraseArchive.integerState0759 == -2) {
           if (!MixedSupport098.computeBoolean1219(25973, 2)) {
             return false;
           }
-          NetworkSupport012.integerState0759 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedShort(3);
+          QuickChatPhraseArchive.integerState0759 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedShort(3);
           LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
         }
-        return MixedSupport098.computeBoolean1219(25973, NetworkSupport012.integerState0759);
+        return MixedSupport098.computeBoolean1219(25973, QuickChatPhraseArchive.integerState0759);
     }
 
     public static void clearStaticReferences(int integerArgument1) {
@@ -119,10 +119,10 @@ final class MixedSupport039 {
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (!AnimatedTileRegion.computeBoolean1666(-22802)) {
-            if (MixedSupport020.fullscreenCanvasState0001 != null &&
-              MixedSupport020.fullscreenCanvasState0001.booleanState0156) {
+            if (MultiplayerRankingTable.fullscreenCanvasState0001 != null &&
+              MultiplayerRankingTable.fullscreenCanvasState0001.booleanState0156) {
               WidgetStateStyle.performAction1548(false);
-              MixedSupport124.uiComponentPart016State0003.showDialog((byte) -105, new FullscreenStatusDialog(MixedSupport124.uiComponentPart016State0003, MixedSupport071.mixedSupport080State0002));
+              MixedSupport124.uiComponentPart016State0003.showDialog((byte) -105, new FullscreenStatusDialog(MixedSupport124.uiComponentPart016State0003, ReflectionCheckRequest.mixedSupport080State0002));
             }
             return;
           }

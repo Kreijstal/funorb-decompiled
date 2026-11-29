@@ -62,10 +62,10 @@ final class MixedSupport098 {
           } else {
             if (integerLocal3 == 1) {
               integerLocal4 = cipherPacketBufferLocal10.readInt(7553);
-              mixedSupport034Local6 = (MixedSupport034) (MixedSupport112.nodeDequeState0030.beginBackward((byte) 46));
+              mixedSupport034Local6 = (MixedSupport034) (ScorePopup.nodeDequeState0030.beginBackward((byte) 46));
               while (mixedSupport034Local6 != null) {
                 if (integerLocal4 != mixedSupport034Local6.integerState0218) {
-                  mixedSupport034Local6 = (MixedSupport034) (MixedSupport112.nodeDequeState0030.nextBackward(true));
+                  mixedSupport034Local6 = (MixedSupport034) (ScorePopup.nodeDequeState0030.nextBackward(true));
                   continue;
                 }
                 break;

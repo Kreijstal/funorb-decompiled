@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport061 {
+final class RememberedLoginMethod {
     static boolean booleanState0078;
     private String stringState0259;
     static RgbSprite rgbSpriteState0021;
     static int integerState0332;
     static String stringState0260;
 
-    final boolean computeBoolean0731(String stringArgument1, int integerArgument2) {
+    final boolean matchesCookieValue(String stringArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         boolean stackBooleanLocal3 = false;
@@ -45,7 +45,7 @@ final class MixedSupport061 {
         }
     }
 
-    final static int computeInteger0730(int integerArgument1, PacketBuffer packetBufferArgument2, String stringArgument3) {
+    final static int writeCompressedChatText(int integerArgument1, PacketBuffer packetBufferArgument2, String stringArgument3) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         byte[] byteArrayLocal3 = null;
@@ -63,10 +63,10 @@ final class MixedSupport061 {
           charSequenceLocal5 = (CharSequence) ((Object) stringArgument3);
           byteArrayLocal3 = SceneWidgetNode.encodeCp1252Bytes(integerArgument1 ^ -18547, charSequenceLocal5);
           packetBufferArgument2.writeUnsignedSmart(byteArrayLocal3.length, 57);
-          packetBufferArgument2.position = packetBufferArgument2.position + NetworkSupport007.huffmanCodecState0001.compress(packetBufferArgument2.payload, byteArrayLocal3, byteArrayLocal3.length, packetBufferArgument2.position, 0, 8);
+          packetBufferArgument2.position = packetBufferArgument2.position + QuickChatPhrase.huffmanCodecState0001.compress(packetBufferArgument2.payload, byteArrayLocal3, byteArrayLocal3.length, packetBufferArgument2.position, 0, 8);
           if (integerArgument1 != -20539) {
             stringLocal4 = (String) null;
-            MixedSupport061.computeBoolean0732((String) null, (String) null, (byte) -115);
+            RememberedLoginMethod.computeBoolean0732((String) null, (String) null, (byte) -115);
           }
           stackIntegerLocal6 = -integerLocal1 + packetBufferArgument2.position;
           return stackIntegerLocal6;
@@ -97,7 +97,7 @@ final class MixedSupport061 {
           return;
         }
         String stringLocal1 = (String) null;
-        MixedSupport061.computeBoolean0732((String) null, (String) null, (byte) -11);
+        RememberedLoginMethod.computeBoolean0732((String) null, (String) null, (byte) -11);
         rgbSpriteState0021 = null;
         stringState0260 = null;
     }
@@ -112,7 +112,7 @@ final class MixedSupport061 {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           if (integerArgument1 == 5) {
-            stackStringLocal3 = MixedSupport144.getPlayerNameValidationMessage(false, charSequenceArgument2, integerArgument1 - 5);
+            stackStringLocal3 = RasterStateSnapshot.getPlayerNameValidationMessage(false, charSequenceArgument2, integerArgument1 - 5);
             return stackStringLocal3;
           }
           stackStringLocal2 = (String) null;
@@ -148,7 +148,7 @@ final class MixedSupport061 {
         try {
           stringArgument2 = PlayerNameAvailabilityValidator.replaceCharacter('_', stringArgument2, "", -1);
           if (byteArgument3 > -101) {
-            MixedSupport061.performAction0728(-68, -120);
+            RememberedLoginMethod.performAction0728(-68, -120);
           }
           stringLocal1 = MixedSupport089.reverseString(stringArgument1, -1);
           stackBooleanLocal2 = (stringArgument2.indexOf(stringArgument1) != -1) || (-1 != stringArgument2.indexOf(stringLocal1));
@@ -180,19 +180,19 @@ final class MixedSupport061 {
         if (ModalDialog.integerState0073 != CheckboxWidget.integerState0149) {
           integerLocal1 = CheckboxWidget.integerState0149 * CheckboxWidget.integerState0149;
           integerLocal2 = integerLocal1 - ModalDialog.integerState0073 * ModalDialog.integerState0073;
-          integerArgument1 = integerArgument1 + integerLocal2 * (MixedSupport003.integerState0017 - integerArgument1) / integerLocal1;
+          integerArgument1 = integerArgument1 + integerLocal2 * (QuickChatCategory.integerState0017 - integerArgument1) / integerLocal1;
         }
         if (integerArgument2 <= -24) {
           RichTextLayout.sceneWidgetState0021.performAction1764(640, 0, integerArgument1, 120, MixedSupport139.integerState0857);
-          MixedSupport049.performAction0585(-24 + MixedSupport003.integerState0017, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
+          MixedSupport049.performAction0585(-24 + QuickChatCategory.integerState0017, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
           return;
         }
-        MixedSupport061.performAction0727(105);
+        RememberedLoginMethod.performAction0727(105);
         RichTextLayout.sceneWidgetState0021.performAction1764(640, 0, integerArgument1, 120, MixedSupport139.integerState0857);
-        MixedSupport049.performAction0585(-24 + MixedSupport003.integerState0017, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
+        MixedSupport049.performAction0585(-24 + QuickChatCategory.integerState0017, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
     }
 
-    MixedSupport061(String stringArgument1) {
+    RememberedLoginMethod(String stringArgument1) {
         try {
           this.stringState0259 = stringArgument1;
         } catch (RuntimeException runtimeException) {

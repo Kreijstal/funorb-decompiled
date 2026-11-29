@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class NetworkSupport005 extends HashNode {
+final class AchievementSubmission extends HashNode {
     static String[] stringArrayState0019;
     static ValidationStatus validationStatusState0003;
     int integerState0382;
@@ -13,7 +13,7 @@ final class NetworkSupport005 extends HashNode {
     int integerState0386;
     int integerState0387;
 
-    final static MixedSupport056 computeMixedSupport0560907(int integerArgument1, boolean booleanArgument2) {
+    final static ChatMessage readChatMessagePacket(int integerArgument1, boolean booleanArgument2) {
         boolean stackBooleanLocal1 = false;
         int stackIntegerLocal2 = 0;
         int[] stackIntegerArrayLocal3 = null;
@@ -24,10 +24,10 @@ final class NetworkSupport005 extends HashNode {
         Exception exceptionLocal8 = null;
         int integerLocal9 = 0;
         CipherPacketBuffer cipherPacketBufferLocal10 = null;
-        NetworkSupport007 networkSupport007Local11 = null;
+        QuickChatPhrase networkSupport007Local11 = null;
         integerLocal9 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument1 != 0) {
-          return (MixedSupport056) null;
+          return (ChatMessage) null;
         }
         cipherPacketBufferLocal10 = LabeledWidgetContainer.cipherPacketBufferState0001;
         integerLocal5 = cipherPacketBufferLocal10.readUnsignedByte((byte) -99);
@@ -47,32 +47,32 @@ final class NetworkSupport005 extends HashNode {
         integerLocal6 = stackIntegerLocal2;
         ArchiveIndex.stringState0012 = cipherPacketBufferLocal10.readNullTerminatedString((byte) -38);
         if (integerLocal6 == 0) {
-          MixedSupport112.stringState0489 = ArchiveIndex.stringState0012;
+          ScorePopup.stringState0489 = ArchiveIndex.stringState0012;
         } else {
-          MixedSupport112.stringState0489 = cipherPacketBufferLocal10.readNullTerminatedString((byte) -38);
+          ScorePopup.stringState0489 = cipherPacketBufferLocal10.readNullTerminatedString((byte) -38);
         }
         if (BirthDateChatEnableForm.integerState0505 == 1) {
           ClientException.integerState0141 = cipherPacketBufferLocal10.readUnsignedShort(3);
-          MixedSupport106.stringState0456 = cipherPacketBufferLocal10.readNullTerminatedString((byte) -38);
+          QuickChatParameterKind.stringState0456 = cipherPacketBufferLocal10.readNullTerminatedString((byte) -38);
         } else {
           if (BirthDateChatEnableForm.integerState0505 != 4) {
-            MixedSupport106.stringState0456 = null;
+            QuickChatParameterKind.stringState0456 = null;
             ClientException.integerState0141 = 0;
           } else {
             ClientException.integerState0141 = cipherPacketBufferLocal10.readUnsignedShort(3);
-            MixedSupport106.stringState0456 = cipherPacketBufferLocal10.readNullTerminatedString((byte) -38);
+            QuickChatParameterKind.stringState0456 = cipherPacketBufferLocal10.readNullTerminatedString((byte) -38);
           }
         }
         if (!booleanArgument2) {
           FullscreenStatusDialog.stringState0248 = MixedSupport077.readHuffmanCompressedText(80, 0, cipherPacketBufferLocal10);
           MixedSupport034.integerArrayState0043 = null;
-          return new MixedSupport056(booleanArgument2);
+          return new ChatMessage(booleanArgument2);
         }
         integerLocal7 = cipherPacketBufferLocal10.readUnsignedShort(3);
         try {
-          networkSupport007Local11 = AccountCreationResultPanel.networkSupport012State0001.computeNetworkSupport0071535(127, integerLocal7);
-          FullscreenStatusDialog.stringState0248 = networkSupport007Local11.computeString1043((byte) -61);
-          if (MixedSupport112.stringState0489.equals(MixedSupport089.stringState0372)) {
+          networkSupport007Local11 = AccountCreationResultPanel.networkSupport012State0001.getQuickChatPhrase(127, integerLocal7);
+          FullscreenStatusDialog.stringState0248 = networkSupport007Local11.getPhrasePreviewText((byte) -61);
+          if (ScorePopup.stringState0489.equals(MixedSupport089.stringState0372)) {
             stackIntegerArrayLocal3 = null;
           } else {
             stackIntegerArrayLocal3 = networkSupport007Local11.integerArrayState0154;
@@ -84,9 +84,9 @@ final class NetworkSupport005 extends HashNode {
           NetworkArchiveRequestManager.performAction1289((Throwable) ((Object) exceptionLocal8), 16408, "CC1");
           FullscreenStatusDialog.stringState0248 = null;
           MixedSupport034.integerArrayState0043 = null;
-          return new MixedSupport056(booleanArgument2);
+          return new ChatMessage(booleanArgument2);
         }
-        return new MixedSupport056(booleanArgument2);
+        return new ChatMessage(booleanArgument2);
     }
 
     final static void openServerListPage(byte byteArgument1, java.applet.Applet appletArgument2) {
@@ -102,7 +102,7 @@ final class NetworkSupport005 extends HashNode {
             try {
               uRLLocal1 = new java.net.URL(appletArgument2.getCodeBase(), "toserverlist.ws");
               if (byteArgument1 != 96) {
-                NetworkSupport005.performAction0908((byte) 42);
+                AchievementSubmission.performAction0908((byte) 42);
               }
               appletArgument2.getAppletContext().showDocument(NetworkSupport004.computeURL0599(uRLLocal1, byteArgument1 ^ -97, appletArgument2), "_top");
               return;
@@ -140,11 +140,11 @@ final class NetworkSupport005 extends HashNode {
           return;
         }
         java.applet.Applet appletLocal1 = (java.applet.Applet) null;
-        NetworkSupport005.openServerListPage((byte) 121, (java.applet.Applet) null);
+        AchievementSubmission.openServerListPage((byte) 121, (java.applet.Applet) null);
         stringArrayState0019 = null;
     }
 
-    NetworkSupport005(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    AchievementSubmission(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         this.integerState0385 = integerArgument1;
         this.integerState0387 = integerArgument5;
         this.integerState0384 = integerArgument6;

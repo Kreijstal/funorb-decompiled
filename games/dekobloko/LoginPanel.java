@@ -43,7 +43,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         RuntimeException runtimeExceptionLocal18 = null;
         BitmapFont bitmapFontLocal19 = null;
         String stringLocal20 = null;
-        MixedSupport061 mixedSupport061Local21 = null;
+        RememberedLoginMethod mixedSupport061Local21 = null;
         LabeledWidgetContainer uiComponentPart006Local22 = null;
         LabeledWidgetContainer uiComponentPart006Local23 = null;
         try {
@@ -331,7 +331,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           stackIntegerLocal2 = 2 + ComponentContainer.integerState0377;
           stackIntegerLocal3 = integerArgument3 * ((ComponentContainer.integerState0377 + 2) * 3);
           stackIntegerLocal4 = -15230;
-          stackBooleanLocal5 = (NetworkSupport005.sceneWidgetPart008State0004 == RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005);
+          stackBooleanLocal5 = (AchievementSubmission.sceneWidgetPart008State0004 == RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005);
           integerLocal10 = ((VerticalScrollPane) (Object) stackSceneWidgetPart008Local1).pollScrollPaneInput(stackIntegerLocal2, stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 2, booleanArgument2) ? 1 : 0;
           nodeDequeLocal12 = RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0108.nodeDequeState0034;
           if (ThemeTips.integerState0351 != 2 &&

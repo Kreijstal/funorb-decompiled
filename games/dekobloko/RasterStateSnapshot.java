@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport144 extends HashNode {
+final class RasterStateSnapshot extends HashNode {
     int integerState0921;
     int[] integerArrayState0258;
     static String stringState0607;
@@ -13,12 +13,12 @@ final class MixedSupport144 extends HashNode {
     int integerState0925;
     int integerState0926;
 
-    final void performAction1786(byte byteArgument1, int integerArgument2, int[] integerArrayArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
+    final void captureRasterState(byte byteArgument1, int integerArgument2, int[] integerArrayArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
         try {
           this.integerState0924 = integerArgument2;
           if (byteArgument1 != 37) {
             CharSequence charSequenceLocal1 = (CharSequence) null;
-            MixedSupport144.getPlayerNameValidationMessage(false, (CharSequence) null, -40);
+            RasterStateSnapshot.getPlayerNameValidationMessage(false, (CharSequence) null, -40);
           }
           this.integerState0922 = integerArgument6;
           this.integerArrayState0258 = integerArrayArgument3;
@@ -34,7 +34,7 @@ final class MixedSupport144 extends HashNode {
     public static void performAction1787(int integerArgument1) {
         stringState0607 = null;
         if (integerArgument1 != 2) {
-          MixedSupport144.performAction1788(64, -36, -122);
+          RasterStateSnapshot.performAction1788(64, -36, -122);
           rgbSpriteState0071 = null;
           return;
         }
@@ -124,8 +124,8 @@ final class MixedSupport144 extends HashNode {
           NetworkSupport004.integerArrayState0052[integerLocal2 + 2] = integerLocal5;
           NetworkSupport004.integerArrayState0052[integerLocal2 + 3] = integerLocal6;
           NetworkSupport004.integerArrayState0052[4 + integerLocal2] = integerLocal7;
-          MixedSupport144.performAction1788(integerLocal2, integerArgument2, integerArgument3);
-          MixedSupport144.performAction1788(integerArgument1, 5 + integerLocal2, integerArgument3 + 0);
+          RasterStateSnapshot.performAction1788(integerLocal2, integerArgument2, integerArgument3);
+          RasterStateSnapshot.performAction1788(integerArgument1, 5 + integerLocal2, integerArgument3 + 0);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal10 = caughtParameterLocal12;
@@ -134,7 +134,7 @@ final class MixedSupport144 extends HashNode {
         }
     }
 
-    MixedSupport144() {
+    RasterStateSnapshot() {
     }
 
     static {

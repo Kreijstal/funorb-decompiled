@@ -57,7 +57,7 @@ final class MixedSupport051 {
         MixedSupport143.performAction1778(MixedSupport049.integerState0264, TextLineMetrics.integerState0534, integerLocal1 - (90 + (AgeValidator.integerState0360 != 1 ? 0 : 16)), integerArgument1 + 242, -1, 0, MixedSupport070.integerState0396);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         SoftwareRaster.drawVerticalLine(integerArgument1 + 310, 117, 242, 6316128);
-        MixedSupport042.performAction0537(130, 256, 16694016, MixedSupport068.stringState0303, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
+        MixedSupport042.performAction0537(130, 256, 16694016, HighscoreTableRequest.stringState0303, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
         MixedSupport045.computeInteger0552(120, 0, 145, MixedSupport024.stringState0116, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 320);
         NetworkSupport001.rgbSpriteState0005.draw(455 + integerArgument1, 123);
         if (!booleanArgument2) {
@@ -129,10 +129,10 @@ final class MixedSupport051 {
             0 < renderingSupport007State0005.integerState0363) {
             renderingSupport007State0005.integerState0363 = renderingSupport007State0005.integerState0363 - 1;
           }
-          if (null != MixedSupport020.renderingSupport007State0003 &&
-            MixedSupport020.renderingSupport007State0003 != renderingSupport007Argument1 &&
-            MixedSupport020.renderingSupport007State0003.integerState0363 > 0) {
-            MixedSupport020.renderingSupport007State0003.integerState0363 = MixedSupport020.renderingSupport007State0003.integerState0363 - 1;
+          if (null != MultiplayerRankingTable.renderingSupport007State0003 &&
+            MultiplayerRankingTable.renderingSupport007State0003 != renderingSupport007Argument1 &&
+            MultiplayerRankingTable.renderingSupport007State0003.integerState0363 > 0) {
+            MultiplayerRankingTable.renderingSupport007State0003.integerState0363 = MultiplayerRankingTable.renderingSupport007State0003.integerState0363 - 1;
           }
           if (null != MixedSupport007.renderingSupport007State0001 &&
             renderingSupport007Argument1 != MixedSupport007.renderingSupport007State0001 &&
@@ -165,10 +165,10 @@ final class MixedSupport051 {
             MixedSupport007.renderingSupport007State0001.integerState0363 == 0) {
             MixedSupport007.renderingSupport007State0001 = null;
           }
-          if (null != MixedSupport020.renderingSupport007State0003 &&
+          if (null != MultiplayerRankingTable.renderingSupport007State0003 &&
             !SceneWidgetPart007.booleanState0114 &&
-            MixedSupport020.renderingSupport007State0003.integerState0363 == 0) {
-            MixedSupport020.renderingSupport007State0003 = null;
+            MultiplayerRankingTable.renderingSupport007State0003.integerState0363 == 0) {
+            MultiplayerRankingTable.renderingSupport007State0003 = null;
           }
           if (null != renderingSupport007State0005 &&
             !BucketBoard.booleanState0109 &&
@@ -197,8 +197,8 @@ final class MixedSupport051 {
           if (null != renderingSupport007State0005) {
             renderingSupport007State0005.advanceMenuTransitionSpring((byte) 122);
           }
-          if (MixedSupport020.renderingSupport007State0003 != null) {
-            MixedSupport020.renderingSupport007State0003.advanceMenuTransitionSpring((byte) 127);
+          if (MultiplayerRankingTable.renderingSupport007State0003 != null) {
+            MultiplayerRankingTable.renderingSupport007State0003.advanceMenuTransitionSpring((byte) 127);
           }
           if (null != MixedSupport007.renderingSupport007State0001) {
             MixedSupport007.renderingSupport007State0001.advanceMenuTransitionSpring((byte) 122);

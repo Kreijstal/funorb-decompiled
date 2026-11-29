@@ -14,8 +14,8 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
     static RgbSprite rgbSpriteState0075;
     static String stringState0630;
 
-    final static void performAction1822(byte byteArgument1, SceneWidgetPart012 sceneWidgetPart012Argument2) {
-        SceneWidgetPart012 sceneWidgetPart012Local1 = null;
+    final static void performAction1822(byte byteArgument1, LobbyPlayerRow sceneWidgetPart012Argument2) {
+        LobbyPlayerRow sceneWidgetPart012Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
         RuntimeException stackRuntimeExceptionLocal4 = null;
@@ -25,10 +25,10 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           sceneWidgetPart012Argument2.unlink((byte) 111);
-          sceneWidgetPart012Local1 = (SceneWidgetPart012) (MixedSupport057.nodeDequeState0010.beginBackward((byte) -61));
+          sceneWidgetPart012Local1 = (LobbyPlayerRow) (MixedSupport057.nodeDequeState0010.beginBackward((byte) -61));
           while (sceneWidgetPart012Local1 != null) {
             if (sceneWidgetPart012Local1.computeBoolean1607(-985, sceneWidgetPart012Argument2)) {
-              sceneWidgetPart012Local1 = (SceneWidgetPart012) (MixedSupport057.nodeDequeState0010.nextBackward(true));
+              sceneWidgetPart012Local1 = (LobbyPlayerRow) (MixedSupport057.nodeDequeState0010.nextBackward(true));
               continue;
             }
             break;
@@ -66,20 +66,20 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
 
     LoginCredentialKind getLoginCredentialKind(int integerArgument1) {
         if (integerArgument1 != 18) {
-          MixedSupport038 mixedSupport038Local1 = (MixedSupport038) null;
-          UsernameLoginCredentials.performAction1824(124, -86, (MixedSupport038) null);
+          LevelProgressUpdate mixedSupport038Local1 = (LevelProgressUpdate) null;
+          UsernameLoginCredentials.performAction1824(124, -86, (LevelProgressUpdate) null);
           return MusicTrack.mixedSupport048State0003;
         }
         return MusicTrack.mixedSupport048State0003;
     }
 
-    final static void performAction1824(int integerArgument1, int integerArgument2, MixedSupport038 mixedSupport038Argument3) {
+    final static void performAction1824(int integerArgument1, int integerArgument2, LevelProgressUpdate mixedSupport038Argument3) {
         try {
           if (integerArgument1 != 3) {
             booleanState0227 = false;
           }
-          MixedSupport016.nodeDequeState0003.addFirst(mixedSupport038Argument3, 2777);
-          MixedSupport081.performAction1031(true, mixedSupport038Argument3, integerArgument2);
+          AccountValidationResult.nodeDequeState0003.addFirst(mixedSupport038Argument3, 2777);
+          MixedSupport081.writeLevelProgressUpdate(true, mixedSupport038Argument3, integerArgument2);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wk.M(" + integerArgument1 + ',' + integerArgument2 + ',' + (mixedSupport038Argument3 != null ? "{...}" : "null") + ')');
         }
@@ -134,8 +134,8 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
           stringState0625 = null;
           return;
         }
-        MixedSupport038 mixedSupport038Local1 = (MixedSupport038) null;
-        UsernameLoginCredentials.performAction1824(12, -125, (MixedSupport038) null);
+        LevelProgressUpdate mixedSupport038Local1 = (LevelProgressUpdate) null;
+        UsernameLoginCredentials.performAction1824(12, -125, (LevelProgressUpdate) null);
         resourceArchiveState0027 = null;
         stringState0629 = null;
         stringState0626 = null;

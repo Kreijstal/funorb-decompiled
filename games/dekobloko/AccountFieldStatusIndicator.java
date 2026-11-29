@@ -109,7 +109,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
                 rgbSpriteLocal8.drawAdditive(integerLocal2, integerLocal3 - (rgbSpriteLocal8.integerState0255 >> 1), 256);
                 return;
               }
-              if (validationStatusLocal1 != MixedSupport023.validationStatusState0001) {
+              if (validationStatusLocal1 != DisplayMode.validationStatusState0001) {
                 return;
               }
               rgbSpriteLocal9 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[1];
@@ -141,7 +141,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
               rgbSpriteLocal18.drawAdditive(integerLocal2, integerLocal46 - (rgbSpriteLocal18.integerState0255 >> 1), 256);
               return;
             }
-            if (validationStatusLocal1 != MixedSupport023.validationStatusState0001) {
+            if (validationStatusLocal1 != DisplayMode.validationStatusState0001) {
               return;
             }
             rgbSpriteLocal19 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[1];
@@ -197,7 +197,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
                 rgbSpriteLocal21.drawAdditive(integerLocal35, integerLocal37 - (rgbSpriteLocal21.integerState0255 >> 1), 256);
                 return;
               }
-              if (validationStatusLocal52 != MixedSupport023.validationStatusState0001) {
+              if (validationStatusLocal52 != DisplayMode.validationStatusState0001) {
                 return;
               }
               rgbSpriteLocal22 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[1];
@@ -229,7 +229,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
               rgbSpriteLocal24.drawAdditive(integerLocal35, integerLocal49 - (rgbSpriteLocal24.integerState0255 >> 1), 256);
               return;
             }
-            if (validationStatusLocal52 != MixedSupport023.validationStatusState0001) {
+            if (validationStatusLocal52 != DisplayMode.validationStatusState0001) {
               return;
             }
             rgbSpriteLocal25 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[1];
@@ -276,7 +276,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
               rgbSpriteLocal30.drawAdditive(integerLocal36, integerLocal38 - (rgbSpriteLocal30.integerState0255 >> 1), 256);
               return;
             }
-            if (validationStatusLocal53 != MixedSupport023.validationStatusState0001) {
+            if (validationStatusLocal53 != DisplayMode.validationStatusState0001) {
               return;
             }
             rgbSpriteLocal31 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[1];
@@ -318,7 +318,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
             rgbSpriteLocal27.drawAdditive(integerLocal36, integerLocal39 - (rgbSpriteLocal27.integerState0255 >> 1), 256);
             return;
           }
-          if (validationStatusLocal53 != MixedSupport023.validationStatusState0001) {
+          if (validationStatusLocal53 != DisplayMode.validationStatusState0001) {
             return;
           }
           rgbSpriteLocal28 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[1];

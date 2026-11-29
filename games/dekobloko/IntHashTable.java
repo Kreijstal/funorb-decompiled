@@ -38,11 +38,11 @@ final class IntHashTable {
         }
     }
 
-    final static MixedSupport061[] computeMixedSupport061Array1147(byte byteArgument1) {
+    final static RememberedLoginMethod[] computeMixedSupport061Array1147(byte byteArgument1) {
         if (byteArgument1 != 27) {
           IntHashTable.clearStaticReferences(false);
         }
-        return new MixedSupport061[]{MixedSupport005.mixedSupport061State0001, RenderingSupport003.mixedSupport061State0002, GameApplet.mixedSupport061State0003};
+        return new RememberedLoginMethod[]{MixedSupport005.mixedSupport061State0001, RenderingSupport003.mixedSupport061State0002, GameApplet.mixedSupport061State0003};
     }
 
     IntHashTable(int[] integerArrayArgument1) {

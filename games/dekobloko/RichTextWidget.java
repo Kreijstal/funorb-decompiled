@@ -40,7 +40,7 @@ class RichTextWidget extends InteractiveComponent {
           return;
         }
         if (SceneWidgetPart007.booleanState0114) {
-          MixedSupport020.renderingSupport007State0003 = MarkerSliderPainter.createChallengeHighscoresMenu(-21, booleanArgument1);
+          MultiplayerRankingTable.renderingSupport007State0003 = MarkerSliderPainter.createChallengeHighscoresMenu(-21, booleanArgument1);
           return;
         }
         if (LoginCredentialPayload.booleanState0048) {
@@ -53,7 +53,7 @@ class RichTextWidget extends InteractiveComponent {
           return;
         }
         if (EmailLoginCredentials.booleanState0124) {
-          SceneWidgetPart012.performAction1608(booleanArgument1, 111);
+          LobbyPlayerRow.performAction1608(booleanArgument1, 111);
           MixedSupport049.booleanState0058 = true;
           EmailLoginCredentials.booleanState0124 = false;
           return;

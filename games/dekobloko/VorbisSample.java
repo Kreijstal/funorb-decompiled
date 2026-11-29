@@ -110,7 +110,7 @@ final class VorbisSample extends HashNode {
             floatArrayLocal17[2 * integerLocal3 + 1] = -(float)Math.sin((double)(4 * integerLocal3 + 2) * 3.141592653589793 / (double)integerLocal11);
           }
           integerArrayLocal18 = new int[integerLocal14];
-          integerLocal19 = SceneWidgetPart010.bitLength((byte) -57, integerLocal14 - 1);
+          integerLocal19 = LobbyListPane.bitLength((byte) -57, integerLocal14 - 1);
           for (integerLocal4 = 0; integerLocal4 < integerLocal14; integerLocal4++) {
             integerArrayLocal18[integerLocal4] = NodeDequeCursor.reverseLowBits((byte) 16, integerLocal19, integerLocal4);
           }
@@ -406,7 +406,7 @@ final class VorbisSample extends HashNode {
         int integerLocal111;
         VorbisSample.setBitStream(this.byteArrayArrayState0010[integerArgument1], 0);
         VorbisSample.readBit();
-        integerLocal11 = VorbisSample.readBits(SceneWidgetPart010.bitLength((byte) -26, integerArrayState0235.length - 1));
+        integerLocal11 = VorbisSample.readBits(LobbyListPane.bitLength((byte) -26, integerArrayState0235.length - 1));
         integerLocal12 = booleanArrayState0011[integerLocal11] ? 1 : 0;
         if (integerLocal12 == 0) {
           stackIntegerLocal2 = integerState0823;
@@ -525,7 +525,7 @@ final class VorbisSample extends HashNode {
             floatArrayLocal31[4 * integerLocal77 + 3] = (floatLocal90 - floatLocal96) * floatLocal47 - (floatLocal91 - floatLocal99) * floatLocal49;
             floatArrayLocal31[4 * integerLocal77 + 1] = (floatLocal91 - floatLocal99) * floatLocal47 + (floatLocal90 - floatLocal96) * floatLocal49;
           }
-          integerLocal78 = SceneWidgetPart010.bitLength((byte) -63, integerLocal13 - 1);
+          integerLocal78 = LobbyListPane.bitLength((byte) -63, integerLocal13 - 1);
           for (integerLocal39 = 0; integerLocal39 < integerLocal78 - 3; integerLocal39++) {
             integerLocal42 = integerLocal13 >> integerLocal39 + 2;
             integerLocal44 = 8 << integerLocal39;

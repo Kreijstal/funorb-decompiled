@@ -83,7 +83,7 @@ final class MixedSupport022 {
 
     final static void performAction0327(int integerArgument1, boolean booleanArgument2) {
         int integerLocal1;
-        MixedSupport042.performAction0537(130, 256, 16694016, MixedSupport068.stringState0302, 82 + integerArgument1, SceneWidget.renderingSupport009State0007);
+        MixedSupport042.performAction0537(130, 256, 16694016, HighscoreTableRequest.stringState0302, 82 + integerArgument1, SceneWidget.renderingSupport009State0007);
         int integerLocal2 = 145;
         MixedSupport035.rgbSpriteArrayArrayState0006[0][0].drawScaled(82 + integerArgument1, integerLocal2, 18, 18);
         integerLocal2 = integerLocal2 + (MixedSupport045.computeInteger0552(188, 0, integerLocal2, NineSliceSprite.stringState0072, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -124, 0, 110 + integerArgument1) * 16 + 16);
@@ -115,7 +115,7 @@ final class MixedSupport022 {
         }
         StandardContentDialog.rgbSpriteArrayState0021[5].draw(integerArgument1 + 480, integerLocal1 + 1);
         integerLocal1 += 34;
-        MixedSupport042.performAction0537(14 + integerLocal1, 256, 16694016, MixedSupport068.stringState0303, integerArgument1 + 322, SceneWidget.renderingSupport009State0007);
+        MixedSupport042.performAction0537(14 + integerLocal1, 256, 16694016, HighscoreTableRequest.stringState0303, integerArgument1 + 322, SceneWidget.renderingSupport009State0007);
         integerLocal1 += 29;
         MixedSupport042.performAction0537(13 + integerLocal1, 256, 16777215, GameplayControls.stringArrayState0056[6], 322 + integerArgument1, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[6].draw(480 + integerArgument1, 1 + integerLocal1);

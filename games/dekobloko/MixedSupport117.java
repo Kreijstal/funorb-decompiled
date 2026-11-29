@@ -12,7 +12,7 @@ final class MixedSupport117 {
 
     final static void performAction1530(String stringArgument1, int[] integerArrayArgument2, byte byteArgument3, VerticalScrollPane sceneWidgetPart008Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, long longArgument7, int integerArgument8, int integerArgument9) {
         try {
-          NetworkSupport005.sceneWidgetPart008State0004 = sceneWidgetPart008Argument4;
+          AchievementSubmission.sceneWidgetPart008State0004 = sceneWidgetPart008Argument4;
           SceneWidget.mixedSupport099State0001 = new MixedSupport099(sceneWidgetArgument5, longArgument7, stringArgument1, stringArgument6, integerArgument9, integerArgument8, integerArrayArgument2);
           if (byteArgument3 <= 84) {
             stringState0515 = (String) null;
@@ -37,11 +37,11 @@ final class MixedSupport117 {
         int integerLocal1 = MixedSupport081.integerArrayState0153[PlayerNameAvailabilityValidator.integerState0354];
         int integerLocal2 = MixedSupport081.integerArrayState0153[(PlayerNameAvailabilityValidator.integerState0354 + 1) % MixedSupport081.integerArrayState0153.length];
         int integerLocal3 = MixedSupport042.computeInteger0536(integerLocal2, LoginCredentials.integerState0348, integerArgument4, integerLocal1, 110);
-        int integerLocal4 = MixedSupport113.integerArrayState0201[PlayerNameAvailabilityValidator.integerState0354];
+        int integerLocal4 = LevelProgressStateRequest.integerArrayState0201[PlayerNameAvailabilityValidator.integerState0354];
         if (integerArgument2 >= -35) {
           MixedSupport117.resetStaticState((byte) 86);
         }
-        int integerLocal5 = MixedSupport113.integerArrayState0201[(PlayerNameAvailabilityValidator.integerState0354 + 1) % MixedSupport081.integerArrayState0153.length];
+        int integerLocal5 = LevelProgressStateRequest.integerArrayState0201[(PlayerNameAvailabilityValidator.integerState0354 + 1) % MixedSupport081.integerArrayState0153.length];
         int integerLocal6 = MixedSupport042.computeInteger0536(integerLocal5, LoginCredentials.integerState0348, integerArgument4, integerLocal4, 114);
         SoftwareRaster.fillRectangleVerticalGradient(integerArgument3, integerArgument1, 640, 480, integerLocal3, integerLocal6);
     }
@@ -64,7 +64,7 @@ final class MixedSupport117 {
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void performAction1526(String stringArgument1, int[] integerArrayArgument2, int integerArgument3, VerticalScrollPane sceneWidgetPart008Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, long longArgument7, int integerArgument8, int integerArgument9) {
         try {
-          NetworkSupport005.sceneWidgetPart008State0004 = sceneWidgetPart008Argument4;
+          AchievementSubmission.sceneWidgetPart008State0004 = sceneWidgetPart008Argument4;
           SceneWidget.mixedSupport099State0001 = new MixedSupport099(sceneWidgetArgument5, longArgument7, stringArgument1, stringArgument6, integerArgument9, integerArgument8, integerArrayArgument2);
           if (integerArgument3 <= 84) {
             stringState0515 = (String) null;

@@ -382,8 +382,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           objectLocal1 = null;
           if (mixedSupport080Argument2 != NetworkArchiveRequestManager.mixedSupport080State0003) {
-            if (MixedSupport071.mixedSupport080State0002 == mixedSupport080Argument2) {
-              objectLocal1 = MixedSupport023.stringState0103;
+            if (ReflectionCheckRequest.mixedSupport080State0002 == mixedSupport080Argument2) {
+              objectLocal1 = DisplayMode.stringState0103;
               this.integerState0108 = this.integerState0108 + 10;
               if (AccountCreationResultPanel.computeBoolean1820(98)) {
                 this.integerState0108 = this.integerState0108 + 20;

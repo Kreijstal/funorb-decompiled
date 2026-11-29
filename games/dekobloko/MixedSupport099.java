@@ -112,12 +112,12 @@ final class MixedSupport099 {
     }
 
     final void performAction1231(boolean booleanArgument1, int integerArgument2) {
-        SceneWidgetPart012 sceneWidgetPart012Local1;
+        LobbyPlayerRow sceneWidgetPart012Local1;
         String stringLocal2;
         int integerLocal3;
-        SceneWidgetPart012 sceneWidgetPart012Local4;
-        SceneWidgetPart012 sceneWidgetPart012Local5;
-        SceneWidgetPart012 sceneWidgetPart012Local6;
+        LobbyPlayerRow sceneWidgetPart012Local4;
+        LobbyPlayerRow sceneWidgetPart012Local5;
+        LobbyPlayerRow sceneWidgetPart012Local6;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument2 != 29072) {
           MixedSupport099.performAction1230(false);
@@ -125,24 +125,24 @@ final class MixedSupport099 {
             return;
           }
           if (this.longState0041 != MixedSupport127.longState0050 &&
-            MixedSupport016.sceneWidgetPart013State0001 != null &&
+            AccountValidationResult.sceneWidgetPart013State0001 != null &&
             QuickChatMenu.computeBoolean0716(true)) {
             sceneWidgetPart012Local4 = ComponentDecorator.computeSceneWidgetPart0121012(-105, this.longState0041);
             sceneWidgetPart012Local1 = MixedSupport011.computeSceneWidgetPart0120156(this.longState0041, (byte) 58);
             stringLocal2 = this.computeString1236(-124);
             if (sceneWidgetPart012Local1 != null) {
-              if (!MixedSupport016.sceneWidgetPart013State0001.booleanState0204) {
+              if (!AccountValidationResult.sceneWidgetPart013State0001.booleanState0204) {
                 this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(106, MixedSupport133.stringState0572, new String[]{stringLocal2}), 1, -20);
                 return;
               }
-              if (0 <= MixedSupport016.sceneWidgetPart013State0001.integerState0841) {
+              if (0 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0841) {
                 this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(106, MixedSupport133.stringState0572, new String[]{stringLocal2}), 1, -20);
                 return;
               }
             } else {
               if (sceneWidgetPart012Local4 != null &&
-                MixedSupport016.sceneWidgetPart013State0001.booleanState0201 &&
-                MixedSupport016.sceneWidgetPart013State0001.integerState0843 < MixedSupport016.sceneWidgetPart013State0001.integerState0840) {
+                AccountValidationResult.sceneWidgetPart013State0001.booleanState0201 &&
+                AccountValidationResult.sceneWidgetPart013State0001.integerState0843 < AccountValidationResult.sceneWidgetPart013State0001.integerState0840) {
                 if (sceneWidgetPart012Local4.booleanState0189) {
                   this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(93, ReturnedShapeUpdate.stringState0596, new String[]{stringLocal2}), 1, 64);
                 } else {
@@ -169,7 +169,7 @@ final class MixedSupport099 {
         if (this.longState0041 == MixedSupport127.longState0050) {
           return;
         }
-        if (MixedSupport016.sceneWidgetPart013State0001 == null) {
+        if (AccountValidationResult.sceneWidgetPart013State0001 == null) {
           return;
         }
         if (!QuickChatMenu.computeBoolean0716(true)) {
@@ -179,8 +179,8 @@ final class MixedSupport099 {
         sceneWidgetPart012Local5 = MixedSupport011.computeSceneWidgetPart0120156(this.longState0041, (byte) 58);
         stringLocal2 = this.computeString1236(-124);
         if (sceneWidgetPart012Local5 != null) {
-          if (MixedSupport016.sceneWidgetPart013State0001.booleanState0204 &&
-            0 > MixedSupport016.sceneWidgetPart013State0001.integerState0841) {
+          if (AccountValidationResult.sceneWidgetPart013State0001.booleanState0204 &&
+            0 > AccountValidationResult.sceneWidgetPart013State0001.integerState0841) {
             return;
           }
           this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(106, MixedSupport133.stringState0572, new String[]{stringLocal2}), 1, -20);
@@ -189,10 +189,10 @@ final class MixedSupport099 {
         if (sceneWidgetPart012Local6 == null) {
           return;
         }
-        if (!MixedSupport016.sceneWidgetPart013State0001.booleanState0201) {
+        if (!AccountValidationResult.sceneWidgetPart013State0001.booleanState0201) {
           return;
         }
-        if (MixedSupport016.sceneWidgetPart013State0001.integerState0843 >= MixedSupport016.sceneWidgetPart013State0001.integerState0840) {
+        if (AccountValidationResult.sceneWidgetPart013State0001.integerState0843 >= AccountValidationResult.sceneWidgetPart013State0001.integerState0840) {
           return;
         }
         if (sceneWidgetPart012Local6.booleanState0189) {
@@ -216,7 +216,7 @@ final class MixedSupport099 {
         int integerLocal2;
         LobbyRoomRow sceneWidgetPart013Local3;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        if (MixedSupport016.sceneWidgetPart013State0001 != null) {
+        if (AccountValidationResult.sceneWidgetPart013State0001 != null) {
           if (integerArgument1 <= -71) {
             return;
           }
@@ -234,7 +234,7 @@ final class MixedSupport099 {
         stringLocal1 = sceneWidgetPart013Local3.stringState0585;
         if (sceneWidgetPart013Local3.booleanState0200) {
           this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(124, MixedSupport024.stringState0118, new String[]{stringLocal1}), 2, 73);
-          this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(89, MixedSupport056.stringState0239, new String[]{stringLocal1}), 3, 126);
+          this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(89, ChatMessage.stringState0239, new String[]{stringLocal1}), 3, 126);
         } else {
           if (sceneWidgetPart013Local3.booleanState0205) {
             this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(119, MixedSupport042.stringState0182, new String[]{stringLocal1}), 2, -98);
@@ -417,7 +417,7 @@ final class MixedSupport099 {
         return true;
     }
 
-    final void performAction1221(byte byteArgument1, MixedSupport056 mixedSupport056Argument2) {
+    final void performAction1221(byte byteArgument1, ChatMessage mixedSupport056Argument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -499,14 +499,14 @@ final class MixedSupport099 {
               this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(122, NetworkArchiveRequest.stringState0427, new String[]{stringLocal10}), 6, byteArgument2 ^ 12);
               if (integerArrayArgument3 != null &&
                 integerArgument1 != 2 &&
-                !MixedSupport144.booleanState0221) {
+                !RasterStateSnapshot.booleanState0221) {
                 this.integerArrayState0181 = integerArrayArgument3;
                 this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(94, MixedSupport119.stringState0523, new String[]{stringLocal10}), 19, byteArgument2 - 85);
               }
             }
             if (sceneWidgetPart014Local7 != null) {
               if (!MixedSupport147.computeBoolean1810(-119, this.stringState0418) &&
-                !MixedSupport144.booleanState0221) {
+                !RasterStateSnapshot.booleanState0221) {
                 if (!PacketBuffer.booleanState0228) {
                   this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(125, DialWidget.stringState0024, new String[]{stringLocal10}), 8, 89);
                 }
@@ -589,7 +589,7 @@ final class MixedSupport099 {
           if (7 != integerArgument2) {
             return false;
           }
-          stringLocal7 = InputAdapter003.computeString1491(this.stringState0418, this.stringState0417, integerArgument1, (byte) 126);
+          stringLocal7 = HighscorePlayerNameEntry.computeString1491(this.stringState0418, this.stringState0417, integerArgument1, (byte) 126);
           if (stringLocal7 == null) {
             return true;
           }

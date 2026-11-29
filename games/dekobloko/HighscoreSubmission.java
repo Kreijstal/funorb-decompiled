@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport072 extends HashNode {
+final class HighscoreSubmission extends HashNode {
     int integerState0408;
     int integerState0409;
     static String stringState0320;
@@ -19,7 +19,7 @@ final class MixedSupport072 extends HashNode {
         sceneWidgetState0071 = null;
         sceneWidgetState0072 = null;
         if (integerArgument1 != -1) {
-          MixedSupport072.clearStaticReferences(11);
+          HighscoreSubmission.clearStaticReferences(11);
           stringState0320 = null;
           return;
         }
@@ -60,7 +60,7 @@ final class MixedSupport072 extends HashNode {
         }
     }
 
-    MixedSupport072(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int[] integerArrayArgument7) {
+    HighscoreSubmission(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int[] integerArrayArgument7) {
         int integerLocal1 = 0;
         try {
           integerLocal1 = DelegatingCanvas.integerState0145;

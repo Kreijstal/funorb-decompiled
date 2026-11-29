@@ -58,13 +58,13 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         MixedSupport050 cachedMixedSupport050Local3 = new MixedSupport050(10000536);
         this.uiComponentPart021State0006.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport050Local3);
         this.uiComponentPart021State0005.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport050Local3);
-        String stringLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(102, NetworkSupport007.stringState0347, new String[]{this.getLinkOpenMarkup((byte) 63), this.getLinkCloseMarkup((byte) 29)});
+        String stringLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(102, QuickChatPhrase.stringState0347, new String[]{this.getLinkOpenMarkup((byte) 63), this.getLinkCloseMarkup((byte) 29)});
         int integerLocal5 = 20;
         integerLocal5 = integerLocal5 + this.addLabeledField(9828, this.uiComponentPart021State0007, integerLocal5, MixedSupport031.stringState0153, 170);
         integerLocal5 = integerLocal5 + (5 + this.addLabeledFieldWithValidationMessage(this.uiComponentPart021State0004, IntHashTable.stringState0378, 20, (byte) -44, 170, integerLocal5, ""));
         integerLocal5 = integerLocal5 + this.addLabeledField(9828, this.uiComponentPart021State0005, integerLocal5, MixedSupport017.stringState0087, 170);
         integerLocal5 = integerLocal5 + (this.addLabeledFieldWithDefaultValidationMessage(125, this.uiComponentPart021State0006, integerLocal5, MixedSupport117.stringState0518, MixedSupport045.stringState0191, 170) + 5);
-        integerLocal5 = integerLocal5 + (5 + this.addLabeledFieldWithDefaultValidationMessage(114, this.uiComponentPart021State0002, integerLocal5, MixedSupport109.stringState0476, MixedSupport061.stringState0260, 170));
+        integerLocal5 = integerLocal5 + (5 + this.addLabeledFieldWithDefaultValidationMessage(114, this.uiComponentPart021State0002, integerLocal5, MixedSupport109.stringState0476, RememberedLoginMethod.stringState0260, 170));
         integerLocal5 = integerLocal5 + this.addLabeledFieldWithValidationIcon(WhirlpoolHasher.stringState0444, (byte) -107, this.uiComponentPart021State0003, 170, integerLocal5);
         LabeledWidgetContainer uiComponentPart006Local6 = new LabeledWidgetContainer(46, integerLocal5, -90 + this.integerState0107, 25, this.uiComponentPart009State0001, true, -120 + this.integerState0107, 5, MixedSupport011.bitmapFontState0006, 11579568, MixedSupport051.stringState0211);
         this.addChild(uiComponentPart006Local6, (byte) -55);
@@ -197,7 +197,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
           SceneWidget.mixedSupport099State0001.sceneWidgetState0097 != null) {
           SceneWidget.mixedSupport099State0001.sceneWidgetState0097.booleanState0217 = false;
         }
-        NetworkSupport005.sceneWidgetPart008State0004 = null;
+        AchievementSubmission.sceneWidgetPart008State0004 = null;
         SceneWidget.mixedSupport099State0001 = null;
         if (byteArgument1 >= -55) {
           AccountRegistrationPanel.performAction1584(-5, false);
@@ -336,7 +336,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
           if (CachedArchiveSource.validationStatusState0004 == validationStatusLocal3) {
             return false;
           }
-          if (NetworkSupport005.validationStatusState0003 != validationStatusLocal3) {
+          if (AchievementSubmission.validationStatusState0003 != validationStatusLocal3) {
             return true;
           }
           return false;
@@ -423,7 +423,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         if (integerArgument2 < 73) {
           stringState0528 = (String) null;
         }
-        return MixedSupport068.computeResourceArchive0841(booleanArgument4, integerArgument1, integerArgument5, false, false, booleanArgument3);
+        return HighscoreTableRequest.computeResourceArchive0841(booleanArgument4, integerArgument1, integerArgument5, false, false, booleanArgument3);
     }
 
     public final void onTextHotspotActivated(RichTextWidget uiComponentPart025Argument1, int integerArgument2, int integerArgument3, int integerArgument4) {
@@ -489,15 +489,15 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         int integerLocal5 = 0;
         int integerLocal6 = 0;
         String stringLocal7 = null;
-        MixedSupport056 mixedSupport056Local8 = null;
+        ChatMessage mixedSupport056Local8 = null;
         integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (ModalDialog.integerState0073 < CheckboxWidget.integerState0149) {
             ModalDialog.integerState0073 = ModalDialog.integerState0073 + 1;
           }
-          if (CachedArchiveSource.framebufferState0001.integerState0191 != MixedSupport003.integerState0017) {
-            GameSession.integerState0618 = GameSession.integerState0618 + (CachedArchiveSource.framebufferState0001.integerState0191 - MixedSupport003.integerState0017);
-            MixedSupport003.integerState0017 = CachedArchiveSource.framebufferState0001.integerState0191;
+          if (CachedArchiveSource.framebufferState0001.integerState0191 != QuickChatCategory.integerState0017) {
+            GameSession.integerState0618 = GameSession.integerState0618 + (CachedArchiveSource.framebufferState0001.integerState0191 - QuickChatCategory.integerState0017);
+            QuickChatCategory.integerState0017 = CachedArchiveSource.framebufferState0001.integerState0191;
           }
           if (ModalDialog.integerState0073 <= 0) {
             return;
@@ -505,7 +505,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
           LinkWidgetPainter.performAction1203((byte) -100);
           RichTextLayout.sceneWidgetState0021.performAction1772(false, booleanArgument2);
           if (StatefulWidgetPainter.uiComponentPart019State0001 != null) {
-            if (MixedSupport144.booleanState0221) {
+            if (RasterStateSnapshot.booleanState0221) {
               StatefulWidgetPainter.uiComponentPart019State0001.processPointerInput(RichTextLayout.sceneWidgetState0021.integerState0886, booleanArgument2, RichTextLayout.sceneWidgetState0021.integerState0892, 29166);
             } else {
               StatefulWidgetPainter.uiComponentPart019State0001 = null;
@@ -519,7 +519,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
               }
               integerLocal5 = ReturnedShape.computeInteger1429(0, integerLocal1);
               NodeHashTable.sceneWidgetArrayState0004[integerLocal1].rgbSpriteState0070 = AlphaWidgetContainer.rgbSpriteArrayState0010[integerLocal5];
-              CachedArchiveSource.sceneWidgetArrayState0002[integerLocal1].stringState0598 = InputAdapter003.stringArrayState0044[integerLocal5];
+              CachedArchiveSource.sceneWidgetArrayState0002[integerLocal1].stringState0598 = HighscorePlayerNameEntry.stringArrayState0044[integerLocal5];
             }
           }
           if (NetworkArchiveRequestManager.sceneWidgetState0098.integerState0891 != 0) {

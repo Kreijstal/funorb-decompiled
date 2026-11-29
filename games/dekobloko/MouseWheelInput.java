@@ -115,7 +115,7 @@ abstract class MouseWheelInput {
             charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
             longLocal1 = DualNodeDeque.encodeBase37AccountName(121, charSequenceLocal4);
           }
-          stackMixedSupport043Local5 = MixedSupport113.createLoginCredentialPayload(longLocal1, stringArgument2, booleanArgument1, (String) (objectLocal3), 0);
+          stackMixedSupport043Local5 = LevelProgressStateRequest.createLoginCredentialPayload(longLocal1, stringArgument2, booleanArgument1, (String) (objectLocal3), 0);
           return stackMixedSupport043Local5;
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal11 = caughtParameterLocal12;

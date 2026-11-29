@@ -23,7 +23,7 @@ abstract class ModalDialog extends ComponentContainer {
         if (integerArgument1 <= 92) {
           this.advanceDialogAnimation((byte) -10);
         }
-        this.setBounds(integerArgument3, integerArgument2, TextLayout.integerState0111 - integerArgument2 >> 1, -integerArgument3 + MixedSupport136.integerState0836 >> 1, -16555);
+        this.setBounds(integerArgument3, integerArgument2, TextLayout.integerState0111 - integerArgument2 >> 1, -integerArgument3 + AchievementPopupEntry.integerState0836 >> 1, -16555);
     }
 
     final void drawWidget(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
@@ -55,7 +55,7 @@ abstract class ModalDialog extends ComponentContainer {
     }
 
     ModalDialog(ModalDialogHost uiComponentPart016Argument1, int integerArgument2, int integerArgument3) {
-        super(-integerArgument2 + TextLayout.integerState0111 >> 1, MixedSupport136.integerState0836 - integerArgument3 >> 1, integerArgument2, integerArgument3, (WidgetRenderer) null);
+        super(-integerArgument2 + TextLayout.integerState0111 >> 1, AchievementPopupEntry.integerState0836 - integerArgument3 >> 1, integerArgument2, integerArgument3, (WidgetRenderer) null);
         try {
           this.booleanState0011 = false;
           this.integerState0074 = 0;
@@ -133,7 +133,7 @@ abstract class ModalDialog extends ComponentContainer {
               EditableTextField.stringArrayState0039[integerLocal19] = VertexMesh.stringArrayState0053[integerLocal19];
             }
             EditableTextField.stringArrayState0039[integerLocal17 - 3] = "";
-            EditableTextField.stringArrayState0039[-2 + integerLocal17] = NetworkSupport007.stringState0345;
+            EditableTextField.stringArrayState0039[-2 + integerLocal17] = QuickChatPhrase.stringState0345;
             MixedSupport066.integerArrayState0119[integerLocal17 - 2] = 0;
             BirthDateValidator.integerArrayState0192[0] = 4;
             EditableTextField.stringArrayState0039[-1 + integerLocal17] = ValidatedTextField.stringState0383;
@@ -177,7 +177,7 @@ abstract class ModalDialog extends ComponentContainer {
               MixedSupport066.integerArrayState0119[-1 + integerLocal17] = 0;
               BirthDateValidator.integerArrayState0192[0] = 5;
             } else if (StatefulWidgetPainter.integerState0054 == 4) {
-              integerLocal15 = PasswordValidator.wrapBalancedText(MixedSupport023.stringState0103, 117, MixedSupport093.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
+              integerLocal15 = PasswordValidator.wrapBalancedText(DisplayMode.stringState0103, 117, MixedSupport093.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
               integerLocal17 = 2 + integerLocal15;
               MixedSupport066.integerArrayState0119 = new int[integerLocal17];
               EditableTextField.stringArrayState0039 = new String[integerLocal17];
@@ -347,7 +347,7 @@ abstract class ModalDialog extends ComponentContainer {
             QuickChatMenu.integerState0330 = stackIntegerLocal12 + stackIntegerLocal13;
           }
           MixedSupport036.integerState0221 = MixedSupport131.integerState0819 - (QuickChatMenu.integerState0330 >> 1);
-          SceneWidgetPart012.integerArrayArrayState0020 = new int[EditableTextField.stringArrayState0039.length][];
+          LobbyPlayerRow.integerArrayArrayState0020 = new int[EditableTextField.stringArrayState0039.length][];
           integerLocal36 = 0;
           integerLocal30 = MixedSupport036.integerState0221;
           while (EditableTextField.stringArrayState0039.length > integerLocal36) {
@@ -356,12 +356,12 @@ abstract class ModalDialog extends ComponentContainer {
               integerLocal38 = NodeHashTable.computeInteger1504(false, EditableTextField.stringArrayState0039[integerLocal36], true);
               integerLocal30 = integerLocal30 + BufferedSocket.integerState0665;
               integerLocal32 = BufferedSocket.integerState0661 - (integerLocal38 >> 1);
-              SceneWidgetPart012.integerArrayArrayState0020[integerLocal36] = new int[4];
-              SceneWidgetPart012.integerArrayArrayState0020[integerLocal36][0] = integerLocal32 - GrowableIntArray.integerState0499;
-              SceneWidgetPart012.integerArrayArrayState0020[integerLocal36][1] = integerLocal30;
-              SceneWidgetPart012.integerArrayArrayState0020[integerLocal36][2] = integerLocal38 + (GrowableIntArray.integerState0499 << 1);
+              LobbyPlayerRow.integerArrayArrayState0020[integerLocal36] = new int[4];
+              LobbyPlayerRow.integerArrayArrayState0020[integerLocal36][0] = integerLocal32 - GrowableIntArray.integerState0499;
+              LobbyPlayerRow.integerArrayArrayState0020[integerLocal36][1] = integerLocal30;
+              LobbyPlayerRow.integerArrayArrayState0020[integerLocal36][2] = integerLocal38 + (GrowableIntArray.integerState0499 << 1);
               integerLocal30 = integerLocal30 + ((AccountFieldStatusIndicator.integerState0575 << 1) + BufferedSocket.integerState0665 + NineSliceSprite.integerState0100);
-              SceneWidgetPart012.integerArrayArrayState0020[integerLocal36][3] = NineSliceSprite.integerState0100 + (AccountFieldStatusIndicator.integerState0575 << 1);
+              LobbyPlayerRow.integerArrayArrayState0020[integerLocal36][3] = NineSliceSprite.integerState0100 + (AccountFieldStatusIndicator.integerState0575 << 1);
             } else {
               integerLocal30 = integerLocal30 + GameMenuPanel.integerState0362;
             }
@@ -398,10 +398,10 @@ abstract class ModalDialog extends ComponentContainer {
         if (integerArgument2 != 12618) {
           ModalDialog.performAction0163(105, 85, false);
         }
-        MixedSupport042.performAction0537(integerLocal1 + 14, 256, 16694016, MixedSupport068.stringState0303, integerArgument1 + 320, SceneWidget.renderingSupport009State0007);
+        MixedSupport042.performAction0537(integerLocal1 + 14, 256, 16694016, HighscoreTableRequest.stringState0303, integerArgument1 + 320, SceneWidget.renderingSupport009State0007);
         integerLocal1 += 29;
         MixedSupport121.computeRgbSprite1601(true, 3).drawScaled(integerArgument1 + 320, integerLocal1, 18, 18);
-        integerLocal1 = integerLocal1 + (16 + MixedSupport045.computeInteger0552(212, 0, integerLocal1, NetworkSupport005.stringState0313, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) * 16);
+        integerLocal1 = integerLocal1 + (16 + MixedSupport045.computeInteger0552(212, 0, integerLocal1, AchievementSubmission.stringState0313, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) * 16);
     }
 
     boolean snapDialogAnimation(byte byteArgument1) {

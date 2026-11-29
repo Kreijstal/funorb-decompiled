@@ -5,7 +5,7 @@ final class DropTargetWidgetContainer extends ComponentDecorator {
     static String stringState0252;
     static int[] integerArrayState0100;
     static int integerState0319;
-    static SceneWidgetPart010 sceneWidgetPart010State0002;
+    static LobbyListPane sceneWidgetPart010State0002;
 
     final void pointerReleased(int integerArgument1, int integerArgument2, int integerArgument3, UiComponent uiComponentArgument4, int integerArgument5, int integerArgument6) {
         DraggableWidgetContainer uiComponentPart029Local1 = null;
@@ -56,7 +56,7 @@ final class DropTargetWidgetContainer extends ComponentDecorator {
         RuntimeException caughtExceptionLocal12 = null;
         try {
           if (integerArgument4 != 8192) {
-            sceneWidgetPart010State0002 = (SceneWidgetPart010) null;
+            sceneWidgetPart010State0002 = (LobbyListPane) null;
           }
           integerLocal1 = resourceArchiveArgument1.getGroupIdByName(-1, stringArgument3);
           integerLocal3 = resourceArchiveArgument1.getFileIdByName(integerLocal1, 13030, stringArgument2);

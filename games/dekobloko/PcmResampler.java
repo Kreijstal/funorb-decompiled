@@ -4,17 +4,17 @@
 final class PcmResampler {
     static int integerState0344;
     static MixedSupport006 mixedSupport006State0002;
-    static MixedSupport016 mixedSupport016State0002;
+    static AccountValidationResult mixedSupport016State0002;
     private int integerState0345;
     private int integerState0346;
     private int[][] integerArrayArrayState0013;
 
-    final static MixedSupport106 computeMixedSupport1060783(int integerArgument1, int integerArgument2) {
+    final static QuickChatParameterKind computeMixedSupport1060783(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
-        MixedSupport106[] mixedSupport106ArrayLocal2;
+        QuickChatParameterKind[] mixedSupport106ArrayLocal2;
         int integerLocal3;
         int integerLocal4;
-        MixedSupport106[] mixedSupport106ArrayLocal5;
+        QuickChatParameterKind[] mixedSupport106ArrayLocal5;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         integerLocal3 = -128 / ((integerArgument1 + 53) / 58);
         mixedSupport106ArrayLocal5 = NodeDeque.computeMixedSupport106Array1746(-23521);
@@ -105,11 +105,11 @@ final class PcmResampler {
         }
     }
 
-    final static MixedSupport016 computeMixedSupport0160782(int integerArgument1) {
+    final static AccountValidationResult computeMixedSupport0160782(int integerArgument1) {
         if (GameAssets.mixedSupport004State0004 == MixedSupport127.mixedSupport004State0005) {
           throw new IllegalStateException();
         }
-        if (MixedSupport071.mixedSupport004State0002 == GameAssets.mixedSupport004State0004) {
+        if (ReflectionCheckRequest.mixedSupport004State0002 == GameAssets.mixedSupport004State0004) {
           GameAssets.mixedSupport004State0004 = MixedSupport127.mixedSupport004State0005;
           return RichTextLayout.mixedSupport016State0001;
         }
@@ -186,7 +186,7 @@ final class PcmResampler {
             return stackStringLocal8;
           }
           if (integerArgument2 == 11) {
-            stackStringLocal9 = NodeHashTableIterator.substituteIndexedPlaceholders(123, MixedSupport032.stringState0157, new String[]{stringArgument1});
+            stackStringLocal9 = NodeHashTableIterator.substituteIndexedPlaceholders(123, QuickChatCategoryArchive.stringState0157, new String[]{stringArgument1});
             return stackStringLocal9;
           }
           if (integerArgument2 == 12) {
@@ -216,7 +216,7 @@ final class PcmResampler {
         mixedSupport006State0002 = null;
         mixedSupport016State0002 = null;
         if (integerArgument1 != 23369) {
-          mixedSupport016State0002 = (MixedSupport016) null;
+          mixedSupport016State0002 = (AccountValidationResult) null;
         }
     }
 

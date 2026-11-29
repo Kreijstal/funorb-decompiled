@@ -53,7 +53,7 @@ final class BirthDateTextFields extends BirthDateInput {
             BirthDateTextFields.performAction1277(false, true, false);
           }
           if (0 != MenuSelectionInput.sceneWidgetState0111.integerState0891 &&
-            !MixedSupport144.booleanState0221) {
+            !RasterStateSnapshot.booleanState0221) {
             if (PacketBuffer.booleanState0228) {
               NetworkSupport001.performAction0061(-1045);
             } else {
@@ -139,12 +139,12 @@ final class BirthDateTextFields extends BirthDateInput {
         try {
           DialogMessagePane.integerState0144 = packetBufferArgument2.readUnsignedShort(3) << 5;
           integerLocal1 = packetBufferArgument2.readUnsignedByte((byte) -39);
-          SceneWidgetPart012.integerState0783 = integerLocal1 << 18 & 1835008;
+          LobbyPlayerRow.integerState0783 = integerLocal1 << 18 & 1835008;
           DialogMessagePane.integerState0144 = DialogMessagePane.integerState0144 + (integerLocal1 >> 3);
-          SceneWidgetPart012.integerState0783 = SceneWidgetPart012.integerState0783 + (packetBufferArgument2.readUnsignedShort(3) << 2);
+          LobbyPlayerRow.integerState0783 = LobbyPlayerRow.integerState0783 + (packetBufferArgument2.readUnsignedShort(3) << 2);
           integerLocal2 = packetBufferArgument2.readUnsignedByte((byte) -59);
           IntHashTable.integerState0549 = (integerLocal2 & integerArgument1) << 15;
-          SceneWidgetPart012.integerState0783 = SceneWidgetPart012.integerState0783 + (integerLocal2 >> 6);
+          LobbyPlayerRow.integerState0783 = LobbyPlayerRow.integerState0783 + (integerLocal2 >> 6);
           IntHashTable.integerState0549 = IntHashTable.integerState0549 + (packetBufferArgument2.readUnsignedByte((byte) -105) << 7);
           integerLocal3 = packetBufferArgument2.readUnsignedByte((byte) -81);
           ReturnedShapeUpdate.integerState0877 = (1 & integerLocal3) << 16;
@@ -367,13 +367,13 @@ final class BirthDateTextFields extends BirthDateInput {
         int integerLocal4 = 0;
         int integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          MixedSupport016.performAction0205(true);
+          AccountValidationResult.performAction0205(true);
           LoginCredentialKind.mixedSupport072State0001 = null;
           ComponentContainer.gameSessionState0002 = new GameSession(false, 0, false, 0, 0, 3, 0, (String[]) null, 0, false, booleanArgument2, booleanArgument1);
           if (!booleanArgument2) {
-            ComponentContainer.gameSessionState0002.nodeDequeState0024.addFirst(new RenderingSupport006(MenuSelectionInput.stringState0511, 10, false), 2777);
+            ComponentContainer.gameSessionState0002.nodeDequeState0024.addFirst(new AnimatedTextPopup(MenuSelectionInput.stringState0511, 10, false), 2777);
           } else {
-            ComponentContainer.gameSessionState0002.nodeDequeState0024.addFirst(new RenderingSupport006(ModalDialogHost.stringState0296, 10, false), 2777);
+            ComponentContainer.gameSessionState0002.nodeDequeState0024.addFirst(new AnimatedTextPopup(ModalDialogHost.stringState0296, 10, false), 2777);
           }
           MixedSupport007.booleanState0005 = booleanArgument3;
           ProgressMessageDialog.booleanState0059 = false;
@@ -384,7 +384,7 @@ final class BirthDateTextFields extends BirthDateInput {
           for (integerLocal4 = 0; integerLocal4 < 8; integerLocal4++) {
             integerArrayLocal1[integerLocal4] = 0;
           }
-          MixedSupport087.performAction1134(ComponentContainer.gameSessionState0002.computeInteger1323(booleanArgument3), MixedSupport113.musicTrackArrayArrayState0001[0][0], true);
+          MixedSupport087.performAction1134(ComponentContainer.gameSessionState0002.computeInteger1323(booleanArgument3), LevelProgressStateRequest.musicTrackArrayArrayState0001[0][0], true);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.V(" + booleanArgument1 + ',' + booleanArgument2 + ',' + booleanArgument3 + ')');
         }

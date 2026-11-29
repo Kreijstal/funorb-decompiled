@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport023 {
+final class DisplayMode {
     static ValidationStatus validationStatusState0001;
     static boolean booleanState0025;
     static String stringState0103;
@@ -39,7 +39,7 @@ final class MixedSupport023 {
             return false;
           }
           if (AlternateUsernameLoginCredentials.integerState0596 == 2 &&
-            !InputAdapter003.computeBoolean1490(MixedSupport034.stringState0164, integerArgument3 ^ 6671, MixedSupport077.longState0029)) {
+            !HighscorePlayerNameEntry.computeBoolean1490(MixedSupport034.stringState0164, integerArgument3 ^ 6671, MixedSupport077.longState0029)) {
             return false;
           }
           if (AlternateUsernameLoginCredentials.integerState0596 != 2 &&
@@ -48,7 +48,7 @@ final class MixedSupport023 {
           }
           if (MixedSupport139.computeBoolean1724((byte) 70)) {
             String stringLocal2 = (String) null;
-            UiComponent.performAction0208(integerArgument2, (byte) -85, AlternateUsernameLoginCredentials.integerState0596, MixedSupport034.stringState0164, MixedSupport016.integerState0102, (String) null);
+            UiComponent.performAction0208(integerArgument2, (byte) -85, AlternateUsernameLoginCredentials.integerState0596, MixedSupport034.stringState0164, AccountValidationResult.integerState0102, (String) null);
           }
           return true;
         }
@@ -175,7 +175,7 @@ final class MixedSupport023 {
           }
           if (!MarkerSliderPainter.booleanState0153) {
             if (null == BirthDateChatEnableForm.mixedSupport113State0001) {
-              BirthDateChatEnableForm.mixedSupport113State0001 = MixedSupport126.computeMixedSupport1131628(1, 5, 0, 107);
+              BirthDateChatEnableForm.mixedSupport113State0001 = MixedSupport126.requestLevelProgressState(1, 5, 0, 107);
             }
             if (BirthDateChatEnableForm.mixedSupport113State0001.booleanState0168) {
               integerLocal3 = BirthDateChatEnableForm.mixedSupport113State0001.integerArrayState0202[0];
@@ -187,7 +187,7 @@ final class MixedSupport023 {
             }
           }
           if (integerArgument1 > -59) {
-            MixedSupport023.performAction0341(true, 110);
+            DisplayMode.performAction0341(true, 110);
           }
           if (VerticalScrollPane.booleanState0123 &&
             MarkerSliderPainter.booleanState0153) {

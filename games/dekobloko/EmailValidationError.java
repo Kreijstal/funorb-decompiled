@@ -25,7 +25,7 @@ final class EmailValidationError {
         String stringLocal11 = null;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          GameAssets.mixedSupport004State0004 = MixedSupport071.mixedSupport004State0002;
+          GameAssets.mixedSupport004State0004 = ReflectionCheckRequest.mixedSupport004State0002;
           if (integerArgument2 == 255) {
             stackBooleanLocal2 = false;
             stackBooleanLocal3 = !(HuffmanCodec.integerState0352 >= 13);
@@ -78,8 +78,8 @@ final class EmailValidationError {
           sceneWidgetState0060 = null;
           return;
         }
-        MixedSupport003 mixedSupport003Local1 = (MixedSupport003) null;
-        EmailValidationError.performAction0769((MixedSupport003) null, -72);
+        QuickChatCategory mixedSupport003Local1 = (QuickChatCategory) null;
+        EmailValidationError.performAction0769((QuickChatCategory) null, -72);
         rgbSpriteState0023 = null;
         stringState0272 = null;
         stringState0273 = null;
@@ -92,7 +92,7 @@ final class EmailValidationError {
         }
     }
 
-    final static void performAction0769(MixedSupport003 mixedSupport003Argument1, int integerArgument2) {
+    final static void performAction0769(QuickChatCategory mixedSupport003Argument1, int integerArgument2) {
         try {
           mixedSupport003Argument1.integerArrayState0005 = new int[]{integerArgument2};
           mixedSupport003Argument1.characterArrayState0002 = new char[]{(char)63};

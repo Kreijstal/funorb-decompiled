@@ -30,7 +30,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.uiComponentPart028State0006 instanceof FieldValidatorProvider) {
             callbackContract011Local10 = ((FieldValidatorProvider) ((Object) this.uiComponentPart028State0006)).getFieldValidator(byteArgument2 - 78);
             if (callbackContract011Local10 != null) {
-              if (callbackContract011Local10.getValidationStatus(20350) == MixedSupport023.validationStatusState0001 &&
+              if (callbackContract011Local10.getValidationStatus(20350) == DisplayMode.validationStatusState0001 &&
                 !stringArgument1.equals(this.uiComponentPart028State0006.stringState0078)) {
                 stackStringLocal2 = MixedSupport006.stringState0030;
                 return stackStringLocal2;
@@ -279,7 +279,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.uiComponentPart028State0006 instanceof FieldValidatorProvider) {
             callbackContract011Local1 = ((FieldValidatorProvider) ((Object) this.uiComponentPart028State0006)).getFieldValidator(-87);
             if (callbackContract011Local1 != null &&
-              callbackContract011Local1.getValidationStatus(20350) != MixedSupport023.validationStatusState0001) {
+              callbackContract011Local1.getValidationStatus(20350) != DisplayMode.validationStatusState0001) {
               stackValidationStatusLocal3 = ReturnedShapeUpdate.validationStatusState0005;
               return stackValidationStatusLocal3;
             }
@@ -288,7 +288,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             sceneWidgetState0105 = (SceneWidget) null;
           }
           if (stringArgument1.equals(this.uiComponentPart028State0006.stringState0078)) {
-            stackValidationStatusLocal4 = MixedSupport023.validationStatusState0001;
+            stackValidationStatusLocal4 = DisplayMode.validationStatusState0001;
           } else {
             stackValidationStatusLocal4 = ReturnedShapeUpdate.validationStatusState0005;
           }
@@ -384,13 +384,13 @@ final class MatchingFieldValidator extends TextFieldValidator {
           ConfirmedEmailAvailabilityValidator.integerArrayState0207[2] = 9474303;
           MixedSupport040.sceneWidgetState0032 = sceneWidgetArgument2;
           EmailFormatValidator.booleanState0077 = booleanArgument6;
-          MixedSupport038.bitmapFontState0013 = bitmapFontArgument9;
+          LevelProgressUpdate.bitmapFontState0013 = bitmapFontArgument9;
           MixedSupport131.integerArrayState0234[0] = 16764000;
           ConfirmedEmailAvailabilityValidator.integerArrayState0207[4] = 16711935;
           MixedSupport131.integerArrayState0234[3] = 16736511;
           MixedSupport131.integerArrayState0234[2] = 16736352;
           MixedSupport131.integerArrayState0234[1] = 6356832;
-          MixedSupport061.integerState0332 = 8421504;
+          RememberedLoginMethod.integerState0332 = 8421504;
           rgbSpriteLocal26 = new RgbSprite(4, 4);
           integerArrayLocal28 = rgbSpriteLocal26.integerArrayState0024;
           integerArrayLocal29 = rgbSpriteLocal26.integerArrayState0024;
@@ -411,7 +411,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           MenuSelectionInput.sceneWidgetState0111 = new SceneWidget(0L, sceneWidgetArgument1);
           sceneWidgetState0105.performAction1768(MenuSelectionInput.sceneWidgetState0111, -16834);
           AccountCreationResultPanel.sceneWidgetState0150 = new SceneWidget(0L, sceneWidgetArgument3);
-          AccountCreationResultPanel.sceneWidgetState0150.bitmapFontState0020 = MixedSupport038.bitmapFontState0013;
+          AccountCreationResultPanel.sceneWidgetState0150.bitmapFontState0020 = LevelProgressUpdate.bitmapFontState0013;
           MenuSelectionInput.sceneWidgetState0111.performAction1768(AccountCreationResultPanel.sceneWidgetState0150, -16834);
           MenuSelectionInput.sceneWidgetState0111.performAction1774(-25);
           ContextualClientException.sceneWidgetState0057 = new SceneWidget(0L, (SceneWidget) null);
@@ -432,7 +432,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
                 if (EmailFormatValidator.booleanState0077) {
                   stackStringLocal1 = MixedSupport127.stringState0554;
                 } else {
-                  stackStringLocal1 = MixedSupport106.stringState0457;
+                  stackStringLocal1 = QuickChatParameterKind.stringState0457;
                 }
                 stringLocal34 = stackStringLocal1;
               } else if (1 != integerLocal33 ||
@@ -474,7 +474,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           NetworkArchiveRequestManager.sceneWidgetState0098.stringState0598 = BoundedRandomAccessFile.stringState0231;
           RichTextLayout.sceneWidgetState0021.performAction1768(NetworkArchiveRequestManager.sceneWidgetState0098, -16834);
           if (NodeHashTable.computeBoolean1506(-12851) &&
-            !MixedSupport144.booleanState0221) {
+            !RasterStateSnapshot.booleanState0221) {
             return;
           }
           StatefulWidgetPainter.uiComponentPart019State0001 = new BirthDateChatEnableForm(0, 0, 0, 0);

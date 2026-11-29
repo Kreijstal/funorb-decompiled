@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport020 extends HashNode {
+final class MultiplayerRankingTable extends HashNode {
     static SceneWidget sceneWidgetState0012;
     static GameMenuPanel renderingSupport007State0003;
     int integerState0115;
@@ -45,7 +45,7 @@ final class MixedSupport020 extends HashNode {
         NodeDeque nodeDequeLocal23 = null;
         int integerLocal24 = 0;
         Object objectLocal25 = null;
-        SceneWidgetPart012 sceneWidgetPart012Local26 = null;
+        LobbyPlayerRow sceneWidgetPart012Local26 = null;
         int integerLocal27 = 0;
         SceneWidget sceneWidgetLocal28 = null;
         SceneWidget sceneWidgetLocal29 = null;
@@ -69,7 +69,7 @@ final class MixedSupport020 extends HashNode {
         String stringLocal47 = null;
         int integerLocal48 = 0;
         int integerLocal49 = 0;
-        MixedSupport056 mixedSupport056Local50 = null;
+        ChatMessage mixedSupport056Local50 = null;
         String stringLocal51 = null;
         String stringLocal52 = null;
         String stringLocal53 = null;
@@ -88,17 +88,17 @@ final class MixedSupport020 extends HashNode {
           integerLocal16 = 0;
           integerLocal18 = 0;
           if (integerArgument2 != -17339) {
-            mixedSupport056Local50 = (MixedSupport056) null;
-            MixedSupport020.performAction0297((MixedSupport056) null, true);
+            mixedSupport056Local50 = (ChatMessage) null;
+            MultiplayerRankingTable.appendUniqueChatMessage((ChatMessage) null, true);
           }
           integerLocal19 = 0;
           integerLocal20 = 0;
-          if (MixedSupport016.sceneWidgetPart013State0001 != null && (StartupArchiveLoadQueue.booleanArrayArrayState0001 != null ||
+          if (AccountValidationResult.sceneWidgetPart013State0001 != null && (StartupArchiveLoadQueue.booleanArrayArrayState0001 != null ||
             SceneWidgetPart007.integerArrayArrayState0017 != null ||
             MixedSupport062.integerArrayArrayState0012 != null ||
             null != MixedSupport004.integerArrayArrayState0003)) {
             for (integerLocal21 = 0; MixedSupport063.integerState0336 > integerLocal21; integerLocal21++) {
-              integerLocal22 = 255 & MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032[integerLocal21];
+              integerLocal22 = 255 & AccountValidationResult.sceneWidgetPart013State0001.byteArrayState0032[integerLocal21];
               if (StartupArchiveLoadQueue.booleanArrayArrayState0001 != null &&
                 StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal21] != null &&
                 StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal21][integerLocal22]) {
@@ -136,12 +136,12 @@ final class MixedSupport020 extends HashNode {
           stackIntegerLocal3 = ComponentContainer.integerState0377 * 2 + 4;
           stackIntegerLocal4 = integerArgument1 * (8 + ComponentContainer.integerState0377 * 4);
           stackIntegerLocal5 = integerArgument2 + 2109;
-          stackBooleanLocal6 = (sceneWidgetPart008Argument4 == NetworkSupport005.sceneWidgetPart008State0004);
+          stackBooleanLocal6 = (sceneWidgetPart008Argument4 == AchievementSubmission.sceneWidgetPart008State0004);
           stackIntegerLocal7 = (!((VerticalScrollPane) (Object) stackSceneWidgetPart008Local2).pollScrollPaneInput(stackIntegerLocal3, stackIntegerLocal4, stackIntegerLocal5, stackBooleanLocal6, 2, booleanArgument5)) ? 0 : 1;
           integerLocal58 = stackIntegerLocal7;
           nodeDequeLocal23 = sceneWidgetPart008Argument4.sceneWidgetState0090.nodeDequeState0034;
           objectLocal25 = null;
-          sceneWidgetPart012Local26 = (SceneWidgetPart012) (nodeDequeLocal23.beginBackward((byte) 25));
+          sceneWidgetPart012Local26 = (LobbyPlayerRow) (nodeDequeLocal23.beginBackward((byte) 25));
           while (sceneWidgetPart012Local26 != null) {
             integerLocal27 = 0;
             if (sceneWidgetPart012Local26.nodeDequeState0034 == null) {
@@ -224,7 +224,7 @@ final class MixedSupport020 extends HashNode {
               sceneWidgetPart012Local26.sceneWidgetState0124.integerState0899 = integerLocal39;
               sceneWidgetPart012Local26.sceneWidgetState0124.integerState0889 = integerLocal39;
               if (sceneWidgetPart008Argument4 == ValidationStatus.sceneWidgetPart008State0006) {
-                if (!MixedSupport016.sceneWidgetPart013State0001.booleanState0204) {
+                if (!AccountValidationResult.sceneWidgetPart013State0001.booleanState0204) {
                   sceneWidgetPart012Local26.sceneWidgetState0120.stringState0598 = MixedSupport013.stringState0061;
                 }
               } else {
@@ -242,7 +242,7 @@ final class MixedSupport020 extends HashNode {
                 }
               }
               integerLocal41 = 0;
-              if (MixedSupport016.sceneWidgetPart013State0001 != null &&
+              if (AccountValidationResult.sceneWidgetPart013State0001 != null &&
                 QuickChatMenu.computeBoolean0716(true) &&
                 ~sceneWidgetPart012Local26.longState0048 != ~MixedSupport127.longState0050) {
                 if (null != sceneWidgetPart012Local26.sceneWidgetState0124.stringState0598) {
@@ -349,7 +349,7 @@ final class MixedSupport020 extends HashNode {
               } else {
                 if (integerLocal16 != 0 &&
                   !sceneWidgetPart012Local26.booleanState0186) {
-                  objectLocal55 = NodeHashTableIterator.substituteIndexedPlaceholders(92, RenderingSupport006.stringState0268, new String[]{stringLocal34});
+                  objectLocal55 = NodeHashTableIterator.substituteIndexedPlaceholders(92, AnimatedTextPopup.stringState0268, new String[]{stringLocal34});
                 } else {
                   if (sceneWidgetPart012Local26.integerState0784 >= integerLocal19) {
                     if (sceneWidgetPart012Local26.integerState0781 >= integerLocal18) {
@@ -371,7 +371,7 @@ final class MixedSupport020 extends HashNode {
                     if (integerLocal41 == 1) {
                       objectLocal55 = NodeHashTableIterator.substituteIndexedPlaceholders(93, BirthDateValidator.stringState0448, new String[]{stringLocal34});
                     }
-                    objectLocal55 = NodeHashTableIterator.substituteIndexedPlaceholders(99, MixedSupport072.stringState0320, new String[]{stringLocal34, Integer.toString(integerLocal41)});
+                    objectLocal55 = NodeHashTableIterator.substituteIndexedPlaceholders(99, HighscoreSubmission.stringState0320, new String[]{stringLocal34, Integer.toString(integerLocal41)});
                   }
                 }
               }
@@ -385,7 +385,7 @@ final class MixedSupport020 extends HashNode {
                 objectLocal42 = null;
                 integerLocal61 = 0;
                 for (integerLocal1 = 0; integerLocal1 < MixedSupport063.integerState0336; integerLocal1++) {
-                  integerLocal45 = MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032[integerLocal1] & 255;
+                  integerLocal45 = AccountValidationResult.sceneWidgetPart013State0001.byteArrayState0032[integerLocal1] & 255;
                   integerLocal46 = 0;
                   if (StartupArchiveLoadQueue.booleanArrayArrayState0001 != null &&
                     null != StartupArchiveLoadQueue.booleanArrayArrayState0001[integerLocal1] &&
@@ -453,13 +453,13 @@ final class MixedSupport020 extends HashNode {
                 }
                 if (ValidationStatus.sceneWidgetPart008State0006 == sceneWidgetPart008Argument4 &&
                   !QuickChatMenu.computeBoolean0716(true)) {
-                  stringLocal44 = MixedSupport016.sceneWidgetPart013State0001.stringState0585;
+                  stringLocal44 = AccountValidationResult.sceneWidgetPart013State0001.stringState0585;
                   objectLocal55 = (String) (objectLocal55) + "<br>" + NodeHashTableIterator.substituteIndexedPlaceholders(116, MixedSupport065.stringState0279, new String[]{stringLocal44});
                 }
                 MixedSupport117.stringState0515 = (String) (objectLocal55);
               }
             }
-            sceneWidgetPart012Local26 = (SceneWidgetPart012) (nodeDequeLocal23.nextBackward(true));
+            sceneWidgetPart012Local26 = (LobbyPlayerRow) (nodeDequeLocal23.nextBackward(true));
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal64) {
@@ -629,9 +629,9 @@ final class MixedSupport020 extends HashNode {
         }
     }
 
-    final static void performAction0297(MixedSupport056 mixedSupport056Argument1, boolean booleanArgument2) {
+    final static void appendUniqueChatMessage(ChatMessage mixedSupport056Argument1, boolean booleanArgument2) {
         int integerLocal1 = 0;
-        MixedSupport056 mixedSupport056Local2 = null;
+        ChatMessage mixedSupport056Local2 = null;
         int integerLocal3 = 0;
         RuntimeException stackRuntimeExceptionLocal4 = null;
         StringBuilder stackStringBuilderLocal5 = null;
@@ -644,7 +644,7 @@ final class MixedSupport020 extends HashNode {
             return;
           }
           if (!booleanArgument2) {
-            MixedSupport020.clearStaticReferences((byte) -122);
+            MultiplayerRankingTable.clearStaticReferences((byte) -122);
           }
           if (mixedSupport056Argument1.integerState0291 != 0 ||
             mixedSupport056Argument1.integerState0286 != 0) {
@@ -679,7 +679,7 @@ final class MixedSupport020 extends HashNode {
         }
     }
 
-    MixedSupport020() {
+    MultiplayerRankingTable() {
     }
 
     static {

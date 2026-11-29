@@ -37,14 +37,14 @@ abstract class ArchiveRequest extends DualNode {
             objectLocal5 = LoginCredentialKind.stringState0204;
           }
           if (2 == TextHotspotBounds.integerState0585 &&
-            !MixedSupport056.computeBoolean0666((byte) -53)) {
+            !ChatMessage.computeBoolean0666((byte) -53)) {
             if (!WhirlpoolHasher.computeBoolean1345(TextLayout.stringState0081, 3)) {
               objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(96, DraggableWidgetContainer.stringState0496, new String[]{MixedSupport029.stringState0149});
               if (integerLocal14 != 0) {
-                objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(87, MixedSupport023.stringState0105, new String[]{MixedSupport029.stringState0149});
+                objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(87, DisplayMode.stringState0105, new String[]{MixedSupport029.stringState0149});
               }
             } else {
-              objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(87, MixedSupport023.stringState0105, new String[]{MixedSupport029.stringState0149});
+              objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(87, DisplayMode.stringState0105, new String[]{MixedSupport029.stringState0149});
             }
             if (GameDomainSupport004.booleanState0087) {
               ContentTransitionDialog.performAction0184((String) null, (String) null, (String) (objectLocal5), (byte) 125, 2, 0);
@@ -57,7 +57,7 @@ abstract class ArchiveRequest extends DualNode {
             objectLocal5 = ModalDialog.stringState0059;
           }
           if (null != objectLocal5) {
-            MixedSupport020.performAction0298((String) null, 0, MixedSupport061.integerState0332, (String) (objectLocal5), -24503);
+            MultiplayerRankingTable.performAction0298((String) null, 0, RememberedLoginMethod.integerState0332, (String) (objectLocal5), -24503);
           } else {
             stringLocal6 = MixedSupport089.stringState0372;
             stringLocal6 = MarkerSliderWidget.computeString0079(107, stringLocal6);
@@ -68,7 +68,7 @@ abstract class ArchiveRequest extends DualNode {
             if (integerLocal10 == 2) {
               stringLocal8 = NodeHashTableIterator.substituteIndexedPlaceholders(81, NetworkSupport009.stringState0388, new String[]{MixedSupport029.stringState0149});
               stringLocal12 = NodeHashTableIterator.substituteIndexedPlaceholders(125, CacheWorkQueue.stringState0266, new String[]{stringLocal6});
-              integerLocal11 = -485 + ContextualClientException.sceneWidgetState0057.integerState0896 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896 - (-MixedSupport038.bitmapFontState0013.stringWidth(stringLocal12) + MixedSupport038.bitmapFontState0013.stringWidth(stringLocal8));
+              integerLocal11 = -485 + ContextualClientException.sceneWidgetState0057.integerState0896 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896 - (-LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal12) + LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal8));
               if (0 > integerLocal11) {
                 integerLocal11 = 0;
               }
@@ -76,11 +76,11 @@ abstract class ArchiveRequest extends DualNode {
             if (integerLocal10 != 2 ||
               integerLocal14 != 0) {
               if (0 == integerLocal10) {
-                if (MixedSupport016.sceneWidgetPart013State0001 == null &&
+                if (AccountValidationResult.sceneWidgetPart013State0001 == null &&
                   EmailFormatValidator.booleanState0077) {
                   stringLocal8 = "[" + MixedSupport127.stringState0554 + "] ";
                 }
-                if (null != MixedSupport016.sceneWidgetPart013State0001) {
+                if (null != AccountValidationResult.sceneWidgetPart013State0001) {
                   boolean sharedTailLocal16 = (!(MixedSupport146.booleanState0224) ||
                     null == MixedSupport033.stringState0158);
                   if (!sharedTailLocal16) {
@@ -88,7 +88,7 @@ abstract class ArchiveRequest extends DualNode {
                     sharedTailLocal16 = (integerLocal14 != 0);
                   }
                   if (sharedTailLocal16) {
-                    stringLocal8 = "[" + NodeHashTableIterator.substituteIndexedPlaceholders(115, BoundedRandomAccessFile.stringState0232, new String[]{MixedSupport016.sceneWidgetPart013State0001.stringState0585}) + "] ";
+                    stringLocal8 = "[" + NodeHashTableIterator.substituteIndexedPlaceholders(115, BoundedRandomAccessFile.stringState0232, new String[]{AccountValidationResult.sceneWidgetPart013State0001.stringState0585}) + "] ";
                   }
                   integerLocal10 = 1;
                 }
@@ -100,7 +100,7 @@ abstract class ArchiveRequest extends DualNode {
               }
               stringLocal15 = stackStringLocal1;
               stringLocal8 = stringLocal8 + stringLocal6 + stringLocal15;
-              if (!MixedSupport144.booleanState0221) {
+              if (!RasterStateSnapshot.booleanState0221) {
                 if (PacketBuffer.booleanState0228) {
                   stringLocal9 = "";
                   stringLocal8 = "<col=999999>" + stringLocal8 + MixedSupport018.stringState0092 + "</col>";
@@ -113,11 +113,11 @@ abstract class ArchiveRequest extends DualNode {
                 stringLocal9 = "";
                 stringLocal8 = "<col=999999>" + stringLocal8 + VertexMesh.stringState0591 + "</col>";
               }
-              integerLocal13 = MixedSupport038.bitmapFontState0013.stringWidth(stringLocal8);
+              integerLocal13 = LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal8);
               if (!PcmPlayerService.hasSceneWidgetState(false)) {
                 if (AccountCreationResultPanel.sceneWidgetState0150.booleanState0218 &&
                   (HashNode.integerState0069 - AccountCreationResultPanel.sceneWidgetState0150.integerState0892) < integerLocal13) {
-                  if (MixedSupport144.booleanState0221) {
+                  if (RasterStateSnapshot.booleanState0221) {
                     objectLocal4 = "Broken!";
                   } else {
                     objectLocal4 = MixedSupport018.stringState0092;
@@ -125,12 +125,12 @@ abstract class ArchiveRequest extends DualNode {
                 }
                 if (AccountCreationResultPanel.sceneWidgetState0150.integerState0891 != 0 &&
                   integerLocal13 > AccountCreationResultPanel.sceneWidgetState0150.integerState0897 &&
-                  !MixedSupport144.booleanState0221) {
+                  !RasterStateSnapshot.booleanState0221) {
                   NetworkSupport001.performAction0061(-1045);
                 }
               }
             }
-            MixedSupport020.performAction0298(stringLocal9, integerLocal11, ConfirmedEmailAvailabilityValidator.integerArrayState0207[integerLocal10], stringLocal8 + BitmapFont.escapeMarkup(DialogMessagePane.stringBuilderState0001.toString()), -24503);
+            MultiplayerRankingTable.performAction0298(stringLocal9, integerLocal11, ConfirmedEmailAvailabilityValidator.integerArrayState0207[integerLocal10], stringLocal8 + BitmapFont.escapeMarkup(DialogMessagePane.stringBuilderState0001.toString()), -24503);
             if (!LoginCredentials.booleanState0085) {
               ContextualClientException.sceneWidgetState0057.booleanState0218 = false;
             }

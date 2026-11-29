@@ -12,7 +12,7 @@ final class PcmPlayerService implements Runnable {
     static ResourceArchive resourceArchiveState0020;
     static String stringState0466;
     static String stringState0467;
-    static InputAdapter003[] inputAdapter003ArrayState0001;
+    static HighscorePlayerNameEntry[] inputAdapter003ArrayState0001;
     static RawSound rawSoundState0019;
 
     final static int[] subtractBitMask(int[] integerArrayArgument1, byte byteArgument2, int[] integerArrayArgument3) {
@@ -183,10 +183,10 @@ final class PcmPlayerService implements Runnable {
         integerState0685 = 0;
         stringState0466 = "Left";
         nodeDequeState0028 = new NodeDeque();
-        inputAdapter003ArrayState0001 = new InputAdapter003[255];
+        inputAdapter003ArrayState0001 = new HighscorePlayerNameEntry[255];
         stringState0467 = "Cancel unrated rematch";
         for (integerLocal1 = 0; integerLocal1 < inputAdapter003ArrayState0001.length; integerLocal1++) {
-          inputAdapter003ArrayState0001[integerLocal1] = new InputAdapter003();
+          inputAdapter003ArrayState0001[integerLocal1] = new HighscorePlayerNameEntry();
         }
     }
 }

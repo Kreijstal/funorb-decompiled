@@ -3,7 +3,7 @@
  */
 public abstract class GameApplet extends java.applet.Applet implements Runnable, java.awt.event.FocusListener, java.awt.event.WindowListener {
     boolean booleanState0071;
-    static MixedSupport061 mixedSupport061State0003;
+    static RememberedLoginMethod mixedSupport061State0003;
     static SecondaryNodeHashTable secondaryNodeHashTableState0002;
     static int integerState0292;
     static BinaryBitmapFont renderingSupport009State0002;
@@ -26,7 +26,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException caughtExceptionLocal5 = null;
         try {
           RenderingSupport003.booleanState0055 = true;
-          MixedSupport016.booleanState0016 = true;
+          AccountValidationResult.booleanState0016 = true;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;
@@ -62,7 +62,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException caughtExceptionLocal12 = null;
         try {
           if (byteArgument4 <= 26) {
-            mixedSupport061State0003 = (MixedSupport061) null;
+            mixedSupport061State0003 = (RememberedLoginMethod) null;
           }
           integerLocal1 = resourceArchiveArgument2.getGroupIdByName(-1, stringArgument3);
           integerLocal3 = resourceArchiveArgument2.getFileIdByName(integerLocal1, 13030, stringArgument1);
@@ -299,7 +299,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           integerLocal1 = ContextualClientException.integerState0339;
           ContextualClientException.integerState0339 = ContextualClientException.integerState0339 + 1;
           if (integerLocal1 > 50) {
-            MixedSupport016.booleanState0016 = true;
+            AccountValidationResult.booleanState0016 = true;
             ContextualClientException.integerState0339 = ContextualClientException.integerState0339 - 50;
             GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
             GameDomainSupport004.canvasState0001.setVisible(true);
@@ -379,7 +379,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           GameDomainSupport004.canvasState0001.requestFocus();
           RenderingSupport003.booleanState0055 = true;
           GameSession.booleanState0141 = true;
-          MixedSupport016.booleanState0016 = true;
+          AccountValidationResult.booleanState0016 = true;
           LoginCredentials.booleanState0086 = false;
           NetworkSupport004.longState0018 = MixedSupport062.correctedCurrentTimeMillis(4);
           return;
@@ -795,7 +795,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (MixedSupport119.gameAppletState0001 == this &&
             !MixedSupport031.booleanState0032) {
-            MixedSupport016.booleanState0016 = true;
+            AccountValidationResult.booleanState0016 = true;
             if (AsyncUrlDownload.booleanState0129 &&
               -NetworkSupport004.longState0018 + MixedSupport062.correctedCurrentTimeMillis(4) > 1000L) {
               rectangleLocal5 = graphicsArgument1.getClipBounds();
@@ -900,7 +900,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     abstract void initializeGame(boolean booleanArgument1);
 
     static {
-        mixedSupport061State0003 = new MixedSupport061("");
+        mixedSupport061State0003 = new RememberedLoginMethod("");
     }
 
     private static int compareLongs(long left, long right) {

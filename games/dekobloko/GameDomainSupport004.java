@@ -31,12 +31,12 @@ final class GameDomainSupport004 {
         StringBuilder stackStringBuilderLocal5 = null;
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
-        MixedSupport023[] mixedSupport023ArrayLocal8 = null;
+        DisplayMode[] mixedSupport023ArrayLocal8 = null;
         RuntimeException runtimeExceptionLocal9 = null;
         int integerLocal10 = 0;
         java.awt.Frame frameLocal11 = null;
         int integerLocal12 = 0;
-        MixedSupport023[] mixedSupport023ArrayLocal13 = null;
+        DisplayMode[] mixedSupport023ArrayLocal13 = null;
         AsyncTask asyncTaskLocal14 = null;
         integerLocal12 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
@@ -44,7 +44,7 @@ final class GameDomainSupport004 {
             return null;
           }
           if (integerArgument4 == 0) {
-            mixedSupport023ArrayLocal13 = MixedSupport006.computeMixedSupport023Array0064((byte) -109, platformServiceArgument2);
+            mixedSupport023ArrayLocal13 = MixedSupport006.listDisplayModes((byte) -109, platformServiceArgument2);
             mixedSupport023ArrayLocal8 = mixedSupport023ArrayLocal13;
             if (mixedSupport023ArrayLocal8 == null) {
               stackObjectLocal2 = null;
@@ -106,7 +106,7 @@ final class GameDomainSupport004 {
         RuntimeException caughtExceptionLocal7 = null;
         int integerLocal8 = 0;
         RuntimeException runtimeExceptionLocal9 = null;
-        MixedSupport003 mixedSupport003Local10 = null;
+        QuickChatCategory mixedSupport003Local10 = null;
         int integerLocal11 = 0;
         int integerLocal12 = 0;
         int integerLocal13 = 0;
@@ -125,8 +125,8 @@ final class GameDomainSupport004 {
           }
           resourceArchiveArgument3.booleanState0088 = false;
           resourceArchiveArgument3.integerState0350 = 0;
-          ReturnedShapeCache.mixedSupport032State0001 = new MixedSupport032(integerLocal8, resourceArchiveArgument3, resourceArchiveArgument3);
-          AccountCreationResultPanel.networkSupport012State0001 = new NetworkSupport012(integerLocal8, resourceArchiveArgument3, resourceArchiveArgument3, new MixedSupport045());
+          ReturnedShapeCache.mixedSupport032State0001 = new QuickChatCategoryArchive(integerLocal8, resourceArchiveArgument3, resourceArchiveArgument3);
+          AccountCreationResultPanel.networkSupport012State0001 = new QuickChatPhraseArchive(integerLocal8, resourceArchiveArgument3, resourceArchiveArgument3, new MixedSupport045());
           mixedSupport003Local10 = NanoFrameTimer.computeMixedSupport0030383((byte) 124);
           if (mixedSupport003Local10 == null) {
             throwableLocal15 = (Throwable) null;

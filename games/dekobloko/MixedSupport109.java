@@ -6,7 +6,7 @@ final class MixedSupport109 {
     static String stringState0476;
     static String stringState0477;
     static String stringState0478;
-    static MixedSupport106 mixedSupport106State0010;
+    static QuickChatParameterKind mixedSupport106State0010;
     static boolean booleanState0162;
     static MenuSelectionInput mixedSupport116State0003;
 
@@ -84,7 +84,7 @@ final class MixedSupport109 {
         stringState0476 = "Player names can be up to 12 letters, numbers and underscores";
         stringState0478 = "Can you unlock the Master Challenge by reaching Stage<nbsp>4 of Stamina Mode?";
         stringState0477 = "Please try again in a few minutes.";
-        mixedSupport106State0010 = new MixedSupport106(10, 2, 2, 0);
+        mixedSupport106State0010 = new QuickChatParameterKind(10, 2, 2, 0);
         booleanState0162 = true;
     }
 }

@@ -155,7 +155,7 @@ final class VorbisCodebook {
           integerLocal6 = 0;
           integerLocal7 = VorbisSample.readBits(5) + 1;
           while (integerLocal6 < this.integerState0337) {
-            integerLocal9 = VorbisSample.readBits(SceneWidgetPart010.bitLength((byte) 120, this.integerState0337 - integerLocal6));
+            integerLocal9 = VorbisSample.readBits(LobbyListPane.bitLength((byte) 120, this.integerState0337 - integerLocal6));
             for (integerLocal11 = 0; integerLocal11 < integerLocal9; integerLocal11++) {
               previousIntegerLocal1 = integerLocal6;
               integerLocal6++;

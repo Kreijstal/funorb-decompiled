@@ -318,7 +318,7 @@ class SceneWidget extends SceneWidgetNode {
             stackObjectLocal4 = null;
             return (BinaryBitmapFont) (stackObjectLocal4);
           }
-          renderingSupport009Local1 = new BinaryBitmapFont(byteArrayArgument1, InputAdapter003.integerArrayState0206, MixedSupport039.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, TabbedPane.byteArrayArrayState0008);
+          renderingSupport009Local1 = new BinaryBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MixedSupport039.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, TabbedPane.byteArrayArrayState0008);
           MixedSupport089.performAction1138(127);
           if (byteArgument2 != -5) {
             byteArrayLocal3 = (byte[]) null;

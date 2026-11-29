@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport106 {
-    static MixedSupport106 mixedSupport106State0008;
+final class QuickChatParameterKind {
+    static QuickChatParameterKind mixedSupport106State0008;
     static SceneWidget sceneWidgetState0102;
     static String stringState0456;
     int integerState0671;
@@ -36,17 +36,17 @@ final class MixedSupport106 {
           DirectByteStorage.sceneWidgetState0034.stringState0598 = null;
           stackSceneWidgetLocal10 = ValidationStatusIcon.sceneWidgetState0035;
           stackBooleanLocal11 = false;
-          stackBooleanLocal12 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (null == MixedSupport016.sceneWidgetPart013State0001) && (ValidationStatusIcon.sceneWidgetPart013State0002 == null);
+          stackBooleanLocal12 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (null == AccountValidationResult.sceneWidgetPart013State0001) && (ValidationStatusIcon.sceneWidgetPart013State0002 == null);
           ((SceneWidget) (Object) stackSceneWidgetLocal10).performAction1772(stackBooleanLocal11, stackBooleanLocal12);
           stackSceneWidgetLocal13 = TextFieldValidator.sceneWidgetState0151;
           stackBooleanLocal14 = false;
-          stackBooleanLocal15 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (MixedSupport016.sceneWidgetPart013State0001 == null) && (null == ValidationStatusIcon.sceneWidgetPart013State0002);
+          stackBooleanLocal15 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (AccountValidationResult.sceneWidgetPart013State0001 == null) && (null == ValidationStatusIcon.sceneWidgetPart013State0002);
           ((SceneWidget) (Object) stackSceneWidgetLocal13).performAction1772(stackBooleanLocal14, stackBooleanLocal15);
           stackSceneWidgetLocal16 = TabbedPane.sceneWidgetState0115;
           stackBooleanLocal17 = false;
           stackBooleanLocal18 = (booleanArgument1) && (!booleanArgument3) && (LobbyRoomRow.booleanState0202);
           ((SceneWidget) (Object) stackSceneWidgetLocal16).performAction1772(stackBooleanLocal17, stackBooleanLocal18);
-          MixedSupport023.mixedSupport006State0001.sceneWidgetPart011State0001.updateTabSelection(false);
+          DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001.updateTabSelection(false);
           if (IterableNodeCollection.sceneWidgetState0126.integerState0891 != 0) {
             BufferedFile.booleanState0120 = true;
           }
@@ -73,17 +73,17 @@ final class MixedSupport106 {
           DirectByteStorage.sceneWidgetState0034.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(94, GameMenuPanel.stringState0306, new String[]{Integer.toString(LabeledWidgetContainer.integerState0137)});
           stackSceneWidgetLocal1 = ValidationStatusIcon.sceneWidgetState0035;
           stackBooleanLocal2 = false;
-          stackBooleanLocal3 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (null == MixedSupport016.sceneWidgetPart013State0001) && (ValidationStatusIcon.sceneWidgetPart013State0002 == null);
+          stackBooleanLocal3 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (null == AccountValidationResult.sceneWidgetPart013State0001) && (ValidationStatusIcon.sceneWidgetPart013State0002 == null);
           ((SceneWidget) (Object) stackSceneWidgetLocal1).performAction1772(stackBooleanLocal2, stackBooleanLocal3);
           stackSceneWidgetLocal4 = TextFieldValidator.sceneWidgetState0151;
           stackBooleanLocal5 = false;
-          stackBooleanLocal6 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (MixedSupport016.sceneWidgetPart013State0001 == null) && (null == ValidationStatusIcon.sceneWidgetPart013State0002);
+          stackBooleanLocal6 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (AccountValidationResult.sceneWidgetPart013State0001 == null) && (null == ValidationStatusIcon.sceneWidgetPart013State0002);
           ((SceneWidget) (Object) stackSceneWidgetLocal4).performAction1772(stackBooleanLocal5, stackBooleanLocal6);
           stackSceneWidgetLocal7 = TabbedPane.sceneWidgetState0115;
           stackBooleanLocal8 = false;
           stackBooleanLocal9 = (booleanArgument1) && (!booleanArgument3) && (LobbyRoomRow.booleanState0202);
           ((SceneWidget) (Object) stackSceneWidgetLocal7).performAction1772(stackBooleanLocal8, stackBooleanLocal9);
-          MixedSupport023.mixedSupport006State0001.sceneWidgetPart011State0001.updateTabSelection(false);
+          DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001.updateTabSelection(false);
           if (IterableNodeCollection.sceneWidgetState0126.integerState0891 != 0) {
             BufferedFile.booleanState0120 = true;
           }
@@ -169,7 +169,7 @@ final class MixedSupport106 {
             return stackIntegerLocal7;
           }
           if (byteArgument1 != 57) {
-            MixedSupport106.computeInteger1383((byte) -99);
+            QuickChatParameterKind.computeInteger1383((byte) -99);
           }
           if (AccountFieldStatusIndicator.mixedSupport004State0003 != GameAssets.mixedSupport004State0004) {
             return -1;
@@ -190,7 +190,7 @@ final class MixedSupport106 {
     final static RgbSprite[] computeRgbSpriteArray1384(int integerArgument1, int integerArgument2) {
         RgbSprite[] rgbSpriteArrayLocal1 = new RgbSprite[integerArgument1];
         RgbSprite[] rgbSpriteArrayLocal2 = rgbSpriteArrayLocal1;
-        rgbSpriteArrayLocal1[4] = NetworkSupport012.createSolidColorSquare((byte) -126, 64, integerArgument2);
+        rgbSpriteArrayLocal1[4] = QuickChatPhraseArchive.createSolidColorSquare((byte) -126, 64, integerArgument2);
         return rgbSpriteArrayLocal2;
     }
 
@@ -205,13 +205,13 @@ final class MixedSupport106 {
         MixedSupport057.integerState0296 = integerArgument1;
     }
 
-    MixedSupport106(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    QuickChatParameterKind(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         this.integerState0671 = integerArgument1;
         this.integerState0672 = integerArgument4;
     }
 
     static {
         stringState0457 = "Public";
-        mixedSupport106State0008 = new MixedSupport106(13, 0, 1, 0);
+        mixedSupport106State0008 = new QuickChatParameterKind(13, 0, 1, 0);
     }
 }

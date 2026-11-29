@@ -16,15 +16,15 @@ final class HuffmanCodec {
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (Framebuffer.integerState0192 > 0) {
           if (MixedSupport077.displayModeControllerState0001 == null) {
-            MixedSupport020.fullscreenCanvasState0001 = InputAdapter003.createFullscreenCanvas(640, GzipDecompressor.platformServiceState0003, 0, 0, 82, 480);
+            MultiplayerRankingTable.fullscreenCanvasState0001 = HighscorePlayerNameEntry.createFullscreenCanvas(640, GzipDecompressor.platformServiceState0003, 0, 0, 82, 480);
           } else {
-            MixedSupport020.fullscreenCanvasState0001 = MixedSupport077.displayModeControllerState0001.enterFullscreen(27134);
+            MultiplayerRankingTable.fullscreenCanvasState0001 = MixedSupport077.displayModeControllerState0001.enterFullscreen(27134);
             MixedSupport095.performAction1204(2, (byte) -30);
           }
-          if (null == MixedSupport020.fullscreenCanvasState0001) {
+          if (null == MultiplayerRankingTable.fullscreenCanvasState0001) {
             integerLocal1 = 3;
           } else {
-            MixedSupport056.performAction0668(MixedSupport020.fullscreenCanvasState0001, (byte) -42);
+            ChatMessage.performAction0668(MultiplayerRankingTable.fullscreenCanvasState0001, (byte) -42);
             integerLocal1 = 2;
           }
         } else {
@@ -34,7 +34,7 @@ final class HuffmanCodec {
           integerState0352 = -30;
         }
         if (MixedSupport077.displayModeControllerState0001 == null &&
-          MixedSupport061.booleanState0078) {
+          RememberedLoginMethod.booleanState0078) {
           ModalDialog.performAction0163(integerArgument1 - 73, integerLocal1, booleanArgument2);
         }
     }

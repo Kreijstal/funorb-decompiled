@@ -49,7 +49,7 @@ final class SceneWidgetPart001 extends SceneWidget {
           sceneWidgetLocal24.integerState0916 = 1;
           this.sceneWidgetState0007 = new SceneWidget(0L, sceneWidgetArgument3);
           sceneWidgetLocal17 = new SceneWidget(0L, sceneWidgetArgument4);
-          sceneWidgetLocal18 = new SceneWidget(0L, sceneWidgetArgument4, MixedSupport023.stringState0104);
+          sceneWidgetLocal18 = new SceneWidget(0L, sceneWidgetArgument4, DisplayMode.stringState0104);
           sceneWidgetLocal18.integerState0916 = 1;
           integerLocal19 = 50;
           integerLocal20 = 0;

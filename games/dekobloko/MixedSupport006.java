@@ -79,8 +79,8 @@ final class MixedSupport006 {
         EmailValidationError.sceneWidgetState0060.performAction1764(ValidationStatus.sceneWidgetState0112.integerState0896, 0, 0, ComponentContainer.integerState0377, 0);
         TabbedPane.sceneWidgetState0114.performAction1764(-2 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 80) - 2, 0, ComponentContainer.integerState0377 + 2, 18, 0);
         TextLayout.sceneWidgetState0010.performAction1764(MixedSupport139.integerState0855 + 82, 0, 2 + ComponentContainer.integerState0377, 18, -80 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 2));
-        MixedSupport066.sceneWidgetPart010State0003.performAction1462(0, 1, -ComponentContainer.integerState0377 + (ValidationStatus.sceneWidgetState0112.integerState0915 - 22), ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 2, ValidationStatus.sceneWidgetState0112.integerState0896, 20);
-        RenderingSupport003.sceneWidgetPart010State0001.performAction1461(MixedSupport139.integerState0855, 20, 2, 16);
+        MixedSupport066.sceneWidgetPart010State0003.setLobbyPaneBounds(0, 1, -ComponentContainer.integerState0377 + (ValidationStatus.sceneWidgetState0112.integerState0915 - 22), ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 2, ValidationStatus.sceneWidgetState0112.integerState0896, 20);
+        RenderingSupport003.sceneWidgetPart010State0001.layoutLobbyPaneContents(MixedSupport139.integerState0855, 20, 2, 16);
     }
 
     MixedSupport006(String stringArgument1, SceneWidget sceneWidgetArgument2) {
@@ -95,19 +95,19 @@ final class MixedSupport006 {
         }
     }
 
-    final static MixedSupport023[] computeMixedSupport023Array0064(byte byteArgument1, PlatformService platformServiceArgument2) {
+    final static DisplayMode[] listDisplayModes(byte byteArgument1, PlatformService platformServiceArgument2) {
         int integerLocal1 = 0;
-        MixedSupport023[] stackMixedSupport023ArrayLocal2 = null;
-        MixedSupport023[] stackMixedSupport023ArrayLocal3 = null;
-        MixedSupport023[] stackMixedSupport023ArrayLocal4 = null;
+        DisplayMode[] stackMixedSupport023ArrayLocal2 = null;
+        DisplayMode[] stackMixedSupport023ArrayLocal3 = null;
+        DisplayMode[] stackMixedSupport023ArrayLocal4 = null;
         RuntimeException stackRuntimeExceptionLocal5 = null;
         StringBuilder stackStringBuilderLocal6 = null;
         String stackStringLocal7 = null;
         RuntimeException caughtExceptionLocal8 = null;
         RuntimeException runtimeExceptionLocal9 = null;
         int[] integerArrayLocal10 = null;
-        MixedSupport023[] mixedSupport023ArrayLocal11 = null;
-        MixedSupport023 mixedSupport023Local12 = null;
+        DisplayMode[] mixedSupport023ArrayLocal11 = null;
+        DisplayMode mixedSupport023Local12 = null;
         int integerLocal13 = 0;
         AsyncTask asyncTaskLocal14 = null;
         int[] integerArrayLocal15 = null;
@@ -115,7 +115,7 @@ final class MixedSupport006 {
         integerLocal13 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (!platformServiceArgument2.isFullscreenSupported(-86)) {
-            stackMixedSupport023ArrayLocal2 = new MixedSupport023[]{};
+            stackMixedSupport023ArrayLocal2 = new DisplayMode[]{};
             return stackMixedSupport023ArrayLocal2;
           }
           asyncTaskLocal14 = platformServiceArgument2.computeAsyncTask0509((byte) 123);
@@ -123,15 +123,15 @@ final class MixedSupport006 {
             StrongObjectCacheEntry.sleepMillis(10L, -128);
           }
           if (asyncTaskLocal14.integerState0510 == 2) {
-            stackMixedSupport023ArrayLocal3 = new MixedSupport023[]{};
+            stackMixedSupport023ArrayLocal3 = new DisplayMode[]{};
             return stackMixedSupport023ArrayLocal3;
           }
           integerArrayLocal16 = (int[]) (asyncTaskLocal14.objectState0004);
           integerArrayLocal15 = integerArrayLocal16;
           integerArrayLocal10 = integerArrayLocal15;
-          mixedSupport023ArrayLocal11 = new MixedSupport023[integerArrayLocal16.length >> 2];
+          mixedSupport023ArrayLocal11 = new DisplayMode[integerArrayLocal16.length >> 2];
           for (integerLocal1 = 0; integerLocal1 < mixedSupport023ArrayLocal11.length; integerLocal1++) {
-            mixedSupport023Local12 = new MixedSupport023();
+            mixedSupport023Local12 = new DisplayMode();
             mixedSupport023ArrayLocal11[integerLocal1] = mixedSupport023Local12;
             mixedSupport023Local12.integerState0127 = integerArrayLocal10[integerLocal1 << 2];
             mixedSupport023Local12.integerState0126 = integerArrayLocal10[1 + (integerLocal1 << 2)];

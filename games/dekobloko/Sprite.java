@@ -30,9 +30,9 @@ abstract class Sprite {
         if (!booleanArgument2) {
           return;
         }
-        AlphaWidgetContainer.stringState0150 = InputAdapter003.stringArrayState0042[integerArgument1];
+        AlphaWidgetContainer.stringState0150 = HighscorePlayerNameEntry.stringArrayState0042[integerArgument1];
         MixedSupport037.stringState0174 = MixedSupport083.stringArrayState0024[integerArgument1];
-        MixedSupport028.stringState0137 = GameSession.stringArrayState0033[integerArgument1];
+        GameBoardSet.stringState0137 = GameSession.stringArrayState0033[integerArgument1];
     }
 
     abstract void drawWithOpacity(int integerArgument1, int integerArgument2, int integerArgument3);

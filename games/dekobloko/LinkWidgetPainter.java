@@ -32,7 +32,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
             stackRenderingSupport011Local4 = (CoverageBitmapFont) null;
             return stackRenderingSupport011Local4;
           }
-          renderingSupport011Local1 = new CoverageBitmapFont(byteArrayArgument1, InputAdapter003.integerArrayState0206, MixedSupport039.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, GrowableIntArray.integerArrayState0152, TabbedPane.byteArrayArrayState0008);
+          renderingSupport011Local1 = new CoverageBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MixedSupport039.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, GrowableIntArray.integerArrayState0152, TabbedPane.byteArrayArrayState0008);
           MixedSupport089.performAction1138(126);
           stackRenderingSupport011Local5 = renderingSupport011Local1;
           return stackRenderingSupport011Local5;
@@ -114,8 +114,8 @@ final class LinkWidgetPainter implements WidgetRenderer {
           integerLocal26 = integerArrayArgument4[0] - integerArrayArgument2[0];
           integerLocal27 = -integerArrayArgument2[1] + integerArrayArgument4[1];
           integerLocal28 = -integerArrayArgument2[2] + integerArrayArgument4[2];
-          integerLocal14 = integerLocal26 * integerArrayArgument2[3] - (-(integerArrayArgument2[4] * integerLocal27) - integerArrayArgument2[5] * integerLocal28) >> -NetworkSupport007.integerState0503 + 16;
-          integerLocal15 = integerArrayArgument2[6] * integerLocal26 + integerArrayArgument2[7] * integerLocal27 + integerLocal28 * integerArrayArgument2[8] >> 16 - NetworkSupport007.integerState0503;
+          integerLocal14 = integerLocal26 * integerArrayArgument2[3] - (-(integerArrayArgument2[4] * integerLocal27) - integerArrayArgument2[5] * integerLocal28) >> -QuickChatPhrase.integerState0503 + 16;
+          integerLocal15 = integerArrayArgument2[6] * integerLocal26 + integerArrayArgument2[7] * integerLocal27 + integerLocal28 * integerArrayArgument2[8] >> 16 - QuickChatPhrase.integerState0503;
           integerLocal16 = integerLocal28 * integerArrayArgument2[11] + integerArrayArgument2[10] * integerLocal27 + integerLocal26 * integerArrayArgument2[9] >> 16;
           integerLocal26 = RasterViewport.integerState0651;
           integerLocal27 = RasterViewport.integerState0652;
@@ -125,8 +125,8 @@ final class LinkWidgetPainter implements WidgetRenderer {
               integerLocal29 = mixedSupport138Argument7.shortArrayState0001[integerLocal28];
               integerLocal30 = mixedSupport138Argument7.shortArrayState0004[integerLocal28];
               integerLocal31 = mixedSupport138Argument7.shortArrayState0009[integerLocal28];
-              integerLocal32 = (integerLocal30 * integerLocal20 + (integerLocal29 * integerLocal17 + integerLocal31 * integerLocal23) >> -NetworkSupport007.integerState0503 + 16) + integerLocal14;
-              integerLocal33 = (integerLocal24 * integerLocal31 + (integerLocal29 * integerLocal18 + integerLocal21 * integerLocal30) >> 16 - NetworkSupport007.integerState0503) + integerLocal15;
+              integerLocal32 = (integerLocal30 * integerLocal20 + (integerLocal29 * integerLocal17 + integerLocal31 * integerLocal23) >> -QuickChatPhrase.integerState0503 + 16) + integerLocal14;
+              integerLocal33 = (integerLocal24 * integerLocal31 + (integerLocal29 * integerLocal18 + integerLocal21 * integerLocal30) >> 16 - QuickChatPhrase.integerState0503) + integerLocal15;
               integerLocal34 = integerLocal16 + (integerLocal25 * integerLocal31 + integerLocal19 * integerLocal29 + integerLocal22 * integerLocal30 >> 16);
               stackIntegerLocal1 = -51;
               stackIntegerLocal2 = ~integerLocal34;
@@ -147,7 +147,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
                 break scanLoop1;
               }
               if (stackIntegerLocal1 >= stackIntegerLocal2) {
-                MixedSupport071.integerArrayState0137[integerLocal28] = integerLocal32 / integerLocal34 + integerLocal26;
+                ReflectionCheckRequest.integerArrayState0137[integerLocal28] = integerLocal32 / integerLocal34 + integerLocal26;
                 MixedSupport111.integerArrayState0200[integerLocal28] = integerLocal27 + integerLocal33 / integerLocal34;
                 if (integerLocal11 > integerLocal34) {
                   integerLocal11 = integerLocal34;
@@ -160,8 +160,8 @@ final class LinkWidgetPainter implements WidgetRenderer {
                 VertexMesh.integerArrayState0248[integerLocal28] = -2147483648;
               }
               if (booleanArgument6) {
-                ArchiveNetworkClient.integerArrayState0031[integerLocal28] = integerLocal32 >> NetworkSupport007.integerState0503;
-                AnimatedTileRegion.integerArrayState0233[integerLocal28] = integerLocal33 >> NetworkSupport007.integerState0503;
+                ArchiveNetworkClient.integerArrayState0031[integerLocal28] = integerLocal32 >> QuickChatPhrase.integerState0503;
+                AnimatedTileRegion.integerArrayState0233[integerLocal28] = integerLocal33 >> QuickChatPhrase.integerState0503;
                 NodeDeque.integerArrayState0250[integerLocal28] = integerLocal34;
               }
               integerLocal28++;
@@ -188,7 +188,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
                 integerLocal30 = mixedSupport138Argument7.integerArrayState0245[integerLocal28];
                 integerLocal31 = mixedSupport138Argument7.integerArrayState0242[integerLocal28];
                 MixedSupport067.integerArrayState0120[integerLocal28] = (integerLocal31 * integerLocal23 + integerLocal17 * integerLocal29 + integerLocal30 * integerLocal20 >> 16) + integerLocal14;
-                MixedSupport016.integerArrayState0021[integerLocal28] = integerLocal15 + (integerLocal21 * integerLocal30 + integerLocal18 * integerLocal29 + integerLocal24 * integerLocal31 >> 16);
+                AccountValidationResult.integerArrayState0021[integerLocal28] = integerLocal15 + (integerLocal21 * integerLocal30 + integerLocal18 * integerLocal29 + integerLocal24 * integerLocal31 >> 16);
                 DualNode.integerArrayState0017[integerLocal28] = (integerLocal31 * integerLocal25 + (integerLocal22 * integerLocal30 + integerLocal19 * integerLocal29) >> 16) + integerLocal16;
                 integerLocal29 = mixedSupport138Argument7.integerArrayState0244[integerLocal28];
                 integerLocal30 = mixedSupport138Argument7.integerArrayState0247[integerLocal28];
@@ -233,7 +233,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
             }
             break;
           }
-          MixedSupport032.performAction0475(mixedSupport138Argument7, booleanArgument3, integerLocal13, (byte) 103, integerLocal11);
+          QuickChatCategoryArchive.performAction0475(mixedSupport138Argument7, booleanArgument3, integerLocal13, (byte) 103, integerLocal11);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal36) {
           caughtExceptionLocal10 = caughtParameterLocal36;
@@ -338,9 +338,9 @@ final class LinkWidgetPainter implements WidgetRenderer {
         }
         try {
           integerLocal1 = integerLocal3 - ModalDialog.integerState0073 * ModalDialog.integerState0073;
-          integerLocal2 = GameSession.integerState0618 + (MixedSupport003.integerState0017 - GameSession.integerState0618) * integerLocal1 / integerLocal3;
+          integerLocal2 = GameSession.integerState0618 + (QuickChatCategory.integerState0017 - GameSession.integerState0618) * integerLocal1 / integerLocal3;
           RichTextLayout.sceneWidgetState0021.performAction1764(640, byteArgument1 + 100, integerLocal2, 120, MixedSupport139.integerState0857);
-          MixedSupport049.performAction0585(MixedSupport003.integerState0017 - 24, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -107);
+          MixedSupport049.performAction0585(QuickChatCategory.integerState0017 - 24, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -107);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "on.C(" + byteArgument1 + ')');
         }

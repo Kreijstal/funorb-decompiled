@@ -15,7 +15,7 @@ final class BufferedFile {
     private long longState0038;
     private byte[] byteArrayState0019;
     private int integerState0539;
-    static MixedSupport106 mixedSupport106State0005;
+    static QuickChatParameterKind mixedSupport106State0005;
     static boolean booleanState0120;
     static char[] characterArrayState0006;
     static String stringState0366;
@@ -425,7 +425,7 @@ final class BufferedFile {
     }
 
     static {
-        mixedSupport106State0005 = new MixedSupport106(0, 2, 2, 1);
+        mixedSupport106State0005 = new QuickChatParameterKind(0, 2, 2, 1);
         stringState0366 = "Show all lobby chat";
         characterArrayState0006 = new char[]{(char)8364, (char)0, (char)8218, (char)402, (char)8222, (char)8230, (char)8224, (char)8225, (char)710, (char)8240, (char)352, (char)8249, (char)338, (char)0, (char)381, (char)0, (char)0, (char)8216, (char)8217, (char)8220, (char)8221, (char)8226, (char)8211, (char)8212, (char)732, (char)8482, (char)353, (char)8250, (char)339, (char)0, (char)382, (char)376};
     }

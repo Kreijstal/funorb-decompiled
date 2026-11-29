@@ -3,10 +3,10 @@
  */
 final class LoginCredentialKind {
     int integerState0261;
-    static MixedSupport106 mixedSupport106State0003;
+    static QuickChatParameterKind mixedSupport106State0003;
     static String stringState0203;
     static SceneWidget sceneWidgetState0041;
-    static MixedSupport072 mixedSupport072State0001;
+    static HighscoreSubmission mixedSupport072State0001;
     static String stringState0204;
 
     final static void performAction0583(boolean booleanArgument1) {
@@ -46,7 +46,7 @@ final class LoginCredentialKind {
     }
 
     static {
-        mixedSupport106State0003 = new MixedSupport106(15, 0, 1, 0);
+        mixedSupport106State0003 = new QuickChatParameterKind(15, 0, 1, 0);
         stringState0203 = "Macroing or use of bots";
         mixedSupport072State0001 = null;
         stringState0204 = "Public chat is unavailable while setting up a rated game.";

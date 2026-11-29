@@ -53,7 +53,7 @@ final class LoginCredentials {
     }
 
     final static void performAction0792(boolean booleanArgument1, String stringArgument2) {
-        MixedSupport056.stringState0242 = stringArgument2;
+        ChatMessage.stringState0242 = stringArgument2;
         if (!booleanArgument1) {
           return;
         }

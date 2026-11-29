@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport112 extends HashNode {
+final class ScorePopup extends HashNode {
     int integerState0723;
     static String stringState0486;
     int integerState0724;
@@ -27,11 +27,11 @@ final class MixedSupport112 extends HashNode {
         rawSoundState0020 = null;
         stringState0489 = null;
         if (byteArgument1 >= -65) {
-          MixedSupport112.clearStaticReferences((byte) -48);
+          ScorePopup.clearStaticReferences((byte) -48);
         }
     }
 
-    final static void performAction1470(String stringArgument1, int integerArgument2) {
+    final static void updateTooltipState(String stringArgument1, int integerArgument2) {
         int stackIntegerLocal1 = 0;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -120,7 +120,7 @@ final class MixedSupport112 extends HashNode {
         }
     }
 
-    MixedSupport112(boolean booleanArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int[] integerArrayArgument5, int integerArgument6, int integerArgument7, String[] stringArrayArgument8) {
+    ScorePopup(boolean booleanArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int[] integerArrayArgument5, int integerArgument6, int integerArgument7, String[] stringArrayArgument8) {
         RuntimeException runtimeExceptionLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException stackRuntimeExceptionLocal3 = null;

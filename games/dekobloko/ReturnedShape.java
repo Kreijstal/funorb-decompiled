@@ -8,7 +8,7 @@ final class ReturnedShape {
     int height;
     int width;
     int integerState0691;
-    static MixedSupport106 mixedSupport106State0009;
+    static QuickChatParameterKind mixedSupport106State0009;
     int integerState0692;
     static String stringState0472;
     static String stringState0473;
@@ -93,7 +93,7 @@ final class ReturnedShape {
           SoftwareRaster.clearRaster();
           RenderingSupport002.performAction0248(true, integerArgument1 + 106);
           if (integerArgument1 != 12) {
-            mixedSupport106State0009 = (MixedSupport106) null;
+            mixedSupport106State0009 = (QuickChatParameterKind) null;
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
@@ -231,7 +231,7 @@ final class ReturnedShape {
     }
 
     static {
-        mixedSupport106State0009 = new MixedSupport106(14, 0, 4, 1);
+        mixedSupport106State0009 = new QuickChatParameterKind(14, 0, 4, 1);
         stringState0472 = "Unpacking sound effects";
         stringState0474 = "When you match pieces, the machine transforms them into solid shapes.";
         stringState0473 = "Show game chat from my friends";

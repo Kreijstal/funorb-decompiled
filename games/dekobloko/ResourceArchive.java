@@ -342,7 +342,7 @@ final class ResourceArchive {
             stackRuntimeExceptionLocal6 = runtimeExceptionLocal20;
             stackStringBuilderLocal7 = new StringBuilder();
             stackBooleanLocal8 = (integerArrayArgument1 != null);
-            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackBooleanLocal8).append(" ").append(integerArgument2).append(" ").append(byteArrayLocal18.length).append(" ").append(SceneWidgetPart012.computeCrc32Prefix(byteArrayLocal18.length, 0, byteArrayLocal18)).append(" ").append(SceneWidgetPart012.computeCrc32Prefix(-2 + byteArrayLocal18.length, 0, byteArrayLocal18)).append(" ").append(this.resourceSupport001State0001.integerArrayState0010[integerArgument2]).append(" ").append(this.resourceSupport001State0001.integerState0024).toString());
+            throw ClientException.wrapClientException((Throwable) ((Object) stackRuntimeExceptionLocal6), ((StringBuilder) (Object) stackStringBuilderLocal7).append(stackBooleanLocal8).append(" ").append(integerArgument2).append(" ").append(byteArrayLocal18.length).append(" ").append(LobbyPlayerRow.computeCrc32Prefix(byteArrayLocal18.length, 0, byteArrayLocal18)).append(" ").append(LobbyPlayerRow.computeCrc32Prefix(-2 + byteArrayLocal18.length, 0, byteArrayLocal18)).append(" ").append(this.resourceSupport001State0001.integerArrayState0010[integerArgument2]).append(" ").append(this.resourceSupport001State0001.integerState0024).toString());
           }
           if (this.booleanState0088) {
             this.objectArrayState0001[integerArgument2] = null;
@@ -583,7 +583,7 @@ final class ResourceArchive {
           this.resourceSupport001State0001.integerArrayState0006[integerArgument1] > integerArgument2) {
           return true;
         }
-        if (MixedSupport016.booleanState0015) {
+        if (AccountValidationResult.booleanState0015) {
           throw new IllegalArgumentException(integerArgument1 + " " + integerArgument2);
         }
         return false;
@@ -657,7 +657,7 @@ final class ResourceArchive {
         if (integerArgument1 < 0 ||
           integerArgument1 >= this.resourceSupport001State0001.integerArrayState0006.length ||
           this.resourceSupport001State0001.integerArrayState0006[integerArgument1] == 0) {
-          if (!MixedSupport016.booleanState0015) {
+          if (!AccountValidationResult.booleanState0015) {
             return false;
           }
           throw new IllegalArgumentException(Integer.toString(integerArgument1));

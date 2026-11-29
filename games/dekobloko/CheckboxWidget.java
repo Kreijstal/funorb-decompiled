@@ -77,14 +77,14 @@ final class CheckboxWidget extends InteractiveComponent {
         RuntimeException runtimeExceptionLocal1 = null;
         int integerLocal2 = 0;
         RgbSprite rgbSpriteLocal3 = null;
-        MixedSupport020 mixedSupport020Local4 = null;
+        MultiplayerRankingTable mixedSupport020Local4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          mixedSupport020Local4 = (MixedSupport020) (ArrayWidgetContainer.nodeDequeState0022.beginBackward((byte) 113));
+          mixedSupport020Local4 = (MultiplayerRankingTable) (ArrayWidgetContainer.nodeDequeState0022.beginBackward((byte) 113));
           while (mixedSupport020Local4 != null) {
             MixedSupport039.performAction0525((byte) 104, mixedSupport020Local4, integerArgument2);
-            mixedSupport020Local4 = (MixedSupport020) (ArrayWidgetContainer.nodeDequeState0022.nextBackward(true));
+            mixedSupport020Local4 = (MultiplayerRankingTable) (ArrayWidgetContainer.nodeDequeState0022.nextBackward(true));
           }
           if (integerArgument1 == 640) {
             return;

@@ -166,7 +166,7 @@ final class TabbedPane extends SceneWidget {
         this.layoutTabButtonsAndPanes(integerArgument4, true, integerArgument5);
     }
 
-    final static int computeInteger1572(int integerArgument1, MixedSupport056 mixedSupport056Argument2) {
+    final static int computeInteger1572(int integerArgument1, ChatMessage mixedSupport056Argument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -178,7 +178,7 @@ final class TabbedPane extends SceneWidget {
         int integerLocal9;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          integerLocal1 = MixedSupport061.integerState0332;
+          integerLocal1 = RememberedLoginMethod.integerState0332;
           if (mixedSupport056Argument2.integerState0290 == 2) {
             if (!mixedSupport056Argument2.booleanState0070) {
               if (mixedSupport056Argument2.integerState0291 == 0 &&
@@ -188,7 +188,7 @@ final class TabbedPane extends SceneWidget {
                 integerLocal9 = MixedSupport131.integerArrayState0234[mixedSupport056Argument2.integerState0290];
               }
             } else {
-              integerLocal9 = MixedSupport061.integerState0332;
+              integerLocal9 = RememberedLoginMethod.integerState0332;
             }
           } else {
             if (4 != mixedSupport056Argument2.integerState0290) {

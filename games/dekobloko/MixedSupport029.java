@@ -73,7 +73,7 @@ final class MixedSupport029 {
         try {
           MixedSupport147.performAction1808((byte) -51, resourceArchiveArgument1);
           StartupArchiveLoadStep.performAction1210(resourceArchiveArgument1, -2);
-          MixedSupport032.performAction0471((byte) -113, resourceArchiveArgument1);
+          QuickChatCategoryArchive.performAction0471((byte) -113, resourceArchiveArgument1);
           MixedSupport010.performAction0141(-120);
           GameDomainSupport001.performAction0095(true);
           MixedSupport046.integerState0250 = 0 - GameAssets.integerState0747;

@@ -26,18 +26,18 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         cipherPacketBufferLocal2.position = cipherPacketBufferLocal2.position + 1;
         int integerLocal4 = cipherPacketBufferLocal2.position;
         cipherPacketBufferLocal2.writeByte(true, 5);
-        cipherPacketBufferLocal2.writeByte(true, MixedSupport016.sceneWidgetPart013State0001.integerState0840);
+        cipherPacketBufferLocal2.writeByte(true, AccountValidationResult.sceneWidgetPart013State0001.integerState0840);
         if (integerArgument2 == 1850462342) {
-          integerLocal1 = (MixedSupport016.sceneWidgetPart013State0001.integerState0845 << 6) + MixedSupport016.sceneWidgetPart013State0001.integerState0842;
+          integerLocal1 = (AccountValidationResult.sceneWidgetPart013State0001.integerState0845 << 6) + AccountValidationResult.sceneWidgetPart013State0001.integerState0842;
           cipherPacketBufferLocal2.writeByte(true, integerLocal1);
-          cipherPacketBufferLocal2.writeBytes(false, MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032.length, MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032, 0);
+          cipherPacketBufferLocal2.writeBytes(false, AccountValidationResult.sceneWidgetPart013State0001.byteArrayState0032.length, AccountValidationResult.sceneWidgetPart013State0001.byteArrayState0032, 0);
           cipherPacketBufferLocal2.writeLengthByte(cipherPacketBufferLocal2.position - integerLocal4, true);
           return;
         }
         AlternateUsernameLoginCredentials.performAction1285(-25);
-        integerLocal3 = (MixedSupport016.sceneWidgetPart013State0001.integerState0845 << 6) + MixedSupport016.sceneWidgetPart013State0001.integerState0842;
+        integerLocal3 = (AccountValidationResult.sceneWidgetPart013State0001.integerState0845 << 6) + AccountValidationResult.sceneWidgetPart013State0001.integerState0842;
         cipherPacketBufferLocal2.writeByte(true, integerLocal3);
-        cipherPacketBufferLocal2.writeBytes(false, MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032.length, MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032, 0);
+        cipherPacketBufferLocal2.writeBytes(false, AccountValidationResult.sceneWidgetPart013State0001.byteArrayState0032.length, AccountValidationResult.sceneWidgetPart013State0001.byteArrayState0032, 0);
         cipherPacketBufferLocal2.writeLengthByte(cipherPacketBufferLocal2.position - integerLocal4, true);
     }
 

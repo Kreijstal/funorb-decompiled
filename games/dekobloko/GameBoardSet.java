@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class MixedSupport028 {
+final class GameBoardSet {
     int integerState0165;
     String[] stringArrayState0009;
     static ResourceArchive resourceArchiveState0004;
@@ -85,11 +85,11 @@ final class MixedSupport028 {
     final static void performAction0400(int integerArgument1) {
         MixedSupport063.performAction0752(8225);
         if (integerArgument1 != 58) {
-          MixedSupport028.clearStaticReferences(-112);
+          GameBoardSet.clearStaticReferences(-112);
         }
     }
 
-    MixedSupport028(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, String[] stringArrayArgument7) {
+    GameBoardSet(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, String[] stringArrayArgument7) {
         int integerLocal1 = 0;
         try {
           this.integerState0166 = integerArgument1;

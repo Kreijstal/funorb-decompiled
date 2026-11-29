@@ -97,16 +97,16 @@ final class ContextualClientException extends RuntimeException {
         return (char)integerLocal2;
     }
 
-    final static MixedSupport061 readRememberedLoginMethod(java.applet.Applet appletArgument1, int integerArgument2) {
+    final static RememberedLoginMethod readRememberedLoginMethod(java.applet.Applet appletArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         String stringLocal2 = null;
         RuntimeException runtimeExceptionLocal3 = null;
-        MixedSupport061[] mixedSupport061ArrayLocal4 = null;
-        MixedSupport061 mixedSupport061Local5 = null;
+        RememberedLoginMethod[] mixedSupport061ArrayLocal4 = null;
+        RememberedLoginMethod mixedSupport061Local5 = null;
         int integerLocal6 = 0;
-        MixedSupport061 stackMixedSupport061Local7 = null;
-        MixedSupport061 stackMixedSupport061Local8 = null;
-        MixedSupport061 stackMixedSupport061Local9 = null;
+        RememberedLoginMethod stackMixedSupport061Local7 = null;
+        RememberedLoginMethod stackMixedSupport061Local8 = null;
+        RememberedLoginMethod stackMixedSupport061Local9 = null;
         RuntimeException stackRuntimeExceptionLocal10 = null;
         StringBuilder stackStringBuilderLocal11 = null;
         String stackStringLocal12 = null;
@@ -124,7 +124,7 @@ final class ContextualClientException extends RuntimeException {
           }
           for (integerLocal1 = 0; integerLocal1 < mixedSupport061ArrayLocal4.length; integerLocal1++) {
             mixedSupport061Local5 = mixedSupport061ArrayLocal4[integerLocal1];
-            if (mixedSupport061Local5.computeBoolean0731(stringLocal2, -39)) {
+            if (mixedSupport061Local5.matchesCookieValue(stringLocal2, -39)) {
               stackMixedSupport061Local8 = mixedSupport061Local5;
               return stackMixedSupport061Local8;
             }
@@ -177,7 +177,7 @@ final class ContextualClientException extends RuntimeException {
             return;
           }
           LoginCredentials.booleanState0085 = false;
-          if (MixedSupport144.booleanState0221) {
+          if (RasterStateSnapshot.booleanState0221) {
             stringLocal11 = VertexMesh.stringState0591;
           } else {
             if (PacketBuffer.booleanState0228) {
@@ -187,18 +187,18 @@ final class ContextualClientException extends RuntimeException {
             }
           }
           stringLocal14 = (String) null;
-          MixedSupport020.performAction0298((String) null, 0, MixedSupport061.integerState0332, stringLocal11, -24503);
-          AccountCreationResultPanel.sceneWidgetState0150.integerState0906 = ((MixedSupport040.sceneWidgetState0032.integerState0906 & 16711422) >> 1) - (8355711 & MixedSupport061.integerState0332 >> 1) + MixedSupport061.integerState0332;
-          AccountCreationResultPanel.sceneWidgetState0150.integerState0899 = MixedSupport061.integerState0332 + (-(8355711 & MixedSupport061.integerState0332 >> 1) + ((16711423 & MixedSupport040.sceneWidgetState0032.integerState0899) >> 1));
+          MultiplayerRankingTable.performAction0298((String) null, 0, RememberedLoginMethod.integerState0332, stringLocal11, -24503);
+          AccountCreationResultPanel.sceneWidgetState0150.integerState0906 = ((MixedSupport040.sceneWidgetState0032.integerState0906 & 16711422) >> 1) - (8355711 & RememberedLoginMethod.integerState0332 >> 1) + RememberedLoginMethod.integerState0332;
+          AccountCreationResultPanel.sceneWidgetState0150.integerState0899 = RememberedLoginMethod.integerState0332 + (-(8355711 & RememberedLoginMethod.integerState0332 >> 1) + ((16711423 & MixedSupport040.sceneWidgetState0032.integerState0899) >> 1));
           ComponentContainer.sceneWidgetState0069 = AccountCreationResultPanel.sceneWidgetState0150;
-          AccountCreationResultPanel.sceneWidgetState0150.integerState0889 = MixedSupport061.integerState0332 - (((MixedSupport061.integerState0332 & 16711423) >> 1) - (8355711 & MixedSupport040.sceneWidgetState0032.integerState0889 >> 1));
+          AccountCreationResultPanel.sceneWidgetState0150.integerState0889 = RememberedLoginMethod.integerState0332 - (((RememberedLoginMethod.integerState0332 & 16711423) >> 1) - (8355711 & MixedSupport040.sceneWidgetState0032.integerState0889 >> 1));
           MixedSupport065.sceneWidgetState0067 = sceneWidgetState0057;
           AccountRegistrationPanel.sceneWidgetState0116 = new SceneWidget(0L, sceneWidgetArgument5);
           MixedSupport066.sceneWidgetState0068 = new SceneWidget(0L, sceneWidgetArgument1);
           FullscreenStatusDialog.sceneWidgetState0052 = new SceneWidget(0L, (SceneWidget) null);
           MouseWheelInput.sceneWidgetState0050 = new SceneWidget(0L, sceneWidgetArgument3);
           AccountCreationResultPanel.sceneWidgetState0150 = new SceneWidget(0L, sceneWidgetArgument2);
-          AccountCreationResultPanel.sceneWidgetState0150.bitmapFontState0020 = MixedSupport038.bitmapFontState0013;
+          AccountCreationResultPanel.sceneWidgetState0150.bitmapFontState0020 = LevelProgressUpdate.bitmapFontState0013;
           MouseWheelInput.sceneWidgetState0050.performAction1768(AccountCreationResultPanel.sceneWidgetState0150, -16834);
           sceneWidgetState0057 = new SceneWidget(0L, MixedSupport065.sceneWidgetState0067);
           MouseWheelInput.sceneWidgetState0050.performAction1768(sceneWidgetState0057, -16834);

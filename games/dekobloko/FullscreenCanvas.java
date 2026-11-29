@@ -67,7 +67,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
 
     final static void performAction1381(int integerArgument1, byte byteArgument2) {
         int integerLocal1 = -50 % ((byteArgument2 + 51) / 49);
-        MixedSupport106.computeInteger1383((byte) 57);
+        QuickChatParameterKind.computeInteger1383((byte) 57);
     }
 
     final static boolean computeBoolean1380(int integerArgument1) {
