@@ -61,14 +61,14 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    final static tf rejectNumericEmailDomainLabel(String param0, int param1) {
+    final static EmailValidationError rejectNumericEmailDomainLabel(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
         Object stackIn_8_0 = null;
-        tf stackIn_11_0 = null;
+        EmailValidationError stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -96,7 +96,7 @@ final class SecondaryNodeDeque implements Iterable {
             break;
           }
           stackIn_8_0 = null;
-          return (tf) (stackIn_8_0);
+          return (EmailValidationError) (stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;

@@ -13,7 +13,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(-104)) {
           return MusicPatchEnvelope.field_a;
         }
-        if (!(rf.correctedCurrentTimeMillis(0) >= this.field_a + 350L)) {
+        if (!(ClientTimingSupport.correctedCurrentTimeMillis(0) >= this.field_a + 350L)) {
           return AccountDialogState.field_e;
         }
         if (param0 > 114) {
@@ -24,7 +24,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     }
 
     public final void recordInputChange(boolean param0) {
-        this.field_a = rf.correctedCurrentTimeMillis(0);
+        this.field_a = ClientTimingSupport.correctedCurrentTimeMillis(0);
         if (!param0) {
           byte[] var3 = (byte[]) null;
           DebouncedFieldValidator.storeBytes(123, (byte[]) null, true);
@@ -90,13 +90,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(110)) {
           return null;
         }
-        if (rf.correctedCurrentTimeMillis(0) >= this.field_a + 350L) {
+        if (ClientTimingSupport.correctedCurrentTimeMillis(0) >= this.field_a + 350L) {
           return this.evaluateValidationMessage(66);
         }
         return null;
     }
 
-    final static void a(boolean param0, boolean param1, LoginCredentials param2, byte param3, int param4) {
+    final static void sendLoginHandshakePacket(boolean param0, boolean param1, LoginCredentials param2, byte param3, int param4) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -150,7 +150,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (null != SliderWidgetPainter.field_b) {
             SpriteGeometry.field_q.writePrefixedString((byte) -38, SliderWidgetPainter.field_b);
           }
-          wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
+          EncryptedBufferWriter.writeEncryptedBuffer(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
           SpriteGeometry.field_q.backpatchShortLength(-var5_int + SpriteGeometry.field_q.position, (byte) 26);
           if (param3 != -82) {
             field_f = (String) null;

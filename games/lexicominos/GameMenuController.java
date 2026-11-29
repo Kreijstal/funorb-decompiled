@@ -393,7 +393,7 @@ final class GameMenuController {
                   11 >= this.field_d) {
                   this.field_k.startMenuTransition((byte) -51, param1, 0, 0);
                 } else {
-                  this.field_k.startMenuTransition((byte) -73, param1, this.field_g, vg.field_d[this.field_g].field_g);
+                  this.field_k.startMenuTransition((byte) -73, param1, this.field_g, BrowserNavigationSupport.field_d[this.field_g].field_g);
                 }
               }
             } else {
@@ -424,7 +424,7 @@ final class GameMenuController {
                                   }
                                 }
                               }
-                              var8 = vg.field_d[-1 + this.field_d];
+                              var8 = BrowserNavigationSupport.field_d[-1 + this.field_d];
                               var8.field_c.initializeSelection(0, param1, var8.findMenuOptionAt(AccountCreationState.field_b, ResourceArchive.field_e, 640), var4_int);
                             }
                           } else {
@@ -673,7 +673,7 @@ final class GameMenuController {
                                 }
                               }
                             }
-                            var7 = vg.field_d[this.field_d + 1];
+                            var7 = BrowserNavigationSupport.field_d[this.field_d + 1];
                             var7.field_c.initializeSelection(0, param1, var7.findMenuOptionAt(AccountCreationState.field_b, ResourceArchive.field_e, 640), var4_int);
                           }
                         } else {
@@ -1570,7 +1570,7 @@ final class GameMenuController {
                           if (this.field_d == 10) {
                             var2_intLifetime1 = SocialUpdateHandler.field_d + (SocialUpdateHandler.field_d >> 1);
                             var3 = 40;
-                            AppletRuntimeResources.field_d.drawParagraph(tf.field_b, 40, var3 - AppletRuntimeResources.field_d.field_E, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
+                            AppletRuntimeResources.field_d.drawParagraph(EmailValidationError.field_b, 40, var3 - AppletRuntimeResources.field_d.field_E, 254, 1000, 0, -1, 0, 0, var2_intLifetime1);
                             TileFallConstraint.field_h.drawRightAligned(DisplayModeController.field_a, 294, SoftwareRasterizer.field_a - 10, 0, -1);
                           } else {
                             if ((this.field_d == 11)) {
@@ -1805,7 +1805,7 @@ final class GameMenuController {
             if (var7Lifetime1 != 7) {
               if (var7Lifetime1 != 3) {
                 if (var7Lifetime1 == 9) {
-                  wc.field_c[-1 + PendingPayloadRequest.field_j / 4].draw(163, var4_int);
+                  EncryptedBufferWriter.field_c[-1 + PendingPayloadRequest.field_j / 4].draw(163, var4_int);
                 }
               } else {
                 var6 = GradientPanelPainter.field_w[StartupLogoRenderer.field_b].field_h;
@@ -1998,14 +1998,14 @@ final class GameMenuController {
               this.field_k.startMenuTransition((byte) 117, false, -1, 2);
               continue;
             }
-            this.field_k.startMenuTransition((byte) 114, false, this.field_g, vg.field_d[this.field_g].field_g);
+            this.field_k.startMenuTransition((byte) 114, false, this.field_g, BrowserNavigationSupport.field_d[this.field_g].field_g);
             if (8 > this.field_d) {
               continue;
             }
             if (11 < this.field_d) {
               continue;
             }
-            vg.field_d[14].field_g = this.field_d;
+            BrowserNavigationSupport.field_d[14].field_g = this.field_d;
           }
           this.field_c.updatePointerSelection(this.findMenuOptionAt(LoginCredentialsFactory.field_a, ProxyAuthenticationRequiredException.field_a, 640), this.findMenuOptionAt(AccountCreationState.field_b, ResourceArchive.field_e, 640), param0 ^ 49);
           if (param0 != -88) {

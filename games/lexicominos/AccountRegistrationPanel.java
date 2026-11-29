@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountRegistrationPanel extends DequeWidgetContainer implements TextHotspotListener, WidgetActivationListener, NameSuggestionListener {
-    private te field_J;
+    private CheckboxWidget field_J;
     private ValidatedTextField field_E;
     private ValidatedTextField field_D;
     NameSuggestionsPanel field_C;
@@ -93,7 +93,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_D = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_M = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_J = new te("", (WidgetEventListener) null, var1 != 0);
+        this.field_J = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_I = new InteractiveWidget(NameSuggestionsPanel.field_K, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(ProxySocketConnector.field_g, (WidgetEventListener) null);
         this.field_E.field_q = ValidatedTextField.field_Q;
@@ -135,8 +135,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(ResizableModalDialog.field_Q, 0, 0, 0, 0, 16777215, -1, 0, 0, ResizableModalDialog.field_Q.field_E, -1, 2147483647, true);
         this.field_F = new RichTextWidget(var2, var5);
         this.field_F.field_q = "";
-        this.field_F.setHotspotTooltip(wc.field_b, 0, -27371);
-        this.field_F.setHotspotTooltip(wc.field_b, 1, -27371);
+        this.field_F.setHotspotTooltip(EncryptedBufferWriter.field_b, 0, -27371);
+        this.field_F.setHotspotTooltip(EncryptedBufferWriter.field_b, 1, -27371);
         this.field_F.field_r = (WidgetEventListener) (this);
         this.field_F.setTextBounds(46, var3, -2, this.field_j - 90);
         var3 = var3 + (15 + this.field_F.field_v);

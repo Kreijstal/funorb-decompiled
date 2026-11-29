@@ -34,7 +34,7 @@ final class TileDropComponent extends IntrusiveNode {
           if (param0.field_i != 0 ||
             param0.field_k != 0) {
             for (var2_int = 0; AccountRegistrationPanel.field_H > var2_int; var2_int++) {
-              var3 = tf.field_d[var2_int];
+              var3 = EmailValidationError.field_d[var2_int];
               if (var3.field_g == 2 &&
                 param0.field_i == var3.field_i &&
                 param0.field_k == var3.field_k) {

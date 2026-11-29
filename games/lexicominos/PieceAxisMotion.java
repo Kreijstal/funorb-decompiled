@@ -70,7 +70,7 @@ final class PieceAxisMotion {
         int var4;
         int var3Lifetime1;
         var4 = Lexicominos.field_L ? 1 : 0;
-        if (this.field_e == rf.a(param1, 47)) {
+        if (this.field_e == ClientTimingSupport.signum(param1, 47)) {
           this.field_d = this.field_d + 1;
           stackIn_4_0 = (20 < this.field_d) ? 3 : 1;
           var3 = stackIn_4_0 * param1;
@@ -87,7 +87,7 @@ final class PieceAxisMotion {
           this.field_e = -94;
           return var3;
         }
-        this.field_e = rf.a(param1, 47);
+        this.field_e = ClientTimingSupport.signum(param1, 47);
         this.field_d = 1;
         stackIn_21_0 = (20 < this.field_d) ? 3 : 1;
         var3Lifetime1 = stackIn_21_0 * param1;

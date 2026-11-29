@@ -156,7 +156,7 @@ final class IntrusiveDequeCursor {
     }
 
     final static void advanceStartupLogoTick(int param0) {
-        if (PendingIntArrayQuery.field_k == -tf.field_c + 0) {
+        if (PendingIntArrayQuery.field_k == -EmailValidationError.field_c + 0) {
           PendingIntArrayQuery.field_k = PendingIntArrayQuery.field_k + 1;
           if (param0 < -30) {
             return;
@@ -164,7 +164,7 @@ final class IntrusiveDequeCursor {
           field_e = 88L;
           return;
         }
-        if (250 - tf.field_c != PendingIntArrayQuery.field_k) {
+        if (250 - EmailValidationError.field_c != PendingIntArrayQuery.field_k) {
           PendingIntArrayQuery.field_k = PendingIntArrayQuery.field_k + 1;
           if (param0 < -30) {
             return;

@@ -190,7 +190,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static IndexedSprite[] a(byte param0) {
+    final static IndexedSprite[] buildDecodedIndexedSprites(byte param0) {
         int var2 = 0;
         int var3 = Lexicominos.field_L ? 1 : 0;
         IndexedSprite[] var1 = new IndexedSprite[BitPacketBuffer.field_t];

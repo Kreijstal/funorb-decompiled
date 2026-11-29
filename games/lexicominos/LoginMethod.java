@@ -71,7 +71,7 @@ final class LoginMethod {
           return;
         }
         try {
-          te.a("jagex-last-login-method", 31536000L, param0, this.field_c, param1 - 3096);
+          CheckboxWidget.writeBrowserCookie("jagex-last-login-method", 31536000L, param0, this.field_c, param1 - 3096);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "m.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

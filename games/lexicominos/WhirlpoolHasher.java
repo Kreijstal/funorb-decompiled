@@ -25,13 +25,13 @@ final class WhirlpoolHasher {
           if (null != DelegatingCanvas.field_b && (0 > param0 ||
             ConnectedGameState.field_b == AgeValidator.field_m)) {
             if (SpriteGeometry.field_q.position == 0 &&
-              rf.correctedCurrentTimeMillis(0) > PayloadRequestWriter.field_c + 10000L) {
+              ClientTimingSupport.correctedCurrentTimeMillis(0) > PayloadRequestWriter.field_c + 10000L) {
               SpriteGeometry.field_q.writeCipheredByte(param0, ~param1);
             }
             if (~SpriteGeometry.field_q.position < param1) {
               try {
                 DelegatingCanvas.field_b.queueWrite(SpriteGeometry.field_q.payload, SpriteGeometry.field_q.position, 120, 0);
-                PayloadRequestWriter.field_c = rf.correctedCurrentTimeMillis(0);
+                PayloadRequestWriter.field_c = ClientTimingSupport.correctedCurrentTimeMillis(0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -329,7 +329,7 @@ final class WhirlpoolHasher {
         }
         var3 = 0;
         while (8 > var2) {
-          this.field_h[var2] = MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(tf.bitwiseAnd(255L, (long)this.field_k[var3 + 6]) << 8, MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(tf.bitwiseAnd((long)this.field_k[2 + var3] << 40, 280375465082880L), MeshDepthBuckets.bitwiseXor((long)this.field_k[var3] << 56, tf.bitwiseAnd(71776119061217280L, (long)this.field_k[var3 + 1] << 48))), tf.bitwiseAnd(1095216660480L, (long)this.field_k[var3 + 3] << 32)), tf.bitwiseAnd((long)this.field_k[var3 + 4], 255L) << 24), tf.bitwiseAnd((long)this.field_k[var3 + 5] << 16, 16711680L))), tf.bitwiseAnd((long)this.field_k[7 + var3], 255L));
+          this.field_h[var2] = MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(EmailValidationError.bitwiseAnd(255L, (long)this.field_k[var3 + 6]) << 8, MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(EmailValidationError.bitwiseAnd((long)this.field_k[2 + var3] << 40, 280375465082880L), MeshDepthBuckets.bitwiseXor((long)this.field_k[var3] << 56, EmailValidationError.bitwiseAnd(71776119061217280L, (long)this.field_k[var3 + 1] << 48))), EmailValidationError.bitwiseAnd(1095216660480L, (long)this.field_k[var3 + 3] << 32)), EmailValidationError.bitwiseAnd((long)this.field_k[var3 + 4], 255L) << 24), EmailValidationError.bitwiseAnd((long)this.field_k[var3 + 5] << 16, 16711680L))), EmailValidationError.bitwiseAnd((long)this.field_k[7 + var3], 255L));
           var3 += 8;
           var2++;
         }
@@ -345,7 +345,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (8 > var4) {
-              this.field_a[var3Lifetime1] = MeshDepthBuckets.bitwiseXor(this.field_a[var3Lifetime1], CheckboxLabelPainter.field_j[var4][vg.bitwiseAnd((int)(this.field_j[vg.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
+              this.field_a[var3Lifetime1] = MeshDepthBuckets.bitwiseXor(this.field_a[var3Lifetime1], CheckboxLabelPainter.field_j[var4][BrowserNavigationSupport.bitwiseAnd((int)(this.field_j[BrowserNavigationSupport.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
               var4++;
               var5 -= 8;
             }
@@ -360,7 +360,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var8;
             var5Lifetime1 = 56;
             while (var8 < 8) {
-              this.field_a[var3Lifetime1Lifetime2] = MeshDepthBuckets.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], CheckboxLabelPainter.field_j[var8][vg.bitwiseAnd(255, (int)(this.field_f[vg.bitwiseAnd(var3Lifetime1Lifetime2 - var8, 7)] >>> var5Lifetime1))]);
+              this.field_a[var3Lifetime1Lifetime2] = MeshDepthBuckets.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], CheckboxLabelPainter.field_j[var8][BrowserNavigationSupport.bitwiseAnd(255, (int)(this.field_f[BrowserNavigationSupport.bitwiseAnd(var3Lifetime1Lifetime2 - var8, 7)] >>> var5Lifetime1))]);
               var5Lifetime1 -= 8;
               var8++;
             }
@@ -388,7 +388,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Lexicominos.field_L ? 1 : 0;
         try {
-          this.field_k[this.field_i] = (byte)FrameTimer.bitwiseOr((int) this.field_k[this.field_i], 128 >>> vg.bitwiseAnd(7, this.field_b));
+          this.field_k[this.field_i] = (byte)FrameTimer.bitwiseOr((int) this.field_k[this.field_i], 128 >>> BrowserNavigationSupport.bitwiseAnd(7, this.field_b));
           this.field_i = this.field_i + 1;
           if (this.field_i > 32) {
             while (this.field_i < 64) {
@@ -484,7 +484,7 @@ final class WhirlpoolHasher {
                 this.field_i = 0;
                 this.field_b = 0;
               }
-              this.field_k[this.field_i] = (byte)vg.bitwiseAnd(var8 << -var7 + 8, 255);
+              this.field_k[this.field_i] = (byte)BrowserNavigationSupport.bitwiseAnd(var8 << -var7 + 8, 255);
               param0 = param0 - 8L;
               var5_int++;
               this.field_b = this.field_b + var7;
@@ -507,7 +507,7 @@ final class WhirlpoolHasher {
               this.field_i = 0;
               this.field_b = 0;
             }
-            this.field_k[this.field_i] = (byte)vg.bitwiseAnd(var8Lifetime1 << 8 - var7, 255);
+            this.field_k[this.field_i] = (byte)BrowserNavigationSupport.bitwiseAnd(var8Lifetime1 << 8 - var7, 255);
             this.field_b = this.field_b + (int)param0;
           } else {
             this.field_b = (int)((long)this.field_b + param0);

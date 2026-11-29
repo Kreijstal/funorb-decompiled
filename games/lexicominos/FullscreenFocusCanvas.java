@@ -70,14 +70,14 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             }
             if (var6 >= 20) {
               if (30 > var6) {
-                t.field_a.drawAdditive(var3, var4, 256);
+                StartupLogoSprite.field_a.drawAdditive(var3, var4, 256);
               } else {
                 var7Lifetime9 = 256 * (50 - var6) / 20;
-                t.field_a.drawAdditive(var3, var4, var7Lifetime9);
+                StartupLogoSprite.field_a.drawAdditive(var3, var4, var7Lifetime9);
               }
             } else {
               var7Lifetime9 = var6 * 256 / 20;
-              t.field_a.drawAdditive(var3, var4, var7Lifetime9);
+              StartupLogoSprite.field_a.drawAdditive(var3, var4, var7Lifetime9);
             }
           }
           var6Lifetime4 = PendingIntArrayQuery.field_k - 140;
@@ -98,14 +98,14 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             var6Lifetime1 < 50) {
             if (var6Lifetime1 >= 20) {
               if (30 > var6Lifetime1) {
-                t.field_a.drawAdditive(var3, var4, 256);
+                StartupLogoSprite.field_a.drawAdditive(var3, var4, 256);
               } else {
                 var7Lifetime1 = 256 * (50 - var6Lifetime1) / 20;
-                t.field_a.drawAdditive(var3, var4, var7Lifetime1);
+                StartupLogoSprite.field_a.drawAdditive(var3, var4, var7Lifetime1);
               }
             } else {
               var7Lifetime1 = var6Lifetime1 * 256 / 20;
-              t.field_a.drawAdditive(var3, var4, var7Lifetime1);
+              StartupLogoSprite.field_a.drawAdditive(var3, var4, var7Lifetime1);
             }
           }
           var6Lifetime1Lifetime1 = PendingIntArrayQuery.field_k - 140;
@@ -144,7 +144,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
         if (var6Lifetime2 < 20) {
           var7Lifetime4 = var6Lifetime2 * 256 / 20;
-          t.field_a.drawAdditive(var3, var4, var7Lifetime4);
+          StartupLogoSprite.field_a.drawAdditive(var3, var4, var7Lifetime4);
           var6Lifetime2 = PendingIntArrayQuery.field_k - 140;
           if (var6Lifetime2 > 0) {
             var7Lifetime4Lifetime1 = 256;
@@ -156,7 +156,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         if (30 > var6Lifetime2) {
-          t.field_a.drawAdditive(var3, var4, 256);
+          StartupLogoSprite.field_a.drawAdditive(var3, var4, 256);
           var6Lifetime2 = PendingIntArrayQuery.field_k - 140;
           if (var6Lifetime2 > 0) {
             var7Lifetime5 = 256;
@@ -168,7 +168,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         var7Lifetime6 = 256 * (50 - var6Lifetime2) / 20;
-        t.field_a.drawAdditive(var3, var4, var7Lifetime6);
+        StartupLogoSprite.field_a.drawAdditive(var3, var4, var7Lifetime6);
         var6Lifetime3 = PendingIntArrayQuery.field_k - 140;
         if (var6Lifetime3 > 0) {
           var7Lifetime7 = 256;

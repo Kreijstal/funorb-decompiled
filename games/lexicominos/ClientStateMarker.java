@@ -34,12 +34,12 @@ final class ClientStateMarker {
           return true;
         }
         if (null == ModalDialog.field_H) {
-          ModalDialog.field_H = vl.field_a.requestDirectSocket(LogoMaterial.field_a, (byte) -58, AccountNameAvailabilityValidator.field_n);
+          ModalDialog.field_H = ClientSocketTiming.field_a.requestDirectSocket(LogoMaterial.field_a, (byte) -58, AccountNameAvailabilityValidator.field_n);
         }
         if (0 == ModalDialog.field_H.status) {
           return false;
         }
-        dupTemp$2 = rf.correctedCurrentTimeMillis(0);
+        dupTemp$2 = ClientTimingSupport.correctedCurrentTimeMillis(0);
         PayloadRequestWriter.field_c = dupTemp$2;
         IntrusiveDequeCursor.field_e = dupTemp$2;
         if (ModalDialog.field_H.status != 1) {
@@ -63,7 +63,7 @@ final class ClientStateMarker {
           var2.drawSilhouette(-2, -2, 16777215);
           SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
         }
-        t.field_a.bindAsRenderTarget();
+        StartupLogoSprite.field_a.bindAsRenderTarget();
         var1.drawHalfSize(0, 0);
         if (param0 != 19681) {
           return;

@@ -192,7 +192,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         try {
           param0.removeKeyListener(AccountNameAvailabilityValidator.field_l);
           param0.removeFocusListener(AccountNameAvailabilityValidator.field_l);
-          vg.field_b = -1;
+          BrowserNavigationSupport.field_b = -1;
           if (param1 != 20) {
             ChatMessage var3 = (ChatMessage) null;
             DisplayNameSelectionPanel.appendBoundedChatHistory((ChatMessage) null, -73);
@@ -258,8 +258,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             Bzip2State.field_G[var2_int] = 0;
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < AccountRegistrationPanel.field_H; var2_intLifetime1++) {
-            if (tf.field_d[var2_intLifetime1].field_g == param0.field_g) {
-              dupTemp$3 = tf.field_d[var2_intLifetime1].getChatHistoryCategory(-1);
+            if (EmailValidationError.field_d[var2_intLifetime1].field_g == param0.field_g) {
+              dupTemp$3 = EmailValidationError.field_d[var2_intLifetime1].getChatHistoryCategory(-1);
               Bzip2State.field_G[dupTemp$3] = Bzip2State.field_G[dupTemp$3] + 1;
             }
           }
@@ -268,8 +268,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var2_intLifetime2 = 0;
           for (var3 = 0; AccountRegistrationPanel.field_H > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (param0.field_g == tf.field_d[var3].field_g) {
-              var4 = tf.field_d[var3].getChatHistoryCategory(-1);
+            if (param0.field_g == EmailValidationError.field_d[var3].field_g) {
+              var4 = EmailValidationError.field_d[var3].getChatHistoryCategory(-1);
               if (Bzip2State.field_G[var4] > ArchiveRequest.field_s) {
                 Bzip2State.field_G[var4] = Bzip2State.field_G[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -278,13 +278,13 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              tf.field_d[incrementValue$2] = tf.field_d[var3];
+              EmailValidationError.field_d[incrementValue$2] = EmailValidationError.field_d[var3];
             }
           }
           AccountRegistrationPanel.field_H = var2_intLifetime2;
           fieldTemp$1 = AccountRegistrationPanel.field_H;
           AccountRegistrationPanel.field_H = AccountRegistrationPanel.field_H + 1;
-          tf.field_d[fieldTemp$1] = param0;
+          EmailValidationError.field_d[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

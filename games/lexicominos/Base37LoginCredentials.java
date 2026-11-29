@@ -57,9 +57,9 @@ class Base37LoginCredentials extends LoginCredentials {
         }
     }
 
-    final static AccountRequestValue createPasswordLoginValue(int param0) {
+    final static AccountRequestValue createAccountEmailRequestValue(int param0) {
         int var1 = -90 % ((35 - param0) / 37);
-        return new AccountRequestValue(TextLayout.b(25594), SoundCache.shouldSendAccountPassword(-2116060060));
+        return new AccountRequestValue(TextLayout.getAccountEmailInput(25594), SoundCache.shouldSendAccountEmail(-2116060060));
     }
 
     Base37LoginCredentials(long param0, String param1) {

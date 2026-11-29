@@ -96,7 +96,7 @@ final class ArchiveLoadStep {
           return;
         }
         try {
-          te.a(var2, var4, param1, var3, 1000);
+          CheckboxWidget.writeBrowserCookie(var2, var4, param1, var3, 1000);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "sa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

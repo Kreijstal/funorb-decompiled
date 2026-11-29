@@ -15,7 +15,7 @@ final class DisplayMode {
     static boolean field_d;
     static ResourceArchive field_h;
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawAccountDialogLayers(byte param0, boolean param1) {
         if (param0 != -65) {
           return;
         }

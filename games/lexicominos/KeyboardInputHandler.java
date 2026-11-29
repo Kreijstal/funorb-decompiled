@@ -76,12 +76,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             } else {
               var2_int = -1;
             }
-            if (0 <= vg.field_b &&
+            if (0 <= BrowserNavigationSupport.field_b &&
               var2_int >= 0) {
-              IterableNodeHashTable.field_e[vg.field_b] = ~var2_int;
-              vg.field_b = vg.field_b + 1 & 127;
-              if (HighScoreTableRequests.field_a == vg.field_b) {
-                vg.field_b = -1;
+              IterableNodeHashTable.field_e[BrowserNavigationSupport.field_b] = ~var2_int;
+              BrowserNavigationSupport.field_b = BrowserNavigationSupport.field_b + 1 & 127;
+              if (HighScoreTableRequests.field_a == BrowserNavigationSupport.field_b) {
+                BrowserNavigationSupport.field_b = -1;
               }
             }
           }
@@ -108,7 +108,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           if (AccountNameAvailabilityValidator.field_l != null) {
             var2_int = param0.getKeyChar();
             if (0 != var2_int && var2_int != 65535 &&
-              rf.isSupportedCp1252KeyCharacter((byte) -10, (char) var2_int)) {
+              ClientTimingSupport.isSupportedCp1252KeyCharacter((byte) -10, (char) var2_int)) {
               var3 = Lexicominos.field_G + 1 & 127;
               if (TextFieldValidator.field_h != var3) {
                 StrongCacheEntry.field_x[Lexicominos.field_G] = -1;
@@ -142,7 +142,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (null != AccountNameAvailabilityValidator.field_l) {
-            vg.field_b = -1;
+            BrowserNavigationSupport.field_b = -1;
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "bi.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
@@ -173,12 +173,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             var2_int = -1;
           }
-          if (0 <= vg.field_b &&
+          if (0 <= BrowserNavigationSupport.field_b &&
             var2_int >= 0) {
-            IterableNodeHashTable.field_e[vg.field_b] = var2_int;
-            vg.field_b = 1 + vg.field_b & 127;
-            if (HighScoreTableRequests.field_a == vg.field_b) {
-              vg.field_b = -1;
+            IterableNodeHashTable.field_e[BrowserNavigationSupport.field_b] = var2_int;
+            BrowserNavigationSupport.field_b = 1 + BrowserNavigationSupport.field_b & 127;
+            if (HighScoreTableRequests.field_a == BrowserNavigationSupport.field_b) {
+              BrowserNavigationSupport.field_b = -1;
             }
           }
           if (var2_int >= 0) {

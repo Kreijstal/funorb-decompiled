@@ -38,7 +38,7 @@ class AudioOutput {
           if (this.field_c) {
             return;
           }
-          var1 = rf.correctedCurrentTimeMillis(0);
+          var1 = ClientTimingSupport.correctedCurrentTimeMillis(0);
           try {
             if (var1 > this.field_i + 6000L) {
               this.field_i = var1 - 6000L;
@@ -46,7 +46,7 @@ class AudioOutput {
             while (var1 > this.field_i + 5000L) {
               this.skipFrames(256);
               this.field_i = this.field_i + (long)(256000 / field_r);
-              var1 = rf.correctedCurrentTimeMillis(0);
+              var1 = ClientTimingSupport.correctedCurrentTimeMillis(0);
             }
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -344,7 +344,7 @@ class AudioOutput {
         if (this.field_q != null) {
           this.field_q.mixInto(param0, 0, param1);
         }
-        this.field_i = rf.correctedCurrentTimeMillis(0);
+        this.field_i = ClientTimingSupport.correctedCurrentTimeMillis(0);
     }
 
     private final void enqueueByPriority(PcmStream param0, int param1) {
@@ -404,7 +404,7 @@ class AudioOutput {
     AudioOutput() {
         this.field_u = 32;
         this.field_c = false;
-        this.field_i = rf.correctedCurrentTimeMillis(0);
+        this.field_i = ClientTimingSupport.correctedCurrentTimeMillis(0);
         this.field_p = 0;
         this.field_d = 0;
         this.field_o = 0L;

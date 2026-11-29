@@ -101,7 +101,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param1.equals(this.field_n)) {
-            var3 = ua.a(param1, 99);
+            var3 = Cp1252Encoder.getOrRefreshEmailValidation(param1, 99);
             if (!var3.hasValidationResult(12)) {
               stackIn_7_0 = BufferedRandomAccessFile.field_q;
               return stackIn_7_0;

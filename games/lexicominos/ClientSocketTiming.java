@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vl {
+final class ClientSocketTiming {
     static PlatformTaskDispatcher field_a;
     static int field_b;
 
@@ -12,11 +12,11 @@ final class vl {
         field_a = null;
     }
 
-    final static long b(int param0) {
+    final static long getMillisSinceInboundActivity(int param0) {
         if (param0 >= -86) {
-          vl.b(84);
+          ClientSocketTiming.getMillisSinceInboundActivity(84);
         }
-        return rf.correctedCurrentTimeMillis(0) - IntrusiveDequeCursor.field_e;
+        return ClientTimingSupport.correctedCurrentTimeMillis(0) - IntrusiveDequeCursor.field_e;
     }
 
     final static String joinTextRange(int param0, CharSequence[] param1, int param2, int param3) {
@@ -77,7 +77,7 @@ final class vl {
             }
           }
           if (param3 > -67) {
-            vl.b(-128);
+            ClientSocketTiming.getMillisSinceInboundActivity(-128);
           }
           stackIn_26_0 = var6.toString();
           return stackIn_26_0;

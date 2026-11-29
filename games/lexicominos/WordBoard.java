@@ -1427,7 +1427,7 @@ final class WordBoard {
             var5 = var4.field_q;
             var6_ref_bd = (IntegerDequeNode) (var4.field_s.beginForward(true));
             while (var6_ref_bd != null) {
-              param2[(var6_ref_bd.field_h >> 16) - var5][vg.bitwiseAnd(65535, var6_ref_bd.field_h)] = var5 * 24;
+              param2[(var6_ref_bd.field_h >> 16) - var5][BrowserNavigationSupport.bitwiseAnd(65535, var6_ref_bd.field_h)] = var5 * 24;
               var6_ref_bd = (IntegerDequeNode) (var4.field_s.nextForward(param3 ^ 11880));
             }
             var4 = (TileDropComponent) (param0.nextForward(2));

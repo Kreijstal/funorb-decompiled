@@ -21,7 +21,7 @@ final class FullscreenNoticeType {
             FullscreenNoticeType.clearStaticReferences(-29);
           }
           if (DequeWidgetContainer.decodeArchivedSpriteSheet(param2, param1, (byte) 125, param0)) {
-            stackIn_6_0 = LoginPanel.a((byte) 108);
+            stackIn_6_0 = LoginPanel.buildDecodedIndexedSprites((byte) 108);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

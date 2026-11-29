@@ -142,7 +142,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               if (var3_int > var5 &&
                 param1.charAt(var5) == 62) {
                 var5++;
-                var8 = ArchiveRequest.a((byte) 120, (CharSequence) ((Object) var7_ref_String));
+                var8 = ArchiveRequest.parseDecimalInteger((byte) 120, (CharSequence) ((Object) var7_ref_String));
                 var4 = var4 + (args[var8].length() + var6_int - var5);
               }
               if (var11 == 0) {
@@ -182,7 +182,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 if (var3_int > var5Lifetime1 &&
                   param1.charAt(var5Lifetime1) == 62) {
                   var5Lifetime1++;
-                  var10 = ArchiveRequest.a((byte) 114, (CharSequence) ((Object) var9));
+                  var10 = ArchiveRequest.parseDecimalInteger((byte) 114, (CharSequence) ((Object) var9));
                   discarded$0 = var6.append(param1.substring(var7, var8Lifetime1));
                   discarded$1 = var6.append(args[var10]);
                   var7 = var5Lifetime1;
@@ -364,7 +364,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ProgressMessageDialog.field_eb = 0;
             GameAppletShell.field_j = param0.getX();
             GzipDecompressor.field_b = param0.getY();
-            rf.correctedCurrentTimeMillis(0);
+            ClientTimingSupport.correctedCurrentTimeMillis(0);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               ClientRasterPresenter.field_a = 1;
               NameSuggestionsPanel.field_I = 1;
@@ -573,7 +573,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                   var24Lifetime1Lifetime1 = param5.field_o[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param5.field_l[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param5.field_u[var23Lifetime2];
-                  vg.field_c[var23Lifetime2] = var9 + (var18 * var26Lifetime1Lifetime1 + (var12 * var24Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var15) >> 16);
+                  BrowserNavigationSupport.field_c[var23Lifetime2] = var9 + (var18 * var26Lifetime1Lifetime1 + (var12 * var24Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var15) >> 16);
                   IntrusiveNode.field_b[var23Lifetime2] = (var13 * var24Lifetime1Lifetime1 + (var16 * var25Lifetime1Lifetime1 + var19 * var26Lifetime1Lifetime1) >> 16) + var10;
                   AlternateBase37LoginCredentials.field_k[var23Lifetime2] = (var24Lifetime1Lifetime1 * var14 + var25Lifetime1Lifetime1 * var17 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
                   var24Lifetime1Lifetime1 = param5.field_C[var23Lifetime2];

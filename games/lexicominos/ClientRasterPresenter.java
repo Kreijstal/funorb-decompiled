@@ -8,7 +8,7 @@ final class ClientRasterPresenter {
     final static void clearSessionCookieAndReload(java.applet.Applet param0, byte param1) {
         try {
           ConnectedGameState.writeAppletSessionCookie(true, param0, "");
-          rf.reloadAppletPage(20104, param0);
+          ClientTimingSupport.reloadAppletPage(20104, param0);
           if (param1 < 120) {
             field_b = (PlatformTask) null;
           }

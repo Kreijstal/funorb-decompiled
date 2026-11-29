@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rf {
+final class ClientTimingSupport {
     static int field_c;
     static String field_b;
     static long field_a;
@@ -207,7 +207,7 @@ final class rf {
             (param1 < 160 ||
             param1 > 255)) {
             if (param0 != -10) {
-              rf.a(48);
+              ClientTimingSupport.getReconnectInputThreshold(48);
             }
             if (0 != param1) {
               var6 = LocalizedStartupState.field_d;
@@ -238,7 +238,7 @@ final class rf {
 
     final synchronized static long correctedCurrentTimeMillis(int param0) {
         if (param0 != 0) {
-          rf.correctedCurrentTimeMillis(3);
+          ClientTimingSupport.correctedCurrentTimeMillis(3);
         }
         long var1 = System.currentTimeMillis();
         if (!(var1 >= WidgetThemeAndTooltipStyle.field_g)) {
@@ -248,14 +248,14 @@ final class rf {
         return BitPacketBuffer.field_k + var1;
     }
 
-    final static int a(int param0, int param1) {
+    final static int signum(int param0, int param1) {
         if (param1 != 47) {
           return 5;
         }
         return param0 != 0 ? param0 < 0 ? -1 : 1 : 0;
     }
 
-    final static int a(int param0) {
+    final static int getReconnectInputThreshold(int param0) {
         if (param0 != 30448) {
           field_c = 74;
         }

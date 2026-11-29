@@ -92,7 +92,7 @@ class EditableTextField extends InteractiveWidget {
         int var5_int = 0;
         RuntimeException var5 = null;
         try {
-          this.field_J = rf.correctedCurrentTimeMillis(0);
+          this.field_J = ClientTimingSupport.correctedCurrentTimeMillis(0);
           var5_int = 32 / ((param3 + 13) / 55);
           if (param0 == 60) {
             return false;
@@ -239,7 +239,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_6_1 = 0;
           }
           this.moveCaret(stackIn_6_1, -124);
-          var8_long = rf.correctedCurrentTimeMillis(0);
+          var8_long = ClientTimingSupport.correctedCurrentTimeMillis(0);
           stackIn_9_1 = !(250L <= -this.field_M + var8_long);
           this.field_K = stackIn_9_1;
           if (this.field_K) {
@@ -383,7 +383,7 @@ class EditableTextField extends InteractiveWidget {
             if (this.field_F != this.field_I) {
               var8.paintSelection(param1, param2, (UiWidget) (this), (byte) 31, this.field_I, this.field_F);
             }
-            var6 = rf.correctedCurrentTimeMillis(0);
+            var6 = ClientTimingSupport.correctedCurrentTimeMillis(0);
             if ((var6 - this.field_J) % 1000L < 500L) {
               var8.paintCaret(this.field_F, param2, param1, (UiWidget) (this), true);
             }
@@ -450,7 +450,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_F = var6;
               }
             }
-            this.field_J = rf.correctedCurrentTimeMillis(param0 ^ -119);
+            this.field_J = ClientTimingSupport.correctedCurrentTimeMillis(param0 ^ -119);
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "rl.FA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -535,7 +535,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_G = param2;
           this.setText(param0, -1, true);
           this.field_N = true;
-          this.field_J = rf.correctedCurrentTimeMillis(0);
+          this.field_J = ClientTimingSupport.correctedCurrentTimeMillis(0);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "rl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

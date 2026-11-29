@@ -19,10 +19,10 @@ final class StrongCacheEntry extends WeightedCacheEntry {
 
     final static RgbSprite[] buildWidgetFrameSprites(int param0, int param1, boolean param2, int param3) {
         if (!param2) {
-          return ArchiveNetworkClient.a(param0, param1, 1, param3, 3);
+          return ArchiveNetworkClient.buildSolidNineSliceFrame(param0, param1, 1, param3, 3);
         }
         field_s = (byte[][]) null;
-        return ArchiveNetworkClient.a(param0, param1, 1, param3, 3);
+        return ArchiveNetworkClient.buildSolidNineSliceFrame(param0, param1, 1, param3, 3);
     }
 
     final boolean isSoftReference(byte param0) {

@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class te extends InteractiveWidget {
+final class CheckboxWidget extends InteractiveWidget {
     static java.awt.Color field_E;
 
-    private te(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_i = DequeWidgetContainer.field_z.field_b;
@@ -13,7 +13,7 @@ final class te extends InteractiveWidget {
         }
     }
 
-    private te(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, DequeWidgetContainer.field_z.field_f, param1);
         try {
           this.field_i = DequeWidgetContainer.field_z.field_b;
@@ -29,7 +29,7 @@ final class te extends InteractiveWidget {
         field_E = null;
     }
 
-    te(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_C = param2 ? true : false;
@@ -43,7 +43,7 @@ final class te extends InteractiveWidget {
         super.activateFromInput(param0, param1, param2, param3);
     }
 
-    final static void a(String param0, long param1, java.applet.Applet param2, String param3, int param4) {
+    final static void writeBrowserCookie(String param0, long param1, java.applet.Applet param2, String param3, int param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -66,7 +66,7 @@ final class te extends InteractiveWidget {
           try {
             if (param4 != 1000) {
               var8 = (String) null;
-              te.a((String) null, 24L, (java.applet.Applet) null, (String) null, -63);
+              CheckboxWidget.writeBrowserCookie((String) null, 24L, (java.applet.Applet) null, (String) null, -63);
             }
             try {
               var9 = param2.getParameter("cookiehost");
@@ -78,7 +78,7 @@ final class te extends InteractiveWidget {
               if (0L > param1) {
                 var7Lifetime4 = var10 + "; Discard;";
               } else {
-                var7Lifetime4 = var10 + "; Expires=" + IndexedSpriteState.formatCookieExpiryDate(1000L * param1 + rf.correctedCurrentTimeMillis(0), (byte) 28) + "; Max-Age=" + param1;
+                var7Lifetime4 = var10 + "; Expires=" + IndexedSpriteState.formatCookieExpiryDate(1000L * param1 + ClientTimingSupport.correctedCurrentTimeMillis(0), (byte) 28) + "; Max-Age=" + param1;
               }
               JavaScriptBridge.evaluate("document.cookie=\"" + var7Lifetime4 + "\"", param2, param4 - 31196);
               return;

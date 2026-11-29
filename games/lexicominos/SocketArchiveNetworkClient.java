@@ -168,7 +168,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           int var3_intLifetime1;
           var16 = Lexicominos.field_L ? 1 : 0;
           if (this.field_r != null) {
-            var2_long = rf.correctedCurrentTimeMillis(0);
+            var2_long = ClientTimingSupport.correctedCurrentTimeMillis(0);
             var4 = (int)(-this.field_n + var2_long);
             this.field_n = var2_long;
             if (var4 > 200) {
@@ -422,9 +422,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         try {
           MenuLayoutTables.field_c[5] = MenuLayoutTables.field_c[5] + 43;
           MenuLayoutTables.field_a[5] = new int[]{2};
-          vg.field_d[5] = new GameMenuController(param0, 5);
+          BrowserNavigationSupport.field_d[5] = new GameMenuController(param0, 5);
           MenuLayoutTables.field_a[1] = new int[]{21, 2};
-          vg.field_d[1] = new GameMenuController(param0, 1);
+          BrowserNavigationSupport.field_d[1] = new GameMenuController(param0, 1);
           if (param1 < 108) {
             SocketArchiveNetworkClient.clearMenuSupportArrays((byte) 68);
           }
@@ -432,10 +432,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             TriangleMesh.isPlatformFullscreenAvailable(AppletRuntimeResources.field_a, -104)) {
             MenuLayoutTables.field_a[2] = new int[]{6, 4, 7, 10, 8, 11};
             MenuLayoutTables.field_c[2] = -(43 * MenuLayoutTables.field_a[2].length / 2) + 225;
-            vg.field_d[2] = new GameMenuController(param0, 2);
+            BrowserNavigationSupport.field_d[2] = new GameMenuController(param0, 2);
             MenuLayoutTables.field_a[14] = new int[]{19, 4, 7, 10, 8, 20};
             MenuLayoutTables.field_c[14] = -(MenuLayoutTables.field_a[14].length * 43 / 2) + 225;
-            vg.field_d[14] = new GameMenuController(param0, 14);
+            BrowserNavigationSupport.field_d[14] = new GameMenuController(param0, 14);
             return;
           }
           return;
@@ -520,7 +520,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             this.field_e = 0;
-            this.field_n = rf.correctedCurrentTimeMillis(0);
+            this.field_n = ClientTimingSupport.correctedCurrentTimeMillis(0);
             if (param1 > -87) {
               this.sendConnectionState(1, false);
             }

@@ -67,7 +67,7 @@ final class ClientCanvasRenderer {
               SectorCacheStore.field_b = false;
               var3_int = 1;
             }
-            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.getInitialLoadingPercent((byte) 92), (byte) -90, DefaultTextWidgetRenderer.getStartupLoadingLabel((byte) 94), var3_int != 0, te.field_E);
+            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.getInitialLoadingPercent((byte) 92), (byte) -90, DefaultTextWidgetRenderer.getStartupLoadingLabel((byte) 94), var3_int != 0, CheckboxWidget.field_E);
           }
           if (param0 == 57) {
             return;
@@ -139,7 +139,7 @@ final class ClientCanvasRenderer {
               SectorCacheStore.field_b = false;
               var3_int = 1;
             }
-            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.getInitialLoadingPercent((byte) 92), (byte) -90, DefaultTextWidgetRenderer.getStartupLoadingLabel((byte) 94), var3_int != 0, te.field_E);
+            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.getInitialLoadingPercent((byte) 92), (byte) -90, DefaultTextWidgetRenderer.getStartupLoadingLabel((byte) 94), var3_int != 0, CheckboxWidget.field_E);
           }
           if (param0 == 57) {
             return;

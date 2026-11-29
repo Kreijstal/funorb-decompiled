@@ -4,7 +4,7 @@
 final class QuickChatPhraseLoader {
     private ResourceArchive field_d;
     private WeightedLruCache field_g;
-    static tf field_a;
+    static EmailValidationError field_a;
     static int field_f;
     private ResourceArchive field_b;
     static String[] field_c;
@@ -55,7 +55,7 @@ final class QuickChatPhraseLoader {
 
     static {
         field_c = new String[]{"All other member expansions", "Loads more Achievements", "Full community features"};
-        field_a = new tf();
+        field_a = new EmailValidationError();
         field_e = new String[]{null, "Or click", "Or click", "Or click", "Or click", "Or click", "Or click", "Or click"};
     }
 }

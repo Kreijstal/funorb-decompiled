@@ -36,7 +36,7 @@ final class EmailLoginCredentials extends LoginCredentials {
               var2_int = param0 - IntroAnimationDecoder.field_a.position;
             }
             DelegatingCanvas.field_b.readFully(IntroAnimationDecoder.field_a.payload, (byte) -109, var2_int, IntroAnimationDecoder.field_a.position);
-            IntrusiveDequeCursor.field_e = rf.correctedCurrentTimeMillis(0);
+            IntrusiveDequeCursor.field_e = ClientTimingSupport.correctedCurrentTimeMillis(0);
             IntroAnimationDecoder.field_a.position = IntroAnimationDecoder.field_a.position + var2_int;
             if (param0 > IntroAnimationDecoder.field_a.position) {
               return false;
@@ -47,7 +47,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           try {
             if (false) throw (IOException) null;
             if (var2_int >= 0 &&
-              vl.b(-91) <= 30000L) {
+              ClientSocketTiming.getMillisSinceInboundActivity(-91) <= 30000L) {
               return false;
             }
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-120);

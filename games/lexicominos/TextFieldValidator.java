@@ -39,7 +39,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract String getValidationMessage(byte param0, String param1);
 
-    final static void c(int param0) {
+    final static void reopenLoginWithAccountEmail(int param0) {
         if (param0 != 0) {
           return;
         }

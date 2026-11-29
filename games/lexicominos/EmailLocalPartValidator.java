@@ -11,15 +11,15 @@ final class EmailLocalPartValidator {
         field_a = null;
     }
 
-    final static tf validateEmailLocalPart(String param0, byte param1) {
-        tf stackIn_4_0 = null;
-        tf stackIn_8_0 = null;
-        tf stackIn_14_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, byte param1) {
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_14_0 = null;
         int stackIn_22_0 = 0;
-        tf stackIn_27_0 = null;
-        tf stackIn_33_0 = null;
-        tf stackIn_42_0 = null;
-        tf stackIn_47_0 = null;
+        EmailValidationError stackIn_27_0 = null;
+        EmailValidationError stackIn_33_0 = null;
+        EmailValidationError stackIn_42_0 = null;
+        EmailValidationError stackIn_47_0 = null;
         RuntimeException stackIn_53_0 = null;
         StringBuilder stackIn_53_1 = null;
         String stackIn_54_2 = null;
@@ -69,7 +69,7 @@ final class EmailLocalPartValidator {
           var3Lifetime1 = 0;
           var4Lifetime1 = 0;
           if (param1 != 111) {
-            stackIn_33_0 = (tf) null;
+            stackIn_33_0 = (EmailValidationError) null;
             return stackIn_33_0;
           }
           while (var4Lifetime1 < var2_int) {

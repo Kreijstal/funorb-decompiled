@@ -40,7 +40,7 @@ abstract class ArchiveNetworkClient {
         }
     }
 
-    final static void b(byte param0) {
+    final static void finishAccountConnectionAttempt(byte param0) {
         int var1;
         int var2;
         var2 = Lexicominos.field_L ? 1 : 0;
@@ -64,7 +64,7 @@ abstract class ArchiveNetworkClient {
           AccountDialogState.field_d = LoginCredentialsFactory.joinText(new CharSequence[]{(CharSequence) ((Object) AccountDialogState.field_d), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) StrongCacheEntry.field_u)}, 0);
         }
         AccountDialogState.field_a.closeDialog(true);
-        vg.a(113);
+        BrowserNavigationSupport.showAccountProgressDialog(113);
         if (param0 == 50) {
           return;
         }
@@ -74,7 +74,7 @@ abstract class ArchiveNetworkClient {
 
     abstract void resetAfterValidationFailure(int param0);
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] buildSolidNineSliceFrame(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
         RgbSprite dupTemp$0 = ViewportSizingController.createSolidSquareSprite((byte) -76, param2, param0);

@@ -456,7 +456,7 @@ class PacketBuffer extends IntrusiveNode {
         this.payload[fieldTemp$4] = (byte)(int)(param1 >> 16);
         if (param0 != -17131) {
           String var5 = (String) null;
-          PacketBuffer.a((ResourceArchive) null, (String) null, true, (String) null);
+          PacketBuffer.loadIndexedSpriteFramesByName((ResourceArchive) null, (String) null, true, (String) null);
         }
         int fieldTemp$5 = this.position;
         this.position = this.position + 1;
@@ -665,7 +665,7 @@ class PacketBuffer extends IntrusiveNode {
         return NetworkArchiveRequest.decodeCp1252String(var3, this.payload, (byte) 16, var2);
     }
 
-    final static IndexedSprite[] a(ResourceArchive param0, String param1, boolean param2, String param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(ResourceArchive param0, String param1, boolean param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

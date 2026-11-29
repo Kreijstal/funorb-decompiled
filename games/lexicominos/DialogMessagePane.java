@@ -32,7 +32,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void setOverlayLayoutMetrics(int param0, int param1, int param2, int param3, int param4) {
         CheckboxLabelPainter.field_g = param2;
         RichTextLayout.field_o = param1;
         SocialContactEntry.field_fb = param4;

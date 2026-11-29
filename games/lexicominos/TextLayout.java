@@ -70,7 +70,7 @@ abstract class TextLayout {
         }
     }
 
-    final static int a(String param0, byte param1, boolean param2, boolean param3, String param4, int param5) {
+    final static int pollGameLoginHandshake(String param0, byte param1, boolean param2, boolean param3, String param4, int param5) {
         try {
           int stackIn_5_0 = 0;
           int stackIn_20_0 = 0;
@@ -138,7 +138,7 @@ abstract class TextLayout {
               EmailLoginCredentials.pollIncomingBytes(8, 10343)) {
               LoginPanel.field_M = IntroAnimationDecoder.field_a.readLong((byte) 49);
               IntroAnimationDecoder.field_a.position = 0;
-              DebouncedFieldValidator.a(param2, param3, LoginSessionState.field_b, (byte) -82, param5);
+              DebouncedFieldValidator.sendLoginHandshakePacket(param2, param3, LoginSessionState.field_b, (byte) -82, param5);
               AgeValidator.field_m = DualLinkHashTable.field_h;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -258,7 +258,7 @@ abstract class TextLayout {
             }
             if (DelegatingCanvas.field_b == null) {
               if (CheckboxLabelPainter.field_p) {
-                if (vl.b(-92) <= 30000L) {
+                if (ClientSocketTiming.getMillisSinceInboundActivity(-92) <= 30000L) {
                   MusicPatch.field_p = ArchiveLoadStep.field_h;
                 } else {
                   MusicPatch.field_p = NetworkGameClient.field_t;
@@ -411,7 +411,7 @@ abstract class TextLayout {
         return 0;
     }
 
-    final static String b(int param0) {
+    final static String getAccountEmailInput(int param0) {
         if (AccountCreationState.field_c == DualLinkNode.field_i) {
           return Lexicominos.field_H;
         }

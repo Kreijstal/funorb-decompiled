@@ -143,11 +143,11 @@ final class EmailFormatValidator extends TextFieldValidator {
               var2.writeInt(AsyncUrlDownload.field_e, -32287);
               ContentTransitionDialog.field_X.queueWrite(var2.payload, 13, 111, 0);
               StrongCacheEntry.field_t = StrongCacheEntry.field_t + 1;
-              IntrusiveDequeCursor.field_f = rf.correctedCurrentTimeMillis(0) + 30000L;
+              IntrusiveDequeCursor.field_f = ClientTimingSupport.correctedCurrentTimeMillis(0) + 30000L;
             }
             if (3 == StrongCacheEntry.field_t) {
               if (0 >= ContentTransitionDialog.field_X.availableBytes(-6448)) {
-                if (rf.correctedCurrentTimeMillis(0) > IntrusiveDequeCursor.field_f) {
+                if (ClientTimingSupport.correctedCurrentTimeMillis(0) > IntrusiveDequeCursor.field_f) {
                   stackIn_26_0 = DualLinkNode.handleAccountServiceConnectionFailure(-51, -2);
                   return stackIn_26_0;
                 }

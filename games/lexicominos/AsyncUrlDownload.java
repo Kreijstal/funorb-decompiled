@@ -44,9 +44,9 @@ final class AsyncUrlDownload implements Runnable {
         this.field_b = null;
     }
 
-    final static int b(int param0) {
+    final static int getAccountBooleanReplySize(int param0) {
         if (param0 != 13174) {
-          AsyncUrlDownload.b(57);
+          AsyncUrlDownload.getAccountBooleanReplySize(57);
           return 1;
         }
         return 1;

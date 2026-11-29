@@ -57,7 +57,7 @@ final class ConnectedGameState {
               decompiledCaughtException = decompiledCaughtParameter0;
               throwable = decompiledCaughtException;
             }
-            vg.a(!param0, param1);
+            BrowserNavigationSupport.updateBrowserNavigationLinks(!param0, param1);
             if (param0) {
               return;
             }

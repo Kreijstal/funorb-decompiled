@@ -309,7 +309,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5 = var12.length << 2;
             }
             for (var7 = 0; var5 > var7; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var10.readUnsignedByte(true) << (vg.bitwiseAnd(var7, 3) << 8));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var10.readUnsignedByte(true) << (BrowserNavigationSupport.bitwiseAnd(var7, 3) << 8));
             }
             var4.unlink((byte) -122);
             return;
@@ -369,16 +369,16 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           synchronized (var1) {
             FrameTimer.field_b = FrameTimer.field_b + 1;
             TextFieldValidator.field_h = ResourceArchive.field_f;
-            if (vg.field_b < 0) {
+            if (BrowserNavigationSupport.field_b < 0) {
               var5 = 0;
               var2 = var5;
               while (var5 < 112) {
                 PendingGameSubmission.field_j[var5] = false;
                 var5++;
               }
-              vg.field_b = HighScoreTableRequests.field_a;
+              BrowserNavigationSupport.field_b = HighScoreTableRequests.field_a;
             } else {
-              while (vg.field_b != HighScoreTableRequests.field_a) {
+              while (BrowserNavigationSupport.field_b != HighScoreTableRequests.field_a) {
                 var2 = IterableNodeHashTable.field_e[HighScoreTableRequests.field_a];
                 HighScoreTableRequests.field_a = 1 + HighScoreTableRequests.field_a & 127;
                 if (var2 >= 0) {

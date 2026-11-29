@@ -10,7 +10,7 @@ final class ProgressDialog extends ResizableModalDialog {
     private boolean field_S;
     private String field_W;
 
-    final static void a(int param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, byte param5, int param6, int param7, String param8) {
+    final static void initializeArchiveServices(int param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, byte param5, int param6, int param7, String param8) {
         ChatPacketDecoder.field_b = param2;
         if (param5 != -92) {
           return;
@@ -109,7 +109,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static IndexedSprite a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(int param0, ResourceArchive param1, int param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
@@ -136,7 +136,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static RgbSprite[] a(String param0, String param1, int param2, ResourceArchive param3) {
+    final static RgbSprite[] loadBitmapSpriteFramesByName(String param0, String param1, int param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -190,7 +190,7 @@ final class ProgressDialog extends ResizableModalDialog {
         field_U = null;
     }
 
-    final static void g(boolean param0) {
+    final static void sendReadyReflectionCheckReplies(boolean param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
@@ -201,7 +201,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           var1 = SpriteGeometry.field_q;
           if (!param0) {
-            ProgressDialog.g(false);
+            ProgressDialog.sendReadyReflectionCheckReplies(false);
           }
           while (InteractiveWidget.isPendingReflectionCheckReady(true)) {
             var1.writeCipheredByte(8, 0);
@@ -224,7 +224,7 @@ final class ProgressDialog extends ResizableModalDialog {
         this.field_X.field_G = false;
         if (param0 != 4210752) {
           ResourceArchive var3 = (ResourceArchive) null;
-          ProgressDialog.a(-77, (ResourceArchive) null, 44, -33);
+          ProgressDialog.loadFirstIndexedSpriteById(-77, (ResourceArchive) null, 44, -33);
           return;
         }
     }

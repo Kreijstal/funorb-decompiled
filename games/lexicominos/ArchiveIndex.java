@@ -36,21 +36,21 @@ final class ArchiveIndex {
         field_u = null;
     }
 
-    final static tf validateEmailDomain(String param0, int param1) {
+    final static EmailValidationError validateEmailDomain(String param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         String var6 = null;
-        tf var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        tf stackIn_4_0 = null;
-        tf stackIn_7_0 = null;
-        tf stackIn_10_0 = null;
-        tf stackIn_14_0 = null;
-        tf stackIn_20_0 = null;
-        tf stackIn_23_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_14_0 = null;
+        EmailValidationError stackIn_20_0 = null;
+        EmailValidationError stackIn_23_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -67,7 +67,7 @@ final class ArchiveIndex {
             return stackIn_7_0;
           }
           if (param1 >= -69) {
-            stackIn_10_0 = (tf) null;
+            stackIn_10_0 = (EmailValidationError) null;
             return stackIn_10_0;
           }
           var3 = NetworkArchiveRequest.splitStringOnCharacter(param0, '.', (byte) -125);

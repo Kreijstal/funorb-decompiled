@@ -454,13 +454,13 @@ final class RasterState extends IntrusiveNode {
           DisplayMode.field_i = ArchiveLoadingProgress.loadRgbSpriteFramesByName("commonui", "frame_bottom", param0, 22306);
           Lexicominos.field_I = ChatMessage.loadRgbSpriteByName("commonui", "jagex_logo_grey", param0, (byte) -123);
           ProgressMessageDialog.field_hb = ArchiveLoadingProgress.loadRgbSpriteFramesByName("commonui", "button", param0, 22306);
-          BufferedRandomAccessFile.field_b = ProgressDialog.a("validation", "commonui", -909811167, param0);
+          BufferedRandomAccessFile.field_b = ProgressDialog.loadBitmapSpriteFramesByName("validation", "commonui", -909811167, param0);
           ValidatedTextField.field_T = (BitmapFont) ((Object) MouseWheelInput.loadSpriteFontByName("commonui", "arezzo12", false, param1, param0));
           ResizableModalDialog.field_Q = (BitmapFont) ((Object) MouseWheelInput.loadSpriteFontByName("commonui", "arezzo14", false, param1, param0));
           FullscreenFocusCanvas.field_c = (BitmapFont) ((Object) MouseWheelInput.loadSpriteFontByName("commonui", "arezzo14bold", false, param1, param0));
           var18 = new RgbSprite(param2.getFileByName((byte) 127, "", "button.gif"), (java.awt.Component) ((Object) CachedArchiveSource.field_y));
           GameMusicSelector.loadIndexedSpriteByName("commonui", param0, false, "dropdown");
-          var5 = PacketBuffer.a(param0, "commonui", true, "screen_options");
+          var5 = PacketBuffer.loadIndexedSpriteFramesByName(param0, "commonui", true, "screen_options");
           ArchiveRequest.field_u = new IndexedSprite[4];
           FullscreenNoticeType.field_d = new IndexedSprite[4];
           HyperlinkWidgetPainter.field_a = new IndexedSprite[4];

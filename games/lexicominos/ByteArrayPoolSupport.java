@@ -101,15 +101,15 @@ final class ByteArrayPoolSupport {
           StrongCacheEntry.field_s[ValidationStatusWidget.field_S] = null;
           return var2_ref_byte__Lifetime2;
         }
-        if (null != vg.field_a) {
+        if (null != BrowserNavigationSupport.field_a) {
           for (var2 = 0; var2 < WidgetStyleProperties.field_D.length; var2++) {
             if (WidgetStyleProperties.field_D[var2] == param1 &&
               0 < HighScoreNameEntry.field_e[var2]) {
               dupTemp$6 = HighScoreNameEntry.field_e[var2] - 1;
-              arrayValue$7 = vg.field_a[var2];
+              arrayValue$7 = BrowserNavigationSupport.field_a[var2];
               HighScoreNameEntry.field_e[var2] = dupTemp$6;
               var3 = arrayValue$7[dupTemp$6];
-              vg.field_a[var2][HighScoreNameEntry.field_e[var2]] = null;
+              BrowserNavigationSupport.field_a[var2][HighScoreNameEntry.field_e[var2]] = null;
               return var3;
             }
           }

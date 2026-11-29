@@ -9,7 +9,7 @@ final class PendingLookupQuery extends IntrusiveNode {
 
     final static boolean scheduleReconnectCheck(boolean param0) {
         ByteStorage.field_c = param0 ? true : false;
-        PendingIntArrayQuery.field_i = 15000L + rf.correctedCurrentTimeMillis(0);
+        PendingIntArrayQuery.field_i = 15000L + ClientTimingSupport.correctedCurrentTimeMillis(0);
         return IntrusiveDequeCursor.field_g == 11 ? true : false;
     }
 

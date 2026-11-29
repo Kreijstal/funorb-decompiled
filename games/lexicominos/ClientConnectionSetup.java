@@ -47,8 +47,8 @@ final class ClientConnectionSetup {
             SpriteGeometry.field_q = new BitPacketBuffer(param11);
             AccountCreationState.field_a = param12;
             GameAppletShell.field_c = param4;
-            ua.field_a = param5;
-            vl.field_a = param1;
+            Cp1252Encoder.field_a = param5;
+            ClientSocketTiming.field_a = param1;
             LoginSessionState.field_a = param0;
             AccountNameAvailabilityValidator.field_n = param10;
             DisplayModeController.field_b = param6;
@@ -56,9 +56,9 @@ final class ClientConnectionSetup {
             SingleChildWidgetContainer.field_y = param2;
             MidiPcmStream.field_F = param13;
             LogoMaterial.field_a = param9;
-            if (vl.field_a.field_w != null) {
+            if (ClientSocketTiming.field_a.field_w != null) {
               try {
-                InteractiveWidget.field_y = new BufferedRandomAccessFile(vl.field_a.field_w, 64, 0);
+                InteractiveWidget.field_y = new BufferedRandomAccessFile(ClientSocketTiming.field_a.field_w, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;

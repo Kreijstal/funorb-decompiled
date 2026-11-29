@@ -1299,7 +1299,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.readSharedTextResource(33, "openinpopupwindow");
                 if (null != var2) {
-                  wc.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  EncryptedBufferWriter.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.readSharedTextResource(33, "create");
                 if (null != var2) {

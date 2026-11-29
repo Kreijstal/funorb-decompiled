@@ -25,7 +25,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          rf.field_a = 0L;
+          ClientTimingSupport.field_a = 0L;
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "qb.start()");
         }
@@ -146,7 +146,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (DelayedGamePacket.field_j == this &&
             !MouseWheelInput.field_d) {
-            rf.field_a = 4000L + rf.correctedCurrentTimeMillis(0);
+            ClientTimingSupport.field_a = 4000L + ClientTimingSupport.correctedCurrentTimeMillis(0);
             return;
           }
           return;
@@ -215,7 +215,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = rf.correctedCurrentTimeMillis(param0 - 1);
+          var2_long = ClientTimingSupport.correctedCurrentTimeMillis(param0 - 1);
           var4 = PendingRankingRequest.field_i[MeshDepthBuckets.field_c];
           PendingRankingRequest.field_i[MeshDepthBuckets.field_c] = var2_long;
           MeshDepthBuckets.field_c = 31 & MeshDepthBuckets.field_c + param0;
@@ -311,7 +311,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !MouseWheelInput.field_d) {
             SectorCacheStore.field_b = true;
             if (TileLetterRenderer.field_a &&
-              -TileFallConstraint.field_j + rf.correctedCurrentTimeMillis(0) > 1000L) {
+              -TileFallConstraint.field_j + ClientTimingSupport.correctedCurrentTimeMillis(0) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (MenuSelectionInput.field_j > var2.width) {
@@ -430,7 +430,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           PendingAchievementQuery.field_j = true;
           SectorCacheStore.field_b = true;
           EditableTextField.field_O = false;
-          TileFallConstraint.field_j = rf.correctedCurrentTimeMillis(0);
+          TileFallConstraint.field_j = ClientTimingSupport.correctedCurrentTimeMillis(0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -445,7 +445,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (this == DelayedGamePacket.field_j &&
             !MouseWheelInput.field_d) {
-            rf.field_a = rf.correctedCurrentTimeMillis(0);
+            ClientTimingSupport.field_a = ClientTimingSupport.correctedCurrentTimeMillis(0);
             BufferedSocket.sleepMillis(0, 5000L);
             TriangleMesh.field_n = null;
             this.shutdownApplet(false, -23646);
@@ -618,7 +618,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (RichTextWidget.isDecimalInteger(false, (CharSequence) ((Object) var4)) &&
-                        !(ArchiveRequest.a((byte) 117, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(ArchiveRequest.parseDecimalInteger((byte) 117, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage("wrongjava", 68);
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -681,8 +681,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 SecondaryNodeDeque.field_a = TintedButtonPainter.createFrameClock(65476);
                 do {
                   boolean decompiledFrameRemainder0 = true;
-                  if (rf.field_a != 0L) {
-                    stackIn_102_0 = compareLongs(~rf.correctedCurrentTimeMillis(0), ~rf.field_a);
+                  if (ClientTimingSupport.field_a != 0L) {
+                    stackIn_102_0 = compareLongs(~ClientTimingSupport.correctedCurrentTimeMillis(0), ~ClientTimingSupport.field_a);
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_102_0 <= 0)) {
@@ -770,7 +770,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param0 != 24344) {
             field_o = (RgbSprite[]) null;
           }
-          var2_long = rf.correctedCurrentTimeMillis(param0 - 24344);
+          var2_long = ClientTimingSupport.correctedCurrentTimeMillis(param0 - 24344);
           var4 = MusicPatchPcmStream.field_q[AccountRequestValue.field_a];
           MusicPatchPcmStream.field_q[AccountRequestValue.field_a] = var2_long;
           AccountRequestValue.field_a = 31 & AccountRequestValue.field_a + 1;

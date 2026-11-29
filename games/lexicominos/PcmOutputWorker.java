@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class PcmOutputWorker implements Runnable {
-    static tf field_e;
+    static EmailValidationError field_e;
     static int field_g;
     volatile boolean field_d;
     volatile boolean field_c;
@@ -179,6 +179,6 @@ final class PcmOutputWorker implements Runnable {
 
     static {
         field_a = "No highscores";
-        field_e = new tf();
+        field_e = new EmailValidationError();
     }
 }

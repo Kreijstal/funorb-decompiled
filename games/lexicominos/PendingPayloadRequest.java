@@ -105,7 +105,7 @@ final class PendingPayloadRequest extends IntrusiveNode {
         } else {
           SoftwareRasterizer.clearRaster();
         }
-        DisplayMode.a((byte) -65, param1);
+        DisplayMode.drawAccountDialogLayers((byte) -65, param1);
         int var3 = -78 % ((param2 + 61) / 51);
     }
 

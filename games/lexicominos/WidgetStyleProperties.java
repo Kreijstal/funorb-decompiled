@@ -42,15 +42,15 @@ class WidgetStyleProperties extends WidgetStyleBase {
     private String field_O;
     private int field_G;
 
-    final static tf validateEmailAddress(byte param0, String param1) {
+    final static EmailValidationError validateEmailAddress(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        tf var5 = null;
-        tf stackIn_4_0 = null;
-        tf stackIn_8_0 = null;
-        tf stackIn_14_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -189,7 +189,7 @@ class WidgetStyleProperties extends WidgetStyleBase {
     }
 
     final static void showProgressDialogWithResult(int param0) {
-        vg.a(113);
+        BrowserNavigationSupport.showAccountProgressDialog(113);
         AccountTextSupport.setAccountDialogResult(param0 ^ -122, param0);
     }
 

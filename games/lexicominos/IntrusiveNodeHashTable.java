@@ -149,7 +149,7 @@ final class IntrusiveNodeHashTable {
             field_a = (RgbSprite[]) null;
           }
           for (var4 = 0; var2_int > var4; var4++) {
-            var3 = -var3 + (var3 << 5) + ua.encodeCp1252Character(true, param1.charAt(var4));
+            var3 = -var3 + (var3 << 5) + Cp1252Encoder.encodeCp1252Character(true, param1.charAt(var4));
           }
           stackIn_7_0 = var3;
           return stackIn_7_0;

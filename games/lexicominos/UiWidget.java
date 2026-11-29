@@ -19,7 +19,7 @@ class UiWidget extends IntrusiveNode {
     static QuickChatParameterType field_n;
     int field_o;
     int field_p;
-    static tf field_k;
+    static EmailValidationError field_k;
 
     void drawWidget(byte param0, int param1, int param2, int param3) {
         if (0 == param3) {
@@ -690,6 +690,6 @@ class UiWidget extends IntrusiveNode {
     static {
         field_s = "Orb points: <%0>";
         field_n = new QuickChatParameterType(12, 0, 1, 0);
-        field_k = new tf();
+        field_k = new EmailValidationError();
     }
 }

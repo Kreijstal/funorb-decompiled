@@ -17,7 +17,7 @@ final class FallingLetterPiece {
           return;
         }
         try {
-          AgeValidator.a(param0, -108, param1, false);
+          AgeValidator.startLoginWithAccountDetails(param0, -108, param1, false);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "ha.F(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -150,13 +150,13 @@ final class FallingLetterPiece {
         }
         if (var7 == 0 &&
           this.field_b.field_c != 0) {
-          var8 = rf.a(this.field_b.field_c, 47);
+          var8 = ClientTimingSupport.signum(this.field_b.field_c, 47);
           var7 = Math.min(var8 * this.field_b.field_c, this.field_e.field_d) * -var8;
         }
         if (this.field_e.field_d > Math.abs(this.field_a.field_c)) {
           stackIn_13_0 = -this.field_a.field_c;
         } else {
-          stackIn_13_0 = -this.field_e.field_d * rf.a(this.field_a.field_c, 47);
+          stackIn_13_0 = -this.field_e.field_d * ClientTimingSupport.signum(this.field_a.field_c, 47);
         }
         var8Lifetime1 = stackIn_13_0;
         var9 = 0;
@@ -179,7 +179,7 @@ final class FallingLetterPiece {
         var12 = var8Lifetime1;
         var13 = var9;
         var14 = var10;
-        if (rf.a(var12, 47) == rf.a(var13, 47)) {
+        if (ClientTimingSupport.signum(var12, 47) == ClientTimingSupport.signum(var13, 47)) {
           var12 = 0;
           var8Lifetime1 = 0;
         }
@@ -191,7 +191,7 @@ final class FallingLetterPiece {
             break scanLoop1;
           }
           if (var11 != 0) {
-            var15 = rf.a(var11, 47);
+            var15 = ClientTimingSupport.signum(var11, 47);
             if (var15 * this.field_b.field_c < 0) {
               var16 = Math.min(Math.abs(var11), Math.abs(this.field_b.field_c)) * var15;
               var11 = var11 - var16;
@@ -208,7 +208,7 @@ final class FallingLetterPiece {
             }
           }
           if (var13 != 0) {
-            var15Lifetime1 = rf.a(var13, 47);
+            var15Lifetime1 = ClientTimingSupport.signum(var13, 47);
             if (this.field_a.field_c * var15Lifetime1 < 0) {
               var16Lifetime1 = Math.min(Math.abs(var13), Math.abs(this.field_a.field_c)) * var15Lifetime1;
               var13 = var13 - var16Lifetime1;
@@ -244,7 +244,7 @@ final class FallingLetterPiece {
             }
             if (this.canPlacePieceAt(this.field_g.field_a - 1, this.field_a.field_a, (byte) -15, this.field_b.field_a)) {
               if (this.field_a.field_c != 0 &&
-                !this.canPlacePieceAt(this.field_g.field_a - 1, this.field_a.field_a + rf.a(this.field_a.field_c, 47), (byte) -15, this.field_b.field_a)) {
+                !this.canPlacePieceAt(this.field_g.field_a - 1, this.field_a.field_a + ClientTimingSupport.signum(this.field_a.field_c, 47), (byte) -15, this.field_b.field_a)) {
                 break scanLoop1;
               }
               this.field_g.field_a = this.field_g.field_a - 1;

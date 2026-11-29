@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sk {
+final class TypedCommandBuffer {
     static StringBuilder field_a;
 
     final static void openServerListPage(java.applet.Applet param0, int param1) {

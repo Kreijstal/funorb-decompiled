@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wc {
+final class EncryptedBufferWriter {
     static int field_a;
     static String field_b;
     static RgbSprite[] field_c;
 
-    final static void a(java.math.BigInteger param0, PacketBuffer param1, java.math.BigInteger param2, byte param3, PacketBuffer param4) {
+    final static void writeEncryptedBuffer(java.math.BigInteger param0, PacketBuffer param1, java.math.BigInteger param2, byte param3, PacketBuffer param4) {
         try {
           if (param3 != 111) {
             field_b = (String) null;

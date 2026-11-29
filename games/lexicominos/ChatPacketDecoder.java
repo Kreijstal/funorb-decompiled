@@ -51,7 +51,7 @@ final class ChatPacketDecoder {
         var2 = var8;
         var3 = var8.readUnsignedByte(true);
         stackIn_3_0 = ((128 & var3) != param0);
-        tf.field_a = stackIn_3_0;
+        EmailValidationError.field_a = stackIn_3_0;
         LoginCredentials.field_a = var3 & 127;
         EditableTextField.field_E = var8.readUnsignedByte(true);
         LabeledWidgetContainer.field_P = var8.readLong((byte) 8);

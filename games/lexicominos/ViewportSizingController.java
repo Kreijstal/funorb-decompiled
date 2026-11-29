@@ -570,7 +570,7 @@ final class ViewportSizingController {
             !IntrusiveDequeCursor.field_d.equals(param2.getParameter("session"))) {
             var4Lifetime1 = IntrusiveDequeCursor.field_d;
           }
-          stackIn_9_0 = rf.rewriteAppletUrlContext(-1, param1, (String) (var4Lifetime1), 0, (String) (var3));
+          stackIn_9_0 = ClientTimingSupport.rewriteAppletUrlContext(-1, param1, (String) (var4Lifetime1), 0, (String) (var3));
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

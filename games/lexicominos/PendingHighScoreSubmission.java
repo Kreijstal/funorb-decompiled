@@ -15,15 +15,15 @@ final class PendingHighScoreSubmission extends IntrusiveNode {
     int field_q;
     int field_i;
 
-    final static tf validateEmailDomainLabel(int param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        tf stackIn_4_0 = null;
-        tf stackIn_7_0 = null;
-        tf stackIn_16_0 = null;
-        tf stackIn_20_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_16_0 = null;
+        EmailValidationError stackIn_20_0 = null;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;

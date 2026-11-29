@@ -252,7 +252,7 @@ class GradientPanelPainter extends DefaultTextWidgetRenderer {
               }
               stackIn_45_0[stackIn_45_1] = stackIn_46_2;
             }
-            CachedArchiveSource.field_x = rf.correctedCurrentTimeMillis(0);
+            CachedArchiveSource.field_x = ClientTimingSupport.correctedCurrentTimeMillis(0);
           }
           RichTextWidget.field_H.field_h = DefaultTextWidgetRenderer.field_g.length;
           var3_intLifetime1 = 0;
@@ -296,10 +296,10 @@ class GradientPanelPainter extends DefaultTextWidgetRenderer {
             }
             ByteArrayPoolSupport.field_b = stackIn_112_0 + stackIn_113_1;
           }
-          rf.field_c = TileDropComponent.field_p - (ByteArrayPoolSupport.field_b >> 1);
+          ClientTimingSupport.field_c = TileDropComponent.field_p - (ByteArrayPoolSupport.field_b >> 1);
           DisplayNameValidator.field_a = new int[MouseWheelInput.field_g.length][];
           var5Lifetime3 = 0;
-          var6Lifetime3 = rf.field_c;
+          var6Lifetime3 = ClientTimingSupport.field_c;
           while (MouseWheelInput.field_g.length > var5Lifetime3) {
             var7Lifetime1 = AccountTextSupport.field_a[var5Lifetime3];
             if (var7Lifetime1 < 0) {

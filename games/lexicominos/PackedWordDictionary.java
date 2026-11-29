@@ -128,7 +128,7 @@ final class PackedWordDictionary {
         int[] var3 = new int[var1];
         int var5 = -59 % ((param0 + 55) / 54);
         for (var4_int = 0; var4_int < var1; var4_int++) {
-          var3[var4_int] = DualLinkDeque.field_b[vg.bitwiseAnd(255, (int) var2[var4_int])];
+          var3[var4_int] = DualLinkDeque.field_b[BrowserNavigationSupport.bitwiseAnd(255, (int) var2[var4_int])];
         }
         RgbSprite var4 = new RgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[0], StartupLogoRenderer.field_c[0], PendingLookupQuery.field_h[0], IntegerDequeNode.field_m[0], var3);
         GzipDecompressor.clearSpriteDecodingBuffers(12428);
@@ -465,7 +465,7 @@ final class PackedWordDictionary {
           for (var3_int = 0; var3_int < -2 + param0.length; var3_int++) {
             var4 = 1;
             for (var5 = var3_int; param0.length > var5; var5++) {
-              var4 = this.findDictionaryTransition(this.field_i, 1, var4, ua.encodeCp1252Character(true, param0[var5]));
+              var4 = this.findDictionaryTransition(this.field_i, 1, var4, Cp1252Encoder.encodeCp1252Character(true, param0[var5]));
               if (var4 != 0) {
                 if (!this.isDictionaryTerminal(var4, this.field_i, (byte) -61)) {
                   continue;
@@ -478,7 +478,7 @@ final class PackedWordDictionary {
           for (var3_intLifetime1 = -1 + param0.length; var3_intLifetime1 >= 2; var3_intLifetime1--) {
             var4Lifetime1 = 1;
             for (var5Lifetime1 = var3_intLifetime1; var5Lifetime1 >= 0; var5Lifetime1--) {
-              var4Lifetime1 = this.findDictionaryTransition(this.field_i, 1, var4Lifetime1, ua.encodeCp1252Character(true, param0[var5Lifetime1]));
+              var4Lifetime1 = this.findDictionaryTransition(this.field_i, 1, var4Lifetime1, Cp1252Encoder.encodeCp1252Character(true, param0[var5Lifetime1]));
               if (var4Lifetime1 != 0) {
                 if (this.isDictionaryTerminal(var4Lifetime1, this.field_i, (byte) -35)) {
                   return false;
@@ -524,7 +524,7 @@ final class PackedWordDictionary {
           for (var6 = param2; var6 < param0.length; var6++) {
             var7 = 0;
             if (param0[var6] != 0) {
-              var7 = ua.encodeCp1252Character(true, param0[var6]);
+              var7 = Cp1252Encoder.encodeCp1252Character(true, param0[var6]);
             }
             var5 = this.findDictionaryTransition(this.field_e, 1, var5, (byte) var7);
             if (var5 != 0) {

@@ -44,14 +44,14 @@ final class CheckboxLabelPainter implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        te var11 = null;
+        CheckboxWidget var11 = null;
         try {
-          if (!(param3 instanceof te)) {
+          if (!(param3 instanceof CheckboxWidget)) {
             stackIn_3_0 = null;
           } else {
             stackIn_3_0 = (UiWidget) (param3);
           }
-          var11 = (te) (stackIn_3_0);
+          var11 = (CheckboxWidget) (stackIn_3_0);
           if (var11 != null) {
             param2 = param2 & var11.field_D;
           }
@@ -190,16 +190,16 @@ final class CheckboxLabelPainter implements WidgetRenderer {
                 var10 = var10 ^ 285L;
             }
             var12 = var10 ^ var2;
-            field_j[0][var0] = te.bitwiseOr(var12, te.bitwiseOr(var4 << 8, te.bitwiseOr(te.bitwiseOr(var10 << 24, te.bitwiseOr(te.bitwiseOr(var6 << 40, te.bitwiseOr(var2 << 48, var2 << 56)), var2 << 32)), var8 << 16)));
+            field_j[0][var0] = CheckboxWidget.bitwiseOr(var12, CheckboxWidget.bitwiseOr(var4 << 8, CheckboxWidget.bitwiseOr(CheckboxWidget.bitwiseOr(var10 << 24, CheckboxWidget.bitwiseOr(CheckboxWidget.bitwiseOr(var6 << 40, CheckboxWidget.bitwiseOr(var2 << 48, var2 << 56)), var2 << 32)), var8 << 16)));
             for (var14 = 1; var14 < 8; var14++) {
-                field_j[var14][var0] = te.bitwiseOr(field_j[var14 - 1][var0] << 56, field_j[-1 + var14][var0] >>> 8);
+                field_j[var14][var0] = CheckboxWidget.bitwiseOr(field_j[var14 - 1][var0] << 56, field_j[-1 + var14][var0] >>> 8);
             }
             var0++;
         }
         field_o[0] = 0L;
         for (var0 = 1; var0 <= 10; var0++) {
             var1 = -8 + 8 * var0;
-            field_o[var0] = MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(tf.bitwiseAnd(65280L, field_j[6][6 + var1]), MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(tf.bitwiseAnd(4278190080L, field_j[4][var1 + 4]), MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(tf.bitwiseAnd(-72057594037927936L, field_j[0][var1]), tf.bitwiseAnd(71776119061217280L, field_j[1][1 + var1])), tf.bitwiseAnd(280375465082880L, field_j[2][var1 + 2])), tf.bitwiseAnd(field_j[3][3 + var1], 1095216660480L))), tf.bitwiseAnd(field_j[5][var1 + 5], 16711680L))), tf.bitwiseAnd(255L, field_j[7][var1 + 7]));
+            field_o[var0] = MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(EmailValidationError.bitwiseAnd(65280L, field_j[6][6 + var1]), MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(EmailValidationError.bitwiseAnd(4278190080L, field_j[4][var1 + 4]), MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(MeshDepthBuckets.bitwiseXor(EmailValidationError.bitwiseAnd(-72057594037927936L, field_j[0][var1]), EmailValidationError.bitwiseAnd(71776119061217280L, field_j[1][1 + var1])), EmailValidationError.bitwiseAnd(280375465082880L, field_j[2][var1 + 2])), EmailValidationError.bitwiseAnd(field_j[3][3 + var1], 1095216660480L))), EmailValidationError.bitwiseAnd(field_j[5][var1 + 5], 16711680L))), EmailValidationError.bitwiseAnd(255L, field_j[7][var1 + 7]));
         }
     }
 }

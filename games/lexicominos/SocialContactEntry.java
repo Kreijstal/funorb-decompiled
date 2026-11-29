@@ -83,7 +83,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
                 var11_ref_String = "";
               }
               SpriteGeometry.field_q.writeTerminatedString(var11_ref_String, (byte) 0);
-              wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
+              EncryptedBufferWriter.writeEncryptedBuffer(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
               SpriteGeometry.field_q.backpatchShortLength(SpriteGeometry.field_q.position - var10, (byte) 26);
             } else {
               TileDropGraphBuilder.field_a.position = 0;
@@ -108,7 +108,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
               SpriteGeometry.field_q.writeByte(16, -1);
               SpriteGeometry.field_q.position = SpriteGeometry.field_q.position + 1;
               var9 = SpriteGeometry.field_q.position;
-              wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
+              EncryptedBufferWriter.writeEncryptedBuffer(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, TileDropGraphBuilder.field_a);
               SpriteGeometry.field_q.backpatchByteLength(SpriteGeometry.field_q.position - var9, (byte) -128);
             }
             WhirlpoolHasher.flushGameSocketWrites(-1, param3 ^ 30761);
@@ -139,7 +139,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
                 ArchiveSourceManager.field_d = var9Lifetime1;
                 AgeValidator.field_m = RichTextWidget.field_F;
               } else {
-                EmailLoginCredentials.pollIncomingBytes(AsyncUrlDownload.b(param3 ^ -19296), 10343);
+                EmailLoginCredentials.pollIncomingBytes(AsyncUrlDownload.getAccountBooleanReplySize(param3 ^ -19296), 10343);
                 NineSliceFrame.field_d = new Boolean(PendingRankingRequest.readBooleanByte(IntroAnimationDecoder.field_a, 25444));
                 IntroAnimationDecoder.field_a.position = 0;
               }
@@ -179,7 +179,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
           }
           if (null == DelegatingCanvas.field_b) {
             if (CheckboxLabelPainter.field_p) {
-              if (vl.b(-116) <= 30000L) {
+              if (ClientSocketTiming.getMillisSinceInboundActivity(-116) <= 30000L) {
                 MusicPatch.field_p = ArchiveLoadStep.field_h;
               } else {
                 MusicPatch.field_p = NetworkGameClient.field_t;

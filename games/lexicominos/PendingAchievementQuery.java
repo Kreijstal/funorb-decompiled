@@ -4,7 +4,7 @@
 final class PendingAchievementQuery extends IntrusiveNode {
     int field_i;
     static boolean field_j;
-    static tf field_l;
+    static EmailValidationError field_l;
     boolean field_h;
     int[] field_k;
 
@@ -29,7 +29,7 @@ final class PendingAchievementQuery extends IntrusiveNode {
           var4 = BufferedRandomAccessFile.field_f[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
-            var5[var6] = DualLinkDeque.field_b[vg.bitwiseAnd((int) var4[var6], 255)];
+            var5[var6] = DualLinkDeque.field_b[BrowserNavigationSupport.bitwiseAnd((int) var4[var6], 255)];
           }
           var1[var2] = new RgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], PendingLookupQuery.field_h[var2], IntegerDequeNode.field_m[var2], var5);
         }
@@ -109,6 +109,6 @@ final class PendingAchievementQuery extends IntrusiveNode {
     }
 
     static {
-        field_l = new tf();
+        field_l = new EmailValidationError();
     }
 }

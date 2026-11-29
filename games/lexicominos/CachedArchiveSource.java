@@ -184,7 +184,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
         }
         if (this.field_e &&
-          this.field_h <= rf.correctedCurrentTimeMillis(0)) {
+          this.field_h <= ClientTimingSupport.correctedCurrentTimeMillis(0)) {
           var2 = (ArchiveRequest) (this.field_k.first((byte) -120));
           while (var2 != null) {
             if (!var2.field_v) {
@@ -199,7 +199,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2 = (ArchiveRequest) (this.field_k.next((byte) -91));
           }
-          this.field_h = 1000L + rf.correctedCurrentTimeMillis(0);
+          this.field_h = 1000L + ClientTimingSupport.correctedCurrentTimeMillis(0);
         }
         if (param0) {
           this.getGroupRequestProgressPercent(15, 40);
@@ -307,7 +307,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         return this.field_z;
     }
 
-    final static void a(byte param0) {
+    final static void clearMeshFaceBucketCounts(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -454,7 +454,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           this.field_k.put((IntrusiveNode) (var4), (byte) -114, (long)param2);
         }
         if (param0 >= 0) {
-          CachedArchiveSource.a((byte) -68);
+          CachedArchiveSource.clearMeshFaceBucketCounts((byte) -68);
         }
         if (((ArchiveRequest) (var4)).field_v) {
           return null;

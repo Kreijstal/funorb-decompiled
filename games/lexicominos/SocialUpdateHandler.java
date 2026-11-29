@@ -98,19 +98,19 @@ final class SocialUpdateHandler {
           }
           if (var2 != 1) {
             if (2 == var2) {
-              if (1 == vl.field_b) {
-                vl.field_b = 2;
+              if (1 == ClientSocketTiming.field_b) {
+                ClientSocketTiming.field_b = 2;
               }
               return;
             }
             if (var2 == 3) {
-              if (vl.field_b == 2) {
-                vl.field_b = 1;
+              if (ClientSocketTiming.field_b == 2) {
+                ClientSocketTiming.field_b = 1;
               }
               return;
             }
             if (4 == var2) {
-              vl.field_b = 1;
+              ClientSocketTiming.field_b = 1;
               var3 = var1.readString(false);
               IterableNodeHashTable.field_b = ((String) (var3)).intern();
               var4 = var1.readUnsignedByte(true);

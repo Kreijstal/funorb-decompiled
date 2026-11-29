@@ -182,7 +182,7 @@ final class MenuSelectionInput {
         this.field_g = 0;
         this.field_a = 0;
         if (0 != NetworkGameClient.field_z) {
-          this.field_c = tc.field_a;
+          this.field_c = MenuInitialRepeatDelay.field_a;
           this.field_f = NetworkGameClient.field_z;
           this.field_d = param0;
           this.field_i = true;
@@ -192,7 +192,7 @@ final class MenuSelectionInput {
         if (this.field_f != 0 &&
           RasterState.field_o != 0) {
           if (0 >= this.field_c) {
-            this.field_c = sf.field_a;
+            this.field_c = MenuRepeatInterval.field_a;
             this.field_g = this.field_f;
           }
           this.field_c = this.field_c - 1;

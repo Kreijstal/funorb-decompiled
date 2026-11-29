@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf {
+final class EmailValidationError {
     static String field_b;
     static boolean field_a;
     static int field_c;
     static ChatMessage[] field_d;
 
-    final static boolean a(byte param0) {
+    final static boolean isAccountEmailUpdatesEnabled(byte param0) {
         if (param0 != -101) {
           field_d = (ChatMessage[]) null;
           return DisplayMode.field_d;

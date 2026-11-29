@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ua {
+final class Cp1252Encoder {
     static int field_a;
 
     final static byte encodeCp1252Character(boolean param0, char param1) {
@@ -16,7 +16,7 @@ final class ua {
             if (param1 == 8364) {
               var2 = -128;
               if (!param0) {
-                ua.encodeCp1252Character(true, 'ﾇ');
+                Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
               }
               return (byte) var2;
             }
@@ -27,7 +27,7 @@ final class ua {
                   if (param0) {
                     return (byte) var2;
                   }
-                  ua.encodeCp1252Character(true, 'ﾇ');
+                  Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                   return (byte) var2;
                 }
                 if (param1 == 8230) {
@@ -35,7 +35,7 @@ final class ua {
                   if (param0) {
                     return (byte) var2;
                   }
-                  ua.encodeCp1252Character(true, 'ﾇ');
+                  Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                   return (byte) var2;
                 }
                 if (param1 != 8224) {
@@ -44,7 +44,7 @@ final class ua {
                     if (param0) {
                       return (byte) var2;
                     }
-                    ua.encodeCp1252Character(true, 'ﾇ');
+                    Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                     return (byte) var2;
                   }
                   if (param1 != 710) {
@@ -54,7 +54,7 @@ final class ua {
                         if (param0) {
                           return (byte) var2;
                         }
-                        ua.encodeCp1252Character(true, 'ﾇ');
+                        Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                         return (byte) var2;
                       }
                       if (param1 != 8249) {
@@ -151,7 +151,7 @@ final class ua {
                 if (param0) {
                   return (byte) var2;
                 }
-                ua.encodeCp1252Character(true, 'ﾇ');
+                Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                 return (byte) var2;
               }
               if (8218 != param1) {
@@ -161,7 +161,7 @@ final class ua {
                     if (param0) {
                       return (byte) var2;
                     }
-                    ua.encodeCp1252Character(true, 'ﾇ');
+                    Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                     return (byte) var2;
                   }
                   if (param1 == 8230) {
@@ -169,7 +169,7 @@ final class ua {
                     if (param0) {
                       return (byte) var2;
                     }
-                    ua.encodeCp1252Character(true, 'ﾇ');
+                    Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                     return (byte) var2;
                   }
                   if (param1 != 8224) {
@@ -178,7 +178,7 @@ final class ua {
                       if (param0) {
                         return (byte) var2;
                       }
-                      ua.encodeCp1252Character(true, 'ﾇ');
+                      Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                       return (byte) var2;
                     }
                     if (param1 != 710) {
@@ -188,7 +188,7 @@ final class ua {
                           if (param0) {
                             return (byte) var2;
                           }
-                          ua.encodeCp1252Character(true, 'ﾇ');
+                          Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                           return (byte) var2;
                         }
                         if (param1 != 8249) {
@@ -197,7 +197,7 @@ final class ua {
                             if (param0) {
                               return (byte) var2;
                             }
-                            ua.encodeCp1252Character(true, 'ﾇ');
+                            Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                             return (byte) var2;
                           }
                           if (param1 != 381) {
@@ -208,7 +208,7 @@ final class ua {
                                   if (param0) {
                                     return (byte) var2;
                                   }
-                                  ua.encodeCp1252Character(true, 'ﾇ');
+                                  Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                                   return (byte) var2;
                                 }
                                 if (param1 == 8221) {
@@ -216,7 +216,7 @@ final class ua {
                                   if (param0) {
                                     return (byte) var2;
                                   }
-                                  ua.encodeCp1252Character(true, 'ﾇ');
+                                  Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                                   return (byte) var2;
                                 }
                                 if (8226 == param1) {
@@ -224,7 +224,7 @@ final class ua {
                                   if (param0) {
                                     return (byte) var2;
                                   }
-                                  ua.encodeCp1252Character(true, 'ﾇ');
+                                  Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                                   return (byte) var2;
                                 }
                                 if (param1 == 8211) {
@@ -232,7 +232,7 @@ final class ua {
                                   if (param0) {
                                     return (byte) var2;
                                   }
-                                  ua.encodeCp1252Character(true, 'ﾇ');
+                                  Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                                   return (byte) var2;
                                 }
                                 if (8212 != param1) {
@@ -242,7 +242,7 @@ final class ua {
                                       if (param0) {
                                         return (byte) var2;
                                       }
-                                      ua.encodeCp1252Character(true, 'ﾇ');
+                                      Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                                       return (byte) var2;
                                     }
                                     if (param1 != 353) {
@@ -252,7 +252,7 @@ final class ua {
                                           if (param0) {
                                             return (byte) var2;
                                           }
-                                          ua.encodeCp1252Character(true, 'ﾇ');
+                                          Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
                                           return (byte) var2;
                                         }
                                         if (param1 != 382) {
@@ -305,11 +305,11 @@ final class ua {
         if (param0) {
           return (byte) var2;
         }
-        ua.encodeCp1252Character(true, 'ﾇ');
+        Cp1252Encoder.encodeCp1252Character(true, 'ﾇ');
         return (byte) var2;
     }
 
-    final static LoginIdentifier a(String param0, int param1) {
+    final static LoginIdentifier getOrRefreshEmailValidation(String param0, int param1) {
         RuntimeException var2 = null;
         LoginIdentifier stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;

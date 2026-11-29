@@ -152,14 +152,14 @@ final class IntHashTable {
         }
     }
 
-    final static String getAccountEmail(int param0) {
+    final static String getAccountPassword(int param0) {
         if (AccountCreationState.field_c == DualLinkNode.field_i) {
           return PendingGameSubmission.field_k;
         }
         if (param0 != 1) {
           field_d = (String) null;
         }
-        return rf.field_b;
+        return ClientTimingSupport.field_b;
     }
 
     static {

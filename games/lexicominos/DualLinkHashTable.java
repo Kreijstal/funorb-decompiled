@@ -94,7 +94,7 @@ final class DualLinkHashTable {
           }
           if (param1.field_N > 0 &&
             param1.field_J != null) {
-            CachedArchiveSource.a((byte) 122);
+            CachedArchiveSource.clearMeshFaceBucketCounts((byte) 122);
           }
           ArchiveNetworkClient.field_i = 0;
           var8 = 0;

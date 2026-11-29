@@ -379,7 +379,7 @@ final class LocalizedGameTextLoader {
           }
           var2Lifetime51 = ArchiveIndex.readLocalizedGameTextBytes("tutorial_p3", true);
           if (var2Lifetime51 != null) {
-            tf.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime51);
+            EmailValidationError.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime51);
           }
           stackIn_242_0 = "tutorial_p4";
           stackIn_243_1 = !(param0);

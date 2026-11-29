@@ -131,7 +131,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!this.field_db) {
             return;
           }
-          TextFieldValidator.c(0);
+          TextFieldValidator.reopenLoginWithAccountEmail(0);
           return;
         }
         if (this.field_ib) {
@@ -141,7 +141,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (!this.field_db) {
           return;
         }
-        TextFieldValidator.c(0);
+        TextFieldValidator.reopenLoginWithAccountEmail(0);
     }
 
     public void onWidgetActivated(int param0, int param1, int param2, int param3, InteractiveWidget param4) {

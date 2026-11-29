@@ -83,13 +83,13 @@ final class NodeHashTableIterator implements Iterator {
 
     final static void prepareStartupLogoAnimation(ResourceArchive param0, int param1, PcmStreamMixer param2, int param3) {
         try {
-          tf.field_c = ValidatedTextField.getConfiguredTickRate(-124) * param3 / 1000;
+          EmailValidationError.field_c = ValidatedTextField.getConfiguredTickRate(-124) * param3 / 1000;
           SpriteGeometry.loadStartupLogoJingle(param1 ^ param1, param0);
           ClientRuntimeException.loadStartupLogoMeshesAndMaterials(0, param0);
           WordTileAnimation.loadStartupLogoFinalFrameSlices(false, param0);
           MusicPatchNode.initializeLogoSpecularTable(-110);
           ClientStateMarker.prepareStartupLogoGlow(19681);
-          PendingIntArrayQuery.field_k = 0 - tf.field_c;
+          PendingIntArrayQuery.field_k = 0 - EmailValidationError.field_c;
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "vk.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

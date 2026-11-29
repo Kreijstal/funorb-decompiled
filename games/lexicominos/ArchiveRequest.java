@@ -37,7 +37,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           var5 = new WhirlpoolHasher();
           var5.reset((byte) 119);
           if (param2 > -42) {
-            ArchiveRequest.e((byte) -111);
+            ArchiveRequest.resetAccountServiceRetryState((byte) -111);
           }
           var5.updateBits((long)(param3 * 8), var4, -24893);
           var6 = new byte[64];
@@ -58,7 +58,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    final static void e(byte param0) {
+    final static void resetAccountServiceRetryState(byte param0) {
         if (param0 < 5) {
           field_t = (DraggableWidgetContainer) null;
         }
@@ -70,7 +70,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract byte[] getData(byte param0);
 
-    final static int a(byte param0, CharSequence param1) {
+    final static int parseDecimalInteger(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

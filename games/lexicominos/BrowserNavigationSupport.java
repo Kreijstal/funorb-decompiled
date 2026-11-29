@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg {
+final class BrowserNavigationSupport {
     static byte[][][] field_a;
     static GameMenuController[] field_d;
     static int field_b;
     static int[] field_c;
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(boolean param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -67,7 +67,7 @@ final class vg {
         field_d = null;
     }
 
-    final static void a(int param0) {
+    final static void showAccountProgressDialog(int param0) {
         CachedArchiveSource.field_A.closeAllDialogs(0);
         if (param0 <= 100) {
           field_b = 110;

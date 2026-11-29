@@ -480,7 +480,7 @@ final class BufferedSocket implements Runnable {
           field_e = (String) null;
         }
         int var2 = PackedWordDictionary.getStartupProgressLabelWidth((byte) -6);
-        AccountRequestState.field_a.drawFrame(rf.field_c - GradientPanelPainter.field_v, (GradientPanelPainter.field_v << 1) + var2, var1 + (NineSliceFrame.field_f << 1), QuickChatPhrase.field_v - NineSliceFrame.field_f, -1160208572);
+        AccountRequestState.field_a.drawFrame(ClientTimingSupport.field_c - GradientPanelPainter.field_v, (GradientPanelPainter.field_v << 1) + var2, var1 + (NineSliceFrame.field_f << 1), QuickChatPhrase.field_v - NineSliceFrame.field_f, -1160208572);
         GameOverlayRenderer.drawGameOverlayChoices(0);
     }
 

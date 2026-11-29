@@ -96,10 +96,10 @@ final class GameOverlayRenderer {
         int var8Lifetime1;
         var10 = Lexicominos.field_L ? 1 : 0;
         try {
-          var1_int = rf.field_c;
+          var1_int = ClientTimingSupport.field_c;
           var2 = param0;
           if (ResourceArchive.field_a == 2) {
-            var3_long = -CachedArchiveSource.field_x + rf.correctedCurrentTimeMillis(param0 + 0);
+            var3_long = -CachedArchiveSource.field_x + ClientTimingSupport.correctedCurrentTimeMillis(param0 + 0);
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (var2 < 0) {
               var2 = 0;

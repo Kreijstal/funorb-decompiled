@@ -80,7 +80,7 @@ final class ClientRuntimeException extends RuntimeException {
           }
           StandardContentDialog.field_fb.setProgress(param0, param2, 125, param1);
           SoftwareRasterizer.clearRaster();
-          DisplayMode.a((byte) -65, param3);
+          DisplayMode.drawAccountDialogLayers((byte) -65, param3);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "de.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

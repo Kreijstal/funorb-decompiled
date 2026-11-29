@@ -41,7 +41,7 @@ final class MidiPcmStream extends PcmStream {
 
     private final void applyInitialChannelProgram(int param0, byte param1, int param2) {
         this.field_G[param2] = param0;
-        this.field_t[param2] = vg.bitwiseAnd(param0, -128);
+        this.field_t[param2] = BrowserNavigationSupport.bitwiseAnd(param0, -128);
         if (param1 <= 30) {
           return;
         }
@@ -401,56 +401,56 @@ final class MidiPcmStream extends PcmStream {
           var5Lifetime1Lifetime3 = param1 >> 8 & 127;
           var6Lifetime1Lifetime2 = (8388315 & param1) >> 16;
           if (0 == var5Lifetime1Lifetime3) {
-            this.field_t[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 14) + vg.bitwiseAnd(this.field_t[var4Lifetime1Lifetime3], -2080769);
+            this.field_t[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 14) + BrowserNavigationSupport.bitwiseAnd(this.field_t[var4Lifetime1Lifetime3], -2080769);
           }
           if (32 == var5Lifetime1Lifetime3) {
-            this.field_t[var4Lifetime1Lifetime3] = vg.bitwiseAnd(-16257, this.field_t[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
+            this.field_t[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(-16257, this.field_t[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
           }
           if (var5Lifetime1Lifetime3 == 1) {
-            this.field_x[var4Lifetime1Lifetime3] = vg.bitwiseAnd(-16257, this.field_x[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
+            this.field_x[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(-16257, this.field_x[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
           }
           if (var5Lifetime1Lifetime3 == 33) {
-            this.field_x[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + vg.bitwiseAnd(-128, this.field_x[var4Lifetime1Lifetime3]);
+            this.field_x[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + BrowserNavigationSupport.bitwiseAnd(-128, this.field_x[var4Lifetime1Lifetime3]);
           }
           if (5 == var5Lifetime1Lifetime3) {
-            this.field_S[var4Lifetime1Lifetime3] = vg.bitwiseAnd(this.field_S[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
+            this.field_S[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(this.field_S[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
           }
           if (var5Lifetime1Lifetime3 == 37) {
-            this.field_S[var4Lifetime1Lifetime3] = vg.bitwiseAnd(this.field_S[var4Lifetime1Lifetime3], -128) + var6Lifetime1Lifetime2;
+            this.field_S[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(this.field_S[var4Lifetime1Lifetime3], -128) + var6Lifetime1Lifetime2;
           }
           if (7 == var5Lifetime1Lifetime3) {
-            this.field_J[var4Lifetime1Lifetime3] = vg.bitwiseAnd(-16257, this.field_J[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
+            this.field_J[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(-16257, this.field_J[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
           }
           if (39 == var5Lifetime1Lifetime3) {
-            this.field_J[var4Lifetime1Lifetime3] = vg.bitwiseAnd(this.field_J[var4Lifetime1Lifetime3], -128) + var6Lifetime1Lifetime2;
+            this.field_J[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(this.field_J[var4Lifetime1Lifetime3], -128) + var6Lifetime1Lifetime2;
           }
           if (var5Lifetime1Lifetime3 == 10) {
-            this.field_C[var4Lifetime1Lifetime3] = vg.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
+            this.field_C[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
           }
           if (var5Lifetime1Lifetime3 == 42) {
-            this.field_C[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + vg.bitwiseAnd(-128, this.field_C[var4Lifetime1Lifetime3]);
+            this.field_C[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + BrowserNavigationSupport.bitwiseAnd(-128, this.field_C[var4Lifetime1Lifetime3]);
           }
           if (11 == var5Lifetime1Lifetime3) {
-            this.field_l[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + vg.bitwiseAnd(-16257, this.field_l[var4Lifetime1Lifetime3]);
+            this.field_l[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + BrowserNavigationSupport.bitwiseAnd(-16257, this.field_l[var4Lifetime1Lifetime3]);
           }
           if (43 == var5Lifetime1Lifetime3) {
-            this.field_l[var4Lifetime1Lifetime3] = vg.bitwiseAnd(-128, this.field_l[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
+            this.field_l[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(-128, this.field_l[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
           }
           switch (var5Lifetime1Lifetime3) {
             case 64:
               if (var6Lifetime1Lifetime2 >= 64) {
                 this.field_q[var4Lifetime1Lifetime3] = FrameTimer.bitwiseOr(this.field_q[var4Lifetime1Lifetime3], 1);
                 if (var8 != 0) {
-                  this.field_q[var4Lifetime1Lifetime3] = vg.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -2);
+                  this.field_q[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -2);
                 }
               } else {
-                this.field_q[var4Lifetime1Lifetime3] = vg.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -2);
+                this.field_q[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -2);
               }
               break;
             case 65:
               if (64 > var6Lifetime1Lifetime2) {
                 this.releaseUnheldPortamentoNotes(var4Lifetime1Lifetime3, 16384);
-                this.field_q[var4Lifetime1Lifetime3] = vg.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -3);
+                this.field_q[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -3);
                 if (var8 != 0) {
                   this.field_q[var4Lifetime1Lifetime3] = FrameTimer.bitwiseOr(this.field_q[var4Lifetime1Lifetime3], 2);
                 }
@@ -459,16 +459,16 @@ final class MidiPcmStream extends PcmStream {
               }
               break;
             case 99:
-              this.field_v[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + vg.bitwiseAnd(127, this.field_v[var4Lifetime1Lifetime3]);
+              this.field_v[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + BrowserNavigationSupport.bitwiseAnd(127, this.field_v[var4Lifetime1Lifetime3]);
               break;
             case 98:
-              this.field_v[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + vg.bitwiseAnd(16256, this.field_v[var4Lifetime1Lifetime3]);
+              this.field_v[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + BrowserNavigationSupport.bitwiseAnd(16256, this.field_v[var4Lifetime1Lifetime3]);
               break;
             case 101:
-              this.field_v[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + vg.bitwiseAnd(this.field_v[var4Lifetime1Lifetime3], 127) + 16384;
+              this.field_v[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + BrowserNavigationSupport.bitwiseAnd(this.field_v[var4Lifetime1Lifetime3], 127) + 16384;
               break;
             case 100:
-              this.field_v[var4Lifetime1Lifetime3] = vg.bitwiseAnd(16256, this.field_v[var4Lifetime1Lifetime3]) + 16384 + var6Lifetime1Lifetime2;
+              this.field_v[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(16256, this.field_v[var4Lifetime1Lifetime3]) + 16384 + var6Lifetime1Lifetime2;
               break;
             case 120:
               this.stopAllSounds(99, var4Lifetime1Lifetime3);
@@ -482,31 +482,31 @@ final class MidiPcmStream extends PcmStream {
             case 6:
               var7 = this.field_v[var4Lifetime1Lifetime3];
               if (var7 == 16384) {
-                this.field_r[var4Lifetime1Lifetime3] = vg.bitwiseAnd(this.field_r[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
+                this.field_r[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(this.field_r[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
               }
               break;
             case 38:
               var7Lifetime1 = this.field_v[var4Lifetime1Lifetime3];
               if (16384 == var7Lifetime1) {
-                this.field_r[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + vg.bitwiseAnd(this.field_r[var4Lifetime1Lifetime3], -128);
+                this.field_r[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + BrowserNavigationSupport.bitwiseAnd(this.field_r[var4Lifetime1Lifetime3], -128);
               }
               break;
             case 16:
-              this.field_u[var4Lifetime1Lifetime3] = vg.bitwiseAnd(-16257, this.field_u[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
+              this.field_u[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(-16257, this.field_u[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
               break;
             case 48:
-              this.field_u[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + vg.bitwiseAnd(this.field_u[var4Lifetime1Lifetime3], -128);
+              this.field_u[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + BrowserNavigationSupport.bitwiseAnd(this.field_u[var4Lifetime1Lifetime3], -128);
               break;
             case 81:
               if (var6Lifetime1Lifetime2 >= 64) {
                 this.field_q[var4Lifetime1Lifetime3] = FrameTimer.bitwiseOr(this.field_q[var4Lifetime1Lifetime3], 4);
                 if (var8 != 0) {
                   this.resetChannelRetriggerPhase(-785046068, var4Lifetime1Lifetime3);
-                  this.field_q[var4Lifetime1Lifetime3] = vg.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -5);
+                  this.field_q[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -5);
                 }
               } else {
                 this.resetChannelRetriggerPhase(-785046068, var4Lifetime1Lifetime3);
-                this.field_q[var4Lifetime1Lifetime3] = vg.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -5);
+                this.field_q[var4Lifetime1Lifetime3] = BrowserNavigationSupport.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -5);
               }
               break;
             case 17:
@@ -973,7 +973,7 @@ final class MidiPcmStream extends PcmStream {
           var3++;
         } while (var4 == 0);
         while (16 > var3) {
-          this.field_t[var3] = vg.bitwiseAnd(this.field_G[var3], -128);
+          this.field_t[var3] = BrowserNavigationSupport.bitwiseAnd(this.field_G[var3], -128);
           var3++;
           if (var4 == 0) {
             continue;

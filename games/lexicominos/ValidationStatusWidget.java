@@ -77,7 +77,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, t.b(-11));
+        super(param1, StartupLogoSprite.getDefaultTextRenderer(-11));
         try {
           this.field_O = param1;
           this.field_N = param0;

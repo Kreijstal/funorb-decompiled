@@ -238,7 +238,7 @@ public final class Lexicominos extends NetworkGameClient {
                   ImageProducerRasterBuffer.field_j = -2;
                   break;
                 }
-                vg.field_d[var3_int] = new GameMenuController(this, var3_int);
+                BrowserNavigationSupport.field_d[var3_int] = new GameMenuController(this, var3_int);
                 var3_int++;
               } while (var17 == 0);
               return true;
@@ -403,7 +403,7 @@ public final class Lexicominos extends NetworkGameClient {
                 var14 = var9[var10_int];
                 var15 = var14 & 16711935;
                 var16 = 65280 & var14;
-                var9[var10_int] = FrameTimer.bitwiseOr(vg.bitwiseAnd(var13 * var15 + var12 * 16711935 >> 8, 16711935), vg.bitwiseAnd(65280, var13 * var16 + var12 * 65280 >> 8));
+                var9[var10_int] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(var13 * var15 + var12 * 16711935 >> 8, 16711935), BrowserNavigationSupport.bitwiseAnd(65280, var13 * var16 + var12 * 65280 >> 8));
               }
               var10_int++;
               continue;
@@ -480,7 +480,7 @@ public final class Lexicominos extends NetworkGameClient {
                 BitPacketBuffer.field_l = ArchiveLoadingProgress.loadRgbSpriteFramesByName("", "multipliers", SectorCacheStore.field_d, 22306);
                 OrbCoinArtwork.field_d = ChatMessage.loadRgbSpriteByName("", "ingameleft", SectorCacheStore.field_d, (byte) -108);
                 InteractiveWidget.field_A = ArchiveLoadingProgress.loadRgbSpriteFramesByName("", "ingameright", SectorCacheStore.field_d, 22306);
-                wc.field_c = ArchiveLoadingProgress.loadRgbSpriteFramesByName("", "deleasy", SectorCacheStore.field_d, 22306);
+                EncryptedBufferWriter.field_c = ArchiveLoadingProgress.loadRgbSpriteFramesByName("", "deleasy", SectorCacheStore.field_d, 22306);
                 TileDropComponent.field_n[0] = ChatMessage.loadRgbSpriteByName("", "mmleft", SectorCacheStore.field_d, (byte) -53);
                 TileDropComponent.field_n[2] = ChatMessage.loadRgbSpriteByName("", "pauseleft", SectorCacheStore.field_d, (byte) -97);
                 TileDropComponent.field_n[14] = TileDropComponent.field_n[2];
@@ -619,7 +619,7 @@ public final class Lexicominos extends NetworkGameClient {
           param2.bindAsRenderTarget();
           SocialUpdateHandler.field_a.drawOpaque(0, 0);
           if (param3 >= 0) {
-            vg.field_d[param3].drawMenuBackdropAndBoard(48);
+            BrowserNavigationSupport.field_d[param3].drawMenuBackdropAndBoard(48);
           }
           if (param3 < 0 ||
             var8 != 0) {
@@ -635,7 +635,7 @@ public final class Lexicominos extends NetworkGameClient {
           }
           if (0 <= param3 ||
             var8 != 0) {
-            vg.field_d[param3].drawMenuContent(param0 - 22109);
+            BrowserNavigationSupport.field_d[param3].drawMenuContent(param0 - 22109);
           }
           SoftwareRasterizer.setRasterBuffer(var5, var6, var7);
           return;
@@ -750,7 +750,7 @@ public final class Lexicominos extends NetworkGameClient {
                     var12 = param8[1 + param3];
                     var13 = param2 * (16711935 & var12) + (4 - param2) * (var11 & 16711935) >> 2;
                     var14 = (var11 & 65280) * (4 - param2) + param2 * (var12 & 65280) >> 2;
-                    param4[param5] = FrameTimer.bitwiseOr(vg.bitwiseAnd(var14, 65280), vg.bitwiseAnd(16711935, var13));
+                    param4[param5] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(var14, 65280), BrowserNavigationSupport.bitwiseAnd(16711935, var13));
                   }
                   if (param2 == 0 ||
                     var17 != 0) {
@@ -761,7 +761,7 @@ public final class Lexicominos extends NetworkGameClient {
                         var12 = param1[1 + param3];
                         var13 = (4 - param2) * (var11 & 16711935) + (var12 & 16711935) * param2 >> 2;
                         var14 = (65280 & var12) * param2 + (4 - param2) * (var11 & 65280) >> 2;
-                        param4[param5] = FrameTimer.bitwiseOr(vg.bitwiseAnd(16711935, var13), vg.bitwiseAnd(65280, var14));
+                        param4[param5] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(16711935, var13), BrowserNavigationSupport.bitwiseAnd(65280, var14));
                         param4[param5] = param1[param3];
                       } else {
                         param4[param5] = param1[param3];
@@ -773,7 +773,7 @@ public final class Lexicominos extends NetworkGameClient {
                     var12 = param1[1 + param3];
                     var13 = (4 - param2) * (var11 & 16711935) + (var12 & 16711935) * param2 >> 2;
                     var14 = (65280 & var12) * param2 + (4 - param2) * (var11 & 65280) >> 2;
-                    param4[param5] = FrameTimer.bitwiseOr(vg.bitwiseAnd(16711935, var13), vg.bitwiseAnd(65280, var14));
+                    param4[param5] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(16711935, var13), BrowserNavigationSupport.bitwiseAnd(65280, var14));
                     if (var17 != 0) {
                       param4[param5] = param1[param3];
                     }
@@ -810,7 +810,7 @@ public final class Lexicominos extends NetworkGameClient {
                     var14Lifetime1 = param1[312 + param3];
                     var15 = param0 * ((16711935 & var14Lifetime1) * param2 + (-param2 + 4) * (var13Lifetime1 & 16711935)) + ((16711935 & var11Lifetime1) * (4 - param2) + param2 * (var12Lifetime1 & 16711935)) * (4 - param0) >> 4;
                     var16 = (4 - param0) * ((var11Lifetime1 & 65280) * (-param2 + 4) + param2 * (var12Lifetime1 & 65280)) + param0 * (param2 * (var14Lifetime1 & 65280) + (4 - param2) * (var13Lifetime1 & 65280)) >> 4;
-                    param4[param5] = FrameTimer.bitwiseOr(vg.bitwiseAnd(65280, var16), vg.bitwiseAnd(16711935, var15));
+                    param4[param5] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(65280, var16), BrowserNavigationSupport.bitwiseAnd(16711935, var15));
                   } else {
                     if (param2 == 0) {
                       if (param0 == 0) {
@@ -820,14 +820,14 @@ public final class Lexicominos extends NetworkGameClient {
                         var12Lifetime1 = param1[param3 + 311];
                         var13Lifetime1 = (16711935 & var11Lifetime1) * (-param0 + 4) + param0 * (var12Lifetime1 & 16711935) >> 2;
                         var14Lifetime1 = param0 * (var12Lifetime1 & 65280) + (65280 & var11Lifetime1) * (-param0 + 4) >> 2;
-                        param4[param5] = FrameTimer.bitwiseOr(vg.bitwiseAnd(var14Lifetime1, 65280), vg.bitwiseAnd(var13Lifetime1, 16711935));
+                        param4[param5] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(var14Lifetime1, 65280), BrowserNavigationSupport.bitwiseAnd(var13Lifetime1, 16711935));
                       }
                     } else {
                       var11Lifetime1 = param1[param3];
                       var12Lifetime1 = param1[param3 + 1];
                       var13Lifetime1 = (16711935 & var12Lifetime1) * param2 + (4 - param2) * (16711935 & var11Lifetime1) >> 2;
                       var14Lifetime1 = (65280 & var12Lifetime1) * param2 + (65280 & var11Lifetime1) * (4 - param2) >> 2;
-                      param4[param5] = FrameTimer.bitwiseOr(vg.bitwiseAnd(var13Lifetime1, 16711935), vg.bitwiseAnd(var14Lifetime1, 65280));
+                      param4[param5] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(var13Lifetime1, 16711935), BrowserNavigationSupport.bitwiseAnd(var14Lifetime1, 65280));
                     }
                   }
                   decompiledFrameRemainder0 = false;
@@ -841,7 +841,7 @@ public final class Lexicominos extends NetworkGameClient {
                         var12Lifetime1Lifetime1 = param8[311 + param3];
                         var13Lifetime1Lifetime1 = (16711935 & var11Lifetime1Lifetime1) * (4 - param0) + (var12Lifetime1Lifetime1 & 16711935) * param0 >> 2;
                         var14Lifetime1Lifetime1 = (65280 & var11Lifetime1Lifetime1) * (-param0 + 4) + param0 * (65280 & var12Lifetime1Lifetime1) >> 2;
-                        param4[param5] = FrameTimer.bitwiseOr(vg.bitwiseAnd(65280, var14Lifetime1Lifetime1), vg.bitwiseAnd(16711935, var13Lifetime1Lifetime1));
+                        param4[param5] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(65280, var14Lifetime1Lifetime1), BrowserNavigationSupport.bitwiseAnd(16711935, var13Lifetime1Lifetime1));
                       } else {
                         param4[param5] = param8[param3];
                       }
@@ -850,7 +850,7 @@ public final class Lexicominos extends NetworkGameClient {
                       var12Lifetime1Lifetime1 = param8[1 + param3];
                       var13Lifetime1Lifetime1 = param2 * (var12Lifetime1Lifetime1 & 16711935) + (16711935 & var11Lifetime1Lifetime1) * (-param2 + 4) >> 2;
                       var14Lifetime1Lifetime1 = (-param2 + 4) * (var11Lifetime1Lifetime1 & 65280) + param2 * (var12Lifetime1Lifetime1 & 65280) >> 2;
-                      param4[param5] = FrameTimer.bitwiseOr(vg.bitwiseAnd(var14Lifetime1Lifetime1, 65280), vg.bitwiseAnd(16711935, var13Lifetime1Lifetime1));
+                      param4[param5] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(var14Lifetime1Lifetime1, 65280), BrowserNavigationSupport.bitwiseAnd(16711935, var13Lifetime1Lifetime1));
                     }
                     decompiledFrameRemainder0 = false;
                   }
@@ -861,7 +861,7 @@ public final class Lexicominos extends NetworkGameClient {
                     var14Lifetime1Lifetime2 = param8[311 + param3 + 1];
                     var15Lifetime1 = (4 - param0) * (param2 * (16711935 & var12Lifetime1Lifetime2) + (4 - param2) * (var11Lifetime1Lifetime2 & 16711935)) + param0 * ((16711935 & var13Lifetime1Lifetime2) * (4 - param2) + (16711935 & var14Lifetime1Lifetime2) * param2) >> 4;
                     var16Lifetime1 = ((var13Lifetime1Lifetime2 & 65280) * (4 - param2) + (65280 & var14Lifetime1Lifetime2) * param2) * param0 + ((4 - param2) * (65280 & var11Lifetime1Lifetime2) + param2 * (var12Lifetime1Lifetime2 & 65280)) * (-param0 + 4) >> 4;
-                    param4[param5] = FrameTimer.bitwiseOr(vg.bitwiseAnd(var16Lifetime1, 65280), vg.bitwiseAnd(var15Lifetime1, 16711935));
+                    param4[param5] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(var16Lifetime1, 65280), BrowserNavigationSupport.bitwiseAnd(var15Lifetime1, 16711935));
                   }
                 }
               }
@@ -935,10 +935,10 @@ public final class Lexicominos extends NetworkGameClient {
           BitmapFont.clearStaticReferences();
           DisplayNameValidator.clearNameValidatorSupportArray((byte) 11);
           ChatPacketDecoder.clearStaticReferences(false);
-          rf.clearStaticReferences(0);
+          ClientTimingSupport.clearStaticReferences(0);
           MenuLayoutTables.clearStaticReferences(225);
           ClientCanvasRenderer.clearCanvasSupportReferences(param0 - 79);
-          t.clearStaticReferences(12307);
+          StartupLogoSprite.clearStaticReferences(12307);
           AppletRuntimeResources.clearStaticReferences(false);
           EmailLocalPartValidator.clearStaticReferences((byte) -95);
           CachedArchiveFactory.clearStaticReferences(0);
@@ -964,7 +964,7 @@ public final class Lexicominos extends NetworkGameClient {
           SpriteGeometry.resetStaticState(-43);
           DualLinkNode.clearDeclaredStaticReferences(param0 - 163);
           IntrusiveNode.clearDeclaredStaticReferences(true);
-          vg.resetStaticState(0);
+          BrowserNavigationSupport.resetStaticState(0);
           PcmOutputWorker.resetStaticState((byte) -61);
           MidiPcmStream.clearMidiSupportReferences(true);
           IntrusiveNodeHashTable.clearStaticReferences(true);
@@ -1029,7 +1029,7 @@ public final class Lexicominos extends NetworkGameClient {
           TileLetterRenderer.clearStaticReferences((byte) 99);
           StartupLogoRenderer.clearLogoSupportReferences(0);
           SocialUpdateHandler.clearSocialSupportReferences(param0 - 77);
-          wc.resetStaticState((byte) -50);
+          EncryptedBufferWriter.resetStaticState((byte) -50);
           RankingRequestQueue.clearStaticReferences(-45);
           WidgetStyleProperties.clearStaticReferences(-1);
           DualLinkHashTable.clearHashTableSupportReferences(-1);
@@ -1051,7 +1051,7 @@ public final class Lexicominos extends NetworkGameClient {
           ModalDialog.clearStaticReferences((byte) 102);
           DequeWidgetContainer.clearWidgetThemeReferences(false);
           IntrusiveDequeCursor.clearDequeCursorSupportReferences(0);
-          sk.clearStaticReferences(82);
+          TypedCommandBuffer.clearStaticReferences(82);
           HalfBlendTriangleRasterizer.clearChatTextReference(param0 + 32034);
           QuickChatPhrase.clearStaticReferences(80);
           OverlayMenuInput.clearStaticReferences(-128);
@@ -1059,7 +1059,7 @@ public final class Lexicominos extends NetworkGameClient {
           WeightedLruCache.clearCacheSupportReferences((byte) -118);
           LoginSessionState.clearStaticReferences(param0 + 829);
           HuffmanCodec.clearStaticReferences(param0 + 48);
-          vl.clearStaticReferences(96);
+          ClientSocketTiming.clearStaticReferences(96);
           AccountTextSupport.clearStaticReferences((byte) 65);
           SocketConnector.clearStaticReferences(21745);
           ProxyAuthenticationRequiredException.clearStaticReferences((byte) -18);
@@ -1081,7 +1081,7 @@ public final class Lexicominos extends NetworkGameClient {
           RichTextWidget.clearStaticReferences(false);
           ValidationStatusIcon.clearDeclaredStaticReferences(6977);
           ValidationStatusWidget.clearLoginLayoutReferences((byte) 81);
-          te.clearStaticReferences((byte) -122);
+          CheckboxWidget.clearStaticReferences((byte) -122);
           TextFieldValidator.clearStaticReferences(0);
           OfflineStartupSupport.clearStaticReferences(0);
           RegistrationAgreementPane.clearStaticReferences(300);
@@ -1142,7 +1142,7 @@ public final class Lexicominos extends NetworkGameClient {
           DialogTransitionPhase.clearStaticReferences((byte) 50);
           FieldValidationState.clearStaticReferences(-70);
           DebouncedFieldValidator.clearDeclaredStaticReferences((byte) 117);
-          tf.resetStaticState(-3082);
+          EmailValidationError.resetStaticState(-3082);
           this.field_B = null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1604,7 +1604,7 @@ public final class Lexicominos extends NetworkGameClient {
                       break;
                   }
                   if (!FullscreenFocusCanvas.isGameOverlayOpen(-17977)) {
-                    vg.field_d[ImageProducerRasterBuffer.field_j].initializeMenuSelection(true, true);
+                    BrowserNavigationSupport.field_d[ImageProducerRasterBuffer.field_j].initializeMenuSelection(true, true);
                   }
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
@@ -1724,7 +1724,7 @@ public final class Lexicominos extends NetworkGameClient {
               }
               if (~BitPacketBuffer.field_r == ~ImageProducerRasterBuffer.field_j) {
                 if (ImageProducerRasterBuffer.field_j != -1) {
-                  vg.field_d[ImageProducerRasterBuffer.field_j].updateMenuAndBoard((byte) -88);
+                  BrowserNavigationSupport.field_d[ImageProducerRasterBuffer.field_j].updateMenuAndBoard((byte) -88);
                   if (IntHashTable.field_c == null) {
                     break regionExit1;
                   }
@@ -1737,7 +1737,7 @@ public final class Lexicominos extends NetworkGameClient {
                 while (!(decompiledNaturalLoopExit0 = (!IterableNodeHashTable.pollKeyboardEvent((byte) -72)))) {
                   if (MouseInputHandler.field_b == 13) {
                     if (PendingAchievementSubmission.field_i >= 2) {
-                      OrbCoinArtwork.resizeBuilderWithPadding(0, sk.field_a, (byte) 22, ' ');
+                      OrbCoinArtwork.resizeBuilderWithPadding(0, TypedCommandBuffer.field_a, (byte) 22, ' ');
                     }
                     this.startMenuTransition((byte) -77, false, 2, -1);
                     if (var4 == 0) {
@@ -1751,18 +1751,18 @@ public final class Lexicominos extends NetworkGameClient {
                   stackIn_336_1 = 84;
                   if (var4 == 0) {
                     if (stackIn_336_0 == stackIn_336_1) {
-                      OrbCoinArtwork.resizeBuilderWithPadding(0, sk.field_a, (byte) 22, ' ');
+                      OrbCoinArtwork.resizeBuilderWithPadding(0, TypedCommandBuffer.field_a, (byte) 22, ' ');
                     } else {
                       if (DualLinkDeque.isAcceptedTextInputCharacter(true, IsaacRandom.field_b)) {
-                        discarded$3 = sk.field_a.append(IsaacRandom.field_b);
-                        if (IntrusiveNodeHashTable.hashCp1252Text(1048576, (CharSequence) ((Object) sk.field_a)) == -26658124) {
+                        discarded$3 = TypedCommandBuffer.field_a.append(IsaacRandom.field_b);
+                        if (IntrusiveNodeHashTable.hashCp1252Text(1048576, (CharSequence) ((Object) TypedCommandBuffer.field_a)) == -26658124) {
                           stackIn_265_0 = !(SingleChildWidgetContainer.field_B);
                           SingleChildWidgetContainer.field_B = stackIn_265_0;
-                          OrbCoinArtwork.resizeBuilderWithPadding(0, sk.field_a, (byte) 22, ' ');
+                          OrbCoinArtwork.resizeBuilderWithPadding(0, TypedCommandBuffer.field_a, (byte) 22, ' ');
                         } else {
-                          if (IntrusiveNodeHashTable.hashCp1252Text(1048576, (CharSequence) ((Object) sk.field_a)) == -1039745817) {
+                          if (IntrusiveNodeHashTable.hashCp1252Text(1048576, (CharSequence) ((Object) TypedCommandBuffer.field_a)) == -1039745817) {
                             SingleChildWidgetContainer.field_B = false;
-                            OrbCoinArtwork.resizeBuilderWithPadding(0, sk.field_a, (byte) 22, ' ');
+                            OrbCoinArtwork.resizeBuilderWithPadding(0, TypedCommandBuffer.field_a, (byte) 22, ' ');
                           }
                         }
                       }
@@ -1786,7 +1786,7 @@ public final class Lexicominos extends NetworkGameClient {
                       stackIn_296_1 = new StringBuilder().append("keycode=").append(MouseInputHandler.field_b).append("; keychar=");
                       stackIn_296_2 = IsaacRandom.field_b;
                       stackIn_297_3 = !(param0);
-                      ((PrintStream) (Object) stackIn_296_0).println(((StringBuilder) (Object) stackIn_296_1).append(PasswordValidator.a(stackIn_296_2, stackIn_297_3)).toString());
+                      ((PrintStream) (Object) stackIn_296_0).println(((StringBuilder) (Object) stackIn_296_1).append(PasswordValidator.getKeyCharacterCode(stackIn_296_2, stackIn_297_3)).toString());
                       if (65 <= IsaacRandom.field_b &&
                         IsaacRandom.field_b <= 90) {
                         var3 = 0;
@@ -1836,8 +1836,8 @@ public final class Lexicominos extends NetworkGameClient {
               }
               SpriteGeometry.field_v = SpriteGeometry.field_v + PendingControlRequest.field_j;
               if (ImageProducerRasterBuffer.field_j >= 0 &&
-                vg.field_d[ImageProducerRasterBuffer.field_j].field_m != null) {
-                vg.field_d[ImageProducerRasterBuffer.field_j].field_m.advanceScoreDisplayAndBoardEffects(2);
+                BrowserNavigationSupport.field_d[ImageProducerRasterBuffer.field_j].field_m != null) {
+                BrowserNavigationSupport.field_d[ImageProducerRasterBuffer.field_j].field_m.advanceScoreDisplayAndBoardEffects(2);
               }
               if (ImageProducerRasterBuffer.field_j >= 0 &&
                 IntHashTable.field_c != null) {
@@ -1854,9 +1854,9 @@ public final class Lexicominos extends NetworkGameClient {
                   }
                 }
                 if (ImageProducerRasterBuffer.field_j >= 0 &&
-                  vg.field_d[ImageProducerRasterBuffer.field_j].field_m != null) {
+                  BrowserNavigationSupport.field_d[ImageProducerRasterBuffer.field_j].field_m != null) {
                   BitPacketBuffer.field_o[2].setLoopCount(0);
-                  vg.field_d[ImageProducerRasterBuffer.field_j].field_m = null;
+                  BrowserNavigationSupport.field_d[ImageProducerRasterBuffer.field_j].field_m = null;
                 }
                 if (6 == ImageProducerRasterBuffer.field_j &&
                   BitPacketBuffer.field_r == 0) {
@@ -2190,7 +2190,7 @@ public final class Lexicominos extends NetworkGameClient {
           var5_int = 22 / ((16 - param0) / 59);
           BitPacketBuffer.field_r = param2;
           if (param2 >= 0) {
-            vg.field_d[param2].field_g = param3;
+            BrowserNavigationSupport.field_d[param2].field_g = param3;
           }
           if (SoundCache.field_b[BitPacketBuffer.field_r + 2] > SoundCache.field_b[2 + ImageProducerRasterBuffer.field_j]) {
             PendingControlRequest.field_j = 1;
@@ -2226,10 +2226,10 @@ public final class Lexicominos extends NetworkGameClient {
               break;
             }
             if (decompiledFrameCompleted0) {
-              vg.field_d[BitPacketBuffer.field_r].field_m = new WordBoard(this, GradientPanelPainter.field_w[var6], new Random());
-              vg.field_d[BitPacketBuffer.field_r].field_m.loadChallengeBoard(-71, BitPacketBuffer.field_r - 8);
-              vg.field_d[BitPacketBuffer.field_r].field_m.field_M = -92;
-              vg.field_d[BitPacketBuffer.field_r].field_b = 0;
+              BrowserNavigationSupport.field_d[BitPacketBuffer.field_r].field_m = new WordBoard(this, GradientPanelPainter.field_w[var6], new Random());
+              BrowserNavigationSupport.field_d[BitPacketBuffer.field_r].field_m.loadChallengeBoard(-71, BitPacketBuffer.field_r - 8);
+              BrowserNavigationSupport.field_d[BitPacketBuffer.field_r].field_m.field_M = -92;
+              BrowserNavigationSupport.field_d[BitPacketBuffer.field_r].field_b = 0;
               decompiledFrameRemainder0 = (var8 != 0);
             }
           }
@@ -2269,7 +2269,7 @@ public final class Lexicominos extends NetworkGameClient {
             stackIn_57_0 = ~BitPacketBuffer.field_r;
           }
           if (stackIn_57_0 <= -1) {
-            vg.field_d[BitPacketBuffer.field_r].initializeMenuSelection(param1, true);
+            BrowserNavigationSupport.field_d[BitPacketBuffer.field_r].initializeMenuSelection(param1, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -17,7 +17,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static int a(char param0, boolean param1) {
+    final static int getKeyCharacterCode(char param0, boolean param1) {
         if (!param1) {
           return 107;
         }

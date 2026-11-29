@@ -32,7 +32,7 @@ final class MusicPatchEnvelope {
           if (param1 != 29532) {
             field_a = (FieldValidationState) null;
           }
-          var4 = rf.field_c;
+          var4 = ClientTimingSupport.field_c;
           while (MouseWheelInput.field_g.length > var3_int) {
             var5 = AccountTextSupport.field_a[var3_int];
             if (var5 >= 0) {

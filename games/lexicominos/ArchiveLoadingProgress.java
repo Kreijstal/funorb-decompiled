@@ -83,7 +83,7 @@ final class ArchiveLoadingProgress {
           if (param1) {
             return true;
           }
-          var2_long = rf.correctedCurrentTimeMillis(0);
+          var2_long = ClientTimingSupport.correctedCurrentTimeMillis(0);
           if (0 != FieldValidationState.field_f &&
             0 > RichTextLayout.field_r) {
             stackIn_12_0 = PackedWordDictionary.field_f;

@@ -103,7 +103,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_4_0;
           }
           var5 = (CharSequence) ((Object) param1);
-          var3_int = ArchiveRequest.a((byte) 123, var5);
+          var3_int = ArchiveRequest.parseDecimalInteger((byte) 123, var5);
           if (var3_int > 0 &&
             130 >= var3_int) {
             return WeightedCacheEntry.field_p;
@@ -124,10 +124,10 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(String param0, int param1, String param2, boolean param3) {
+    final static void startLoginWithAccountDetails(String param0, int param1, String param2, boolean param3) {
         try {
           AwtRasterBuffer.field_d = param0;
-          rf.field_b = param2;
+          ClientTimingSupport.field_b = param2;
           LoginMethod.showAccountLoginDialog(DualLinkNode.field_o, -118, param3);
           int var4_int = -15 % ((param1 - 43) / 40);
         } catch (RuntimeException runtimeException) {

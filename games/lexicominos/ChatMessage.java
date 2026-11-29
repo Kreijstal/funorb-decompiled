@@ -23,7 +23,7 @@ final class ChatMessage {
           if (param0 != -1) {
             field_d = (String[]) null;
           }
-          if (vl.field_b != 2) {
+          if (ClientSocketTiming.field_b != 2) {
             return 0;
           }
           if (RankingRequestQueue.hasSecondaryContactByName((byte) 79, this.field_j)) {
@@ -60,7 +60,7 @@ final class ChatMessage {
             var9 = new int[var3];
             var21 = var9;
             for (var6_int = 0; var6_int < var3; var6_int++) {
-              var9[var6_int] = DualLinkDeque.field_b[vg.bitwiseAnd(255, (int) var20[var6_int])];
+              var9[var6_int] = DualLinkDeque.field_b[BrowserNavigationSupport.bitwiseAnd(255, (int) var20[var6_int])];
             }
             var1[var2] = new RgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], PendingLookupQuery.field_h[var2], IntegerDequeNode.field_m[var2], var21);
           } else {
@@ -69,7 +69,7 @@ final class ChatMessage {
             var13 = var16;
             var6 = var13;
             for (var7 = 0; var3 > var7; var7++) {
-              var6[var7] = FrameTimer.bitwiseOr(vg.bitwiseAnd(255, (int) var22[var7]) << 24, DualLinkDeque.field_b[vg.bitwiseAnd(255, (int) var20[var7])]);
+              var6[var7] = FrameTimer.bitwiseOr(BrowserNavigationSupport.bitwiseAnd(255, (int) var22[var7]) << 24, DualLinkDeque.field_b[BrowserNavigationSupport.bitwiseAnd(255, (int) var20[var7])]);
             }
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], PendingLookupQuery.field_h[var2], IntegerDequeNode.field_m[var2], var16));
           }
@@ -145,7 +145,7 @@ final class ChatMessage {
         this.field_f = LabeledWidgetContainer.field_P;
         this.field_j = GzipDecompressor.field_c;
         this.field_h = HalfBlendTriangleRasterizer.field_b;
-        this.field_e = tf.field_a;
+        this.field_e = EmailValidationError.field_a;
     }
 
     static {
