@@ -114,7 +114,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Butto
             } else {
               var3 = DraggableWidgetContainer.field_O;
               this.field_u = this.field_u + 10;
-              if (rf.b(120)) {
+              if (DisplayModeAndClientState.isAdaptiveResizeAvailable(120)) {
                 this.field_u = this.field_u + 20;
                 var3 = MidiPlayer.field_A;
               }

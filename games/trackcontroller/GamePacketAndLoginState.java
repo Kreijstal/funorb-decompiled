@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kb {
+final class GamePacketAndLoginState {
     static QuickChatParameterType field_e;
     static PlatformTaskDispatcher field_d;
     static ProgressMessageDialog field_a;
@@ -9,14 +9,14 @@ final class kb {
     static int field_b;
     static String field_c;
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void replaceLinkedSoundEffect(boolean param0, int param1, int param2) {
         if (param0) {
-          kb.a(true, -128, -84);
+          GamePacketAndLoginState.replaceLinkedSoundEffect(true, -128, -84);
           if (MidiInstrumentEnvelope.field_b[param2] == null) {
             return;
           }
           if (MidiInstrumentEnvelope.field_b[param2].isLinked(10000536)) {
-            fe.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param2], 2);
+            RotarySelectionButton.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param2], 2);
             SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -116);
             return;
           }
@@ -26,13 +26,13 @@ final class kb {
           return;
         }
         if (MidiInstrumentEnvelope.field_b[param2].isLinked(10000536)) {
-          fe.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param2], 2);
+          RotarySelectionButton.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param2], 2);
           SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -116);
           return;
         }
     }
 
-    public static void a(int param0) {
+    public static void clearPacketAndLoginReferences(int param0) {
         field_f = null;
         if (param0 == 14) {
           field_e = null;
@@ -41,7 +41,7 @@ final class kb {
           field_c = null;
           return;
         }
-        kb.a(false, 103, -81);
+        GamePacketAndLoginState.replaceLinkedSoundEffect(false, 103, -81);
         field_e = null;
         field_a = null;
         field_d = null;

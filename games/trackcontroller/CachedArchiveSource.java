@@ -95,8 +95,8 @@ final class CachedArchiveSource extends ArchiveSource {
     }
 
     final static java.applet.Applet b(byte param0) {
-        if (null != q.field_c) {
-          return q.field_c;
+        if (null != ChatMessageRecord.field_c) {
+          return ChatMessageRecord.field_c;
         }
         if (param0 != 77) {
           CachedArchiveSource.b((byte) -108);
@@ -281,9 +281,9 @@ final class CachedArchiveSource extends ArchiveSource {
           try {
             if (var5 != null &&
               var19.length > 2) {
-              q.field_k.reset();
-              q.field_k.update(var5, 0, -2 + var19.length);
-              var7_int = (int)q.field_k.getValue();
+              ChatMessageRecord.field_k.reset();
+              ChatMessageRecord.field_k.update(var5, 0, -2 + var19.length);
+              var7_int = (int)ChatMessageRecord.field_k.getValue();
               if (var7_int != this.field_e.field_b[param2]) {
                 throw new RuntimeException();
               }
@@ -331,9 +331,9 @@ final class CachedArchiveSource extends ArchiveSource {
         try {
           if (var5 != null &&
             var19.length > 2) {
-            q.field_k.reset();
-            q.field_k.update(var5, 0, var19.length - 2);
-            var7_int = (int)q.field_k.getValue();
+            ChatMessageRecord.field_k.reset();
+            ChatMessageRecord.field_k.update(var5, 0, var19.length - 2);
+            var7_int = (int)ChatMessageRecord.field_k.getValue();
             if (var7_int != this.field_e.field_b[param2]) {
               throw new RuntimeException();
             }

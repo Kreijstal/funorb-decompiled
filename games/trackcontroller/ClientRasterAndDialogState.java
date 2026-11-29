@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ia {
+final class ClientRasterAndDialogState {
     static RasterBuffer field_b;
     static QuickChatParameterType field_a;
 
@@ -34,7 +34,7 @@ final class ia {
           AlphaWidgetContainer.field_E.processPointerInput(DiskArchiveStore.field_d, true, param0, LevelView.field_z);
           AlphaWidgetContainer.field_E.advanceDialogs(true);
           while (MidiInstrumentPatch.e(127)) {
-            AlphaWidgetContainer.field_E.processKeyInput(md.field_d, 3931, kg.field_d);
+            AlphaWidgetContainer.field_E.processKeyInput(LoginAndAchievementPackets.field_d, 3931, GameKeyboardAndMusicState.field_d);
           }
           if (LevelView.field_v != -1) {
             var1_int = LevelView.field_v;

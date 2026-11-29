@@ -253,20 +253,20 @@ final class MusicPatchPcmStream extends PcmStream {
         int var1 = 0;
         int var1Lifetime1;
         if (param0 == 256) {
-          if (qd.field_d >= 224) {
+          if (CanvasAndMusicOutput.field_d >= 224) {
             SocketArchiveRequestConnection.a(256, (byte) -74);
           } else {
-            var1 = qd.field_d % 32;
-            SocketArchiveRequestConnection.a(-var1 + (32 + qd.field_d), (byte) -74);
+            var1 = CanvasAndMusicOutput.field_d % 32;
+            SocketArchiveRequestConnection.a(-var1 + (32 + CanvasAndMusicOutput.field_d), (byte) -74);
           }
           return;
         }
         MusicPatchPcmStream.clearStaticReferences(-80);
-        if (qd.field_d >= 224) {
+        if (CanvasAndMusicOutput.field_d >= 224) {
           SocketArchiveRequestConnection.a(256, (byte) -74);
         } else {
-          var1Lifetime1 = qd.field_d % 32;
-          SocketArchiveRequestConnection.a(-var1Lifetime1 + (32 + qd.field_d), (byte) -74);
+          var1Lifetime1 = CanvasAndMusicOutput.field_d % 32;
+          SocketArchiveRequestConnection.a(-var1Lifetime1 + (32 + CanvasAndMusicOutput.field_d), (byte) -74);
         }
     }
 

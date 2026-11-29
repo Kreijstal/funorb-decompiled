@@ -13,20 +13,20 @@ final class vb {
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         if (param2 < -28) {
-          dk.field_a = param3;
+          QuickChatParameterLookup.field_a = param3;
           FrameTimingAndBoardControlState.field_h = param0;
           ArchiveIndex.field_m = param1;
           PendingProgressSubmission.field_l = param4;
           return;
         }
         field_a = (int[]) null;
-        dk.field_a = param3;
+        QuickChatParameterLookup.field_a = param3;
         FrameTimingAndBoardControlState.field_h = param0;
         ArchiveIndex.field_m = param1;
         PendingProgressSubmission.field_l = param4;
     }
 
-    final static void a(int param0) {
+    final static void resetReflectionCheckQueue(int param0) {
         IndexedSoundEffects.field_a = new IntrusiveDeque();
         if (param0 > -47) {
           field_a = (int[]) null;

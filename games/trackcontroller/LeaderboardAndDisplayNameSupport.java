@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pl {
+final class LeaderboardAndDisplayNameSupport {
     static BufferedCacheFile field_b;
     static int[] field_c;
     static String field_d;
@@ -17,7 +17,7 @@ final class pl {
         RuntimeException decompiledCaughtException = null;
         var4 = TrackController.field_F ? 1 : 0;
         try {
-          if (!ka.a(param1, param2, -2)) {
+          if (!ka.isValidAccountName(param1, param2, -2)) {
             return false;
           }
           var3_int = 0;
@@ -51,8 +51,8 @@ final class pl {
     }
 
     final static void showDisplayNameSelection(int param0) {
-        if (null != kb.field_a) {
-          kb.field_a.closeDialog(20252);
+        if (null != GamePacketAndLoginState.field_a) {
+          GamePacketAndLoginState.field_a.closeDialog(20252);
         }
         HyperlinkRenderer.field_d = new DisplayNameSelectionPanel();
         if (param0 != 0) {
@@ -254,10 +254,10 @@ final class pl {
           }
           var5_int = 0;
           while (true) {
-            if (rf.field_a.length <= var5_int) {
+            if (DisplayModeAndClientState.field_a.length <= var5_int) {
               return;
             }
-            param3 = rf.field_a[var5_int];
+            param3 = DisplayModeAndClientState.field_a[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param3;
@@ -305,7 +305,7 @@ final class pl {
         }
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isValidDisplayNameCandidate(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         byte[] var3 = null;
         boolean stackIn_3_0 = false;
@@ -316,9 +316,9 @@ final class pl {
         try {
           if (param0 <= 37) {
             var3 = (byte[]) null;
-            pl.groupMeshFacesByPriority((int[]) null, -51, 81, -104, (byte[]) null);
+            LeaderboardAndDisplayNameSupport.groupMeshFacesByPriority((int[]) null, -51, 81, -104, (byte[]) null);
           }
-          stackIn_3_0 = pl.isValidDisplayName((byte) -110, param1, false);
+          stackIn_3_0 = LeaderboardAndDisplayNameSupport.isValidDisplayName((byte) -110, param1, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

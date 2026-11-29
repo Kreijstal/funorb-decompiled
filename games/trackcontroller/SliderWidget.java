@@ -104,7 +104,7 @@ final class SliderWidget extends ButtonWidget {
           }
           var3_int = 97 / ((72 - param2) / 37);
           if (param1) {
-            stackIn_11_0 = qd.copyBytes(param0, (byte) 58);
+            stackIn_11_0 = CanvasAndMusicOutput.copyBytes(param0, (byte) 58);
             return stackIn_11_0;
           }
           stackIn_9_0 = (byte[]) (param0);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mj {
+final class RotatedTrackSpriteFrames {
     static QuickChatParameterType field_e;
     static String field_a;
     static volatile boolean field_c;
@@ -19,7 +19,7 @@ final class mj {
         field_f = null;
     }
 
-    final static void a(int param0) {
+    final static void buildRotatedTrackSpriteFrames(int param0) {
         Sprite var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -49,7 +49,7 @@ final class mj {
             var3++;
             stackIn_5_0 = SecondaryNodeQueueWithCursor.field_d;
           }
-          ia.field_b.setAsRasterTarget(-91);
+          ClientRasterAndDialogState.field_b.setAsRasterTarget(-91);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;

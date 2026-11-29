@@ -34,7 +34,7 @@ final class PendingRankingTableRequest extends IntrusiveNode {
             PendingRankingTableRequest.setTargetFrameRate(-51, -77);
           }
           LoginCredentials.field_b.addLast((byte) -120, param2);
-          md.writeAchievementSubmissionPacket(param0, param2, 118);
+          LoginAndAchievementPackets.writeAchievementSubmissionPacket(param0, param2, 118);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ti.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

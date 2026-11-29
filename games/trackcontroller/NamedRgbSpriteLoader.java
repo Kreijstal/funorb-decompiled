@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ab {
+final class NamedRgbSpriteLoader {
     static int field_a;
     static String field_b;
 
@@ -12,7 +12,7 @@ final class ab {
         }
     }
 
-    final static Sprite a(String param0, int param1, String param2, Archive param3) {
+    final static Sprite loadNamedRgbSprite(String param0, int param1, String param2, Archive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -59,12 +59,12 @@ final class ab {
         }
     }
 
-    final static LoginIdentifier a(boolean param0) {
+    final static LoginIdentifier buildAccountNameLookupIdentifier(boolean param0) {
         if (!param0) {
-          return new LoginIdentifier(GameApplet.c(6), r.shouldIncludeLoginIdentifier(true));
+          return new LoginIdentifier(GameApplet.c(6), CanvasInputAndProgressSupport.shouldIncludeLoginIdentifier(true));
         }
         field_a = 107;
-        return new LoginIdentifier(GameApplet.c(6), r.shouldIncludeLoginIdentifier(!param0 ? true : false));
+        return new LoginIdentifier(GameApplet.c(6), CanvasInputAndProgressSupport.shouldIncludeLoginIdentifier(!param0 ? true : false));
     }
 
     static {

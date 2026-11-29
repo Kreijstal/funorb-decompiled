@@ -31,7 +31,7 @@ final class GameScreenState {
             stackIn_7_0 = FullscreenNoticeType.field_b.stringWidth(param2);
             return stackIn_7_0;
           }
-          stackIn_5_0 = r.field_k.stringWidth(param2);
+          stackIn_5_0 = CanvasInputAndProgressSupport.field_k.stringWidth(param2);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

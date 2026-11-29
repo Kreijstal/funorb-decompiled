@@ -113,7 +113,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime3 = DualLinkNode.readNamedGameTextBytes("next_page", -523);
           if (var2Lifetime3 != null) {
-            q.field_o = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime3);
+            ChatMessageRecord.field_o = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime3);
           }
           var2Lifetime4 = DualLinkNode.readNamedGameTextBytes("button_pause_options", -523);
           if (var2Lifetime4 != null) {
@@ -216,7 +216,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime28 = DualLinkNode.readNamedGameTextBytes("tooltips,0", -523);
           if (null != var2Lifetime28) {
-            LeaderboardPlayerName.field_c[0] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime28);
+            LeaderboardPlayerName.field_c[0] = ta.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime28);
           }
           var2Lifetime29 = DualLinkNode.readNamedGameTextBytes("tooltips,1", -523);
           if (null != var2Lifetime29) {
@@ -228,7 +228,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime31 = DualLinkNode.readNamedGameTextBytes("tooltips,3", -523);
           if (var2Lifetime31 != null) {
-            LeaderboardPlayerName.field_c[3] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime31);
+            LeaderboardPlayerName.field_c[3] = ta.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime31);
           }
           var2Lifetime32 = DualLinkNode.readNamedGameTextBytes("tooltips,4", -523);
           if (var2Lifetime32 != null) {
@@ -244,7 +244,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime35 = DualLinkNode.readNamedGameTextBytes("tooltips,7", -523);
           if (null != var2Lifetime35) {
-            LeaderboardPlayerName.field_c[7] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime35);
+            LeaderboardPlayerName.field_c[7] = ta.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime35);
           }
           var2Lifetime36 = DualLinkNode.readNamedGameTextBytes("tooltips,8", -523);
           if (var2Lifetime36 != null) {
@@ -292,11 +292,11 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime47 = DualLinkNode.readNamedGameTextBytes("achievement_names,6", -523);
           if (var2Lifetime47 != null) {
-            DelayedInboundPacket.field_k[6] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime47);
+            DelayedInboundPacket.field_k[6] = ta.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime47);
           }
           var2Lifetime48 = DualLinkNode.readNamedGameTextBytes("achievement_names,7", -523);
           if (null != var2Lifetime48) {
-            DelayedInboundPacket.field_k[7] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime48);
+            DelayedInboundPacket.field_k[7] = ta.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime48);
           }
           var2Lifetime49 = DualLinkNode.readNamedGameTextBytes("achievement_names,8", param0 ^ -522);
           if (null != var2Lifetime49) {
@@ -384,7 +384,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime70 = DualLinkNode.readNamedGameTextBytes("all", -523);
           if (null != var2Lifetime70) {
-            mj.field_f = ta.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime70);
+            RotatedTrackSpriteFrames.field_f = ta.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime70);
           }
           var2Lifetime71 = DualLinkNode.readNamedGameTextBytes("mine", -523);
           if (null != var2Lifetime71) {
@@ -456,7 +456,7 @@ final class GameStringTable extends IntrusiveNode {
           if (!param0) {
             field_j = -13;
           }
-          stackIn_4_0 = ab.field_b;
+          stackIn_4_0 = NamedRgbSpriteLoader.field_b;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

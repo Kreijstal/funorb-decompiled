@@ -169,7 +169,7 @@ final class AsyncUrlDownload implements Runnable {
         var3 = TrackController.field_F ? 1 : 0;
         QuickChatPhraseDefinition.field_u = null;
         FullscreenStatusDialog.field_V = null;
-        rf.field_c = 0;
+        DisplayModeAndClientState.field_c = 0;
         var2 = IterableNodeHashTable.field_e;
         IterableNodeHashTable.field_e = DraggableWidgetContainer.field_T;
         DraggableWidgetContainer.field_T = var2;

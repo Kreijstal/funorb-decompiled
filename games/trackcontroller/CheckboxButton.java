@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ed extends ButtonWidget {
+final class CheckboxButton extends ButtonWidget {
     static Archive field_I;
 
-    private ed(String param0, WidgetEventListener param1) {
+    private CheckboxButton(String param0, WidgetEventListener param1) {
         this(param0, EditableTextField.field_O.field_h, param1);
         try {
           this.field_y = EditableTextField.field_O.field_j;
@@ -13,7 +13,7 @@ final class ed extends ButtonWidget {
         }
     }
 
-    private ed(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxButton(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_y = EditableTextField.field_O.field_j;
@@ -22,7 +22,7 @@ final class ed extends ButtonWidget {
         }
     }
 
-    final static void a(String[] args, int param1, String param2, byte param3) {
+    final static void handleAccountValidationResult(String[] args, int param1, String param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         String[] var5 = null;
@@ -78,21 +78,21 @@ final class ed extends ButtonWidget {
         }
     }
 
-    final static void a(byte param0) {
+    final static void refreshSessionMenu(byte param0) {
         if (!LeaderboardPlayerName.isSessionMenuActive(15)) {
           return;
         }
-        ij.showSessionMenu((byte) 111, 4, false);
+        CrossMarkCheckboxRenderer.showSessionMenu((byte) 111, 4, false);
         if (param0 > -91) {
           field_I = (Archive) null;
         }
     }
 
-    public static void j(int param0) {
+    public static void clearGameStringArchiveReference(int param0) {
         field_I = null;
         if (param0 != -3621) {
           String var2 = (String) null;
-          ed.a((String[]) null, 26, (String) null, (byte) 99);
+          CheckboxButton.handleAccountValidationResult((String[]) null, 26, (String) null, (byte) 99);
         }
     }
 
@@ -101,7 +101,7 @@ final class ed extends ButtonWidget {
         super.activate(param0, param1, param2, param3);
     }
 
-    ed(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxButton(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_G = param2 ? true : false;

@@ -1199,7 +1199,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "tocustomersupport");
                 if (var2 != null) {
-                  md.field_c = ta.decodeCp1252Bytes(32200, var2);
+                  LoginAndAchievementPackets.field_c = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "changedisplayname");
                 if (var2 != null) {
@@ -1545,7 +1545,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_createanaccount");
                 if (null != var2) {
-                  md.field_f = ta.decodeCp1252Bytes(32200, var2);
+                  LoginAndAchievementPackets.field_f = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_username");
                 if (null != var2) {
@@ -1553,11 +1553,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_displayname");
                 if (var2 != null) {
-                  pb.field_b = ta.decodeCp1252Bytes(32200, var2);
+                  KeyCodeAndFontSupport.field_b = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_password");
                 if (var2 != null) {
-                  rf.field_d = ta.decodeCp1252Bytes(32200, var2);
+                  DisplayModeAndClientState.field_d = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_password_confirm");
                 if (null != var2) {
@@ -1621,7 +1621,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_u13terms");
                 if (var2 != null) {
-                  qd.field_b = ta.decodeCp1252Bytes(32200, var2);
+                  CanvasAndMusicOutput.field_b = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "login_username_email");
                 if (var2 != null) {
@@ -1661,7 +1661,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "login_no_displayname");
                 if (var2 != null) {
-                  qd.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  CanvasAndMusicOutput.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_username_tooltip");
                 if (null != var2) {
@@ -1705,7 +1705,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_optin_news_tooltip");
                 if (var2 != null) {
-                  pl.field_d = ta.decodeCp1252Bytes(32200, var2);
+                  LeaderboardAndDisplayNameSupport.field_d = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_u13_email_tooltip");
                 if (null != var2) {
@@ -1761,7 +1761,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_passrepeated");
                 if (var2 != null) {
-                  mj.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  RotatedTrackSpriteFrames.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_passlength");
                 if (var2 != null) {
@@ -1769,7 +1769,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_passcontainsname");
                 if (var2 != null) {
-                  qd.field_c = ta.decodeCp1252Bytes(32200, var2);
+                  CanvasAndMusicOutput.field_c = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_passcontainsemail");
                 if (null != var2) {
@@ -1777,7 +1777,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_passcontainsname_partial");
                 if (null != var2) {
-                  fe.field_J = ta.decodeCp1252Bytes(32200, var2);
+                  RotarySelectionButton.field_J = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_checkname");
                 if (null != var2) {
@@ -2009,7 +2009,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "unpacking_soundeffects");
                 if (var2 != null) {
-                  ld.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  HalfBlendRgbTriangleRasterizer.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "unpacking_music");
                 if (var2 != null) {
@@ -2169,7 +2169,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "endgame");
                 if (var2 != null) {
-                  q.field_j = ta.decodeCp1252Bytes(32200, var2);
+                  ChatMessageRecord.field_j = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "endtutorial");
                 if (var2 != null) {
@@ -2415,7 +2415,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "notyetachieved");
                 if (null != var2) {
-                  kb.field_c = ta.decodeCp1252Bytes(32200, var2);
+                  GamePacketAndLoginState.field_c = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "achieved");
                 if (var2 != null) {
@@ -2836,7 +2836,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "fs_button_members");
                 if (var2 != null) {
-                  ma.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  CheckmarkCheckboxRenderer.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "fs_unavailable");
                 if (null != var2) {
@@ -2924,11 +2924,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "rating_mode_name,0");
                 if (var2 != null) {
-                  q.field_m[0] = ta.decodeCp1252Bytes(32200, var2);
+                  ChatMessageRecord.field_m[0] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "rating_mode_name,1");
                 if (var2 != null) {
-                  q.field_m[1] = ta.decodeCp1252Bytes(32200, var2);
+                  ChatMessageRecord.field_m[1] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "rating_mode_long_name,0");
                 if (var2 != null) {
@@ -3000,31 +3000,31 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin2,1");
                 if (var2 != null) {
-                  dk.field_b[1] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatParameterLookup.field_b[1] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin2,2");
                 if (var2 != null) {
-                  dk.field_b[2] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatParameterLookup.field_b[2] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin2,3");
                 if (null != var2) {
-                  dk.field_b[3] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatParameterLookup.field_b[3] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin2,4");
                 if (null != var2) {
-                  dk.field_b[4] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatParameterLookup.field_b[4] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin2,5");
                 if (null != var2) {
-                  dk.field_b[5] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatParameterLookup.field_b[5] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin2,6");
                 if (null != var2) {
-                  dk.field_b[6] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatParameterLookup.field_b[6] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin2,7");
                 if (var2 != null) {
-                  dk.field_b[7] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatParameterLookup.field_b[7] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin3,1");
                 if (var2 != null) {
@@ -3215,7 +3215,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
         int var3 = 0;
         int var4 = 0;
         try {
-          this.field_G = new ButtonWidget(md.field_f, (WidgetEventListener) null);
+          this.field_G = new ButtonWidget(LoginAndAchievementPackets.field_f, (WidgetEventListener) null);
           this.field_E = new ButtonWidget(UiWidget.field_v, (WidgetEventListener) null);
           this.field_C = new ButtonWidget(DebouncedFieldValidator.field_d, (WidgetEventListener) null);
           var1 = new SpriteBackedButtonRenderer();
@@ -3357,7 +3357,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
             if (this.field_C != param0) {
               return;
             }
-            kf.showProgressDialogAndSetAction(4);
+            MouseXAndInputSupport.showProgressDialogAndSetAction(4);
             if (var7 == 0) {
               return;
             }

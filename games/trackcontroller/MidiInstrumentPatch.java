@@ -108,8 +108,8 @@ final class MidiInstrumentPatch extends IntrusiveNode {
           if (GameKeyHandler.field_d == IntrusiveNode.field_d) {
             return false;
           }
-          kg.field_d = DropTargetWidgetContainer.field_K[GameKeyHandler.field_d];
-          md.field_d = AsyncRequest.field_o[GameKeyHandler.field_d];
+          GameKeyboardAndMusicState.field_d = DropTargetWidgetContainer.field_K[GameKeyHandler.field_d];
+          LoginAndAchievementPackets.field_d = AsyncRequest.field_o[GameKeyHandler.field_d];
           GameKeyHandler.field_d = 1 + GameKeyHandler.field_d & param0;
           stackIn_5_0 = true;
         }

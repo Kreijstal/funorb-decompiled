@@ -26,7 +26,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final static void n(int param0) {
         GameApplet.field_k = false;
-        fe.field_L = 0;
+        RotarySelectionButton.field_L = 0;
         SpriteState.field_y = -1;
         MidiVoice.field_z = -1;
         if (param0 != -27145) {
@@ -96,7 +96,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, PendingBytePairRequest.field_j, kg.field_c, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, PendingBytePairRequest.field_j, GameKeyboardAndMusicState.field_c, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_L = new IntrusiveDeque();
     }
 
@@ -129,7 +129,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             var8 = var6;
             if (200 < var5) {
               var7 = (199 + var5) / 200;
-              var5 = jh.a(GameApplet.field_c, param1, var5 / var7, false);
+              var5 = jh.measureWrappedTextWidth(GameApplet.field_c, param1, var5 / var7, false);
               var6 = var6 * var7;
             }
             var9 = MidiVoice.field_z;

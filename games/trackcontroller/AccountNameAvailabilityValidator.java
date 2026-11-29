@@ -32,7 +32,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!pl.a(43, var4)) {
+          if (!LeaderboardAndDisplayNameSupport.isValidDisplayNameCandidate(43, var4)) {
             stackIn_3_0 = StartupLogoModels.field_b;
             return stackIn_3_0;
           }
@@ -122,8 +122,8 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           RotarySelectorRenderer.field_k = false;
           TrackAnimationParticle.field_i = false;
-          if (kb.field_a != null &&
-            kb.field_a.field_E) {
+          if (GamePacketAndLoginState.field_a != null &&
+            GamePacketAndLoginState.field_a.field_E) {
             var3_int = 1;
             if (param1 == 8) {
               if (SavedRasterState.field_o) {
@@ -135,7 +135,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               LevelView.field_y.setAccountAndClearPassword((byte) 114, ChatHistoryUpdates.field_c);
             }
             if (param1 == 10) {
-              pl.showDisplayNameSelection(0);
+              LeaderboardAndDisplayNameSupport.showDisplayNameSelection(0);
               var3_int = 0;
             }
             if (var3_int != 0) {
@@ -145,7 +145,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               if (ArchiveIndex.field_h) {
                 param2 = MouseInputHandler.field_a;
               }
-              kb.field_a.showResult(param1, param2, -10);
+              GamePacketAndLoginState.field_a.showResult(param1, param2, -10);
             }
             if (param1 != 256 &&
               10 != param1 &&

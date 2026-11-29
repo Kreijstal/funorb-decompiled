@@ -128,7 +128,7 @@ final class LoginMethod {
                   }
                   var18.field_m[var5] = var6_int;
                   var18.field_u[var5] = var9;
-                  var18.field_j[var5] = param2.requestDeclaredField(ma.bitwiseXor(param0, -26462), var15, SocialContactEntry.resolveTypeDescriptor((byte) 11, var16));
+                  var18.field_j[var5] = param2.requestDeclaredField(CheckmarkCheckboxRenderer.bitwiseXor(param0, -26462), var15, SocialContactEntry.resolveTypeDescriptor((byte) 11, var16));
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
@@ -204,35 +204,35 @@ final class LoginMethod {
             return 1;
           }
           try {
-            if (rf.field_c == 0) {
-              FullscreenStatusDialog.field_V = kb.field_d.requestDirectSocket(35, IterableNodeHashTable.field_e, IntrusiveNode.field_g);
-              rf.field_c = rf.field_c + 1;
+            if (DisplayModeAndClientState.field_c == 0) {
+              FullscreenStatusDialog.field_V = GamePacketAndLoginState.field_d.requestDirectSocket(35, IterableNodeHashTable.field_e, IntrusiveNode.field_g);
+              DisplayModeAndClientState.field_c = DisplayModeAndClientState.field_c + 1;
             }
-            if (1 == rf.field_c) {
+            if (1 == DisplayModeAndClientState.field_c) {
               if (FullscreenStatusDialog.field_V.status == 2) {
                 stackIn_17_0 = AsyncUrlDownload.recordArchiveSocketFailureAndRotatePort(40, -1);
                 return stackIn_17_0;
               }
               if (FullscreenStatusDialog.field_V.status == 1) {
-                rf.field_c = rf.field_c + 1;
+                DisplayModeAndClientState.field_c = DisplayModeAndClientState.field_c + 1;
               }
             }
             if (param0 > -84) {
               field_a = (Sprite) null;
             }
-            if (rf.field_c == 2) {
-              QuickChatPhraseDefinition.field_u = new BufferedSocket((java.net.Socket) (FullscreenStatusDialog.field_V.result), kb.field_d);
+            if (DisplayModeAndClientState.field_c == 2) {
+              QuickChatPhraseDefinition.field_u = new BufferedSocket((java.net.Socket) (FullscreenStatusDialog.field_V.result), GamePacketAndLoginState.field_d);
               var2 = new PacketBuffer(13);
-              ModalDialog.a(kf.field_a, var2, 17, LabeledWidgetContainer.field_T, GameStringTable.field_j);
+              ModalDialog.a(MouseXAndInputSupport.field_a, var2, 17, LabeledWidgetContainer.field_T, GameStringTable.field_j);
               var2.writeByte(15, (byte) -100);
               var2.writeInt(false, StatefulWidgetTheme.field_r);
               QuickChatPhraseDefinition.field_u.enqueueWrite(-128, var2.payload, 13, 0);
-              rf.field_c = rf.field_c + 1;
-              ma.field_b = ChatHistoryUpdates.correctedCurrentTimeMillis(false) + 30000L;
+              DisplayModeAndClientState.field_c = DisplayModeAndClientState.field_c + 1;
+              CheckmarkCheckboxRenderer.field_b = ChatHistoryUpdates.correctedCurrentTimeMillis(false) + 30000L;
             }
-            if (rf.field_c == 3) {
+            if (DisplayModeAndClientState.field_c == 3) {
               if (0 >= QuickChatPhraseDefinition.field_u.availableBytes(0)) {
-                if (ma.field_b < ChatHistoryUpdates.correctedCurrentTimeMillis(false)) {
+                if (CheckmarkCheckboxRenderer.field_b < ChatHistoryUpdates.correctedCurrentTimeMillis(false)) {
                   stackIn_35_0 = AsyncUrlDownload.recordArchiveSocketFailureAndRotatePort(116, -2);
                   return stackIn_35_0;
                 }
@@ -242,17 +242,17 @@ final class LoginMethod {
                   stackIn_30_0 = AsyncUrlDownload.recordArchiveSocketFailureAndRotatePort(39, var1_int);
                   return stackIn_30_0;
                 }
-                rf.field_c = rf.field_c + 1;
+                DisplayModeAndClientState.field_c = DisplayModeAndClientState.field_c + 1;
               }
             }
-            if (rf.field_c != 4) {
+            if (DisplayModeAndClientState.field_c != 4) {
               stackIn_40_0 = -1;
               return stackIn_40_0;
             }
             SecondaryNodeDeque.field_d.attachSocket((byte) 121, FrameTimingAndBoardControlState.field_b, QuickChatPhraseDefinition.field_u);
             QuickChatPhraseDefinition.field_u = null;
             FullscreenStatusDialog.field_V = null;
-            rf.field_c = 0;
+            DisplayModeAndClientState.field_c = 0;
             stackIn_38_0 = 0;
             return stackIn_38_0;
           } catch (java.io.IOException decompiledCaughtParameter0) {

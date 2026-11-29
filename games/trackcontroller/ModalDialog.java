@@ -74,7 +74,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + PendingBytePairRequest.field_j >> 1, -param2 + kg.field_c >> 1, param1, param2, (WidgetRenderer) null);
+        super(-param1 + PendingBytePairRequest.field_j >> 1, -param2 + GameKeyboardAndMusicState.field_c >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_E = false;
           this.field_D = param0;
@@ -92,18 +92,18 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         if (MidiInstrumentEnvelope.field_b[param0].isLinked(param1 ^ 10000536)) {
-          fe.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param0], 2);
+          RotarySelectionButton.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param0], 2);
           return;
         }
     }
 
     final void setCenteredSize(int param0, byte param1, int param2) {
         if (param1 < -51) {
-          this.setBounds(param2, -3050, kg.field_c - param2 >> 1, param0, -param0 + PendingBytePairRequest.field_j >> 1);
+          this.setBounds(param2, -3050, GameKeyboardAndMusicState.field_c - param2 >> 1, param0, -param0 + PendingBytePairRequest.field_j >> 1);
           return;
         }
         ModalDialog.releaseDeclaredStaticReferences(54);
-        this.setBounds(param2, -3050, kg.field_c - param2 >> 1, param0, -param0 + PendingBytePairRequest.field_j >> 1);
+        this.setBounds(param2, -3050, GameKeyboardAndMusicState.field_c - param2 >> 1, param0, -param0 + PendingBytePairRequest.field_j >> 1);
     }
 
     final void drawWidget(int param0, int param1, int param2, int param3) {

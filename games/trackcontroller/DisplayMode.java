@@ -44,11 +44,11 @@ final class DisplayMode {
             if (!DefaultTextWidgetRenderer.a(false)) {
               SoftwareRasterizer.clearRaster();
               NetworkArchiveRequest.b(320, -122, 240);
-              qd.drawRasterToCanvas(param2, 0, 0, 2901);
+              CanvasAndMusicOutput.drawRasterToCanvas(param2, 0, 0, 2901);
             } else {
               if (LoginPanel.field_N == 0) {
                 QuickChatPhraseCache.a(false, 0, param1);
-                qd.drawRasterToCanvas(param2, 0, 0, 2901);
+                CanvasAndMusicOutput.drawRasterToCanvas(param2, 0, 0, 2901);
               } else {
                 EmailFormatValidator.a((byte) 85, param2);
               }
@@ -99,11 +99,11 @@ final class DisplayMode {
             if (!DefaultTextWidgetRenderer.a(false)) {
               SoftwareRasterizer.clearRaster();
               NetworkArchiveRequest.b(320, -122, 240);
-              qd.drawRasterToCanvas(param2, 0, 0, 2901);
+              CanvasAndMusicOutput.drawRasterToCanvas(param2, 0, 0, 2901);
             } else {
               if (LoginPanel.field_N == 0) {
                 QuickChatPhraseCache.a(false, 0, param1);
-                qd.drawRasterToCanvas(param2, 0, 0, 2901);
+                CanvasAndMusicOutput.drawRasterToCanvas(param2, 0, 0, 2901);
               } else {
                 EmailFormatValidator.a((byte) 85, param2);
               }

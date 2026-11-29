@@ -25,8 +25,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           SecondaryNodeQueueWithCursor.field_f = 0;
           var2_int = param0.getKeyCode();
           if (0 <= var2_int &&
-            pb.field_c.length > var2_int) {
-            var2_int = pb.field_c[var2_int];
+            KeyCodeAndFontSupport.field_c.length > var2_int) {
+            var2_int = KeyCodeAndFontSupport.field_c[var2_int];
             if ((var2_int & 128) != 0) {
               var2_int = -1;
             }
@@ -35,7 +35,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           }
           if (GameScreen.keyQueueWrite >= 0 &&
             var2_int >= 0) {
-            md.keyQueue[GameScreen.keyQueueWrite] = var2_int;
+            LoginAndAchievementPackets.keyQueue[GameScreen.keyQueueWrite] = var2_int;
             GameScreen.keyQueueWrite = GameScreen.keyQueueWrite + 1 & 127;
             if (WeightedObjectCache.keyQueueRead == GameScreen.keyQueueWrite) {
               GameScreen.keyQueueWrite = -1;
@@ -83,14 +83,14 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             SecondaryNodeQueueWithCursor.field_f = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              pb.field_c.length > var2_int) {
-              var2_int = -129 & pb.field_c[var2_int];
+              KeyCodeAndFontSupport.field_c.length > var2_int) {
+              var2_int = -129 & KeyCodeAndFontSupport.field_c[var2_int];
             } else {
               var2_int = -1;
             }
             if (GameScreen.keyQueueWrite >= 0 &&
               0 <= var2_int) {
-              md.keyQueue[GameScreen.keyQueueWrite] = ~var2_int;
+              LoginAndAchievementPackets.keyQueue[GameScreen.keyQueueWrite] = ~var2_int;
               GameScreen.keyQueueWrite = 1 + GameScreen.keyQueueWrite & 127;
               if (GameScreen.keyQueueWrite == WeightedObjectCache.keyQueueRead) {
                 GameScreen.keyQueueWrite = -1;
@@ -150,16 +150,16 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
 
     final static void a(byte param0) {
         if (param0 >= 111) {
-          if (r.field_i != null) {
-            r.field_i.close(16777215);
-            r.field_i = null;
+          if (CanvasInputAndProgressSupport.field_i != null) {
+            CanvasInputAndProgressSupport.field_i.close(16777215);
+            CanvasInputAndProgressSupport.field_i = null;
           }
           return;
         }
         GameKeyHandler.clearStaticReferences(-39);
-        if (r.field_i != null) {
-          r.field_i.close(16777215);
-          r.field_i = null;
+        if (CanvasInputAndProgressSupport.field_i != null) {
+          CanvasInputAndProgressSupport.field_i.close(16777215);
+          CanvasInputAndProgressSupport.field_i = null;
         }
     }
 

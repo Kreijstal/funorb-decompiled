@@ -9,7 +9,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private ButtonWidget field_C;
     static PendingProgressQuery field_G;
     private ValidatedTextField field_F;
-    private ed field_O;
+    private CheckboxButton field_O;
     NameSuggestionsPanel field_N;
     private ValidatedTextField field_E;
     private ValidatedTextField field_L;
@@ -41,7 +41,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           String var4 = (String) null;
           discarded$0 = this.addLabeledFieldWithValidationIcon((byte) 51, 67, (UiWidget) null, -67, (String) null);
         }
-        return wf.a((byte) 29, this.field_F.field_s, this.field_J.field_s, this.field_M.field_s, this, this.field_O.field_G, var2);
+        return wf.beginAccountCreation((byte) 29, this.field_F.field_s, this.field_J.field_s, this.field_M.field_s, this, this.field_O.field_G, var2);
     }
 
     public AccountRegistrationPanel() {
@@ -53,7 +53,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_E = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_L = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_O = new ed("", (WidgetEventListener) null, var1 != 0);
+        this.field_O = new CheckboxButton("", (WidgetEventListener) null, var1 != 0);
         this.field_C = new ButtonWidget(PendingProgressSubmission.field_i, (WidgetEventListener) null);
         this.field_H = new ButtonWidget(UiWidget.field_v, (WidgetEventListener) null);
         this.field_F.field_n = CommonInterfaceAssets.field_c;
@@ -62,7 +62,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_J.field_n = SliderWidgetRenderer.field_f;
         this.field_E.field_n = WeightedObjectCache.field_d;
         this.field_L.field_n = PendingRankingTableRequest.field_p;
-        this.field_O.field_n = pl.field_d;
+        this.field_O.field_n = LeaderboardAndDisplayNameSupport.field_d;
         this.field_F.setFieldValidator(1, new AccountNameAvailabilityValidator(this.field_F));
         this.field_M.setFieldValidator(1, new EmailFormatValidator(this.field_M));
         this.field_I.setFieldValidator(1, new ConfirmedEmailAvailabilityValidator(this.field_I, this.field_M));
@@ -77,7 +77,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_I.field_y = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_M.field_y = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_L.field_y = (WidgetRenderer) ((Object) new HighlightedTextWidgetRenderer(10000536));
-        this.field_O.field_y = (WidgetRenderer) ((Object) new ma());
+        this.field_O.field_y = (WidgetRenderer) ((Object) new CheckmarkCheckboxRenderer());
         DefaultFontHighlightedTextRenderer dupTemp$1 = new DefaultFontHighlightedTextRenderer(10000536);
         this.field_E.field_y = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_J.field_y = (WidgetRenderer) ((Object) dupTemp$1);
@@ -85,9 +85,9 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, we.field_b, 5, var3, this.field_M);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", 20, EmailConfirmationResources.field_b, this.field_I, 170, -1, var3) + 5);
-        var3 = var3 + this.addLabeledField(170, rf.field_d, 5, var3, this.field_J);
+        var3 = var3 + this.addLabeledField(170, DisplayModeAndClientState.field_d, 5, var3, this.field_J);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, PendingRankingTableRequest.field_r, 127, 170, SecondaryNodeHashTableWithCursor.field_c, this.field_E) + 5);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, pb.field_b, 127, 170, rg.field_a, this.field_F) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, KeyCodeAndFontSupport.field_b, 127, 170, rg.field_a, this.field_F) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon((byte) -128, 170, this.field_L, var3, TextFieldValidator.field_j);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_O, true, -120 + this.field_x, 5, InterfaceFontAndSpriteResources.field_a, 11579568, GameKeyHandler.field_c);
         this.addChild(false, var4);
@@ -295,7 +295,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RuntimeException var1 = null;
         var2 = TrackController.field_F ? 1 : 0;
         try {
-          if (!pb.a((byte) -88)) {
+          if (!KeyCodeAndFontSupport.hasOpenGameDialog((byte) -88)) {
             if (null != AccountCreationResultPanel.field_rb &&
               AccountCreationResultPanel.field_rb.field_b) {
               oj.exitFullscreenAndRestoreCanvas(-93);
@@ -306,7 +306,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           GameScreen.field_b.processPointerInput(FullscreenStatusDialog.field_T, true, false, LoginMethod.field_b);
           GameScreen.field_b.advanceDialogs(true);
           while (MidiInstrumentPatch.e(127)) {
-            GameScreen.field_b.processKeyInput(md.field_d, 3931, kg.field_d);
+            GameScreen.field_b.processKeyInput(LoginAndAchievementPackets.field_d, 3931, GameKeyboardAndMusicState.field_d);
           }
           if (param0 < 87) {
             field_K = -76;
@@ -422,7 +422,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var6 = TrackController.field_F ? 1 : 0;
         try {
           if (param3 != 1) {
-            this.field_O = (ed) null;
+            this.field_O = (CheckboxButton) null;
           }
           if (param1 == 0) {
             IntrusiveDequeCursor.openAccountInformationPage("terms.ws", false);
@@ -529,10 +529,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             var10 = var6;
             var8 = var10;
             var2 = var8;
-            if (null != pl.field_b) {
+            if (null != LeaderboardAndDisplayNameSupport.field_b) {
               try {
-                pl.field_b.seek(0L, true);
-                pl.field_b.readFully(-116, var9);
+                LeaderboardAndDisplayNameSupport.field_b.seek(0L, true);
+                LeaderboardAndDisplayNameSupport.field_b.readFully(-116, var9);
                 for (var3_int = 0; 24 > var3_int; var3_int++) {
                   if (0 == var10[var3_int]) {
                     continue;

@@ -31,7 +31,7 @@ final class DiskArchiveStore {
         try {
           MidiVoice.configureOverlayFonts(param7, 2, param2, param0);
           vb.a(param1, param16, -74, param11, param5);
-          jk.a(param20, -114, param12);
+          jk.setOverlayCenter(param20, -114, param12);
           MidiInstrumentEnvelope.configureSharedChoiceFrames(param8, param10, param17, -97, param13, param14);
           we.a(param19, 104, param15, param18);
           MenuLevelViews.setPopupMenuGeometry(param9, 0, param3, param6);
@@ -86,19 +86,19 @@ final class DiskArchiveStore {
           if (HyperlinkRenderer.field_a.position >= param0) {
             return true;
           }
-          if (null == r.field_i) {
+          if (null == CanvasInputAndProgressSupport.field_i) {
             return false;
           }
           try {
             if (param1) {
               DiskArchiveStore.a(99);
             }
-            var2_int = r.field_i.availableBytes(0);
+            var2_int = CanvasInputAndProgressSupport.field_i.availableBytes(0);
             if (var2_int > 0) {
               if (var2_int > param0 - HyperlinkRenderer.field_a.position) {
                 var2_int = -HyperlinkRenderer.field_a.position + param0;
               }
-              r.field_i.readFully(HyperlinkRenderer.field_a.payload, 0, var2_int, HyperlinkRenderer.field_a.position);
+              CanvasInputAndProgressSupport.field_i.readFully(HyperlinkRenderer.field_a.payload, 0, var2_int, HyperlinkRenderer.field_a.position);
               MenuLevelViews.field_a = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
               HyperlinkRenderer.field_a.position = HyperlinkRenderer.field_a.position + var2_int;
               if (HyperlinkRenderer.field_a.position < param0) {

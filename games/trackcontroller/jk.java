@@ -6,10 +6,10 @@ final class jk {
     static IntrusiveDeque field_c;
     static String field_b;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setOverlayCenter(int param0, int param1, int param2) {
         ViewportSizingController.field_q = param0;
         if (param1 > -100) {
-          jk.a(119, 19, 124);
+          jk.setOverlayCenter(119, 19, 124);
           GuestPlayConfirmationForm.field_F = param2;
           return;
         }

@@ -22,21 +22,21 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         DraggableWidgetContainer var7 = null;
         try {
           super.pointerReleased(param0, param1, param2, param3, param4, param5);
-          var7 = rf.field_e;
+          var7 = DisplayModeAndClientState.field_e;
           if (var7 != null) {
             if (!this.containsPointer(param5, param3, param4, false, param2)) {
               return;
             }
             if (this.field_l instanceof WidgetDropListener) {
               ((WidgetDropListener) (this.field_l)).widgetDropped(var7, this, 21277);
-              rf.field_e = null;
+              DisplayModeAndClientState.field_e = null;
               return;
             }
             if (!(var7.field_l instanceof WidgetDropListener)) {
               return;
             }
             ((WidgetDropListener) (var7.field_l)).widgetDropped(var7, this, 21277);
-            rf.field_e = null;
+            DisplayModeAndClientState.field_e = null;
           }
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "mc.GB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');

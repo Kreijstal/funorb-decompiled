@@ -18,7 +18,7 @@ final class ud {
 
     final static void a(int param0, float param1, String param2) {
         try {
-          pb.field_a = param1;
+          KeyCodeAndFontSupport.field_a = param1;
           if (param0 != 128) {
             field_a = (int[][]) null;
           }
@@ -42,7 +42,7 @@ final class ud {
         RuntimeException decompiledCaughtException = null;
         var4 = TrackController.field_F ? 1 : 0;
         try {
-          var5 = rf.field_a;
+          var5 = DisplayModeAndClientState.field_a;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;

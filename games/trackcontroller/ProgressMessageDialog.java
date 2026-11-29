@@ -55,7 +55,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
           if (3 != param0) {
             if (param0 != 4) {
               if (param0 == 6) {
-                var6.addActionButton(-17040, md.field_c, 9);
+                var6.addActionButton(-17040, LoginAndAchievementPackets.field_c, 9);
               } else {
                 if (param0 != 9) {
                   this.replaceContent(var6, -101);

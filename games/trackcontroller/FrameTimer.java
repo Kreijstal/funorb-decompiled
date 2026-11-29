@@ -11,18 +11,18 @@ abstract class FrameTimer {
 
     final static void initializeArchiveServices(int param0, PlatformTaskDispatcher param1, int param2, int param3, String param4, int param5, int param6, int param7, int param8) {
         try {
-          kb.field_d = param1;
+          GamePacketAndLoginState.field_d = param1;
           StatefulWidgetTheme.field_r = param3;
           DraggableWidgetContainer.field_T = param8;
           LabeledWidgetContainer.field_T = param6;
-          kf.field_a = param5;
+          MouseXAndInputSupport.field_a = param5;
           int var9_int = 41 % ((-36 - param7) / 32);
           IntrusiveNode.field_g = param4;
           GameStringTable.field_j = param2;
           IterableNodeHashTable.field_e = param0;
           SecondaryNodeDeque.field_d = (ArchiveRequestConnection) ((Object) new SocketArchiveRequestConnection());
           TextLayout.field_a = new DiskCacheWorker(param1);
-          ij.field_d = new ArchiveSourceManager(SecondaryNodeDeque.field_d, TextLayout.field_a);
+          CrossMarkCheckboxRenderer.field_d = new ArchiveSourceManager(SecondaryNodeDeque.field_d, TextLayout.field_a);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "wj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
@@ -63,7 +63,7 @@ abstract class FrameTimer {
             return;
           }
           if (LeaderboardPlayerName.field_b) {
-            ij.showSessionMenu((byte) 111, var3, param1);
+            CrossMarkCheckboxRenderer.showSessionMenu((byte) 111, var3, param1);
           }
           return;
         }
@@ -91,7 +91,7 @@ abstract class FrameTimer {
         if (!LeaderboardPlayerName.field_b) {
           return;
         }
-        ij.showSessionMenu((byte) 111, var3Lifetime1, param1);
+        CrossMarkCheckboxRenderer.showSessionMenu((byte) 111, var3Lifetime1, param1);
     }
 
     public static void clearStaticReferences(int param0) {

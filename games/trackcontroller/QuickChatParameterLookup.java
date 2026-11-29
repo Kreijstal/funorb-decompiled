@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dk {
+final class QuickChatParameterLookup {
     static int field_a;
     static String[] field_b;
 
@@ -16,7 +16,7 @@ final class dk {
         if (param0 == 9888) {
           return;
         }
-        dk.findQuickChatParameterType(99, (byte) 15);
+        QuickChatParameterLookup.findQuickChatParameterType(99, (byte) 15);
     }
 
     final static QuickChatParameterType findQuickChatParameterType(int param0, byte param1) {

@@ -82,7 +82,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             }
             var5_ref = AccountServiceResult.findIgnoredPlayerByName((byte) 125, var4_ref_String);
             var6_ref = var1.readString(0);
-            var7_ref = r.normalizeAccountName((CharSequence) ((Object) var4_ref_String), -11133);
+            var7_ref = CanvasInputAndProgressSupport.normalizeAccountName((CharSequence) ((Object) var4_ref_String), -11133);
             if (var7_ref == null) {
               var7_ref = var4_ref_String;
             }
@@ -98,21 +98,21 @@ final class SecondaryNodeDequeIterator implements Iterator {
               fieldTemp$1 = SoundCache.field_c;
               SoundCache.field_c = SoundCache.field_c + 1;
               var5_ref.field_R = fieldTemp$1;
-              pb.field_d.addLast((byte) -111, var5_ref);
+              KeyCodeAndFontSupport.field_d.addLast((byte) -111, var5_ref);
             }
             var5_ref.field_jb = var4_ref_String;
             return;
           }
           if (var2 != 1) {
             if (var2 == 2) {
-              if (q.field_a == 1) {
-                q.field_a = 2;
+              if (ChatMessageRecord.field_a == 1) {
+                ChatMessageRecord.field_a = 2;
               }
               return;
             }
             if (3 == var2) {
-              if (q.field_a == 2) {
-                q.field_a = 1;
+              if (ChatMessageRecord.field_a == 2) {
+                ChatMessageRecord.field_a = 1;
               }
               return;
             }
@@ -121,7 +121,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
               GameKeyHandler.a((byte) 118);
               return;
             }
-            q.field_a = 1;
+            ChatMessageRecord.field_a = 1;
             var3 = var1.readString(param0 ^ 128);
             BitPacketBuffer.field_q = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(16383);
@@ -142,12 +142,12 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (var6 == null) {
             var6 = QuickChatPhraseDefinition.a(param0 - 78, var5);
             if (var6 != null) {
-              LeaderboardPlayerName.field_d.put(var6, (long)r.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), param0 - 189);
+              LeaderboardPlayerName.field_d.put(var6, (long)CanvasInputAndProgressSupport.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), param0 - 189);
             }
           }
           if (var6 == null) {
             var6 = new SocialContactEntry();
-            LeaderboardPlayerName.field_d.put(var6, (long)r.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), -105);
+            LeaderboardPlayerName.field_d.put(var6, (long)CanvasInputAndProgressSupport.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), -105);
             fieldTemp$0 = PendingByteArrayWrite.field_o;
             PendingByteArrayWrite.field_o = PendingByteArrayWrite.field_o + 1;
             var6.field_R = fieldTemp$0;
@@ -218,8 +218,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (!SavedRasterState.field_o) {
             throw new IllegalStateException();
           }
-          if (null != kb.field_a) {
-            kb.field_a.closeDialog(20252);
+          if (null != GamePacketAndLoginState.field_a) {
+            GamePacketAndLoginState.field_a.closeDialog(20252);
           }
           if (param0 <= 45) {
             return;
@@ -268,7 +268,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         RuntimeException var1 = null;
         try {
           if (LoginPanel.field_N == 10 ||
-            !ij.alwaysTrue(1)) {
+            !CrossMarkCheckboxRenderer.alwaysTrue(1)) {
             AccountServiceResult.restartLoginForRegistration(-27958);
             LoginPanel.field_N = 11;
           }

@@ -78,7 +78,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
           int var8Lifetime1;
           var9 = TrackController.field_F ? 1 : 0;
           try {
-            if (r.field_i == null &&
+            if (CanvasInputAndProgressSupport.field_i == null &&
               !WhirlpoolDigest.a(param1, (byte) 104)) {
               stackIn_6_0 = -1;
               return stackIn_6_0;
@@ -104,38 +104,38 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               DiskArchiveStore.a(1, false)) {
               var6_int = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               if (var6_int == 0) {
-                SoundCache.field_a = md.field_e;
+                SoundCache.field_a = LoginAndAchievementPackets.field_e;
               } else {
                 ConfirmedEmailAvailabilityValidator.field_o = -1;
                 uk.field_c = var6_int;
-                SoundCache.field_a = ij.field_j;
+                SoundCache.field_a = CrossMarkCheckboxRenderer.field_j;
               }
               HyperlinkRenderer.field_a.position = 0;
             }
-            if (SoundCache.field_a == md.field_e &&
+            if (SoundCache.field_a == LoginAndAchievementPackets.field_e &&
               DiskArchiveStore.a(8, false)) {
               MouseWheelInput.field_d = HyperlinkRenderer.field_a.readLong((byte) 110);
               HyperlinkRenderer.field_a.position = 0;
-              md.writeLoginPacket(AccountNameAvailabilityValidator.field_o, param5, param1, -1, param0);
+              LoginAndAchievementPackets.writeLoginPacket(AccountNameAvailabilityValidator.field_o, param5, param1, -1, param0);
               SoundCache.field_a = ca.field_b;
             }
             boolean decompiledFrameRemainder0 = true;
             if (ca.field_b == SoundCache.field_a &&
               DiskArchiveStore.a(1, false)) {
               var6_intLifetime1 = HyperlinkRenderer.field_a.readUnsignedByte(16383);
-              kg.field_a = null;
+              GameKeyboardAndMusicState.field_a = null;
               uk.field_c = var6_intLifetime1;
               HyperlinkRenderer.field_a.position = 0;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (8 != var6_intLifetime1) {
-                  SoundCache.field_a = ij.field_j;
+                  SoundCache.field_a = CrossMarkCheckboxRenderer.field_j;
                   ConfirmedEmailAvailabilityValidator.field_o = -1;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
                   GameKeyHandler.a((byte) 124);
-                  kg.field_f = false;
+                  GameKeyboardAndMusicState.field_f = false;
                   stackIn_35_0 = var6_intLifetime1;
                   return stackIn_35_0;
                 }
@@ -176,7 +176,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               }
               IntrusiveDequeCursor.field_a = HyperlinkRenderer.field_a.readString(0);
               var11 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
-              HighlightedTextWidgetRenderer.field_p = r.normalizeAccountName(var11, -11133);
+              HighlightedTextWidgetRenderer.field_p = CanvasInputAndProgressSupport.normalizeAccountName(var11, -11133);
               IndexedSoundEffects.field_d = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               SoundCache.field_a = ka.field_b;
               if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) != NameSuggestionsPanel.field_M) {
@@ -186,7 +186,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               } else {
                 WidgetThemeAndTooltipStyle.field_o.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
               }
-              kg.field_f = false;
+              GameKeyboardAndMusicState.field_f = false;
               if (var6 != null) {
                 PendingProgressSubmission.writeAppletSettingsCookie(-19136, var6, CachedArchiveSource.b((byte) 77));
               }
@@ -209,20 +209,20 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               if (SocketConnector.field_d > 0) {
                 PackedTrackCellDirection.field_i = true;
               }
-              LevelView.field_C.setCipherSeed((byte) -83, pl.field_a);
+              LevelView.field_C.setCipherSeed((byte) -83, LeaderboardAndDisplayNameSupport.field_a);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
-                pl.field_a[var8Lifetime1] = pl.field_a[var8Lifetime1] + 50;
+                LeaderboardAndDisplayNameSupport.field_a[var8Lifetime1] = LeaderboardAndDisplayNameSupport.field_a[var8Lifetime1] + 50;
               }
-              HyperlinkRenderer.field_a.setCipherSeed((byte) -83, pl.field_a);
+              HyperlinkRenderer.field_a.setCipherSeed((byte) -83, LeaderboardAndDisplayNameSupport.field_a);
               stackIn_79_0 = uk.field_c;
               return stackIn_79_0;
             }
-            if (SoundCache.field_a == ij.field_j &&
+            if (SoundCache.field_a == CrossMarkCheckboxRenderer.field_j &&
               ByteStorage.a(520)) {
               GameKeyHandler.a((byte) 124);
               if (uk.field_c == 7 &&
-                !kg.field_f) {
-                kg.field_f = true;
+                !GameKeyboardAndMusicState.field_f) {
+                GameKeyboardAndMusicState.field_f = true;
                 stackIn_85_0 = -1;
                 return stackIn_85_0;
               }
@@ -230,25 +230,25 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                 uk.field_c = 3;
               }
               TextHotspotBounds.field_t = HyperlinkRenderer.field_a.readString(0);
-              kg.field_f = false;
+              GameKeyboardAndMusicState.field_f = false;
               stackIn_90_0 = uk.field_c;
               return stackIn_90_0;
             }
-            if (r.field_i == null) {
-              if (kg.field_f) {
+            if (CanvasInputAndProgressSupport.field_i == null) {
+              if (GameKeyboardAndMusicState.field_f) {
                 if (SecondaryNodeHashTableWithCursor.getGameSocketIdleMillis(-21676) <= 30000L) {
                   TextHotspotBounds.field_t = PendingAchievementSubmission.field_m;
                 } else {
                   TextHotspotBounds.field_t = PendingProgressQuery.field_j;
                 }
-                kg.field_f = false;
+                GameKeyboardAndMusicState.field_f = false;
                 stackIn_97_0 = 3;
                 return stackIn_97_0;
               }
               var6_intLifetime2 = ByteArrayPoolSupport.field_c;
-              ByteArrayPoolSupport.field_c = ma.field_c;
-              ma.field_c = var6_intLifetime2;
-              kg.field_f = true;
+              ByteArrayPoolSupport.field_c = CheckmarkCheckboxRenderer.field_c;
+              CheckmarkCheckboxRenderer.field_c = var6_intLifetime2;
+              GameKeyboardAndMusicState.field_f = true;
             }
             stackIn_100_0 = -1;
             return stackIn_100_0;
@@ -349,14 +349,14 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
         PcmSoundEffectVolumeEntry var2Lifetime1;
         var3 = TrackController.field_F ? 1 : 0;
         try {
-          qd.field_d = param0;
+          CanvasAndMusicOutput.field_d = param0;
           var2 = (PcmSoundEffectVolumeEntry) (LoginCredentials.field_a.first(2));
           if (param1 != -74) {
             avatarSprites = (Sprite[][]) null;
           }
           while (var2 != null) {
             if (var2.field_k.isLinked(10000536)) {
-              var2.field_j.setVolume(128 + var2.field_m * qd.field_d >> 8);
+              var2.field_j.setVolume(128 + var2.field_m * CanvasAndMusicOutput.field_d >> 8);
             } else {
               var2.unlink(-76);
             }
@@ -369,7 +369,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               if (!stackIn_13_0) {
                 var2Lifetime1.unlink(-33);
               } else {
-                var2Lifetime1.field_j.setVolume(128 + qd.field_d * var2Lifetime1.field_m >> 8);
+                var2Lifetime1.field_j.setVolume(128 + CanvasAndMusicOutput.field_d * var2Lifetime1.field_m >> 8);
               }
               var2Lifetime1 = (PcmSoundEffectVolumeEntry) (jk.field_c.next(10));
             }
@@ -614,7 +614,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                   this.field_q.readFully(this.field_a.payload, 0, var5, this.field_a.position);
                   if (this.field_i != 0) {
                     for (var6 = 0; var5 > var6; var6++) {
-                      this.field_a.payload[this.field_a.position + var6] = (byte)ma.bitwiseXor((int) this.field_a.payload[this.field_a.position + var6], (int) this.field_i);
+                      this.field_a.payload[this.field_a.position + var6] = (byte)CheckmarkCheckboxRenderer.bitwiseXor((int) this.field_a.payload[this.field_a.position + var6], (int) this.field_i);
                     }
                   }
                   this.field_a.position = this.field_a.position + var5;
@@ -688,7 +688,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                   this.field_q.readFully(this.field_l.field_x.payload, 0, var6, this.field_l.field_x.position);
                   if (this.field_i != 0) {
                     for (var7 = 0; var7 < var6; var7++) {
-                      this.field_l.field_x.payload[this.field_l.field_x.position + var7] = (byte)ma.bitwiseXor((int) this.field_l.field_x.payload[this.field_l.field_x.position + var7], (int) this.field_i);
+                      this.field_l.field_x.payload[this.field_l.field_x.position + var7] = (byte)CheckmarkCheckboxRenderer.bitwiseXor((int) this.field_l.field_x.payload[this.field_l.field_x.position + var7], (int) this.field_i);
                     }
                   }
                   this.field_l.field_x.position = this.field_l.field_x.position + var6;

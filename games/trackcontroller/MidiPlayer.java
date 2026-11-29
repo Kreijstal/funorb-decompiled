@@ -992,7 +992,7 @@ final class MidiPlayer extends PcmStream {
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], var5);
+          var1[var2] = new Sprite(NamedRgbSpriteLoader.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], var5);
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(119);
         return var1;
@@ -1026,11 +1026,11 @@ final class MidiPlayer extends PcmStream {
         try {
           RotarySelectorRenderer.field_k = true;
           ArchiveIndex.field_h = param1 ? true : false;
-          kb.field_a = new ProgressMessageDialog(AlphaWidgetContainer.field_E, p.field_a, param0, SavedRasterState.field_o, ArchiveIndex.field_h);
+          GamePacketAndLoginState.field_a = new ProgressMessageDialog(AlphaWidgetContainer.field_E, ProgressDialogRefresh.field_a, param0, SavedRasterState.field_o, ArchiveIndex.field_h);
           if (param2 != -16257) {
             field_s = (int[]) null;
           }
-          AlphaWidgetContainer.field_E.showDialog((byte) -94, kb.field_a);
+          AlphaWidgetContainer.field_E.showDialog((byte) -94, GamePacketAndLoginState.field_a);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "nb.V(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -1220,7 +1220,7 @@ final class MidiPlayer extends PcmStream {
             var9 = (int)var8.key;
             var12 = (MidiInstrumentPatch) (this.field_r.get(8434, (long)var9));
             if (var12 == null) {
-              var13 = kf.loadMusicPatch(-97, param0, var9);
+              var13 = MouseXAndInputSupport.loadMusicPatch(-97, param0, var9);
               if (var13 == null) {
                 var6_int = 0;
                 decompiledFrameRemainder0 = false;

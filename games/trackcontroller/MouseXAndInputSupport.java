@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kf {
+final class MouseXAndInputSupport {
     static int field_c;
     static int mouseX;
     static Sprite[] field_d;
@@ -32,7 +32,7 @@ final class kf {
             return (MidiInstrumentPatch) (stackIn_2_0);
           }
           if (param0 > -45) {
-            kf.configureClientKeyCodeTable(false);
+            MouseXAndInputSupport.configureClientKeyCodeTable(false);
           }
           stackIn_6_0 = new MidiInstrumentPatch(var4);
           return stackIn_6_0;
@@ -111,35 +111,35 @@ final class kf {
     }
 
     final static void showProgressDialogAndSetAction(int param0) {
-        r.showProgressNotice(-635);
+        CanvasInputAndProgressSupport.showProgressNotice(-635);
         ProxySocketConnector.b(param0, (byte) -42);
     }
 
     final static void configureClientKeyCodeTable(boolean param0) {
-        pb.field_c[520] = 59;
-        pb.field_c[222] = 58;
-        pb.field_c[192] = 28;
-        pb.field_c[47] = 73;
+        KeyCodeAndFontSupport.field_c[520] = 59;
+        KeyCodeAndFontSupport.field_c[222] = 58;
+        KeyCodeAndFontSupport.field_c[192] = 28;
+        KeyCodeAndFontSupport.field_c[47] = 73;
         if (!param0) {
-          pb.field_c[61] = 27;
-          pb.field_c[93] = 43;
-          pb.field_c[44] = 71;
-          pb.field_c[59] = 57;
-          pb.field_c[45] = 26;
-          pb.field_c[91] = 42;
-          pb.field_c[92] = 74;
-          pb.field_c[46] = 72;
+          KeyCodeAndFontSupport.field_c[61] = 27;
+          KeyCodeAndFontSupport.field_c[93] = 43;
+          KeyCodeAndFontSupport.field_c[44] = 71;
+          KeyCodeAndFontSupport.field_c[59] = 57;
+          KeyCodeAndFontSupport.field_c[45] = 26;
+          KeyCodeAndFontSupport.field_c[91] = 42;
+          KeyCodeAndFontSupport.field_c[92] = 74;
+          KeyCodeAndFontSupport.field_c[46] = 72;
           return;
         }
-        kf.showProgressDialogAndSetAction(93);
-        pb.field_c[61] = 27;
-        pb.field_c[93] = 43;
-        pb.field_c[44] = 71;
-        pb.field_c[59] = 57;
-        pb.field_c[45] = 26;
-        pb.field_c[91] = 42;
-        pb.field_c[92] = 74;
-        pb.field_c[46] = 72;
+        MouseXAndInputSupport.showProgressDialogAndSetAction(93);
+        KeyCodeAndFontSupport.field_c[61] = 27;
+        KeyCodeAndFontSupport.field_c[93] = 43;
+        KeyCodeAndFontSupport.field_c[44] = 71;
+        KeyCodeAndFontSupport.field_c[59] = 57;
+        KeyCodeAndFontSupport.field_c[45] = 26;
+        KeyCodeAndFontSupport.field_c[91] = 42;
+        KeyCodeAndFontSupport.field_c[92] = 74;
+        KeyCodeAndFontSupport.field_c[46] = 72;
     }
 
     static {

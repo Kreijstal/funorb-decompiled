@@ -207,7 +207,7 @@ class EditableTextField extends ButtonWidget {
           if (!(this.field_y instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_y)).findTextOffsetAtScreenPosition(param6, kf.mouseX, 81, MouseYAndWeekdayNames.mouseY, param5, (UiWidget) (this));
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_y)).findTextOffsetAtScreenPosition(param6, MouseXAndInputSupport.mouseX, 81, MouseYAndWeekdayNames.mouseY, param5, (UiWidget) (this));
           stackIn_6_1 = -19166;
           if (var8_int == -1) {
             stackIn_7_2 = 0;
@@ -497,7 +497,7 @@ class EditableTextField extends ButtonWidget {
           var3_int = param0.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = r.normalizeAccountName(param0, -11133);
+            var4 = CanvasInputAndProgressSupport.normalizeAccountName(param0, -11133);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!GuestPlayConfirmationForm.isAccountNameSeparator(var4.charAt(0), -33) &&
@@ -562,7 +562,7 @@ class EditableTextField extends ButtonWidget {
           if (this.field_r == 1) {
             if (this.field_y instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_y);
-              var6 = var7.findTextOffsetAtScreenPosition(param0, kf.mouseX, 119, MouseYAndWeekdayNames.mouseY, param1, (UiWidget) (this));
+              var6 = var7.findTextOffsetAtScreenPosition(param0, MouseXAndInputSupport.mouseX, 119, MouseYAndWeekdayNames.mouseY, param1, (UiWidget) (this));
               if (var6 != -1) {
                 if (this.field_K &&
                   this.field_L > var6 &&

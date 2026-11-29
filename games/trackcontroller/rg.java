@@ -14,7 +14,7 @@ final class rg {
 
     final static void a(MidiFile param0, int param1) {
         try {
-          fe.playMidiScore(true, param0, param1 ^ 15171);
+          RotarySelectionButton.playMidiScore(true, param0, param1 ^ 15171);
           if (param1 != 14915) {
             MidiFile var3 = (MidiFile) null;
             rg.a((MidiFile) null, 121);

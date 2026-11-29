@@ -112,7 +112,7 @@ final class oj {
                 }
                 if (param6) {
                   AppletSettingsAndProjectionState.field_a[var23Lifetime2] = var27Lifetime1 >> ArchiveSource.field_b;
-                  pl.field_c[var23Lifetime2] = var28Lifetime1 >> ArchiveSource.field_b;
+                  LeaderboardAndDisplayNameSupport.field_c[var23Lifetime2] = var28Lifetime1 >> ArchiveSource.field_b;
                   BitPacketBuffer.field_p[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -146,7 +146,7 @@ final class oj {
                   var25Lifetime1 = param3.field_z[var23Lifetime2];
                   var26Lifetime1 = param3.field_s[var23Lifetime2];
                   MidiPlayer.field_s[var23Lifetime2] = (var18 * var26Lifetime1 + var12 * var24Lifetime1 + var25Lifetime1 * var15 >> 16) + var9;
-                  jb.field_b[var23Lifetime2] = var10 + (var25Lifetime1 * var16 + (var13 * var24Lifetime1 + var26Lifetime1 * var19) >> 16);
+                  ClientAudioAndAccountSetup.field_b[var23Lifetime2] = var10 + (var25Lifetime1 * var16 + (var13 * var24Lifetime1 + var26Lifetime1 * var19) >> 16);
                   ActiveLevel.field_B[var23Lifetime2] = (var26Lifetime1 * var20 + (var17 * var25Lifetime1 + var14 * var24Lifetime1) >> 16) + var11;
                   var23Lifetime2++;
                   if (var30 != 0) {
@@ -254,7 +254,7 @@ final class oj {
           if (null == AccountCreationResultPanel.field_rb) {
             return;
           }
-          r.detachCanvasInputListeners(-32652, AccountCreationResultPanel.field_rb);
+          CanvasInputAndProgressSupport.detachCanvasInputListeners(-32652, AccountCreationResultPanel.field_rb);
           AccountCreationResultPanel.field_rb.exitFullscreen(rg.field_c, 5474);
           AccountCreationResultPanel.field_rb = null;
           if (param0 > -74) {

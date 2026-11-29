@@ -351,7 +351,7 @@ final class WidgetThemeAndTooltipStyle {
           var7.field_f = 0;
           var7.setSharedFrameSprites(-75, GameApplet.createCenterOnlyFrameSprites((byte) 125, 8947848));
           var7.createStateStyle((byte) 118, 1).setFrameSprites(124, GameApplet.createCenterOnlyFrameSprites((byte) 121, 11184810)).setTextColor(2236962, false);
-          this.field_j = (WidgetRenderer) ((Object) new ij(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          this.field_j = (WidgetRenderer) ((Object) new CrossMarkCheckboxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new RotarySelectorRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new SliderWidgetRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetTheme();

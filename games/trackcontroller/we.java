@@ -6,13 +6,13 @@ abstract class we {
     static long field_c;
     static String field_b;
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void clearAppletSessionCookie(int param0, java.applet.Applet param1) {
         try {
           AchievementResponsesAndAudioSettings.writeAppletSessionCookie(param1, param0 ^ 1263, "");
           if (param0 != 0) {
             we.clearStaticReferences((byte) 108);
           }
-          q.reloadAppletPage(param1, param0 - 1);
+          ChatMessageRecord.reloadAppletPage(param1, param0 - 1);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "we.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -4,7 +4,7 @@
 abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_U;
     static int clickX;
-    private jb field_ab;
+    private ClientAudioAndAccountSetup field_ab;
     private AlphaWidgetContainer field_cb;
     private UiWidget field_V;
     private int field_T;

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pb {
+final class KeyCodeAndFontSupport {
     static int[] field_c;
     static float field_a;
     static IntrusiveDeque field_d;
     static String field_b;
 
-    final static CoverageBitmapFont a(int param0, int param1, Archive param2, Archive param3, byte param4) {
+    final static CoverageBitmapFont loadBitmapFontById(int param0, int param1, Archive param2, Archive param3, byte param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_4_0 = null;
@@ -44,7 +44,7 @@ final class pb {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean hasOpenGameDialog(byte param0) {
         int var1 = -44 / ((param0 - 32) / 54);
         if (GameScreen.field_b == null) {
           return false;

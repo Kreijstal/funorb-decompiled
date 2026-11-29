@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class o {
+final class GameMenuText {
     static int field_a;
     static String field_b;
 
-    final static void a(byte param0) {
+    final static void initializeMenuLabels(byte param0) {
         IntrusiveDeque.field_c[15] = LoginCredentialKind.field_d;
         IntrusiveDeque.field_c[17] = IntHashTable.field_d;
         IntrusiveDeque.field_c[2] = ConfirmedEmailAvailabilityValidator.field_r;
         IntrusiveDeque.field_c[25] = ModalDialogHost.field_J;
         IntrusiveDeque.field_c[9] = ButtonWidget.field_H;
-        IntrusiveDeque.field_c[5] = q.field_j;
+        IntrusiveDeque.field_c[5] = ChatMessageRecord.field_j;
         IntrusiveDeque.field_c[11] = LoginCredentialKind.field_d;
         IntrusiveDeque.field_c[18] = IntHashTable.field_d;
         IntrusiveDeque.field_c[1] = SliderWidgetRenderer.field_h;
@@ -33,15 +33,15 @@ final class o {
           IntrusiveDeque.field_c[10] = LoginCredentialKind.field_d;
           IntrusiveDeque.field_c[0] = SliderWidgetRenderer.field_h;
           IntrusiveDeque.field_c[24] = AccountCreationResultPanel.field_qb;
-          IntrusiveDeque.field_c[23] = mj.field_f;
+          IntrusiveDeque.field_c[23] = RotatedTrackSpriteFrames.field_f;
           IntrusiveDeque.field_c[16] = EmailValidationResult.field_c;
           NodeHashTable.field_i = ka.field_e;
           GzipDecompressor.field_a = IsaacRandom.field_h + StrongObjectCacheEntry.field_s + ".";
-          IntrusiveDeque.field_c[5] = q.field_j;
+          IntrusiveDeque.field_c[5] = ChatMessageRecord.field_j;
           ud.field_b = LeaderboardPlayerName.field_g + StrongObjectCacheEntry.field_s + ".";
           return;
         }
-        o.a((byte) -99);
+        GameMenuText.initializeMenuLabels((byte) -99);
         IntrusiveDeque.field_c[21] = AccountNameAvailabilityValidator.field_n;
         IntrusiveDeque.field_c[14] = LoginCredentialKind.field_d;
         IntrusiveDeque.field_c[13] = ValidationStatusIcon.field_K;
@@ -52,18 +52,18 @@ final class o {
         IntrusiveDeque.field_c[10] = LoginCredentialKind.field_d;
         IntrusiveDeque.field_c[0] = SliderWidgetRenderer.field_h;
         IntrusiveDeque.field_c[24] = AccountCreationResultPanel.field_qb;
-        IntrusiveDeque.field_c[23] = mj.field_f;
+        IntrusiveDeque.field_c[23] = RotatedTrackSpriteFrames.field_f;
         IntrusiveDeque.field_c[16] = EmailValidationResult.field_c;
         NodeHashTable.field_i = ka.field_e;
         GzipDecompressor.field_a = IsaacRandom.field_h + StrongObjectCacheEntry.field_s + ".";
-        IntrusiveDeque.field_c[5] = q.field_j;
+        IntrusiveDeque.field_c[5] = ChatMessageRecord.field_j;
         ud.field_b = LeaderboardPlayerName.field_g + StrongObjectCacheEntry.field_s + ".";
     }
 
     public static void clearQuickChatClassReference(byte param0) {
         field_b = null;
         if (param0 <= 13) {
-          o.a((byte) 109);
+          GameMenuText.initializeMenuLabels((byte) 109);
         }
     }
 

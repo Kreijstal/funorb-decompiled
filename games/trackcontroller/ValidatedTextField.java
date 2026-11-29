@@ -17,7 +17,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final void updatePointer(int param0, int param1, byte param2, UiWidget param3) {
         try {
           super.updatePointer(param0, param1, param2, param3);
-          this.field_S = -param1 - this.field_p + kf.mouseX;
+          this.field_S = -param1 - this.field_p + MouseXAndInputSupport.mouseX;
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "lf.EA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -46,7 +46,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (param2 != 95) {
           return 57;
         }
-        return ia.pollAccountDialogResult(false);
+        return ClientRasterAndDialogState.pollAccountDialogResult(false);
     }
 
     final void notifyTextChanged(boolean param0) {
@@ -104,11 +104,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 == 0) {
-          RichTextLayout.a(true, this.field_x - this.field_S + kf.mouseX, MouseYAndWeekdayNames.mouseY);
+          RichTextLayout.a(true, this.field_x - this.field_S + MouseXAndInputSupport.mouseX, MouseYAndWeekdayNames.mouseY);
           return this.field_n;
         }
         ValidatedTextField.a(34, 125, (byte) -88, true);
-        RichTextLayout.a(true, this.field_x - this.field_S + kf.mouseX, MouseYAndWeekdayNames.mouseY);
+        RichTextLayout.a(true, this.field_x - this.field_S + MouseXAndInputSupport.mouseX, MouseYAndWeekdayNames.mouseY);
         return this.field_n;
     }
 

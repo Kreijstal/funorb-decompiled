@@ -67,7 +67,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_C = param0;
           this.field_E = new ButtonWidget(ConfirmedEmailAvailabilityValidator.field_m, (WidgetEventListener) null);
           this.field_E.field_y = (WidgetRenderer) ((Object) new SpriteBackedButtonRenderer());
-          var7 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -81, new String[]{this.getAgreementLinkOpeningTag(0), this.getAgreementLinkClosingTag(11844)}, qd.field_b);
+          var7 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -81, new String[]{this.getAgreementLinkOpeningTag(0), this.getAgreementLinkClosingTag(11844)}, CanvasAndMusicOutput.field_b);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(RankingResponseHandler.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, RankingResponseHandler.field_c.field_G, -1, 2147483647, true);
           this.field_F = new RichTextWidget(var7, var4);
@@ -195,7 +195,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               for (var5_int = 0; ConfirmedEmailAvailabilityValidator.field_o > var5_int; var5_int++) {
                 HyperlinkRenderer.field_a.payload[var5_int] = var4_ref_wa.field_m[var5_int];
               }
-              o.field_a = TrackAnimationParticle.field_o;
+              GameMenuText.field_a = TrackAnimationParticle.field_o;
               TrackAnimationParticle.field_o = DropTargetWidgetContainer.field_L;
               DropTargetWidgetContainer.field_L = uk.field_c;
               uk.field_c = var4_ref_wa.field_i;
@@ -216,7 +216,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               return false;
             }
             if (FullscreenSubscriptionMessage.field_b == 0) {
-              o.field_a = TrackAnimationParticle.field_o;
+              GameMenuText.field_a = TrackAnimationParticle.field_o;
               TrackAnimationParticle.field_o = DropTargetWidgetContainer.field_L;
               DropTargetWidgetContainer.field_L = uk.field_c;
               uk.field_c = AccountRegistrationPanel.field_K;

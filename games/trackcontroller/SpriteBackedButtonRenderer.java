@@ -3,7 +3,7 @@
  */
 final class SpriteBackedButtonRenderer extends DefaultTextWidgetRenderer {
     private int field_u;
-    static jb field_w;
+    static ClientAudioAndAccountSetup field_w;
     private int field_q;
     static java.awt.Font field_s;
     static boolean[] field_r;
@@ -89,25 +89,25 @@ final class SpriteBackedButtonRenderer extends DefaultTextWidgetRenderer {
         }
         if (param3 < param15) {
           if (param0 > param15) {
-            ld.a(param14, param5, param8, param12, param4, param7, param13, param6, param15, param0, param10, param3, param9, true, param11, SoftwareRasterizer.pixels, param2);
+            HalfBlendRgbTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param14, param5, param8, param12, param4, param7, param13, param6, param15, param0, param10, param3, param9, true, param11, SoftwareRasterizer.pixels, param2);
             return;
           }
           if (param3 < param0) {
-            ld.a(param2, param6, param8, param11, param4, param9, param13, param5, param0, param15, param10, param3, param7, true, param12, SoftwareRasterizer.pixels, param14);
+            HalfBlendRgbTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param2, param6, param8, param11, param4, param9, param13, param5, param0, param15, param10, param3, param7, true, param12, SoftwareRasterizer.pixels, param14);
             return;
           }
-          ld.a(param10, param6, param11, param8, param7, param9, param5, param13, param3, param15, param2, param0, param4, true, param12, SoftwareRasterizer.pixels, param14);
+          HalfBlendRgbTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param10, param6, param11, param8, param7, param9, param5, param13, param3, param15, param2, param0, param4, true, param12, SoftwareRasterizer.pixels, param14);
           return;
         }
         if (param0 > param3) {
-          ld.a(param10, param5, param12, param8, param9, param7, param6, param13, param3, param0, param14, param15, param4, true, param11, SoftwareRasterizer.pixels, param2);
+          HalfBlendRgbTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param10, param5, param12, param8, param9, param7, param6, param13, param3, param0, param14, param15, param4, true, param11, SoftwareRasterizer.pixels, param2);
           return;
         }
         if (param0 <= param15) {
-          ld.a(param14, param13, param11, param12, param7, param4, param5, param6, param15, param3, param2, param0, param9, true, param8, SoftwareRasterizer.pixels, param10);
+          HalfBlendRgbTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param14, param13, param11, param12, param7, param4, param5, param6, param15, param3, param2, param0, param9, true, param8, SoftwareRasterizer.pixels, param10);
           return;
         }
-        ld.a(param2, param13, param12, param11, param9, param4, param6, param5, param0, param3, param14, param15, param7, true, param8, SoftwareRasterizer.pixels, param10);
+        HalfBlendRgbTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(param2, param13, param12, param11, param9, param4, param6, param5, param0, param3, param14, param15, param7, true, param8, SoftwareRasterizer.pixels, param10);
     }
 
     private SpriteBackedButtonRenderer(int param0, int param1, int param2) {
@@ -115,7 +115,7 @@ final class SpriteBackedButtonRenderer extends DefaultTextWidgetRenderer {
         this.field_t = BufferedCacheFile.field_l;
         this.field_q = param2;
         this.field_u = param1;
-        this.field_k = p.field_a;
+        this.field_k = ProgressDialogRefresh.field_a;
     }
 
     public SpriteBackedButtonRenderer() {
@@ -123,6 +123,6 @@ final class SpriteBackedButtonRenderer extends DefaultTextWidgetRenderer {
     }
 
     static {
-        field_w = new jb();
+        field_w = new ClientAudioAndAccountSetup();
     }
 }

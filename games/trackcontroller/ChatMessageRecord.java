@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class q {
+final class ChatMessageRecord {
     private boolean field_l;
     int field_b;
     private long field_g;
@@ -20,22 +20,22 @@ final class q {
     static String field_j;
     static String field_o;
 
-    final int a(byte param0) {
+    final int getChatHistoryCategory(byte param0) {
         if (this.field_l) {
           return 2;
         }
         if (this.field_e != 2) {
-          if (~this.field_g == ~fe.field_P) {
+          if (~this.field_g == ~RotarySelectionButton.field_P) {
             return 1;
           }
           if (param0 > -41) {
-            q.clearStaticReferences(4);
+            ChatMessageRecord.clearStaticReferences(4);
           }
         } else {
           if (this.field_h > 0) {
             return 2;
           }
-          if (~this.field_g == ~fe.field_P) {
+          if (~this.field_g == ~RotarySelectionButton.field_P) {
             return 1;
           }
           if (param0 <= -41) {
@@ -47,7 +47,7 @@ final class q {
             }
             return 0;
           }
-          q.clearStaticReferences(4);
+          ChatMessageRecord.clearStaticReferences(4);
         }
         if (field_a != 2) {
           return 0;
@@ -96,7 +96,7 @@ final class q {
         field_m = null;
     }
 
-    q(boolean param0) {
+    ChatMessageRecord(boolean param0) {
         this.field_h = NodeHashTable.field_h;
         this.field_e = IndexedSpriteState.field_e;
         if (!param0) {
@@ -106,8 +106,8 @@ final class q {
         }
         this.field_l = ClientException.field_b;
         this.field_g = LogoMaterialsAndBase37Alphabet.field_a;
-        this.field_d = o.field_b;
-        this.field_b = jb.field_d;
+        this.field_d = GameMenuText.field_b;
+        this.field_b = ClientAudioAndAccountSetup.field_d;
         this.field_f = ka.field_c;
         this.field_n = PcmSoundEffectVolumeEntry.field_l;
     }
@@ -129,7 +129,7 @@ final class q {
           try {
             try {
               if (param1 != -1) {
-                q.writeReadyReflectionCheckResponses(false);
+                ChatMessageRecord.writeReadyReflectionCheckResponses(false);
               }
               var2 = param0.getDocumentBase().getFile();
               var4 = var2;

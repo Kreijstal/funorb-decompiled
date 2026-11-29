@@ -46,7 +46,7 @@ final class PendingProgressQuery extends IntrusiveNode {
 
     final static void openAccountLoginPanel(boolean param0, int param1, boolean param2) {
         String var4 = (String) null;
-        jb.a((String) null, param0, param2, 0);
+        ClientAudioAndAccountSetup.openAccountForm((String) null, param0, param2, 0);
         int var3 = 88 % ((-51 - param1) / 44);
     }
 

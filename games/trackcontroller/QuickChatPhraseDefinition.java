@@ -44,7 +44,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
                 this.field_t = new int[var4_int][];
                 for (var5 = 0; var4_int > var5; var5++) {
                   var6 = param0.readUnsignedShort((byte) -79);
-                  var7 = dk.findQuickChatParameterType(var6, (byte) 25);
+                  var7 = QuickChatParameterLookup.findQuickChatParameterType(var6, (byte) 25);
                   if (var7 != null) {
                     this.field_p[var5] = var6;
                     array$0 = new int[var7.field_b];
@@ -223,7 +223,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           }
           var2_int = -100 % ((-10 - param0) / 50);
           var7 = (CharSequence) ((Object) param1);
-          var3 = r.normalizeAccountName(var7, -11133);
+          var3 = CanvasInputAndProgressSupport.normalizeAccountName(var7, -11133);
           if (var3 == null) {
             stackIn_10_0 = null;
             return (SocialContactEntry) (stackIn_10_0);
@@ -234,7 +234,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               return null;
             }
             var8 = (CharSequence) ((Object) var4.field_jb);
-            var5 = r.normalizeAccountName(var8, -11133);
+            var5 = CanvasInputAndProgressSupport.normalizeAccountName(var8, -11133);
             if (!var5.equals(var3)) {
               var4 = (SocialContactEntry) (LeaderboardPlayerName.field_d.nextNodeWithMatchingKey(-1));
               continue;
@@ -288,7 +288,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               GameScreen.keyQueueWrite = WeightedObjectCache.keyQueueRead;
             } else {
               while (WeightedObjectCache.keyQueueRead != GameScreen.keyQueueWrite) {
-                var2 = md.keyQueue[WeightedObjectCache.keyQueueRead];
+                var2 = LoginAndAchievementPackets.keyQueue[WeightedObjectCache.keyQueueRead];
                 WeightedObjectCache.keyQueueRead = WeightedObjectCache.keyQueueRead + 1 & 127;
                 if (var2 < 0) {
                   MatchingFieldValidator.keyDown[~var2] = false;

@@ -22,7 +22,7 @@ final class MovingBlock extends IntrusiveNode {
         int var2 = 0;
         int var3 = 112 / ((-44 - param0) / 39);
         while (var2 < StatefulWidgetTheme.field_o) {
-          var1[var2] = new IndexedSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], SliderWidget.field_M[var2], CrossfadingMidiPcmStream.field_z);
+          var1[var2] = new IndexedSprite(NamedRgbSpriteLoader.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], SliderWidget.field_M[var2], CrossfadingMidiPcmStream.field_z);
           var2++;
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(112);
@@ -40,7 +40,7 @@ final class MovingBlock extends IntrusiveNode {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
-          if (r.field_i != null && (param1 < 0 ||
+          if (CanvasInputAndProgressSupport.field_i != null && (param1 < 0 ||
             SoundCache.field_a == ka.field_b)) {
             if (param0 != -1) {
               return;
@@ -51,7 +51,7 @@ final class MovingBlock extends IntrusiveNode {
             }
             if (0 < LevelView.field_C.position) {
               try {
-                r.field_i.enqueueWrite(param0 - 124, LevelView.field_C.payload, LevelView.field_C.position, 0);
+                CanvasInputAndProgressSupport.field_i.enqueueWrite(param0 - 124, LevelView.field_C.payload, LevelView.field_C.position, 0);
                 GrowableIntArray.field_f = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
@@ -154,7 +154,7 @@ final class MovingBlock extends IntrusiveNode {
           var8 = param6.getIdentifier(-117);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
-          if (null == r.field_i &&
+          if (null == CanvasInputAndProgressSupport.field_i &&
             !WhirlpoolDigest.a(false, (byte) 106)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
@@ -227,7 +227,7 @@ final class MovingBlock extends IntrusiveNode {
                 QuickChatPhraseDefinition.setAppletStartupMarker(209, CachedArchiveSource.b((byte) 77));
                 TextHotspotBounds.field_t = RotarySelectorRenderer.field_c;
                 GameKeyHandler.a((byte) 125);
-                kg.field_f = false;
+                GameKeyboardAndMusicState.field_f = false;
                 stackIn_33_0 = var9Lifetime1;
                 return stackIn_33_0;
               }
@@ -253,7 +253,7 @@ final class MovingBlock extends IntrusiveNode {
                   ca.field_a[var12] = HyperlinkRenderer.field_a.readPrefixedString(-1);
                 }
                 GameKeyHandler.a((byte) 121);
-                kg.field_f = false;
+                GameKeyboardAndMusicState.field_f = false;
                 stackIn_45_0 = var11 + 100;
                 return stackIn_45_0;
               }
@@ -271,25 +271,25 @@ final class MovingBlock extends IntrusiveNode {
               TextHotspotBounds.field_t = HyperlinkRenderer.field_a.readString(0);
             }
             GameKeyHandler.a((byte) 115);
-            kg.field_f = false;
+            GameKeyboardAndMusicState.field_f = false;
             stackIn_55_0 = uk.field_c;
             return stackIn_55_0;
           }
-          if (null == r.field_i) {
-            if (kg.field_f) {
+          if (null == CanvasInputAndProgressSupport.field_i) {
+            if (GameKeyboardAndMusicState.field_f) {
               if (SecondaryNodeHashTableWithCursor.getGameSocketIdleMillis(-21676) <= 30000L) {
                 TextHotspotBounds.field_t = PendingAchievementSubmission.field_m;
               } else {
                 TextHotspotBounds.field_t = PendingProgressQuery.field_j;
               }
-              kg.field_f = false;
+              GameKeyboardAndMusicState.field_f = false;
               stackIn_63_0 = 249;
               return stackIn_63_0;
             }
             var10Lifetime2 = ByteArrayPoolSupport.field_c;
-            ByteArrayPoolSupport.field_c = ma.field_c;
-            ma.field_c = var10Lifetime2;
-            kg.field_f = true;
+            ByteArrayPoolSupport.field_c = CheckmarkCheckboxRenderer.field_c;
+            CheckmarkCheckboxRenderer.field_c = var10Lifetime2;
+            GameKeyboardAndMusicState.field_f = true;
           }
           stackIn_65_0 = -1;
           return stackIn_65_0;
@@ -354,7 +354,7 @@ final class MovingBlock extends IntrusiveNode {
             stackIn_12_0 = var3;
             return stackIn_12_0;
           }
-          stackIn_10_0 = qd.copyBytes(var3, (byte) 102);
+          stackIn_10_0 = CanvasAndMusicOutput.copyBytes(var3, (byte) 102);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

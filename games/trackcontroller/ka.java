@@ -66,7 +66,7 @@ final class ka {
         }
     }
 
-    final static boolean a(CharSequence param0, boolean param1, int param2) {
+    final static boolean isValidAccountName(CharSequence param0, boolean param1, int param2) {
         int var6 = 0;
         RuntimeException stackIn_36_0 = null;
         StringBuilder stackIn_36_1 = null;
@@ -86,7 +86,7 @@ final class ka {
           var3_int = param0.length();
           if (param2 >= ~var3_int &&
             var3_int <= 12) {
-            var4 = r.normalizeAccountName(param0, param2 ^ 11133);
+            var4 = CanvasInputAndProgressSupport.normalizeAccountName(param0, param2 ^ 11133);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!GuestPlayConfirmationForm.isAccountNameSeparator(var4.charAt(0), -33) &&

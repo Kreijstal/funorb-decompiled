@@ -26,7 +26,7 @@ final class RotarySelectorRenderer implements WidgetRenderer {
         if (param0 != 3100) {
           return false;
         }
-        if (null == r.field_i) {
+        if (null == CanvasInputAndProgressSupport.field_i) {
           return false;
         }
         if (ka.field_b != SoundCache.field_a) {
@@ -41,7 +41,7 @@ final class RotarySelectorRenderer implements WidgetRenderer {
         double var9 = 0.0;
         int var11 = 0;
         int var12 = 0;
-        fe var14 = !(param1 instanceof fe) ? null : (fe) (param1);
+        RotarySelectionButton var14 = !(param1 instanceof RotarySelectionButton) ? null : (RotarySelectionButton) (param1);
         double var9Lifetime1;
         int var11Lifetime1;
         int var12Lifetime1;

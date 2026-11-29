@@ -55,14 +55,14 @@ final class WeightedObjectCache {
             if (param1 != 0) {
               return;
             }
-            if (null == qf.field_b) {
+            if (null == AppletAndFaceSortState.field_b) {
               return;
             }
             stackIn_14_0 = GameApplet.field_f;
             stackIn_14_1 = false;
             stackIn_14_2 = null;
             stackIn_14_3 = null;
-            stackIn_14_4 = qf.field_b.getCodeBase();
+            stackIn_14_4 = AppletAndFaceSortState.field_b.getCodeBase();
             stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(GameKeyHandler.field_a).append("&u=");
             if (null != PasswordLengthRules.field_b) {
               stackIn_15_2 = null;

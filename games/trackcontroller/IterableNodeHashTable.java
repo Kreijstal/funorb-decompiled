@@ -36,7 +36,7 @@ final class IterableNodeHashTable implements Iterable {
         if (0 >= IndexedSoundEffects.field_d) {
           return false;
         }
-        if (!ij.alwaysTrue(1)) {
+        if (!CrossMarkCheckboxRenderer.alwaysTrue(1)) {
           return true;
         }
         return false;

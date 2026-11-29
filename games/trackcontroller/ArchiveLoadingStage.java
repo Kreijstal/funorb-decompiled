@@ -71,16 +71,16 @@ final class ArchiveLoadingStage {
           DiskCacheWorker.field_b = param4;
         }
         if (!(DraggableWidgetContainer.field_U <= param4)) {
-          mj.field_d = param4;
+          RotatedTrackSpriteFrames.field_d = param4;
         }
         TrackTileSprites.field_q[IntHashTable.field_c] = param0;
-        qf.field_a[IntHashTable.field_c] = param2;
+        AppletAndFaceSortState.field_a[IntHashTable.field_c] = param2;
         SpriteBackedWidgetStyle.field_b[IntHashTable.field_c] = param3;
         int var6 = param3 + (param2 + param0);
         int var7 = var6 == 0 ? 0 : param0 * 1000 / var6;
         TextLineMetrics.field_e[IntHashTable.field_c] = var7;
-        if (var7 < mj.field_d) {
-          mj.field_d = var7;
+        if (var7 < RotatedTrackSpriteFrames.field_d) {
+          RotatedTrackSpriteFrames.field_d = var7;
         }
         IntHashTable.field_c = IntHashTable.field_c + 1;
         if (var7 > DiskCacheWorker.field_b) {

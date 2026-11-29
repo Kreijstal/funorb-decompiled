@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ij implements WidgetRenderer {
+final class CrossMarkCheckboxRenderer implements WidgetRenderer {
     private int field_f;
     private int field_n;
     private BitmapFont field_i;
@@ -17,7 +17,7 @@ final class ij implements WidgetRenderer {
     private int field_g;
     static ArchiveSourceManager field_d;
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4, boolean param5, int param6) {
+    final static void sortFaceIndicesByDepth(byte param0, int param1, int param2, int param3, int param4, boolean param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_26_0 = 0;
@@ -73,8 +73,8 @@ final class ij implements WidgetRenderer {
                 }
               }
             }
-            ij.a((byte) 125, var9, param2, param3, var8, param5, param6);
-            ij.a((byte) 116, param1, param2, var10, param4, param5, var8);
+            CrossMarkCheckboxRenderer.sortFaceIndicesByDepth((byte) 125, var9, param2, param3, var8, param5, param6);
+            CrossMarkCheckboxRenderer.sortFaceIndicesByDepth((byte) 116, param1, param2, var10, param4, param5, var8);
             return;
           }
           for (var7_intLifetime1 = param4 - 1; param6 < var7_intLifetime1; var7_intLifetime1--) {
@@ -111,9 +111,9 @@ final class ij implements WidgetRenderer {
 
     final static void enqueueAndWriteProgressSubmission(PendingProgressSubmission param0, int param1, int param2) {
         try {
-          pa.field_c.addLast((byte) -115, param0);
+          ProgressRequestQueue.field_c.addLast((byte) -115, param0);
           if (param2 > -120) {
-            ij.alwaysTrue(63);
+            CrossMarkCheckboxRenderer.alwaysTrue(63);
           }
           MovingBlock.writeProgressSubmissionPacket(param0, 0, param1);
         } catch (RuntimeException runtimeException) {
@@ -148,14 +148,14 @@ final class ij implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        ed var11 = null;
+        CheckboxButton var11 = null;
         try {
-          if (param1 instanceof ed) {
+          if (param1 instanceof CheckboxButton) {
             stackIn_3_0 = (UiWidget) (param1);
           } else {
             stackIn_3_0 = null;
           }
-          var11 = (ed) (stackIn_3_0);
+          var11 = (CheckboxButton) (stackIn_3_0);
           if (var11 != null) {
             param3 = param3 & var11.field_B;
           }
@@ -194,16 +194,16 @@ final class ij implements WidgetRenderer {
         }
     }
 
-    final static void a(byte param0) {
+    final static void raiseVolumeToNextStep(byte param0) {
         int var1 = 0;
         if (param0 > -83) {
           field_j = (GameServiceMode) null;
         }
         if (224 > AchievementResponsesAndAudioSettings.field_b) {
           var1 = AchievementResponsesAndAudioSettings.field_b % 32;
-          qd.setMusicVolume(false, 32 + AchievementResponsesAndAudioSettings.field_b - var1);
+          CanvasAndMusicOutput.setMusicVolume(false, 32 + AchievementResponsesAndAudioSettings.field_b - var1);
         } else {
-          qd.setMusicVolume(false, 256);
+          CanvasAndMusicOutput.setMusicVolume(false, 256);
         }
     }
 
@@ -253,31 +253,31 @@ final class ij implements WidgetRenderer {
           TextFieldValidator.field_h = param1;
           MidiInstrumentPatch.field_i = true;
           if (TextFieldValidator.field_h == 0) {
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, FullscreenSubscriptionMessage.field_a, SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, FullscreenSubscriptionMessage.field_a, SingleChildWidgetContainer.field_C);
             var4 = var3_int + 3;
             LabeledWidgetContainer.field_I = new String[var4];
-            mj.field_b = new int[var4];
+            RotatedTrackSpriteFrames.field_b = new int[var4];
             for (var5 = 0; var5 < var4; var5++) {
-              mj.field_b[var5] = -1;
+              RotatedTrackSpriteFrames.field_b[var5] = -1;
             }
             PasswordLengthRules.field_c = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
               LabeledWidgetContainer.field_I[var5] = SingleChildWidgetContainer.field_C[var5];
             }
             LabeledWidgetContainer.field_I[var4 - 3] = "";
-            LabeledWidgetContainer.field_I[-2 + var4] = ma.field_a;
-            mj.field_b[-2 + var4] = 0;
+            LabeledWidgetContainer.field_I[-2 + var4] = CheckmarkCheckboxRenderer.field_a;
+            RotatedTrackSpriteFrames.field_b[-2 + var4] = 0;
             PasswordLengthRules.field_c[0] = 4;
             LabeledWidgetContainer.field_I[-1 + var4] = MovingBlock.field_k;
-            mj.field_b[-1 + var4] = 1;
+            RotatedTrackSpriteFrames.field_b[-1 + var4] = 1;
             PasswordLengthRules.field_c[1] = 5;
           } else if (TextFieldValidator.field_h == 1) {
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, FullscreenSubscriptionMessage.field_a, SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, FullscreenSubscriptionMessage.field_a, SingleChildWidgetContainer.field_C);
             var4 = var3_int + 2;
             LabeledWidgetContainer.field_I = new String[var4];
-            mj.field_b = new int[var4];
+            RotatedTrackSpriteFrames.field_b = new int[var4];
             for (var5 = 0; var5 < var4; var5++) {
-              mj.field_b[var5] = -1;
+              RotatedTrackSpriteFrames.field_b[var5] = -1;
             }
             PasswordLengthRules.field_c = new int[1];
             for (var5 = 0; var3_int > var5; var5++) {
@@ -285,20 +285,20 @@ final class ij implements WidgetRenderer {
             }
             LabeledWidgetContainer.field_I[-2 + var4] = "";
             LabeledWidgetContainer.field_I[var4 - 1] = MovingBlock.field_k;
-            mj.field_b[-1 + var4] = 0;
+            RotatedTrackSpriteFrames.field_b[-1 + var4] = 0;
             PasswordLengthRules.field_c[0] = 5;
           } else if (TextFieldValidator.field_h != 2) {
             if (TextFieldValidator.field_h == 3) {
               if (!rg.field_c.privilegedTasksEnabled) {
-                var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, WhirlpoolDigest.field_c, SingleChildWidgetContainer.field_C);
+                var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, WhirlpoolDigest.field_c, SingleChildWidgetContainer.field_C);
               } else {
-                var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, GameKeyHandler.field_b, SingleChildWidgetContainer.field_C);
+                var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, GameKeyHandler.field_b, SingleChildWidgetContainer.field_C);
               }
               var4 = var3_int + 2;
-              mj.field_b = new int[var4];
+              RotatedTrackSpriteFrames.field_b = new int[var4];
               LabeledWidgetContainer.field_I = new String[var4];
               for (var5 = 0; var5 < var4; var5++) {
-                mj.field_b[var5] = -1;
+                RotatedTrackSpriteFrames.field_b[var5] = -1;
               }
               PasswordLengthRules.field_c = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
@@ -306,15 +306,15 @@ final class ij implements WidgetRenderer {
               }
               LabeledWidgetContainer.field_I[-2 + var4] = "";
               LabeledWidgetContainer.field_I[-1 + var4] = MovingBlock.field_k;
-              mj.field_b[var4 - 1] = 0;
+              RotatedTrackSpriteFrames.field_b[var4 - 1] = 0;
               PasswordLengthRules.field_c[0] = 5;
             } else if (TextFieldValidator.field_h == 4) {
-              var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, DraggableWidgetContainer.field_O, SingleChildWidgetContainer.field_C);
+              var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, DraggableWidgetContainer.field_O, SingleChildWidgetContainer.field_C);
               var4 = 2 + var3_int;
               LabeledWidgetContainer.field_I = new String[var4];
-              mj.field_b = new int[var4];
+              RotatedTrackSpriteFrames.field_b = new int[var4];
               for (var5 = 0; var5 < var4; var5++) {
-                mj.field_b[var5] = -1;
+                RotatedTrackSpriteFrames.field_b[var5] = -1;
               }
               PasswordLengthRules.field_c = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
@@ -322,18 +322,18 @@ final class ij implements WidgetRenderer {
               }
               LabeledWidgetContainer.field_I[-2 + var4] = "";
               LabeledWidgetContainer.field_I[-1 + var4] = MovingBlock.field_k;
-              mj.field_b[-1 + var4] = 0;
+              RotatedTrackSpriteFrames.field_b[-1 + var4] = 0;
               PasswordLengthRules.field_c[0] = 5;
             } else {
               if (TextFieldValidator.field_h != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, MeshMaterial.field_e, SingleChildWidgetContainer.field_C);
+              var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, MeshMaterial.field_e, SingleChildWidgetContainer.field_C);
               var4 = var3_int + 3;
               LabeledWidgetContainer.field_I = new String[var4];
-              mj.field_b = new int[var4];
+              RotatedTrackSpriteFrames.field_b = new int[var4];
               for (var5 = 0; var5 < var4; var5++) {
-                mj.field_b[var5] = -1;
+                RotatedTrackSpriteFrames.field_b[var5] = -1;
               }
               PasswordLengthRules.field_c = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
@@ -341,14 +341,14 @@ final class ij implements WidgetRenderer {
               }
               LabeledWidgetContainer.field_I[-3 + var4] = "";
               LabeledWidgetContainer.field_I[-2 + var4] = GameStringTable.field_i;
-              mj.field_b[-2 + var4] = 0;
+              RotatedTrackSpriteFrames.field_b[-2 + var4] = 0;
               PasswordLengthRules.field_c[0] = 3;
               LabeledWidgetContainer.field_I[-1 + var4] = MovingBlock.field_k;
-              mj.field_b[var4 - 1] = 1;
+              RotatedTrackSpriteFrames.field_b[var4 - 1] = 1;
               PasswordLengthRules.field_c[1] = 5;
             }
           } else {
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, PendingProgressSubmission.substituteIndexedPlaceholders((byte) -64, new String[]{"<br><%0><br>"}, DropTargetWidgetContainer.field_J), SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, PendingProgressSubmission.substituteIndexedPlaceholders((byte) -64, new String[]{"<br><%0><br>"}, DropTargetWidgetContainer.field_J), SingleChildWidgetContainer.field_C);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(SingleChildWidgetContainer.field_C[var5])) {
@@ -364,7 +364,7 @@ final class ij implements WidgetRenderer {
             ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, 0, RichTextWidget.field_O, 0, var4);
             DisplayNameSelectionPanel.field_J = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, var4 + 1, DisplayNameSelectionPanel.field_J, 0, var3_int - var4 - 1);
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, PendingProgressSubmission.substituteIndexedPlaceholders((byte) -61, new String[]{"<br><%0><br>"}, AccountRequestState.field_a), SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, PendingProgressSubmission.substituteIndexedPlaceholders((byte) -61, new String[]{"<br><%0><br>"}, AccountRequestState.field_a), SingleChildWidgetContainer.field_C);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(SingleChildWidgetContainer.field_C[var5])) {
@@ -393,17 +393,17 @@ final class ij implements WidgetRenderer {
             }
             var6 = stackIn_25_0;
             var7 = var6 + var5 + 7;
-            mj.field_b = new int[var7];
+            RotatedTrackSpriteFrames.field_b = new int[var7];
             LabeledWidgetContainer.field_I = new String[var7];
             for (var8 = 0; var8 < var7; var8++) {
-              mj.field_b[var8] = -1;
+              RotatedTrackSpriteFrames.field_b[var8] = -1;
             }
             LabeledWidgetContainer.field_I[1] = ValidatedTextField.field_U;
             PasswordLengthRules.field_c = new int[2];
             LabeledWidgetContainer.field_I[0] = LogoMaterialsAndBase37Alphabet.field_c;
-            mj.field_b[1] = 0;
+            RotatedTrackSpriteFrames.field_b[1] = 0;
             PasswordLengthRules.field_c[1] = 2;
-            mj.field_b[3] = 1;
+            RotatedTrackSpriteFrames.field_b[3] = 1;
             LabeledWidgetContainer.field_I[2] = DisplayMode.field_d;
             LabeledWidgetContainer.field_I[4] = MidiInstrumentEnvelope.field_d;
             LabeledWidgetContainer.field_I[3] = uk.field_e;
@@ -420,7 +420,7 @@ final class ij implements WidgetRenderer {
               stackIn_32_0[stackIn_32_1] = stackIn_33_2;
             }
             LabeledWidgetContainer.field_I[var5 + 6] = null;
-            mj.field_b[var5 + 6] = -2;
+            RotatedTrackSpriteFrames.field_b[var5 + 6] = -2;
             for (var8Lifetime3 = 0; var6 > var8Lifetime3; var8Lifetime3++) {
               stackIn_38_0 = LabeledWidgetContainer.field_I;
               stackIn_38_1 = var8Lifetime3 + (var5 + 7);
@@ -431,12 +431,12 @@ final class ij implements WidgetRenderer {
               }
               stackIn_38_0[stackIn_38_1] = stackIn_39_2;
             }
-            fe.field_N = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
+            RotarySelectionButton.field_N = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           }
           GzipDecompressor.field_f.field_i = PasswordLengthRules.field_c.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < LabeledWidgetContainer.field_I.length; var4Lifetime1++) {
-            stackIn_88_0 = !(mj.field_b[var4Lifetime1] < 0);
+            stackIn_88_0 = !(RotatedTrackSpriteFrames.field_b[var4Lifetime1] < 0);
             var5Lifetime1 = GameScreenState.measureSelectedFontTextWidth(stackIn_88_0, 10, LabeledWidgetContainer.field_I[var4Lifetime1]);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
@@ -466,7 +466,7 @@ final class ij implements WidgetRenderer {
           EmailValidationResult.field_b = GzipDecompressor.field_f.field_i * (NineSliceFrame.field_e + AlternateBase37LoginCredentials.field_f << 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < LabeledWidgetContainer.field_I.length; var4Lifetime2++) {
             stackIn_110_0 = EmailValidationResult.field_b;
-            if (mj.field_b[var4Lifetime2] < 0) {
+            if (RotatedTrackSpriteFrames.field_b[var4Lifetime2] < 0) {
               stackIn_111_1 = PendingProgressSubmission.field_l;
             } else {
               stackIn_111_1 = ArchiveIndex.field_m;
@@ -481,7 +481,7 @@ final class ij implements WidgetRenderer {
           var4Lifetime3 = 0;
           var5Lifetime3 = MovingBlock.field_q;
           while (LabeledWidgetContainer.field_I.length > var4Lifetime3) {
-            var6Lifetime1 = mj.field_b[var4Lifetime3];
+            var6Lifetime1 = RotatedTrackSpriteFrames.field_b[var4Lifetime3];
             if (var6Lifetime1 < 0) {
               var5Lifetime3 = var5Lifetime3 + PendingProgressSubmission.field_l;
             } else {
@@ -500,7 +500,7 @@ final class ij implements WidgetRenderer {
           if (TextFieldValidator.field_h == 2) {
             GzipDecompressor.field_f.resetSelectionMode(-1, -1, param2, 113);
           } else {
-            GzipDecompressor.field_f.resetSelectionMode(0, GameScreen.findDialogOptionAt(MouseYAndWeekdayNames.mouseY, 0, kf.mouseX), param2, 106);
+            GzipDecompressor.field_f.resetSelectionMode(0, GameScreen.findDialogOptionAt(MouseYAndWeekdayNames.mouseY, 0, MouseXAndInputSupport.mouseX), param2, 106);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -510,7 +510,7 @@ final class ij implements WidgetRenderer {
         }
     }
 
-    ij(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CrossMarkCheckboxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_h = 1;
         this.field_g = 1;
         try {

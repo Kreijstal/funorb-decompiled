@@ -160,7 +160,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             return stackIn_5_0 != 0;
           }
           if (param3 == 1) {
-            rf.field_e = this;
+            DisplayModeAndClientState.field_e = this;
             this.field_I = param1 + (-this.field_m - param6);
             this.field_K = -param5 - this.field_p + param2;
           }
@@ -245,7 +245,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if ((!(this.field_B instanceof ButtonWidget) ||
             ((ButtonWidget) (this.field_B)).field_B) &&
             1 == this.field_r) {
-            var5_int = -this.field_K + (kf.mouseX - param1);
+            var5_int = -this.field_K + (MouseXAndInputSupport.mouseX - param1);
             var6 = -param0 + (-this.field_I + MouseYAndWeekdayNames.mouseY);
             if ((this.field_p != var5_int ||
               this.field_m != var6)) {

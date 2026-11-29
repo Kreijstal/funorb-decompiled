@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveSource {
-    static jb field_c;
+    static ClientAudioAndAccountSetup field_c;
     static int field_b;
     static volatile int liveMouseY;
     private static String field_z;
@@ -23,7 +23,7 @@ abstract class ArchiveSource {
     static {
         field_z = "wi.J(";
         field_b = 9;
-        field_c = new jb();
+        field_c = new ClientAudioAndAccountSetup();
         liveMouseY = -1;
     }
 }

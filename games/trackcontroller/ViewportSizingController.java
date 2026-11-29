@@ -261,7 +261,7 @@ final class ViewportSizingController {
         this.field_p = wf.field_b;
         this.field_n = AccountCreationResultPanel.field_pb;
         this.field_b.resizeViewport(this.field_f, this.field_v, (byte) 4);
-        mj.field_c = false;
+        RotatedTrackSpriteFrames.field_c = false;
         FullscreenFocusCanvas var2 = ProxyAuthenticationRequiredException.createFullscreenCanvas(param0, this.field_v, this.field_f, (byte) 28, rg.field_c, 0);
         if (var2 != null) {
           return var2;

@@ -132,7 +132,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_K = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(InterfaceFontAndSpriteResources.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, RankingResponseHandler.field_c.field_G, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(qd.field_a, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(CanvasAndMusicOutput.field_a, var1, (WidgetEventListener) null);
         this.field_F = new ButtonWidget(WeightedObjectCache.field_a, (WidgetEventListener) null);
         this.field_H = new ButtonWidget(ta.field_a, (WidgetEventListener) null);
         this.field_K.field_n = CommonInterfaceAssets.field_c;
@@ -147,7 +147,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         int var5 = 200;
         var3 += 50;
         this.addChild(false, var2);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_K, rg.field_a, 170, (byte) -13, var3, pb.field_b));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_K, rg.field_a, 170, (byte) -13, var3, KeyCodeAndFontSupport.field_b));
         this.field_F.setBounds(40, -3050, var3, var5, -var5 + 496 >> 1);
         this.field_H.setBounds(40, -3050, var3 + 15, 60, var4 + 3);
         this.field_H.field_l = (WidgetEventListener) (this);
@@ -263,7 +263,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     final static void j(int param0) {
         IntrusiveDequeCursor.field_a = HyperlinkRenderer.field_a.readString(param0 + param0);
         CharSequence var2 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
-        HighlightedTextWidgetRenderer.field_p = r.normalizeAccountName(var2, param0 - 11133);
+        HighlightedTextWidgetRenderer.field_p = CanvasInputAndProgressSupport.normalizeAccountName(var2, param0 - 11133);
     }
 
     final boolean handleKey(byte param0, char param1, UiWidget param2, int param3) {

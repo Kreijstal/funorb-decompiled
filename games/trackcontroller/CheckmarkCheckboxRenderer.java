@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ma implements WidgetRenderer {
+final class CheckmarkCheckboxRenderer implements WidgetRenderer {
     static long field_b;
     static int field_c;
     static String field_a;
 
-    final static PalettedBitmapFont a(int param0, byte param1, int param2, IndexedSprite[] param3, byte[] param4, int param5) {
+    final static PalettedBitmapFont buildOutlinedBitmapFont(int param0, byte param1, int param2, IndexedSprite[] param3, byte[] param4, int param5) {
         int var16_int = 0;
         byte[] array$0 = null;
         int var26 = 0;

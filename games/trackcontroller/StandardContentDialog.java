@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StandardContentDialog extends ContentTransitionDialog {
-    final static q a(boolean param0, int param1) {
+    final static ChatMessageRecord a(boolean param0, int param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -17,7 +17,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         QuickChatPhraseDefinition var9 = null;
         var7 = TrackController.field_F ? 1 : 0;
         if (param1 != 21552) {
-          return (q) null;
+          return (ChatMessageRecord) null;
         }
         var8 = HyperlinkRenderer.field_a;
         var2 = var8;
@@ -28,19 +28,19 @@ final class StandardContentDialog extends ContentTransitionDialog {
         NodeHashTable.field_h = var8.readUnsignedByte(16383);
         LogoMaterialsAndBase37Alphabet.field_a = var8.readLong((byte) 84);
         if (IndexedSpriteState.field_e == 2) {
-          jb.field_d = var8.readUnsignedShort((byte) -124);
+          ClientAudioAndAccountSetup.field_d = var8.readUnsignedShort((byte) -124);
           ka.field_c = var8.readUnsignedMedium(8);
         } else {
           ka.field_c = 0;
-          jb.field_d = 0;
+          ClientAudioAndAccountSetup.field_d = 0;
         }
         stackIn_11_0 = (var8.readUnsignedByte(16383) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
         FrameTimingAndBoardControlState.field_c = var8.readString(0);
         if (var4 != 0) {
-          o.field_b = var8.readString(0);
+          GameMenuText.field_b = var8.readString(0);
         } else {
-          o.field_b = FrameTimingAndBoardControlState.field_c;
+          GameMenuText.field_b = FrameTimingAndBoardControlState.field_c;
         }
         if (IndexedSpriteState.field_e == 1) {
           var8.readUnsignedShort((byte) -117);
@@ -54,13 +54,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
         if (!param0) {
           PcmSoundEffectVolumeEntry.field_l = NameSuggestionsPanel.readHuffmanCompressedText(-101, var8, 80);
           NetworkArchiveRequest.field_A = null;
-          return new q(param0);
+          return new ChatMessageRecord(param0);
         }
         var5 = var8.readUnsignedShort((byte) -67);
         try {
           var9 = od.field_a.a(98, var5);
           PcmSoundEffectVolumeEntry.field_l = var9.formatPhrasePreview((byte) 2);
-          if (o.field_b.equals(IntrusiveDequeCursor.field_a)) {
+          if (GameMenuText.field_b.equals(IntrusiveDequeCursor.field_a)) {
             stackIn_24_0 = null;
           } else {
             stackIn_24_0 = var9.field_r;
@@ -72,9 +72,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
           WeightedObjectCache.reportClientError((Throwable) ((Object) var6), param1 ^ 21552, "CC1");
           PcmSoundEffectVolumeEntry.field_l = null;
           NetworkArchiveRequest.field_A = null;
-          return new q(param0);
+          return new ChatMessageRecord(param0);
         }
-        return new q(param0);
+        return new ChatMessageRecord(param0);
     }
 
     StandardContentDialog(ModalDialogHost param0, UiWidget param1) {

@@ -196,7 +196,7 @@ final class SpriteBackedWidgetStyle {
           if (var45.field_x != null &&
             1 < var45.field_a) {
             var61 = var45.field_x;
-            pl.groupMeshFacesByPriority(SingleChildWidgetContainer.field_F, 1240830180, 0, 0, var61);
+            LeaderboardAndDisplayNameSupport.groupMeshFacesByPriority(SingleChildWidgetContainer.field_F, 1240830180, 0, 0, var61);
           } else {
             LabeledWidgetContainer.j(75);
           }
@@ -355,10 +355,10 @@ final class SpriteBackedWidgetStyle {
           if (param0 != 8770) {
             SpriteBackedWidgetStyle.resetFrameTimingHistory(77);
           }
-          if (pl.field_b != null) {
+          if (LeaderboardAndDisplayNameSupport.field_b != null) {
             try {
-              pl.field_b.seek(0L, true);
-              pl.field_b.write(24, param0 ^ -8771, HyperlinkRenderer.field_a.payload, HyperlinkRenderer.field_a.position);
+              LeaderboardAndDisplayNameSupport.field_b.seek(0L, true);
+              LeaderboardAndDisplayNameSupport.field_b.write(24, param0 ^ -8771, HyperlinkRenderer.field_a.payload, HyperlinkRenderer.field_a.position);
             } catch (Exception exception) {
             }
           }

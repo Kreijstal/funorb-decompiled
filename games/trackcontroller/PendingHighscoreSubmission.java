@@ -90,7 +90,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
           if (-1 == AccountNameValidationResult.field_c &&
             PendingProgressQuery.field_l == -1) {
             PendingProgressQuery.field_l = MouseYAndWeekdayNames.mouseY;
-            AccountNameValidationResult.field_c = kf.mouseX;
+            AccountNameValidationResult.field_c = MouseXAndInputSupport.mouseX;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {
@@ -130,13 +130,13 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
                 MenuSelectionState.field_j = true;
               }
             }
-            r.field_j = AccountNameValidationResult.field_c;
+            CanvasInputAndProgressSupport.field_j = AccountNameValidationResult.field_c;
           }
           ClientException.field_f = param1;
           if (!MenuSelectionState.field_j &&
             GameScreenState.field_d > ModalDialogHost.field_H &&
             GameScreen.mouseMoved) {
-            r.field_j = AccountNameValidationResult.field_c;
+            CanvasInputAndProgressSupport.field_j = AccountNameValidationResult.field_c;
             ModalDialogHost.field_H = 0;
             field_m = PendingProgressQuery.field_l;
           }

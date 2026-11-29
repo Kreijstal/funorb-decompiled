@@ -23,9 +23,9 @@ class HighlightedTextWidgetRenderer extends DefaultTextWidgetRenderer {
     final static boolean pollMasterArchiveIndex(byte param0) {
         if (param0 < 6) {
           HighlightedTextWidgetRenderer.clearStaticReferences(30);
-          return ij.field_d.loadMasterIndex(-119);
+          return CrossMarkCheckboxRenderer.field_d.loadMasterIndex(-119);
         }
-        return ij.field_d.loadMasterIndex(-119);
+        return CrossMarkCheckboxRenderer.field_d.loadMasterIndex(-119);
     }
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {

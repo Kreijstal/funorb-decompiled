@@ -645,11 +645,11 @@ class PacketBuffer extends IntrusiveNode {
           var7Lifetime1 = 0;
           var8Lifetime1 = TextLineMetrics.sampleFixedPointSine(var6Lifetime1, (byte) -47) >> 8;
           var9Lifetime1 = ValidationStatusWidget.a(2048, var6Lifetime1) >> 8;
-          if (kf.mouseX != -1 &&
+          if (MouseXAndInputSupport.mouseX != -1 &&
             -1 != MouseYAndWeekdayNames.mouseY) {
             var9Lifetime1 = -128;
             var8Lifetime1 = -MouseYAndWeekdayNames.mouseY + 240;
-            var7Lifetime1 = kf.mouseX - 320;
+            var7Lifetime1 = MouseXAndInputSupport.mouseX - 320;
           }
           var10 = 256.0 / Math.sqrt((double)(var7Lifetime1 * var7Lifetime1 + var8Lifetime1 * var8Lifetime1 + var9Lifetime1 * var9Lifetime1));
           var8Lifetime1 = (int)((double)var8Lifetime1 * var10);

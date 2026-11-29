@@ -14,15 +14,15 @@ final class ChatHistoryUpdates {
         if (param0 == 32) {
           return null;
         }
-        q var2 = (q) null;
-        ChatHistoryUpdates.appendUniqueChatMessage((q) null, true);
+        ChatMessageRecord var2 = (ChatMessageRecord) null;
+        ChatHistoryUpdates.appendUniqueChatMessage((ChatMessageRecord) null, true);
         return null;
     }
 
     public static void clearFullscreenAndQuitText(boolean param0) {
         if (param0) {
-          q var2 = (q) null;
-          ChatHistoryUpdates.appendUniqueChatMessage((q) null, false);
+          ChatMessageRecord var2 = (ChatMessageRecord) null;
+          ChatHistoryUpdates.appendUniqueChatMessage((ChatMessageRecord) null, false);
         }
         field_b = null;
         field_c = null;
@@ -32,13 +32,13 @@ final class ChatHistoryUpdates {
     final synchronized static long correctedCurrentTimeMillis(boolean param0) {
         long var1 = System.currentTimeMillis();
         if (we.field_c > var1) {
-          pa.field_b = pa.field_b + (we.field_c - var1);
+          ProgressRequestQueue.field_b = ProgressRequestQueue.field_b + (we.field_c - var1);
         }
         we.field_c = var1;
         if (param0) {
           field_c = (String) null;
         }
-        return pa.field_b + var1;
+        return ProgressRequestQueue.field_b + var1;
     }
 
     final static AccountServiceResult createAccountSuggestionsResult(String[] args, int param1) {
@@ -79,19 +79,19 @@ final class ChatHistoryUpdates {
           ChatHistoryUpdates.lowerVolumeToPreviousStep(-17);
         }
         if (AchievementResponsesAndAudioSettings.field_b <= 32) {
-          qd.setMusicVolume(false, 0);
+          CanvasAndMusicOutput.setMusicVolume(false, 0);
         } else {
           var1 = AchievementResponsesAndAudioSettings.field_b % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          qd.setMusicVolume(false, AchievementResponsesAndAudioSettings.field_b - var1);
+          CanvasAndMusicOutput.setMusicVolume(false, AchievementResponsesAndAudioSettings.field_b - var1);
         }
     }
 
-    final static void appendUniqueChatMessage(q param0, boolean param1) {
+    final static void appendUniqueChatMessage(ChatMessageRecord param0, boolean param1) {
         int var2_int = 0;
-        q var3 = null;
+        ChatMessageRecord var3 = null;
         int var4 = 0;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;

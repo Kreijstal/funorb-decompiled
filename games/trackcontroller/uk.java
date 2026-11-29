@@ -11,9 +11,9 @@ final class uk {
     final static int a(int param0) {
         if (param0 != 0) {
           field_d = (String) null;
-          return pa.idleTicks;
+          return ProgressRequestQueue.idleTicks;
         }
-        return pa.idleTicks;
+        return ProgressRequestQueue.idleTicks;
     }
 
     final static int parseDecimalInteger(CharSequence param0, int param1) {

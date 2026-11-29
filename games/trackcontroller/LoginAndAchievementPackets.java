@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class md {
+final class LoginAndAchievementPackets {
     static String field_f;
     static char field_d;
     static int[] keyQueue;
@@ -19,15 +19,15 @@ final class md {
         int var6 = 0;
         String var7 = null;
         try {
-          pl.field_a[0] = ta.field_c.nextInt();
-          pl.field_a[1] = ta.field_c.nextInt();
-          pl.field_a[3] = (int)MouseWheelInput.field_d;
-          pl.field_a[2] = (int)(MouseWheelInput.field_d >> 32);
+          LeaderboardAndDisplayNameSupport.field_a[0] = ta.field_c.nextInt();
+          LeaderboardAndDisplayNameSupport.field_a[1] = ta.field_c.nextInt();
+          LeaderboardAndDisplayNameSupport.field_a[3] = (int)MouseWheelInput.field_d;
+          LeaderboardAndDisplayNameSupport.field_a[2] = (int)(MouseWheelInput.field_d >> 32);
           PasswordValidator.field_p.position = 0;
-          PasswordValidator.field_p.writeInt(false, pl.field_a[0]);
-          PasswordValidator.field_p.writeInt(false, pl.field_a[1]);
-          PasswordValidator.field_p.writeInt(false, pl.field_a[2]);
-          PasswordValidator.field_p.writeInt(false, pl.field_a[3]);
+          PasswordValidator.field_p.writeInt(false, LeaderboardAndDisplayNameSupport.field_a[0]);
+          PasswordValidator.field_p.writeInt(false, LeaderboardAndDisplayNameSupport.field_a[1]);
+          PasswordValidator.field_p.writeInt(false, LeaderboardAndDisplayNameSupport.field_a[2]);
+          PasswordValidator.field_p.writeInt(false, LeaderboardAndDisplayNameSupport.field_a[3]);
           AccountRegistrationPanel.a(PasswordValidator.field_p, (byte) -69);
           PasswordValidator.field_p.writeShort(param1, (byte) -124);
           param0.writeCredentials((byte) -6, PasswordValidator.field_p);
@@ -51,7 +51,7 @@ final class md {
           if (param4) {
             var6 = var6 | 8;
           }
-          if (kg.field_a != null) {
+          if (GameKeyboardAndMusicState.field_a != null) {
             var6 = var6 | 16;
           }
           LevelView.field_C.writeByte(var6, (byte) -77);
@@ -60,8 +60,8 @@ final class md {
             var7 = "";
           }
           LevelView.field_C.writeString((byte) -57, var7);
-          if (null != kg.field_a) {
-            LevelView.field_C.writePrefixedString(kg.field_a, 126);
+          if (null != GameKeyboardAndMusicState.field_a) {
+            LevelView.field_C.writePrefixedString(GameKeyboardAndMusicState.field_a, 126);
           }
           NodeHashTableIterator.a(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, ~param3, PasswordValidator.field_p);
           LevelView.field_C.backpatchShortLength(LevelView.field_C.position - var5_int, (byte) -96);
@@ -104,14 +104,14 @@ final class md {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearLoginPacketReferences(boolean param0) {
         field_f = null;
         field_e = null;
         keyQueue = null;
         field_c = null;
         if (param0) {
           LoginCredentials var2 = (LoginCredentials) null;
-          md.writeLoginPacket((LoginCredentials) null, -5, false, 89, true);
+          LoginAndAchievementPackets.writeLoginPacket((LoginCredentials) null, -5, false, 89, true);
         }
     }
 

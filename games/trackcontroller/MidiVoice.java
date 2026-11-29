@@ -198,9 +198,9 @@ final class MidiVoice extends IntrusiveNode {
     final static void configureOverlayFonts(BitmapFont param0, int param1, int param2, BitmapFont param3) {
         try {
           FullscreenNoticeType.field_b = param0;
-          r.field_k = param3;
+          CanvasInputAndProgressSupport.field_k = param3;
           EmailLoginCredentials.field_f = param2;
-          jk.a(SoftwareRasterizer.field_k / param1, -120, SoftwareRasterizer.stride / 2);
+          jk.setOverlayCenter(SoftwareRasterizer.field_k / param1, -120, SoftwareRasterizer.stride / 2);
           vb.a(param3.field_H, param0.field_H + param0.field_u, param1 - 107, param0.field_H, param3.field_H + param3.field_u);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ha.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

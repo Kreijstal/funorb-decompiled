@@ -151,14 +151,14 @@ final class SocialContactEntry extends InheritableWidgetStyle {
                     if (var15 != -2147483648) {
                       var16 = var15 + var14Lifetime1 + (var13Lifetime1 - var6);
                       stackIn_27_0 = -1;
-                      stackIn_27_1 = rf.field_a.length;
+                      stackIn_27_1 = DisplayModeAndClientState.field_a.length;
                       if (var8 < 0) {
                         stackIn_28_2 = var16 << -var8;
                       } else {
                         stackIn_28_2 = var16 >> var8;
                       }
                       var17 = stackIn_27_0 + (stackIn_27_1 - stackIn_28_2);
-                      var18 = rf.field_a[var17];
+                      var18 = DisplayModeAndClientState.field_a[var17];
                       while (true) {
                         if (var18 >> 4 != 0) {
                           var17--;
@@ -168,14 +168,14 @@ final class SocialContactEntry extends InheritableWidgetStyle {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var18 = rf.field_a[var17];
+                          var18 = DisplayModeAndClientState.field_a[var17];
                           continue;
                         }
                         stackIn_39_0Lifetime1 = var17 << 4;
                         stackIn_39_1Lifetime1 = var18;
                         var19 = stackIn_39_0Lifetime1 + stackIn_39_1Lifetime1;
                         RankingResponseHandler.field_b[var19] = var9;
-                        rf.field_a[var17] = 1 + var18;
+                        DisplayModeAndClientState.field_a[var17] = 1 + var18;
                         if (param3.field_a > 0 &&
                           null != param3.field_x) {
                           dupTemp$0 = param3.field_x[var9];
@@ -281,7 +281,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
           SliderWidget.field_M = new byte[StatefulWidgetTheme.field_o][];
           vb.field_a = new int[StatefulWidgetTheme.field_o];
           var2.position = -(StatefulWidgetTheme.field_o * 8) + (param1.length - 7);
-          ab.field_a = var2.readUnsignedShort((byte) -57);
+          NamedRgbSpriteLoader.field_a = var2.readUnsignedShort((byte) -57);
           CrossfadingMidiPcmStream.field_p = var2.readUnsignedShort((byte) -119);
           var3 = (var2.readUnsignedByte(16383) & 255) + 1;
           var4 = 0;

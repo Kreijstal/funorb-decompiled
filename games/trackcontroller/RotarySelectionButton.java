@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fe extends ButtonWidget {
+final class RotarySelectionButton extends ButtonWidget {
     int field_I;
     static String field_J;
     static int field_L;
@@ -19,7 +19,7 @@ final class fe extends ButtonWidget {
           ProxySocketConnector.field_e.removeChildStream(param0);
           if (param1 != 2) {
             Archive var3 = (Archive) null;
-            fe.loadStartupLogoMeshesAndMaterials(-87, (Archive) null);
+            RotarySelectionButton.loadStartupLogoMeshesAndMaterials(-87, (Archive) null);
           }
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "fe.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -30,13 +30,13 @@ final class fe extends ButtonWidget {
         field_J = null;
         if (param0 > -85) {
           Archive var2 = (Archive) null;
-          fe.loadStartupLogoMeshesAndMaterials(126, (Archive) null);
+          RotarySelectionButton.loadStartupLogoMeshesAndMaterials(126, (Archive) null);
         }
     }
 
     final static void playMidiScore(boolean param0, MidiFile param1, int param2) {
         try {
-          kg.a(param0, (byte) 116, param2, param1);
+          GameKeyboardAndMusicState.changeMusicTrack(param0, (byte) 116, param2, param1);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "fe.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -60,7 +60,7 @@ final class fe extends ButtonWidget {
           var8_int = -this.field_p - param5 - (this.field_S - param2);
           var9 = -param6 - this.field_m + (-this.field_R + param1);
           if (this.field_I * this.field_I > var8_int * var8_int + var9 * var9) {
-            var10 = Math.atan2((double)var9, (double)var8_int) - md.field_a;
+            var10 = Math.atan2((double)var9, (double)var8_int) - LoginAndAchievementPackets.field_a;
             if (0.0 > var10) {
               var10 = var10 - 3.141592653589793 / (double)this.field_M;
             } else {
@@ -91,7 +91,7 @@ final class fe extends ButtonWidget {
         }
     }
 
-    private fe() throws Throwable {
+    private RotarySelectionButton() throws Throwable {
         throw new Error();
     }
 
@@ -120,7 +120,7 @@ final class fe extends ButtonWidget {
           LogoMaterialsAndBase37Alphabet.field_d = WeightedObjectCache.decodeLogoMaterialTable(12, var11);
           if (param0 != 30344) {
             var8 = (MidiFile) null;
-            fe.playMidiScore(true, (MidiFile) null, -7);
+            RotarySelectionButton.playMidiScore(true, (MidiFile) null, -7);
           }
           StartupLogoModels.field_a = new Model[var3];
           AchievementResponsesAndAudioSettings.field_c = new int[var3][];

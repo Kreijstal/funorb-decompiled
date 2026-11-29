@@ -43,7 +43,7 @@ final class ClientException extends RuntimeException {
           var1_int = MovingBlock.field_q;
           var2 = 0;
           if (TextFieldValidator.field_h == 2) {
-            var3_long = -fe.field_N + ChatHistoryUpdates.correctedCurrentTimeMillis(false);
+            var3_long = -RotarySelectionButton.field_N + ChatHistoryUpdates.correctedCurrentTimeMillis(false);
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -54,7 +54,7 @@ final class ClientException extends RuntimeException {
             return;
           }
           while (var3 < LabeledWidgetContainer.field_I.length) {
-            var4 = mj.field_b[var3];
+            var4 = RotatedTrackSpriteFrames.field_b[var3];
             if (var4 >= 0) {
               if (GzipDecompressor.field_f.field_e == var4) {
                 var5 = AccountNameValidationResult.field_a;
@@ -117,10 +117,10 @@ final class ClientException extends RuntimeException {
               var1_int = var1_int + AlternateBase37LoginCredentials.field_f;
             }
             if (0 > var4) {
-              r.field_k.drawString(var6, var8Lifetime1, FrameTimingAndBoardControlState.field_h + var1_int, var5, -1);
+              CanvasInputAndProgressSupport.field_k.drawString(var6, var8Lifetime1, FrameTimingAndBoardControlState.field_h + var1_int, var5, -1);
               var1_int = var1_int + PendingProgressSubmission.field_l;
             } else {
-              FullscreenNoticeType.field_b.drawString(var6, var8Lifetime1, dk.field_a + var1_int, var5, -1);
+              FullscreenNoticeType.field_b.drawString(var6, var8Lifetime1, QuickChatParameterLookup.field_a + var1_int, var5, -1);
               var1_int = var1_int + (NineSliceFrame.field_e + AlternateBase37LoginCredentials.field_f + ArchiveIndex.field_m);
             }
             var3++;
@@ -134,7 +134,7 @@ final class ClientException extends RuntimeException {
     }
 
     final static int b(byte param0) {
-        ij.field_d.pollArchiveSources((byte) 95);
+        CrossMarkCheckboxRenderer.field_d.pollArchiveSources((byte) 95);
         if (!SecondaryNodeDeque.field_d.pollNetwork(29166)) {
           return LoginMethod.pollArchiveSocketConnection((byte) -124);
         }

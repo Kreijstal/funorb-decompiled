@@ -11,7 +11,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     private boolean field_ob;
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, p.field_a, LabeledWidgetContainer.field_J, false, false);
+        super(param0, ProgressDialogRefresh.field_a, LabeledWidgetContainer.field_J, false, false);
         try {
           this.field_mb = param1;
         } catch (RuntimeException runtimeException) {
@@ -81,7 +81,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), p.field_a, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), ProgressDialogRefresh.field_a, var4);
           if (param1.success) {
             if (param1.field_f) {
               this.replaceContent(new RegistrationAgreementPane(this), param2 ^ -118);
@@ -101,7 +101,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             }
             if (param1.statusCode != 3) {
               if (param1.statusCode == 6) {
-                var5.addActionButton(-17040, md.field_c, 9);
+                var5.addActionButton(-17040, LoginAndAchievementPackets.field_c, 9);
               }
             } else {
               var5.addActionButton(-17040, LevelData.field_y, 7);

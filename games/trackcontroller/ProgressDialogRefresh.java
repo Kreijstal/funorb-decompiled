@@ -1,46 +1,46 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class p {
+final class ProgressDialogRefresh {
     static BitmapFont field_a;
 
-    final static void a(byte param0) {
+    final static void refreshProgressDialogAndResetHover(byte param0) {
         if (param0 != 25) {
           field_a = (BitmapFont) null;
           if (null == AlphaWidgetContainer.field_E) {
             if (null == GameScreenState.field_e) {
-              rf.a(true);
+              DisplayModeAndClientState.resetTooltipState(true);
               return;
             }
             GameScreenState.field_e.freezeNormalProgressAnimation((byte) 50);
-            rf.a(true);
+            DisplayModeAndClientState.resetTooltipState(true);
             return;
           }
           AlphaWidgetContainer.field_E.snapAndPruneDialogs(-113);
           if (null != GameScreenState.field_e) {
             GameScreenState.field_e.freezeNormalProgressAnimation((byte) 50);
-            rf.a(true);
+            DisplayModeAndClientState.resetTooltipState(true);
             return;
           }
-          rf.a(true);
+          DisplayModeAndClientState.resetTooltipState(true);
           return;
         }
         if (null != AlphaWidgetContainer.field_E) {
           AlphaWidgetContainer.field_E.snapAndPruneDialogs(-113);
           if (null == GameScreenState.field_e) {
-            rf.a(true);
+            DisplayModeAndClientState.resetTooltipState(true);
             return;
           }
           GameScreenState.field_e.freezeNormalProgressAnimation((byte) 50);
-          rf.a(true);
+          DisplayModeAndClientState.resetTooltipState(true);
           return;
         }
         if (null == GameScreenState.field_e) {
-          rf.a(true);
+          DisplayModeAndClientState.resetTooltipState(true);
           return;
         }
         GameScreenState.field_e.freezeNormalProgressAnimation((byte) 50);
-        rf.a(true);
+        DisplayModeAndClientState.resetTooltipState(true);
     }
 
     public static void clearStaticReferences(byte param0) {

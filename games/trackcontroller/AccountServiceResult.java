@@ -52,7 +52,7 @@ final class AccountServiceResult {
             return null;
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = r.normalizeAccountName(var6, -11133);
+          var2 = CanvasInputAndProgressSupport.normalizeAccountName(var6, -11133);
           if (param0 < 122) {
             field_d = (String) null;
           }
@@ -65,7 +65,7 @@ final class AccountServiceResult {
               return null;
             }
             var7 = (CharSequence) ((Object) var3.field_jb);
-            var4 = r.normalizeAccountName(var7, -11133);
+            var4 = CanvasInputAndProgressSupport.normalizeAccountName(var7, -11133);
             if (var4 == null) {
               var4 = var3.field_jb;
             }
@@ -126,7 +126,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static void appendBoundedChatHistory(q param0, byte param1) {
+    final static void appendBoundedChatHistory(ChatMessageRecord param0, byte param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -149,20 +149,20 @@ final class AccountServiceResult {
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < ProgressDialog.field_ab; var2_intLifetime1++) {
             if (~LoginPanel.field_C[var2_intLifetime1].field_e == ~param0.field_e) {
-              dupTemp$3 = LoginPanel.field_C[var2_intLifetime1].a((byte) -111);
+              dupTemp$3 = LoginPanel.field_C[var2_intLifetime1].getChatHistoryCategory((byte) -111);
               ProgressDialog.field_T[dupTemp$3] = ProgressDialog.field_T[dupTemp$3] + 1;
             }
           }
           if (param1 < 16) {
             field_d = (String) null;
           }
-          dupTemp$0 = param0.a((byte) -94);
+          dupTemp$0 = param0.getChatHistoryCategory((byte) -94);
           ProgressDialog.field_T[dupTemp$0] = ProgressDialog.field_T[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; var3 < ProgressDialog.field_ab; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_e == LoginPanel.field_C[var3].field_e) {
-              var4 = LoginPanel.field_C[var3].a((byte) -123);
+              var4 = LoginPanel.field_C[var3].getChatHistoryCategory((byte) -123);
               if (NetworkArchiveRequest.field_y < ProgressDialog.field_T[var4]) {
                 ProgressDialog.field_T[var4] = ProgressDialog.field_T[var4] - 1;
                 decompiledFrameRemainder0 = false;

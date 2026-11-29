@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class r extends IntrusiveNode {
+final class CanvasInputAndProgressSupport extends IntrusiveNode {
     static BitmapFont field_k;
     static BufferedSocket field_i;
     static int field_j;
@@ -9,7 +9,7 @@ final class r extends IntrusiveNode {
     public static void clearCanvasInputReferences(int param0) {
         field_i = null;
         if (param0 != -1) {
-          r.showProgressNotice(84);
+          CanvasInputAndProgressSupport.showProgressNotice(84);
         }
         field_k = null;
     }
@@ -25,13 +25,13 @@ final class r extends IntrusiveNode {
         AlphaWidgetContainer.field_E.showDialog((byte) -63, GameScreenState.field_e);
     }
 
-    private r() throws Throwable {
+    private CanvasInputAndProgressSupport() throws Throwable {
         throw new Error();
     }
 
     final static boolean shouldIncludeLoginIdentifier(boolean param0) {
         if (!param0) {
-          r.getAudioBufferDurationMillis(-40);
+          CanvasInputAndProgressSupport.getAudioBufferDurationMillis(-40);
         }
         return !LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 92) ? true : false;
     }

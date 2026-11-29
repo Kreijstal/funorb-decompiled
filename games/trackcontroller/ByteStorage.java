@@ -21,22 +21,22 @@ abstract class ByteStorage {
           try {
             var6 = null;
             var7 = null;
-            if (null != kb.field_d.field_t) {
-              DiskCacheWorker.field_c = new BufferedCacheFile(kb.field_d.field_t, 5200, 0);
-              kb.field_d.field_t = null;
-              var6 = new DiskArchiveStore(255, DiskCacheWorker.field_c, new BufferedCacheFile(kb.field_d.field_v, 12000, 0), 2097152);
+            if (null != GamePacketAndLoginState.field_d.field_t) {
+              DiskCacheWorker.field_c = new BufferedCacheFile(GamePacketAndLoginState.field_d.field_t, 5200, 0);
+              GamePacketAndLoginState.field_d.field_t = null;
+              var6 = new DiskArchiveStore(255, DiskCacheWorker.field_c, new BufferedCacheFile(GamePacketAndLoginState.field_d.field_v, 12000, 0), 2097152);
             }
             if (null != DiskCacheWorker.field_c) {
               if (null == LoginIdentifier.field_e) {
-                LoginIdentifier.field_e = new BufferedCacheFile[kb.field_d.field_q.length];
+                LoginIdentifier.field_e = new BufferedCacheFile[GamePacketAndLoginState.field_d.field_q.length];
               }
               if (LoginIdentifier.field_e[param1] == null) {
-                LoginIdentifier.field_e[param1] = new BufferedCacheFile(kb.field_d.field_q[param1], 12000, 0);
-                kb.field_d.field_q[param1] = null;
+                LoginIdentifier.field_e[param1] = new BufferedCacheFile(GamePacketAndLoginState.field_d.field_q[param1], 12000, 0);
+                GamePacketAndLoginState.field_d.field_q[param1] = null;
               }
               var7 = new DiskArchiveStore(param1, DiskCacheWorker.field_c, LoginIdentifier.field_e[param1], 2097152);
             }
-            var8 = ij.field_d.getOrCreateArchiveSource(103, param1, (DiskArchiveStore) (var6), param3, (DiskArchiveStore) (var7));
+            var8 = CrossMarkCheckboxRenderer.field_d.getOrCreateArchiveSource(103, param1, (DiskArchiveStore) (var6), param3, (DiskArchiveStore) (var7));
             var9 = 71 % ((param5 + 49) / 56);
             if (param2) {
               var8.prefetchAllGroups(6054);

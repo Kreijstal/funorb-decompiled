@@ -167,12 +167,12 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (LoginPanel.field_N == 11) {
             rg.clearStaticReferences(false);
           }
-          QuickChatPhraseDefinition.showLoadingProgressDialog(GrowableIntArray.field_i, 209, pb.field_a, SpriteBackedWidgetStyle.field_k);
+          QuickChatPhraseDefinition.showLoadingProgressDialog(GrowableIntArray.field_i, 209, KeyCodeAndFontSupport.field_a, SpriteBackedWidgetStyle.field_k);
           if (param0 <= 52) {
             java.awt.Canvas var3 = (java.awt.Canvas) null;
             EmailFormatValidator.a((byte) 125, (java.awt.Canvas) null);
           }
-          qd.drawRasterToCanvas(param1, 0, 0, 2901);
+          CanvasAndMusicOutput.drawRasterToCanvas(param1, 0, 0, 2901);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "l.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -191,7 +191,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             return;
           }
           while (var4 != null) {
-            md.writeAchievementSubmissionPacket(param1, var4, 99);
+            LoginAndAchievementPackets.writeAchievementSubmissionPacket(param1, var4, 99);
             var4 = (PendingAchievementSubmission) (LoginCredentials.field_b.next(10));
           }
           var2 = ByteStorage.field_b.first(2);

@@ -62,12 +62,12 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
         var1 = ConfirmedEmailAvailabilityValidator.mouseHandler;
         synchronized (var1) {
           SecondaryNodeDeque.mouseButton = ContentTransitionDialog.liveMouseButton;
-          pa.idleTicks = pa.idleTicks + 1;
+          ProgressRequestQueue.idleTicks = ProgressRequestQueue.idleTicks + 1;
           if (param0 != 66) {
             var3 = (java.net.URL) null;
             AlternateBase37LoginCredentials.applySessionOverridesToUrl((java.applet.Applet) null, (java.net.URL) null, false);
           }
-          kf.mouseX = BitPacketBuffer.liveMouseX;
+          MouseXAndInputSupport.mouseX = BitPacketBuffer.liveMouseX;
           MouseYAndWeekdayNames.mouseY = ArchiveSource.liveMouseY;
           GameScreen.mouseMoved = ConfirmedEmailAvailabilityValidator.inputPending;
           ConfirmedEmailAvailabilityValidator.inputPending = false;

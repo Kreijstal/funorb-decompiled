@@ -7,7 +7,7 @@ final class wf {
     static int[] field_c;
     static volatile int pendingClick;
 
-    final static boolean a(byte param0, String param1, String param2, String param3, AccountRegistrationPanel param4, boolean param5, int param6) {
+    final static boolean beginAccountCreation(byte param0, String param1, String param2, String param3, AccountRegistrationPanel param4, boolean param5, int param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_16_0 = null;
@@ -29,7 +29,7 @@ final class wf {
             return false;
           }
           AlphaWidgetContainer.field_E.showDialog((byte) -125, var8);
-          if (pa.b((byte) 91)) {
+          if (ProgressRequestQueue.isAppletStartupMarkerSet((byte) 91)) {
             var8.showAccountCreationConnectionFailure(-118);
             return true;
           }
@@ -83,10 +83,10 @@ final class wf {
         field_c = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isAdaptiveCanvasResizeAllowed(int param0) {
         if (param0 != -28510) {
           field_b = -55;
-          if (r.field_i == null) {
+          if (CanvasInputAndProgressSupport.field_i == null) {
             return false;
           }
           if (SoundCache.field_a.allowsGameServiceRequests(0)) {
@@ -94,7 +94,7 @@ final class wf {
           }
           return false;
         }
-        if (r.field_i == null) {
+        if (CanvasInputAndProgressSupport.field_i == null) {
           return false;
         }
         if (SoundCache.field_a.allowsGameServiceRequests(0)) {
@@ -103,7 +103,7 @@ final class wf {
         return false;
     }
 
-    final static String a(String param0, String param1, String param2, Archive param3, int param4) {
+    final static String formatArchiveGroupLoadingProgress(String param0, String param1, String param2, Archive param3, int param4) {
         RuntimeException var5 = null;
         String stackIn_2_0 = null;
         String stackIn_6_0 = null;
@@ -123,7 +123,7 @@ final class wf {
             return stackIn_2_0;
           }
           if (param4 < 3) {
-            wf.a(121);
+            wf.isAdaptiveCanvasResizeAllowed(121);
           }
           stackIn_6_0 = param2 + " - " + param3.getGroupLoadPercentByName(param0, 0) + "%";
           return stackIn_6_0;

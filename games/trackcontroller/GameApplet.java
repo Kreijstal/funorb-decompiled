@@ -27,9 +27,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_2_0 = null;
             return (java.applet.AppletContext) (stackIn_2_0);
           }
-          if (null != q.field_c &&
-            q.field_c != this) {
-            stackIn_10_0 = q.field_c.getAppletContext();
+          if (null != ChatMessageRecord.field_c &&
+            ChatMessageRecord.field_c != this) {
+            stackIn_10_0 = ChatMessageRecord.field_c.getAppletContext();
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getAppletContext();
@@ -95,7 +95,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          q.field_c = param0;
+          ChatMessageRecord.field_c = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -185,14 +185,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           if (decompiledFrameRemainder0) {
             if (null == TrackTileSprites.field_s) {
-              if (q.field_c == null) {
+              if (ChatMessageRecord.field_c == null) {
                 var2 = AppletEventSupport.field_c;
                 if (var4 != 0) {
-                  var2 = q.field_c;
+                  var2 = ChatMessageRecord.field_c;
                   var2 = TrackTileSprites.field_s;
                 }
               } else {
-                var2 = q.field_c;
+                var2 = ChatMessageRecord.field_c;
                 if (var4 != 0) {
                   var2 = TrackTileSprites.field_s;
                 }
@@ -223,7 +223,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           EditableTextField.field_M = true;
           vj.field_b = true;
           WeightedObjectCacheEntry.field_q = true;
-          mj.field_c = false;
+          RotatedTrackSpriteFrames.field_c = false;
           SecondaryNodeDeque.field_c = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -347,14 +347,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               -SecondaryNodeDeque.field_c + ChatHistoryUpdates.correctedCurrentTimeMillis(false) > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
-                if (kb.field_b > var2.width) {
+                if (GamePacketAndLoginState.field_b > var2.width) {
                   return;
                 }
                 if (var2.height < GameScreenMenuLayout.field_g) {
                   return;
                 }
               }
-              mj.field_c = true;
+              RotatedTrackSpriteFrames.field_c = true;
             }
             return;
           }
@@ -561,8 +561,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               if (decompiledFrameRemainder3) {
                 var1 = AppletEventSupport.field_c;
-                if (q.field_c != null) {
-                  var1 = q.field_c;
+                if (ChatMessageRecord.field_c != null) {
+                  var1 = ChatMessageRecord.field_c;
                 }
                 var2_ref = PlatformTaskDispatcher.field_m;
                 if (null != var2_ref) {
@@ -575,7 +575,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 RandomAccessCacheFile.recordMaximumHeapMegabytes((byte) 46);
                 this.replaceGameCanvas(-121);
-                ia.field_b = EmailAndRasterSupport.createComponentRasterBuffer(AccountCreationResultPanel.field_pb, true, wf.field_b, (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
+                ClientRasterAndDialogState.field_b = EmailAndRasterSupport.createComponentRasterBuffer(AccountCreationResultPanel.field_pb, true, wf.field_b, (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
                 this.initialise((byte) 122);
                 MidiInstrumentNoteUsage.field_i = SliderWidget.createGameClock(-17514);
                 do {
@@ -704,9 +704,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_4_0 = null;
             return (String) (stackIn_4_0);
           }
-          if (q.field_c != null &&
-            this != q.field_c) {
-            stackIn_12_0 = q.field_c.getParameter(param0);
+          if (ChatMessageRecord.field_c != null &&
+            this != ChatMessageRecord.field_c) {
+            stackIn_12_0 = ChatMessageRecord.field_c.getParameter(param0);
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getParameter(param0);
@@ -739,9 +739,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
-          if (q.field_c != null &&
-            this != q.field_c) {
-            stackIn_10_0 = q.field_c.getDocumentBase();
+          if (ChatMessageRecord.field_c != null &&
+            this != ChatMessageRecord.field_c) {
+            stackIn_10_0 = ChatMessageRecord.field_c.getDocumentBase();
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getDocumentBase();
@@ -781,13 +781,13 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               AppletEventSupport.field_c = this;
               AccountCreationResultPanel.field_pb = param4;
-              kb.field_b = param4;
+              GamePacketAndLoginState.field_b = param4;
               GameKeyHandler.field_a = param2;
               ActiveLevel.field_P = 0;
               DualLinkNode.field_i = 0;
               wf.field_b = param5;
               GameScreenMenuLayout.field_g = param5;
-              qf.field_b = CachedArchiveSource.b((byte) 77);
+              AppletAndFaceSortState.field_b = CachedArchiveSource.b((byte) 77);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param3, param1, true);
               rg.field_c = dupTemp$0;
               field_f = dupTemp$0;
@@ -832,9 +832,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         if (null != TrackTileSprites.field_s) {
           return null;
         }
-        if (q.field_c != null &&
-          this != q.field_c) {
-          return q.field_c.getCodeBase();
+        if (ChatMessageRecord.field_c != null &&
+          this != ChatMessageRecord.field_c) {
+          return ChatMessageRecord.field_c.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -904,8 +904,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (param0 >= -113) {
             this.run();
           }
-          if (null != q.field_c) {
-            q.field_c.destroy();
+          if (null != ChatMessageRecord.field_c) {
+            ChatMessageRecord.field_c.destroy();
           }
           try {
             this.shutdown(-24452);

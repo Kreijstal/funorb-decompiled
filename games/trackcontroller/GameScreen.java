@@ -43,7 +43,7 @@ final class GameScreen {
         while (MidiInstrumentPatch.e(127)) {
           this.handleMenuKeyboardInput((byte) -55);
         }
-        this.field_e.updateMenuSelection(-118, this.findMenuItemAt((byte) 6, kf.mouseX, MouseYAndWeekdayNames.mouseY), this.findMenuItemAt((byte) 6, ContentTransitionDialog.clickX, ArchiveSourceManager.clickY));
+        this.field_e.updateMenuSelection(-118, this.findMenuItemAt((byte) 6, MouseXAndInputSupport.mouseX, MouseYAndWeekdayNames.mouseY), this.findMenuItemAt((byte) 6, ContentTransitionDialog.clickX, ArchiveSourceManager.clickY));
         if (this.field_e.field_e != -1) {
           this.activateMenuItem(this.field_e.field_e, false, true);
         }
@@ -51,8 +51,8 @@ final class GameScreen {
           this.field_c == 3) {
           var4 = -1;
           var5 = -1;
-          if (kf.mouseX >= 576 &&
-            kf.mouseX < 602) {
+          if (MouseXAndInputSupport.mouseX >= 576 &&
+            MouseXAndInputSupport.mouseX < 602) {
             if (67 <= MouseYAndWeekdayNames.mouseY &&
               MouseYAndWeekdayNames.mouseY < 93) {
               var4 = 0;
@@ -62,7 +62,7 @@ final class GameScreen {
               var4 = 1;
             }
           }
-          if (null != this.findLevelListEntryAt(kf.mouseX, 2600, MouseYAndWeekdayNames.mouseY)) {
+          if (null != this.findLevelListEntryAt(MouseXAndInputSupport.mouseX, 2600, MouseYAndWeekdayNames.mouseY)) {
             var4 = 2;
           }
           if (ContentTransitionDialog.clickX >= 576 &&
@@ -123,7 +123,7 @@ final class GameScreen {
           this.field_h = ContentTransitionDialog.clickX;
         }
         var4Lifetime1 = -1;
-        var5Lifetime1 = this.findMenuItemAt((byte) 6, kf.mouseX, MouseYAndWeekdayNames.mouseY);
+        var5Lifetime1 = this.findMenuItemAt((byte) 6, MouseXAndInputSupport.mouseX, MouseYAndWeekdayNames.mouseY);
         if (var5Lifetime1 != -1) {
           var4Lifetime1 = this.resolveMenuAction(79, var5Lifetime1);
         }
@@ -168,7 +168,7 @@ final class GameScreen {
           var3_int = param1;
           var4 = MovingBlock.field_q;
           while (var3_int < LabeledWidgetContainer.field_I.length) {
-            var5 = mj.field_b[var3_int];
+            var5 = RotatedTrackSpriteFrames.field_b[var3_int];
             stackIn_13_0 = var5;
             if (stackIn_13_0 < 0) {
               var4 = var4 + PendingProgressSubmission.field_l;
@@ -434,7 +434,7 @@ final class GameScreen {
             throw new IllegalStateException("Unexpected optionNo: " + var6);
           }
           if (1 != WidgetThemeAndTooltipStyle.field_b) {
-            stackIn_11_0 = q.field_o;
+            stackIn_11_0 = ChatMessageRecord.field_o;
           } else {
             stackIn_11_0 = EmailFormatValidator.field_n;
           }
@@ -465,7 +465,7 @@ final class GameScreen {
         }
         if (var8 == 0) {
           if (26 == var6) {
-            stackIn_52_0 = kg.field_e;
+            stackIn_52_0 = GameKeyboardAndMusicState.field_e;
             stackIn_53_1 = (!TextHotspotBounds.field_i) ? 1 : 0;
             var10 = stackIn_52_0[stackIn_53_1];
             var11 = DisplayNameSelectionPanel.font.stringWidth(var7) - (-DisplayNameSelectionPanel.font.charWidth(' ') - var10.field_s);
@@ -485,7 +485,7 @@ final class GameScreen {
           var10_int = stackIn_42_0;
           SoftwareRasterizer.fillRectangle(param1 + 78, param2 + 13, 64, 2, var10_int);
           if (var6 == 2) {
-            stackIn_45_0 = qd.field_d;
+            stackIn_45_0 = CanvasAndMusicOutput.field_d;
           } else {
             stackIn_45_0 = AchievementResponsesAndAudioSettings.field_b;
           }
@@ -615,7 +615,7 @@ final class GameScreen {
           this.field_c == 7) {
           var3 = 1;
         }
-        this.field_e.resetSelectionMode(var3, this.findMenuItemAt((byte) 6, kf.mouseX, MouseYAndWeekdayNames.mouseY), param1, 120);
+        this.field_e.resetSelectionMode(var3, this.findMenuItemAt((byte) 6, MouseXAndInputSupport.mouseX, MouseYAndWeekdayNames.mouseY), param1, 120);
         if (this.field_c == 2 ||
           3 == this.field_c) {
           SecondaryNodeQueueWithCursor.field_b = this.getLevelListTargetScroll((byte) 125);
@@ -634,12 +634,12 @@ final class GameScreen {
         int var4Lifetime1;
         var5 = TrackController.field_F ? 1 : 0;
         if (2 <= LevelGrid.field_j &&
-          1 == kg.field_d) {
+          1 == GameKeyboardAndMusicState.field_d) {
           stackIn_6_0 = !(IsaacRandom.field_f);
           IsaacRandom.field_f = stackIn_6_0;
         }
         var2 = 86 / ((22 - param0) / 62);
-        if (kg.field_d == 13 &&
+        if (GameKeyboardAndMusicState.field_d == 13 &&
           -2147483648 != GameScreenMenuLayout.field_e[this.field_c]) {
           IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 5);
           EmailLoginCredentials.field_g = GameScreenMenuLayout.field_e[this.field_c];
@@ -647,7 +647,7 @@ final class GameScreen {
         boolean decompiledFrameRemainder0 = true;
         if (11 == this.field_c) {
           if (!this.field_e.isPointerSelectionInProgress(0)) {
-            if (kg.field_d == 96) {
+            if (GameKeyboardAndMusicState.field_d == 96) {
               if (0 >= this.field_e.field_e) {
                 this.field_e.field_e = 2;
               } else {
@@ -657,8 +657,8 @@ final class GameScreen {
               }
               this.field_e.field_a = false;
             } else {
-              if (kg.field_d != 97) {
-                if (99 == kg.field_d) {
+              if (GameKeyboardAndMusicState.field_d != 97) {
+                if (99 == GameKeyboardAndMusicState.field_d) {
                   if (-1 != this.field_e.field_e &&
                     this.field_e.field_e != 3) {
                     this.field_e.field_e = 3;
@@ -667,7 +667,7 @@ final class GameScreen {
                   }
                   this.field_e.field_a = false;
                 } else {
-                  if (kg.field_d == 98) {
+                  if (GameKeyboardAndMusicState.field_d == 98) {
                     if (3 == this.field_e.field_e) {
                       this.field_e.field_e = TextFieldValidator.field_i;
                     } else {
@@ -703,37 +703,37 @@ final class GameScreen {
             if (this.field_e.isPointerSelectionInProgress(0)) {
               this.field_e.setPendingPointerAction(0);
             } else {
-              if (kg.field_d != 97 && (kg.field_d != 80 ||
+              if (GameKeyboardAndMusicState.field_d != 97 && (GameKeyboardAndMusicState.field_d != 80 ||
                 MatchingFieldValidator.keyDown[81])) {
-                if (kg.field_d != 96 && (kg.field_d != 80 ||
+                if (GameKeyboardAndMusicState.field_d != 96 && (GameKeyboardAndMusicState.field_d != 80 ||
                   !MatchingFieldValidator.keyDown[81])) {
                   if (this.field_e.field_e >= 0) {
                     this.field_e.updateSelectionFromUpDownKeys((byte) -113);
                   } else {
                     var3 = GrowableIntArray.field_b.levelIndex;
-                    if (kg.field_d == 98) {
+                    if (GameKeyboardAndMusicState.field_d == 98) {
                       RandomAccessCacheFile.field_b = 2;
                       if (GrowableIntArray.field_b.levelIndex > 1) {
                         GrowableIntArray.field_b = LevelCatalog.levels[-2 + GrowableIntArray.field_b.levelIndex];
                       }
                       this.field_e.field_a = false;
                     }
-                    if (99 == kg.field_d) {
+                    if (99 == GameKeyboardAndMusicState.field_d) {
                       RandomAccessCacheFile.field_b = 2;
                       if (LevelCatalog.levels.length > GrowableIntArray.field_b.levelIndex) {
                         GrowableIntArray.field_b = LevelCatalog.levels[GrowableIntArray.field_b.levelIndex];
                       }
                       this.field_e.field_a = false;
                     }
-                    if (RandomAccessCacheFile.field_b == 0 && (kg.field_d == 83 ||
-                      kg.field_d == 84)) {
+                    if (RandomAccessCacheFile.field_b == 0 && (GameKeyboardAndMusicState.field_d == 83 ||
+                      GameKeyboardAndMusicState.field_d == 84)) {
                       if (GrowableIntArray.field_b.levelIndex > 1) {
                         GrowableIntArray.field_b = LevelCatalog.levels[-2 + GrowableIntArray.field_b.levelIndex];
                       }
                       this.field_e.field_a = false;
                     }
-                    if (RandomAccessCacheFile.field_b == 1 && (kg.field_d == 83 ||
-                      kg.field_d == 84)) {
+                    if (RandomAccessCacheFile.field_b == 1 && (GameKeyboardAndMusicState.field_d == 83 ||
+                      GameKeyboardAndMusicState.field_d == 84)) {
                       if (GrowableIntArray.field_b.levelIndex < LevelCatalog.levels.length) {
                         GrowableIntArray.field_b = LevelCatalog.levels[GrowableIntArray.field_b.levelIndex];
                       }
@@ -743,7 +743,7 @@ final class GameScreen {
                       var3 = var3 - GrowableIntArray.field_b.levelIndex;
                       SecondaryNodeQueueWithCursor.field_b = SecondaryNodeQueueWithCursor.field_b - 26 * var3;
                     } else {
-                      if (kg.field_d == 104) {
+                      if (GameKeyboardAndMusicState.field_d == 104) {
                         var4 = GrowableIntArray.field_b.levelIndex - 9;
                         if (var4 < 0) {
                           var4 = 0;
@@ -751,7 +751,7 @@ final class GameScreen {
                         GrowableIntArray.field_b = LevelCatalog.levels[var4];
                         this.field_e.field_a = false;
                       }
-                      if (kg.field_d == 105) {
+                      if (GameKeyboardAndMusicState.field_d == 105) {
                         var4Lifetime1 = 7 + GrowableIntArray.field_b.levelIndex;
                         if (var4Lifetime1 >= LevelCatalog.levels.length) {
                           var4Lifetime1 = LevelCatalog.levels.length - 1;
@@ -759,15 +759,15 @@ final class GameScreen {
                         GrowableIntArray.field_b = LevelCatalog.levels[var4Lifetime1];
                         this.field_e.field_a = false;
                       }
-                      if (kg.field_d == 102) {
+                      if (GameKeyboardAndMusicState.field_d == 102) {
                         this.field_e.field_a = false;
                         GrowableIntArray.field_b = LevelCatalog.levels[0];
                       }
-                      if (kg.field_d == 103) {
+                      if (GameKeyboardAndMusicState.field_d == 103) {
                         GrowableIntArray.field_b = LevelCatalog.levels[LevelCatalog.levels.length - 1];
                         this.field_e.field_a = false;
                       }
-                      if (84 == kg.field_d &&
+                      if (84 == GameKeyboardAndMusicState.field_d &&
                         1 + ArchiveIndex.field_i >= GrowableIntArray.field_b.levelIndex) {
                         IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 5);
                         SpriteState.field_w = null;
@@ -863,8 +863,8 @@ final class GameScreen {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (kf.mouseX >= var3 &&
-                kf.mouseX <= (32 + var3) &&
+              if (MouseXAndInputSupport.mouseX >= var3 &&
+                MouseXAndInputSupport.mouseX <= (32 + var3) &&
                 MouseYAndWeekdayNames.mouseY >= var4 &&
                 MouseYAndWeekdayNames.mouseY <= (32 + var4)) {
                 var7 = var8;
@@ -911,7 +911,7 @@ final class GameScreen {
           if ((1 << var7 & var5) != 0) {
             DisplayNameSelectionPanel.font.drawCentred(SecondaryNodeQueueWithCursor.field_a, 320, 250, 0, -1);
           } else {
-            DisplayNameSelectionPanel.font.drawCentred(kb.field_c, 320, 250, 7, -1);
+            DisplayNameSelectionPanel.font.drawCentred(GamePacketAndLoginState.field_c, 320, 250, 7, -1);
           }
           if ((var5 & 1 << var7) != 0) {
             AchievementIconResources.field_b[var7].drawTransparent(256, 282);
@@ -1191,7 +1191,7 @@ final class GameScreen {
                       stackIn_76_0 = (RandomAccessCacheFile.field_b != 1) ? 15252224 : 8110658;
                       var4 = stackIn_76_0;
                       TrackTileSprites.tileSprites[53].drawTinted(576, 431, var4);
-                      var5 = this.findLevelListEntryAt(kf.mouseX, 2600, MouseYAndWeekdayNames.mouseY);
+                      var5 = this.findLevelListEntryAt(MouseXAndInputSupport.mouseX, 2600, MouseYAndWeekdayNames.mouseY);
                       var6 = 269 - (-(26 * (1 - GrowableIntArray.field_b.levelIndex)) - SecondaryNodeQueueWithCursor.field_b);
                       var7 = 359;
                       var8 = 62 + DisplayNameSelectionPanel.font.field_u;
@@ -1233,7 +1233,7 @@ final class GameScreen {
                   stackIn_100_1 = (0 != IntHashTable.field_e);
                   stackIn_103_2 = (0 != ValidationStatusIcon.field_L.score);
                   stackIn_106_3 = (0 != ValidationStatusIcon.field_L.score);
-                  ((BitmapFont) (Object) stackIn_99_0).drawCentred(vj.a(stackIn_100_1, stackIn_103_2, stackIn_106_3, 118), 320, 180 + DisplayNameSelectionPanel.font.field_G, 5, -1);
+                  ((BitmapFont) (Object) stackIn_99_0).drawCentred(vj.getSaveResultsRequirementLine(stackIn_100_1, stackIn_103_2, stackIn_106_3, 118), 320, 180 + DisplayNameSelectionPanel.font.field_G, 5, -1);
                   stackIn_108_0 = DisplayNameSelectionPanel.font;
                   stackIn_109_1 = (0 != ValidationStatusIcon.field_L.score);
                   stackIn_112_2 = (IntHashTable.field_e != 0);
@@ -1514,7 +1514,7 @@ final class GameScreen {
                                                                     stackIn_156_1 = 0;
                                                                   }
                                                                   var6 = stackIn_155_0 + stackIn_156_1;
-                                                                  var7 = -var6 + kf.mouseX - 78 << 2;
+                                                                  var7 = -var6 + MouseXAndInputSupport.mouseX - 78 << 2;
                                                                   if (0 <= var7) {
                                                                     if (var7 >= 256) {
                                                                       SocketArchiveRequestConnection.a(256, (byte) -74);
@@ -1536,10 +1536,10 @@ final class GameScreen {
                                                               else {
                                                                 if (var6 == 3) {
                                                                   if (this.field_e.isMinimumValueShortcutPressed(true)) {
-                                                                    qd.setMusicVolume(false, 0);
+                                                                    CanvasAndMusicOutput.setMusicVolume(false, 0);
                                                                   }
                                                                   if (this.field_e.isMaximumValueShortcutPressed(param3 - 293)) {
-                                                                    qd.setMusicVolume(false, 256);
+                                                                    CanvasAndMusicOutput.setMusicVolume(false, 256);
                                                                   }
                                                                   if (this.field_e.isPointerSelectionInProgress(0)) {
                                                                     stackIn_174_0 = this.getMenuLeft((byte) 99);
@@ -1549,19 +1549,19 @@ final class GameScreen {
                                                                       stackIn_175_1 = param2 * GameScreenMenuLayout.field_d[this.field_c];
                                                                     }
                                                                     var6 = stackIn_174_0 + stackIn_175_1;
-                                                                    var7Lifetime1 = -var6 + (kf.mouseX - 78) << 2;
+                                                                    var7Lifetime1 = -var6 + (MouseXAndInputSupport.mouseX - 78) << 2;
                                                                     if (var7Lifetime1 < 0) {
-                                                                      qd.setMusicVolume(false, 0);
+                                                                      CanvasAndMusicOutput.setMusicVolume(false, 0);
                                                                     } else {
                                                                       if (var7Lifetime1 < 256) {
-                                                                        qd.setMusicVolume(false, var7Lifetime1);
+                                                                        CanvasAndMusicOutput.setMusicVolume(false, var7Lifetime1);
                                                                       } else {
-                                                                        qd.setMusicVolume(false, 256);
+                                                                        CanvasAndMusicOutput.setMusicVolume(false, 256);
                                                                       }
                                                                     }
                                                                   }
                                                                   if (this.field_e.isRightKeyPressed(0)) {
-                                                                    ij.a((byte) -109);
+                                                                    CrossMarkCheckboxRenderer.raiseVolumeToNextStep((byte) -109);
                                                                   }
                                                                   if (this.field_e.isLeftKeyPressed((byte) 11)) {
                                                                     ChatHistoryUpdates.lowerVolumeToPreviousStep(13);

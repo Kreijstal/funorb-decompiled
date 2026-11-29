@@ -5,7 +5,7 @@ import java.io.*;
 
 final class uj {
     static QuickChatParameterType field_a;
-    static jb field_b;
+    static ClientAudioAndAccountSetup field_b;
     static WidgetThemeAndTooltipStyle field_c;
 
     final static String a(int param0) {
@@ -97,7 +97,7 @@ final class uj {
             LevelView.field_C = new BitPacketBuffer(param4);
             ByteArrayPoolSupport.field_c = param6;
             SpriteBackedButtonRenderer.field_o = param0;
-            ma.field_c = param2;
+            CheckmarkCheckboxRenderer.field_c = param2;
             PendingReflectionCheck.field_k = param11;
             ContentTransitionDialog.field_Z = param12;
             rg.field_b = param5;
@@ -113,7 +113,7 @@ final class uj {
               return;
             }
             try {
-              pl.field_b = new BufferedCacheFile(ViewportSizingController.field_o.field_p, 64, 0);
+              LeaderboardAndDisplayNameSupport.field_b = new BufferedCacheFile(ViewportSizingController.field_o.field_p, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -147,6 +147,6 @@ final class uj {
 
     static {
         field_a = new QuickChatParameterType(13, 0, 1, 0);
-        field_b = new jb();
+        field_b = new ClientAudioAndAccountSetup();
     }
 }

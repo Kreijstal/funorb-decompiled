@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ld {
+final class HalfBlendRgbTriangleRasterizer {
     static String field_a;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, boolean param13, int param14, int[] param15, int param16) {
+    final static void rasterizeHalfBlendedRgbTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, boolean param13, int param14, int[] param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -66,7 +66,7 @@ final class ld {
             var34 = -param11 + param9;
             if (!param13) {
               var43 = (int[]) null;
-              ld.a(29, 6, -127, -98, -7, 42, 31, -8, 40, -32, 19, -107, 30, true, 124, (int[]) null, -97);
+              HalfBlendRgbTriangleRasterizer.rasterizeHalfBlendedRgbTriangle(29, 6, -127, -98, -7, 42, 31, -8, 40, -32, 19, -107, 30, true, 124, (int[]) null, -97);
             }
             if (param8 != param11) {
               var26 = param2 << 16;
@@ -347,20 +347,20 @@ final class ld {
         field_a = null;
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void applyAccountValidationResponse(boolean param0, boolean param1) {
         LabeledWidgetContainer.field_Q.setValidationResponse(param0, param1);
         if (!param1) {
-          ld.a(false, true);
+          HalfBlendRgbTriangleRasterizer.applyAccountValidationResponse(false, true);
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void selectLocalizedClientMessages(int param0, byte param1) {
         NodeHashTableIterator.field_f = TrackController.field_E[param0];
         if (param1 != -29) {
           return;
         }
         ArchiveIndex.field_t = LevelData.field_u[param0];
-        jb.field_c = HuffmanTextDecoder.field_c[param0];
+        ClientAudioAndAccountSetup.field_c = HuffmanTextDecoder.field_c[param0];
     }
 
     static {

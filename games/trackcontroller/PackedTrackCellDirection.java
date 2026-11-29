@@ -10,8 +10,8 @@ final class PackedTrackCellDirection extends IntrusiveNode {
 
     final static void replaceContentWithLoginForm(String param0, byte param1, String param2) {
         try {
-          if (kb.field_a != null) {
-            kb.field_a.closeDialog(20252);
+          if (GamePacketAndLoginState.field_a != null) {
+            GamePacketAndLoginState.field_a.closeDialog(20252);
           }
           LevelView.field_y = new LoginPanel(param0, param2, false, true, true);
           int var3_int = -95 / ((param1 + 25) / 60);

@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jb {
+final class ClientAudioAndAccountSetup {
     static boolean field_a;
     static String field_c;
     static int field_d;
     static int[] field_b;
 
-    final static void a(String param0, boolean param1, boolean param2, int param3) {
+    final static void openAccountForm(String param0, boolean param1, boolean param2, int param3) {
         try {
           if (param3 != 0) {
             PlatformTaskDispatcher var5 = (PlatformTaskDispatcher) null;
-            jb.a((byte) -108, true, (MidiPlayer) null, -51, (java.awt.Component) null, 84, (PlatformTaskDispatcher) null, 73);
+            ClientAudioAndAccountSetup.initializeGameAudioOutputs((byte) -108, true, (MidiPlayer) null, -51, (java.awt.Component) null, 84, (PlatformTaskDispatcher) null, 73);
           }
           PendingBytePairRequest.resetAccountLoginState(640);
           AlphaWidgetContainer.field_E.closeAllDialogs(24910);
@@ -23,7 +23,7 @@ final class jb {
         }
     }
 
-    final static void a(byte param0, boolean param1, MidiPlayer param2, int param3, java.awt.Component param4, int param5, PlatformTaskDispatcher param6, int param7) {
+    final static void initializeGameAudioOutputs(byte param0, boolean param1, MidiPlayer param2, int param3, java.awt.Component param4, int param5, PlatformTaskDispatcher param6, int param7) {
         try {
           AudioOutput.configureAudio(param7, param1, 10);
           PrimaryAudioOutputState.field_b = AudioOutput.createOutput(param6, param4, 0, param3);
@@ -42,14 +42,14 @@ final class jb {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void resetArchiveConnectionErrors(boolean param0) {
         SecondaryNodeDeque.field_d.field_e = 0;
         if (param0) {
           SecondaryNodeDeque.field_d.field_b = 0;
           return;
         }
         PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
-        jb.a((byte) -13, true, (MidiPlayer) null, 60, (java.awt.Component) null, 58, (PlatformTaskDispatcher) null, -3);
+        ClientAudioAndAccountSetup.initializeGameAudioOutputs((byte) -13, true, (MidiPlayer) null, 60, (java.awt.Component) null, 58, (PlatformTaskDispatcher) null, -3);
         SecondaryNodeDeque.field_d.field_b = 0;
     }
 

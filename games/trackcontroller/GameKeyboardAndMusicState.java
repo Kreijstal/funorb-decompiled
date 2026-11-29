@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kg {
+final class GameKeyboardAndMusicState {
     static Sprite[] field_e;
     static String field_a;
     static boolean field_f;
@@ -20,7 +20,7 @@ final class kg {
         field_b = null;
     }
 
-    final static void a(boolean param0, byte param1, int param2, MidiFile param3) {
+    final static void changeMusicTrack(boolean param0, byte param1, int param2, MidiFile param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Object var5 = null;
@@ -32,7 +32,7 @@ final class kg {
         try {
           var4_int = -101 % ((param1 - 11) / 46);
           if (null != SocketArchiveRequestConnection.field_n) {
-            ia.switchMidiScore(param0, param2, 1048576, 1000000, param3);
+            ClientRasterAndDialogState.switchMidiScore(param0, param2, 1048576, 1000000, param3);
           }
           if (DraggableWidgetContainer.field_P == null) {
             return;

@@ -203,7 +203,7 @@ final class ActiveLevel extends LevelGrid {
         this.phase = param1;
         var7 = this.phase;
         if (var7 == 2) {
-          fe.playMidiScore(false, Model.field_P[2], param0 ^ 503);
+          RotarySelectionButton.playMidiScore(false, Model.field_P[2], param0 ^ 503);
           IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 3);
           var4 = this.field_X >> 1;
           var5 = this.level.field_v + var4;
@@ -244,7 +244,7 @@ final class ActiveLevel extends LevelGrid {
             ArchiveIndex.field_i = this.level.levelIndex;
             var7_ref_dh = new PendingProgressSubmission(0, -1 + this.level.levelIndex, this.field_R, this.field_bb, this.field_cb, this.field_E);
             if (!ProgressMessageDialog.s(param0 - 205)) {
-              ij.enqueueAndWriteProgressSubmission(var7_ref_dh, 5, -124);
+              CrossMarkCheckboxRenderer.enqueueAndWriteProgressSubmission(var7_ref_dh, 5, -124);
             } else {
               MenuSelectionState.field_h.addLast((byte) -97, var7_ref_dh);
             }
@@ -605,7 +605,7 @@ final class ActiveLevel extends LevelGrid {
         int var4;
         var4 = TrackController.field_F ? 1 : 0;
         ModalDialog.a(10, 0);
-        fe.playMidiScore((param0 == 0), Model.field_P[param0], 256);
+        RotarySelectionButton.playMidiScore((param0 == 0), Model.field_P[param0], 256);
         if (param1 <= 110) {
           this.setPhase(27, 2);
         }
@@ -800,7 +800,7 @@ final class ActiveLevel extends LevelGrid {
           stackIn_65_1 = (MatchingFieldValidator.keyDown[97]) ? 1 : 0;
           var8 = stackIn_62_0 + stackIn_65_1;
           if (SecondaryNodeDeque.mouseButton != 0) {
-            var9 = (kf.mouseX - 16) / 26;
+            var9 = (MouseXAndInputSupport.mouseX - 16) / 26;
             var10 = (MouseYAndWeekdayNames.mouseY - 48) / 26;
             if (var10 >= 0 &&
               var9 >= 0 &&
@@ -1223,7 +1223,7 @@ final class ActiveLevel extends LevelGrid {
           SavedRasterState.field_p = true;
           this.field_A.field_e = 0;
           this.field_z = false;
-          fe.playMidiScore(true, Model.field_P[1], 256);
+          RotarySelectionButton.playMidiScore(true, Model.field_P[1], 256);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ri.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -1407,7 +1407,7 @@ final class ActiveLevel extends LevelGrid {
           stackIn_7_1 = !(this.field_z);
           super.drawGrid(stackIn_7_1, 0, true);
           IndexedSpriteState.field_d.drawTransparent(0, 0);
-          var2_int = kf.mouseX - 467;
+          var2_int = MouseXAndInputSupport.mouseX - 467;
           var3 = MouseYAndWeekdayNames.mouseY - 138;
           if (var2_int >= 0) {
             if (26 + GameServiceMode.field_b.field_G > var3) {
@@ -1780,7 +1780,7 @@ final class ActiveLevel extends LevelGrid {
         while (this.floorKind.length > var3) {
           var5 = this.field_a;
           for (var6 = 0; this.floorKind[0].length > var6; var6++) {
-            if (NanoFrameTimer.a(var5, MouseYAndWeekdayNames.mouseY, 10, 26, var2, kf.mouseX, 26)) {
+            if (NanoFrameTimer.a(var5, MouseYAndWeekdayNames.mouseY, 10, 26, var2, MouseXAndInputSupport.mouseX, 26)) {
               if (this.floorKind[var3][var6] != 1) {
                 if (this.floorKind[var3][var6] != 2) {
                   if (this.floorKind[var3][var6] >= 3 &&
@@ -1810,11 +1810,11 @@ final class ActiveLevel extends LevelGrid {
           var3++;
         }
         if (this.field_u == null) {
-          if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 229, kf.mouseX, 208)) {
+          if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 229, MouseXAndInputSupport.mouseX, 208)) {
             CommonInterfaceAssets.field_b = 5;
           } else {
-            if (!NanoFrameTimer.a(FrameTimingAndBoardControlState.field_a.field_r, MouseYAndWeekdayNames.mouseY, 10, FrameTimingAndBoardControlState.field_a.field_t, FrameTimingAndBoardControlState.field_a.field_o, kf.mouseX, FrameTimingAndBoardControlState.field_a.field_q)) {
-              if (NanoFrameTimer.a(WhirlpoolDigest.field_o.field_r, MouseYAndWeekdayNames.mouseY, 10, WhirlpoolDigest.field_o.field_t, WhirlpoolDigest.field_o.field_o, kf.mouseX, WhirlpoolDigest.field_o.field_q)) {
+            if (!NanoFrameTimer.a(FrameTimingAndBoardControlState.field_a.field_r, MouseYAndWeekdayNames.mouseY, 10, FrameTimingAndBoardControlState.field_a.field_t, FrameTimingAndBoardControlState.field_a.field_o, MouseXAndInputSupport.mouseX, FrameTimingAndBoardControlState.field_a.field_q)) {
+              if (NanoFrameTimer.a(WhirlpoolDigest.field_o.field_r, MouseYAndWeekdayNames.mouseY, 10, WhirlpoolDigest.field_o.field_t, WhirlpoolDigest.field_o.field_o, MouseXAndInputSupport.mouseX, WhirlpoolDigest.field_o.field_q)) {
                 CommonInterfaceAssets.field_b = 7;
               }
             } else {
@@ -1823,7 +1823,7 @@ final class ActiveLevel extends LevelGrid {
           }
           if (this.level.levelIndex != 1) {
             if (3 == this.level.levelIndex &&
-              NanoFrameTimer.a(68, MouseYAndWeekdayNames.mouseY, 10, 312, 386, kf.mouseX, 78)) {
+              NanoFrameTimer.a(68, MouseYAndWeekdayNames.mouseY, 10, 312, 386, MouseXAndInputSupport.mouseX, 78)) {
               var3Lifetime1 = 1;
               if (this.playerRow == -2) {
                 var4 = (MovingBlock) (this.movingBlocks.first(2));
@@ -1843,8 +1843,8 @@ final class ActiveLevel extends LevelGrid {
               }
             }
           } else {
-            if (!NanoFrameTimer.a(68, MouseYAndWeekdayNames.mouseY, 10, 312, 74, kf.mouseX, 52)) {
-              if (NanoFrameTimer.a(120, MouseYAndWeekdayNames.mouseY, 10, 208, 386, kf.mouseX, 78)) {
+            if (!NanoFrameTimer.a(68, MouseYAndWeekdayNames.mouseY, 10, 312, 74, MouseXAndInputSupport.mouseX, 52)) {
+              if (NanoFrameTimer.a(120, MouseYAndWeekdayNames.mouseY, 10, 208, 386, MouseXAndInputSupport.mouseX, 78)) {
                 CommonInterfaceAssets.field_b = 11;
               }
             } else {
@@ -1852,9 +1852,9 @@ final class ActiveLevel extends LevelGrid {
             }
           }
         }
-        if (!NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 20, kf.mouseX, 26)) {
-          if (!NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 46, kf.mouseX, 26)) {
-            if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 72, kf.mouseX, 26)) {
+        if (!NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 20, MouseXAndInputSupport.mouseX, 26)) {
+          if (!NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 46, MouseXAndInputSupport.mouseX, 26)) {
+            if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 72, MouseXAndInputSupport.mouseX, 26)) {
               CommonInterfaceAssets.field_b = 9;
             }
           } else {
@@ -1863,7 +1863,7 @@ final class ActiveLevel extends LevelGrid {
         } else {
           CommonInterfaceAssets.field_b = 8;
         }
-        if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 98, kf.mouseX, 26)) {
+        if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 98, MouseXAndInputSupport.mouseX, 26)) {
           CommonInterfaceAssets.field_b = 10;
         }
         if (SavedRasterState.field_p ||
@@ -1892,10 +1892,10 @@ final class ActiveLevel extends LevelGrid {
             }
             AsyncRequest.field_r = TextHotspotBounds.concatenateText(116, new CharSequence[]{(CharSequence) ((Object) AsyncRequest.field_r), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) MouseInputHandler.field_e)});
           }
-          kb.field_a.closeDialog(20252);
-          r.showProgressNotice(-635);
+          GamePacketAndLoginState.field_a.closeDialog(20252);
+          CanvasInputAndProgressSupport.showProgressNotice(-635);
         } else {
-          kb.field_a.showConnectionFailure(44);
+          GamePacketAndLoginState.field_a.showConnectionFailure(44);
         }
     }
 

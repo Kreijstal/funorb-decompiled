@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rf {
+final class DisplayModeAndClientState {
     static int field_c;
     static int[] field_a;
     static int field_b;
     static String field_d;
     static DraggableWidgetContainer field_e;
 
-    public static void a(int param0) {
+    public static void clearDisplayModeReferences(int param0) {
         field_a = null;
         field_d = null;
         field_e = null;
         if (param0 != 0) {
           PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
-          rf.enumerateDisplayModes((PlatformTaskDispatcher) null, false);
+          DisplayModeAndClientState.enumerateDisplayModes((PlatformTaskDispatcher) null, false);
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingLeaderboardRequests(int param0, int param1) {
         int var3 = 0;
         PendingHighscoreSubmission var4 = null;
         PendingRankingTableRequest var5 = null;
@@ -47,7 +47,7 @@ final class rf {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean isAdaptiveResizeAvailable(int param0) {
         int var1 = 70 / ((param0 - 57) / 63);
         if (null == AsyncRequest.field_u) {
           return false;
@@ -58,8 +58,8 @@ final class rf {
         return false;
     }
 
-    final static void a(boolean param0) {
-        r.field_j = -1;
+    final static void resetTooltipState(boolean param0) {
+        CanvasInputAndProgressSupport.field_j = -1;
         if (!param0) {
           return;
         }
@@ -107,7 +107,7 @@ final class rf {
           var4 = new DisplayMode[var11.length >> 2];
           if (param1) {
             var8 = (PlatformTaskDispatcher) null;
-            rf.enumerateDisplayModes((PlatformTaskDispatcher) null, false);
+            DisplayModeAndClientState.enumerateDisplayModes((PlatformTaskDispatcher) null, false);
           }
           for (var5 = 0; var4.length > var5; var5++) {
             var6 = new DisplayMode();

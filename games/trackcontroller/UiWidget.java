@@ -142,7 +142,7 @@ class UiWidget extends IntrusiveNode {
         if (param1) {
           if (NodeHashTableIterator.field_c != 0 &&
             var5 != 0) {
-            this.handleWheel(kf.mouseX, param3, NodeHashTableIterator.field_c, param0, MouseYAndWeekdayNames.mouseY, this, (byte) 127);
+            this.handleWheel(MouseXAndInputSupport.mouseX, param3, NodeHashTableIterator.field_c, param0, MouseYAndWeekdayNames.mouseY, this, (byte) 127);
           }
           if (uk.clickButton != 0) {
             if (!this.pointerPressed(this, ArchiveSourceManager.clickY, ContentTransitionDialog.clickX, uk.clickButton, 0, param0, param3)) {
@@ -155,13 +155,13 @@ class UiWidget extends IntrusiveNode {
           }
           if (0 == SecondaryNodeDeque.mouseButton &&
             EmailLoginCredentials.field_h != 0) {
-            this.pointerReleased(this, false, MouseYAndWeekdayNames.mouseY, param3, kf.mouseX, param0);
-            var6 = rf.field_e;
+            this.pointerReleased(this, false, MouseYAndWeekdayNames.mouseY, param3, MouseXAndInputSupport.mouseX, param0);
+            var6 = DisplayModeAndClientState.field_e;
             if (var6 != null) {
               if (var6.field_l instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var6.field_l)).widgetDropped(var6, (DropTargetWidgetContainer) null, 21277);
               }
-              rf.field_e = null;
+              DisplayModeAndClientState.field_e = null;
             }
           }
         } else {
@@ -268,7 +268,7 @@ class UiWidget extends IntrusiveNode {
           if (param2 != -124) {
             return;
           }
-          var5_int = this.containsPointer(param1, param0, kf.mouseX, false, MouseYAndWeekdayNames.mouseY) ? 1 : 0;
+          var5_int = this.containsPointer(param1, param0, MouseXAndInputSupport.mouseX, false, MouseYAndWeekdayNames.mouseY) ? 1 : 0;
           if (var5_int != (this.field_q ? 1 : 0)) {
             stackIn_7_1 = (var5_int != 0);
             this.field_q = stackIn_7_1;
@@ -452,7 +452,7 @@ class UiWidget extends IntrusiveNode {
         }
         String var5 = ChatHistoryUpdates.getHoveredTooltipText(32);
         if (var5 != null) {
-          EditableTextField.field_O.drawTooltip((byte) -86, r.field_j, PendingHighscoreSubmission.field_m, var5);
+          EditableTextField.field_O.drawTooltip((byte) -86, CanvasInputAndProgressSupport.field_j, PendingHighscoreSubmission.field_m, var5);
         }
     }
 

@@ -51,7 +51,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
           if (null != ConfirmedEmailAvailabilityValidator.mouseHandler) {
-            pa.idleTicks = 0;
+            ProgressRequestQueue.idleTicks = 0;
             BitPacketBuffer.liveMouseX = param0.getX();
             ArchiveSource.liveMouseY = param0.getY();
             ConfirmedEmailAvailabilityValidator.inputPending = true;
@@ -180,7 +180,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (null != ConfirmedEmailAvailabilityValidator.mouseHandler) {
-            pa.idleTicks = 0;
+            ProgressRequestQueue.idleTicks = 0;
             BitPacketBuffer.liveMouseX = param0.getX();
             ArchiveSource.liveMouseY = param0.getY();
             ConfirmedEmailAvailabilityValidator.inputPending = true;
@@ -203,7 +203,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
           if (ConfirmedEmailAvailabilityValidator.mouseHandler != null) {
-            pa.idleTicks = 0;
+            ProgressRequestQueue.idleTicks = 0;
             BitPacketBuffer.liveMouseX = param0.getX();
             ArchiveSource.liveMouseY = param0.getY();
             ConfirmedEmailAvailabilityValidator.inputPending = true;
@@ -222,7 +222,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (null != ConfirmedEmailAvailabilityValidator.mouseHandler) {
-            pa.idleTicks = 0;
+            ProgressRequestQueue.idleTicks = 0;
             LabeledWidgetContainer.pressX = param0.getX();
             GameShell.pressY = param0.getY();
             ChatHistoryUpdates.correctedCurrentTimeMillis(false);
@@ -268,7 +268,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (null != ConfirmedEmailAvailabilityValidator.mouseHandler) {
-            pa.idleTicks = 0;
+            ProgressRequestQueue.idleTicks = 0;
             BitPacketBuffer.liveMouseX = -1;
             ArchiveSource.liveMouseY = -1;
             ConfirmedEmailAvailabilityValidator.inputPending = true;
@@ -298,7 +298,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         PendingByteArrayWrite var5_ref_ei = null;
         Object var6 = null;
         int var7 = 0;
-        r var9 = null;
+        CanvasInputAndProgressSupport var9 = null;
         BitPacketBuffer var10 = null;
         byte[] var14 = null;
         var7 = TrackController.field_F ? 1 : 0;
@@ -307,7 +307,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           var10 = HyperlinkRenderer.field_a;
           var3 = var10.readUnsignedByte(16383);
           if (var3 == 0) {
-            var9 = (r) (HyperlinkRenderer.field_b.first(2));
+            var9 = (CanvasInputAndProgressSupport) (HyperlinkRenderer.field_b.first(2));
             if (var9 == null) {
               GameKeyHandler.a((byte) 113);
               return;
@@ -363,7 +363,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (ConfirmedEmailAvailabilityValidator.mouseHandler != null) {
-            pa.idleTicks = 0;
+            ProgressRequestQueue.idleTicks = 0;
             ContentTransitionDialog.liveMouseButton = 0;
             ConfirmedEmailAvailabilityValidator.inputPending = true;
             var2_int = param0.getModifiers();

@@ -102,8 +102,8 @@ final class ProgressDialog extends ResizableModalDialog {
             return false;
           }
           if (param1 > 60) {
-            var4 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + qf.field_a[param0]);
-            var5 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + TrackTileSprites.field_q[param2]);
+            var4 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndFaceSortState.field_a[param0]);
+            var5 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndFaceSortState.field_a[param2] + TrackTileSprites.field_q[param2]);
             if (var4 < var5) {
               return true;
             }
@@ -113,8 +113,8 @@ final class ProgressDialog extends ResizableModalDialog {
             return !(param2 <= param0);
           }
           ProgressDialog.s(-40);
-          var4Lifetime3 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + qf.field_a[param0]);
-          var5Lifetime3 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + TrackTileSprites.field_q[param2]);
+          var4Lifetime3 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndFaceSortState.field_a[param0]);
+          var5Lifetime3 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndFaceSortState.field_a[param2] + TrackTileSprites.field_q[param2]);
           if (var4Lifetime3 < var5Lifetime3) {
             return true;
           }
@@ -136,8 +136,8 @@ final class ProgressDialog extends ResizableModalDialog {
           return false;
         }
         if (param1 > 60) {
-          var4Lifetime1 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + qf.field_a[param0]);
-          var5Lifetime1 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + TrackTileSprites.field_q[param2]);
+          var4Lifetime1 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndFaceSortState.field_a[param0]);
+          var5Lifetime1 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndFaceSortState.field_a[param2] + TrackTileSprites.field_q[param2]);
           if (var4Lifetime1 < var5Lifetime1) {
             return true;
           }
@@ -147,8 +147,8 @@ final class ProgressDialog extends ResizableModalDialog {
           return !(param2 <= param0);
         }
         ProgressDialog.s(-40);
-        var4Lifetime2 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + qf.field_a[param0]);
-        var5Lifetime2 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + TrackTileSprites.field_q[param2]);
+        var4Lifetime2 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + AppletAndFaceSortState.field_a[param0]);
+        var5Lifetime2 = SpriteBackedWidgetStyle.field_b[param2] + (AppletAndFaceSortState.field_a[param2] + TrackTileSprites.field_q[param2]);
         if (var4Lifetime2 < var5Lifetime2) {
           return true;
         }
@@ -177,7 +177,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           this.field_db = param1;
           if (this.field_db != null) {
-            var3_int = p.field_a.textHeight(this.field_db, 260, p.field_a.field_G);
+            var3_int = ProgressDialogRefresh.field_a.textHeight(this.field_db, 260, ProgressDialogRefresh.field_a.field_G);
             this.setCenteredSize(300, (byte) -115, var3_int + 150);
           }
           this.field_S = new StripedProgressWidget(13, 50, 274, 30, 15, 2113632, 4210752);
@@ -192,10 +192,10 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final void drawDialogBackground(int param0, int param1, int param2) {
         super.drawDialogBackground(param0, param1, param2);
-        p.field_a.drawCentred(this.field_cb, (this.field_x >> 1) + param0, 103 + param2, 16777215, -1);
+        ProgressDialogRefresh.field_a.drawCentred(this.field_cb, (this.field_x >> 1) + param0, 103 + param2, 16777215, -1);
         if (null != this.field_db) {
           SoftwareRasterizer.drawHorizontalLine(param0 + 20, 120 + (param2 - 7), 260, 8421504);
-          p.field_a.drawParagraph(this.field_db, 20 + param0, 120 + (param2 + 8), 260, 100, 16777215, -1, 1, 0, p.field_a.field_G);
+          ProgressDialogRefresh.field_a.drawParagraph(this.field_db, 20 + param0, 120 + (param2 + 8), 260, 100, 16777215, -1, 1, 0, ProgressDialogRefresh.field_a.field_G);
         }
     }
 
@@ -218,12 +218,12 @@ final class ProgressDialog extends ResizableModalDialog {
             if (GzipDecompressor.field_f.isMenuConfirmRequested(0)) {
               var1_int = 1;
             }
-            if (kg.field_d != 13) {
+            if (GameKeyboardAndMusicState.field_d != 13) {
               continue;
             }
             var2 = 1;
           }
-          GzipDecompressor.field_f.updateMenuSelection(-123, GameScreen.findDialogOptionAt(MouseYAndWeekdayNames.mouseY, param0 ^ param0, kf.mouseX), GameScreen.findDialogOptionAt(ArchiveSourceManager.clickY, 0, ContentTransitionDialog.clickX));
+          GzipDecompressor.field_f.updateMenuSelection(-123, GameScreen.findDialogOptionAt(MouseYAndWeekdayNames.mouseY, param0 ^ param0, MouseXAndInputSupport.mouseX), GameScreen.findDialogOptionAt(ArchiveSourceManager.clickY, 0, ContentTransitionDialog.clickX));
           if (GzipDecompressor.field_f.isMenuConfirmRequested(0)) {
             var1_int = 1;
           }
@@ -244,11 +244,11 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           if (var3 == 0 &&
             TextFieldValidator.field_h == 2) {
-            var4 = ChatHistoryUpdates.correctedCurrentTimeMillis(false) - fe.field_N;
+            var4 = ChatHistoryUpdates.correctedCurrentTimeMillis(false) - RotarySelectionButton.field_N;
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
               var3 = 2;
-              ij.showSessionMenu((byte) 70, 5, true);
+              CrossMarkCheckboxRenderer.showSessionMenu((byte) 70, 5, true);
             }
           }
           stackIn_27_0 = var3;

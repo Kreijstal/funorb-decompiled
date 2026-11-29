@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pa {
+final class ProgressRequestQueue {
     static IntrusiveDeque field_c;
     static long field_b;
     static volatile int idleTicks;
@@ -13,7 +13,7 @@ final class pa {
         field_c = null;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendPendingProgressRequests(int param0, byte param1) {
         int var3 = 0;
         PendingProgressSubmission var4 = null;
         PendingProgressQuery var5 = null;
@@ -27,7 +27,7 @@ final class pa {
             var4 = (PendingProgressSubmission) (field_c.next(param1 - 30));
           }
           if (param1 != 40) {
-            pa.b((byte) 41);
+            ProgressRequestQueue.isAppletStartupMarkerSet((byte) 41);
           }
           var5 = (PendingProgressQuery) (GrowableIntArray.field_e.first(param1 ^ 42));
           while (var5 != null) {
@@ -42,7 +42,7 @@ final class pa {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isAppletStartupMarkerSet(byte param0) {
         if (param0 != 91) {
           return true;
         }

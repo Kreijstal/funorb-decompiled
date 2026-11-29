@@ -40,7 +40,7 @@ final class MenuSelectionState {
     }
 
     final void updateSelectionFromPointer(int param0, int param1, int param2, boolean param3, int param4) {
-        int var6 = this.findMenuRowAt(param1, MouseYAndWeekdayNames.mouseY, param4, -85, param0, param2, kf.mouseX);
+        int var6 = this.findMenuRowAt(param1, MouseYAndWeekdayNames.mouseY, param4, -85, param0, param2, MouseXAndInputSupport.mouseX);
         int var7 = this.findMenuRowAt(param1, ArchiveSourceManager.clickY, param4, -85, param0, param2, ContentTransitionDialog.clickX);
         if (!param3) {
           this.updateMenuSelection(-126, var6, var7);
@@ -71,13 +71,13 @@ final class MenuSelectionState {
         this.field_m = 0;
         this.field_d = 0;
         if (0 == this.field_l) {
-          this.field_f = kg.field_d;
+          this.field_f = GameKeyboardAndMusicState.field_d;
         }
         if (param0 < 10) {
           return;
         }
         if (0 == this.field_l &&
-          kg.field_d == 96) {
+          GameKeyboardAndMusicState.field_d == 96) {
           if (this.field_e <= 0) {
             this.field_e = this.field_i;
           }
@@ -87,7 +87,7 @@ final class MenuSelectionState {
         if (0 != this.field_l) {
           return;
         }
-        if (kg.field_d != 97) {
+        if (GameKeyboardAndMusicState.field_d != 97) {
           return;
         }
         this.field_e = this.field_e + 1;
@@ -107,7 +107,7 @@ final class MenuSelectionState {
         this.field_f = 0;
         if (this.field_l != 0) {
           if (0 == this.field_l &&
-            kg.field_d == 98) {
+            GameKeyboardAndMusicState.field_d == 98) {
             if (this.field_e <= 0) {
               this.field_e = this.field_i;
             }
@@ -115,12 +115,12 @@ final class MenuSelectionState {
             this.field_e = this.field_e - 1;
           }
         } else {
-          this.field_f = kg.field_d;
+          this.field_f = GameKeyboardAndMusicState.field_d;
           if (0 != this.field_l) {
             if (this.field_l != 0) {
               return;
             }
-            if (99 != kg.field_d) {
+            if (99 != GameKeyboardAndMusicState.field_d) {
               return;
             }
             this.field_e = this.field_e + 1;
@@ -130,7 +130,7 @@ final class MenuSelectionState {
             this.field_a = false;
             return;
           }
-          if (kg.field_d == 98) {
+          if (GameKeyboardAndMusicState.field_d == 98) {
             if (this.field_e <= 0) {
               this.field_e = this.field_i;
             }
@@ -139,7 +139,7 @@ final class MenuSelectionState {
           }
         }
         if (this.field_l == 0 &&
-          99 == kg.field_d) {
+          99 == GameKeyboardAndMusicState.field_d) {
           this.field_e = this.field_e + 1;
           if (this.field_e >= this.field_i) {
             this.field_e = 0;
@@ -427,7 +427,7 @@ final class MenuSelectionState {
         this.field_m = 0;
         this.field_d = param0;
         if (this.field_l == 0) {
-          this.field_f = kg.field_d;
+          this.field_f = GameKeyboardAndMusicState.field_d;
         }
     }
 

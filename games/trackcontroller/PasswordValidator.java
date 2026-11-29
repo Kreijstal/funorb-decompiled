@@ -257,7 +257,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_11_0;
           }
           if (GameServiceMode.hasUniformCharacters(var5, false)) {
-            stackIn_14_0 = mj.field_a;
+            stackIn_14_0 = RotatedTrackSpriteFrames.field_a;
             return stackIn_14_0;
           }
           if (this.containsEmailComponent(param0, 35)) {
@@ -269,17 +269,17 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_31_0;
           }
           if (MouseInputHandler.excludesTextAndItsReverse(var6, var5, (byte) -11)) {
-            stackIn_21_0 = qd.field_c;
+            stackIn_21_0 = CanvasAndMusicOutput.field_c;
             return stackIn_21_0;
           }
           if (ButtonWidget.a(param1 ^ 19012, var6, var5)) {
-            stackIn_25_0 = fe.field_J;
+            stackIn_25_0 = RotarySelectionButton.field_J;
             return stackIn_25_0;
           }
           if (!PasswordValidator.containsNameOrReverseWithoutUnderscores(var5, var6, (byte) 103)) {
             return ClientException.field_c;
           }
-          stackIn_29_0 = qd.field_c;
+          stackIn_29_0 = CanvasAndMusicOutput.field_c;
           return stackIn_29_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

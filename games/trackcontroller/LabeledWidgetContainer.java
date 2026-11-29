@@ -45,12 +45,12 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException var1 = null;
         var4 = TrackController.field_F ? 1 : 0;
         try {
-          var1_int = rf.field_a[0];
+          var1_int = DisplayModeAndClientState.field_a[0];
           if (param0 < 3) {
             LabeledWidgetContainer.clearStaticReferences(false);
           }
-          for (var2 = 1; var2 < rf.field_a.length; var2++) {
-            var3 = rf.field_a[var2];
+          for (var2 = 1; var2 < DisplayModeAndClientState.field_a.length; var2++) {
+            var3 = DisplayModeAndClientState.field_a[var2];
             ArrayBlockSupport.copyIntRange(RankingResponseHandler.field_b, var2 << 4, RankingResponseHandler.field_b, var1_int, var3);
             var1_int = var1_int + var3;
           }

@@ -13,7 +13,7 @@ final class jh {
         PendingProgressQuery.openAccountLoginPanel(true, 41, true);
     }
 
-    final static int a(BitmapFont param0, String param1, int param2, boolean param3) {
+    final static int measureWrappedTextWidth(BitmapFont param0, String param1, int param2, boolean param3) {
         int var7 = 0;
         int var4_int = 0;
         int var5 = 0;

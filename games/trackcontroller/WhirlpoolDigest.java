@@ -226,7 +226,7 @@ final class WhirlpoolDigest {
 
     final static void a(byte param0, String param1) {
         try {
-          kg.field_a = param1;
+          GameKeyboardAndMusicState.field_a = param1;
           if (param0 >= -23) {
             WhirlpoolDigest.clearStaticReferences((byte) 1);
           }

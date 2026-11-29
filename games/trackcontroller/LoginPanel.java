@@ -5,7 +5,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     private boolean field_L;
     private ButtonWidget field_G;
     private ButtonWidget field_O;
-    static q[] field_C;
+    static ChatMessageRecord[] field_C;
     private String field_M;
     private EditableTextField field_H;
     static Archive field_D;
@@ -29,7 +29,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 20) {
-            field_C = (q[]) null;
+            field_C = (ChatMessageRecord[]) null;
           }
           var4_long = 0L;
           var6 = null;
@@ -167,7 +167,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             this.field_J = new ButtonWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_K) {
-              this.field_O = new ButtonWidget(md.field_f, (WidgetEventListener) (this));
+              this.field_O = new ButtonWidget(LoginAndAchievementPackets.field_f, (WidgetEventListener) (this));
             }
           } else {
             this.field_G = new ButtonWidget(GameScreenState.field_c, (WidgetEventListener) null);
@@ -216,7 +216,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var12 = dupTemp$0;
           this.addChild(false, dupTemp$0);
           this.field_m = this.field_m + (5 + ((UiWidget) ((Object) var12)).field_u);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_m, this.field_x - 20, 25, this.field_F, false, 80, 3, var7, 16777215, rf.field_d);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_m, this.field_x - 20, 25, this.field_F, false, 80, 3, var7, 16777215, DisplayModeAndClientState.field_d);
           var13 = dupTemp$1;
           this.addChild(false, dupTemp$1);
           this.field_m = this.field_m + (5 + ((UiWidget) ((Object) var13)).field_u);

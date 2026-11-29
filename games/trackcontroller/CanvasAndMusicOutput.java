@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd {
+final class CanvasAndMusicOutput {
     static int field_d;
     static String field_c;
     static String field_b;
@@ -18,7 +18,7 @@ final class qd {
           SocketArchiveRequestConnection.field_n.setMasterVolume(param1, -65);
           if (param0) {
             var3 = (byte[]) null;
-            qd.copyBytes((byte[]) null, (byte) 113);
+            CanvasAndMusicOutput.copyBytes((byte[]) null, (byte) 113);
             return;
           }
           return;
@@ -27,7 +27,7 @@ final class qd {
           return;
         }
         var3Lifetime1 = (byte[]) null;
-        qd.copyBytes((byte[]) null, (byte) 113);
+        CanvasAndMusicOutput.copyBytes((byte[]) null, (byte) 113);
     }
 
     final static void drawRasterToCanvas(java.awt.Canvas param0, int param1, int param2, int param3) {
@@ -41,7 +41,7 @@ final class qd {
         try {
           try {
             var4 = param0.getGraphics();
-            ia.field_b.drawImage(-11, var4, param1, param2);
+            ClientRasterAndDialogState.field_b.drawImage(-11, var4, param1, param2);
             var4.dispose();
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -104,7 +104,7 @@ final class qd {
         field_c = null;
         if (param0 <= 98) {
           byte[] var2 = (byte[]) null;
-          qd.copyBytes((byte[]) null, (byte) 37);
+          CanvasAndMusicOutput.copyBytes((byte[]) null, (byte) 37);
         }
     }
 

@@ -82,7 +82,7 @@ final class PendingByteArrayWrite extends IntrusiveNode {
           if (!HuffmanTextDecoder.field_b.ensureIndexLoaded(96)) {
             return ArchiveIndex.field_t;
           }
-          return jb.field_c;
+          return ClientAudioAndAccountSetup.field_c;
         }
         if (!field_i.ensureIndexLoaded(-97)) {
           return LabeledWidgetContainer.field_K;
@@ -158,12 +158,12 @@ final class PendingByteArrayWrite extends IntrusiveNode {
     final static void shutDownClientServices(int param0) {
         oj.exitFullscreenAndRestoreCanvas(-108);
         if (null != QuickChatPhraseCache.field_f) {
-          r.detachCanvasInputListeners(param0 - 14051, QuickChatPhraseCache.field_f);
+          CanvasInputAndProgressSupport.detachCanvasInputListeners(param0 - 14051, QuickChatPhraseCache.field_f);
         }
         PasswordValidator.releaseKeyHandler(95);
-        ij.releaseMouseInputHandler(13809);
+        CrossMarkCheckboxRenderer.releaseMouseInputHandler(13809);
         ValidationStatusWidget.k(10228);
-        if (wf.a(-28510)) {
+        if (wf.isAdaptiveCanvasResizeAllowed(-28510)) {
           LevelView.field_C.writeCipheredByte(1, 7);
           MovingBlock.flushPendingGamePackets(param0 + 18600, 0);
         }

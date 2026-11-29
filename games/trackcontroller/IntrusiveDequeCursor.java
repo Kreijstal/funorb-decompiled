@@ -434,7 +434,7 @@ final class IntrusiveDequeCursor {
 
     final static void openAccountInformationPage(String param0, boolean param1) {
         try {
-          ab.field_b = param0;
+          NamedRgbSpriteLoader.field_b = param0;
           ProxySocketConnector.b(12, (byte) -42);
           if (param1) {
             IntrusiveDequeCursor.decodeBase37DisplayName(-17L, (byte) 10);

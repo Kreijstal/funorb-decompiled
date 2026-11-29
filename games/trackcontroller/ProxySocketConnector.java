@@ -118,11 +118,11 @@ final class ProxySocketConnector extends SocketConnector {
         int var3;
         int stackIn_9_0 = 0;
         var3 = TrackController.field_F ? 1 : 0;
-        fe.field_L = fe.field_L + 1;
+        RotarySelectionButton.field_L = RotarySelectionButton.field_L + 1;
         if (param0 != SpriteState.field_y) {
           if (!GameApplet.field_k) {
-            if (fe.field_L >= BufferedSocket.field_o) {
-              stackIn_9_0 = (fe.field_L < NineSliceFramePainter.field_a + BufferedSocket.field_o) ? 1 : 0;
+            if (RotarySelectionButton.field_L >= BufferedSocket.field_o) {
+              stackIn_9_0 = (RotarySelectionButton.field_L < NineSliceFramePainter.field_a + BufferedSocket.field_o) ? 1 : 0;
             } else {
               stackIn_9_0 = 0;
             }
@@ -133,17 +133,17 @@ final class ProxySocketConnector extends SocketConnector {
           if (param0 != -1) {
             if (!GameApplet.field_k) {
               if (var2 != 0) {
-                fe.field_L = BufferedSocket.field_o;
+                RotarySelectionButton.field_L = BufferedSocket.field_o;
               } else {
-                fe.field_L = 0;
+                RotarySelectionButton.field_L = 0;
               }
             } else {
-              fe.field_L = BufferedSocket.field_o;
+              RotarySelectionButton.field_L = BufferedSocket.field_o;
             }
           } else {
-            fe.field_L = 0;
+            RotarySelectionButton.field_L = 0;
           }
-          MidiVoice.field_z = kf.mouseX;
+          MidiVoice.field_z = MouseXAndInputSupport.mouseX;
           PendingReflectionCheck.field_o = MouseYAndWeekdayNames.mouseY;
           if (param0 == -1) {
             if (var2 != 0) {
@@ -158,15 +158,15 @@ final class ProxySocketConnector extends SocketConnector {
         }
         SpriteState.field_y = param0;
         if (!GameApplet.field_k &&
-          fe.field_L < BufferedSocket.field_o &&
+          RotarySelectionButton.field_L < BufferedSocket.field_o &&
           GameScreen.mouseMoved) {
-          fe.field_L = 0;
+          RotarySelectionButton.field_L = 0;
           PendingReflectionCheck.field_o = MouseYAndWeekdayNames.mouseY;
-          MidiVoice.field_z = kf.mouseX;
+          MidiVoice.field_z = MouseXAndInputSupport.mouseX;
         }
         if (GameApplet.field_k &&
-          ProgressDialog.field_Y == fe.field_L) {
-          fe.field_L = 0;
+          ProgressDialog.field_Y == RotarySelectionButton.field_L) {
+          RotarySelectionButton.field_L = 0;
           GameApplet.field_k = false;
         }
     }

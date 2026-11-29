@@ -18,8 +18,8 @@ abstract class SpriteState extends DualLinkNode {
         if (param0 != 1) {
           SpriteState.f(-106);
         }
-        if (!GameApplet.field_k && fe.field_L >= BufferedSocket.field_o &&
-          !(BufferedSocket.field_o + NineSliceFramePainter.field_a <= fe.field_L)) {
+        if (!GameApplet.field_k && RotarySelectionButton.field_L >= BufferedSocket.field_o &&
+          !(BufferedSocket.field_o + NineSliceFramePainter.field_a <= RotarySelectionButton.field_L)) {
           return field_y;
         }
         return -1;
@@ -28,14 +28,14 @@ abstract class SpriteState extends DualLinkNode {
     final static void f(int param0) {
         int var1 = 0;
         int var1Lifetime1;
-        if (32 >= qd.field_d) {
+        if (32 >= CanvasAndMusicOutput.field_d) {
           SocketArchiveRequestConnection.a(0, (byte) -74);
         } else {
-          var1 = qd.field_d % 32;
+          var1 = CanvasAndMusicOutput.field_d % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          SocketArchiveRequestConnection.a(-var1 + qd.field_d, (byte) -74);
+          SocketArchiveRequestConnection.a(-var1 + CanvasAndMusicOutput.field_d, (byte) -74);
         }
         var1Lifetime1 = 67 / ((-19 - param0) / 48);
     }

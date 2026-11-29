@@ -15,10 +15,10 @@ final class GameScreenMenuLayout {
     final static void refreshProgressDialogs(byte param0) {
         if (param0 <= 111) {
           GameScreenMenuLayout.openGameResourceArchive(45, (byte) -128);
-          p.a((byte) 25);
+          ProgressDialogRefresh.refreshProgressDialogAndResetHover((byte) 25);
           return;
         }
-        p.a((byte) 25);
+        ProgressDialogRefresh.refreshProgressDialogAndResetHover((byte) 25);
     }
 
     final static void initializeMidiAudioOutput(int param0, boolean param1, int param2, PlatformTaskDispatcher param3, java.awt.Component param4, MidiPlayer param5) {
@@ -26,7 +26,7 @@ final class GameScreenMenuLayout {
           return;
         }
         try {
-          jb.a((byte) -109, param1, param5, param2, param4, 1024, param3, param2);
+          ClientAudioAndAccountSetup.initializeGameAudioOutputs((byte) -109, param1, param5, param2, param4, 1024, param3, param2);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "mf.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
@@ -80,11 +80,11 @@ final class GameScreenMenuLayout {
             return;
           }
           var5 = var10.readSignedSmart(118);
-          var6 = (PendingProgressSubmission) (pa.field_c.first(2));
+          var6 = (PendingProgressSubmission) (ProgressRequestQueue.field_c.first(2));
           while (var6 != null) {
             if (var3 != var6.field_k ||
               var5 != var6.field_q) {
-              var6 = (PendingProgressSubmission) (pa.field_c.next(10));
+              var6 = (PendingProgressSubmission) (ProgressRequestQueue.field_c.next(10));
               continue;
             }
             break;
@@ -137,21 +137,21 @@ final class GameScreenMenuLayout {
         int var2_intLifetime1;
         int var2_intLifetime2;
         try {
-          kf.field_c = param1.readUnsignedShort((byte) -126) << 5;
+          MouseXAndInputSupport.field_c = param1.readUnsignedShort((byte) -126) << 5;
           var2_int = param1.readUnsignedByte(16383);
-          kf.field_c = kf.field_c + (var2_int >> 3);
+          MouseXAndInputSupport.field_c = MouseXAndInputSupport.field_c + (var2_int >> 3);
           FrameTimingAndBoardControlState.field_d = 1835008 & var2_int << 18;
           FrameTimingAndBoardControlState.field_d = FrameTimingAndBoardControlState.field_d + (param1.readUnsignedShort((byte) -97) << 2);
           var2_intLifetime1 = param1.readUnsignedByte(param0 ^ 16369);
           FrameTimingAndBoardControlState.field_d = FrameTimingAndBoardControlState.field_d + (var2_intLifetime1 >> 6);
-          fe.field_Q = 2064384 & var2_intLifetime1 << 15;
-          fe.field_Q = fe.field_Q + (param1.readUnsignedByte(16383) << 7);
+          RotarySelectionButton.field_Q = 2064384 & var2_intLifetime1 << 15;
+          RotarySelectionButton.field_Q = RotarySelectionButton.field_Q + (param1.readUnsignedByte(16383) << 7);
           if (param0 != 14) {
             GameScreenMenuLayout.resetStaticState((byte) 127);
           }
           var2_intLifetime2 = param1.readUnsignedByte(param0 ^ 16369);
           LoginCredentialKind.field_a = var2_intLifetime2 << 16 & 65536;
-          fe.field_Q = fe.field_Q + (var2_intLifetime2 >> 1);
+          RotarySelectionButton.field_Q = RotarySelectionButton.field_Q + (var2_intLifetime2 >> 1);
           LoginCredentialKind.field_a = LoginCredentialKind.field_a + param1.readUnsignedShort((byte) -50);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "mf.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

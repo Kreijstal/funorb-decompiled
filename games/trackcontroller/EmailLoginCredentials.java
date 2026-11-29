@@ -34,7 +34,7 @@ final class EmailLoginCredentials extends LoginCredentials {
             return (java.awt.Frame) (stackIn_3_0);
           }
           if (param1 == 0) {
-            var10 = rf.enumerateDisplayModes(param0, false);
+            var10 = DisplayModeAndClientState.enumerateDisplayModes(param0, false);
             var6 = var10;
             if (var6 == null) {
               stackIn_7_0 = null;
