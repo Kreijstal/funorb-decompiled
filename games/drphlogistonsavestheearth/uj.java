@@ -84,9 +84,9 @@ final class uj extends IntrusiveNode {
         InteractiveWidget.field_C = 0;
         IterableNodeHashTable.field_e = null;
         var2 = LevelSession.field_ib;
-        LevelSession.field_ib = vc.field_e;
+        LevelSession.field_ib = EmailAvailabilityQuery.field_e;
         p.field_a.field_c = p.field_a.field_c + 1;
-        vc.field_e = var2;
+        EmailAvailabilityQuery.field_e = var2;
         if (param1 == 51) {
           p.field_a.field_h = 2;
         } else {

@@ -27,7 +27,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_r)).getFieldValidator((byte) 87);
             if (var3 != null &&
               var3.getValidationStatus(-12317) != ce.field_e) {
-              stackIn_4_0 = u.field_b;
+              stackIn_4_0 = LoginCredentials.field_b;
               return stackIn_4_0;
             }
           }
@@ -36,7 +36,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             return stackIn_7_0;
           }
           if (!param1.equals(this.field_r.field_p)) {
-            stackIn_11_0 = u.field_b;
+            stackIn_11_0 = LoginCredentials.field_b;
           } else {
             stackIn_11_0 = ce.field_e;
           }
@@ -76,11 +76,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
         if (hg.field_ub == TextHotspotBounds.field_q) {
           return bg.field_q;
         }
-        if (!PowerUpPickup.field_f.a(false)) {
-          return PowerUpPickup.field_f.a((byte) -58);
+        if (!PowerUpPickup.field_f.isAvailabilityCheckComplete(false)) {
+          return PowerUpPickup.field_f.getEmailAddress((byte) -58);
         }
         if (hg.field_ub == lc.field_h) {
-          return PowerUpPickup.field_f.a((byte) -58);
+          return PowerUpPickup.field_f.getEmailAddress((byte) -58);
         }
         if (param0 >= 125) {
           return IntHashTable.field_c;

@@ -118,7 +118,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           var12 = field_N;
           var2 = var12.readUnsignedByte(param0 ^ -31763);
           if (var2 == 0) {
-            var10 = lk.c((byte) 8);
+            var10 = UsernameLoginCredentials.allocateProgressSectionArray((byte) 8);
             var16 = var10;
             var14 = var16;
             var3 = var14;
@@ -154,7 +154,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 eg.a((byte) 126);
                 return;
               }
-              var13.field_k = lk.c((byte) 8);
+              var13.field_k = UsernameLoginCredentials.allocateProgressSectionArray((byte) 8);
               var13.field_l = true;
               var13.field_j = var13.field_k[0];
               var13.unlink(-16175);

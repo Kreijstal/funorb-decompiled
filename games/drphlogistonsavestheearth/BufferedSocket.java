@@ -296,7 +296,7 @@ final class BufferedSocket implements Runnable {
           }
           StatefulWidgetStyle.field_B = param1;
           lg.field_i = param0;
-          h.a(true);
+          ProgressLoadRequest.drawOverlayMenuFrameAndRows(true);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "qe.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

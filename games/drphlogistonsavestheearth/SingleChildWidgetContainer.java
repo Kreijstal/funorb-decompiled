@@ -4,7 +4,7 @@
 import java.util.*;
 
 abstract class SingleChildWidgetContainer extends UiWidget implements WidgetContainerMarker {
-    static db field_A;
+    static LoginPacketMethod field_A;
     UiWidget field_z;
     static IndexedSprite[] field_G;
     static RgbSprite field_F;
@@ -461,7 +461,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     }
 
     static {
-        field_A = new db(2);
+        field_A = new LoginPacketMethod(2);
         field_C = new boolean[]{false, false, false, false};
     }
 }

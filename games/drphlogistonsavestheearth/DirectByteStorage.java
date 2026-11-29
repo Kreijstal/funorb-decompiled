@@ -8,17 +8,17 @@ final class DirectByteStorage extends ByteStorage {
     static int[] field_h;
     static int field_i;
 
-    final static vc a(byte param0, String param1) {
+    final static EmailAvailabilityQuery a(byte param0, String param1) {
         RuntimeException var2 = null;
-        vc stackIn_7_0 = null;
+        EmailAvailabilityQuery stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (PowerUpPickup.field_f.a(false) &&
-            !param1.equals(PowerUpPickup.field_f.a((byte) -58))) {
-            PowerUpPickup.field_f = MidiPcmStream.a(param1, 0);
+          if (PowerUpPickup.field_f.isAvailabilityCheckComplete(false) &&
+            !param1.equals(PowerUpPickup.field_f.getEmailAddress((byte) -58))) {
+            PowerUpPickup.field_f = MidiPcmStream.createEmailAvailabilityQuery(param1, 0);
           }
           if (param0 != 45) {
             DirectByteStorage.resetStaticState((byte) -81);

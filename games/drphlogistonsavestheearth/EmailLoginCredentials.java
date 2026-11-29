@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dd extends u {
+final class EmailLoginCredentials extends LoginCredentials {
     static boolean field_j;
     static String field_o;
     private String field_i;
@@ -12,11 +12,11 @@ final class dd extends u {
     private String field_m;
     static DisplayNameSelectionPanel field_g;
 
-    final db b(byte param0) {
+    final LoginPacketMethod getLoginMethod(byte param0) {
         if (param0 != -98) {
-          this.b((byte) 93);
+          this.getLoginMethod((byte) 93);
         }
-        return ll.field_p;
+        return AlternateUsernameLoginCredentials.field_p;
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -30,11 +30,11 @@ final class dd extends u {
         field_o = null;
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentials(PacketBuffer param0, int param1) {
         try {
           param0.writePrefixedString(-23805, this.field_m);
           if (param1 < 19) {
-            dd.clearStaticReferences(true);
+            EmailLoginCredentials.clearStaticReferences(true);
           }
           param0.writeBase38String(1, this.field_i);
         } catch (RuntimeException runtimeException) {
@@ -48,7 +48,7 @@ final class dd extends u {
         long var4 = 0L;
         try {
           if (param0 < 44) {
-            dd.clearStaticReferences(false);
+            EmailLoginCredentials.clearStaticReferences(false);
           }
           MouseInput.field_c = true;
           var2 = "tuhstatbut";
@@ -60,7 +60,7 @@ final class dd extends u {
         }
     }
 
-    dd(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_i = param1;
           this.field_m = param0;

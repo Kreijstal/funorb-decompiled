@@ -20,10 +20,10 @@ class InteractiveWidget extends UiWidget {
           if (TextLayout.field_c) {
             return null;
           }
-          if (dd.field_l < BufferedSocket.field_c) {
+          if (EmailLoginCredentials.field_l < BufferedSocket.field_c) {
             return null;
           }
-          if (!(dd.field_l >= je.field_j + BufferedSocket.field_c)) {
+          if (!(EmailLoginCredentials.field_l >= je.field_j + BufferedSocket.field_c)) {
             return ie.field_C;
           }
           return null;
@@ -31,10 +31,10 @@ class InteractiveWidget extends UiWidget {
         if (TextLayout.field_c) {
           return null;
         }
-        if (dd.field_l < BufferedSocket.field_c) {
+        if (EmailLoginCredentials.field_l < BufferedSocket.field_c) {
           return null;
         }
-        if (!(dd.field_l >= je.field_j + BufferedSocket.field_c)) {
+        if (!(EmailLoginCredentials.field_l >= je.field_j + BufferedSocket.field_c)) {
           return ie.field_C;
         }
         return null;
@@ -79,9 +79,9 @@ class InteractiveWidget extends UiWidget {
         try {
           super.updatePointer(param0, param1, param2, (byte) -128);
           if (this.field_y != 0 &&
-            db.field_a != this.field_y) {
+            LoginPacketMethod.field_a != this.field_y) {
             if (this.containsPointer(param2, param1, false, ParticleTrail.field_c, ob.field_g) &&
-              db.field_a == 0) {
+              LoginPacketMethod.field_a == 0) {
               this.activateFromInput(this.field_y, 26982, -param2 + ob.field_g, ParticleTrail.field_c - param1);
             }
             this.pointerReleased(param1, param2, ob.field_g, param0, ParticleTrail.field_c, false);

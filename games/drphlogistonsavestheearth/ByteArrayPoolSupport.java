@@ -68,8 +68,8 @@ final class ByteArrayPoolSupport {
           if (0 < uf.field_k) {
             fieldTemp$28 = uf.field_k - 1;
             uf.field_k = uf.field_k - 1;
-            var2_ref_byte__ = vc.field_f[fieldTemp$28];
-            vc.field_f[uf.field_k] = null;
+            var2_ref_byte__ = EmailAvailabilityQuery.field_f[fieldTemp$28];
+            EmailAvailabilityQuery.field_f[uf.field_k] = null;
             return var2_ref_byte__;
           }
           if (param1 != 5000) {

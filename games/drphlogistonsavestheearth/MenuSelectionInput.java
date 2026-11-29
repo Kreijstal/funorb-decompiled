@@ -349,7 +349,7 @@ final class MenuSelectionInput {
         }
         if (this.field_a == 0) {
           if (mh.field_f == 0) {
-            if (db.field_a != 0) {
+            if (LoginPacketMethod.field_a != 0) {
               if (this.field_a == param0) {
                 if (!this.field_g &&
                   !ArchiveSourceManager.field_o) {
@@ -393,9 +393,9 @@ final class MenuSelectionInput {
           this.field_f = param1;
           return;
         }
-        if (0 == db.field_a) {
+        if (0 == LoginPacketMethod.field_a) {
           if (mh.field_f == 0) {
-            if (db.field_a != 0) {
+            if (LoginPacketMethod.field_a != 0) {
               if (this.field_a == param0) {
                 if (!this.field_g &&
                   !ArchiveSourceManager.field_o) {
@@ -442,7 +442,7 @@ final class MenuSelectionInput {
         if (this.field_d > 0) {
           this.field_d = this.field_d - 1;
           if (mh.field_f == 0 &&
-            db.field_a == 0) {
+            LoginPacketMethod.field_a == 0) {
             this.field_a = 0;
           }
           if (this.field_a != param0) {
@@ -492,7 +492,7 @@ final class MenuSelectionInput {
           this.field_f = param1;
           return;
         }
-        if (db.field_a == 0) {
+        if (LoginPacketMethod.field_a == 0) {
           this.field_a = 0;
         }
         if (this.field_a != param0) {

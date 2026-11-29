@@ -6,7 +6,7 @@ import java.util.*;
 final class LevelSession {
     private boolean field_U;
     boolean field_F;
-    static db field_V;
+    static LoginPacketMethod field_V;
     static IndexedSprite[] field_db;
     static java.applet.Applet field_K;
     private boolean field_ab;
@@ -1305,7 +1305,7 @@ final class LevelSession {
                 return;
               }
             }
-            if (0 != this.field_J % vc.field_b[0].field_d) {
+            if (0 != this.field_J % EmailAvailabilityQuery.field_b[0].field_d) {
               return;
             }
             var9 = this.a(0, true, 31, this.field_J, 0, true);
@@ -2358,7 +2358,7 @@ final class LevelSession {
               if (var3_ref_gf.field_I == 20 &&
                 435.0 < var3_ref_gf.field_m) {
                 var4 = 1;
-                this.a(ld.field_h[var3_ref_gf.field_I], (int)var3_ref_gf.field_m, LevelProjectile.field_k[var3_ref_gf.field_I], (int)var3_ref_gf.field_i, 27396);
+                this.a(GameMenuPage.field_h[var3_ref_gf.field_I], (int)var3_ref_gf.field_m, LevelProjectile.field_k[var3_ref_gf.field_I], (int)var3_ref_gf.field_i, 27396);
               }
               if (var4 != 0) {
                 this.field_m[var2Lifetime1] = null;
@@ -3657,9 +3657,9 @@ final class LevelSession {
                       if (var12.field_t <= 0) {
                         this.field_m[var2] = null;
                       }
-                      this.a(ld.field_h[var10.field_I], var12.field_u + (int)var12.field_m, LevelProjectile.field_k[var10.field_I], var12.field_q + (int)var12.field_i, 27396);
+                      this.a(GameMenuPage.field_h[var10.field_I], var12.field_u + (int)var12.field_m, LevelProjectile.field_k[var10.field_I], var12.field_q + (int)var12.field_i, 27396);
                     } else {
-                      this.a(ld.field_h[var10.field_I], (int)var12.field_m + var12.field_u, LevelProjectile.field_k[var10.field_I], var12.field_q + (int)var12.field_i, 27396);
+                      this.a(GameMenuPage.field_h[var10.field_I], (int)var12.field_m + var12.field_u, LevelProjectile.field_k[var10.field_I], var12.field_q + (int)var12.field_i, 27396);
                       this.field_m[var2] = null;
                     }
                   }
@@ -3689,7 +3689,7 @@ final class LevelSession {
               if (stackIn_124_0 != null &&
                 ne.a(var13.field_g, (int)var13.field_i, (int)var13.field_m, le.field_c, (int)this.field_N, (int)this.field_D)) {
                 this.a(this.field_gb - var13.field_t, 0);
-                this.a(ld.field_h[var11.field_I], (int)var13.field_m, LevelProjectile.field_k[var11.field_I], (int)var13.field_i, 27396);
+                this.a(GameMenuPage.field_h[var11.field_I], (int)var13.field_m, LevelProjectile.field_k[var11.field_I], (int)var13.field_i, 27396);
                 if (!uf.field_f[var11.field_I]) {
                   this.field_v[var2] = null;
                 }
@@ -3720,7 +3720,7 @@ final class LevelSession {
                     if ((!(!var6Lifetime2.a(false))) &&
                       (!(var6Lifetime2.field_s)) &&
                       (!(!ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.getCurrentActorSprite((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)))) {
-                      this.a(ld.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
+                      this.a(GameMenuPage.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                       if (var6Lifetime2.applyDamageAndCheckDestruction(var3.field_t, 10)) {
                         this.a(120, var3, var6Lifetime2);
                         if (!cj.field_c[var6Lifetime2.field_Q]) {
@@ -3736,7 +3736,7 @@ final class LevelSession {
                   }
                   else {
                     if (ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.getCurrentActorSprite((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)) {
-                      this.a(ld.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
+                      this.a(GameMenuPage.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                       this.field_v[var2] = null;
                     }
                   }
@@ -3764,7 +3764,7 @@ final class LevelSession {
                   if ((!(!var6Lifetime1.a(false))) &&
                     (!(var6Lifetime1.field_s)) &&
                     (!(!ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.getCurrentActorSprite((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)))) {
-                    this.a(ld.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
+                    this.a(GameMenuPage.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                     if (var6Lifetime1.applyDamageAndCheckDestruction(var3.field_t, 10)) {
                       this.a(120, var3, var6Lifetime1);
                       if (!cj.field_c[var6Lifetime1.field_Q]) {
@@ -3780,7 +3780,7 @@ final class LevelSession {
                 }
                 else {
                   if (ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.getCurrentActorSprite((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)) {
-                    this.a(ld.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
+                    this.a(GameMenuPage.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                     this.field_v[var2] = null;
                   }
                 }
@@ -4322,7 +4322,7 @@ final class LevelSession {
     }
 
     static {
-        field_V = new db(0);
+        field_V = new LoginPacketMethod(0);
         field_Y = "Logging in...";
     }
 

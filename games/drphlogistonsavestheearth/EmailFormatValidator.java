@@ -25,7 +25,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(8192, param1) == u.field_b) {
+          if (this.getValidationStatus(8192, param1) == LoginCredentials.field_b) {
             stackIn_2_0 = lf.field_d;
             return stackIn_2_0;
           }
@@ -75,7 +75,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (var3_int != 0) {
             return ce.field_e;
           }
-          stackIn_8_0 = u.field_b;
+          stackIn_8_0 = LoginCredentials.field_b;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

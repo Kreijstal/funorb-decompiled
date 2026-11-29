@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-abstract class u {
+abstract class LoginCredentials {
     static IntrusiveDeque field_f;
     static String field_e;
     static IndexedSprite[] field_a;
@@ -11,7 +11,7 @@ abstract class u {
     static vh field_b;
     static BitmapFont field_d;
 
-    final static int a(int param0, byte param1) {
+    final static int sampleFixedPointSine(int param0, byte param1) {
         if (param1 != 74) {
           field_b = (vh) null;
         }
@@ -22,7 +22,7 @@ abstract class u {
         return param0 < 2048 ? IterableNodeHashTable.field_a[2048 - param0] : -IterableNodeHashTable.field_a[param0 - 2048];
     }
 
-    final static boolean a(String param0, boolean param1, String param2) {
+    final static boolean passesPasswordRestrictions(String param0, boolean param1, String param2) {
         RuntimeException var3 = null;
         ResourceArchive var4 = null;
         RuntimeException stackIn_30_0 = null;
@@ -43,7 +43,7 @@ abstract class u {
           }
           if (param1) {
             var4 = (ResourceArchive) null;
-            u.loadMusicPatch((ResourceArchive) null, 120, -66);
+            LoginCredentials.loadMusicPatch((ResourceArchive) null, 120, -66);
           }
           if (param2.length() == 0) {
             return true;
@@ -78,7 +78,7 @@ abstract class u {
         }
     }
 
-    abstract void a(PacketBuffer param0, int param1);
+    abstract void writeCredentials(PacketBuffer param0, int param1);
 
     final static MusicPatch loadMusicPatch(ResourceArchive param0, int param1, int param2) {
         byte[] var3 = null;
@@ -114,7 +114,7 @@ abstract class u {
         }
     }
 
-    final static int a(String param0, boolean param1, boolean param2) {
+    final static int measureMenuTextWidth(String param0, boolean param1, boolean param2) {
         RuntimeException var3 = null;
         int stackIn_4_0 = 0;
         int stackIn_6_0 = 0;
@@ -124,7 +124,7 @@ abstract class u {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param2) {
-            u.a(-18, (byte) 118);
+            LoginCredentials.sampleFixedPointSine(-18, (byte) 118);
           }
           if (!param1) {
             stackIn_6_0 = uj.field_i.stringWidth(param0);
@@ -146,7 +146,7 @@ abstract class u {
         }
     }
 
-    final static void a(PacketBuffer param0, byte param1) {
+    final static void writeClientRandomSeed(PacketBuffer param0, byte param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;
@@ -230,7 +230,7 @@ abstract class u {
         field_c = null;
     }
 
-    abstract db b(byte param0);
+    abstract LoginPacketMethod getLoginMethod(byte param0);
 
     static {
         field_f = new IntrusiveDeque();

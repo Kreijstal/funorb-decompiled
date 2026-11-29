@@ -66,7 +66,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         }
         MidiNoteMask.field_i = null;
         PcmResampler.field_d = null;
-        lk.field_i = null;
+        UsernameLoginCredentials.field_i = null;
     }
 
     public StatefulWidgetStyle() {

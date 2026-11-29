@@ -82,7 +82,7 @@ final class al {
         int var1 = 2 != LevelProjectile.field_b ? 24 : 23;
         ul.field_j[3] = new int[]{6, var1};
         int var2 = th.field_a[3].field_e.field_f;
-        th.field_a[3] = new ld(3);
+        th.field_a[3] = new GameMenuPage(3);
         if (param0 >= -24) {
           field_f = 16;
         }

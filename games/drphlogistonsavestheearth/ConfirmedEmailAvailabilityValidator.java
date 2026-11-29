@@ -66,7 +66,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final vh getValidationStatus(int param0, String param1) {
-        vc var3 = null;
+        EmailAvailabilityQuery var3 = null;
         RuntimeException var3_ref = null;
         vh stackIn_3_0 = null;
         vh stackIn_8_0 = null;
@@ -76,21 +76,21 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_r.getValidationStatus(param0, param1) == u.field_b) {
-            stackIn_3_0 = u.field_b;
+          if (this.field_r.getValidationStatus(param0, param1) == LoginCredentials.field_b) {
+            stackIn_3_0 = LoginCredentials.field_b;
             return stackIn_3_0;
           }
           if (!param1.equals(this.field_p)) {
             var3 = DirectByteStorage.a((byte) 45, param1);
-            if (!var3.a(false)) {
+            if (!var3.isAvailabilityCheckComplete(false)) {
               stackIn_8_0 = RadialSelectorWidget.field_P;
               return stackIn_8_0;
             }
             this.field_p = param1;
-            this.field_s = var3.b(-15493);
+            this.field_s = var3.isEmailAvailable(-15493);
           }
           if (!this.field_s) {
-            stackIn_13_0 = u.field_b;
+            stackIn_13_0 = LoginCredentials.field_b;
           } else {
             stackIn_13_0 = ce.field_e;
           }
@@ -119,7 +119,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_r.getValidationStatus(8192, param1) == u.field_b) {
+          if (this.field_r.getValidationStatus(8192, param1) == LoginCredentials.field_b) {
             stackIn_3_0 = this.field_r.getValidationMessage((byte) 94, param1);
             return stackIn_3_0;
           }
@@ -127,7 +127,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             stackIn_6_0 = (String) null;
             return stackIn_6_0;
           }
-          if (this.getValidationStatus(8192, param1) != u.field_b) {
+          if (this.getValidationStatus(8192, param1) != LoginCredentials.field_b) {
             return DisplayMode.field_e;
           }
           stackIn_10_0 = ce.field_c;
@@ -150,7 +150,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         if (param0 != -1) {
           return;
         }
-        PowerUpPickup.field_f.a(param1, -87);
+        PowerUpPickup.field_f.completeAvailabilityCheck(param1, -87);
     }
 
     static {

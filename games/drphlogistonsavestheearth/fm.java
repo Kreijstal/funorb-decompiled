@@ -94,10 +94,10 @@ final class fm implements WidgetRenderer {
         try {
           var14 = LabeledWidgetContainer.field_N;
           var2 = var14.readUnsignedByte(31760);
-          var3 = (b) (u.field_f.beginForward(-11151));
+          var3 = (b) (LoginCredentials.field_f.beginForward(-11151));
           while (var3 != null) {
             if (var2 != var3.field_j) {
-              var3 = (b) (u.field_f.nextForward(0));
+              var3 = (b) (LoginCredentials.field_f.nextForward(0));
               continue;
             }
             break;

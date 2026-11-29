@@ -128,7 +128,7 @@ final class NineSliceFrame {
           var1 = MusicPatchPcmStream.h(0);
         }
         if (var1.length() == 0) {
-          var1 = u.field_e;
+          var1 = LoginCredentials.field_e;
         }
         return var1;
     }

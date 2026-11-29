@@ -59,13 +59,13 @@ final class f extends IntrusiveNode {
             if (hh.field_b == MarkerSliderWidget.field_O) {
               if (param2) {
                 var11 = (String) null;
-                AlphaWidgetContainer.field_H = IterableNodeHashTable.a(ld.field_b, param3, (String) null, 0, false);
+                AlphaWidgetContainer.field_H = IterableNodeHashTable.a(GameMenuPage.field_b, param3, (String) null, 0, false);
               } else {
                 AlphaWidgetContainer.field_H = AccountAndArchiveServices.createLoginCredentialsFromText(param4, 7957, false, param3);
               }
               WhirlpoolHasher.field_p.position = 0;
               WhirlpoolHasher.field_p.writeByte(14, (byte) -107);
-              WhirlpoolHasher.field_p.writeByte(AlphaWidgetContainer.field_H.b((byte) -98).field_c, (byte) -115);
+              WhirlpoolHasher.field_p.writeByte(AlphaWidgetContainer.field_H.getLoginMethod((byte) -98).field_c, (byte) -115);
               qj.a(-1, 14656);
               MarkerSliderWidget.field_O = i.field_b;
             }
@@ -116,7 +116,7 @@ final class f extends IntrusiveNode {
             }
             if (sg.field_d == MarkerSliderWidget.field_O &&
               GameAppletShell.pollLengthPrefixedAccountPacket(-29427)) {
-              ld.field_b = LabeledWidgetContainer.field_N.readLong((byte) -53);
+              GameMenuPage.field_b = LabeledWidgetContainer.field_N.readLong((byte) -53);
               WhirlpoolHasher.field_j = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               hb.field_g = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
@@ -148,10 +148,10 @@ final class f extends IntrusiveNode {
               ProgressDialog.field_pb = DequeCursor.normalizeDisplayName(117, var12);
               DequeCursor.field_a = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               MarkerSliderWidget.field_O = SectorCacheStore.field_d;
-              if (AlphaWidgetContainer.field_H.b((byte) -98) == ll.field_p) {
+              if (AlphaWidgetContainer.field_H.getLoginMethod((byte) -98) == AlternateUsernameLoginCredentials.field_p) {
                 p.field_d.rememberLoginMethod(nb.a(108), (byte) -50);
               } else {
-                if (AlphaWidgetContainer.field_H.b((byte) -98) == SingleChildWidgetContainer.field_A) {
+                if (AlphaWidgetContainer.field_H.getLoginMethod((byte) -98) == SingleChildWidgetContainer.field_A) {
                   ProxySocketConnector.field_q.rememberLoginMethod(nb.a(124), (byte) -50);
                 }
               }
@@ -169,7 +169,7 @@ final class f extends IntrusiveNode {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(nb.a(-128), -11455, new Object[]{lf.decodeBase37DisplayName(ld.field_b, (byte) 105)}, "zap");
+                  JavaScriptBridge.callWithArguments(nb.a(-128), -11455, new Object[]{lf.decodeBase37DisplayName(GameMenuPage.field_b, (byte) 105)}, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;

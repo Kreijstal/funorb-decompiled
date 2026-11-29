@@ -17,7 +17,7 @@ final class uk implements WidgetRenderer {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        h var4 = null;
+        ProgressLoadRequest var4 = null;
         int var4_int = 0;
         int var5 = 0;
         nl var5_ref_nl = null;
@@ -33,7 +33,7 @@ final class uk implements WidgetRenderer {
           var2 = var9.readUnsignedByte(31760);
           var3 = var9.readUnsignedByte(31760);
           if (0 == var2) {
-            var4 = (h) (eg.field_c.beginForward(-11151));
+            var4 = (ProgressLoadRequest) (eg.field_c.beginForward(-11151));
             if (var4 == null) {
               eg.a((byte) 126);
               return;

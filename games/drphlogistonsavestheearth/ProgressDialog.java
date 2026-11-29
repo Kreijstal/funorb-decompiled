@@ -105,16 +105,16 @@ final class ProgressDialog extends ResizableModalDialog {
             var6 = sg.field_f[var3];
             if (NodeHashTableIterator.field_g == 2 &&
               var2 == 1) {
-              if (lk.field_i.length < PcmResampler.field_d.length) {
+              if (UsernameLoginCredentials.field_i.length < PcmResampler.field_d.length) {
                 stackIn_20_0 = PcmResampler.field_d.length;
               } else {
-                stackIn_20_0 = lk.field_i.length;
+                stackIn_20_0 = UsernameLoginCredentials.field_i.length;
               }
               var7 = stackIn_20_0;
               if (var3 >= 6 &&
                 6 + var7 > var3) {
-                if (0 <= -var7 + lk.field_i.length + (var3 - 6)) {
-                  stackIn_26_0 = lk.field_i[-var7 + (-6 + var3) + lk.field_i.length];
+                if (0 <= -var7 + UsernameLoginCredentials.field_i.length + (var3 - 6)) {
+                  stackIn_26_0 = UsernameLoginCredentials.field_i[-var7 + (-6 + var3) + UsernameLoginCredentials.field_i.length];
                 } else {
                   stackIn_26_0 = "";
                 }
@@ -141,7 +141,7 @@ final class ProgressDialog extends ResizableModalDialog {
             }
             stackIn_41_0 = var6;
             stackIn_42_1 = !(var4 < 0);
-            var7Lifetime1 = u.a(stackIn_41_0, stackIn_42_1, true);
+            var7Lifetime1 = LoginCredentials.measureMenuTextWidth(stackIn_41_0, stackIn_42_1, true);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + ji.field_f;
             if (var4 >= 0) {
               if (ViewportSizingController.field_k.field_f != var4) {

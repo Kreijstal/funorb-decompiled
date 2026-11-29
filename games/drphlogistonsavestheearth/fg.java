@@ -77,7 +77,7 @@ final class fg {
             th.field_c = new TooltipAndWidgetTheme();
             th.field_c.initializeWidgetTheme(42, DualLinkNode.field_i);
             th.field_c.field_n = 5;
-            th.field_c.field_g = u.field_d;
+            th.field_c.field_g = LoginCredentials.field_d;
             th.field_c.field_s = 6;
             th.field_c.field_k = 2763306;
             th.field_c.field_t = 4;
@@ -93,7 +93,7 @@ final class fg {
           th.field_c = new TooltipAndWidgetTheme();
           th.field_c.initializeWidgetTheme(42, DualLinkNode.field_i);
           th.field_c.field_n = 5;
-          th.field_c.field_g = u.field_d;
+          th.field_c.field_g = LoginCredentials.field_d;
           th.field_c.field_s = 6;
           th.field_c.field_k = 2763306;
           th.field_c.field_t = 4;

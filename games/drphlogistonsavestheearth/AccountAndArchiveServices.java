@@ -43,7 +43,7 @@ final class AccountAndArchiveServices {
             stackIn_12_0 = 1;
             return stackIn_12_0;
           }
-          if (!PowerUpPickup.field_f.a(false)) {
+          if (!PowerUpPickup.field_f.isAvailabilityCheckComplete(false)) {
             stackIn_15_0 = 1;
             return stackIn_15_0;
           }
@@ -60,12 +60,12 @@ final class AccountAndArchiveServices {
         }
     }
 
-    final static u createLoginCredentialsFromText(String param0, int param1, boolean param2, String param3) {
+    final static LoginCredentials createLoginCredentialsFromText(String param0, int param1, boolean param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        u stackIn_6_0 = null;
+        LoginCredentials stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -156,7 +156,7 @@ final class AccountAndArchiveServices {
           IntrusiveNode.field_c = param7;
           TextLineMetrics.field_j = param3;
           AgeValidator.field_r = param4;
-          vc.field_e = param5;
+          EmailAvailabilityQuery.field_e = param5;
           AccountNameAvailabilityValidator.field_q = param2;
           if (param8 < 48) {
             AccountAndArchiveServices.generateSineWaveSample(88, 114, -72);

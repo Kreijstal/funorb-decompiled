@@ -34,10 +34,10 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (null != MidiPcmStream.field_I) {
             MidiPcmStream.field_I.field_V.setNameSuggestions(2, param1);
           }
-          if (null == dd.field_g) {
+          if (null == EmailLoginCredentials.field_g) {
             return;
           }
-          dd.field_g.field_O.setNameSuggestions(2, param1);
+          EmailLoginCredentials.field_g.field_O.setNameSuggestions(2, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

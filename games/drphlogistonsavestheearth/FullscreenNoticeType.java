@@ -49,13 +49,13 @@ final class FullscreenNoticeType {
         Object var1 = null;
         var1 = DequeWidgetContainer.field_G;
         synchronized (var1) {
-          db.field_a = ProgressDialog.field_mb;
+          LoginPacketMethod.field_a = ProgressDialog.field_mb;
           th.field_e = th.field_e + 1;
           ParticleTrail.field_c = ConfirmedEmailAvailabilityValidator.field_q;
           ob.field_g = mj.field_u;
           var2 = -96 / ((27 - param0) / 56);
-          ArchiveSourceManager.field_o = lk.field_j;
-          lk.field_j = false;
+          ArchiveSourceManager.field_o = UsernameLoginCredentials.field_j;
+          UsernameLoginCredentials.field_j = false;
           mh.field_f = f.field_h;
           FullscreenStatusDialog.field_gb = ee.field_d;
           RegistrationAgreementPane.field_R = fj.field_j;

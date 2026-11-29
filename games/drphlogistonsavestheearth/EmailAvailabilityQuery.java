@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vc {
+final class EmailAvailabilityQuery {
     private boolean field_c;
     private boolean field_h;
     private String field_g;
@@ -24,7 +24,7 @@ final class vc {
         field_f = (byte[][]) null;
     }
 
-    final boolean b(int param0) {
+    final boolean isEmailAvailable(int param0) {
         if (param0 != -15493) {
           field_e = 86;
           return this.field_c;
@@ -32,14 +32,14 @@ final class vc {
         return this.field_c;
     }
 
-    final boolean a(boolean param0) {
+    final boolean isAvailabilityCheckComplete(boolean param0) {
         if (param0) {
           return false;
         }
         return this.field_h;
     }
 
-    final void a(boolean param0, int param1) {
+    final void completeAvailabilityCheck(boolean param0, int param1) {
         this.field_h = true;
         if (param1 > -75) {
           return;
@@ -47,7 +47,7 @@ final class vc {
         this.field_c = param0 ? true : false;
     }
 
-    final String a(byte param0) {
+    final String getEmailAddress(byte param0) {
         if (param0 != -58) {
           field_b = (IndexedSprite[]) null;
           return this.field_g;
@@ -55,7 +55,7 @@ final class vc {
         return this.field_g;
     }
 
-    vc(String param0) {
+    EmailAvailabilityQuery(String param0) {
         this.field_c = false;
         this.field_h = false;
         try {

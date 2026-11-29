@@ -144,7 +144,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var8 = this.field_I.getValidationStatus(param2 - 12296);
         if (var8 != QuickChatPhrase.field_A &&
           var8 != RadialSelectorWidget.field_P) {
-          if (u.field_b == var8) {
+          if (LoginCredentials.field_b == var8) {
             var14 = MutableModelMesh.field_n[2];
             var14.drawAdditive(var5 - (var14.field_y >> 1), -(var14.field_w >> 1) + var6, 256);
           } else if (var8 == ce.field_e) {

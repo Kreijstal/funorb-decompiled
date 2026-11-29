@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class vi {
-    static h field_c;
+    static ProgressLoadRequest field_c;
     static ParticleTrail[][] field_h;
     static String field_f;
     static int field_e;

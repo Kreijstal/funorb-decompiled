@@ -113,7 +113,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10 = var38.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var38.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
           if (QuickChatPhrase.field_A != var6 &&
             var6 != RadialSelectorWidget.field_P) {
-            if (var6 == u.field_b) {
+            if (var6 == LoginCredentials.field_b) {
               var20 = MutableModelMesh.field_n[2];
               var20.drawAdditive(var9, var10 - (var20.field_w >> 1), 256);
               return;
@@ -163,7 +163,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime1 = var39.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var39.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
           if (QuickChatPhrase.field_A != var6 &&
             var6 != RadialSelectorWidget.field_P) {
-            if (var6 == u.field_b) {
+            if (var6 == LoginCredentials.field_b) {
               var25 = MutableModelMesh.field_n[2];
               var25.drawAdditive(var9Lifetime1, var10Lifetime1 - (var25.field_w >> 1), 256);
               return;
@@ -214,7 +214,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime2 = var41.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var41.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
           if (QuickChatPhrase.field_A != var6Lifetime1 &&
             var6Lifetime1 != RadialSelectorWidget.field_P) {
-            if (var6Lifetime1 == u.field_b) {
+            if (var6Lifetime1 == LoginCredentials.field_b) {
               var35 = MutableModelMesh.field_n[2];
               var35.drawAdditive(var9Lifetime2, var10Lifetime2 - (var35.field_w >> 1), 256);
               return;
@@ -259,7 +259,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var10Lifetime3 = var40.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var40.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
         if (QuickChatPhrase.field_A != var6Lifetime2 &&
           var6Lifetime2 != RadialSelectorWidget.field_P) {
-          if (var6Lifetime2 == u.field_b) {
+          if (var6Lifetime2 == LoginCredentials.field_b) {
             var30 = MutableModelMesh.field_n[2];
             var30.drawAdditive(var9Lifetime3, var10Lifetime3 - (var30.field_w >> 1), 256);
             return;

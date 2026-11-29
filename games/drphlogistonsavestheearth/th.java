@@ -4,7 +4,7 @@
 final class th {
     static boolean[] field_d;
     static volatile int field_e;
-    static ld[] field_a;
+    static GameMenuPage[] field_a;
     static TooltipAndWidgetTheme field_c;
     static IndexedSprite[] field_b;
 
@@ -300,7 +300,7 @@ final class th {
         field_a = null;
         field_c = null;
         if (param0 != 111) {
-          field_a = (ld[]) null;
+          field_a = (GameMenuPage[]) null;
         }
         field_d = null;
     }
@@ -308,7 +308,7 @@ final class th {
     static {
         field_e = 0;
         field_d = new boolean[]{false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, false, true, false, false, false, false, false, false, true, true, true, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true};
-        field_a = new ld[13];
+        field_a = new GameMenuPage[13];
         field_b = new IndexedSprite[1];
     }
 }

@@ -12,8 +12,8 @@ abstract class ByteStorage {
         if (null != WeightedReferenceCache.field_a) {
           WeightedReferenceCache.field_a.closeDialog(true);
         }
-        dd.field_g = new DisplayNameSelectionPanel();
-        PcmOutputWorker.field_e.replaceContent(33, dd.field_g);
+        EmailLoginCredentials.field_g = new DisplayNameSelectionPanel();
+        PcmOutputWorker.field_e.replaceContent(33, EmailLoginCredentials.field_g);
         if (param0 < -11) {
           return;
         }

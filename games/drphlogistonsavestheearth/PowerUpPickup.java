@@ -16,7 +16,7 @@ final class PowerUpPickup {
     double field_b;
     int field_g;
     static int field_l;
-    static vc field_f;
+    static EmailAvailabilityQuery field_f;
     boolean field_q;
     double field_k;
     double field_d;

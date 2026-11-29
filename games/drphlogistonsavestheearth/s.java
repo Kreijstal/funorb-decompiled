@@ -313,7 +313,7 @@ final class s {
                   var21Lifetime2 = param5.field_E[var18];
                   NameSuggestionsPanel.field_L[var18] = var15 * var21Lifetime2 + var12 * var20 + var19 * var9 >> 16;
                   ModalDialogHost.field_I[var18] = var13 * var20 + (var19 * var10 + var21Lifetime2 * var16) >> 16;
-                  dd.field_k[var18] = var14 * var20 + (var11 * var19 + var17 * var21Lifetime2) >> 16;
+                  EmailLoginCredentials.field_k[var18] = var14 * var20 + (var11 * var19 + var17 * var21Lifetime2) >> 16;
                   var18++;
                 }
               }
@@ -370,7 +370,7 @@ final class s {
     final static void c(byte param0) {
         hg.field_ob[19] = ea.field_b;
         hg.field_ob[1] = DrPhlogistonSavesTheEarth.field_L;
-        hg.field_ob[16] = db.field_g;
+        hg.field_ob[16] = LoginPacketMethod.field_g;
         hg.field_ob[11] = SocketConnector.field_a;
         hg.field_ob[18] = vi.field_d;
         hg.field_ob[6] = rk.field_c;
@@ -406,7 +406,7 @@ final class s {
           hg.field_ob[35] = EmailFormatValidator.field_r[0];
           hg.field_ob[31] = rk.field_f;
           kk.field_c = new String[3];
-          hg.field_ob[24] = db.field_g;
+          hg.field_ob[24] = LoginPacketMethod.field_g;
           hg.field_ob[36] = EmailFormatValidator.field_r[1];
           hg.field_ob[27] = rk.field_f;
           kk.field_c[1] = SectorCacheStore.field_h;

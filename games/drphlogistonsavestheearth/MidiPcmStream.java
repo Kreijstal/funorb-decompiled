@@ -292,7 +292,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    private final void c(int param0, int param1) {
+    private final void releaseUnheldPortamentoNotes(int param0, int param1) {
         MusicPatchNode var3;
         int var4;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -324,7 +324,7 @@ final class MidiPcmStream extends PcmStream {
         this.resetPlaybackChannels(false, param0);
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiLetter(int param0, char param1) {
         boolean stackIn_10_0 = false;
         if (param0 != -1) {
           field_T = (String) null;
@@ -430,10 +430,10 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(int param0, int param1, RgbSprite[] param2, int param3) {
+    final static void setMenuFrameStyle(int param0, int param1, RgbSprite[] param2, int param3) {
         try {
           if (param3 != 37) {
-            MidiPcmStream.a((String) null, -50);
+            MidiPcmStream.createEmailAvailabilityQuery((String) null, -50);
           }
           cb.field_a = new NineSliceFrame(param2);
           ArchiveSourceManager.field_h = param0;
@@ -455,7 +455,7 @@ final class MidiPcmStream extends PcmStream {
         return this.field_R.hasMidiData();
     }
 
-    private final void b(int param0, int param1) {
+    private final void resetChannelRetriggerPhases(int param0, int param1) {
         MusicPatchNode var3;
         int var4;
         int stackIn_10_0 = 0;
@@ -486,7 +486,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    private final void a(int param0, boolean param1) {
+    private final void releaseAllNotes(int param0, boolean param1) {
         MusicPatchNode var3;
         int var4;
         int stackIn_10_0 = 0;
@@ -514,7 +514,7 @@ final class MidiPcmStream extends PcmStream {
           stackIn_10_1 = 1;
         }
         if (stackIn_10_0 != stackIn_10_1) {
-          this.c(-123, 19);
+          this.releaseUnheldPortamentoNotes(-123, 19);
         }
         return;
     }
@@ -525,7 +525,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    private final void a(int param0, int param1) {
+    private final void resetChannelControllers(int param0, int param1) {
         int var4;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (0 > param1) {
@@ -534,7 +534,7 @@ final class MidiPcmStream extends PcmStream {
             if (16 <= param1) {
               return;
             }
-            this.a(12800, param1);
+            this.resetChannelControllers(12800, param1);
             param1++;
           } while (var4 == 0);
           return;
@@ -545,8 +545,8 @@ final class MidiPcmStream extends PcmStream {
         this.field_A[param1] = 8192;
         this.field_q[param1] = 0;
         this.field_D[param1] = 8192;
-        this.c(param1, -16596);
-        this.b(param1, 6798);
+        this.releaseUnheldPortamentoNotes(param1, -16596);
+        this.resetChannelRetriggerPhases(param1, 6798);
         this.field_C[param1] = 0;
         this.field_n[param1] = 32767;
         this.field_z[param1] = 256;
@@ -573,7 +573,7 @@ final class MidiPcmStream extends PcmStream {
           this.field_J = 0L;
           var5_int = this.field_R.trackCount();
           if (param3 != -1) {
-            this.b(42, 33);
+            this.resetChannelRetriggerPhases(42, 33);
           }
           var6 = 0;
           while (var6 < var5_int) {
@@ -603,18 +603,18 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static vc a(String param0, int param1) {
+    final static EmailAvailabilityQuery createEmailAvailabilityQuery(String param0, int param1) {
         RuntimeException var2 = null;
-        vc stackIn_3_0 = null;
+        EmailAvailabilityQuery stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 0) {
-            MidiPcmStream.a(14, 3, (RgbSprite[]) null, -32);
+            MidiPcmStream.setMenuFrameStyle(14, 3, (RgbSprite[]) null, -32);
           }
-          stackIn_3_0 = new vc(param0);
+          stackIn_3_0 = new EmailAvailabilityQuery(param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -854,7 +854,7 @@ final class MidiPcmStream extends PcmStream {
               break;
             case 65:
               if (var6Lifetime1Lifetime2 < 64) {
-                this.c(var4Lifetime1Lifetime3, -16596);
+                this.releaseUnheldPortamentoNotes(var4Lifetime1Lifetime3, -16596);
                 this.field_C[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -3);
                 if (var8 != 0) {
                   this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.intOr(this.field_C[var4Lifetime1Lifetime3], 2);
@@ -876,13 +876,13 @@ final class MidiPcmStream extends PcmStream {
               this.field_n[var4Lifetime1Lifetime3] = rk.bitwiseAnd(16256, this.field_n[var4Lifetime1Lifetime3]) + (16384 + var6Lifetime1Lifetime2);
               break;
             case 120:
-              this.b(var4Lifetime1Lifetime3, (byte) 6);
+              this.stopAllVoices(var4Lifetime1Lifetime3, (byte) 6);
               break;
             case 121:
-              this.a(param1 ^ 19896, var4Lifetime1Lifetime3);
+              this.resetChannelControllers(param1 ^ 19896, var4Lifetime1Lifetime3);
               break;
             case 123:
-              this.a(var4Lifetime1Lifetime3, true);
+              this.releaseAllNotes(var4Lifetime1Lifetime3, true);
               break;
             case 6:
               var7 = this.field_n[var4Lifetime1Lifetime3];
@@ -906,11 +906,11 @@ final class MidiPcmStream extends PcmStream {
               if (64 <= var6Lifetime1Lifetime2) {
                 this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.intOr(this.field_C[var4Lifetime1Lifetime3], 4);
                 if (var8 != 0) {
-                  this.b(var4Lifetime1Lifetime3, 6798);
+                  this.resetChannelRetriggerPhases(var4Lifetime1Lifetime3, 6798);
                   this.field_C[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -5);
                 }
               } else {
-                this.b(var4Lifetime1Lifetime3, 6798);
+                this.resetChannelRetriggerPhases(var4Lifetime1Lifetime3, 6798);
                 this.field_C[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -5);
               }
               break;
@@ -985,7 +985,7 @@ final class MidiPcmStream extends PcmStream {
         return null;
     }
 
-    private final void b(int param0, byte param1) {
+    private final void stopAllVoices(int param0, byte param1) {
         MusicPatchNode var3;
         int var4;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -1041,13 +1041,13 @@ final class MidiPcmStream extends PcmStream {
         int var5 = 0;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (!param1) {
-          this.a(-1, true);
+          this.releaseAllNotes(-1, true);
         }
         if (param1 ||
           var4 != 0) {
-          this.b(-1, (byte) 21);
+          this.stopAllVoices(-1, (byte) 21);
         }
-        this.a(12800, -1);
+        this.resetChannelControllers(12800, -1);
         var3 = 0;
         do {
           if (var3 >= 16) {
@@ -1072,9 +1072,9 @@ final class MidiPcmStream extends PcmStream {
         return;
     }
 
-    final static int f(int param0) {
+    final static int getAccountCreationAge(int param0) {
         if (param0 <= 85) {
-          MidiPcmStream.c((byte) 77);
+          MidiPcmStream.listQuickChatParameterTypes((byte) 77);
         }
         return StrongCacheEntry.field_z;
     }
@@ -1414,7 +1414,7 @@ final class MidiPcmStream extends PcmStream {
         int var5 = 0;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param1 != 70) {
-          MidiPcmStream.a(-61, '\027');
+          MidiPcmStream.isAsciiLetter(-61, '\027');
         }
         if (param0 >= 0) {
           this.field_Q[param0] = param2;
@@ -1465,7 +1465,7 @@ final class MidiPcmStream extends PcmStream {
               if (var11 == 0) {
                 boolean decompiledFrameRemainder0 = true;
                 if (var10 == null) {
-                  var10 = u.loadMusicPatch(param1, 0, var9);
+                  var10 = LoginCredentials.loadMusicPatch(param1, 0, var9);
                   if (var10 == null) {
                     var6_int = 0;
                     decompiledFrameRemainder0 = false;
@@ -1517,18 +1517,18 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void a(int param0, byte param1) {
+    final synchronized void setMidiMasterVolume(int param0, byte param1) {
         if (param1 != -13) {
           this.onPolyPressure(22, -65, -100, -116);
         }
         this.field_S = param0;
     }
 
-    final static sa[] c(byte param0) {
+    final static sa[] listQuickChatParameterTypes(byte param0) {
         if (param0 != -23) {
           field_m = (Random) null;
         }
-        return new sa[]{oh.field_c, TextFieldValidator.field_n, cd.field_c, DraggableWidgetContainer.field_N, vb.field_q, qj.field_b, db.field_d, b.field_i, ArchiveProvider.field_d, ByteArrayPoolSupport.field_d, NetworkArchiveRequest.field_P, ArchiveRequest.field_z, bc.field_a, ResourceArchive.field_d};
+        return new sa[]{oh.field_c, TextFieldValidator.field_n, cd.field_c, DraggableWidgetContainer.field_N, vb.field_q, qj.field_b, LoginPacketMethod.field_d, b.field_i, ArchiveProvider.field_d, ByteArrayPoolSupport.field_d, NetworkArchiveRequest.field_P, ArchiveRequest.field_z, bc.field_a, ResourceArchive.field_d};
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

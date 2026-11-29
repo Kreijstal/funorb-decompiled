@@ -135,7 +135,7 @@ final class GrowableIntArray {
     final static void a(byte param0) {
         DraggableWidgetContainer.field_Q = -1;
         TextLayout.field_c = false;
-        dd.field_l = 0;
+        EmailLoginCredentials.field_l = 0;
         ie.field_C = null;
         if (param0 != -102) {
           return;

@@ -90,13 +90,13 @@ final class ParticleTrail {
         this.field_a[9] = param4;
     }
 
-    final static h queueProgressLoadRequest(int param0, int param1, int param2, boolean param3) {
-        h var4 = new h();
+    final static ProgressLoadRequest queueProgressLoadRequest(int param0, int param1, int param2, boolean param3) {
+        ProgressLoadRequest var4 = new ProgressLoadRequest();
         var4.field_h = param0;
         var4.field_j = new int[param2];
         eg.field_c.addLast(var4, 255);
         if (!param3) {
-          return (h) null;
+          return (ProgressLoadRequest) null;
         }
         ProgressPacketAndFixedPointSupport.writeProgressRequestPacket(param1, -59, var4);
         return var4;

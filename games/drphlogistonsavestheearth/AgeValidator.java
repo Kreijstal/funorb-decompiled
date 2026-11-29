@@ -17,7 +17,7 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(8192, param1) == u.field_b) {
+          if (this.getValidationStatus(8192, param1) == LoginCredentials.field_b) {
             stackIn_2_0 = ContentTransitionDialog.field_kb;
             return stackIn_2_0;
           }
@@ -67,7 +67,7 @@ final class AgeValidator extends TextFieldValidator {
             ClientException.field_c = ParticleTrail.field_c;
           }
           boolean decompiledFrameRemainder0 = true;
-          dd.field_l = dd.field_l + 1;
+          EmailLoginCredentials.field_l = EmailLoginCredentials.field_l + 1;
           if (param0 != null) {
             decompiledFrameRemainder0 = !(param0.equals(ie.field_C));
           } else {
@@ -75,8 +75,8 @@ final class AgeValidator extends TextFieldValidator {
           }
           if (decompiledFrameRemainder0) {
             if (!TextLayout.field_c) {
-              if (dd.field_l >= BufferedSocket.field_c) {
-                stackIn_18_0 = (je.field_j + BufferedSocket.field_c > dd.field_l) ? 1 : 0;
+              if (EmailLoginCredentials.field_l >= BufferedSocket.field_c) {
+                stackIn_18_0 = (je.field_j + BufferedSocket.field_c > EmailLoginCredentials.field_l) ? 1 : 0;
               } else {
                 stackIn_18_0 = 0;
               }
@@ -87,18 +87,18 @@ final class AgeValidator extends TextFieldValidator {
             var2_int = stackIn_18_0;
             if (param0 != null) {
               if (TextLayout.field_c) {
-                dd.field_l = BufferedSocket.field_c;
+                EmailLoginCredentials.field_l = BufferedSocket.field_c;
                 decompiledFrameRemainder1 = false;
               }
               else {
                 if (var2_int != 0) {
-                  dd.field_l = BufferedSocket.field_c;
+                  EmailLoginCredentials.field_l = BufferedSocket.field_c;
                   decompiledFrameRemainder1 = false;
                 }
               }
             }
             if (decompiledFrameRemainder1) {
-              dd.field_l = 0;
+              EmailLoginCredentials.field_l = 0;
             }
             oh.field_e = ClientException.field_c;
             DraggableWidgetContainer.field_Q = Bzip2State.field_B;
@@ -115,16 +115,16 @@ final class AgeValidator extends TextFieldValidator {
             return;
           }
           if (!TextLayout.field_c &&
-            dd.field_l < BufferedSocket.field_c &&
+            EmailLoginCredentials.field_l < BufferedSocket.field_c &&
             ArchiveSourceManager.field_o) {
             oh.field_e = ClientException.field_c;
             DraggableWidgetContainer.field_Q = Bzip2State.field_B;
-            dd.field_l = 0;
+            EmailLoginCredentials.field_l = 0;
           }
           ClientException.field_c = -1;
           if (TextLayout.field_c &&
-            dd.field_l == cd.field_d) {
-            dd.field_l = 0;
+            EmailLoginCredentials.field_l == cd.field_d) {
+            EmailLoginCredentials.field_l = 0;
             TextLayout.field_c = false;
           }
           Bzip2State.field_B = -1;
@@ -192,7 +192,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param1);
           if (!ContentTransitionDialog.a(var4, param0 - 640)) {
-            stackIn_2_0 = u.field_b;
+            stackIn_2_0 = LoginCredentials.field_b;
             return stackIn_2_0;
           }
           if (param0 != 8192) {
@@ -204,7 +204,7 @@ final class AgeValidator extends TextFieldValidator {
             var3_int <= 130) {
             return ce.field_e;
           }
-          stackIn_9_0 = u.field_b;
+          stackIn_9_0 = LoginCredentials.field_b;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

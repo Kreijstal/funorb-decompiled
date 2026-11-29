@@ -301,8 +301,8 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          PowerUpPickup.field_f = MidiPcmStream.a("", param0 ^ param0);
-          PowerUpPickup.field_f.a(false, -87);
+          PowerUpPickup.field_f = MidiPcmStream.createEmailAvailabilityQuery("", param0 ^ param0);
+          PowerUpPickup.field_f.completeAvailabilityCheck(false, -87);
           kk.a(param0 + 168, param3, param1, param2);
           lc.c((byte) 109);
           lc.field_h = DequeWidgetContainer.field_D;

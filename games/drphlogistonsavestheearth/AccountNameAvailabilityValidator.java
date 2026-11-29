@@ -35,7 +35,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param1);
           if (!d.a(-18254, var4)) {
-            stackIn_2_0 = u.field_b;
+            stackIn_2_0 = LoginCredentials.field_b;
             return stackIn_2_0;
           }
           if (param0 != 8192) {
@@ -53,7 +53,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (!this.nameAvailable) {
-            stackIn_16_0 = u.field_b;
+            stackIn_16_0 = LoginCredentials.field_b;
           } else {
             stackIn_16_0 = ce.field_e;
           }

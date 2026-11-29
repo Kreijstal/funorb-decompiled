@@ -20,7 +20,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (DequeWidgetContainer.field_G != null) {
             th.field_e = 0;
             ProgressDialog.field_mb = 0;
-            lk.field_j = true;
+            UsernameLoginCredentials.field_j = true;
             var2_int = param0.getModifiers();
             if ((16 & var2_int) != 0) {
             }
@@ -139,7 +139,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             th.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = param0.getX();
             mj.field_u = param0.getY();
-            lk.field_j = true;
+            UsernameLoginCredentials.field_j = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -167,7 +167,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             th.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = param0.getX();
             mj.field_u = param0.getY();
-            lk.field_j = true;
+            UsernameLoginCredentials.field_j = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -190,7 +190,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             th.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = param0.getX();
             mj.field_u = param0.getY();
-            lk.field_j = true;
+            UsernameLoginCredentials.field_j = true;
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "aj.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
@@ -258,7 +258,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             th.field_e = 0;
             ConfirmedEmailAvailabilityValidator.field_q = -1;
             mj.field_u = -1;
-            lk.field_j = true;
+            UsernameLoginCredentials.field_j = true;
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "aj.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -289,7 +289,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
               ProgressDialog.field_mb = 1;
             }
             var2_int = param0.getModifiers();
-            lk.field_j = true;
+            UsernameLoginCredentials.field_j = true;
             if (0 != (16 & var2_int)) {
             }
             if ((4 & var2_int) != 0) {

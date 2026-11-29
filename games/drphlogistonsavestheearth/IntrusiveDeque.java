@@ -55,7 +55,7 @@ final class IntrusiveDeque {
         if (lc.field_h == hg.field_ub) {
           return NetworkArchiveRequest.field_I;
         }
-        if (!PowerUpPickup.field_f.a(false)) {
+        if (!PowerUpPickup.field_f.isAvailabilityCheckComplete(false)) {
           return NetworkArchiveRequest.field_I;
         }
         return IntHashTable.field_c;
@@ -201,7 +201,7 @@ final class IntrusiveDeque {
             }
             var1[var2] = new RgbSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[var2], vi.field_b[var2], LevelProjectile.field_o[var2], RichTextWidget.field_J[var2], var22);
           } else {
-            var15 = ll.field_o[var2];
+            var15 = AlternateUsernameLoginCredentials.field_o[var2];
             var11 = var15;
             var9 = var11;
             var5 = var9;

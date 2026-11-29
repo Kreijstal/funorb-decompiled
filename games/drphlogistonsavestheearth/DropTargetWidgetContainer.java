@@ -279,8 +279,8 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             if (-1 == var4) {
               throw new IllegalStateException();
             }
-            lk.field_i = new String[var4];
-            ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, 0, lk.field_i, 0, var4);
+            UsernameLoginCredentials.field_i = new String[var4];
+            ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, 0, UsernameLoginCredentials.field_i, 0, var4);
             ViewportSizingController.field_h = new String[var3_int + (-var4 - 1)];
             ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, var4 + 1, ViewportSizingController.field_h, 0, var3_int - var4 - 1);
             var4 = -1;
@@ -299,8 +299,8 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, 0, PcmResampler.field_d, 0, var4);
             MidiNoteMask.field_i = new String[var3_int - var4 - 1];
             ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, var4 + 1, MidiNoteMask.field_i, 0, -var4 + var3_int - 1);
-            if (lk.field_i.length >= PcmResampler.field_d.length) {
-              stackIn_58_0 = lk.field_i.length;
+            if (UsernameLoginCredentials.field_i.length >= PcmResampler.field_d.length) {
+              stackIn_58_0 = UsernameLoginCredentials.field_i.length;
             } else {
               stackIn_58_0 = PcmResampler.field_d.length;
             }
@@ -359,17 +359,17 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           for (var4Lifetime1 = 0; var4Lifetime1 < sg.field_f.length; var4Lifetime1++) {
             stackIn_89_0 = sg.field_f[var4Lifetime1];
             stackIn_90_1 = !(lg.field_a[var4Lifetime1] < 0);
-            var5Lifetime1 = u.a(stackIn_89_0, stackIn_90_1, true);
+            var5Lifetime1 = LoginCredentials.measureMenuTextWidth(stackIn_89_0, stackIn_90_1, true);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
           }
           if (NodeHashTableIterator.field_g == 2) {
-            var10 = lk.field_i;
+            var10 = UsernameLoginCredentials.field_i;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = u.a(var11, false, true);
+              var7Lifetime1 = LoginCredentials.measureMenuTextWidth(var11, false, true);
               if (var3_intLifetime1 < var7Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -377,7 +377,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var4_ref_String__Lifetime1 = ViewportSizingController.field_h;
             for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < var4_ref_String__Lifetime1.length; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = u.a(var12, false, true);
+              var7Lifetime1Lifetime1 = LoginCredentials.measureMenuTextWidth(var12, false, true);
               if (var3_intLifetime1 < var7Lifetime1Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -405,7 +405,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           while (var4Lifetime3 < sg.field_f.length) {
             var6Lifetime1 = lg.field_a[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
-              var7Lifetime2 = u.a(sg.field_f[var4Lifetime3], true, true);
+              var7Lifetime2 = LoginCredentials.measureMenuTextWidth(sg.field_f[var4Lifetime3], true, true);
               var8Lifetime1 = -(var7Lifetime2 >> 1) + ji.field_f;
               var5Lifetime3 = var5Lifetime3 + MusicPatch.field_h;
               cj.field_f[var4Lifetime3] = new int[4];

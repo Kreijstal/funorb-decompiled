@@ -80,7 +80,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
 
     final static void a(boolean param0, int param1) {
         int var3 = 0;
-        h var4 = null;
+        ProgressLoadRequest var4 = null;
         nl var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -94,10 +94,10 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             fc.a(-105, var5, param1);
             var5 = (nl) (LevelProjectile.field_A.nextForward(0));
           }
-          var4 = (h) (eg.field_c.beginForward(-11151));
+          var4 = (ProgressLoadRequest) (eg.field_c.beginForward(-11151));
           while (var4 != null) {
             ProgressPacketAndFixedPointSupport.writeProgressRequestPacket(param1, -81, var4);
-            var4 = (h) (eg.field_c.nextForward(0));
+            var4 = (ProgressLoadRequest) (eg.field_c.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

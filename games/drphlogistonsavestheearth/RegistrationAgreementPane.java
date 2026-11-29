@@ -106,7 +106,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException var6 = null;
         try {
           if (this.field_L == param3) {
-            lk.b(1);
+            UsernameLoginCredentials.restartLoginWithSavedCredentials(1);
             this.field_M.closeDialog(true);
           }
           if (!param2) {

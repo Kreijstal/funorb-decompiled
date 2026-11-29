@@ -66,7 +66,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               IsaacRandom.b(false);
             }
           } else {
-            h.d(-126);
+            ProgressLoadRequest.d(-126);
           }
           if (param2) {
             return;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class db {
+final class LoginPacketMethod {
     static sa field_d;
     static String field_g;
     static IndexedSprite[] field_b;
@@ -14,7 +14,7 @@ final class db {
         throw new IllegalStateException();
     }
 
-    db(int param0) {
+    LoginPacketMethod(int param0) {
         this.field_c = param0;
     }
 

@@ -13,7 +13,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_M = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(u.field_d, 0, 0, 0, 0, 16777215, -1, 3, 0, DualLinkNode.field_i.field_x, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(LoginCredentials.field_d, 0, 0, 0, 0, 16777215, -1, 3, 0, DualLinkNode.field_i.field_x, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(ue.field_c, var1, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(DebouncedFieldValidator.field_b, (WidgetEventListener) null);
         this.field_N = new InteractiveWidget(vi.field_f, (WidgetEventListener) null);
@@ -131,7 +131,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var6Lifetime1 = vb.field_n << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = SecondaryNodeDeque.sampleFixedPointSine(-20870, var6Lifetime1) >> 8;
-          var9Lifetime1 = u.a(var6Lifetime1, (byte) 74) >> 8;
+          var9Lifetime1 = LoginCredentials.sampleFixedPointSine(var6Lifetime1, (byte) 74) >> 8;
           if (ParticleTrail.field_c != -1 &&
             ob.field_g != -1) {
             var7Lifetime1 = ParticleTrail.field_c - 320;
@@ -163,7 +163,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               lc.field_u[var18] = lc.field_u[var18] + FullscreenFocusCanvas.field_b[var15][var18];
             }
             s.a(true, lc.field_u, false, ArchiveProvider.field_e, false, var17, -45);
-            dd.a(var8Lifetime1, var13Lifetime1, var14, var7Lifetime1, var9Lifetime1, var12Lifetime1, (byte) -81, var17);
+            EmailLoginCredentials.a(var8Lifetime1, var13Lifetime1, var14, var7Lifetime1, var9Lifetime1, var12Lifetime1, (byte) -81, var17);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -368,7 +368,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               this.submitDisplayName(10000536);
             }
           } else {
-            h.d(-127);
+            ProgressLoadRequest.d(-127);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

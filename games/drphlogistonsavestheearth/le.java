@@ -39,7 +39,7 @@ final class le {
         return (char)var2;
     }
 
-    final static void a(u param0, boolean param1, int param2, boolean param3, int param4) {
+    final static void a(LoginCredentials param0, boolean param1, int param2, boolean param3, int param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -58,9 +58,9 @@ final class le {
           MusicPatchPcmStream.field_n.writeInt(PcmOutputWorker.field_b[1], (byte) 119);
           MusicPatchPcmStream.field_n.writeInt(PcmOutputWorker.field_b[2], (byte) -50);
           MusicPatchPcmStream.field_n.writeInt(PcmOutputWorker.field_b[3], (byte) -44);
-          u.a(MusicPatchPcmStream.field_n, (byte) -102);
+          LoginCredentials.writeClientRandomSeed(MusicPatchPcmStream.field_n, (byte) -102);
           MusicPatchPcmStream.field_n.writeShort(param2, -17402);
-          param0.a(MusicPatchPcmStream.field_n, param4 ^ 103);
+          param0.writeCredentials(MusicPatchPcmStream.field_n, param4 ^ 103);
           WhirlpoolHasher.field_p.position = 0;
           if (param3) {
             WhirlpoolHasher.field_p.writeByte(18, (byte) -128);

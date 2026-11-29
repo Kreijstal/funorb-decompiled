@@ -13,8 +13,8 @@ final class ProgressPacketAndFixedPointSupport {
         field_a = null;
         field_b = null;
         if (!param0) {
-          h var2 = (h) null;
-          ProgressPacketAndFixedPointSupport.writeProgressRequestPacket(34, 120, (h) null);
+          ProgressLoadRequest var2 = (ProgressLoadRequest) null;
+          ProgressPacketAndFixedPointSupport.writeProgressRequestPacket(34, 120, (ProgressLoadRequest) null);
         }
     }
 
@@ -56,7 +56,7 @@ final class ProgressPacketAndFixedPointSupport {
         return false;
     }
 
-    final static void writeProgressRequestPacket(int param0, int param1, h param2) {
+    final static void writeProgressRequestPacket(int param0, int param1, ProgressLoadRequest param2) {
         BitPacketBuffer var3 = null;
         if (param1 > -15) {
           return;

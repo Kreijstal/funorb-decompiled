@@ -66,11 +66,11 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static u a(long param0, String param1, String param2, int param3, boolean param4) {
+    final static LoginCredentials a(long param0, String param1, String param2, int param3, boolean param4) {
         RuntimeException var6 = null;
-        ll stackIn_5_0 = null;
-        dd stackIn_7_0 = null;
-        lk stackIn_9_0 = null;
+        AlternateUsernameLoginCredentials stackIn_5_0 = null;
+        EmailLoginCredentials stackIn_7_0 = null;
+        UsernameLoginCredentials stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -80,15 +80,15 @@ final class IterableNodeHashTable implements Iterable {
         try {
           if (param0 == (long)param3 &&
             param2 != null) {
-            stackIn_7_0 = new dd(param2, param1);
-            return (u) ((Object) stackIn_7_0);
+            stackIn_7_0 = new EmailLoginCredentials(param2, param1);
+            return (LoginCredentials) ((Object) stackIn_7_0);
           }
           if (!param4) {
-            stackIn_9_0 = new lk(param0, param1);
-            return (u) ((Object) stackIn_9_0);
+            stackIn_9_0 = new UsernameLoginCredentials(param0, param1);
+            return (LoginCredentials) ((Object) stackIn_9_0);
           }
-          stackIn_5_0 = new ll(param0, param1);
-          return (u) ((Object) stackIn_5_0);
+          stackIn_5_0 = new AlternateUsernameLoginCredentials(param0, param1);
+          return (LoginCredentials) ((Object) stackIn_5_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class h extends IntrusiveNode {
+final class ProgressLoadRequest extends IntrusiveNode {
     int field_h;
     int[] field_j;
     boolean field_i;
 
-    final static void a(boolean param0) {
+    final static void drawOverlayMenuFrameAndRows(boolean param0) {
         int var1 = 0;
         int var2 = 0;
         int var1Lifetime1;
@@ -18,7 +18,7 @@ final class h extends IntrusiveNode {
           CursorBackedSecondaryDeque.drawOverlayMenuRows(0);
           return;
         }
-        h.d(-114);
+        ProgressLoadRequest.d(-114);
         var1Lifetime1 = jj.c(32059);
         var2Lifetime1 = kf.a(false);
         FullscreenNoticeType.field_a.drawFrame(var2Lifetime1 + (StatefulWidgetStyle.field_B << 1), hg.field_rb - lg.field_i, var1Lifetime1 + (lg.field_i << 1), -StatefulWidgetStyle.field_B + DirectByteStorage.field_i, 7453);
@@ -31,7 +31,7 @@ final class h extends IntrusiveNode {
         cd.a("", -38, (String) null);
     }
 
-    h() {
+    ProgressLoadRequest() {
     }
 
     static {

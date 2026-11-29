@@ -71,7 +71,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("error_js5connect", param0 - 7);
                 if (var2 != null) {
-                  db.field_f = mj.a((byte) 47, var2);
+                  LoginPacketMethod.field_f = mj.a((byte) 47, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("login_gameupdated", 0);
                 if (var2 != null) {
@@ -79,7 +79,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_unable", 0);
                 if (var2 != null) {
-                  dd.field_n = mj.a((byte) 73, var2);
+                  EmailLoginCredentials.field_n = mj.a((byte) 73, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_ineligible", param0 ^ 7);
                 if (var2 != null) {
@@ -1145,7 +1145,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("connectionrestored", 0);
                 if (var2 != null) {
-                  lk.field_n = mj.a((byte) -99, var2);
+                  UsernameLoginCredentials.field_n = mj.a((byte) -99, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("warning_ifyouquit", 0);
                 if (null != var2) {
@@ -1457,7 +1457,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_select_alternative", param0 ^ 7);
                 if (var2 != null) {
-                  lk.field_l = mj.a((byte) 104, var2);
+                  UsernameLoginCredentials.field_l = mj.a((byte) 104, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_optin_news", 0);
                 if (null != var2) {
@@ -2047,7 +2047,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("next", 0);
                 if (var2 != null) {
-                  db.field_g = mj.a((byte) 84, var2);
+                  LoginPacketMethod.field_g = mj.a((byte) 84, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("graphics_colon", 0);
                 if (var2 != null) {
@@ -2267,7 +2267,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("achieved", 0);
                 if (var2 != null) {
-                  vc.field_d = mj.a((byte) -118, var2);
+                  EmailAvailabilityQuery.field_d = mj.a((byte) -118, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("orbpoints", param0 ^ 7);
                 if (null != var2) {
@@ -2823,7 +2823,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("serviceunavailable", 0);
                 if (null != var2) {
-                  dd.field_o = mj.a((byte) 43, var2);
+                  EmailLoginCredentials.field_o = mj.a((byte) 43, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("createtouse", 0);
                 if (var2 != null) {
@@ -2839,7 +2839,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("DEFAULT_PLAYER_NAME", 0);
                 if (null != var2) {
-                  u.field_e = mj.a((byte) 76, var2);
+                  LoginCredentials.field_e = mj.a((byte) 76, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mustlogin1", 0);
                 if (null != var2) {
@@ -3299,7 +3299,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               }
               this.field_K[var5] = new InteractiveWidget(this.field_J[var5], (WidgetEventListener) (this));
               this.field_K[var5].field_l = (WidgetRenderer) ((Object) var4);
-              this.field_K[var5].field_v = lk.field_l;
+              this.field_K[var5].field_v = UsernameLoginCredentials.field_l;
               this.field_K[var5].setBounds(16 * var5 + 20, 15, 0, 16535, 80);
               this.addChild(this.field_K[var5], (byte) 33);
               var5++;

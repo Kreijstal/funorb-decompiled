@@ -119,7 +119,7 @@ abstract class ArchiveNetworkClient {
               }
               var3 = var3 + param1;
             }
-            ll.a(-1054, var3);
+            AlternateUsernameLoginCredentials.printDecodedErrorMessage(-1054, var3);
             var7 = AccountRequestState.a(":", (byte) 127, "%3a", var3);
             var8 = AccountRequestState.a("@", (byte) 127, "%40", var7);
             var9 = AccountRequestState.a("&", (byte) 127, "%26", var8);

@@ -6,7 +6,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static bb field_L;
     static IntrusiveDeque field_M;
     static String field_I;
-    static u field_H;
+    static LoginCredentials field_H;
     static String field_J;
 
     AlphaWidgetContainer(UiWidget param0) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class lk extends u {
+class UsernameLoginCredentials extends LoginCredentials {
     private long field_g;
     static String field_n;
     static IndexedSprite[] field_m;
@@ -11,32 +11,32 @@ class lk extends u {
     static String field_l;
     private String field_h;
 
-    final static int[] c(byte param0) {
+    final static int[] allocateProgressSectionArray(byte param0) {
         if (param0 != 8) {
           field_j = false;
         }
         return new int[8];
     }
 
-    final static ResourceArchive a(boolean param0, boolean param1, int param2, int param3, int param4) {
+    final static ResourceArchive createStartupArchive(boolean param0, boolean param1, int param2, int param3, int param4) {
         if (param4 != 8) {
           field_k = (IndexedSprite) null;
         }
         return AwtRasterBuffer.a(param1, param2, false, param0, true, param3);
     }
 
-    db b(byte param0) {
+    LoginPacketMethod getLoginMethod(byte param0) {
         if (param0 != -98) {
           this.field_g = -35L;
         }
         return SingleChildWidgetContainer.field_A;
     }
 
-    final static void b(int param0) {
+    final static void restartLoginWithSavedCredentials(int param0) {
         ValidatedTextField.a(true, bg.field_q, WeightedReferenceCache.field_j, (byte) -11);
         CursorBackedSecondaryDeque.field_b = true;
         if (param0 != 1) {
-          lk.c((byte) -37);
+          UsernameLoginCredentials.allocateProgressSectionArray((byte) -37);
         }
     }
 
@@ -51,7 +51,7 @@ class lk extends u {
         }
     }
 
-    final static void a(byte[] param0, int param1) {
+    final static void decodeIndexedSpriteSheet(byte[] param0, int param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_23_0 = 0;
@@ -99,7 +99,7 @@ class lk extends u {
           vi.field_b = new int[ModalDialog.field_M];
           a.field_e = new byte[ModalDialog.field_M][];
           ModalDialog.field_O = new boolean[ModalDialog.field_M];
-          ll.field_o = new byte[ModalDialog.field_M][];
+          AlternateUsernameLoginCredentials.field_o = new byte[ModalDialog.field_M][];
           ArchiveIndex.field_i = new int[ModalDialog.field_M];
           RichTextWidget.field_J = new int[ModalDialog.field_M];
           LevelProjectile.field_o = new int[ModalDialog.field_M];
@@ -140,7 +140,7 @@ class lk extends u {
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
-            ll.field_o[var4Lifetime5] = var21;
+            AlternateUsernameLoginCredentials.field_o[var4Lifetime5] = var21;
             var10 = 0;
             var11 = var17.readUnsignedByte(31760);
             stackIn_23_0 = -1;
@@ -203,7 +203,7 @@ class lk extends u {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentials(PacketBuffer param0, int param1) {
         if (param1 <= 19) {
           return;
         }
@@ -215,7 +215,7 @@ class lk extends u {
         }
     }
 
-    lk(long param0, String param1) {
+    UsernameLoginCredentials(long param0, String param1) {
         try {
           this.field_g = param0;
           this.field_h = param1;

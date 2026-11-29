@@ -60,7 +60,7 @@ final class DisplayMode {
           if (var5 == null) {
             return false;
           }
-          lk.a(var5, param3 ^ -55);
+          UsernameLoginCredentials.decodeIndexedSpriteSheet(var5, param3 ^ -55);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
