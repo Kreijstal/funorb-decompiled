@@ -46,7 +46,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -58,12 +58,12 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           return (String) null;
         }
         if (ed.field_c == cf.field_b) {
-          return pi.field_p;
+          return QuickChatPhraseDefinition.field_p;
         }
         if (bb.field_a.a(param0 + 56)) {
           return IndexedSpriteState.field_b;
         }
-        return pi.field_p;
+        return QuickChatPhraseDefinition.field_p;
     }
 
     public final void onWidgetActivated(int param0, int param1, int param2, int param3, ButtonWidget param4) {
@@ -102,7 +102,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -180,7 +180,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "lb.G(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "lb.G(" + param0 + ')');
         }
     }
 
@@ -227,7 +227,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -392,7 +392,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           } else {
             stackIn_77_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 

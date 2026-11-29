@@ -13,8 +13,8 @@ final class WeightedObjectCache {
     private SecondaryNodeDeque field_g;
 
     private final void a(Object param0, int param1, int param2, long param3) {
-        b var6 = null;
-        la var6_ref = null;
+        CacheValueEntry var6 = null;
+        StrongCacheValueEntry var6_ref = null;
         int var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (param1 > this.field_d) {
@@ -23,15 +23,15 @@ final class WeightedObjectCache {
           this.a(0, param3);
           this.field_e = this.field_e - param1;
           while (this.field_e < 0) {
-            var6 = (b) (this.field_g.removeFirst((byte) -86));
+            var6 = (CacheValueEntry) (this.field_g.removeFirst((byte) -86));
             this.a(var6, 4821);
           }
-          var6_ref = new la(param0, param1);
+          var6_ref = new StrongCacheValueEntry(param0, param1);
           this.field_b.put(param3, true, var6_ref);
           this.field_g.addLast(12, var6_ref);
-          ((b) ((Object) var6_ref)).field_f = (long)param2;
+          ((CacheValueEntry) ((Object) var6_ref)).field_f = (long)param2;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "je.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "je.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -41,7 +41,7 @@ final class WeightedObjectCache {
         int var1 = 58 / ((-18 - param0) / 61);
     }
 
-    private final void a(b param0, int param1) {
+    private final void a(CacheValueEntry param0, int param1) {
         RuntimeException var3 = null;
         Object var4 = null;
         RuntimeException stackIn_7_0 = null;
@@ -70,7 +70,7 @@ final class WeightedObjectCache {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -79,39 +79,39 @@ final class WeightedObjectCache {
           int var5_int = -91 / ((-39 - param2) / 45);
           this.a(param1, 1, 0, param0);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "je.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "je.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
     final Object a(long param0, byte param1) {
-        b var8 = (b) (this.field_b.get((byte) -83, param0));
+        CacheValueEntry var8 = (CacheValueEntry) (this.field_b.get((byte) -83, param0));
         int var5 = -6 / ((param1 + 61) / 51);
         if (var8 == null) {
           return null;
         }
-        Object var6 = var8.a((byte) -78);
+        Object var6 = var8.getValue((byte) -78);
         if (var6 == null) {
           var8.unlink(-19822);
           var8.unlinkSecondary(7847);
           this.field_e = this.field_e + var8.field_n;
           return null;
         }
-        if (!var8.b((byte) 63)) {
+        if (!var8.isSoftReference((byte) 63)) {
           this.field_g.addLast(12, var8);
           var8.field_f = 0L;
           return var6;
         }
-        la var7 = new la(var6, var8.field_n);
+        StrongCacheValueEntry var7 = new StrongCacheValueEntry(var6, var8.field_n);
         this.field_b.put(var8.key, true, var7);
         this.field_g.addLast(12, var7);
-        ((b) ((Object) var7)).field_f = 0L;
+        ((CacheValueEntry) ((Object) var7)).field_f = 0L;
         var8.unlink(-19822);
         var8.unlinkSecondary(7847);
         return var6;
     }
 
     private final void a(int param0, long param1) {
-        b var4 = (b) (this.field_b.get((byte) -85, param1));
+        CacheValueEntry var4 = (CacheValueEntry) (this.field_b.get((byte) -85, param1));
         if (param0 == 0) {
           this.a(var4, 4821);
           return;
@@ -124,7 +124,7 @@ final class WeightedObjectCache {
         k var2 = new k();
         int var3 = -77 % ((-39 - param1) / 46);
         AccountServiceResult.field_a.addFirst(-8212, var2);
-        f.a(param0, 22492);
+        AccountIdCredentials.writeProgressMarker(param0, 22492);
         return var2;
     }
 

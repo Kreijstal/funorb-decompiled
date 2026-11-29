@@ -21,7 +21,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           this.field_G = param7 ? true : false;
           this.field_v = param6;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ee.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ee.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -69,7 +69,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -84,12 +84,12 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         IndexedSprite var1 = null;
         IndexedSprite var1Lifetime1;
         if (param0 == 15090) {
-          var1 = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], fk.field_d);
+          var1 = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], LoginCredentialKind.field_d);
           gb.a(-45);
           return var1;
         }
         DraggableWidgetContainer.j(94);
-        var1Lifetime1 = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], fk.field_d);
+        var1Lifetime1 = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], LoginCredentialKind.field_d);
         gb.a(-45);
         return var1Lifetime1;
     }
@@ -99,7 +99,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           super.pointerReleased(param0, param1, param2, param3, 0, param5);
           this.field_t = param4;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ee.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ee.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -177,7 +177,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -201,7 +201,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
           if (1 == param2) {
             this.field_E = -param6 + param1 - this.field_r;
-            od.field_n = this;
+            AlternateAccountIdCredentials.field_n = this;
             this.field_I = param5 - (this.field_e + param0);
           }
           this.field_t = param2;
@@ -216,7 +216,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 

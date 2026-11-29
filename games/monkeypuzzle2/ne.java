@@ -64,7 +64,7 @@ final class ne {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -163,18 +163,18 @@ final class ne {
               if (var4 == sj.field_f.field_a) {
                 stackIn_44_0 = mg.field_u;
               } else {
-                stackIn_44_0 = de.field_j;
+                stackIn_44_0 = HighscoreTableRequest.field_j;
               }
               var9 = stackIn_44_0;
               var1_int = var1_int + SoundCache.field_a;
               if (var9 != null) {
-                var9.drawFrame(var7Lifetime1 + (BoundedRandomAccessFile.field_h << 1), var8Lifetime1 - BoundedRandomAccessFile.field_h, false, var1_int, hb.field_n + (vf.field_b << 1));
+                var9.drawFrame(var7Lifetime1 + (BoundedRandomAccessFile.field_h << 1), var8Lifetime1 - BoundedRandomAccessFile.field_h, false, var1_int, GamePacketBuffer.field_n + (vf.field_b << 1));
               }
               var1_int = var1_int + vf.field_b;
             }
             if (var4 >= 0) {
               ImageProducerRasterBuffer.field_o.drawString(var6, var8Lifetime1, da.field_a + var1_int, var5, -1);
-              var1_int = var1_int + (hb.field_n + vf.field_b + SoundCache.field_a);
+              var1_int = var1_int + (GamePacketBuffer.field_n + vf.field_b + SoundCache.field_a);
             } else {
               fe.field_a.drawString(var6, var8Lifetime1, ResizableModalDialog.field_M + var1_int, var5, -1);
               var1_int = var1_int + WhirlpoolHasher.field_a;
@@ -184,7 +184,7 @@ final class ne {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "ne.C(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "ne.C(" + param0 + ')');
         }
     }
 
@@ -200,7 +200,7 @@ final class ne {
         if (param0 != -1) {
           ne.resetStaticState((byte) 95);
         }
-        return ib.field_a;
+        return GameConnectionPhase.field_a;
     }
 
     final static void a(boolean param0) {
@@ -210,8 +210,8 @@ final class ne {
         if (!param0) {
           ne.a((byte) -120);
         }
-        if (null != vl.field_f) {
-          vl.field_f.freezeNormalProgressAnimation(true);
+        if (null != PendingGameProgressWrite.field_f) {
+          PendingGameProgressWrite.field_f.freezeNormalProgressAnimation(true);
         }
         vb.g(81);
     }

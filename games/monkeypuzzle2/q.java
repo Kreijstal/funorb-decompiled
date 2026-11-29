@@ -66,7 +66,7 @@ final class q {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -93,7 +93,7 @@ final class q {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -121,11 +121,11 @@ final class q {
               var6 = AccountNameAvailabilityValidator.measureSelectedFontTextWidthWithIntGuard(74, BoundedRandomAccessFile.field_k[var3_int], true);
               var7 = jc.field_b - (var6 >> 1);
               var4 = var4 + SoundCache.field_a;
-              if (lf.a(param1 - 19828, param2, param0, hb.field_n + (vf.field_b << 1), (BoundedRandomAccessFile.field_h << 1) + var6, -BoundedRandomAccessFile.field_h + var7, var4)) {
+              if (lf.a(param1 - 19828, param2, param0, GamePacketBuffer.field_n + (vf.field_b << 1), (BoundedRandomAccessFile.field_h << 1) + var6, -BoundedRandomAccessFile.field_h + var7, var4)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + (hb.field_n + SoundCache.field_a + (vf.field_b << 1));
+              var4 = var4 + (GamePacketBuffer.field_n + SoundCache.field_a + (vf.field_b << 1));
             } else {
               var4 = var4 + WhirlpoolHasher.field_a;
             }
@@ -136,7 +136,7 @@ final class q {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var3), "q.C(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var3), "q.C(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

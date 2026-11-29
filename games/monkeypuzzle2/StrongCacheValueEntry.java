@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class la extends b {
+final class StrongCacheValueEntry extends CacheValueEntry {
     private Object field_p;
     static boolean field_o;
 
-    la(Object param0, int param1) {
+    StrongCacheValueEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_p = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "la.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "la.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final boolean b(byte param0) {
+    final boolean isSoftReference(byte param0) {
         int var2 = 78 % ((param0 + 87) / 32);
         return false;
     }
@@ -30,7 +30,7 @@ final class la extends b {
         return var2;
     }
 
-    final Object a(byte param0) {
+    final Object getValue(byte param0) {
         if (param0 != -78) {
           field_o = false;
           return this.field_p;

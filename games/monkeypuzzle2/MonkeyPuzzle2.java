@@ -2,8 +2,8 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 public final class MonkeyPuzzle2 extends NetworkGameClient {
-    static ib field_C;
-    static hb field_D;
+    static GameConnectionPhase field_C;
+    static GamePacketBuffer field_D;
     static PacketBuffer field_A;
     static String field_E;
     public static boolean field_F;
@@ -11,16 +11,16 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
     final void initializeClient(int param0) {
         try {
           this.initializeFramework(24, 10, 0, 9, -25172, false, 11, 8);
-          v.a(22050, true, 512, rc.field_k, (java.awt.Component) ((Object) IntHashTable.field_e));
+          v.a(22050, true, 512, TextAccountCredentials.field_k, (java.awt.Component) ((Object) IntHashTable.field_e));
           this.configureOptionalPacketHandlers(true, 4472, true, false, false);
           he.e(0);
           int var2_int = 56 / ((param0 - 32) / 33);
-          nh.a((byte) 62);
+          DelayedIncomingPacket.a((byte) 62);
           lc.field_e = 7829367;
           qj.field_D = 1;
           ki.field_s = 5683782;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "MonkeyPuzzle2.AA(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "MonkeyPuzzle2.AA(" + param0 + ')');
         }
     }
 
@@ -28,7 +28,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
         try {
           this.startWithDefaultSize(12, 126, "monkeypuzzle2");
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "MonkeyPuzzle2.init()");
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "MonkeyPuzzle2.init()");
         }
     }
 
@@ -42,7 +42,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           TextLayout.a(-11449);
           if (AwtRasterBuffer.field_f != null) {
             ValidationStatusIcon.a(AwtRasterBuffer.field_f, (byte) -117);
-            AwtRasterBuffer.field_f.exitFullscreen((byte) -107, rc.field_k);
+            AwtRasterBuffer.field_f.exitFullscreen((byte) -107, TextAccountCredentials.field_k);
           }
           if (param0) {
             MonkeyPuzzle2.g((byte) -20);
@@ -52,7 +52,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "MonkeyPuzzle2.BA(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "MonkeyPuzzle2.BA(" + param0 + ')');
         }
     }
 
@@ -62,7 +62,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           GameApplet.c(false);
           rl.clearStaticReferences(-104);
           gj.a(1);
-          bd.a((byte) -54);
+          bd.clearLoginDialogReferences((byte) -54);
           NetworkGameClient.clearStaticReferences((byte) -35);
           ClientException.clearStaticReferences((byte) -123);
           AsyncUrlDownload.a((byte) 115);
@@ -82,7 +82,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           ke.clearStaticReferences(false);
           lh.clearStaticReferences(0);
           tf.clearStaticReferences(640);
-          hl.clearStaticReferences(2);
+          ChatMessage.clearStaticReferences(2);
           re.clearStaticReferences(9050);
           qb.clearStaticReferences(203);
           ne.resetStaticState((byte) -17);
@@ -121,7 +121,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           ArchiveIndex.clearStaticReferences(0);
           GzipDecompressor.clearStaticReferences(-32);
           ArchiveProvider.a(true);
-          gd.clearStaticReferences(-81);
+          IntegerRecordResponseSupport.clearStaticReferences(-81);
           int var2_int = 32 % ((param0 + 60) / 56);
           fi.clearStaticReferences(-128);
           ld.clearStaticReferences(-82);
@@ -146,9 +146,9 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           ph.clearStaticReferences(1);
           kh.a(106);
           ac.clearStaticReferences((byte) 79);
-          fk.clearStaticReferences((byte) -113);
-          kc.clearStaticReferences(4);
-          hb.d((byte) 126);
+          LoginCredentialKind.clearStaticReferences((byte) -113);
+          LoginCredentials.clearStaticReferences(4);
+          GamePacketBuffer.clearPacketSupportReferences((byte) 126);
           ea.resetStaticState(0);
           cf.clearStaticReferences((byte) 126);
           da.clearStaticReferences(-119);
@@ -191,7 +191,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           ByteStorage.clearStaticReferences(-123);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.resetStaticState(0);
-          i.clearStaticReferences(true);
+          ReflectionCheckRequest.clearStaticReferences(true);
           ByteArrayPoolSupport.clearStaticReferences(-151);
           vi.a(0);
           pb.clearStaticReferences((byte) 88);
@@ -207,8 +207,8 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           DequeCursor.clearStaticReferences(110);
           GameAssetsAndSpriteSupport.clearGameAssetReferences((byte) -66);
           VorbisFloor.clearStaticReferences();
-          ll.a((byte) 115);
-          pi.clearDeclaredStaticReferences(-13739);
+          ll.clearAppletAndTextSupportReferences((byte) 115);
+          QuickChatPhraseDefinition.clearDeclaredStaticReferences(-13739);
           nc.clearStaticReferences(124);
           wh.clearStaticReferences(-18728);
           WeightedObjectCache.clearStaticReferences((byte) 12);
@@ -253,14 +253,14 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           te.clearStaticReferences((byte) -88);
           IterableNodeHashTable.b(24);
           SecondaryNodeDeque.clearStaticReferences((byte) 101);
-          b.e(116);
+          CacheValueEntry.clearCacheSupportReferences(116);
           ProxySocketConnector.clearStaticReferences((byte) -125);
           gh.clearStaticReferences((byte) 56);
           SoundFilter.clearStaticReferences();
           NodeHashTableIterator.clearStaticReferences((byte) 67);
           SecondaryNodeDequeIterator.clearStaticReferences(127);
-          de.clearDeclaredStaticReferences(-6742);
-          d.resetStaticState(true);
+          HighscoreTableRequest.clearDeclaredStaticReferences(-6742);
+          HighscoreSubmission.resetStaticState(true);
           me.clearStaticReferences(true);
           hd.clearStaticReferences(0);
           lc.resetStaticState(-115);
@@ -269,22 +269,22 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           wi.a(256);
           AlphaWidgetContainer.clearDeclaredStaticReferences(8443);
           rb.resetStaticState(-121);
-          m.clearDeclaredStaticReferences(49);
+          PlayerStatsRequest.clearDeclaredStaticReferences(49);
           rk.clearStaticReferences(10);
           AccountRequestState.clearStaticReferences(true);
           AccountServiceResult.clearStaticReferences(50);
           h.clearStaticReferences((byte) 85);
-          ib.clearStaticReferences(55);
-          nh.clearDeclaredStaticReferences(-19931);
+          GameConnectionPhase.clearStaticReferences(55);
+          DelayedIncomingPacket.clearDeclaredStaticReferences(-19931);
           DialogMessagePane.clearStaticReferences(false);
-          f.b((byte) -77);
-          od.clearStaticReferences((byte) -57);
-          rc.clearStaticReferences((byte) 117);
+          AccountIdCredentials.clearAccountIdSupportReferences((byte) -77);
+          AlternateAccountIdCredentials.clearStaticReferences((byte) -57);
+          TextAccountCredentials.clearStaticReferences((byte) 117);
           k.clearStaticReferences((byte) -85);
-          vl.clearStaticReferences(false);
+          PendingGameProgressWrite.clearStaticReferences(false);
           FullscreenNoticeType.clearStaticReferences((byte) 0);
           jf.e(-51);
-          wf.a((byte) -47);
+          PendingIntegerRecordWrite.a((byte) -47);
           uh.a(true);
           mk.clearDeclaredStaticReferences(8134);
           WidgetAppearanceState.clearStaticReferences((byte) -105);
@@ -300,7 +300,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           DebouncedFieldValidator.clearStaticReferences(-122);
           this.field_u = null;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "MonkeyPuzzle2.JA(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "MonkeyPuzzle2.JA(" + param0 + ')');
         }
     }
 
@@ -391,7 +391,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
               } else {
                 stackIn_51_1 = ke.field_a;
               }
-              hb.b(stackIn_50_0, stackIn_51_1);
+              GamePacketBuffer.drawDimmedAccountDialogBackdrop(stackIn_50_0, stackIn_51_1);
             }
           }
           if (sc.field_e != 0) {
@@ -405,7 +405,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2_ref), "MonkeyPuzzle2.HA(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2_ref), "MonkeyPuzzle2.HA(" + param0 + ')');
         }
     }
 
@@ -450,7 +450,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           }
           boolean decompiledFrameRemainder1 = true;
           if (!WeightedObjectCache.field_h) {
-            b.a(-21342, DirectByteStorage.field_d);
+            CacheValueEntry.pollAccountDialogInput(-21342, DirectByteStorage.field_d);
             WeightedObjectCache.field_h = this.b((byte) 36, true);
           } else {
             if (this.m(param0 ^ 15245)) {
@@ -465,7 +465,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                     var2_int == 2)) {
                     if (AwtRasterBuffer.field_f != null) {
                       ValidationStatusIcon.a(AwtRasterBuffer.field_f, (byte) 47);
-                      AwtRasterBuffer.field_f.exitFullscreen((byte) -107, rc.field_k);
+                      AwtRasterBuffer.field_f.exitFullscreen((byte) -107, TextAccountCredentials.field_k);
                       AwtRasterBuffer.field_f = null;
                     }
                     if ((var2_int == 2)) {
@@ -502,7 +502,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                         if ((MouseInputHandler.field_b == 2 ||
                           MouseInputHandler.field_b == 6 ||
                           MouseInputHandler.field_b == 10)) {
-                          vl.field_g = 0;
+                          PendingGameProgressWrite.field_g = 0;
                         }
                       }
                     }
@@ -510,7 +510,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                   }
                   else {
                     if (re.field_f) {
-                      stackIn_88_0 = !(pi.a((byte) 124));
+                      stackIn_88_0 = !(QuickChatPhraseDefinition.a((byte) 124));
                       re.field_f = stackIn_88_0;
                       if (!re.field_f) {
                         TextHotspotBounds.a(50, uh.field_e);
@@ -611,7 +611,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           while (ValidationStatusIcon.a(ok.field_c, (byte) 125)) {
             this.dispatchCommonPacket(-28710);
           }
-          SocketConnector.a((byte) -71, 0);
+          SocketConnector.flushGamePackets((byte) -71, 0);
           if (ld.b(true)) {
             var2_intLifetime2 = this.reconnectAndResendRequests(param0 ^ 15246);
             if (2 == var2_intLifetime2) {
@@ -622,7 +622,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "MonkeyPuzzle2.NA(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "MonkeyPuzzle2.NA(" + param0 + ')');
         }
     }
 
@@ -639,7 +639,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           cl.field_a = IsaacRandom.a(-106, 2);
           wi.field_d = IsaacRandom.a(-89, 3);
           if (param0 != -32) {
-            field_C = (ib) null;
+            field_C = (GameConnectionPhase) null;
           }
           fi.field_b = IsaacRandom.a(param0 - 92, 5);
           PasswordValidator.field_p = TextLineMetrics.a(false, true, param0 + 13303, 6, false);
@@ -648,7 +648,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "MonkeyPuzzle2.RA(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "MonkeyPuzzle2.RA(" + param0 + ')');
         }
     }
 
@@ -665,7 +665,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "MonkeyPuzzle2.TA(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "MonkeyPuzzle2.TA(" + param0 + ')');
         }
     }
 
@@ -762,7 +762,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           }
           if (null != hk.field_k &&
             ProgressMessageDialog.field_fb != null) {
-            ResourceArchive.setLoadingStatus(gd.field_a, -24119, 75.0f);
+            ResourceArchive.setLoadingStatus(IntegerRecordResponseSupport.field_a, -24119, 75.0f);
             this.renderClientFrame(param0 ^ -25940);
             sj.a(ProgressMessageDialog.field_fb, TextFieldValidator.field_j, GameAssetsAndSpriteSupport.field_a, hk.field_k, 0);
             ProgressMessageDialog.field_fb = null;
@@ -784,7 +784,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           stackIn_70_1 = !(af.field_c <= 0);
           RichTextLayout.configureMenuActionIdsWithIntGuard(stackIn_69_0, stackIn_70_1);
           if (param0 != 36) {
-            field_D = (hb) null;
+            field_D = (GamePacketBuffer) null;
           }
           for (var3_int = 0; var3_int < 11; var3_int++) {
             ProxyAuthenticationRequiredException.field_d[var3_int] = new kk(var3_int);
@@ -802,7 +802,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var3), "MonkeyPuzzle2.SA(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var3), "MonkeyPuzzle2.SA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -811,16 +811,16 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           field_A = null;
           field_D = null;
           if (param0 > -124) {
-            field_D = (hb) null;
+            field_D = (GamePacketBuffer) null;
           }
           field_E = null;
           field_C = null;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "MonkeyPuzzle2.QA(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "MonkeyPuzzle2.QA(" + param0 + ')');
         }
     }
 
     static {
-        field_C = new ib();
+        field_C = new GameConnectionPhase();
     }
 }

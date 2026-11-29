@@ -41,7 +41,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -61,7 +61,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             k.a(WidgetStyleProperties.getActiveApplet(false), (byte) -31, "tochangedisplayname.ws");
             return;
           }
-          MouseInputHandler.a(3, true);
+          MouseInputHandler.queueAccountDialogAction(3, true);
           this.closeDialog((byte) -75);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -74,7 +74,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -104,7 +104,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           cf.a((byte) 66);
           int var11_int = -74 / ((68 - param1) / 47);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ha.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ',' + (param10 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ha.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ',' + (param10 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -131,7 +131,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.field_gb.field_G = true;
           this.addChild((byte) -104, this.field_gb);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ha.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ha.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -226,7 +226,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param2).append(')').toString());
         }
     }
 

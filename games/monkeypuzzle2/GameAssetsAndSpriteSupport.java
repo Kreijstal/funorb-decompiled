@@ -48,7 +48,7 @@ final class GameAssetsAndSpriteSupport {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -116,7 +116,7 @@ final class GameAssetsAndSpriteSupport {
           var9Lifetime1 = -116 + ei.field_a;
           var10 = p.field_a - 90;
           var11 = 10 + var8;
-          var20.drawCentred(pi.field_m, var6 >> 1, 56, 1, -1);
+          var20.drawCentred(QuickChatPhraseDefinition.field_m, var6 >> 1, 56, 1, -1);
           var12 = 10;
           for (var13 = 0; rb.field_hb.length > var13; var13++) {
             boolean decompiledFrameRemainder0 = true;
@@ -201,7 +201,7 @@ final class GameAssetsAndSpriteSupport {
             var20.drawString(DefaultTextWidgetRenderer.field_c, 15, var12Lifetime1, 1, -1);
             var12Lifetime1 = var12Lifetime1 - var13Lifetime1;
             var20.drawString(wk.field_c + ve.field_y[var5], 15, var12Lifetime1, 1, -1);
-            for (var18Lifetime1 = 0; f.field_j[var5] > var18Lifetime1; var18Lifetime1++) {
+            for (var18Lifetime1 = 0; AccountIdCredentials.field_j[var5] > var18Lifetime1; var18Lifetime1++) {
               AccountFormTextValue.field_e.drawQuarterSizeAveraged(15 * var18Lifetime1 + 15, 143);
             }
             ke.field_f[2].bindAsRenderTarget();
@@ -241,7 +241,7 @@ final class GameAssetsAndSpriteSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var3), "ri.C(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var3), "ri.C(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -261,8 +261,8 @@ final class GameAssetsAndSpriteSupport {
           ah.field_g[3] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle aztec", "", ArchiveIndex.field_i, param0);
           kb.field_d = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/monkey_puzzle_level_complete_jingle", "", ArchiveIndex.field_i, param0);
           TextHotspotBounds.field_g = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey_Puzzle_game_over_Jingle", "", ArchiveIndex.field_i, param0);
-          b.field_l = IterableNodeHashTable.loadTrackerMusicByName(param1 ^ 2570, "music/Monkey_Puzzle_world_Complete_Jingle", "", ArchiveIndex.field_i, param0);
-          wf.field_h = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey_Puzzle_Game_Complete_Jingle", "", ArchiveIndex.field_i, param0);
+          CacheValueEntry.field_l = IterableNodeHashTable.loadTrackerMusicByName(param1 ^ 2570, "music/Monkey_Puzzle_world_Complete_Jingle", "", ArchiveIndex.field_i, param0);
+          PendingIntegerRecordWrite.field_h = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey_Puzzle_Game_Complete_Jingle", "", ArchiveIndex.field_i, param0);
           var8 = new String[]{"menu_select", "MP_throw_coconut", "MP_deflect3", "MP_deflect_ceiling", "MP_monkeyhit", "MP_coconut_hit", "MP_coconut_fall", "MP_monkeyfall", "MP_splash_2", "MP_splash_3", "MP_splash_4", "MP_splash_5", "MP_intro_screen_appear", "MP_intro_screen_close", "MP_intro_screen_monkey_fall", "MP_intro_screen_rain", "MP_intro_screen_ambience_1", "MP_intro_screen_ambience_2", "MP_lvl_end_vine", "MP_lvl_end_climb", "MP_monkey_amb1", "MP_monkey_amb2", "MP_monkey_amb3", "MP_monkey_amb4", "MP_monkey_amb5", "MP_monkey_laugh1", "MP_monkey_laugh2", "MP_monkey_laugh3", "MP_lvl_end_climb_step1", "MP_lvl_end_climb_step2", "MP_lvl_end_climb_step3", "mp_level_complete"};
           String[] var4 = var8;
           for (var5 = param1; var5 < 32; var5++) {
@@ -275,7 +275,7 @@ final class GameAssetsAndSpriteSupport {
           ArchiveIndex.field_i = null;
           WidgetStyleProperties.field_D = null;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ri.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ri.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

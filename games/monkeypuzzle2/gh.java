@@ -13,7 +13,7 @@ final class gh {
         field_a = null;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean loadArchiveMasterIndex(boolean param0) {
         if (param0) {
           field_a = (int[]) null;
           return ArchiveSourceManager.field_h.loadMasterIndex((byte) -111);

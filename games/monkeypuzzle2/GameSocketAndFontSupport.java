@@ -11,7 +11,7 @@ final class GameSocketAndFontSupport {
     final static boolean pollGameSocketConnection(int param0, boolean param1) {
         try {
           long dupTemp$1 = 0L;
-          hb var2_ref_hb = null;
+          GamePacketBuffer var2_ref_hb = null;
           int var2 = 0;
           IOException var2_ref_IOException = null;
           int stackIn_10_0 = 0;
@@ -24,7 +24,7 @@ final class GameSocketAndFontSupport {
           }
           dupTemp$1 = pf.correctedCurrentTimeMillis(0);
           qg.field_d = dupTemp$1;
-          d.field_k = dupTemp$1;
+          HighscoreSubmission.field_k = dupTemp$1;
           if (qg.field_a.status != 1) {
             dk.field_h = ed.field_b;
           } else {
@@ -33,13 +33,13 @@ final class GameSocketAndFontSupport {
               SectorCacheStore.field_c.position = 0;
               var2_ref_hb = MonkeyPuzzle2.field_D;
               stackIn_10_0 = (!param1) ? -1 : -2;
-              bk.field_f = stackIn_10_0;
+              PendingIntegerArrayRead.field_f = stackIn_10_0;
               il.field_e = stackIn_10_0;
               hk.field_l = stackIn_10_0;
               dk.field_h = WidgetStyleProperties.field_r;
               var2_ref_hb.position = 0;
-              LoginPanel.a(j.field_a, SectorCacheStore.field_c, kc.field_c, false, rl.field_a);
-              SocketConnector.a((byte) -71, -1);
+              LoginPanel.a(j.field_a, SectorCacheStore.field_c, LoginCredentials.field_c, false, rl.field_a);
+              SocketConnector.flushGamePackets((byte) -71, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref_IOException = (IOException) (Object) decompiledCaughtException;
@@ -155,7 +155,7 @@ final class GameSocketAndFontSupport {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

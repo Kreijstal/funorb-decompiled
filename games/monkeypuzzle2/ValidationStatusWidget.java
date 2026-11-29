@@ -39,7 +39,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           super.updatePointer(param0, param1, param2, (byte) -89);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vg.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vg.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -64,18 +64,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, bk.a(true));
+        super(param1, PendingIntegerArrayRead.getSharedDialogLabelStyle(true));
         try {
           this.field_N = param1;
           this.field_H = param0;
           this.setBounds(param5, 13361, param2, param4, param3);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -122,7 +122,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var13 = MonkeyPuzzle2.field_F ? 1 : 0;
         var6 = this.field_H.getValidationStatus(false);
         if (ke.field_d != var6 &&
-          var6 != f.field_g) {
+          var6 != AccountIdCredentials.field_g) {
           var5 = this.field_H.getValidationMessage((byte) -123);
           if (var5 == null) {
             var5 = this.field_N;
@@ -134,7 +134,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var9 = this.field_r + param3;
             var10 = var34.getTextOriginY((UiWidget) (this), -73, param2) + (var34.getTextLayout(-1, (UiWidget) (this)).getLayoutHeight(62) >> 1);
             if (var6 != ke.field_d &&
-              var6 != f.field_g) {
+              var6 != AccountIdCredentials.field_g) {
               if (IsaacRandom.field_h == var6) {
                 var30 = hk.field_i[2];
                 var30.drawAdditive(var9, var10 - (var30.field_j >> 1), 256);
@@ -197,7 +197,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             this.field_I.drawAdditive(-(var23.field_m >> 1) + var9Lifetime2, var10Lifetime2 - var23.field_n, 256);
             return;
           }
-          if (var6 != f.field_g) {
+          if (var6 != AccountIdCredentials.field_g) {
             if (IsaacRandom.field_h == var6) {
               var25 = hk.field_i[2];
               var25.drawAdditive(var9Lifetime2, var10Lifetime2 - (var25.field_j >> 1), 256);
@@ -260,7 +260,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             mc.a(param0 ^ -8495, this.field_I);
           }
         } else {
-          if (var6Lifetime1 != f.field_g) {
+          if (var6Lifetime1 != AccountIdCredentials.field_g) {
             if (IsaacRandom.field_h == var6Lifetime1) {
               var20 = hk.field_i[2];
               var20.drawAdditive(var9Lifetime1, var10Lifetime1 - (var20.field_j >> 1), 256);
@@ -291,9 +291,9 @@ final class ValidationStatusWidget extends RichTextWidget {
         this.field_I.drawAdditive(-(var21.field_m >> 1) + var9Lifetime1, var10Lifetime1 - var21.field_n, 256);
     }
 
-    final static boolean a(int param0, hb param1) {
+    final static boolean a(int param0, GamePacketBuffer param1) {
         RuntimeException var2 = null;
-        hb var3 = null;
+        GamePacketBuffer var3 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -301,10 +301,10 @@ final class ValidationStatusWidget extends RichTextWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 59) {
-            var3 = (hb) null;
-            ValidationStatusWidget.a(122, (hb) null);
+            var3 = (GamePacketBuffer) null;
+            ValidationStatusWidget.a(122, (GamePacketBuffer) null);
           }
-          stackIn_5_0 = (param1.f(8, 1) == 1);
+          stackIn_5_0 = (param1.readBits(8, 1) == 1);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -316,7 +316,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

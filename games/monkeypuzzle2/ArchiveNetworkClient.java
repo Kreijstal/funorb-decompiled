@@ -140,7 +140,7 @@ abstract class ArchiveNetworkClient {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ abstract class ArchiveNetworkClient {
           return;
         }
         ValidationStatusIcon.a(AwtRasterBuffer.field_f, (byte) 9);
-        AwtRasterBuffer.field_f.exitFullscreen((byte) -107, rc.field_k);
+        AwtRasterBuffer.field_f.exitFullscreen((byte) -107, TextAccountCredentials.field_k);
         AwtRasterBuffer.field_f = null;
         if (ci.field_a != null) {
           ci.field_a.restoreWindowedSize(0);

@@ -20,7 +20,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             this.requestTopDownLeftRightResend((java.awt.image.ImageConsumer) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sl.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sl.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -72,7 +72,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2_ref), "sl.G(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2_ref), "sl.G(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -81,7 +81,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         field_n = null;
         field_k = null;
         if (param0 != 74) {
-          ImageProducerRasterBuffer.a(22, (byte) -64);
+          ImageProducerRasterBuffer.resendPendingPlayerStatsRequests(22, (byte) -64);
         }
     }
 
@@ -104,7 +104,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           param1.prepareImage(this.field_b, (java.awt.image.ImageObserver) (this));
           this.setAsRasterTarget((byte) 112);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -116,7 +116,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           param0.setColorModel(this.field_m);
           param0.setHints(14);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sl.addConsumer(" + (param0 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sl.addConsumer(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -179,7 +179,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             var1 = (ki) (hd.field_u.nextBackward((byte) 63));
           }
           if (!param0) {
-            ImageProducerRasterBuffer.a(6, (byte) 31);
+            ImageProducerRasterBuffer.resendPendingPlayerStatsRequests(6, (byte) 31);
             ac.field_a.setAsRasterTarget((byte) 127);
           } else {
             ac.field_a.setAsRasterTarget((byte) 127);
@@ -188,7 +188,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1_ref), "sl.H(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1_ref), "sl.H(" + param0 + ')');
         }
     }
 
@@ -213,29 +213,29 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendPendingPlayerStatsRequests(int param0, byte param1) {
         int var3 = 0;
         int var4 = 0;
-        m var5 = null;
+        PlayerStatsRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var5 = (m) (WhirlpoolHasher.field_l.beginBackward((byte) -117));
+          var5 = (PlayerStatsRequest) (WhirlpoolHasher.field_l.beginBackward((byte) -117));
           var3 = 65 / ((param1 + 27) / 57);
           while (var5 != null) {
             ViewportSizingController.writePlayerStatsRequest(var5, param0, (byte) -95);
-            var5 = (m) (WhirlpoolHasher.field_l.nextBackward((byte) 63));
+            var5 = (PlayerStatsRequest) (WhirlpoolHasher.field_l.nextBackward((byte) 63));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "sl.F(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "sl.F(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -245,7 +245,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             this.field_l = null;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sl.removeConsumer(" + (param0 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sl.removeConsumer(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -268,7 +268,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         try {
           this.addConsumer(param0);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sl.startProduction(" + (param0 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sl.startProduction(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

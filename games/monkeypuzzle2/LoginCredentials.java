@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class kc {
+abstract class LoginCredentials {
     static int field_c;
     static IntrusiveDeque field_a;
     static Boolean field_b;
     static int field_d;
 
-    abstract void a(int param0, PacketBuffer param1);
+    abstract void writeCredentials(int param0, PacketBuffer param1);
 
     final static void b(boolean param0) {
         if (null == ProgressMessageDialog.field_Z) {
@@ -36,7 +36,7 @@ abstract class kc {
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void applyQueuedKeyboardChanges(byte param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -77,11 +77,11 @@ abstract class kc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1_ref), "kc.I(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1_ref), "kc.I(" + param0 + ')');
         }
     }
 
-    abstract fk a(boolean param0);
+    abstract LoginCredentialKind getCredentialKind(boolean param0);
 
     static {
         field_d = 0;

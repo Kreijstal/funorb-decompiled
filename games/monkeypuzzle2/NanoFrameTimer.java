@@ -178,7 +178,7 @@ final class NanoFrameTimer extends FrameTimer {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) (stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) (stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 

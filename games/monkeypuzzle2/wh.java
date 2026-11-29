@@ -3,14 +3,14 @@
  */
 final class wh {
     private ResourceArchive field_c;
-    static ib field_b;
+    static GameConnectionPhase field_b;
     private WeightedObjectCache field_a;
     private ResourceArchive field_d;
     static int[] field_e;
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -18728) {
-          field_b = (ib) null;
+          field_b = (GameConnectionPhase) null;
           field_b = null;
           field_e = null;
           return;
@@ -30,7 +30,7 @@ final class wh {
             ResizableModalDialog.field_F.field_G.setNameSuggestions(args, 560186724);
           }
           if (!param1) {
-            field_b = (ib) null;
+            field_b = (GameConnectionPhase) null;
           }
           if (sc.field_f == null) {
             return;
@@ -47,13 +47,13 @@ final class wh {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final pi a(int param0, int param1) {
+    final QuickChatPhraseDefinition a(int param0, int param1) {
         byte[] var4 = null;
-        pi var3 = (pi) (this.field_a.a((long)param0, (byte) 114));
+        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_a.a((long)param0, (byte) 114));
         if (var3 != null) {
           return var3;
         }
@@ -62,15 +62,15 @@ final class wh {
         } else {
           var4 = this.field_d.getFile(255, param0, 1);
         }
-        var3 = new pi();
+        var3 = new QuickChatPhraseDefinition();
         if (var4 != null) {
-          var3.a(new PacketBuffer(var4), true);
+          var3.decode(new PacketBuffer(var4), true);
         }
         if (param0 < 32768) {
           this.field_a.a((long)param0, var3, -92);
           return var3;
         }
-        var3.e(0);
+        var3.markResponseIdsAsGlobal(0);
         this.field_a.a((long)param0, var3, -92);
         return var3;
     }
@@ -127,7 +127,7 @@ final class wh {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -136,6 +136,6 @@ final class wh {
     }
 
     static {
-        field_b = new ib();
+        field_b = new GameConnectionPhase();
     }
 }

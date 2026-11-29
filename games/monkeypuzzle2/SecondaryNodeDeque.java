@@ -14,7 +14,7 @@ final class SecondaryNodeDeque implements Iterable {
         return (Iterator) ((Object) new SecondaryNodeDequeIterator(this));
     }
 
-    final static ed[] a(int param0, hb param1) {
+    final static ed[] a(int param0, GamePacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -31,26 +31,26 @@ final class SecondaryNodeDeque implements Iterable {
         RuntimeException decompiledCaughtException = null;
         var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var2_int = param1.f(8, 8);
+          var2_int = param1.readBits(8, 8);
           if (var2_int > 0) {
             stackIn_3_0 = null;
             return (ed[]) (stackIn_3_0);
           }
-          var3 = param1.f(param0 - 4, param0);
+          var3 = param1.readBits(param0 - 4, param0);
           var4 = new ed[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (ValidationStatusWidget.a(100, param1)) {
               var6 = new ed();
-              param1.f(8, 24);
-              param1.f(8, 24);
-              var6.field_e = param1.f(8, 24);
-              param1.f(param0 - 4, 9);
-              param1.f(8, 12);
-              param1.f(8, 12);
-              param1.f(param0 - 4, 12);
+              param1.readBits(8, 24);
+              param1.readBits(8, 24);
+              var6.field_e = param1.readBits(8, 24);
+              param1.readBits(param0 - 4, 9);
+              param1.readBits(8, 12);
+              param1.readBits(8, 12);
+              param1.readBits(param0 - 4, 12);
               var4[var5] = var6;
             } else {
-              var6_int = param1.f(param0 ^ 4, qg.a((byte) 105, var5 - 1));
+              var6_int = param1.readBits(param0 ^ 4, qg.a((byte) 105, var5 - 1));
               var4[var5] = var4[var6_int];
             }
           }
@@ -66,7 +66,7 @@ final class SecondaryNodeDeque implements Iterable {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -83,7 +83,7 @@ final class SecondaryNodeDeque implements Iterable {
           param1.field_e.field_g = param1;
           param1.field_g.field_e = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ni.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ni.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -97,14 +97,14 @@ final class SecondaryNodeDeque implements Iterable {
           param0.removeFocusListener(TextFieldValidator.field_k);
           vf.field_a = -1;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ni.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ni.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
     final DualLinkNode removeFirst(byte param0) {
         if (param0 > -73) {
-          hb var3 = (hb) null;
-          SecondaryNodeDeque.a(109, (hb) null);
+          GamePacketBuffer var3 = (GamePacketBuffer) null;
+          SecondaryNodeDeque.a(109, (GamePacketBuffer) null);
         }
         DualLinkNode var2 = this.sentinel.field_g;
         if (var2 == this.sentinel) {

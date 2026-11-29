@@ -38,7 +38,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
             if (var7 == -1) {
               this.field_H.closeDialog((byte) -75);
             } else {
-              MouseInputHandler.a(this.field_z[var6_int], true);
+              MouseInputHandler.queueAccountDialogAction(this.field_z[var6_int], true);
             }
             break;
           }
@@ -53,7 +53,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -66,7 +66,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           this.field_B[var4_int] = this.addListenerButton(0, (WidgetEventListener) (this), param2);
           this.field_z[var4_int] = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sk.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sk.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -83,11 +83,11 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         this.field_A.drawParagraph(this.field_E, 14 + param3 + this.field_r, 10 + param2 + this.field_e, this.field_l - 28, this.field_p, 16777215, -1, 0, 0, this.field_A.field_C);
     }
 
-    final static kc a(String param0, long param1, boolean param2, boolean param3, String param4) {
+    final static LoginCredentials createLoginCredentials(String param0, long param1, boolean param2, boolean param3, String param4) {
         RuntimeException var6 = null;
-        od stackIn_8_0 = null;
-        rc stackIn_10_0 = null;
-        f stackIn_12_0 = null;
+        AlternateAccountIdCredentials stackIn_8_0 = null;
+        TextAccountCredentials stackIn_10_0 = null;
+        AccountIdCredentials stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -100,15 +100,15 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           }
           if (param1 == 0L &&
             param4 != null) {
-            stackIn_10_0 = new rc(param4, param0);
-            return (kc) ((Object) stackIn_10_0);
+            stackIn_10_0 = new TextAccountCredentials(param4, param0);
+            return (LoginCredentials) ((Object) stackIn_10_0);
           }
           if (param2) {
-            stackIn_8_0 = new od(param1, param0);
-            return (kc) ((Object) stackIn_8_0);
+            stackIn_8_0 = new AlternateAccountIdCredentials(param1, param0);
+            return (LoginCredentials) ((Object) stackIn_8_0);
           }
-          stackIn_12_0 = new f(param1, param0);
-          return (kc) ((Object) stackIn_12_0);
+          stackIn_12_0 = new AccountIdCredentials(param1, param0);
+          return (LoginCredentials) ((Object) stackIn_12_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
@@ -125,7 +125,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -137,7 +137,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           throw new IllegalStateException();
         }
         cf.field_c = true;
-        hl.a((byte) -60, true);
+        ChatMessage.a((byte) -60, true);
         k.field_g = 0;
     }
 
@@ -174,7 +174,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           var4_int = null != this.field_E ? this.field_A.textHeight(this.field_E, 260, this.field_A.field_C) : 0;
           this.setBounds(22 + var4_int, 13361, 0, 288, 0);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -214,7 +214,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

@@ -28,7 +28,7 @@ class PacketBuffer extends IntrusiveNode {
           }
           this.writeBytes(var8, var8.length, -2, 0);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gk.FA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "gk.FA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -65,7 +65,7 @@ class PacketBuffer extends IntrusiveNode {
           this.payload[fieldTemp$0] = (byte) 0;
           int var4 = 31 % ((param0 + 20) / 49);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gk.V(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "gk.V(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -140,7 +140,7 @@ class PacketBuffer extends IntrusiveNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -176,7 +176,7 @@ class PacketBuffer extends IntrusiveNode {
         if (param0 >= -37) {
           return -68;
         }
-        int var3 = rc.computeCrc32(param1, this.position, 70, this.payload);
+        int var3 = TextAccountCredentials.computeCrc32(param1, this.position, 70, this.payload);
         this.writeInt(-803539344, var3);
         return var3;
     }
@@ -317,7 +317,7 @@ class PacketBuffer extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -363,7 +363,7 @@ class PacketBuffer extends IntrusiveNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -397,7 +397,7 @@ class PacketBuffer extends IntrusiveNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -431,7 +431,7 @@ class PacketBuffer extends IntrusiveNode {
               var3_int = 1;
               gb.field_j = false;
             }
-            m.drawStartupProgressBar(dj.a((byte) 125), BufferedRandomAccessFile.field_i, rb.c((byte) 86), var3_int != 0, -3);
+            PlayerStatsRequest.drawStartupProgressBar(dj.a((byte) 125), BufferedRandomAccessFile.field_i, rb.c((byte) 86), var3_int != 0, -3);
           }
           var3_intLifetime1 = -27 % ((-35 - param1) / 56);
           return;
@@ -445,7 +445,7 @@ class PacketBuffer extends IntrusiveNode {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -482,7 +482,7 @@ class PacketBuffer extends IntrusiveNode {
           this.payload[fieldTemp$1] = (byte) 0;
           int var4 = -50 % ((39 - param1) / 63);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gk.GA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "gk.GA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -618,7 +618,7 @@ class PacketBuffer extends IntrusiveNode {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -627,7 +627,7 @@ class PacketBuffer extends IntrusiveNode {
           return true;
         }
         this.position = this.position - 4;
-        int var2 = rc.computeCrc32(0, this.position, 96, this.payload);
+        int var2 = TextAccountCredentials.computeCrc32(0, this.position, 96, this.payload);
         int var3 = this.readInt(-125);
         if (var2 != var3) {
           return false;
@@ -727,7 +727,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = 0;
           this.payload = payload;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gk.<init>(" + (payload != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "gk.<init>(" + (payload != null ? "{...}" : "null") + ')');
         }
     }
 

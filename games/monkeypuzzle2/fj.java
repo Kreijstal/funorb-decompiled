@@ -58,7 +58,7 @@ final class fj extends ButtonWidget {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -75,7 +75,7 @@ final class fj extends ButtonWidget {
         RuntimeException var4 = null;
         var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          BufferedRandomAccessFile.field_d = f.field_i;
+          BufferedRandomAccessFile.field_d = AccountIdCredentials.field_i;
           if (255 != param3) {
             if (100 > param3) {
               IntrusiveNodeHashTable.field_a = lh.createAccountErrorResult(true, param1, param3);
@@ -112,7 +112,7 @@ final class fj extends ButtonWidget {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

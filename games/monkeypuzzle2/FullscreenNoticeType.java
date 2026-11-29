@@ -31,15 +31,15 @@ final class FullscreenNoticeType {
           return;
         }
         try {
-          if (null == vl.field_f) {
-            vl.field_f = new ProgressDialog(wg.field_j, rc.field_i);
-            wg.field_j.showDialog((byte) -74, vl.field_f);
+          if (null == PendingGameProgressWrite.field_f) {
+            PendingGameProgressWrite.field_f = new ProgressDialog(wg.field_j, TextAccountCredentials.field_i);
+            wg.field_j.showDialog((byte) -74, PendingGameProgressWrite.field_f);
           }
-          vl.field_f.setProgress(param1, param0, 4210752, param2);
+          PendingGameProgressWrite.field_f.setProgress(param1, param0, 4210752, param2);
           SoftwareRasterizer.clearRaster();
           vj.a(1, true);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "kg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "kg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

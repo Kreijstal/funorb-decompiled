@@ -15,7 +15,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     private int field_I;
     private int field_H;
 
-    final static void a(int param0, hb param1) {
+    final static void writeReflectionCheckReply(int param0, GamePacketBuffer param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -44,11 +44,11 @@ abstract class ResizableModalDialog extends ModalDialog {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          i var13 = null;
+          ReflectionCheckRequest var13 = null;
           java.lang.reflect.Field var15 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          i var17 = null;
+          ReflectionCheckRequest var17 = null;
           Object var18 = null;
           java.lang.reflect.Field var19 = null;
           Object var20 = null;
@@ -64,7 +64,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var22 = null;
           var12 = MonkeyPuzzle2.field_F ? 1 : 0;
           try {
-            var13 = (i) (WidgetContainer.field_v.beginBackward((byte) -117));
+            var13 = (ReflectionCheckRequest) (WidgetContainer.field_v.beginBackward((byte) -117));
             var17 = var13;
             if (var17 == null) {
               return;
@@ -214,7 +214,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             } else {
               stackIn_70_2 = "{...}";
             }
-            throw la.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(')').toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -285,7 +285,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return param0 + var2;
     }
 
-    final static short[] a(boolean param0, hb param1, int param2, short[] param3) {
+    final static short[] readPackedShortArray(boolean param0, GamePacketBuffer param1, int param2, short[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -302,7 +302,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         RuntimeException var4 = null;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var4_int = param1.f(8, param2);
+          var4_int = param1.readBits(8, param2);
           if (0 == var4_int) {
             stackIn_3_0 = null;
             return (short[]) (stackIn_3_0);
@@ -314,11 +314,11 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (param0) {
             ResizableModalDialog.a(113, (byte) 53, 71, -3);
           }
-          var5 = param1.f(8, 4);
-          var6 = (short)param1.f(8, 16);
+          var5 = param1.readBits(8, 4);
+          var6 = (short)param1.readBits(8, 16);
           if (var5 > 0) {
             for (var7 = 0; var4_int > var7; var7++) {
-              param3[var7] = (short)(var6 + param1.f(8, var5));
+              param3[var7] = (short)(var6 + param1.readBits(8, var5));
             }
           } else {
             for (var7 = 0; var4_int > var7; var7++) {
@@ -343,7 +343,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 

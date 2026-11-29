@@ -24,10 +24,10 @@ final class vi {
           return;
         }
         try {
-          me.field_f = new ProgressMessageDialog(wg.field_j, IntrusiveDeque.field_c, param0, fk.field_a, RegistrationAgreementPane.field_F);
+          me.field_f = new ProgressMessageDialog(wg.field_j, IntrusiveDeque.field_c, param0, LoginCredentialKind.field_a, RegistrationAgreementPane.field_F);
           wg.field_j.showDialog((byte) -63, me.field_f);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -56,7 +56,7 @@ final class vi {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

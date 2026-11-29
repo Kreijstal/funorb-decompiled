@@ -351,7 +351,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_80_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_79_1).append(stackIn_80_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_79_1).append(stackIn_80_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -777,7 +777,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

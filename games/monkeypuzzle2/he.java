@@ -26,7 +26,7 @@ final class he extends IntrusiveNode {
           ok.field_d = false;
           sc.field_c = 0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "he.C(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "he.C(" + param0 + ')');
         }
     }
 

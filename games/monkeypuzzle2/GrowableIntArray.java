@@ -105,7 +105,7 @@ final class GrowableIntArray {
         if (param0 != -2) {
           GrowableIntArray.a(-67);
         }
-        ll.a((byte) 91, true, true);
+        ll.showLoginDialogWithOptions((byte) 91, true, true);
     }
 
     final void removeAt(byte param0, int param1) {
@@ -365,7 +365,7 @@ final class GrowableIntArray {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "oi.J(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "oi.J(" + param0 + ')');
         }
     }
 

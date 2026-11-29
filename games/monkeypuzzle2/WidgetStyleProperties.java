@@ -20,7 +20,7 @@ class WidgetStyleProperties extends vb {
     private int field_Q;
     private int field_l;
     private boolean field_y;
-    static ib field_r;
+    static GameConnectionPhase field_r;
     private int field_W;
     private int field_K;
     private int field_A;
@@ -53,7 +53,7 @@ class WidgetStyleProperties extends vb {
           SocketArchiveNetworkClient.field_q = param5;
           fl.field_d = param7;
           fi.field_d = param1;
-          pi.field_o = param2;
+          QuickChatPhraseDefinition.field_o = param2;
           oh.field_c = param4;
           rb.field_eb = param3;
           mk.field_f = param6;
@@ -64,7 +64,7 @@ class WidgetStyleProperties extends vb {
           }
           ArchiveSourceManager.field_h = new ArchiveSourceManager(TrackerMusicModule.field_n, jc.field_c);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ii.L(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ii.L(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -73,9 +73,9 @@ class WidgetStyleProperties extends vb {
           return ll.field_b;
         }
         if (param0) {
-          field_r = (ib) null;
+          field_r = (GameConnectionPhase) null;
         }
-        return (java.applet.Applet) ((Object) m.field_f);
+        return (java.applet.Applet) ((Object) PlayerStatsRequest.field_f);
     }
 
     WidgetStyleProperties(long param0, WidgetStyleProperties param1) {
@@ -229,7 +229,7 @@ class WidgetStyleProperties extends vb {
           } else {
             stackIn_99_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_98_0), ((StringBuilder) (Object) stackIn_98_1).append(stackIn_99_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_98_0), ((StringBuilder) (Object) stackIn_98_1).append(stackIn_99_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -277,13 +277,13 @@ class WidgetStyleProperties extends vb {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
     static {
         field_E = 12;
         field_U = new int[field_E];
-        field_r = new ib();
+        field_r = new GameConnectionPhase();
     }
 }

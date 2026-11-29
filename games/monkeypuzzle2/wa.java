@@ -3,7 +3,7 @@
  */
 final class wa {
     static te field_b;
-    static fk field_e;
+    static LoginCredentialKind field_e;
     static byte[][] field_a;
     static String field_d;
     static String field_c;
@@ -58,7 +58,7 @@ final class wa {
 
     static {
         field_b = new te(11, 0, 1, 2);
-        field_e = new fk(0);
+        field_e = new LoginCredentialKind(0);
         field_d = "If you do nothing the game will revert to normal view in <%0> seconds.";
         field_a = new byte[1000][];
         field_c = "Menu";

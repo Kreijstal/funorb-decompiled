@@ -23,17 +23,17 @@ final class wg extends IntrusiveNode {
           var1_int = RichTextLayout.field_r.field_C + RichTextLayout.field_r.field_D;
           for (var2 = 0; 5 > var2; var2++) {
             ConfirmedEmailAvailabilityValidator.field_o[var2] = false;
-            m.field_e[var2] = 272;
-            AgeValidator.field_o[var2] = 30 + (var1_int + (BoundedRandomAccessFile.field_e.field_D + BoundedRandomAccessFile.field_e.field_C) * BoundedRandomAccessFile.field_e.lineCount(AgeValidator.field_n[var2], -57 + m.field_e[var2]));
+            PlayerStatsRequest.field_e[var2] = 272;
+            AgeValidator.field_o[var2] = 30 + (var1_int + (BoundedRandomAccessFile.field_e.field_D + BoundedRandomAccessFile.field_e.field_C) * BoundedRandomAccessFile.field_e.lineCount(AgeValidator.field_n[var2], -57 + PlayerStatsRequest.field_e[var2]));
             if (AgeValidator.field_o[var2] < 137) {
               AgeValidator.field_o[var2] = 137;
             }
-            ImageProducerRasterBuffer.field_k[var2] = -(m.field_e[var2] / 2) + 320;
+            ImageProducerRasterBuffer.field_k[var2] = -(PlayerStatsRequest.field_e[var2] / 2) + 320;
             DiskArchiveRequest.field_v[var2] = 240 - AgeValidator.field_o[var2] / 2;
-            ValidationStatusIcon.field_E[var2] = new Sprite(m.field_e[var2], AgeValidator.field_o[var2]);
+            ValidationStatusIcon.field_E[var2] = new Sprite(PlayerStatsRequest.field_e[var2], AgeValidator.field_o[var2]);
             ValidationStatusIcon.field_E[var2].bindAsRenderTarget();
-            GuestPlayConfirmationForm.a(0, m.field_e[var2], (byte) -128, NodeHashTableIterator.field_e, 0, AgeValidator.field_o[var2]);
-            BoundedRandomAccessFile.field_e.drawParagraph(AgeValidator.field_n[var2], 57, 15, m.field_e[var2] - 72, AgeValidator.field_o[var2] - 30, 1, -1, 0, 0, BoundedRandomAccessFile.field_e.field_C + BoundedRandomAccessFile.field_e.field_D);
+            GuestPlayConfirmationForm.a(0, PlayerStatsRequest.field_e[var2], (byte) -128, NodeHashTableIterator.field_e, 0, AgeValidator.field_o[var2]);
+            BoundedRandomAccessFile.field_e.drawParagraph(AgeValidator.field_n[var2], 57, 15, PlayerStatsRequest.field_e[var2] - 72, AgeValidator.field_o[var2] - 30, 1, -1, 0, 0, BoundedRandomAccessFile.field_e.field_C + BoundedRandomAccessFile.field_e.field_D);
             RichTextLayout.field_r.drawString(GuestPlayConfirmationForm.field_A, 57, AgeValidator.field_o[var2] - 15, 1, 6579300);
             var3 = var2;
             if (0 != var3) {
@@ -51,7 +51,7 @@ final class wg extends IntrusiveNode {
                     if (var3 == 2) {
                       SoftwareRasterizer.setClip(15, 15, 42, 106);
                       NodeHashTableIterator.field_h.draw(15, 15);
-                      hb.field_m[4][0].draw(15, 47);
+                      GamePacketBuffer.field_m[4][0].draw(15, 47);
                       StatefulStyledWidget.field_t[4].draw(15, 79);
                     }
                   }
@@ -62,7 +62,7 @@ final class wg extends IntrusiveNode {
                 LoginPanel.field_K[0].drawDownscaledAreaAveraged(15, 79, 32, 32);
               }
             } else {
-              nh.field_f[0][0][0].draw(15, 15);
+              DelayedIncomingPacket.field_f[0][0][0].draw(15, 15);
               StatefulStyledWidget.field_t[0].draw(15, 47);
               StatefulStyledWidget.field_t[0].draw(15, 79);
             }
@@ -77,7 +77,7 @@ final class wg extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "wg.A(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "wg.A(" + param0 + ')');
         }
     }
 
@@ -110,7 +110,7 @@ final class wg extends IntrusiveNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -139,7 +139,7 @@ final class wg extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -208,7 +208,7 @@ final class wg extends IntrusiveNode {
             } else {
               stackIn_18_2 = "{...}";
             }
-            throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(',').append(param4).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -276,7 +276,7 @@ final class wg extends IntrusiveNode {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -317,7 +317,7 @@ final class wg extends IntrusiveNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
         }
     }
 

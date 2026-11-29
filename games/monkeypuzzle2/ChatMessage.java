@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hl {
+final class ChatMessage {
     private boolean field_b;
     static PcmSampleStream field_d;
     private int field_e;
@@ -15,7 +15,7 @@ final class hl {
     String field_c;
     int field_i;
 
-    final int a(int param0) {
+    final int getChatMessageRetentionPriority(int param0) {
         if (param0 != 2147483647) {
           this.field_k = 45;
         }
@@ -80,16 +80,16 @@ final class hl {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var3), "hl.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var3), "hl.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
     final static void a(byte param0, boolean param1) {
-        ll.a((byte) 91, false, param1);
+        ll.showLoginDialogWithOptions((byte) 91, false, param1);
         if (param0 == -60) {
           return;
         }
-        hl.a(34, -93, -26);
+        ChatMessage.a(34, -93, -26);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -98,19 +98,19 @@ final class hl {
         if (param0 == 2) {
           return;
         }
-        hl.clearStaticReferences(-3);
+        ChatMessage.clearStaticReferences(-3);
     }
 
     final static void b(int param0) {
         int var1 = -60 / ((param0 + 76) / 35);
         wg.field_j.closeAllDialogs(121);
-        if (vl.field_f == null) {
-          vl.field_f = new ProgressDialog(wg.field_j, rc.field_i);
+        if (PendingGameProgressWrite.field_f == null) {
+          PendingGameProgressWrite.field_f = new ProgressDialog(wg.field_j, TextAccountCredentials.field_i);
         }
-        wg.field_j.showDialog((byte) -97, vl.field_f);
+        wg.field_j.showDialog((byte) -97, PendingGameProgressWrite.field_f);
     }
 
-    hl(boolean param0) {
+    ChatMessage(boolean param0) {
         this.field_e = PcmResampler.field_c;
         this.field_k = ArchiveSourceManager.field_b;
         this.field_g = sd.field_b;
@@ -119,7 +119,7 @@ final class hl {
         } else {
           this.field_l = wh.field_e;
         }
-        this.field_h = i.field_h;
+        this.field_h = ReflectionCheckRequest.field_h;
         this.field_i = lf.field_c;
         this.field_j = NetworkGameClient.field_z;
         this.field_b = DisplayMode.field_j;

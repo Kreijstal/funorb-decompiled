@@ -39,7 +39,7 @@ class RichTextWidget extends ButtonWidget {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -69,7 +69,7 @@ class RichTextWidget extends ButtonWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -102,7 +102,7 @@ class RichTextWidget extends ButtonWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -373,7 +373,7 @@ class RichTextWidget extends ButtonWidget {
               0.0f >= param1.field_D) {
               var31Lifetime1 = var27 / RichTextLayout.field_m.field_k;
               var32 = var27 - RichTextLayout.field_m.field_k * var31Lifetime1;
-              if (nh.a(var32 + 1, var31Lifetime1, (int)param1.field_q, (int)(param1.field_D + param1.field_q), -5425, var32, (int)(param1.field_v + param1.field_B), (int)param1.field_B, var31Lifetime1)) {
+              if (DelayedIncomingPacket.a(var32 + 1, var31Lifetime1, (int)param1.field_q, (int)(param1.field_D + param1.field_q), -5425, var32, (int)(param1.field_v + param1.field_B), (int)param1.field_B, var31Lifetime1)) {
                 if ((param1.field_q - (float)ok.field_b) * (param1.field_q - (float)ok.field_b) < 100.0f) {
                   param1.field_q = (float)(ok.field_b - param1.field_y);
                 }
@@ -394,7 +394,7 @@ class RichTextWidget extends ButtonWidget {
                 var20 > var21) {
                 var31Lifetime1Lifetime1 = var24 / RichTextLayout.field_m.field_k;
                 var32Lifetime2 = var24 - var31Lifetime1Lifetime1 * RichTextLayout.field_m.field_k;
-                if (nh.a(1 + var32Lifetime2, var31Lifetime1Lifetime1, (int)param1.field_q, (int)(param1.field_q + param1.field_D), -5425, var32Lifetime2, (int)(param1.field_v + param1.field_B), (int)param1.field_B, var31Lifetime1Lifetime1)) {
+                if (DelayedIncomingPacket.a(1 + var32Lifetime2, var31Lifetime1Lifetime1, (int)param1.field_q, (int)(param1.field_q + param1.field_D), -5425, var32Lifetime2, (int)(param1.field_v + param1.field_B), (int)param1.field_B, var31Lifetime1Lifetime1)) {
                   if (100.0f > ((float)(-ok.field_b) + param1.field_q) * (param1.field_q - (float)ok.field_b)) {
                     param1.field_q = (float)(ok.field_b + param1.field_y);
                   }
@@ -417,7 +417,7 @@ class RichTextWidget extends ButtonWidget {
               param1.field_v <= 0.0f) {
               var31Lifetime2 = var26 / RichTextLayout.field_m.field_k;
               var32Lifetime1 = -(var31Lifetime2 * RichTextLayout.field_m.field_k) + var26 + 80;
-              if (nh.a(var32Lifetime1, var31Lifetime2, (int)param1.field_q, (int)(param1.field_D + param1.field_q), param0 + 27255, var32Lifetime1, (int)(param1.field_B + param1.field_v), (int)param1.field_B, var31Lifetime2 - 1)) {
+              if (DelayedIncomingPacket.a(var32Lifetime1, var31Lifetime2, (int)param1.field_q, (int)(param1.field_D + param1.field_q), param0 + 27255, var32Lifetime1, (int)(param1.field_B + param1.field_v), (int)param1.field_B, var31Lifetime2 - 1)) {
                 if (var30Lifetime1 == 0 &&
                   100.0f > (param1.field_q - (float)ok.field_b) * (param1.field_q - (float)ok.field_b)) {
                   param1.field_q = (float)ok.field_b;
@@ -438,7 +438,7 @@ class RichTextWidget extends ButtonWidget {
                 param1.field_v >= 0.0f) {
                 var31Lifetime2Lifetime1 = var25 / RichTextLayout.field_m.field_k;
                 var32Lifetime1Lifetime1 = 80 + var25 - var31Lifetime2Lifetime1 * RichTextLayout.field_m.field_k;
-                if (nh.a(var32Lifetime1Lifetime1, var31Lifetime2Lifetime1, (int)param1.field_q, (int)(param1.field_D + param1.field_q), -5425, var32Lifetime1Lifetime1, (int)(param1.field_B + param1.field_v), (int)param1.field_B, var31Lifetime2Lifetime1 - 1)) {
+                if (DelayedIncomingPacket.a(var32Lifetime1Lifetime1, var31Lifetime2Lifetime1, (int)param1.field_q, (int)(param1.field_D + param1.field_q), -5425, var32Lifetime1Lifetime1, (int)(param1.field_B + param1.field_v), (int)param1.field_B, var31Lifetime2Lifetime1 - 1)) {
                   if (100.0f > ((float)(-ll.field_a) + param1.field_B) * (param1.field_B - (float)ll.field_a)) {
                     param1.field_B = (float)(ll.field_a + param1.field_G);
                   }
@@ -466,7 +466,7 @@ class RichTextWidget extends ButtonWidget {
           } else {
             stackIn_135_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_134_0), ((StringBuilder) (Object) stackIn_134_1).append(stackIn_135_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_134_0), ((StringBuilder) (Object) stackIn_134_1).append(stackIn_135_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -505,7 +505,7 @@ class RichTextWidget extends ButtonWidget {
           TextHotspotBounds.a(50, uh.field_e);
           int var2 = 93 / ((-18 - param0) / 35);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "jj.D(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "jj.D(" + param0 + ')');
         }
     }
 
@@ -530,7 +530,7 @@ class RichTextWidget extends ButtonWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1_ref), "jj.K(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1_ref), "jj.K(" + param0 + ')');
         }
     }
 
@@ -632,7 +632,7 @@ class RichTextWidget extends ButtonWidget {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -658,7 +658,7 @@ class RichTextWidget extends ButtonWidget {
         try {
           this.field_h = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "jj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "jj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

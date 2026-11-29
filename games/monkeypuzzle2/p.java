@@ -20,11 +20,11 @@ final class p {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        de var4 = null;
+        HighscoreTableRequest var4 = null;
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
-        d var6_ref_d = null;
+        HighscoreSubmission var6_ref_d = null;
         int var7 = 0;
         String[][] var8 = null;
         String[][] var9 = null;
@@ -43,7 +43,7 @@ final class p {
         int var24 = 0;
         int var25 = 0;
         int var26 = 0;
-        hb var28 = null;
+        GamePacketBuffer var28 = null;
         int var25Lifetime1;
         int var25Lifetime2;
         var26 = MonkeyPuzzle2.field_F ? 1 : 0;
@@ -52,10 +52,10 @@ final class p {
           var2 = var28.readUnsignedByte((byte) 114);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort(17277);
-            var4 = (de) (AsyncUrlDownload.field_d.beginBackward((byte) -117));
+            var4 = (HighscoreTableRequest) (AsyncUrlDownload.field_d.beginBackward((byte) -117));
             while (var4 != null) {
               if (~var3 != ~var4.field_k) {
-                var4 = (de) (AsyncUrlDownload.field_d.nextBackward((byte) 63));
+                var4 = (HighscoreTableRequest) (AsyncUrlDownload.field_d.nextBackward((byte) 63));
                 continue;
               }
               break;
@@ -115,7 +115,7 @@ final class p {
                     var12++;
                   }
                   if (var21 != null &&
-                    f.a(-15189, var21)) {
+                    AccountIdCredentials.matchesLocalDisplayName(-15189, var21)) {
                     var8[1][var13] = cl.field_e;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
@@ -149,10 +149,10 @@ final class p {
           } else if (1 == var2) {
             var3 = var28.readUnsignedShort(17277);
             var4_long = var28.readLong(58);
-            var6_ref_d = (d) (wk.field_b.beginBackward((byte) -117));
+            var6_ref_d = (HighscoreSubmission) (wk.field_b.beginBackward((byte) -117));
             while (var6_ref_d != null) {
               if (~var6_ref_d.field_n != ~var3) {
-                var6_ref_d = (d) (wk.field_b.nextBackward((byte) 63));
+                var6_ref_d = (HighscoreSubmission) (wk.field_b.nextBackward((byte) 63));
                 continue;
               }
               break;
@@ -174,7 +174,7 @@ final class p {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "p.D(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "p.D(" + param0 + ')');
         }
     }
 
@@ -196,7 +196,7 @@ final class p {
           if (param1 < 95) {
             return;
           }
-          ed.field_c = f.field_i;
+          ed.field_c = AccountIdCredentials.field_i;
           if (255 == param2) {
             stackIn_11_0 = -89;
             stackIn_12_1 = !(ClientException.field_d >= 13);
@@ -230,7 +230,7 @@ final class p {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -260,7 +260,7 @@ final class p {
             p.clearStaticReferences(39);
           }
           if (param2) {
-            stackIn_13_0 = bk.copyBytes(0, param0);
+            stackIn_13_0 = PendingIntegerArrayRead.copyBytes(0, param0);
             return stackIn_13_0;
           }
           stackIn_11_0 = (byte[]) (param0);
@@ -275,7 +275,7 @@ final class p {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

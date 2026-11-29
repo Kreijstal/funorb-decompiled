@@ -4,7 +4,7 @@
 final class IntrusiveDeque {
     static PlatformTaskDispatcher field_g;
     static vd field_a;
-    static kc field_b;
+    static LoginCredentials field_b;
     static BitmapFont field_c;
     IntrusiveNode sentinel;
     static float field_h;
@@ -27,7 +27,7 @@ final class IntrusiveDeque {
           this.iterationCursor = null;
           return;
         }
-        field_b = (kc) null;
+        field_b = (LoginCredentials) null;
         this.iterationCursor = null;
         return;
     }
@@ -162,20 +162,20 @@ final class IntrusiveDeque {
           } else {
             stackIn_72_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_71_0), ((StringBuilder) (Object) stackIn_71_1).append(stackIn_72_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_71_0), ((StringBuilder) (Object) stackIn_71_1).append(stackIn_72_2).append(')').toString());
         }
     }
 
-    final static void a(int param0, d param1, boolean param2) {
-        hb var7 = null;
-        hb var8 = null;
+    final static void writeHighscoreSubmission(int param0, HighscoreSubmission param1, boolean param2) {
+        GamePacketBuffer var7 = null;
+        GamePacketBuffer var8 = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var7 = SectorCacheStore.field_c;
           var8 = var7;
-          var8.b(param2, param0);
+          var8.writeCipheredByte(param2, param0);
           var8.position = var8.position + 1;
           var4 = var8.position;
           var8.writeByte(1, -49152);
@@ -193,7 +193,7 @@ final class IntrusiveDeque {
           var8.appendCrc32((byte) -108, var4);
           var8.backpatchByteLength(var8.position - var4, (byte) -124);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "pj.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "pj.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -226,7 +226,7 @@ final class IntrusiveDeque {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -296,7 +296,7 @@ final class IntrusiveDeque {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -438,7 +438,7 @@ final class IntrusiveDeque {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -449,7 +449,7 @@ final class IntrusiveDeque {
         try {
           this.movePrefixToFront(-16293, param0, this.sentinel.previous);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "pj.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "pj.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -491,7 +491,7 @@ final class IntrusiveDeque {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -508,15 +508,15 @@ final class IntrusiveDeque {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        vl var11 = null;
+        PendingGameProgressWrite var11 = null;
         int var8Lifetime1;
         var10 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (param1 != 31645) {
-            field_b = (kc) null;
+            field_b = (LoginCredentials) null;
           }
           SingleChildWidgetContainer.field_B = SingleChildWidgetContainer.field_B + 1;
-          if (kc.field_d != 0) {
+          if (LoginCredentials.field_d != 0) {
             var2_int = -116 + qg.field_c;
             var3 = DirectByteStorage.field_e - 90;
             var4 = DraggableWidgetContainer.field_F;
@@ -577,7 +577,7 @@ final class IntrusiveDeque {
             return;
           }
           while (true) {
-            var11 = (vl) (em.field_C.removeLast(4011));
+            var11 = (PendingGameProgressWrite) (em.field_C.removeLast(4011));
             if (var11 == null) {
               return;
             }
@@ -586,7 +586,7 @@ final class IntrusiveDeque {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "pj.T(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "pj.T(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -607,7 +607,7 @@ final class IntrusiveDeque {
           if (param0 == -8212) {
             return;
           }
-          field_b = (kc) null;
+          field_b = (LoginCredentials) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -619,7 +619,7 @@ final class IntrusiveDeque {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

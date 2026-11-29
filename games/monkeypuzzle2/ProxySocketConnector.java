@@ -216,7 +216,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -308,11 +308,11 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
-    final static h a(int param0, String param1) {
+    final static h createAvailabilityQuery(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         h stackIn_1_0 = null;
@@ -334,7 +334,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 

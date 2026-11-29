@@ -4,8 +4,8 @@
 final class na {
     final static Boolean a(int param0) {
         int var1 = 120 % ((param0 + 46) / 45);
-        Boolean var2 = kc.field_b;
-        kc.field_b = null;
+        Boolean var2 = LoginCredentials.field_b;
+        LoginCredentials.field_b = null;
         return var2;
     }
 
@@ -17,7 +17,7 @@ final class na {
           bd.field_c.addFirst(-8212, new hk(param1, param1));
           qb.field_c.addChildStream(param1);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "na.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "na.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

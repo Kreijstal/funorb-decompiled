@@ -4,7 +4,7 @@
 final class ti {
     static int field_a;
 
-    final static int a(int param0, de param1, int param2, d param3) {
+    final static int findSubmittedHighscoreRow(int param0, HighscoreTableRequest param1, int param2, HighscoreSubmission param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -31,7 +31,7 @@ final class ti {
             for (var6 = param0; var6 < var5; var6++) {
               boolean decompiledFrameCompleted0 = true;
               if (param3.field_g == param1.field_p[param2][var6] &&
-                f.a(-15189, param1.field_g[param2][var6])) {
+                AccountIdCredentials.matchesLocalDisplayName(-15189, param1.field_g[param2][var6])) {
                 for (var7 = 0; var7 < var4_int; var7++) {
                   if (param1.field_i[param2][var6 * var4_int + var7] != param3.field_f[var7]) {
                     decompiledFrameCompleted0 = false;
@@ -65,15 +65,15 @@ final class ti {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
     final static void a(int param0, boolean param1) {
         bb.field_a.b(16564, param1);
         if (param0 != 0) {
-          d var3 = (d) null;
-          ti.a(72, (de) null, -117, (d) null);
+          HighscoreSubmission var3 = (HighscoreSubmission) null;
+          ti.findSubmittedHighscoreRow(72, (HighscoreTableRequest) null, -117, (HighscoreSubmission) null);
         }
     }
 

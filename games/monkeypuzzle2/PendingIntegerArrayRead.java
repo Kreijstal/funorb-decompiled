@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bk extends IntrusiveNode {
+final class PendingIntegerArrayRead extends IntrusiveNode {
     int[] field_g;
     static int field_f;
     int field_e;
@@ -31,18 +31,18 @@ final class bk extends IntrusiveNode {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
-    final static DefaultTextWidgetRenderer a(boolean param0) {
+    final static DefaultTextWidgetRenderer getSharedDialogLabelStyle(boolean param0) {
         byte[] var2 = null;
         byte[] var2Lifetime1;
         if (SingleChildWidgetContainer.field_x == null) {
           SingleChildWidgetContainer.field_x = new DefaultTextWidgetRenderer(pf.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, pf.field_c.field_C, -1, 2147483647, true);
           if (!param0) {
             var2 = (byte[]) null;
-            bk.copyBytes(121, (byte[]) null);
+            PendingIntegerArrayRead.copyBytes(121, (byte[]) null);
             return SingleChildWidgetContainer.field_x;
           }
           return SingleChildWidgetContainer.field_x;
@@ -51,11 +51,11 @@ final class bk extends IntrusiveNode {
           return SingleChildWidgetContainer.field_x;
         }
         var2Lifetime1 = (byte[]) null;
-        bk.copyBytes(121, (byte[]) null);
+        PendingIntegerArrayRead.copyBytes(121, (byte[]) null);
         return SingleChildWidgetContainer.field_x;
     }
 
-    private bk() throws Throwable {
+    private PendingIntegerArrayRead() throws Throwable {
         throw new Error();
     }
 

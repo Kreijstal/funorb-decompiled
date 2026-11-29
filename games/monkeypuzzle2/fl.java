@@ -24,7 +24,7 @@ final class fl {
           TextHotspotBounds.field_f = 640;
           LabeledWidgetContainer.field_D = 640;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "fl.C(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "fl.C(" + param0 + ')');
         }
     }
 

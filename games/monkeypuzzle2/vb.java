@@ -32,10 +32,10 @@ class vb extends DualLinkNode {
             }
           }
           ClientException.field_e = ClientException.field_e + 6;
-          hl.field_a = hl.field_a + 1;
+          ChatMessage.field_a = ChatMessage.field_a + 1;
           ne.field_b = ne.field_b + 6;
-          if (60 < hl.field_a) {
-            hl.field_a = 60;
+          if (60 < ChatMessage.field_a) {
+            ChatMessage.field_a = 60;
           }
           if ((!(ah.field_d >= 1300) ||
             !(ah.field_d <= 1800)) &&
@@ -103,7 +103,7 @@ class vb extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "vb.F(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "vb.F(" + param0 + ')');
         }
     }
 
@@ -123,16 +123,16 @@ class vb extends DualLinkNode {
         ac.field_b = false;
     }
 
-    final static void a(int param0, bk param1, boolean param2) {
-        hb var3 = null;
+    final static void a(int param0, PendingIntegerArrayRead param1, boolean param2) {
+        GamePacketBuffer var3 = null;
         try {
           var3 = SectorCacheStore.field_c;
-          var3.b(param2, param0);
+          var3.writeCipheredByte(param2, param0);
           var3.writeByte(2, -49152);
           var3.writeByte(0, -49152);
           var3.writeByte(param1.field_e, -49152);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vb.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vb.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -159,7 +159,7 @@ class vb extends DualLinkNode {
     final static void a(byte param0) {
         String var1 = null;
         String var1Lifetime1;
-        if (!fk.field_a) {
+        if (!LoginCredentialKind.field_a) {
           throw new IllegalStateException();
         }
         if (null != me.field_f) {

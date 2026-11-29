@@ -11,16 +11,16 @@ final class w {
         lc.field_e = param2;
         qj.field_D = param1;
         if (param3 != -21734) {
-          de var5 = (de) null;
-          w.a(-62, 77, (de) null);
+          HighscoreTableRequest var5 = (HighscoreTableRequest) null;
+          w.writeHighscoreTableRequest(-62, 77, (HighscoreTableRequest) null);
         }
     }
 
-    final static void a(int param0, int param1, de param2) {
-        hb var3 = null;
+    final static void writeHighscoreTableRequest(int param0, int param1, HighscoreTableRequest param2) {
+        GamePacketBuffer var3 = null;
         try {
           var3 = SectorCacheStore.field_c;
-          var3.b(true, param1);
+          var3.writeCipheredByte(true, param1);
           if (param0 > -69) {
             field_b = (Sprite[]) null;
           }
@@ -30,7 +30,7 @@ final class w {
           var3.writeByte(param2.field_h, -49152);
           var3.writeByte(param2.field_e, -49152);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "w.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "w.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -45,7 +45,7 @@ final class w {
         field_c = null;
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
+    final static void sortRankingRowRange(byte param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_26_0 = 0;
@@ -77,7 +77,7 @@ final class w {
             var9 = param1;
             var10 = param5;
             for (var11 = param3; param2 > var11; var11++) {
-              var12 = hl.field_f[var11];
+              var12 = ChatMessage.field_f[var11];
               if (param4) {
                 stackIn_26_0 = WhirlpoolHasher.field_e[var12];
               } else {
@@ -85,10 +85,10 @@ final class w {
               }
               var13 = stackIn_26_0;
               if (var13 > var7_int) {
-                hl.field_f[var11] = hl.field_f[var8];
+                ChatMessage.field_f[var11] = ChatMessage.field_f[var8];
                 incrementValue$0 = var8;
                 var8++;
-                hl.field_f[incrementValue$0] = var12;
+                ChatMessage.field_f[incrementValue$0] = var12;
                 if (var9 > var13) {
                   var9 = var13;
                 }
@@ -101,17 +101,17 @@ final class w {
             if (param0 >= -65) {
               w.setMusicVolume(-28, 119);
             }
-            w.a((byte) -80, param1, var8, param3, param4, var9, param6);
-            w.a((byte) -74, var10, param2, var8, param4, param5, param6);
+            w.sortRankingRowRange((byte) -80, param1, var8, param3, param4, var9, param6);
+            w.sortRankingRowRange((byte) -74, var10, param2, var8, param4, param5, param6);
             return;
           }
           for (var7_intLifetime1 = param2 - 1; var7_intLifetime1 > param3; var7_intLifetime1--) {
             for (var8Lifetime1 = param3; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
-              var9Lifetime1 = hl.field_f[var8Lifetime1];
-              var10Lifetime1 = hl.field_f[var8Lifetime1 + 1];
-              if (e.a(param4, var10Lifetime1, var9Lifetime1, (byte) 126)) {
-                hl.field_f[var8Lifetime1] = var10Lifetime1;
-                hl.field_f[var8Lifetime1 + 1] = var9Lifetime1;
+              var9Lifetime1 = ChatMessage.field_f[var8Lifetime1];
+              var10Lifetime1 = ChatMessage.field_f[var8Lifetime1 + 1];
+              if (e.rankingEntryPrecedes(param4, var10Lifetime1, var9Lifetime1, (byte) 126)) {
+                ChatMessage.field_f[var8Lifetime1] = var10Lifetime1;
+                ChatMessage.field_f[var8Lifetime1 + 1] = var9Lifetime1;
               }
             }
           }
@@ -119,7 +119,7 @@ final class w {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var7), "w.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var7), "w.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -134,7 +134,7 @@ final class w {
           if (param2 != -18694) {
             w.a(-3, 81, 26, 15);
           }
-          stackIn_3_0 = rc.computeCrc32(0, param0, 40, param1);
+          stackIn_3_0 = TextAccountCredentials.computeCrc32(0, param0, 40, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -146,19 +146,19 @@ final class w {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 
     final static void setMusicVolume(int param0, int param1) {
         IsaacRandom.field_e = param1;
-        if (null != vl.field_h) {
-          vl.field_h.setMasterVolume(IsaacRandom.field_e * 80 / 256);
+        if (null != PendingGameProgressWrite.field_h) {
+          PendingGameProgressWrite.field_h.setMasterVolume(IsaacRandom.field_e * 80 / 256);
         }
         if (param0 == -1) {
           return;
         }
-        w.a((byte) -106, -49, -97, -73, false, 7, -74);
+        w.sortRankingRowRange((byte) -106, -49, -97, -73, false, 7, -74);
     }
 
     static {

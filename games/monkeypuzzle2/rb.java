@@ -184,7 +184,7 @@ final class rb extends WidgetStyleProperties {
           var9Lifetime1 = var23[0];
           var10Lifetime1 = var23[0];
           pd.field_f = new int[32];
-          ib.field_c = 0;
+          GameConnectionPhase.field_c = 0;
           mc.field_e = new int[32][4];
           var11Lifetime1 = var24[0];
           var12 = 0;
@@ -214,12 +214,12 @@ final class rb extends WidgetStyleProperties {
             mc.field_e[var12][var14Lifetime1] = pf.a((byte) 92, 16);
           }
           var12++;
-          ib.field_c = var12;
+          GameConnectionPhase.field_c = var12;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2_ref), "rb.B(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2_ref), "rb.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -236,7 +236,7 @@ final class rb extends WidgetStyleProperties {
         if (param0 != 3591) {
           field_eb = -116;
         }
-        AwtRasterBuffer.field_f.exitFullscreen((byte) -107, rc.field_k);
+        AwtRasterBuffer.field_f.exitFullscreen((byte) -107, TextAccountCredentials.field_k);
         IntHashTable.field_e.requestFocus();
         AwtRasterBuffer.field_f = null;
     }

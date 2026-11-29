@@ -70,7 +70,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -110,7 +110,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -149,7 +149,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -162,7 +162,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         int var6 = 0;
         try {
           this.field_C = param0;
-          this.field_D = new ButtonWidget(pi.field_i, (WidgetEventListener) null);
+          this.field_D = new ButtonWidget(QuickChatPhraseDefinition.field_i, (WidgetEventListener) null);
           this.field_D.field_h = (WidgetRenderer) ((Object) new hd());
           var7 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(1971849544), this.getAgreementLinkClosingTag((byte) 106)}, GrowableIntArray.field_i, true);
           var3 = 20;
@@ -183,7 +183,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           this.addChild((byte) -111, this.field_D);
           this.setBounds(var3 - (-55 - var5), 13361, 0, 300, 0);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ja.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ja.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -220,7 +220,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -300,7 +300,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           var65 = new int[param5.field_r];
           var64 = gj.field_c;
           var63 = vd.field_a;
-          var62 = rc.field_j;
+          var62 = TextAccountCredentials.field_j;
           for (var13 = 0; var13 < param5.field_r; var13++) {
             var14 = var62[var13] * param1 + (param4 * var63[var13] + param7 * var64[var13]) >> 8;
             if (var14 < 0) {
@@ -423,7 +423,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           } else {
             stackIn_55_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -448,7 +448,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           param1.next.previous = param1;
           param1.previous.next = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ja.J(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ja.J(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

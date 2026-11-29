@@ -5,7 +5,7 @@ final class ViewportSizingController {
     private int field_c;
     private int field_h;
     private int field_s;
-    static cd field_l;
+    static RememberedLoginMethod field_l;
     private int field_f;
     private float field_m;
     private int field_b;
@@ -29,18 +29,18 @@ final class ViewportSizingController {
         }
     }
 
-    final static void writePlayerStatsRequest(m param0, int param1, byte param2) {
-        hb var3 = null;
+    final static void writePlayerStatsRequest(PlayerStatsRequest param0, int param1, byte param2) {
+        GamePacketBuffer var3 = null;
         if (param2 > -90) {
           return;
         }
         try {
           var3 = SectorCacheStore.field_c;
-          var3.b(true, param1);
+          var3.writeCipheredByte(true, param1);
           var3.writeByte(param0.field_g, -49152);
           var3.writeByte(param0.field_j, -49152);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "oe.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "oe.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -120,7 +120,7 @@ final class ViewportSizingController {
           }
           AccountRegistrationPanel.field_E = 0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "oe.F(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "oe.F(" + param0 + ')');
         }
     }
 
@@ -185,7 +185,7 @@ final class ViewportSizingController {
     }
 
     static {
-        field_l = new cd("email");
+        field_l = new RememberedLoginMethod("email");
         field_o = new GzipDecompressor();
         field_d = false;
     }

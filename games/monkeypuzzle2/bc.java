@@ -26,7 +26,7 @@ final class bc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var3), field_z + param0 + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var3), field_z + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

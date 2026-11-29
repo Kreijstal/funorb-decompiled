@@ -8,7 +8,7 @@ final class SectorCacheStore {
     private BufferedRandomAccessFile field_d;
     private BufferedRandomAccessFile field_f;
     static ResourceArchive field_b;
-    static hb field_c;
+    static GamePacketBuffer field_c;
     private int field_e;
 
     public final String toString() {
@@ -52,9 +52,9 @@ final class SectorCacheStore {
                 return (byte[]) (stackIn_3_0);
               }
               this.field_d.seek((byte) 116, (long)(6 * param0));
-              this.field_d.readFully(od.field_m, 6, 0, (byte) 41);
-              var4_int = (255 & od.field_m[2]) + ((255 & od.field_m[1]) << 8) + (16711680 & od.field_m[0] << 16);
-              var5 = (16711680 & od.field_m[3] << 16) + ((od.field_m[4] & 255) << 8) + (od.field_m[5] & 255);
+              this.field_d.readFully(AlternateAccountIdCredentials.field_m, 6, 0, (byte) 41);
+              var4_int = (255 & AlternateAccountIdCredentials.field_m[2]) + ((255 & AlternateAccountIdCredentials.field_m[1]) << 8) + (16711680 & AlternateAccountIdCredentials.field_m[0] << 16);
+              var5 = (16711680 & AlternateAccountIdCredentials.field_m[3] << 16) + ((AlternateAccountIdCredentials.field_m[4] & 255) << 8) + (AlternateAccountIdCredentials.field_m[5] & 255);
               if (var4_int < 0) {
                 return null;
               }
@@ -83,21 +83,21 @@ final class SectorCacheStore {
                     var10 = 512;
                   }
                   var15 = 8;
-                  this.field_f.readFully(od.field_m, var10 + var15, 0, (byte) 93);
-                  var14 = 255 & od.field_m[7];
-                  var12 = (255 & od.field_m[3]) + (65280 & od.field_m[2] << 8);
-                  var11 = (od.field_m[0] << 8 & 65280) + (od.field_m[1] & 255);
-                  var13 = (od.field_m[6] & 255) + ((od.field_m[4] & 255) << 16) + (65280 & od.field_m[5] << 8);
+                  this.field_f.readFully(AlternateAccountIdCredentials.field_m, var10 + var15, 0, (byte) 93);
+                  var14 = 255 & AlternateAccountIdCredentials.field_m[7];
+                  var12 = (255 & AlternateAccountIdCredentials.field_m[3]) + (65280 & AlternateAccountIdCredentials.field_m[2] << 8);
+                  var11 = (AlternateAccountIdCredentials.field_m[0] << 8 & 65280) + (AlternateAccountIdCredentials.field_m[1] & 255);
+                  var13 = (AlternateAccountIdCredentials.field_m[6] & 255) + ((AlternateAccountIdCredentials.field_m[4] & 255) << 16) + (65280 & AlternateAccountIdCredentials.field_m[5] << 8);
                 } else {
                   if (var10 > 510) {
                     var10 = 510;
                   }
                   var15 = 10;
-                  this.field_f.readFully(od.field_m, var15 + var10, 0, (byte) 123);
-                  var14 = od.field_m[9] & 255;
-                  var12 = ((255 & od.field_m[4]) << 8) + (od.field_m[5] & 255);
-                  var13 = (255 & od.field_m[8]) + (((255 & od.field_m[6]) << 16) + (65280 & od.field_m[7] << 8));
-                  var11 = (od.field_m[3] & 255) + (od.field_m[2] << 8 & 65280) + ((od.field_m[1] & 255) << 16) + (-16777216 & od.field_m[0] << 24);
+                  this.field_f.readFully(AlternateAccountIdCredentials.field_m, var15 + var10, 0, (byte) 123);
+                  var14 = AlternateAccountIdCredentials.field_m[9] & 255;
+                  var12 = ((255 & AlternateAccountIdCredentials.field_m[4]) << 8) + (AlternateAccountIdCredentials.field_m[5] & 255);
+                  var13 = (255 & AlternateAccountIdCredentials.field_m[8]) + (((255 & AlternateAccountIdCredentials.field_m[6]) << 16) + (65280 & AlternateAccountIdCredentials.field_m[7] << 8));
+                  var11 = (AlternateAccountIdCredentials.field_m[3] & 255) + (AlternateAccountIdCredentials.field_m[2] << 8 & 65280) + ((AlternateAccountIdCredentials.field_m[1] & 255) << 16) + (-16777216 & AlternateAccountIdCredentials.field_m[0] << 24);
                 }
                 if (var11 != param0) {
                   return null;
@@ -119,7 +119,7 @@ final class SectorCacheStore {
                 for (var17 = var15; var17 < var16; var17++) {
                   incrementValue$2 = var7;
                   var7++;
-                  var6[incrementValue$2] = od.field_m[var17];
+                  var6[incrementValue$2] = AlternateAccountIdCredentials.field_m[var17];
                 }
                 var8++;
                 var5 = var13;
@@ -186,7 +186,7 @@ final class SectorCacheStore {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -220,8 +220,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_d.seek((byte) 118, (long)(param1 * 6));
-                  this.field_d.readFully(od.field_m, 6, 0, (byte) 65);
-                  var7_int = (od.field_m[4] << 8 & 65280) + (((255 & od.field_m[3]) << 16) + (255 & od.field_m[5]));
+                  this.field_d.readFully(AlternateAccountIdCredentials.field_m, 6, 0, (byte) 65);
+                  var7_int = (AlternateAccountIdCredentials.field_m[4] << 8 & 65280) + (((255 & AlternateAccountIdCredentials.field_m[3]) << 16) + (255 & AlternateAccountIdCredentials.field_m[5]));
                   if (0 >= var7_int ||
                     !(this.field_f.length((byte) -111) / 520L >= (long)var7_int)) {
                     return false;
@@ -232,17 +232,17 @@ final class SectorCacheStore {
                     var7_int = 1;
                   }
                 }
-                od.field_m[3] = (byte)(var7_int >> 16);
-                od.field_m[4] = (byte)(var7_int >> 8);
-                od.field_m[0] = (byte)(param3 >> 16);
+                AlternateAccountIdCredentials.field_m[3] = (byte)(var7_int >> 16);
+                AlternateAccountIdCredentials.field_m[4] = (byte)(var7_int >> 8);
+                AlternateAccountIdCredentials.field_m[0] = (byte)(param3 >> 16);
                 if (param2) {
                   this.field_e = -65;
                 }
-                od.field_m[2] = (byte)param3;
-                od.field_m[1] = (byte)(param3 >> 8);
-                od.field_m[5] = (byte)var7_int;
+                AlternateAccountIdCredentials.field_m[2] = (byte)param3;
+                AlternateAccountIdCredentials.field_m[1] = (byte)(param3 >> 8);
+                AlternateAccountIdCredentials.field_m[5] = (byte)var7_int;
                 this.field_d.seek((byte) 91, (long)(param1 * 6));
-                this.field_d.write(od.field_m, 0, (byte) 44, 6);
+                this.field_d.write(AlternateAccountIdCredentials.field_m, 0, (byte) 44, 6);
                 var8 = 0;
                 var9 = 0;
                 scanLoop1: while (true) {
@@ -253,7 +253,7 @@ final class SectorCacheStore {
                       this.field_f.seek((byte) 123, (long)(520 * var7_int));
                       if (param1 <= 65535) {
                         try {
-                          this.field_f.readFully(od.field_m, 8, 0, (byte) 27);
+                          this.field_f.readFully(AlternateAccountIdCredentials.field_m, 8, 0, (byte) 27);
                           decompiledRegionSelector0 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -263,13 +263,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0 != 0) {
                           break scanLoop1;
                         }
-                        var12 = (255 & od.field_m[3]) + (65280 & od.field_m[2] << 8);
-                        var11 = (65280 & od.field_m[0] << 8) + (255 & od.field_m[1]);
-                        var13 = 255 & od.field_m[7];
-                        var10 = (od.field_m[6] & 255) + ((od.field_m[4] & 255) << 16) + (od.field_m[5] << 8 & 65280);
+                        var12 = (255 & AlternateAccountIdCredentials.field_m[3]) + (65280 & AlternateAccountIdCredentials.field_m[2] << 8);
+                        var11 = (65280 & AlternateAccountIdCredentials.field_m[0] << 8) + (255 & AlternateAccountIdCredentials.field_m[1]);
+                        var13 = 255 & AlternateAccountIdCredentials.field_m[7];
+                        var10 = (AlternateAccountIdCredentials.field_m[6] & 255) + ((AlternateAccountIdCredentials.field_m[4] & 255) << 16) + (AlternateAccountIdCredentials.field_m[5] << 8 & 65280);
                       } else {
                         try {
-                          this.field_f.readFully(od.field_m, 10, 0, (byte) 121);
+                          this.field_f.readFully(AlternateAccountIdCredentials.field_m, 10, 0, (byte) 121);
                           decompiledRegionSelector1 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -279,10 +279,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1 != 0) {
                           break scanLoop1;
                         }
-                        var12 = (od.field_m[5] & 255) + ((od.field_m[4] & 255) << 8);
-                        var13 = 255 & od.field_m[9];
-                        var11 = (65280 & od.field_m[2] << 8) + (od.field_m[0] << 24 & -16777216) - (-(16711680 & od.field_m[1] << 16) - (od.field_m[3] & 255));
-                        var10 = (od.field_m[8] & 255) + ((od.field_m[7] << 8 & 65280) + (od.field_m[6] << 16 & 16711680));
+                        var12 = (AlternateAccountIdCredentials.field_m[5] & 255) + ((AlternateAccountIdCredentials.field_m[4] & 255) << 8);
+                        var13 = 255 & AlternateAccountIdCredentials.field_m[9];
+                        var11 = (65280 & AlternateAccountIdCredentials.field_m[2] << 8) + (AlternateAccountIdCredentials.field_m[0] << 24 & -16777216) - (-(16711680 & AlternateAccountIdCredentials.field_m[1] << 16) - (AlternateAccountIdCredentials.field_m[3] & 255));
+                        var10 = (AlternateAccountIdCredentials.field_m[8] & 255) + ((AlternateAccountIdCredentials.field_m[7] << 8 & 65280) + (AlternateAccountIdCredentials.field_m[6] << 16 & 16711680));
                       }
                       if ((var11 == param1 &&
                         var9 == var12 &&
@@ -309,18 +309,18 @@ final class SectorCacheStore {
                       var10 = 0;
                     }
                     if (65535 < param1) {
-                      od.field_m[9] = (byte)this.field_a;
-                      od.field_m[7] = (byte)(var10 >> 8);
-                      od.field_m[2] = (byte)(param1 >> 8);
-                      od.field_m[1] = (byte)(param1 >> 16);
-                      od.field_m[0] = (byte)(param1 >> 24);
-                      od.field_m[3] = (byte)param1;
-                      od.field_m[6] = (byte)(var10 >> 16);
-                      od.field_m[4] = (byte)(var9 >> 8);
-                      od.field_m[8] = (byte)var10;
-                      od.field_m[5] = (byte)var9;
+                      AlternateAccountIdCredentials.field_m[9] = (byte)this.field_a;
+                      AlternateAccountIdCredentials.field_m[7] = (byte)(var10 >> 8);
+                      AlternateAccountIdCredentials.field_m[2] = (byte)(param1 >> 8);
+                      AlternateAccountIdCredentials.field_m[1] = (byte)(param1 >> 16);
+                      AlternateAccountIdCredentials.field_m[0] = (byte)(param1 >> 24);
+                      AlternateAccountIdCredentials.field_m[3] = (byte)param1;
+                      AlternateAccountIdCredentials.field_m[6] = (byte)(var10 >> 16);
+                      AlternateAccountIdCredentials.field_m[4] = (byte)(var9 >> 8);
+                      AlternateAccountIdCredentials.field_m[8] = (byte)var10;
+                      AlternateAccountIdCredentials.field_m[5] = (byte)var9;
                       this.field_f.seek((byte) 86, (long)(var7_int * 520));
-                      this.field_f.write(od.field_m, 0, (byte) 112, 10);
+                      this.field_f.write(AlternateAccountIdCredentials.field_m, 0, (byte) 112, 10);
                       var11 = param3 - var8;
                       if (var11 > 510) {
                         var11 = 510;
@@ -328,16 +328,16 @@ final class SectorCacheStore {
                       this.field_f.write(param0, var8, (byte) 100, var11);
                       var8 = var8 + var11;
                     } else {
-                      od.field_m[4] = (byte)(var10 >> 16);
-                      od.field_m[2] = (byte)(var9 >> 8);
-                      od.field_m[1] = (byte)param1;
-                      od.field_m[7] = (byte)this.field_a;
-                      od.field_m[5] = (byte)(var10 >> 8);
-                      od.field_m[6] = (byte)var10;
-                      od.field_m[0] = (byte)(param1 >> 8);
-                      od.field_m[3] = (byte)var9;
+                      AlternateAccountIdCredentials.field_m[4] = (byte)(var10 >> 16);
+                      AlternateAccountIdCredentials.field_m[2] = (byte)(var9 >> 8);
+                      AlternateAccountIdCredentials.field_m[1] = (byte)param1;
+                      AlternateAccountIdCredentials.field_m[7] = (byte)this.field_a;
+                      AlternateAccountIdCredentials.field_m[5] = (byte)(var10 >> 8);
+                      AlternateAccountIdCredentials.field_m[6] = (byte)var10;
+                      AlternateAccountIdCredentials.field_m[0] = (byte)(param1 >> 8);
+                      AlternateAccountIdCredentials.field_m[3] = (byte)var9;
                       this.field_f.seek((byte) 118, (long)(var7_int * 520));
-                      this.field_f.write(od.field_m, 0, (byte) 122, 8);
+                      this.field_f.write(AlternateAccountIdCredentials.field_m, 0, (byte) 122, 8);
                       var11 = param3 - var8;
                       if (var11 > 512) {
                         var11 = 512;
@@ -368,7 +368,7 @@ final class SectorCacheStore {
             } else {
               stackIn_73_2 = "{...}";
             }
-            throw la.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -387,7 +387,7 @@ final class SectorCacheStore {
           this.field_e = param3;
           this.field_d = param2;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gf.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "gf.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

@@ -231,11 +231,11 @@ final class IsaacRandom {
             StandardContentDialog.field_ab[var4Lifetime3] = var17.readUnsignedShort(17277);
           }
           var17.position = -(3 * (var3 - 1)) - 8 * DisplayMode.field_c + (-7 + param0.length);
-          fk.field_d = new int[var3];
+          LoginCredentialKind.field_d = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
-            fk.field_d[var4Lifetime4] = var17.readUnsignedMedium((byte) -121);
-            if (fk.field_d[var4Lifetime4] == 0) {
-              fk.field_d[var4Lifetime4] = 1;
+            LoginCredentialKind.field_d[var4Lifetime4] = var17.readUnsignedMedium((byte) -121);
+            if (LoginCredentialKind.field_d[var4Lifetime4] == 0) {
+              LoginCredentialKind.field_d[var4Lifetime4] = 1;
             }
           }
           var17.position = 0;
@@ -309,7 +309,7 @@ final class IsaacRandom {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -359,7 +359,7 @@ final class IsaacRandom {
           }
           this.initializeState(8273);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ol.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ol.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

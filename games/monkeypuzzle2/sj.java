@@ -16,7 +16,7 @@ final class sj {
     short[] field_C;
     short[] field_I;
     short[] field_u;
-    static fk field_g;
+    static LoginCredentialKind field_g;
     short[] field_n;
     short[] field_h;
     short[] field_M;
@@ -119,9 +119,9 @@ final class sj {
           ke.field_i = ma.a(param3, "background", param4 + 16711680, "");
           fi.field_a = GuestPlayConfirmationForm.a(false, "", param3, "river_background");
           var13 = DiskCacheWorker.loadIndexedSpriteFramesByName("", "jungle_background", param3, false);
-          m.field_k = var13[0];
-          m.field_k.encodeTransparentRuns();
-          ib.field_b = var13[1].toRgbSprite();
+          PlayerStatsRequest.field_k = var13[0];
+          PlayerStatsRequest.field_k.encodeTransparentRuns();
+          GameConnectionPhase.field_b = var13[1].toRgbSprite();
           ne.field_a = DiskCacheWorker.loadIndexedSpriteFramesByName("", "waterfall_background", param3, false);
           for (var6_int = 0; var6_int < ne.field_a.length; var6_int++) {
             ne.field_a[var6_int].encodeTransparentRuns();
@@ -183,29 +183,29 @@ final class sj {
           Bzip2State.field_D[2] = ma.a(param3, "world_three_complete", 16711680, "");
           Bzip2State.field_D[3] = ma.a(param3, "world_four_complete", 16711680, "");
           Bzip2State.field_D[4] = ma.a(param3, "game_complete", 16711680, "");
-          ib.field_d = ma.a(param3, "game_over", 16711680, "");
-          m.field_i = GuestPlayConfirmationForm.a(false, "", param3, "water");
+          GameConnectionPhase.field_d = ma.a(param3, "game_over", 16711680, "");
+          PlayerStatsRequest.field_i = GuestPlayConfirmationForm.a(false, "", param3, "water");
           ph.field_d = ma.a(param3, "map", param4 ^ 16711680, "");
           var15 = GuestPlayConfirmationForm.a(false, "", param3, "monkeys_idle");
           for (var8_int = 0; var8_int < 5; var8_int++) {
-            nh.field_f[0][var8_int] = new Sprite[4];
+            DelayedIncomingPacket.field_f[0][var8_int] = new Sprite[4];
             var9_int = var8_int;
             var10_int = 0;
             while (20 > var9_int) {
-              nh.field_f[0][var8_int][var10_int] = new Sprite(var15[var9_int].field_m, var15[var9_int].field_n);
-              nh.field_f[0][var8_int][var10_int] = var15[var9_int];
+              DelayedIncomingPacket.field_f[0][var8_int][var10_int] = new Sprite(var15[var9_int].field_m, var15[var9_int].field_n);
+              DelayedIncomingPacket.field_f[0][var8_int][var10_int] = var15[var9_int];
               var10_int++;
               var9_int += 5;
             }
           }
           var16 = GuestPlayConfirmationForm.a(false, "", param3, "monkeys_falling");
           for (var8_intLifetime1 = 0; 5 > var8_intLifetime1; var8_intLifetime1++) {
-            nh.field_f[1][var8_intLifetime1] = new Sprite[4];
+            DelayedIncomingPacket.field_f[1][var8_intLifetime1] = new Sprite[4];
             var9_intLifetime1 = var8_intLifetime1;
             var10_intLifetime1 = 0;
             while (var9_intLifetime1 < 20) {
-              nh.field_f[1][var8_intLifetime1][var10_intLifetime1] = new Sprite(var16[var9_intLifetime1].field_m, var16[var9_intLifetime1].field_n);
-              nh.field_f[1][var8_intLifetime1][var10_intLifetime1] = var16[var9_intLifetime1];
+              DelayedIncomingPacket.field_f[1][var8_intLifetime1][var10_intLifetime1] = new Sprite(var16[var9_intLifetime1].field_m, var16[var9_intLifetime1].field_n);
+              DelayedIncomingPacket.field_f[1][var8_intLifetime1][var10_intLifetime1] = var16[var9_intLifetime1];
               var9_intLifetime1 += 5;
               var10_intLifetime1++;
             }
@@ -231,7 +231,7 @@ final class sj {
           j.field_c = ma.a(param3, "intro_screen", 16711680, "");
           EmailFormatValidator.field_n = ma.a(param3, "title_2", 16711680, "");
           fe.field_f = GuestPlayConfirmationForm.a(false, "", param3, "river");
-          de.field_f = ma.a(param3, "slider", param4 ^ 16711680, "");
+          HighscoreTableRequest.field_f = ma.a(param3, "slider", param4 ^ 16711680, "");
           sd.field_f = ma.a(param3, "bar", 16711680, "");
           NodeHashTableIterator.field_h = ma.a(param3, "web", 16711680, "");
           tl.field_b = ma.a(param3, "heavy_nut", 16711680, "");
@@ -248,10 +248,10 @@ final class sj {
           var8 = GuestPlayConfirmationForm.a(false, "", param3, "spider");
           for (var9_intLifetime2 = 4; var9_intLifetime2 >= 0; var9_intLifetime2--) {
             array$0 = new Sprite[var8.length];
-            hb.field_m[var9_intLifetime2] = array$0;
+            GamePacketBuffer.field_m[var9_intLifetime2] = array$0;
             for (var10_intLifetime2 = 0; var8.length > var10_intLifetime2; var10_intLifetime2++) {
-              hb.field_m[var9_intLifetime2][var10_intLifetime2] = new Sprite(var8[var10_intLifetime2].field_m, var8[var10_intLifetime2].field_n);
-              hb.field_m[var9_intLifetime2][var10_intLifetime2].bindAsRenderTarget();
+              GamePacketBuffer.field_m[var9_intLifetime2][var10_intLifetime2] = new Sprite(var8[var10_intLifetime2].field_m, var8[var10_intLifetime2].field_n);
+              GamePacketBuffer.field_m[var9_intLifetime2][var10_intLifetime2].bindAsRenderTarget();
               var8[var10_intLifetime2].drawGrayModulated(0, 0, ValidationStatusWidget.field_K[var9_intLifetime2]);
             }
           }
@@ -282,7 +282,7 @@ final class sj {
           BoundedRandomAccessFile.field_e.setInlineSprites(var9, var20);
           ac.field_a.setAsRasterTarget((byte) 110);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sj.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sj.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -387,7 +387,7 @@ final class sj {
     }
 
     static {
-        field_g = new fk(2);
+        field_g = new LoginCredentialKind(2);
         field_f = new sg(1);
     }
 }

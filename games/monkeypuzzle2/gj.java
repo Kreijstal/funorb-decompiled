@@ -47,7 +47,7 @@ final class gj {
         RuntimeException var21 = null;
         try {
           PcmOutputWorker.a(false, param9, param12, param3);
-          wf.a(param10, param17, param0, 8192, param16);
+          PendingIntegerRecordWrite.a(param10, param17, param0, 8192, param16);
           if (param15 >= -88) {
             field_c = (int[]) null;
           }
@@ -90,7 +90,7 @@ final class gj {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 

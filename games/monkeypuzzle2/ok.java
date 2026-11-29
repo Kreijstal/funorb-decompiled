@@ -58,7 +58,7 @@ final class ok {
 
     final static void b(int param0) {
         ma.field_a = new String[20];
-        ma.field_a[10] = f.field_e;
+        ma.field_a[10] = AccountIdCredentials.field_e;
         ma.field_a[12] = dl.field_f;
         ma.field_a[2] = AccountRequestState.field_b;
         ma.field_a[0] = HighscoreSubmissionAndStartupSupport.field_b;
@@ -96,10 +96,10 @@ final class ok {
     final static void a(int param0) {
         if (param0 != 15376) {
           ok.isAccountNameSeparator(-54, '>');
-          MouseInputHandler.a(4, true);
+          MouseInputHandler.queueAccountDialogAction(4, true);
           return;
         }
-        MouseInputHandler.a(4, true);
+        MouseInputHandler.queueAccountDialogAction(4, true);
     }
 
     static {

@@ -71,7 +71,7 @@ final class lc implements WidgetRenderer {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -131,7 +131,7 @@ final class lc implements WidgetRenderer {
             } else {
               stackIn_23_2 = "{...}";
             }
-            throw la.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -140,19 +140,19 @@ final class lc implements WidgetRenderer {
         }
     }
 
-    final static void a(ResourceArchive param0, boolean param1, ResourceArchive param2, int param3, ResourceArchive param4) {
+    final static void initializeAccountInterface(ResourceArchive param0, boolean param1, ResourceArchive param2, int param3, ResourceArchive param4) {
         try {
           if (param3 != 3249872) {
             field_b = (int[]) null;
           }
-          bb.field_a = ProxySocketConnector.a(-66, "");
+          bb.field_a = ProxySocketConnector.createAvailabilityQuery(-66, "");
           bb.field_a.b(16564, false);
           lh.loadCommonInterfaceAssets(param2, param0, param4, param3 - 3249767);
           GrowableIntArray.a(-2);
           ed.field_c = HighscoreSubmissionAndStartupSupport.field_a;
           BufferedRandomAccessFile.field_d = HighscoreSubmissionAndStartupSupport.field_a;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "lc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "lc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -168,7 +168,7 @@ final class lc implements WidgetRenderer {
           this.field_g = param0;
           this.field_a = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "lc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "lc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

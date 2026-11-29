@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class m extends IntrusiveNode {
+final class PlayerStatsRequest extends IntrusiveNode {
     static int[] field_e;
     static Sprite[] field_i;
     static IndexedSprite field_k;
@@ -117,7 +117,7 @@ final class m extends IntrusiveNode {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -143,8 +143,8 @@ final class m extends IntrusiveNode {
         try {
           try {
             var9 = IntHashTable.field_e.getGraphics();
-            if (de.field_o == null) {
-              de.field_o = new java.awt.Font("Helvetica", 1, 13);
+            if (HighscoreTableRequest.field_o == null) {
+              HighscoreTableRequest.field_o = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param3) {
               var9.setColor(java.awt.Color.black);
@@ -164,7 +164,7 @@ final class m extends IntrusiveNode {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(3 * param2 + 2, 2, 300 - param2 * 3, 30);
-              var10.setFont(de.field_o);
+              var10.setFont(HighscoreTableRequest.field_o);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (-(param0.length() * 6) + 304) / 2, 22);
               var9.drawImage(ei.field_b, -152 + RasterBufferAndIntroSupport.field_b / 2, -18 + GuestPlayConfirmationForm.field_z / 2, (java.awt.image.ImageObserver) null);
@@ -179,12 +179,12 @@ final class m extends IntrusiveNode {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(1 + var7, var8 + 1, 301, 31);
               var9.fillRect(3 * param2 + (var7 + 2), var8 + 2, -(3 * param2) + 300, 30);
-              var9.setFont(de.field_o);
+              var9.setFont(HighscoreTableRequest.field_o);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param0, (304 - 6 * param0.length()) / 2 + var7, var8 + 22);
             }
             if (null != EditableTextField.field_B) {
-              var9.setFont(de.field_o);
+              var9.setFont(HighscoreTableRequest.field_o);
               var9.setColor(java.awt.Color.white);
               var9.drawString(EditableTextField.field_B, RasterBufferAndIntroSupport.field_b / 2 - 6 * EditableTextField.field_B.length() / 2, -26 + GuestPlayConfirmationForm.field_z / 2);
             }
@@ -213,15 +213,15 @@ final class m extends IntrusiveNode {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
-    final static void a(byte param0) {
+    final static void handlePlayerStatsResponse(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        m var3 = null;
+        PlayerStatsRequest var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -231,9 +231,9 @@ final class m extends IntrusiveNode {
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
-        hb var13 = null;
+        GamePacketBuffer var13 = null;
         int var14 = 0;
-        hb var15 = null;
+        GamePacketBuffer var15 = null;
         int[][] var19 = null;
         int var6_intLifetime1;
         int var9Lifetime1;
@@ -244,10 +244,10 @@ final class m extends IntrusiveNode {
           var13 = MonkeyPuzzle2.field_D;
           var15 = var13;
           var2 = var15.readUnsignedByte((byte) 114);
-          var3 = (m) (WhirlpoolHasher.field_l.beginBackward((byte) -117));
+          var3 = (PlayerStatsRequest) (WhirlpoolHasher.field_l.beginBackward((byte) -117));
           while (var3 != null) {
             if (~var3.field_g != ~var2) {
-              var3 = (m) (WhirlpoolHasher.field_l.nextBackward((byte) 63));
+              var3 = (PlayerStatsRequest) (WhirlpoolHasher.field_l.nextBackward((byte) 63));
               continue;
             }
             break;
@@ -270,25 +270,25 @@ final class m extends IntrusiveNode {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               WidgetAppearanceState.readPackedScoreRow((byte) 82, var15);
               if (var6_intLifetime1 != 0) {
-                hb.a(de.field_m, var6_intLifetime1, qd.field_a, mk.field_i, 1000, AccountRequestState.field_a);
+                GamePacketBuffer.appendRankingRow(HighscoreTableRequest.field_m, var6_intLifetime1, qd.field_a, mk.field_i, 1000, AccountRequestState.field_a);
               } else {
-                hb.a(de.field_m, var6_intLifetime1, qd.field_a, mk.field_i, param0 ^ -898, AccountRequestState.field_a);
+                GamePacketBuffer.appendRankingRow(HighscoreTableRequest.field_m, var6_intLifetime1, qd.field_a, mk.field_i, param0 ^ -898, AccountRequestState.field_a);
               }
             }
-            hb.b((byte) 115, var5);
+            GamePacketBuffer.sortAndLimitRankingRows((byte) 115, var5);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = ConfirmedEmailAvailabilityValidator.field_n;
             var9 = 0;
             var10 = 0;
             while (var9 < var8) {
-              var11 = hl.field_f[var9];
+              var11 = ChatMessage.field_f[var9];
               var6[0][var10] = SecondaryNodeDeque.field_d[var11];
               var19[0][4 * var10] = WhirlpoolHasher.field_e[var11];
               var19[0][1 + var10 * 4] = jc.field_a[var11];
               var19[0][2 + 4 * var10] = DebouncedFieldValidator.field_c[var11];
               var19[0][3 + var10 * 4] = rb.field_fb[var11];
-              if (f.a(-15189, SecondaryNodeDeque.field_d[var11]) &&
+              if (AccountIdCredentials.matchesLocalDisplayName(-15189, SecondaryNodeDeque.field_d[var11]) &&
                 0 == jc.field_a[var11] - (-DebouncedFieldValidator.field_c[var11] - rb.field_fb[var11])) {
                 var6[0][var10] = null;
                 var10--;
@@ -300,13 +300,13 @@ final class m extends IntrusiveNode {
             var14 = 0;
             var10Lifetime1 = var14;
             while (var9Lifetime1 < var8) {
-              var11Lifetime1 = hl.field_f[var9Lifetime1 + var5];
+              var11Lifetime1 = ChatMessage.field_f[var9Lifetime1 + var5];
               var6[1][var14] = SecondaryNodeDeque.field_d[var11Lifetime1];
               var19[1][var14 * 4] = WhirlpoolHasher.field_e[var11Lifetime1];
               var19[1][1 + 4 * var14] = jc.field_a[var11Lifetime1];
               var19[1][2 + var14 * 4] = DebouncedFieldValidator.field_c[var11Lifetime1];
               var19[1][4 * var14 + 3] = rb.field_fb[var11Lifetime1];
-              if (f.a(-15189, SecondaryNodeDeque.field_d[var11Lifetime1]) &&
+              if (AccountIdCredentials.matchesLocalDisplayName(-15189, SecondaryNodeDeque.field_d[var11Lifetime1]) &&
                 DebouncedFieldValidator.field_c[var11Lifetime1] + jc.field_a[var11Lifetime1] + rb.field_fb[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
@@ -322,11 +322,11 @@ final class m extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "m.E(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "m.E(" + param0 + ')');
         }
     }
 
-    private m() throws Throwable {
+    private PlayerStatsRequest() throws Throwable {
         throw new Error();
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class b extends DualLinkNode {
+abstract class CacheValueEntry extends DualLinkNode {
     static int[][] field_j;
     static java.awt.Frame field_i;
     int field_n;
@@ -9,18 +9,18 @@ abstract class b extends DualLinkNode {
     static volatile int field_k;
     static TrackerMusicModule field_l;
 
-    public static void e(int param0) {
+    public static void clearCacheSupportReferences(int param0) {
         try {
           field_i = null;
           field_j = (int[][]) null;
           field_l = null;
           int var1_int = -21 % ((param0 - 32) / 58);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "b.B(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "b.B(" + param0 + ')');
         }
     }
 
-    final static void a(int[] param0, boolean param1, int[] param2, boolean param3, sj param4, byte param5, boolean param6) {
+    final static void projectMeshAndQueueFaces(int[] param0, boolean param1, int[] param2, boolean param3, sj param4, byte param5, boolean param6) {
         int stackIn_55_0 = 0;
         int stackIn_55_1 = 0;
         int stackIn_67_0 = 0;
@@ -139,7 +139,7 @@ abstract class b extends DualLinkNode {
                   ah.field_i[var23Lifetime2] = -2147483648;
                 }
                 if (param1) {
-                  wf.field_m[var23Lifetime2] = var27Lifetime1 >> uc.field_b;
+                  PendingIntegerRecordWrite.field_m[var23Lifetime2] = var27Lifetime1 >> uc.field_b;
                   fi.field_c[var23Lifetime2] = var28Lifetime1 >> uc.field_b;
                   StripedProgressWidget.field_y[var23Lifetime2] = var29Lifetime1;
                 }
@@ -217,7 +217,7 @@ abstract class b extends DualLinkNode {
               var21Lifetime3 = param4.field_K[var18Lifetime1];
               gj.field_c[var18Lifetime1] = var12Lifetime1 * var20Lifetime1 + var19Lifetime1 * var9Lifetime1 + var15Lifetime1 * var21Lifetime3 >> 16;
               vd.field_a[var18Lifetime1] = var20Lifetime1 * var13Lifetime1 + (var19Lifetime1 * var10Lifetime1 + var21Lifetime3 * var16Lifetime1) >> 16;
-              rc.field_j[var18Lifetime1] = var21Lifetime3 * var17Lifetime1 + (var11Lifetime1 * var19Lifetime1 + var20Lifetime1 * var14Lifetime1) >> 16;
+              TextAccountCredentials.field_j[var18Lifetime1] = var21Lifetime3 * var17Lifetime1 + (var11Lifetime1 * var19Lifetime1 + var20Lifetime1 * var14Lifetime1) >> 16;
               var18Lifetime1++;
             }
           }
@@ -249,11 +249,11 @@ abstract class b extends DualLinkNode {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void pollAccountDialogInput(int param0, int param1) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -265,15 +265,15 @@ abstract class b extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "b.D(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "b.D(" + param0 + ',' + param1 + ')');
         }
     }
 
-    abstract Object a(byte param0);
+    abstract Object getValue(byte param0);
 
-    abstract boolean b(byte param0);
+    abstract boolean isSoftReference(byte param0);
 
-    final static ResourceArchive a(boolean param0, int param1, boolean param2, int param3, byte param4) {
+    final static ResourceArchive openStartupResourceArchive(boolean param0, int param1, boolean param2, int param3, byte param4) {
         ResourceArchive stackIn_1_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
@@ -285,19 +285,19 @@ abstract class b extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var5), "b.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var5), "b.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
-    b(int param0) {
+    CacheValueEntry(int param0) {
         try {
           this.field_n = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "b.<init>(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "b.<init>(" + param0 + ')');
         }
     }
 
-    final static IndexedSprite[] a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         IndexedSprite[] stackIn_7_0 = null;
@@ -325,7 +325,7 @@ abstract class b extends DualLinkNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
         }
     }
 

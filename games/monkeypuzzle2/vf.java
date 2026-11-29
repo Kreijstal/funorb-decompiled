@@ -9,11 +9,11 @@ final class vf {
         if (param0) {
           return;
         }
-        MouseInputHandler.a(17, true);
+        MouseInputHandler.queueAccountDialogAction(17, true);
     }
 
     final static void a(byte param0) {
-        jf var1 = (jf) (de.field_n.removeFirst((byte) -66));
+        jf var1 = (jf) (HighscoreTableRequest.field_n.removeFirst((byte) -66));
         if (var1 == null) {
           var1 = new jf();
         }

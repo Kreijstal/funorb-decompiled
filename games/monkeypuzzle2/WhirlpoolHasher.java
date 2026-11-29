@@ -39,14 +39,14 @@ final class WhirlpoolHasher {
     public static void b(int param0) {
         field_j = null;
         if (param0 != 8) {
-          hb var2 = (hb) null;
-          WhirlpoolHasher.a(-67, (hb) null);
+          GamePacketBuffer var2 = (GamePacketBuffer) null;
+          WhirlpoolHasher.a(-67, (GamePacketBuffer) null);
         }
         field_e = null;
         field_l = null;
     }
 
-    final static sj a(int param0, hb param1) {
+    final static sj a(int param0, GamePacketBuffer param1) {
         int var7 = 0;
         sj stackIn_5_0 = null;
         sj stackIn_27_0 = null;
@@ -63,7 +63,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var2_int = param1.f(8, 8);
+          var2_int = param1.readBits(8, 8);
           if (0 < var2_int) {
             throw new IllegalStateException("" + var2_int);
           }
@@ -74,33 +74,33 @@ final class WhirlpoolHasher {
           var3 = ValidationStatusWidget.a(89, param1) ? 1 : 0;
           var4 = ValidationStatusWidget.a(91, param1) ? 1 : 0;
           var5 = new sj();
-          var5.field_e = (short)param1.f(8, 16);
-          var5.field_O = ResizableModalDialog.a(false, param1, 16, var5.field_O);
-          var5.field_M = ResizableModalDialog.a(false, param1, 16, var5.field_M);
-          var5.field_z = ResizableModalDialog.a(false, param1, 16, var5.field_z);
-          var5.field_k = (short)param1.f(8, 16);
-          var5.field_u = ResizableModalDialog.a(false, param1, 16, var5.field_u);
-          var5.field_L = ResizableModalDialog.a(false, param1, 16, var5.field_L);
-          var5.field_C = ResizableModalDialog.a(false, param1, 16, var5.field_C);
+          var5.field_e = (short)param1.readBits(8, 16);
+          var5.field_O = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_O);
+          var5.field_M = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_M);
+          var5.field_z = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_z);
+          var5.field_k = (short)param1.readBits(8, 16);
+          var5.field_u = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_u);
+          var5.field_L = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_L);
+          var5.field_C = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_C);
           if (var3 != 0) {
-            var5.field_r = (short)param1.f(8, 16);
-            var5.field_y = ResizableModalDialog.a(false, param1, 16, var5.field_y);
-            var5.field_p = ResizableModalDialog.a(false, param1, 16, var5.field_p);
-            var5.field_K = ResizableModalDialog.a(false, param1, 16, var5.field_K);
-            var5.field_d = ResizableModalDialog.a(false, param1, 16, var5.field_d);
-            var5.field_n = ResizableModalDialog.a(false, param1, 16, var5.field_n);
-            var5.field_A = ResizableModalDialog.a(false, param1, 16, var5.field_A);
+            var5.field_r = (short)param1.readBits(8, 16);
+            var5.field_y = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_y);
+            var5.field_p = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_p);
+            var5.field_K = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_K);
+            var5.field_d = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_d);
+            var5.field_n = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_n);
+            var5.field_A = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_A);
           }
           if (var4 != 0) {
-            param1.f(8, 16);
-            var5.field_m = ResizableModalDialog.a(false, param1, 16, var5.field_m);
-            var5.field_h = ResizableModalDialog.a(false, param1, 16, var5.field_h);
-            var5.field_a = ResizableModalDialog.a(false, param1, 16, var5.field_a);
-            var5.field_I = ResizableModalDialog.a(false, param1, 16, var5.field_I);
-            var5.field_l = ResizableModalDialog.a(false, param1, 16, var5.field_l);
+            param1.readBits(8, 16);
+            var5.field_m = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_m);
+            var5.field_h = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_h);
+            var5.field_a = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_a);
+            var5.field_I = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_I);
+            var5.field_l = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_l);
           }
           if (ValidationStatusWidget.a(74, param1)) {
-            var5.field_c = ResizableModalDialog.a(false, param1, 16, var5.field_c);
+            var5.field_c = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_c);
           }
           if (ValidationStatusWidget.a(75, param1)) {
             var5.field_N = kk.a(16, param1, var5.field_N, (byte) 99);
@@ -128,7 +128,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
         }
     }
 
@@ -193,7 +193,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -201,11 +201,11 @@ final class WhirlpoolHasher {
         try {
           PcmOutputWorker.a(false, -109, param2, param1);
           if (param0 < 35) {
-            hb var4 = (hb) null;
-            WhirlpoolHasher.a(-117, (hb) null);
+            GamePacketBuffer var4 = (GamePacketBuffer) null;
+            WhirlpoolHasher.a(-117, (GamePacketBuffer) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gi.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "gi.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -293,7 +293,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 
@@ -305,7 +305,7 @@ final class WhirlpoolHasher {
         int var4;
         int var5;
         int var6;
-        hb var7;
+        GamePacketBuffer var7;
         int var8;
         int var2Lifetime1;
         int var2Lifetime2;
@@ -364,8 +364,8 @@ final class WhirlpoolHasher {
           this.field_k[var2Lifetime3] = hd.bitwiseXor(this.field_k[var2Lifetime3], hd.bitwiseXor(this.field_n[var2Lifetime3], this.field_m[var2Lifetime3]));
         }
         if (param0 != 16) {
-          var7 = (hb) null;
-          WhirlpoolHasher.a(-34, (hb) null);
+          var7 = (GamePacketBuffer) null;
+          WhirlpoolHasher.a(-34, (GamePacketBuffer) null);
         }
     }
 

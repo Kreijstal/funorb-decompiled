@@ -47,12 +47,12 @@ final class NodeHashTableIterator implements Iterator {
     final static void a(String param0, boolean param1) {
         try {
           DebouncedFieldValidator.field_b = param0;
-          MouseInputHandler.a(12, true);
+          MouseInputHandler.queueAccountDialogAction(12, true);
           if (param1) {
             field_e = (Sprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "wc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "wc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -137,7 +137,7 @@ final class NodeHashTableIterator implements Iterator {
           this.field_b = param0;
           this.reset(true);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "wc.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "wc.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

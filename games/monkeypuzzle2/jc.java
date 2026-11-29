@@ -25,7 +25,7 @@ final class jc {
         try {
           if (bb.field_a.a(0) &&
             !param1.equals(bb.field_a.a(true))) {
-            bb.field_a = ProxySocketConnector.a(29, param1);
+            bb.field_a = ProxySocketConnector.createAvailabilityQuery(29, param1);
           }
           var2_int = 9 / ((param0 - 35) / 62);
           stackIn_4_0 = bb.field_a;
@@ -40,7 +40,7 @@ final class jc {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -126,10 +126,10 @@ final class jc {
             }
             ArchiveProvider.field_a.addFirst(-8212, var3_ref);
             if (param0.field_w == 0) {
-              kc.b(true);
+              LoginCredentials.b(true);
             } else {
               if (param2.field_w == 0) {
-                kc.b(true);
+                LoginCredentials.b(true);
               } else {
                 TextLineMetrics.b(-127);
               }
@@ -162,7 +162,7 @@ final class jc {
           } else {
             stackIn_52_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(')').toString());
         }
     }
 

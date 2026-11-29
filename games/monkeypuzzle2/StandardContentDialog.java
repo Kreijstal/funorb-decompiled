@@ -12,7 +12,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           super.replaceContent((byte) 43, param1);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ra.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ra.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -38,7 +38,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -71,7 +71,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           var2_int = param1.length();
           var3 = 0;
           for (var4 = 0; var2_int > var4; var4++) {
-            var3 = m.encodeCp1252Character(1, param1.charAt(var4)) + (-var3 + (var3 << 5));
+            var3 = PlayerStatsRequest.encodeCp1252Character(1, param1.charAt(var4)) + (-var3 + (var3 << 5));
           }
           var4Lifetime1 = -36 % ((param0 - 50) / 47);
           stackIn_5_0 = var3;
@@ -86,7 +86,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

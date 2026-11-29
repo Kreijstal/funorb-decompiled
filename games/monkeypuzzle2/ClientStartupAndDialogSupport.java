@@ -24,14 +24,14 @@ final class ClientStartupAndDialogSupport {
         RuntimeException decompiledCaughtException = null;
         var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          wg.field_j.processPointerInput(v.field_a, rc.field_g, true, true);
+          wg.field_j.processPointerInput(v.field_a, TextAccountCredentials.field_g, true, true);
           wg.field_j.advanceDialogs(126);
           while (AwtRasterBuffer.a(param0 - 2)) {
             wg.field_j.processKeyInput(DropTargetWidgetContainer.field_H, 109, MatchingFieldValidator.field_p);
           }
           if (-1 != gb.field_f) {
             var1_int = gb.field_f;
-            MouseInputHandler.a(-1, true);
+            MouseInputHandler.queueAccountDialogAction(-1, true);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }
@@ -60,7 +60,7 @@ final class ClientStartupAndDialogSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "ec.D(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "ec.D(" + param0 + ')');
         }
     }
 
@@ -172,14 +172,14 @@ final class ClientStartupAndDialogSupport {
             for (var18 = 0; var18 < 3; var18++) {
               SpriteState.field_i[var18] = SpriteState.field_i[var18] + nl.field_a[var15][var18];
             }
-            b.a(SpriteState.field_i, false, ma.field_c, false, var17, (byte) -91, true);
+            CacheValueEntry.projectMeshAndQueueFaces(SpriteState.field_i, false, ma.field_c, false, var17, (byte) -91, true);
             RegistrationAgreementPane.a(var14, var9Lifetime1, 46, var13Lifetime1, var8Lifetime1, var17, var12Lifetime1, var7Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "ec.B(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "ec.B(" + param0 + ')');
         }
     }
 
@@ -227,7 +227,7 @@ final class ClientStartupAndDialogSupport {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 

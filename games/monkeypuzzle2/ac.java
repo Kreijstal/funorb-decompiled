@@ -53,7 +53,7 @@ final class ac {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -65,7 +65,7 @@ final class ac {
           lf.field_a = 0;
           int var2_int = -63 / ((-17 - param0) / 37);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ac.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ac.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

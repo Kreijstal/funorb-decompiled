@@ -13,72 +13,72 @@ final class db implements WidgetRenderer {
     private int field_c;
     private int field_i;
 
-    final static void a(int param0) {
+    final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = UiWidget.field_n;
         synchronized (var1) {
           SecondaryNodeDeque.field_a = lf.field_a;
           mg.field_s = mg.field_s + 1;
-          ei.field_a = b.field_k;
+          ei.field_a = CacheValueEntry.field_k;
           p.field_a = dh.field_b;
           ViewportSizingController.field_d = oh.field_b;
           oh.field_b = false;
-          kc.field_d = ke.field_g;
+          LoginCredentials.field_d = ke.field_g;
           qg.field_c = AccountServiceResult.field_d;
           DirectByteStorage.field_e = ek.field_a;
           ke.field_g = param0;
         }
     }
 
-    final static void a(boolean param0) {
+    final static void handleConnectionResultDialog(boolean param0) {
         int var1;
         int var2;
         var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         ah.field_h = param0;
-        rc.field_i = null;
-        if (fk.field_a) {
+        TextAccountCredentials.field_i = null;
+        if (LoginCredentialKind.field_a) {
           me.field_f.showConnectionFailure(105);
         } else {
           var1 = AlphaWidgetContainer.field_G;
           if (var1 > 0) {
             if (var1 != 1) {
-              rc.field_i = NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, IntrusiveDeque.field_d, true);
+              TextAccountCredentials.field_i = NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, IntrusiveDeque.field_d, true);
             } else {
-              rc.field_i = mc.field_i;
+              TextAccountCredentials.field_i = mc.field_i;
             }
-            rc.field_i = vd.a(new CharSequence[]{(CharSequence) ((Object) rc.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) gb.field_n)}, (byte) -125);
+            TextAccountCredentials.field_i = vd.a(new CharSequence[]{(CharSequence) ((Object) TextAccountCredentials.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) gb.field_n)}, (byte) -125);
           }
           me.field_f.closeDialog((byte) -75);
-          hl.b(34);
+          ChatMessage.b(34);
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingHighscoreRequests(int param0, int param1) {
         int var2_int = 0;
-        d var3 = null;
+        HighscoreSubmission var3 = null;
         int var4 = 0;
-        de var5 = null;
+        HighscoreTableRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var2_int = -108 % ((param1 + 28) / 61);
-          var3 = (d) (wk.field_b.beginBackward((byte) -117));
+          var3 = (HighscoreSubmission) (wk.field_b.beginBackward((byte) -117));
           while (var3 != null) {
-            IntrusiveDeque.a(param0, var3, true);
-            var3 = (d) (wk.field_b.nextBackward((byte) 63));
+            IntrusiveDeque.writeHighscoreSubmission(param0, var3, true);
+            var3 = (HighscoreSubmission) (wk.field_b.nextBackward((byte) 63));
           }
-          var5 = (de) (AsyncUrlDownload.field_d.beginBackward((byte) -117));
+          var5 = (HighscoreTableRequest) (AsyncUrlDownload.field_d.beginBackward((byte) -117));
           while (var5 != null) {
-            w.a(-94, param0, var5);
-            var5 = (de) (AsyncUrlDownload.field_d.nextBackward((byte) 63));
+            w.writeHighscoreTableRequest(-94, param0, var5);
+            var5 = (HighscoreTableRequest) (AsyncUrlDownload.field_d.nextBackward((byte) 63));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "db.A(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "db.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -142,7 +142,7 @@ final class db implements WidgetRenderer {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -182,7 +182,7 @@ final class db implements WidgetRenderer {
             lh.field_b = var2;
           }
           var3 = 4 + BoundedRandomAccessFile.field_e.field_j + BoundedRandomAccessFile.field_e.field_D;
-          i.field_r[7] = BoundedRandomAccessFile.field_e.field_D + 200 + (BoundedRandomAccessFile.field_e.field_C + var3);
+          ReflectionCheckRequest.field_r[7] = BoundedRandomAccessFile.field_e.field_D + 200 + (BoundedRandomAccessFile.field_e.field_C + var3);
           mc.field_b[7] = 40 + var3;
           return;
         }
@@ -201,7 +201,7 @@ final class db implements WidgetRenderer {
           lh.field_b = var2Lifetime1;
         }
         var3Lifetime1 = 4 + BoundedRandomAccessFile.field_e.field_j + BoundedRandomAccessFile.field_e.field_D;
-        i.field_r[7] = BoundedRandomAccessFile.field_e.field_D + 200 + (BoundedRandomAccessFile.field_e.field_C + var3Lifetime1);
+        ReflectionCheckRequest.field_r[7] = BoundedRandomAccessFile.field_e.field_D + 200 + (BoundedRandomAccessFile.field_e.field_C + var3Lifetime1);
         mc.field_b[7] = 40 + var3Lifetime1;
     }
 
@@ -216,7 +216,7 @@ final class db implements WidgetRenderer {
           this.field_g = param2;
           this.field_c = param5;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "db.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "db.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 

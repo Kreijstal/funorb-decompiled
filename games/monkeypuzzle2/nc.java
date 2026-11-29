@@ -34,9 +34,9 @@ final class nc {
         int[] var6 = null;
         int var7 = 0;
         ResourceArchive var8 = null;
-        hb var9 = null;
+        GamePacketBuffer var9 = null;
         int var10 = 0;
-        hb var11 = null;
+        GamePacketBuffer var11 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -45,10 +45,10 @@ final class nc {
         int var4Lifetime1;
         var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var9 = new hb(param0.getFileByName("", "logo.fo3d", -127));
+          var9 = new GamePacketBuffer(param0.getFileByName("", "logo.fo3d", -127));
           var11 = var9;
           var3 = var11.readUnsignedByte((byte) 114);
-          var11.p(8);
+          var11.beginBitAccess(8);
           GameAssetsAndSpriteSupport.field_c = SecondaryNodeDeque.a(12, var11);
           nl.field_a = new int[var3][];
           WidgetContainer.field_x = new sj[var3];
@@ -59,7 +59,7 @@ final class nc {
           for (var4 = 0; var4 < var3; var4++) {
             WidgetContainer.field_x[var4] = WhirlpoolHasher.a(param1 - 114, var9);
           }
-          var11.q(param1 ^ -110);
+          var11.endBitAccess(param1 ^ -110);
           var10 = 0;
           var4Lifetime1 = var10;
           while (var10 < var3) {
@@ -82,7 +82,7 @@ final class nc {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 

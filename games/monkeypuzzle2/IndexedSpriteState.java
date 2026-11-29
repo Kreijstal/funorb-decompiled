@@ -47,13 +47,13 @@ abstract class IndexedSpriteState {
         String var1Lifetime3;
         var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param0 < 0) {
-          var18 = "(" + bk.field_f + " " + il.field_e + " " + hk.field_l + ") " + wk.field_a;
+          var18 = "(" + PendingIntegerArrayRead.field_f + " " + il.field_e + " " + hk.field_l + ") " + wk.field_a;
           var1 = var18;
-          if (rc.field_f <= 0) {
+          if (TextAccountCredentials.field_f <= 0) {
             return var1;
           }
           var1Lifetime3 = var18 + ":";
-          for (var2 = 0; rc.field_f > var2; var2++) {
+          for (var2 = 0; TextAccountCredentials.field_f > var2; var2++) {
             var19 = var1Lifetime3 + ' ';
             var3 = 255 & MonkeyPuzzle2.field_D.payload[var2];
             var4 = var3 >> 4;
@@ -74,13 +74,13 @@ abstract class IndexedSpriteState {
           return var1Lifetime3;
         }
         field_j = -79;
-        var12 = "(" + bk.field_f + " " + il.field_e + " " + hk.field_l + ") " + wk.field_a;
+        var12 = "(" + PendingIntegerArrayRead.field_f + " " + il.field_e + " " + hk.field_l + ") " + wk.field_a;
         var1Lifetime1 = var12;
-        if (rc.field_f <= 0) {
+        if (TextAccountCredentials.field_f <= 0) {
           return var1Lifetime1;
         }
         var1Lifetime2 = var12 + ":";
-        for (var2Lifetime1 = 0; rc.field_f > var2Lifetime1; var2Lifetime1++) {
+        for (var2Lifetime1 = 0; TextAccountCredentials.field_f > var2Lifetime1; var2Lifetime1++) {
           var16 = var1Lifetime2 + ' ';
           var3Lifetime1 = 255 & MonkeyPuzzle2.field_D.payload[var2Lifetime1];
           var4Lifetime1 = var3Lifetime1 >> 4;

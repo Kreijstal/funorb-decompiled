@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb extends PacketBuffer {
+final class GamePacketBuffer extends PacketBuffer {
     private IsaacRandom field_j;
     private int field_i;
     static Sprite[][] field_m;
@@ -9,7 +9,7 @@ final class hb extends PacketBuffer {
     static int[] field_k;
     static int[] field_l;
 
-    final void b(boolean param0, int param1) {
+    final void writeCipheredByte(boolean param0, int param1) {
         int fieldTemp$0 = this.position;
         this.position = this.position + 1;
         this.payload[fieldTemp$0] = (byte)(param1 + this.field_j.nextInt(0));
@@ -18,24 +18,24 @@ final class hb extends PacketBuffer {
         }
     }
 
-    final void a(int[] param0, int param1) {
+    final void initializeCipher(int[] param0, int param1) {
         try {
           if (param1 != 0) {
-            hb.b((byte) 106, 53);
+            GamePacketBuffer.sortAndLimitRankingRows((byte) 106, 53);
           }
           this.field_j = new IsaacRandom(param0);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hb.DB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hb.DB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final void p(int param0) {
+    final void beginBitAccess(int param0) {
         this.field_i = param0 * this.position;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void appendRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
         nc.field_b[ConfirmedEmailAvailabilityValidator.field_n] = param1;
-        hl.field_f[ConfirmedEmailAvailabilityValidator.field_n] = ConfirmedEmailAvailabilityValidator.field_n;
+        ChatMessage.field_f[ConfirmedEmailAvailabilityValidator.field_n] = ConfirmedEmailAvailabilityValidator.field_n;
         WhirlpoolHasher.field_e[ConfirmedEmailAvailabilityValidator.field_n] = param3;
         if (param3 > ModalDialogHost.field_G) {
           fe.field_g = param3;
@@ -61,14 +61,14 @@ final class hb extends PacketBuffer {
         ConfirmedEmailAvailabilityValidator.field_n = ConfirmedEmailAvailabilityValidator.field_n + 1;
     }
 
-    final int r(int param0) {
+    final int readCipheredByte(int param0) {
         int var2 = -21 % ((-81 - param0) / 36);
         int fieldTemp$0 = this.position;
         this.position = this.position + 1;
         return this.payload[fieldTemp$0] - this.field_j.nextInt(0) & 255;
     }
 
-    final static int a(boolean param0) {
+    final static int countMarkedTutorialHints(boolean param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -79,7 +79,7 @@ final class hb extends PacketBuffer {
         try {
           var1_int = 0;
           if (param0) {
-            hb.d((byte) 17);
+            GamePacketBuffer.clearPacketSupportReferences((byte) 17);
           }
           for (var2 = 0; var2 < 5; var2++) {
             if (ConfirmedEmailAvailabilityValidator.field_o[var2]) {
@@ -91,20 +91,20 @@ final class hb extends PacketBuffer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "hb.FB(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "hb.FB(" + param0 + ')');
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearPacketSupportReferences(byte param0) {
         field_l = null;
         field_k = null;
         field_m = (Sprite[][]) null;
         if (param0 < 108) {
-          hb.b(91, true);
+          GamePacketBuffer.drawDimmedAccountDialogBackdrop(91, true);
         }
     }
 
-    final void a(byte param0, int param1, int param2, byte[] param3) {
+    final void readCipheredBytes(byte param0, int param1, int param2, byte[] param3) {
         int var5_int = 0;
         int fieldTemp$0 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -134,34 +134,34 @@ final class hb extends PacketBuffer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
-    final void q(int param0) {
+    final void endBitAccess(int param0) {
         int var2 = -106 % ((param0 + 25) / 59);
         this.position = (this.field_i + 7) / 8;
     }
 
-    hb(byte[] param0) {
+    GamePacketBuffer(byte[] param0) {
         super(param0);
     }
 
-    final static void b(byte param0, int param1) {
+    final static void sortAndLimitRankingRows(byte param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          w.a((byte) -92, ModalDialogHost.field_G, ConfirmedEmailAvailabilityValidator.field_n, 0, true, ah.field_j, param1);
+          w.sortRankingRowRange((byte) -92, ModalDialogHost.field_G, ConfirmedEmailAvailabilityValidator.field_n, 0, true, ah.field_j, param1);
           for (var2_int = 0; var2_int < ConfirmedEmailAvailabilityValidator.field_n; var2_int++) {
-            hl.field_f[var2_int + param1] = var2_int;
+            ChatMessage.field_f[var2_int + param1] = var2_int;
           }
           if (param0 <= 90) {
-            hb.a(-29, -107, -3, 17, 7, 5);
+            GamePacketBuffer.appendRankingRow(-29, -107, -3, 17, 7, 5);
           }
-          w.a((byte) -78, fe.field_g, param1 + ConfirmedEmailAvailabilityValidator.field_n, param1, false, ModalDialog.field_C, param1 + param1);
+          w.sortRankingRowRange((byte) -78, fe.field_g, param1 + ConfirmedEmailAvailabilityValidator.field_n, param1, false, ModalDialog.field_C, param1 + param1);
           if (ConfirmedEmailAvailabilityValidator.field_n > param1) {
             ConfirmedEmailAvailabilityValidator.field_n = param1;
           }
@@ -169,15 +169,15 @@ final class hb extends PacketBuffer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hb.QA(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hb.QA(" + param0 + ',' + param1 + ')');
         }
     }
 
-    hb(int param0) {
+    GamePacketBuffer(int param0) {
         super(param0);
     }
 
-    final static int a(int param0, AccountFormTextValue param1, AccountFormTextValue param2) {
+    final static int pollAccountDetailsValidation(int param0, AccountFormTextValue param1, AccountFormTextValue param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -192,7 +192,7 @@ final class hb extends PacketBuffer {
             field_l = (int[]) null;
           }
           var4 = (String) null;
-          stackIn_3_0 = MouseInputHandler.a(0, param1, -1, false, param2, 0, (String) null);
+          stackIn_3_0 = MouseInputHandler.pollAccountDetailsOrRegistration(0, param1, -1, false, param2, 0, (String) null);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -210,11 +210,11 @@ final class hb extends PacketBuffer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
-    final int f(int param0, int param1) {
+    final int readBits(int param0, int param1) {
         int incrementValue$0 = 0;
         int var6 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var3 = this.field_i >> 3;
@@ -236,7 +236,7 @@ final class hb extends PacketBuffer {
         return var5;
     }
 
-    final static void b(int param0, boolean param1) {
+    final static void drawDimmedAccountDialogBackdrop(int param0, boolean param1) {
         int var2 = -57 % ((param0 - 52) / 40);
         MouseWheelInput.drawAccountDialogBackdrop(192, true, param1);
     }

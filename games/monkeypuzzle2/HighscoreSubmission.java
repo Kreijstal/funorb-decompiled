@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d extends IntrusiveNode {
+final class HighscoreSubmission extends IntrusiveNode {
     int field_n;
     int field_m;
     int field_i;
@@ -15,32 +15,32 @@ final class d extends IntrusiveNode {
     static String[] field_h;
     int field_j;
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingProgressWrites(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        vl var4 = null;
+        PendingGameProgressWrite var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var4 = (vl) (NetworkArchiveRequest.field_s.beginBackward((byte) -117));
+          var4 = (PendingGameProgressWrite) (NetworkArchiveRequest.field_s.beginBackward((byte) -117));
           while (var4 != null) {
             pf.a((byte) -104, var4, param0);
-            var4 = (vl) (NetworkArchiveRequest.field_s.nextBackward((byte) 63));
+            var4 = (PendingGameProgressWrite) (NetworkArchiveRequest.field_s.nextBackward((byte) 63));
           }
           if (param1 != 5) {
             field_e = 54;
           }
           var2 = AccountServiceResult.field_a.beginBackward((byte) -117);
           while (var2 != null) {
-            f.a(param0, 22492);
+            AccountIdCredentials.writeProgressMarker(param0, 22492);
             var2 = AccountServiceResult.field_a.nextBackward((byte) 63);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2_ref), "d.A(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2_ref), "d.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -51,7 +51,7 @@ final class d extends IntrusiveNode {
         }
     }
 
-    d(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    HighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_j = param4;
@@ -65,7 +65,7 @@ final class d extends IntrusiveNode {
           AsyncUrlDownload.field_a = AsyncUrlDownload.field_a + 1;
           this.field_n = fieldTemp$0 & 65535;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "d.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "d.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -6,13 +6,13 @@ final class ll {
     static int[] field_c;
     static java.applet.Applet field_b;
 
-    public static void a(byte param0) {
+    public static void clearAppletAndTextSupportReferences(byte param0) {
         try {
           field_c = null;
           int var1_int = -100 % ((40 - param0) / 55);
           field_b = null;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ll.A(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ll.A(" + param0 + ')');
         }
     }
 
@@ -1030,7 +1030,7 @@ final class ll {
                 }
                 var2 = te.a("invaliduserorpass", -48);
                 if (null != var2) {
-                  od.field_o = TextLineMetrics.a(var2, (byte) -120);
+                  AlternateAccountIdCredentials.field_o = TextLineMetrics.a(var2, (byte) -120);
                 }
                 var2 = te.a("pleasetryagain", -26);
                 if (null != var2) {
@@ -1342,51 +1342,51 @@ final class ll {
                 }
                 var2 = te.a("monthnames,0", param0 - 116);
                 if (null != var2) {
-                  i.field_m[0] = TextLineMetrics.a(var2, (byte) 108);
+                  ReflectionCheckRequest.field_m[0] = TextLineMetrics.a(var2, (byte) 108);
                 }
                 var2 = te.a("monthnames,1", -30);
                 if (var2 != null) {
-                  i.field_m[1] = TextLineMetrics.a(var2, (byte) -53);
+                  ReflectionCheckRequest.field_m[1] = TextLineMetrics.a(var2, (byte) -53);
                 }
                 var2 = te.a("monthnames,2", -35);
                 if (null != var2) {
-                  i.field_m[2] = TextLineMetrics.a(var2, (byte) 108);
+                  ReflectionCheckRequest.field_m[2] = TextLineMetrics.a(var2, (byte) 108);
                 }
                 var2 = te.a("monthnames,3", -31);
                 if (null != var2) {
-                  i.field_m[3] = TextLineMetrics.a(var2, (byte) -91);
+                  ReflectionCheckRequest.field_m[3] = TextLineMetrics.a(var2, (byte) -91);
                 }
                 var2 = te.a("monthnames,4", -39);
                 if (var2 != null) {
-                  i.field_m[4] = TextLineMetrics.a(var2, (byte) 93);
+                  ReflectionCheckRequest.field_m[4] = TextLineMetrics.a(var2, (byte) 93);
                 }
                 var2 = te.a("monthnames,5", -48);
                 if (var2 != null) {
-                  i.field_m[5] = TextLineMetrics.a(var2, (byte) -117);
+                  ReflectionCheckRequest.field_m[5] = TextLineMetrics.a(var2, (byte) -117);
                 }
                 var2 = te.a("monthnames,6", param0 ^ -121);
                 if (null != var2) {
-                  i.field_m[6] = TextLineMetrics.a(var2, (byte) 122);
+                  ReflectionCheckRequest.field_m[6] = TextLineMetrics.a(var2, (byte) 122);
                 }
                 var2 = te.a("monthnames,7", param0 ^ -74);
                 if (var2 != null) {
-                  i.field_m[7] = TextLineMetrics.a(var2, (byte) -52);
+                  ReflectionCheckRequest.field_m[7] = TextLineMetrics.a(var2, (byte) -52);
                 }
                 var2 = te.a("monthnames,8", -46);
                 if (var2 != null) {
-                  i.field_m[8] = TextLineMetrics.a(var2, (byte) 121);
+                  ReflectionCheckRequest.field_m[8] = TextLineMetrics.a(var2, (byte) 121);
                 }
                 var2 = te.a("monthnames,9", -85);
                 if (var2 != null) {
-                  i.field_m[9] = TextLineMetrics.a(var2, (byte) 106);
+                  ReflectionCheckRequest.field_m[9] = TextLineMetrics.a(var2, (byte) 106);
                 }
                 var2 = te.a("monthnames,10", param0 - 24);
                 if (var2 != null) {
-                  i.field_m[10] = TextLineMetrics.a(var2, (byte) 91);
+                  ReflectionCheckRequest.field_m[10] = TextLineMetrics.a(var2, (byte) 91);
                 }
                 var2 = te.a("monthnames,11", -58);
                 if (null != var2) {
-                  i.field_m[11] = TextLineMetrics.a(var2, (byte) 90);
+                  ReflectionCheckRequest.field_m[11] = TextLineMetrics.a(var2, (byte) 90);
                 }
                 var2 = te.a("create_welcome", param0 ^ -113);
                 if (null != var2) {
@@ -1478,7 +1478,7 @@ final class ll {
                 }
                 var2 = te.a("login_username_email", -94);
                 if (var2 != null) {
-                  wf.field_i = TextLineMetrics.a(var2, (byte) 99);
+                  PendingIntegerRecordWrite.field_i = TextLineMetrics.a(var2, (byte) 99);
                 }
                 var2 = te.a("login_username", -46);
                 if (var2 != null) {
@@ -1854,7 +1854,7 @@ final class ll {
                 }
                 var2 = te.a("unpacking_graphics", -33);
                 if (null != var2) {
-                  gd.field_a = TextLineMetrics.a(var2, (byte) -83);
+                  IntegerRecordResponseSupport.field_a = TextLineMetrics.a(var2, (byte) -83);
                 }
                 var2 = te.a("unpacking_models", param0 ^ -73);
                 if (null != var2) {
@@ -1940,7 +1940,7 @@ final class ll {
                 }
                 var2 = te.a("quit", -123);
                 if (var2 != null) {
-                  f.field_e = TextLineMetrics.a(var2, (byte) -54);
+                  AccountIdCredentials.field_e = TextLineMetrics.a(var2, (byte) -54);
                 }
                 var2 = te.a("login_createaccount", param0 - 67);
                 if (var2 != null) {
@@ -2100,7 +2100,7 @@ final class ll {
                 }
                 var2 = te.a("cont", param0 - 67);
                 if (var2 != null) {
-                  pi.field_i = TextLineMetrics.a(var2, (byte) 124);
+                  QuickChatPhraseDefinition.field_i = TextLineMetrics.a(var2, (byte) 124);
                 }
                 var2 = te.a("continue_spectating", -99);
                 if (var2 != null) {
@@ -2264,7 +2264,7 @@ final class ll {
                 }
                 var2 = te.a("mouseoveranicon", -53);
                 if (var2 != null) {
-                  pi.field_m = TextLineMetrics.a(var2, (byte) 71);
+                  QuickChatPhraseDefinition.field_m = TextLineMetrics.a(var2, (byte) 71);
                 }
                 var2 = te.a("notyetachieved", -123);
                 if (var2 != null) {
@@ -2480,27 +2480,27 @@ final class ll {
                 }
                 var2 = te.a("quickchat_shortcut_help,0", -16);
                 if (var2 != null) {
-                  i.field_j[0] = TextLineMetrics.a(var2, (byte) -106);
+                  ReflectionCheckRequest.field_j[0] = TextLineMetrics.a(var2, (byte) -106);
                 }
                 var2 = te.a("quickchat_shortcut_help,1", -33);
                 if (var2 != null) {
-                  i.field_j[1] = TextLineMetrics.a(var2, (byte) -124);
+                  ReflectionCheckRequest.field_j[1] = TextLineMetrics.a(var2, (byte) -124);
                 }
                 var2 = te.a("quickchat_shortcut_help,2", -49);
                 if (var2 != null) {
-                  i.field_j[2] = TextLineMetrics.a(var2, (byte) 91);
+                  ReflectionCheckRequest.field_j[2] = TextLineMetrics.a(var2, (byte) 91);
                 }
                 var2 = te.a("quickchat_shortcut_help,3", param0 ^ -60);
                 if (var2 != null) {
-                  i.field_j[3] = TextLineMetrics.a(var2, (byte) -84);
+                  ReflectionCheckRequest.field_j[3] = TextLineMetrics.a(var2, (byte) -84);
                 }
                 var2 = te.a("quickchat_shortcut_help,4", -55);
                 if (var2 != null) {
-                  i.field_j[4] = TextLineMetrics.a(var2, (byte) 92);
+                  ReflectionCheckRequest.field_j[4] = TextLineMetrics.a(var2, (byte) 92);
                 }
                 var2 = te.a("quickchat_shortcut_help,5", param0 ^ -27);
                 if (var2 != null) {
-                  i.field_j[5] = TextLineMetrics.a(var2, (byte) -61);
+                  ReflectionCheckRequest.field_j[5] = TextLineMetrics.a(var2, (byte) -61);
                 }
                 var2 = te.a("quickchat_shortcut_keys,0", -77);
                 if (var2 != null) {
@@ -2848,7 +2848,7 @@ final class ll {
                 }
                 var2 = te.a("mustlogin1", -101);
                 if (null != var2) {
-                  f.field_f = TextLineMetrics.a(var2, (byte) -61);
+                  AccountIdCredentials.field_f = TextLineMetrics.a(var2, (byte) -61);
                 }
                 var2 = te.a("mustlogin2,1", -76);
                 if (null != var2) {
@@ -3051,7 +3051,7 @@ final class ll {
                   } else {
                     stackIn_2610_2 = "{...}";
                   }
-                  throw la.wrapClientException((Throwable) ((Object) stackIn_2609_0), ((StringBuilder) (Object) stackIn_2609_1).append(stackIn_2610_2).append(')').toString());
+                  throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_2609_0), ((StringBuilder) (Object) stackIn_2609_1).append(stackIn_2610_2).append(')').toString());
                 }
                 if (var3 != 0) {
                   stackIn_2618_0 = (!GameApplet.field_c);
@@ -3063,14 +3063,14 @@ final class ll {
         decompiledBody.run();
     }
 
-    final static void a(byte param0, boolean param1, boolean param2) {
+    final static void showLoginDialogWithOptions(byte param0, boolean param1, boolean param2) {
         if (param0 != 91) {
           return;
         }
         try {
           bd.showLoginDialogWithIntGuard(param2, 98, param1, (String) null);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ll.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ll.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -3149,7 +3149,7 @@ final class ll {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ll.C(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ll.C(" + param0 + ')');
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vl extends IntrusiveNode {
+final class PendingGameProgressWrite extends IntrusiveNode {
     static ProgressDialog field_f;
     static int field_g;
     int field_e;
@@ -16,7 +16,7 @@ final class vl extends IntrusiveNode {
     public static void clearStaticReferences(boolean param0) {
         field_f = null;
         if (param0) {
-          vl.clearStaticReferences(true);
+          PendingGameProgressWrite.clearStaticReferences(true);
           field_h = null;
           return;
         }
@@ -27,11 +27,11 @@ final class vl extends IntrusiveNode {
         if (param3) {
           return he.a((byte) 67, 1, param1, param0, param2);
         }
-        vl.clearStaticReferences(false);
+        PendingGameProgressWrite.clearStaticReferences(false);
         return he.a((byte) 67, 1, param1, param0, param2);
     }
 
-    vl(int param0, int param1, int param2, int param3, int param4, int param5) {
+    PendingGameProgressWrite(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_k = param5;
         this.field_l = param2;
         this.field_m = param0;

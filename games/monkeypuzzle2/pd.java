@@ -126,7 +126,7 @@ final class pd {
           } else {
             stackIn_45_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -144,7 +144,7 @@ final class pd {
         if (!param0) {
           return;
         }
-        ValidationStatusIcon.field_E[DequeCursor.field_b].drawScaled(ImageProducerRasterBuffer.field_k[DequeCursor.field_b], -((var1 - AgeValidator.field_o[DequeCursor.field_b]) / 2) + DiskArchiveRequest.field_v[DequeCursor.field_b], m.field_e[DequeCursor.field_b], var1);
+        ValidationStatusIcon.field_E[DequeCursor.field_b].drawScaled(ImageProducerRasterBuffer.field_k[DequeCursor.field_b], -((var1 - AgeValidator.field_o[DequeCursor.field_b]) / 2) + DiskArchiveRequest.field_v[DequeCursor.field_b], PlayerStatsRequest.field_e[DequeCursor.field_b], var1);
     }
 
     private final void a(int param0, int param1, rk param2) {
@@ -173,7 +173,7 @@ final class pd {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -254,7 +254,7 @@ final class pd {
           } else {
             stackIn_43_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 

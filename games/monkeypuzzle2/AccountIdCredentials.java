@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class f extends kc {
+class AccountIdCredentials extends LoginCredentials {
     private String field_k;
     private long field_h;
     static na field_g;
@@ -10,7 +10,7 @@ class f extends kc {
     static String field_e;
     static AccountRequestState field_i;
 
-    final static void a(int param0, byte param1) {
+    final static void drawBackgroundTileReveal(int param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         int var6 = 0;
@@ -34,17 +34,17 @@ class f extends kc {
           SoftwareRasterizer.resetClip();
           if (param1 <= 69) {
             var7 = (String) null;
-            f.a(-43, (String) null);
+            AccountIdCredentials.matchesLocalDisplayName(-43, (String) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "f.F(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "f.F(" + param0 + ',' + param1 + ')');
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean matchesLocalDisplayName(int param0, String param1) {
         RuntimeException var2 = null;
         String var3 = null;
         CharSequence var4 = null;
@@ -56,7 +56,7 @@ class f extends kc {
         try {
           if (param0 != -15189) {
             var3 = (String) null;
-            f.a(-28, (String) null);
+            AccountIdCredentials.matchesLocalDisplayName(-28, (String) null);
           }
           var4 = (CharSequence) ((Object) param1);
           stackIn_3_0 = DiskCacheWorker.field_f.equals(BoundedRandomAccessFile.a((byte) 104, var4));
@@ -71,32 +71,32 @@ class f extends kc {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
-    fk a(boolean param0) {
+    LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
-          f.a(57, -11);
+          AccountIdCredentials.writeProgressMarker(57, -11);
         }
         return sj.field_g;
     }
 
-    public static void b(byte param0) {
+    public static void clearAccountIdSupportReferences(byte param0) {
         field_e = null;
         field_j = null;
         field_g = null;
         field_f = null;
         if (param0 != -77) {
           String var2 = (String) null;
-          f.a(-123, (String) null);
+          AccountIdCredentials.matchesLocalDisplayName(-123, (String) null);
         }
         field_i = null;
     }
 
-    final static void a(int param0, int param1) {
-        hb var2 = SectorCacheStore.field_c;
-        var2.b(true, param0);
+    final static void writeProgressMarker(int param0, int param1) {
+        GamePacketBuffer var2 = SectorCacheStore.field_c;
+        var2.writeCipheredByte(true, param0);
         if (param1 != 22492) {
           field_i = (AccountRequestState) null;
         }
@@ -104,22 +104,22 @@ class f extends kc {
         var2.writeByte(2, param1 - 71644);
     }
 
-    f(long param0, String param1) {
+    AccountIdCredentials(long param0, String param1) {
         try {
           this.field_h = param0;
           this.field_k = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "f.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "f.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeCredentials(int param0, PacketBuffer param1) {
         try {
           param1.writeLong(this.field_h, (byte) 117);
           int var3_int = 37 / ((-34 - param0) / 53);
           param1.writeBase38String(this.field_k, (byte) 90);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "f.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "f.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

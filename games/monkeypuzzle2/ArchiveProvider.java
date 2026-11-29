@@ -77,14 +77,14 @@ abstract class ArchiveProvider {
                     var14 = ah.field_i[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + (var14 + var12Lifetime1) + var13Lifetime1;
-                      stackIn_29_0 = hb.field_l.length - 1;
+                      stackIn_29_0 = GamePacketBuffer.field_l.length - 1;
                       if (var7 < 0) {
                         stackIn_30_1 = var15 << -var7;
                       } else {
                         stackIn_30_1 = var15 >> var7;
                       }
                       var16 = stackIn_29_0 - stackIn_30_1;
-                      var17 = hb.field_l[var16];
+                      var17 = GamePacketBuffer.field_l[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -93,13 +93,13 @@ abstract class ArchiveProvider {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = hb.field_l[var16];
+                          var17 = GamePacketBuffer.field_l[var16];
                           continue;
                         }
                         stackIn_41_0Lifetime1 = var17 + (var16 << 4);
                         var18 = stackIn_41_0Lifetime1;
                         dj.field_c[var18] = var8;
-                        hb.field_l[var16] = 1 + var17;
+                        GamePacketBuffer.field_l[var16] = 1 + var17;
                         if (param4.field_D > 0 &&
                           param4.field_N != null) {
                           dupTemp$0 = param4.field_N[var8];
@@ -145,7 +145,7 @@ abstract class ArchiveProvider {
           } else {
             stackIn_65_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_64_0), ((StringBuilder) (Object) stackIn_64_1).append(stackIn_65_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_64_0), ((StringBuilder) (Object) stackIn_64_1).append(stackIn_65_2).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ abstract class ArchiveProvider {
             ArchiveProvider.a(true);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "rf.J(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "rf.J(" + param0 + ')');
         }
     }
 

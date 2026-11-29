@@ -18,23 +18,23 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           this.field_M = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "qc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "qc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
     final static void a(me param0, byte param1, int param2) {
-        hb var3 = null;
+        GamePacketBuffer var3 = null;
         try {
           var3 = SectorCacheStore.field_c;
           if (param1 <= 100) {
             me var4 = (me) null;
             ValidatedTextField.a((me) null, (byte) 35, -2);
           }
-          var3.b(true, param2);
+          var3.writeCipheredByte(true, param2);
           var3.writeByte(param0.field_k, -49152);
           var3.writeShort(param0.field_m, 71);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "qc.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "qc.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -73,7 +73,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           this.field_Q = -param2 + (ei.field_a - this.field_r);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "qc.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "qc.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

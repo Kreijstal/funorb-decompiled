@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wf extends IntrusiveNode {
+final class PendingIntegerRecordWrite extends IntrusiveNode {
     int field_l;
     int field_e;
     int field_k;
@@ -12,19 +12,19 @@ final class wf extends IntrusiveNode {
     int field_j;
     static TrackerMusicModule field_h;
 
-    final static long a(int param0) {
+    final static long getGameSocketIdleMillis(int param0) {
         if (param0 < 44) {
-          wf.a(-105);
-          return pf.correctedCurrentTimeMillis(0) - d.field_k;
+          PendingIntegerRecordWrite.getGameSocketIdleMillis(-105);
+          return pf.correctedCurrentTimeMillis(0) - HighscoreSubmission.field_k;
         }
-        return pf.correctedCurrentTimeMillis(0) - d.field_k;
+        return pf.correctedCurrentTimeMillis(0) - HighscoreSubmission.field_k;
     }
 
     public static void a(byte param0) {
         field_h = null;
         field_i = null;
         if (param0 != -47) {
-          wf.a(14);
+          PendingIntegerRecordWrite.getGameSocketIdleMillis(14);
           field_m = null;
           return;
         }
@@ -35,17 +35,17 @@ final class wf extends IntrusiveNode {
         da.field_a = param2;
         if (param3 == 8192) {
           ResizableModalDialog.field_M = param1;
-          hb.field_n = param0;
+          GamePacketBuffer.field_n = param0;
           WhirlpoolHasher.field_a = param4;
           return;
         }
-        wf.a((byte) 47);
+        PendingIntegerRecordWrite.a((byte) 47);
         ResizableModalDialog.field_M = param1;
-        hb.field_n = param0;
+        GamePacketBuffer.field_n = param0;
         WhirlpoolHasher.field_a = param4;
     }
 
-    private wf() throws Throwable {
+    private PendingIntegerRecordWrite() throws Throwable {
         throw new Error();
     }
 

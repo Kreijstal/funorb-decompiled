@@ -341,7 +341,7 @@ final class hk extends IntrusiveNode {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
         }
     }
 
@@ -454,7 +454,7 @@ final class hk extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var5), "hk.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var5), "hk.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -466,7 +466,7 @@ final class hk extends IntrusiveNode {
           return (IndexedSprite[]) null;
         }
         for (var2 = 0; DisplayMode.field_c > var2; var2++) {
-          var1[var2] = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], GameSocketAndFontSupport.field_b[var2], fk.field_d);
+          var1[var2] = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], GameSocketAndFontSupport.field_b[var2], LoginCredentialKind.field_d);
         }
         gb.a(-119);
         return var1;
@@ -512,7 +512,7 @@ final class hk extends IntrusiveNode {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          i var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           String var21 = null;
@@ -520,7 +520,7 @@ final class hk extends IntrusiveNode {
           int var13Lifetime1;
           var14 = MonkeyPuzzle2.field_F ? 1 : 0;
           try {
-            var18 = new i();
+            var18 = new ReflectionCheckRequest();
             var18.field_e = param0.readUnsignedByte((byte) 114);
             var18.field_l = param0.readInt(param2 ^ 80);
             var18.field_g = new int[var18.field_e];
@@ -622,7 +622,7 @@ final class hk extends IntrusiveNode {
             } else {
               stackIn_43_2 = "{...}";
             }
-            throw la.wrapClientException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -638,7 +638,7 @@ final class hk extends IntrusiveNode {
           this.field_h = param1;
           this.field_g.setVolume(re.field_e * this.field_j / 256);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

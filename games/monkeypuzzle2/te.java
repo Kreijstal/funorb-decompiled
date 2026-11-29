@@ -3,7 +3,7 @@
  */
 final class te {
     int field_b;
-    static fk field_a;
+    static LoginCredentialKind field_a;
     int field_c;
 
     final static byte[] a(String param0, int param1) {
@@ -31,7 +31,7 @@ final class te {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -54,6 +54,6 @@ final class te {
     }
 
     static {
-        field_a = new fk(3);
+        field_a = new LoginCredentialKind(3);
     }
 }

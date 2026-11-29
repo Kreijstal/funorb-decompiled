@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ib {
+final class GameConnectionPhase {
     static Sprite field_d;
     static int field_a;
     static Sprite field_b;
@@ -11,7 +11,7 @@ final class ib {
         throw new IllegalStateException();
     }
 
-    final boolean b(int param0) {
+    final boolean canReadLoginReplyOrGamePackets(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 2) {
           return true;
@@ -38,7 +38,7 @@ final class ib {
           SingleChildWidgetContainer.field_C[var2] = PcmSampleStream.createForPlaybackRate(ke.field_h[2], param0, 96);
           na.a((byte) 38, SingleChildWidgetContainer.field_C[var2]);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ib.B(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ib.B(" + param0 + ')');
         }
     }
 

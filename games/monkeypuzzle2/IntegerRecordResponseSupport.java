@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gd {
+final class IntegerRecordResponseSupport {
     static String field_a;
 
     public static void clearStaticReferences(int param0) {
@@ -9,7 +9,7 @@ final class gd {
         field_a = null;
     }
 
-    final static void b(int param0) {
+    final static void storeReceivedClientSeed(int param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
@@ -24,13 +24,13 @@ final class gd {
               if (param0 == -594181854) {
                 return;
               }
-              gd.b(-122);
+              IntegerRecordResponseSupport.storeReceivedClientSeed(-122);
               return;
             }
           }
           MonkeyPuzzle2.field_D.position = MonkeyPuzzle2.field_D.position + 24;
           if (param0 != -594181854) {
-            gd.b(-122);
+            IntegerRecordResponseSupport.storeReceivedClientSeed(-122);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -39,19 +39,19 @@ final class gd {
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleIntegerRecordResponse(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        bk var4_ref_bk = null;
-        wf var5 = null;
+        PendingIntegerArrayRead var4_ref_bk = null;
+        PendingIntegerRecordWrite var5 = null;
         int var5_int = 0;
         int[] var6 = null;
         int var8 = 0;
-        hb var10 = null;
+        GamePacketBuffer var10 = null;
         int[] var11 = null;
         int[] var12 = null;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
@@ -63,12 +63,12 @@ final class gd {
           var2 = var10.readUnsignedByte((byte) 114);
           var3 = var10.readUnsignedByte((byte) 114);
           if (0 == var2) {
-            var4_ref_bk = (bk) (wg.field_k.beginBackward((byte) -117));
+            var4_ref_bk = (PendingIntegerArrayRead) (wg.field_k.beginBackward((byte) -117));
             if (var4_ref_bk == null) {
               PacketBuffer.a(-1);
               return;
             }
-            var5_int = -var10.position + rc.field_f;
+            var5_int = -var10.position + TextAccountCredentials.field_f;
             var12 = var4_ref_bk.field_g;
             var11 = var12;
             var6 = var11;
@@ -87,11 +87,11 @@ final class gd {
             return;
           }
           var4 = var10.readSignedSmart(-129);
-          var5 = (wf) (k.field_l.beginBackward((byte) -117));
+          var5 = (PendingIntegerRecordWrite) (k.field_l.beginBackward((byte) -117));
           while (var5 != null) {
             if (var5.field_e != var3 ||
               var5.field_f != var4) {
-              var5 = (wf) (k.field_l.nextBackward((byte) 63));
+              var5 = (PendingIntegerRecordWrite) (k.field_l.nextBackward((byte) 63));
               continue;
             }
             break;
@@ -105,7 +105,7 @@ final class gd {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "gd.A(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "gd.A(" + param0 + ')');
         }
     }
 

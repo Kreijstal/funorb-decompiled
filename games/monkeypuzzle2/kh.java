@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kh {
-    static ib field_a;
+    static GameConnectionPhase field_a;
 
     public static void a(int param0) {
         field_a = null;
@@ -91,11 +91,11 @@ final class kh {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
     static {
-        field_a = new ib();
+        field_a = new GameConnectionPhase();
     }
 }

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class od extends f {
+final class AlternateAccountIdCredentials extends AccountIdCredentials {
     static String field_o;
     static DraggableWidgetContainer field_n;
     static byte[] field_m;
     static long field_l;
 
-    final static Sprite b(int param0) {
+    final static Sprite buildFirstDecodedRgbSprite(int param0) {
         int var4_int = 0;
         Sprite var4 = null;
         int var5 = MonkeyPuzzle2.field_F ? 1 : 0;
@@ -16,7 +16,7 @@ final class od extends f {
         int[] var3 = new int[var1];
         if (param0 >= 55) {
           for (var4_int = 0; var1 > var4_int; var4_int++) {
-            var3[var4_int] = fk.field_d[BufferedRandomAccessFile.bitwiseAnd(255, (int) var2[var4_int])];
+            var3[var4_int] = LoginCredentialKind.field_d[BufferedRandomAccessFile.bitwiseAnd(255, (int) var2[var4_int])];
           }
           var4 = new Sprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], var3);
           gb.a(-112);
@@ -32,7 +32,7 @@ final class od extends f {
         field_m = null;
     }
 
-    final fk a(boolean param0) {
+    final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           field_o = (String) null;
           return wa.field_e;
@@ -40,7 +40,7 @@ final class od extends f {
         return wa.field_e;
     }
 
-    od(long param0, String param1) {
+    AlternateAccountIdCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
@@ -78,7 +78,7 @@ final class od extends f {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

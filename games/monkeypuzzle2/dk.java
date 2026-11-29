@@ -14,12 +14,12 @@ final class dk {
     int field_f;
     WidgetRenderer field_o;
     WidgetRenderer field_i;
-    static ib field_d;
+    static GameConnectionPhase field_d;
     int field_b;
     private int field_c;
     WidgetRenderer field_g;
     int field_s;
-    static ib field_h;
+    static GameConnectionPhase field_h;
     static PcmStreamMixer field_e;
 
     private final void a(int param0, String param1, int param2, int param3) {
@@ -99,7 +99,7 @@ final class dk {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -165,7 +165,7 @@ final class dk {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 
@@ -181,7 +181,7 @@ final class dk {
         field_h = null;
         field_e = null;
         if (param0 < 100) {
-          field_d = (ib) null;
+          field_d = (GameConnectionPhase) null;
         }
     }
 
@@ -230,9 +230,9 @@ final class dk {
           this.field_k = 3;
           var4.field_k = 15658734;
           this.field_c = 15658734;
-          var4.createAppearanceForState((byte) -102, 0).setTextColor(15658734, (byte) -3).setFrameSprites(-20433, vl.a(10066329, 7829367, 8947848, true));
-          var4.createAppearanceForState((byte) -102, 1).setFrameSprites(-20433, vl.a(10066329, 13421772, 11184810, true));
-          var4.createAppearanceForState((byte) -102, 3).setFrameSprites(-20433, vl.a(7829367, 10066329, 8947848, !param1 ? true : false)).setHorizontalContentOffset(122, 1).setVerticalContentOffset(1, 215650672);
+          var4.createAppearanceForState((byte) -102, 0).setTextColor(15658734, (byte) -3).setFrameSprites(-20433, PendingGameProgressWrite.a(10066329, 7829367, 8947848, true));
+          var4.createAppearanceForState((byte) -102, 1).setFrameSprites(-20433, PendingGameProgressWrite.a(10066329, 13421772, 11184810, true));
+          var4.createAppearanceForState((byte) -102, 3).setFrameSprites(-20433, PendingGameProgressWrite.a(7829367, 10066329, 8947848, !param1 ? true : false)).setHorizontalContentOffset(122, 1).setVerticalContentOffset(1, 215650672);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -254,7 +254,7 @@ final class dk {
           discarded$1 = new mc(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulStyledWidget();
           var17.copyStyleTo(param1, var8);
-          var8.createAppearanceForState((byte) -102, 0).setFrameSprites(-20433, vl.a(7829367, 10066329, 15658734, true)).setTextColor(1118481, (byte) -3).setTextShadowColor(true, -1);
+          var8.createAppearanceForState((byte) -102, 0).setFrameSprites(-20433, PendingGameProgressWrite.a(7829367, 10066329, 15658734, true)).setTextColor(1118481, (byte) -3).setTextShadowColor(true, -1);
           var8.createAppearanceForState((byte) -102, 4).setPaintBeforeApplying((byte) -48, true).setFrameSprites(-20433, var5);
           this.field_o = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
@@ -282,7 +282,7 @@ final class dk {
           var19 = new StatefulStyledWidget(var4, true);
           var19.setOverlaySpriteForAllStates((byte) 1, var13);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "dk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "dk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -324,7 +324,7 @@ final class dk {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -354,7 +354,7 @@ final class dk {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -371,6 +371,6 @@ final class dk {
 
     static {
         field_j = 0;
-        field_d = new ib();
+        field_d = new GameConnectionPhase();
     }
 }

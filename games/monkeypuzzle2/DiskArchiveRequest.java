@@ -19,19 +19,19 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return this.field_p;
     }
 
-    final static hl a(boolean param0, int param1) {
+    final static ChatMessage readChatMessage(boolean param0, int param1) {
         boolean stackIn_3_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_25_0 = null;
         Throwable decompiledCaughtException = null;
-        hb var2 = null;
+        GamePacketBuffer var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
         Exception var6 = null;
         int var7 = 0;
-        hb var8 = null;
-        pi var9 = null;
+        GamePacketBuffer var8 = null;
+        QuickChatPhraseDefinition var9 = null;
         var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         var8 = MonkeyPuzzle2.field_D;
         var2 = var8;
@@ -40,7 +40,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         DisplayMode.field_j = stackIn_3_0;
         lf.field_c = var3 & 127;
         if (param1 != 0) {
-          DiskArchiveRequest.f(78);
+          DiskArchiveRequest.getRememberedLoginMethods(78);
         }
         PcmResampler.field_c = var8.readUnsignedByte((byte) 114);
         NetworkGameClient.field_z = var8.readLong(66);
@@ -55,9 +55,9 @@ final class DiskArchiveRequest extends ArchiveRequest {
         var4 = stackIn_11_0;
         lc.field_h = var8.readString(-1);
         if (var4 != 0) {
-          i.field_h = var8.readString(-1);
+          ReflectionCheckRequest.field_h = var8.readString(-1);
         } else {
-          i.field_h = lc.field_h;
+          ReflectionCheckRequest.field_h = lc.field_h;
         }
         if (lf.field_c == 1) {
           var8.readUnsignedShort(17277);
@@ -71,13 +71,13 @@ final class DiskArchiveRequest extends ArchiveRequest {
         if (!param0) {
           AwtRasterBuffer.field_h = ea.readHuffmanCompressedText((byte) 90, var8, 80);
           wh.field_e = null;
-          return new hl(param0);
+          return new ChatMessage(param0);
         }
         var5 = var8.readUnsignedShort(17277);
         try {
           var9 = GzipDecompressor.field_a.a(var5, param1 ^ -32769);
-          AwtRasterBuffer.field_h = var9.b((byte) -54);
-          if (!i.field_h.equals(cl.field_e)) {
+          AwtRasterBuffer.field_h = var9.getPhrasePreviewText((byte) -54);
+          if (!ReflectionCheckRequest.field_h.equals(cl.field_e)) {
             stackIn_25_0 = var9.field_q;
           } else {
             stackIn_25_0 = null;
@@ -89,17 +89,17 @@ final class DiskArchiveRequest extends ArchiveRequest {
           kk.a("CC1", (byte) 123, (Throwable) ((Object) var6));
           AwtRasterBuffer.field_h = null;
           wh.field_e = null;
-          return new hl(param0);
+          return new ChatMessage(param0);
         }
-        return new hl(param0);
+        return new ChatMessage(param0);
     }
 
-    final static cd[] f(int param0) {
+    final static RememberedLoginMethod[] getRememberedLoginMethods(int param0) {
         if (param0 == 0) {
-          return new cd[]{ViewportSizingController.field_l, dh.field_d, jf.field_k};
+          return new RememberedLoginMethod[]{ViewportSizingController.field_l, dh.field_d, jf.field_k};
         }
         field_v = (int[]) null;
-        return new cd[]{ViewportSizingController.field_l, dh.field_d, jf.field_k};
+        return new RememberedLoginMethod[]{ViewportSizingController.field_l, dh.field_d, jf.field_k};
     }
 
     public static void b(byte param0) {
@@ -110,7 +110,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           field_u = null;
           return;
         }
-        DiskArchiveRequest.f(-27);
+        DiskArchiveRequest.getRememberedLoginMethods(-27);
         field_v = null;
         field_s = null;
         field_o = null;
@@ -119,7 +119,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final int getProgressPercent(boolean param0) {
         if (!param0) {
-          DiskArchiveRequest.f(-82);
+          DiskArchiveRequest.getRememberedLoginMethods(-82);
           if (!this.field_j) {
             return 100;
           }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class dh {
-    static cd field_d;
+    static RememberedLoginMethod field_d;
     static volatile int field_b;
     static int field_c;
     static String field_a;
@@ -61,7 +61,7 @@ final class dh {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -75,10 +75,10 @@ final class dh {
         if (!param0) {
           field_a = (String) null;
           var2 = oh.field_c;
-          oh.field_c = pi.field_o;
+          oh.field_c = QuickChatPhraseDefinition.field_o;
           if (param1 == 51) {
             TrackerMusicModule.field_n.field_a = 2;
-            pi.field_o = var2;
+            QuickChatPhraseDefinition.field_o = var2;
             TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
             if (TrackerMusicModule.field_n.field_b < 2) {
               if (TrackerMusicModule.field_n.field_b >= 2 &&
@@ -109,7 +109,7 @@ final class dh {
           }
           if (50 != param1) {
             TrackerMusicModule.field_n.field_a = 1;
-            pi.field_o = var2;
+            QuickChatPhraseDefinition.field_o = var2;
             TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
             if (TrackerMusicModule.field_n.field_b < 2) {
               if (TrackerMusicModule.field_n.field_b >= 2 &&
@@ -139,7 +139,7 @@ final class dh {
             return -1;
           }
           TrackerMusicModule.field_n.field_a = 5;
-          pi.field_o = var2;
+          QuickChatPhraseDefinition.field_o = var2;
           TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
           if (TrackerMusicModule.field_n.field_b < 2) {
             if (TrackerMusicModule.field_n.field_b >= 2 &&
@@ -169,10 +169,10 @@ final class dh {
           return -1;
         }
         var2Lifetime1 = oh.field_c;
-        oh.field_c = pi.field_o;
+        oh.field_c = QuickChatPhraseDefinition.field_o;
         if (param1 == 51) {
           TrackerMusicModule.field_n.field_a = 2;
-          pi.field_o = var2Lifetime1;
+          QuickChatPhraseDefinition.field_o = var2Lifetime1;
           TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
           if (TrackerMusicModule.field_n.field_b >= 2) {
             if (51 == param1) {
@@ -198,7 +198,7 @@ final class dh {
         }
         if (50 != param1) {
           TrackerMusicModule.field_n.field_a = 1;
-          pi.field_o = var2Lifetime1;
+          QuickChatPhraseDefinition.field_o = var2Lifetime1;
           TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
           if (TrackerMusicModule.field_n.field_b >= 2) {
             if (51 == param1) {
@@ -223,7 +223,7 @@ final class dh {
           return -1;
         }
         TrackerMusicModule.field_n.field_a = 5;
-        pi.field_o = var2Lifetime1;
+        QuickChatPhraseDefinition.field_o = var2Lifetime1;
         TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
         if (TrackerMusicModule.field_n.field_b >= 2) {
           if (51 == param1) {
@@ -259,6 +259,6 @@ final class dh {
     static {
         field_b = -1;
         field_a = "Suggested names: ";
-        field_d = new cd("usename");
+        field_d = new RememberedLoginMethod("usename");
     }
 }

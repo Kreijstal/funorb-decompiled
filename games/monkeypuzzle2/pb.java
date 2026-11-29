@@ -24,10 +24,10 @@ final class pb implements WidgetRenderer {
         ei.field_b = null;
         if (param0) {
           field_b = (java.security.SecureRandom) null;
-          de.field_o = null;
+          HighscoreTableRequest.field_o = null;
           return;
         }
-        de.field_o = null;
+        HighscoreTableRequest.field_o = null;
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -93,7 +93,7 @@ final class pb implements WidgetRenderer {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -112,7 +112,7 @@ final class pb implements WidgetRenderer {
           this.field_m = param6;
           this.field_o = param8;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "pb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "pb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
         }
     }
 

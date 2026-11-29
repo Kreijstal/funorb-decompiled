@@ -33,7 +33,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           var6 = (this.field_p >> 1) + this.field_e + param2;
           var8 = this.field_J.getValidationStatus(false);
           if (var8 != ke.field_d &&
-            f.field_g != var8) {
+            AccountIdCredentials.field_g != var8) {
             if (IsaacRandom.field_h == var8) {
               var14 = hk.field_i[2];
               var14.drawAdditive(-(var14.field_k >> 1) + var5, var6 - (var14.field_j >> 1), 256);
@@ -84,9 +84,9 @@ final class ValidationStatusIcon extends ButtonWidget {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        nh var4_ref_nh = null;
+        DelayedIncomingPacket var4_ref_nh = null;
         int var4 = 0;
-        nh var5 = null;
+        DelayedIncomingPacket var5 = null;
         int var7 = 0;
         var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
@@ -96,16 +96,16 @@ final class ValidationStatusIcon extends ButtonWidget {
           var2_long = pf.correctedCurrentTimeMillis(0);
           if (PcmOutputWorker.field_g != 0 &&
             RichTextLayout.field_f < 0) {
-            var4_ref_nh = (nh) (GameSocketAndFontSupport.field_a.beginBackward((byte) -117));
+            var4_ref_nh = (DelayedIncomingPacket) (GameSocketAndFontSupport.field_a.beginBackward((byte) -117));
             if (var4_ref_nh != null &&
               var2_long > var4_ref_nh.field_e) {
               var4_ref_nh.unlink(-19822);
-              rc.field_f = var4_ref_nh.field_h.length;
+              TextAccountCredentials.field_f = var4_ref_nh.field_h.length;
               MonkeyPuzzle2.field_D.position = 0;
-              for (var5_int = 0; var5_int < rc.field_f; var5_int++) {
+              for (var5_int = 0; var5_int < TextAccountCredentials.field_f; var5_int++) {
                 MonkeyPuzzle2.field_D.payload[var5_int] = var4_ref_nh.field_h[var5_int];
               }
-              bk.field_f = il.field_e;
+              PendingIntegerArrayRead.field_f = il.field_e;
               il.field_e = hk.field_l;
               hk.field_l = wk.field_a;
               wk.field_a = var4_ref_nh.field_g;
@@ -121,15 +121,15 @@ final class ValidationStatusIcon extends ButtonWidget {
               if (!hj.a(1, true)) {
                 return false;
               }
-              RichTextLayout.field_f = MonkeyPuzzle2.field_D.r(-118);
+              RichTextLayout.field_f = MonkeyPuzzle2.field_D.readCipheredByte(-118);
               MonkeyPuzzle2.field_D.position = 0;
-              rc.field_f = param0[RichTextLayout.field_f];
+              TextAccountCredentials.field_f = param0[RichTextLayout.field_f];
             }
             if (!gb.a(true)) {
               return false;
             }
             if (PcmOutputWorker.field_g == 0) {
-              bk.field_f = il.field_e;
+              PendingIntegerArrayRead.field_f = il.field_e;
               il.field_e = hk.field_l;
               hk.field_l = wk.field_a;
               wk.field_a = RichTextLayout.field_f;
@@ -137,14 +137,14 @@ final class ValidationStatusIcon extends ButtonWidget {
               return true;
             }
             var4 = PcmOutputWorker.field_g;
-            if (rc.field_l != 0.0) {
-              var4 = (int)((double)var4 + pi.field_l.nextGaussian() * rc.field_l);
+            if (TextAccountCredentials.field_l != 0.0) {
+              var4 = (int)((double)var4 + QuickChatPhraseDefinition.field_l.nextGaussian() * TextAccountCredentials.field_l);
               if (var4 < 0) {
                 var4 = 0;
               }
             }
-            var5 = new nh(var2_long + (long)var4, RichTextLayout.field_f, new byte[rc.field_f]);
-            for (var6 = 0; rc.field_f > var6; var6++) {
+            var5 = new DelayedIncomingPacket(var2_long + (long)var4, RichTextLayout.field_f, new byte[TextAccountCredentials.field_f]);
+            for (var6 = 0; TextAccountCredentials.field_f > var6; var6++) {
               var5.field_h[var6] = MonkeyPuzzle2.field_D.payload[var6];
             }
             GameSocketAndFontSupport.field_a.addFirst(-8212, var5);
@@ -160,7 +160,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           } else {
             stackIn_41_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -189,7 +189,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -202,7 +202,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           j.field_e = new LoginPanel(param0, param1, false, true, true);
           StripedProgressWidget.field_C.replaceContent((byte) 67, j.field_e);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vh.G(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vh.G(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -215,7 +215,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           }
           super.updatePointer(param0, param1, param2, (byte) -44);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -250,7 +250,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -271,7 +271,7 @@ final class ValidationStatusIcon extends ButtonWidget {
         try {
           this.field_J = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -4,7 +4,7 @@
 final class ma {
     static int[] field_c;
     static FullscreenNoticeType field_b;
-    static ib field_d;
+    static GameConnectionPhase field_d;
     static String[] field_a;
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
@@ -85,7 +85,7 @@ final class ma {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -253,7 +253,7 @@ final class ma {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -504,7 +504,7 @@ final class ma {
     static {
         field_c = new int[12];
         field_b = new FullscreenNoticeType();
-        field_d = new ib();
+        field_d = new GameConnectionPhase();
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */

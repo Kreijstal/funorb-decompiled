@@ -5,17 +5,17 @@ final class ei {
     static java.awt.Image field_b;
     static int field_a;
 
-    final static cd readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
+    final static RememberedLoginMethod readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
         int var5 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
-        cd[] var4 = null;
-        cd var6 = null;
+        RememberedLoginMethod[] var4 = null;
+        RememberedLoginMethod var6 = null;
         int var7 = 0;
-        cd stackIn_4_0 = null;
-        cd stackIn_10_0 = null;
-        cd stackIn_13_0 = null;
+        RememberedLoginMethod stackIn_4_0 = null;
+        RememberedLoginMethod stackIn_10_0 = null;
+        RememberedLoginMethod stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -28,10 +28,10 @@ final class ei {
             stackIn_4_0 = jf.field_k;
             return stackIn_4_0;
           }
-          var4 = DiskArchiveRequest.f(0);
+          var4 = DiskArchiveRequest.getRememberedLoginMethods(0);
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = var4[var5];
-            if (var6.a(var2, -1)) {
+            if (var6.matchesLoginMethod(var2, -1)) {
               stackIn_10_0 = var6;
               return stackIn_10_0;
             }
@@ -48,7 +48,7 @@ final class ei {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -60,10 +60,10 @@ final class ei {
         field_b = null;
     }
 
-    final static void b(int param0) {
+    final static void flushReflectionCheckReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
-        hb var1 = null;
+        GamePacketBuffer var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var3 = 0;
@@ -74,18 +74,18 @@ final class ei {
           }
           var1 = SectorCacheStore.field_c;
           while (ModalDialogHost.m(0)) {
-            var1.b(true, 8);
+            var1.writeCipheredByte(true, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            ResizableModalDialog.a(param0 ^ -93, var1);
+            ResizableModalDialog.writeReflectionCheckReply(param0 ^ -93, var1);
             SectorCacheStore.field_c.backpatchByteLength(var1.position - var2, (byte) 31);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1_ref), "ei.B(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1_ref), "ei.B(" + param0 + ')');
         }
     }
 
@@ -126,7 +126,7 @@ final class ei {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

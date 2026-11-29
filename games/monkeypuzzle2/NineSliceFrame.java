@@ -114,7 +114,7 @@ final class NineSliceFrame {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -142,10 +142,10 @@ final class NineSliceFrame {
           }
           var5_int = 0;
           while (true) {
-            if (var5_int >= hb.field_l.length) {
+            if (var5_int >= GamePacketBuffer.field_l.length) {
               return;
             }
-            param3 = hb.field_l[var5_int];
+            param3 = GamePacketBuffer.field_l[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param3;
@@ -179,7 +179,7 @@ final class NineSliceFrame {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -227,7 +227,7 @@ final class NineSliceFrame {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "gg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

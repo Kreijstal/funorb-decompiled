@@ -15,7 +15,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_jb = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "jg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "jg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -59,7 +59,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent((byte) 54, new RegistrationAgreementPane(this));
               return;
             }
-            var5.addListenerButton(0, (WidgetEventListener) (this), pi.field_i);
+            var5.addListenerButton(0, (WidgetEventListener) (this), QuickChatPhraseDefinition.field_i);
           } else {
             if (!this.field_nb) {
               if (5 == param0.statusCode) {
@@ -69,7 +69,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton((byte) -81, -1, ResizableModalDialog.field_E);
               }
             } else {
-              var5.addListenerButton(0, (WidgetEventListener) (this), pi.field_i);
+              var5.addListenerButton(0, (WidgetEventListener) (this), QuickChatPhraseDefinition.field_i);
             }
             if (3 != param0.statusCode) {
               if (param0.statusCode != 6) {
@@ -93,7 +93,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -121,14 +121,14 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           this.onWidgetActivated(63, -42, -38, 66, (ButtonWidget) null);
         }
         if (this.field_nb) {
-          ll.a((byte) 91, true, false);
+          ll.showLoginDialogWithOptions((byte) 91, true, false);
           return;
         }
         try {
           SoundCache.a(49);
           this.closeDialog((byte) -75);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "jg.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "jg.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -160,7 +160,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final static void a(int param0, int param1) {
-        MonkeyPuzzle2.field_E = d.field_h[param1];
+        MonkeyPuzzle2.field_E = HighscoreSubmission.field_h[param1];
         if (param0 == 3860) {
           IntrusiveNode.field_b = he.field_f[param1];
           KeyboardInputHandler.field_a = EmailFormatValidator.field_o[param1];
@@ -174,10 +174,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     private final static void i(byte param0) {
         if (param0 < 73) {
           field_lb = -14;
-          nh.setAppletStartupMarker((byte) 93, WidgetStyleProperties.getActiveApplet(false));
+          DelayedIncomingPacket.setAppletStartupMarker((byte) 93, WidgetStyleProperties.getActiveApplet(false));
           return;
         }
-        nh.setAppletStartupMarker((byte) 93, WidgetStyleProperties.getActiveApplet(false));
+        DelayedIncomingPacket.setAppletStartupMarker((byte) 93, WidgetStyleProperties.getActiveApplet(false));
     }
 
     final static int a(byte param0, int param1, Random param2) {
@@ -221,7 +221,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

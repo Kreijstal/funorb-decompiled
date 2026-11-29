@@ -80,7 +80,7 @@ final class ByteArrayPoolSupport {
           }
           var7 = new AccountFormTextValue(param3);
           var8 = new AccountFormTextValue(param6);
-          stackIn_3_0 = MouseInputHandler.a(param5, var8, -1, param0, var7, param1, param2);
+          stackIn_3_0 = MouseInputHandler.pollAccountDetailsOrRegistration(param5, var8, -1, param0, var7, param1, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -104,7 +104,7 @@ final class ByteArrayPoolSupport {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

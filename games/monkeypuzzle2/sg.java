@@ -21,7 +21,7 @@ final class sg {
           ld.a(param0, (byte) -13);
           vi.a(k.field_k, 12345, false);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -148,12 +148,12 @@ final class sg {
         }
         this.field_d = 0;
         this.field_c = 0;
-        if (kc.field_d != 0) {
+        if (LoginCredentials.field_d != 0) {
           this.field_e = kb.field_b;
-          this.field_f = kc.field_d;
+          this.field_f = LoginCredentials.field_d;
           this.field_b = true;
-          this.field_c = kc.field_d;
-          this.field_d = kc.field_d;
+          this.field_c = LoginCredentials.field_d;
+          this.field_d = LoginCredentials.field_d;
           this.field_a = param1;
         }
         if (this.field_f != 0 &&
@@ -164,7 +164,7 @@ final class sg {
           }
           this.field_e = this.field_e - 1;
         }
-        if (kc.field_d == 0 &&
+        if (LoginCredentials.field_d == 0 &&
           SecondaryNodeDeque.field_a == 0) {
           this.field_f = 0;
         }
@@ -236,7 +236,7 @@ final class sg {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 

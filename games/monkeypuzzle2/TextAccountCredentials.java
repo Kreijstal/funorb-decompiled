@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rc extends kc {
+final class TextAccountCredentials extends LoginCredentials {
     private String field_e;
     static int field_g;
     static int field_f;
@@ -11,9 +11,9 @@ final class rc extends kc {
     static String field_i;
     private String field_h;
 
-    final fk a(boolean param0) {
+    final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
-          return (fk) null;
+          return (LoginCredentialKind) null;
         }
         return te.field_a;
     }
@@ -38,7 +38,7 @@ final class rc extends kc {
             return stackIn_3_0;
           }
           while (param1 > var5) {
-            var4_int = var4_int >>> 8 ^ hb.field_k[(param3[var5] ^ var4_int) & 255];
+            var4_int = var4_int >>> 8 ^ GamePacketBuffer.field_k[(param3[var5] ^ var4_int) & 255];
             var5++;
           }
           var4_int = ~var4_int;
@@ -54,7 +54,7 @@ final class rc extends kc {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -124,7 +124,7 @@ final class rc extends kc {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -174,13 +174,13 @@ final class rc extends kc {
         LabeledWidgetContainer.field_D = (int)var6Lifetime1[1];
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeCredentials(int param0, PacketBuffer param1) {
         try {
           int var3_int = 126 % ((-34 - param0) / 53);
           param1.writePrefixedString(this.field_e, -45);
           param1.writeBase38String(this.field_h, (byte) 57);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "rc.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "rc.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -195,12 +195,12 @@ final class rc extends kc {
         field_k = null;
     }
 
-    rc(String param0, String param1) {
+    TextAccountCredentials(String param0, String param1) {
         try {
           this.field_h = param1;
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "rc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "rc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

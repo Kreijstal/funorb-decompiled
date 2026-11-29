@@ -4,11 +4,11 @@
 import java.io.*;
 
 final class ProxyAuthenticationRequiredException extends IOException {
-    static hl[] field_e;
+    static ChatMessage[] field_e;
     static BufferedSocket field_a;
     static String field_c;
     static kk[] field_d;
-    static d field_b;
+    static HighscoreSubmission field_b;
     private static String field_z;
 
     public static void clearStaticReferences(byte param0) {

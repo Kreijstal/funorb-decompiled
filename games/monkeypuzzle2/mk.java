@@ -189,7 +189,7 @@ final class mk extends IntrusiveNode {
           try {
             tf.a((byte) -85, param2);
           } catch (RuntimeException runtimeException) {
-            throw la.wrapClientException((Throwable) ((Object) runtimeException), "mk.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "mk.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

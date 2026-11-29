@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class de extends IntrusiveNode {
+final class HighscoreTableRequest extends IntrusiveNode {
     int field_e;
     static IntrusiveDeque field_n;
     static NineSliceFrame field_j;
@@ -26,7 +26,7 @@ final class de extends IntrusiveNode {
         field_n = null;
     }
 
-    de() {
+    HighscoreTableRequest() {
     }
 
     static {

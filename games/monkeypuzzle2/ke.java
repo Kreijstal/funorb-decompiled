@@ -45,7 +45,7 @@ final class ke {
 
     final static boolean a(int param0) {
         int var1 = 51 % ((5 - param0) / 32);
-        return fk.field_a;
+        return LoginCredentialKind.field_a;
     }
 
     final static void a(String param0, byte param1) {

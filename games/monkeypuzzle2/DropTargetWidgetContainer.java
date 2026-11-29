@@ -30,7 +30,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           this.field_v = param6;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "oa.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "oa.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -84,7 +84,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             } else {
               stackIn_26_2 = "{...}";
             }
-            throw la.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -102,17 +102,17 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException var7_ref = null;
         try {
           super.pointerReleased(param0, param1, param2, param3, param4 ^ param4, param5);
-          var7 = od.field_n;
+          var7 = AlternateAccountIdCredentials.field_n;
           if (var7 != null &&
             this.containsPointer(param1, param0, param5, param3, (byte) 45)) {
             if (this.field_o instanceof WidgetDropListener) {
               ((WidgetDropListener) (this.field_o)).widgetDropped(this, (byte) -27, var7);
-              od.field_n = null;
+              AlternateAccountIdCredentials.field_n = null;
               return;
             }
             if (var7.field_o instanceof WidgetDropListener) {
               ((WidgetDropListener) (var7.field_o)).widgetDropped(this, (byte) -27, var7);
-              od.field_n = null;
+              AlternateAccountIdCredentials.field_n = null;
               return;
             }
           }
@@ -127,7 +127,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -139,7 +139,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           }
           param1[0] = param1[0] * param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "oa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "oa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -238,9 +238,9 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           while (var2_refLifetime2 != null) {
             var2_refLifetime2.f(-7);
             if (var2_refLifetime2.field_q - (float)var2_refLifetime2.field_y > (float)(DebouncedFieldValidator.field_f.field_k - 90)) {
-              if (vl.field_j) {
+              if (PendingGameProgressWrite.field_j) {
                 DebouncedFieldValidator.field_f.d(-115);
-                vl.field_j = false;
+                PendingGameProgressWrite.field_j = false;
               }
               var1_int = 1;
             }
@@ -275,12 +275,12 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var2_refLifetime2.c((byte) -114);
             var2_refLifetime2 = (ki) (ok.field_a.nextBackward((byte) 63));
           }
-          vl.field_j = var1_int != 0;
+          PendingGameProgressWrite.field_j = var1_int != 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "oa.D(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "oa.D(" + param0 + ')');
         }
     }
 

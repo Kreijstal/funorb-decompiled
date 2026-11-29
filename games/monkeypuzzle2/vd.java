@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class vd {
-    static ib field_e;
+    static GameConnectionPhase field_e;
     private long field_f;
     private DualLinkNode[] field_c;
     static int[] field_a;
@@ -24,7 +24,7 @@ final class vd {
           param0.field_f = param1;
           param0.field_g.field_e = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vd.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vd.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -60,7 +60,7 @@ final class vd {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= -115) {
-            field_e = (ib) null;
+            field_e = (GameConnectionPhase) null;
           }
           stackIn_3_0 = k.joinTextRange(0, param0.length, 0, param0);
           return stackIn_3_0;
@@ -74,7 +74,7 @@ final class vd {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -126,7 +126,7 @@ final class vd {
 
     final static PcmStreamMixer a(boolean param0) {
         if (param0) {
-          field_e = (ib) null;
+          field_e = (GameConnectionPhase) null;
           return k.field_f;
         }
         return k.field_f;
@@ -185,7 +185,7 @@ final class vd {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -214,6 +214,6 @@ final class vd {
 
     static {
         field_a = new int[8192];
-        field_e = new ib();
+        field_e = new GameConnectionPhase();
     }
 }

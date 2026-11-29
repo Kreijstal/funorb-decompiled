@@ -395,8 +395,8 @@ final class il extends IntrusiveNode {
     }
 
     final static void a(boolean param0) {
-        hl.b(-16);
-        MouseInputHandler.a(4, param0);
+        ChatMessage.b(-16);
+        MouseInputHandler.queueAccountDialogAction(4, param0);
     }
 
     final static FrameTimer a(int param0) {
@@ -413,7 +413,7 @@ final class il extends IntrusiveNode {
           this.field_i = param3;
           this.field_f = param2 * ((float)param0 + param2);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "il.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "il.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -423,7 +423,7 @@ final class il extends IntrusiveNode {
           this.field_f = (-1.0f + param2) * param2;
           this.field_i = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "il.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "il.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

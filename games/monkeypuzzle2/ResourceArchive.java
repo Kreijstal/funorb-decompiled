@@ -72,7 +72,7 @@ final class ResourceArchive {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -135,7 +135,7 @@ final class ResourceArchive {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) (stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) (stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -189,7 +189,7 @@ final class ResourceArchive {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -201,7 +201,7 @@ final class ResourceArchive {
             field_f = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ad.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ad.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -241,7 +241,7 @@ final class ResourceArchive {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -312,7 +312,7 @@ final class ResourceArchive {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -425,7 +425,7 @@ final class ResourceArchive {
             var9 = DiskCacheWorker.extractBytes(67, this.field_h[param3], false);
           }
           try {
-            var36 = rc.decompressArchiveContainer(var9, 120);
+            var36 = TextAccountCredentials.decompressArchiveContainer(var9, 120);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -435,7 +435,7 @@ final class ResourceArchive {
             stackIn_34_0 = var11_ref_RuntimeException;
             stackIn_34_1 = new StringBuilder();
             stackIn_35_2 = (param1 != null);
-            throw la.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param3).append(" ").append(var9.length).append(" ").append(w.computeCrc32Prefix(var9.length, var9, -18694)).append(" ").append(w.computeCrc32Prefix(-2 + var9.length, var9, param0 ^ 18702)).append(" ").append(this.field_a.field_j[param3]).append(" ").append(this.field_a.field_d).toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param3).append(" ").append(var9.length).append(" ").append(w.computeCrc32Prefix(var9.length, var9, -18694)).append(" ").append(w.computeCrc32Prefix(-2 + var9.length, var9, param0 ^ 18702)).append(" ").append(this.field_a.field_j[param3]).append(" ").append(this.field_a.field_d).toString());
           }
           if (param0 != -12) {
             this.getGroupLoadPercentByName((String) (this.field_h[11]), (byte) 73);
@@ -564,7 +564,7 @@ final class ResourceArchive {
           } else {
             stackIn_107_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_106_0), ((StringBuilder) (Object) stackIn_106_1).append(stackIn_107_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_106_0), ((StringBuilder) (Object) stackIn_106_1).append(stackIn_107_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -657,7 +657,7 @@ final class ResourceArchive {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -692,7 +692,7 @@ final class ResourceArchive {
           mk.writeAppletSessionCookie("", (byte) -5, param0);
           Bzip2State.reloadAppletPage(param0, -106);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ad.T(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ad.T(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -767,7 +767,7 @@ final class ResourceArchive {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -795,7 +795,7 @@ final class ResourceArchive {
           this.field_e = param2;
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ad.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ad.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -841,12 +841,12 @@ final class ResourceArchive {
                 IntrusiveDeque.field_b = h.a(param1 ^ -739, false, param4, param5);
               } else {
                 var11 = (String) null;
-                IntrusiveDeque.field_b = DialogMessagePane.a(param4, ProxySocketConnector.field_f, false, true, (String) null);
+                IntrusiveDeque.field_b = DialogMessagePane.createLoginCredentials(param4, ProxySocketConnector.field_f, false, true, (String) null);
               }
               SectorCacheStore.field_c.position = 0;
               SectorCacheStore.field_c.writeByte(14, -49152);
-              SectorCacheStore.field_c.writeByte(IntrusiveDeque.field_b.a(false).field_b, -49152);
-              SocketConnector.a((byte) -71, -1);
+              SectorCacheStore.field_c.writeByte(IntrusiveDeque.field_b.getCredentialKind(false).field_b, -49152);
+              SocketConnector.flushGamePackets((byte) -71, -1);
               dk.field_h = kh.field_a;
             }
             if (dk.field_h == kh.field_a &&
@@ -854,7 +854,7 @@ final class ResourceArchive {
               var6_int = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               if (var6_int != 0) {
                 dk.field_h = dk.field_d;
-                rc.field_f = -1;
+                TextAccountCredentials.field_f = -1;
                 wk.field_a = var6_int;
               } else {
                 dk.field_h = TextLayout.field_b;
@@ -879,7 +879,7 @@ final class ResourceArchive {
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
                   dk.field_h = dk.field_d;
-                  rc.field_f = -1;
+                  TextAccountCredentials.field_f = -1;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -891,7 +891,7 @@ final class ResourceArchive {
               }
               if (decompiledFrameRemainder0) {
                 dk.field_h = ea.field_a;
-                rc.field_f = -1;
+                TextAccountCredentials.field_f = -1;
               }
             }
             if (dk.field_h == ea.field_a &&
@@ -903,7 +903,7 @@ final class ResourceArchive {
               var6 = MonkeyPuzzle2.field_D.readNullableString(-1185292952);
               var7 = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               if ((1 & var7) != 0) {
-                gd.b(-594181854);
+                IntegerRecordResponseSupport.storeReceivedClientSeed(-594181854);
               }
               if (!param3) {
                 stackIn_43_0 = ((8 & var7) != 0);
@@ -928,8 +928,8 @@ final class ResourceArchive {
               DiskCacheWorker.field_f = BoundedRandomAccessFile.a((byte) 109, var12);
               AlphaWidgetContainer.field_G = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               dk.field_h = wh.field_b;
-              if (IntrusiveDeque.field_b.a(false) != te.field_a) {
-                if (IntrusiveDeque.field_b.a(false) == sj.field_g) {
+              if (IntrusiveDeque.field_b.getCredentialKind(false) != te.field_a) {
+                if (IntrusiveDeque.field_b.getCredentialKind(false) == sj.field_g) {
                   dh.field_d.rememberLoginMethod(false, WidgetStyleProperties.getActiveApplet(false));
                 }
               } else {
@@ -958,11 +958,11 @@ final class ResourceArchive {
               if (af.field_c > 0) {
                 mb.field_c = true;
               }
-              SectorCacheStore.field_c.a(e.field_b, param1 ^ 650);
+              SectorCacheStore.field_c.initializeCipher(e.field_b, param1 ^ 650);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
                 e.field_b[var8Lifetime1] = e.field_b[var8Lifetime1] + 50;
               }
-              MonkeyPuzzle2.field_D.a(e.field_b, 0);
+              MonkeyPuzzle2.field_D.initializeCipher(e.field_b, 0);
               stackIn_75_0 = wk.field_a;
               return stackIn_75_0;
             }
@@ -989,7 +989,7 @@ final class ResourceArchive {
             }
             if (IsaacRandom.field_g == null) {
               if (DequeCursor.field_e) {
-                if (30000L >= wf.a(84)) {
+                if (30000L >= PendingIntegerRecordWrite.getGameSocketIdleMillis(84)) {
                   ImageProducerRasterBuffer.field_n = AccountNameAvailabilityValidator.field_p;
                 } else {
                   ImageProducerRasterBuffer.field_n = ModalDialogHost.field_E;
@@ -1021,7 +1021,7 @@ final class ResourceArchive {
             } else {
               stackIn_105_2 = "{...}";
             }
-            throw la.wrapClientException((Throwable) ((Object) stackIn_101_0), ((StringBuilder) (Object) stackIn_104_1).append(stackIn_105_2).append(')').toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_101_0), ((StringBuilder) (Object) stackIn_104_1).append(stackIn_105_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -1063,7 +1063,7 @@ final class ResourceArchive {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 

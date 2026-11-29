@@ -70,7 +70,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var17 = new PacketBuffer(rc.decompressArchiveContainer(param1, 115));
+          var17 = new PacketBuffer(TextAccountCredentials.decompressArchiveContainer(param1, 115));
           var4 = var17.readUnsignedByte((byte) 114);
           if (var4 >= 5 &&
             var4 <= 7) {
@@ -235,7 +235,7 @@ final class ArchiveIndex {
           } else {
             stackIn_101_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_100_1).append(stackIn_101_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_100_1).append(stackIn_101_2).append(')').toString());
         }
     }
 
@@ -273,7 +273,7 @@ final class ArchiveIndex {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2_ref), "wd.C(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2_ref), "wd.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -297,7 +297,7 @@ final class ArchiveIndex {
           }
           this.decode(16050, param0);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "wd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "wd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

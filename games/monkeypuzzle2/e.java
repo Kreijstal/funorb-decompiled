@@ -6,7 +6,7 @@ final class e {
     static int[] field_b;
     static ki[] field_a;
 
-    final static boolean a(boolean param0, int param1, int param2, byte param3) {
+    final static boolean rankingEntryPrecedes(boolean param0, int param1, int param2, byte param3) {
         int var4;
         int var5;
         int var6;
@@ -69,7 +69,7 @@ final class e {
           int var5_int = 123 / ((param2 - 0) / 41);
           TextLineMetrics.a(param3, param1, -101, 0, param4.position, param0, param4.payload);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "e.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "e.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -82,7 +82,7 @@ final class e {
         int var5 = (1 << var4 & IndexedSpriteState.field_g) != 0 ? 1 : 0;
         if (var5 == 0) {
           IndexedSpriteState.field_g = IndexedSpriteState.field_g | 1 << var4;
-          b.field_m = b.field_m - (1 << var4);
+          CacheValueEntry.field_m = CacheValueEntry.field_m - (1 << var4);
           DebouncedFieldValidator.field_f.field_P = DebouncedFieldValidator.field_f.field_P + 1;
           FrameTimer.field_b = FrameTimer.field_b | var3;
           FullscreenNoticeType.field_c = FullscreenNoticeType.field_c | var3;
@@ -90,22 +90,22 @@ final class e {
             var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
             mb.field_e.addFirst(param1 - 8252, new he(param2));
             if (var4 == 0) {
-              em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
+              em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
               return;
             }
             ke.b(8192);
-            em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
+            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
             return;
           }
           field_a = (ki[]) null;
           var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
           mb.field_e.addFirst(param1 - 8252, new he(param2));
           if (var4 == 0) {
-            em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
+            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
             return;
           }
           ke.b(8192);
-          em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
+          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
           return;
         }
         DebouncedFieldValidator.field_f.field_P = DebouncedFieldValidator.field_f.field_P + 1;
@@ -116,21 +116,21 @@ final class e {
           var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
           mb.field_e.addFirst(param1 - 8252, new he(param2));
           if (var4 == 0) {
-            em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
+            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
             return;
           }
           ke.b(8192);
-          em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
+          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
           return;
         }
         var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
         mb.field_e.addFirst(param1 - 8252, new he(param2));
         if (var4 == 0) {
-          em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
+          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
           return;
         }
         ke.b(8192);
-        em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
+        em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, jc.field_e));
     }
 
     final static void b(byte param0) {
@@ -148,12 +148,12 @@ final class e {
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           j.field_c.drawOpaque(0, 0);
-          var1_int = -290 + m.field_h;
+          var1_int = -290 + PlayerStatsRequest.field_h;
           if (var1_int < 0) {
             var1_int = 0;
           }
           var1_int = var1_int * 16;
-          var2 = -m.field_h + 50;
+          var2 = -PlayerStatsRequest.field_h + 50;
           if (var2 < -50) {
             var2 = -50;
           } else {
@@ -161,14 +161,14 @@ final class e {
               var2 = 0;
             }
           }
-          var3 = -(-(m.field_h * 16) + 1700);
+          var3 = -(-(PlayerStatsRequest.field_h * 16) + 1700);
           if (var3 > 0) {
             var3 = 0;
           }
           var4 = -(wg.field_g.field_n >> 1) + (240 + var1_int);
           wg.field_g.draw(var2 + (320 - (wg.field_g.field_m >> 1)), var4);
           EmailFormatValidator.field_n.draw(500, var3 + (30 + var4));
-          var5 = -330 + m.field_h;
+          var5 = -330 + PlayerStatsRequest.field_h;
           if (0 > var5) {
             var5 = 0;
           }
@@ -190,12 +190,12 @@ final class e {
               w.field_b[WidgetStyleProperties.field_U[var7]].draw((int)((float)(-(w.field_b[0].field_m >> 1)) + jc.field_f[var7][0]) + var2, (int)((float)(-(w.field_b[0].field_n >> 1)) + jc.field_f[var7][1] + (float)var1_int));
             }
           }
-          f.a(m.field_h - 374, (byte) 84);
+          AccountIdCredentials.drawBackgroundTileReveal(PlayerStatsRequest.field_h - 374, (byte) 84);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "e.F(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "e.F(" + param0 + ')');
         }
     }
 
@@ -205,12 +205,12 @@ final class e {
           vf.field_b = param3;
           BoundedRandomAccessFile.field_h = param2;
           SoundCache.field_a = param1;
-          de.field_j = param0;
+          HighscoreTableRequest.field_j = param0;
           if (param4 != -1) {
             field_b = (int[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "e.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "e.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 

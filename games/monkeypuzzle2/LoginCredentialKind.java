@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fk {
+final class LoginCredentialKind {
     static int[] field_d;
     int field_b;
     static PlatformTaskDispatcher field_c;
@@ -17,7 +17,7 @@ final class fk {
         throw new IllegalStateException();
     }
 
-    fk(int param0) {
+    LoginCredentialKind(int param0) {
         this.field_b = param0;
     }
 

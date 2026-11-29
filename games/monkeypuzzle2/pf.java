@@ -34,13 +34,13 @@ final class pf {
         return AccountCreationResultPanel.a((byte) 80, param1, pb.field_n);
     }
 
-    final static void a(byte param0, vl param1, int param2) {
-        hb var6 = null;
+    final static void a(byte param0, PendingGameProgressWrite param1, int param2) {
+        GamePacketBuffer var6 = null;
         int var5 = 0;
         try {
           var6 = SectorCacheStore.field_c;
           int var4 = 95 / ((param0 + 41) / 42);
-          var6.b(true, param2);
+          var6.writeCipheredByte(true, param2);
           var6.position = var6.position + 1;
           var5 = var6.position;
           var6.writeByte(1, -49152);
@@ -53,7 +53,7 @@ final class pf {
           var6.appendCrc32((byte) -47, var5);
           var6.backpatchByteLength(-var5 + var6.position, (byte) -116);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "pf.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "pf.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

@@ -6,7 +6,7 @@ final class jf extends IntrusiveNode {
     int field_o;
     int field_h;
     int field_j;
-    static cd field_k;
+    static RememberedLoginMethod field_k;
     int field_m;
     int field_e;
     static int[] field_f;
@@ -37,7 +37,7 @@ final class jf extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "jf.B(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "jf.B(" + param0 + ')');
         }
     }
 
@@ -55,7 +55,7 @@ final class jf extends IntrusiveNode {
             this.a(67, 55, 21, -107, -21, 22, 114, (int[]) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "jf.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "jf.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -73,7 +73,7 @@ final class jf extends IntrusiveNode {
 
     static {
         field_g = 0;
-        field_k = new cd("");
+        field_k = new RememberedLoginMethod("");
         field_f = new int[10];
         field_p = "Accept";
     }

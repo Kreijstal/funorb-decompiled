@@ -53,7 +53,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -126,20 +126,20 @@ final class RichTextLayout extends TextLayout {
           var9.field_c[param2.length()] = param4;
           dk.a(param2, 0, -25006, var9, param1);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sb.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sb.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
     final static void configureMenuActionIds(byte param0, boolean param1) {
         if (param1) {
-          b.field_j[1] = new int[]{1, 11, 12, 4, 3, 6};
+          CacheValueEntry.field_j[1] = new int[]{1, 11, 12, 4, 3, 6};
           if (param0 <= 24) {
             RichTextLayout.sampleFixedPointSine((byte) -119, -113);
             return;
           }
           return;
         }
-        b.field_j[1] = new int[]{1, 11, 12, 3, 6};
+        CacheValueEntry.field_j[1] = new int[]{1, 11, 12, 3, 6};
         if (param0 <= 24) {
           RichTextLayout.sampleFixedPointSine((byte) -119, -113);
           return;
@@ -278,7 +278,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_52_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -335,7 +335,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param4).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -367,7 +367,7 @@ final class RichTextLayout extends TextLayout {
           }
           dk.a(param0, 0, -25006, var8, param3);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sb.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sb.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -418,7 +418,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -463,9 +463,9 @@ final class RichTextLayout extends TextLayout {
                 !(param2 <= AccountServiceResult.field_c.length)) {
                 AccountServiceResult.field_c = new int[param2 * 2];
               }
-              if (hl.field_f == null ||
-                !(hl.field_f.length >= param1 + param2)) {
-                hl.field_f = new int[(param2 + param1) * 2];
+              if (ChatMessage.field_f == null ||
+                !(ChatMessage.field_f.length >= param1 + param2)) {
+                ChatMessage.field_f = new int[(param2 + param1) * 2];
               }
               if (null == gb.field_h ||
                 !(gb.field_h.length >= param2)) {
@@ -493,9 +493,9 @@ final class RichTextLayout extends TextLayout {
                   !(param2 <= AccountServiceResult.field_c.length)) {
                   AccountServiceResult.field_c = new int[param2 * 2];
                 }
-                if (hl.field_f == null ||
-                  !(hl.field_f.length >= param1 + param2)) {
-                  hl.field_f = new int[(param2 + param1) * 2];
+                if (ChatMessage.field_f == null ||
+                  !(ChatMessage.field_f.length >= param1 + param2)) {
+                  ChatMessage.field_f = new int[(param2 + param1) * 2];
                 }
                 if (null == gb.field_h ||
                   !(gb.field_h.length >= param2)) {
@@ -523,9 +523,9 @@ final class RichTextLayout extends TextLayout {
                   !(param2 <= AccountServiceResult.field_c.length)) {
                   AccountServiceResult.field_c = new int[param2 * 2];
                 }
-                if (hl.field_f == null ||
-                  !(hl.field_f.length >= param1 + param2)) {
-                  hl.field_f = new int[(param2 + param1) * 2];
+                if (ChatMessage.field_f == null ||
+                  !(ChatMessage.field_f.length >= param1 + param2)) {
+                  ChatMessage.field_f = new int[(param2 + param1) * 2];
                 }
                 if (null == gb.field_h ||
                   !(gb.field_h.length >= param2)) {
@@ -564,20 +564,20 @@ final class RichTextLayout extends TextLayout {
             !(param2 <= AccountServiceResult.field_c.length)) {
             AccountServiceResult.field_c = new int[param2 * 2];
           }
-          if (hl.field_f == null) {
-            hl.field_f = new int[(param2 + param1) * 2];
+          if (ChatMessage.field_f == null) {
+            ChatMessage.field_f = new int[(param2 + param1) * 2];
             if (null == gb.field_h ||
               !(gb.field_h.length >= param2)) {
               gb.field_h = new boolean[param2 * 2];
             }
           } else {
-            if (hl.field_f.length >= param1 + param2) {
+            if (ChatMessage.field_f.length >= param1 + param2) {
               if (null == gb.field_h ||
                 !(gb.field_h.length >= param2)) {
                 gb.field_h = new boolean[param2 * 2];
               }
             } else {
-              hl.field_f = new int[(param2 + param1) * 2];
+              ChatMessage.field_f = new int[(param2 + param1) * 2];
               if (null == gb.field_h ||
                 !(gb.field_h.length >= param2)) {
                 gb.field_h = new boolean[param2 * 2];
@@ -599,20 +599,20 @@ final class RichTextLayout extends TextLayout {
           }
           if (AccountServiceResult.field_c == null) {
             AccountServiceResult.field_c = new int[param2 * 2];
-            if (hl.field_f == null) {
-              hl.field_f = new int[(param2 + param1) * 2];
+            if (ChatMessage.field_f == null) {
+              ChatMessage.field_f = new int[(param2 + param1) * 2];
               if (null == gb.field_h ||
                 !(gb.field_h.length >= param2)) {
                 gb.field_h = new boolean[param2 * 2];
               }
             } else {
-              if (hl.field_f.length >= param1 + param2) {
+              if (ChatMessage.field_f.length >= param1 + param2) {
                 if (null == gb.field_h ||
                   !(gb.field_h.length >= param2)) {
                   gb.field_h = new boolean[param2 * 2];
                 }
               } else {
-                hl.field_f = new int[(param2 + param1) * 2];
+                ChatMessage.field_f = new int[(param2 + param1) * 2];
                 if (null == gb.field_h ||
                   !(gb.field_h.length >= param2)) {
                   gb.field_h = new boolean[param2 * 2];
@@ -621,20 +621,20 @@ final class RichTextLayout extends TextLayout {
             }
           } else {
             if (param2 <= AccountServiceResult.field_c.length) {
-              if (hl.field_f == null) {
-                hl.field_f = new int[(param2 + param1) * 2];
+              if (ChatMessage.field_f == null) {
+                ChatMessage.field_f = new int[(param2 + param1) * 2];
                 if (null == gb.field_h ||
                   !(gb.field_h.length >= param2)) {
                   gb.field_h = new boolean[param2 * 2];
                 }
               } else {
-                if (hl.field_f.length >= param1 + param2) {
+                if (ChatMessage.field_f.length >= param1 + param2) {
                   if (null == gb.field_h ||
                     !(gb.field_h.length >= param2)) {
                     gb.field_h = new boolean[param2 * 2];
                   }
                 } else {
-                  hl.field_f = new int[(param2 + param1) * 2];
+                  ChatMessage.field_f = new int[(param2 + param1) * 2];
                   if (null == gb.field_h ||
                     !(gb.field_h.length >= param2)) {
                     gb.field_h = new boolean[param2 * 2];
@@ -643,20 +643,20 @@ final class RichTextLayout extends TextLayout {
               }
             } else {
               AccountServiceResult.field_c = new int[param2 * 2];
-              if (hl.field_f == null) {
-                hl.field_f = new int[(param2 + param1) * 2];
+              if (ChatMessage.field_f == null) {
+                ChatMessage.field_f = new int[(param2 + param1) * 2];
                 if (null == gb.field_h ||
                   !(gb.field_h.length >= param2)) {
                   gb.field_h = new boolean[param2 * 2];
                 }
               } else {
-                if (hl.field_f.length >= param1 + param2) {
+                if (ChatMessage.field_f.length >= param1 + param2) {
                   if (null == gb.field_h ||
                     !(gb.field_h.length >= param2)) {
                     gb.field_h = new boolean[param2 * 2];
                   }
                 } else {
-                  hl.field_f = new int[(param2 + param1) * 2];
+                  ChatMessage.field_f = new int[(param2 + param1) * 2];
                   if (null == gb.field_h ||
                     !(gb.field_h.length >= param2)) {
                     gb.field_h = new boolean[param2 * 2];
@@ -687,14 +687,14 @@ final class RichTextLayout extends TextLayout {
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void configureMenuActionIdsWithIntGuard(int param0, boolean param1) {
         if (param1) {
-          b.field_j[1] = new int[]{1, 11, 12, 4, 3, 6};
+          CacheValueEntry.field_j[1] = new int[]{1, 11, 12, 4, 3, 6};
           if (param0 <= 24) {
             RichTextLayout.sampleFixedPointSine((byte) -119, -113);
             return;
           }
           return;
         }
-        b.field_j[1] = new int[]{1, 11, 12, 3, 6};
+        CacheValueEntry.field_j[1] = new int[]{1, 11, 12, 3, 6};
         if (param0 <= 24) {
           RichTextLayout.sampleFixedPointSine((byte) -119, -113);
           return;

@@ -4,7 +4,7 @@
 abstract class TextLayout {
     TextLineMetrics[] field_c;
     static int field_a;
-    static ib field_b;
+    static GameConnectionPhase field_b;
 
     final int computeJustificationStep(int param0, String param1, int param2, byte param3) {
         int var8 = 0;
@@ -61,7 +61,7 @@ abstract class TextLayout {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -70,7 +70,7 @@ abstract class TextLayout {
         int var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var3 = 0;
         if (param1 >= 0) {
-          field_b = (ib) null;
+          field_b = (GameConnectionPhase) null;
         }
         while (var3 < this.field_c.length) {
           var4 = this.field_c[var3];
@@ -177,7 +177,7 @@ abstract class TextLayout {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
         }
     }
 
@@ -230,7 +230,7 @@ abstract class TextLayout {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -338,6 +338,6 @@ abstract class TextLayout {
     }
 
     static {
-        field_b = new ib();
+        field_b = new GameConnectionPhase();
     }
 }

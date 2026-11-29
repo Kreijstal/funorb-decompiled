@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class i extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     PlatformTask[] field_s;
     static PcmStreamMixer field_p;
     static boolean field_i;
@@ -47,7 +47,7 @@ final class i extends IntrusiveNode {
         field_m = null;
     }
 
-    i() {
+    ReflectionCheckRequest() {
     }
 
     static {

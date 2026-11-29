@@ -35,7 +35,7 @@ final class MeshViewport {
         field_a = param3 - param1;
         MeshViewport.centerProjection();
         if (field_i.length < field_a) {
-          field_i = new int[i.roundUpPowerOfTwo(field_a, true)];
+          field_i = new int[ReflectionCheckRequest.roundUpPowerOfTwo(field_a, true)];
         }
         int var4 = param1 * SoftwareRasterizer.field_h + param0;
         for (var5 = 0; var5 < field_a; var5++) {

@@ -30,7 +30,7 @@ abstract class SocketConnector {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -45,9 +45,9 @@ abstract class SocketConnector {
         var2 = -50 / ((param1 + 40) / 48);
         var4 = TextLayout.field_a;
         if (var4 == 1) {
-          ib.field_b.drawOpaque(0, 0);
+          GameConnectionPhase.field_b.drawOpaque(0, 0);
           var4 = (int)(20.0f * ProxySocketConnector.a(true, (float)param0 * 0.009999999776482582f)) + 70;
-          m.field_k.b(0, 0, var4);
+          PlayerStatsRequest.field_k.b(0, 0, var4);
           return;
         }
         if (var4 != 2) {
@@ -61,7 +61,7 @@ abstract class SocketConnector {
         var3 = 50 + (int)(ProxySocketConnector.a(true, 0.14000000059604645f * (float)param0) * 30.0f + 10.0f * ProgressMessageDialog.a((byte) 51, (float)param0 * 0.11999999731779099f));
         ne.field_a[0].b(0, 0, var3);
         SoftwareRasterizer.setClip(80, 0, 560, 480);
-        SpriteState.field_p[i.field_n].drawWithOpacity(100, 0, 70);
+        SpriteState.field_p[ReflectionCheckRequest.field_n].drawWithOpacity(100, 0, 70);
         cl.field_c[DialogMessagePane.field_G].drawWithOpacity(0, 0, 100);
         SoftwareRasterizer.resetClip();
         return;
@@ -82,7 +82,7 @@ abstract class SocketConnector {
         return (String) null;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void flushGamePackets(byte param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
@@ -93,7 +93,7 @@ abstract class SocketConnector {
             dk.field_h == wh.field_b)) {
             if (SectorCacheStore.field_c.position == 0 &&
               10000L + qg.field_d < pf.correctedCurrentTimeMillis(0)) {
-              SectorCacheStore.field_c.b(true, param1);
+              SectorCacheStore.field_c.writeCipheredByte(true, param1);
             }
             if (0 < SectorCacheStore.field_c.position) {
               try {
@@ -171,7 +171,7 @@ abstract class SocketConnector {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var3), "al.I(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var3), "al.I(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class pi extends DualLinkNode {
+final class QuickChatPhraseDefinition extends DualLinkNode {
     private int[] field_k;
     int[] field_q;
     private int[][] field_j;
@@ -14,7 +14,7 @@ final class pi extends DualLinkNode {
     static String field_i;
     static String field_m;
 
-    final void a(PacketBuffer param0, boolean param1) {
+    final void decode(PacketBuffer param0, boolean param1) {
         int var3_int = 0;
         int var4 = 0;
         PacketBuffer var5 = null;
@@ -27,14 +27,14 @@ final class pi extends DualLinkNode {
         try {
           if (!param1) {
             var5 = (PacketBuffer) null;
-            this.a((PacketBuffer) null, -61, 68);
+            this.decodePhraseField((PacketBuffer) null, -61, 68);
           }
           while (true) {
             var3_int = param0.readUnsignedByte((byte) 114);
             if (0 == var3_int) {
               return;
             }
-            this.a(param0, -305, var3_int);
+            this.decodePhraseField(param0, -305, var3_int);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -46,11 +46,11 @@ final class pi extends DualLinkNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    private final void a(PacketBuffer param0, int param1, int param2) {
+    private final void decodePhraseField(PacketBuffer param0, int param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_22_0 = null;
@@ -111,7 +111,7 @@ final class pi extends DualLinkNode {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -141,12 +141,12 @@ final class pi extends DualLinkNode {
             }
             return true;
           }
-          if (kc.field_d != 0) {
+          if (LoginCredentials.field_d != 0) {
             return true;
           }
-          m.field_h = m.field_h + 1;
+          PlayerStatsRequest.field_h = PlayerStatsRequest.field_h + 1;
           var1_int = 6;
-          if (0 == m.field_h % var1_int) {
+          if (0 == PlayerStatsRequest.field_h % var1_int) {
             for (var2 = 0; var2 < WidgetStyleProperties.field_E; var2++) {
               stackIn_20_0 = -1;
               stackIn_20_1 = ~WidgetStyleProperties.field_U[var2];
@@ -158,37 +158,37 @@ final class pi extends DualLinkNode {
               }
             }
           }
-          if (!(m.field_h <= 297) &&
-            326 > m.field_h) {
+          if (!(PlayerStatsRequest.field_h <= 297) &&
+            326 > PlayerStatsRequest.field_h) {
             var1_int = 14;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (m.field_h % var1_int == 0) {
-            if (196 < m.field_h &&
-              m.field_h < 297) {
-              if (i.field_i) {
+          if (PlayerStatsRequest.field_h % var1_int == 0) {
+            if (196 < PlayerStatsRequest.field_h &&
+              PlayerStatsRequest.field_h < 297) {
+              if (ReflectionCheckRequest.field_i) {
                 mg.field_q = mg.field_q - 1;
               } else {
                 mg.field_q = mg.field_q + 1;
               }
-              if (i.field_i &&
+              if (ReflectionCheckRequest.field_i &&
                 mg.field_q == 4) {
-                i.field_i = false;
+                ReflectionCheckRequest.field_i = false;
               } else {
                 if ((mg.field_q == 6)) {
-                  i.field_i = true;
+                  ReflectionCheckRequest.field_i = true;
                 }
               }
               decompiledFrameRemainder0 = false;
             }
             else {
               mg.field_q = mg.field_q + 1;
-              if (m.field_h < 196 &&
+              if (PlayerStatsRequest.field_h < 196 &&
                 mg.field_q == 4) {
                 mg.field_q = 0;
               }
-              if (m.field_h > 304 &&
-                m.field_h < 330) {
+              if (PlayerStatsRequest.field_h > 304 &&
+                PlayerStatsRequest.field_h < 330) {
                 mg.field_q = 7;
               } else {
                 if (mg.field_q >= UiWidget.field_f.length) {
@@ -197,12 +197,12 @@ final class pi extends DualLinkNode {
               }
             }
           }
-          if (102 < m.field_h) {
+          if (102 < PlayerStatsRequest.field_h) {
             var7 = 0;
             var2Lifetime1 = var7;
             var3 = (ki) (bd.field_b.beginBackward((byte) -117));
             while (var3 != null) {
-              var4 = m.field_h - (102 + DequeCursor.field_g[var7]);
+              var4 = PlayerStatsRequest.field_h - (102 + DequeCursor.field_g[var7]);
               stackIn_56_0 = ~var4;
               stackIn_56_1 = -1;
               if (stackIn_56_0 <= stackIn_56_1) {
@@ -227,18 +227,18 @@ final class pi extends DualLinkNode {
           if (param0 < 120) {
             field_p = (String) null;
           }
-          if (m.field_h == 330) {
+          if (PlayerStatsRequest.field_h == 330) {
             AccountServiceResult.a((byte) -71, ke.field_h[14]);
           }
-          if (m.field_h == 374) {
+          if (PlayerStatsRequest.field_h == 374) {
             AccountServiceResult.a((byte) -99, ke.field_h[12]);
           }
-          stackIn_76_0 = !(m.field_h <= 424);
+          stackIn_76_0 = !(PlayerStatsRequest.field_h <= 424);
           return stackIn_76_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "pi.E(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "pi.E(" + param0 + ')');
         }
     }
 
@@ -252,7 +252,7 @@ final class pi extends DualLinkNode {
         field_m = null;
     }
 
-    final void e(int param0) {
+    final void markResponseIdsAsGlobal(int param0) {
         int var2 = 0;
         int var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (this.field_q != null) {
@@ -265,13 +265,13 @@ final class pi extends DualLinkNode {
         }
     }
 
-    final String b(byte param0) {
+    final String getPhrasePreviewText(byte param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
         int var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param0 != -54) {
-          pi.clearDeclaredStaticReferences(62);
+          QuickChatPhraseDefinition.clearDeclaredStaticReferences(62);
         }
         StringBuilder var5 = new StringBuilder(80);
         StringBuilder var2 = var5;
@@ -286,7 +286,7 @@ final class pi extends DualLinkNode {
         return var2.toString();
     }
 
-    pi() {
+    QuickChatPhraseDefinition() {
     }
 
     final static String a(byte param0, CharSequence param1) {
@@ -300,7 +300,7 @@ final class pi extends DualLinkNode {
         try {
           if (param0 != 122) {
             var3 = (CharSequence) null;
-            pi.a((byte) -13, (CharSequence) null);
+            QuickChatPhraseDefinition.a((byte) -13, (CharSequence) null);
           }
           stackIn_3_0 = wg.a(false, param1, 17212);
           return stackIn_3_0;
@@ -314,7 +314,7 @@ final class pi extends DualLinkNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

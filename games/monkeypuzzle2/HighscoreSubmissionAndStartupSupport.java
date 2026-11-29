@@ -58,24 +58,24 @@ final class HighscoreSubmissionAndStartupSupport {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static d queueHighscoreSubmission(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, byte param8) {
-        d var9 = null;
+    final static HighscoreSubmission queueHighscoreSubmission(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, byte param8) {
+        HighscoreSubmission var9 = null;
         RuntimeException var9_ref = null;
         int var10 = 0;
-        d stackIn_1_0 = null;
+        HighscoreSubmission stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var10 = -126 % ((param8 + 23) / 61);
-          var9 = new d(param5, param1, param6, param3, param0, param2, param4);
+          var9 = new HighscoreSubmission(param5, param1, param6, param3, param0, param2, param4);
           wk.field_b.addFirst(-8212, var9);
-          IntrusiveDeque.a(param7, var9, true);
+          IntrusiveDeque.writeHighscoreSubmission(param7, var9, true);
           stackIn_1_0 = var9;
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -88,7 +88,7 @@ final class HighscoreSubmissionAndStartupSupport {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -161,7 +161,7 @@ final class HighscoreSubmissionAndStartupSupport {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -196,7 +196,7 @@ final class HighscoreSubmissionAndStartupSupport {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 

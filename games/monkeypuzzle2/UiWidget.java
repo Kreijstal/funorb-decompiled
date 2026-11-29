@@ -94,7 +94,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -132,7 +132,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -160,14 +160,14 @@ class UiWidget extends IntrusiveNode {
             stackIn_4_0 = null;
             return (AccountServiceResult) (stackIn_4_0);
           }
-          if (f.field_i == ed.field_c &&
-            param0.equals(pi.field_p)) {
+          if (AccountIdCredentials.field_i == ed.field_c &&
+            param0.equals(QuickChatPhraseDefinition.field_p)) {
             ed.field_c = HighscoreSubmissionAndStartupSupport.field_a;
             stackIn_11_0 = w.field_c;
             return stackIn_11_0;
           }
           ed.field_c = cf.field_b;
-          pi.field_p = param0;
+          QuickChatPhraseDefinition.field_p = param0;
           w.field_c = null;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
@@ -181,7 +181,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -210,7 +210,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -249,7 +249,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -335,7 +335,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -385,7 +385,7 @@ class UiWidget extends IntrusiveNode {
         try {
           this.field_t = param4;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "we.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "we.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -442,7 +442,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -466,7 +466,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -543,7 +543,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -597,7 +597,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -612,7 +612,7 @@ class UiWidget extends IntrusiveNode {
           this.field_o = param5;
           this.field_p = param3;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "we.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "we.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -643,8 +643,8 @@ class UiWidget extends IntrusiveNode {
               var5 != 0) {
               this.handleWheel(p.field_a, this, ei.field_a, param1, param0, DirectByteStorage.field_d, -118);
             }
-            if (kc.field_d != 0) {
-              if (!this.pointerPressed(param1, qg.field_c, kc.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
+            if (LoginCredentials.field_d != 0) {
+              if (!this.pointerPressed(param1, qg.field_c, LoginCredentials.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
                 if (var5 != 0) {
                   this.blur(13104);
                   if (var7 != 0) {
@@ -666,12 +666,12 @@ class UiWidget extends IntrusiveNode {
               return param3;
             }
             this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
-            var8 = od.field_n;
+            var8 = AlternateAccountIdCredentials.field_n;
             if (var8 != null) {
               if (var8.field_o instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var8.field_o)).widgetDropped((DropTargetWidgetContainer) null, (byte) -27, var8);
               }
-              od.field_n = null;
+              AlternateAccountIdCredentials.field_n = null;
             }
             q.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
@@ -682,7 +682,7 @@ class UiWidget extends IntrusiveNode {
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
-          if (kc.field_d == 0) {
+          if (LoginCredentials.field_d == 0) {
             q.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
@@ -698,8 +698,8 @@ class UiWidget extends IntrusiveNode {
             this.handleWheel(p.field_a, this, ei.field_a, param1, param0, DirectByteStorage.field_d, -118);
           }
           boolean decompiledFrameRemainder0 = true;
-          if (kc.field_d != 0) {
-            if ((!this.pointerPressed(param1, qg.field_c, kc.field_d, -1625, this, DirectByteStorage.field_e, param0)) &&
+          if (LoginCredentials.field_d != 0) {
+            if ((!this.pointerPressed(param1, qg.field_c, LoginCredentials.field_d, -1625, this, DirectByteStorage.field_e, param0)) &&
               (decompiledFrameRemainder0 = (var5 != 0))) {
               this.blur(13104);
             }
@@ -718,12 +718,12 @@ class UiWidget extends IntrusiveNode {
             return param3;
           }
           this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
-          var17 = od.field_n;
+          var17 = AlternateAccountIdCredentials.field_n;
           if (var17 != null) {
             if (var17.field_o instanceof WidgetDropListener) {
               ((WidgetDropListener) (var17.field_o)).widgetDropped((DropTargetWidgetContainer) null, (byte) -27, var17);
             }
-            od.field_n = null;
+            AlternateAccountIdCredentials.field_n = null;
           }
           q.field_a = SecondaryNodeDeque.field_a;
           ef.a(107, this.getTooltipText((byte) 54));
@@ -736,7 +736,7 @@ class UiWidget extends IntrusiveNode {
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
           }
-          if (kc.field_d == 0) {
+          if (LoginCredentials.field_d == 0) {
             q.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
             return param3;
@@ -751,8 +751,8 @@ class UiWidget extends IntrusiveNode {
             var5Lifetime1 != 0) {
             this.handleWheel(p.field_a, this, ei.field_a, param1, param0, DirectByteStorage.field_d, -118);
           }
-          if (kc.field_d != 0) {
-            if (!this.pointerPressed(param1, qg.field_c, kc.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
+          if (LoginCredentials.field_d != 0) {
+            if (!this.pointerPressed(param1, qg.field_c, LoginCredentials.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
               this.blur(13104);
             }
             param3 = false;
@@ -768,12 +768,12 @@ class UiWidget extends IntrusiveNode {
             return param3;
           }
           this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
-          var21 = od.field_n;
+          var21 = AlternateAccountIdCredentials.field_n;
           if (var21 != null) {
             if (var21.field_o instanceof WidgetDropListener) {
               ((WidgetDropListener) (var21.field_o)).widgetDropped((DropTargetWidgetContainer) null, (byte) -27, var21);
             }
-            od.field_n = null;
+            AlternateAccountIdCredentials.field_n = null;
           }
           q.field_a = SecondaryNodeDeque.field_a;
           ef.a(107, this.getTooltipText((byte) 54));
@@ -781,7 +781,7 @@ class UiWidget extends IntrusiveNode {
         }
         if (0 != DirectByteStorage.field_d) {
           if (var5Lifetime1 == 0) {
-            if (kc.field_d == 0) {
+            if (LoginCredentials.field_d == 0) {
               if (SecondaryNodeDeque.field_a != 0) {
                 q.field_a = SecondaryNodeDeque.field_a;
                 ef.a(107, this.getTooltipText((byte) 54));
@@ -793,19 +793,19 @@ class UiWidget extends IntrusiveNode {
                 return param3;
               }
               this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
-              var22 = od.field_n;
+              var22 = AlternateAccountIdCredentials.field_n;
               var6 = var22;
               if (var22 != null) {
                 if (var22.field_o instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var22.field_o)).widgetDropped((DropTargetWidgetContainer) null, (byte) -27, var22);
                 }
-                od.field_n = null;
+                AlternateAccountIdCredentials.field_n = null;
               }
               q.field_a = SecondaryNodeDeque.field_a;
               ef.a(107, this.getTooltipText((byte) 54));
               return param3;
             }
-            if (this.pointerPressed(param1, qg.field_c, kc.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
+            if (this.pointerPressed(param1, qg.field_c, LoginCredentials.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
               param3 = false;
             } else {
             }
@@ -820,13 +820,13 @@ class UiWidget extends IntrusiveNode {
               return param3;
             }
             this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
-            var29 = od.field_n;
+            var29 = AlternateAccountIdCredentials.field_n;
             var6Lifetime2 = var29;
             if (var29 != null) {
               if (var29.field_o instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var29.field_o)).widgetDropped((DropTargetWidgetContainer) null, (byte) -27, var29);
               }
-              od.field_n = null;
+              AlternateAccountIdCredentials.field_n = null;
             }
             q.field_a = SecondaryNodeDeque.field_a;
             ef.a(107, this.getTooltipText((byte) 54));
@@ -835,23 +835,23 @@ class UiWidget extends IntrusiveNode {
           this.handleWheel(p.field_a, this, ei.field_a, param1, param0, DirectByteStorage.field_d, -118);
         }
         regionExit1: {
-          if (kc.field_d == 0) {
+          if (LoginCredentials.field_d == 0) {
             if (((SecondaryNodeDeque.field_a == 0)) &&
               ((0 != q.field_a))) {
               this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
-              var30 = od.field_n;
+              var30 = AlternateAccountIdCredentials.field_n;
               var6Lifetime1 = var30;
               if (var30 != null) {
                 if (var30.field_o instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var30.field_o)).widgetDropped((DropTargetWidgetContainer) null, (byte) -27, var30);
                 }
-                od.field_n = null;
+                AlternateAccountIdCredentials.field_n = null;
               }
             }
             break regionExit1;
           }
           regionExit2: {
-            if (this.pointerPressed(param1, qg.field_c, kc.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
+            if (this.pointerPressed(param1, qg.field_c, LoginCredentials.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
               param3 = false;
             } else {
               if (var5Lifetime1 != 0) {
@@ -861,7 +861,7 @@ class UiWidget extends IntrusiveNode {
                   if (SecondaryNodeDeque.field_a == 0 &&
                     0 != q.field_a) {
                     this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
-                    var31 = od.field_n;
+                    var31 = AlternateAccountIdCredentials.field_n;
                     var6Lifetime1Lifetime1 = var31;
                     if (var31 == null) {
                       break regionExit1;
@@ -869,7 +869,7 @@ class UiWidget extends IntrusiveNode {
                     if (var31.field_o instanceof WidgetDropListener) {
                       ((WidgetDropListener) (var31.field_o)).widgetDropped((DropTargetWidgetContainer) null, (byte) -27, var31);
                     }
-                    od.field_n = null;
+                    AlternateAccountIdCredentials.field_n = null;
                   }
                   break regionExit2;
                 }
@@ -878,14 +878,14 @@ class UiWidget extends IntrusiveNode {
             if (SecondaryNodeDeque.field_a == 0 &&
               0 != q.field_a) {
               this.pointerReleased(param1, ei.field_a, this, p.field_a, 0, param0);
-              var32 = od.field_n;
+              var32 = AlternateAccountIdCredentials.field_n;
               if (var32 == null) {
                 break regionExit1;
               }
               if (var32.field_o instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var32.field_o)).widgetDropped((DropTargetWidgetContainer) null, (byte) -27, var32);
               }
-              od.field_n = null;
+              AlternateAccountIdCredentials.field_n = null;
             }
           }
         }

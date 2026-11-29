@@ -30,7 +30,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           }
           ve.switchTrackerMusic(82, 0, 0, param1);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "bl.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "bl.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

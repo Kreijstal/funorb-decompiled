@@ -39,7 +39,7 @@ final class PcmResampler {
           var4 = GameSocketAndFontSupport.field_b[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
-            var5[var6] = fk.field_d[BufferedRandomAccessFile.bitwiseAnd((int) var4[var6], 255)];
+            var5[var6] = LoginCredentialKind.field_d[BufferedRandomAccessFile.bitwiseAnd((int) var4[var6], 255)];
           }
           var1[var2] = new Sprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], var5);
         }
@@ -136,7 +136,7 @@ final class PcmResampler {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -149,26 +149,26 @@ final class PcmResampler {
           param0.addMouseMotionListener(UiWidget.field_n);
           param0.addFocusListener(UiWidget.field_n);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "o.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "o.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static de a(int param0, int param1, int param2, int param3, int param4) {
+    final static HighscoreTableRequest a(int param0, int param1, int param2, int param3, int param4) {
         int var7 = MonkeyPuzzle2.field_F ? 1 : 0;
-        de var5 = (de) (AsyncUrlDownload.field_d.beginBackward((byte) -117));
+        HighscoreTableRequest var5 = (HighscoreTableRequest) (AsyncUrlDownload.field_d.beginBackward((byte) -117));
         int var6 = -26 / ((11 - param4) / 54);
         while (var5 != null) {
           if (~param0 == ~var5.field_k) {
             return var5;
           }
-          var5 = (de) (AsyncUrlDownload.field_d.nextBackward((byte) 63));
+          var5 = (HighscoreTableRequest) (AsyncUrlDownload.field_d.nextBackward((byte) 63));
         }
-        var5 = new de();
+        var5 = new HighscoreTableRequest();
         var5.field_e = param3;
         var5.field_h = param1;
         var5.field_k = param0;
         AsyncUrlDownload.field_d.addFirst(-8212, var5);
-        w.a(-95, param2, var5);
+        w.writeHighscoreTableRequest(-95, param2, var5);
         return var5;
     }
 
@@ -197,7 +197,7 @@ final class PcmResampler {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

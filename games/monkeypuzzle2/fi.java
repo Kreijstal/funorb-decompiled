@@ -15,12 +15,12 @@ final class fi {
         GameSocketAndFontSupport.clearSharedInputHandler(true);
         MatchingFieldValidator.c(false);
         sc.b(param0);
-        if (!bd.a(param0 + 25951)) {
+        if (!bd.hasLoginOrGameSocket(param0 + 25951)) {
           PacketBuffer.a(-1);
           return;
         }
-        SectorCacheStore.field_c.b(true, 1);
-        SocketConnector.a((byte) -71, 0);
+        SectorCacheStore.field_c.writeCipheredByte(true, 1);
+        SocketConnector.flushGamePackets((byte) -71, 0);
         PacketBuffer.a(-1);
     }
 

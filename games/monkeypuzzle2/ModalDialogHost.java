@@ -23,7 +23,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3.field_z = true;
           var3.takeFocus((UiWidget) (this), false);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "kj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "kj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -61,7 +61,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (!wg.a(param3, param0, param1, -3)) {
             return null;
           }
-          stackIn_6_0 = od.b(param2 - 17093);
+          stackIn_6_0 = AlternateAccountIdCredentials.buildFirstDecodedRgbSprite(param2 - 17093);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -73,7 +73,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -112,14 +112,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final static boolean m(int param0) {
         int var2 = 0;
-        i var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        i var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var4 = (i) (WidgetContainer.field_v.beginBackward((byte) -117));
+          var4 = (ReflectionCheckRequest) (WidgetContainer.field_v.beginBackward((byte) -117));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -138,7 +138,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1_ref), "kj.B(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1_ref), "kj.B(" + param0 + ')');
         }
     }
 
@@ -205,14 +205,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           IOException var15 = null;
           RuntimeException var15_ref = null;
           try {
-            MonkeyPuzzle2.field_D = new hb(param9);
-            SectorCacheStore.field_c = new hb(param3);
+            MonkeyPuzzle2.field_D = new GamePacketBuffer(param9);
+            SectorCacheStore.field_c = new GamePacketBuffer(param3);
             IntrusiveDeque.field_g = param13;
             j.field_a = param10;
             mb.field_c = param2;
             me.field_e = param8;
-            od.field_l = param7;
-            kc.field_c = param4;
+            AlternateAccountIdCredentials.field_l = param7;
+            LoginCredentials.field_c = param4;
             mk.field_h = param5;
             rl.field_a = param0;
             HighscoreSubmissionAndStartupSupport.field_d = param6;
@@ -247,7 +247,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw la.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

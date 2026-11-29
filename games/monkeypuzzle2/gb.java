@@ -27,7 +27,7 @@ final class gb extends IntrusiveNode {
     }
 
     final static void a(int param0) {
-        fk.field_d = null;
+        LoginCredentialKind.field_d = null;
         if (param0 >= -41) {
           return;
         }
@@ -39,25 +39,25 @@ final class gb extends IntrusiveNode {
     }
 
     final static boolean a(boolean param0) {
-        if (rc.field_f == -1) {
+        if (TextAccountCredentials.field_f == -1) {
           if (!hj.a(1, true)) {
             return false;
           }
-          rc.field_f = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
+          TextAccountCredentials.field_f = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
           MonkeyPuzzle2.field_D.position = 0;
         }
-        if (-2 == rc.field_f) {
+        if (-2 == TextAccountCredentials.field_f) {
           if (!hj.a(2, true)) {
             return false;
           }
-          rc.field_f = MonkeyPuzzle2.field_D.readUnsignedShort(17277);
+          TextAccountCredentials.field_f = MonkeyPuzzle2.field_D.readUnsignedShort(17277);
           MonkeyPuzzle2.field_D.position = 0;
         }
         if (param0) {
-          return hj.a(rc.field_f, param0);
+          return hj.a(TextAccountCredentials.field_f, param0);
         }
         field_i = 83;
-        return hj.a(rc.field_f, param0);
+        return hj.a(TextAccountCredentials.field_f, param0);
     }
 
     final void c(byte param0) {
@@ -127,7 +127,7 @@ final class gb extends IntrusiveNode {
           this.field_m = false;
           this.field_k = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "gb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -140,7 +140,7 @@ final class gb extends IntrusiveNode {
           this.field_k = param0;
           this.field_g[1] = param2;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "gb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

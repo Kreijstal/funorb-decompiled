@@ -64,7 +64,7 @@ final class IterableNodeHashTable implements Iterable {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -97,7 +97,7 @@ final class IterableNodeHashTable implements Iterable {
         RuntimeException decompiledCaughtException = null;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var5 = hb.field_l;
+          var5 = GamePacketBuffer.field_l;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;
@@ -119,7 +119,7 @@ final class IterableNodeHashTable implements Iterable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1_ref), "dc.E(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1_ref), "dc.E(" + param0 + ')');
         }
     }
 
@@ -146,7 +146,7 @@ final class IterableNodeHashTable implements Iterable {
           param2.previous.next = param2;
           param2.key = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "dc.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "dc.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

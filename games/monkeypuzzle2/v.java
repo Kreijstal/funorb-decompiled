@@ -15,7 +15,7 @@ final class v {
             field_c = false;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "v.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "v.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -26,10 +26,10 @@ final class v {
           GameApplet.field_k = AudioOutput.createOutput(param3, param4, 0, 22050);
           qb.field_c = new PcmStreamMixer();
           ValidationStatusIcon.field_B.setRootStream(qb.field_c);
-          i.field_p = new PcmStreamMixer();
-          GameApplet.field_k.setRootStream(i.field_p);
+          ReflectionCheckRequest.field_p = new PcmStreamMixer();
+          GameApplet.field_k.setRootStream(ReflectionCheckRequest.field_p);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "v.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "v.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 

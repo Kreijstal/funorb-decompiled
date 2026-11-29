@@ -52,7 +52,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               this.checkedName = param0;
               this.nameAvailable = var3.success;
             } else {
-              stackIn_10_0 = f.field_g;
+              stackIn_10_0 = AccountIdCredentials.field_g;
               return stackIn_10_0;
             }
           }
@@ -72,7 +72,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -108,7 +108,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -146,7 +146,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var6 = (CharSequence) ((Object) param1);
-          var3 = pi.a((byte) 122, var6);
+          var3 = QuickChatPhraseDefinition.a((byte) 122, var6);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;
@@ -183,7 +183,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -194,13 +194,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         int var2 = 0;
         int[] var3 = null;
         int[] var4 = null;
-        hb var5 = null;
+        GamePacketBuffer var5 = null;
         int var6 = 0;
         int var8 = 0;
         int[] var10 = null;
         int[] var11 = null;
-        vl var12 = null;
-        hb var13 = null;
+        PendingGameProgressWrite var12 = null;
+        GamePacketBuffer var13 = null;
         k var14 = null;
         int[] var15 = null;
         Object var16 = null;
@@ -238,7 +238,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return;
           }
           if (var2 == 1) {
-            var12 = (vl) (NetworkArchiveRequest.field_s.beginBackward((byte) -117));
+            var12 = (PendingGameProgressWrite) (NetworkArchiveRequest.field_s.beginBackward((byte) -117));
             if (var12 == null) {
               PacketBuffer.a(-1);
               return;
@@ -264,7 +264,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "hh.F(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "hh.F(" + param0 + ')');
         }
     }
 
@@ -304,7 +304,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 }

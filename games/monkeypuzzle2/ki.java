@@ -51,7 +51,7 @@ final class ki extends DualLinkNode {
               if (fieldTemp$0 == 4) {
                 this.field_C = 0;
               }
-              this.field_I = nh.field_f[this.field_n][this.field_i][this.field_C];
+              this.field_I = DelayedIncomingPacket.field_f[this.field_n][this.field_i][this.field_C];
             }
           } else {
             if (this.field_z % 100 < 32 &&
@@ -61,7 +61,7 @@ final class ki extends DualLinkNode {
               if (fieldTemp$1 == 4) {
                 this.field_C = 0;
               }
-              this.field_I = nh.field_f[this.field_n][this.field_i][this.field_C];
+              this.field_I = DelayedIncomingPacket.field_f[this.field_n][this.field_i][this.field_C];
             }
           }
         } else {
@@ -85,7 +85,7 @@ final class ki extends DualLinkNode {
               if (fieldTemp$3 == 4) {
                 this.field_C = 0;
               }
-              this.field_I = hb.field_m[this.field_l][this.field_C];
+              this.field_I = GamePacketBuffer.field_m[this.field_l][this.field_C];
             }
           }
         }
@@ -127,7 +127,7 @@ final class ki extends DualLinkNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -150,13 +150,13 @@ final class ki extends DualLinkNode {
           560.0f <= this.field_B - (float)this.field_G) {
           var2 = 0;
           if (!(80.0f >= (float)this.field_G + this.field_B)) {
-            stackIn_17_0 = (!nh.a(560, 0, (int)this.field_q, (int)(this.field_D + this.field_q), -5425, 560, (int)(this.field_B + this.field_v), (int)this.field_B, 480)) ? 0 : 1;
+            stackIn_17_0 = (!DelayedIncomingPacket.a(560, 0, (int)this.field_q, (int)(this.field_D + this.field_q), -5425, 560, (int)(this.field_B + this.field_v), (int)this.field_B, 480)) ? 0 : 1;
             var2Lifetime1 = stackIn_17_0;
             if (var2Lifetime1 != 0) {
               this.field_B = (float)(ll.field_a + this.field_G);
             }
           } else {
-            stackIn_11_0 = (!nh.a(80, 0, (int)this.field_q, (int)(this.field_q + this.field_D), -5425, 80, (int)(this.field_v + this.field_B), (int)this.field_B, 480)) ? 0 : 1;
+            stackIn_11_0 = (!DelayedIncomingPacket.a(80, 0, (int)this.field_q, (int)(this.field_q + this.field_D), -5425, 80, (int)(this.field_v + this.field_B), (int)this.field_B, 480)) ? 0 : 1;
             var2Lifetime1 = stackIn_11_0;
             if (var2Lifetime1 != 0) {
               this.field_B = (float)(ll.field_a - this.field_G);
@@ -166,7 +166,7 @@ final class ki extends DualLinkNode {
             Math.abs(-this.field_q + (float)ok.field_b) < 10.0f) {
             this.field_q = (float)ok.field_b;
           }
-          ib.c(100);
+          GameConnectionPhase.c(100);
           this.field_v = this.field_v * -1.0f;
         }
     }
@@ -180,7 +180,7 @@ final class ki extends DualLinkNode {
             this.f(113);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ki.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ki.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -188,11 +188,11 @@ final class ki extends DualLinkNode {
         try {
           int var2_int = 11 % ((-86 - param0) / 39);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ki.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ki.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, kc param1, boolean param2, boolean param3, boolean param4) {
+    final static void a(int param0, LoginCredentials param1, boolean param2, boolean param3, boolean param4) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -202,8 +202,8 @@ final class ki extends DualLinkNode {
         int var6 = 0;
         String var7 = null;
         try {
-          e.field_b[0] = pi.field_l.nextInt();
-          e.field_b[1] = pi.field_l.nextInt();
+          e.field_b[0] = QuickChatPhraseDefinition.field_l.nextInt();
+          e.field_b[1] = QuickChatPhraseDefinition.field_l.nextInt();
           e.field_b[3] = (int)ld.field_a;
           e.field_b[2] = (int)(ld.field_a >> 32);
           uc.field_a.position = 0;
@@ -216,7 +216,7 @@ final class ki extends DualLinkNode {
           if (!param2) {
             return;
           }
-          param1.a(121, uc.field_a);
+          param1.writeCredentials(121, uc.field_a);
           SectorCacheStore.field_c.position = 0;
           if (param3) {
             SectorCacheStore.field_c.writeByte(18, -49152);
@@ -226,7 +226,7 @@ final class ki extends DualLinkNode {
           SectorCacheStore.field_c.position = SectorCacheStore.field_c.position + 2;
           var5_int = SectorCacheStore.field_c.position;
           SectorCacheStore.field_c.writeInt(-803539344, mk.field_h);
-          SectorCacheStore.field_c.writeLong(od.field_l, (byte) -102);
+          SectorCacheStore.field_c.writeLong(AlternateAccountIdCredentials.field_l, (byte) -102);
           var6 = 0;
           if (mb.field_c) {
             var6 = var6 | 1;
@@ -251,7 +251,7 @@ final class ki extends DualLinkNode {
           }
           e.a(sd.field_a, fj.field_F, (byte) 92, SectorCacheStore.field_c, uc.field_a);
           SectorCacheStore.field_c.backpatchShortLength(6903, SectorCacheStore.field_c.position - var5_int);
-          SocketConnector.a((byte) -71, -1);
+          SocketConnector.flushGamePackets((byte) -71, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -263,7 +263,7 @@ final class ki extends DualLinkNode {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -319,7 +319,7 @@ final class ki extends DualLinkNode {
           }
           this.field_w = param0.readUnsignedByte((byte) 114);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ki.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ki.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -470,7 +470,7 @@ final class ki extends DualLinkNode {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -488,7 +488,7 @@ final class ki extends DualLinkNode {
               if (this.field_w != 3) {
                 if (this.field_w != 4) {
                   if (5 == this.field_w) {
-                    this.field_I = hb.field_m[this.field_l][0];
+                    this.field_I = GamePacketBuffer.field_m[this.field_l][0];
                     this.field_z = pf.a((byte) -92, 2000);
                   } else {
                     if (this.field_w == 6) {
@@ -504,7 +504,7 @@ final class ki extends DualLinkNode {
             }
           }
         } else {
-          this.field_I = nh.field_f[this.field_n][this.field_i][0];
+          this.field_I = DelayedIncomingPacket.field_f[this.field_n][this.field_i][0];
           this.field_z = pf.a((byte) 51, 65) + 35;
         }
         var2 = -92 % ((76 - param0) / 41);

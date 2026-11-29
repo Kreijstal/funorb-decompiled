@@ -6,7 +6,7 @@ final class bd {
     static IntrusiveDeque field_c;
     static String field_a;
 
-    public static void a(byte param0) {
+    public static void clearLoginDialogReferences(byte param0) {
         field_b = null;
         field_a = null;
         field_c = null;
@@ -23,26 +23,26 @@ final class bd {
     final static void showLoginDialog(boolean param0, byte param1, boolean param2, String param3) {
         try {
           if (param1 != 98) {
-            bd.a((byte) 46);
+            bd.clearLoginDialogReferences((byte) 46);
           }
-          cd.a(param1 ^ -99);
+          RememberedLoginMethod.resetAccountFlowState(param1 ^ -99);
           wg.field_j.closeAllDialogs(param1 ^ 25);
-          j.field_e = new LoginPanel(IndexedSpriteState.field_b, (String) null, fk.field_a, param0, param2);
+          j.field_e = new LoginPanel(IndexedSpriteState.field_b, (String) null, LoginCredentialKind.field_a, param0, param2);
           StripedProgressWidget.field_C = new StandardContentDialog(wg.field_j, j.field_e);
           wg.field_j.showDialog((byte) -101, StripedProgressWidget.field_C);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasLoginOrGameSocket(int param0) {
         if (param0 != 25951) {
           return true;
         }
         if (null == IsaacRandom.field_g) {
           return false;
         }
-        if (dk.field_h.b(param0 - 25949)) {
+        if (dk.field_h.canReadLoginReplyOrGamePackets(param0 - 25949)) {
           return true;
         }
         return false;
@@ -58,15 +58,15 @@ final class bd {
     final static void showLoginDialogWithIntGuard(boolean param0, int param1, boolean param2, String param3) {
         try {
           if (param1 != 98) {
-            bd.a((byte) 46);
+            bd.clearLoginDialogReferences((byte) 46);
           }
-          cd.a(param1 ^ -99);
+          RememberedLoginMethod.resetAccountFlowState(param1 ^ -99);
           wg.field_j.closeAllDialogs(param1 ^ 25);
-          j.field_e = new LoginPanel(IndexedSpriteState.field_b, (String) null, fk.field_a, param0, param2);
+          j.field_e = new LoginPanel(IndexedSpriteState.field_b, (String) null, LoginCredentialKind.field_a, param0, param2);
           StripedProgressWidget.field_C = new StandardContentDialog(wg.field_j, j.field_e);
           wg.field_j.showDialog((byte) -101, StripedProgressWidget.field_C);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 }

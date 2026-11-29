@@ -17,7 +17,7 @@ final class tj {
           SoftwareRasterizer.setRasterBuffer(var1.field_l, var1.field_h, var1.field_m);
           SoftwareRasterizer.setClip(var1.field_j, var1.field_n, var1.field_e, var1.field_o);
           var1.field_l = null;
-          de.field_n.addFirst(-8212, var1);
+          HighscoreTableRequest.field_n.addFirst(-8212, var1);
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
@@ -25,7 +25,7 @@ final class tj {
         SoftwareRasterizer.setRasterBuffer(var1.field_l, var1.field_h, var1.field_m);
         SoftwareRasterizer.setClip(var1.field_j, var1.field_n, var1.field_e, var1.field_o);
         var1.field_l = null;
-        de.field_n.addFirst(-8212, var1);
+        HighscoreTableRequest.field_n.addFirst(-8212, var1);
     }
 
     final static Sprite[] a(int param0, ResourceArchive param1, int param2, byte param3) {
@@ -56,7 +56,7 @@ final class tj {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

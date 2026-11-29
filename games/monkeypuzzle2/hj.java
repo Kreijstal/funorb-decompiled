@@ -98,7 +98,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var4), "hj.F(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var4), "hj.F(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -121,7 +121,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.I(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.I(" + param0 + ')');
         }
     }
 
@@ -136,7 +136,7 @@ final class hj {
           this.field_Y = 0;
           this.field_nb = 0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hj.B(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hj.B(" + param0 + ')');
         }
     }
 
@@ -179,7 +179,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.G(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.G(" + param0 + ')');
         }
     }
 
@@ -200,7 +200,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.N(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.N(" + param0 + ')');
         }
     }
 
@@ -235,7 +235,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var7), "hj.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var7), "hj.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -246,7 +246,7 @@ final class hj {
           }
           IntHashTable.a(TextLayout.field_a, 112);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hj.P(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hj.P(" + param0 + ')');
         }
     }
 
@@ -270,7 +270,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.J(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.J(" + param0 + ')');
         }
     }
 
@@ -292,7 +292,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.D(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.D(" + param0 + ')');
         }
     }
 
@@ -305,7 +305,7 @@ final class hj {
           }
           int var2_int = -67 / ((param0 + 63) / 42);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hj.E(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hj.E(" + param0 + ')');
         }
     }
 
@@ -347,7 +347,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.H(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.H(" + param0 + ')');
         }
     }
 
@@ -358,7 +358,7 @@ final class hj {
           }
           field_D = null;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hj.M(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hj.M(" + param0 + ')');
         }
     }
 
@@ -382,7 +382,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2_ref), "hj.O(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2_ref), "hj.O(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -423,7 +423,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.A(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.A(" + param0 + ')');
         }
     }
 
@@ -456,7 +456,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.K(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.K(" + param0 + ')');
         }
     }
 
@@ -483,7 +483,7 @@ final class hj {
                   var2_int = param0 - MonkeyPuzzle2.field_D.position;
                 }
                 IsaacRandom.field_g.readFully(var2_int, param1, MonkeyPuzzle2.field_D.payload, MonkeyPuzzle2.field_D.position);
-                d.field_k = pf.correctedCurrentTimeMillis(0);
+                HighscoreSubmission.field_k = pf.correctedCurrentTimeMillis(0);
                 MonkeyPuzzle2.field_D.position = MonkeyPuzzle2.field_D.position + var2_int;
                 if (param0 > MonkeyPuzzle2.field_D.position) {
                   return false;
@@ -492,7 +492,7 @@ final class hj {
                 return true;
               }
               if (var2_int >= 0 &&
-                wf.a(55) <= 30000L) {
+                PendingIntegerRecordWrite.getGameSocketIdleMillis(55) <= 30000L) {
                 return false;
               }
               PacketBuffer.a(-1);
@@ -505,7 +505,7 @@ final class hj {
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var2_ref = (RuntimeException) (Object) decompiledCaughtException;
-            throw la.wrapClientException((Throwable) ((Object) var2_ref), "hj.L(" + param0 + ',' + param1 + ')');
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2_ref), "hj.L(" + param0 + ',' + param1 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -563,7 +563,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.R(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.R(" + param0 + ')');
         }
     }
 
@@ -610,7 +610,7 @@ final class hj {
         int var8Lifetime2;
         var13 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          if (0 != kc.field_d &&
+          if (0 != LoginCredentials.field_d &&
             13 == this.field_jb) {
             this.a(false);
             ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].c((byte) -87);
@@ -684,23 +684,23 @@ final class hj {
               }
               var4Lifetime4 = (DebouncedFieldValidator.field_f.field_d ^ DropTargetWidgetContainer.field_H + DebouncedFieldValidator.field_f.field_A) % 5;
               if (0 == var4Lifetime4) {
-                IndexedSpriteState.field_g = IndexedSpriteState.field_g | jc.field_e + b.field_m << 17;
+                IndexedSpriteState.field_g = IndexedSpriteState.field_g | jc.field_e + CacheValueEntry.field_m << 17;
               } else {
                 if (var4Lifetime4 == 1) {
-                  b.field_m = b.field_m + sd.field_e;
+                  CacheValueEntry.field_m = CacheValueEntry.field_m + sd.field_e;
                   jc.field_e = jc.field_e + 1;
                 } else {
                   if (var4Lifetime4 == 2) {
                     jc.field_e = jc.field_e - 1;
-                    b.field_m = b.field_m - sd.field_e;
+                    CacheValueEntry.field_m = CacheValueEntry.field_m - sd.field_e;
                   } else {
                     if (var4Lifetime4 != 3) {
                       if (var4Lifetime4 == 4) {
-                        b.field_m = b.field_m - jc.field_e;
+                        CacheValueEntry.field_m = CacheValueEntry.field_m - jc.field_e;
                         sd.field_e = sd.field_e - 1;
                       }
                     } else {
-                      b.field_m = b.field_m + jc.field_e;
+                      CacheValueEntry.field_m = CacheValueEntry.field_m + jc.field_e;
                       sd.field_e = sd.field_e + 1;
                     }
                   }
@@ -1145,16 +1145,16 @@ final class hj {
                         }
                       }
                     }
-                    nh.b((byte) 107);
+                    DelayedIncomingPacket.b((byte) 107);
                     PcmOutputWorker.a(this.field_O, -6961);
                     AccountNameAvailabilityValidator.f(8500);
                     this.d((byte) 56);
                     if (this.field_u != 2 &&
-                      hl.a(1, -AwtRasterBuffer.field_a[0][0].field_n + (-13 + this.field_k), this.field_M - 100) < 100) {
+                      ChatMessage.a(1, -AwtRasterBuffer.field_a[0][0].field_n + (-13 + this.field_k), this.field_M - 100) < 100) {
                       this.field_u = 2;
                       AccountServiceResult.a((byte) -116, ke.field_h[19]);
                     }
-                    rc.a(this.field_mb, this.field_s, (byte) -111);
+                    TextAccountCredentials.a(this.field_mb, this.field_s, (byte) -111);
                     if (0 > LabeledWidgetContainer.field_D &&
                       this.field_u == 2) {
                       if (vj.a(IterableNodeHashTable.field_c, 1) == TextLayout.field_a) {
@@ -1165,9 +1165,9 @@ final class hj {
                         this.field_jb = 4;
                         this.field_d = 0;
                         if (IterableNodeHashTable.field_c != 19) {
-                          TextHotspotBounds.a(50, b.field_l);
+                          TextHotspotBounds.a(50, CacheValueEntry.field_l);
                         } else {
-                          TextHotspotBounds.a(50, wf.field_h);
+                          TextHotspotBounds.a(50, PendingIntegerRecordWrite.field_h);
                         }
                       }
                       decompiledFrameRemainder0 = false;
@@ -1280,12 +1280,12 @@ final class hj {
           this.field_y = this.field_y + 1;
           if ((7 & this.field_d) == 0) {
             this.field_c = this.field_c + 1;
-            i.field_n = i.field_n + 1;
+            ReflectionCheckRequest.field_n = ReflectionCheckRequest.field_n + 1;
             if (this.field_c == 4) {
               this.field_c = 0;
             }
-            if (i.field_n == 6) {
-              i.field_n = 0;
+            if (ReflectionCheckRequest.field_n == 6) {
+              ReflectionCheckRequest.field_n = 0;
             }
           }
           if ((this.field_d & 15) == 0) {
@@ -1294,7 +1294,7 @@ final class hj {
               DialogMessagePane.field_G = 0;
             }
           }
-          if (this.field_y == m.field_i[0].field_n) {
+          if (this.field_y == PlayerStatsRequest.field_i[0].field_n) {
             this.field_y = 0;
           }
           if (param0 <= 64) {
@@ -1321,7 +1321,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.S(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.S(" + param0 + ')');
         }
     }
 
@@ -1405,17 +1405,17 @@ final class hj {
         var20 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (TextLayout.field_a == 2) {
-            var2_int = -(2 * m.field_i[0].field_n) + this.field_y;
+            var2_int = -(2 * PlayerStatsRequest.field_i[0].field_n) + this.field_y;
             var3 = 0;
-            while (m.field_i[0].field_n * 2 + this.field_y > var2_int) {
+            while (PlayerStatsRequest.field_i[0].field_n * 2 + this.field_y > var2_int) {
               incrementValue$0 = var3;
               var3++;
               var4 = incrementValue$0 + this.field_c;
               var4 = var4 % 4;
-              for (var5 = 0; var5 < 640; var5 = var5 + m.field_i[0].field_m) {
-                m.field_i[var4].drawOpaque(var5, var2_int);
+              for (var5 = 0; var5 < 640; var5 = var5 + PlayerStatsRequest.field_i[0].field_m) {
+                PlayerStatsRequest.field_i[var4].drawOpaque(var5, var2_int);
               }
-              var2_int = var2_int + m.field_i[0].field_n;
+              var2_int = var2_int + PlayerStatsRequest.field_i[0].field_n;
             }
           } else {
             if (TextLayout.field_a != 3) {
@@ -1543,7 +1543,7 @@ final class hj {
             TextLayout.field_a == 1) {
             ContentTransitionDialog.field_U[this.field_x].draw(this.field_X, this.field_h);
           }
-          for (var2_intLifetime2 = 0; var2_intLifetime2 < ib.field_c; var2_intLifetime2++) {
+          for (var2_intLifetime2 = 0; var2_intLifetime2 < GameConnectionPhase.field_c; var2_intLifetime2++) {
             var3Lifetime2 = pd.field_f[var2_intLifetime2] - (dj.field_a[0].field_m >> 1);
             var4Lifetime2 = 0;
             for (var5Lifetime2 = 0; var5Lifetime2 < mc.field_e[var2_intLifetime2].length; var5Lifetime2++) {
@@ -1771,7 +1771,7 @@ final class hj {
                     if (this.field_jb != 6) {
                       if (this.field_jb == 5) {
                         if (this.field_d < 32) {
-                          f.a(this.field_d, (byte) 117);
+                          AccountIdCredentials.drawBackgroundTileReveal(this.field_d, (byte) 117);
                         }
                         ph.field_d.drawOpaque(0, 0);
                         for (var12 = 0; var12 < SecondaryNodeDeque.field_c.length; var12++) {
@@ -1801,15 +1801,15 @@ final class hj {
                         var21 = 0;
                         var14 = var21;
                         while (var21 < 5) {
-                          nh.field_f[0][var21][this.field_Y].draw(-16 + (320 - 60 * var21 + 120), -(Math.abs(var21 - 2) * 10) + 360);
+                          DelayedIncomingPacket.field_f[0][var21][this.field_Y].draw(-16 + (320 - 60 * var21 + 120), -(Math.abs(var21 - 2) * 10) + 360);
                           var21++;
                         }
-                        f.a(64 - this.field_d, (byte) 111);
+                        AccountIdCredentials.drawBackgroundTileReveal(64 - this.field_d, (byte) 111);
                         if (600 < this.field_d) {
                           Bzip2State.field_D[4].drawWithVerticalOpacityGradient(0, 0, this.field_d - 600, -700 + this.field_d);
                         }
                         if (!(this.field_d <= 1000)) {
-                          f.a(this.field_d - 1000, (byte) 118);
+                          AccountIdCredentials.drawBackgroundTileReveal(this.field_d - 1000, (byte) 118);
                         }
                         decompiledFrameRemainder1 = false;
                       }
@@ -1824,11 +1824,11 @@ final class hj {
                       }
                       if (this.field_d > 350 &&
                         400 > this.field_d) {
-                        f.a(this.field_d - 350, (byte) 70);
+                        AccountIdCredentials.drawBackgroundTileReveal(this.field_d - 350, (byte) 70);
                       } else {
                         if (this.field_d >= 400 &&
                           this.field_d < 450) {
-                          f.a(400 - this.field_d + 50, (byte) 78);
+                          AccountIdCredentials.drawBackgroundTileReveal(400 - this.field_d + 50, (byte) 78);
                         }
                       }
                     }
@@ -1881,25 +1881,25 @@ final class hj {
                     }
                     if (this.field_d > 400 &&
                       this.field_d < 450) {
-                      f.a(this.field_d - 400, (byte) 126);
+                      AccountIdCredentials.drawBackgroundTileReveal(this.field_d - 400, (byte) 126);
                     } else {
                       if (this.field_d >= 450 &&
                         this.field_d < 500) {
-                        f.a(450 + (-this.field_d + 50), (byte) 111);
+                        AccountIdCredentials.drawBackgroundTileReveal(450 + (-this.field_d + 50), (byte) 111);
                       } else {
                         if (this.field_d > 800) {
-                          f.a(-800 + this.field_d, (byte) 123);
+                          AccountIdCredentials.drawBackgroundTileReveal(-800 + this.field_d, (byte) 123);
                         }
                       }
                     }
                   }
                 } else {
-                  f.a(50 - this.field_d, (byte) 97);
+                  AccountIdCredentials.drawBackgroundTileReveal(50 - this.field_d, (byte) 97);
                 }
               } else {
                 this.field_R.draw(150, 260);
                 this.field_f.draw(150, 340);
-                f.a(this.field_d, (byte) 110);
+                AccountIdCredentials.drawBackgroundTileReveal(this.field_d, (byte) 110);
               }
             }
           } else {
@@ -1910,9 +1910,9 @@ final class hj {
                 if (255 < var12) {
                   var12 = 255;
                 }
-                ma.a(ib.field_d, 0, 0, 480, var12, var13_int);
+                ma.a(GameConnectionPhase.field_d, 0, 0, 480, var12, var13_int);
               } else {
-                ib.field_d.drawOpaque(0, 0);
+                GameConnectionPhase.field_d.drawOpaque(0, 0);
               }
             }
           }
@@ -1923,7 +1923,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2), "hj.Q(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2), "hj.Q(" + param0 + ')');
         }
     }
 
@@ -1949,7 +1949,7 @@ final class hj {
         this.field_x = 1;
         try {
           rk.field_d = 5180;
-          b.field_m = 212;
+          CacheValueEntry.field_m = 212;
           h.field_a = 9170;
           sd.field_e = 4180;
           IndexedSpriteState.field_g = 0;
@@ -2016,7 +2016,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "hj.<init>()");
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "hj.<init>()");
         }
     }
 
@@ -2045,7 +2045,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var2_ref), "hj.O(" + param0 + ',' + param1 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var2_ref), "hj.O(" + param0 + ',' + param1 + ')');
         }
     }
 }

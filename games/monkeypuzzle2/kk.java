@@ -14,7 +14,7 @@ final class kk {
     private int field_i;
     private sg field_c;
 
-    final static byte[] a(int param0, hb param1, byte[] param2, byte param3) {
+    final static byte[] a(int param0, GamePacketBuffer param1, byte[] param2, byte param3) {
         byte[] stackIn_3_0 = null;
         byte[] stackIn_24_0 = null;
         RuntimeException stackIn_27_0 = null;
@@ -36,7 +36,7 @@ final class kk {
             stackIn_3_0 = (byte[]) null;
             return stackIn_3_0;
           }
-          var4_int = param1.f(8, param0);
+          var4_int = param1.readBits(8, param0);
           if (var4_int == 0) {
             return null;
           }
@@ -46,8 +46,8 @@ final class kk {
           }
           boolean decompiledFrameCompleted0 = true;
           boolean decompiledFrameCompleted1 = true;
-          var5 = param1.f(8, 3);
-          var6 = (byte)param1.f(8, 8);
+          var5 = param1.readBits(8, 3);
+          var6 = (byte)param1.readBits(8, 8);
           if (var5 <= 0) {
             var7 = 0;
             while (var4_int > var7) {
@@ -69,7 +69,7 @@ final class kk {
                 decompiledFrameCompleted0 = false;
                 break;
               }
-              stackIn_24_0[var7Lifetime1] = (byte)(var6 + param1.f(param3 - 91, var5));
+              stackIn_24_0[var7Lifetime1] = (byte)(var6 + param1.readBits(param3 - 91, var5));
               var7Lifetime1++;
             }
           }
@@ -93,7 +93,7 @@ final class kk {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param3).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -224,7 +224,7 @@ final class kk {
                     var3_ref_vk = BoundedRandomAccessFile.field_e;
                     var4Lifetime1 = var3_ref_vk.field_C + 200;
                     var5Lifetime1 = 4 + (var3_ref_vk.field_j + var3_ref_vk.field_D);
-                    var3_ref_vk.drawCentred(f.field_f, 320, var4Lifetime1, 1, -1);
+                    var3_ref_vk.drawCentred(AccountIdCredentials.field_f, 320, var4Lifetime1, 1, -1);
                     stackIn_60_0 = var3_ref_vk;
                     stackIn_61_1 = (FrameTimer.field_b != 0);
                     stackIn_63_2 = false;
@@ -282,7 +282,7 @@ final class kk {
             if (!ResourceArchive.isMessageDialogActive(false)) {
               return;
             }
-            var3Lifetime2 = hl.field_a;
+            var3Lifetime2 = ChatMessage.field_a;
             break;
           }
           if (var6 == 0) {
@@ -298,7 +298,7 @@ final class kk {
         if (32 < var3Lifetime2) {
           var3Lifetime2 = 32;
         }
-        var4Lifetime2 = hl.field_a * 3;
+        var4Lifetime2 = ChatMessage.field_a * 3;
         if (var4Lifetime2 > 128) {
           var4Lifetime2 = 128;
         }
@@ -342,7 +342,7 @@ final class kk {
             if (param1) {
               var5.drawParagraph(mk.field_j, 15, 53, -30 + var3, var4, 1, -1, 0, 0, 14);
             } else {
-              var6 = hb.a(false);
+              var6 = GamePacketBuffer.countMarkedTutorialHints(false);
               if (qb.field_b) {
                 stackIn_12_0 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(var6), Integer.toString(5)}, AccountCreationResultPanel.field_kb, true);
               } else {
@@ -364,7 +364,7 @@ final class kk {
             if (stackIn_15_0 <= stackIn_15_1) {
               var8 = var7_int % 4;
             }
-            nh.field_f[0][var6 % 5][var8].draw(-160 + 40 * var6 + (var3 >> 1), 15);
+            DelayedIncomingPacket.field_f[0][var6 % 5][var8].draw(-160 + 40 * var6 + (var3 >> 1), 15);
             var6++;
             var7_int++;
             continue;
@@ -385,7 +385,7 @@ final class kk {
           if ((3 == this.field_g ||
             this.field_g == 4) &&
             param0 >= 2) {
-            var3 = b.field_j[this.field_g][param0];
+            var3 = CacheValueEntry.field_j[this.field_g][param0];
             if (19 == var3) {
               return 30 + (this.field_f[param0].field_m + fl.field_a[this.field_g]);
             }
@@ -420,7 +420,7 @@ final class kk {
         int var2;
         int var3;
         BinaryBitmapFont var4;
-        de var5;
+        HighscoreTableRequest var5;
         String var6;
         String[] var7_ref_String__;
         int var7;
@@ -460,7 +460,7 @@ final class kk {
             var6 = ValidatedTextField.field_O;
             var7_ref_String__ = var5.field_g[ef.field_b];
             var19 = var5.field_i[ef.field_b];
-            var9 = ti.a(0, var5, ef.field_b, ProxyAuthenticationRequiredException.field_b);
+            var9 = ti.findSubmittedHighscoreRow(0, var5, ef.field_b, ProxyAuthenticationRequiredException.field_b);
             var10 = var4.field_C + 40;
             var11 = 0;
             scanLoop2: while (true) {
@@ -551,17 +551,17 @@ final class kk {
               this.field_e == 10 ||
               2 == this.field_e) {
               if (1 == var3) {
-                vl.field_g = 1;
+                PendingGameProgressWrite.field_g = 1;
               }
               if ((1 != var3 ||
                 var4 != 0) &&
                 (var3 == 0)) {
-                vl.field_g = 0;
+                PendingGameProgressWrite.field_g = 0;
                 if (var4 != 0) {
-                  vl.field_g = this.field_g;
+                  PendingGameProgressWrite.field_g = this.field_g;
                 }
               }} else {
-              vl.field_g = this.field_g;
+              PendingGameProgressWrite.field_g = this.field_g;
             }
             Bzip2State.field_f = this.field_e;
             MouseInputHandler.field_b = this.field_e;
@@ -579,7 +579,7 @@ final class kk {
             if (this.field_g == 7) {
               continue;
             }
-            this.field_e = vl.field_g;
+            this.field_e = PendingGameProgressWrite.field_g;
             if (1 == this.field_g) {
               this.field_e = -1;
               h.a(0, true);
@@ -700,7 +700,7 @@ final class kk {
             if (SecondaryNodeDeque.field_e == null) {
               return;
             }
-            stackIn_14_0 = fk.field_c;
+            stackIn_14_0 = LoginCredentialKind.field_c;
             stackIn_14_1 = 101;
             stackIn_14_2 = null;
             stackIn_14_3 = null;
@@ -769,7 +769,7 @@ final class kk {
         var14 = MonkeyPuzzle2.field_F ? 1 : 0;
         var4 = this.a((byte) -128, param1);
         var5 = this.a(param1, (byte) 52);
-        var6 = b.field_j[this.field_g][param1];
+        var6 = CacheValueEntry.field_j[this.field_g][param1];
         var7 = ma.field_a[var6];
         if (var7 == null) {
           var7 = "ERROR: missing text";
@@ -820,7 +820,7 @@ final class kk {
             stackIn_25_0 = IsaacRandom.field_e;
           }
           var13 = stackIn_25_0;
-          de.field_f.draw(146 * var13 / 256 - 2 + var12, 14);
+          HighscoreTableRequest.field_f.draw(146 * var13 / 256 - 2 + var12, 14);
           if (var14 != 0) {
             var10.drawCentred(var7, var8 >> 1, var10.field_C, var9, -1);
           }
@@ -969,7 +969,7 @@ final class kk {
           return 122;
         }
         var4 = 0;
-        while (b.field_j[this.field_g].length > var4) {
+        while (CacheValueEntry.field_j[this.field_g].length > var4) {
           var5 = this.a((byte) -128, var4);
           stackIn_12_0 = this.a(var4, (byte) 52);
           if (var6 != 0) {
@@ -1004,7 +1004,7 @@ final class kk {
           field_b = 52;
         }
         boolean decompiledFrameRemainder0 = true;
-        var4 = b.field_j[this.field_g][param0];
+        var4 = CacheValueEntry.field_j[this.field_g][param0];
         var5 = var4;
         if (var5 == 0) {
           if (this.field_c.g(0)) {
@@ -1209,7 +1209,7 @@ final class kk {
               if (!this.field_c.g(0)) {
                 break;
               }
-              hl.field_a = 0;
+              ChatMessage.field_a = 0;
               if (null != AwtRasterBuffer.field_f) {
                 rb.h(3591);
                 if (var8 == 0) {
@@ -1224,7 +1224,7 @@ final class kk {
               if (!this.field_c.g(0)) {
                 break;
               }
-              this.field_e = vl.field_g;
+              this.field_e = PendingGameProgressWrite.field_g;
               if (var8 == 0) {
                 break;
               }
@@ -1544,8 +1544,8 @@ final class kk {
         boolean decompiledFrameCompleted0 = true;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         this.field_g = param0;
-        this.field_c = new sg(b.field_j[param0].length);
-        this.field_f = new Sprite[b.field_j[param0].length];
+        this.field_c = new sg(CacheValueEntry.field_j[param0].length);
+        this.field_f = new Sprite[CacheValueEntry.field_j[param0].length];
         if (param0 != 2) {
           if (param0 != 3 &&
             param0 != 4) {
@@ -1559,7 +1559,7 @@ final class kk {
             this.field_a = new Sprite(380, 263);
           }
           var2 = 0;
-          while (b.field_j[param0].length > var2) {
+          while (CacheValueEntry.field_j[param0].length > var2) {
             this.field_f[var2] = new Sprite(tj.field_c[param0] - fl.field_a[param0], 40);
             var2++;
             if (var3 != 0) {
@@ -1572,7 +1572,7 @@ final class kk {
           if (param0 == 2 ||
             var3 != 0) {
             var2Lifetime1 = 0;
-            while (var2Lifetime1 < b.field_j[param0].length) {
+            while (var2Lifetime1 < CacheValueEntry.field_j[param0].length) {
               this.field_f[var2Lifetime1] = new Sprite((-fl.field_a[param0] + tj.field_c[param0] - 30) / 3, 40);
               var2Lifetime1++;
               if (var3 != 0) {
@@ -1608,19 +1608,19 @@ final class kk {
     private final int a(byte param0, int param1) {
         if (this.field_g == 2) {
           if (param1 < 3) {
-            return i.field_r[this.field_g];
+            return ReflectionCheckRequest.field_r[this.field_g];
           }
           if (param0 > -127) {
             this.a(false, false);
           }
-          return mc.field_b[this.field_g] + i.field_r[this.field_g];
+          return mc.field_b[this.field_g] + ReflectionCheckRequest.field_r[this.field_g];
         }
         if ((this.field_g == 3 ||
           this.field_g == 4) &&
           param1 >= 2) {
-          return mc.field_b[this.field_g] + i.field_r[this.field_g];
+          return mc.field_b[this.field_g] + ReflectionCheckRequest.field_r[this.field_g];
         }
-        return mc.field_b[this.field_g] * param1 + i.field_r[this.field_g];
+        return mc.field_b[this.field_g] * param1 + ReflectionCheckRequest.field_r[this.field_g];
     }
 
     static {

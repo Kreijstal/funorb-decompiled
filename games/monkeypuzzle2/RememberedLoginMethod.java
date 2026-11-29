@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cd {
+final class RememberedLoginMethod {
     private String field_a;
 
     final void rememberLoginMethod(boolean param0, java.applet.Applet param1) {
@@ -11,19 +11,19 @@ final class cd {
           }
           wg.a("jagex-last-login-method", param1, this.field_a, -26372, 31536000L);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "cd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "cd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    cd(String param0) {
+    RememberedLoginMethod(String param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "cd.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "cd.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final boolean a(String param0, int param1) {
+    final boolean matchesLoginMethod(String param0, int param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -32,7 +32,7 @@ final class cd {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -1) {
-            cd.a(51);
+            RememberedLoginMethod.resetAccountFlowState(51);
           }
           stackIn_3_0 = this.field_a.equals(param0);
           return stackIn_3_0;
@@ -46,11 +46,11 @@ final class cd {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void b(int param0) {
+    final static void pollClientDialogInput(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -75,22 +75,22 @@ final class cd {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.wrapClientException((Throwable) ((Object) var1), "cd.D(" + param0 + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) var1), "cd.D(" + param0 + ')');
         }
     }
 
-    final static void a(int param0) {
-        fk.field_a = false;
+    final static void resetAccountFlowState(int param0) {
+        LoginCredentialKind.field_a = false;
         ah.field_h = false;
-        MouseInputHandler.a(param0, true);
+        MouseInputHandler.queueAccountDialogAction(param0, true);
         ed.field_c = HighscoreSubmissionAndStartupSupport.field_a;
         BufferedRandomAccessFile.field_d = HighscoreSubmissionAndStartupSupport.field_a;
     }
 
-    final static void a(hl param0, byte param1) {
+    final static void appendUniqueChatMessage(ChatMessage param0, byte param1) {
         int var2_int = 0;
         RuntimeException runtimeException = null;
-        hl var3 = null;
+        ChatMessage var3 = null;
         int var4 = 0;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
@@ -117,7 +117,7 @@ final class cd {
           if (param1 != 20) {
             return;
           }
-          MouseInputHandler.a(param0, 6191);
+          MouseInputHandler.appendBoundedChatHistory(param0, 6191);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -129,7 +129,7 @@ final class cd {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
         }
     }
 

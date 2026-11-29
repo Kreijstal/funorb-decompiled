@@ -84,7 +84,7 @@ final class WidgetAppearanceState {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 
@@ -99,18 +99,18 @@ final class WidgetAppearanceState {
           qd.field_a = param1.readUnsignedShort(param0 + 17195) << 5;
           var2_int = param1.readUnsignedByte((byte) 114);
           qd.field_a = qd.field_a + (var2_int >> 3);
-          de.field_m = (7 & var2_int) << 18;
-          de.field_m = de.field_m + (param1.readUnsignedShort(17277) << 2);
+          HighscoreTableRequest.field_m = (7 & var2_int) << 18;
+          HighscoreTableRequest.field_m = HighscoreTableRequest.field_m + (param1.readUnsignedShort(17277) << 2);
           var2_intLifetime1 = param1.readUnsignedByte((byte) 114);
           AccountRequestState.field_a = (var2_intLifetime1 & 63) << 15;
-          de.field_m = de.field_m + (var2_intLifetime1 >> 6);
+          HighscoreTableRequest.field_m = HighscoreTableRequest.field_m + (var2_intLifetime1 >> 6);
           AccountRequestState.field_a = AccountRequestState.field_a + (param1.readUnsignedByte((byte) 114) << 7);
           var2_intLifetime2 = param1.readUnsignedByte((byte) 114);
           mk.field_i = 65536 & var2_intLifetime2 << 16;
           AccountRequestState.field_a = AccountRequestState.field_a + (var2_intLifetime2 >> 1);
           mk.field_i = mk.field_i + param1.readUnsignedShort(17277);
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hc.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hc.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -178,7 +178,7 @@ final class WidgetAppearanceState {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -286,7 +286,7 @@ final class WidgetAppearanceState {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw la.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -318,7 +318,7 @@ final class WidgetAppearanceState {
           param1.field_i = this.field_i;
           param1.field_b = this.field_b;
         } catch (RuntimeException runtimeException) {
-          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hc.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hc.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
