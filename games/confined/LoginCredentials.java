@@ -11,10 +11,10 @@ abstract class LoginCredentials {
 
     final static RgbSprite[] createThinBorderNineSlice(int param0, int param1, int param2, byte param3, int param4) {
         if (param3 == 2) {
-          return fa.createBeveledNineSlice(3, 1, param0, param1, param2, 1, param4, 1, (byte) -97);
+          return CheckboxWidget.createBeveledNineSlice(3, 1, param0, param1, param2, 1, param4, 1, (byte) -97);
         }
         field_b = (int[]) null;
-        return fa.createBeveledNineSlice(3, 1, param0, param1, param2, 1, param4, 1, (byte) -97);
+        return CheckboxWidget.createBeveledNineSlice(3, 1, param0, param1, param2, 1, param4, 1, (byte) -97);
     }
 
     public static void clearStaticReferences(byte param0) {

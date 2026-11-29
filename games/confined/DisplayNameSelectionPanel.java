@@ -134,7 +134,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_O = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(fa.field_Q, 0, 0, 0, 0, 16777215, -1, 3, 0, HomingMissile.field_cb.field_C, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(CheckboxWidget.field_Q, 0, 0, 0, 0, 16777215, -1, 3, 0, HomingMissile.field_cb.field_C, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(Confined.field_G, var1, (WidgetEventListener) null);
         this.field_Q = new InteractiveWidget(ta.field_a, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(AwtRasterBuffer.field_d, (WidgetEventListener) null);

@@ -155,7 +155,7 @@ class UiWidget extends IntrusiveNode {
           param0--;
           if (incrementValue$13 == 0) {
             ta.a(113, 76, DraggableWidgetContainer.field_J, 172, LoginPacketMethod.field_a);
-            ta.a(116, 118, ui.field_a, 124, ic.field_d);
+            ta.a(116, 118, ui.field_a, 124, BitLengthAndHudAssets.field_d);
             ta.a(120, 142, ui.field_a, 124, DropTargetWidgetContainer.field_L);
             ta.a(108, 166, ui.field_a, 124, HighscoresRequest.field_x);
             ta.a(96, 190, ui.field_a, 124, PlayerEnergyBolt.field_db);
@@ -199,9 +199,9 @@ class UiWidget extends IntrusiveNode {
           incrementValue$14 = param0;
           param0--;
           if (incrementValue$14 == 0) {
-            fa.field_U.draw(90, 160);
+            CheckboxWidget.field_U.draw(90, 160);
             ta.a(121, 204, DraggableWidgetContainer.field_J, 222, LoginPacketMethod.field_a);
-            ta.a(103, 246, ui.field_a, 174, ic.field_d);
+            ta.a(103, 246, ui.field_a, 174, BitLengthAndHudAssets.field_d);
             ta.a(120, 270, ui.field_a, 174, DropTargetWidgetContainer.field_L);
             ta.a(120, 294, ui.field_a, 174, HighscoresRequest.field_x);
             ta.a(102, 318, ui.field_a, 174, PlayerEnergyBolt.field_db);
@@ -212,7 +212,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(106, 528, DraggableWidgetContainer.field_J, 222, LoginPacketMethod.field_a);
             CachedArchiveSource.a(7370619, 170, (byte) 55, 294, 294, 154);
             CachedArchiveSource.a(7370619, 154, (byte) 49, 308, 294, 154);
-            WidgetAppearance.field_a.drawString(ol.field_b, 316, 160, 9805732, -1);
+            WidgetAppearance.field_a.drawString(ClientHudAndSessionSupport.field_b, 316, 160, 9805732, -1);
             WidgetAppearance.field_a.drawString(FullscreenNoticeType.field_d, 348, 192, 9805732, -1);
             WidgetAppearance.field_a.drawString(MatchingFieldValidator.field_h, 360, 216, 9805732, -1);
             WidgetAppearance.field_a.drawParagraph(AnimatedStoryPanel.field_m, 92, 60, 472, 100, 4243584, -1, 0, 0, 20);
@@ -270,9 +270,9 @@ class UiWidget extends IntrusiveNode {
                 SoftwareRasterizer.setClip(118, 288, 640, 307);
                 IntrusiveDeque.field_c.draw(-470, 224);
                 SoftwareRasterizer.resetClip();
-                ol.a(122, 30613, 2, 9, 232);
+                ClientHudAndSessionSupport.drawHudIconCount(122, 30613, 2, 9, 232);
                 WidgetAppearance.field_a.drawParagraph(ResizableModalDialog.field_Z, 178, 230, 252, 60, 4243584, -1, 0, 0, 20);
-                WidgetAppearance.field_a.drawRightAligned(b.field_j, 466, 296, 4243584, -1);
+                WidgetAppearance.field_a.drawRightAligned(CheckboxRenderer.field_j, 466, 296, 4243584, -1);
               }
               break;
             }
@@ -288,7 +288,7 @@ class UiWidget extends IntrusiveNode {
             WidgetAppearance.field_a.drawParagraph(ChargeCannonProjectile.field_fb, 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(StartupAssetAndAccountSupport.field_a, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(ShockwaveBlast.field_H, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{ic.field_d}, uh.field_d, 1177), 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{BitLengthAndHudAssets.field_d}, uh.field_d, 1177), 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           incrementValue$17 = param0;
           param0--;
@@ -298,10 +298,10 @@ class UiWidget extends IntrusiveNode {
             UiTheme.drawPowerUpIcon(false, 129, 11, 76);
             UiTheme.drawPowerUpIcon(false, 194, 6, 96);
             UiTheme.drawPowerUpIcon(false, 259, 13, 76);
-            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{EntityShieldEffects.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, MovingTunnelEntity.field_J, 1177), 132, 123, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{EntityShieldEffects.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, MovingTunnelEntity.field_J, 1177), 132, 123, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(WeightedCacheEntry.field_u, 152, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{PlayerEnergyBolt.field_db}, kn.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{PlayerEnergyBolt.field_db}, TunnelStarfield.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           if (param1 > -120) {
             return;
@@ -314,8 +314,8 @@ class UiWidget extends IntrusiveNode {
             UiTheme.drawPowerUpIcon(false, 129, 5, 96);
             UiTheme.drawPowerUpIcon(false, 194, 17, 76);
             QuickChatPhraseDefinition.drawRotatingModelPreview(259, 100, 128, 96, 0.2, ri.field_c);
-            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, ClusterMissileShell.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{UiTheme.field_r}, AsyncUrlDownload.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, ClusterMissileShell.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{UiTheme.field_r}, AsyncUrlDownload.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(EnemyFighter.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(NineSliceAndAchievementSupport.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
@@ -327,7 +327,7 @@ class UiWidget extends IntrusiveNode {
             UiTheme.drawPowerUpIcon(false, 129, 8, 76);
             UiTheme.drawPowerUpIcon(false, 194, 16, 96);
             QuickChatPhraseDefinition.drawRotatingModelPreview(259, 42, 128, 76, 0.2, DiskArchiveRequest.field_A);
-            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{r.field_b}, qm.field_A, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{r.field_b}, qm.field_A, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(SocketArchiveNetworkClient.field_q, 132, 123, 412, 40, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(DisplayNameSelectionPanel.field_S, 152, 168, 412, 80, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(GameAppletShell.field_g, 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
@@ -340,10 +340,10 @@ class UiWidget extends IntrusiveNode {
             UiTheme.drawPowerUpIcon(false, 129, 9, 96);
             UiTheme.drawPowerUpIcon(false, 194, 15, 76);
             UiTheme.drawPowerUpIcon(false, 259, 7, 96);
-            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{AwtRasterBuffer.field_g}, CanvasRasterBufferFactory.field_b, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{AwtRasterBuffer.field_g}, CanvasRasterBufferFactory.field_b, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(NineSliceAndAchievementSupport.field_e, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(field_D, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            WidgetAppearance.field_a.drawParagraph(vj.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(EmailAvailabilityQuery.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           incrementValue$21 = param0;
           param0--;

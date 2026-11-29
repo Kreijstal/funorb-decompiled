@@ -278,7 +278,7 @@ class RichTextWidget extends InteractiveWidget {
             if (var4 < 0) {
               var5 = TextLineMetrics.field_b;
             } else {
-              if (ij.field_q.field_i == var4) {
+              if (SkeletalAnimationRig.field_q.field_i == var4) {
                 var5 = cg.field_a;
               } else {
                 var5 = GzipDecompressor.field_c;
@@ -287,10 +287,10 @@ class RichTextWidget extends InteractiveWidget {
             var6 = ByteArrayPoolSupport.field_c[var3];
             if (2 == FaceNormal.field_a &&
               var2 == 1) {
-              if (UiWidget.field_s.length > jc.field_d.length) {
+              if (UiWidget.field_s.length > PacketAndLoadingSupport.field_d.length) {
                 stackIn_17_0 = UiWidget.field_s.length;
               } else {
-                stackIn_17_0 = jc.field_d.length;
+                stackIn_17_0 = PacketAndLoadingSupport.field_d.length;
               }
               var7 = stackIn_17_0;
               if (ArchiveProvider.field_e.length <= EntityMotionSnapshot.field_d.length) {
@@ -301,10 +301,10 @@ class RichTextWidget extends InteractiveWidget {
               var8 = stackIn_20_0;
               if (var3 >= 6 &&
                 var3 < 6 + var7) {
-                if (-var7 + (-6 + var3) + jc.field_d.length < 0) {
+                if (-var7 + (-6 + var3) + PacketAndLoadingSupport.field_d.length < 0) {
                   stackIn_26_0 = "";
                 } else {
-                  stackIn_26_0 = jc.field_d[var3 - 6 + (jc.field_d.length - var7)];
+                  stackIn_26_0 = PacketAndLoadingSupport.field_d[var3 - 6 + (PacketAndLoadingSupport.field_d.length - var7)];
                 }
                 var6 = stackIn_26_0;
               }
@@ -324,11 +324,11 @@ class RichTextWidget extends InteractiveWidget {
             stackIn_38_0 = -3;
             stackIn_38_1 = var6;
             stackIn_39_2 = !(var4 < 0);
-            var7Lifetime1 = PowerUpPickup.a(stackIn_38_0, stackIn_38_1, stackIn_39_2);
+            var7Lifetime1 = PowerUpPickup.measureMenuTextWidth(stackIn_38_0, stackIn_38_1, stackIn_39_2);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + StandardContentDialog.field_vb;
             if (var4 >= 0) {
               var1_int = var1_int + kb.field_b;
-              if (var4 != ij.field_q.field_i) {
+              if (var4 != SkeletalAnimationRig.field_q.field_i) {
                 stackIn_43_0 = db.field_v;
               } else {
                 stackIn_43_0 = SliderWidget.field_T;

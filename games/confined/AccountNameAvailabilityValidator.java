@@ -115,7 +115,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           }
           var5 = (CharSequence) ((Object) param1);
           if (!TunnelMesh.isValidPlayerName(var5, 13684)) {
-            stackIn_4_0 = fb.field_e;
+            stackIn_4_0 = AccountFormAndClientSupport.field_e;
             return stackIn_4_0;
           }
           if (!param1.equals(this.checkedName)) {
@@ -132,7 +132,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             stackIn_16_0 = TextHotspotBounds.field_q;
           } else {
-            stackIn_16_0 = fb.field_e;
+            stackIn_16_0 = AccountFormAndClientSupport.field_e;
           }
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

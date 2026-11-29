@@ -536,7 +536,7 @@ final class PlayerShip extends MovingTunnelEntity {
               this.field_vb = false;
             }
             if (this.field_vb && (-1 != IndexedSpriteState.field_l ||
-              b.field_f != 0)) {
+              CheckboxRenderer.field_f != 0)) {
               var10_doubleLifetime1 = 320.0;
               var12_double = 188.0;
               if (!ConfirmedEmailAvailabilityValidator.field_n) {
@@ -612,7 +612,7 @@ final class PlayerShip extends MovingTunnelEntity {
           var10 = mc.field_e[82] ? 1 : 0;
           if (!this.field_vb ||
             !this.field_Fb ||
-            b.field_f == 0) {
+            CheckboxRenderer.field_f == 0) {
             this.field_Fb = false;
             if (var32 != 0) {
               var10 = 1;

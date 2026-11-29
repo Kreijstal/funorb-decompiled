@@ -11,7 +11,7 @@ final class ArchiveStartupSupport {
           EntityShieldEffects.field_p = param6;
           Bzip2State.field_n = param7;
           DisplayMode.field_f = param3;
-          fa.field_P = param0;
+          CheckboxWidget.field_P = param0;
           DelayedServerPacket.field_n = param8;
           RegistrationAgreementPane.field_L = param5;
           if (param2 != 24774) {

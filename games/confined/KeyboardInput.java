@@ -10,9 +10,9 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
     static UiTheme field_d;
     static RgbSprite field_c;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAccountNameSeparator(int param0, char param1) {
         if (param0 != 175) {
-          KeyboardInput.a(-126, 'ﾻ');
+          KeyboardInput.isAccountNameSeparator(-126, 'ﾻ');
           if (160 == param1) {
             return true;
           }
@@ -52,7 +52,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               var2_int != 65535 &&
               WeightedCacheEntry.isSupportedCp1252KeyCharacter((char) var2_int, (byte) -18)) {
               var3 = ModalDialog.field_W + 1 & 127;
-              if (ic.field_b != var3) {
+              if (BitLengthAndHudAssets.field_b != var3) {
                 AccountRegistrationPanel.field_P[ModalDialog.field_W] = -1;
                 AlternateNameLoginCredentials.field_n[ModalDialog.field_W] = (char)var2_int;
                 ModalDialog.field_W = var3;
@@ -65,11 +65,11 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    final static int a(int param0) {
+    final static int getConfiguredTickRate(int param0) {
         if (param0 != 12398) {
           return 114;
         }
-        return (int)(1000000000L / ij.field_u);
+        return (int)(1000000000L / SkeletalAnimationRig.field_u);
     }
 
     public final synchronized void keyPressed(java.awt.event.KeyEvent param0) {
@@ -94,17 +94,17 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             } else {
               var2_int = -1;
             }
-            if (ab.field_a >= 0 &&
+            if (MenuHitAndAudioSupport.field_a >= 0 &&
               var2_int >= 0) {
-              CanvasRasterBufferFactory.field_f[ab.field_a] = var2_int;
-              ab.field_a = 127 & 1 + ab.field_a;
-              if (ab.field_a == ResourceArchive.field_g) {
-                ab.field_a = -1;
+              CanvasRasterBufferFactory.field_f[MenuHitAndAudioSupport.field_a] = var2_int;
+              MenuHitAndAudioSupport.field_a = 127 & 1 + MenuHitAndAudioSupport.field_a;
+              if (MenuHitAndAudioSupport.field_a == ResourceArchive.field_g) {
+                MenuHitAndAudioSupport.field_a = -1;
               }
             }
             if (var2_int >= 0) {
               var3 = 127 & 1 + ModalDialog.field_W;
-              if (ic.field_b != var3) {
+              if (BitLengthAndHudAssets.field_b != var3) {
                 AccountRegistrationPanel.field_P[ModalDialog.field_W] = var2_int;
                 AlternateNameLoginCredentials.field_n[ModalDialog.field_W] = (char)0;
                 ModalDialog.field_W = var3;
@@ -156,12 +156,12 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             } else {
               var2_int = -1;
             }
-            if (ab.field_a >= 0 &&
+            if (MenuHitAndAudioSupport.field_a >= 0 &&
               0 <= var2_int) {
-              CanvasRasterBufferFactory.field_f[ab.field_a] = ~var2_int;
-              ab.field_a = 1 + ab.field_a & 127;
-              if (ResourceArchive.field_g == ab.field_a) {
-                ab.field_a = -1;
+              CanvasRasterBufferFactory.field_f[MenuHitAndAudioSupport.field_a] = ~var2_int;
+              MenuHitAndAudioSupport.field_a = 1 + MenuHitAndAudioSupport.field_a & 127;
+              if (ResourceArchive.field_g == MenuHitAndAudioSupport.field_a) {
+                MenuHitAndAudioSupport.field_a = -1;
               }
             }
           }
@@ -181,7 +181,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearKeyboardListenerStatics(byte param0) {
         field_d = null;
         field_a = null;
         if (param0 < -45) {
@@ -191,7 +191,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           field_b = null;
           return;
         }
-        KeyboardInput.a(104, '\024');
+        KeyboardInput.isAccountNameSeparator(104, '\024');
         field_e = null;
         field_c = null;
         field_g = null;
@@ -201,7 +201,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (null != EntityMotionSnapshot.field_p) {
-            ab.field_a = -1;
+            MenuHitAndAudioSupport.field_a = -1;
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "bg.focusLost(" + (param0 != null ? "{...}" : "null") + ')');

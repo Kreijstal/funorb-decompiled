@@ -36,7 +36,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               ri.correctedCurrentTimeMillis(-3) - kj.field_a > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
-                if (kn.field_c > var2.width) {
+                if (TunnelStarfield.field_c > var2.width) {
                   return;
                 }
                 if (var2.height < LabeledWidgetContainer.field_R) {
@@ -176,10 +176,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param0 < 119) {
             field_i = (String) null;
           }
-          if (fb.field_b != null) {
-            fb.field_b.removeFocusListener((java.awt.event.FocusListener) (this));
-            fb.field_b.getParent().setBackground(java.awt.Color.black);
-            fb.field_b.getParent().remove((java.awt.Component) ((Object) fb.field_b));
+          if (AccountFormAndClientSupport.field_b != null) {
+            AccountFormAndClientSupport.field_b.removeFocusListener((java.awt.event.FocusListener) (this));
+            AccountFormAndClientSupport.field_b.getParent().setBackground(java.awt.Color.black);
+            AccountFormAndClientSupport.field_b.getParent().remove((java.awt.Component) ((Object) AccountFormAndClientSupport.field_b));
           }
           if (null == ProgressSubmissionRequest.field_o) {
             if (ValidatedTextField.field_cb == null) {
@@ -207,21 +207,21 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             var2 = ProgressSubmissionRequest.field_o;
           }
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
-          fb.field_b = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
-          ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) fb.field_b));
-          fb.field_b.setSize(ChargeCannonProjectile.field_ab, AccountAndLogoSupport.field_b);
-          fb.field_b.setVisible(true);
+          AccountFormAndClientSupport.field_b = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
+          ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) AccountFormAndClientSupport.field_b));
+          AccountFormAndClientSupport.field_b.setSize(ChargeCannonProjectile.field_ab, AccountAndLogoSupport.field_b);
+          AccountFormAndClientSupport.field_b.setVisible(true);
           if (var2 == ValidatedTextField.field_cb) {
             var3 = ValidatedTextField.field_cb.getInsets();
-            fb.field_b.setLocation(var3.left + FullscreenStatusDialog.field_kb, DefaultTextWidgetRenderer.field_c + var3.top);
+            AccountFormAndClientSupport.field_b.setLocation(var3.left + FullscreenStatusDialog.field_kb, DefaultTextWidgetRenderer.field_c + var3.top);
             if (var4 != 0) {
-              fb.field_b.setLocation(FullscreenStatusDialog.field_kb, DefaultTextWidgetRenderer.field_c);
+              AccountFormAndClientSupport.field_b.setLocation(FullscreenStatusDialog.field_kb, DefaultTextWidgetRenderer.field_c);
             }
           } else {
-            fb.field_b.setLocation(FullscreenStatusDialog.field_kb, DefaultTextWidgetRenderer.field_c);
+            AccountFormAndClientSupport.field_b.setLocation(FullscreenStatusDialog.field_kb, DefaultTextWidgetRenderer.field_c);
           }
-          fb.field_b.addFocusListener((java.awt.event.FocusListener) (this));
-          fb.field_b.requestFocus();
+          AccountFormAndClientSupport.field_b.addFocusListener((java.awt.event.FocusListener) (this));
+          AccountFormAndClientSupport.field_b.requestFocus();
           IsaacRandom.field_f = true;
           CanvasRasterBufferFactory.field_e = true;
           AccountRequestState.field_f = true;
@@ -520,7 +520,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 g.recordMaximumHeapMegabytes(-1);
                 this.recreateGameCanvas(125);
-                RegistrationAgreementPane.field_S = CanvasRasterBufferFactory.createComponentRasterBuffer((java.awt.Component) ((Object) fb.field_b), AccountAndLogoSupport.field_b, ChargeCannonProjectile.field_ab, 1359);
+                RegistrationAgreementPane.field_S = CanvasRasterBufferFactory.createComponentRasterBuffer((java.awt.Component) ((Object) AccountFormAndClientSupport.field_b), AccountAndLogoSupport.field_b, ChargeCannonProjectile.field_ab, 1359);
                 this.initializeClient(-3998);
                 ProjectileRay.field_gb = ProxySocketConnector.e(1);
                 do {
@@ -534,14 +534,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    Confined.field_D = ProjectileRay.field_gb.waitAndCountTicks(0, ij.field_u);
+                    Confined.field_D = ProjectileRay.field_gb.waitAndCountTicks(0, SkeletalAnimationRig.field_u);
                     stackIn_100_0 = 0;
                   }
                   var3 = stackIn_100_0;
                   do {
                     if (!(Confined.field_D > var3)) {
                       this.renderAppletFrame((byte) 11);
-                      ShockwaveBlast.postAwtWakeupEvent(fb.field_b, 1001, ki.field_d);
+                      ShockwaveBlast.postAwtWakeupEvent(AccountFormAndClientSupport.field_b, 1001, ki.field_d);
                       break;
                     }
                     this.processClientTick(31);
@@ -722,7 +722,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               uh.field_f = param1;
               ChargeCannonProjectile.field_ab = param2;
-              kn.field_c = param2;
+              TunnelStarfield.field_c = param2;
               rj.field_e = this;
               FullscreenStatusDialog.field_kb = 0;
               AccountAndLogoSupport.field_b = param0;
@@ -794,9 +794,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.awt.Insets var6 = null;
         try {
           var2_long = ri.correctedCurrentTimeMillis(-3);
-          var4 = CanvasHostSupport.field_d[jc.field_e];
-          CanvasHostSupport.field_d[jc.field_e] = var2_long;
-          jc.field_e = 1 + jc.field_e & 31;
+          var4 = CanvasHostSupport.field_d[PacketAndLoadingSupport.field_e];
+          CanvasHostSupport.field_d[PacketAndLoadingSupport.field_e] = var2_long;
+          PacketAndLoadingSupport.field_e = 1 + PacketAndLoadingSupport.field_e & 31;
           if (var4 != 0L &&
             var2_long <= var4) {
           }
@@ -805,17 +805,17 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (fieldTemp$1 > 50) {
             AccountRequestState.field_f = true;
             ServerResponseHandlers.field_a = ServerResponseHandlers.field_a - 50;
-            fb.field_b.setSize(ChargeCannonProjectile.field_ab, AccountAndLogoSupport.field_b);
-            fb.field_b.setVisible(true);
+            AccountFormAndClientSupport.field_b.setSize(ChargeCannonProjectile.field_ab, AccountAndLogoSupport.field_b);
+            AccountFormAndClientSupport.field_b.setVisible(true);
             boolean decompiledSharedTail0 = (ValidatedTextField.field_cb != null &&
               null == ProgressSubmissionRequest.field_o);
             if (!decompiledSharedTail0) {
-              fb.field_b.setLocation(FullscreenStatusDialog.field_kb, DefaultTextWidgetRenderer.field_c);
+              AccountFormAndClientSupport.field_b.setLocation(FullscreenStatusDialog.field_kb, DefaultTextWidgetRenderer.field_c);
               decompiledSharedTail0 = (Confined.field_J);
             }
             if (decompiledSharedTail0) {
               var6 = ValidatedTextField.field_cb.getInsets();
-              fb.field_b.setLocation(var6.left + FullscreenStatusDialog.field_kb, DefaultTextWidgetRenderer.field_c + var6.top);
+              AccountFormAndClientSupport.field_b.setLocation(var6.left + FullscreenStatusDialog.field_kb, DefaultTextWidgetRenderer.field_c + var6.top);
             }
           }
           if (param0 != 11) {
@@ -897,10 +897,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             decompiledCaughtException = decompiledCaughtParameter0;
             exception = (Exception) (Object) decompiledCaughtException;
           }
-          if (fb.field_b != null) {
+          if (AccountFormAndClientSupport.field_b != null) {
             try {
-              fb.field_b.removeFocusListener((java.awt.event.FocusListener) (this));
-              fb.field_b.getParent().remove((java.awt.Component) ((Object) fb.field_b));
+              AccountFormAndClientSupport.field_b.removeFocusListener((java.awt.event.FocusListener) (this));
+              AccountFormAndClientSupport.field_b.getParent().remove((java.awt.Component) ((Object) AccountFormAndClientSupport.field_b));
             } catch (java.lang.Exception decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               exception = (Exception) (Object) decompiledCaughtException;

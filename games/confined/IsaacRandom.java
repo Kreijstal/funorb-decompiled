@@ -50,7 +50,7 @@ final class IsaacRandom {
         }
     }
 
-    final static void a(boolean param0, PrimaryNodeDeque param1) {
+    final static void sortDepthSpansByFarEdge(boolean param0, PrimaryNodeDeque param1) {
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -117,7 +117,7 @@ final class IsaacRandom {
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, byte[] param4) {
+    final static void groupBucketedMeshFacesByPriority(int param0, int param1, int[] param2, int param3, byte[] param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -383,7 +383,7 @@ final class IsaacRandom {
         this.field_g = 256;
     }
 
-    final static void a(PrimaryNodeDeque param0, byte param1) {
+    final static void sortDepthSpansByNearEdge(PrimaryNodeDeque param0, byte param1) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -468,7 +468,7 @@ final class IsaacRandom {
         return this.field_b[fieldTemp$0];
     }
 
-    final static void a(int param0, String[] param1) {
+    final static void publishAccountNameSuggestions(int param0, String[] param1) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;

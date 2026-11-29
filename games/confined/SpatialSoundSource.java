@@ -92,7 +92,7 @@ class SpatialSoundSource extends IntrusiveNode {
         if (param0 != 6466) {
           return;
         }
-        this.field_n.setScaledVolumeAndPan(AnimatedStoryPanel.field_i * (fa.field_S * var13) + 16384 >> 15, var21);
+        this.field_n.setScaledVolumeAndPan(AnimatedStoryPanel.field_i * (CheckboxWidget.field_S * var13) + 16384 >> 15, var21);
         if (var9 >= 0.01) {
           var9 = 1.0 / Math.sqrt(var9);
           var5 = var5 * var9;
@@ -210,7 +210,7 @@ class SpatialSoundSource extends IntrusiveNode {
         stackIn_8_0 = (var16 * var4 + var6 * var18 + var8 * var20) * 128.0;
         stackIn_9_1 = (!(var12 >= var10)) ? var10 : var12;
         var22 = (int)(-(stackIn_8_0 / stackIn_9_1) + 128.5);
-        this.field_n.setScaledVolumeAndPan(16384 + fa.field_S * (var14 * AnimatedStoryPanel.field_i) >> 15, var22);
+        this.field_n.setScaledVolumeAndPan(16384 + CheckboxWidget.field_S * (var14 * AnimatedStoryPanel.field_i) >> 15, var22);
         if (var10 >= 0.1) {
           var10 = 1.0 / var10;
           var8 = var8 * var10;

@@ -618,7 +618,7 @@ final class MeshData extends CanvasRasterBufferFactory {
           return;
         }
         SkeletalAnimationFrame var3 = param0.field_t[param1];
-        ij var4 = var3.field_g;
+        SkeletalAnimationRig var4 = var3.field_g;
         field_F = 0;
         field_N = 0;
         field_A = 0;

@@ -160,12 +160,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var4 = var6;
           if (5 != param1) {
             if (256 == param1) {
-              var6.addListenerButton(aa.field_a, (WidgetEventListener) (this), false);
+              var6.addListenerButton(ArchiveAndAccountStartup.field_a, (WidgetEventListener) (this), false);
             } else {
               stackIn_11_0 = var6;
               stackIn_11_1 = 0;
               if (this.field_zb) {
-                stackIn_12_2 = aa.field_a;
+                stackIn_12_2 = ArchiveAndAccountStartup.field_a;
               } else {
                 stackIn_12_2 = GameAppletShell.field_i;
               }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ol {
+final class ClientHudAndSessionSupport {
     static PcmSample field_c;
     static String field_b;
     static PlatformTask field_a;
@@ -24,7 +24,7 @@ final class ol {
             param0.setCharAt(var5, param3);
           }
           if (param2 != -1046) {
-            ol.a(81, 67, -16, -58, 110);
+            ClientHudAndSessionSupport.drawHudIconCount(81, 67, -16, -58, 110);
           }
           stackIn_7_0 = (StringBuilder) (param0);
           return stackIn_7_0;
@@ -42,7 +42,7 @@ final class ol {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawHudIconCount(int param0, int param1, int param2, int param3, int param4) {
         if (param1 != 30613) {
           field_b = (String) null;
         }
@@ -50,13 +50,13 @@ final class ol {
         WidgetAppearance.field_a.drawRightAligned(Integer.toString(param2), param0 + 39, 38 + param4, 16777215, -1);
     }
 
-    final static void a(byte param0) {
+    final static void startLoginScreen(byte param0) {
         int var1 = -89 / ((param0 + 59) / 35);
         if (!WhirlpoolHasher.field_j) {
           throw new IllegalStateException();
         }
         ByteStorage.field_g = true;
-        aa.openLoginDialog((byte) -113, true);
+        ArchiveAndAccountStartup.openLoginDialog((byte) -113, true);
         IntrusiveNode.field_e = 0;
     }
 
@@ -69,7 +69,7 @@ final class ol {
         field_a = null;
     }
 
-    final static void a(int param0, byte param1, boolean param2) {
+    final static void requestGameModeChange(int param0, byte param1, boolean param2) {
         FieldValidationStatus.field_a = param0;
         li.field_l = param2 ? true : false;
         if (param1 < 84) {

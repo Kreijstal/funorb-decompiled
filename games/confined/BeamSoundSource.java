@@ -79,15 +79,15 @@ final class BeamSoundSource extends SpatialSoundSource {
         Throwable decompiledCaughtException = null;
         var1_ref = EntityMotionSnapshot.field_p;
         synchronized (var1_ref) {
-          if (ic.field_b == lh.field_b) {
+          if (BitLengthAndHudAssets.field_b == lh.field_b) {
             return false;
           }
-          SpatialSoundSource.field_r = AccountRegistrationPanel.field_P[ic.field_b];
+          SpatialSoundSource.field_r = AccountRegistrationPanel.field_P[BitLengthAndHudAssets.field_b];
           if (param0 != -96) {
             field_z = -30;
           }
-          ArchiveLoadingProgress.field_h = AlternateNameLoginCredentials.field_n[ic.field_b];
-          ic.field_b = 127 & 1 + ic.field_b;
+          ArchiveLoadingProgress.field_h = AlternateNameLoginCredentials.field_n[BitLengthAndHudAssets.field_b];
+          BitLengthAndHudAssets.field_b = 127 & 1 + BitLengthAndHudAssets.field_b;
           stackIn_7_0 = true;
         }
         return stackIn_7_0;
@@ -209,7 +209,7 @@ final class BeamSoundSource extends SpatialSoundSource {
           stackIn_20_2 = Math.sqrt(var17Lifetime1);
         }
         var29 = (int)(stackIn_19_0 - stackIn_19_1 / stackIn_20_2);
-        this.field_n.setScaledVolumeAndPan(16384 + AnimatedStoryPanel.field_i * var21 * fa.field_S >> 15, var29);
+        this.field_n.setScaledVolumeAndPan(16384 + AnimatedStoryPanel.field_i * var21 * CheckboxWidget.field_S >> 15, var29);
         var11Lifetime1 = -(var9 * this.field_H.field_x) + var3;
         var15Lifetime1 = -(this.field_H.field_K * var9) + var7;
         var13Lifetime1 = -(var9 * this.field_H.field_P) + var5;

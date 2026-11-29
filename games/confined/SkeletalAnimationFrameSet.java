@@ -29,7 +29,7 @@ final class SkeletalAnimationFrameSet extends DualLinkNode {
         PacketBuffer var8;
         int var9;
         Object var10;
-        ij var11;
+        SkeletalAnimationRig var11;
         int var12;
         int var13;
         int[] var26;
@@ -77,20 +77,20 @@ final class SkeletalAnimationFrameSet extends DualLinkNode {
           var8.position = 1;
           var9 = var8.readUnsignedShort((byte) 25);
           var10 = null;
-          var11 = (ij) (var3.beginForward(47));
+          var11 = (SkeletalAnimationRig) (var3.beginForward(47));
           while (var11 != null) {
             if (var9 != var11.field_v) {
-              var11 = (ij) (var3.nextForward(2123));
+              var11 = (SkeletalAnimationRig) (var3.nextForward(2123));
               continue;
             }
             var10 = var11;
             break;
           }
           if (var10 == null) {
-            var10 = new ij(var9, EndgameTunnelEffect.field_a.getFlatFile(var9, (byte) 125));
+            var10 = new SkeletalAnimationRig(var9, EndgameTunnelEffect.field_a.getFlatFile(var9, (byte) 125));
             var3.addLast((IntrusiveNode) (var10), (byte) -112);
           }
-          this.field_t[var28[var6]] = new SkeletalAnimationFrame(var29, (ij) (var10));
+          this.field_t[var28[var6]] = new SkeletalAnimationFrame(var29, (SkeletalAnimationRig) (var10));
         }
         this.field_v = (byte[][]) null;
         return true;
@@ -114,14 +114,14 @@ final class SkeletalAnimationFrameSet extends DualLinkNode {
           RuntimeException var2_ref2 = null;
           var8 = Confined.field_J ? 1 : 0;
           try {
-            if (jc.field_g) {
+            if (PacketAndLoadingSupport.field_g) {
               return true;
             }
             try {
               var2 = "tuhstatbut";
               var4 = -38 % ((18 - param0) / 56);
               var3 = (String) (JavaScriptBridge.callWithoutArguments(114, "getcookies", param1));
-              var5 = ij.splitOnCharacter(0, ';', var3);
+              var5 = SkeletalAnimationRig.splitOnCharacter(0, ';', var3);
               for (var6 = 0; var6 < var5.length; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&

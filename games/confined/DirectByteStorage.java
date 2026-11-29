@@ -26,7 +26,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static boolean a(ResourceArchive param0, int param1, byte param2) {
+    final static boolean decodeArchiveSpriteGroup(ResourceArchive param0, int param1, byte param2) {
         byte[] var3 = null;
         RuntimeException var3_ref = null;
         byte[] var4 = null;
@@ -59,7 +59,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3) {
+    final static void drawHudMeterFill(int param0, int param1, byte param2, int param3) {
         int var5 = 125 % ((param2 - 2) / 37);
         int var4 = 88 * param3 >> 16;
         int var6 = SoftwareRasterizer.field_b;
@@ -83,7 +83,7 @@ final class DirectByteStorage extends ByteStorage {
     DirectByteStorage() {
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsNameOrReverseIgnoringUnderscores(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;

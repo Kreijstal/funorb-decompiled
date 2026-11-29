@@ -402,13 +402,13 @@ class EditableTextField extends InteractiveWidget {
 
     final static String k(int param0) {
         if (2 > ArchiveIndex.field_c) {
-          return fb.field_c;
+          return AccountFormAndClientSupport.field_c;
         }
         if (null != IntrusiveNodeHashTableIterator.field_f) {
           if (!IntrusiveNodeHashTableIterator.field_f.ensureIndexLoaded(0)) {
             return DelayedServerPacket.field_s;
           }
-          return b.field_k;
+          return CheckboxRenderer.field_k;
         }
         if (!BossShip.field_Wb.ensureIndexLoaded(0)) {
           return FieldValidationStatus.field_b;
@@ -627,7 +627,7 @@ class EditableTextField extends InteractiveWidget {
           var4 = new he[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!DiskArchiveRequest.readBooleanBit(param1 - 31570, param0)) {
-              var6 = param0.readBits(ic.a(var5 - 1, (byte) 68), 0);
+              var6 = param0.readBits(BitLengthAndHudAssets.measureIntegerBitLength(var5 - 1, (byte) 68), 0);
               var4[var5] = var4[var6];
             } else {
               var6_ref_he = new he();

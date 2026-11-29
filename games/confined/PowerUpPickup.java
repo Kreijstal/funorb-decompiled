@@ -62,7 +62,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         }
     }
 
-    final static int h(byte param0) {
+    final static int pollArchiveConnectionHandshake(byte param0) {
         try {
           int stackIn_17_0 = 0;
           int stackIn_27_0 = 0;
@@ -86,20 +86,20 @@ final class PowerUpPickup extends MovingTunnelEntity {
           }
           try {
             if (0 == ArchiveIndex.field_k) {
-              ol.field_a = EntityShieldEffects.field_p.requestDirectSocket(fa.field_P, -96, Bzip2State.field_n);
+              ClientHudAndSessionSupport.field_a = EntityShieldEffects.field_p.requestDirectSocket(CheckboxWidget.field_P, -96, Bzip2State.field_n);
               ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
             }
             if (ArchiveIndex.field_k == 1) {
-              if (ol.field_a.status == 2) {
+              if (ClientHudAndSessionSupport.field_a.status == 2) {
                 stackIn_17_0 = ProgressSubmissionRequest.a(-1, (byte) -121);
                 return stackIn_17_0;
               }
-              if (ol.field_a.status == 1) {
+              if (ClientHudAndSessionSupport.field_a.status == 1) {
                 ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
               }
             }
             if (2 == ArchiveIndex.field_k) {
-              SpatialSoundSource.field_u = new BufferedSocket((java.net.Socket) (ol.field_a.result), EntityShieldEffects.field_p);
+              SpatialSoundSource.field_u = new BufferedSocket((java.net.Socket) (ClientHudAndSessionSupport.field_a.result), EntityShieldEffects.field_p);
               var2 = new PacketBuffer(13);
               StageDirector.writeConnectionHandshakeHeader(AgeValidator.field_k, var2, DelayedServerPacket.field_n, (byte) 40, ViewportSizingController.field_c);
               var2.writeByte(93, 15);
@@ -128,7 +128,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             }
             IntRecordWriteRequest.field_s.attachSocket(Confined.field_L, SpatialSoundSource.field_u, (byte) -65);
             SpatialSoundSource.field_u = null;
-            ol.field_a = null;
+            ClientHudAndSessionSupport.field_a = null;
             ArchiveIndex.field_k = 0;
             stackIn_35_0 = 0;
             return stackIn_35_0;
@@ -144,7 +144,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         }
     }
 
-    private final void a(String param0, int param1) {
+    private final void queueUnavailablePowerUpMessage(String param0, int param1) {
         if (this.field_R == 0) {
           UiTheme.queueEntityHudMessage(param0, (TunnelEntity) (this), 127, false);
         }
@@ -208,7 +208,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         this.field_E = this.field_E + this.field_A.field_x.field_B;
         if (this.field_A.field_B.field_R > 0 &&
           this.field_R == 0 &&
-          this.a(this.field_A.field_B, -1326)) {
+          this.canShipCollectPowerUp(this.field_A.field_B, -1326)) {
           var3 = -this.field_E + this.field_A.field_B.field_E;
           var5 = this.field_A.field_B.field_t - this.field_t;
           var7 = this.field_A.field_B.field_D - this.field_D;
@@ -230,7 +230,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5) {
+    final static void appendRankingSample(int param0, int param1, int param2, int param3, byte param4, int param5) {
         FullscreenNoticeType.field_a[mc.field_c] = param2;
         ContentTransitionDialog.field_rb[mc.field_c] = mc.field_c;
         AchievementUnlockEvent.field_n[mc.field_c] = param3;
@@ -256,7 +256,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         mc.field_c = mc.field_c + 1;
     }
 
-    final static int a(int param0, String param1, boolean param2) {
+    final static int measureMenuTextWidth(int param0, String param1, boolean param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_5_0 = 0;
@@ -294,7 +294,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         this(param0, param1, param2, true);
     }
 
-    final void a(byte param0, PlayerShip param1) {
+    final void applyPowerUpToShip(byte param0, PlayerShip param1) {
         String stackIn_76_0 = null;
         String stackIn_89_0 = null;
         String stackIn_99_0 = null;
@@ -324,7 +324,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           if (var4 != 0) {
             if (var4 == 1) {
               if (param1.field_Eb) {
-                this.a(SectorCacheStore.field_e, -88);
+                this.queueUnavailablePowerUpMessage(SectorCacheStore.field_e, -88);
               } else {
                 param1.field_Eb = true;
                 UiTheme.queueEntityHudMessage(EmailLoginCredentials.field_i, (TunnelEntity) (this), 125, param1.field_Rb);
@@ -334,12 +334,12 @@ final class PowerUpPickup extends MovingTunnelEntity {
             } else {
               if (var4 == 2) {
                 if (param1.field_Sb) {
-                  this.a(ValidationStatusWidget.field_db, -86);
+                  this.queueUnavailablePowerUpMessage(ValidationStatusWidget.field_db, -86);
                 } else {
                   param1.field_Sb = true;
                   UiTheme.queueEntityHudMessage(mg.field_c, (TunnelEntity) (this), 119, param1.field_sb);
                   if (param1.field_sb) {
-                    AsyncUrlDownload.a((byte) 16, b.substituteIndexedPlaceholders(new String[]{r.field_b}, NetworkArchiveRequest.field_D, 1177));
+                    AsyncUrlDownload.a((byte) 16, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{r.field_b}, NetworkArchiveRequest.field_D, 1177));
                     param1.field_sb = false;
                     this.destroyEntity(10797);
                   } else {
@@ -352,27 +352,27 @@ final class PowerUpPickup extends MovingTunnelEntity {
                     param1.field_cb = true;
                     UiTheme.queueEntityHudMessage(AcceleratingProjectile.field_Z, (TunnelEntity) (this), 119, param1.field_nb);
                     if (param1.field_nb) {
-                      AsyncUrlDownload.a((byte) 105, b.substituteIndexedPlaceholders(new String[]{EntityShieldEffects.field_k}, MouseWheelInput.field_b, 1177));
+                      AsyncUrlDownload.a((byte) 105, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{EntityShieldEffects.field_k}, MouseWheelInput.field_b, 1177));
                       param1.field_nb = false;
                       this.destroyEntity(10797);
                     } else {
                       this.destroyEntity(10797);
                     }
                   } else {
-                    this.a(ByteStorage.field_b, -84);
+                    this.queueUnavailablePowerUpMessage(ByteStorage.field_b, -84);
                   }
                 } else {
                   if (var4 == 5) {
                     if (!param1.field_eb) {
                       param1.field_eb = true;
-                      UiTheme.queueEntityHudMessage(fa.field_T, (TunnelEntity) (this), 121, param1.field_Ob);
+                      UiTheme.queueEntityHudMessage(CheckboxWidget.field_T, (TunnelEntity) (this), 121, param1.field_Ob);
                       if (param1.field_Ob) {
-                        AsyncUrlDownload.a((byte) 87, b.substituteIndexedPlaceholders(new String[]{UiTheme.field_r}, IndexedSpriteState.field_b, 1177));
+                        AsyncUrlDownload.a((byte) 87, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{UiTheme.field_r}, IndexedSpriteState.field_b, 1177));
                         param1.field_Ob = false;
                       }
                       this.destroyEntity(10797);
                     } else {
-                      this.a(TunnelCamera.field_Q, -104);
+                      this.queueUnavailablePowerUpMessage(TunnelCamera.field_Q, -104);
                     }
                   } else {
                     if (4 != var4) {
@@ -389,7 +389,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                           } else {
                             if (var4 == 10) {
                               if (param1.field_ub >= 20) {
-                                this.a(rn.field_b, -104);
+                                this.queueUnavailablePowerUpMessage(rn.field_b, -104);
                               } else {
                                 if (param1.field_ub >= 0) {
                                   var4 = 20 - param1.field_ub;
@@ -398,15 +398,15 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                   }
                                   param1.field_ub = param1.field_ub + var4;
                                   if (1 != var4) {
-                                    stackIn_76_0 = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, AcceleratingProjectile.field_R, 1177);
+                                    stackIn_76_0 = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, AcceleratingProjectile.field_R, 1177);
                                   } else {
                                     stackIn_76_0 = EntityShieldEffects.field_e;
                                   }
                                   UiTheme.queueEntityHudMessage(stackIn_76_0, (TunnelEntity) (this), 126, false);
                                 } else {
                                   param1.field_ub = 4;
-                                  UiTheme.queueEntityHudMessage(b.substituteIndexedPlaceholders(new String[]{"4"}, AcceleratingProjectile.field_R, 1177), (TunnelEntity) (this), 120, true);
-                                  AsyncUrlDownload.a((byte) 68, b.substituteIndexedPlaceholders(new String[]{ic.field_d}, ProjectedBeam.field_M, 1177));
+                                  UiTheme.queueEntityHudMessage(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{"4"}, AcceleratingProjectile.field_R, 1177), (TunnelEntity) (this), 120, true);
+                                  AsyncUrlDownload.a((byte) 68, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{BitLengthAndHudAssets.field_d}, ProjectedBeam.field_M, 1177));
                                 }
                                 this.destroyEntity(10797);
                               }
@@ -420,19 +420,19 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                     }
                                     param1.field_tb = param1.field_tb + var4;
                                     if (var4 != 1) {
-                                      stackIn_89_0 = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, HomingProjectile.field_X, 1177);
+                                      stackIn_89_0 = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, HomingProjectile.field_X, 1177);
                                     } else {
                                       stackIn_89_0 = ServerResponseHandlers.field_b;
                                     }
                                     UiTheme.queueEntityHudMessage(stackIn_89_0, (TunnelEntity) (this), 127, false);
                                   } else {
                                     param1.field_tb = 4;
-                                    UiTheme.queueEntityHudMessage(b.substituteIndexedPlaceholders(new String[]{"4"}, HomingProjectile.field_X, 1177), (TunnelEntity) (this), 116, true);
-                                    AsyncUrlDownload.a((byte) 48, b.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, SecondaryNodeDequeIterator.field_e, 1177));
+                                    UiTheme.queueEntityHudMessage(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{"4"}, HomingProjectile.field_X, 1177), (TunnelEntity) (this), 116, true);
+                                    AsyncUrlDownload.a((byte) 48, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, SecondaryNodeDequeIterator.field_e, 1177));
                                   }
                                   this.destroyEntity(10797);
                                 } else {
-                                  this.a(TextLayout.field_j, -73);
+                                  this.queueUnavailablePowerUpMessage(TextLayout.field_j, -73);
                                 }
                               } else {
                                 if (var4 != 12) {
@@ -498,7 +498,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                             this.field_A.field_J.field_e = 3 + this.field_A.field_J.field_o;
                                             this.field_A.field_J.field_m = this.field_A.field_J.field_o + 3;
                                             if (this.field_A.field_J.field_m <= 24) {
-                                              DelayedServerPacket.field_u = b.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_A.field_J.field_m)}, ModalDialog.field_X, 1177);
+                                              DelayedServerPacket.field_u = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_A.field_J.field_m)}, ModalDialog.field_X, 1177);
                                               KeyboardInput.field_f = 0;
                                             }
                                           } else {
@@ -518,7 +518,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                     }
                                   } else {
                                     if (param1.field_ab >= 4) {
-                                      this.a(NuclearMissile.field_hb, -82);
+                                      this.queueUnavailablePowerUpMessage(NuclearMissile.field_hb, -82);
                                     } else {
                                       if (param1.field_ab >= 0) {
                                         param1.field_ab = param1.field_ab + 1;
@@ -526,19 +526,19 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                       } else {
                                         param1.field_ab = 1;
                                         UiTheme.queueEntityHudMessage(AcceleratingProjectile.field_W, (TunnelEntity) (this), 121, true);
-                                        AsyncUrlDownload.a((byte) 126, b.substituteIndexedPlaceholders(new String[]{PlayerEnergyBolt.field_db}, SectorCacheStore.field_b, 1177));
+                                        AsyncUrlDownload.a((byte) 126, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{PlayerEnergyBolt.field_db}, SectorCacheStore.field_b, 1177));
                                       }
                                       this.destroyEntity(10797);
                                     }
                                   }
                                 } else {
                                   if (param1.field_zb >= 10) {
-                                    this.a(AccountRegistrationPanel.field_ab, -111);
+                                    this.queueUnavailablePowerUpMessage(AccountRegistrationPanel.field_ab, -111);
                                   } else {
                                     if (param1.field_zb < 0) {
                                       param1.field_zb = 4;
-                                      UiTheme.queueEntityHudMessage(b.substituteIndexedPlaceholders(new String[]{"4"}, kn.field_b, 1177), (TunnelEntity) (this), 119, true);
-                                      AsyncUrlDownload.a((byte) 76, b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, RadialSelectorWidget.field_U, 1177));
+                                      UiTheme.queueEntityHudMessage(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{"4"}, TunnelStarfield.field_b, 1177), (TunnelEntity) (this), 119, true);
+                                      AsyncUrlDownload.a((byte) 76, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, RadialSelectorWidget.field_U, 1177));
                                     } else {
                                       var4 = 10 - param1.field_zb;
                                       if (var4 > 4) {
@@ -548,7 +548,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                       if (var4 == 1) {
                                         stackIn_99_0 = ValidatedTextField.field_ab;
                                       } else {
-                                        stackIn_99_0 = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, kn.field_b, 1177);
+                                        stackIn_99_0 = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, TunnelStarfield.field_b, 1177);
                                       }
                                       UiTheme.queueEntityHudMessage(stackIn_99_0, (TunnelEntity) (this), 120, false);
                                     }
@@ -561,9 +561,9 @@ final class PowerUpPickup extends MovingTunnelEntity {
                         }
                       } else {
                         if (!param1.attachWingPod(-100)) {
-                          this.a(dn.field_a, -99);
+                          this.queueUnavailablePowerUpMessage(dn.field_a, -99);
                         } else {
-                          UiTheme.queueEntityHudMessage(gb.field_b, (TunnelEntity) (this), 124, true);
+                          UiTheme.queueEntityHudMessage(CollisionAndPreferenceSupport.field_b, (TunnelEntity) (this), 124, true);
                           this.destroyEntity(10797);
                         }
                       }
@@ -572,14 +572,14 @@ final class PowerUpPickup extends MovingTunnelEntity {
                         param1.field_rb = true;
                         UiTheme.queueEntityHudMessage(ViewportSizingController.field_b, (TunnelEntity) (this), 126, param1.field_hb);
                         if (param1.field_hb) {
-                          AsyncUrlDownload.a((byte) 62, b.substituteIndexedPlaceholders(new String[]{AwtRasterBuffer.field_g}, TunnelCamera.field_K, 1177));
+                          AsyncUrlDownload.a((byte) 62, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{AwtRasterBuffer.field_g}, TunnelCamera.field_K, 1177));
                           param1.field_hb = false;
                           this.destroyEntity(10797);
                         } else {
                           this.destroyEntity(10797);
                         }
                       } else {
-                        this.a(ScaledSpriteFrameFactory.field_b, -103);
+                        this.queueUnavailablePowerUpMessage(ScaledSpriteFrameFactory.field_b, -103);
                       }
                     }
                   }
@@ -593,11 +593,11 @@ final class PowerUpPickup extends MovingTunnelEntity {
               param1.field_T = false;
               this.destroyEntity(10797);
             } else {
-              this.a(AgeValidator.field_i, -76);
+              this.queueUnavailablePowerUpMessage(AgeValidator.field_i, -76);
             }
           }
           if (this.field_z) {
-            ProgressMarkerRequest.a(48, 70, GameCanvas.field_d, (TunnelEntity) (this));
+            ProgressMarkerRequest.playSpatialOneShot(48, 70, GameCanvas.field_d, (TunnelEntity) (this));
             if (!this.field_U) {
               this.field_A.addScore((byte) 50, 200);
             }
@@ -628,7 +628,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         }
     }
 
-    private final boolean a(PlayerShip param0, int param1) {
+    private final boolean canShipCollectPowerUp(PlayerShip param0, int param1) {
         boolean stackIn_37_0 = false;
         boolean stackIn_41_0 = false;
         boolean stackIn_45_0 = false;
@@ -736,7 +736,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
 
     final void onWingPodContact(int param0, WingPod param1) {
         try {
-          this.a((byte) -116, this.field_A.field_B);
+          this.applyPowerUpToShip((byte) -116, this.field_A.field_B);
           if (param0 != 640) {
             this.field_T = -106;
           }
@@ -750,7 +750,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           if (param1 != 80) {
             this.field_Q = true;
           }
-          this.a((byte) -113, param0);
+          this.applyPowerUpToShip((byte) -113, param0);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cl.GB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -818,7 +818,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
     final double applyDamage(int param0, boolean param1, double param2) {
         if (param0 != 14170) {
           String var6 = (String) null;
-          PowerUpPickup.a(-34, (String) null, true);
+          PowerUpPickup.measureMenuTextWidth(-34, (String) null, true);
         }
         return param2;
     }

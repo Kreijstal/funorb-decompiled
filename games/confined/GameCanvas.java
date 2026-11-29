@@ -68,13 +68,13 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
         String[] var7 = null;
         var5 = Confined.field_J ? 1 : 0;
         try {
-          RichTextWidget.field_S = b.field_a;
+          RichTextWidget.field_S = CheckboxRenderer.field_a;
           if (param3 == 255) {
             stackIn_9_0 = -108;
             stackIn_10_1 = !(BossShip.field_Ob >= 13);
             IntrusiveDeque.field_e = ProgressDialog.createAccountSuccessResultWithIntGuard(stackIn_9_0, stackIn_10_1);
             var7 = (String[]) null;
-            IsaacRandom.a(-7212, (String[]) null);
+            IsaacRandom.publishAccountNameSuggestions(-7212, (String[]) null);
           } else {
             if (param3 < 100) {
               IntrusiveDeque.field_e = ProgressMarkerRequest.createAccountErrorResult(4, param0, param3);
@@ -83,7 +83,7 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
                 IntrusiveDeque.field_e = ProgressMarkerRequest.createAccountErrorResult(4, param0, param3);
               } else {
                 var8 = param2;
-                IsaacRandom.a(-7212, var8);
+                IsaacRandom.publishAccountNameSuggestions(-7212, var8);
                 IntrusiveDeque.field_e = p.createAccountSuggestionsResult(26663, param2);
               }
             }

@@ -51,7 +51,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 }
               }
             } else {
-              DualLinkNode.a((byte) -123);
+              DualLinkNode.showAccountCreationForm((byte) -123);
             }
           } else {
             this.submitLogin((byte) -65);
@@ -263,7 +263,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_P = new InteractiveWidget(AccountConnectionPhase.field_c, (WidgetEventListener) (this));
             }
           } else {
-            this.field_V = new InteractiveWidget(aa.field_a, (WidgetEventListener) null);
+            this.field_V = new InteractiveWidget(ArchiveAndAccountStartup.field_a, (WidgetEventListener) null);
             this.field_U = new InteractiveWidget(RememberedLoginMethod.field_c, (WidgetEventListener) null);
             this.field_T.field_L = false;
           }

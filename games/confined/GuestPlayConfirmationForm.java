@@ -22,7 +22,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           if (this.field_P != param3) {
             if (param3 == this.field_O) {
-              DualLinkNode.a((byte) -124);
+              DualLinkNode.showAccountCreationForm((byte) -124);
             } else {
               if (param3 == this.field_Q) {
                 GameMenuOption.continueAsGuest(1849965346);
@@ -139,14 +139,14 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         if (param2 >= 36) {
           var5 = this.field_q + param3;
           var6 = this.field_m + param0;
-          HomingMissile.field_cb.drawParagraph(gb.field_c, 20 + var5, var6 + 20, -40 + this.field_F, -50 + this.field_z, 16777215, -1, 1, 0, HomingMissile.field_cb.field_C);
+          HomingMissile.field_cb.drawParagraph(CollisionAndPreferenceSupport.field_c, 20 + var5, var6 + 20, -40 + this.field_F, -50 + this.field_z, 16777215, -1, 1, 0, HomingMissile.field_cb.field_C);
           super.drawWidget(param0, param1, (byte) 86, param3);
           return;
         }
         field_R = (double[]) null;
         var5Lifetime1 = this.field_q + param3;
         var6Lifetime1 = this.field_m + param0;
-        HomingMissile.field_cb.drawParagraph(gb.field_c, 20 + var5Lifetime1, var6Lifetime1 + 20, -40 + this.field_F, -50 + this.field_z, 16777215, -1, 1, 0, HomingMissile.field_cb.field_C);
+        HomingMissile.field_cb.drawParagraph(CollisionAndPreferenceSupport.field_c, 20 + var5Lifetime1, var6Lifetime1 + 20, -40 + this.field_F, -50 + this.field_z, 16777215, -1, 1, 0, HomingMissile.field_cb.field_C);
         super.drawWidget(param0, param1, (byte) 86, param3);
     }
 

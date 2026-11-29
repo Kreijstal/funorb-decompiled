@@ -117,14 +117,14 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_l)).getFieldValidator((byte) -9);
             if (var3 != null &&
               var3.getValidationStatus(-3621) != TextHotspotBounds.field_q) {
-              stackIn_8_0 = fb.field_e;
+              stackIn_8_0 = AccountFormAndClientSupport.field_e;
               return stackIn_8_0;
             }
           }
           if (param1.equals(this.field_l.field_B)) {
             stackIn_12_0 = TextHotspotBounds.field_q;
           } else {
-            stackIn_12_0 = fb.field_e;
+            stackIn_12_0 = AccountFormAndClientSupport.field_e;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -151,15 +151,15 @@ final class MatchingFieldValidator extends TextFieldValidator {
         try {
           var1 = EntityMotionSnapshot.field_p;
           synchronized (var1) {
-            ic.field_b = lh.field_b;
+            BitLengthAndHudAssets.field_b = lh.field_b;
             cg.field_d = cg.field_d + 1;
-            if (0 > ab.field_a) {
+            if (0 > MenuHitAndAudioSupport.field_a) {
               for (var2 = 0; var2 < 112; var2++) {
                 mc.field_e[var2] = false;
               }
-              ab.field_a = ResourceArchive.field_g;
+              MenuHitAndAudioSupport.field_a = ResourceArchive.field_g;
             } else {
-              while (ResourceArchive.field_g != ab.field_a) {
+              while (ResourceArchive.field_g != MenuHitAndAudioSupport.field_a) {
                 var2 = CanvasRasterBufferFactory.field_f[ResourceArchive.field_g];
                 ResourceArchive.field_g = 1 + ResourceArchive.field_g & 127;
                 if (0 <= var2) {

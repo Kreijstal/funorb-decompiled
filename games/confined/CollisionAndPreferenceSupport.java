@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gb {
+final class CollisionAndPreferenceSupport {
     static String field_b;
     static int field_d;
     static int[] field_a;
@@ -16,7 +16,7 @@ final class gb {
         }
     }
 
-    final static void a(TunnelEntity param0, TunnelEntity param1, byte param2) {
+    final static void dispatchCollisionIfOverlapping(TunnelEntity param0, TunnelEntity param1, byte param2) {
         double var3_double = 0.0;
         RuntimeException var3 = null;
         double var5 = 0.0;
@@ -65,14 +65,14 @@ final class gb {
         String var3 = null;
         long var4 = 0L;
         try {
-          jc.field_g = true;
+          PacketAndLoadingSupport.field_g = true;
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
           if (param0 != -94) {
             field_a = (int[]) null;
           }
-          kn.a(124, param1, var4, var3, var2);
+          TunnelStarfield.writeBrowserCookie(124, param1, var4, var3, var2);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gb.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

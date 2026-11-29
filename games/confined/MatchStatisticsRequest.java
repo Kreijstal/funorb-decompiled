@@ -57,9 +57,9 @@ final class MatchStatisticsRequest extends IntrusiveNode {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               GameMenuOption.decodePackedMatchStatistics(var15, (byte) -45);
               if (0 == var6_intLifetime1) {
-                PowerUpPickup.a(WidgetStyleProperties.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) -127, ll.field_d);
+                PowerUpPickup.appendRankingSample(WidgetStyleProperties.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) -127, ll.field_d);
               } else {
-                PowerUpPickup.a(WidgetStyleProperties.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) 74, ll.field_d);
+                PowerUpPickup.appendRankingSample(WidgetStyleProperties.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) 74, ll.field_d);
               }
             }
             ArchiveLoadStep.sortMatchStatisticRows(var5, (byte) 117);
@@ -152,7 +152,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
           if (!param0) {
             field_p = (String) null;
           }
-          stackIn_3_0 = b.parseIntInRadix(true, 10, (byte) 16, param1);
+          stackIn_3_0 = CheckboxRenderer.parseIntInRadix(true, 10, (byte) 16, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -11,7 +11,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static String field_m;
     static String field_i;
 
-    final static String a(boolean param0, boolean param1, int param2, boolean param3) {
+    final static String getDiscardProgressPrompt(boolean param0, boolean param1, int param2, boolean param3) {
         int var4;
         int var4Lifetime1;
         if (param2 == 2) {
@@ -62,16 +62,16 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_j.getValidationStatus((byte) -60, param0) == fb.field_e) {
+          if (this.field_j.getValidationStatus((byte) -60, param0) == AccountFormAndClientSupport.field_e) {
             stackIn_2_0 = this.field_j.getValidationMessage(param0, true);
             return stackIn_2_0;
           }
-          if (this.getValidationStatus((byte) -95, param0) == fb.field_e) {
+          if (this.getValidationStatus((byte) -95, param0) == AccountFormAndClientSupport.field_e) {
             stackIn_6_0 = GameAppletShell.field_d;
             return stackIn_6_0;
           }
           if (!param1) {
-            ConfirmedEmailAvailabilityValidator.a(false, true, -100, true);
+            ConfirmedEmailAvailabilityValidator.getDiscardProgressPrompt(false, true, -100, true);
           }
           stackIn_10_0 = LoginPacketMethod.field_d;
           return stackIn_10_0;
@@ -90,7 +90,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final FieldValidationStatus getValidationStatus(byte param0, String param1) {
-        vj var3 = null;
+        EmailAvailabilityQuery var3 = null;
         RuntimeException var3_ref = null;
         FieldValidationStatus stackIn_2_0 = null;
         FieldValidationStatus stackIn_5_0 = null;
@@ -105,23 +105,23 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             stackIn_2_0 = (FieldValidationStatus) null;
             return stackIn_2_0;
           }
-          if (this.field_j.getValidationStatus((byte) -112, param1) == fb.field_e) {
-            stackIn_5_0 = fb.field_e;
+          if (this.field_j.getValidationStatus((byte) -112, param1) == AccountFormAndClientSupport.field_e) {
+            stackIn_5_0 = AccountFormAndClientSupport.field_e;
             return stackIn_5_0;
           }
           if (!param1.equals(this.field_o)) {
             var3 = ClusterMine.getOrRefreshEmailValidation(-112, param1);
-            if (!var3.c(17237)) {
+            if (!var3.isAvailabilityCheckComplete(17237)) {
               stackIn_10_0 = StatefulWidgetStyle.field_x;
               return stackIn_10_0;
             }
             this.field_o = param1;
-            this.field_h = var3.b(8909);
+            this.field_h = var3.isEmailAvailable(8909);
           }
           if (this.field_h) {
             stackIn_15_0 = TextHotspotBounds.field_q;
           } else {
-            stackIn_15_0 = fb.field_e;
+            stackIn_15_0 = AccountFormAndClientSupport.field_e;
           }
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

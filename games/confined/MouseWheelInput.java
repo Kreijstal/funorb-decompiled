@@ -5,7 +5,7 @@ abstract class MouseWheelInput {
     static String field_b;
     static PcmSample field_a;
 
-    final static void a(int param0, double param1, double param2, double param3) {
+    final static void configureParticleFieldCoefficients(int param0, double param1, double param2, double param3) {
         int var7_int = 0;
         int var8 = 0;
         int var9 = 0;
@@ -284,7 +284,7 @@ abstract class MouseWheelInput {
 
     abstract void attach(java.awt.Component param0, int param1);
 
-    final static boolean a(boolean param0, CharSequence param1, boolean param2) {
+    final static boolean isValidNumericText(boolean param0, CharSequence param1, boolean param2) {
         int var3_int = 0;
         int var4 = 0;
         boolean stackIn_17_0 = false;
@@ -315,7 +315,7 @@ abstract class MouseWheelInput {
             stackIn_17_0 = param2;
           }
           if (stackIn_17_0) {
-            MouseWheelInput.a((String) null, (byte) -10);
+            MouseWheelInput.getAllDigitsValidationRule((String) null, (byte) -10);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -332,7 +332,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static EmailValidationError a(String param0, byte param1) {
+    final static EmailValidationError getAllDigitsValidationRule(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -392,7 +392,7 @@ abstract class MouseWheelInput {
 
     abstract void detach(java.awt.Component param0, byte param1);
 
-    public static void a(byte param0) {
+    public static void clearMouseWheelInputStatics(byte param0) {
         try {
           int var1_int = -88 % ((param0 - 34) / 37);
           field_b = null;

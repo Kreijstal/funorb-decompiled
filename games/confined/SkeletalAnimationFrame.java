@@ -15,7 +15,7 @@ final class SkeletalAnimationFrame {
     private static short[] field_e;
     private static short[] field_f;
     private static short[] field_j;
-    ij field_g;
+    SkeletalAnimationRig field_g;
 
     public static void clearStaticReferences() {
         field_e = null;
@@ -40,7 +40,7 @@ final class SkeletalAnimationFrame {
         }
     }
 
-    SkeletalAnimationFrame(byte[] param0, ij param1) {
+    SkeletalAnimationFrame(byte[] param0, SkeletalAnimationRig param1) {
         Throwable decompiledCaughtException = null;
         Exception var3 = null;
         PacketBuffer var4 = null;

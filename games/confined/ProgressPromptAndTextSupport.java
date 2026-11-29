@@ -1,26 +1,26 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ih {
+final class ProgressPromptAndTextSupport {
     static String field_c;
     static int field_b;
     static ResourceArchive field_d;
     static PcmSample field_e;
     static int field_a;
 
-    public static void a(int param0) {
+    public static void clearPromptAndTextStatics(int param0) {
         field_d = null;
         field_e = null;
         field_c = null;
         if (param0 != -172274096) {
-          ih.a(false, '\021');
+          ProgressPromptAndTextSupport.isAsciiLetter(false, '\021');
         }
     }
 
-    final static boolean a(boolean param0, char param1) {
+    final static boolean isAsciiLetter(boolean param0, char param1) {
         boolean stackIn_10_0 = false;
         if (!param0) {
-          ih.rasterizeHalfBlendedGradientTriangle(true, (int[]) null, 125, -111, -72, 48, 84, 24, -101, 87, -75, 13, 94, 63, -39, -22, 35);
+          ProgressPromptAndTextSupport.rasterizeHalfBlendedGradientTriangle(true, (int[]) null, 125, -111, -72, 48, 84, 24, -101, 87, -75, 13, 94, 63, -39, -22, 35);
         }
         stackIn_10_0 = ((!(param1 < 65) &&
           !(param1 > 90)) ||
@@ -29,7 +29,7 @@ final class ih {
         return stackIn_10_0;
     }
 
-    final static GameMenuDialog a(boolean param0, boolean param1, boolean param2, boolean param3, byte param4) {
+    final static GameMenuDialog createProgressConfirmationMenu(boolean param0, boolean param1, boolean param2, boolean param3, byte param4) {
         GameMenuDialog stackIn_2_0 = null;
         boolean stackIn_3_1 = false;
         GameMenuDialog stackIn_5_0 = null;
@@ -74,11 +74,11 @@ final class ih {
         if (var7Lifetime1 > var6) {
           var6 = var7Lifetime1;
         }
-        var7Lifetime2 = WidgetAppearance.field_a.stringWidth(fb.a(param2, param3, 0, param0));
+        var7Lifetime2 = WidgetAppearance.field_a.stringWidth(AccountFormAndClientSupport.getProgressStoragePrompt(param2, param3, 0, param0));
         if (var6 < var7Lifetime2) {
           var6 = var7Lifetime2;
         }
-        var7Lifetime3 = WidgetAppearance.field_a.stringWidth(ConfirmedEmailAvailabilityValidator.a(param3, param0, 2, param2));
+        var7Lifetime3 = WidgetAppearance.field_a.stringWidth(ConfirmedEmailAvailabilityValidator.getDiscardProgressPrompt(param3, param0, 2, param2));
         if (var7Lifetime3 > var6) {
           var6 = var7Lifetime3;
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kn {
+final class TunnelStarfield {
     private double[] field_h;
     static NineSliceFrame field_d;
     static String field_a;
@@ -11,7 +11,7 @@ final class kn {
     static String field_b;
     static RgbSprite field_g;
 
-    final void a(int param0, double[] param1, double param2) {
+    final void advanceTunnelStars(int param0, double[] param1, double param2) {
         int var11 = 0;
         double var5_double = 0.0;
         double var7 = 0.0;
@@ -40,7 +40,7 @@ final class kn {
           var7 = param2 * param1[10];
           if (param0 != 26214) {
             var29 = (TunnelCamera) null;
-            this.a(-107, -2.534413273598302, 0.45288593443831515, 0.5839953212132996, (TunnelCamera) null, 63);
+            this.drawTunnelStarStreaks(-107, -2.534413273598302, 0.45288593443831515, 0.5839953212132996, (TunnelCamera) null, 63);
           }
           var9 = param1[11] * param2;
           for (var11 = 0; var11 < 8192; var11++) {
@@ -79,7 +79,7 @@ final class kn {
         }
     }
 
-    final void a(int param0, double param1, double param2, double param3, TunnelCamera param4, int param5) {
+    final void drawTunnelStarStreaks(int param0, double param1, double param2, double param3, TunnelCamera param4, int param5) {
         int var37 = 0;
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;
@@ -131,7 +131,7 @@ final class kn {
           var11 = 32.0 * param4.field_R;
           if (param5 != -1212126616) {
             var63 = (TunnelCamera) null;
-            this.a((byte) 43, -52, (TunnelCamera) null);
+            this.drawTunnelStarPoints((byte) 43, -52, (TunnelCamera) null);
           }
           var13 = param4.field_ab * 32.0;
           var15 = 32.0 * param4.field_M;
@@ -252,7 +252,7 @@ final class kn {
         field_b = null;
     }
 
-    final void a(byte param0, int param1, TunnelCamera param2) {
+    final void drawTunnelStarPoints(byte param0, int param1, TunnelCamera param2) {
         int var4_int = 0;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
@@ -320,7 +320,7 @@ final class kn {
         }
     }
 
-    kn() {
+    TunnelStarfield() {
         int var1 = 0;
         double var2 = 0.0;
         double var4 = 0.0;
@@ -344,7 +344,7 @@ final class kn {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1, long param2, String param3, String param4) {
+    final static void writeBrowserCookie(int param0, java.applet.Applet param1, long param2, String param3, String param4) {
         try {
           RuntimeException stackIn_9_0 = null;
           StringBuilder stackIn_9_1 = null;

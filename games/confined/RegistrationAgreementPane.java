@@ -262,7 +262,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_O = param0;
           this.field_Q = new InteractiveWidget(NuclearMissile.field_fb, (WidgetEventListener) null);
           this.field_Q.field_n = (WidgetRenderer) ((Object) new je());
-          var7 = b.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(-99), this.getAgreementLinkClosingTag(99)}, ArchiveSourceManager.field_g, 1177);
+          var7 = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(-99), this.getAgreementLinkClosingTag(99)}, ArchiveSourceManager.field_g, 1177);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(HomingMissile.field_cb, 0, 0, 0, 0, 16777215, -1, 3, 0, HomingMissile.field_cb.field_C, -1, 2147483647, true);
           this.field_R = new RichTextWidget(var7, var4);
@@ -290,7 +290,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var1 = GameSession.getDialogContentWidth(24860);
         if (param0 == -1101556575) {
           var2 = IntrusiveNodeHashTable.a(true);
-          kn.field_d.drawFrame(-ll.field_a + uh.field_c, StandardContentDialog.field_sb - g.field_n, (byte) 103, (ll.field_a << 1) + var2, var1 + (g.field_n << 1));
+          TunnelStarfield.field_d.drawFrame(-ll.field_a + uh.field_c, StandardContentDialog.field_sb - g.field_n, (byte) 103, (ll.field_a << 1) + var2, var1 + (g.field_n << 1));
           RichTextWidget.f(0);
           return;
         }

@@ -73,22 +73,22 @@ final class EmailLoginCredentials extends LoginCredentials {
             field_i = (String) null;
           }
           for (var1_int = 0; var1_int < 10; var1_int++) {
-            if (fb.field_d[var1_int] != null) {
-              stackIn_11_0 = ((1 << var1_int & ih.field_a) != 0) ? 32 : 16;
+            if (AccountFormAndClientSupport.field_d[var1_int] != null) {
+              stackIn_11_0 = ((1 << var1_int & ProgressPromptAndTextSupport.field_a) != 0) ? 32 : 16;
               var2 = stackIn_11_0;
-              stackIn_14_0 = ((1 << var1_int & ih.field_a) != 0) ? 50 : 30;
+              stackIn_14_0 = ((1 << var1_int & ProgressPromptAndTextSupport.field_a) != 0) ? 50 : 30;
               var3 = stackIn_14_0;
-              gb.field_a[var1_int] = gb.field_a[var1_int] + 1;
-              if (var3 != gb.field_a[var1_int]) {
-                stackIn_19_0 = ((1 << var1_int & ih.field_a) != 0) ? 1024 : 512;
-                var4 = stackIn_19_0 / (gb.field_a[var1_int] + 8);
+              CollisionAndPreferenceSupport.field_a[var1_int] = CollisionAndPreferenceSupport.field_a[var1_int] + 1;
+              if (var3 != CollisionAndPreferenceSupport.field_a[var1_int]) {
+                stackIn_19_0 = ((1 << var1_int & ProgressPromptAndTextSupport.field_a) != 0) ? 1024 : 512;
+                var4 = stackIn_19_0 / (CollisionAndPreferenceSupport.field_a[var1_int] + 8);
                 var5 = uh.field_g[var1_int] - var4;
                 if (var5 < 4 + var2 << 4) {
                   var5 = var2 + 4 << 4;
                 }
                 uh.field_g[var1_int] = var5;
               } else {
-                fb.field_d[var1_int] = null;
+                AccountFormAndClientSupport.field_d[var1_int] = null;
               }
             }
           }

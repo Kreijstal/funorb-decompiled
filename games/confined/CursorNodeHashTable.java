@@ -144,14 +144,14 @@ final class CursorNodeHashTable {
         if (param0 != 21872) {
           CursorNodeHashTable.sampleFixedPointSine(-94, 118);
           if (param1 >= 4096) {
-            return param1 >= 6144 ? -vj.field_e[8192 - param1] : -vj.field_e[-4096 + param1];
+            return param1 >= 6144 ? -EmailAvailabilityQuery.field_e[8192 - param1] : -EmailAvailabilityQuery.field_e[-4096 + param1];
           }
-          return 2048 <= param1 ? vj.field_e[4096 - param1] : vj.field_e[param1];
+          return 2048 <= param1 ? EmailAvailabilityQuery.field_e[4096 - param1] : EmailAvailabilityQuery.field_e[param1];
         }
         if (param1 >= 4096) {
-          return param1 >= 6144 ? -vj.field_e[8192 - param1] : -vj.field_e[-4096 + param1];
+          return param1 >= 6144 ? -EmailAvailabilityQuery.field_e[8192 - param1] : -EmailAvailabilityQuery.field_e[-4096 + param1];
         }
-        return 2048 <= param1 ? vj.field_e[4096 - param1] : vj.field_e[param1];
+        return 2048 <= param1 ? EmailAvailabilityQuery.field_e[4096 - param1] : EmailAvailabilityQuery.field_e[param1];
     }
 
     CursorNodeHashTable(int param0) {

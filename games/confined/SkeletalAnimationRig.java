@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ij extends IntrusiveNode {
+final class SkeletalAnimationRig extends IntrusiveNode {
     static String field_o;
     int[] field_n;
     int field_v;
@@ -16,7 +16,7 @@ final class ij extends IntrusiveNode {
     static MenuSelectionInput field_q;
     static long field_u;
 
-    public static void b(int param0) {
+    public static void clearAnimationRigStatics(int param0) {
         field_q = null;
         field_r = null;
         field_o = null;
@@ -24,7 +24,7 @@ final class ij extends IntrusiveNode {
         field_p = null;
         field_t = null;
         if (param0 > -29) {
-          ij.queueProgressMarkerRequest(95, -34);
+          SkeletalAnimationRig.queueProgressMarkerRequest(95, -34);
         }
     }
 
@@ -86,7 +86,7 @@ final class ij extends IntrusiveNode {
         return var2;
     }
 
-    ij(int param0, byte[] param1) {
+    SkeletalAnimationRig(int param0, byte[] param1) {
         int[] array$0 = null;
         int var5 = 0;
         boolean[] stackIn_8_0 = null;

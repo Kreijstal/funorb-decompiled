@@ -181,7 +181,7 @@ final class SecondaryNodeDeque {
           if (TextAndHitTestSupport.containsNameOrReverseWithoutUnderscores(param1, param2, false)) {
             return false;
           }
-          if (!DirectByteStorage.a(param1, 0, param2)) {
+          if (!DirectByteStorage.containsNameOrReverseIgnoringUnderscores(param1, 0, param2)) {
             return true;
           }
           return false;

@@ -366,7 +366,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         if (param0 != 20253) {
           return (QuickChatParameterType[]) null;
         }
-        return new QuickChatParameterType[]{ConfirmedEmailAvailabilityValidator.field_l, rn.field_a, DisplayMode.field_e, PrimaryNodeDeque.field_f, li.field_k, Bzip2State.field_o, LabeledWidgetContainer.field_N, ch.field_a, ij.field_s, ProxySocketConnector.field_i, KeyboardInput.field_g, FullscreenStatusDialog.field_lb, IntrusiveNode.field_g, ModalDialog.field_R};
+        return new QuickChatParameterType[]{ConfirmedEmailAvailabilityValidator.field_l, rn.field_a, DisplayMode.field_e, PrimaryNodeDeque.field_f, li.field_k, Bzip2State.field_o, LabeledWidgetContainer.field_N, ch.field_a, SkeletalAnimationRig.field_s, ProxySocketConnector.field_i, KeyboardInput.field_g, FullscreenStatusDialog.field_lb, IntrusiveNode.field_g, ModalDialog.field_R};
     }
 
     final boolean isAlliedWithPlayer(int param0) {

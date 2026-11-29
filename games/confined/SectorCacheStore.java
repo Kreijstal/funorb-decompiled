@@ -368,7 +368,7 @@ final class SectorCacheStore {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearValidationFactoryReferences(int param0) {
         if (param0 < 12) {
           String var2 = (String) null;
           SectorCacheStore.a((String) null, -84);

@@ -134,8 +134,8 @@ final class EnemyFighter extends EnemyShip {
               var16 = 188 + (int)Math.floor(0.5 + var11);
               TriangleRasterizer.setProjectionCenter(var15, var16);
               var19 = (SoftwareModelMesh) (QuickChatPhraseArchive.field_c[this.field_Sb].createModel(96, 455, 0, 0, 256));
-              jc.field_f[2] = (int)(8192.0 * this.field_C);
-              var19.projectAndDrawWithTransforms(CachedArchiveSource.field_A, jc.field_f);
+              PacketAndLoadingSupport.field_f[2] = (int)(8192.0 * this.field_C);
+              var19.projectAndDrawWithTransforms(CachedArchiveSource.field_A, PacketAndLoadingSupport.field_f);
               TriangleRasterizer.centerProjection();
             }
           }
@@ -789,7 +789,7 @@ final class EnemyFighter extends EnemyShip {
         var4 = Confined.field_J ? 1 : 0;
         if (param0 != 26402) {
           this.createEnergyBolt((byte) -69);
-          var6 = this.spawnExplosionEffect((byte) -71, ic.field_c[this.field_Sb], 1.5);
+          var6 = this.spawnExplosionEffect((byte) -71, BitLengthAndHudAssets.field_c[this.field_Sb], 1.5);
           var6.field_M.field_w = this.field_C * 2.0;
           if (this.field_A.field_K == null) {
             while (null != this.field_Tb) {
@@ -841,7 +841,7 @@ final class EnemyFighter extends EnemyShip {
           }
           return;
         }
-        var7 = this.spawnExplosionEffect((byte) -71, ic.field_c[this.field_Sb], 1.5);
+        var7 = this.spawnExplosionEffect((byte) -71, BitLengthAndHudAssets.field_c[this.field_Sb], 1.5);
         var7.field_M.field_w = this.field_C * 2.0;
         if (this.field_A.field_K != null) {
           if (this.field_Mb > 2) {

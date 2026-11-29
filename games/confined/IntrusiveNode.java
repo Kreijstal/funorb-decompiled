@@ -54,11 +54,11 @@ class IntrusiveNode {
           ValidationStatusWidget.field_Z = ProgressMessageDialog.loadNamedRgbSprite(false, "jagex_logo_grey", "commonui", param3);
           LoginCredentials.field_d = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "button", 1, "commonui");
           BytePayloadWriteRequest.field_q = ProgressAndSpriteArchiveSupport.loadNamedSpriteFrames("commonui", -563, param3, "validation");
-          fa.field_Q = (BitmapFont) ((Object) AccountConnectionPhase.loadBitmapFontByName("arezzo12", param3, param2, "commonui", 0));
+          CheckboxWidget.field_Q = (BitmapFont) ((Object) AccountConnectionPhase.loadBitmapFontByName("arezzo12", param3, param2, "commonui", 0));
           HomingMissile.field_cb = (BitmapFont) ((Object) AccountConnectionPhase.loadBitmapFontByName("arezzo14", param3, param2, "commonui", 0));
           int var4_int = -4 % ((68 - param1) / 50);
           WhirlpoolHasher.field_k = (BitmapFont) ((Object) AccountConnectionPhase.loadBitmapFontByName("arezzo14bold", param3, param2, "commonui", 0));
-          var5 = new RgbSprite(param0.getFileByName(110, "button.gif", ""), (java.awt.Component) ((Object) fb.field_b));
+          var5 = new RgbSprite(param0.getFileByName(110, "button.gif", ""), (java.awt.Component) ((Object) AccountFormAndClientSupport.field_b));
           TunnelEntity.loadNamedIndexedSprite(param3, "commonui", "dropdown", (byte) 112);
           var6 = StageDirector.loadIndexedSpriteGroup("commonui", (byte) 90, "screen_options", param3);
           qm.field_B = new IndexedSprite[4];

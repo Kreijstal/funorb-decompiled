@@ -142,7 +142,7 @@ final class rc implements WidgetRenderer {
           var5_int = km.bitLength(4, 3 * (param3 - param1));
           var6 = 3 * param1;
           var7 = var5_int - 10;
-          ab.b((byte) 110);
+          MenuHitAndAudioSupport.clearMeshDepthBuckets((byte) 110);
           if (param4.field_A > 0 &&
             null != param4.field_P) {
             se.a(0);
@@ -326,7 +326,7 @@ final class rc implements WidgetRenderer {
           var5_int = km.bitLength(4, 3 * (param3 - param1));
           var6 = 3 * param1;
           var7 = var5_int - 10;
-          ab.b((byte) 110);
+          MenuHitAndAudioSupport.clearMeshDepthBuckets((byte) 110);
           if (param4.field_A > 0 &&
             null != param4.field_P) {
             se.a(0);

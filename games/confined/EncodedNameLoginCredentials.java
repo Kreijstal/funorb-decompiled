@@ -150,7 +150,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
               TextLayout.field_g = new String[var9Lifetime1 - 100];
             } else {
               if (248 == var9Lifetime1) {
-                gb.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
+                CollisionAndPreferenceSupport.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
                 PasswordValidator.field_k = StrongCacheEntry.field_y;
                 ProjectedBeam.closeAccountConnection(115);
                 SkeletalAnimationFrameSet.field_y = false;
@@ -186,7 +186,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
             }
           }
           if (AccountConnectionState.field_d == rf.field_c &&
-            jc.a(-77)) {
+            PacketAndLoadingSupport.pollLengthPrefixedAccountPacket(-77)) {
             if (Confined.field_F == 255) {
               var9_ref_String = QuickChatParameterType.field_c.readNullableString((byte) 102);
               if (var9_ref_String != null) {

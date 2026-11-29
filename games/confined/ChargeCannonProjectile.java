@@ -84,7 +84,7 @@ final class ChargeCannonProjectile extends HomingProjectile {
             }
             this.field_W = param1.findTargetInDirection(this.field_K / var7_double, this.field_G / var7_double, this.field_L / var7_double, false);
           }
-          ProgressMarkerRequest.a((int)(param3 * 96.0), -125, EnemyEnergyBolt.field_cb, param1);
+          ProgressMarkerRequest.playSpatialOneShot((int)(param3 * 96.0), -125, EnemyEnergyBolt.field_cb, param1);
           new SpatialSoundSource((TunnelEntity) (this), WidgetAppearance.field_k).field_w = 8.0 * param3;
           this.field_ib = param3 * 32.0;
         } catch (RuntimeException runtimeException) {

@@ -39,11 +39,11 @@ final class OverlayStateSupport {
           if (param1 >= -72) {
             return;
           }
-          fa.attachMouseListeners(false, (java.awt.Component) ((Object) param0));
-          if (null == jc.field_c) {
+          CheckboxWidget.attachMouseListeners(false, (java.awt.Component) ((Object) param0));
+          if (null == PacketAndLoadingSupport.field_c) {
             return;
           }
-          jc.field_c.attach((java.awt.Component) ((Object) param0), 4);
+          PacketAndLoadingSupport.field_c.attach((java.awt.Component) ((Object) param0), 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

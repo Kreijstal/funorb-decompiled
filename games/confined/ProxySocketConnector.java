@@ -658,7 +658,7 @@ final class ProxySocketConnector extends SocketConnector {
     }
 
     final static void a(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
-        mg.field_g = KeyboardInput.a(12398) * param3 / 1000;
+        mg.field_g = KeyboardInput.getConfiguredTickRate(12398) * param3 / 1000;
         SpriteGeometry.a(param1, true);
         if (param0 <= 115) {
           return;

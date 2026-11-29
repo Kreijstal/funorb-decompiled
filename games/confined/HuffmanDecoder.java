@@ -262,7 +262,7 @@ final class HuffmanDecoder {
             }
             if (var3_int != 0) {
               if (GameEffectAndFrameSupport.field_c) {
-                param2 = b.substituteIndexedPlaceholders(new String[]{param2}, cg.field_c, param1 + 1178);
+                param2 = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{param2}, cg.field_c, param1 + 1178);
               }
               if (DiskCacheWorker.field_f) {
                 param2 = GameCanvas.field_c;

@@ -220,7 +220,7 @@ final class NanoFrameTimer extends FrameTimer {
               ClusterMine.field_ab[1] = 5;
             }
           } else {
-            var3_int = ri.a(PlayerEnergyBolt.field_cb, 58, b.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, IndexedSpriteState.field_j, 1177), rn.field_e, CanvasHostSupport.field_a);
+            var3_int = ri.a(PlayerEnergyBolt.field_cb, 58, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, IndexedSpriteState.field_j, 1177), rn.field_e, CanvasHostSupport.field_a);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(PlayerEnergyBolt.field_cb[var5])) {
@@ -232,11 +232,11 @@ final class NanoFrameTimer extends FrameTimer {
             if (-1 == var4) {
               throw new IllegalStateException();
             }
-            jc.field_d = new String[var4];
-            ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, 0, jc.field_d, 0, var4);
+            PacketAndLoadingSupport.field_d = new String[var4];
+            ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, 0, PacketAndLoadingSupport.field_d, 0, var4);
             EntityMotionSnapshot.field_d = new String[-var4 + var3_int - 1];
             ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, 1 + var4, EntityMotionSnapshot.field_d, 0, -1 - var4 + var3_int);
-            var3_int = ri.a(PlayerEnergyBolt.field_cb, 112, b.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, kj.field_d, 1177), rn.field_e, CanvasHostSupport.field_a);
+            var3_int = ri.a(PlayerEnergyBolt.field_cb, 112, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, kj.field_d, 1177), rn.field_e, CanvasHostSupport.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(PlayerEnergyBolt.field_cb[var5])) {
@@ -252,10 +252,10 @@ final class NanoFrameTimer extends FrameTimer {
             ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, 0, UiWidget.field_s, 0, var4);
             ArchiveProvider.field_e = new String[-var4 + (var3_int - 1)];
             ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, var4 + 1, ArchiveProvider.field_e, 0, -var4 + var3_int - 1);
-            if (UiWidget.field_s.length > jc.field_d.length) {
+            if (UiWidget.field_s.length > PacketAndLoadingSupport.field_d.length) {
               stackIn_58_0 = UiWidget.field_s.length;
             } else {
-              stackIn_58_0 = jc.field_d.length;
+              stackIn_58_0 = PacketAndLoadingSupport.field_d.length;
             }
             var5 = stackIn_58_0;
             if (ArchiveProvider.field_e.length > EntityMotionSnapshot.field_d.length) {
@@ -305,23 +305,23 @@ final class NanoFrameTimer extends FrameTimer {
             }
             DequeWidgetContainer.field_M = ri.correctedCurrentTimeMillis(-3);
           }
-          ij.field_q.field_k = ClusterMine.field_ab.length;
+          SkeletalAnimationRig.field_q.field_k = ClusterMine.field_ab.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; ByteArrayPoolSupport.field_c.length > var4Lifetime1; var4Lifetime1++) {
             stackIn_88_0 = -3;
             stackIn_88_1 = ByteArrayPoolSupport.field_c[var4Lifetime1];
             stackIn_89_2 = !(0 > LabeledWidgetContainer.field_T[var4Lifetime1]);
-            var5Lifetime1 = PowerUpPickup.a(stackIn_88_0, stackIn_88_1, stackIn_89_2);
+            var5Lifetime1 = PowerUpPickup.measureMenuTextWidth(stackIn_88_0, stackIn_88_1, stackIn_89_2);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
           }
           if (2 == FaceNormal.field_a) {
-            var10 = jc.field_d;
+            var10 = PacketAndLoadingSupport.field_d;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = PowerUpPickup.a(-3, var11, false);
+              var7Lifetime1 = PowerUpPickup.measureMenuTextWidth(-3, var11, false);
               if (var3_intLifetime1 < var7Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -329,7 +329,7 @@ final class NanoFrameTimer extends FrameTimer {
             var4_ref_String__Lifetime1 = EntityMotionSnapshot.field_d;
             for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < var4_ref_String__Lifetime1.length; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = PowerUpPickup.a(-3, var12, false);
+              var7Lifetime1Lifetime1 = PowerUpPickup.measureMenuTextWidth(-3, var12, false);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -339,7 +339,7 @@ final class NanoFrameTimer extends FrameTimer {
           if (param2 >= -94) {
             return;
           }
-          InputAndContactSupport.field_b = ij.field_q.field_k * (SocketConnector.field_d + kb.field_b << 1);
+          InputAndContactSupport.field_b = SkeletalAnimationRig.field_q.field_k * (SocketConnector.field_d + kb.field_b << 1);
           StandardContentDialog.field_sb = -(var3_intLifetime1 >> 1) + StandardContentDialog.field_vb;
           for (var4Lifetime2 = 0; var4Lifetime2 < ByteArrayPoolSupport.field_c.length; var4Lifetime2++) {
             stackIn_113_0 = InputAndContactSupport.field_b;
@@ -359,7 +359,7 @@ final class NanoFrameTimer extends FrameTimer {
             if (var6Lifetime1 < 0) {
               var5Lifetime3 = var5Lifetime3 + ChargeCannonProjectile.field_bb;
             } else {
-              var7Lifetime2 = PowerUpPickup.a(-3, ByteArrayPoolSupport.field_c[var4Lifetime3], true);
+              var7Lifetime2 = PowerUpPickup.measureMenuTextWidth(-3, ByteArrayPoolSupport.field_c[var4Lifetime3], true);
               var5Lifetime3 = var5Lifetime3 + kb.field_b;
               var8Lifetime1 = StandardContentDialog.field_vb - (var7Lifetime2 >> 1);
               CachedArchiveSource.field_l[var4Lifetime3] = new int[4];
@@ -372,9 +372,9 @@ final class NanoFrameTimer extends FrameTimer {
             var4Lifetime3++;
           }
           if (2 != FaceNormal.field_a) {
-            ij.field_q.initializeSelection(param1, 0, 0, ab.a(0, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
+            SkeletalAnimationRig.field_q.initializeSelection(param1, 0, 0, MenuHitAndAudioSupport.findMenuActionAtPointer(0, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
           } else {
-            ij.field_q.initializeSelection(param1, 0, -1, -1);
+            SkeletalAnimationRig.field_q.initializeSelection(param1, 0, -1, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

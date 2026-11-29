@@ -44,8 +44,8 @@ final class ri {
 
     final static void b(int param0) {
         StatefulWidgetStyle.exitFullscreenCanvas(4);
-        if (fb.field_b != null) {
-          fa.detachCanvasInputListeners(fb.field_b, -122);
+        if (AccountFormAndClientSupport.field_b != null) {
+          CheckboxWidget.detachCanvasInputListeners(AccountFormAndClientSupport.field_b, -122);
         }
         CachedTextureProvider.clearSharedMouseHandler((byte) -58);
         BufferedSocket.b((byte) 18);

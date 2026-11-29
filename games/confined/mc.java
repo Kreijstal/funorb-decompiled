@@ -50,7 +50,7 @@ final class mc {
         if (ValidatedTextField.field_fb == RichTextWidget.field_S) {
           return MovingTunnelEntity.field_F;
         }
-        if (!fb.field_a.c(param0 ^ 17221)) {
+        if (!AccountFormAndClientSupport.field_a.isAvailabilityCheckComplete(param0 ^ 17221)) {
           return MovingTunnelEntity.field_F;
         }
         if (param0 == 16) {

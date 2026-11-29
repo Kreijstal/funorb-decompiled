@@ -105,7 +105,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_z = 80;
           var4.field_q = 0;
           var4.field_m = 50;
-          var4.field_n = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(fa.field_Q, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var4.field_n = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(CheckboxWidget.field_Q, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, 10);
           this.field_hb = this.createCloseButton((WidgetEventListener) (this), DropTargetWidgetContainer.field_J, -27167);
           return;
@@ -186,7 +186,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     }
 
     final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
-        IndexedSprite var1 = new IndexedSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[0], ij.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], rj.field_f[0], AchievementUnlockEvent.field_p);
+        IndexedSprite var1 = new IndexedSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[0], SkeletalAnimationRig.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], rj.field_f[0], AchievementUnlockEvent.field_p);
         StageDirector.clearIndexedSpriteDecodeBuffers(false);
         if (param0 >= 20) {
           return var1;

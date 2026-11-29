@@ -229,7 +229,7 @@ final class PlayerEnergyBolt extends HomingProjectile {
           if (this.field_gb) {
             stackIn_13_1 = StartupLogoMesh.field_K;
           } else {
-            stackIn_13_1 = aa.field_b[(14 & this.field_hb) >> 2];
+            stackIn_13_1 = ArchiveAndAccountStartup.field_b[(14 & this.field_hb) >> 2];
           }
           this.drawAdditiveEntitySpriteWithIntensity(stackIn_13_1, var7_int, param3, (byte) 91, param1);
           this.field_C = var8;

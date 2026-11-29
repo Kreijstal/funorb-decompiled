@@ -50,7 +50,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0) {
+    final static void showAccountCreationForm(byte param0) {
         ki.field_b = new AccountRegistrationPanel();
         int var1 = 18 % ((param0 + 84) / 36);
         dn.field_b.replaceContent((UiWidget) (ki.field_b), (byte) -72);
@@ -105,7 +105,7 @@ class DualLinkNode extends IntrusiveNode {
           field_n = null;
           return;
         }
-        DualLinkNode.a((byte) -120);
+        DualLinkNode.showAccountCreationForm((byte) -120);
         field_p = null;
         field_m = null;
         field_n = null;

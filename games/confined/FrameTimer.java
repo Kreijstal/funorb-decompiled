@@ -34,7 +34,7 @@ abstract class FrameTimer {
             stackIn_5_0 = (BinaryBitmapFont) null;
             return stackIn_5_0;
           }
-          var2 = new BinaryBitmapFont(param1, DualLinkNode.field_p, ij.field_r, InteractiveWidget.field_I, TextLineMetrics.field_f, rj.field_f);
+          var2 = new BinaryBitmapFont(param1, DualLinkNode.field_p, SkeletalAnimationRig.field_r, InteractiveWidget.field_I, TextLineMetrics.field_f, rj.field_f);
           StageDirector.clearIndexedSpriteDecodeBuffers(false);
           stackIn_7_0 = var2;
           return stackIn_7_0;
@@ -157,7 +157,7 @@ abstract class FrameTimer {
           field_e = (PcmSample) null;
         }
         EntityMotionSnapshot.field_d = null;
-        jc.field_d = null;
+        PacketAndLoadingSupport.field_d = null;
         AccountServiceResult.field_h = false;
     }
 

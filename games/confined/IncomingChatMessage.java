@@ -64,7 +64,7 @@ final class IncomingChatMessage {
         RuntimeException decompiledCaughtException = null;
         var2 = Confined.field_J ? 1 : 0;
         try {
-          TunnelCamera.field_Z.processPointerInput(true, true, ih.field_b, ArchiveNetworkClient.field_k);
+          TunnelCamera.field_Z.processPointerInput(true, true, ProgressPromptAndTextSupport.field_b, ArchiveNetworkClient.field_k);
           TunnelCamera.field_Z.advanceDialogs((byte) 70);
           while (BeamSoundSource.pollKeyboardEvent((byte) -96)) {
             TunnelCamera.field_Z.processKeyInput((byte) 101, ArchiveLoadingProgress.field_h, SpatialSoundSource.field_r);
@@ -86,7 +86,7 @@ final class IncomingChatMessage {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }
-          if (!fb.field_a.c(17237)) {
+          if (!AccountFormAndClientSupport.field_a.isAvailabilityCheckComplete(17237)) {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }

@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ab {
+final class MenuHitAndAudioSupport {
     static FieldValidationStatus field_b;
     static int field_a;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findMenuActionAtPointer(int param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -25,7 +25,7 @@ final class ab {
             if (var5 < 0) {
               var4 = var4 + ChargeCannonProjectile.field_bb;
             } else {
-              var6 = PowerUpPickup.a(param0 ^ -3, ByteArrayPoolSupport.field_c[var3_int], true);
+              var6 = PowerUpPickup.measureMenuTextWidth(param0 ^ -3, ByteArrayPoolSupport.field_c[var3_int], true);
               var4 = var4 + kb.field_b;
               var7 = StandardContentDialog.field_vb - (var6 >> 1);
               if (TextAndHitTestSupport.isPointInsideRectangle(param1, var4, (GameEffectAndFrameSupport.field_g << 1) + var6, param2, true, -GameEffectAndFrameSupport.field_g + var7, (SocketConnector.field_d << 1) + BasicMine.field_Z)) {
@@ -45,7 +45,7 @@ final class ab {
         }
     }
 
-    final static void b(byte param0) {
+    final static void clearMeshDepthBuckets(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -58,7 +58,7 @@ final class ab {
           var5 = DequeCursor.field_e;
           var1 = var5;
           if (param0 < 98) {
-            ab.resetStaticState((byte) -5);
+            MenuHitAndAudioSupport.resetStaticState((byte) -5);
           }
           var2 = 0;
           var3 = var5.length;
@@ -80,8 +80,8 @@ final class ab {
         }
     }
 
-    final static void a(int param0) {
-        cb.field_a.playSample(GameCanvas.field_d, 100, fa.field_S * 48 >> 7);
+    final static void playMenuSelectionSample(int param0) {
+        cb.field_a.playSample(GameCanvas.field_d, 100, CheckboxWidget.field_S * 48 >> 7);
         if (param0 != 2026) {
           field_b = (FieldValidationStatus) null;
         }

@@ -308,7 +308,7 @@ final class QuickChatPhraseArchive {
           var3[var4_int] = AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd(255, (int) var2[var4_int])];
         }
         if (param0 == 255) {
-          var4 = new RgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[0], ij.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], var3);
+          var4 = new RgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[0], SkeletalAnimationRig.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], var3);
           StageDirector.clearIndexedSpriteDecodeBuffers(false);
           return var4;
         }

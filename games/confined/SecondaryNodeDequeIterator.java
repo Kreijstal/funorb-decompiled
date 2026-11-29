@@ -112,7 +112,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             stackIn_3_0 = ArchiveProvider.field_f;
             return stackIn_3_0;
           }
-          var3 = TextHotspotBounds.b(68);
+          var3 = TextHotspotBounds.listLoginMethodPreferences(68);
           var4 = 0;
           if (param1 > -3) {
             field_e = (String) null;

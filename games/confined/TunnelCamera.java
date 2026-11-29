@@ -186,7 +186,7 @@ final class TunnelCamera extends TunnelEntity {
         java.awt.Graphics var10 = null;
         try {
           try {
-            var9 = fb.field_b.getGraphics();
+            var9 = AccountFormAndClientSupport.field_b.getGraphics();
             if (null == IntrusiveNodeHashTable.field_f) {
               IntrusiveNodeHashTable.field_f = new java.awt.Font("Helvetica", 1, 13);
             }
@@ -202,7 +202,7 @@ final class TunnelCamera extends TunnelEntity {
                 return;
               }
               if (null == qm.field_z) {
-                qm.field_z = fb.field_b.createImage(304, 34);
+                qm.field_z = AccountFormAndClientSupport.field_b.createImage(304, 34);
               }
               var10 = qm.field_z.getGraphics();
               var10.setColor(param3);
@@ -238,7 +238,7 @@ final class TunnelCamera extends TunnelEntity {
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var5 = (Exception) (Object) decompiledCaughtException;
-            fb.field_b.repaint();
+            AccountFormAndClientSupport.field_b.repaint();
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {

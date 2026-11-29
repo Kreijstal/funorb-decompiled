@@ -9,21 +9,21 @@ final class ClusterMine extends DampedProjectile {
     static int[] field_ab;
     static String field_cb;
 
-    final static vj getOrRefreshEmailValidation(int param0, String param1) {
+    final static EmailAvailabilityQuery getOrRefreshEmailValidation(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
-        vj stackIn_4_0 = null;
+        EmailAvailabilityQuery stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (fb.field_a.c(17237) &&
-            !param1.equals(fb.field_a.a(55))) {
-            fb.field_a = StartupAssetAndAccountSupport.createEmailAvailabilityQuery(param1, -6728);
+          if (AccountFormAndClientSupport.field_a.isAvailabilityCheckComplete(17237) &&
+            !param1.equals(AccountFormAndClientSupport.field_a.getEmailAddress(55))) {
+            AccountFormAndClientSupport.field_a = StartupAssetAndAccountSupport.createEmailAvailabilityQuery(param1, -6728);
           }
           var2_int = -64 % ((38 - param0) / 61);
-          stackIn_4_0 = fb.field_a;
+          stackIn_4_0 = AccountFormAndClientSupport.field_a;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

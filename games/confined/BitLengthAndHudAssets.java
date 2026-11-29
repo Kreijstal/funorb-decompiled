@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ic {
+final class BitLengthAndHudAssets {
     static String field_d;
     static RgbSprite field_a;
     static int field_b;
@@ -19,7 +19,7 @@ final class ic {
         field_c = null;
     }
 
-    final static int a(int param0, byte param1) {
+    final static int measureIntegerBitLength(int param0, byte param1) {
         int var2;
         int var2Lifetime1;
         if (param0 == 0) {
@@ -67,7 +67,7 @@ final class ic {
           param0 = param0 >> 2;
         }
         if (param1 != 68) {
-          ic.clearStaticReferences((byte) -31);
+          BitLengthAndHudAssets.clearStaticReferences((byte) -31);
         }
         if (-2 > param0) {
           param0 = param0 >> 1;

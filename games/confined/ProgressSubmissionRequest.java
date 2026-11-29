@@ -52,7 +52,7 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
             stackIn_13_1 = param0;
             stackIn_14_2 = (StrongCacheEntry.field_B == 0) ? false : true;
             stackIn_17_3 = (null == TunnelMesh.field_J) ? false : true;
-            hh.field_d = ih.a(stackIn_13_0, stackIn_13_1, stackIn_14_2, stackIn_17_3, (byte) 120);
+            hh.field_d = ProgressPromptAndTextSupport.createProgressConfirmationMenu(stackIn_13_0, stackIn_13_1, stackIn_14_2, stackIn_17_3, (byte) 120);
           } else {
             if (TunnelMesh.field_J == null) {
               if (StrongCacheEntry.field_B != 0) {
@@ -70,7 +70,7 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
               stackIn_21_1 = param0;
               stackIn_22_2 = (StrongCacheEntry.field_B == 0) ? false : true;
               stackIn_25_3 = (null == TunnelMesh.field_J) ? false : true;
-              hh.field_d = ih.a(stackIn_21_0, stackIn_21_1, stackIn_22_2, stackIn_25_3, (byte) 120);
+              hh.field_d = ProgressPromptAndTextSupport.createProgressConfirmationMenu(stackIn_21_0, stackIn_21_1, stackIn_22_2, stackIn_25_3, (byte) 120);
             }
           }
         }
@@ -95,9 +95,9 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
           field_p = (PcmSample) null;
           SpatialSoundSource.field_u = null;
           ArchiveIndex.field_k = 0;
-          ol.field_a = null;
-          var2 = fa.field_P;
-          fa.field_P = DisplayMode.field_f;
+          ClientHudAndSessionSupport.field_a = null;
+          var2 = CheckboxWidget.field_P;
+          CheckboxWidget.field_P = DisplayMode.field_f;
           if (param0 != 51) {
             if (50 != param0) {
               IntRecordWriteRequest.field_s.field_e = 1;
@@ -182,9 +182,9 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
         }
         SpatialSoundSource.field_u = null;
         ArchiveIndex.field_k = 0;
-        ol.field_a = null;
-        var2Lifetime1 = fa.field_P;
-        fa.field_P = DisplayMode.field_f;
+        ClientHudAndSessionSupport.field_a = null;
+        var2Lifetime1 = CheckboxWidget.field_P;
+        CheckboxWidget.field_P = DisplayMode.field_f;
         if (param0 != 51) {
           if (50 != param0) {
             IntRecordWriteRequest.field_s.field_e = 1;

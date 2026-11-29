@@ -21,7 +21,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return NuclearMissile.field_bb;
         }
         if (!((this.field_a + 350L) <= ri.correctedCurrentTimeMillis(-3))) {
-          return ab.field_b;
+          return MenuHitAndAudioSupport.field_b;
         }
         if (param0 != -3621) {
           this.evaluateValidationMessage((byte) 22);

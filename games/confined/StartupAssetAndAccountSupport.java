@@ -12,9 +12,9 @@ final class StartupAssetAndAccountSupport {
         }
     }
 
-    final static vj createEmailAvailabilityQuery(String param0, int param1) {
+    final static EmailAvailabilityQuery createEmailAvailabilityQuery(String param0, int param1) {
         RuntimeException var2 = null;
-        vj stackIn_3_0 = null;
+        EmailAvailabilityQuery stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -23,7 +23,7 @@ final class StartupAssetAndAccountSupport {
           if (param1 != -6728) {
             StartupAssetAndAccountSupport.resetArchiveConnectionCounters((byte) 115);
           }
-          stackIn_3_0 = new vj(param0);
+          stackIn_3_0 = new EmailAvailabilityQuery(param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -42,7 +42,7 @@ final class StartupAssetAndAccountSupport {
     final static void pollStartupProgressMarkers(int param0) {
         if (!DisplayMode.field_g) {
           if (TextFieldValidator.field_f == null) {
-            TextFieldValidator.field_f = ij.queueProgressMarkerRequest(param0 ^ -108, 4);
+            TextFieldValidator.field_f = SkeletalAnimationRig.queueProgressMarkerRequest(param0 ^ -108, 4);
           }
           if (TextFieldValidator.field_f.field_o) {
             StrongCacheEntry.field_B = StrongCacheEntry.field_B & ~TextFieldValidator.field_f.field_s;

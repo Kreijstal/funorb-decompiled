@@ -28,14 +28,14 @@ final class ne {
             return;
           }
           while (var1_int < 10) {
-            if (fb.field_d[var1_int] != null) {
-              if ((ih.field_a & 1 << var1_int) == 0) {
+            if (AccountFormAndClientSupport.field_d[var1_int] != null) {
+              if ((ProgressPromptAndTextSupport.field_a & 1 << var1_int) == 0) {
                 stackIn_10_0 = WidgetAppearance.field_a;
               } else {
                 stackIn_10_0 = TunnelCamera.field_I;
               }
               var2 = stackIn_10_0;
-              var2.drawString(fb.field_d[var1_int], TextLayout.field_d[var1_int], uh.field_g[var1_int] >> 4, 16777215, -1);
+              var2.drawString(AccountFormAndClientSupport.field_d[var1_int], TextLayout.field_d[var1_int], uh.field_g[var1_int] >> 4, 16777215, -1);
             }
             var1_int++;
           }

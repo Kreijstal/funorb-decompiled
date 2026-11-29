@@ -640,7 +640,7 @@ final class BossShip extends EnemyShip {
         this.field_Mb = -1 + MovingTunnelEntity.field_O[this.field_Zb][param1];
         if (this.field_Zb == 2) {
           if (1 == this.field_Qb) {
-            new SpatialSoundSource((TunnelEntity) (this), ol.field_c, 0).field_w = 4.0 * this.field_C;
+            new SpatialSoundSource((TunnelEntity) (this), ClientHudAndSessionSupport.field_c, 0).field_w = 4.0 * this.field_C;
           }
           if (1 == this.field_Qb) {
             new SpatialSoundSource((TunnelEntity) (this), SpatialSoundSource.field_q, 0).field_w = this.field_C * 4.0;

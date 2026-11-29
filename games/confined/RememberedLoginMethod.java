@@ -13,7 +13,7 @@ final class RememberedLoginMethod {
 
     final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
-          kn.a(126, param0, 31536000L, this.field_f, "jagex-last-login-method");
+          TunnelStarfield.writeBrowserCookie(126, param0, 31536000L, this.field_f, "jagex-last-login-method");
           if (param1 != 49) {
             field_e = (java.util.zip.CRC32) null;
           }

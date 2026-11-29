@@ -7,12 +7,12 @@ final class AccountNameAndFrameSupport {
     static String field_d;
     static String field_a;
 
-    final static void a(int param0, boolean param1) {
-        fb.field_a.a(param1, 64187);
+    final static void completeEmailAvailabilityQuery(int param0, boolean param1) {
+        AccountFormAndClientSupport.field_a.completeAvailabilityCheck(param1, 64187);
         int var2 = 32 % ((param0 - 77) / 33);
     }
 
-    public static void b(int param0) {
+    public static void clearMenuAndTooltipStatics(int param0) {
         field_c = null;
         if (param0 == 0) {
           field_d = null;
@@ -20,7 +20,7 @@ final class AccountNameAndFrameSupport {
           field_b = null;
           return;
         }
-        AccountNameAndFrameSupport.a(106, false);
+        AccountNameAndFrameSupport.completeEmailAvailabilityQuery(106, false);
         field_d = null;
         field_a = null;
         field_b = null;
@@ -81,18 +81,18 @@ final class AccountNameAndFrameSupport {
         if (ModalDialog.field_Q == ValidatedTextField.field_fb) {
           return EnemyFighter.field_Jb;
         }
-        if (!fb.field_a.c(param0 + 17236)) {
-          return fb.field_a.a(108);
+        if (!AccountFormAndClientSupport.field_a.isAvailabilityCheckComplete(param0 + 17236)) {
+          return AccountFormAndClientSupport.field_a.getEmailAddress(108);
         }
         if (param0 != 1) {
-          AccountNameAndFrameSupport.b(-6);
+          AccountNameAndFrameSupport.clearMenuAndTooltipStatics(-6);
           if (RichTextWidget.field_S == ValidatedTextField.field_fb) {
-            return fb.field_a.a(81);
+            return AccountFormAndClientSupport.field_a.getEmailAddress(81);
           }
           return kj.field_c;
         }
         if (RichTextWidget.field_S == ValidatedTextField.field_fb) {
-          return fb.field_a.a(81);
+          return AccountFormAndClientSupport.field_a.getEmailAddress(81);
         }
         return kj.field_c;
     }

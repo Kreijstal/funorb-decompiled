@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fa extends InteractiveWidget {
+final class CheckboxWidget extends InteractiveWidget {
     static int field_P;
     static String field_T;
     static BitmapFont field_Q;
@@ -9,7 +9,7 @@ final class fa extends InteractiveWidget {
     static double field_R;
     static RgbSprite field_U;
 
-    private fa(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_n = KeyboardInput.field_d.field_j;
@@ -18,23 +18,23 @@ final class fa extends InteractiveWidget {
         }
     }
 
-    public static void f(int param0) {
+    public static void clearCheckboxStatics(int param0) {
         field_U = null;
         field_T = null;
         field_Q = null;
         if (param0 < 7) {
-          fa.createBeveledNineSlice(-85, -40, -71, -35, 20, -50, -67, 114, (byte) -55);
+          CheckboxWidget.createBeveledNineSlice(-85, -40, -71, -35, 20, -50, -67, 114, (byte) -55);
         }
     }
 
-    final static void g(int param0) {
+    final static void advanceStartupLogoTick(int param0) {
         if (param0 - mg.field_g != GuestPlayConfirmationForm.field_H &&
           GuestPlayConfirmationForm.field_H != 250 - mg.field_g) {
         }
         GuestPlayConfirmationForm.field_H = GuestPlayConfirmationForm.field_H + 1;
     }
 
-    fa(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_O = param2 ? true : false;
@@ -109,7 +109,7 @@ final class fa extends InteractiveWidget {
         return var10;
     }
 
-    private fa(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, KeyboardInput.field_d.field_h, param1);
         try {
           this.field_n = KeyboardInput.field_d.field_j;
@@ -129,8 +129,8 @@ final class fa extends InteractiveWidget {
           var2_int = -20 / ((-7 - param1) / 57);
           ByteArrayPoolSupport.detachKeyboardListeners((java.awt.Component) ((Object) param0), (byte) -112);
           NameSuggestionsPanel.detachMouseListeners(0, (java.awt.Component) ((Object) param0));
-          if (null != jc.field_c) {
-            jc.field_c.detach((java.awt.Component) ((Object) param0), (byte) -30);
+          if (null != PacketAndLoadingSupport.field_c) {
+            PacketAndLoadingSupport.field_c.detach((java.awt.Component) ((Object) param0), (byte) -30);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -147,11 +147,11 @@ final class fa extends InteractiveWidget {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isEmailAvailabilityCheckPending(byte param0) {
         if (param0 > -29) {
           field_Q = (BitmapFont) null;
         }
-        return !fb.field_a.c(17237) ? true : false;
+        return !AccountFormAndClientSupport.field_a.isAvailabilityCheckComplete(17237) ? true : false;
     }
 
     final static void attachMouseListeners(boolean param0, java.awt.Component param1) {
@@ -170,7 +170,7 @@ final class fa extends InteractiveWidget {
     final void activateFromInput(int param0, int param1, int param2, int param3) {
         this.field_O = !this.field_O ? true : false;
         if (param0 != 25124) {
-          fa.f(-89);
+          CheckboxWidget.clearCheckboxStatics(-89);
         }
         super.activateFromInput(param0 ^ 0, param1, param2, param3);
     }

@@ -103,8 +103,8 @@ class PacketBuffer extends IntrusiveNode {
           var1 = QuickChatParameterType.field_c;
           var2 = var1.readUnsignedByte(param0 + 84);
           if (0 == var2) {
-            if (null == ij.field_t) {
-              ij.field_t = new SecondaryNodeHashTable(128);
+            if (null == SkeletalAnimationRig.field_t) {
+              SkeletalAnimationRig.field_t = new SecondaryNodeHashTable(128);
               Confined.field_E = 0;
             }
             stackIn_11_0 = (1 != var1.readUnsignedByte(32)) ? 0 : 1;
@@ -122,12 +122,12 @@ class PacketBuffer extends IntrusiveNode {
             if (var5_ref == null) {
               var5_ref = InputAndContactSupport.findPrimaryContactByName(var6_ref, 0);
               if (null != var5_ref) {
-                ij.field_t.put((long)var7_ref.hashCode(), var5_ref, 117);
+                SkeletalAnimationRig.field_t.put((long)var7_ref.hashCode(), var5_ref, 117);
               }
             }
             if (null == var5_ref) {
               var5_ref = new ContactEntry();
-              ij.field_t.put((long)var7_ref.hashCode(), var5_ref, param0 ^ -71);
+              SkeletalAnimationRig.field_t.put((long)var7_ref.hashCode(), var5_ref, param0 ^ -71);
               fieldTemp$1 = Confined.field_E;
               Confined.field_E = Confined.field_E + 1;
               var5_ref.field_lb = fieldTemp$1;

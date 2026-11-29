@@ -9,8 +9,8 @@ final class FieldValidationStatus {
 
     final static void initializeAccountInterface(ResourceArchive param0, int param1, boolean param2, ResourceArchive param3, ResourceArchive param4) {
         try {
-          fb.field_a = StartupAssetAndAccountSupport.createEmailAvailabilityQuery("", -6728);
-          fb.field_a.a(false, param1 + 64187);
+          AccountFormAndClientSupport.field_a = StartupAssetAndAccountSupport.createEmailAvailabilityQuery("", -6728);
+          AccountFormAndClientSupport.field_a.completeAvailabilityCheck(false, param1 + 64187);
           IntrusiveNode.loadCommonInterfaceAssets(param0, param1 ^ 122, param4, param3);
           QuickChatPhraseArchive.initializeAccountDialogs((byte) -81);
           RichTextWidget.field_S = ml.field_a;

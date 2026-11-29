@@ -261,13 +261,13 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         if (param0 != 4) {
           StatefulWidgetStyle.clearStaticReferences(89);
         }
-        fa.detachCanvasInputListeners(dn.field_d, param0 + 65);
+        CheckboxWidget.detachCanvasInputListeners(dn.field_d, param0 + 65);
         dn.field_d.a(-94, ki.field_d);
         dn.field_d = null;
         if (null != BytePayloadWriteRequest.field_m) {
           BytePayloadWriteRequest.field_m.restoreWindowedSize((byte) -127);
         }
-        fb.field_b.requestFocus();
+        AccountFormAndClientSupport.field_b.requestFocus();
     }
 
     private final void copyStateStylesTo(int param0, StatefulWidgetStyle param1, boolean param2) {

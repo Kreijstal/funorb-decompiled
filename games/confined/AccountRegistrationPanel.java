@@ -11,7 +11,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private RichTextWidget field_T;
     static String field_L;
     private ValidatedTextField field_X;
-    private fa field_bb;
+    private CheckboxWidget field_bb;
     private ValidatedTextField field_U;
     private ValidatedTextField field_W;
     static int[] field_P;
@@ -188,11 +188,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             return true;
           }
           var4 = var3.getValidationStatus(-3621);
-          if (var4 == fb.field_e) {
+          if (var4 == AccountFormAndClientSupport.field_e) {
             return false;
           }
           var5 = 26 % ((-60 - param0) / 47);
-          if (var4 == ab.field_b) {
+          if (var4 == MenuHitAndAudioSupport.field_b) {
             return false;
           }
           if (NuclearMissile.field_bb != var4) {
@@ -237,7 +237,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_X = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_V = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_bb = new fa("", (WidgetEventListener) null, var1 != 0);
+        this.field_bb = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_S = new InteractiveWidget(he.field_c, (WidgetEventListener) null);
         this.field_Y = new InteractiveWidget(HighscoresRequest.field_m, (WidgetEventListener) null);
         this.field_R.field_C = DebouncedFieldValidator.field_b;
@@ -265,7 +265,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         qm dupTemp$1 = new qm(10000536);
         this.field_X.field_n = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_H.field_n = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = b.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(false), this.getLinkCloseMarkup((byte) -110)}, ui.field_e, 1177);
+        String var2 = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(false), this.getLinkCloseMarkup((byte) -110)}, ui.field_e, 1177);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(this.field_U, oh.field_d, 170, var3, 120);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_W, 170, var3, UiWidget.field_A, "", 20, 20) + 5);
@@ -273,7 +273,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(CipherPacketBuffer.field_t, ProgressDialog.field_hb, 150, 170, var3, this.field_X));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(rc.field_a, EmailValidationError.field_d, 150, 170, var3, this.field_R));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, var3, MenuSelectionInput.field_j, (byte) 59, this.field_V);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_F, 25, this.field_bb, true, -120 + this.field_F, 5, fa.field_Q, 11579568, WeightedObjectCache.field_j);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_F, 25, this.field_bb, true, -120 + this.field_F, 5, CheckboxWidget.field_Q, 11579568, WeightedObjectCache.field_j);
         this.addChild(var4, 10);
         var3 = var3 + var4.field_z;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(HomingMissile.field_cb, 0, 0, 0, 0, 16777215, -1, 0, 0, HomingMissile.field_cb.field_C, -1, 2147483647, true);
@@ -509,7 +509,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String var4 = null;
         try {
           if (param0 != 11579568) {
-            this.field_bb = (fa) null;
+            this.field_bb = (CheckboxWidget) null;
           }
           var3 = this.field_R;
           var4 = param1;

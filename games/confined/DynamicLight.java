@@ -113,7 +113,7 @@ final class DynamicLight extends IntrusiveNode {
               }
             }
             if (BoundedRandomAccessFile.field_a == AccountConnectionState.field_d &&
-              jc.a(-72)) {
+              PacketAndLoadingSupport.pollLengthPrefixedAccountPacket(-72)) {
               DequeCursor.field_d = QuickChatParameterType.field_c.readLong((byte) -68);
               QuickChatParameterType.field_c.readUnsignedByte(32);
               QuickChatParameterType.field_c.readUnsignedByte(32);
@@ -185,7 +185,7 @@ final class DynamicLight extends IntrusiveNode {
               return stackIn_76_0;
             }
             if (DequeWidgetContainer.field_J == AccountConnectionState.field_d &&
-              jc.a(-93)) {
+              PacketAndLoadingSupport.pollLengthPrefixedAccountPacket(-93)) {
               ProjectedBeam.closeAccountConnection(113);
               if (Confined.field_F == 7 &&
                 !SkeletalAnimationFrameSet.field_y) {

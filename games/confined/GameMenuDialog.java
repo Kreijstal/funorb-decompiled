@@ -562,7 +562,7 @@ final class GameMenuDialog {
         }
         if (var3 == 16 &&
           this.field_p.isActivationRequested((byte) 55)) {
-          ol.a(4, (byte) 107, false);
+          ClientHudAndSessionSupport.requestGameModeChange(4, (byte) 107, false);
           this.playActivationSound((byte) -126);
           return true;
         }
@@ -745,7 +745,7 @@ final class GameMenuDialog {
                   if ((1 << var10 & this.field_l) != 0) {
                     db.field_w[var10].drawDownscaledAreaBlended(var5 - 4, -4 + var6, 40, 40);
                   } else {
-                    kn.field_g.drawDownscaledAreaBlended(var5 - 4, -4 + var6, 40, 40);
+                    TunnelStarfield.field_g.drawDownscaledAreaBlended(var5 - 4, -4 + var6, 40, 40);
                   }
                 } else {
                   if (IndexedSpriteState.field_l >= var5 &&
@@ -754,7 +754,7 @@ final class GameMenuDialog {
                     RadialSelectorWidget.field_R < var6 + 32) {
                     var3 = var10;
                     if ((1 << var10 & this.field_l) == 0) {
-                      kn.field_g.drawDownscaledAreaBlended(var5 - 2, -2 + var6, 36, 36);
+                      TunnelStarfield.field_g.drawDownscaledAreaBlended(var5 - 2, -2 + var6, 36, 36);
                     } else {
                       db.field_w[var10].drawDownscaledAreaBlended(var5 - 2, -2 + var6, 36, 36);
                     }
@@ -764,7 +764,7 @@ final class GameMenuDialog {
                     if (0 != (this.field_l & 1 << var10)) {
                       db.field_w[var10].drawDownscaledAreaBlended(var5, var6, 32, 32);
                     } else {
-                      kn.field_g.drawDownscaledAreaBlended(var5, var6, 32, 32);
+                      TunnelStarfield.field_g.drawDownscaledAreaBlended(var5, var6, 32, 32);
                     }
                   }
                 }
@@ -800,7 +800,7 @@ final class GameMenuDialog {
         }
         if (var3 == 16 &&
           this.field_p.isActivationRequested((byte) 55)) {
-          ol.a(3, (byte) 118, false);
+          ClientHudAndSessionSupport.requestGameModeChange(3, (byte) 118, false);
           this.playActivationSound((byte) -121);
           return true;
         }
@@ -977,7 +977,7 @@ final class GameMenuDialog {
                 var11 = 128 * hd.field_f / 128;
               }
             } else {
-              var11 = fa.field_S * 128 / 128;
+              var11 = CheckboxWidget.field_S * 128 / 128;
             }
             WidgetAppearance.field_a.drawParagraph(var4, var3.field_j + 0, var5, -5 + (var10 - var3.field_j), var6, var7, -1, 2, 1, 20);
             SoftwareRasterizer.fillRectangle(var11 - 2 + var10 - 0, var5 + 7, 3, 8, var7);
@@ -1064,8 +1064,8 @@ final class GameMenuDialog {
           return;
         }
         WidgetAppearance.field_a.drawCentred(p.field_b, 320, 120, 4243584, -1);
-        WidgetAppearance.field_a.drawCentred(fb.a(this.field_t, this.field_n, 0, this.field_i), 320, 140, 4243584, -1);
-        WidgetAppearance.field_a.drawCentred(ConfirmedEmailAvailabilityValidator.a(this.field_n, this.field_i, 2, this.field_t), 320, 240, 4243584, -1);
+        WidgetAppearance.field_a.drawCentred(AccountFormAndClientSupport.getProgressStoragePrompt(this.field_t, this.field_n, 0, this.field_i), 320, 140, 4243584, -1);
+        WidgetAppearance.field_a.drawCentred(ConfirmedEmailAvailabilityValidator.getDiscardProgressPrompt(this.field_n, this.field_i, 2, this.field_t), 320, 240, 4243584, -1);
         WidgetAppearance.field_a.drawCentred(AcceleratingProjectile.a(this.field_i, this.field_n, -125, this.field_t), 320, 300, param0, -1);
     }
 
@@ -1199,10 +1199,10 @@ final class GameMenuDialog {
             var8 = var7 * 128 / 128;
             if (var8 >= 0) {
               if (var8 <= 128) {
-                if ((var8 != fa.field_S)) {
-                  fa.field_S = var8;
+                if ((var8 != CheckboxWidget.field_S)) {
+                  CheckboxWidget.field_S = var8;
                   if (!(5 > -this.field_g + HighscoresRequest.field_r)) {
-                    ab.a(2026);
+                    MenuHitAndAudioSupport.playMenuSelectionSample(2026);
                     this.field_g = HighscoresRequest.field_r;
                   }
                 }
@@ -1215,37 +1215,37 @@ final class GameMenuDialog {
               var8 = 0;
             }
             if ((decompiledFrameRemainder0) &&
-              (var8 != fa.field_S)) {
-              fa.field_S = var8;
+              (var8 != CheckboxWidget.field_S)) {
+              CheckboxWidget.field_S = var8;
               if (5 <= -this.field_g + HighscoresRequest.field_r) {
-                ab.a(2026);
+                MenuHitAndAudioSupport.playMenuSelectionSample(2026);
                 this.field_g = HighscoresRequest.field_r;
               }
             }
           } else {
             if (this.field_p.isActivationRequested((byte) 55)) {
-              ab.a(2026);
+              MenuHitAndAudioSupport.playMenuSelectionSample(2026);
             }
           }
           if (this.field_p.isHomePressed(0)) {
-            fa.field_S = 0;
-            ab.a(param0 ^ 2026);
+            CheckboxWidget.field_S = 0;
+            MenuHitAndAudioSupport.playMenuSelectionSample(param0 ^ 2026);
           }
           if (this.field_p.isEndPressed((byte) 61)) {
-            fa.field_S = 128;
-            ab.a(2026);
+            CheckboxWidget.field_S = 128;
+            MenuHitAndAudioSupport.playMenuSelectionSample(2026);
           }
           if (this.field_p.isLeftPressed((byte) 105)) {
-            if (fa.field_S > 0) {
-              fa.field_S = -1 + fa.field_S & -16;
+            if (CheckboxWidget.field_S > 0) {
+              CheckboxWidget.field_S = -1 + CheckboxWidget.field_S & -16;
             }
-            ab.a(2026);
+            MenuHitAndAudioSupport.playMenuSelectionSample(2026);
           }
           if (this.field_p.isRightPressed(-80)) {
-            if (fa.field_S < 128) {
-              fa.field_S = fa.field_S + 16 & -16;
+            if (CheckboxWidget.field_S < 128) {
+              CheckboxWidget.field_S = CheckboxWidget.field_S + 16 & -16;
             }
-            ab.a(param0 + 2026);
+            MenuHitAndAudioSupport.playMenuSelectionSample(param0 + 2026);
           }
         }
         if (var3 == 8) {
@@ -1422,7 +1422,7 @@ final class GameMenuDialog {
         }
         if (var3 == 16 &&
           this.field_p.isActivationRequested((byte) 55)) {
-          ol.a(2, (byte) 102, false);
+          ClientHudAndSessionSupport.requestGameModeChange(2, (byte) 102, false);
           this.playActivationSound((byte) -127);
           return true;
         }

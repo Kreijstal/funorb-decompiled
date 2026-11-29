@@ -125,7 +125,7 @@ final class TunnelMesh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 13684) {
-            stackIn_4_0 = MouseWheelInput.a(false, param0, false);
+            stackIn_4_0 = MouseWheelInput.isValidNumericText(false, param0, false);
             return stackIn_4_0;
           }
           return true;
@@ -159,7 +159,7 @@ final class TunnelMesh {
           }
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
-            if (!ih.a(param0, (char) var3) &&
+            if (!ProgressPromptAndTextSupport.isAsciiLetter(param0, (char) var3) &&
               !DelayedServerPacket.isAsciiDigit((char) var3, -58)) {
               return true;
             }
@@ -224,7 +224,7 @@ final class TunnelMesh {
           rj.field_f = new byte[BossShip.field_hc][];
           EndgameTunnelEffect.field_i = new byte[BossShip.field_hc][];
           DualLinkNode.field_p = new int[BossShip.field_hc];
-          ij.field_r = new int[BossShip.field_hc];
+          SkeletalAnimationRig.field_r = new int[BossShip.field_hc];
           TextLineMetrics.field_f = new int[BossShip.field_hc];
           InteractiveWidget.field_I = new int[BossShip.field_hc];
           ProjectedSpriteSupport.field_e = new boolean[BossShip.field_hc];
@@ -236,7 +236,7 @@ final class TunnelMesh {
             DualLinkNode.field_p[var4] = var16.readUnsignedShort((byte) 25);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < BossShip.field_hc; var4Lifetime1++) {
-            ij.field_r[var4Lifetime1] = var17.readUnsignedShort((byte) 25);
+            SkeletalAnimationRig.field_r[var4Lifetime1] = var17.readUnsignedShort((byte) 25);
           }
           for (var4Lifetime2 = 0; BossShip.field_hc > var4Lifetime2; var4Lifetime2++) {
             InteractiveWidget.field_I[var4Lifetime2] = var17.readUnsignedShort((byte) 25);
@@ -446,7 +446,7 @@ final class TunnelMesh {
         double var20 = var18 * Math.random();
         var18 = 1.0 - var18;
         WidgetAppearance.field_h = this.field_B + var8Lifetime1 * var18 + var12 * var20;
-        fa.field_R = this.field_G + var10 * var18 + var20 * var14;
+        CheckboxWidget.field_R = this.field_G + var10 * var18 + var20 * var14;
     }
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
@@ -456,7 +456,7 @@ final class TunnelMesh {
         if (ml.field_a == ModalDialog.field_Q) {
           throw new IllegalStateException();
         }
-        if (ModalDialog.field_Q == b.field_a) {
+        if (ModalDialog.field_Q == CheckboxRenderer.field_a) {
           ModalDialog.field_Q = ml.field_a;
           return NineSliceFrame.field_d;
         }

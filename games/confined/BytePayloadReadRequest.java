@@ -205,7 +205,7 @@ final class BytePayloadReadRequest extends IntrusiveNode {
               QuickChatParameterType.field_c.position = 0;
               EncodedNameLoginCredentials.field_i = param0[GuestPlayConfirmationForm.field_S];
             }
-            if (!jc.a(-111)) {
+            if (!PacketAndLoadingSupport.pollLengthPrefixedAccountPacket(-111)) {
               return false;
             }
             if (ArchiveProvider.field_b == 0) {

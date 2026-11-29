@@ -590,7 +590,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         int var3 = 0;
         int var4 = 0;
         try {
-          var2 = new RgbSprite(param0.getFileByName(-75, "final_frame.jpg", ""), (java.awt.Component) ((Object) fb.field_b));
+          var2 = new RgbSprite(param0.getFileByName(-75, "final_frame.jpg", ""), (java.awt.Component) ((Object) AccountFormAndClientSupport.field_b));
           var3 = var2.field_u;
           var4 = var2.field_w;
           AlternateNameLoginCredentials.pushRasterState(param1 ^ 198);
@@ -600,10 +600,10 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           ArchiveLoadingProgress.field_b = new RgbSprite(var3, var4 * 3 / 4);
           ArchiveLoadingProgress.field_b.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ic.field_a = new RgbSprite(var3, var4 - ArchiveLoadingProgress.field_b.field_w);
-          ic.field_a.bindAsRenderTarget();
+          BitLengthAndHudAssets.field_a = new RgbSprite(var3, var4 - ArchiveLoadingProgress.field_b.field_w);
+          BitLengthAndHudAssets.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, -ArchiveLoadingProgress.field_b.field_w);
-          ic.field_a.field_v = ArchiveLoadingProgress.field_b.field_w;
+          BitLengthAndHudAssets.field_a.field_v = ArchiveLoadingProgress.field_b.field_w;
           StripedProgressWidget.b(false);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

@@ -43,7 +43,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var23 = null;
         var13 = Confined.field_J ? 1 : 0;
         var6 = this.field_bb.getValidationStatus(-3621);
-        if (ab.field_b != var6 &&
+        if (MenuHitAndAudioSupport.field_b != var6 &&
           StatefulWidgetStyle.field_x != var6) {
           var5 = this.field_bb.getValidationMessage((byte) 75);
           if (var5 == null) {
@@ -62,9 +62,9 @@ final class ValidationStatusWidget extends RichTextWidget {
           var28 = (TextWidgetRenderer) ((Object) this.field_n);
           var9 = this.field_q + param3;
           var10 = var28.getTextOriginY(param0, 2, (UiWidget) (this)) + (var28.getTextLayout((UiWidget) (this), (byte) -88).getLayoutHeight(23791) >> 1);
-          if (ab.field_b != var6Lifetime1 &&
+          if (MenuHitAndAudioSupport.field_b != var6Lifetime1 &&
             var6Lifetime1 != StatefulWidgetStyle.field_x) {
-            if (var6Lifetime1 == fb.field_e) {
+            if (var6Lifetime1 == AccountFormAndClientSupport.field_e) {
               var24 = BytePayloadWriteRequest.field_q[2];
               var24.drawAdditive(var9, -(var24.field_w >> 1) + var10, 256);
               return;
@@ -107,7 +107,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var27 = (TextWidgetRenderer) ((Object) this.field_n);
         var9Lifetime1 = this.field_q + param3;
         var10Lifetime1 = var27.getTextOriginY(param0, 2, (UiWidget) (this)) + (var27.getTextLayout((UiWidget) (this), (byte) -88).getLayoutHeight(23791) >> 1);
-        if (ab.field_b == var6Lifetime2) {
+        if (MenuHitAndAudioSupport.field_b == var6Lifetime2) {
           var18 = BytePayloadWriteRequest.field_q[0];
           var11Lifetime1 = var18.field_t << 1;
           var12Lifetime1 = var18.field_x << 1;
@@ -126,7 +126,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         if (var6Lifetime2 != StatefulWidgetStyle.field_x) {
-          if (var6Lifetime2 == fb.field_e) {
+          if (var6Lifetime2 == AccountFormAndClientSupport.field_e) {
             var20 = BytePayloadWriteRequest.field_q[2];
             var20.drawAdditive(var9Lifetime1, -(var20.field_w >> 1) + var10Lifetime1, 256);
             return;

@@ -85,7 +85,7 @@ final class DisplayMode {
           FullscreenNoticeType.field_b.field_e = 0;
           FullscreenNoticeType.field_b.field_c = 14;
           FullscreenNoticeType.field_b.field_l = 4;
-          FullscreenNoticeType.field_b.field_i = fa.field_Q;
+          FullscreenNoticeType.field_b.field_i = CheckboxWidget.field_Q;
           FullscreenNoticeType.field_b.field_v = 6;
           FullscreenNoticeType.field_b.field_p = 2763306;
           FullscreenNoticeType.field_b.field_s = 5;

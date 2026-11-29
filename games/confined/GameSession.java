@@ -588,7 +588,7 @@ final class GameSession {
         }
         ProgressMessageDialog.field_vb.pollArchiveSources((byte) 28);
         if (!IntRecordWriteRequest.field_s.pollNetwork((byte) 14)) {
-          return PowerUpPickup.h((byte) -116);
+          return PowerUpPickup.pollArchiveConnectionHandshake((byte) -116);
         }
         return 0;
     }
@@ -642,7 +642,7 @@ final class GameSession {
                 break;
               }
               if (var3.participatesInEntityCollisions((byte) 127)) {
-                gb.a(var2, var3, (byte) 84);
+                CollisionAndPreferenceSupport.dispatchCollisionIfOverlapping(var2, var3, (byte) 84);
               }
               var3 = (TunnelEntity) (this.field_N.previousNode(124));
             }
@@ -1045,7 +1045,7 @@ final class GameSession {
         TunnelEntity var3Lifetime1;
         var8 = Confined.field_J ? 1 : 0;
         try {
-          IsaacRandom.a(true, param1);
+          IsaacRandom.sortDepthSpansByFarEdge(true, param1);
           var3 = (TunnelEntity) (this.field_g.beginBackward(false));
           var4 = (DynamicLight) (param1.beginForward(19));
           var5 = null;
@@ -1065,7 +1065,7 @@ final class GameSession {
             var3.field_v = (DynamicLight) (var5);
             var3 = (TunnelEntity) (this.field_g.nextBackward((byte) 117));
           }
-          IsaacRandom.a(param1, (byte) 87);
+          IsaacRandom.sortDepthSpansByNearEdge(param1, (byte) 87);
           var3Lifetime1 = (TunnelEntity) (this.field_g.beginForward(13));
           while (var3Lifetime1 != null) {
             var7 = var3Lifetime1.field_v;

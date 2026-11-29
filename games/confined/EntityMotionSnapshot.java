@@ -59,7 +59,7 @@ final class EntityMotionSnapshot {
         try {
           WidgetAppearance.field_a.drawCentred(he.field_b[param1], 320, param2 + 36, 16777215, -1);
           if ((1 << param1 & param3) == 0) {
-            kn.field_g.draw(256, param2 + 44);
+            TunnelStarfield.field_g.draw(256, param2 + 44);
           } else {
             db.field_w[param1].draw(256, param2 + 44);
           }

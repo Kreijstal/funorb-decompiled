@@ -29,8 +29,8 @@ final class StartupLogoAndDisplayOptions {
           var1_int = 0;
           var2 = 0;
           while (BeamSoundSource.pollKeyboardEvent((byte) -96)) {
-            ij.field_q.handleVerticalNavigation(-1);
-            if (ij.field_q.isActivationRequested((byte) 55)) {
+            SkeletalAnimationRig.field_q.handleVerticalNavigation(-1);
+            if (SkeletalAnimationRig.field_q.isActivationRequested((byte) 55)) {
               var1_int = 1;
             }
             if (13 != SpatialSoundSource.field_r) {
@@ -38,14 +38,14 @@ final class StartupLogoAndDisplayOptions {
             }
             var2 = 1;
           }
-          ij.field_q.updatePointerSelection(true, ab.a(0, ChargeCannonProjectile.field_hb, SoundCache.field_a), ab.a(param0 ^ param0, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
-          if (ij.field_q.isActivationRequested((byte) 55)) {
+          SkeletalAnimationRig.field_q.updatePointerSelection(true, MenuHitAndAudioSupport.findMenuActionAtPointer(0, ChargeCannonProjectile.field_hb, SoundCache.field_a), MenuHitAndAudioSupport.findMenuActionAtPointer(param0 ^ param0, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
+          if (SkeletalAnimationRig.field_q.isActivationRequested((byte) 55)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
-            0 <= ij.field_q.field_i) {
-            var3 = ClusterMine.field_ab[ij.field_q.field_i];
+            0 <= SkeletalAnimationRig.field_q.field_i) {
+            var3 = ClusterMine.field_ab[SkeletalAnimationRig.field_q.field_i];
             if (2 == var3 ||
               var3 == 5) {
               FrameTimer.b(15229);

@@ -71,10 +71,10 @@ final class IntRecordWriteRequest extends IntrusiveNode {
     final static void markAppletStartup(boolean param0) {
         if (!param0) {
           field_s = (ArchiveNetworkClient) null;
-          gb.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
+          CollisionAndPreferenceSupport.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
           return;
         }
-        gb.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
+        CollisionAndPreferenceSupport.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
     }
 
     private IntRecordWriteRequest() throws Throwable {

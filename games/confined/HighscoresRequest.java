@@ -52,7 +52,7 @@ final class HighscoresRequest extends IntrusiveNode {
     }
 
     final static void setTickRate(int param0, int param1) {
-        ij.field_u = 1000000000L / (long)param1;
+        SkeletalAnimationRig.field_u = 1000000000L / (long)param1;
         if (param0 <= 41) {
           HighscoresRequest.setTickRate(-4, -31);
         }

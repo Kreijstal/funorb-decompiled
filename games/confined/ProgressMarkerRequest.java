@@ -52,14 +52,14 @@ final class ProgressMarkerRequest extends IntrusiveNode {
           return;
         }
         TunnelEntity var2 = (TunnelEntity) null;
-        ProgressMarkerRequest.a(21, 49, (PcmSample) null, (TunnelEntity) null);
+        ProgressMarkerRequest.playSpatialOneShot(21, 49, (PcmSample) null, (TunnelEntity) null);
         field_r = null;
         field_q = null;
         field_m = null;
         field_t = null;
     }
 
-    final static void a(int param0, int param1, PcmSample param2, TunnelEntity param3) {
+    final static void playSpatialOneShot(int param0, int param1, PcmSample param2, TunnelEntity param3) {
         try {
           Quaternion.playSpatialOneShot(param0, 0, param2, false, param3);
           int var4_int = -74 / ((param1 + 76) / 32);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class b implements WidgetRenderer {
+final class CheckboxRenderer implements WidgetRenderer {
     private int field_c;
     private int field_m;
     private BitmapFont field_g;
@@ -31,14 +31,14 @@ final class b implements WidgetRenderer {
         int var9 = 0;
         int var10 = 0;
         UiWidget var11 = null;
-        fa var12 = null;
+        CheckboxWidget var12 = null;
         try {
-          if (param3 instanceof fa) {
+          if (param3 instanceof CheckboxWidget) {
             stackIn_3_0 = (UiWidget) (param3);
           } else {
             stackIn_3_0 = null;
           }
-          var12 = (fa) (stackIn_3_0);
+          var12 = (CheckboxWidget) (stackIn_3_0);
           if (var12 != null) {
             param2 = param2 & var12.field_L;
           }
@@ -419,17 +419,17 @@ final class b implements WidgetRenderer {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearCheckboxRendererStatics(int param0) {
         field_a = null;
         field_k = null;
         if (param0 >= -70) {
           String var2 = (String) null;
-          b.substituteIndexedPlaceholders((String[]) null, (String) null, 82);
+          CheckboxRenderer.substituteIndexedPlaceholders((String[]) null, (String) null, 82);
         }
         field_j = null;
     }
 
-    b(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_e = 1;
         this.field_p = 1;
         try {

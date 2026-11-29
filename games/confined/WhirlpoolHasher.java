@@ -257,9 +257,9 @@ final class WhirlpoolHasher {
     }
 
     final static void a(int param0, int param1) {
-        fb.field_c = TunnelEntity.field_B[param1];
+        AccountFormAndClientSupport.field_c = TunnelEntity.field_B[param1];
         DelayedServerPacket.field_s = NameSuggestionsPanel.field_L[param1];
-        b.field_k = ConcussionMissile.field_eb[param1];
+        CheckboxRenderer.field_k = ConcussionMissile.field_eb[param1];
         if (param0 != 30177) {
           field_k = (BitmapFont) null;
         }

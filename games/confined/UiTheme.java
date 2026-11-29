@@ -171,7 +171,7 @@ final class UiTheme {
           var7.field_p = 0;
           var7.setSharedFrameSprites((byte) -86, ArchiveNetworkClient.createCenterOnlyNineSlice(8947848, (byte) 99));
           var7.createStateAppearance(1, -93).setFrameSprites(-1, ArchiveNetworkClient.createCenterOnlyNineSlice(11184810, (byte) 86)).setTextColor(1918, 2236962);
-          this.field_j = (WidgetRenderer) ((Object) new b(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          this.field_j = (WidgetRenderer) ((Object) new CheckboxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new li(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new rc(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetStyle();
@@ -211,7 +211,7 @@ final class UiTheme {
     final static void configureNoticeFrameStyle(int param0, int param1, NineSliceFrame param2, int param3) {
         try {
           ll.field_a = param3;
-          kn.field_d = param2;
+          TunnelStarfield.field_d = param2;
           g.field_n = param1;
           if (param0 != 13421772) {
             NineSliceFrame var5 = (NineSliceFrame) null;
@@ -241,7 +241,7 @@ final class UiTheme {
           var1 = 9 / ((11 - param0) / 59);
           return StatefulWidgetStyle.field_y;
         }
-        StatefulWidgetStyle.field_y = new DefaultTextWidgetRenderer(fa.field_Q, 20, 0, 0, 0, 11579568, -1, 0, 0, fa.field_Q.field_C, -1, 2147483647, true);
+        StatefulWidgetStyle.field_y = new DefaultTextWidgetRenderer(CheckboxWidget.field_Q, 20, 0, 0, 0, 11579568, -1, 0, 0, CheckboxWidget.field_Q.field_C, -1, 2147483647, true);
         var1Lifetime1 = 9 / ((11 - param0) / 59);
         return StatefulWidgetStyle.field_y;
     }
@@ -451,11 +451,11 @@ final class UiTheme {
         BinaryBitmapFont var25 = null;
         var23 = Confined.field_J ? 1 : 0;
         try {
-          fb.field_d[um.field_a] = param0;
+          AccountFormAndClientSupport.field_d[um.field_a] = param0;
           if (param3) {
-            ih.field_a = ih.field_a | 1 << um.field_a;
+            ProgressPromptAndTextSupport.field_a = ProgressPromptAndTextSupport.field_a | 1 << um.field_a;
           } else {
-            ih.field_a = ih.field_a & ~(1 << um.field_a);
+            ProgressPromptAndTextSupport.field_a = ProgressPromptAndTextSupport.field_a & ~(1 << um.field_a);
           }
           if (param3) {
             stackIn_7_0 = TunnelCamera.field_I;
@@ -506,7 +506,7 @@ final class UiTheme {
             TextLayout.field_d[um.field_a] = 320;
             uh.field_g[um.field_a] = 3008;
           }
-          gb.field_a[um.field_a] = 0;
+          CollisionAndPreferenceSupport.field_a[um.field_a] = 0;
           um.field_a = (1 + um.field_a) % 10;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

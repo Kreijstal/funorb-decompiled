@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jc {
+final class PacketAndLoadingSupport {
     static int field_e;
     static int[] field_f;
     static String field_a;
@@ -10,7 +10,7 @@ final class jc {
     static boolean field_g;
     static String field_b;
 
-    final static boolean a(int param0) {
+    final static boolean pollLengthPrefixedAccountPacket(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (EncodedNameLoginCredentials.field_i == -1) {
@@ -33,7 +33,7 @@ final class jc {
         return false;
     }
 
-    final static void a(String param0, int param1, float param2) {
+    final static void setLoadingStatus(String param0, int param1, float param2) {
         try {
           ProxySocketConnector.field_h = param2;
           ui.field_b = param0;

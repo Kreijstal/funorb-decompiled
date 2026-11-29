@@ -8,7 +8,7 @@ final class EndgameTunnelEffect {
     static String field_b;
     static String field_d;
     private GameSession field_c;
-    private kn field_g;
+    private TunnelStarfield field_g;
     private double[] field_f;
     private int field_e;
 
@@ -25,11 +25,11 @@ final class EndgameTunnelEffect {
           this.field_e = this.field_e + 1;
         } else {
           this.field_c.field_B.field_jb.writeRotationMatrix((byte) 85, this.field_f);
-          this.field_g.a(26214, this.field_f, 0.000009765625 * (double)this.field_e);
+          this.field_g.advanceTunnelStars(26214, this.field_f, 0.000009765625 * (double)this.field_e);
           return;
         }
         this.field_c.field_B.field_jb.writeRotationMatrix((byte) 85, this.field_f);
-        this.field_g.a(26214, this.field_f, 0.000009765625 * (double)this.field_e);
+        this.field_g.advanceTunnelStars(26214, this.field_f, 0.000009765625 * (double)this.field_e);
     }
 
     public static void clearEndgameEffectStatics(int param0) {
@@ -63,25 +63,25 @@ final class EndgameTunnelEffect {
         if (param0 <= -55) {
           var2 = (int)(this.field_c.attenuateBrightnessThroughShockwave((byte) 81, 256.0) + 0.5);
           if (this.field_e == 0) {
-            this.field_g.a((byte) -121, var2, this.field_c.field_m);
+            this.field_g.drawTunnelStarPoints((byte) -121, var2, this.field_c.field_m);
           } else {
             var3 = 0.000009765625 * (double)this.field_e;
-            this.field_g.a(var2, this.field_f[9] * var3, this.field_f[10] * var3, var3 * this.field_f[11], this.field_c.field_m, -1212126616);
+            this.field_g.drawTunnelStarStreaks(var2, this.field_f[9] * var3, this.field_f[10] * var3, var3 * this.field_f[11], this.field_c.field_m, -1212126616);
           }
           return;
         }
-        this.field_g = (kn) null;
+        this.field_g = (TunnelStarfield) null;
         var2Lifetime1 = (int)(this.field_c.attenuateBrightnessThroughShockwave((byte) 81, 256.0) + 0.5);
         if (this.field_e == 0) {
-          this.field_g.a((byte) -121, var2Lifetime1, this.field_c.field_m);
+          this.field_g.drawTunnelStarPoints((byte) -121, var2Lifetime1, this.field_c.field_m);
         } else {
           var3Lifetime1 = 0.000009765625 * (double)this.field_e;
-          this.field_g.a(var2Lifetime1, this.field_f[9] * var3Lifetime1, this.field_f[10] * var3Lifetime1, var3Lifetime1 * this.field_f[11], this.field_c.field_m, -1212126616);
+          this.field_g.drawTunnelStarStreaks(var2Lifetime1, this.field_f[9] * var3Lifetime1, this.field_f[10] * var3Lifetime1, var3Lifetime1 * this.field_f[11], this.field_c.field_m, -1212126616);
         }
     }
 
     EndgameTunnelEffect(GameSession param0) {
-        this.field_g = new kn();
+        this.field_g = new TunnelStarfield();
         this.field_f = new double[12];
         this.field_e = 0;
         try {

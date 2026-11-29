@@ -15,7 +15,7 @@ final class kb {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!DirectByteStorage.a(param0, param2, (byte) 37)) {
+          if (!DirectByteStorage.decodeArchiveSpriteGroup(param0, param2, (byte) 37)) {
             stackIn_2_0 = null;
             return (IndexedSprite) (stackIn_2_0);
           }

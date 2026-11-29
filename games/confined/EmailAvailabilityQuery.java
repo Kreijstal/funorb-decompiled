@@ -1,33 +1,33 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vj {
+final class EmailAvailabilityQuery {
     private String field_d;
     private boolean field_a;
     static int[] field_e;
     static String field_b;
     private boolean field_c;
 
-    final String a(int param0) {
+    final String getEmailAddress(int param0) {
         if (param0 <= 44) {
-          this.a(true, 14);
+          this.completeAvailabilityCheck(true, 14);
           return this.field_d;
         }
         return this.field_d;
     }
 
-    final void a(boolean param0, int param1) {
+    final void completeAvailabilityCheck(boolean param0, int param1) {
         if (param1 == 64187) {
           this.field_a = true;
           this.field_c = param0 ? true : false;
           return;
         }
-        vj.clearStaticReferences((byte) 88);
+        EmailAvailabilityQuery.clearStaticReferences((byte) 88);
         this.field_a = true;
         this.field_c = param0 ? true : false;
     }
 
-    final boolean b(int param0) {
+    final boolean isEmailAvailable(int param0) {
         if (param0 != 8909) {
           return true;
         }
@@ -40,14 +40,14 @@ final class vj {
         field_b = null;
     }
 
-    final boolean c(int param0) {
+    final boolean isAvailabilityCheckComplete(int param0) {
         if (param0 != 17237) {
           return false;
         }
         return this.field_a;
     }
 
-    vj(String param0) {
+    EmailAvailabilityQuery(String param0) {
         this.field_a = false;
         this.field_c = false;
         try {

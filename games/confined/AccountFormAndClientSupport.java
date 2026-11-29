@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb {
+final class AccountFormAndClientSupport {
     static FieldValidationStatus field_e;
     static java.awt.Canvas field_b;
     static String[] field_d;
-    static vj field_a;
+    static EmailAvailabilityQuery field_a;
     static String field_c;
 
     public static void clearStaticReferences(boolean param0) {
@@ -19,7 +19,7 @@ final class fb {
         }
     }
 
-    final static String a(boolean param0, boolean param1, int param2, boolean param3) {
+    final static String getProgressStoragePrompt(boolean param0, boolean param1, int param2, boolean param3) {
         int var4 = param2;
         if (param0) {
           var4 += 4;
@@ -42,7 +42,7 @@ final class fb {
         return ConfirmedEmailAvailabilityValidator.field_k[var4];
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setTooltipAnchor(int param0, int param1, int param2) {
         RichTextLayout.field_t = param2;
         if (param1 > -5) {
           field_c = (String) null;
@@ -52,7 +52,7 @@ final class fb {
         AcceleratingProjectile.field_Q = param0;
     }
 
-    final static SocketConnector a(int param0, int param1, String param2) {
+    final static SocketConnector createProxySocketConnector(int param0, int param1, String param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketConnector stackIn_3_0 = null;

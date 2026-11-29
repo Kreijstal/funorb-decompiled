@@ -359,7 +359,7 @@ final class ByteArrayPoolSupport {
           param0.removeKeyListener(EntityMotionSnapshot.field_p);
           param0.removeFocusListener(EntityMotionSnapshot.field_p);
           int var2_int = -9 / ((param1 - 20) / 56);
-          ab.field_a = -1;
+          MenuHitAndAudioSupport.field_a = -1;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "dl.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -14,7 +14,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     static PcmSample field_o;
     static String[] field_p;
 
-    final static RememberedLoginMethod[] b(int param0) {
+    final static RememberedLoginMethod[] listLoginMethodPreferences(int param0) {
         if (param0 >= 46) {
           return new RememberedLoginMethod[]{RegistrationAgreementPane.field_T, CachedArchiveSource.field_n, ArchiveProvider.field_f};
         }

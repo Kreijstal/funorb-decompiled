@@ -20,7 +20,7 @@ final class InputAndContactSupport {
           ChargeCannonProjectile.field_hb = EmailValidationError.field_a;
           SoundCache.field_a = ByteStorage.field_f;
           ModalDialogHost.field_K = 0;
-          b.field_f = mg.field_e;
+          CheckboxRenderer.field_f = mg.field_e;
         }
     }
 
@@ -93,7 +93,7 @@ final class InputAndContactSupport {
         RuntimeException var2_ref = null;
         var5 = Confined.field_J ? 1 : 0;
         try {
-          if (null == ij.field_t) {
+          if (null == SkeletalAnimationRig.field_t) {
             stackIn_3_0 = null;
             return (ContactEntry) (stackIn_3_0);
           }
@@ -102,7 +102,7 @@ final class InputAndContactSupport {
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (ContactEntry) (ij.field_t.findFirstByKey((long)var2.hashCode(), -1));
+          var3 = (ContactEntry) (SkeletalAnimationRig.field_t.findFirstByKey((long)var2.hashCode(), -1));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
             var4 = hh.a(param1 + 0, var7);
@@ -113,7 +113,7 @@ final class InputAndContactSupport {
               stackIn_15_0 = var3;
               return stackIn_15_0;
             }
-            var3 = (ContactEntry) (ij.field_t.findNextByKey(param1 ^ 114));
+            var3 = (ContactEntry) (SkeletalAnimationRig.field_t.findNextByKey(param1 ^ 114));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

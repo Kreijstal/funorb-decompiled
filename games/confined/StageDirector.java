@@ -62,7 +62,7 @@ final class StageDirector {
         }
         rj.field_f = (byte[][]) null;
         DualLinkNode.field_p = null;
-        ij.field_r = null;
+        SkeletalAnimationRig.field_r = null;
         AchievementUnlockEvent.field_p = null;
         InteractiveWidget.field_I = null;
     }
@@ -542,7 +542,7 @@ final class StageDirector {
         for (var18 = 0; var18 < var11; var18++) {
           var19_double = var14 + var16 * Math.random();
           var12.sampleTunnelInteriorPoint(var19_double, 0.4, 0, var13);
-          var21_ref_u = new RockObstacle(this.field_i, WidgetAppearance.field_h, fa.field_R, var19_double);
+          var21_ref_u = new RockObstacle(this.field_i, WidgetAppearance.field_h, CheckboxWidget.field_R, var19_double);
           this.field_i.field_g.addLast((IntrusiveNode) (var21_ref_u), (byte) 100);
           if (!this.field_c) {
             var22_double = Math.random() * (double)this.field_y;

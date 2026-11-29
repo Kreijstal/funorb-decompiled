@@ -75,7 +75,7 @@ final class WingPod extends MovingTunnelEntity {
     final void onPowerUpContact(PowerUpPickup param0, byte param1) {
         try {
           int var3_int = 53 % ((param1 + 35) / 60);
-          param0.a((byte) -77, this.field_A.field_B);
+          param0.applyPowerUpToShip((byte) -77, this.field_A.field_B);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "h.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -180,7 +180,7 @@ final class WingPod extends MovingTunnelEntity {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param1, DualLinkNode.field_p, ij.field_r, InteractiveWidget.field_I, TextLineMetrics.field_f, AchievementUnlockEvent.field_p, rj.field_f);
+          var2 = new CoverageBitmapFont(param1, DualLinkNode.field_p, SkeletalAnimationRig.field_r, InteractiveWidget.field_I, TextLineMetrics.field_f, AchievementUnlockEvent.field_p, rj.field_f);
           StageDirector.clearIndexedSpriteDecodeBuffers(param0);
           if (param0) {
             var3 = (byte[]) null;
@@ -224,9 +224,9 @@ final class WingPod extends MovingTunnelEntity {
           var1 = DynamicLight.field_q;
           if (var1 > 0) {
             if (var1 == 1) {
-              cb.field_b = jc.field_b;
+              cb.field_b = PacketAndLoadingSupport.field_b;
             } else {
-              cb.field_b = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, GameCanvas.field_g, param0 + 32751);
+              cb.field_b = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, GameCanvas.field_g, param0 + 32751);
             }
             cb.field_b = BufferedRandomAccessFile.a(11739, new CharSequence[]{(CharSequence) ((Object) cb.field_b), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ScaledSpriteFrameFactory.field_a)});
           }

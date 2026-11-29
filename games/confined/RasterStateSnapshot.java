@@ -62,7 +62,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         var5 = Confined.field_J ? 1 : 0;
         try {
-          ModalDialog.field_Q = b.field_a;
+          ModalDialog.field_Q = CheckboxRenderer.field_a;
           if (param0) {
             return;
           }

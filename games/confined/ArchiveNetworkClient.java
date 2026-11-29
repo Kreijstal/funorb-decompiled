@@ -176,7 +176,7 @@ abstract class ArchiveNetworkClient {
               if (var6 < 20) {
                 var7 = 256 * var6 / 20;
               }
-              ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7 * var5 >> 8);
+              BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7 * var5 >> 8);
             }
             return;
           }
@@ -198,7 +198,7 @@ abstract class ArchiveNetworkClient {
               if (var6 < 20) {
                 var7Lifetime8 = 256 * var6 / 20;
               }
-              ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime8 * var5 >> 8);
+              BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime8 * var5 >> 8);
             }
             return;
           }
@@ -208,7 +208,7 @@ abstract class ArchiveNetworkClient {
             if (var6Lifetime4 < 20) {
               var7Lifetime9 = 256 * var6Lifetime4 / 20;
             }
-            ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime9 * var5 >> 8);
+            BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime9 * var5 >> 8);
           }
           return;
         }
@@ -223,7 +223,7 @@ abstract class ArchiveNetworkClient {
               if (var6Lifetime1 < 20) {
                 var7Lifetime1 = 256 * var6Lifetime1 / 20;
               }
-              ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1 * var5 >> 8);
+              BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1 * var5 >> 8);
             }
             return;
           }
@@ -234,7 +234,7 @@ abstract class ArchiveNetworkClient {
               if (var6Lifetime1 < 20) {
                 var7Lifetime1Lifetime1 = 256 * var6Lifetime1 / 20;
               }
-              ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1Lifetime1 * var5 >> 8);
+              BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1Lifetime1 * var5 >> 8);
             }
             return;
           }
@@ -247,7 +247,7 @@ abstract class ArchiveNetworkClient {
               if (var6Lifetime1 < 20) {
                 var7Lifetime1Lifetime2 = 256 * var6Lifetime1 / 20;
               }
-              ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1Lifetime2 * var5 >> 8);
+              BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1Lifetime2 * var5 >> 8);
             }
             return;
           }
@@ -259,7 +259,7 @@ abstract class ArchiveNetworkClient {
               if (var6Lifetime1 < 20) {
                 var7Lifetime1Lifetime3 = 256 * var6Lifetime1 / 20;
               }
-              ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1Lifetime3 * var5 >> 8);
+              BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1Lifetime3 * var5 >> 8);
             }
             return;
           }
@@ -271,7 +271,7 @@ abstract class ArchiveNetworkClient {
             if (var6Lifetime1Lifetime1 < 20) {
               var7Lifetime1Lifetime5 = 256 * var6Lifetime1Lifetime1 / 20;
             }
-            ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1Lifetime5 * var5 >> 8);
+            BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1Lifetime5 * var5 >> 8);
           }
           return;
         }
@@ -284,7 +284,7 @@ abstract class ArchiveNetworkClient {
             if (var6Lifetime2 < 20) {
               var7Lifetime2 = 256 * var6Lifetime2 / 20;
             }
-            ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime2 * var5 >> 8);
+            BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime2 * var5 >> 8);
           }
           return;
         }
@@ -295,7 +295,7 @@ abstract class ArchiveNetworkClient {
             if (var6Lifetime2 < 20) {
               var7Lifetime3 = 256 * var6Lifetime2 / 20;
             }
-            ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime3 * var5 >> 8);
+            BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime3 * var5 >> 8);
           }
           return;
         }
@@ -308,7 +308,7 @@ abstract class ArchiveNetworkClient {
             if (var6Lifetime2 < 20) {
               var7Lifetime4Lifetime1 = 256 * var6Lifetime2 / 20;
             }
-            ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime4Lifetime1 * var5 >> 8);
+            BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime4Lifetime1 * var5 >> 8);
           }
           return;
         }
@@ -320,7 +320,7 @@ abstract class ArchiveNetworkClient {
             if (var6Lifetime2 < 20) {
               var7Lifetime5 = 256 * var6Lifetime2 / 20;
             }
-            ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime5 * var5 >> 8);
+            BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime5 * var5 >> 8);
           }
           return;
         }
@@ -332,7 +332,7 @@ abstract class ArchiveNetworkClient {
           if (var6Lifetime3 < 20) {
             var7Lifetime7 = 256 * var6Lifetime3 / 20;
           }
-          ic.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime7 * var5 >> 8);
+          BitLengthAndHudAssets.field_a.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime7 * var5 >> 8);
         }
     }
 

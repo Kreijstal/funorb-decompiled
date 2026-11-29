@@ -69,7 +69,7 @@ final class AnimatedStoryPanel {
           if (1 != param1) {
             if (2 != param1) {
               if (param1 == 3) {
-                var6 = ij.splitOnCharacter(0, '#', SoundCache.field_h);
+                var6 = SkeletalAnimationRig.splitOnCharacter(0, '#', SoundCache.field_h);
                 this.layoutTimedTextColumn(240, var6[4], 632, var6[5], ". . . " + var6[3], 0, -116);
                 this.layoutTimedTextColumn(0, var6[1], 8, var6[2] + " . . .", var6[0], 1, -83);
                 this.configureStoryIllustration(396, 550, new RgbSprite(64, 64), 0, 278);
@@ -77,7 +77,7 @@ final class AnimatedStoryPanel {
               }
               if (decompiledFrameRemainder0) {
                 if (param1 == 4) {
-                  var7 = ij.splitOnCharacter(0, '#', DampedProjectile.field_W);
+                  var7 = SkeletalAnimationRig.splitOnCharacter(0, '#', DampedProjectile.field_W);
                   this.layoutPairedStoryTextColumns(0, var7[2], var7[4], 4, (String) null, 0, var7[0] + " . . . ", 0, var7[3] + " . . . . . . . . . ", true, var7[1], 80, 50, 320, 0);
                   this.configureStoryIllustration(376, 600, new RgbSprite(104, 104), 0, 536);
                   decompiledFrameRemainder0 = (var5 != 0);
@@ -85,7 +85,7 @@ final class AnimatedStoryPanel {
                 if (decompiledFrameRemainder0) {
                   if (param1 != 5) {
                     if (param1 == 6) {
-                      var8 = ij.splitOnCharacter(0, '#', DefaultTextWidgetRenderer.field_t);
+                      var8 = SkeletalAnimationRig.splitOnCharacter(0, '#', DefaultTextWidgetRenderer.field_t);
                       this.layoutTimedTextColumn(20, PlayerShip.field_Ib, 176, (String) null, (String) null, 0, -82);
                       this.layoutTimedTextColumn(50, var8[1], 256, var8[2], var8[0], 1, -100);
                       this.configureStoryIllustration(396, 700, new RgbSprite(64, 64), 0, 184);
@@ -93,7 +93,7 @@ final class AnimatedStoryPanel {
                     }
                     if (decompiledFrameRemainder0) {
                       if (param1 == 7) {
-                        var9 = ij.splitOnCharacter(0, '#', qa.field_b);
+                        var9 = SkeletalAnimationRig.splitOnCharacter(0, '#', qa.field_b);
                         this.layoutTimedTextColumn(20, var9[1], 284, var9[2], var9[0], 0, -110);
                         this.layoutTimedTextColumn(220, var9[4], 356, var9[5], var9[3], 1, -124);
                         this.configureStoryIllustration(384, 500, new RgbSprite(24, 88), 0, 292);
@@ -102,7 +102,7 @@ final class AnimatedStoryPanel {
                       if (decompiledFrameRemainder0) {
                         if (param1 != 8) {
                           if (param1 == 9) {
-                            var10 = ij.splitOnCharacter(0, '#', mg.field_h);
+                            var10 = SkeletalAnimationRig.splitOnCharacter(0, '#', mg.field_h);
                             this.layoutTimedTextColumn(20, EmailLoginCredentials.field_i, 162, (String) null, (String) null, 0, -90);
                             this.layoutTimedTextColumn(65, var10[1], 242, var10[2], var10[0], 1, -91);
                             this.configureStoryIllustration(396, 550, this.field_f, 0, 170);
@@ -110,7 +110,7 @@ final class AnimatedStoryPanel {
                           }
                           if (decompiledFrameRemainder0) {
                             if (param1 == 10) {
-                              var11 = ij.splitOnCharacter(0, '#', li.field_e);
+                              var11 = SkeletalAnimationRig.splitOnCharacter(0, '#', li.field_e);
                               this.layoutTimedTextColumn(20, var11[1], 300, var11[2], var11[0], 0, -90);
                               this.layoutTimedTextColumn(160, var11[4], 340, var11[5], var11[3], 1, -94);
                               this.configureStoryIllustration(384, 500, new RgbSprite(24, 88), 0, 308);
@@ -118,7 +118,7 @@ final class AnimatedStoryPanel {
                             }
                             if (decompiledFrameRemainder0) {
                               if (param1 == 11) {
-                                var12 = ij.splitOnCharacter(0, '#', RememberedLoginMethod.field_b);
+                                var12 = SkeletalAnimationRig.splitOnCharacter(0, '#', RememberedLoginMethod.field_b);
                                 this.layoutTimedTextColumn(60, var12[1], 416, var12[2], var12[0], 0, -113);
                                 this.layoutTimedTextColumn(20, mh.field_a, 496, (String) null, (String) null, 1, -111);
                                 this.configureStoryIllustration(396, 500, new RgbSprite(64, 64), 0, 424);
@@ -126,7 +126,7 @@ final class AnimatedStoryPanel {
                               }
                               if (decompiledFrameRemainder0) {
                                 if (param1 == 12) {
-                                  var13 = ij.splitOnCharacter(0, '#', TextLayout.field_e);
+                                  var13 = SkeletalAnimationRig.splitOnCharacter(0, '#', TextLayout.field_e);
                                   this.layoutTimedTextColumn(20, var13[1], 122, (String) null, var13[0], 0, -127);
                                   this.layoutTimedTextColumn(80, var13[3], 202, var13[4], var13[2], 1, -100);
                                   this.configureStoryIllustration(396, 1050, this.field_f, 0, 130);
@@ -135,7 +135,7 @@ final class AnimatedStoryPanel {
                                 if (decompiledFrameRemainder0) {
                                   if (param1 != 13) {
                                     if (param1 == 14) {
-                                      var14 = ij.splitOnCharacter(0, '#', AwtRasterBuffer.field_i);
+                                      var14 = SkeletalAnimationRig.splitOnCharacter(0, '#', AwtRasterBuffer.field_i);
                                       this.layoutPairedStoryTextColumns(25, var14[0], (String) null, 4, var14[1], 0, (String) null, 0, (String) null, false, (String) null, 0, 0, 320, 0);
                                       this.configureStoryIllustration(0, 1500, (RgbSprite) null, 0, 0);
                                       decompiledFrameRemainder0 = (var5 != 0);
@@ -151,7 +151,7 @@ final class AnimatedStoryPanel {
                                       if (decompiledFrameRemainder0) {
                                         if (101 != param1) {
                                           if (param1 == 102) {
-                                            var16 = ij.splitOnCharacter(0, '#', ModalDialog.field_S);
+                                            var16 = SkeletalAnimationRig.splitOnCharacter(0, '#', ModalDialog.field_S);
                                             this.layoutStoryTextAroundCenter(var16[2], 0, 320, 0, var16[0], var16[1]);
                                             this.configureStoryIllustration(0, 700, (RgbSprite) null, 0, 0);
                                             decompiledFrameRemainder0 = (var5 != 0);
@@ -167,7 +167,7 @@ final class AnimatedStoryPanel {
                                           }
                                         }
                                         if (decompiledFrameRemainder0) {
-                                          var18 = ij.splitOnCharacter(0, '#', StatefulWidgetStyle.field_z);
+                                          var18 = SkeletalAnimationRig.splitOnCharacter(0, '#', StatefulWidgetStyle.field_z);
                                           this.layoutPairedStoryTextColumns(50, var18[0], (String) null, 4, var18[1], 0, (String) null, 0, (String) null, false, (String) null, 0, 0, 320, 0);
                                           this.configureStoryIllustration(0, 500, (RgbSprite) null, 0, 0);
                                           decompiledFrameRemainder0 = (var5 != 0);
@@ -176,7 +176,7 @@ final class AnimatedStoryPanel {
                                     }
                                   }
                                   if (decompiledFrameRemainder0) {
-                                    var19 = ij.splitOnCharacter(0, '#', cg.field_b);
+                                    var19 = SkeletalAnimationRig.splitOnCharacter(0, '#', cg.field_b);
                                     this.layoutTimedTextColumn(var19[0].length() * 3 / 2, var19[1], 8 + TunnelCamera.field_I.stringWidth(var19[1]), (String) null, (String) null, 0, -79);
                                     this.layoutTimedTextColumn(0, (String) null, 8, var19[2], var19[0], 1, -94);
                                     this.configureStoryIllustration(0, 700, (RgbSprite) null, 0, 0);
@@ -188,7 +188,7 @@ final class AnimatedStoryPanel {
                           }
                         }
                         if (decompiledFrameRemainder0) {
-                          var20 = ij.splitOnCharacter(0, '#', oh.field_e);
+                          var20 = SkeletalAnimationRig.splitOnCharacter(0, '#', oh.field_e);
                           this.layoutTimedTextColumn(60, var20[1], 398, var20[2], var20[0], 0, -86);
                           this.layoutTimedTextColumn(20, SocketArchiveNetworkClient.field_s, 478, (String) null, (String) null, 1, -76);
                           this.configureStoryIllustration(396, 500, new RgbSprite(64, 64), 0, 406);
@@ -198,7 +198,7 @@ final class AnimatedStoryPanel {
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    var21 = ij.splitOnCharacter(0, '#', AccountRegistrationPanel.field_L);
+                    var21 = SkeletalAnimationRig.splitOnCharacter(0, '#', AccountRegistrationPanel.field_L);
                     this.layoutTimedTextColumn(0, (String) null, 0, (String) null, (String) null, 0, -105);
                     this.layoutCenteredStoryTextColumn(0, 320, var21[2], (byte) -97, var21[1], 1, var21[0]);
                     this.configureStoryIllustration(0, 1000, (RgbSprite) null, 0, 0);
@@ -209,34 +209,34 @@ final class AnimatedStoryPanel {
             if ((decompiledFrameRemainder0) &&
               (2 == param1 ||
               var5 != 0)) {
-              var22 = ij.splitOnCharacter(0, '#', Bzip2State.field_j);
+              var22 = SkeletalAnimationRig.splitOnCharacter(0, '#', Bzip2State.field_j);
               this.layoutStoryTextAroundCenter(var22[2], 0, 320, 0, var22[0], var22[1]);
               this.configureStoryIllustration(0, 400, (RgbSprite) null, 0, 0);
               if (var5 != 0) {
-                var23 = ij.splitOnCharacter(0, '#', ImageProducerRasterBuffer.field_k);
+                var23 = SkeletalAnimationRig.splitOnCharacter(0, '#', ImageProducerRasterBuffer.field_k);
                 this.layoutTimedTextColumn(var23[0].length() * 3 / 2, var23[1], 8 + TunnelCamera.field_I.stringWidth(var23[1]), (String) null, (String) null, 0, -87);
                 this.layoutTimedTextColumn(0, (String) null, 8, var23[2], var23[0], 1, -126);
                 this.configureStoryIllustration(376, 400, new RgbSprite(220, 104), 0, 420);
-                var24 = ij.splitOnCharacter(0, '#', PcmOutputWorker.field_e);
+                var24 = SkeletalAnimationRig.splitOnCharacter(0, '#', PcmOutputWorker.field_e);
                 this.layoutTimedTextColumn(180, (String) null, 632, var24[0], (String) null, 0, -116);
                 this.layoutTimedTextColumn(0, var24[1], 8, (String) null, (String) null, 1, -79);
                 this.configureStoryIllustration(0, 400, (RgbSprite) null, 0, 0);
               }
             }
           } else {
-            var23 = ij.splitOnCharacter(0, '#', ImageProducerRasterBuffer.field_k);
+            var23 = SkeletalAnimationRig.splitOnCharacter(0, '#', ImageProducerRasterBuffer.field_k);
             this.layoutTimedTextColumn(var23[0].length() * 3 / 2, var23[1], 8 + TunnelCamera.field_I.stringWidth(var23[1]), (String) null, (String) null, 0, -87);
             this.layoutTimedTextColumn(0, (String) null, 8, var23[2], var23[0], 1, -126);
             this.configureStoryIllustration(376, 400, new RgbSprite(220, 104), 0, 420);
             if (var5 != 0) {
-              var24 = ij.splitOnCharacter(0, '#', PcmOutputWorker.field_e);
+              var24 = SkeletalAnimationRig.splitOnCharacter(0, '#', PcmOutputWorker.field_e);
               this.layoutTimedTextColumn(180, (String) null, 632, var24[0], (String) null, 0, -116);
               this.layoutTimedTextColumn(0, var24[1], 8, (String) null, (String) null, 1, -79);
               this.configureStoryIllustration(0, 400, (RgbSprite) null, 0, 0);
             }
           }
         } else {
-          var24 = ij.splitOnCharacter(0, '#', PcmOutputWorker.field_e);
+          var24 = SkeletalAnimationRig.splitOnCharacter(0, '#', PcmOutputWorker.field_e);
           this.layoutTimedTextColumn(180, (String) null, 632, var24[0], (String) null, 0, -116);
           this.layoutTimedTextColumn(0, var24[1], 8, (String) null, (String) null, 1, -79);
           this.configureStoryIllustration(0, 400, (RgbSprite) null, 0, 0);
@@ -694,7 +694,7 @@ final class AnimatedStoryPanel {
         if (decompiledFrameRemainder0) {
           if ((this.field_h == 6) &&
             (decompiledFrameRemainder0 = (this.field_a == 350))) {
-            var4 = ij.splitOnCharacter(0, '#', uh.field_a);
+            var4 = SkeletalAnimationRig.splitOnCharacter(0, '#', uh.field_a);
             var2 = var4;
             this.layoutTimedTextColumn(350, var4[1], 256, var4[2], var4[0], 1, -90);
             decompiledFrameRemainder0 = (var3 != 0);
@@ -708,7 +708,7 @@ final class AnimatedStoryPanel {
             if (decompiledFrameRemainder0) {
               if (this.field_h == 12) {
                 if (this.field_a == 500) {
-                  var5 = ij.splitOnCharacter(0, '#', CachedArchiveSource.field_E);
+                  var5 = SkeletalAnimationRig.splitOnCharacter(0, '#', CachedArchiveSource.field_E);
                   var2Lifetime1 = var5;
                   this.layoutTimedTextColumn(500, var5[1], 202, var5[2], var5[0], 1, -92);
                   if ((var3 != 0) && (103 == this.field_h &&

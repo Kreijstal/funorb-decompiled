@@ -49,7 +49,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus((byte) -126, param0) == fb.field_e) {
+          if (this.getValidationStatus((byte) -126, param0) == AccountFormAndClientSupport.field_e) {
             stackIn_2_0 = ml.field_c;
             return stackIn_2_0;
           }
@@ -93,7 +93,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (var3_int != 0) {
             return TextHotspotBounds.field_q;
           }
-          stackIn_9_0 = fb.field_e;
+          stackIn_9_0 = AccountFormAndClientSupport.field_e;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

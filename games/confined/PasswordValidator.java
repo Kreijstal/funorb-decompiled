@@ -46,18 +46,18 @@ final class PasswordValidator extends TextFieldValidator {
             field_i = 1.1993332607782194;
           }
           if (var4.length() == 0) {
-            stackIn_4_0 = fb.field_e;
+            stackIn_4_0 = AccountFormAndClientSupport.field_e;
             return stackIn_4_0;
           }
           if (!SecondaryNodeDeque.isStrongPasswordForAccount(0, var3, var4)) {
-            stackIn_8_0 = fb.field_e;
+            stackIn_8_0 = AccountFormAndClientSupport.field_e;
             return stackIn_8_0;
           }
           if (!this.containsEmailComponent(param1, (byte) -69)) {
             stackIn_13_0 = TextHotspotBounds.field_q;
             return stackIn_13_0;
           }
-          stackIn_11_0 = fb.field_e;
+          stackIn_11_0 = AccountFormAndClientSupport.field_e;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -175,7 +175,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_28_0 = ValidatedTextField.field_eb;
             return stackIn_28_0;
           }
-          if (!DirectByteStorage.a(var6, 0, var5)) {
+          if (!DirectByteStorage.containsNameOrReverseIgnoringUnderscores(var6, 0, var5)) {
             return EnemyEnergyBolt.field_bb;
           }
           stackIn_32_0 = ContactEntry.field_pb;

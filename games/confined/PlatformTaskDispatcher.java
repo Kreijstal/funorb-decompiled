@@ -336,7 +336,7 @@ final class PlatformTaskDispatcher implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var9.result = fb.a(12, var9.intArgument, (String) (var9.objectArgument)).openSocket(-22176);
+                      var9.result = AccountFormAndClientSupport.createProxySocketConnector(12, var9.intArgument, (String) (var9.objectArgument)).openSocket(-22176);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter2) {
                       decompiledCaughtException = decompiledCaughtParameter2;
                       var3_ref3 = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;

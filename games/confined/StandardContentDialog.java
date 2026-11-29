@@ -28,7 +28,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != null &&
-            param1.length() >= gb.field_d) {
+            param1.length() >= CollisionAndPreferenceSupport.field_d) {
             if (param1.length() > StrongCacheEntry.field_x) {
               return true;
             }
