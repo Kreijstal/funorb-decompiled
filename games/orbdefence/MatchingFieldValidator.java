@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MatchingFieldValidator extends TextFieldValidator {
-    static tl field_p;
+    static GameConnectionPhase field_p;
     static String field_o;
     private EditableTextField field_n;
     static int field_q;
@@ -170,6 +170,6 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     static {
         field_o = "MEGA SHOT";
-        field_p = new tl();
+        field_p = new GameConnectionPhase();
     }
 }

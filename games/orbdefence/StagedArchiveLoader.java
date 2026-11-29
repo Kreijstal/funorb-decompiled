@@ -14,15 +14,15 @@ final class StagedArchiveLoader {
     static int field_c;
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
-        if (ParagraphTextPainter.field_g == tl.field_h) {
+        if (ParagraphTextPainter.field_g == GameConnectionPhase.field_h) {
           throw new IllegalStateException();
         }
         if (param0 != -20) {
           return (AccountServiceResult) null;
         }
         if (kf.field_d == ParagraphTextPainter.field_g) {
-          ParagraphTextPainter.field_g = tl.field_h;
-          return tl.field_g;
+          ParagraphTextPainter.field_g = GameConnectionPhase.field_h;
+          return GameConnectionPhase.field_g;
         }
         return null;
     }

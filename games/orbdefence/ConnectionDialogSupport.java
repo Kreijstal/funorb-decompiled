@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ConnectionDialogSupport {
-    static ba field_a;
+    static QuickChatParameterType field_a;
     static volatile int field_b;
 
     final static void decreaseSoundEffectsVolume(int param0) {
@@ -29,27 +29,27 @@ final class ConnectionDialogSupport {
     public static void clearStaticReferences(byte param0) {
         field_a = null;
         if (param0 >= -81) {
-          field_a = (ba) null;
+          field_a = (QuickChatParameterType) null;
         }
     }
 
-    final static void a(boolean param0) {
+    final static void handleConnectionResultDialog(boolean param0) {
         int var1;
         int var2;
         var2 = OrbDefence.field_D ? 1 : 0;
         QuickChatPhrase.field_p = param0;
-        bm.field_a = null;
+        AccountModalState.field_a = null;
         if (vh.field_j) {
           oj.field_q.showConnectionFailure((byte) -62);
         } else {
           var1 = BufferedSocket.field_j;
           if (var1 > 0) {
             if (1 == var1) {
-              bm.field_a = gi.field_d;
+              AccountModalState.field_a = gi.field_d;
             } else {
-              bm.field_a = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(var1)}, NetworkArchiveRequest.field_x);
+              AccountModalState.field_a = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(var1)}, NetworkArchiveRequest.field_x);
             }
-            bm.field_a = DebouncedFieldValidator.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) bm.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) CrossCheckboxPainter.field_p)}, (byte) -123);
+            AccountModalState.field_a = DebouncedFieldValidator.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) AccountModalState.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) CrossCheckboxPainter.field_p)}, (byte) -123);
           }
           oj.field_q.closeDialog(4210752);
           DualLinkNode.d(-1);
@@ -95,7 +95,7 @@ final class ConnectionDialogSupport {
     }
 
     static {
-        field_a = new ba(10, 2, 2, 0);
+        field_a = new QuickChatParameterType(10, 2, 2, 0);
         field_b = 0;
     }
 }

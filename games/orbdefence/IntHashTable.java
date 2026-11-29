@@ -100,7 +100,7 @@ final class IntHashTable {
         return var3;
     }
 
-    final static boolean a(PacketBuffer param0, boolean param1) {
+    final static boolean readBooleanByte(PacketBuffer param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

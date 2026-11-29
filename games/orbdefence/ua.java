@@ -7,7 +7,7 @@ final class ua {
     static int field_c;
     static int field_a;
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeAccountName(int param0, CharSequence param1) {
         int var7 = 0;
         StringBuilder discarded$0 = null;
         RuntimeException stackIn_30_0 = null;
@@ -55,7 +55,7 @@ final class ua {
           var6 = new StringBuilder(var4);
           for (var7 = var2_int; var3 > var7; var7++) {
             var8 = param1.charAt(var7);
-            if (tc.a((byte) -20, (char) var8)) {
+            if (tc.isSupportedDisplayNameCharacter((byte) -20, (char) var8)) {
               var9 = GameSocketState.normalizeAccountNameCharacter((char) var8, 33);
               if (0 != var9) {
                 discarded$0 = var6.append((char) var9);
@@ -84,7 +84,7 @@ final class ua {
         param0--;
         if (param1 != 0) {
           CharSequence var3 = (CharSequence) null;
-          ua.a(23, (CharSequence) null);
+          ua.normalizeAccountName(23, (CharSequence) null);
         }
         param0 = param0 | param0 >>> 1;
         param0 = param0 | param0 >>> 2;

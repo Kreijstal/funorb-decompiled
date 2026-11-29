@@ -101,7 +101,7 @@ final class DiskCacheWorker implements Runnable {
         field_g = null;
         if (param0 >= -88) {
           CharSequence var2 = (CharSequence) null;
-          DiskCacheWorker.a(false, (CharSequence) null, 95);
+          DiskCacheWorker.isValidDisplayName(false, (CharSequence) null, 95);
         }
     }
 
@@ -126,7 +126,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static boolean a(boolean param0, CharSequence param1, int param2) {
+    final static boolean isValidDisplayName(boolean param0, CharSequence param1, int param2) {
         int var6 = 0;
         RuntimeException stackIn_39_0 = null;
         StringBuilder stackIn_39_1 = null;
@@ -146,7 +146,7 @@ final class DiskCacheWorker implements Runnable {
           var3_int = param1.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = ua.a(123, param1);
+            var4 = ua.normalizeAccountName(123, param1);
             if (var4 == null) {
               return false;
             }
@@ -265,13 +265,13 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(int param0, int param1, HighscoreSubmission param2) {
+    final static void queueHighscoreSubmission(int param0, int param1, HighscoreSubmission param2) {
         try {
           ValidationStatusWidget.field_X.addLast(-123, param2);
           ProxyAuthenticationRequiredException.writeHighscoreSubmission(true, param0, param2);
           if (param1 != 10) {
             HighscoreSubmission var4 = (HighscoreSubmission) null;
-            DiskCacheWorker.a(-76, -35, (HighscoreSubmission) null);
+            DiskCacheWorker.queueHighscoreSubmission(-76, -35, (HighscoreSubmission) null);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "vl.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -332,7 +332,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              MouseWheelInput.a((byte) -13, (Throwable) ((Object) var2_ref), (String) null);
+              MouseWheelInput.reportClientError((byte) -13, (Throwable) ((Object) var2_ref), (String) null);
               decompiledRegionSelector1 = 1;
             }
             if (decompiledRegionSelector1 == 0) {

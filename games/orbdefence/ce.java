@@ -21,14 +21,14 @@ final class ce {
           if (param1 >= -114) {
             return;
           }
-          var2 = (TrackedSoundEffect) (ba.field_b.beginForward((byte) 117));
+          var2 = (TrackedSoundEffect) (QuickChatParameterType.field_b.beginForward((byte) 117));
           while (var2 != null) {
             if (!var2.field_f.isLinked(true)) {
               var2.unlink(57);
             } else {
               var2.field_h.setVolume(128 + TickSliderPainter.field_f * var2.field_j >> 8);
             }
-            var2 = (TrackedSoundEffect) (ba.field_b.nextForward(853));
+            var2 = (TrackedSoundEffect) (QuickChatParameterType.field_b.nextForward(853));
           }
           if (null != MeshProjectionSupport.field_a) {
             var2Lifetime1 = (TrackedSoundEffect) (MeshProjectionSupport.field_a.beginForward((byte) 116));

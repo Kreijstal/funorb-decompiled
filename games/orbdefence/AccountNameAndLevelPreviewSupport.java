@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cj {
-    static ba field_a;
+final class AccountNameAndLevelPreviewSupport {
+    static QuickChatParameterType field_a;
     static String field_c;
     static SoundCache field_b;
 
-    final static AccountNameValidationResult a(byte param0, String param1) {
+    final static AccountNameValidationResult getOrRefreshAccountNameValidation(byte param0, String param1) {
         RuntimeException var2 = null;
         AccountNameValidationResult stackIn_2_0 = null;
         AccountNameValidationResult stackIn_7_0 = null;
@@ -39,7 +39,7 @@ final class cj {
         }
     }
 
-    final static void a(int param0) {
+    final static void renderLevelPreviewThumbnails(int param0) {
         TextFieldValidator.field_g[0].bindAsRenderTarget();
         SoftwareRasterizer.fillRectangle(0, 0, 160, 120, 0);
         SoftwareRasterizer.addRadialGlow(1280, 960, 960, 255, ResourceArchive.field_f);
@@ -114,12 +114,12 @@ final class cj {
         field_a = null;
         field_c = null;
         if (param0 != 1280) {
-          field_a = (ba) null;
+          field_a = (QuickChatParameterType) null;
         }
     }
 
     static {
-        field_a = new ba(4, 1, 1, 1);
+        field_a = new QuickChatParameterType(4, 1, 1, 1);
         field_c = "Loading...";
     }
 }

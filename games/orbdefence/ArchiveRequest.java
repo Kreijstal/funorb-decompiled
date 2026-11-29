@@ -11,27 +11,27 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract int getProgressPercent(int param0);
 
-    final static String g(int param0) {
+    final static String getActiveTooltipText(int param0) {
         if (param0 != -16470) {
-          ArchiveRequest.g(114);
-          if (bm.field_e) {
+          ArchiveRequest.getActiveTooltipText(114);
+          if (AccountModalState.field_e) {
             return null;
           }
           if (AccountInterfaceSupport.field_g < MouseInputListener.field_b) {
             return null;
           }
-          if (MouseInputListener.field_b + df.field_i > AccountInterfaceSupport.field_g) {
+          if (MouseInputListener.field_b + RememberedLoginMethod.field_i > AccountInterfaceSupport.field_g) {
             return ce.field_c;
           }
           return null;
         }
-        if (bm.field_e) {
+        if (AccountModalState.field_e) {
           return null;
         }
         if (AccountInterfaceSupport.field_g < MouseInputListener.field_b) {
           return null;
         }
-        if (MouseInputListener.field_b + df.field_i > AccountInterfaceSupport.field_g) {
+        if (MouseInputListener.field_b + RememberedLoginMethod.field_i > AccountInterfaceSupport.field_g) {
           return ce.field_c;
         }
         return null;

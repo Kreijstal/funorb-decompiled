@@ -427,7 +427,7 @@ final class WeightedLruCache {
     final static void readUpdatedDisplayName(int param0) {
         field_h = NetworkArchiveRequest.field_t.readString(2);
         CharSequence var2 = (CharSequence) ((Object) field_h);
-        ModalDialog.field_E = ua.a(-88, var2);
+        ModalDialog.field_E = ua.normalizeAccountName(-88, var2);
         if (param0 > -27) {
           WeightedLruCache.readUpdatedDisplayName(-121);
         }

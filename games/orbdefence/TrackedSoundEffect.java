@@ -6,7 +6,7 @@ final class TrackedSoundEffect extends IntrusiveNode {
     static RgbSprite[] field_g;
     static int field_i;
     IntrusiveNode field_f;
-    static tl field_l;
+    static GameConnectionPhase field_l;
     RawPcmStream field_h;
     static int field_k;
 
@@ -69,6 +69,6 @@ final class TrackedSoundEffect extends IntrusiveNode {
 
     static {
         field_i = 0;
-        field_l = new tl();
+        field_l = new GameConnectionPhase();
     }
 }

@@ -37,14 +37,14 @@ final class PasswordValidator extends TextFieldValidator {
         try {
           GuestPlayConfirmationForm.a(TilePathMinHeap.field_d.field_v, 3, param0 - 67, 3);
           BufferedSocket.field_a.setAsRasterTarget(param0 ^ -101);
-          ClientNoticeText.field_a.drawScaledAdditive(0, 0, 640, 480, ef.field_k);
+          ClientNoticeText.field_a.drawScaledAdditive(0, 0, 640, 480, PendingServiceRequest.field_k);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "em.V(" + param0 + ')');
         }
     }
 
-    final static void b(byte param0) {
-        if (n.b(param0)) {
+    final static void pollSavedAchievements(byte param0) {
+        if (GuestPlayState.isGuestPlay(param0)) {
           return;
         }
         if (StandardContentDialog.field_cb) {
@@ -85,7 +85,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_6_0 = vh.field_h;
             return stackIn_6_0;
           }
-          if (!ValidationStatusWidget.a(var3, var4, -1)) {
+          if (!ValidationStatusWidget.isAcceptablePassword(var3, var4, -1)) {
             stackIn_10_0 = vh.field_h;
             return stackIn_10_0;
           }
@@ -120,7 +120,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (TextFieldValidator.field_k == 11) {
             ProxySocketConnector.c(32);
           }
-          LoadingDialogSupport.showLoadingProgressDialog(tl.field_e, 0, ByteArrayPoolSupport.field_b, FixedPointCosineSupport.field_d);
+          LoadingDialogSupport.showLoadingProgressDialog(GameConnectionPhase.field_e, 0, ByteArrayPoolSupport.field_b, FixedPointCosineSupport.field_d);
           kg.drawRasterToCanvas(0, (byte) -83, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "em.U(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -219,7 +219,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_8_0 = ModalDialog.field_F;
             return stackIn_8_0;
           }
-          if (ProxySocketConnector.a(-20767, var5)) {
+          if (ProxySocketConnector.containsNonAsciiAlphanumeric(-20767, var5)) {
             stackIn_11_0 = DialogMessagePane.field_H;
             return stackIn_11_0;
           }
@@ -235,7 +235,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_34_0 = WhirlpoolHasher.field_b;
             return stackIn_34_0;
           }
-          if (df.a(var5, (byte) 126, var6)) {
+          if (RememberedLoginMethod.excludesTextAndItsReverse(var5, (byte) 126, var6)) {
             stackIn_23_0 = FixedPointCosineSupport.field_a;
             return stackIn_23_0;
           }

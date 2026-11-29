@@ -14,7 +14,7 @@ final class AsyncUrlDownload implements Runnable {
     private DataInputStream field_g;
     private java.net.URL field_c;
 
-    final static void a(byte param0, PacketBuffer param1) {
+    final static void readPackedScoreRow(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -55,19 +55,19 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static void c(byte param0) {
+    final static void shutdownClientServices(byte param0) {
         DefencePlayerState.exitFullscreen(true);
         if (null != GameAppletShell.field_f) {
-          ContentTransitionDialog.a(GameAppletShell.field_f, 106);
+          ContentTransitionDialog.detachCanvasInputListeners(GameAppletShell.field_f, 106);
         }
         fd.clearSharedInputHandler(-82);
         IntrusiveDequeCursor.clearKeyboardInputReference(-100);
         IntHashTable.closeArchiveServices(109);
-        if (AsyncUrlDownload.a((byte) -36)) {
+        if (AsyncUrlDownload.hasUsableGameConnection((byte) -36)) {
           GameOutputPacketState.field_b.writeCipheredByte(1, -53);
           bh.flushOutgoingGamePackets(0, -1);
         }
-        th.a(106);
+        th.closeGameSocket(106);
         if (param0 != 63) {
           AsyncUrlDownload.clearStaticReferences(33);
         }
@@ -115,17 +115,17 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static java.applet.Applet b(byte param0) {
+    final static java.applet.Applet getActiveApplet(byte param0) {
         if (param0 != -120) {
-          AsyncUrlDownload.b((byte) 89);
+          AsyncUrlDownload.getActiveApplet((byte) 89);
         }
         if (mj.field_j != null) {
           return mj.field_j;
         }
-        return (java.applet.Applet) ((Object) aj.field_b);
+        return (java.applet.Applet) ((Object) AppletRuntimeState.field_b);
     }
 
-    final static boolean a(int[] param0, int param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, int param1) {
         int var6_int = 0;
         int var7 = 0;
         RuntimeException stackIn_38_0 = null;
@@ -135,9 +135,9 @@ final class AsyncUrlDownload implements Runnable {
         int var2_int = 0;
         RuntimeException var2 = null;
         long var3 = 0L;
-        hc var5_ref_hc = null;
+        TimedIncomingPacket var5_ref_hc = null;
         int var5 = 0;
-        hc var6 = null;
+        TimedIncomingPacket var6 = null;
         int var8 = 0;
         var8 = OrbDefence.field_D ? 1 : 0;
         try {
@@ -148,7 +148,7 @@ final class AsyncUrlDownload implements Runnable {
           var3 = ji.correctedCurrentTimeMillis(125);
           if (0 != TrackedSoundEffect.field_i &&
             PendingBinarySubmission.field_i < 0) {
-            var5_ref_hc = (hc) (CrossfadingMidiPcmStream.field_q.beginForward((byte) 121));
+            var5_ref_hc = (TimedIncomingPacket) (CrossfadingMidiPcmStream.field_q.beginForward((byte) 121));
             if (var5_ref_hc != null &&
               var5_ref_hc.field_h < var3) {
               var5_ref_hc.unlink(57);
@@ -187,12 +187,12 @@ final class AsyncUrlDownload implements Runnable {
             }
             var5 = TrackedSoundEffect.field_i;
             if (SpriteGeometry.field_q != 0.0) {
-              var5 = (int)((double)var5 + tl.field_f.nextGaussian() * SpriteGeometry.field_q);
+              var5 = (int)((double)var5 + GameConnectionPhase.field_f.nextGaussian() * SpriteGeometry.field_q);
               if (var5 < 0) {
                 var5 = 0;
               }
             }
-            var6 = new hc(var3 + (long)var5, PendingBinarySubmission.field_i, new byte[GameAppletShell.field_c]);
+            var6 = new TimedIncomingPacket(var3 + (long)var5, PendingBinarySubmission.field_i, new byte[GameAppletShell.field_c]);
             for (var7 = 0; var7 < GameAppletShell.field_c; var7++) {
               var6.field_m[var7] = NetworkArchiveRequest.field_t.payload[var7];
             }
@@ -230,12 +230,12 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    private final static boolean a(byte param0) {
+    private final static boolean hasUsableGameConnection(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 != -36) {
           field_b = (qd) null;
         }
-        stackIn_6_0 = (GameSocketState.field_d != null) && (ProgressMessageDialog.field_bb.a((byte) 74));
+        stackIn_6_0 = (GameSocketState.field_d != null) && (ProgressMessageDialog.field_bb.acceptsGameConnectionTraffic((byte) 74));
         return stackIn_6_0;
     }
 

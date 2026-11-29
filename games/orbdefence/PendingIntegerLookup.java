@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class PendingIntegerLookup extends IntrusiveNode {
-    static ba field_i;
+    static QuickChatParameterType field_i;
     int field_h;
     int[] field_g;
     static int[] field_f;
@@ -10,14 +10,14 @@ final class PendingIntegerLookup extends IntrusiveNode {
     public static void clearStaticReferences(byte param0) {
         field_f = null;
         if (param0 < 120) {
-          field_i = (ba) null;
+          field_i = (QuickChatParameterType) null;
         }
         field_i = null;
     }
 
     final static String readIncomingPacketString(int param0) {
         if (param0 > -44) {
-          field_i = (ba) null;
+          field_i = (QuickChatParameterType) null;
         }
         return NetworkArchiveRequest.field_t.readString(2);
     }
@@ -192,14 +192,14 @@ final class PendingIntegerLookup extends IntrusiveNode {
 
     final static AccountLookupText createAccountServiceLookupText(byte param0) {
         if (param0 >= -9) {
-          field_i = (ba) null;
+          field_i = (QuickChatParameterType) null;
         }
         String var1 = am.getAccountServiceIdentifier(114);
         if (var1 != null &&
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new AccountLookupText(am.getAccountServiceIdentifier(-31), ui.a(true));
+        return new AccountLookupText(am.getAccountServiceIdentifier(-31), ContextualClientException.a(true));
     }
 
     private PendingIntegerLookup() throws Throwable {
@@ -207,6 +207,6 @@ final class PendingIntegerLookup extends IntrusiveNode {
     }
 
     static {
-        field_i = new ba(1, 2, 2, 0);
+        field_i = new QuickChatParameterType(1, 2, 2, 0);
     }
 }

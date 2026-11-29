@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bm {
+final class AccountModalState {
     static String field_c;
     static String field_a;
     static String field_b;
@@ -20,7 +20,7 @@ final class bm {
           field_c = null;
           return;
         }
-        bm.clearStaticReferences(122);
+        AccountModalState.clearStaticReferences(122);
         field_a = null;
         field_d = null;
         field_c = null;

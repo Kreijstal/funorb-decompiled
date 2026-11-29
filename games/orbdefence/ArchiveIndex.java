@@ -9,7 +9,7 @@ final class ArchiveIndex {
     int[] field_d;
     int[] field_i;
     int[] field_r;
-    static ba field_q;
+    static QuickChatParameterType field_q;
     int[] field_l;
     int[][] field_f;
     int field_p;
@@ -81,7 +81,7 @@ final class ArchiveIndex {
             }
             var5 = var17.readUnsignedByte((byte) 90);
             if (param0 < 63) {
-              field_q = (ba) null;
+              field_q = (QuickChatParameterType) null;
             }
             stackIn_13_0 = ((1 & var5) == 0) ? 0 : 1;
             var6 = stackIn_13_0;
@@ -274,6 +274,6 @@ final class ArchiveIndex {
 
     static {
         field_t = 100;
-        field_q = new ba(8, 0, 4, 1);
+        field_q = new QuickChatParameterType(8, 0, 4, 1);
     }
 }

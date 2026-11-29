@@ -47,7 +47,7 @@ final class lh {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = decompiledCaughtException;
             }
-            NanoFrameTimer.a(1, param0);
+            NanoFrameTimer.updateBrowserNavigationLinks(1, param0);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

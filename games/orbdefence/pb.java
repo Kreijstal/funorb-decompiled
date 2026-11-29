@@ -4,7 +4,7 @@
 final class pb {
     private static String field_z;
 
-    final static int a(int param0) {
+    final static int getTicksSinceMouseInput(int param0) {
         if (param0 != -16733) {
           return 8;
         }

@@ -12,7 +12,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     static int[] field_i;
     static int field_m;
 
-    final static void a(MusicTrack param0, int param1, boolean param2, int param3, boolean param4, int param5) {
+    final static void switchMidiTrack(MusicTrack param0, int param1, boolean param2, int param3, boolean param4, int param5) {
         Object var6 = null;
         RuntimeException var6_ref = null;
         Throwable var7 = null;
@@ -49,7 +49,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static void a(boolean param0) {
+    final static void clearMeshFaceBucketCounts(boolean param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -199,7 +199,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static int i(int param0) {
+    final static int pollClientNoticeInput(int param0) {
         int stackIn_28_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -260,7 +260,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    public static void g(int param0) {
+    public static void clearTextValidatorReferences(int param0) {
         field_e = null;
         field_h = null;
         field_f = null;
@@ -268,13 +268,13 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_g = null;
         field_i = null;
         if (param0 >= -65) {
-          TextFieldValidator.h(113);
+          TextFieldValidator.isAccountNameCheckPending(113);
         }
     }
 
     abstract String getValidationMessage(int param0, String param1);
 
-    final static boolean h(int param0) {
+    final static boolean isAccountNameCheckPending(int param0) {
         if (param0 == 2) {
           return !RichTextLayout.field_u.hasValidationResponse(false) ? true : false;
         }

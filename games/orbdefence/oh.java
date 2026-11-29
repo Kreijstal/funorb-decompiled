@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class oh {
-    static e field_e;
+    static EmailValidationError field_e;
     static int field_b;
     static RgbSprite field_a;
     static SavedAchievementRequest field_c;
@@ -21,7 +21,7 @@ final class oh {
 
     static {
         field_z = "oh.A(";
-        field_e = new e();
+        field_e = new EmailValidationError();
         field_d = "Click the mouse or press 'ESC' to continue.";
     }
 }

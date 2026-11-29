@@ -78,7 +78,7 @@ class EditableTextField extends InteractiveWidget {
     }
 
     final static String formatCompactExceptionTrace(int param0, Throwable param1) throws IOException {
-        ui var15 = null;
+        ContextualClientException var15 = null;
         PrintWriter var21 = null;
         String var22 = null;
         BufferedReader var23 = null;
@@ -129,10 +129,10 @@ class EditableTextField extends InteractiveWidget {
         int var9Lifetime1;
         int var10Lifetime1;
         int var12Lifetime1;
-        if (!(param1 instanceof ui)) {
+        if (!(param1 instanceof ContextualClientException)) {
           var2 = "";
         } else {
-          var15 = (ui) ((Object) param1);
+          var15 = (ContextualClientException) ((Object) param1);
           var2 = var15.field_d + " | ";
           var11 = var2;
           var2 = var11;

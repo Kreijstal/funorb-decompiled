@@ -68,7 +68,7 @@ final class GameReadinessSupport {
         RuntimeException decompiledCaughtException = null;
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
-          TextLayout.a(param0, am.field_e, param1, hc.field_j, MusicPatchEnvelope.field_d, 0, -128);
+          TextLayout.a(param0, am.field_e, param1, TimedIncomingPacket.field_j, MusicPatchEnvelope.field_d, 0, -128);
           for (var2_int = 0; MusicPatchEnvelope.field_d > var2_int; var2_int++) {
             AccountNameAvailabilityValidator.field_o[var2_int + param0] = var2_int;
           }

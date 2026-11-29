@@ -222,7 +222,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean containsNonAsciiAlphanumeric(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -258,7 +258,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void b(byte param0) {
+    final static void enterConnectionLostState(byte param0) {
         int var1;
         if (TextFieldValidator.field_k == 10 ||
           !ld.a((byte) 85)) {

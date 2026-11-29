@@ -42,8 +42,8 @@ final class MeshProjectionSupport {
           QuickChatPhrase.field_p = param0;
           vh.field_j = false;
           SecondaryNodeDeque.queueAccountDialogAction(-1, 0);
-          ParagraphTextPainter.field_g = tl.field_h;
-          tg.field_c = tl.field_h;
+          ParagraphTextPainter.field_g = GameConnectionPhase.field_h;
+          tg.field_c = GameConnectionPhase.field_h;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "bg.A(" + param0 + ')');
         }

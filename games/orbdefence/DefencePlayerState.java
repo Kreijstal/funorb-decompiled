@@ -17,7 +17,7 @@ final class DefencePlayerState {
         if (PacketBuffer.field_k == null) {
           return;
         }
-        ContentTransitionDialog.a(PacketBuffer.field_k, 125);
+        ContentTransitionDialog.detachCanvasInputListeners(PacketBuffer.field_k, 125);
         PacketBuffer.field_k.exitFullscreenAndDisposeFrame(wc.field_c, -128);
         PacketBuffer.field_k = null;
         if (!param0) {
@@ -80,7 +80,7 @@ final class DefencePlayerState {
             }
             var14 = (SavedAchievementRequest) (mj.field_m.beginForward((byte) 117));
             if (var14 == null) {
-              th.a(124);
+              th.closeGameSocket(124);
               return;
             }
             var14.field_i = var16[0];
@@ -91,18 +91,18 @@ final class DefencePlayerState {
             if (var2 == 1) {
               var11 = (AchievementSubmission) (PcmOutputWorker.field_d.beginForward((byte) 122));
               if (var11 == null) {
-                th.a(103);
+                th.closeGameSocket(103);
                 return;
               }
               var11.unlink(57);
             } else {
               if (var2 != 2) {
-                MouseWheelInput.a((byte) -13, (Throwable) null, "A1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
-                th.a(107);
+                MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "A1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
+                th.closeGameSocket(107);
               } else {
                 var15 = (SavedAchievementRequest) (mj.field_m.beginForward((byte) 118));
                 if (var15 == null) {
-                  th.a(121);
+                  th.closeGameSocket(121);
                   return;
                 }
                 var15.field_f = KeyboardListener.createAwardResultArray(8);

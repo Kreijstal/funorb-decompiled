@@ -195,16 +195,16 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         return super.advanceDialogAnimation(false);
     }
 
-    final static boolean a(boolean param0, int param1, int param2, int param3) {
+    final static boolean rankingEntryPrecedes(boolean param0, int param1, int param2, int param3) {
         int var4;
         int var5;
         int var4Lifetime1;
         int var5Lifetime1;
         if (param0) {
-          if (tl.field_d[param2] > tl.field_d[param3]) {
+          if (GameConnectionPhase.field_d[param2] > GameConnectionPhase.field_d[param3]) {
             return true;
           }
-          if (tl.field_d[param2] < tl.field_d[param3]) {
+          if (GameConnectionPhase.field_d[param2] < GameConnectionPhase.field_d[param3]) {
             return false;
           }
           if (rh.field_c[param3] < rh.field_c[param2]) {
@@ -232,10 +232,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (rh.field_c[param3] > rh.field_c[param2]) {
           return false;
         }
-        if (tl.field_d[param3] < tl.field_d[param2]) {
+        if (GameConnectionPhase.field_d[param3] < GameConnectionPhase.field_d[param2]) {
           return true;
         }
-        if (tl.field_d[param2] < tl.field_d[param3]) {
+        if (GameConnectionPhase.field_d[param2] < GameConnectionPhase.field_d[param3]) {
           return false;
         }
         if (param1 >= -91) {
@@ -255,7 +255,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         return true;
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, int param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;

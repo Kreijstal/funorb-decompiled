@@ -240,7 +240,7 @@ final class MenuSelectionInput {
           this.field_d = gi.field_e;
           this.field_b = gi.field_e;
           this.field_h = param0;
-          this.field_l = aj.field_c;
+          this.field_l = AppletRuntimeState.field_c;
           this.field_g = true;
         }
         if (this.field_b == 0) {

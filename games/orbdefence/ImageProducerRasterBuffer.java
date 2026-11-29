@@ -119,7 +119,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           if (param0 > -26) {
             field_h = (byte[]) null;
           }
-          hc.field_l = param2;
+          TimedIncomingPacket.field_l = param2;
           UiWidget.field_k = param1;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ij.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');

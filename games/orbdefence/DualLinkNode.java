@@ -9,12 +9,12 @@ class DualLinkNode extends IntrusiveNode {
     static String field_i;
 
     final static void d(int param0) {
-        bm.field_d.closeAllDialogs(7920);
+        AccountModalState.field_d.closeAllDialogs(7920);
         if (na.field_c == null) {
-          na.field_c = new ProgressDialog(bm.field_d, bm.field_a);
+          na.field_c = new ProgressDialog(AccountModalState.field_d, AccountModalState.field_a);
         }
         if (param0 == -1) {
-          bm.field_d.showDialog((byte) 74, (UiWidget) (na.field_c));
+          AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (na.field_c));
           return;
         }
     }

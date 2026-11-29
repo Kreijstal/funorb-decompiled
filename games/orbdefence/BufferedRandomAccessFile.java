@@ -83,7 +83,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static void a(ResourceArchive param0, byte param1, ResourceArchive param2, ResourceArchive param3) {
+    final static void loadCommonInterfaceAssets(ResourceArchive param0, byte param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var18 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -111,7 +111,7 @@ final class BufferedRandomAccessFile {
           SharedInterfaceResources.field_f = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo14", (byte) -111, "commonui", param2, param3));
           if (param1 <= 91) {
             ResourceArchive var14 = (ResourceArchive) null;
-            BufferedRandomAccessFile.a((ResourceArchive) null, (byte) 9, (ResourceArchive) null, (ResourceArchive) null);
+            BufferedRandomAccessFile.loadCommonInterfaceAssets((ResourceArchive) null, (byte) 9, (ResourceArchive) null, (ResourceArchive) null);
           }
           ParagraphTextPainter.field_b = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo14bold", (byte) -120, "commonui", param2, param3));
           var18 = new RgbSprite(param0.getFileByName("", 1, "button.gif"), (java.awt.Component) ((Object) GameAppletShell.field_f));
@@ -166,13 +166,13 @@ final class BufferedRandomAccessFile {
         int var2 = 0 / ((param0 + 41) / 51);
     }
 
-    public static void c(byte param0) {
+    public static void clearCommonInterfaceReferences(byte param0) {
         field_j = null;
         field_e = null;
         field_b = null;
         if (param0 <= 72) {
           ResourceArchive var2 = (ResourceArchive) null;
-          BufferedRandomAccessFile.a((ResourceArchive) null, (byte) 47, (ResourceArchive) null, (ResourceArchive) null);
+          BufferedRandomAccessFile.loadCommonInterfaceAssets((ResourceArchive) null, (byte) 47, (ResourceArchive) null, (ResourceArchive) null);
         }
     }
 

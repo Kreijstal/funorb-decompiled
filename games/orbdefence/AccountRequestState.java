@@ -100,12 +100,12 @@ final class AccountRequestState {
               }
               if (var2_int < 0 ||
                 !(TextLineMetrics.getGameConnectionElapsedMillis(-1) <= 30000L)) {
-                th.a(102);
+                th.closeGameSocket(102);
               }
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (IOException) (Object) decompiledCaughtException;
-              th.a(110);
+              th.closeGameSocket(110);
             }
             return false;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -337,7 +337,7 @@ final class AccountRequestState {
             AccountRequestState.tryReadIncomingBytes(false, -87);
           }
           if (null != var2Lifetime4) {
-            ui.field_e = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime4, -12465);
+            ContextualClientException.field_e = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime4, -12465);
           }
           var2Lifetime5 = ViewportSizingController.loadGameTextBytes(1, "dosomethingtoquit");
           if (var2Lifetime5 != null) {
@@ -601,7 +601,7 @@ final class AccountRequestState {
           }
           var2Lifetime70 = ViewportSizingController.loadGameTextBytes(1, "sneakoname");
           if (var2Lifetime70 != null) {
-            k.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime70, -12465);
+            SecondaryNodeHashTable.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime70, -12465);
           }
           var2Lifetime71 = ViewportSizingController.loadGameTextBytes(1, "paniconame");
           if (var2Lifetime71 != null) {
@@ -609,7 +609,7 @@ final class AccountRequestState {
           }
           var2Lifetime72 = ViewportSizingController.loadGameTextBytes(1, "splittoname");
           if (null != var2Lifetime72) {
-            bi.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime72, -12465);
+            SpritePaletteDecodeState.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime72, -12465);
           }
           var2Lifetime73 = ViewportSizingController.loadGameTextBytes(1, "awesomeoname");
           if (null != var2Lifetime73) {
@@ -669,7 +669,7 @@ final class AccountRequestState {
           }
           var2Lifetime87 = ViewportSizingController.loadGameTextBytes(1, "youwon");
           if (null != var2Lifetime87) {
-            bi.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime87, -12465);
+            SpritePaletteDecodeState.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime87, -12465);
           }
           var2Lifetime88 = ViewportSizingController.loadGameTextBytes(1, "institle");
           if (var2Lifetime88 != null) {
@@ -697,7 +697,7 @@ final class AccountRequestState {
           }
           var2Lifetime94 = ViewportSizingController.loadGameTextBytes(1, "allhs");
           if (var2Lifetime94 != null) {
-            df.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime94, -12465);
+            RememberedLoginMethod.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime94, -12465);
           }
           var2Lifetime95 = ViewportSizingController.loadGameTextBytes(1, "thisishidden");
           if (var2Lifetime95 != null) {
@@ -793,7 +793,7 @@ final class AccountRequestState {
           }
           var2Lifetime118 = ViewportSizingController.loadGameTextBytes(1, "startmembersgame");
           if (null != var2Lifetime118) {
-            k.field_e = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime118, -12465);
+            SecondaryNodeHashTable.field_e = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime118, -12465);
           }
           var2Lifetime119 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,0");
           if (null != var2Lifetime119) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bi {
+final class SpritePaletteDecodeState {
     static byte[] field_c;
     static String field_a;
     static String field_b;

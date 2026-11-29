@@ -38,7 +38,7 @@ final class ClientNoticeText {
           try {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(-31183, "getcookies", param0));
-              var4 = NanoFrameTimer.a(-79, ';', var3);
+              var4 = NanoFrameTimer.splitOnCharacter(-79, ';', var3);
               if (!param2) {
                 ClientNoticeText.clearStaticReferences(true);
               }

@@ -21,7 +21,7 @@ final class DefenceGameView {
     int field_b;
     private int field_f;
     int field_i;
-    static tl field_w;
+    static GameConnectionPhase field_w;
     private int field_c;
     private int field_x;
     private boolean field_k;
@@ -149,7 +149,7 @@ final class DefenceGameView {
         }
         var8 = 0;
         if (var6 == 65399) {
-          if (ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) >= ui.field_a[this.field_f][0]) {
+          if (ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) >= ContextualClientException.field_a[this.field_f][0]) {
             if (this.field_f == 0) {
               var8 = 10;
             }
@@ -412,7 +412,7 @@ final class DefenceGameView {
         if (decompiledNaturalLoopExit2) {
           PasswordValidator.drawPlayfieldGlow((byte) 67);
           FullscreenNoticeType.field_a.drawOpaque(0, 0);
-          hc.field_i.drawOpaque(0, 358);
+          TimedIncomingPacket.field_i.drawOpaque(0, 358);
           SoftwareRasterizer.setClip(0, 0, param0, 480);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 480, 11184810, 4605510);
           SoftwareRasterizer.setClip(638, 0, 640, 480);
@@ -433,9 +433,9 @@ final class DefenceGameView {
         }
         stackIn_140_1[stackIn_140_2] = stackIn_141_3;
         stackIn_140_0[8] = ProxyAuthenticationRequiredException.field_b;
-        stackIn_140_0[9] = k.field_a;
-        stackIn_140_0[10] = bi.field_a;
-        stackIn_140_0[11] = bi.field_a;
+        stackIn_140_0[9] = SecondaryNodeHashTable.field_a;
+        stackIn_140_0[10] = SpritePaletteDecodeState.field_a;
+        stackIn_140_0[11] = SpritePaletteDecodeState.field_a;
         stackIn_140_0[12] = MenuOrbAnimation.field_a;
         var4_ref_String__ = stackIn_140_0;
         SoftwareRasterizer.setClip(177, 0, 462, 480);
@@ -585,7 +585,7 @@ final class DefenceGameView {
                 if (CheckboxWidget.field_G == 1 &&
                   var8 != this.field_f) {
                   this.field_f = var8;
-                  MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
+                  MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[2], (byte) -11);
                 }
               }
             } else {
@@ -932,10 +932,10 @@ final class DefenceGameView {
         }
         if (var6 <= ViewportSizingController.field_j[var5]) {
           var14_int = 16777215;
-          if (ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) < ui.field_a[var5][var6]) {
+          if (ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) < ContextualClientException.field_a[var5][var6]) {
             var14_int = 16711680;
           }
-          jd.field_c.drawRightAligned(Integer.toString(ui.field_a[var5][var6]), 625, 460, var14_int, 0);
+          jd.field_c.drawRightAligned(Integer.toString(ContextualClientException.field_a[var5][var6]), 625, 460, var14_int, 0);
           jd.field_c.drawString(rh.field_a, 530, 460, var14_int, 0);
         }
         if (var6 >= 5) {
@@ -958,7 +958,7 @@ final class DefenceGameView {
             var15_ref_String = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 - 415993729, new String[]{Integer.toString(var3_int)}, PendingRankingRequest.field_h);
             if (this.field_a != var14_int) {
               if (TextFieldValidator.field_m == 0) {
-                MouseInputListener.a(IntrusiveNodeHashTable.field_a[47], (byte) -11);
+                MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[47], (byte) -11);
               }
               if (TextFieldValidator.field_m >= 0) {
                 TextFieldValidator.field_m = TextFieldValidator.field_m + 10;
@@ -971,7 +971,7 @@ final class DefenceGameView {
                 TextFieldValidator.field_m = -150;
               }
               if (!(TextFieldValidator.field_m > -150)) {
-                MouseInputListener.a(IntrusiveNodeHashTable.field_a[46], (byte) -11);
+                MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[46], (byte) -11);
                 this.field_a = var14_int;
                 if (var20 != 0) {
                   if (TextFieldValidator.field_m < 0) {
@@ -993,7 +993,7 @@ final class DefenceGameView {
           } else {
             var15_ref_String = nl.field_c;
             if (TextFieldValidator.field_m == 0) {
-              MouseInputListener.a(IntrusiveNodeHashTable.field_a[47], (byte) -11);
+              MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[47], (byte) -11);
             }
             if (TextFieldValidator.field_m >= 0) {
               TextFieldValidator.field_m = TextFieldValidator.field_m + 10;
@@ -1076,7 +1076,7 @@ final class DefenceGameView {
         if (0 == this.field_b ||
           this.field_b > 3) {
           DelegatingCanvas.field_d.drawQuarterSizeAveraged(598, 10);
-          if (!df.field_f) {
+          if (!RememberedLoginMethod.field_f) {
             SoftwareRasterizer.fillCircleAlpha(614, 26, 16, 0, 128);
           }
           if (ua.field_a >= 598 &&
@@ -1092,7 +1092,7 @@ final class DefenceGameView {
           this.field_j = false;
         }
         if (this.field_m != -1) {
-          boolean decompiledSharedTail1 = (!(df.field_f) || (this.field_b != 0 &&
+          boolean decompiledSharedTail1 = (!(RememberedLoginMethod.field_f) || (this.field_b != 0 &&
             !(this.field_m >= 16)));
           if (!decompiledSharedTail1) {
             var15 = 300;
@@ -1936,9 +1936,9 @@ final class DefenceGameView {
           ua.field_a <= 630 &&
           DiskCacheWorker.field_d <= 42 &&
           1 == gi.field_e)) {
-          stackIn_48_0 = !(df.field_f);
-          df.field_f = stackIn_48_0;
-          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
+          stackIn_48_0 = !(RememberedLoginMethod.field_f);
+          RememberedLoginMethod.field_f = stackIn_48_0;
+          MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         boolean decompiledFrameRemainder3 = true;
         if (this.field_u > 0) {
@@ -1987,7 +1987,7 @@ final class DefenceGameView {
         }
         if (ActiveDefenceRunState.field_c.field_k) {
           if (this.field_o == 0) {
-            TextFieldValidator.a(AccountLookupText.field_b[14], 2, false, 1, false, 2);
+            TextFieldValidator.switchMidiTrack(AccountLookupText.field_b[14], 2, false, 1, false, 2);
             if (ActiveDefenceRunState.field_c.field_f.field_k > 0 &&
               ActiveDefenceRunState.field_c.field_x > 44) {
               ActiveDefenceRunState.field_c.field_x = ActiveDefenceRunState.field_c.field_f.field_k / 25 + 99;
@@ -2018,7 +2018,7 @@ final class DefenceGameView {
           if (this.field_o <= 500) {
             return;
           }
-          if (n.b((byte) 93)) {
+          if (GuestPlayState.isGuestPlay((byte) 93)) {
             rh.a((byte) -91, 6, true);
             if (var19 != 0) {
               SecondaryNodeDeque.field_f.queueRunHighscore(-1);
@@ -2047,7 +2047,7 @@ final class DefenceGameView {
           return;
         }
         Bzip2State.field_b = Bzip2State.field_b + 1;
-        if ((!df.field_f ||
+        if ((!RememberedLoginMethod.field_f ||
           this.field_b != 0 &&
           this.field_m < 16) && this.field_m != -1) {
           this.field_c = this.field_c + 1;
@@ -2301,7 +2301,7 @@ final class DefenceGameView {
             }
             break;
           }
-          MouseInputListener.a(IntrusiveNodeHashTable.field_a[1], (byte) -11);
+          MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[1], (byte) -11);
         }
         if (!this.field_s.hasConsistentResources(-59)) {
           DirectByteStorage.field_d = true;
@@ -2367,7 +2367,7 @@ final class DefenceGameView {
           if (0 == var3Lifetime2) {
             var4Lifetime2 = this.getWaveMusicGroup((byte) -127);
             if (var4Lifetime2 != WidgetTheme.field_p) {
-              TextFieldValidator.a(AccountLookupText.field_b[var4Lifetime2], 2, false, 1, true, 2);
+              TextFieldValidator.switchMidiTrack(AccountLookupText.field_b[var4Lifetime2], 2, false, 1, true, 2);
             }
             WidgetTheme.field_p = var4Lifetime2;
             if (var19 != 0) {
@@ -2376,7 +2376,7 @@ final class DefenceGameView {
                 var4Lifetime2++;
               }
               if (~var4Lifetime2 != ~WidgetTheme.field_p) {
-                TextFieldValidator.a(AccountLookupText.field_b[var4Lifetime2], 2, false, 1, true, 2);
+                TextFieldValidator.switchMidiTrack(AccountLookupText.field_b[var4Lifetime2], 2, false, 1, true, 2);
               }
               WidgetTheme.field_p = var4Lifetime2;
             }
@@ -2386,7 +2386,7 @@ final class DefenceGameView {
               var4Lifetime2++;
             }
             if (~var4Lifetime2 != ~WidgetTheme.field_p) {
-              TextFieldValidator.a(AccountLookupText.field_b[var4Lifetime2], 2, false, 1, true, 2);
+              TextFieldValidator.switchMidiTrack(AccountLookupText.field_b[var4Lifetime2], 2, false, 1, true, 2);
             }
             WidgetTheme.field_p = var4Lifetime2;
           }
@@ -2473,7 +2473,7 @@ final class DefenceGameView {
                   if (var23 != null) {
                   }
                   if (var23.field_p == this.field_s) {
-                    MouseInputListener.a(IntrusiveNodeHashTable.field_a[3], (byte) -11);
+                    MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[3], (byte) -11);
                     var23.clearTurretFootprint(param0 ^ 28810);
                     ActiveDefenceRunState.field_c.reconcileTurretsWithMap(-1);
                   }
@@ -2491,7 +2491,7 @@ final class DefenceGameView {
                       boolean decompiledFrameRemainder0 = true;
                       var4Lifetime3Lifetime1 = SectorCacheStore.field_a + ActiveDefenceRunState.field_c.field_f.field_c * uh.field_b;
                       var5Lifetime1Lifetime1 = this.field_s.getAvailableResources(true);
-                      var6Lifetime1 = ui.field_a[this.field_f][0];
+                      var6Lifetime1 = ContextualClientException.field_a[this.field_f][0];
                       var7_intLifetime1Lifetime1 = oj.a((byte) 47, this.field_f);
                       var8Lifetime1 = 0;
                       if (var4Lifetime3Lifetime1 >= 0 &&
@@ -2685,7 +2685,7 @@ final class DefenceGameView {
                               ActiveDefenceRunState.field_c.field_s = ActiveDefenceRunState.field_c.field_s + 1;
                             }
                             if (this.field_f != 6) {
-                              MouseInputListener.a(IntrusiveNodeHashTable.field_a[1], (byte) -11);
+                              MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[1], (byte) -11);
                               if (var19 != 0) {
                                 FullscreenFocusCanvas.a(param0 - 28749, IntrusiveNodeHashTable.field_a[56], 800);
                               }
@@ -2767,13 +2767,13 @@ final class DefenceGameView {
                     SectorCacheStore.field_a = stackIn_498_0.field_g;
                     if (this.field_s == var9_ref_kb.field_p &&
                       var9_ref_kb.field_F < ViewportSizingController.field_j[var9_ref_kb.field_C]) {
-                      var10 = ui.field_a[var9_ref_kb.field_C];
+                      var10 = ContextualClientException.field_a[var9_ref_kb.field_C];
                       var11 = var10.length;
                       var12Lifetime1 = var9_ref_kb.field_F + 1;
                       if (var12Lifetime1 < var11 &&
                         var5Lifetime1Lifetime1 >= var10[var12Lifetime1]) {
                         var5Lifetime1Lifetime1 = var5Lifetime1Lifetime1 - var10[var12Lifetime1];
-                        MouseInputListener.a(IntrusiveNodeHashTable.field_a[3], (byte) -11);
+                        MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[3], (byte) -11);
                         ActiveDefenceRunState.field_c.field_o.addLast(-125, new Turret(SectorCacheStore.field_a, uh.field_b, var9_ref_kb.field_C, var12Lifetime1, this.field_s, ActiveDefenceRunState.field_c));
                         var9_ref_kb.field_C = -1;
                         var28 = new IntrusiveDeque();
@@ -2828,7 +2828,7 @@ final class DefenceGameView {
               }
             }
             if (decompiledFrameCompleted0) {
-              if (df.field_f &&
+              if (RememberedLoginMethod.field_f &&
                 -1 != this.field_m) {
                 if (this.field_b == 0) {
                   return;
@@ -2841,11 +2841,11 @@ final class DefenceGameView {
               stackIn_531_0 = ActiveDefenceRunState.field_c;
             }
             ((DefenceRun) (Object) stackIn_531_0).tickDefenceVisualEffects((byte) 104);
-            df.field_g = df.field_g + 1;
-            stackIn_532_0Lifetime1 = ~df.field_g;
+            RememberedLoginMethod.field_g = RememberedLoginMethod.field_g + 1;
+            stackIn_532_0Lifetime1 = ~RememberedLoginMethod.field_g;
             stackIn_532_1Lifetime1 = -1001;
             if (stackIn_532_0Lifetime1 < stackIn_532_1Lifetime1) {
-              var4Lifetime3Lifetime2 = df.field_g / 1000;
+              var4Lifetime3Lifetime2 = RememberedLoginMethod.field_g / 1000;
               var21 = ActiveDefenceRunState.field_c.field_e;
               var6Lifetime2 = 0;
               scanLoop5: while (true) {
@@ -2879,10 +2879,10 @@ final class DefenceGameView {
                   var6Lifetime2++;
                   continue;
                 }
-                stackIn_553_0 = df.field_g - 1000 * var4Lifetime3Lifetime2;
+                stackIn_553_0 = RememberedLoginMethod.field_g - 1000 * var4Lifetime3Lifetime2;
                 break;
               }
-              df.field_g = stackIn_553_0;
+              RememberedLoginMethod.field_g = stackIn_553_0;
               return;
             }
           }
@@ -2899,7 +2899,7 @@ final class DefenceGameView {
         if (RegistrationAgreementPane.field_K == 13 &&
           this.field_o == 0) {
           var2 = 1;
-          MouseInputListener.a(IntrusiveNodeHashTable.field_a[45], (byte) -11);
+          MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[45], (byte) -11);
           var3 = var2;
           stackIn_5_0 = (!qb.b((byte) 123)) ? 0 : 7;
           DualLinkNode.a(stackIn_5_0, 2, false, var3);
@@ -2927,46 +2927,46 @@ final class DefenceGameView {
           this.field_f != 0 &&
           ViewportSizingController.field_j[0] >= 0) {
           this.field_f = 0;
-          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
+          MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 17 &&
           this.field_f != 1 &&
           ViewportSizingController.field_j[1] >= 0) {
           this.field_f = 1;
-          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
+          MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 18 &&
           this.field_f != 2 &&
           0 <= ViewportSizingController.field_j[2]) {
           this.field_f = 2;
-          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
+          MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (19 == RegistrationAgreementPane.field_K &&
           this.field_b < 4 &&
           this.field_f != 3 &&
           ViewportSizingController.field_j[3] >= 0) {
           this.field_f = 3;
-          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
+          MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 20 &&
           this.field_b < 4 &&
           this.field_f != 4 &&
           ViewportSizingController.field_j[4] >= 0) {
           this.field_f = 4;
-          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
+          MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 19 &&
           this.field_b >= 4 &&
           this.field_f != 5 &&
           ViewportSizingController.field_j[5] >= 0) {
           this.field_f = 5;
-          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
+          MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (20 == RegistrationAgreementPane.field_K &&
           this.field_b >= 4 &&
           this.field_f != 6 && !(ViewportSizingController.field_j[6] < 0)) {
           this.field_f = 6;
-          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
+          MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
     }
 
@@ -3038,8 +3038,8 @@ final class DefenceGameView {
           if (5 == this.field_b) {
             DropTargetWidgetContainer.field_A = new HighscoreSubmission(5, 65530, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, QuickChatPhraseLoader.field_b, new int[]{ActiveDefenceRunState.field_c.field_e[0].field_d * 105 + ActiveDefenceRunState.field_c.field_x});
           }
-          if (!n.b((byte) 31)) {
-            DiskCacheWorker.a(3, 10, DropTargetWidgetContainer.field_A);
+          if (!GuestPlayState.isGuestPlay((byte) 31)) {
+            DiskCacheWorker.queueHighscoreSubmission(3, 10, DropTargetWidgetContainer.field_A);
           }
         }
         if (param0 != -1) {
@@ -3066,7 +3066,7 @@ final class DefenceGameView {
         int discarded$1 = 0;
         int var2;
         var2 = this.getWaveMusicGroup((byte) 111);
-        TextFieldValidator.a(AccountLookupText.field_b[var2], 2, false, 1, true, 2);
+        TextFieldValidator.switchMidiTrack(AccountLookupText.field_b[var2], 2, false, 1, true, 2);
         if (param0 > -80) {
           discarded$1 = this.getWaveMusicGroup((byte) -48);
         }
@@ -3100,8 +3100,8 @@ final class DefenceGameView {
         RuntimeException decompiledCaughtException = null;
         var2 = OrbDefence.field_D ? 1 : 0;
         try {
-          bm.field_d.processPointerInput(PasswordValidator.field_o, false, true, AppletBrowserSupport.field_b);
-          bm.field_d.advanceDialogs(123);
+          AccountModalState.field_d.processPointerInput(PasswordValidator.field_o, false, true, AppletBrowserSupport.field_b);
+          AccountModalState.field_d.advanceDialogs(123);
           do {
             if (!WeightedCacheEntry.pollKeyboardEvent(32722)) {
               if (MidiNoteMask.field_g != -1) {
@@ -3112,10 +3112,10 @@ final class DefenceGameView {
               }
               break;
             }
-            bm.field_d.processKeyInput(MenuOrbAnimation.field_k, true, RegistrationAgreementPane.field_K);
+            AccountModalState.field_d.processKeyInput(MenuOrbAnimation.field_k, true, RegistrationAgreementPane.field_K);
           } while (var2 == 0);
           if (param0 >= -93) {
-            field_w = (tl) null;
+            field_w = (GameConnectionPhase) null;
           }
           if (QuickChatPhrase.field_p) {
             stackIn_14_0 = 3;
@@ -3186,7 +3186,7 @@ final class DefenceGameView {
         this.field_u = 200;
         this.field_a = -1;
         this.field_x = 1;
-        n.field_a = param0;
+        GuestPlayState.field_a = param0;
         this.field_b = param0;
         this.field_k = false;
         if (param0 > 3) {
@@ -3203,7 +3203,7 @@ final class DefenceGameView {
         SocketArchiveNetworkClient.field_r = 0;
         QuickChatPhraseLoader.field_b = 0;
         this.field_c = 0;
-        df.field_g = 1000;
+        RememberedLoginMethod.field_g = 1000;
         ActiveDefenceRunState.field_c = new DefenceRun(param0);
         this.field_s = this.field_l < 0 ? null : ActiveDefenceRunState.field_c.field_e[this.field_l];
         ActiveDefenceRunState.field_c.a((byte) -4, 0, 0);
@@ -3214,6 +3214,6 @@ final class DefenceGameView {
     static {
         field_q = new MouseInputListener();
         field_r = new char[]{(char)95, (char)97, (char)98, (char)99, (char)100, (char)101, (char)102, (char)103, (char)104, (char)105, (char)106, (char)107, (char)108, (char)109, (char)110, (char)111, (char)112, (char)113, (char)114, (char)115, (char)116, (char)117, (char)118, (char)119, (char)120, (char)121, (char)122, (char)48, (char)49, (char)50, (char)51, (char)52, (char)53, (char)54, (char)55, (char)56, (char)57};
-        field_w = new tl();
+        field_w = new GameConnectionPhase();
     }
 }

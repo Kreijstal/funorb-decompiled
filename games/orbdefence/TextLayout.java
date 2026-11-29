@@ -226,7 +226,7 @@ abstract class TextLayout {
               if (!param2) {
                 stackIn_23_0 = rh.field_c[var13];
               } else {
-                stackIn_23_0 = tl.field_d[var13];
+                stackIn_23_0 = GameConnectionPhase.field_d[var13];
               }
               var14 = stackIn_23_0;
               if (var14 > var7_int) {
@@ -251,7 +251,7 @@ abstract class TextLayout {
             for (var8Lifetime1 = param5; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = AccountNameAvailabilityValidator.field_o[var8Lifetime1];
               var10Lifetime1 = AccountNameAvailabilityValidator.field_o[1 + var8Lifetime1];
-              if (ContentTransitionDialog.a(param2, -122, var10Lifetime1, var9Lifetime1)) {
+              if (ContentTransitionDialog.rankingEntryPrecedes(param2, -122, var10Lifetime1, var9Lifetime1)) {
                 AccountNameAvailabilityValidator.field_o[var8Lifetime1] = var10Lifetime1;
                 AccountNameAvailabilityValidator.field_o[1 + var8Lifetime1] = var9Lifetime1;
               }

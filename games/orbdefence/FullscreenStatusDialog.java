@@ -29,7 +29,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             return;
           }
           GameReadinessSupport.configureNoticeFrameStyle(param2, param5, param12, param15, param20, -81);
-          e.a(false, param4, param6, param17);
+          EmailValidationError.a(false, param4, param6, param17);
           StagedArchiveLoader.setNoticeTextColors(0, param14, param19, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

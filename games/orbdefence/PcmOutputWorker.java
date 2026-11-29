@@ -19,16 +19,16 @@ final class PcmOutputWorker implements Runnable {
         return param2 + "/" + param0;
     }
 
-    final static df readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
+    final static RememberedLoginMethod readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
-        df[] var3 = null;
-        df var5 = null;
+        RememberedLoginMethod[] var3 = null;
+        RememberedLoginMethod var5 = null;
         int var6 = 0;
-        df stackIn_3_0 = null;
-        df stackIn_9_0 = null;
-        df stackIn_12_0 = null;
+        RememberedLoginMethod stackIn_3_0 = null;
+        RememberedLoginMethod stackIn_9_0 = null;
+        RememberedLoginMethod stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -43,7 +43,7 @@ final class PcmOutputWorker implements Runnable {
           var3 = WhirlpoolLookupTables.getRememberedLoginMethods(-1);
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
-            if (var5.a(-68, var2)) {
+            if (var5.matchesLoginMethod(-68, var2)) {
               stackIn_9_0 = var5;
               return stackIn_9_0;
             }
@@ -83,7 +83,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var5 = (String) null;
-          MouseWheelInput.a((byte) -13, (Throwable) ((Object) exception), (String) null);
+          MouseWheelInput.reportClientError((byte) -13, (Throwable) ((Object) exception), (String) null);
         } finally {
           this.field_b = false;
         }

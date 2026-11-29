@@ -4,7 +4,7 @@
 final class QuickChatPhraseLoader {
     private WeightedLruCache field_f;
     private ResourceArchive field_g;
-    static tl field_c;
+    static GameConnectionPhase field_c;
     static String field_e;
     static int field_b;
     static String field_a;
@@ -128,7 +128,7 @@ final class QuickChatPhraseLoader {
           }
           var2 = (PendingRankingRequest) (ProxySocketConnector.field_h.beginForward((byte) -25));
           while (var2 != null) {
-            fa.a(var2, param1, param0 ^ 15999);
+            MeshMaterial.writeRankingRequestPacket(var2, param1, param0 ^ 15999);
             var2 = (PendingRankingRequest) (ProxySocketConnector.field_h.nextForward(853));
           }
           return;
@@ -146,6 +146,6 @@ final class QuickChatPhraseLoader {
     static {
         field_e = "Wave";
         field_a = "ENERGY";
-        field_c = new tl();
+        field_c = new GameConnectionPhase();
     }
 }

@@ -974,12 +974,12 @@ final class MidiPcmStream extends PcmStream {
           kg.field_f = kg.field_f - 1;
           if (kg.field_f == 0) {
             kg.field_f = 200;
-            var1 = (TrackedSoundEffect) (ba.field_b.beginForward((byte) -28));
+            var1 = (TrackedSoundEffect) (QuickChatParameterType.field_b.beginForward((byte) -28));
             while (var1 != null) {
               if (!var1.field_f.isLinked(true)) {
                 var1.unlink(57);
               }
-              var1 = (TrackedSoundEffect) (ba.field_b.nextForward(853));
+              var1 = (TrackedSoundEffect) (QuickChatParameterType.field_b.nextForward(853));
             }
             if (MeshProjectionSupport.field_a != null) {
               var1Lifetime1 = (TrackedSoundEffect) (MeshProjectionSupport.field_a.beginForward((byte) 126));

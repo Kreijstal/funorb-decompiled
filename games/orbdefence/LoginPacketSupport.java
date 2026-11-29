@@ -16,8 +16,8 @@ final class LoginPacketSupport {
         int var6 = 0;
         String var7 = null;
         try {
-          ChatMessage.field_n[0] = tl.field_f.nextInt();
-          ChatMessage.field_n[1] = tl.field_f.nextInt();
+          ChatMessage.field_n[0] = GameConnectionPhase.field_f.nextInt();
+          ChatMessage.field_n[1] = GameConnectionPhase.field_f.nextInt();
           ChatMessage.field_n[param0] = (int)tg.field_a;
           ChatMessage.field_n[2] = (int)(tg.field_a >> 32);
           CredentialPacketBuffer.field_c.position = 0;
@@ -52,7 +52,7 @@ final class LoginPacketSupport {
             var6 = var6 | 16;
           }
           GameOutputPacketState.field_b.writeByte(var6, -37);
-          var7 = tc.readSavedAppletSettings((byte) -41, AsyncUrlDownload.b((byte) -120));
+          var7 = tc.readSavedAppletSettings((byte) -41, AsyncUrlDownload.getActiveApplet((byte) -120));
           if (var7 == null) {
             var7 = "";
           }

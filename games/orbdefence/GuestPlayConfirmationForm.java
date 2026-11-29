@@ -10,7 +10,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_D = new InteractiveWidget(ResourceArchive.field_h, (WidgetEventListener) null);
-        this.field_B = new InteractiveWidget(bi.field_b, (WidgetEventListener) null);
+        this.field_B = new InteractiveWidget(SpritePaletteDecodeState.field_b, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(BoundedRandomAccessFile.field_k, (WidgetEventListener) null);
         ThreeSliceButtonPainter var1 = new ThreeSliceButtonPainter();
         this.field_D.field_j = (WidgetRenderer) ((Object) var1);
@@ -35,7 +35,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final void drawWidget(int param0, int param1, int param2, int param3) {
         int var5 = this.field_s + param3;
         int var6 = this.field_n + param0;
-        SharedInterfaceResources.field_f.drawParagraph(bm.field_b, var5 + 20, 20 + var6, this.field_m - 40, this.field_r - 50, 16777215, -1, 1, 0, SharedInterfaceResources.field_f.field_H);
+        SharedInterfaceResources.field_f.drawParagraph(AccountModalState.field_b, var5 + 20, 20 + var6, this.field_m - 40, this.field_r - 50, 16777215, -1, 1, 0, SharedInterfaceResources.field_f.field_H);
         super.drawWidget(param0, param1, param2, param3);
     }
 
@@ -51,13 +51,13 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final static void showLoginDialog(String param0, byte param1, boolean param2, boolean param3) {
         try {
           MeshProjectionSupport.resetAccountDialogState(false);
-          bm.field_d.closeAllDialogs(7920);
+          AccountModalState.field_d.closeAllDialogs(7920);
           AccountCreationResultPanel.field_ib = new LoginPanel(vh.field_k, (String) null, vh.field_j, param3, param2);
-          kg.field_j = new StandardContentDialog(bm.field_d, AccountCreationResultPanel.field_ib);
+          kg.field_j = new StandardContentDialog(AccountModalState.field_d, AccountCreationResultPanel.field_ib);
           if (param1 != 33) {
             GuestPlayConfirmationForm.a(-114, false, true, 50, -56);
           }
-          bm.field_d.showDialog((byte) 74, (UiWidget) (kg.field_j));
+          AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (kg.field_j));
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "hm.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -143,7 +143,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             if (this.field_D != param3) {
               if (this.field_E == param3) {
-                SingleChildWidgetContainer.j(4);
+                SingleChildWidgetContainer.resetDialogsAndQueueAccountAction(4);
               }
             } else {
               PendingRankingRequest.showAccountRegistrationForm((byte) -126);
@@ -172,13 +172,13 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final static void showLoginDialogWithIntGuard(String param0, int param1, boolean param2, boolean param3) {
         try {
           MeshProjectionSupport.resetAccountDialogState(false);
-          bm.field_d.closeAllDialogs(7920);
+          AccountModalState.field_d.closeAllDialogs(7920);
           AccountCreationResultPanel.field_ib = new LoginPanel(vh.field_k, (String) null, vh.field_j, param3, param2);
-          kg.field_j = new StandardContentDialog(bm.field_d, AccountCreationResultPanel.field_ib);
+          kg.field_j = new StandardContentDialog(AccountModalState.field_d, AccountCreationResultPanel.field_ib);
           if (param1 != 33) {
             GuestPlayConfirmationForm.a(-114, false, true, 50, -56);
           }
-          bm.field_d.showDialog((byte) 74, (UiWidget) (kg.field_j));
+          AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (kg.field_j));
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "hm.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

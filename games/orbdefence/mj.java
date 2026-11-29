@@ -7,7 +7,7 @@ final class mj extends IntrusiveNode {
     int field_g;
     static String field_k;
     int field_h;
-    static df field_l;
+    static RememberedLoginMethod field_l;
     static int field_f;
     static IntrusiveDeque field_m;
 
@@ -41,7 +41,7 @@ final class mj extends IntrusiveNode {
 
     static {
         field_k = "Cancel";
-        field_l = new df("email");
+        field_l = new RememberedLoginMethod("email");
         field_m = new IntrusiveDeque();
     }
 }

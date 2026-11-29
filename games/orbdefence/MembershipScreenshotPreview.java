@@ -28,7 +28,7 @@ final class MembershipScreenshotPreview {
             return (IndexedSprite[]) (stackIn_2_0);
           }
           if (param0 == 97) {
-            stackIn_7_0 = ba.a(17867);
+            stackIn_7_0 = QuickChatParameterType.a(17867);
             return stackIn_7_0;
           }
           stackIn_5_0 = (IndexedSprite[]) null;
@@ -66,7 +66,7 @@ final class MembershipScreenshotPreview {
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
           if (TextLayout.field_b == null) {
             if (MusicPatchEnvelope.field_a != null) {
-              MusicPatchEnvelope.field_a.drawParagraph(cj.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              MusicPatchEnvelope.field_a.drawParagraph(AccountNameAndLevelPreviewSupport.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
@@ -79,7 +79,7 @@ final class MembershipScreenshotPreview {
             var7.draw(245, 199);
           } else {
             if (MusicPatchEnvelope.field_a != null) {
-              MusicPatchEnvelope.field_a.drawParagraph(cj.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              MusicPatchEnvelope.field_a.drawParagraph(AccountNameAndLevelPreviewSupport.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           }
           if (ChatMessage.field_b > LabeledWidgetContainer.field_A) {

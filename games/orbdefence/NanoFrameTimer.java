@@ -58,7 +58,7 @@ final class NanoFrameTimer extends FrameTimer {
         return 0L;
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String formatCanonicalDisplayName(CharSequence param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_6_0 = null;
@@ -90,7 +90,7 @@ final class NanoFrameTimer extends FrameTimer {
         }
     }
 
-    final static String[] a(int param0, char param1, String param2) {
+    final static String[] splitOnCharacter(int param0, char param1, String param2) {
         int var8 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -110,7 +110,7 @@ final class NanoFrameTimer extends FrameTimer {
         var10 = OrbDefence.field_D ? 1 : 0;
         try {
           var11 = (CharSequence) ((Object) param2);
-          var3_int = bi.countCharacterOccurrences(var11, param1, 126);
+          var3_int = SpritePaletteDecodeState.countCharacterOccurrences(var11, param1, 126);
           var4 = new String[1 + var3_int];
           var5 = 0;
           var7 = 85 % ((param0 + 27) / 51);
@@ -164,7 +164,7 @@ final class NanoFrameTimer extends FrameTimer {
         return var6 / (long)this.field_h;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(int param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -179,7 +179,7 @@ final class NanoFrameTimer extends FrameTimer {
             try {
               if (param0 != 1) {
                 var4 = (String) null;
-                NanoFrameTimer.a(16, 'L', (String) null);
+                NanoFrameTimer.splitOnCharacter(16, 'L', (String) null);
               }
               var5 = param1.getCodeBase();
               var3 = DefenceRun.applyAppletSessionSettingsToUrl(param1, var5, -123).getFile();

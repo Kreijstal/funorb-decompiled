@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class n {
+final class GuestPlayState {
     static long field_b;
     static int field_a;
     static int[] field_c;
@@ -17,7 +17,7 @@ final class n {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < 81) {
-            n.c((byte) -124);
+            GuestPlayState.clearGuestPlaySupportReferences((byte) -124);
           }
           var2_int = param0.length;
           var3 = new byte[var2_int];
@@ -38,7 +38,7 @@ final class n {
         }
     }
 
-    final static void a(byte param0) {
+    final static void returnToLoginAfterGuestPlay(byte param0) {
         if (!PendingRankingRequest.field_k) {
           throw new IllegalStateException();
         }
@@ -51,14 +51,14 @@ final class n {
         field_c = (int[]) null;
     }
 
-    public static void c(byte param0) {
+    public static void clearGuestPlaySupportReferences(byte param0) {
         field_c = null;
         if (param0 > -28) {
-          n.a((byte) 86);
+          GuestPlayState.returnToLoginAfterGuestPlay((byte) 86);
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isGuestPlay(byte param0) {
         int var1 = 111 / ((param0 + 18) / 48);
         return PendingRankingRequest.field_k;
     }

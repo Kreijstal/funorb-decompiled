@@ -9,11 +9,11 @@ abstract class ArchiveProvider {
     static String field_f;
     static String field_e;
 
-    final static ba[] a(byte param0) {
+    final static QuickChatParameterType[] a(byte param0) {
         if (param0 <= 25) {
           field_e = (String) null;
         }
-        return new ba[]{MusicPatchEnvelope.field_m, PendingIntegerLookup.field_i, IndexedSpriteState.field_a, cj.field_a, aj.field_a, tl.field_c, ArchiveIndex.field_q, BoundedRandomAccessFile.field_j, ConnectionDialogSupport.field_a, jd.field_d, DualLinkDequeIterator.field_f, TickSliderWidget.field_G, WhirlpoolLookupTables.field_e, RichTextLayout.field_q};
+        return new QuickChatParameterType[]{MusicPatchEnvelope.field_m, PendingIntegerLookup.field_i, IndexedSpriteState.field_a, AccountNameAndLevelPreviewSupport.field_a, AppletRuntimeState.field_a, GameConnectionPhase.field_c, ArchiveIndex.field_q, BoundedRandomAccessFile.field_j, ConnectionDialogSupport.field_a, jd.field_d, DualLinkDequeIterator.field_f, TickSliderWidget.field_G, WhirlpoolLookupTables.field_e, RichTextLayout.field_q};
     }
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
@@ -87,9 +87,9 @@ abstract class ArchiveProvider {
         try {
           if (null == field_c ||
             !(field_c.length >= param1)) {
-            ef.field_j = new int[param1];
+            PendingServiceRequest.field_j = new int[param1];
             field_c = new int[param1];
-            tl.field_b = new int[param1];
+            GameConnectionPhase.field_b = new int[param1];
           }
           var31 = field_c;
           var27 = var31;
@@ -97,10 +97,10 @@ abstract class ArchiveProvider {
           var34 = var26;
           var30 = var34;
           var10 = var30;
-          var32 = tl.field_b;
+          var32 = GameConnectionPhase.field_b;
           var28 = var32;
           var11 = var28;
-          var33 = ef.field_j;
+          var33 = PendingServiceRequest.field_j;
           var29 = var33;
           var12 = var29;
           ArrayBlockSupport.clearInts(var31, 0, param1);

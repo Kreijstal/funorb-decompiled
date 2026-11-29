@@ -77,17 +77,17 @@ final class ByteArrayPoolSupport {
               vf.field_c[lf.field_d] = null;
               return var3_ref_byte__;
             }
-            if (null == ef.field_g) {
+            if (null == PendingServiceRequest.field_g) {
               return new byte[param0];
             }
             for (var3 = 0; DialogMessagePane.field_E.length > var3; var3++) {
               if (DialogMessagePane.field_E[var3] == param0 &&
                 PendingIntegerLookup.field_f[var3] > 0) {
                 dupTemp$20 = PendingIntegerLookup.field_f[var3] - 1;
-                arrayValue$21 = ef.field_g[var3];
+                arrayValue$21 = PendingServiceRequest.field_g[var3];
                 PendingIntegerLookup.field_f[var3] = dupTemp$20;
                 var4 = arrayValue$21[dupTemp$20];
-                ef.field_g[var3][PendingIntegerLookup.field_f[var3]] = null;
+                PendingServiceRequest.field_g[var3][PendingIntegerLookup.field_f[var3]] = null;
                 return var4;
               }
             }
@@ -101,17 +101,17 @@ final class ByteArrayPoolSupport {
             return var3_ref_byte__Lifetime4;
           }
           if (param0 != 30000) {
-            if (null == ef.field_g) {
+            if (null == PendingServiceRequest.field_g) {
               return new byte[param0];
             }
             for (var3Lifetime4 = 0; DialogMessagePane.field_E.length > var3Lifetime4; var3Lifetime4++) {
               if (DialogMessagePane.field_E[var3Lifetime4] == param0 &&
                 PendingIntegerLookup.field_f[var3Lifetime4] > 0) {
                 dupTemp$17 = PendingIntegerLookup.field_f[var3Lifetime4] - 1;
-                arrayValue$18 = ef.field_g[var3Lifetime4];
+                arrayValue$18 = PendingServiceRequest.field_g[var3Lifetime4];
                 PendingIntegerLookup.field_f[var3Lifetime4] = dupTemp$17;
                 var4Lifetime4 = arrayValue$18[dupTemp$17];
-                ef.field_g[var3Lifetime4][PendingIntegerLookup.field_f[var3Lifetime4]] = null;
+                PendingServiceRequest.field_g[var3Lifetime4][PendingIntegerLookup.field_f[var3Lifetime4]] = null;
                 return var4Lifetime4;
               }
             }
@@ -124,17 +124,17 @@ final class ByteArrayPoolSupport {
             vf.field_c[lf.field_d] = null;
             return var3_ref_byte__Lifetime5;
           }
-          if (null == ef.field_g) {
+          if (null == PendingServiceRequest.field_g) {
             return new byte[param0];
           }
           for (var3Lifetime5 = 0; DialogMessagePane.field_E.length > var3Lifetime5; var3Lifetime5++) {
             if (DialogMessagePane.field_E[var3Lifetime5] == param0 &&
               PendingIntegerLookup.field_f[var3Lifetime5] > 0) {
               dupTemp$15 = PendingIntegerLookup.field_f[var3Lifetime5] - 1;
-              arrayValue$16 = ef.field_g[var3Lifetime5];
+              arrayValue$16 = PendingServiceRequest.field_g[var3Lifetime5];
               PendingIntegerLookup.field_f[var3Lifetime5] = dupTemp$15;
               var4Lifetime5 = arrayValue$16[dupTemp$15];
-              ef.field_g[var3Lifetime5][PendingIntegerLookup.field_f[var3Lifetime5]] = null;
+              PendingServiceRequest.field_g[var3Lifetime5][PendingIntegerLookup.field_f[var3Lifetime5]] = null;
               return var4Lifetime5;
             }
           }
@@ -143,15 +143,15 @@ final class ByteArrayPoolSupport {
         var2Lifetime1 = 25 % ((param1 + 16) / 48);
         if (param0 != 5000) {
           if (param0 != 30000) {
-            if (null != ef.field_g) {
+            if (null != PendingServiceRequest.field_g) {
               for (var3Lifetime1 = 0; DialogMessagePane.field_E.length > var3Lifetime1; var3Lifetime1++) {
                 if (DialogMessagePane.field_E[var3Lifetime1] == param0 &&
                   PendingIntegerLookup.field_f[var3Lifetime1] > 0) {
                   dupTemp$2 = PendingIntegerLookup.field_f[var3Lifetime1] - 1;
-                  arrayValue$3 = ef.field_g[var3Lifetime1];
+                  arrayValue$3 = PendingServiceRequest.field_g[var3Lifetime1];
                   PendingIntegerLookup.field_f[var3Lifetime1] = dupTemp$2;
                   var4Lifetime1 = arrayValue$3[dupTemp$2];
-                  ef.field_g[var3Lifetime1][PendingIntegerLookup.field_f[var3Lifetime1]] = null;
+                  PendingServiceRequest.field_g[var3Lifetime1][PendingIntegerLookup.field_f[var3Lifetime1]] = null;
                   return var4Lifetime1;
                 }
               }
@@ -165,15 +165,15 @@ final class ByteArrayPoolSupport {
             vf.field_c[lf.field_d] = null;
             return var3_ref_byte__Lifetime1;
           }
-          if (null != ef.field_g) {
+          if (null != PendingServiceRequest.field_g) {
             for (var3Lifetime1Lifetime1 = 0; DialogMessagePane.field_E.length > var3Lifetime1Lifetime1; var3Lifetime1Lifetime1++) {
               if (DialogMessagePane.field_E[var3Lifetime1Lifetime1] == param0 &&
                 PendingIntegerLookup.field_f[var3Lifetime1Lifetime1] > 0) {
                 dupTemp$5 = PendingIntegerLookup.field_f[var3Lifetime1Lifetime1] - 1;
-                arrayValue$6 = ef.field_g[var3Lifetime1Lifetime1];
+                arrayValue$6 = PendingServiceRequest.field_g[var3Lifetime1Lifetime1];
                 PendingIntegerLookup.field_f[var3Lifetime1Lifetime1] = dupTemp$5;
                 var4Lifetime1Lifetime1 = arrayValue$6[dupTemp$5];
-                ef.field_g[var3Lifetime1Lifetime1][PendingIntegerLookup.field_f[var3Lifetime1Lifetime1]] = null;
+                PendingServiceRequest.field_g[var3Lifetime1Lifetime1][PendingIntegerLookup.field_f[var3Lifetime1Lifetime1]] = null;
                 return var4Lifetime1Lifetime1;
               }
             }
@@ -188,15 +188,15 @@ final class ByteArrayPoolSupport {
           return var3_ref_byte__Lifetime2;
         }
         if (param0 != 30000) {
-          if (null != ef.field_g) {
+          if (null != PendingServiceRequest.field_g) {
             for (var3Lifetime2 = 0; DialogMessagePane.field_E.length > var3Lifetime2; var3Lifetime2++) {
               if (DialogMessagePane.field_E[var3Lifetime2] == param0 &&
                 PendingIntegerLookup.field_f[var3Lifetime2] > 0) {
                 dupTemp$8 = PendingIntegerLookup.field_f[var3Lifetime2] - 1;
-                arrayValue$9 = ef.field_g[var3Lifetime2];
+                arrayValue$9 = PendingServiceRequest.field_g[var3Lifetime2];
                 PendingIntegerLookup.field_f[var3Lifetime2] = dupTemp$8;
                 var4Lifetime2 = arrayValue$9[dupTemp$8];
-                ef.field_g[var3Lifetime2][PendingIntegerLookup.field_f[var3Lifetime2]] = null;
+                PendingServiceRequest.field_g[var3Lifetime2][PendingIntegerLookup.field_f[var3Lifetime2]] = null;
                 return var4Lifetime2;
               }
             }
@@ -210,15 +210,15 @@ final class ByteArrayPoolSupport {
           vf.field_c[lf.field_d] = null;
           return var3_ref_byte__Lifetime3;
         }
-        if (null != ef.field_g) {
+        if (null != PendingServiceRequest.field_g) {
           for (var3Lifetime3 = 0; DialogMessagePane.field_E.length > var3Lifetime3; var3Lifetime3++) {
             if (DialogMessagePane.field_E[var3Lifetime3] == param0 &&
               PendingIntegerLookup.field_f[var3Lifetime3] > 0) {
               dupTemp$11 = PendingIntegerLookup.field_f[var3Lifetime3] - 1;
-              arrayValue$12 = ef.field_g[var3Lifetime3];
+              arrayValue$12 = PendingServiceRequest.field_g[var3Lifetime3];
               PendingIntegerLookup.field_f[var3Lifetime3] = dupTemp$11;
               var4Lifetime3 = arrayValue$12[dupTemp$11];
-              ef.field_g[var3Lifetime3][PendingIntegerLookup.field_f[var3Lifetime3]] = null;
+              PendingServiceRequest.field_g[var3Lifetime3][PendingIntegerLookup.field_f[var3Lifetime3]] = null;
               return var4Lifetime3;
             }
           }

@@ -4,7 +4,7 @@
 final class MusicPatchEnvelope {
     int field_f;
     static BitmapFont field_a;
-    static ba field_m;
+    static QuickChatParameterType field_m;
     byte[] field_e;
     int field_g;
     int field_k;
@@ -40,7 +40,7 @@ final class MusicPatchEnvelope {
     }
 
     static {
-        field_m = new ba(0, 2, 2, 1);
+        field_m = new QuickChatParameterType(0, 2, 2, 1);
         field_i = "Fullscreen";
     }
 }

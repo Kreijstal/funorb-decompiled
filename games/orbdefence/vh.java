@@ -7,7 +7,7 @@ final class vh extends IntrusiveNode {
     int field_m;
     int field_t;
     int[] field_o;
-    static df field_s;
+    static RememberedLoginMethod field_s;
     int field_g;
     int field_l;
     static qd field_h;
@@ -95,7 +95,7 @@ final class vh extends IntrusiveNode {
     }
 
     static {
-        field_s = new df("usename");
+        field_s = new RememberedLoginMethod("usename");
         field_h = new qd();
         field_q = new int[9][];
         field_r = new String[]{null, "To store your progress, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and score, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue."};

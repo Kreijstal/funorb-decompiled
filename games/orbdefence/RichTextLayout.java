@@ -3,7 +3,7 @@
  */
 final class RichTextLayout extends TextLayout {
     private boolean field_s;
-    static ba field_q;
+    static QuickChatParameterType field_q;
     static RgbSprite[] field_o;
     private int field_j;
     static int field_k;
@@ -308,7 +308,7 @@ final class RichTextLayout extends TextLayout {
     }
 
     static {
-        field_q = new ba(15, 0, 1, 0);
+        field_q = new QuickChatParameterType(15, 0, 1, 0);
         field_m = "Account created successfully!";
     }
 }

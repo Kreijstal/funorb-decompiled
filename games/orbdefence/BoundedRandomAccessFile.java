@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class BoundedRandomAccessFile {
-    static ba field_j;
+    static QuickChatParameterType field_j;
     private RandomAccessFile field_d;
     static int field_b;
     static String field_c;
@@ -25,9 +25,9 @@ final class BoundedRandomAccessFile {
 
     final static void a(int param0, int param1, boolean param2, RgbSprite[] param3) {
         try {
-          ui.field_b = new NineSliceFrame(param3);
+          ContextualClientException.field_b = new NineSliceFrame(param3);
           CachedArchiveSource.field_z = param1;
-          df.field_d = param0;
+          RememberedLoginMethod.field_d = param0;
           jm.b(-1178583839);
           if (param2) {
             BoundedRandomAccessFile.clearStaticReferences(74);
@@ -210,7 +210,7 @@ final class BoundedRandomAccessFile {
     }
 
     static {
-        field_j = new ba(9, 0, 4, 1);
+        field_j = new QuickChatParameterType(9, 0, 4, 1);
         field_c = "BARRIER";
         field_i = new int[128];
         field_a = "Music: ";

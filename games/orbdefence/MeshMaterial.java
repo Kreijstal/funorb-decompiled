@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fa {
+final class MeshMaterial {
     int field_d;
     static boolean field_b;
     static boolean field_a;
     static String field_c;
 
-    final static void a(PendingRankingRequest param0, int param1, int param2) {
+    final static void writeRankingRequestPacket(PendingRankingRequest param0, int param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param2 < 14) {
-            fa.clearStaticReferences(false);
+            MeshMaterial.clearStaticReferences(false);
           }
           var3 = GameOutputPacketState.field_b;
           var3.writeCipheredByte(param1, -74);
@@ -29,7 +29,7 @@ final class fa {
         field_c = null;
     }
 
-    final static void a(int param0, int param1, String[] param2, String param3) {
+    final static void completeAccountCreationRequest(int param0, int param1, String[] param2, String param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         boolean stackIn_7_0 = false;
@@ -46,19 +46,19 @@ final class fa {
             field_a = true;
           }
           if (param1 == 255) {
-            stackIn_7_0 = !(ae.field_a >= 13);
-            tl.field_g = LoginCredentialKind.createAccountSuccessResult(stackIn_7_0, (byte) -68);
+            stackIn_7_0 = !(AccountCreationAgeState.field_a >= 13);
+            GameConnectionPhase.field_g = LoginCredentialKind.createAccountSuccessResult(stackIn_7_0, (byte) -68);
             return;
           }
           if (param1 < 100) {
-            tl.field_g = QuickChatPhrase.createAccountErrorResult(param1, param3, -3);
+            GameConnectionPhase.field_g = QuickChatPhrase.createAccountErrorResult(param1, param3, -3);
             return;
           }
           if (param1 <= 105) {
-            tl.field_g = TextFieldValidator.createAccountSuggestionsResult(2, param2);
+            GameConnectionPhase.field_g = TextFieldValidator.createAccountSuggestionsResult(2, param2);
             return;
           }
-          tl.field_g = QuickChatPhrase.createAccountErrorResult(param1, param3, -3);
+          GameConnectionPhase.field_g = QuickChatPhrase.createAccountErrorResult(param1, param3, -3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

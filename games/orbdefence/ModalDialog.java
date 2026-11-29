@@ -104,20 +104,20 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return stackIn_7_0;
     }
 
-    final static e a(int param0, String param1) {
+    final static EmailValidationError validateEmailDomain(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        e var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        e stackIn_4_0 = null;
-        e stackIn_8_0 = null;
-        e stackIn_13_0 = null;
-        e stackIn_18_0 = null;
-        e stackIn_21_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_13_0 = null;
+        EmailValidationError stackIn_18_0 = null;
+        EmailValidationError stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -136,7 +136,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           if (param0 != -1326) {
             field_B = -11;
           }
-          var3 = NanoFrameTimer.a(-121, '.', param1);
+          var3 = NanoFrameTimer.splitOnCharacter(-121, '.', param1);
           if (var3.length < 2) {
             stackIn_13_0 = ValidatedTextField.field_M;
             return stackIn_13_0;

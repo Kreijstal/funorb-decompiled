@@ -38,10 +38,10 @@ final class HighscoreTable extends IntrusiveNode {
           RichTextLayout.field_u = hg.createAccountNameValidationResult("", (byte) 113);
           RichTextLayout.field_u.completeValidation(false, (byte) -114);
           int var5_int = -57 / ((-43 - param1) / 60);
-          BufferedRandomAccessFile.a(param2, (byte) 122, param4, param0);
+          BufferedRandomAccessFile.loadCommonInterfaceAssets(param2, (byte) 122, param4, param0);
           AccountInterfaceSupport.initializeAccountInterface(125);
-          tg.field_c = tl.field_h;
-          ParagraphTextPainter.field_g = tl.field_h;
+          tg.field_c = GameConnectionPhase.field_h;
+          ParagraphTextPainter.field_g = GameConnectionPhase.field_h;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "gj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

@@ -7,13 +7,13 @@ final class WhirlpoolLookupTables {
     static String field_f;
     static IntrusiveDeque field_b;
     static int[] field_a;
-    static ba field_e;
+    static QuickChatParameterType field_e;
 
-    final static df[] getRememberedLoginMethods(int param0) {
+    final static RememberedLoginMethod[] getRememberedLoginMethods(int param0) {
         if (param0 != -1) {
           WhirlpoolLookupTables.clearStaticReferences(91);
         }
-        return new df[]{mj.field_l, vh.field_s, DefaultTextWidgetRenderer.field_a};
+        return new RememberedLoginMethod[]{mj.field_l, vh.field_s, DefaultTextWidgetRenderer.field_a};
     }
 
     public static void clearStaticReferences(int param0) {
@@ -44,7 +44,7 @@ final class WhirlpoolLookupTables {
               var3_int = 1;
               EmailLoginCredentials.field_c = false;
             }
-            hc.drawStartupProgressBar((byte) -96, var3_int != 0, GrowableIntArray.a(-112), IntrusiveNode.a(false), ModalDialogHost.field_H);
+            TimedIncomingPacket.drawStartupProgressBar((byte) -96, var3_int != 0, GrowableIntArray.a(-112), IntrusiveNode.getStartupLoadingPercent(false), ModalDialogHost.field_H);
           } else {
             if (AccountRegistrationPanel.l(-28)) {
               if (TextFieldValidator.field_k == 0) {
@@ -117,12 +117,12 @@ final class WhirlpoolLookupTables {
         var0 = var15;
         while (var15 <= 10) {
             var1 = (var15 - 1) * 8;
-            field_d[var15] = TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(bm.bitwiseAnd(field_c[6][6 + var1], 65280L), TilePathCandidate.bitwiseXor(bm.bitwiseAnd(field_c[5][var1 + 5], 16711680L), TilePathCandidate.bitwiseXor(bm.bitwiseAnd(field_c[4][4 + var1], 4278190080L), TilePathCandidate.bitwiseXor(bm.bitwiseAnd(1095216660480L, field_c[3][var1 + 3]), TilePathCandidate.bitwiseXor(bm.bitwiseAnd(field_c[2][var1 + 2], 280375465082880L), TilePathCandidate.bitwiseXor(bm.bitwiseAnd(field_c[0][var1], -72057594037927936L), bm.bitwiseAnd(field_c[1][1 + var1], 71776119061217280L))))))), bm.bitwiseAnd(field_c[7][var1 + 7], 255L));
+            field_d[var15] = TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(AccountModalState.bitwiseAnd(field_c[6][6 + var1], 65280L), TilePathCandidate.bitwiseXor(AccountModalState.bitwiseAnd(field_c[5][var1 + 5], 16711680L), TilePathCandidate.bitwiseXor(AccountModalState.bitwiseAnd(field_c[4][4 + var1], 4278190080L), TilePathCandidate.bitwiseXor(AccountModalState.bitwiseAnd(1095216660480L, field_c[3][var1 + 3]), TilePathCandidate.bitwiseXor(AccountModalState.bitwiseAnd(field_c[2][var1 + 2], 280375465082880L), TilePathCandidate.bitwiseXor(AccountModalState.bitwiseAnd(field_c[0][var1], -72057594037927936L), AccountModalState.bitwiseAnd(field_c[1][1 + var1], 71776119061217280L))))))), AccountModalState.bitwiseAnd(field_c[7][var1 + 7], 255L));
             var15++;
         }
         field_f = "TURBO BLAST";
         field_b = new IntrusiveDeque();
         field_a = new int[]{-1, -1, -1, -1, -1, -1, -1, -1, 85, 80, 84, -1, 91, -1, -1, -1, 81, 82, 86, -1, -1, -1, -1, -1, -1, -1, -1, 13, -1, -1, -1, -1, 83, 104, 105, 103, 102, 96, 98, 97, 99, -1, -1, -1, -1, -1, -1, -1, 25, 16, 17, 18, 19, 20, 21, 22, 23, 24, -1, -1, -1, -1, -1, -1, -1, 48, 68, 66, 50, 34, 51, 52, 53, 39, 54, 55, 56, 70, 69, 40, 41, 32, 35, 49, 36, 38, 67, 33, 65, 37, 64, -1, -1, -1, -1, -1, 228, 231, 227, 233, 224, 219, 225, 230, 226, 232, 89, 87, -1, 88, 229, 90, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, -1, -1, -1, 101, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 100, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1};
-        field_e = new ba(14, 0, 4, 1);
+        field_e = new QuickChatParameterType(14, 0, 4, 1);
     }
 }

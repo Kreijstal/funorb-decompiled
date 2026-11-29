@@ -291,7 +291,7 @@ final class NineSliceFrame {
     }
 
     final static void resetTooltipTracking(int param0) {
-        bm.field_e = false;
+        AccountModalState.field_e = false;
         if (param0 >= 73) {
           sl.field_ab = -1;
           ce.field_c = null;

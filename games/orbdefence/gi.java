@@ -37,20 +37,20 @@ final class gi {
           }
           var2_int = 90 / ((34 - param1) / 63);
           var7 = (CharSequence) ((Object) param0);
-          var3 = ua.a(-28, var7);
+          var3 = ua.normalizeAccountName(-28, var7);
           if (var3 == null) {
             stackIn_10_0 = null;
             return (ti) (stackIn_10_0);
           }
-          var4 = (ti) (ArchiveNetworkClient.field_c.a((byte) 125, (long)var3.hashCode()));
+          var4 = (ti) (ArchiveNetworkClient.field_c.findByKey((byte) 125, (long)var3.hashCode()));
           while (true) {
             if (var4 == null) {
               return null;
             }
             var8 = (CharSequence) ((Object) var4.field_db);
-            var5 = ua.a(-102, var8);
+            var5 = ua.normalizeAccountName(-102, var8);
             if (!var5.equals(var3)) {
-              var4 = (ti) (ArchiveNetworkClient.field_c.c((byte) -33));
+              var4 = (ti) (ArchiveNetworkClient.field_c.findNextByKey((byte) -33));
               continue;
             }
             break;

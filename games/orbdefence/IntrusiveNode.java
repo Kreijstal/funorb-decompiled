@@ -8,7 +8,7 @@ class IntrusiveNode {
     IntrusiveNode field_e;
     static String field_a;
 
-    final static short[] a(short[] param0, int param1, boolean param2, BitPacketBuffer param3) {
+    final static short[] readPackedShortArray(short[] param0, int param1, boolean param2, BitPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -36,7 +36,7 @@ class IntrusiveNode {
           var5 = param3.readBits(4, 8);
           if (param2) {
             var9 = (BitPacketBuffer) null;
-            IntrusiveNode.a((short[]) null, -25, true, (BitPacketBuffer) null);
+            IntrusiveNode.readPackedShortArray((short[]) null, -25, true, (BitPacketBuffer) null);
           }
           var6 = (short)param3.readBits(16, 8);
           if (0 < var5) {
@@ -77,7 +77,7 @@ class IntrusiveNode {
         field_a = null;
     }
 
-    final static int a(boolean param0) {
+    final static int getStartupLoadingPercent(boolean param0) {
         if (vh.field_n < 2) {
           return 0;
         }
@@ -144,7 +144,7 @@ class IntrusiveNode {
         this.field_c.field_e = this.field_e;
         if (param0 != 57) {
           BitPacketBuffer var3 = (BitPacketBuffer) null;
-          IntrusiveNode.a((short[]) null, 120, true, (BitPacketBuffer) null);
+          IntrusiveNode.readPackedShortArray((short[]) null, 120, true, (BitPacketBuffer) null);
         }
         this.field_e.field_c = this.field_c;
         this.field_e = null;

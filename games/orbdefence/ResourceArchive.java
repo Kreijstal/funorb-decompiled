@@ -44,7 +44,7 @@ final class ResourceArchive {
             throw new RuntimeException("");
           }
           if (this.field_c[param2][param3] != null) {
-            var7 = e.extractBytes(this.field_c[param2][param3], false, 25966);
+            var7 = EmailValidationError.extractBytes(this.field_c[param2][param3], false, 25966);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");
@@ -554,7 +554,7 @@ final class ResourceArchive {
             param0[1] != 0 ||
             param0[2] != 0 ||
             param0[3] != 0)) {
-            var35 = e.extractBytes(this.field_a[param2], true, 25966);
+            var35 = EmailValidationError.extractBytes(this.field_a[param2], true, 25966);
             var25 = var35;
             var9 = var25;
             var26 = new PacketBuffer(var35);
@@ -562,7 +562,7 @@ final class ResourceArchive {
             decompiledFrameRemainder0 = false;
           }
           else {
-            var9 = e.extractBytes(this.field_a[param2], false, 25966);
+            var9 = EmailValidationError.extractBytes(this.field_a[param2], false, 25966);
           }
           if (param1 != -895) {
             return false;

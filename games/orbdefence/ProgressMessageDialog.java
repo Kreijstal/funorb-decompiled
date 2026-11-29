@@ -6,7 +6,7 @@ import java.util.*;
 class ProgressMessageDialog extends ContentTransitionDialog implements WidgetActivationListener {
     private BitmapFont field_db;
     private StripedProgressWidget field_ab;
-    static tl field_bb;
+    static GameConnectionPhase field_bb;
     static RgbSprite field_X;
     static int field_Z;
     private boolean field_cb;
@@ -63,7 +63,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int var8 = ParagraphTextPainter.field_c.get(12);
         int var9 = ParagraphTextPainter.field_c.get(13);
         if (param0 != -15591) {
-          field_bb = (tl) null;
+          field_bb = (GameConnectionPhase) null;
         }
         return RichTextWidget.field_N[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + ProxySocketConnector.field_e[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
@@ -94,15 +94,15 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static e a(String param0, byte param1) {
+    final static EmailValidationError a(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        e stackIn_3_0 = null;
+        EmailValidationError stackIn_3_0 = null;
         Object stackIn_10_0 = null;
-        e stackIn_13_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -110,14 +110,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         var5 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param1 < 63) {
-            stackIn_3_0 = (e) null;
+            stackIn_3_0 = (EmailValidationError) null;
             return stackIn_3_0;
           }
           var2_int = param0.length();
           var3 = 0;
           while (true) {
             if (var3 >= var2_int) {
-              stackIn_13_0 = ba.field_a;
+              stackIn_13_0 = QuickChatParameterType.field_a;
               return stackIn_13_0;
             }
             var4 = param0.charAt(var3);
@@ -131,7 +131,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             break;
           }
           stackIn_10_0 = null;
-          return (e) (stackIn_10_0);
+          return (EmailValidationError) (stackIn_10_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
@@ -237,7 +237,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     public void onWidgetActivated(byte param0, int param1, int param2, InteractiveWidget param3, int param4) {
         try {
           if (!this.field_eb) {
-            AlphaWidgetContainer.openAppletRelativePage("tochangedisplayname.ws", (byte) -93, AsyncUrlDownload.b((byte) -120));
+            AlphaWidgetContainer.openAppletRelativePage("tochangedisplayname.ws", (byte) -93, AsyncUrlDownload.getActiveApplet((byte) -120));
           } else {
             SecondaryNodeDeque.queueAccountDialogAction(3, 0);
             this.closeDialog(4210752);

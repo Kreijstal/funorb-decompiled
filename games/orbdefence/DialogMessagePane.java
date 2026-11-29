@@ -179,14 +179,14 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             if (param13 <= 23) {
               return;
             }
-            ef.field_i = param11;
+            PendingServiceRequest.field_i = param11;
             PacketBuffer.field_g = param4;
             DefaultTextWidgetRenderer.field_b = param2;
-            if (null == ef.field_i.field_v) {
+            if (null == PendingServiceRequest.field_i.field_v) {
               return;
             }
             try {
-              InteractiveWidget.field_y = new BufferedRandomAccessFile(ef.field_i.field_v, 64, 0);
+              InteractiveWidget.field_y = new BufferedRandomAccessFile(PendingServiceRequest.field_i.field_v, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

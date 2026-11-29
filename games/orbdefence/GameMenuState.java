@@ -20,7 +20,7 @@ final class GameMenuState extends sf {
           SpriteGeometry.field_m = param2;
           DequeWidgetContainer.field_z = param5;
           m.field_b = param6;
-          hc.field_f = param1;
+          TimedIncomingPacket.field_f = param1;
           lh.field_b = param7;
           InteractiveWidget.field_x = param0;
           MembershipBenefitsScreen.field_c = param3;

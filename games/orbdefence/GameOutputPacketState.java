@@ -13,16 +13,16 @@ final class GameOutputPacketState {
         field_b = null;
     }
 
-    final static e validateEmailAddress(boolean param0, String param1) {
+    final static EmailValidationError validateEmailAddress(boolean param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        e var5 = null;
-        e stackIn_4_0 = null;
-        e stackIn_7_0 = null;
-        e stackIn_12_0 = null;
-        e stackIn_14_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_12_0 = null;
+        EmailValidationError stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -40,9 +40,9 @@ final class GameOutputPacketState {
             if (param0) {
               GameOutputPacketState.handleHighscoreResponsePacket((byte) -20);
             }
-            var5 = MouseInputListener.a(var3, (byte) -127);
+            var5 = MouseInputListener.validateEmailLocalPart(var3, (byte) -127);
             if (var5 == null) {
-              stackIn_14_0 = ModalDialog.a(-1326, var4);
+              stackIn_14_0 = ModalDialog.validateEmailDomain(-1326, var4);
               return stackIn_14_0;
             }
             stackIn_12_0 = var5;
@@ -124,7 +124,7 @@ final class GameOutputPacketState {
               break;
             }
             if (var4 == null) {
-              th.a(120);
+              th.closeGameSocket(120);
               return;
             }
             var5 = var27.readUnsignedByte((byte) 90);
@@ -229,11 +229,11 @@ final class GameOutputPacketState {
             }
             stackIn_12_0 = param0;
             stackIn_12_1 = 58;
-            th.a(stackIn_12_0 + stackIn_12_1);
+            th.closeGameSocket(stackIn_12_0 + stackIn_12_1);
             return;
           }
-          MouseWheelInput.a((byte) -13, (Throwable) null, "HS1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
-          th.a(param0 + 48);
+          MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "HS1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
+          th.closeGameSocket(param0 + 48);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

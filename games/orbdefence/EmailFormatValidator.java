@@ -91,11 +91,11 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static ba findQuickChatParameterType(int param0, int param1) {
-        ba[] var2;
+    final static QuickChatParameterType findQuickChatParameterType(int param0, int param1) {
+        QuickChatParameterType[] var2;
         int var3;
         int var4;
-        ba[] var5;
+        QuickChatParameterType[] var5;
         int var3Lifetime1;
         var4 = OrbDefence.field_D ? 1 : 0;
         var5 = ArchiveProvider.a((byte) 60);

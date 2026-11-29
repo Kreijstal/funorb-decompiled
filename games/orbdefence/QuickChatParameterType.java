@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ba {
+final class QuickChatParameterType {
     int field_f;
-    static e field_a;
+    static EmailValidationError field_a;
     static RgbSprite field_e;
     static int field_c;
     static String field_g;
@@ -39,7 +39,7 @@ final class ba {
         int var2 = OrbDefence.field_D ? 1 : 0;
         try {
           FullscreenNoticeType.field_a = new RgbSprite(640, 58);
-          hc.field_i = new RgbSprite(640, 122);
+          TimedIncomingPacket.field_i = new RgbSprite(640, 122);
           FullscreenNoticeType.field_a.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(3, 3, 634, 50, 0);
           SoftwareRasterizer.fillRectangle(65, 3, 511, 50, 10359);
@@ -55,7 +55,7 @@ final class ba {
           SoftwareRasterizer.drawVerticalLineAlpha(391, 2, 50, 8947848, 32);
           MouseInputListener.field_a.drawScaledAdditive(2, 2, 636, 50, 32);
           if (param0 != -27) {
-            ba.a(-15);
+            QuickChatParameterType.a(-15);
           }
           SoftwareRasterizer.drawHorizontalLine(3, 53, 634, 0);
           SoftwareRasterizer.drawHorizontalLine(2, 54, 636, 13749446);
@@ -75,7 +75,7 @@ final class ba {
           SoftwareRasterizer.setClip(0, 0, 640, 2);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 480, 11184810, 4605510);
           BufferedSocket.field_a.setAsRasterTarget(-40);
-          hc.field_i.bindAsRenderTarget();
+          TimedIncomingPacket.field_i.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(3, 2, 634, 117, 0, 10359);
           SoftwareRasterizer.setClip(0, 120, 640, 480);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, -358, 640, 480, 11184810, 4605510);
@@ -105,14 +105,14 @@ final class ba {
         throw new IllegalStateException();
     }
 
-    ba(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_f = param3;
         this.field_d = param0;
     }
 
     static {
         field_g = "Enter a password for this account. Try to pick a strong password that can't easily be guessed.";
-        field_a = new e();
+        field_a = new EmailValidationError();
         field_b = new IntrusiveDeque();
     }
 }

@@ -5,7 +5,7 @@ final class tc {
     static StartupMesh[] field_a;
     static int field_b;
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isSupportedDisplayNameCharacter(byte param0, char param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -67,7 +67,7 @@ final class tc {
     final static void a(int param0) {
         mj var1 = (mj) (WhirlpoolLookupTables.field_b.beginForward((byte) -58));
         if (var1 == null) {
-          th.a(109);
+          th.closeGameSocket(109);
           return;
         }
         BitPacketBuffer var2 = NetworkArchiveRequest.field_t;
@@ -106,7 +106,7 @@ final class tc {
               var9 = param1.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments(param0 - 31142, "getcookies", param1));
-              var5 = NanoFrameTimer.a(37, ';', var4);
+              var5 = NanoFrameTimer.splitOnCharacter(37, ';', var4);
               if (param0 != -41) {
                 stackIn_3_0 = (String) null;
                 return stackIn_3_0;

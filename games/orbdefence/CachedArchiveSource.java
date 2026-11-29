@@ -378,7 +378,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     }
 
     final static void b(int param0) {
-        e.field_a = null;
+        EmailValidationError.field_a = null;
         if (param0 != 22176) {
           return;
         }

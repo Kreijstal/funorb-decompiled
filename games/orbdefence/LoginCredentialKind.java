@@ -30,9 +30,9 @@ final class LoginCredentialKind {
     final static boolean isAppletStartupMarkerSet(int param0) {
         if (param0 != 1113) {
           field_a = (String) null;
-          return tl.isAppletStartupMarkerSet(AsyncUrlDownload.b((byte) -120), 61);
+          return GameConnectionPhase.isAppletStartupMarkerSet(AsyncUrlDownload.getActiveApplet((byte) -120), 61);
         }
-        return tl.isAppletStartupMarkerSet(AsyncUrlDownload.b((byte) -120), 61);
+        return GameConnectionPhase.isAppletStartupMarkerSet(AsyncUrlDownload.getActiveApplet((byte) -120), 61);
     }
 
     final static RgbSprite loadFirstBitmapSpriteByName(ResourceArchive param0, String param1, int param2, String param3) {

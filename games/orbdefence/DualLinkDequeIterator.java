@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class DualLinkDequeIterator implements Iterator {
-    static ba field_f;
+    static QuickChatParameterType field_f;
     private DualLinkDeque field_g;
     private DualLinkNode field_c;
     static int field_h;
@@ -93,7 +93,7 @@ final class DualLinkDequeIterator implements Iterator {
     }
 
     static {
-        field_f = new ba(12, 0, 1, 0);
+        field_f = new QuickChatParameterType(12, 0, 1, 0);
         field_e = 8;
         field_d = 2 * field_e;
         field_a = field_e / 2;

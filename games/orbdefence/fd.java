@@ -6,7 +6,7 @@ final class fd {
     static String[] field_e;
     static int field_b;
     static int field_f;
-    static tl field_h;
+    static GameConnectionPhase field_h;
     static int field_c;
     static String field_d;
     static String field_g;
@@ -45,7 +45,7 @@ final class fd {
 
     static {
         field_d = "An orb has been destroyed!";
-        field_h = new tl();
+        field_h = new GameConnectionPhase();
         field_g = "ICE SHOT";
     }
 }

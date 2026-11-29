@@ -36,7 +36,7 @@ final class lf {
           }
           if (kf.field_d == tg.field_c &&
             param0.equals(CredentialPacketBuffer.field_a)) {
-            tg.field_c = tl.field_h;
+            tg.field_c = GameConnectionPhase.field_h;
             stackIn_9_0 = DiskArchiveRequest.field_q;
             return stackIn_9_0;
           }

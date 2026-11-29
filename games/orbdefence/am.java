@@ -84,7 +84,7 @@ final class am {
           var2_int = 6 % ((param1 - 15) / 33);
           var3 = (AchievementSubmission) (PcmOutputWorker.field_d.beginForward((byte) -111));
           while (var3 != null) {
-            tl.writeAchievementSubmission(-128, var3, param0);
+            GameConnectionPhase.writeAchievementSubmission(-128, var3, param0);
             var3 = (AchievementSubmission) (PcmOutputWorker.field_d.nextForward(853));
           }
           var2 = mj.field_m.beginForward((byte) -123);

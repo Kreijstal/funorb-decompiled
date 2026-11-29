@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wh {
-    static tl field_c;
+    static GameConnectionPhase field_c;
     static int[] field_a;
     static String field_d;
     static int[] field_b;
@@ -133,6 +133,6 @@ final class wh {
     static {
         field_d = "start free game";
         field_a = new int[]{8, 5, 8, 10, 8, 8, 8, 10, 12, 8, 8, 6};
-        field_c = new tl();
+        field_c = new GameConnectionPhase();
     }
 }

@@ -12,7 +12,7 @@ final class hb {
         int var3;
         var3 = OrbDefence.field_D ? 1 : 0;
         if (0 >= tc.field_b) {
-          var2 = (n.b((byte) 127)) ? 0 : 1;
+          var2 = (GuestPlayState.isGuestPlay((byte) 127)) ? 0 : 1;
         } else {
           if (null != ne.field_b) {
             PacketBuffer.field_k = ne.field_b.enterFullscreen(126);
@@ -62,7 +62,7 @@ final class hb {
           if (var2 == 0) {
             var4 = (PendingIntegerLookup) (PacketBuffer.field_l.beginForward((byte) -41));
             if (var4 == null) {
-              th.a(113);
+              th.closeGameSocket(113);
               return;
             }
             var5 = GameAppletShell.field_c - var9.position;
@@ -90,14 +90,14 @@ final class hb {
               break;
             }
             if (var5_ref_qf == null) {
-              th.a(param0 ^ 554553381);
+              th.closeGameSocket(param0 ^ 554553381);
               return;
             }
             var5_ref_qf.unlink(param0 ^ 554553457);
             return;
           }
-          MouseWheelInput.a((byte) -13, (Throwable) null, "LR1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
-          th.a(106);
+          MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "LR1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
+          th.closeGameSocket(106);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

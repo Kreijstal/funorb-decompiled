@@ -17,7 +17,7 @@ final class nl {
         }
     }
 
-    final static void a(int param0, int param1, int param2, PacketBuffer param3, int param4) {
+    final static void writeConnectionHandshakeHeader(int param0, int param1, int param2, PacketBuffer param3, int param4) {
         try {
           param3.writeByte(12, -44);
           param3.writeShort((byte) -60, 17);
@@ -26,7 +26,7 @@ final class nl {
           param3.writeByte(param4, param0 ^ -21022);
           if (param0 != 20994) {
             PacketBuffer var6 = (PacketBuffer) null;
-            nl.a(20, -5, -65, (PacketBuffer) null, -69);
+            nl.writeConnectionHandshakeHeader(20, -5, -65, (PacketBuffer) null, -69);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "nl.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');

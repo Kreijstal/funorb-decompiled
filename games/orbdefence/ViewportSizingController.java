@@ -47,7 +47,7 @@ final class ViewportSizingController {
           int var2 = -45 / ((26 - param0) / 52);
           var1 = GameReadinessSupport.getCurrentAccountIdentifier((byte) -127);
           AccountCreationResultPanel.field_ib = new LoginPanel(var1, (String) null, true, false, false);
-          bm.field_d.showDialog((byte) 74, (UiWidget) (kg.field_j));
+          AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (kg.field_j));
           kg.field_j.replaceContent(false, AccountCreationResultPanel.field_ib);
           kg.field_j.finishResize(0);
           return;
@@ -84,7 +84,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static void writeServiceRequestPacket(int param0, ef param1, boolean param2) {
+    final static void writeServiceRequestPacket(int param0, PendingServiceRequest param1, boolean param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -150,8 +150,8 @@ final class ViewportSizingController {
     final static void setDrawingCenter(int param0, int param1, int param2) {
         fd.field_c = param1;
         if (param2 != 249) {
-          ef var4 = (ef) null;
-          ViewportSizingController.writeServiceRequestPacket(-96, (ef) null, false);
+          PendingServiceRequest var4 = (PendingServiceRequest) null;
+          ViewportSizingController.writeServiceRequestPacket(-96, (PendingServiceRequest) null, false);
         }
         sf.field_T = param0;
     }
@@ -227,8 +227,8 @@ final class ViewportSizingController {
             CrossCheckboxPainter.field_h = null;
             if (param3 == null) {
               CredentialPacketBuffer.field_c.position = 0;
-              CredentialPacketBuffer.field_c.writeInt(tl.field_f.nextInt(), -1);
-              CredentialPacketBuffer.field_c.writeInt(tl.field_f.nextInt(), -1);
+              CredentialPacketBuffer.field_c.writeInt(GameConnectionPhase.field_f.nextInt(), -1);
+              CredentialPacketBuffer.field_c.writeInt(GameConnectionPhase.field_f.nextInt(), -1);
               stackIn_20_0 = CredentialPacketBuffer.field_c;
               stackIn_20_1 = false;
               if (!param4.shouldIncludeText(-125)) {
@@ -256,8 +256,8 @@ final class ViewportSizingController {
                 var9 = var9 | 1;
               }
               CredentialPacketBuffer.field_c.position = 0;
-              CredentialPacketBuffer.field_c.writeInt(tl.field_f.nextInt(), param6 ^ 23738);
-              CredentialPacketBuffer.field_c.writeInt(tl.field_f.nextInt(), -1);
+              CredentialPacketBuffer.field_c.writeInt(GameConnectionPhase.field_f.nextInt(), param6 ^ 23738);
+              CredentialPacketBuffer.field_c.writeInt(GameConnectionPhase.field_f.nextInt(), -1);
               CredentialPacketBuffer.field_c.writePrefixedString(false, var14);
               CredentialPacketBuffer.field_c.writePrefixedString(false, var8);
               var15 = (CharSequence) ((Object) param3);
@@ -268,7 +268,7 @@ final class ViewportSizingController {
               GameOutputPacketState.field_b.writeByte(18, -126);
               GameOutputPacketState.field_b.position = GameOutputPacketState.field_b.position + 2;
               var10 = GameOutputPacketState.field_b.position;
-              var11_ref_StringLifetime4 = tc.readSavedAppletSettings((byte) -41, AsyncUrlDownload.b((byte) -120));
+              var11_ref_StringLifetime4 = tc.readSavedAppletSettings((byte) -41, AsyncUrlDownload.getActiveApplet((byte) -120));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -289,9 +289,9 @@ final class ViewportSizingController {
               ProgressMessageDialog.field_bb = fd.field_h;
             } else {
               if (var9Lifetime1 == 248) {
-                wl.setAppletStartupMarker(AsyncUrlDownload.b((byte) -120), (byte) 54);
+                wl.setAppletStartupMarker(AsyncUrlDownload.getActiveApplet((byte) -120), (byte) 54);
                 ValidationStatusWidget.field_Y = RegistrationAgreementPane.field_C;
-                th.a(param6 + 23856);
+                th.closeGameSocket(param6 + 23856);
                 FullscreenFocusCanvas.field_a = false;
                 stackIn_36_0 = var9Lifetime1;
                 return stackIn_36_0;
@@ -302,7 +302,7 @@ final class ViewportSizingController {
                 CircularSliderPainter.field_l = var9Lifetime1;
               } else {
                 AccountRequestState.tryReadIncomingBytes(true, TickSliderWidget.b((byte) 123));
-                CrossCheckboxPainter.field_h = new Boolean(IntHashTable.a(NetworkArchiveRequest.field_t, true));
+                CrossCheckboxPainter.field_h = new Boolean(IntHashTable.readBooleanByte(NetworkArchiveRequest.field_t, true));
                 NetworkArchiveRequest.field_t.position = 0;
               }
             }
@@ -317,7 +317,7 @@ final class ViewportSizingController {
                 for (var12 = 0; var11 > var12; var12++) {
                   SoundCache.field_e[var12] = NetworkArchiveRequest.field_t.readPrefixedString(gi.bitwiseXor(param6, -23760));
                 }
-                th.a(108);
+                th.closeGameSocket(108);
                 FullscreenFocusCanvas.field_a = false;
                 stackIn_44_0 = 100 + var11;
                 return stackIn_44_0;
@@ -329,12 +329,12 @@ final class ViewportSizingController {
             if (CircularSliderPainter.field_l == 255) {
               var9_ref_String = NetworkArchiveRequest.field_t.readNullableString(-1);
               if (var9_ref_String != null) {
-                Turret.writeAppletSettingsCookie(AsyncUrlDownload.b((byte) -120), false, var9_ref_String);
+                Turret.writeAppletSettingsCookie(AsyncUrlDownload.getActiveApplet((byte) -120), false, var9_ref_String);
               }
             } else {
               ValidationStatusWidget.field_Y = NetworkArchiveRequest.field_t.readString(2);
             }
-            th.a(126);
+            th.closeGameSocket(126);
             FullscreenFocusCanvas.field_a = false;
             stackIn_54_0 = CircularSliderPainter.field_l;
             return stackIn_54_0;

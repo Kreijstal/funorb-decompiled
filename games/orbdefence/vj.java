@@ -3,7 +3,7 @@
  */
 final class vj {
     static RgbSprite field_b;
-    static e field_c;
+    static EmailValidationError field_c;
     static String field_a;
 
     final static boolean a(int param0) {
@@ -23,6 +23,6 @@ final class vj {
 
     static {
         field_b = new RgbSprite(640, 480);
-        field_c = new e();
+        field_c = new EmailValidationError();
     }
 }

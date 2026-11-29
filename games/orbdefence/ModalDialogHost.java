@@ -6,7 +6,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     private IntrusiveDeque field_B;
     static String field_G;
     static String field_C;
-    static tl field_E;
+    static GameConnectionPhase field_E;
     static int[] field_I;
 
     final void advanceDialogs(int param0) {
@@ -206,7 +206,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     static {
         field_C = "Continue";
         field_H = new java.awt.Color(10040319);
-        field_E = new tl();
+        field_E = new GameConnectionPhase();
         field_I = new int[]{0, 1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047, 4095, 8191, 16383, 32767, 65535, 131071, 262143, 524287, 1048575, 2097151, 4194303, 8388607, 16777215, 33554431, 67108863, 134217727, 268435455, 536870911, 1073741823, 2147483647, -1};
     }
 }

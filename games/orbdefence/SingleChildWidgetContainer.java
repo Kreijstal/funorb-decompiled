@@ -64,7 +64,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void i(int param0) {
+    final static void decreaseMusicVolume(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (ImageProducerRasterBuffer.field_g <= 32) {
@@ -139,7 +139,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         return null == this.field_y ? 0 : this.field_y.getMaximumRenderLayer(param0 ^ 0);
     }
 
-    final static void j(int param0) {
+    final static void resetDialogsAndQueueAccountAction(int param0) {
         DualLinkNode.d(-1);
         SecondaryNodeDeque.queueAccountDialogAction(param0, 0);
     }
@@ -410,7 +410,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           PendingTurretShot.field_f = param4;
           qb.field_c = param3;
           ld.field_a = param5;
-          ba.field_c = param7;
+          QuickChatParameterType.field_c = param7;
           if (param2 != 45) {
             SingleChildWidgetContainer.clearStaticReferences((byte) -79);
           }

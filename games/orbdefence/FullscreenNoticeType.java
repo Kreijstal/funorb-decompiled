@@ -25,7 +25,7 @@ final class FullscreenNoticeType {
           }
           tg.field_c = kf.field_d;
           if (param3 == 255) {
-            stackIn_7_0 = !(13 <= ae.field_a);
+            stackIn_7_0 = !(13 <= AccountCreationAgeState.field_a);
             DiskArchiveRequest.field_q = LoginCredentialKind.createAccountSuccessResult(stackIn_7_0, (byte) -68);
             var7 = (String[]) null;
             gi.publishAccountNameSuggestions((String[]) null, (byte) -73);

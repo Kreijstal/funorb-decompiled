@@ -43,7 +43,7 @@ abstract class SocketConnector {
           var3_int = param1.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = ua.a(param2 ^ -47, param1);
+            var4 = ua.normalizeAccountName(param2 ^ -47, param1);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!ModalDialogHost.a(var4.charAt(0), -46) &&

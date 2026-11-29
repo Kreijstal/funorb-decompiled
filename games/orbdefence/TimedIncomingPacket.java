@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hc extends IntrusiveNode {
+final class TimedIncomingPacket extends IntrusiveNode {
     static int field_j;
     static RgbSprite field_i;
     static int field_f;
@@ -29,12 +29,12 @@ final class hc extends IntrusiveNode {
         try {
           if (param0 >= -33) {
             var9 = (java.awt.Color) null;
-            hc.drawStartupProgressBar((byte) -33, true, (String) null, -40, (java.awt.Color) null);
+            TimedIncomingPacket.drawStartupProgressBar((byte) -33, true, (String) null, -40, (java.awt.Color) null);
           }
           try {
             var10 = GameAppletShell.field_f.getGraphics();
-            if (null == e.field_a) {
-              e.field_a = new java.awt.Font("Helvetica", 1, 13);
+            if (null == EmailValidationError.field_a) {
+              EmailValidationError.field_a = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param1) {
               var10.setColor(java.awt.Color.black);
@@ -54,7 +54,7 @@ final class hc extends IntrusiveNode {
               var11.setColor(java.awt.Color.black);
               var11.drawRect(1, 1, 301, 31);
               var11.fillRect(2 + 3 * param3, 2, 300 - 3 * param3, 30);
-              var11.setFont(e.field_a);
+              var11.setFont(EmailValidationError.field_a);
               var11.setColor(java.awt.Color.white);
               var11.drawString(param2, (-(6 * param2.length()) + 304) / 2, 22);
               var10.drawImage(HighscoreTable.field_f, RichTextLayout.field_k / 2 - 152, -18 + th.field_e / 2, (java.awt.image.ImageObserver) null);
@@ -69,14 +69,14 @@ final class hc extends IntrusiveNode {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(var7 + 1, 1 + var8, 301, 31);
               var10.fillRect(3 * param3 + (2 + var7), 2 + var8, 300 - param3 * 3, 30);
-              var10.setFont(e.field_a);
+              var10.setFont(EmailValidationError.field_a);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, var7 + (304 - 6 * param2.length()) / 2, var8 + 22);
             }
             if (null == nl.field_a) {
               return;
             }
-            var10.setFont(e.field_a);
+            var10.setFont(EmailValidationError.field_a);
             var10.setColor(java.awt.Color.white);
             var10.drawString(nl.field_a, RichTextLayout.field_k / 2 - nl.field_a.length() * 6 / 2, th.field_e / 2 - 26);
             return;
@@ -106,17 +106,17 @@ final class hc extends IntrusiveNode {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearStartupProgressReferences(int param0) {
         field_k = null;
         field_l = null;
         field_i = null;
         if (param0 != 31) {
           java.awt.Color var2 = (java.awt.Color) null;
-          hc.drawStartupProgressBar((byte) -112, true, (String) null, 45, (java.awt.Color) null);
+          TimedIncomingPacket.drawStartupProgressBar((byte) -112, true, (String) null, 45, (java.awt.Color) null);
         }
     }
 
-    hc(long param0, int param1, byte[] param2) {
+    TimedIncomingPacket(long param0, int param1, byte[] param2) {
         try {
           this.field_m = param2;
           this.field_h = param0;

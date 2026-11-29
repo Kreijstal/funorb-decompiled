@@ -50,7 +50,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int recordArchiveConnectionFailure(int param0, int param1) {
         int var3 = OrbDefence.field_D ? 1 : 0;
         HuffmanDecoder.field_a = null;
         DraggableWidgetContainer.field_A = null;
@@ -197,7 +197,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
         var11 = 0;
         if (param4 < 28) {
-          ValidationStatusWidget.a(-33, 100);
+          ValidationStatusWidget.recordArchiveConnectionFailure(-33, 100);
         }
         while (param1 > var11) {
           for (var12Lifetime1 = 0; var9 > var12Lifetime1; var12Lifetime1++) {
@@ -237,7 +237,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         return var10;
     }
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean isAcceptablePassword(String param0, String param1, int param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
@@ -246,7 +246,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         String stackIn_32_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ProxySocketConnector.a(-20767, param1)) {
+          if (ProxySocketConnector.containsNonAsciiAlphanumeric(-20767, param1)) {
             return false;
           }
           if (WorldParticle.hasUniformCharacters(param1, (byte) -44)) {
@@ -258,7 +258,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (param2 == ~param0.length()) {
             return true;
           }
-          if (df.a(param1, (byte) 117, param0)) {
+          if (RememberedLoginMethod.excludesTextAndItsReverse(param1, (byte) 117, param0)) {
             return false;
           }
           if (vh.a(false, param0, param1)) {

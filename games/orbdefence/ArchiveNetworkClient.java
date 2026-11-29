@@ -4,7 +4,7 @@
 abstract class ArchiveNetworkClient {
     static String field_i;
     static FrameTimer field_g;
-    static k field_c;
+    static SecondaryNodeHashTable field_c;
     SecondaryNodeDeque field_d;
     static String field_o;
     SecondaryNodeDeque field_p;

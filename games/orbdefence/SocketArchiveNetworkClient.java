@@ -533,8 +533,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     final static void appendRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
         ValidationStatusWidget.field_U[MusicPatchEnvelope.field_d] = param0;
         AccountNameAvailabilityValidator.field_o[MusicPatchEnvelope.field_d] = MusicPatchEnvelope.field_d;
-        tl.field_d[MusicPatchEnvelope.field_d] = param3;
-        if (!(param3 <= hc.field_j)) {
+        GameConnectionPhase.field_d[MusicPatchEnvelope.field_d] = param3;
+        if (!(param3 <= TimedIncomingPacket.field_j)) {
           ArchiveProvider.field_d = param3;
         }
         if (am.field_e > param3) {

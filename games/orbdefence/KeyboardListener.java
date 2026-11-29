@@ -145,7 +145,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
         }
     }
 
-    final static String a(int param0) {
+    final static String getAccountLookupIdentifier(int param0) {
         if (ParagraphTextPainter.field_g == PacketBuffer.field_m) {
           return ModalDialogHost.field_G;
         }
@@ -187,7 +187,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
 
     final static int[] createAwardResultArray(int param0) {
         if (param0 != 8) {
-          KeyboardListener.a(122);
+          KeyboardListener.getAccountLookupIdentifier(122);
           return new int[8];
         }
         return new int[8];

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class df {
+final class RememberedLoginMethod {
     static int field_d;
     static PlatformTaskDispatcher field_e;
     static String field_c;
@@ -12,7 +12,7 @@ final class df {
     static int field_g;
     static int field_i;
 
-    df(String param0) {
+    RememberedLoginMethod(String param0) {
         try {
           this.field_h = param0;
         } catch (RuntimeException runtimeException) {
@@ -20,7 +20,7 @@ final class df {
         }
     }
 
-    final boolean a(int param0, String param1) {
+    final boolean matchesLoginMethod(int param0, String param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -76,7 +76,7 @@ final class df {
         }
     }
 
-    final static boolean a(String param0, byte param1, String param2) {
+    final static boolean excludesTextAndItsReverse(String param0, byte param1, String param2) {
         String var3 = null;
         boolean stackIn_15_0 = false;
         RuntimeException stackIn_18_0 = null;

@@ -88,13 +88,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var1 = 1;
         this.field_P = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_K = new InteractiveWidget(SoundCache.field_f, (WidgetEventListener) null);
-        this.field_F = new InteractiveWidget(bi.field_b, (WidgetEventListener) null);
+        this.field_F = new InteractiveWidget(SpritePaletteDecodeState.field_b, (WidgetEventListener) null);
         this.field_B.field_i = MeshProjectionSupport.field_b;
         this.field_O.field_i = ce.field_b;
         this.field_G.field_i = AccountNameAvailabilityValidator.field_s;
-        this.field_D.field_i = ba.field_g;
+        this.field_D.field_i = QuickChatParameterType.field_g;
         this.field_J.field_i = LoginCredentialKind.field_a;
-        this.field_E.field_i = df.field_c;
+        this.field_E.field_i = RememberedLoginMethod.field_c;
         this.field_P.field_i = OrbDefence.field_C;
         this.field_B.setFieldValidator(new AccountNameAvailabilityValidator(this.field_B), 67);
         this.field_O.setFieldValidator(new EmailFormatValidator(this.field_O), 45);
@@ -116,7 +116,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_D.field_j = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{this.getLinkOpenMarkup((byte) 105), this.getLinkCloseMarkup((byte) -128)}, AgeValidator.field_n);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(var3, this.field_O, 170, (byte) -82, ef.field_h);
+        var3 = var3 + this.addLabeledField(var3, this.field_O, 170, (byte) -82, PendingServiceRequest.field_h);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(20, var3, "", 170, SocketArchiveNetworkClient.field_u, (byte) -81, this.field_G) + 5);
         var3 = var3 + this.addLabeledField(var3, this.field_D, 170, (byte) -82, TextFieldValidator.field_h);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, NineSliceFrame.field_c, SharedInterfaceResources.field_b, this.field_J, false) + 5);

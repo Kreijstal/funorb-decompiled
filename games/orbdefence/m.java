@@ -94,7 +94,7 @@ final class m {
     }
 
     final static void drawAccountDialogLayers(boolean param0, int param1) {
-        bm.field_d.drawAllLayers((byte) 82, param1, 0);
+        AccountModalState.field_d.drawAllLayers((byte) 82, param1, 0);
     }
 
     static {

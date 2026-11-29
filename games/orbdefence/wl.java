@@ -72,7 +72,7 @@ final class wl {
         String var3 = null;
         long var4 = 0L;
         try {
-          fa.field_b = true;
+          MeshMaterial.field_b = true;
           if (param1 < 42) {
             wl.isPendingReflectionCheckReady(11);
           }

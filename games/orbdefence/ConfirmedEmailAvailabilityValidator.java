@@ -150,7 +150,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param0.equals(this.field_s)) {
-            var3 = cj.a((byte) -114, param0);
+            var3 = AccountNameAndLevelPreviewSupport.getOrRefreshAccountNameValidation((byte) -114, param0);
             if (!var3.hasValidationResponse(false)) {
               stackIn_7_0 = AsyncUrlDownload.field_b;
               return stackIn_7_0;

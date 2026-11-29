@@ -145,13 +145,13 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static ui wrapClientException(Throwable param0, String param1) {
-        ui var2 = null;
-        if (param0 instanceof ui) {
-          var2 = (ui) ((Object) param0);
+    final static ContextualClientException wrapClientException(Throwable param0, String param1) {
+        ContextualClientException var2 = null;
+        if (param0 instanceof ContextualClientException) {
+          var2 = (ContextualClientException) ((Object) param0);
           var2.field_d = var2.field_d + ' ' + param1;
         } else {
-          var2 = new ui(param0, param1);
+          var2 = new ContextualClientException(param0, param1);
         }
         return var2;
     }

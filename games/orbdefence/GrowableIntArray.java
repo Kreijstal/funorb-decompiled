@@ -36,7 +36,7 @@ final class GrowableIntArray {
           return ArchiveNetworkClient.field_i;
         }
         if (!DebouncedFieldValidator.field_b.tryLoadAllGroups(7715)) {
-          return fa.field_c + " - " + DebouncedFieldValidator.field_b.getArchiveLoadPercent(20147) + "%";
+          return MeshMaterial.field_c + " - " + DebouncedFieldValidator.field_b.getArchiveLoadPercent(20147) + "%";
         }
         return ql.field_f;
     }
@@ -239,7 +239,7 @@ final class GrowableIntArray {
         RuntimeException decompiledCaughtException = null;
         var4 = OrbDefence.field_D ? 1 : 0;
         try {
-          if (!DiskCacheWorker.a(param0, param2, -125)) {
+          if (!DiskCacheWorker.isValidDisplayName(param0, param2, -125)) {
             return false;
           }
           for (var3_int = param1; var3_int < param2.length(); var3_int++) {

@@ -41,7 +41,7 @@ final class AccountInterfaceSupport {
 
     final static void initializeAccountInterface(int param0) {
         WidgetThemeState.field_a = DefaultWidgetThemeSupport.getDefaultWidgetTheme(0);
-        bm.field_d = new ModalDialogHost();
+        AccountModalState.field_d = new ModalDialogHost();
         int var1 = 113 / ((param0 - 25) / 55);
         ArchiveRequest.a(-118, true, true);
     }

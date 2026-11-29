@@ -5,7 +5,7 @@ final class TilePathMinHeap {
     TilePathCandidate[] field_g;
     static RgbSprite field_d;
     int field_e;
-    static fa[] field_c;
+    static MeshMaterial[] field_c;
     int field_a;
     static String field_h;
     private static long[] field_b;

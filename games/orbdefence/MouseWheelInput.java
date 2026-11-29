@@ -14,7 +14,7 @@ abstract class MouseWheelInput {
 
     abstract void attach(java.awt.Component param0, int param1);
 
-    final static void a(byte param0, Throwable param1, String param2) {
+    final static void reportClientError(byte param0, Throwable param1, String param2) {
         try {
           PlatformTaskDispatcher stackIn_17_0;
           java.net.URL stackIn_17_1;
@@ -49,7 +49,7 @@ abstract class MouseWheelInput {
               }
               var3 = var3 + param2;
             }
-            ae.a(var3, param0 ^ -111);
+            AccountCreationAgeState.printClientError(var3, param0 ^ -111);
             var7 = hg.replaceTextOccurrences(var3, "%3a", ":", (byte) -36);
             var8 = hg.replaceTextOccurrences(var7, "%40", "@", (byte) -67);
             var9 = hg.replaceTextOccurrences(var8, "%26", "&", (byte) -61);
@@ -57,7 +57,7 @@ abstract class MouseWheelInput {
             if (null == TilePathMinHeap.field_f) {
               return;
             }
-            stackIn_17_0 = df.field_e;
+            stackIn_17_0 = RememberedLoginMethod.field_e;
             stackIn_17_1 = null;
             stackIn_17_2 = null;
             stackIn_17_3 = TilePathMinHeap.field_f.getCodeBase();

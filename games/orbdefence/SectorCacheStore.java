@@ -90,8 +90,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_b.seek((long)(param2 * 6), -1);
-                  this.field_b.readFully(0, (byte) -119, 6, bi.field_c);
-                  var7_int = (bi.field_c[4] << 8 & 65280) + ((bi.field_c[3] << 16 & 16711680) + (bi.field_c[5] & 255));
+                  this.field_b.readFully(0, (byte) -119, 6, SpritePaletteDecodeState.field_c);
+                  var7_int = (SpritePaletteDecodeState.field_c[4] << 8 & 65280) + ((SpritePaletteDecodeState.field_c[3] << 16 & 16711680) + (SpritePaletteDecodeState.field_c[5] & 255));
                   if (0 >= var7_int ||
                     !((long)var7_int <= (this.field_d.length(-103) / 520L))) {
                     return false;
@@ -102,14 +102,14 @@ final class SectorCacheStore {
                     var7_int = 1;
                   }
                 }
-                bi.field_c[3] = (byte)(var7_int >> 16);
-                bi.field_c[1] = (byte)(param4 >> 8);
-                bi.field_c[4] = (byte)(var7_int >> 8);
-                bi.field_c[0] = (byte)(param4 >> 16);
-                bi.field_c[5] = (byte)var7_int;
-                bi.field_c[2] = (byte)param4;
+                SpritePaletteDecodeState.field_c[3] = (byte)(var7_int >> 16);
+                SpritePaletteDecodeState.field_c[1] = (byte)(param4 >> 8);
+                SpritePaletteDecodeState.field_c[4] = (byte)(var7_int >> 8);
+                SpritePaletteDecodeState.field_c[0] = (byte)(param4 >> 16);
+                SpritePaletteDecodeState.field_c[5] = (byte)var7_int;
+                SpritePaletteDecodeState.field_c[2] = (byte)param4;
                 this.field_b.seek((long)(6 * param2), -1);
-                this.field_b.write(false, bi.field_c, 6, 0);
+                this.field_b.write(false, SpritePaletteDecodeState.field_c, 6, 0);
                 var8 = 0;
                 var9 = 0;
                 scanLoop1: while (true) {
@@ -120,7 +120,7 @@ final class SectorCacheStore {
                       this.field_d.seek((long)(var7_int * 520), -1);
                       if (param2 <= 65535) {
                         try {
-                          this.field_d.readFully(0, (byte) 81, 8, bi.field_c);
+                          this.field_d.readFully(0, (byte) 81, 8, SpritePaletteDecodeState.field_c);
                           decompiledRegionSelector0 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -130,13 +130,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0 != 0) {
                           break scanLoop1;
                         }
-                        var10 = (255 & bi.field_c[6]) + (((255 & bi.field_c[4]) << 16) + (65280 & bi.field_c[5] << 8));
-                        var13 = 255 & bi.field_c[7];
-                        var12 = (bi.field_c[3] & 255) + ((255 & bi.field_c[2]) << 8);
-                        var11 = ((255 & bi.field_c[0]) << 8) + (255 & bi.field_c[1]);
+                        var10 = (255 & SpritePaletteDecodeState.field_c[6]) + (((255 & SpritePaletteDecodeState.field_c[4]) << 16) + (65280 & SpritePaletteDecodeState.field_c[5] << 8));
+                        var13 = 255 & SpritePaletteDecodeState.field_c[7];
+                        var12 = (SpritePaletteDecodeState.field_c[3] & 255) + ((255 & SpritePaletteDecodeState.field_c[2]) << 8);
+                        var11 = ((255 & SpritePaletteDecodeState.field_c[0]) << 8) + (255 & SpritePaletteDecodeState.field_c[1]);
                       } else {
                         try {
-                          this.field_d.readFully(0, (byte) -128, 10, bi.field_c);
+                          this.field_d.readFully(0, (byte) -128, 10, SpritePaletteDecodeState.field_c);
                           decompiledRegionSelector1 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -146,10 +146,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1 != 0) {
                           break scanLoop1;
                         }
-                        var10 = ((255 & bi.field_c[6]) << 16) + (65280 & bi.field_c[7] << 8) + (255 & bi.field_c[8]);
-                        var12 = ((bi.field_c[4] & 255) << 8) + (bi.field_c[5] & 255);
-                        var13 = bi.field_c[9] & 255;
-                        var11 = (bi.field_c[3] & 255) + (((255 & bi.field_c[1]) << 16) + (((255 & bi.field_c[0]) << 24) + ((255 & bi.field_c[2]) << 8)));
+                        var10 = ((255 & SpritePaletteDecodeState.field_c[6]) << 16) + (65280 & SpritePaletteDecodeState.field_c[7] << 8) + (255 & SpritePaletteDecodeState.field_c[8]);
+                        var12 = ((SpritePaletteDecodeState.field_c[4] & 255) << 8) + (SpritePaletteDecodeState.field_c[5] & 255);
+                        var13 = SpritePaletteDecodeState.field_c[9] & 255;
+                        var11 = (SpritePaletteDecodeState.field_c[3] & 255) + (((255 & SpritePaletteDecodeState.field_c[1]) << 16) + (((255 & SpritePaletteDecodeState.field_c[0]) << 24) + ((255 & SpritePaletteDecodeState.field_c[2]) << 8)));
                       }
                       if ((var11 == param2 &&
                         var9 == var12 &&
@@ -176,20 +176,20 @@ final class SectorCacheStore {
                       var10 = 0;
                     }
                     if (param2 > 65535) {
-                      bi.field_c[4] = (byte)(var9 >> 8);
-                      bi.field_c[9] = (byte)this.field_f;
-                      bi.field_c[1] = (byte)(param2 >> 16);
-                      bi.field_c[0] = (byte)(param2 >> 24);
-                      bi.field_c[5] = (byte)var9;
-                      bi.field_c[6] = (byte)(var10 >> 16);
-                      bi.field_c[2] = (byte)(param2 >> 8);
-                      bi.field_c[8] = (byte)var10;
-                      bi.field_c[7] = (byte)(var10 >> 8);
-                      bi.field_c[3] = (byte)param2;
+                      SpritePaletteDecodeState.field_c[4] = (byte)(var9 >> 8);
+                      SpritePaletteDecodeState.field_c[9] = (byte)this.field_f;
+                      SpritePaletteDecodeState.field_c[1] = (byte)(param2 >> 16);
+                      SpritePaletteDecodeState.field_c[0] = (byte)(param2 >> 24);
+                      SpritePaletteDecodeState.field_c[5] = (byte)var9;
+                      SpritePaletteDecodeState.field_c[6] = (byte)(var10 >> 16);
+                      SpritePaletteDecodeState.field_c[2] = (byte)(param2 >> 8);
+                      SpritePaletteDecodeState.field_c[8] = (byte)var10;
+                      SpritePaletteDecodeState.field_c[7] = (byte)(var10 >> 8);
+                      SpritePaletteDecodeState.field_c[3] = (byte)param2;
                       this.field_d.seek((long)(520 * var7_int), -1);
                       stackIn_61_0 = this.field_d;
                       stackIn_62_1 = !(param1);
-                      ((BufferedRandomAccessFile) (Object) stackIn_61_0).write(stackIn_62_1, bi.field_c, 10, 0);
+                      ((BufferedRandomAccessFile) (Object) stackIn_61_0).write(stackIn_62_1, SpritePaletteDecodeState.field_c, 10, 0);
                       var11 = param4 - var8;
                       if (var11 > 510) {
                         var11 = 510;
@@ -199,18 +199,18 @@ final class SectorCacheStore {
                       ((BufferedRandomAccessFile) (Object) stackIn_67_0).write(stackIn_68_1, param0, var11, var8);
                       var8 = var8 + var11;
                     } else {
-                      bi.field_c[2] = (byte)(var9 >> 8);
-                      bi.field_c[5] = (byte)(var10 >> 8);
-                      bi.field_c[6] = (byte)var10;
-                      bi.field_c[7] = (byte)this.field_f;
-                      bi.field_c[0] = (byte)(param2 >> 8);
-                      bi.field_c[1] = (byte)param2;
-                      bi.field_c[4] = (byte)(var10 >> 16);
-                      bi.field_c[3] = (byte)var9;
+                      SpritePaletteDecodeState.field_c[2] = (byte)(var9 >> 8);
+                      SpritePaletteDecodeState.field_c[5] = (byte)(var10 >> 8);
+                      SpritePaletteDecodeState.field_c[6] = (byte)var10;
+                      SpritePaletteDecodeState.field_c[7] = (byte)this.field_f;
+                      SpritePaletteDecodeState.field_c[0] = (byte)(param2 >> 8);
+                      SpritePaletteDecodeState.field_c[1] = (byte)param2;
+                      SpritePaletteDecodeState.field_c[4] = (byte)(var10 >> 16);
+                      SpritePaletteDecodeState.field_c[3] = (byte)var9;
                       this.field_d.seek((long)(var7_int * 520), -1);
                       stackIn_54_0 = this.field_d;
                       stackIn_55_1 = !(param1);
-                      ((BufferedRandomAccessFile) (Object) stackIn_54_0).write(stackIn_55_1, bi.field_c, 8, 0);
+                      ((BufferedRandomAccessFile) (Object) stackIn_54_0).write(stackIn_55_1, SpritePaletteDecodeState.field_c, 8, 0);
                       var11 = -var8 + param4;
                       if (512 < var11) {
                         var11 = 512;
@@ -291,9 +291,9 @@ final class SectorCacheStore {
                 return (byte[]) (stackIn_3_0);
               }
               this.field_b.seek((long)(param1 * 6), -1);
-              this.field_b.readFully(0, (byte) -18, 6, bi.field_c);
-              var4_int = ((255 & bi.field_c[0]) << 16) + (bi.field_c[1] << 8 & 65280) + (bi.field_c[2] & 255);
-              var5 = (bi.field_c[3] << 16 & 16711680) - (-((bi.field_c[4] & 255) << 8) - (bi.field_c[5] & 255));
+              this.field_b.readFully(0, (byte) -18, 6, SpritePaletteDecodeState.field_c);
+              var4_int = ((255 & SpritePaletteDecodeState.field_c[0]) << 16) + (SpritePaletteDecodeState.field_c[1] << 8 & 65280) + (SpritePaletteDecodeState.field_c[2] & 255);
+              var5 = (SpritePaletteDecodeState.field_c[3] << 16 & 16711680) - (-((SpritePaletteDecodeState.field_c[4] & 255) << 8) - (SpritePaletteDecodeState.field_c[5] & 255));
               if (0 > var4_int) {
                 return null;
               }
@@ -326,21 +326,21 @@ final class SectorCacheStore {
                     var9 = 510;
                   }
                   var14 = 10;
-                  this.field_d.readFully(0, (byte) -111, var9 + var14, bi.field_c);
-                  var11 = ((bi.field_c[4] & 255) << 8) + (bi.field_c[5] & 255);
-                  var10 = (bi.field_c[3] & 255) + (bi.field_c[0] << 24 & -16777216) + (bi.field_c[1] << 16 & 16711680) + ((bi.field_c[2] & 255) << 8);
-                  var13 = bi.field_c[9] & 255;
-                  var12 = (255 & bi.field_c[8]) + ((bi.field_c[6] << 16 & 16711680) + ((bi.field_c[7] & 255) << 8));
+                  this.field_d.readFully(0, (byte) -111, var9 + var14, SpritePaletteDecodeState.field_c);
+                  var11 = ((SpritePaletteDecodeState.field_c[4] & 255) << 8) + (SpritePaletteDecodeState.field_c[5] & 255);
+                  var10 = (SpritePaletteDecodeState.field_c[3] & 255) + (SpritePaletteDecodeState.field_c[0] << 24 & -16777216) + (SpritePaletteDecodeState.field_c[1] << 16 & 16711680) + ((SpritePaletteDecodeState.field_c[2] & 255) << 8);
+                  var13 = SpritePaletteDecodeState.field_c[9] & 255;
+                  var12 = (255 & SpritePaletteDecodeState.field_c[8]) + ((SpritePaletteDecodeState.field_c[6] << 16 & 16711680) + ((SpritePaletteDecodeState.field_c[7] & 255) << 8));
                 } else {
                   var14 = 8;
                   if (512 < var9) {
                     var9 = 512;
                   }
-                  this.field_d.readFully(0, (byte) -125, var14 + var9, bi.field_c);
-                  var12 = (65280 & bi.field_c[5] << 8) + ((bi.field_c[4] & 255) << 16) + (bi.field_c[6] & 255);
-                  var13 = 255 & bi.field_c[7];
-                  var11 = (bi.field_c[3] & 255) + ((255 & bi.field_c[2]) << 8);
-                  var10 = (bi.field_c[1] & 255) + ((255 & bi.field_c[0]) << 8);
+                  this.field_d.readFully(0, (byte) -125, var14 + var9, SpritePaletteDecodeState.field_c);
+                  var12 = (65280 & SpritePaletteDecodeState.field_c[5] << 8) + ((SpritePaletteDecodeState.field_c[4] & 255) << 16) + (SpritePaletteDecodeState.field_c[6] & 255);
+                  var13 = 255 & SpritePaletteDecodeState.field_c[7];
+                  var11 = (SpritePaletteDecodeState.field_c[3] & 255) + ((255 & SpritePaletteDecodeState.field_c[2]) << 8);
+                  var10 = (SpritePaletteDecodeState.field_c[1] & 255) + ((255 & SpritePaletteDecodeState.field_c[0]) << 8);
                 }
                 if (param1 != var10) {
                   return null;
@@ -363,7 +363,7 @@ final class SectorCacheStore {
                 for (var16 = var14; var15 > var16; var16++) {
                   incrementValue$2 = var7;
                   var7++;
-                  var6[incrementValue$2] = bi.field_c[var16];
+                  var6[incrementValue$2] = SpritePaletteDecodeState.field_c[var16];
                 }
               }
               stackIn_53_0 = var6;

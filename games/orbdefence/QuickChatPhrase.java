@@ -59,7 +59,7 @@ final class QuickChatPhrase extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        ba var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         String var10 = null;
         var9 = OrbDefence.field_D ? 1 : 0;
@@ -69,7 +69,7 @@ final class QuickChatPhrase extends DualLinkNode {
             QuickChatPhrase.createAccountErrorResult(-30, (String) null, -63);
           }
           if (param1 == 1) {
-            this.field_n = NanoFrameTimer.a(87, '<', param0.readString(2));
+            this.field_n = NanoFrameTimer.splitOnCharacter(87, '<', param0.readString(2));
           } else {
             if (param1 == 2) {
               var4_int = param0.readUnsignedByte((byte) 90);
@@ -198,17 +198,17 @@ final class QuickChatPhrase extends DualLinkNode {
             } else {
               stackIn_24_0 = var9.field_o;
             }
-            n.field_c = stackIn_24_0;
+            GuestPlayState.field_c = stackIn_24_0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6 = (Exception) (Object) decompiledCaughtException;
-            MouseWheelInput.a((byte) -13, (Throwable) ((Object) var6), "CC1");
-            n.field_c = null;
+            MouseWheelInput.reportClientError((byte) -13, (Throwable) ((Object) var6), "CC1");
+            GuestPlayState.field_c = null;
             vj.field_a = null;
           }
         } else {
           vj.field_a = TextFieldValidator.readHuffmanCompressedText(80, -111, var8);
-          n.field_c = null;
+          GuestPlayState.field_c = null;
         }
         return new ChatMessage(param0);
     }

@@ -3,14 +3,14 @@
  */
 final class qb {
     static String field_b;
-    static k field_a;
+    static SecondaryNodeHashTable field_a;
     static int field_c;
 
     final static boolean b(byte param0) {
         if (param0 != 123) {
           return true;
         }
-        if (n.b((byte) 111)) {
+        if (GuestPlayState.isGuestPlay((byte) 111)) {
           return true;
         }
         if (tc.field_b > 0) {

@@ -27,7 +27,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           }
           var4_int = param2.getGroupIdByName(param1, 0);
           var5 = param2.getFileIdByName(param3, 5187, var4_int);
-          stackIn_3_0 = e.a(var4_int, var5, param2, 26052);
+          stackIn_3_0 = EmailValidationError.a(var4_int, var5, param2, 26052);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

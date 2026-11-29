@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class SharedInterfaceResources {
-    static tl field_e;
+    static GameConnectionPhase field_e;
     static int field_a;
     static String field_b;
     static BitmapFont field_f;
@@ -697,7 +697,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "loading");
                 if (var2 != null) {
-                  cj.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  AccountNameAndLevelPreviewSupport.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "offline");
                 if (null != var2) {
@@ -1099,7 +1099,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "goback");
                 if (null != var2) {
-                  bi.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 ^ -12485);
+                  SpritePaletteDecodeState.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 ^ -12485);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "otheroptions");
                 if (null != var2) {
@@ -1355,7 +1355,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "month");
                 if (param0 != 116) {
-                  field_e = (tl) null;
+                  field_e = (GameConnectionPhase) null;
                 }
                 if (var2 != null) {
                   ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 ^ -12485);
@@ -1414,7 +1414,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_welcome");
                 if (var2 != null) {
-                  bm.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  AccountModalState.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_u13_welcome");
                 if (var2 != null) {
@@ -1442,7 +1442,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_email");
                 if (null != var2) {
-                  ef.field_h = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  PendingServiceRequest.field_h = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_email_confirm");
                 if (null != var2) {
@@ -1558,7 +1558,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_password_tooltip");
                 if (var2 != null) {
-                  ba.field_g = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  QuickChatParameterType.field_g = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_password_hint");
                 if (var2 != null) {
@@ -1578,7 +1578,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_age_tooltip");
                 if (null != var2) {
-                  df.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  RememberedLoginMethod.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "create_optin_news_tooltip");
                 if (var2 != null) {
@@ -1862,7 +1862,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "loading_extradata");
                 if (var2 != null) {
-                  fa.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  MeshMaterial.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "loading_languages");
                 if (var2 != null) {
@@ -2292,7 +2292,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "notyetachieved");
                 if (var2 != null) {
-                  hc.field_k = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  TimedIncomingPacket.field_k = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "achieved");
                 if (var2 != null) {
@@ -2934,7 +2934,7 @@ final class SharedInterfaceResources {
             void loadLoginPromptsAndSubscriptionText() throws java.lang.RuntimeException {
                 var2 = CrossfadingMidiPcmStream.a(15136, "discard");
                 if (var2 != null) {
-                  bm.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  AccountModalState.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin4,1");
                 if (null != var2) {
@@ -3143,9 +3143,9 @@ final class SharedInterfaceResources {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 32018) {
-            field_e = (tl) null;
+            field_e = (GameConnectionPhase) null;
           }
-          stackIn_4_0 = new AccountLookupText(KeyboardListener.a(-60), TextFieldValidator.h(2));
+          stackIn_4_0 = new AccountLookupText(KeyboardListener.getAccountLookupIdentifier(-60), TextFieldValidator.isAccountNameCheckPending(2));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -3170,6 +3170,6 @@ final class SharedInterfaceResources {
     static {
         field_a = -1;
         field_b = "Passwords must be between 5 and 20 letters and numbers";
-        field_e = new tl();
+        field_e = new GameConnectionPhase();
     }
 }

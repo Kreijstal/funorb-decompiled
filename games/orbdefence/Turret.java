@@ -379,7 +379,7 @@ final class Turret extends IntrusiveNode {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = decompiledCaughtException;
             }
-            NanoFrameTimer.a(1, param0);
+            NanoFrameTimer.updateBrowserNavigationLinks(1, param0);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -1148,7 +1148,7 @@ final class Turret extends IntrusiveNode {
               SoftwareRasterizer.drawCircleOutline(var4_int, var5, var7Lifetime2, 0);
             }
             if (this.field_F < 4 &&
-              ui.field_a[this.field_C][this.field_F + 1] <= this.field_f.field_e[0].getAvailableResources(true) &&
+              ContextualClientException.field_a[this.field_C][this.field_F + 1] <= this.field_f.field_e[0].getAvailableResources(true) &&
               this.field_F < ViewportSizingController.field_j[this.field_C]) {
               var7Lifetime2Lifetime1 = 64 + (int)(Math.sin((double)ji.correctedCurrentTimeMillis(param2 ^ 91) * 0.01 + (double)this.field_g + (double)this.field_h) * 48.0);
               var6Lifetime2Lifetime6 = 16777215;

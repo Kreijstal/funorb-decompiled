@@ -137,7 +137,7 @@ final class TilePathCandidate {
     final static void setStartupProgressText(float param0, String param1, byte param2) {
         try {
           ByteArrayPoolSupport.field_b = param0;
-          tl.field_e = param1;
+          GameConnectionPhase.field_e = param1;
           if (param2 < 104) {
             TilePathCandidate.drawNoticeTextRows((byte) 124);
           }

@@ -3,10 +3,10 @@
  */
 import java.util.*;
 
-final class tl {
+final class GameConnectionPhase {
     static Random field_f;
     static int field_a;
-    static ba field_c;
+    static QuickChatParameterType field_c;
     static String field_e;
     static AccountRequestState field_h;
     static AccountServiceResult field_g;
@@ -60,13 +60,13 @@ final class tl {
           RuntimeException var2_ref2 = null;
           var7 = OrbDefence.field_D ? 1 : 0;
           try {
-            if (fa.field_b) {
+            if (MeshMaterial.field_b) {
               return true;
             }
             try {
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(-31183, "getcookies", param0));
-              var4 = NanoFrameTimer.a(param1 ^ -90, ';', var3);
+              var4 = NanoFrameTimer.splitOnCharacter(param1 ^ -90, ';', var3);
               if (param1 != 61) {
                 return false;
               }
@@ -102,10 +102,10 @@ final class tl {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean acceptsGameConnectionTraffic(byte param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 74) {
-          this.a((byte) -102);
+          this.acceptsGameConnectionTraffic((byte) -102);
         }
         stackIn_8_0 = (this == Bzip2State.field_m) || (this == SharedInterfaceResources.field_e) || (Bzip2State.field_r == this);
         return stackIn_8_0;
@@ -208,7 +208,7 @@ final class tl {
         KeyboardListener.field_a = 2147483647;
         ArchiveProvider.field_d = -2147483648;
         am.field_e = 2147483647;
-        hc.field_j = -2147483648;
+        TimedIncomingPacket.field_j = -2147483648;
         MusicPatchEnvelope.field_d = 0;
     }
 
@@ -252,7 +252,7 @@ final class tl {
 
     static {
         field_f = new Random();
-        field_c = new ba(7, 0, 1, 1);
+        field_c = new QuickChatParameterType(7, 0, 1, 1);
         field_h = new AccountRequestState();
     }
 }

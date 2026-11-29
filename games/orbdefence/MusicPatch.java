@@ -11,7 +11,7 @@ final class MusicPatch extends IntrusiveNode {
     PcmSample[] field_g;
     short[] field_m;
 
-    final static TrackedSoundEffect a(RawPcmStream param0, int param1) {
+    final static TrackedSoundEffect registerSoundEffectStream(RawPcmStream param0, int param1) {
         TrackedSoundEffect var2 = null;
         RuntimeException var2_ref = null;
         TrackedSoundEffect stackIn_3_0 = null;
@@ -24,7 +24,7 @@ final class MusicPatch extends IntrusiveNode {
             MusicPatch.a((byte) -6, 55);
           }
           var2 = new TrackedSoundEffect(param0, param0);
-          ba.field_b.addLast(-85, var2);
+          QuickChatParameterType.field_b.addLast(-85, var2);
           PendingBinarySubmission.field_f.addChildStream(param0);
           stackIn_3_0 = var2;
           return stackIn_3_0;
@@ -94,22 +94,22 @@ final class MusicPatch extends IntrusiveNode {
     final static void a(byte param0, int param1) {
         int var2_int = 0;
         IntrusiveNode var2 = null;
-        ef var3 = null;
+        PendingServiceRequest var3 = null;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var4 = OrbDefence.field_D ? 1 : 0;
         try {
           var2_int = 56 % ((15 - param0) / 44);
-          var3 = (ef) (AccountInterfaceSupport.field_a.beginForward((byte) -13));
+          var3 = (PendingServiceRequest) (AccountInterfaceSupport.field_a.beginForward((byte) -13));
           while (var3 != null) {
             ViewportSizingController.writeServiceRequestPacket(param1, var3, false);
-            var3 = (ef) (AccountInterfaceSupport.field_a.nextForward(853));
+            var3 = (PendingServiceRequest) (AccountInterfaceSupport.field_a.nextForward(853));
           }
-          var2 = e.field_b.beginForward((byte) -101);
+          var2 = EmailValidationError.field_b.beginForward((byte) -101);
           while (var2 != null) {
             LoginPacketSupport.writeAwardStatusQuery(param1, 78);
-            var2 = e.field_b.nextForward(853);
+            var2 = EmailValidationError.field_b.nextForward(853);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -119,7 +119,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static int a(AccountLookupText param0, AccountLookupText param1, int param2) {
+    final static int pollAccountDetailsValidation(AccountLookupText param0, AccountLookupText param1, int param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;

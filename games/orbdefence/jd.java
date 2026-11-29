@@ -5,7 +5,7 @@ final class jd {
     static String[] field_e;
     static BinaryBitmapFont field_c;
     static BitmapFont field_a;
-    static ba field_d;
+    static QuickChatParameterType field_d;
     static String field_f;
     static boolean field_b;
     static int[] field_g;
@@ -27,6 +27,6 @@ final class jd {
         field_z = "jd.A(";
         field_e = new String[]{"By rating", "By win percentage"};
         field_f = "BOMBO";
-        field_d = new ba(11, 0, 1, 2);
+        field_d = new QuickChatParameterType(11, 0, 1, 2);
     }
 }

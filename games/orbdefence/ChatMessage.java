@@ -75,7 +75,7 @@ final class ChatMessage {
         if (!param0) {
           this.field_i = null;
         } else {
-          this.field_i = n.field_c;
+          this.field_i = GuestPlayState.field_c;
         }
         this.field_f = WeightedLruCache.field_b;
     }

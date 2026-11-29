@@ -19,7 +19,7 @@ final class FocusedCheckboxPainter implements WidgetRenderer {
           if (param3 != -4394) {
             FocusedCheckboxPainter.clearStaticReferences(-11);
           }
-          tl.drawBeveledWidgetFrame(param2.field_r, var7, var6_int, param2.field_m, 127);
+          GameConnectionPhase.drawBeveledWidgetFrame(param2.field_r, var7, var6_int, param2.field_m, 127);
           var8 = StartupMesh.field_C[1];
           if (param2 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param2)).field_D) {

@@ -40,7 +40,7 @@ final class uh {
         return var2 + param1;
     }
 
-    final static String b(int param0) {
+    final static String getLoginPasswordText(int param0) {
         if (PacketBuffer.field_m == ParagraphTextPainter.field_g) {
           return CheckboxWidget.field_H;
         }

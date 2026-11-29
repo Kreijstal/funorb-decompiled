@@ -113,7 +113,7 @@ final class MembershipBenefitsScreen {
             WorldParticle.field_g = null;
             MatchingFieldValidator.field_q = 390 + (-WidgetTheme.field_n.field_k + rl.field_a.field_k) / 2;
           }
-          if (null == hc.field_l) {
+          if (null == TimedIncomingPacket.field_l) {
             return;
           }
           if (NineSliceFrame.field_b != null &&
@@ -176,7 +176,7 @@ final class MembershipBenefitsScreen {
             var9.draw(0, 0);
             DualLinkDeque.field_b = new RgbSprite(640, 480);
             DualLinkDeque.field_b.bindAsRenderTarget();
-            NineSliceFrame.field_b.drawRotated(qb.field_c + (NineSliceFrame.field_b.field_s >> 1), (NineSliceFrame.field_b.field_t >> 1) + ld.field_a, ba.field_c, 4096);
+            NineSliceFrame.field_b.drawRotated(qb.field_c + (NineSliceFrame.field_b.field_s >> 1), (NineSliceFrame.field_b.field_t >> 1) + ld.field_a, QuickChatParameterType.field_c, 4096);
             NineSliceFrame.field_b = null;
             DualLinkDeque.field_b.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime1, var3Lifetime1);
@@ -194,8 +194,8 @@ final class MembershipBenefitsScreen {
             var16.bindAsRenderTarget();
             MusicPatchEnvelope.field_a.drawParagraph(var17, 3, 3, var16.field_o - 6, -6 + var16.field_k, 16777215, -1, 0, 1, MusicPatchEnvelope.field_a.field_B + MusicPatchEnvelope.field_a.field_H);
             ProgressDialog.a(3, var16.field_k, var16, var16.field_o, 1, 0, (byte) 55, 0);
-            hc.field_l.bindAsRenderTarget();
-            var16.draw(199 - hc.field_l.field_p, 83 - hc.field_l.field_u);
+            TimedIncomingPacket.field_l.bindAsRenderTarget();
+            var16.draw(199 - TimedIncomingPacket.field_l.field_p, 83 - TimedIncomingPacket.field_l.field_u);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime2, var3Lifetime2);
             SoftwareRasterizer.restoreClip(rh.field_e);
           }
@@ -209,11 +209,11 @@ final class MembershipBenefitsScreen {
             var5Lifetime1 = 20 + (var4 + StrongCacheEntry.field_w.field_s);
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
             var7Lifetime2 = StrongCacheEntry.field_w.field_s + (var6Lifetime2 + 20);
-            hc.field_l.bindAsRenderTarget();
-            MusicPatchEnvelope.field_a.drawString(FrameTimer.field_b, var7Lifetime2 - hc.field_l.field_p, MusicPatchEnvelope.field_a.field_B + 155 - (hc.field_l.field_u - MusicPatchEnvelope.field_a.field_H), 16777215, -1);
-            ProgressDialog.a(3, 50, hc.field_l, var4, 1, -hc.field_l.field_p + (var7Lifetime2 - 4), (byte) 64, 155 - hc.field_l.field_u);
-            var8Lifetime1 = -hc.field_l.field_u + (155 - (-MusicPatchEnvelope.field_a.field_B - MusicPatchEnvelope.field_a.field_H - 3 + StrongCacheEntry.field_w.field_t) / 2);
-            StrongCacheEntry.field_w.draw(-hc.field_l.field_p + var6Lifetime2, var8Lifetime1);
+            TimedIncomingPacket.field_l.bindAsRenderTarget();
+            MusicPatchEnvelope.field_a.drawString(FrameTimer.field_b, var7Lifetime2 - TimedIncomingPacket.field_l.field_p, MusicPatchEnvelope.field_a.field_B + 155 - (TimedIncomingPacket.field_l.field_u - MusicPatchEnvelope.field_a.field_H), 16777215, -1);
+            ProgressDialog.a(3, 50, TimedIncomingPacket.field_l, var4, 1, -TimedIncomingPacket.field_l.field_p + (var7Lifetime2 - 4), (byte) 64, 155 - TimedIncomingPacket.field_l.field_u);
+            var8Lifetime1 = -TimedIncomingPacket.field_l.field_u + (155 - (-MusicPatchEnvelope.field_a.field_B - MusicPatchEnvelope.field_a.field_H - 3 + StrongCacheEntry.field_w.field_t) / 2);
+            StrongCacheEntry.field_w.draw(-TimedIncomingPacket.field_l.field_p + var6Lifetime2, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var31, var2Lifetime3, var3Lifetime3);
             SoftwareRasterizer.restoreClip(rh.field_e);
             StrongCacheEntry.field_w = null;
@@ -227,7 +227,7 @@ final class MembershipBenefitsScreen {
           if (nl.field_e != null) {
             nl.field_e.draw(0, 0);
           }
-          hc.field_l.draw(0, 0);
+          TimedIncomingPacket.field_l.draw(0, 0);
           if (null != DualLinkDeque.field_b) {
             DualLinkDeque.field_b.draw(0, 0);
           }
@@ -343,7 +343,7 @@ final class MembershipBenefitsScreen {
             field_d = (int[]) null;
           }
           if (param2) {
-            stackIn_13_0 = n.copyBytes(param0, (byte) 118);
+            stackIn_13_0 = GuestPlayState.copyBytes(param0, (byte) 118);
             return stackIn_13_0;
           }
           stackIn_11_0 = (byte[]) (param0);

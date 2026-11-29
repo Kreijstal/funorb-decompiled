@@ -300,10 +300,10 @@ final class WidgetTheme {
         MusicPatchPcmStream.field_n[15] = AchievementSubmission.field_j;
         MusicPatchPcmStream.field_n[6] = ArchiveProvider.field_a;
         MusicPatchPcmStream.field_n[14] = WeightedCacheEntry.field_l;
-        MusicPatchPcmStream.field_n[16] = bm.field_c;
+        MusicPatchPcmStream.field_n[16] = AccountModalState.field_c;
         MusicPatchPcmStream.field_n[5] = ArchiveProvider.field_a;
         MusicPatchPcmStream.field_n[12] = StagedArchiveLoader.field_j;
-        MusicPatchPcmStream.field_n[0] = k.field_e;
+        MusicPatchPcmStream.field_n[0] = SecondaryNodeHashTable.field_e;
         MusicPatchPcmStream.field_n[4] = MusicPatchEnvelope.field_i;
         MusicPatchPcmStream.field_n[7] = LogoRotationSupport.field_b;
         MusicPatchPcmStream.field_n[2] = BoundedRandomAccessFile.field_f;

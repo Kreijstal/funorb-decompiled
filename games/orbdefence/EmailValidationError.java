@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class e {
+final class EmailValidationError {
     static IntrusiveDeque field_b;
     static java.awt.Font field_a;
 
@@ -35,7 +35,7 @@ final class e {
           }
           var3 = (byte[]) (param0);
           if (param1) {
-            stackIn_11_0 = n.copyBytes(var3, (byte) 117);
+            stackIn_11_0 = GuestPlayState.copyBytes(var3, (byte) 117);
             return stackIn_11_0;
           }
           stackIn_9_0 = var3;
@@ -67,13 +67,13 @@ final class e {
     }
 
     final static void a(boolean param0, int param1, int param2, NineSliceFrame param3) {
-        ui.field_b = param3;
+        ContextualClientException.field_b = param3;
         if (param0) {
           return;
         }
         try {
           CachedArchiveSource.field_z = param1;
-          df.field_d = param2;
+          RememberedLoginMethod.field_d = param2;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "e.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

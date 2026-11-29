@@ -33,7 +33,7 @@ final class LogoRotationSupport {
         int var1 = -84 / ((15 - param0) / 63);
         vh.field_j = true;
         IntrusiveNode.field_b = true;
-        bm.field_d.closeAllDialogs(7920);
+        AccountModalState.field_d.closeAllDialogs(7920);
         SoundCache.a(false, -536866817, TextFieldValidator.field_f);
     }
 

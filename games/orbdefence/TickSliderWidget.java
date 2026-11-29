@@ -4,7 +4,7 @@
 final class TickSliderWidget extends InteractiveWidget {
     private int field_K;
     int field_L;
-    static ba field_G;
+    static QuickChatParameterType field_G;
     int field_I;
     private GrowableIntArray field_N;
     static int[] field_H;
@@ -95,7 +95,7 @@ final class TickSliderWidget extends InteractiveWidget {
 
     final static int b(byte param0) {
         if (param0 < 104) {
-          field_G = (ba) null;
+          field_G = (QuickChatParameterType) null;
           return 1;
         }
         return 1;
@@ -261,7 +261,7 @@ final class TickSliderWidget extends InteractiveWidget {
     }
 
     static {
-        field_G = new ba(13, 0, 1, 0);
+        field_G = new QuickChatParameterType(13, 0, 1, 0);
         field_H = new int[8192];
         field_J = "You can only place barriers next to a path";
     }

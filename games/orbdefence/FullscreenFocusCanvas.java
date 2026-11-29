@@ -3,7 +3,7 @@
  */
 final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.event.FocusListener {
     static String field_g;
-    static tl field_f;
+    static GameConnectionPhase field_f;
     static long field_h;
     java.awt.Frame field_c;
     volatile boolean field_e;
@@ -42,7 +42,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > 8) {
-            stackIn_4_0 = MusicPatch.a(RawPcmStream.createForPlaybackRate(param1, 100, param2), -129);
+            stackIn_4_0 = MusicPatch.registerSoundEffectStream(RawPcmStream.createForPlaybackRate(param1, 100, param2), -129);
             return stackIn_4_0;
           }
           stackIn_2_0 = (TrackedSoundEffect) null;
@@ -67,7 +67,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         field_g = null;
         field_d = null;
         if (param0 != 29967) {
-          field_f = (tl) null;
+          field_f = (GameConnectionPhase) null;
         }
     }
 
@@ -84,6 +84,6 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
 
     static {
         field_g = "OVER <%0>";
-        field_f = new tl();
+        field_f = new GameConnectionPhase();
     }
 }

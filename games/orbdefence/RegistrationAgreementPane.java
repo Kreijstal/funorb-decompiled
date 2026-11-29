@@ -118,9 +118,9 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
         if (param0 != 4) {
           RegistrationAgreementPane.resetStaticState((byte) -91);
-          return (java.awt.Container) ((Object) AsyncUrlDownload.b((byte) -120));
+          return (java.awt.Container) ((Object) AsyncUrlDownload.getActiveApplet((byte) -120));
         }
-        return (java.awt.Container) ((Object) AsyncUrlDownload.b((byte) -120));
+        return (java.awt.Container) ((Object) AsyncUrlDownload.getActiveApplet((byte) -120));
     }
 
     private final String getAgreementLinkClosingTag(int param0) {

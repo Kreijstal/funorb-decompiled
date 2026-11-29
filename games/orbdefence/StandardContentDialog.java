@@ -270,7 +270,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        ef var4_ref_ef = null;
+        PendingServiceRequest var4_ref_ef = null;
         Object var5 = null;
         int var6 = 0;
         int[] var7 = null;
@@ -282,9 +282,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
           var10 = NetworkArchiveRequest.field_t;
           var2 = var10.readUnsignedByte((byte) 90);
           if (var2 == 0) {
-            var9 = (PendingBinarySubmission) (e.field_b.beginForward((byte) -28));
+            var9 = (PendingBinarySubmission) (EmailValidationError.field_b.beginForward((byte) -28));
             if (var9 == null) {
-              th.a(119);
+              th.closeGameSocket(119);
               return;
             }
             var4 = var10.readUnsignedByte((byte) 90);
@@ -296,29 +296,29 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
             var10.position = var10.position + 4;
             if (!var10.verifyCrc32(9982)) {
-              th.a(108);
+              th.closeGameSocket(108);
               return;
             }
             var9.unlink(57);
           } else {
             if (var2 == 1) {
               var3 = var10.readInt(0);
-              var4_ref_ef = (ef) (AccountInterfaceSupport.field_a.beginForward((byte) -113));
+              var4_ref_ef = (PendingServiceRequest) (AccountInterfaceSupport.field_a.beginForward((byte) -113));
               while (var4_ref_ef != null) {
                 if (var4_ref_ef.field_f != var3) {
-                  var4_ref_ef = (ef) (AccountInterfaceSupport.field_a.nextForward(853));
+                  var4_ref_ef = (PendingServiceRequest) (AccountInterfaceSupport.field_a.nextForward(853));
                   continue;
                 }
                 break;
               }
               if (var4_ref_ef == null) {
-                th.a(126);
+                th.closeGameSocket(126);
                 return;
               }
               var4_ref_ef.unlink(57);
             } else {
-              MouseWheelInput.a((byte) -13, (Throwable) null, "A1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
-              th.a(119);
+              MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "A1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
+              th.closeGameSocket(119);
             }
           }
           if (param0) {

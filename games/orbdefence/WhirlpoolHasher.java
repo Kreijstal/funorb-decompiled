@@ -154,7 +154,7 @@ final class WhirlpoolHasher {
           var2 = var1.readUnsignedByte((byte) 90);
           if (var2 == 0) {
             if (qb.field_a == null) {
-              qb.field_a = new k(128);
+              qb.field_a = new SecondaryNodeHashTable(128);
               rl.field_e = 0;
             }
             stackIn_12_0 = (1 != var1.readUnsignedByte((byte) 90)) ? 0 : 1;
@@ -165,19 +165,19 @@ final class WhirlpoolHasher {
             }
             var6 = tg.findFriendByName(var5_ref_String, 256);
             var7 = var1.readString(2);
-            var8 = ua.a(-74, (CharSequence) ((Object) var5_ref_String));
+            var8 = ua.normalizeAccountName(-74, (CharSequence) ((Object) var5_ref_String));
             if (var8 == null) {
               var8 = var5_ref_String;
             }
             if (var6 == null) {
               var6 = tg.findFriendByName(var7, 256);
               if (null != var6) {
-                qb.field_a.a(-1, var6, (long)var8.hashCode());
+                qb.field_a.put(-1, var6, (long)var8.hashCode());
               }
             }
             if (var6 == null) {
               var6 = new ti();
-              qb.field_a.a(-1, var6, (long)var8.hashCode());
+              qb.field_a.put(-1, var6, (long)var8.hashCode());
               fieldTemp$0 = rl.field_e;
               rl.field_e = rl.field_e + 1;
               var6.field_ab = fieldTemp$0;
@@ -200,8 +200,8 @@ final class WhirlpoolHasher {
               return;
             }
             if (4 != var2) {
-              MouseWheelInput.a((byte) -13, (Throwable) null, "F1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
-              th.a(113);
+              MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "F1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
+              th.closeGameSocket(113);
               return;
             }
             RegistrationAgreementPane.field_H = 1;
@@ -212,8 +212,8 @@ final class WhirlpoolHasher {
             return;
           }
           if (null == ArchiveNetworkClient.field_c) {
-            ArchiveNetworkClient.field_c = new k(128);
-            tl.field_a = 0;
+            ArchiveNetworkClient.field_c = new SecondaryNodeHashTable(128);
+            GameConnectionPhase.field_a = 0;
           }
           var4Lifetime1 = var1.readString(2);
           if (((String) (var4Lifetime1)).equals("")) {
@@ -225,14 +225,14 @@ final class WhirlpoolHasher {
           if (null == var7_ref) {
             var7_ref = gi.findIgnoredPlayer(var6_ref, -71);
             if (null != var7_ref) {
-              ArchiveNetworkClient.field_c.a(-1, var7_ref, (long)ua.a(-92, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode());
+              ArchiveNetworkClient.field_c.put(-1, var7_ref, (long)ua.normalizeAccountName(-92, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode());
             }
           }
           if (null == var7_ref) {
             var7_ref = new ti();
-            ArchiveNetworkClient.field_c.a(-1, var7_ref, (long)ua.a(-94, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode());
-            fieldTemp$1 = tl.field_a;
-            tl.field_a = tl.field_a + 1;
+            ArchiveNetworkClient.field_c.put(-1, var7_ref, (long)ua.normalizeAccountName(-94, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode());
+            fieldTemp$1 = GameConnectionPhase.field_a;
+            GameConnectionPhase.field_a = GameConnectionPhase.field_a + 1;
             var7_ref.field_ab = fieldTemp$1;
             lf.field_b.addLast(-107, var7_ref);
           }
@@ -361,7 +361,7 @@ final class WhirlpoolHasher {
               }
               break;
             }
-            this.field_m[var2_int] = TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(bm.bitwiseAnd((long)this.field_h[var3 + 5], 255L) << 16, TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(bm.bitwiseAnd(255L, (long)this.field_h[3 + var3]) << 32, TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(bm.bitwiseAnd((long)this.field_h[1 + var3] << 48, 71776119061217280L), (long)this.field_h[var3] << 56), bm.bitwiseAnd(280375465082880L, (long)this.field_h[var3 + 2] << 40))), bm.bitwiseAnd((long)this.field_h[var3 + 4], 255L) << 24)), bm.bitwiseAnd((long)this.field_h[6 + var3], 255L) << 8), bm.bitwiseAnd((long)this.field_h[7 + var3], 255L));
+            this.field_m[var2_int] = TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(AccountModalState.bitwiseAnd((long)this.field_h[var3 + 5], 255L) << 16, TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(AccountModalState.bitwiseAnd(255L, (long)this.field_h[3 + var3]) << 32, TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(AccountModalState.bitwiseAnd((long)this.field_h[1 + var3] << 48, 71776119061217280L), (long)this.field_h[var3] << 56), AccountModalState.bitwiseAnd(280375465082880L, (long)this.field_h[var3 + 2] << 40))), AccountModalState.bitwiseAnd((long)this.field_h[var3 + 4], 255L) << 24)), AccountModalState.bitwiseAnd((long)this.field_h[6 + var3], 255L) << 8), AccountModalState.bitwiseAnd((long)this.field_h[7 + var3], 255L));
             var3 += 8;
             var2_int++;
           } while (var6 == 0);
@@ -536,7 +536,7 @@ final class WhirlpoolHasher {
                 }
                 if (var6_intLifetime2 == 8 ||
                   var9 != 0) {
-                  th.a(127);
+                  th.closeGameSocket(127);
                   FullscreenFocusCanvas.field_a = false;
                   stackIn_55_0 = var6_intLifetime2;
                   return stackIn_55_0;
@@ -583,29 +583,29 @@ final class WhirlpoolHasher {
               }
               if (decompiledFrameCompleted0) {
                 WeightedLruCache.field_h = NetworkArchiveRequest.field_t.readString(2);
-                ModalDialog.field_E = ua.a(90, (CharSequence) ((Object) WeightedLruCache.field_h));
+                ModalDialog.field_E = ua.normalizeAccountName(90, (CharSequence) ((Object) WeightedLruCache.field_h));
                 BufferedSocket.field_j = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
                 ProgressMessageDialog.field_bb = Bzip2State.field_r;
               }
               if (InteractiveWidget.field_A.getCredentialKind(10277) != CrossCheckboxPainter.field_b) {
                 if (InteractiveWidget.field_A.getCredentialKind(10277) == oj.field_j) {
-                  vh.field_s.rememberLoginMethod(12423, AsyncUrlDownload.b((byte) -120));
+                  vh.field_s.rememberLoginMethod(12423, AsyncUrlDownload.getActiveApplet((byte) -120));
                   if (var9 != 0) {
-                    mj.field_l.rememberLoginMethod(12423, AsyncUrlDownload.b((byte) -120));
+                    mj.field_l.rememberLoginMethod(12423, AsyncUrlDownload.getActiveApplet((byte) -120));
                   }
                 }
               } else {
-                mj.field_l.rememberLoginMethod(12423, AsyncUrlDownload.b((byte) -120));
+                mj.field_l.rememberLoginMethod(12423, AsyncUrlDownload.getActiveApplet((byte) -120));
               }
               FullscreenFocusCanvas.field_a = false;
               if (null != var6) {
-                Turret.writeAppletSettingsCookie(AsyncUrlDownload.b((byte) -120), false, var6);
+                Turret.writeAppletSettingsCookie(AsyncUrlDownload.getActiveApplet((byte) -120), false, var6);
               }
               regionExit1: {
                 if (0 >= tc.field_b &&
                   !jd.field_b) {
                   try {
-                    JavaScriptBridge.callWithoutArguments(-31183, "unzap", AsyncUrlDownload.b((byte) -120));
+                    JavaScriptBridge.callWithoutArguments(-31183, "unzap", AsyncUrlDownload.getActiveApplet((byte) -120));
                     decompiledRegionSelector0 = 0;
                   } catch (java.lang.Throwable decompiledCaughtParameter0) {
                     decompiledCaughtException = decompiledCaughtParameter0;
@@ -621,7 +621,7 @@ final class WhirlpoolHasher {
                   }
                 }
                 try {
-                  JavaScriptBridge.callWithArguments(true, "zap", new Object[]{AlphaWidgetContainer.decodeBase37DisplayName(14461, GameSocketState.field_c)}, AsyncUrlDownload.b((byte) -120));
+                  JavaScriptBridge.callWithArguments(true, "zap", new Object[]{AlphaWidgetContainer.decodeBase37DisplayName(14461, GameSocketState.field_c)}, AsyncUrlDownload.getActiveApplet((byte) -120));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -645,7 +645,7 @@ final class WhirlpoolHasher {
             }
             if (TrackedSoundEffect.field_l == ProgressMessageDialog.field_bb &&
               ce.hasCompleteIncomingPacket(-114)) {
-              th.a(114);
+              th.closeGameSocket(114);
               if (7 == CircularSliderPainter.field_l &&
                 !FullscreenFocusCanvas.field_a) {
                 FullscreenFocusCanvas.field_a = true;

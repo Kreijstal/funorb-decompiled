@@ -16,11 +16,11 @@ class AccountCreationSupport extends DualLinkNode {
         String stackIn_27_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ParagraphTextPainter.field_g != tl.field_h) {
+          if (ParagraphTextPainter.field_g != GameConnectionPhase.field_h) {
             return false;
           }
-          var8 = new AccountCreationResultPanel(bm.field_d, param4);
-          bm.field_d.showDialog((byte) 74, (UiWidget) (var8));
+          var8 = new AccountCreationResultPanel(AccountModalState.field_d, param4);
+          AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (var8));
           if (param1 != -10031) {
             return false;
           }
@@ -28,9 +28,9 @@ class AccountCreationSupport extends DualLinkNode {
             var8.showAccountCreationConnectionFailure((byte) 121);
             return true;
           }
-          ae.field_a = param0;
+          AccountCreationAgeState.field_a = param0;
           bh.field_e = param2;
-          tl.field_g = null;
+          GameConnectionPhase.field_g = null;
           CheckboxWidget.field_H = param6;
           ParagraphTextPainter.field_g = PacketBuffer.field_m;
           ModalDialogHost.field_G = param3;

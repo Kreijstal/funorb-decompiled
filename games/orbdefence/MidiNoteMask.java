@@ -8,9 +8,9 @@ final class MidiNoteMask extends IntrusiveNode {
     static String field_f;
     static int field_i;
 
-    final static fa[] readPackedMeshMaterials(int param0, BitPacketBuffer param1) {
+    final static MeshMaterial[] readPackedMeshMaterials(int param0, BitPacketBuffer param1) {
         Object stackIn_3_0 = null;
-        fa[] stackIn_11_0 = null;
+        MeshMaterial[] stackIn_11_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -18,20 +18,20 @@ final class MidiNoteMask extends IntrusiveNode {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        fa[] var4 = null;
+        MeshMaterial[] var4 = null;
         int var5 = 0;
         int var6_int = 0;
-        fa var6 = null;
+        MeshMaterial var6 = null;
         int var7 = 0;
         var7 = OrbDefence.field_D ? 1 : 0;
         try {
           var2_int = param1.readBits(8, 8);
           if (var2_int > 0) {
             stackIn_3_0 = null;
-            return (fa[]) (stackIn_3_0);
+            return (MeshMaterial[]) (stackIn_3_0);
           }
           var3 = param1.readBits(param0, 8);
-          var4 = new fa[var3];
+          var4 = new MeshMaterial[var3];
           var5 = 0;
           while (var5 < var3) {
             boolean decompiledFrameRemainder0 = true;
@@ -41,7 +41,7 @@ final class MidiNoteMask extends IntrusiveNode {
               decompiledFrameRemainder0 = (var7 != 0);
             }
             if (decompiledFrameRemainder0) {
-              var6 = new fa();
+              var6 = new MeshMaterial();
               param1.readBits(24, param0 - 4);
               param1.readBits(24, 8);
               var6.field_d = param1.readBits(24, 8);
@@ -192,7 +192,7 @@ final class MidiNoteMask extends IntrusiveNode {
           var5_int = uh.bitLength((byte) -70, 3 * (param4 - param0));
           var6 = param0 * 3;
           var7 = var5_int - 10;
-          TextFieldValidator.a(false);
+          TextFieldValidator.clearMeshFaceBucketCounts(false);
           if (param2.field_m > 0 &&
             null != param2.field_t) {
             DialogMessagePane.l(102);

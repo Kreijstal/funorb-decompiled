@@ -31,14 +31,14 @@ final class tg {
             field_c = (AccountRequestState) null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = ua.a(-21, var6);
+          var2 = ua.normalizeAccountName(-21, var6);
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (ti) (qb.field_a.a((byte) 109, (long)var2.hashCode()));
+          var3 = (ti) (qb.field_a.findByKey((byte) 109, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_db);
-            var4 = ua.a(param1 ^ 346, var7);
+            var4 = ua.normalizeAccountName(param1 ^ 346, var7);
             if (var4 == null) {
               var4 = var3.field_db;
             }
@@ -46,7 +46,7 @@ final class tg {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (ti) (qb.field_a.c((byte) -97));
+            var3 = (ti) (qb.field_a.findNextByKey((byte) -97));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

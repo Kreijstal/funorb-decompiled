@@ -3,7 +3,7 @@
  */
 abstract class IndexedSpriteState {
     int field_g;
-    static ba field_a;
+    static QuickChatParameterType field_a;
     int field_h;
     static PlatformTask field_f;
     int field_d;
@@ -57,7 +57,7 @@ abstract class IndexedSpriteState {
           var3.writeByte(0, -63);
           var3.writeByte(param2.field_h, -21);
           if (param0 >= -11) {
-            field_a = (ba) null;
+            field_a = (QuickChatParameterType) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -113,7 +113,7 @@ abstract class IndexedSpriteState {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_d == ViewportSizingController.field_d[var3].field_d) {
               var4 = ViewportSizingController.field_d[var3].b((byte) -25);
-              if (df.field_b < MenuOrbAnimation.field_j[var4]) {
+              if (RememberedLoginMethod.field_b < MenuOrbAnimation.field_j[var4]) {
                 MenuOrbAnimation.field_j[var4] = MenuOrbAnimation.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
@@ -149,7 +149,7 @@ abstract class IndexedSpriteState {
 
     static {
         field_j = new int[8192];
-        field_a = new ba(2, 4, 4, 0);
+        field_a = new QuickChatParameterType(2, 4, 4, 0);
         field_e = "<%0> BOSS";
     }
 }

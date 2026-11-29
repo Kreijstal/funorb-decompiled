@@ -30,14 +30,14 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         }
     }
 
-    final static e a(String param0, byte param1) {
-        e stackIn_3_0 = null;
-        e stackIn_7_0 = null;
-        e stackIn_13_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, byte param1) {
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         int stackIn_22_0 = 0;
-        e stackIn_26_0 = null;
-        e stackIn_39_0 = null;
-        e stackIn_43_0 = null;
+        EmailValidationError stackIn_26_0 = null;
+        EmailValidationError stackIn_39_0 = null;
+        EmailValidationError stackIn_43_0 = null;
         RuntimeException stackIn_49_0 = null;
         StringBuilder stackIn_49_1 = null;
         String stackIn_50_2 = null;
@@ -65,7 +65,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
           }
           if (param0.charAt(0) == 34) {
             if (34 != param0.charAt(-1 + var2_int)) {
-              stackIn_13_0 = ba.field_a;
+              stackIn_13_0 = QuickChatParameterType.field_a;
               return stackIn_13_0;
             }
             var3 = 0;
@@ -77,7 +77,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
               } else {
                 if (var5 == 34 &&
                   var3 == 0) {
-                  stackIn_26_0 = ba.field_a;
+                  stackIn_26_0 = QuickChatParameterType.field_a;
                   return stackIn_26_0;
                 }
                 var3 = 0;
@@ -98,13 +98,13 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_39_0 = ba.field_a;
+                stackIn_39_0 = QuickChatParameterType.field_a;
                 return stackIn_39_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (UiWidget.field_w.indexOf(var6) == -1) {
-                stackIn_43_0 = ba.field_a;
+                stackIn_43_0 = QuickChatParameterType.field_a;
                 return stackIn_43_0;
               }
               var3Lifetime1 = 0;
@@ -156,7 +156,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static TrackedSoundEffect a(PcmSample param0, byte param1) {
+    final static TrackedSoundEffect playSoundEffect(PcmSample param0, byte param1) {
         RuntimeException var2 = null;
         TrackedSoundEffect stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -165,9 +165,9 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -11) {
-            MouseInputListener.a(-96);
+            MouseInputListener.clearMouseListenerSupportText(-96);
           }
-          stackIn_3_0 = MusicPatch.a(RawPcmStream.createForPlaybackRate(param0, 100, 96), -129);
+          stackIn_3_0 = MusicPatch.registerSoundEffectStream(RawPcmStream.createForPlaybackRate(param0, 100, 96), -129);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -183,15 +183,15 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMouseListenerSupportText(int param0) {
         if (param0 != 8) {
           String var2 = (String) null;
-          MouseInputListener.a((String) null, (byte) -107);
+          MouseInputListener.validateEmailLocalPart((String) null, (byte) -107);
         }
         field_a = null;
     }
 
-    final static void b(int param0) {
+    final static void increaseMusicVolume(int param0) {
         int var1 = 0;
         if (param0 != 2) {
           return;

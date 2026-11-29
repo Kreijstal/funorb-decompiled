@@ -75,15 +75,15 @@ final class PasswordTextPainter extends FramedTextPainter {
         super(param0, param1);
     }
 
-    final static e validateEmailDomainLabel(int param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        e stackIn_4_0 = null;
-        e stackIn_8_0 = null;
-        e stackIn_17_0 = null;
-        e stackIn_20_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_17_0 = null;
+        EmailValidationError stackIn_20_0 = null;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -105,12 +105,12 @@ final class PasswordTextPainter extends FramedTextPainter {
             if (var4 == 45) {
               if (var3 == 0 ||
                 -1 + var2_int == var3) {
-                stackIn_17_0 = ba.field_a;
+                stackIn_17_0 = QuickChatParameterType.field_a;
                 return stackIn_17_0;
               }
             } else {
               if (-1 == EditableTextField.field_H.indexOf(var4)) {
-                stackIn_20_0 = ba.field_a;
+                stackIn_20_0 = QuickChatParameterType.field_a;
                 return stackIn_20_0;
               }
             }

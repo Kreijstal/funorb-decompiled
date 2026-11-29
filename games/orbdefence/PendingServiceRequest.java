@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ef extends IntrusiveNode {
+final class PendingServiceRequest extends IntrusiveNode {
     static byte[][][] field_g;
     static int[] field_j;
     static String field_h;
@@ -18,12 +18,12 @@ final class ef extends IntrusiveNode {
           field_h = null;
           return;
         }
-        ef.clearStaticReferences(false);
+        PendingServiceRequest.clearStaticReferences(false);
         field_j = null;
         field_h = null;
     }
 
-    private ef() throws Throwable {
+    private PendingServiceRequest() throws Throwable {
         throw new Error();
     }
 

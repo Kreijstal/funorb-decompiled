@@ -23,7 +23,7 @@ final class Bzip2State {
     byte[] field_z;
     int field_c;
     byte[][] field_o;
-    static tl field_r;
+    static GameConnectionPhase field_r;
     int[] field_u;
     int field_a;
     boolean[] field_v;
@@ -34,7 +34,7 @@ final class Bzip2State {
     int[][] field_k;
     int field_l;
     int field_E;
-    static tl field_m;
+    static GameConnectionPhase field_m;
     int field_q;
     static int field_b;
     static long field_F;
@@ -44,7 +44,7 @@ final class Bzip2State {
         field_m = null;
         field_r = null;
         if (param0 != 16) {
-          field_r = (tl) null;
+          field_r = (GameConnectionPhase) null;
         }
     }
 
@@ -76,7 +76,7 @@ final class Bzip2State {
     }
 
     static {
-        field_r = new tl();
-        field_m = new tl();
+        field_r = new GameConnectionPhase();
+        field_m = new GameConnectionPhase();
     }
 }

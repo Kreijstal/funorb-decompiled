@@ -3,7 +3,7 @@
  */
 final class ValidatedTextField extends EditableTextField implements FieldValidatorProvider {
     static int field_V;
-    static e field_M;
+    static EmailValidationError field_M;
     private FieldValidator field_S;
     private int field_T;
     static String field_U;
@@ -404,7 +404,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     }
 
     static {
-        field_M = new e();
+        field_M = new EmailValidationError();
         field_U = "(Including <%0>)";
     }
 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class k {
+final class SecondaryNodeHashTable {
     private DualLinkNode field_c;
     private DualLinkNode[] field_b;
     static String field_e;
@@ -9,7 +9,7 @@ final class k {
     private long field_f;
     private int field_d;
 
-    final void a(int param0, DualLinkNode param1, long param2) {
+    final void put(int param0, DualLinkNode param1, long param2) {
         DualLinkNode var5 = null;
         try {
           if (param1.field_g != null) {
@@ -34,7 +34,7 @@ final class k {
         WhirlpoolLookupTables.field_a[44] = 71;
         WhirlpoolLookupTables.field_a[45] = 26;
         if (param0 != 0) {
-          k.b((byte) 21);
+          SecondaryNodeHashTable.takeAccountNameCheckResult((byte) 21);
           WhirlpoolLookupTables.field_a[520] = 59;
           WhirlpoolLookupTables.field_a[222] = 58;
           WhirlpoolLookupTables.field_a[192] = 28;
@@ -51,7 +51,7 @@ final class k {
         WhirlpoolLookupTables.field_a[46] = 72;
     }
 
-    final static Boolean b(byte param0) {
+    final static Boolean takeAccountNameCheckResult(byte param0) {
         int var1 = 112 / ((50 - param0) / 52);
         Boolean var2 = CrossCheckboxPainter.field_h;
         CrossCheckboxPainter.field_h = null;
@@ -64,10 +64,10 @@ final class k {
         if (param0 <= -77) {
           return;
         }
-        k.clearStaticReferences((byte) -75);
+        SecondaryNodeHashTable.clearStaticReferences((byte) -75);
     }
 
-    final DualLinkNode c(byte param0) {
+    final DualLinkNode findNextByKey(byte param0) {
         DualLinkNode var2 = null;
         DualLinkNode var3 = null;
         int var4 = OrbDefence.field_D ? 1 : 0;
@@ -77,7 +77,7 @@ final class k {
           return null;
         }
         if (param0 >= -9) {
-          k.clearStaticReferences((byte) -31);
+          SecondaryNodeHashTable.clearStaticReferences((byte) -31);
           var2 = this.field_b[(int)(this.field_f & (long)(-1 + this.field_d))];
           while (this.field_c != var2) {
             if (this.field_c.field_h == this.field_f) {
@@ -103,7 +103,7 @@ final class k {
         return null;
     }
 
-    final DualLinkNode a(byte param0, long param1) {
+    final DualLinkNode findByKey(byte param0, long param1) {
         DualLinkNode var5 = null;
         int var6 = OrbDefence.field_D ? 1 : 0;
         DualLinkNode var5Lifetime1;
@@ -135,7 +135,7 @@ final class k {
         return null;
     }
 
-    k(int param0) {
+    SecondaryNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$1 = null;
         DualLinkNode var3;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ui extends RuntimeException {
+final class ContextualClientException extends RuntimeException {
     String field_d;
     static int[][] field_a;
     static NineSliceFrame field_b;
@@ -22,7 +22,7 @@ final class ui extends RuntimeException {
         field_b = null;
     }
 
-    ui(Throwable param0, String param1) {
+    ContextualClientException(Throwable param0, String param1) {
         this.field_d = param1;
         this.field_c = param0;
     }

@@ -37,7 +37,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             this.field_h = true;
             System.out.println("error_game_" + param1);
             try {
-              JavaScriptBridge.callWithoutArguments(-31183, "loggedout", AsyncUrlDownload.b((byte) -120));
+              JavaScriptBridge.callWithoutArguments(-31183, "loggedout", AsyncUrlDownload.getActiveApplet((byte) -120));
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = decompiledCaughtException;
@@ -207,7 +207,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
               }
               if (decompiledFrameRemainder3) {
-                var1 = aj.field_b;
+                var1 = AppletRuntimeState.field_b;
                 if (null != mj.field_j) {
                   var1 = mj.field_j;
                 }
@@ -254,7 +254,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              MouseWheelInput.a((byte) -13, (Throwable) (var1), (String) null);
+              MouseWheelInput.reportClientError((byte) -13, (Throwable) (var1), (String) null);
               this.showErrorPage(-25, "crash");
             }
             this.shutdownApplet(0, true);
@@ -406,14 +406,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     }
 
     public final void destroy() {
-        if (this != aj.field_b ||
+        if (this != AppletRuntimeState.field_b ||
           RichTextWidget.field_G) {
           return;
         }
         try {
           DefaultTextWidgetRenderer.field_o = ji.correctedCurrentTimeMillis(126);
           hb.sleepMillis(5000L, 101);
-          df.field_e = null;
+          RememberedLoginMethod.field_e = null;
           this.shutdownApplet(0, false);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "tf.destroy()");
@@ -566,7 +566,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           var9 = OrbDefence.field_D ? 1 : 0;
           try {
             try {
-              if (aj.field_b != null) {
+              if (AppletRuntimeState.field_b != null) {
                 ProgressMessageDialog.field_Z = ProgressMessageDialog.field_Z + 1;
                 if (3 <= ProgressMessageDialog.field_Z) {
                   this.showErrorPage(100, "alreadyloaded");
@@ -578,7 +578,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               LoadingDialogSupport.field_a = 0;
               RichTextLayout.field_k = param3;
               ProxySocketConnector.field_j = param3;
-              aj.field_b = this;
+              AppletRuntimeState.field_b = this;
               if (param0 != -10291) {
                 return;
               }
@@ -586,10 +586,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               PasswordValidator.field_r = 0;
               th.field_e = param4;
               NetworkGameClient.field_u = param4;
-              TilePathMinHeap.field_f = AsyncUrlDownload.b((byte) -120);
+              TilePathMinHeap.field_f = AsyncUrlDownload.getActiveApplet((byte) -120);
               dupTemp$0 = new PlatformTaskDispatcher(param6, param5, param2, true);
               wc.field_c = dupTemp$0;
-              df.field_e = dupTemp$0;
+              RememberedLoginMethod.field_e = dupTemp$0;
               var8 = wc.field_c.requestThreadStart(314572800, 1, (Runnable) (this));
               while (true) {
                 if (var8.status == 0) {
@@ -603,7 +603,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              MouseWheelInput.a((byte) -13, var8_ref, (String) null);
+              MouseWheelInput.reportClientError((byte) -13, var8_ref, (String) null);
               this.showErrorPage(124, "crash");
             }
             return;
@@ -627,7 +627,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     }
 
     public final void stop() {
-        if (this != aj.field_b ||
+        if (this != AppletRuntimeState.field_b ||
           RichTextWidget.field_G) {
           return;
         }
@@ -725,7 +725,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     }
 
     public final void start() {
-        if (aj.field_b != this ||
+        if (AppletRuntimeState.field_b != this ||
           RichTextWidget.field_G) {
           return;
         }
@@ -744,7 +744,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         try {
-          if (this == aj.field_b &&
+          if (this == AppletRuntimeState.field_b &&
             !RichTextWidget.field_G) {
             EmailLoginCredentials.field_c = true;
             if (PendingRankingRequest.field_g &&
@@ -800,19 +800,19 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               if (var4 != 0) {
                 if (null != mj.field_j) {
                   var2 = mj.field_j;
-                  var2 = aj.field_b;
+                  var2 = AppletRuntimeState.field_b;
                 } else {
-                  var2 = aj.field_b;
+                  var2 = AppletRuntimeState.field_b;
                 }
               }
             } else {
               if (null != mj.field_j) {
                 var2 = mj.field_j;
                 if (var4 != 0) {
-                  var2 = aj.field_b;
+                  var2 = AppletRuntimeState.field_b;
                 }
               } else {
-                var2 = aj.field_b;
+                var2 = AppletRuntimeState.field_b;
               }
             }
           }

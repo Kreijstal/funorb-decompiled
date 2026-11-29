@@ -28,7 +28,7 @@ final class bh {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                th.a(114);
+                th.closeGameSocket(114);
               }
               GameOutputPacketState.field_b.position = 0;
             }

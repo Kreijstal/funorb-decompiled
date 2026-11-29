@@ -292,7 +292,7 @@ final class DefenceRun {
               0 < this.field_x) {
               var2_intLifetime2 = 1;
               var4 = 1;
-              MouseInputListener.a(IntrusiveNodeHashTable.field_a[var3Lifetime2 + 31], (byte) -11);
+              MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[var3Lifetime2 + 31], (byte) -11);
               if (var3Lifetime2 == 1) {
                 var2_intLifetime2 = 4;
               }
@@ -314,7 +314,7 @@ final class DefenceRun {
                 DefaultTextWidgetRenderer.field_f[this.field_m][-1 + this.field_x] == 7) {
                 DefenceRun.unlockAchievement(23, 232, (byte) -25);
               }
-              df.field_g = df.field_g + this.field_e[0].field_f * 2;
+              RememberedLoginMethod.field_g = RememberedLoginMethod.field_g + this.field_e[0].field_f * 2;
               QuickChatPhraseLoader.field_b = QuickChatPhraseLoader.field_b + this.field_e[0].field_f;
               dupTemp$1 = this.field_e[0];
               dupTemp$1.field_d = dupTemp$1.field_d + this.field_e[0].field_f;
@@ -606,7 +606,7 @@ final class DefenceRun {
                   if (var4_ref_pdLifetime1.field_y != 8) {
                     var4_ref_pdLifetime1.field_o = 0;
                   }
-                  MouseInputListener.a(IntrusiveNodeHashTable.field_a[55], (byte) -11);
+                  MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[55], (byte) -11);
                   ArchiveIndex.field_j = fd.field_d;
                   wl.field_a = 320;
                   ProxySocketConnector.field_f = 240;
@@ -1003,32 +1003,32 @@ final class DefenceRun {
           var4 = PasswordTextPainter.readBitFlag(param0, param1 + 26662) ? 1 : 0;
           var5 = new StartupMesh();
           var5.field_c = (short)param0.readBits(16, param1 ^ 24);
-          var5.field_R = IntrusiveNode.a(var5.field_R, 16, false, param0);
-          var5.field_x = IntrusiveNode.a(var5.field_x, 16, false, param0);
-          var5.field_Q = IntrusiveNode.a(var5.field_Q, 16, false, param0);
+          var5.field_R = IntrusiveNode.readPackedShortArray(var5.field_R, 16, false, param0);
+          var5.field_x = IntrusiveNode.readPackedShortArray(var5.field_x, 16, false, param0);
+          var5.field_Q = IntrusiveNode.readPackedShortArray(var5.field_Q, 16, false, param0);
           var5.field_u = (short)param0.readBits(16, 8);
-          var5.field_M = IntrusiveNode.a(var5.field_M, 16, false, param0);
-          var5.field_e = IntrusiveNode.a(var5.field_e, 16, false, param0);
-          var5.field_l = IntrusiveNode.a(var5.field_l, param1, false, param0);
+          var5.field_M = IntrusiveNode.readPackedShortArray(var5.field_M, 16, false, param0);
+          var5.field_e = IntrusiveNode.readPackedShortArray(var5.field_e, 16, false, param0);
+          var5.field_l = IntrusiveNode.readPackedShortArray(var5.field_l, param1, false, param0);
           if (var3 != 0) {
             var5.field_w = (short)param0.readBits(16, param1 - 8);
-            var5.field_K = IntrusiveNode.a(var5.field_K, 16, false, param0);
-            var5.field_H = IntrusiveNode.a(var5.field_H, 16, false, param0);
-            var5.field_G = IntrusiveNode.a(var5.field_G, 16, false, param0);
-            var5.field_q = IntrusiveNode.a(var5.field_q, 16, false, param0);
-            var5.field_y = IntrusiveNode.a(var5.field_y, 16, false, param0);
-            var5.field_i = IntrusiveNode.a(var5.field_i, 16, false, param0);
+            var5.field_K = IntrusiveNode.readPackedShortArray(var5.field_K, 16, false, param0);
+            var5.field_H = IntrusiveNode.readPackedShortArray(var5.field_H, 16, false, param0);
+            var5.field_G = IntrusiveNode.readPackedShortArray(var5.field_G, 16, false, param0);
+            var5.field_q = IntrusiveNode.readPackedShortArray(var5.field_q, 16, false, param0);
+            var5.field_y = IntrusiveNode.readPackedShortArray(var5.field_y, 16, false, param0);
+            var5.field_i = IntrusiveNode.readPackedShortArray(var5.field_i, 16, false, param0);
           }
           if (var4 != 0) {
             param0.readBits(16, param1 ^ 24);
-            var5.field_n = IntrusiveNode.a(var5.field_n, 16, false, param0);
-            var5.field_B = IntrusiveNode.a(var5.field_B, 16, false, param0);
-            var5.field_h = IntrusiveNode.a(var5.field_h, 16, false, param0);
-            var5.field_s = IntrusiveNode.a(var5.field_s, 16, false, param0);
-            var5.field_a = IntrusiveNode.a(var5.field_a, 16, false, param0);
+            var5.field_n = IntrusiveNode.readPackedShortArray(var5.field_n, 16, false, param0);
+            var5.field_B = IntrusiveNode.readPackedShortArray(var5.field_B, 16, false, param0);
+            var5.field_h = IntrusiveNode.readPackedShortArray(var5.field_h, 16, false, param0);
+            var5.field_s = IntrusiveNode.readPackedShortArray(var5.field_s, 16, false, param0);
+            var5.field_a = IntrusiveNode.readPackedShortArray(var5.field_a, 16, false, param0);
           }
           if (PasswordTextPainter.readBitFlag(param0, 26678)) {
-            var5.field_N = IntrusiveNode.a(var5.field_N, 16, false, param0);
+            var5.field_N = IntrusiveNode.readPackedShortArray(var5.field_N, 16, false, param0);
           }
           if (PasswordTextPainter.readBitFlag(param0, param1 ^ 26662)) {
             var5.field_t = FrameTimer.readPackedByteArray(param0, var5.field_t, 16, 20783);
@@ -1310,7 +1310,7 @@ final class DefenceRun {
         RuntimeException decompiledCaughtException = null;
         try {
           PcmOutputWorker.field_d.addLast(-114, param1);
-          tl.writeAchievementSubmission(-127, param1, param0);
+          GameConnectionPhase.writeAchievementSubmission(-127, param1, param0);
           var3_int = 75 / ((param2 - 30) / 33);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
