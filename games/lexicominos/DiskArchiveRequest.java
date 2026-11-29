@@ -8,16 +8,16 @@ final class DiskArchiveRequest extends ArchiveRequest {
     static String field_y;
     SectorCacheStore field_z;
 
-    public static void f(byte param0) {
+    public static void clearClientSupportText(byte param0) {
         field_x = null;
         field_y = null;
         if (param0 != -12) {
           CharSequence var2 = (CharSequence) null;
-          DiskArchiveRequest.a((CharSequence) null, 26, true);
+          DiskArchiveRequest.validateDisplayNameFormat((CharSequence) null, 26, true);
         }
     }
 
-    final static void a(int param0, PendingIntArrayQuery param1, boolean param2) {
+    final static void writeIntArrayQuery(int param0, PendingIntArrayQuery param1, boolean param2) {
         BitPacketBuffer var3 = SpriteGeometry.field_q;
         var3.writeCipheredByte(param0, 0);
         var3.writeByte(2, -1);
@@ -32,7 +32,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static String a(CharSequence param0, int param1, boolean param2) {
+    final static String validateDisplayNameFormat(CharSequence param0, int param1, boolean param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_6_0 = null;
@@ -64,15 +64,15 @@ final class DiskArchiveRequest extends ArchiveRequest {
           }
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = ProxyAuthenticationRequiredException.a(param0, (byte) -48);
+            var4 = ProxyAuthenticationRequiredException.normalizeAccountName(param0, (byte) -48);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!cf.isAccountNameSeparator(var4.charAt(0), (byte) 78) &&
-                !cf.isAccountNameSeparator(var4.charAt(-1 + var4.length()), (byte) 78)) {
+              if (!WidgetStyleBase.isAccountNameSeparator(var4.charAt(0), (byte) 78) &&
+                !WidgetStyleBase.isAccountNameSeparator(var4.charAt(-1 + var4.length()), (byte) 78)) {
                 var5 = 0;
                 for (var6 = 0; param0.length() > var6; var6++) {
                   var7 = param0.charAt(var6);
-                  if (!cf.isAccountNameSeparator((char) var7, (byte) 78)) {
+                  if (!WidgetStyleBase.isAccountNameSeparator((char) var7, (byte) 78)) {
                     var5 = 0;
                   } else {
                     var5++;
@@ -121,7 +121,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final int getProgressPercent(byte param0) {
         if (param0 != 16) {
-          DiskArchiveRequest.f((byte) 77);
+          DiskArchiveRequest.clearClientSupportText((byte) 77);
           if (this.field_v) {
             return 0;
           }
@@ -133,7 +133,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return 100;
     }
 
-    final static LoginCredentials a(String param0, String param1, boolean param2, int param3) {
+    final static LoginCredentials createLoginCredentialsFromText(String param0, String param1, boolean param2, int param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;

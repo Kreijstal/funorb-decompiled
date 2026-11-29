@@ -80,7 +80,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var6 = (CharSequence) ((Object) param1);
-          var3 = BoundedRandomAccessFile.a(var6, param0 ^ 125);
+          var3 = BoundedRandomAccessFile.getDisplayNameFormatError(var6, param0 ^ 125);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;

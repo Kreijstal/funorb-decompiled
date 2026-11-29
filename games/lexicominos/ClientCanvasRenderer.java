@@ -67,7 +67,7 @@ final class ClientCanvasRenderer {
               SectorCacheStore.field_b = false;
               var3_int = 1;
             }
-            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.a((byte) 92), (byte) -90, DefaultTextWidgetRenderer.a((byte) 94), var3_int != 0, te.field_E);
+            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.getInitialLoadingPercent((byte) 92), (byte) -90, DefaultTextWidgetRenderer.a((byte) 94), var3_int != 0, te.field_E);
           }
           if (param0 == 57) {
             return;
@@ -92,7 +92,7 @@ final class ClientCanvasRenderer {
         if (param0 != 0) {
           return;
         }
-        di.field_x.replaceContent(123, new GuestPlayConfirmationForm());
+        PasswordFieldPainter.field_x.replaceContent(123, new GuestPlayConfirmationForm());
     }
 
     public static void clearCanvasSupportReferences(int param0) {
@@ -139,7 +139,7 @@ final class ClientCanvasRenderer {
               SectorCacheStore.field_b = false;
               var3_int = 1;
             }
-            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.a((byte) 92), (byte) -90, DefaultTextWidgetRenderer.a((byte) 94), var3_int != 0, te.field_E);
+            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.getInitialLoadingPercent((byte) 92), (byte) -90, DefaultTextWidgetRenderer.a((byte) 94), var3_int != 0, te.field_E);
           }
           if (param0 == 57) {
             return;

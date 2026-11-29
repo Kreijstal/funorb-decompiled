@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gg {
+final class ConnectedGameState {
     static ClientStateMarker field_b;
     static ResourceArchive field_d;
     static RgbSprite[] field_a;
@@ -15,7 +15,7 @@ final class gg {
           field_a = null;
           return;
         }
-        gg.clearStaticReferences(true);
+        ConnectedGameState.clearStaticReferences(true);
         field_c = null;
         field_b = null;
         field_d = null;
@@ -61,7 +61,7 @@ final class gg {
             if (param0) {
               return;
             }
-            gg.clearStaticReferences(false);
+            ConnectedGameState.clearStaticReferences(false);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

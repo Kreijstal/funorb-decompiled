@@ -43,7 +43,7 @@ final class JavaSoundAudioOutput extends AudioOutput {
           this.field_y = param0;
         } catch (javax.sound.sampled.LineUnavailableException lineUnavailableException) {
           if (LabeledWidgetContainer.countSetBits((byte) 119, param0) != 1) {
-            this.openDevice(fa.roundUpPowerOfTwo(-43, param0));
+            this.openDevice(LoginSessionState.roundUpPowerOfTwo(-43, param0));
             return;
           }
           this.field_x = null;

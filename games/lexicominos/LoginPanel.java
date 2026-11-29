@@ -200,7 +200,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (param0 <= 103) {
           field_M = -84L;
         }
-        GzipDecompressor.a(12428);
+        GzipDecompressor.clearSpriteDecodingBuffers(12428);
         return var1;
     }
 
@@ -217,7 +217,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.submitLogin(0);
           } else {
             if (param4 == this.field_H) {
-              SecondaryNodeDeque.a(false);
+              SecondaryNodeDeque.showAccountCreationPanel(false);
             } else {
               if (this.field_E == param4) {
                 if (!this.field_J) {
@@ -320,7 +320,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           this.field_G.field_i = (WidgetRenderer) ((Object) new GradientPanelPainter(10000536));
-          this.field_B.field_i = (WidgetRenderer) ((Object) new di(10000536));
+          this.field_B.field_i = (WidgetRenderer) ((Object) new PasswordFieldPainter(10000536));
           var6 = new TintedButtonPainter();
           this.field_N.field_i = (WidgetRenderer) ((Object) var6);
           if (this.field_E != null) {

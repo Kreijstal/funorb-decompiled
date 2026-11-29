@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fa {
+final class LoginSessionState {
     static LoginCredentials field_b;
     static long field_a;
 
@@ -12,7 +12,7 @@ final class fa {
         field_b = null;
     }
 
-    final static void a(TextLineMetrics param0, BitmapFont param1, int param2, String param3, byte param4) {
+    final static void computeJustifiedCaretPositions(TextLineMetrics param0, BitmapFont param1, int param2, String param3, byte param4) {
         int var7 = 0;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
@@ -88,7 +88,7 @@ final class fa {
           param1 = param1 | param1 >>> 16;
           return 1 + param1;
         }
-        fa.roundUpPowerOfTwo(78, -6);
+        LoginSessionState.roundUpPowerOfTwo(78, -6);
         param1 = param1 | param1 >>> 2;
         param1 = param1 | param1 >>> 4;
         param1 = param1 | param1 >>> 8;

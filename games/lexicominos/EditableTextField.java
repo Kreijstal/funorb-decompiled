@@ -232,7 +232,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_i instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_i)).findTextOffsetAtScreenPosition((UiWidget) (this), param4, 9, param5, bk.field_b, ResourceArchive.field_e);
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_i)).findTextOffsetAtScreenPosition((UiWidget) (this), param4, 9, param5, AccountCreationState.field_b, ResourceArchive.field_e);
           if (-1 != var8_int) {
             stackIn_6_1 = var8_int;
           } else {
@@ -440,7 +440,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_h == 1) {
             if (this.field_i instanceof TextWidgetRenderer) {
               var5 = (TextWidgetRenderer) ((Object) this.field_i);
-              var6 = var5.findTextOffsetAtScreenPosition((UiWidget) (this), param2, 9, param3, bk.field_b, ResourceArchive.field_e);
+              var6 = var5.findTextOffsetAtScreenPosition((UiWidget) (this), param2, 9, param3, AccountCreationState.field_b, ResourceArchive.field_e);
               if (var6 != -1) {
                 if (this.field_K &&
                   var6 < this.field_L &&

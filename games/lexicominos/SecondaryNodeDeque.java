@@ -11,14 +11,14 @@ final class SecondaryNodeDeque implements Iterable {
     static FrameTimer field_a;
     DualLinkNode sentinel;
 
-    final static void a(boolean param0) {
+    final static void showAccountCreationPanel(boolean param0) {
         field_b = new AccountRegistrationPanel();
         if (!param0) {
-          di.field_x.replaceContent(117, field_b);
+          PasswordFieldPainter.field_x.replaceContent(117, field_b);
           return;
         }
         field_a = (FrameTimer) null;
-        di.field_x.replaceContent(117, field_b);
+        PasswordFieldPainter.field_x.replaceContent(117, field_b);
     }
 
     final static void clearStaticReferences(int param0) {
@@ -61,7 +61,7 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    final static tf a(String param0, int param1) {
+    final static tf rejectNumericEmailDomainLabel(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

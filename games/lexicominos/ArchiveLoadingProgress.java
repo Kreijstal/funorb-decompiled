@@ -71,13 +71,13 @@ final class ArchiveLoadingProgress {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        c var4_ref_c = null;
+        DelayedGamePacket var4_ref_c = null;
         int var4 = 0;
-        c var5 = null;
+        DelayedGamePacket var5 = null;
         int var7 = 0;
         var7 = Lexicominos.field_L ? 1 : 0;
         try {
-          if (gg.field_b != AgeValidator.field_m) {
+          if (ConnectedGameState.field_b != AgeValidator.field_m) {
             return false;
           }
           if (param1) {
@@ -88,7 +88,7 @@ final class ArchiveLoadingProgress {
             0 > RichTextLayout.field_r) {
             stackIn_12_0 = PackedWordDictionary.field_f;
             stackIn_13_1 = !(param1);
-            var4_ref_c = (c) (((IntrusiveDeque) (Object) stackIn_12_0).beginForward(stackIn_13_1));
+            var4_ref_c = (DelayedGamePacket) (((IntrusiveDeque) (Object) stackIn_12_0).beginForward(stackIn_13_1));
             if (var4_ref_c != null &&
               var2_long > var4_ref_c.field_l) {
               var4_ref_c.unlink((byte) -119);
@@ -114,7 +114,7 @@ final class ArchiveLoadingProgress {
               IntroAnimationDecoder.field_a.position = 0;
               EmailLoginCredentials.field_c = param0[RichTextLayout.field_r];
             }
-            if (!NetworkArchiveRequest.d(2)) {
+            if (!NetworkArchiveRequest.pollPacketPayload(2)) {
               return false;
             }
             if (FieldValidationState.field_f == 0) {
@@ -132,7 +132,7 @@ final class ArchiveLoadingProgress {
                 var4 = 0;
               }
             }
-            var5 = new c((long)var4 + var2_long, RichTextLayout.field_r, new byte[EmailLoginCredentials.field_c]);
+            var5 = new DelayedGamePacket((long)var4 + var2_long, RichTextLayout.field_r, new byte[EmailLoginCredentials.field_c]);
             for (var6 = 0; EmailLoginCredentials.field_c > var6; var6++) {
               var5.field_h[var6] = IntroAnimationDecoder.field_a.payload[var6];
             }

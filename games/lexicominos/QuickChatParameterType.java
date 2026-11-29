@@ -31,7 +31,7 @@ final class QuickChatParameterType {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          GrowableIntArray.a(param4, param0, param1, param5, param20, param6, new NineSliceFrame(param17), param18, param9, new NineSliceFrame(param13), param14, param19, 0, param7, param2, param10, new NineSliceFrame(param12), param8, param16, param3, param11);
+          GrowableIntArray.configureInterfaceTheme(param4, param0, param1, param5, param20, param6, new NineSliceFrame(param17), param18, param9, new NineSliceFrame(param13), param14, param19, 0, param7, param2, param10, new NineSliceFrame(param12), param8, param16, param3, param11);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

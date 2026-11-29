@@ -198,8 +198,8 @@ final class DialogTransitionPhase {
         try {
           CachedArchiveSource.field_A.closeAllDialogs(0);
           PackedWordDictionary.field_b = new LoginPanel(AwtRasterBuffer.field_d, (String) null, DualLinkNode.field_k, param2, param1);
-          di.field_x = new StandardContentDialog(CachedArchiveSource.field_A, PackedWordDictionary.field_b);
-          CachedArchiveSource.field_A.showDialog(-14579, di.field_x);
+          PasswordFieldPainter.field_x = new StandardContentDialog(CachedArchiveSource.field_A, PackedWordDictionary.field_b);
+          CachedArchiveSource.field_A.showDialog(-14579, PasswordFieldPainter.field_x);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "rb.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

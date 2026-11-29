@@ -55,7 +55,7 @@ final class AccountServiceResult {
             var6 = (String[]) null;
             AccountServiceResult.a(58, 95, (String) null, (String[]) null);
           }
-          MouseWheelInput.field_c = c.field_o;
+          MouseWheelInput.field_c = DelayedGamePacket.field_o;
           if (param1 == 255) {
             stackIn_7_0 = !(PendingControlRequest.field_l >= 13);
             WidgetStateStyle.field_k = PendingIntArrayQuery.createAccountSuccessResult(stackIn_7_0, 102);

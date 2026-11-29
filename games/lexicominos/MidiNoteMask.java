@@ -5,7 +5,7 @@ final class MidiNoteMask extends IntrusiveNode {
     static volatile int field_i;
     byte[] field_h;
 
-    final static SocialContactEntry a(byte param0, String param1) {
+    final static SocialContactEntry findPrimaryContactByName(byte param0, String param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         SocialContactEntry var3 = null;
@@ -26,14 +26,14 @@ final class MidiNoteMask extends IntrusiveNode {
             return null;
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = ProxyAuthenticationRequiredException.a(var6, (byte) -48);
+          var2 = ProxyAuthenticationRequiredException.normalizeAccountName(var6, (byte) -48);
           if (var2 == null) {
             var2 = param1;
           }
           var3 = (SocialContactEntry) (ValidatedTextField.field_P.get((long)var2.hashCode(), true));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_R);
-            var4_ref_String = ProxyAuthenticationRequiredException.a(var7, (byte) -48);
+            var4_ref_String = ProxyAuthenticationRequiredException.normalizeAccountName(var7, (byte) -48);
             if (var4_ref_String == null) {
               var4_ref_String = var3.field_R;
             }

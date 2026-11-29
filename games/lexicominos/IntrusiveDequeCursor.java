@@ -108,9 +108,9 @@ final class IntrusiveDequeCursor {
             stackIn_4_0 = null;
             return (AccountServiceResult) (stackIn_4_0);
           }
-          if (c.field_o == MouseWheelInput.field_c &&
+          if (DelayedGamePacket.field_o == MouseWheelInput.field_c &&
             param1.equals(LoginCredentialsFactory.field_b)) {
-            MouseWheelInput.field_c = c.field_m;
+            MouseWheelInput.field_c = DelayedGamePacket.field_m;
             stackIn_8_0 = WidgetStateStyle.field_k;
             return stackIn_8_0;
           }

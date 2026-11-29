@@ -119,8 +119,8 @@ final class MusicPatch extends IntrusiveNode {
         AccountRequestValue.field_d = false;
         DualLinkNode.field_k = false;
         AccountTextSupport.setAccountDialogResult(param0 ^ -6357, -1);
-        MouseWheelInput.field_c = c.field_m;
-        bk.field_c = c.field_m;
+        MouseWheelInput.field_c = DelayedGamePacket.field_m;
+        AccountCreationState.field_c = DelayedGamePacket.field_m;
         if (param0 != -6399) {
           field_p = (String) null;
         }

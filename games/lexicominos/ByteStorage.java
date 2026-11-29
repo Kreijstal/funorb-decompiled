@@ -155,7 +155,7 @@ abstract class ByteStorage {
         RuntimeException var4 = null;
         var5 = Lexicominos.field_L ? 1 : 0;
         try {
-          bk.field_c = c.field_o;
+          AccountCreationState.field_c = DelayedGamePacket.field_o;
           if (param1 != -6258) {
             field_c = true;
           }

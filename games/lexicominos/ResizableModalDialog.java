@@ -198,7 +198,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           return (IndexedSprite) null;
         }
         IndexedSprite var1 = new IndexedSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[0], StartupLogoRenderer.field_c[0], PendingLookupQuery.field_h[0], IntegerDequeNode.field_m[0], BufferedRandomAccessFile.field_f[0], DualLinkDeque.field_b);
-        GzipDecompressor.a(12428);
+        GzipDecompressor.clearSpriteDecodingBuffers(12428);
         return var1;
     }
 

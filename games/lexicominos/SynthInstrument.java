@@ -304,7 +304,7 @@ final class SynthInstrument {
         this.field_o = param0.readUnsignedShort(-1698573656);
         this.field_y = new AudioFilter();
         this.field_q = new SoundEnvelope();
-        this.field_y.a(param0, this.field_q);
+        this.field_y.decodeFilterParameters(param0, this.field_q);
     }
 
     public static void clearStaticReferences() {

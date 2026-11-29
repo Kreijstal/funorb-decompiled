@@ -128,7 +128,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var5 = this.field_O;
           }
         } else {
-          var5 = gg.field_c;
+          var5 = ConnectedGameState.field_c;
         }
         if (!var5.equals(this.field_u)) {
           this.field_u = var5;

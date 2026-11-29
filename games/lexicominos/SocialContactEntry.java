@@ -71,7 +71,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
               TileDropGraphBuilder.field_a.writePrefixedString((byte) -38, var14);
               TileDropGraphBuilder.field_a.writePrefixedString((byte) -38, var8);
               var15 = (CharSequence) ((Object) param5);
-              TileDropGraphBuilder.field_a.writePrefixedString((byte) -38, ImageProducerRasterBuffer.a(var15, param3 + 30742));
+              TileDropGraphBuilder.field_a.writePrefixedString((byte) -38, ImageProducerRasterBuffer.normalizeAsciiAccountIdentifier(var15, param3 + 30742));
               TileDropGraphBuilder.field_a.writeShort(param3 + 30884, param1);
               TileDropGraphBuilder.field_a.writeByte(param0, -1);
               TileDropGraphBuilder.field_a.writeByte(var9, param3 + 30761);
@@ -140,7 +140,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
                 AgeValidator.field_m = RichTextWidget.field_F;
               } else {
                 EmailLoginCredentials.pollIncomingBytes(AsyncUrlDownload.b(param3 ^ -19296), 10343);
-                NineSliceFrame.field_d = new Boolean(f.a(IntroAnimationDecoder.field_a, 25444));
+                NineSliceFrame.field_d = new Boolean(PendingRankingRequest.readBooleanByte(IntroAnimationDecoder.field_a, 25444));
                 IntroAnimationDecoder.field_a.position = 0;
               }
             }
@@ -163,7 +163,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
             }
           }
           if (RichTextWidget.field_F == AgeValidator.field_m &&
-            NetworkArchiveRequest.d(2)) {
+            NetworkArchiveRequest.pollPacketPayload(2)) {
             if (ArchiveSourceManager.field_d == 255) {
               var9_ref_String = IntroAnimationDecoder.field_a.readNullableString((byte) -49);
               if (var9_ref_String != null) {

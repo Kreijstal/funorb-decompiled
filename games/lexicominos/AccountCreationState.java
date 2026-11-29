@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bk {
+final class AccountCreationState {
     static int field_a;
     static AccountRequestState field_c;
     static int field_b;

@@ -103,14 +103,14 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           if (param4 != this.field_G) {
             if (param4 == this.field_E) {
-              SecondaryNodeDeque.a(false);
+              SecondaryNodeDeque.showAccountCreationPanel(false);
             } else {
               if (param4 == this.field_C) {
                 WidgetStyleProperties.showProgressDialogWithResult(param2 ^ 215535462);
               }
             }
           } else {
-            NetworkArchiveRequest.c(255);
+            NetworkArchiveRequest.showEmptyLoginPanel(255);
           }
           if (param2 == 215535458) {
             return;

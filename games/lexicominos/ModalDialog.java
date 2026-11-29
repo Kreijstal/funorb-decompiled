@@ -132,7 +132,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.field_E = this.field_E + (-1 + (var3 + 8)) / 8;
         }
         if (param0 > -21) {
-          ModalDialog.e((byte) -102);
+          ModalDialog.takeAccountValidationResult((byte) -102);
           if (0 <= var3) {
             if (this.field_E != 0) {
               return false;
@@ -164,12 +164,12 @@ abstract class ModalDialog extends DequeWidgetContainer {
 
     abstract void drawDialogBackground(int param0, byte param1, int param2);
 
-    final static void a(int param0, String param1, float param2) {
+    final static void setStartupProgressText(int param0, String param1, float param2) {
         try {
           PendingLookupQuery.field_j = param1;
           PieceAxisMotion.field_g = param2;
           if (param0 != 16) {
-            ModalDialog.e((byte) 114);
+            ModalDialog.takeAccountValidationResult((byte) 114);
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "al.RA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
@@ -183,7 +183,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static Boolean e(byte param0) {
+    final static Boolean takeAccountValidationResult(byte param0) {
         if (param0 >= -109) {
           return (Boolean) null;
         }

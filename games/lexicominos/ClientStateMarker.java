@@ -8,7 +8,7 @@ final class ClientStateMarker {
         if (param0) {
           ClientStateMarker.getCurrentAccountIdentifier(false);
         }
-        if (bk.field_c == DualLinkNode.field_i) {
+        if (AccountCreationState.field_c == DualLinkNode.field_i) {
           return LocalizedGameTextLoader.field_d;
         }
         if (MouseWheelInput.field_c == DualLinkNode.field_i) {
@@ -80,7 +80,7 @@ final class ClientStateMarker {
         if (param0 != -2) {
           return false;
         }
-        stackIn_8_0 = (DualLinkHashTable.field_h == this) || (this == CachedArchiveSource.field_q) || (gg.field_b == this);
+        stackIn_8_0 = (DualLinkHashTable.field_h == this) || (this == CachedArchiveSource.field_q) || (ConnectedGameState.field_b == this);
         return stackIn_8_0;
     }
 

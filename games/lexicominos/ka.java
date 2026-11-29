@@ -68,7 +68,7 @@ final class ka {
             stackIn_19_0 = 1;
             return stackIn_19_0;
           }
-          if (DualLinkNode.field_i != bk.field_c) {
+          if (DualLinkNode.field_i != AccountCreationState.field_c) {
             stackIn_24_0 = -1;
             return stackIn_24_0;
           }

@@ -18,7 +18,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         throw new RuntimeException();
     }
 
-    final static void c(int param0) {
+    final static void showEmptyLoginPanel(int param0) {
         if (param0 != 255) {
           return;
         }
@@ -26,7 +26,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         ValidatedTextField.replaceAccountPanelWithLogin((byte) 41, (String) null, "");
     }
 
-    final static boolean d(int param0) {
+    final static boolean pollPacketPayload(int param0) {
         if (EmailLoginCredentials.field_c == -1) {
           if (!EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
             return false;
@@ -50,7 +50,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     NetworkArchiveRequest() {
     }
 
-    final static String[] a(String param0, char param1, byte param2) {
+    final static String[] splitStringOnCharacter(String param0, char param1, byte param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -148,7 +148,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             }
           }
           if (param2 != 16) {
-            NetworkArchiveRequest.d(-88);
+            NetworkArchiveRequest.pollPacketPayload(-88);
           }
           stackIn_18_0 = new String(var12, 0, var5);
           return stackIn_18_0;

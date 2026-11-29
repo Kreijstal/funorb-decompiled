@@ -26,7 +26,7 @@ final class ChatMessage {
           if (vl.field_b != 2) {
             return 0;
           }
-          if (dj.a((byte) 79, this.field_j)) {
+          if (RankingRequestQueue.hasSecondaryContactByName((byte) 79, this.field_j)) {
             return 1;
           }
           return 0;
@@ -74,7 +74,7 @@ final class ChatMessage {
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], PendingLookupQuery.field_h[var2], IntegerDequeNode.field_m[var2], var16));
           }
         }
-        GzipDecompressor.a(12428);
+        GzipDecompressor.clearSpriteDecodingBuffers(12428);
         return var1;
     }
 

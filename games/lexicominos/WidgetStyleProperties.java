@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class WidgetStyleProperties extends cf {
+class WidgetStyleProperties extends WidgetStyleBase {
     private int field_ab;
     private int field_bb;
     private boolean field_M;
@@ -70,7 +70,7 @@ class WidgetStyleProperties extends cf {
             var4 = param1.substring(1 + var2_int);
             var5 = EmailLocalPartValidator.validateEmailLocalPart(var3, (byte) 111);
             if (var5 == null) {
-              return ArchiveIndex.a(var4, -101);
+              return ArchiveIndex.validateEmailDomain(var4, -101);
             }
             stackIn_14_0 = var5;
             return stackIn_14_0;
@@ -112,7 +112,7 @@ class WidgetStyleProperties extends cf {
           if (param0.length() == 0) {
             return true;
           }
-          if (KeyboardInputHandler.a((byte) -126, param0, param1)) {
+          if (KeyboardInputHandler.containsTextOrReverse((byte) -126, param0, param1)) {
             return false;
           }
           if (ReflectionCheckRequest.containsNameOrReverseAfterRemovingSeparator(param0, param1, 95)) {

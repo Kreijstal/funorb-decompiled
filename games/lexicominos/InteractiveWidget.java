@@ -110,11 +110,11 @@ class InteractiveWidget extends UiWidget {
           super.updatePointer(param0, param1, param2, param3);
           if (this.field_h != 0 &&
             this.field_h != RasterState.field_o) {
-            if (this.containsPointer(ResourceArchive.field_e, bk.field_b, param3, param2, (byte) -115) &&
+            if (this.containsPointer(ResourceArchive.field_e, AccountCreationState.field_b, param3, param2, (byte) -115) &&
               RasterState.field_o == 0) {
-              this.activateFromInput(-23287, -param2 + ResourceArchive.field_e, this.field_h, bk.field_b - param3);
+              this.activateFromInput(-23287, -param2 + ResourceArchive.field_e, this.field_h, AccountCreationState.field_b - param3);
             }
-            this.pointerReleased(param1, bk.field_b, param2, 0, param3, ResourceArchive.field_e);
+            this.pointerReleased(param1, AccountCreationState.field_b, param2, 0, param3, ResourceArchive.field_e);
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "kf.FA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -206,7 +206,7 @@ class InteractiveWidget extends UiWidget {
         }
         SliderWidgetPainter.field_c = IntroAnimationDecoder.field_a.readString(false);
         CharSequence var2 = (CharSequence) ((Object) SliderWidgetPainter.field_c);
-        MusicPatchNode.field_t = ProxyAuthenticationRequiredException.a(var2, (byte) -48);
+        MusicPatchNode.field_t = ProxyAuthenticationRequiredException.normalizeAccountName(var2, (byte) -48);
     }
 
     InteractiveWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {

@@ -101,7 +101,7 @@ class RichTextWidget extends InteractiveWidget {
           super.updatePointer(param0, param1, param2, param3);
           this.field_I = null;
           if (this.field_m) {
-            var5_int = -this.field_t - param3 + bk.field_b;
+            var5_int = -this.field_t - param3 + AccountCreationState.field_b;
             var6 = -this.field_o + ResourceArchive.field_e - param2;
             this.field_I = this.findHotspotAt(var6, false, var5_int);
           }
@@ -195,7 +195,7 @@ class RichTextWidget extends InteractiveWidget {
         return null;
     }
 
-    final static boolean a(boolean param0, CharSequence param1) {
+    final static boolean isDecimalInteger(boolean param0, CharSequence param1) {
         RuntimeException var2 = null;
         int stackIn_4_0 = 0;
         boolean stackIn_5_1 = false;
@@ -238,7 +238,7 @@ class RichTextWidget extends InteractiveWidget {
             return false;
           }
           var4 = (CharSequence) null;
-          RichTextWidget.a(false, (CharSequence) null);
+          RichTextWidget.isDecimalInteger(false, (CharSequence) null);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

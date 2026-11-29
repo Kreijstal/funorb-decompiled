@@ -59,11 +59,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         if (param0) {
           return (AccountServiceResult) null;
         }
-        if (bk.field_c == c.field_m) {
+        if (AccountCreationState.field_c == DelayedGamePacket.field_m) {
           throw new IllegalStateException();
         }
-        if (c.field_o == bk.field_c) {
-          bk.field_c = c.field_m;
+        if (DelayedGamePacket.field_o == AccountCreationState.field_c) {
+          AccountCreationState.field_c = DelayedGamePacket.field_m;
           return ValidationStatusWidget.field_T;
         }
         return null;

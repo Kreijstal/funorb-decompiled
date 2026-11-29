@@ -65,7 +65,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static int a(NetworkGameClient param0, boolean param1, int param2) {
+    final static int pollAccountMenuActions(NetworkGameClient param0, boolean param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -92,7 +92,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeAsciiAccountIdentifier(CharSequence param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -184,7 +184,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static int a(byte param0) {
+    final static int getInitialLoadingPercent(byte param0) {
         if (param0 < 73) {
           return 125;
         }
@@ -215,10 +215,10 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           if (!GzipDecompressor.field_a.tryLoadGroupByName("commonui", 10762)) {
             return 80;
           }
-          if (!ej.field_d.ensureIndexLoaded(108)) {
+          if (!ReflectionCheckReplyWriter.field_d.ensureIndexLoaded(108)) {
             return 82;
           }
-          if (!ej.field_d.tryLoadAllGroups((byte) 119)) {
+          if (!ReflectionCheckReplyWriter.field_d.tryLoadAllGroups((byte) 119)) {
             return 86;
           }
         } else {
@@ -234,10 +234,10 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           if (!GzipDecompressor.field_a.tryLoadGroupByName("commonui", 10762)) {
             return 60;
           }
-          if (!ej.field_d.ensureIndexLoaded(-84)) {
+          if (!ReflectionCheckReplyWriter.field_d.ensureIndexLoaded(-84)) {
             return 70;
           }
-          if (!ej.field_d.tryLoadAllGroups((byte) 23)) {
+          if (!ReflectionCheckReplyWriter.field_d.tryLoadAllGroups((byte) 23)) {
             return 80;
           }
         }

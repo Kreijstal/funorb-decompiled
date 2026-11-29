@@ -15,7 +15,7 @@ final class StartupLogoRenderer {
         }
         try {
           GradientPanelPainter.field_v = param1;
-          BufferedSocket.f(72);
+          BufferedSocket.drawGameOverlayFrame(72);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "rg.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -109,10 +109,10 @@ final class StartupLogoRenderer {
           var7Lifetime1 = 0;
           var8Lifetime1 = LoginMethod.sampleFixedPointSine(var6Lifetime1, (byte) 30) >> 8;
           var9Lifetime1 = DequeWidgetContainer.sampleFixedPointCosine(-95, var6Lifetime1) >> 8;
-          if (-1 != bk.field_b &&
+          if (-1 != AccountCreationState.field_b &&
             ResourceArchive.field_e != -1) {
             var8Lifetime1 = -ResourceArchive.field_e + 240;
-            var7Lifetime1 = bk.field_b - 320;
+            var7Lifetime1 = AccountCreationState.field_b - 320;
             var9Lifetime1 = -128;
           }
           var10 = 256.0 / Math.sqrt((double)(var8Lifetime1 * var8Lifetime1 + (var7Lifetime1 * var7Lifetime1 + var9Lifetime1 * var9Lifetime1)));
@@ -139,7 +139,7 @@ final class StartupLogoRenderer {
             for (var18 = 0; var18 < 3; var18++) {
               WordBoardDictionary.field_l[var18] = WordBoardDictionary.field_l[var18] + HyperlinkWidgetPainter.field_f[var15][var18];
             }
-            MouseInputHandler.a(WordBoardDictionary.field_l, true, RadialSelectorWidget.field_M, false, false, var17, (byte) -58);
+            MouseInputHandler.projectMeshAndBucketFaces(WordBoardDictionary.field_l, true, RadialSelectorWidget.field_M, false, false, var17, (byte) -58);
             LitMeshRenderer.drawLitMeshFaces(var13Lifetime1, var7Lifetime1, var8Lifetime1, var12Lifetime1, var14, var9Lifetime1, (byte) -116, var17);
           }
           return;

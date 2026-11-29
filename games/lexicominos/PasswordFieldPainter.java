@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class di extends GradientPanelPainter {
+final class PasswordFieldPainter extends GradientPanelPainter {
     static String field_y;
     static StandardContentDialog field_x;
 
-    di(int param0) {
+    PasswordFieldPainter(int param0) {
         this(ResizableModalDialog.field_Q, param0);
     }
 
@@ -26,7 +26,7 @@ final class di extends GradientPanelPainter {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 349) {
-            di.clearStaticReferences(false);
+            PasswordFieldPainter.clearStaticReferences(false);
           }
           stackIn_3_0 = GameMusicSelector.repeatCharacter('*', param1.field_u.length(), (byte) 67);
           return stackIn_3_0;
@@ -44,7 +44,7 @@ final class di extends GradientPanelPainter {
         }
     }
 
-    private di(BitmapFont param0, int param1) {
+    private PasswordFieldPainter(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 

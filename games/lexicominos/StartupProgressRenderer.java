@@ -75,7 +75,7 @@ final class StartupProgressRenderer {
             }
             if (param3) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, AccountCreationResultPanel.field_sb, bk.field_d);
+              var9.fillRect(0, 0, AccountCreationResultPanel.field_sb, AccountCreationState.field_d);
             }
             if (param4 == null) {
               param4 = new java.awt.Color(140, 17, 17);
@@ -97,12 +97,12 @@ final class StartupProgressRenderer {
               }
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (-(param2.length() * 6) + 304) / 2, 22);
-              var9.drawImage(ArchiveNetworkClient.field_g, -152 + AccountCreationResultPanel.field_sb / 2, bk.field_d / 2 - 18, (java.awt.image.ImageObserver) null);
+              var9.drawImage(ArchiveNetworkClient.field_g, -152 + AccountCreationResultPanel.field_sb / 2, AccountCreationState.field_d / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
               var7 = AccountCreationResultPanel.field_sb / 2 - 152;
-              var8 = bk.field_d / 2 - 18;
+              var8 = AccountCreationState.field_d / 2 - 18;
               var9.setColor(param4);
               var9.drawRect(var7, var8, 303, 33);
               var9.fillRect(2 + var7, var8 + 2, 3 * param0, 30);
@@ -116,7 +116,7 @@ final class StartupProgressRenderer {
             if (null != TileDropGraphBuilder.field_c) {
               var9.setFont(FullscreenExitController.field_a);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(TileDropGraphBuilder.field_c, AccountCreationResultPanel.field_sb / 2 - 6 * TileDropGraphBuilder.field_c.length() / 2, bk.field_d / 2 - 26);
+              var9.drawString(TileDropGraphBuilder.field_c, AccountCreationResultPanel.field_sb / 2 - 6 * TileDropGraphBuilder.field_c.length() / 2, AccountCreationState.field_d / 2 - 26);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

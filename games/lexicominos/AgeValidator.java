@@ -98,7 +98,7 @@ final class AgeValidator extends TextFieldValidator {
             field_m = (ClientStateMarker) null;
           }
           var4 = (CharSequence) ((Object) param1);
-          if (!RichTextWidget.a(false, var4)) {
+          if (!RichTextWidget.isDecimalInteger(false, var4)) {
             stackIn_4_0 = AccountTextSupport.field_b;
             return stackIn_4_0;
           }

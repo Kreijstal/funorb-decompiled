@@ -49,11 +49,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (!GzipDecompressor.field_a.tryLoadGroupByName("commonui", 10762)) {
           return TintedButtonPainter.field_t + " - " + GzipDecompressor.field_a.getGroupLoadPercentByName("commonui", (byte) 118) + "%";
         }
-        if (!ej.field_d.ensureIndexLoaded(-116)) {
+        if (!ReflectionCheckReplyWriter.field_d.ensureIndexLoaded(-116)) {
           return LoginCredentialsFactory.field_c;
         }
-        if (!ej.field_d.tryLoadAllGroups((byte) -114)) {
-          return ProxyAuthenticationRequiredException.field_c + " - " + ej.field_d.getArchiveLoadPercent(false) + "%";
+        if (!ReflectionCheckReplyWriter.field_d.tryLoadAllGroups((byte) -114)) {
+          return ProxyAuthenticationRequiredException.field_c + " - " + ReflectionCheckReplyWriter.field_d.getArchiveLoadPercent(false) + "%";
         }
         return IntrusiveDequeCursor.field_b;
     }

@@ -32,7 +32,7 @@ final class GzipDecompressor {
           Throwable decompiledCaughtException = null;
           try {
             if (param0 != 8) {
-              GzipDecompressor.a(-58);
+              GzipDecompressor.clearSpriteDecodingBuffers(-58);
             }
             if (param2.payload[param2.position] == 31 &&
               -117 == param2.payload[param2.position + 1]) {
@@ -93,7 +93,7 @@ final class GzipDecompressor {
         this(-1, 1000000, 1000000);
     }
 
-    final static void a(int param0) {
+    final static void clearSpriteDecodingBuffers(int param0) {
         SingleChildWidgetContainer.field_x = null;
         StartupLogoRenderer.field_c = null;
         DualLinkDeque.field_b = null;

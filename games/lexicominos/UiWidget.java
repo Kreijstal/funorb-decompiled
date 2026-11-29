@@ -347,7 +347,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(ResourceArchive.field_e, bk.field_b, param3, param2, (byte) -65) ? 1 : 0;
+          var5_int = this.containsPointer(ResourceArchive.field_e, AccountCreationState.field_b, param3, param2, (byte) -65) ? 1 : 0;
           stackIn_3_0 = (this.field_m) ? 0 : 1;
           if (stackIn_3_0 == var5_int) {
             stackIn_8_1 = (var5_int != 0);
@@ -518,7 +518,7 @@ class UiWidget extends IntrusiveNode {
             if (0 == NetworkGameClient.field_z) {
               if (0 == RasterState.field_o &&
                 0 != ArchiveSourceManager.field_f) {
-                this.pointerReleased(this, bk.field_b, param2, 0, param0, ResourceArchive.field_e);
+                this.pointerReleased(this, AccountCreationState.field_b, param2, 0, param0, ResourceArchive.field_e);
                 var8 = ArchiveRequest.field_t;
                 var6 = var8;
                 if (var8 != null) {
@@ -546,7 +546,7 @@ class UiWidget extends IntrusiveNode {
               HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
               return param1;
             }
-            this.pointerReleased(this, bk.field_b, param2, 0, param0, ResourceArchive.field_e);
+            this.pointerReleased(this, AccountCreationState.field_b, param2, 0, param0, ResourceArchive.field_e);
             var10 = ArchiveRequest.field_t;
             var6Lifetime2 = var10;
             if (var10 != null) {
@@ -559,7 +559,7 @@ class UiWidget extends IntrusiveNode {
             HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
             return param1;
           }
-          this.handleWheel(bk.field_b, param0, ResourceArchive.field_e, param2, this, -29771, FloatingScoreLabel.field_l);
+          this.handleWheel(AccountCreationState.field_b, param0, ResourceArchive.field_e, param2, this, -29771, FloatingScoreLabel.field_l);
         }
         if (0 == NetworkGameClient.field_z) {
           if (0 != RasterState.field_o) {
@@ -572,7 +572,7 @@ class UiWidget extends IntrusiveNode {
             HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
             return param1;
           }
-          this.pointerReleased(this, bk.field_b, param2, 0, param0, ResourceArchive.field_e);
+          this.pointerReleased(this, AccountCreationState.field_b, param2, 0, param0, ResourceArchive.field_e);
           var11 = ArchiveRequest.field_t;
           var6Lifetime1 = var11;
           if (var11 != null) {
@@ -602,7 +602,7 @@ class UiWidget extends IntrusiveNode {
                 HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
                 return param1;
               }
-              this.pointerReleased(this, bk.field_b, param2, 0, param0, ResourceArchive.field_e);
+              this.pointerReleased(this, AccountCreationState.field_b, param2, 0, param0, ResourceArchive.field_e);
               var12 = ArchiveRequest.field_t;
               if (var12 != null) {
                 if (var12.field_r instanceof WidgetDropListener) {
@@ -626,7 +626,7 @@ class UiWidget extends IntrusiveNode {
           HighScoreTable.updateTooltipState(0, this.getTooltipText(param3 - 2));
           return param1;
         }
-        this.pointerReleased(this, bk.field_b, param2, 0, param0, ResourceArchive.field_e);
+        this.pointerReleased(this, AccountCreationState.field_b, param2, 0, param0, ResourceArchive.field_e);
         var13 = ArchiveRequest.field_t;
         if (var13 != null) {
           if (var13.field_r instanceof WidgetDropListener) {

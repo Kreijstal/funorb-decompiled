@@ -85,10 +85,10 @@ final class PackedWordDictionary {
         if (FullscreenExitController.field_b) {
           return null;
         }
-        if (dj.field_b > CachedArchiveSource.field_m) {
+        if (RankingRequestQueue.field_b > CachedArchiveSource.field_m) {
           return null;
         }
-        if (!(DefaultTextWidgetRenderer.field_j + dj.field_b <= CachedArchiveSource.field_m)) {
+        if (!(DefaultTextWidgetRenderer.field_j + RankingRequestQueue.field_b <= CachedArchiveSource.field_m)) {
           return PendingHighScoreSubmission.field_p;
         }
         return null;
@@ -131,7 +131,7 @@ final class PackedWordDictionary {
           var3[var4_int] = DualLinkDeque.field_b[vg.bitwiseAnd(255, (int) var2[var4_int])];
         }
         RgbSprite var4 = new RgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[0], StartupLogoRenderer.field_c[0], PendingLookupQuery.field_h[0], IntegerDequeNode.field_m[0], var3);
-        GzipDecompressor.a(12428);
+        GzipDecompressor.clearSpriteDecodingBuffers(12428);
         return var4;
     }
 

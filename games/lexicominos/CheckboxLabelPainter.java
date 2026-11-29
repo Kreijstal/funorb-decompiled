@@ -129,9 +129,9 @@ final class CheckboxLabelPainter implements WidgetRenderer {
           !(param1 + param2 <= LitMeshRenderer.field_a.length)) {
           LitMeshRenderer.field_a = new int[(param2 + param1) * 2];
         }
-        if (null == f.field_h ||
-          !(f.field_h.length >= param2)) {
-          f.field_h = new boolean[param2 * 2];
+        if (null == PendingRankingRequest.field_h ||
+          !(PendingRankingRequest.field_h.length >= param2)) {
+          PendingRankingRequest.field_h = new boolean[param2 * 2];
         }
         DisplayNameSelectionPanel.field_D = 2147483647;
         AlternateBase37LoginCredentials.field_o = 0;

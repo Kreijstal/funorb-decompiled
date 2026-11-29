@@ -246,7 +246,7 @@ final class WidgetStateStyle {
 
     final static void resendQueuedLookupRequests(int param0, int param1) {
         int var3 = 0;
-        f var4 = null;
+        PendingRankingRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Lexicominos.field_L ? 1 : 0;
@@ -254,10 +254,10 @@ final class WidgetStateStyle {
           if (param1 != -1) {
             return;
           }
-          var4 = (f) (dj.field_c.beginForward(true));
+          var4 = (PendingRankingRequest) (RankingRequestQueue.field_c.beginForward(true));
           while (var4 != null) {
-            ProxySocketConnector.a(18391, param0, var4);
-            var4 = (f) (dj.field_c.nextForward(2));
+            ProxySocketConnector.writeRankingRequestPacket(18391, param0, var4);
+            var4 = (PendingRankingRequest) (RankingRequestQueue.field_c.nextForward(2));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

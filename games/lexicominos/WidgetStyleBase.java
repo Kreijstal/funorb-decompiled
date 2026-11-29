@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class cf extends DualLinkNode {
+class WidgetStyleBase extends DualLinkNode {
     final static boolean isAccountNameSeparator(char param0, byte param1) {
         if (param1 != 78) {
-          cf.getPendingAccountPagePath(5);
+          WidgetStyleBase.getPendingAccountPagePath(5);
           if (160 == param0) {
             return true;
           }
@@ -39,7 +39,7 @@ class cf extends DualLinkNode {
           NodeHashTableIterator.calculateAndApplyTileDropOffsets(param0.field_w, 0, param0.field_F);
           if (param1 != 50) {
             WordBoard var3 = (WordBoard) null;
-            cf.dropUnsupportedBoardTiles((WordBoard) null, (byte) -22);
+            WidgetStyleBase.dropUnsupportedBoardTiles((WordBoard) null, (byte) -22);
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "cf.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -53,7 +53,7 @@ class cf extends DualLinkNode {
         return ArchiveRequest.field_q;
     }
 
-    cf() {
+    WidgetStyleBase() {
     }
 
     static {

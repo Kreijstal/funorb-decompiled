@@ -40,7 +40,7 @@ final class ArchiveSourceManager {
                 ArchiveSourceManager.resetStaticState(2);
               }
               var4 = (String) (JavaScriptBridge.callWithoutArguments(true, param0, "getcookies"));
-              var5 = NetworkArchiveRequest.a(var4, ';', (byte) -125);
+              var5 = NetworkArchiveRequest.splitStringOnCharacter(var4, ';', (byte) -125);
               for (var6 = 0; var5.length > var6; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&

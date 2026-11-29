@@ -9,7 +9,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static String field_c;
     static String field_b;
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String normalizeAccountName(CharSequence param0, byte param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;
@@ -35,14 +35,14 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var2_int = 0;
           var3 = param0.length();
           while (var2_int < var3) {
-            if (cf.isAccountNameSeparator(param0.charAt(var2_int), (byte) 78)) {
+            if (WidgetStyleBase.isAccountNameSeparator(param0.charAt(var2_int), (byte) 78)) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (cf.isAccountNameSeparator(param0.charAt(var3 - 1), (byte) 78)) {
+            if (WidgetStyleBase.isAccountNameSeparator(param0.charAt(var3 - 1), (byte) 78)) {
               var3--;
               continue;
             }
@@ -91,7 +91,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeSingleByteRequest(int param0, int param1) {
         BitPacketBuffer var2 = SpriteGeometry.field_q;
         var2.writeCipheredByte(param0, 0);
         var2.writeByte(1, -1);

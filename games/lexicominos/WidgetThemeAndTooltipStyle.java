@@ -71,7 +71,7 @@ final class WidgetThemeAndTooltipStyle {
           }
           var5[4] = (RgbSprite) ((Object) var19);
           var4.createStateStyle(false, 4).setFlushPreviousLayer(true, 124).setFrameSprites((byte) -105, var5);
-          var4.createStateStyle(false, 5).setFrameSprites((byte) -105, c.a(0, 65793, 0, 0, 84)).setFlushPreviousLayer(true, 116).setTextColor(-1, (byte) -116);
+          var4.createStateStyle(false, 5).setFrameSprites((byte) -105, DelayedGamePacket.buildThinBorderFrameSprites(0, 65793, 0, 0, 84)).setFlushPreviousLayer(true, 116).setTextColor(-1, (byte) -116);
           this.field_f = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulSpriteWidgetStyle(var4, true);
           var6.field_p = 0;

@@ -24,7 +24,7 @@ final class BoundedRandomAccessFile {
           return;
         }
         CharSequence var5 = (CharSequence) null;
-        BoundedRandomAccessFile.a((CharSequence) null, 115);
+        BoundedRandomAccessFile.getDisplayNameFormatError((CharSequence) null, 115);
     }
 
     final void write(int param0, int param1, byte[] param2, int param3) throws IOException {
@@ -75,7 +75,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static int a(byte param0) {
+    final static int pollStartupNetwork(byte param0) {
         if (param0 <= 98) {
           return -34;
         }
@@ -95,14 +95,14 @@ final class BoundedRandomAccessFile {
           return;
         }
         CharSequence var3 = (CharSequence) null;
-        BoundedRandomAccessFile.a((CharSequence) null, -68);
+        BoundedRandomAccessFile.getDisplayNameFormatError((CharSequence) null, -68);
         if (this.field_c != null) {
           this.field_c.close();
           this.field_c = null;
         }
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String getDisplayNameFormatError(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

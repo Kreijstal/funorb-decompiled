@@ -29,7 +29,7 @@ final class OverlayMenuInput {
             }
             var2 = 1;
           }
-          RichTextWidget.field_H.updatePointerSelection(MusicPatchEnvelope.a(LoginCredentialsFactory.field_a, param0 + 59719, ProxyAuthenticationRequiredException.field_a), MusicPatchEnvelope.a(bk.field_b, 29532, ResourceArchive.field_e), param0 ^ -30202);
+          RichTextWidget.field_H.updatePointerSelection(MusicPatchEnvelope.a(LoginCredentialsFactory.field_a, param0 + 59719, ProxyAuthenticationRequiredException.field_a), MusicPatchEnvelope.a(AccountCreationState.field_b, 29532, ResourceArchive.field_e), param0 ^ -30202);
           if (RichTextWidget.field_H.isClickOrConfirmRequested(true)) {
             var1_int = 1;
           }

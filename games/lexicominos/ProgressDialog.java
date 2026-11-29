@@ -208,7 +208,7 @@ final class ProgressDialog extends ResizableModalDialog {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            ej.a(-17, var1);
+            ReflectionCheckReplyWriter.writeReflectionCheckReply(-17, var1);
             SpriteGeometry.field_q.backpatchByteLength(-var2 + var1.position, (byte) -125);
           }
           return;

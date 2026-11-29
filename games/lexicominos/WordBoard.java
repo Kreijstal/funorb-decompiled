@@ -285,10 +285,10 @@ final class WordBoard {
               if (2 == DebouncedFieldValidator.field_e) {
                 this.field_w[2][6] = ProxySocketConnector.field_d.charAt(2);
               }
-              this.field_w[3][3] = c.field_n.charAt(0);
-              this.field_w[3][4] = c.field_n.charAt(1);
-              this.field_w[3][5] = c.field_n.charAt(2);
-              this.field_g = new FallingLetterPiece(this, 3, new char[]{c.field_n.charAt(4), c.field_n.charAt(3), (char)67, (char)80});
+              this.field_w[3][3] = DelayedGamePacket.field_n.charAt(0);
+              this.field_w[3][4] = DelayedGamePacket.field_n.charAt(1);
+              this.field_w[3][5] = DelayedGamePacket.field_n.charAt(2);
+              this.field_g = new FallingLetterPiece(this, 3, new char[]{DelayedGamePacket.field_n.charAt(4), DelayedGamePacket.field_n.charAt(3), (char)67, (char)80});
             } else {
               if (param1 == 3) {
                 var15 = new String[]{"NZ          ", " ST      NO ", " DTCCG  IA E", "  O  FA EQNO", " OKSG NTA S ", "SM    B  ED ", "RT    LS D  ", " P AN  LCW  ", " RS AD LTZ  ", "  L  LHA AXF", "  L    ECZ  ", "  SI  LWMLE ", "   C GW TPS ", "ESJSI DO NB ", "E  SD  W Z  ", "DE AWO ORRST", "LP  B ZDDICN"};
@@ -1001,7 +1001,7 @@ final class WordBoard {
           }
           var4Lifetime1 = (IntegerDequeNode) (this.field_y.nextForward(2));
         }
-        cf.dropUnsupportedBoardTiles(this, (byte) 50);
+        WidgetStyleBase.dropUnsupportedBoardTiles(this, (byte) 50);
         return;
     }
 
@@ -1526,7 +1526,7 @@ final class WordBoard {
                   !AccountRequestState.a((byte) -115) &&
                   this.field_b == -1 &&
                   !this.field_h) {
-                  AccountRequestState.field_d = GrowableIntArray.a(65526, 9, this.field_i, 3, this.field_f, (byte) 56, this.field_R, new int[]{64 * this.field_J + this.field_m.field_i}, this.field_a);
+                  AccountRequestState.field_d = GrowableIntArray.queueHighScoreSubmission(65526, 9, this.field_i, 3, this.field_f, (byte) 56, this.field_R, new int[]{64 * this.field_J + this.field_m.field_i}, this.field_a);
                 }
                 GameMusicSelector.switchToGameMusicTrack(0, 1000000, 7, true);
               }

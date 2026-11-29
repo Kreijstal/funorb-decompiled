@@ -57,7 +57,7 @@ final class IntHashTable {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasLiveGameSocket(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 1) {
           return false;
@@ -66,7 +66,7 @@ final class IntHashTable {
         return stackIn_6_0;
     }
 
-    final static RgbSprite[] a(int param0, RgbSprite param1) {
+    final static RgbSprite[] buildRotatedTileSprites(int param0, RgbSprite param1) {
         int var3 = 0;
         RgbSprite[] var2 = null;
         RuntimeException var2_ref = null;
@@ -152,8 +152,8 @@ final class IntHashTable {
         }
     }
 
-    final static String b(int param0) {
-        if (bk.field_c == DualLinkNode.field_i) {
+    final static String getAccountEmail(int param0) {
+        if (AccountCreationState.field_c == DualLinkNode.field_i) {
           return PendingGameSubmission.field_k;
         }
         if (param0 != 1) {

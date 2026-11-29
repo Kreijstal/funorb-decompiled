@@ -20,7 +20,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     public static boolean field_n;
 
     public final void start() {
-        if (c.field_j != this ||
+        if (DelayedGamePacket.field_j != this ||
           MouseWheelInput.field_d) {
           return;
         }
@@ -75,7 +75,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           var9 = Lexicominos.field_L ? 1 : 0;
           try {
             try {
-              if (null != c.field_j) {
+              if (null != DelayedGamePacket.field_j) {
                 StatefulSpriteWidgetStyle.field_u = StatefulSpriteWidgetStyle.field_u + 1;
                 if (3 > StatefulSpriteWidgetStyle.field_u) {
                   this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
@@ -85,9 +85,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 return;
               }
               ClientCanvasRenderer.field_c = 0;
-              bk.field_d = param3;
+              AccountCreationState.field_d = param3;
               TextHotspotBounds.field_m = param3;
-              c.field_j = this;
+              DelayedGamePacket.field_j = this;
               LoginCredentialsFactory.field_e = 0;
               AccountCreationResultPanel.field_sb = param2;
               MenuSelectionInput.field_j = param2;
@@ -144,7 +144,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException runtimeException = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (c.field_j == this &&
+          if (DelayedGamePacket.field_j == this &&
             !MouseWheelInput.field_d) {
             rf.field_a = 4000L + rf.correctedCurrentTimeMillis(0);
             return;
@@ -216,8 +216,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Object var6 = null;
         try {
           var2_long = rf.correctedCurrentTimeMillis(param0 - 1);
-          var4 = f.field_i[MeshDepthBuckets.field_c];
-          f.field_i[MeshDepthBuckets.field_c] = var2_long;
+          var4 = PendingRankingRequest.field_i[MeshDepthBuckets.field_c];
+          PendingRankingRequest.field_i[MeshDepthBuckets.field_c] = var2_long;
           MeshDepthBuckets.field_c = 31 & MeshDepthBuckets.field_c + param0;
           if (var4 != 0L &&
             var4 < var2_long) {
@@ -307,7 +307,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.awt.Rectangle var2 = null;
         RuntimeException var2_ref = null;
         try {
-          if (this == c.field_j &&
+          if (this == DelayedGamePacket.field_j &&
             !MouseWheelInput.field_d) {
             SectorCacheStore.field_b = true;
             if (TileLetterRenderer.field_a &&
@@ -390,7 +390,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               var2 = ProxyAuthenticationRequiredException.field_d;
               if (var4 != 0) {
                 if (ArchiveSourceManager.field_b == null) {
-                  var2 = c.field_j;
+                  var2 = DelayedGamePacket.field_j;
                   var2 = ArchiveSourceManager.field_b;
                 } else {
                   var2 = ArchiveSourceManager.field_b;
@@ -398,7 +398,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
             } else {
               if (ArchiveSourceManager.field_b == null) {
-                var2 = c.field_j;
+                var2 = DelayedGamePacket.field_j;
                 if (var4 != 0) {
                   var2 = ArchiveSourceManager.field_b;
                 }
@@ -410,7 +410,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           CachedArchiveSource.field_y = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) CachedArchiveSource.field_y));
-          CachedArchiveSource.field_y.setSize(AccountCreationResultPanel.field_sb, bk.field_d);
+          CachedArchiveSource.field_y.setSize(AccountCreationResultPanel.field_sb, AccountCreationState.field_d);
           CachedArchiveSource.field_y.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == ProxyAuthenticationRequiredException.field_d);
           if (!decompiledSharedTail0) {
@@ -443,7 +443,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException runtimeException = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this == c.field_j &&
+          if (this == DelayedGamePacket.field_j &&
             !MouseWheelInput.field_d) {
             rf.field_a = rf.correctedCurrentTimeMillis(0);
             BufferedSocket.sleepMillis(0, 5000L);
@@ -617,7 +617,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (RichTextWidget.a(false, (CharSequence) ((Object) var4)) &&
+                      if (RichTextWidget.isDecimalInteger(false, (CharSequence) ((Object) var4)) &&
                         !(ArchiveRequest.a((byte) 117, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage("wrongjava", 68);
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -661,7 +661,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
               }
               if (decompiledFrameRemainder3) {
-                var1 = c.field_j;
+                var1 = DelayedGamePacket.field_j;
                 if (null != ArchiveSourceManager.field_b) {
                   var1 = ArchiveSourceManager.field_b;
                 }
@@ -676,7 +676,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 IntrusiveNodeHashTable.recordMaximumHeapMegabytes((byte) 114);
                 this.f(467);
-                TintedButtonPainter.field_B = AccountRegistrationPanel.a(bk.field_d, (byte) 99, AccountCreationResultPanel.field_sb, (java.awt.Component) ((Object) CachedArchiveSource.field_y));
+                TintedButtonPainter.field_B = AccountRegistrationPanel.a(AccountCreationState.field_d, (byte) 99, AccountCreationResultPanel.field_sb, (java.awt.Component) ((Object) CachedArchiveSource.field_y));
                 this.initializeClient(false);
                 SecondaryNodeDeque.field_a = TintedButtonPainter.createFrameClock(65476);
                 do {
@@ -784,7 +784,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (fieldTemp$1 > 50) {
             SectorCacheStore.field_b = true;
             MusicPatch.field_o = MusicPatch.field_o - 50;
-            CachedArchiveSource.field_y.setSize(AccountCreationResultPanel.field_sb, bk.field_d);
+            CachedArchiveSource.field_y.setSize(AccountCreationResultPanel.field_sb, AccountCreationState.field_d);
             CachedArchiveSource.field_y.setVisible(true);
             boolean decompiledSharedTail0 = (null != ProxyAuthenticationRequiredException.field_d &&
               DraggableWidgetContainer.field_G == null);

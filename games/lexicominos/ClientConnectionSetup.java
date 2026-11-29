@@ -45,11 +45,11 @@ final class ClientConnectionSetup {
           try {
             IntroAnimationDecoder.field_a = new BitPacketBuffer(param8);
             SpriteGeometry.field_q = new BitPacketBuffer(param11);
-            bk.field_a = param12;
+            AccountCreationState.field_a = param12;
             GameAppletShell.field_c = param4;
             ua.field_a = param5;
             vl.field_a = param1;
-            fa.field_a = param0;
+            LoginSessionState.field_a = param0;
             AccountNameAvailabilityValidator.field_n = param10;
             DisplayModeController.field_b = param6;
             IntroAnimationDecoder.field_b = param7;

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ej {
+final class ReflectionCheckReplyWriter {
     static LoginCredentialKind field_a;
     static RgbSprite[] field_b;
     static ResourceArchive field_d;
@@ -19,7 +19,7 @@ final class ej {
         field_d = null;
     }
 
-    final static void a(int param0, BitPacketBuffer param1) {
+    final static void writeReflectionCheckReply(int param0, BitPacketBuffer param1) {
         try {
           int var5 = 0;
           int var10_int = 0;

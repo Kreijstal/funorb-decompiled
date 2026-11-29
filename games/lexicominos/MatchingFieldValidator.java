@@ -50,14 +50,14 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearCountryListRequest(int param0) {
         field_m = null;
         if (param0 != -17779) {
-          MatchingFieldValidator.f(98);
+          MatchingFieldValidator.hasStartupMarkerCookie(98);
         }
     }
 
-    final static boolean f(int param0) {
+    final static boolean hasStartupMarkerCookie(int param0) {
         if (param0 != 256) {
           field_m = (AsyncUrlDownload) null;
         }
@@ -111,7 +111,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setSoundEffectsVolume(int param0, int param1) {
         int var3 = 0;
         PcmSampleStream[] var2 = null;
         PcmSampleStream var2_ref = null;
@@ -151,7 +151,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendPendingHighScoreRequests(int param0, byte param1) {
         int var3 = 0;
         HighScoreTable var4 = null;
         PendingHighScoreSubmission var5 = null;

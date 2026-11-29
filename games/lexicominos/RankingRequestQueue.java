@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dj {
+final class RankingRequestQueue {
     static IntrusiveDeque field_c;
     static int field_b;
     static String field_a;
@@ -12,7 +12,7 @@ final class dj {
         field_a = null;
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean hasSecondaryContactByName(byte param0, String param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;

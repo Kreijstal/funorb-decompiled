@@ -155,11 +155,11 @@ final class LitMeshRenderer {
               stackIn_39_0 = null;
             }
             var21 = stackIn_39_0;
-            var22 = ej.field_c[var15Lifetime1];
+            var22 = ReflectionCheckReplyWriter.field_c[var15Lifetime1];
             var23 = Base37LoginCredentials.field_d[var15Lifetime1];
-            var24 = ej.field_c[var16];
+            var24 = ReflectionCheckReplyWriter.field_c[var16];
             var25 = Base37LoginCredentials.field_d[var16];
-            var26 = ej.field_c[var17];
+            var26 = ReflectionCheckReplyWriter.field_c[var17];
             var27 = Base37LoginCredentials.field_d[var17];
             if (var18 == var19 &&
               var20 == var19) {

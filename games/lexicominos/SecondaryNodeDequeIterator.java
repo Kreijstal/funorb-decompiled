@@ -50,7 +50,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         this.lastReturned = null;
     }
 
-    final static int a(int param0) {
+    final static int getKeyboardSnapshotCount(int param0) {
         if (param0 != -28617) {
           return -26;
         }

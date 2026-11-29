@@ -10,12 +10,12 @@ final class ProxySocketConnector extends SocketConnector {
     static String field_d;
     static int field_e;
 
-    final static void a(int param0, int param1, f param2) {
+    final static void writeRankingRequestPacket(int param0, int param1, PendingRankingRequest param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param0 != 18391) {
-            f var4 = (f) null;
-            ProxySocketConnector.a(91, -91, (f) null);
+            PendingRankingRequest var4 = (PendingRankingRequest) null;
+            ProxySocketConnector.writeRankingRequestPacket(91, -91, (PendingRankingRequest) null);
           }
           var3 = SpriteGeometry.field_q;
           var3.writeCipheredByte(param1, 0);
@@ -47,7 +47,7 @@ final class ProxySocketConnector extends SocketConnector {
         java.lang.reflect.Method var11 = null;
         String var12 = null;
         String var13 = null;
-        f var14 = null;
+        PendingRankingRequest var14 = null;
         Class var15 = null;
         try {
           if (param1.type() == java.net.Proxy.Type.DIRECT) {
@@ -55,8 +55,8 @@ final class ProxySocketConnector extends SocketConnector {
             return stackIn_2_0;
           }
           if (param0) {
-            var14 = (f) null;
-            ProxySocketConnector.a(17, -71, (f) null);
+            var14 = (PendingRankingRequest) null;
+            ProxySocketConnector.writeRankingRequestPacket(17, -71, (PendingRankingRequest) null);
           }
           var3 = param1.address();
           if (!((Object) var3 instanceof java.net.InetSocketAddress)) {

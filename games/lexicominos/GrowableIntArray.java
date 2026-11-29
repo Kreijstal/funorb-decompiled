@@ -10,7 +10,7 @@ final class GrowableIntArray {
     private int[] field_d;
     private boolean field_c;
 
-    final static PendingHighScoreSubmission a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int[] param7, int param8) {
+    final static PendingHighScoreSubmission queueHighScoreSubmission(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int[] param7, int param8) {
         PendingHighScoreSubmission var9 = null;
         RuntimeException var9_ref = null;
         PendingHighScoreSubmission stackIn_3_0 = null;
@@ -60,7 +60,7 @@ final class GrowableIntArray {
         this.field_f = this.field_f - 1;
     }
 
-    final static void a(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, NineSliceFrame param6, int param7, BitmapFont param8, NineSliceFrame param9, int param10, int param11, int param12, int param13, int param14, int param15, NineSliceFrame param16, int param17, int param18, int param19, int param20) {
+    final static void configureInterfaceTheme(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, NineSliceFrame param6, int param7, BitmapFont param8, NineSliceFrame param9, int param10, int param11, int param12, int param13, int param14, int param15, NineSliceFrame param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

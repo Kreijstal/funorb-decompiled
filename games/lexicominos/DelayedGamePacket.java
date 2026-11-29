@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class c extends IntrusiveNode {
+final class DelayedGamePacket extends IntrusiveNode {
     static AccountRequestState field_m;
     int field_k;
     static GameAppletShell field_j;
@@ -26,7 +26,7 @@ final class c extends IntrusiveNode {
         field_n = null;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] buildThinBorderFrameSprites(int param0, int param1, int param2, int param3, int param4) {
         if (param4 >= 82) {
           return DialogTransitionPhase.buildBorderedNineSliceSprites(1, 1, param0, 1, param2, 1, param3, 3, param1);
         }
@@ -34,7 +34,7 @@ final class c extends IntrusiveNode {
         return DialogTransitionPhase.buildBorderedNineSliceSprites(1, 1, param0, 1, param2, 1, param3, 3, param1);
     }
 
-    c(long param0, int param1, byte[] param2) {
+    DelayedGamePacket(long param0, int param1, byte[] param2) {
         try {
           this.field_h = param2;
           this.field_l = param0;

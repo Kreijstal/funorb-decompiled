@@ -19,7 +19,7 @@ class DualLinkNode extends IntrusiveNode {
             StartupLogoRenderer.clearKeyboardInputHandler(-124);
             SocialContactEntry.clearMouseInputHandler(249);
             PendingGameSubmission.closeArchiveAndCacheServices(-45);
-            if (!IntHashTable.a(1)) {
+            if (!IntHashTable.hasLiveGameSocket(1)) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
               return;
             }
@@ -32,7 +32,7 @@ class DualLinkNode extends IntrusiveNode {
           StartupLogoRenderer.clearKeyboardInputHandler(-124);
           SocialContactEntry.clearMouseInputHandler(249);
           PendingGameSubmission.closeArchiveAndCacheServices(-45);
-          if (IntHashTable.a(1)) {
+          if (IntHashTable.hasLiveGameSocket(1)) {
             SpriteGeometry.field_q.writeCipheredByte(1, 0);
             WhirlpoolHasher.flushGameSocketWrites(0, -1);
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
@@ -46,7 +46,7 @@ class DualLinkNode extends IntrusiveNode {
           StartupLogoRenderer.clearKeyboardInputHandler(-124);
           SocialContactEntry.clearMouseInputHandler(249);
           PendingGameSubmission.closeArchiveAndCacheServices(-45);
-          if (!IntHashTable.a(1)) {
+          if (!IntHashTable.hasLiveGameSocket(1)) {
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
             return;
           }
@@ -58,7 +58,7 @@ class DualLinkNode extends IntrusiveNode {
         StartupLogoRenderer.clearKeyboardInputHandler(-124);
         SocialContactEntry.clearMouseInputHandler(249);
         PendingGameSubmission.closeArchiveAndCacheServices(-45);
-        if (!IntHashTable.a(1)) {
+        if (!IntHashTable.hasLiveGameSocket(1)) {
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
           return;
         }

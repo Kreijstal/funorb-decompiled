@@ -118,10 +118,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_G.field_i = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_M.field_i = (WidgetRenderer) ((Object) new GradientPanelPainter(10000536));
         this.field_J.field_i = (WidgetRenderer) ((Object) new GradientCheckboxPainter());
-        di dupTemp$1 = new di(10000536);
+        PasswordFieldPainter dupTemp$1 = new PasswordFieldPainter(10000536);
         this.field_D.field_i = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_O.field_i = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = MouseInputHandler.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) 38), this.getLinkCloseMarkup(14359)}, di.field_y, false);
+        String var2 = MouseInputHandler.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) 38), this.getLinkCloseMarkup(14359)}, PasswordFieldPainter.field_y, false);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, 170, ArchiveLoadStep.field_a, this.field_G, var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(20, "", true, 170, var3, LoginPanel.field_C, this.field_K) + 5);
@@ -615,7 +615,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_M.field_u);
         } catch (NumberFormatException numberFormatException) {
         }
-        return PcmOutputWorker.a(this.field_E.field_u, 0, var2, this.field_G.field_u, this, this.field_O.field_u, this.field_J.field_C);
+        return PcmOutputWorker.beginAccountCreation(this.field_E.field_u, 0, var2, this.field_G.field_u, this, this.field_O.field_u, this.field_J.field_C);
     }
 
     static {

@@ -53,7 +53,7 @@ final class ViewportSizingController {
           }
         }
         if (AccountCreationResultPanel.field_sb == this.field_s &&
-          bk.field_d == this.field_c) {
+          AccountCreationState.field_d == this.field_c) {
           return;
         }
         this.field_g.resizeViewport(-26278, this.field_s, this.field_c);
@@ -89,7 +89,7 @@ final class ViewportSizingController {
             try {
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(true, param1, "getcookies"));
-              var4 = NetworkArchiveRequest.a(var3, ';', (byte) -125);
+              var4 = NetworkArchiveRequest.splitStringOnCharacter(var3, ';', (byte) -125);
               for (var5 = param0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -126,7 +126,7 @@ final class ViewportSizingController {
         if (param0 != -74) {
           this.applyAdaptiveSize(-88);
         }
-        this.field_b = bk.field_d;
+        this.field_b = AccountCreationState.field_d;
         this.field_k = AccountCreationResultPanel.field_sb;
         this.field_g.resizeViewport(-26278, this.field_i, this.field_a);
         EditableTextField.field_O = false;
@@ -177,7 +177,7 @@ final class ViewportSizingController {
           }
         }
         if (var2 != AccountCreationResultPanel.field_sb ||
-          var3 != bk.field_d) {
+          var3 != AccountCreationState.field_d) {
           this.field_g.resizeViewport(-26278, var2, var3);
         }
         if (this.field_f > 0) {

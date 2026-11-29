@@ -108,10 +108,10 @@ final class DualLinkHashTable {
             stackIn_12_0 = stackOut_11_0;
             if (var19 == 0) {
               if (stackIn_12_0) {
-                var12 = ej.field_c[var9];
+                var12 = ReflectionCheckReplyWriter.field_c[var9];
                 var13 = Base37LoginCredentials.field_d[var9];
-                var14 = -var12 + ej.field_c[var10];
-                var15 = -var12 + ej.field_c[var11];
+                var14 = -var12 + ReflectionCheckReplyWriter.field_c[var10];
+                var15 = -var12 + ReflectionCheckReplyWriter.field_c[var11];
                 var16 = Base37LoginCredentials.field_d[var10] - var13;
                 var17 = Base37LoginCredentials.field_d[var11] - var13;
               }

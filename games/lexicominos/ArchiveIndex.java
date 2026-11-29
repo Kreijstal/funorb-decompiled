@@ -36,7 +36,7 @@ final class ArchiveIndex {
         field_u = null;
     }
 
-    final static tf a(String param0, int param1) {
+    final static tf validateEmailDomain(String param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -70,7 +70,7 @@ final class ArchiveIndex {
             stackIn_10_0 = (tf) null;
             return stackIn_10_0;
           }
-          var3 = NetworkArchiveRequest.a(param0, '.', (byte) -125);
+          var3 = NetworkArchiveRequest.splitStringOnCharacter(param0, '.', (byte) -125);
           if (2 > var3.length) {
             stackIn_14_0 = UiWidget.field_k;
             return stackIn_14_0;
@@ -84,7 +84,7 @@ final class ArchiveIndex {
               return stackIn_20_0;
             }
           }
-          stackIn_23_0 = SecondaryNodeDeque.a(var3[var3.length - 1], -21637);
+          stackIn_23_0 = SecondaryNodeDeque.rejectNumericEmailDomainLabel(var3[var3.length - 1], -21637);
           return stackIn_23_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -100,7 +100,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static byte[] a(String param0, boolean param1) {
+    final static byte[] readLocalizedGameTextBytes(String param0, boolean param1) {
         RuntimeException var2 = null;
         byte[] stackIn_2_0 = null;
         byte[] stackIn_4_0 = null;

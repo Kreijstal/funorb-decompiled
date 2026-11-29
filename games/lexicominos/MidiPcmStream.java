@@ -630,7 +630,7 @@ final class MidiPcmStream extends PcmStream {
           } while (var3 == 0);
           var5 = (PendingIntArrayQuery) (PendingGameQueryQueue.field_a.beginForward(true));
           while (var5 != null) {
-            DiskArchiveRequest.a(param0, var5, false);
+            DiskArchiveRequest.writeIntArrayQuery(param0, var5, false);
             var5 = (PendingIntArrayQuery) (PendingGameQueryQueue.field_a.nextForward(param1 ^ -2210));
             if (var3 != 0) {
               return;
@@ -833,21 +833,21 @@ final class MidiPcmStream extends PcmStream {
               if (var5 != 0) {
                 var6 = var4.field_o;
                 var7 = var4.field_m;
-                f.field_l[0].field_b = false;
-                f.field_l[0].field_f = null;
-                f.field_l[0].field_d = SliderWidgetPainter.field_c;
+                PendingRankingRequest.field_l[0].field_b = false;
+                PendingRankingRequest.field_l[0].field_f = null;
+                PendingRankingRequest.field_l[0].field_d = SliderWidgetPainter.field_c;
                 var8_int = 1;
                 while (var5 > var8_int) {
-                  f.field_l[var8_int].field_d = var27.readString(false);
-                  f.field_l[var8_int].field_b = false;
+                  PendingRankingRequest.field_l[var8_int].field_d = var27.readString(false);
+                  PendingRankingRequest.field_l[var8_int].field_b = false;
                   if (var26 != 0) {
                     decompiledFrameCompleted1 = false;
                     break;
                   }
                   if (var28.readUnsignedByte(true) == 1) {
-                    f.field_l[var8_int].field_f = var28.readString(false);
+                    PendingRankingRequest.field_l[var8_int].field_f = var28.readString(false);
                   } else {
-                    f.field_l[var8_int].field_f = null;
+                    PendingRankingRequest.field_l[var8_int].field_f = null;
                   }
                   var8_int++;
                 }
@@ -873,7 +873,7 @@ final class MidiPcmStream extends PcmStream {
                     var19 = 0;
                     while (var19 < var18) {
                       var20 = var27.readUnsignedByte(true);
-                      var21 = f.field_l[var20].field_d;
+                      var21 = PendingRankingRequest.field_l[var20].field_d;
                       var22 = var28.readLong((byte) -86);
                       var24 = var28.position;
                       if (var26 != 0) {
@@ -882,7 +882,7 @@ final class MidiPcmStream extends PcmStream {
                       }
                       if (var19 < var6) {
                         var8[0][var12] = var21;
-                        var9[0][var12] = f.field_l[var20].field_f;
+                        var9[0][var12] = PendingRankingRequest.field_l[var20].field_f;
                         var10[0][var12] = var22;
                         var12++;
                         var25 = 0;
@@ -909,10 +909,10 @@ final class MidiPcmStream extends PcmStream {
                         }
                       }
                       if (var14 < var6 &&
-                        !f.field_l[var20].field_b) {
-                        f.field_l[var20].field_b = true;
+                        !PendingRankingRequest.field_l[var20].field_b) {
+                        PendingRankingRequest.field_l[var20].field_b = true;
                         var8[2][var14] = var21;
-                        var9[2][var14] = f.field_l[var20].field_f;
+                        var9[2][var14] = PendingRankingRequest.field_l[var20].field_f;
                         var10[2][var14] = var22;
                         var28.position = var24;
                         var14++;

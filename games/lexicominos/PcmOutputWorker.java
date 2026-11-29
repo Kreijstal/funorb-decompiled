@@ -10,7 +10,7 @@ final class PcmOutputWorker implements Runnable {
     static String field_a;
     volatile AudioOutput[] field_f;
 
-    final static boolean a(String param0, int param1, int param2, String param3, AccountRegistrationPanel param4, String param5, boolean param6) {
+    final static boolean beginAccountCreation(String param0, int param1, int param2, String param3, AccountRegistrationPanel param4, String param5, boolean param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_15_0 = null;
@@ -24,7 +24,7 @@ final class PcmOutputWorker implements Runnable {
         String stackIn_25_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (bk.field_c != c.field_m) {
+          if (AccountCreationState.field_c != DelayedGamePacket.field_m) {
             return false;
           }
           var8 = new AccountCreationResultPanel(CachedArchiveSource.field_A, param4);
@@ -32,7 +32,7 @@ final class PcmOutputWorker implements Runnable {
             field_a = (String) null;
           }
           CachedArchiveSource.field_A.showDialog(param1 - 14579, var8);
-          if (MatchingFieldValidator.f(256)) {
+          if (MatchingFieldValidator.hasStartupMarkerCookie(256)) {
             var8.showAccountCreationConnectionFailure((byte) -92);
             return true;
           }
@@ -40,7 +40,7 @@ final class PcmOutputWorker implements Runnable {
           Lexicominos.field_H = param3;
           PendingControlRequest.field_l = param2;
           PendingGameSubmission.field_k = param5;
-          bk.field_c = DualLinkNode.field_i;
+          AccountCreationState.field_c = DualLinkNode.field_i;
           ValidationStatusWidget.field_T = null;
           DisplayMode.field_d = param6;
           return true;

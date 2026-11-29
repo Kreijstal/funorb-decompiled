@@ -84,7 +84,7 @@ final class IntegerDequeNode extends IntrusiveNode {
           if (DelegatingCanvas.field_b == null) {
             return false;
           }
-          if (gg.field_b == AgeValidator.field_m) {
+          if (ConnectedGameState.field_b == AgeValidator.field_m) {
             return true;
           }
           return false;
@@ -92,7 +92,7 @@ final class IntegerDequeNode extends IntrusiveNode {
         if (DelegatingCanvas.field_b == null) {
           return false;
         }
-        if (gg.field_b == AgeValidator.field_m) {
+        if (ConnectedGameState.field_b == AgeValidator.field_m) {
           return true;
         }
         return false;

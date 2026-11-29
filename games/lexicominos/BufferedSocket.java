@@ -71,11 +71,11 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void c(int param0) {
+    final static void handleRankingResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        f var3 = null;
+        PendingRankingRequest var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -99,12 +99,12 @@ final class BufferedSocket implements Runnable {
           var15 = var13;
           var2 = var15.readUnsignedByte(true);
           if (param0 <= 105) {
-            BufferedSocket.f(-123);
+            BufferedSocket.drawGameOverlayFrame(-123);
           }
-          var3 = (f) (dj.field_c.beginForward(true));
+          var3 = (PendingRankingRequest) (RankingRequestQueue.field_c.beginForward(true));
           while (var3 != null) {
             if (var3.field_k != var2) {
-              var3 = (f) (dj.field_c.nextForward(2));
+              var3 = (PendingRankingRequest) (RankingRequestQueue.field_c.nextForward(2));
               continue;
             }
             break;
@@ -180,7 +180,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(byte param0, int param1, PacketBuffer param2, PlatformTaskDispatcher param3) {
+    final static void queueReflectionCheckRequest(byte param0, int param1, PacketBuffer param2, PlatformTaskDispatcher param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -474,7 +474,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void f(int param0) {
+    final static void drawGameOverlayFrame(int param0) {
         int var1 = SocialContactEntry.getOverlayDialogHeight(-1980);
         if (param0 < 55) {
           field_e = (String) null;

@@ -151,7 +151,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static CoverageBitmapFont a(int param0, int param1, ResourceArchive param2, ResourceArchive param3, int param4) {
+    final static CoverageBitmapFont loadSpriteFontById(int param0, int param1, ResourceArchive param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         CoverageBitmapFont stackIn_6_0 = null;

@@ -98,7 +98,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 var5.addActionButton(OverlayMenuInput.field_b, 9, 105);
               }
             } else {
-              var5.addActionButton(dj.field_a, 8, 111);
+              var5.addActionButton(RankingRequestQueue.field_a, 8, 111);
             }
           }
           this.replaceContent(118, var5);

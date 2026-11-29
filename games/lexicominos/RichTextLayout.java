@@ -51,7 +51,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var8.field_a[0] = param1;
           var9.field_a[param2.length()] = param3.stringWidth(param2) + param1;
-          fa.a(var9, param3, 0, param2, (byte) 123);
+          LoginSessionState.computeJustifiedCaretPositions(var9, param3, 0, param2, (byte) 123);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -79,9 +79,9 @@ final class RichTextLayout extends TextLayout {
         }
         if (param0 != -14047) {
           RichTextLayout.c(7);
-          return (java.applet.Applet) ((Object) c.field_j);
+          return (java.applet.Applet) ((Object) DelayedGamePacket.field_j);
         }
-        return (java.applet.Applet) ((Object) c.field_j);
+        return (java.applet.Applet) ((Object) DelayedGamePacket.field_j);
     }
 
     final void layoutWrappedText(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, String param7) {
@@ -194,7 +194,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_41_2 = this.computeJustificationStep(param4, false, param0.stringWidth(var13), var13);
               }
-              fa.a(stackIn_40_0, stackIn_40_1, stackIn_41_2, var13, (byte) 124);
+              LoginSessionState.computeJustifiedCaretPositions(stackIn_40_0, stackIn_40_1, stackIn_41_2, var13, (byte) 124);
             }
             var11 = var11 + param2;
             this.field_c[var12Lifetime1] = var14;
@@ -306,7 +306,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param1.stringWidth(param2);
           var9.field_a[0] = -(var7 >> 1) + param3;
           var9.field_a[param2.length()] = param3 + (var7 >> 1);
-          fa.a(var9, param1, 0, param2, (byte) 107);
+          LoginSessionState.computeJustifiedCaretPositions(var9, param1, 0, param2, (byte) 107);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -363,7 +363,7 @@ final class RichTextLayout extends TextLayout {
           var10 = var9;
           var10.field_a[0] = -param0.stringWidth(param1) + param3;
           var10.field_a[param1.length()] = param3;
-          fa.a(var10, param0, 0, param1, (byte) 120);
+          LoginSessionState.computeJustifiedCaretPositions(var10, param0, 0, param1, (byte) 120);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

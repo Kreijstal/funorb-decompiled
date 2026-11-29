@@ -33,7 +33,7 @@ final class PendingAchievementQuery extends IntrusiveNode {
           }
           var1[var2] = new RgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], PendingLookupQuery.field_h[var2], IntegerDequeNode.field_m[var2], var5);
         }
-        GzipDecompressor.a(param0 ^ 27773);
+        GzipDecompressor.clearSpriteDecodingBuffers(param0 ^ 27773);
         if (param0 != 23793) {
           return (RgbSprite[]) null;
         }
@@ -87,7 +87,7 @@ final class PendingAchievementQuery extends IntrusiveNode {
             return stackIn_5_0;
           }
           var2 = new BinaryBitmapFont(param0, SingleChildWidgetContainer.field_x, StartupLogoRenderer.field_c, PendingLookupQuery.field_h, IntegerDequeNode.field_m, BufferedRandomAccessFile.field_f);
-          GzipDecompressor.a(12428);
+          GzipDecompressor.clearSpriteDecodingBuffers(12428);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

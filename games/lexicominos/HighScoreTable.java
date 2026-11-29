@@ -25,7 +25,7 @@ final class HighScoreTable extends IntrusiveNode {
           CachedArchiveSource.field_m = CachedArchiveSource.field_m + 1;
           if (~ProxySocketConnector.field_e == param0 &&
             Base37LoginCredentials.field_e == -1) {
-            ProxySocketConnector.field_e = bk.field_b;
+            ProxySocketConnector.field_e = AccountCreationState.field_b;
             Base37LoginCredentials.field_e = ResourceArchive.field_e;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -36,8 +36,8 @@ final class HighScoreTable extends IntrusiveNode {
           }
           if (decompiledFrameRemainder0) {
             if (!FullscreenExitController.field_b) {
-              if (CachedArchiveSource.field_m >= dj.field_b) {
-                stackIn_16_0 = (dj.field_b + DefaultTextWidgetRenderer.field_j > CachedArchiveSource.field_m) ? 1 : 0;
+              if (CachedArchiveSource.field_m >= RankingRequestQueue.field_b) {
+                stackIn_16_0 = (RankingRequestQueue.field_b + DefaultTextWidgetRenderer.field_j > CachedArchiveSource.field_m) ? 1 : 0;
               } else {
                 stackIn_16_0 = 0;
               }
@@ -49,12 +49,12 @@ final class HighScoreTable extends IntrusiveNode {
               CachedArchiveSource.field_m = 0;
             } else {
               if (FullscreenExitController.field_b) {
-                CachedArchiveSource.field_m = dj.field_b;
+                CachedArchiveSource.field_m = RankingRequestQueue.field_b;
               } else {
                 if (var2_int == 0) {
                   CachedArchiveSource.field_m = 0;
                 } else {
-                  CachedArchiveSource.field_m = dj.field_b;
+                  CachedArchiveSource.field_m = RankingRequestQueue.field_b;
                 }
               }
             }
@@ -69,7 +69,7 @@ final class HighScoreTable extends IntrusiveNode {
             WeightedLruCache.field_g = ProxySocketConnector.field_e;
           }
           if (!FullscreenExitController.field_b &&
-            dj.field_b > CachedArchiveSource.field_m &&
+            RankingRequestQueue.field_b > CachedArchiveSource.field_m &&
             ob.field_c) {
             CachedArchiveSource.field_m = 0;
             WordTileAnimation.field_r = Base37LoginCredentials.field_e;

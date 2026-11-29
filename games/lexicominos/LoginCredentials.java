@@ -1045,7 +1045,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "playfreeversion");
                 if (var2 != null) {
-                  dj.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  RankingRequestQueue.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "reloadgame");
             }
@@ -1247,7 +1247,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "checking");
                 if (var2 != null) {
-                  gg.field_c = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ConnectedGameState.field_c = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_namealreadytaken");
                 if (null != var2) {
@@ -1475,7 +1475,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "create_agreeterms");
                 if (null != var2) {
-                  di.field_y = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  PasswordFieldPainter.field_y = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_u13terms");
                 if (var2 != null) {

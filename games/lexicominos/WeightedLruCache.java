@@ -18,7 +18,7 @@ final class WeightedLruCache {
         synchronized (var1) {
           RasterState.field_o = NameSuggestionsPanel.field_I;
           ProgressMessageDialog.field_eb = ProgressMessageDialog.field_eb + 1;
-          bk.field_b = MidiNoteMask.field_i;
+          AccountCreationState.field_b = MidiNoteMask.field_i;
           ResourceArchive.field_e = TileDropComponent.field_h;
           ob.field_c = ResizableModalDialog.field_K;
           ResizableModalDialog.field_K = false;

@@ -407,7 +407,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           jj.field_a.closeDialog(true);
         }
         StartupProgressRenderer.field_a = new DisplayNameSelectionPanel();
-        di.field_x.replaceContent(122, StartupProgressRenderer.field_a);
+        PasswordFieldPainter.field_x.replaceContent(122, StartupProgressRenderer.field_a);
         if (param0 >= -15) {
           field_q = (int[]) null;
         }

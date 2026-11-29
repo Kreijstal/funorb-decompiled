@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class f extends IntrusiveNode {
+final class PendingRankingRequest extends IntrusiveNode {
     static long[] field_i;
     int field_j;
     static boolean[] field_h;
@@ -17,7 +17,7 @@ final class f extends IntrusiveNode {
         }
     }
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readBooleanByte(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -32,7 +32,7 @@ final class f extends IntrusiveNode {
           var2_int = param0.readUnsignedByte(true);
           if (param1 != 25444) {
             var4 = (PacketBuffer) null;
-            f.a((PacketBuffer) null, 110);
+            PendingRankingRequest.readBooleanByte((PacketBuffer) null, 110);
           }
           stackIn_5_0 = (var2_int != 1) ? 0 : 1;
           var3 = stackIn_5_0;
@@ -52,7 +52,7 @@ final class f extends IntrusiveNode {
         }
     }
 
-    private f() throws Throwable {
+    private PendingRankingRequest() throws Throwable {
         throw new Error();
     }
 

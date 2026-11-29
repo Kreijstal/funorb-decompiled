@@ -79,7 +79,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             jj.field_a.closeDialog(true);
           }
           PackedWordDictionary.field_b = new LoginPanel(param2, param1, false, true, true);
-          di.field_x.replaceContent(120, PackedWordDictionary.field_b);
+          PasswordFieldPainter.field_x.replaceContent(120, PackedWordDictionary.field_b);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "cl.U(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -173,7 +173,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_q == null) {
           return null;
         }
-        IntrusiveDequeCursor.setTooltipAnchor(ResourceArchive.field_e, 112, bk.field_b + this.field_j - this.field_R);
+        IntrusiveDequeCursor.setTooltipAnchor(ResourceArchive.field_e, 112, AccountCreationState.field_b + this.field_j - this.field_R);
         return this.field_q;
     }
 
@@ -342,7 +342,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final void updatePointer(byte param0, UiWidget param1, int param2, int param3) {
         try {
           super.updatePointer(param0, param1, param2, param3);
-          this.field_R = -this.field_t + (bk.field_b - param3);
+          this.field_R = -this.field_t + (AccountCreationState.field_b - param3);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "cl.FA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

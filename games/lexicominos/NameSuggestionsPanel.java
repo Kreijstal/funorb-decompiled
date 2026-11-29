@@ -166,7 +166,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static boolean a(CharSequence param0, boolean param1, int param2) {
+    final static boolean isValidAccountName(CharSequence param0, boolean param1, int param2) {
         int var6 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -186,19 +186,19 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           var3_int = param0.length();
           if (1 <= var3_int &&
             var3_int <= 12) {
-            var4 = ProxyAuthenticationRequiredException.a(param0, (byte) -48);
+            var4 = ProxyAuthenticationRequiredException.normalizeAccountName(param0, (byte) -48);
             if (var4 == null) {
               return false;
             }
             if (var4.length() < 1) {
               return false;
             }
-            if (!cf.isAccountNameSeparator(var4.charAt(0), (byte) 78) &&
-              !cf.isAccountNameSeparator(var4.charAt(-1 + var4.length()), (byte) 78)) {
+            if (!WidgetStyleBase.isAccountNameSeparator(var4.charAt(0), (byte) 78) &&
+              !WidgetStyleBase.isAccountNameSeparator(var4.charAt(-1 + var4.length()), (byte) 78)) {
               var5 = 0;
               for (var6 = 0; var6 < param0.length(); var6++) {
                 var7 = param0.charAt(var6);
-                if (!cf.isAccountNameSeparator((char) var7, (byte) 78)) {
+                if (!WidgetStyleBase.isAccountNameSeparator((char) var7, (byte) 78)) {
                   var5 = 0;
                 } else {
                   var5++;

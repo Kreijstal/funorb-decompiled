@@ -430,7 +430,7 @@ final class SectorCacheStore {
             MusicPatchPcmStream.field_q[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; 32 > var1_intLifetime1; var1_intLifetime1++) {
-            f.field_i[var1_intLifetime1] = 0L;
+            PendingRankingRequest.field_i[var1_intLifetime1] = 0L;
           }
           jj.field_c = 0;
         } catch (RuntimeException runtimeException) {

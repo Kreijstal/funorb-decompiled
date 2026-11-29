@@ -95,7 +95,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             this.onNameSuggestionSelected((String) null, (byte) 106);
           }
           if (this.field_B == param4) {
-            NetworkArchiveRequest.c(255);
+            NetworkArchiveRequest.showEmptyLoginPanel(255);
           } else {
             if (this.field_G == param4) {
               this.submitDisplayName(126);

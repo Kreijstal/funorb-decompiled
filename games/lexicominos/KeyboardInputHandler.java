@@ -4,7 +4,7 @@
 final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt.event.FocusListener {
     static BinaryBitmapFont field_a;
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean containsTextOrReverse(byte param0, String param1, String param2) {
         String var3 = null;
         java.awt.Component var4 = null;
         boolean stackIn_14_0 = false;
@@ -49,7 +49,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    public static void a(int param0) {
+    public static void clearKeyboardSupportReference(int param0) {
         if (param0 != -1) {
           java.awt.Component var2 = (java.awt.Component) null;
           KeyboardInputHandler.attachMouseListeners((byte) 12, (java.awt.Component) null);

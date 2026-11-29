@@ -126,8 +126,8 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           }
           SpriteGeometry.field_q.position = SpriteGeometry.field_q.position + 2;
           var5_int = SpriteGeometry.field_q.position;
-          SpriteGeometry.field_q.writeInt(bk.field_a, -32287);
-          SpriteGeometry.field_q.writeLong(fa.field_a, (byte) 37);
+          SpriteGeometry.field_q.writeInt(AccountCreationState.field_a, -32287);
+          SpriteGeometry.field_q.writeLong(LoginSessionState.field_a, (byte) 37);
           var6 = 0;
           if (MidiPcmStream.field_F) {
             var6 = var6 | 1;

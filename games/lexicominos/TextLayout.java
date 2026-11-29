@@ -108,13 +108,13 @@ abstract class TextLayout {
             }
             if (AgeValidator.field_m == RadialSelectorWidget.field_E) {
               if (param3) {
-                fa.field_b = LoginCredentialsFactory.createLoginCredentials(MusicPatchEnvelope.field_f, param1 ^ 27988, (String) null, false, param0);
+                LoginSessionState.field_b = LoginCredentialsFactory.createLoginCredentials(MusicPatchEnvelope.field_f, param1 ^ 27988, (String) null, false, param0);
               } else {
-                fa.field_b = DiskArchiveRequest.a(param0, param4, false, param1 ^ 118);
+                LoginSessionState.field_b = DiskArchiveRequest.createLoginCredentialsFromText(param0, param4, false, param1 ^ 118);
               }
               SpriteGeometry.field_q.position = 0;
               SpriteGeometry.field_q.writeByte(14, param1 + 24);
-              SpriteGeometry.field_q.writeByte(fa.field_b.getCredentialKind((byte) 45).field_b, -1);
+              SpriteGeometry.field_q.writeByte(LoginSessionState.field_b.getCredentialKind((byte) 45).field_b, -1);
               WhirlpoolHasher.flushGameSocketWrites(-1, -1);
               AgeValidator.field_m = DialogTransitionPhase.field_d;
             }
@@ -138,7 +138,7 @@ abstract class TextLayout {
               EmailLoginCredentials.pollIncomingBytes(8, 10343)) {
               LoginPanel.field_M = IntroAnimationDecoder.field_a.readLong((byte) 49);
               IntroAnimationDecoder.field_a.position = 0;
-              DebouncedFieldValidator.a(param2, param3, fa.field_b, (byte) -82, param5);
+              DebouncedFieldValidator.a(param2, param3, LoginSessionState.field_b, (byte) -82, param5);
               AgeValidator.field_m = DualLinkHashTable.field_h;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -168,7 +168,7 @@ abstract class TextLayout {
               }
             }
             if (AgeValidator.field_m == CachedArchiveSource.field_q &&
-              NetworkArchiveRequest.d(param1 ^ -27)) {
+              NetworkArchiveRequest.pollPacketPayload(param1 ^ -27)) {
               MusicPatchEnvelope.field_f = IntroAnimationDecoder.field_a.readLong((byte) -110);
               PendingAchievementSubmission.field_i = IntroAnimationDecoder.field_a.readUnsignedByte(true);
               IntroAnimationDecoder.field_a.readUnsignedByte(true);
@@ -198,13 +198,13 @@ abstract class TextLayout {
               }
               SliderWidgetPainter.field_c = IntroAnimationDecoder.field_a.readString(false);
               var11 = (CharSequence) ((Object) SliderWidgetPainter.field_c);
-              MusicPatchNode.field_t = ProxyAuthenticationRequiredException.a(var11, (byte) -48);
+              MusicPatchNode.field_t = ProxyAuthenticationRequiredException.normalizeAccountName(var11, (byte) -48);
               BufferedRandomAccessFile.field_l = IntroAnimationDecoder.field_a.readUnsignedByte(true);
-              AgeValidator.field_m = gg.field_b;
-              if (fa.field_b.getCredentialKind((byte) 45) == LabeledWidgetContainer.field_M) {
+              AgeValidator.field_m = ConnectedGameState.field_b;
+              if (LoginSessionState.field_b.getCredentialKind((byte) 45) == LabeledWidgetContainer.field_M) {
                 NameSuggestionsPanel.field_J.rememberLoginMethod(RichTextLayout.c(-14047), 4096);
               } else {
-                if (fa.field_b.getCredentialKind((byte) 45) == ej.field_a) {
+                if (LoginSessionState.field_b.getCredentialKind((byte) 45) == ReflectionCheckReplyWriter.field_a) {
                   GuestPlayConfirmationForm.field_B.rememberLoginMethod(RichTextLayout.c(-14047), 4096);
                 }
               }
@@ -240,7 +240,7 @@ abstract class TextLayout {
               return stackIn_73_0;
             }
             if (AgeValidator.field_m == CrossfadingMidiPcmStream.field_l &&
-              NetworkArchiveRequest.d(param1 + 27)) {
+              NetworkArchiveRequest.pollPacketPayload(param1 + 27)) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-96);
               if (7 == ArchiveSourceManager.field_d &&
                 !CheckboxLabelPainter.field_p) {
@@ -412,7 +412,7 @@ abstract class TextLayout {
     }
 
     final static String b(int param0) {
-        if (bk.field_c == DualLinkNode.field_i) {
+        if (AccountCreationState.field_c == DualLinkNode.field_i) {
           return Lexicominos.field_H;
         }
         if (!HuffmanCodec.field_c.hasValidationResult(param0 ^ 25590)) {

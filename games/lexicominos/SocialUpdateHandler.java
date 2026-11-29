@@ -73,14 +73,14 @@ final class SocialUpdateHandler {
             if (var3_int != 0) {
               var1.readString(false);
             }
-            var5_ref = MidiNoteMask.a((byte) 114, var4_ref_String);
+            var5_ref = MidiNoteMask.findPrimaryContactByName((byte) 114, var4_ref_String);
             var6_ref = var1.readString(false);
-            var7_ref = ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_String), (byte) -48);
+            var7_ref = ProxyAuthenticationRequiredException.normalizeAccountName((CharSequence) ((Object) var4_ref_String), (byte) -48);
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
             if (var5_ref == null) {
-              var5_ref = MidiNoteMask.a((byte) -109, var6_ref);
+              var5_ref = MidiNoteMask.findPrimaryContactByName((byte) -109, var6_ref);
               if (var5_ref != null) {
                 ValidatedTextField.field_P.put(var5_ref, (long)var7_ref.hashCode(), (byte) 64);
               }
@@ -138,12 +138,12 @@ final class SocialUpdateHandler {
           if (null == var6) {
             var6 = GameMenuController.findSecondaryContactByName((byte) 126, var5);
             if (var6 != null) {
-              AlternateBase37LoginCredentials.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
+              AlternateBase37LoginCredentials.field_n.put(var6, (long)ProxyAuthenticationRequiredException.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
             }
           }
           if (var6 == null) {
             var6 = new SocialContactEntry();
-            AlternateBase37LoginCredentials.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
+            AlternateBase37LoginCredentials.field_n.put(var6, (long)ProxyAuthenticationRequiredException.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
             fieldTemp$0 = LogoRotationTransform.field_c;
             LogoRotationTransform.field_c = LogoRotationTransform.field_c + 1;
             var6.field_hb = fieldTemp$0;

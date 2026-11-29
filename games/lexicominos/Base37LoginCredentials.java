@@ -36,9 +36,9 @@ class Base37LoginCredentials extends LoginCredentials {
     LoginCredentialKind getCredentialKind(byte param0) {
         if (param0 != 45) {
           field_j = (String) null;
-          return ej.field_a;
+          return ReflectionCheckReplyWriter.field_a;
         }
-        return ej.field_a;
+        return ReflectionCheckReplyWriter.field_a;
     }
 
     final static void initializeAccountInterface(boolean param0, ResourceArchive param1, byte param2, ResourceArchive param3, ResourceArchive param4) {
@@ -50,8 +50,8 @@ class Base37LoginCredentials extends LoginCredentials {
             Base37LoginCredentials.clearStaticReferences(false);
           }
           InteractiveWidget.initializeAccountDialogs(1);
-          bk.field_c = c.field_m;
-          MouseWheelInput.field_c = c.field_m;
+          AccountCreationState.field_c = DelayedGamePacket.field_m;
+          MouseWheelInput.field_c = DelayedGamePacket.field_m;
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "fk.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

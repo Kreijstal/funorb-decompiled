@@ -135,7 +135,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 break;
               }
               var7_ref_String = param1.substring(var6_int + 2, var5);
-              if (!RichTextWidget.a(param2, (CharSequence) ((Object) var7_ref_String)) &&
+              if (!RichTextWidget.isDecimalInteger(param2, (CharSequence) ((Object) var7_ref_String)) &&
                 var11 == 0) {
                 continue scanLoop1;
               }
@@ -175,7 +175,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 break;
               }
               var9 = param1.substring(var8Lifetime1 + 2, var5Lifetime1);
-              if (!RichTextWidget.a(param2, (CharSequence) ((Object) var9))) {
+              if (!RichTextWidget.isDecimalInteger(param2, (CharSequence) ((Object) var9))) {
                 continue scanLoop3;
               }
               if (var11 == 0) {
@@ -406,7 +406,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    public static void a(byte param0) {
+    public static void clearFullscreenServiceReference(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -422,7 +422,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(int[] param0, boolean param1, int[] param2, boolean param3, boolean param4, TriangleMesh param5, byte param6) {
+    final static void projectMeshAndBucketFaces(int[] param0, boolean param1, int[] param2, boolean param3, boolean param4, TriangleMesh param5, byte param6) {
         int stackIn_60_0 = 0;
         int stackIn_60_1 = 0;
         int stackIn_69_0 = 0;
@@ -530,7 +530,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               }
               else {
                 if (stackIn_60_0 <= stackIn_60_1) {
-                  ej.field_c[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
+                  ReflectionCheckReplyWriter.field_c[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
                   Base37LoginCredentials.field_d[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var29Lifetime1 > var8) {
                     var8 = var29Lifetime1;

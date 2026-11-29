@@ -23,7 +23,7 @@ final class CoverageFontBuilder {
             field_b = (String) null;
           }
           var2 = new PalettedBitmapFont(param0, SingleChildWidgetContainer.field_x, StartupLogoRenderer.field_c, PendingLookupQuery.field_h, IntegerDequeNode.field_m, DualLinkDeque.field_b, BufferedRandomAccessFile.field_f);
-          GzipDecompressor.a(12428);
+          GzipDecompressor.clearSpriteDecodingBuffers(12428);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

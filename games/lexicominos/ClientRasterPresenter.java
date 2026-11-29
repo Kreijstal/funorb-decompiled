@@ -7,7 +7,7 @@ final class ClientRasterPresenter {
 
     final static void clearSessionCookieAndReload(java.applet.Applet param0, byte param1) {
         try {
-          gg.writeAppletSessionCookie(true, param0, "");
+          ConnectedGameState.writeAppletSessionCookie(true, param0, "");
           rf.reloadAppletPage(20104, param0);
           if (param1 < 120) {
             field_b = (PlatformTask) null;
@@ -68,7 +68,7 @@ final class ClientRasterPresenter {
             return null;
           }
           var2 = new CoverageBitmapFont(param1, SingleChildWidgetContainer.field_x, StartupLogoRenderer.field_c, PendingLookupQuery.field_h, IntegerDequeNode.field_m, DualLinkDeque.field_b, BufferedRandomAccessFile.field_f);
-          GzipDecompressor.a(12428);
+          GzipDecompressor.clearSpriteDecodingBuffers(12428);
           if (param0 == 22076) {
             stackIn_7_0 = var2;
             return stackIn_7_0;
