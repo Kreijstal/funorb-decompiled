@@ -52,7 +52,7 @@ final class oe {
                   }
                 }
                 if (var7 != 0) {
-                  aj.field_t[var7].draw(-4 + var5 * 16, -4 + 16 * var6);
+                  QuickChatPhraseDefinition.field_t[var7].draw(-4 + var5 * 16, -4 + 16 * var6);
                 }
               }
             }
@@ -66,7 +66,7 @@ final class oe {
                     MusicPatchEnvelope.a((byte) 88, var5Lifetime1, var3_int, var6Lifetime1);
                   } else {
                     if (var7Lifetime1 != 0) {
-                      aj.field_t[36 + var7Lifetime1].draw(var5Lifetime1 * 16 - 4, 16 * var6Lifetime1 - 4);
+                      QuickChatPhraseDefinition.field_t[36 + var7Lifetime1].draw(var5Lifetime1 * 16 - 4, 16 * var6Lifetime1 - 4);
                     }
                   }
                 }
@@ -79,7 +79,7 @@ final class oe {
                 var7Lifetime2 = var13[var5Lifetime2][var6Lifetime2];
                 if (var7Lifetime2 == 17 ||
                   31 == var7Lifetime2) {
-                  aj.field_t[36 + var7Lifetime2].draw(-4 + var5Lifetime2 * 16, 16 * var6Lifetime2 - 4);
+                  QuickChatPhraseDefinition.field_t[36 + var7Lifetime2].draw(-4 + var5Lifetime2 * 16, 16 * var6Lifetime2 - 4);
                 }
               }
               var5Lifetime2--;

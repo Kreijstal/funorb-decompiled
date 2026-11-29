@@ -5,7 +5,7 @@ import java.io.*;
 import java.util.*;
 
 final class ud {
-    static ih field_b;
+    static BitPacketBuffer field_b;
     static boolean field_c;
     static String field_a;
 
@@ -172,7 +172,7 @@ final class ud {
           if (param0 != 1560) {
             field_c = true;
           }
-          stackIn_3_0 = tc.a((byte) 82, param1, false);
+          stackIn_3_0 = ArchiveLoadStep.hasValidDisplayNameCharacters((byte) 82, param1, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

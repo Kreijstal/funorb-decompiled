@@ -80,7 +80,7 @@ class PacketBuffer extends IntrusiveNode {
         return true;
     }
 
-    final static PalettedBitmapFont a(int param0, int param1, ResourceArchive param2, ResourceArchive param3, int param4) {
+    final static PalettedBitmapFont loadBitmapFontFromArchives(int param0, int param1, ResourceArchive param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         PalettedBitmapFont stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -138,7 +138,7 @@ class PacketBuffer extends IntrusiveNode {
         this.payload[fieldTemp$1] = (byte)param1;
     }
 
-    final static String a(int param0, char param1, byte param2) {
+    final static String repeatCharacter(int param0, char param1, byte param2) {
         int var4 = 0;
         int var5 = fleas.field_A ? 1 : 0;
         char[] var6 = new char[param0];
@@ -161,7 +161,7 @@ class PacketBuffer extends IntrusiveNode {
         return (var2 << 32) + var4;
     }
 
-    final static String d(boolean param0) {
+    final static String getBestAvailableLoginIdentifier(boolean param0) {
         String var1 = "";
         if (null != lg.field_b) {
           var1 = lg.field_b.getAccountIdentifier(-1);

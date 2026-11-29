@@ -369,7 +369,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (this.field_j.field_o != null &&
                 this.field_j.field_o[param2] != null) {
                 var28 = this.field_j.field_o[param2];
-                var27 = kb.whirlpoolDigest(var5, -2 + var18.length, (byte) 124, 0);
+                var27 = RecentAwardUnlock.whirlpoolDigest(var5, -2 + var18.length, (byte) 124, 0);
                 for (var9 = 0; var9 < 64; var9++) {
                   if (var27[var9] != var28[var9]) {
                     throw new RuntimeException();
@@ -420,7 +420,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (this.field_j.field_o != null &&
               null != this.field_j.field_o[param2]) {
               var30 = this.field_j.field_o[param2];
-              var29 = kb.whirlpoolDigest(var5, var18.length - 2, (byte) 99, 0);
+              var29 = RecentAwardUnlock.whirlpoolDigest(var5, var18.length - 2, (byte) 99, 0);
               var11 = 0;
               var9 = var11;
               while (var11 < 64) {

@@ -60,7 +60,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     final static void e(byte param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
-        ih var1 = null;
+        BitPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var3 = 0;
@@ -68,7 +68,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         try {
           var1 = ud.field_b;
           while (ByteStorage.a(-101)) {
-            var1.e(8, 8);
+            var1.writeCipheredByte(8, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
@@ -124,7 +124,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                 return stackIn_15_0;
               }
             } else {
-              if (kb.field_j.indexOf(var4) == -1) {
+              if (RecentAwardUnlock.field_j.indexOf(var4) == -1) {
                 stackIn_19_0 = ValidationStatusIcon.field_M;
                 return stackIn_19_0;
               }

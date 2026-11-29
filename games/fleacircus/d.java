@@ -124,7 +124,7 @@ final class d extends InteractiveWidget {
         }
     }
 
-    final static TriangleMesh readPackedTriangleMesh(int param0, ih param1) {
+    final static TriangleMesh readPackedTriangleMesh(int param0, BitPacketBuffer param1) {
         int var7 = 0;
         TriangleMesh stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;
@@ -141,23 +141,23 @@ final class d extends InteractiveWidget {
         int var6Lifetime1;
         var8 = fleas.field_A ? 1 : 0;
         try {
-          var2_int = param1.b(8, (byte) -87);
+          var2_int = param1.readBits(8, (byte) -87);
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = fb.a((byte) 98, param1) ? 1 : 0;
-          var4 = fb.a((byte) 98, param1) ? 1 : 0;
+          var3 = fb.readBitFlag((byte) 98, param1) ? 1 : 0;
+          var4 = fb.readBitFlag((byte) 98, param1) ? 1 : 0;
           var5 = new TriangleMesh();
-          var5.field_w = (short)param1.b(16, (byte) -87);
+          var5.field_w = (short)param1.readBits(16, (byte) -87);
           var5.field_n = qg.readPackedShortArray((byte) 125, var5.field_n, 16, param1);
           var5.field_f = qg.readPackedShortArray((byte) 125, var5.field_f, 16, param1);
           var5.field_P = qg.readPackedShortArray((byte) 125, var5.field_P, 16, param1);
-          var5.field_j = (short)param1.b(16, (byte) -87);
+          var5.field_j = (short)param1.readBits(16, (byte) -87);
           var5.field_Q = qg.readPackedShortArray((byte) 125, var5.field_Q, 16, param1);
           var5.field_M = qg.readPackedShortArray((byte) 125, var5.field_M, 16, param1);
           var5.field_N = qg.readPackedShortArray((byte) 125, var5.field_N, 16, param1);
           if (var3 != 0) {
-            var5.field_p = (short)param1.b(16, (byte) -87);
+            var5.field_p = (short)param1.readBits(16, (byte) -87);
             var5.field_r = qg.readPackedShortArray((byte) 125, var5.field_r, 16, param1);
             var5.field_K = qg.readPackedShortArray((byte) 125, var5.field_K, 16, param1);
             var5.field_x = qg.readPackedShortArray((byte) 125, var5.field_x, 16, param1);
@@ -166,17 +166,17 @@ final class d extends InteractiveWidget {
             var5.field_u = qg.readPackedShortArray((byte) 125, var5.field_u, 16, param1);
           }
           if (var4 != 0) {
-            param1.b(16, (byte) -87);
+            param1.readBits(16, (byte) -87);
             var5.field_E = qg.readPackedShortArray((byte) 125, var5.field_E, 16, param1);
             var5.field_i = qg.readPackedShortArray((byte) 125, var5.field_i, 16, param1);
             var5.field_t = qg.readPackedShortArray((byte) 125, var5.field_t, 16, param1);
             var5.field_q = qg.readPackedShortArray((byte) 125, var5.field_q, 16, param1);
             var5.field_l = qg.readPackedShortArray((byte) 125, var5.field_l, 16, param1);
           }
-          if (fb.a((byte) 98, param1)) {
+          if (fb.readBitFlag((byte) 98, param1)) {
             var5.field_s = qg.readPackedShortArray((byte) 125, var5.field_s, 16, param1);
           }
-          if (fb.a((byte) 98, param1)) {
+          if (fb.readBitFlag((byte) 98, param1)) {
             var5.field_J = SecondaryNodeQueue.readPackedByteArray(param1, 8, var5.field_J, 16);
             var6 = 0;
             for (var7 = 0; var5.field_J.length > var7; var7++) {

@@ -111,8 +111,8 @@ final class sg {
         int var5 = 0;
         Exception var6 = null;
         int var7 = 0;
-        ih var8 = null;
-        aj var9 = null;
+        BitPacketBuffer var8 = null;
+        QuickChatPhraseDefinition var9 = null;
         var7 = fleas.field_A ? 1 : 0;
         var8 = AccountRequestState.field_a;
         var3 = var8.readUnsignedByte(false);
@@ -147,8 +147,8 @@ final class sg {
         if (param0) {
           var5 = var8.readUnsignedShort((byte) 59);
           try {
-            var9 = DisplayNameSelectionPanel.field_F.a(32768, var5);
-            SecondaryNodeDeque.field_d = var9.c((byte) 103);
+            var9 = DisplayNameSelectionPanel.field_F.getPhraseDefinition(32768, var5);
+            SecondaryNodeDeque.field_d = var9.getPhrasePreviewText((byte) 103);
             if (qi.field_d.equals(b.field_e)) {
               stackIn_24_0 = null;
             } else {

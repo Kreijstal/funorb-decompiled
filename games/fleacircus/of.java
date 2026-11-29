@@ -6,7 +6,7 @@ final class of {
     private int field_j;
     private int field_e;
     static long field_c;
-    private tc[] field_l;
+    private ArchiveLoadStep[] field_l;
     static byte[][] field_d;
     static boolean field_i;
     static String field_g;
@@ -15,7 +15,7 @@ final class of {
     private int field_a;
     float field_k;
 
-    private final void a(tc param0, int param1, boolean param2) {
+    private final void a(ArchiveLoadStep param0, int param1, boolean param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -50,9 +50,9 @@ final class of {
     }
 
     final boolean c(int param0) {
-        tc var2;
+        ArchiveLoadStep var2;
         int var3;
-        tc var4;
+        ArchiveLoadStep var4;
         var3 = fleas.field_A ? 1 : 0;
         while (this.field_e > this.field_j) {
           var4 = this.field_l[this.field_j];

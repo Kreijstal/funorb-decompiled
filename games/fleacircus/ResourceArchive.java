@@ -6,7 +6,7 @@ final class ResourceArchive {
     private ArchiveProvider field_i;
     static FullscreenFocusCanvas field_p;
     private int field_h;
-    static ik field_c;
+    static LevelSelectionList field_c;
     static KeyboardInputHandler field_f;
     static String field_b;
     private Object[][] field_l;

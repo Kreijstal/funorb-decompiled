@@ -34,7 +34,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           if (this.field_O * this.field_O <= var8_int * var8_int + var9 * var9) {
             return true;
           }
-          var10 = Math.atan2((double)var9, (double)var8_int) - ik.field_G;
+          var10 = Math.atan2((double)var9, (double)var8_int) - LevelSelectionList.field_G;
           if (!(0.0 > var10)) {
             if (var10 > 0.0) {
               var10 = var10 + 3.141592653589793 / (double)this.field_N;

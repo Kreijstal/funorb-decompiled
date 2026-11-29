@@ -143,7 +143,7 @@ final class ek {
         }
         if (FadingTooltip.field_x != null) {
           FadingTooltip.field_x.closeDialog(param0 ^ 22641);
-          var1 = PacketBuffer.d(true);
+          var1 = PacketBuffer.getBestAvailableLoginIdentifier(true);
           lg.field_b = new LoginPanel(var1, (String) null, true, false, false);
           nb.field_a.showDialog(ak.field_a, (byte) -35);
           if (param0 != -6) {
@@ -156,7 +156,7 @@ final class ek {
           ak.field_a.finishResize(param0 ^ 5);
           return;
         }
-        var1Lifetime1 = PacketBuffer.d(true);
+        var1Lifetime1 = PacketBuffer.getBestAvailableLoginIdentifier(true);
         lg.field_b = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
         nb.field_a.showDialog(ak.field_a, (byte) -35);
         if (param0 == -6) {

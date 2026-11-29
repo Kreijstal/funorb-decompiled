@@ -15,13 +15,13 @@ final class cl {
         int var2 = 0;
         int[] var3 = null;
         int[] var4 = null;
-        ih var5 = null;
+        BitPacketBuffer var5 = null;
         int var6 = 0;
         int var8 = 0;
         int[] var10 = null;
         int[] var11 = null;
         hi var12 = null;
-        ih var13 = null;
+        BitPacketBuffer var13 = null;
         AwardListRequest var14 = null;
         int[] var15 = null;
         Object var16 = null;

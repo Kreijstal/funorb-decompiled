@@ -37,7 +37,7 @@ abstract class ByteStorage {
         TextFieldValidator.a(nj.field_b, 45);
         bl.b();
         SoftwareRasterizer.clearRaster();
-        KeyboardInputHandler.a(-515966495);
+        KeyboardInputHandler.renderStartupLogoModel(-515966495);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_d, SoftwareRasterizer.field_k, 0, -var5 + 256);
         }

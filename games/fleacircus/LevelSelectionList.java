@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ik extends MenuControl {
+final class LevelSelectionList extends MenuControl {
     int field_S;
     boolean[] field_t;
     int field_r;
@@ -32,7 +32,7 @@ final class ik extends MenuControl {
     private RgbSprite field_E;
     private int field_N;
 
-    final static pd a(PcmSample param0, byte param1) {
+    final static pd playSoundEffect(PcmSample param0, byte param1) {
         RuntimeException var2 = null;
         pd stackIn_2_0 = null;
         pd stackIn_4_0 = null;
@@ -61,7 +61,7 @@ final class ik extends MenuControl {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendPendingControlRequests(int param0, byte param1) {
         vh var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -69,7 +69,7 @@ final class ik extends MenuControl {
         var3 = fleas.field_A ? 1 : 0;
         try {
           if (param1 != 110) {
-            ik.a(-105, (byte) 117);
+            LevelSelectionList.resendPendingControlRequests(-105, (byte) 117);
           }
           var2 = (vh) (al.field_e.beginForward((byte) 47));
           while (var2 != null) {
@@ -84,7 +84,7 @@ final class ik extends MenuControl {
         }
     }
 
-    final boolean a(int param0, int param1) {
+    final boolean isLevelEnabled(int param0, int param1) {
         if (param1 < 94) {
           field_R = false;
         }
@@ -97,7 +97,7 @@ final class ik extends MenuControl {
         return false;
     }
 
-    final void c(int param0) {
+    final void drawLevelList(int param0) {
         int stackIn_5_0 = 0;
         int stackIn_5_1 = 0;
         int stackIn_10_0 = 0;
@@ -204,7 +204,7 @@ final class ik extends MenuControl {
         }
     }
 
-    final void e(int param0) {
+    final void updateLevelListInput(int param0) {
         boolean stackIn_6_1 = false;
         boolean stackIn_37_1 = false;
         boolean stackIn_79_1 = false;
@@ -236,7 +236,7 @@ final class ik extends MenuControl {
         stackIn_6_1 = (LoginCredentials.field_f == 1) && (this.containsPointer((byte) 103));
         this.field_g = stackIn_6_1;
         if (param0 != 99) {
-          this.e(1);
+          this.updateLevelListInput(1);
         }
         this.field_B = this.field_B - 1;
         this.field_v = this.field_v - 1;
@@ -378,7 +378,7 @@ final class ik extends MenuControl {
         return param0 ^ param1;
     }
 
-    final static void d(int param0) {
+    final static void clearMeshPriorityBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -389,7 +389,7 @@ final class ik extends MenuControl {
         var4 = fleas.field_A ? 1 : 0;
         try {
           if (param0 <= 104) {
-            ik.d(69);
+            LevelSelectionList.clearMeshPriorityBucketCounts(69);
           }
           var5 = ge.field_e;
           var1 = var5;
@@ -413,14 +413,14 @@ final class ik extends MenuControl {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void releaseLevelListText(boolean param0) {
         field_C = null;
         if (param0) {
-          ik.d(41);
+          LevelSelectionList.clearMeshPriorityBucketCounts(41);
         }
     }
 
-    ik(int param0, int param1, int param2, int param3, BitmapFont param4, RgbSprite param5, RgbSprite param6, RgbSprite param7, RgbSprite param8) {
+    LevelSelectionList(int param0, int param1, int param2, int param3, BitmapFont param4, RgbSprite param5, RgbSprite param6, RgbSprite param7, RgbSprite param8) {
         int stackIn_4_1 = 0;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

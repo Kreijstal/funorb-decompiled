@@ -90,7 +90,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           this.field_n = (String) null;
         }
         sc.a(-1);
-        aj.g(28003);
+        QuickChatPhraseDefinition.snapshotPointerInput(28003);
         if (!mc.b((byte) -112) &&
           bh.field_t != 11) {
           SectorCacheStore.a(-1);
@@ -240,7 +240,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             BufferedSocket.field_g = MusicPatch.a((byte) -95);
             u.field_a = rk.e(24089);
           }
-          kb.a(-1, BufferedSocket.field_g, LoginCredentials.field_d, u.field_a);
+          RecentAwardUnlock.initializeStartupLogoAssets(-1, BufferedSocket.field_g, LoginCredentials.field_d, u.field_a);
           BoundedRandomAccessFile.field_d = null;
           oa.field_l = null;
           LoginCredentials.field_d = null;
@@ -285,7 +285,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           ContextualRuntimeException.field_h) {
           IntrusiveNode.a((byte) -69, ol.field_e);
           this.c(122);
-          aj.a(0, ol.field_e);
+          QuickChatPhraseDefinition.attachCanvasInputListeners(0, ol.field_e);
         }
         if (StandardContentDialog.field_mb[8]) {
           ImageProducerRasterBuffer.e((byte) -41);
@@ -472,7 +472,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3 = (1 & var2) != 0 ? 1 : 0;
         int var4 = -1 + pd.field_l;
         byte[] var5 = new byte[var4];
-        AccountRequestState.field_a.a(111, var4, 0, var5);
+        AccountRequestState.field_a.readCipheredBytes(111, var4, 0, var5);
         me.openExternalUrl(BoundedRandomAccessFile.getApplet((byte) -116), param0 ^ 110, ab.decodeCp1252Bytes(0, var5), var3 != 0);
     }
 
@@ -582,7 +582,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ResourceArchive.initializeArchiveNetworkServices(CachedArchiveSource.field_y, this.field_r, 8737, param2, this.field_u, this.field_n, this.field_p, this.field_l, ReflectionCheckRequest.field_q);
         vg.initializePunctuationKeyMappings((byte) 32);
         StandardContentDialog.field_pb = of.createMouseWheelInput(-21814);
-        aj.a(0, ol.field_e);
+        QuickChatPhraseDefinition.attachCanvasInputListeners(0, ol.field_e);
         DialogMessagePane.field_M = param5;
         HighscoreTableRequest.field_s = param1;
         df.field_a = param0;
@@ -611,7 +611,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (0 == var2 ||
           var2 == 1) {
           if (StandardContentDialog.field_mb[1]) {
-            ik.a(2, (byte) 110);
+            LevelSelectionList.resendPendingControlRequests(2, (byte) 110);
           }
           if (StandardContentDialog.field_mb[2]) {
             pb.resendPendingHighscoreRequests(3, 0);
@@ -675,8 +675,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 1) {
             var5_int = tg.a(ol.a(-125), param1 ^ 0, FullscreenNoticeType.d(64));
             if (var5_int != -1) {
-              NetworkArchiveRequest.a(fh.field_a, var5_int, false, tc.field_e);
-              tc.field_e = null;
+              NetworkArchiveRequest.a(fh.field_a, var5_int, false, ArchiveLoadStep.field_e);
+              ArchiveLoadStep.field_e = null;
               fh.field_a = null;
             }
             var11 = mf.a(true);
@@ -687,8 +687,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 2) {
             var5_intLifetime1 = RichTextLayout.a(this.field_k, b.a(param1 ^ 14638), lc.f(0), ti.a((byte) -8), (byte) -116, vi.b((byte) -55), LoginCredentialType.a(param1 - 2477));
             if (-1 != var5_intLifetime1) {
-              oc.a(false, tc.field_e, var5_intLifetime1, fh.field_a);
-              tc.field_e = null;
+              oc.a(false, ArchiveLoadStep.field_e, var5_intLifetime1, fh.field_a);
+              ArchiveLoadStep.field_e = null;
               fh.field_a = null;
             }
           }
@@ -707,7 +707,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   BoundedRandomAccessFile.a(fh.field_a, var5_intLifetime2, 110);
                   fh.field_a = null;
                 } else {
-                  of.field_c = aj.field_w;
+                  of.field_c = QuickChatPhraseDefinition.field_w;
                   ii.a((byte) -88);
                   PcmResampler.field_f = false;
                   bh.field_t = 10;
@@ -743,7 +743,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             al.openSupportPage(-75, BoundedRandomAccessFile.getApplet((byte) -106));
           }
           if (var4 == 10) {
-            ud.field_b.e(8, 17);
+            ud.field_b.writeCipheredByte(8, 17);
           }
           if (11 == var4) {
             df.reloadAppletPage(BoundedRandomAccessFile.getApplet((byte) -88), 10245);

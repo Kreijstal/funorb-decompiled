@@ -194,7 +194,7 @@ final class pf {
               if (!ReflectionCheckRequest.field_q.privilegedTasksEnabled) {
                 var3_int = nb.wrapTextToWidth(sa.field_b, vh.field_l, pb.field_e, sc.field_d, 1);
               } else {
-                var3_int = nb.wrapTextToWidth(aj.field_x, vh.field_l, pb.field_e, sc.field_d, 1);
+                var3_int = nb.wrapTextToWidth(QuickChatPhraseDefinition.field_x, vh.field_l, pb.field_e, sc.field_d, 1);
               }
               var4 = 2 + var3_int;
               m.field_c = new int[var4];

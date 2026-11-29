@@ -63,7 +63,7 @@ final class IterableNodeHashTable implements Iterable {
             var2 = 3;
           } else {
             var2 = 2;
-            aj.a(0, ResourceArchive.field_p);
+            QuickChatPhraseDefinition.attachCanvasInputListeners(0, ResourceArchive.field_p);
           }
           if (param1 != -74) {
             return;

@@ -1,32 +1,32 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ih extends PacketBuffer {
+final class BitPacketBuffer extends PacketBuffer {
     private int field_o;
     private IsaacRandom field_n;
     static PcmSample field_l;
     static String field_m;
 
-    final void k(int param0) {
+    final void beginBitAccess(int param0) {
         this.field_o = param0 * this.position;
     }
 
-    final void m(int param0) {
+    final void endBitAccess(int param0) {
         this.position = (this.field_o + 7) / param0;
     }
 
-    ih(byte[] param0) {
+    BitPacketBuffer(byte[] param0) {
         super(param0);
     }
 
-    final int f(byte param0) {
+    final int readCipheredUnsignedByte(byte param0) {
         int fieldTemp$0 = 0;
         if (param0 == 47) {
           fieldTemp$0 = this.position;
           this.position = this.position + 1;
           return this.payload[fieldTemp$0] - this.field_n.nextInt(995108848) & 255;
         }
-        this.m(-38);
+        this.endBitAccess(-38);
         int fieldTemp$1 = this.position;
         this.position = this.position + 1;
         return this.payload[fieldTemp$1] - this.field_n.nextInt(995108848) & 255;
@@ -40,7 +40,7 @@ final class ih extends PacketBuffer {
         field_l = null;
     }
 
-    final void e(int param0, int param1) {
+    final void writeCipheredByte(int param0, int param1) {
         int fieldTemp$0 = this.position;
         this.position = this.position + 1;
         this.payload[fieldTemp$0] = (byte)(this.field_n.nextInt(995108848) + param1);
@@ -49,7 +49,7 @@ final class ih extends PacketBuffer {
         }
     }
 
-    final int b(int param0, byte param1) {
+    final int readBits(int param0, byte param1) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int var4 = 0;
@@ -59,7 +59,7 @@ final class ih extends PacketBuffer {
         int var4Lifetime1;
         int var5Lifetime1;
         if (param1 != -87) {
-          ih.clearDeclaredStaticReferences(33);
+          BitPacketBuffer.clearDeclaredStaticReferences(33);
         } else {
           var4 = 8 - (this.field_o & 7);
           var5 = 0;
@@ -107,11 +107,11 @@ final class ih extends PacketBuffer {
         ud.field_c = true;
     }
 
-    ih(int param0) {
+    BitPacketBuffer(int param0) {
         super(param0);
     }
 
-    final void a(int param0, int param1, int param2, byte[] param3) {
+    final void readCipheredBytes(int param0, int param1, int param2, byte[] param3) {
         int var5_int = 0;
         int fieldTemp$0 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -123,7 +123,7 @@ final class ih extends PacketBuffer {
         var6 = fleas.field_A ? 1 : 0;
         try {
           if (param0 < 66) {
-            ih.clearDeclaredStaticReferences(-43);
+            BitPacketBuffer.clearDeclaredStaticReferences(-43);
           }
           for (var5_int = 0; param1 > var5_int; var5_int++) {
             fieldTemp$0 = this.position;
@@ -145,11 +145,11 @@ final class ih extends PacketBuffer {
         }
     }
 
-    final void a(int[] param0, byte param1) {
+    final void initializeIsaacCipher(int[] param0, byte param1) {
         try {
           this.field_n = new IsaacRandom(param0);
           if (param1 != 12) {
-            this.e(-95, -126);
+            this.writeCipheredByte(-95, -126);
           }
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ih.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

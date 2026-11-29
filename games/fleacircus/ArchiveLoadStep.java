@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tc {
+final class ArchiveLoadStep {
     static String field_g;
     String field_d;
     String field_i;
@@ -12,7 +12,7 @@ final class tc {
     ResourceArchive field_a;
     static int field_h;
 
-    final static PalettedBitmapFont a(ResourceArchive param0, String param1, ResourceArchive param2, byte param3, String param4) {
+    final static PalettedBitmapFont loadBitmapFontByName(ResourceArchive param0, String param1, ResourceArchive param2, byte param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -29,11 +29,11 @@ final class tc {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 <= 88) {
-            tc.clearStaticReferences((byte) 1);
+            ArchiveLoadStep.clearStaticReferences((byte) 1);
           }
           var5_int = param2.getGroupIdByName(param4, (byte) -100);
           var6 = param2.getFileIdByName(param1, (byte) -15, var5_int);
-          stackIn_3_0 = PacketBuffer.a(var6, -2974, param0, param2, var5_int);
+          stackIn_3_0 = PacketBuffer.loadBitmapFontFromArchives(var6, -2974, param0, param2, var5_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -76,14 +76,14 @@ final class tc {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, TriangleMesh param7) {
+    final static void drawLitMeshFaces(int param0, int param1, int param2, int param3, int param4, int param5, int param6, TriangleMesh param7) {
         int stackIn_16_0 = 0;
         int[] stackIn_18_0 = null;
         int stackIn_19_1 = 0;
         int stackIn_25_0 = 0;
         int stackIn_28_0 = 0;
         int stackIn_31_0 = 0;
-        re stackIn_38_0 = null;
+        MeshMaterial stackIn_38_0 = null;
         int stackIn_43_0 = 0;
         int stackIn_47_0 = 0;
         RuntimeException stackIn_52_0 = null;
@@ -100,7 +100,7 @@ final class tc {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        re var21 = null;
+        MeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -140,9 +140,9 @@ final class tc {
           if (var44.field_J != null &&
             1 < var44.field_h) {
             var60 = var44.field_J;
-            DropTargetWidgetContainer.a(0, 0, var60, ge.field_e, 0);
+            DropTargetWidgetContainer.groupBucketedFacesByPriority(0, 0, var60, ge.field_e, 0);
           } else {
-            pb.b((byte) 124);
+            pb.compactFaceDepthBuckets((byte) 124);
           }
           var54 = new int[param7.field_p];
           var49 = var54;
@@ -215,11 +215,11 @@ final class tc {
               stackIn_38_0 = null;
             }
             var21 = stackIn_38_0;
-            var22 = kb.field_o[var15Lifetime1];
+            var22 = RecentAwardUnlock.field_o[var15Lifetime1];
             var23 = il.field_c[var15Lifetime1];
-            var24 = kb.field_o[var16];
+            var24 = RecentAwardUnlock.field_o[var16];
             var25 = il.field_c[var16];
-            var26 = kb.field_o[var17];
+            var26 = RecentAwardUnlock.field_o[var17];
             var27 = il.field_c[var17];
             if (var19 == var18 &&
               var20 == var19) {
@@ -275,7 +275,7 @@ final class tc {
         }
     }
 
-    final static boolean a(byte param0, CharSequence param1, boolean param2) {
+    final static boolean hasValidDisplayNameCharacters(byte param0, CharSequence param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -312,7 +312,7 @@ final class tc {
         }
     }
 
-    private tc() throws Throwable {
+    private ArchiveLoadStep() throws Throwable {
         throw new Error();
     }
 

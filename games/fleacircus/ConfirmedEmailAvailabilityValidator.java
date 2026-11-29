@@ -29,7 +29,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             stackIn_7_0 = ha.field_j;
             return stackIn_7_0;
           }
-          stackIn_5_0 = aj.field_r;
+          stackIn_5_0 = QuickChatPhraseDefinition.field_r;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -80,7 +80,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param1.equals(this.field_s)) {
-            var3 = aj.a(param1, -1);
+            var3 = QuickChatPhraseDefinition.getOrRefreshAccountNameValidation(param1, -1);
             if (!var3.a(param0 - 282)) {
               stackIn_7_0 = ArchiveNetworkClient.field_e;
               return stackIn_7_0;

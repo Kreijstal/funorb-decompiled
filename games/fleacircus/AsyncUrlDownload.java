@@ -120,7 +120,7 @@ final class AsyncUrlDownload implements Runnable {
         System.out.println("Error: " + tj.replaceAllOccurrences("%0a", param1, "\n", (byte) -66));
     }
 
-    final static void b(byte param0) {
+    final static void clearMeshDepthBucketCounts(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

@@ -4,7 +4,7 @@
 final class FullscreenNoticeType {
     static String field_d;
     static of field_c;
-    static re[] field_a;
+    static MeshMaterial[] field_a;
     static String field_b;
 
     final static RgbSprite[] b(int param0) {
@@ -45,7 +45,7 @@ final class FullscreenNoticeType {
           }
         }
         if (param0 >= -127) {
-          field_a = (re[]) null;
+          field_a = (MeshMaterial[]) null;
         }
         EditableTextField.o(-28210);
         return var1;
@@ -200,7 +200,7 @@ final class FullscreenNoticeType {
                 MusicPatchEnvelope.a((byte) 88, var3, var2, var4);
               }
               if (var7 != 0) {
-                aj.field_t[var7].draw(16 * var3 - 4, 16 * var4 - 4);
+                QuickChatPhraseDefinition.field_t[var7].draw(16 * var3 - 4, 16 * var4 - 4);
               }
             }
           }
@@ -217,7 +217,7 @@ final class FullscreenNoticeType {
           for (var9Lifetime1 = 0; MenuSelectionInput.field_g > var9Lifetime1; var9Lifetime1++) {
             var5 = ModalDialogHost.field_F[var9Lifetime1];
             var6 = ek.field_b[var9Lifetime1];
-            aj.field_t[15].draw(16 * var5 - 4, -4 + (-2 + var6) * 16 + hl.field_C[var9Lifetime1]);
+            QuickChatPhraseDefinition.field_t[15].draw(16 * var5 - 4, -4 + (-2 + var6) * 16 + hl.field_C[var9Lifetime1]);
           }
           for (var3Lifetime1 = 39; 0 <= var3Lifetime1; var3Lifetime1--) {
             for (var4Lifetime1 = 20; 0 <= var4Lifetime1; var4Lifetime1--) {
@@ -225,7 +225,7 @@ final class FullscreenNoticeType {
               if (2 != var7Lifetime1 &&
                 var7Lifetime1 != 7) {
                 if (var7Lifetime1 != 0) {
-                  aj.field_t[var7Lifetime1 + 36].draw(16 * var3Lifetime1 - 4, -4 + 16 * var4Lifetime1);
+                  QuickChatPhraseDefinition.field_t[var7Lifetime1 + 36].draw(16 * var3Lifetime1 - 4, -4 + 16 * var4Lifetime1);
                 }
               } else {
                 MusicPatchEnvelope.a((byte) 88, var3Lifetime1, var2, var4Lifetime1);
@@ -237,7 +237,7 @@ final class FullscreenNoticeType {
               var7Lifetime2 = IntHashTable.field_c[var3Lifetime2][var4Lifetime2];
               if (var7Lifetime2 == 17 ||
                 var7Lifetime2 == 31) {
-                aj.field_t[var7Lifetime2 + 36].draw(16 * var3Lifetime2 - 4, 16 * var4Lifetime2 - 4);
+                QuickChatPhraseDefinition.field_t[var7Lifetime2 + 36].draw(16 * var3Lifetime2 - 4, 16 * var4Lifetime2 - 4);
                 if (IntHashTable.field_f) {
                   var9Lifetime2 = 64 - PacketBuffer.field_j % 64;
                   SoftwareRasterizer.fillCircleAlpha(-2 + (var3Lifetime2 * 16 + 8), 16 * var4Lifetime2 + 6, var9Lifetime2 / 4, 16777215, 256 - 4 * var9Lifetime2);
@@ -252,7 +252,7 @@ final class FullscreenNoticeType {
           }
           for (var9Lifetime3 = 0; var9Lifetime3 < nb.field_b; var9Lifetime3++) {
             if (1 == WidgetTheme.field_o[var9Lifetime3]) {
-              aj.field_t[5].draw(qg.field_a[var9Lifetime3] - 10, dh.field_b[var9Lifetime3] - 18);
+              QuickChatPhraseDefinition.field_t[5].draw(qg.field_a[var9Lifetime3] - 10, dh.field_b[var9Lifetime3] - 18);
               VolumeSlider.field_s[ViewportSizingController.field_t[var9Lifetime3]].draw(qg.field_a[var9Lifetime3] - 2, dh.field_b[var9Lifetime3] - 2);
             }
           }
@@ -267,7 +267,7 @@ final class FullscreenNoticeType {
               var11 = var9Lifetime4 * 16 - 4;
               var12_int = var10_int * 16 - 4;
               var13_int = mh.field_u + 1;
-              aj.field_t[var13_int].drawAdditive(var11, var12_int, 64);
+              QuickChatPhraseDefinition.field_t[var13_int].drawAdditive(var11, var12_int, 64);
               if (var13_int == 2) {
                 SoftwareRasterizer.saveClip(TriangleMesh.field_R);
                 SoftwareRasterizer.setClip(4 + var11, var12_int + 4, 4 + var11 + 16, var12_int + 20);
@@ -288,7 +288,7 @@ final class FullscreenNoticeType {
               AccountRegistrationPanel.field_P.drawScaledAlpha(var12_intLifetime1, var13_intLifetime1, var11Lifetime1, var11Lifetime1, var10_intLifetime1);
             }
           }
-          var9Lifetime6 = aj.field_t[2].field_t + 365;
+          var9Lifetime6 = QuickChatPhraseDefinition.field_t[2].field_t + 365;
           nc.field_d.drawOpaque(0, 0);
           nc.field_d.drawFlippedHorizontal(320, 0);
           stackIn_85_0 = SingleChildWidgetContainer.field_C.field_a;
@@ -298,7 +298,7 @@ final class FullscreenNoticeType {
             stackIn_86_1 = a.field_b;
           }
           RegistrationAgreementPane.a(stackIn_85_0, stackIn_86_1, 93, SingleChildWidgetContainer.field_C.field_l, SingleChildWidgetContainer.field_C.field_d, SingleChildWidgetContainer.field_C.field_n);
-          aj.field_t[2].draw(132, 367);
+          QuickChatPhraseDefinition.field_t[2].draw(132, 367);
           MidiNoteMask.a(371, 0, 136, var2);
           stackIn_88_0 = MatchingFieldValidator.field_p;
           stackIn_88_1 = ha.field_p.toLowerCase();
@@ -319,7 +319,7 @@ final class FullscreenNoticeType {
             stackIn_95_1 = DequeWidgetContainer.field_E;
           }
           RegistrationAgreementPane.a(stackIn_94_0, stackIn_95_1, 112, wd.field_a.field_l, wd.field_a.field_d, wd.field_a.field_n);
-          aj.field_t[3].draw(352, 367);
+          QuickChatPhraseDefinition.field_t[3].draw(352, 367);
           stackIn_97_0 = MatchingFieldValidator.field_p;
           stackIn_97_1 = RichTextLayout.field_h.toLowerCase();
           stackIn_97_2 = 7 + (wd.field_a.field_l + 5);
@@ -339,7 +339,7 @@ final class FullscreenNoticeType {
             stackIn_104_1 = a.field_b;
           }
           RegistrationAgreementPane.a(stackIn_103_0, stackIn_104_1, 86, MusicPatchEnvelope.field_b.field_l, MusicPatchEnvelope.field_b.field_d, MusicPatchEnvelope.field_b.field_n);
-          aj.field_t[4].draw(582, 367);
+          QuickChatPhraseDefinition.field_t[4].draw(582, 367);
           stackIn_106_0 = MatchingFieldValidator.field_p;
           stackIn_106_1 = tb.field_e.toLowerCase();
           stackIn_106_2 = 5 + (7 + MusicPatchEnvelope.field_b.field_l);

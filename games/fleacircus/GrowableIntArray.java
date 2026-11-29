@@ -19,8 +19,8 @@ final class GrowableIntArray {
         try {
           long dupTemp$1 = 0L;
           IOException var2 = null;
-          ih var4 = null;
-          ih var5 = null;
+          BitPacketBuffer var4 = null;
+          BitPacketBuffer var5 = null;
           int stackIn_13_0 = 0;
           Throwable decompiledCaughtException = null;
           if (param0) {
@@ -70,11 +70,11 @@ final class GrowableIntArray {
 
     final static void a(boolean param0) {
         if (bh.field_t == 10) {
-          re.a(-17634);
+          MeshMaterial.showConnectionLostNotice(-17634);
           bh.field_t = 11;
         } else {
           if (!StripedProgressWidget.a(-109)) {
-            re.a(-17634);
+            MeshMaterial.showConnectionLostNotice(-17634);
             bh.field_t = 11;
           }
         }

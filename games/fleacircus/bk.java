@@ -117,49 +117,49 @@ final class bk {
               var3 = 4;
               if (0 != IntHashTable.field_c[var4][var3]) {
                 var2 = 3;
-                ej.a(var2, var3, var1, (byte) -54, var4, var2);
+                QuickChatPhraseRepository.drawHighlightedTileArea(var2, var3, var1, (byte) -54, var4, var2);
               }
             }
             if (3 == tj.field_a) {
               var4Lifetime14 = 18;
               var3Lifetime14 = 4;
-              ej.a(18, var3Lifetime14, var1, (byte) 102, var4Lifetime14, 1);
-              ej.a(1, var3Lifetime14, var1, (byte) 65, var4Lifetime14, 10);
+              QuickChatPhraseRepository.drawHighlightedTileArea(18, var3Lifetime14, var1, (byte) 102, var4Lifetime14, 1);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime14, var1, (byte) 65, var4Lifetime14, 10);
             }
             if (tj.field_a == 4) {
               var4Lifetime15 = 18;
               var3Lifetime15 = 13;
-              ej.a(1, var3Lifetime15, var1, (byte) -48, var4Lifetime15, 1);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime15, var1, (byte) -48, var4Lifetime15, 1);
               var3Lifetime15Lifetime1 = 4;
               var4Lifetime15Lifetime1 = 19;
-              ej.a(1, var3Lifetime15Lifetime1, var1, (byte) -30, var4Lifetime15Lifetime1, 1);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime15Lifetime1, var1, (byte) -30, var4Lifetime15Lifetime1, 1);
             }
             if (5 == tj.field_a) {
               var3Lifetime16 = 19;
               var4Lifetime16 = 12;
-              ej.a(1, var3Lifetime16, var1, (byte) 58, var4Lifetime16, 1);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime16, var1, (byte) 58, var4Lifetime16, 1);
             }
             if (tj.field_a == 6) {
               var4Lifetime17 = 11;
               var3Lifetime17 = 13;
-              ej.a(1, var3Lifetime17, var1, (byte) 67, var4Lifetime17, 3);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime17, var1, (byte) 67, var4Lifetime17, 3);
             }
             if (tj.field_a == 7) {
               var3Lifetime18 = 2;
               var4Lifetime18 = 7;
-              ej.a(1, var3Lifetime18, var1, (byte) 91, var4Lifetime18, 18);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime18, var1, (byte) 91, var4Lifetime18, 18);
             }
             if (tj.field_a != 8) {
               if (tj.field_a == 9) {
                 var3Lifetime19 = 4;
                 var4Lifetime19 = 17;
-                ej.a(1, var3Lifetime19, var1, (byte) -71, var4Lifetime19, 2);
+                QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime19, var1, (byte) -71, var4Lifetime19, 2);
                 var4Lifetime19Lifetime1 = 24;
                 var3Lifetime19Lifetime1 = 4;
-                ej.a(1, var3Lifetime19Lifetime1, var1, (byte) 107, var4Lifetime19Lifetime1, 2);
+                QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime19Lifetime1, var1, (byte) 107, var4Lifetime19Lifetime1, 2);
                 var3Lifetime19Lifetime2 = 9;
                 var4Lifetime19Lifetime2 = 30;
-                ej.a(1, var3Lifetime19Lifetime2, var1, (byte) 56, var4Lifetime19Lifetime2, 2);
+                QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime19Lifetime2, var1, (byte) 56, var4Lifetime19Lifetime2, 2);
               }
               if (param0 == 7) {
                 return;
@@ -167,19 +167,19 @@ final class bk {
               bk.b(-74);
               return;
             }
-            ej.field_a[8].field_a = 115;
-            ej.field_a[8].field_l = 250;
-            ej.field_a[8].drawTooltip(18);
+            QuickChatPhraseRepository.field_a[8].field_a = 115;
+            QuickChatPhraseRepository.field_a[8].field_l = 250;
+            QuickChatPhraseRepository.field_a[8].drawTooltip(18);
             if (tj.field_a == 9) {
               var3Lifetime20 = 4;
               var4Lifetime20 = 17;
-              ej.a(1, var3Lifetime20, var1, (byte) -71, var4Lifetime20, 2);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime20, var1, (byte) -71, var4Lifetime20, 2);
               var4Lifetime20Lifetime1 = 24;
               var3Lifetime20Lifetime1 = 4;
-              ej.a(1, var3Lifetime20Lifetime1, var1, (byte) 107, var4Lifetime20Lifetime1, 2);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime20Lifetime1, var1, (byte) 107, var4Lifetime20Lifetime1, 2);
               var3Lifetime20Lifetime2 = 9;
               var4Lifetime20Lifetime2 = 30;
-              ej.a(1, var3Lifetime20Lifetime2, var1, (byte) 56, var4Lifetime20Lifetime2, 2);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime20Lifetime2, var1, (byte) 56, var4Lifetime20Lifetime2, 2);
             }
             if (param0 != 7) {
               bk.b(-74);
@@ -189,65 +189,65 @@ final class bk {
           var3Lifetime1 = 17;
           var4Lifetime1 = 24;
           if (IntHashTable.field_c[var4Lifetime1][var3Lifetime1] == 0) {
-            ej.a(var2, var3Lifetime1, var1, (byte) 64, var4Lifetime1, var2);
+            QuickChatPhraseRepository.drawHighlightedTileArea(var2, var3Lifetime1, var1, (byte) 64, var4Lifetime1, var2);
           }
           var3Lifetime2 = 18;
           var4Lifetime2 = 25;
           if (IntHashTable.field_c[var4Lifetime2][var3Lifetime2] == 0) {
-            ej.a(var2, var3Lifetime2, var1, (byte) 76, var4Lifetime2, var2);
+            QuickChatPhraseRepository.drawHighlightedTileArea(var2, var3Lifetime2, var1, (byte) 76, var4Lifetime2, var2);
           }
           var3Lifetime3 = 19;
           var4Lifetime3 = 26;
           if (IntHashTable.field_c[var4Lifetime3][var3Lifetime3] == 0) {
-            ej.a(var2, var3Lifetime3, var1, (byte) 58, var4Lifetime3, var2);
+            QuickChatPhraseRepository.drawHighlightedTileArea(var2, var3Lifetime3, var1, (byte) 58, var4Lifetime3, var2);
             if (tj.field_a == 2) {
               var4Lifetime3 = 20;
               var3Lifetime3 = 4;
               if (0 != IntHashTable.field_c[var4Lifetime3][var3Lifetime3]) {
                 var2 = 3;
-                ej.a(var2, var3Lifetime3, var1, (byte) -54, var4Lifetime3, var2);
+                QuickChatPhraseRepository.drawHighlightedTileArea(var2, var3Lifetime3, var1, (byte) -54, var4Lifetime3, var2);
               }
             }
             if (3 == tj.field_a) {
               var4Lifetime3 = 18;
               var3Lifetime3 = 4;
-              ej.a(18, var3Lifetime3, var1, (byte) 102, var4Lifetime3, 1);
-              ej.a(1, var3Lifetime3, var1, (byte) 65, var4Lifetime3, 10);
+              QuickChatPhraseRepository.drawHighlightedTileArea(18, var3Lifetime3, var1, (byte) 102, var4Lifetime3, 1);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 65, var4Lifetime3, 10);
             }
             if (tj.field_a == 4) {
               var4Lifetime3 = 18;
               var3Lifetime3 = 13;
-              ej.a(1, var3Lifetime3, var1, (byte) -48, var4Lifetime3, 1);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) -48, var4Lifetime3, 1);
               var3Lifetime3 = 4;
               var4Lifetime3 = 19;
-              ej.a(1, var3Lifetime3, var1, (byte) -30, var4Lifetime3, 1);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) -30, var4Lifetime3, 1);
             }
             if (5 == tj.field_a) {
               var3Lifetime3 = 19;
               var4Lifetime3 = 12;
-              ej.a(1, var3Lifetime3, var1, (byte) 58, var4Lifetime3, 1);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 58, var4Lifetime3, 1);
             }
             if (tj.field_a == 6) {
               var4Lifetime3 = 11;
               var3Lifetime3 = 13;
-              ej.a(1, var3Lifetime3, var1, (byte) 67, var4Lifetime3, 3);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 67, var4Lifetime3, 3);
             }
             if (tj.field_a == 7) {
               var3Lifetime3 = 2;
               var4Lifetime3 = 7;
-              ej.a(1, var3Lifetime3, var1, (byte) 91, var4Lifetime3, 18);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 91, var4Lifetime3, 18);
             }
             if (tj.field_a != 8) {
               if (tj.field_a == 9) {
                 var3Lifetime3 = 4;
                 var4Lifetime3 = 17;
-                ej.a(1, var3Lifetime3, var1, (byte) -71, var4Lifetime3, 2);
+                QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) -71, var4Lifetime3, 2);
                 var4Lifetime3 = 24;
                 var3Lifetime3 = 4;
-                ej.a(1, var3Lifetime3, var1, (byte) 107, var4Lifetime3, 2);
+                QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 107, var4Lifetime3, 2);
                 var3Lifetime3 = 9;
                 var4Lifetime3 = 30;
-                ej.a(1, var3Lifetime3, var1, (byte) 56, var4Lifetime3, 2);
+                QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 56, var4Lifetime3, 2);
               }
               if (param0 == 7) {
                 return;
@@ -255,19 +255,19 @@ final class bk {
               bk.b(-74);
               return;
             }
-            ej.field_a[8].field_a = 115;
-            ej.field_a[8].field_l = 250;
-            ej.field_a[8].drawTooltip(18);
+            QuickChatPhraseRepository.field_a[8].field_a = 115;
+            QuickChatPhraseRepository.field_a[8].field_l = 250;
+            QuickChatPhraseRepository.field_a[8].drawTooltip(18);
             if (tj.field_a == 9) {
               var3Lifetime3 = 4;
               var4Lifetime3 = 17;
-              ej.a(1, var3Lifetime3, var1, (byte) -71, var4Lifetime3, 2);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) -71, var4Lifetime3, 2);
               var4Lifetime3 = 24;
               var3Lifetime3 = 4;
-              ej.a(1, var3Lifetime3, var1, (byte) 107, var4Lifetime3, 2);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 107, var4Lifetime3, 2);
               var3Lifetime3 = 9;
               var4Lifetime3 = 30;
-              ej.a(1, var3Lifetime3, var1, (byte) 56, var4Lifetime3, 2);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime3, var1, (byte) 56, var4Lifetime3, 2);
             }
             if (param0 != 7) {
               bk.b(-74);
@@ -279,52 +279,52 @@ final class bk {
             var3Lifetime4 = 4;
             if (0 != IntHashTable.field_c[var4Lifetime4][var3Lifetime4]) {
               var2Lifetime1 = 3;
-              ej.a(var2Lifetime1, var3Lifetime4, var1, (byte) -54, var4Lifetime4, var2Lifetime1);
+              QuickChatPhraseRepository.drawHighlightedTileArea(var2Lifetime1, var3Lifetime4, var1, (byte) -54, var4Lifetime4, var2Lifetime1);
             }
           }
           if (3 == tj.field_a) {
             var4Lifetime5 = 18;
             var3Lifetime5 = 4;
-            ej.a(18, var3Lifetime5, var1, (byte) 102, var4Lifetime5, 1);
-            ej.a(1, var3Lifetime5, var1, (byte) 65, var4Lifetime5, 10);
+            QuickChatPhraseRepository.drawHighlightedTileArea(18, var3Lifetime5, var1, (byte) 102, var4Lifetime5, 1);
+            QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime5, var1, (byte) 65, var4Lifetime5, 10);
           }
           if (tj.field_a == 4) {
             var4Lifetime6 = 18;
             var3Lifetime6 = 13;
-            ej.a(1, var3Lifetime6, var1, (byte) -48, var4Lifetime6, 1);
+            QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime6, var1, (byte) -48, var4Lifetime6, 1);
             var3Lifetime6Lifetime1 = 4;
             var4Lifetime6Lifetime1 = 19;
-            ej.a(1, var3Lifetime6Lifetime1, var1, (byte) -30, var4Lifetime6Lifetime1, 1);
+            QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime6Lifetime1, var1, (byte) -30, var4Lifetime6Lifetime1, 1);
           }
           if (5 == tj.field_a) {
             var3Lifetime7 = 19;
             var4Lifetime7 = 12;
-            ej.a(1, var3Lifetime7, var1, (byte) 58, var4Lifetime7, 1);
+            QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime7, var1, (byte) 58, var4Lifetime7, 1);
           }
           if (tj.field_a == 6) {
             var4Lifetime8 = 11;
             var3Lifetime8 = 13;
-            ej.a(1, var3Lifetime8, var1, (byte) 67, var4Lifetime8, 3);
+            QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime8, var1, (byte) 67, var4Lifetime8, 3);
           }
           if (tj.field_a == 7) {
             var3Lifetime9 = 2;
             var4Lifetime9 = 7;
-            ej.a(1, var3Lifetime9, var1, (byte) 91, var4Lifetime9, 18);
+            QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime9, var1, (byte) 91, var4Lifetime9, 18);
           }
           if (tj.field_a == 8) {
-            ej.field_a[8].field_a = 115;
-            ej.field_a[8].field_l = 250;
-            ej.field_a[8].drawTooltip(18);
+            QuickChatPhraseRepository.field_a[8].field_a = 115;
+            QuickChatPhraseRepository.field_a[8].field_l = 250;
+            QuickChatPhraseRepository.field_a[8].drawTooltip(18);
             if (tj.field_a == 9) {
               var3Lifetime10 = 4;
               var4Lifetime10 = 17;
-              ej.a(1, var3Lifetime10, var1, (byte) -71, var4Lifetime10, 2);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime10, var1, (byte) -71, var4Lifetime10, 2);
               var4Lifetime10Lifetime1 = 24;
               var3Lifetime10Lifetime1 = 4;
-              ej.a(1, var3Lifetime10Lifetime1, var1, (byte) 107, var4Lifetime10Lifetime1, 2);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime10Lifetime1, var1, (byte) 107, var4Lifetime10Lifetime1, 2);
               var3Lifetime10Lifetime2 = 9;
               var4Lifetime10Lifetime2 = 30;
-              ej.a(1, var3Lifetime10Lifetime2, var1, (byte) 56, var4Lifetime10Lifetime2, 2);
+              QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime10Lifetime2, var1, (byte) 56, var4Lifetime10Lifetime2, 2);
             }
             if (param0 == 7) {
               return;
@@ -341,13 +341,13 @@ final class bk {
           }
           var3Lifetime11 = 4;
           var4Lifetime11 = 17;
-          ej.a(1, var3Lifetime11, var1, (byte) -71, var4Lifetime11, 2);
+          QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime11, var1, (byte) -71, var4Lifetime11, 2);
           var4Lifetime12 = 24;
           var3Lifetime12 = 4;
-          ej.a(1, var3Lifetime12, var1, (byte) 107, var4Lifetime12, 2);
+          QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime12, var1, (byte) 107, var4Lifetime12, 2);
           var3Lifetime13 = 9;
           var4Lifetime13 = 30;
-          ej.a(1, var3Lifetime13, var1, (byte) 56, var4Lifetime13, 2);
+          QuickChatPhraseRepository.drawHighlightedTileArea(1, var3Lifetime13, var1, (byte) 56, var4Lifetime13, 2);
         }
         if (param0 == 7) {
           return;

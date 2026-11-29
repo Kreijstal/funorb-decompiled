@@ -57,7 +57,7 @@ final class tb {
               if (!ArchiveProvider.a(1, true)) {
                 return false;
               }
-              il.field_h = AccountRequestState.field_a.f((byte) 47);
+              il.field_h = AccountRequestState.field_a.readCipheredUnsignedByte((byte) 47);
               AccountRequestState.field_a.position = 0;
               pd.field_l = param1[il.field_h];
             }

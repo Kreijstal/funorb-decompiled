@@ -11,8 +11,8 @@ final class ak {
     static String[] field_b;
 
     final static void writeHighscoreTableRequest(int param0, HighscoreTableRequest param1, int param2) {
-        ih var3 = ud.field_b;
-        var3.e(8, param2);
+        BitPacketBuffer var3 = ud.field_b;
+        var3.writeCipheredByte(8, param2);
         if (param0 != -14722) {
           return;
         }
@@ -205,7 +205,7 @@ final class ak {
             if (100 <= var9Lifetime1 &&
               var9Lifetime1 <= 105) {
               ResourceArchive.field_k = u.field_b;
-              tc.field_e = new String[var9Lifetime1 - 100];
+              ArchiveLoadStep.field_e = new String[var9Lifetime1 - 100];
             } else {
               if (248 == var9Lifetime1) {
                 ImageProducerRasterBuffer.setAppletStartupMarker(14, BoundedRandomAccessFile.getApplet((byte) -80));
@@ -232,9 +232,9 @@ final class ak {
               var10Lifetime1 = AccountRequestState.field_a.readUnsignedShort((byte) -111);
               AccountRequestState.field_a.position = 0;
               if (ArchiveProvider.a(var10Lifetime1, true)) {
-                var11 = tc.field_e.length;
+                var11 = ArchiveLoadStep.field_e.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  tc.field_e[var12] = AccountRequestState.field_a.readPrefixedString(-84);
+                  ArchiveLoadStep.field_e[var12] = AccountRequestState.field_a.readPrefixedString(-84);
                 }
                 BufferedRandomAccessFile.c(-28354);
                 aa.field_q = false;

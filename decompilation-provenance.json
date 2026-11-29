@@ -10756,17 +10756,17 @@
       "inputTreeSha256": "029c16636c824d03651e357ffda43e5067bb8e254335ed518d08b6ab20edaae8",
       "sources": {
         "files": 306,
-        "sha256": "d29b141a0757e8ca96ab503ed947a5ebce88d591959db96b4077cb72832f2974"
+        "sha256": "25b801b912f14b42cc1a5c23d22170d7a5ddf5870bcccb7b165af36e5c3c5402"
       },
       "dictionary": {
         "path": "decompilation/fleacircus-naming.json",
-        "sha256": "77ba49db4fe2009313e612d2c47e11ff984385f0f447fc4b4c5ba7a8bfc30e37"
+        "sha256": "e0d9da689ebf8c2230d2c0f9597f03770e764e3f8bcec7b9b37772658ef6387e"
       },
       "readingGuide": {
         "path": "games/fleacircus/README.md",
-        "sha256": "0669d9c136126768ac77fa37750e4966b045ae15521d1ca9c25c52c4e82d99f7"
+        "sha256": "8e040f557b4bbcfa59f21fbc81acb43156b6b84f5509af5062c820b5b39669ed"
       },
-      "rulesSha256": "a175b666b047bc887edacf268655d33687e1adb7b66d687acf210bc19087e261",
+      "rulesSha256": "aee910cab1c728c271102b1136eeaff2d3745337efea04535ba59b2a535dd56f",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -12378,7 +12378,7 @@
         },
         "publishedSources": {
           "files": 306,
-          "sha256": "d29b141a0757e8ca96ab503ed947a5ebce88d591959db96b4077cb72832f2974"
+          "sha256": "25b801b912f14b42cc1a5c23d22170d7a5ddf5870bcccb7b165af36e5c3c5402"
         }
       },
       "geoblox": {

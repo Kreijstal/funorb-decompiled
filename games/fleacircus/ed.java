@@ -140,7 +140,7 @@ final class ed {
               var7Lifetime1 = var7Lifetime1 + var9_int;
               MidiPcmStream.field_V = MidiPcmStream.field_V + var9_int;
               var5 = var5 + var9_int * 2;
-              aj.field_q = aj.field_q - var9_int;
+              QuickChatPhraseDefinition.field_q = QuickChatPhraseDefinition.field_q - var9_int;
             }
             var8 -= 3;
             if (pb.field_g.field_x < var5 + var7Lifetime1) {
@@ -149,7 +149,7 @@ final class ed {
               pb.field_g.field_x = pb.field_g.field_x + 2 * var9_intLifetime1;
               var5 = var5 + var9_intLifetime1 * 2;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
-              aj.field_q = aj.field_q - var9_intLifetime1;
+              QuickChatPhraseDefinition.field_q = QuickChatPhraseDefinition.field_q - var9_intLifetime1;
               pb.field_g.field_q = pb.field_g.field_q + var9_intLifetime1;
             }
             if (var8 < 0) {
@@ -179,7 +179,7 @@ final class ed {
             var9.draw(0, 0);
             ArchiveSourceManager.field_f = new RgbSprite(640, 480);
             ArchiveSourceManager.field_f.bindAsRenderTarget();
-            pb.field_g.drawRotated(aj.field_q + (pb.field_g.field_x >> 1), (pb.field_g.field_r >> 1) + GameMenuController.field_d, LevelDefinition.field_d, 4096);
+            pb.field_g.drawRotated(QuickChatPhraseDefinition.field_q + (pb.field_g.field_x >> 1), (pb.field_g.field_r >> 1) + GameMenuController.field_d, LevelDefinition.field_d, 4096);
             pb.field_g = null;
             ArchiveSourceManager.field_f.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);

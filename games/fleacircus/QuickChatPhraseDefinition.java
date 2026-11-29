@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj extends DualLinkNode {
+final class QuickChatPhraseDefinition extends DualLinkNode {
     static RgbSprite[] field_t;
     static String field_x;
     private int[] field_u;
@@ -13,7 +13,7 @@ final class aj extends DualLinkNode {
     int[] field_z;
     static String field_r;
 
-    private final void a(PacketBuffer param0, int param1, int param2) {
+    private final void decodePhraseField(PacketBuffer param0, int param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_23_0 = null;
@@ -77,7 +77,7 @@ final class aj extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void attachCanvasInputListeners(int param0, java.awt.Canvas param1) {
         if (param0 != 0) {
           return;
         }
@@ -92,7 +92,7 @@ final class aj extends DualLinkNode {
         }
     }
 
-    final String c(byte param0) {
+    final String getPhrasePreviewText(byte param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -104,7 +104,7 @@ final class aj extends DualLinkNode {
         }
         if (param0 < 74) {
           String var5 = (String) null;
-          aj.a((String) null, 106);
+          QuickChatPhraseDefinition.getOrRefreshAccountNameValidation((String) null, 106);
         }
         StringBuilder discarded$0 = var6.append(this.field_y[0]);
         for (var3 = 1; this.field_y.length > var3; var3++) {
@@ -169,7 +169,7 @@ final class aj extends DualLinkNode {
         }
     }
 
-    final static void g(int param0) {
+    final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = sg.field_i;
@@ -190,7 +190,7 @@ final class aj extends DualLinkNode {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void decodePhraseDefinition(PacketBuffer param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -208,7 +208,7 @@ final class aj extends DualLinkNode {
             if (var3_int == 0) {
               return;
             }
-            this.a(param0, var3_int, 4);
+            this.decodePhraseField(param0, var3_int, 4);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -308,7 +308,7 @@ final class aj extends DualLinkNode {
         field_v = null;
     }
 
-    final static ve a(String param0, int param1) {
+    final static ve getOrRefreshAccountNameValidation(String param0, int param1) {
         RuntimeException var2 = null;
         PlatformTaskDispatcher var3 = null;
         ve stackIn_7_0 = null;
@@ -323,7 +323,7 @@ final class aj extends DualLinkNode {
           }
           if (param1 != -1) {
             var3 = (PlatformTaskDispatcher) null;
-            aj.postAwtWakeupEvent((byte) -26, (Object) null, (PlatformTaskDispatcher) null);
+            QuickChatPhraseDefinition.postAwtWakeupEvent((byte) -26, (Object) null, (PlatformTaskDispatcher) null);
           }
           stackIn_7_0 = AwtRasterBuffer.field_c;
           return stackIn_7_0;
@@ -341,10 +341,10 @@ final class aj extends DualLinkNode {
         }
     }
 
-    aj() {
+    QuickChatPhraseDefinition() {
     }
 
-    final void h(int param0) {
+    final void markExtendedPhraseLinks(int param0) {
         int var2 = 0;
         int var3 = fleas.field_A ? 1 : 0;
         if (null != this.field_z) {
@@ -353,7 +353,7 @@ final class aj extends DualLinkNode {
           }
         }
         if (param0 != 0) {
-          aj.g(-113);
+          QuickChatPhraseDefinition.snapshotPointerInput(-113);
         }
     }
 

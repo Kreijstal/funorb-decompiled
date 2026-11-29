@@ -84,15 +84,15 @@ final class IntrusiveDeque {
         return var2;
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadStartupLogoMeshesAndMaterials(byte param0, ResourceArchive param1) {
         int var5 = 0;
         int var3 = 0;
         int var4 = 0;
         TriangleMesh var6 = null;
         int[] var7 = null;
         int var8 = 0;
-        ih var9 = null;
-        ih var10 = null;
+        BitPacketBuffer var9 = null;
+        BitPacketBuffer var10 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -101,17 +101,17 @@ final class IntrusiveDeque {
         int var4Lifetime1;
         var8 = fleas.field_A ? 1 : 0;
         try {
-          var9 = new ih(param1.getFileByName(0, "", "logo.fo3d"));
+          var9 = new BitPacketBuffer(param1.getFileByName(0, "", "logo.fo3d"));
           var10 = var9;
           var3 = var10.readUnsignedByte(false);
-          var10.k(8);
-          FullscreenNoticeType.field_a = fleas.a(var10, -6383);
+          var10.beginBitAccess(8);
+          FullscreenNoticeType.field_a = fleas.readPackedMeshMaterials(var10, -6383);
           NameSuggestionsPanel.field_F = new TriangleMesh[var3];
           gm.field_kb = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
             NameSuggestionsPanel.field_F[var4] = d.readPackedTriangleMesh(-124, var9);
           }
-          var10.m(8);
+          var10.endBitAccess(8);
           var4Lifetime1 = 17 % ((param0 - 75) / 44);
           for (var5 = 0; var3 > var5; var5++) {
             var6 = NameSuggestionsPanel.field_F[var5];

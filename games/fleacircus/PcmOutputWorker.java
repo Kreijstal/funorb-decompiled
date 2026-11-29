@@ -23,7 +23,7 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static void a(ih param0, boolean param1) {
+    final static void a(BitPacketBuffer param0, boolean param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -229,8 +229,8 @@ final class PcmOutputWorker implements Runnable {
     }
 
     final static void a(RankingRequest param0, byte param1, int param2) {
-        ih var3 = ud.field_b;
-        var3.e(8, param2);
+        BitPacketBuffer var3 = ud.field_b;
+        var3.writeCipheredByte(8, param2);
         if (param1 != 30) {
           return;
         }
@@ -256,7 +256,7 @@ final class PcmOutputWorker implements Runnable {
               }
             }
             vh.sleepMillis(10L, -108);
-            aj.postAwtWakeupEvent((byte) -60, (Object) null, this.field_f);
+            QuickChatPhraseDefinition.postAwtWakeupEvent((byte) -60, (Object) null, this.field_f);
           }
         } catch (Exception exception) {
           String var5 = (String) null;

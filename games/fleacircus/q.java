@@ -51,7 +51,7 @@ final class q {
         Object var5 = null;
         int var6 = 0;
         kf var9 = null;
-        ih var10 = null;
+        BitPacketBuffer var10 = null;
         byte[] var14 = null;
         var6 = fleas.field_A ? 1 : 0;
         try {

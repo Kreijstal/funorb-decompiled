@@ -1097,7 +1097,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("justplay", 0);
                 if (var2 != null) {
-                  tc.field_g = ab.decodeCp1252Bytes(0, var2);
+                  ArchiveLoadStep.field_g = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("justplay_excl", 0);
                 if (var2 != null) {
@@ -1181,7 +1181,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("connectionrestored", 0);
                 if (null != var2) {
-                  kb.field_m = ab.decodeCp1252Bytes(0, var2);
+                  RecentAwardUnlock.field_m = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("warning_ifyouquit", 0);
                 if (null != var2) {
@@ -1675,7 +1675,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("create_alert_email_unavailable", 0);
                 if (var2 != null) {
-                  aj.field_r = ab.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseDefinition.field_r = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("create_alert_invaliddate", 0);
                 if (null != var2) {
@@ -2231,7 +2231,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("unreachedlevel_cannotplayreason", 0);
                 if (var2 != null) {
-                  ej.field_b = ab.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseRepository.field_b = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("unreachedlevel_cannotplayreason_shorter", 0);
                 if (null != var2) {
@@ -2725,7 +2725,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("fs_unavailable", 0);
                 if (null != var2) {
-                  aj.field_x = ab.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseDefinition.field_x = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("fs_unavailable_try_signed_applet", 0);
                 if (var2 != null) {

@@ -129,7 +129,7 @@ final class ib implements ComponentLayout {
         int stackIn_56_0 = 0;
         RuntimeException decompiledCaughtException = null;
         boolean stackOut_45_0;
-        ih var1 = null;
+        BitPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         Object var3 = null;

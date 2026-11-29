@@ -36,7 +36,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           var1_int = 61 % ((param0 + 43) / 47);
           DiskArchiveRequest.field_z = 0;
           qi.field_f = 0;
-          kb.field_i = 0;
+          RecentAwardUnlock.field_i = 0;
           DualLinkNode.field_o = 0;
           PasswordValidator.field_q = 0;
           jc.field_f = 0;

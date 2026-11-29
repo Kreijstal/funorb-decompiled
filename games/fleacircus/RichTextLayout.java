@@ -134,7 +134,7 @@ final class RichTextLayout extends TextLayout {
           AlternateUsernameLoginCredentials.field_o = (BitmapFont) ((Object) fi.a(param0, param1, "commonui", "arezzo14bold", (byte) 82));
           var17 = new RgbSprite(param3.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) ol.field_e));
           SocketConnector.a("dropdown", param0, (byte) -42, "commonui");
-          var5 = fb.a(param0, (byte) 45, "commonui", "screen_options");
+          var5 = fb.loadIndexedSpriteFramesByName(param0, (byte) 45, "commonui", "screen_options");
           BufferedRandomAccessFile.field_c = new IndexedSprite[4];
           lg.field_c = new IndexedSprite[4];
           hh.field_a = new IndexedSprite[4];

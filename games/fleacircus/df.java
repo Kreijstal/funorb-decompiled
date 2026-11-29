@@ -18,9 +18,9 @@ final class df {
         var3 = fleas.field_A ? 1 : 0;
         try {
           EditableTextField.field_S = EditableTextField.field_S + 1;
-          if (~kb.field_r == param0 &&
+          if (~RecentAwardUnlock.field_r == param0 &&
             ArchiveIndex.field_a == -1) {
-            kb.field_r = WeightedLruCache.field_f;
+            RecentAwardUnlock.field_r = WeightedLruCache.field_f;
             ArchiveIndex.field_a = LoginCredentials.field_b;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -53,7 +53,7 @@ final class df {
                 }
               }
             }
-            aa.field_t = kb.field_r;
+            aa.field_t = RecentAwardUnlock.field_r;
             DebouncedFieldValidator.field_f = ArchiveIndex.field_a;
             if (param1 == null) {
               if (var2_int != 0) {
@@ -66,12 +66,12 @@ final class df {
           if (!FadingTooltip.field_w &&
             ContentTransitionDialog.field_db > EditableTextField.field_S &&
             MenuSelectionInput.field_c) {
-            aa.field_t = kb.field_r;
+            aa.field_t = RecentAwardUnlock.field_r;
             DebouncedFieldValidator.field_f = ArchiveIndex.field_a;
             EditableTextField.field_S = 0;
           }
           ByteArrayPoolSupport.field_b = param1;
-          kb.field_r = -1;
+          RecentAwardUnlock.field_r = -1;
           if (FadingTooltip.field_w &&
             NetworkGameClient.field_y == EditableTextField.field_S) {
             FadingTooltip.field_w = false;

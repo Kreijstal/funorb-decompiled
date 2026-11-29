@@ -21,7 +21,7 @@ final class cf {
     }
 
     final static void a(int param0) {
-        ej.a((byte) -39);
+        QuickChatPhraseRepository.startSelectedLevel((byte) -39);
         tg.field_g = false;
         if (param0 != -25319) {
           cf.a(-108);

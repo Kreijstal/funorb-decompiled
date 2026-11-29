@@ -91,12 +91,12 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
               decompiledFrameRemainder0 = (ResourceArchive.field_k == fh.field_b);
               if ((decompiledFrameRemainder0) && (ud.field_b.position == 0 &&
                 lj.correctedCurrentTimeMillis((byte) -116) > WidgetTheme.field_n + 10000L)) {
-                ud.field_b.e(8, param1);
+                ud.field_b.writeCipheredByte(8, param1);
               }
             } else {
               if (ud.field_b.position == 0 &&
                 lj.correctedCurrentTimeMillis((byte) -116) > WidgetTheme.field_n + 10000L) {
-                ud.field_b.e(8, param1);
+                ud.field_b.writeCipheredByte(8, param1);
               }
             }
             if (decompiledFrameRemainder0) {

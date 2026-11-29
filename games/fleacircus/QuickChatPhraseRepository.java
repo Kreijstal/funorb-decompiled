@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ej {
+final class QuickChatPhraseRepository {
     static String field_b;
     static FadingTooltip[] field_a;
     private WeightedLruCache field_e;
@@ -9,7 +9,7 @@ final class ej {
     static int[] field_c;
     private ResourceArchive field_d;
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5) {
+    final static void drawHighlightedTileArea(int param0, int param1, int param2, byte param3, int param4, int param5) {
         param1 = param1 * 16;
         param0 = param0 * 16;
         param5 = param5 * 16;
@@ -19,9 +19,9 @@ final class ej {
         int var6 = 1 / ((17 - param3) / 34);
     }
 
-    final aj a(int param0, int param1) {
+    final QuickChatPhraseDefinition getPhraseDefinition(int param0, int param1) {
         byte[] var4 = null;
-        aj var3 = (aj) (this.field_e.get((byte) -92, (long)param1));
+        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_e.get((byte) -92, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -30,11 +30,11 @@ final class ej {
         } else {
           var4 = this.field_d.getFile(1, (byte) 124, param1);
         }
-        var3 = new aj();
+        var3 = new QuickChatPhraseDefinition();
         if (var4 != null) {
-          var3.a(new PacketBuffer(var4), 4);
+          var3.decodePhraseDefinition(new PacketBuffer(var4), 4);
           if (param1 >= param0) {
-            var3.h(0);
+            var3.markExtendedPhraseLinks(0);
             this.field_e.put(var3, (byte) -122, (long)param1);
             return var3;
           }
@@ -45,12 +45,12 @@ final class ej {
           this.field_e.put(var3, (byte) -122, (long)param1);
           return var3;
         }
-        var3.h(0);
+        var3.markExtendedPhraseLinks(0);
         this.field_e.put(var3, (byte) -122, (long)param1);
         return var3;
     }
 
-    final static void a(byte param0) {
+    final static void startSelectedLevel(byte param0) {
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -103,10 +103,10 @@ final class ej {
         }
     }
 
-    final static void a(int param0) {
+    final static void showAccountNoticeInLoginDialog(int param0) {
         ak.field_a.replaceContent(new GuestPlayConfirmationForm(), 26034);
         if (param0 != 16) {
-          ej.a(17);
+          QuickChatPhraseRepository.showAccountNoticeInLoginDialog(17);
         }
     }
 
@@ -119,7 +119,7 @@ final class ej {
         field_c = null;
     }
 
-    private ej() throws Throwable {
+    private QuickChatPhraseRepository() throws Throwable {
         throw new Error();
     }
 

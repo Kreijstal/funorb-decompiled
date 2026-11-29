@@ -140,14 +140,14 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     final static void c(boolean param0) {
-        kb var2 = null;
+        RecentAwardUnlock var2 = null;
         int var4 = 0;
         int var3 = 0;
         int var5 = fleas.field_A ? 1 : 0;
         BitmapFont var6 = MatchingFieldValidator.field_p;
         BitmapFont var7 = var6;
         if (param0) {
-          var2 = (kb) (pb.field_f.beginForward((byte) 47));
+          var2 = (RecentAwardUnlock) (pb.field_f.beginForward((byte) 47));
           if (var2 == null) {
           } else {
             var4 = hi.field_q;
@@ -210,7 +210,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               if (this.field_L == param4) {
                 if (!this.field_P) {
                   if (this.field_K) {
-                    ej.a(param3 ^ 232);
+                    QuickChatPhraseRepository.showAccountNoticeInLoginDialog(param3 ^ 232);
                   } else {
                     BufferedSocket.g(param3 ^ 252);
                   }
@@ -299,7 +299,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = tc.field_g;
+              stackIn_18_3 = ArchiveLoadStep.field_g;
             }
             this.field_L = new InteractiveWidget(stackIn_18_3, (WidgetEventListener) null);
             if (this.field_M) {

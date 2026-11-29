@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt.event.FocusListener {
-    private final static void a(int[] param0, TriangleMesh param1, boolean param2, int[] param3, boolean param4, boolean param5, int param6) {
+    private final static void projectMeshAndQueueFaces(int[] param0, TriangleMesh param1, boolean param2, int[] param3, boolean param4, boolean param5, int param6) {
         int stackIn_68_0 = 0;
         int stackIn_68_1 = 0;
         RuntimeException stackIn_73_0 = null;
@@ -98,7 +98,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                 if (stackIn_68_0 > stackIn_68_1) {
                   ContextualRuntimeException.field_c[var23Lifetime2] = -2147483648;
                 } else {
-                  kb.field_o[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
+                  RecentAwardUnlock.field_o[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
                   il.field_c[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var29Lifetime1 > var8) {
                     var8 = var29Lifetime1;
@@ -110,7 +110,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                 }
                 if (param2) {
                   qk.field_f[var23Lifetime2] = var27Lifetime1 >> ImageProducerRasterBuffer.field_l;
-                  ej.field_c[var23Lifetime2] = var28Lifetime1 >> ImageProducerRasterBuffer.field_l;
+                  QuickChatPhraseRepository.field_c[var23Lifetime2] = var28Lifetime1 >> ImageProducerRasterBuffer.field_l;
                   BufferedRandomAccessFile.field_l[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -164,7 +164,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                 var17 = param0[11];
                 var18 = 0;
                 while (!(param1.field_p <= var18)) {
-                  stackIn_68_0 = ~tc.field_b.length;
+                  stackIn_68_0 = ~ArchiveLoadStep.field_b.length;
                   stackIn_68_1 = ~var18;
                   if (var30 != 0) {
                     break scanLoop1;
@@ -175,7 +175,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                   var19 = param1.field_r[var18];
                   var20 = param1.field_K[var18];
                   var21Lifetime2 = param1.field_x[var18];
-                  tc.field_b[var18] = var15 * var21Lifetime2 + var9 * var19 + var12 * var20 >> 16;
+                  ArchiveLoadStep.field_b[var18] = var15 * var21Lifetime2 + var9 * var19 + var12 * var20 >> 16;
                   lj.field_j[var18] = var20 * var13 + var10 * var19 + var16 * var21Lifetime2 >> 16;
                   nb.field_d[var18] = var21Lifetime2 * var17 + var20 * var14 + var11 * var19 >> 16;
                   var18++;
@@ -186,7 +186,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             break;
           }
-          AccountRegistrationPanel.a(stackIn_68_0, stackIn_68_1, param1, false, param4);
+          AccountRegistrationPanel.bucketVisibleMeshFacesByDepth(stackIn_68_0, stackIn_68_1, param1, false, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -300,7 +300,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static void a(int param0) {
+    final static void renderStartupLogoModel(int param0) {
         RuntimeException runtimeException = null;
         int var1_int = 0;
         int[] var2 = null;
@@ -368,7 +368,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           var10 = 256.0 / Math.sqrt((double)(var8 * var8 + var7 * var7 + var9 * var9));
           if (param0 != -515966495) {
-            KeyboardInputHandler.a((int[]) null, (TriangleMesh) null, false, (int[]) null, true, true, 57);
+            KeyboardInputHandler.projectMeshAndQueueFaces((int[]) null, (TriangleMesh) null, false, (int[]) null, true, true, 57);
           }
           var7 = (int)((double)var7 * var10);
           var8 = (int)((double)var8 * var10);
@@ -406,8 +406,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                 LevelBackgroundSprites.field_a[var18] = LevelBackgroundSprites.field_a[var18] + gm.field_kb[var15][var18];
                 var18++;
               }
-              KeyboardInputHandler.a(LevelBackgroundSprites.field_a, var17, false, ResizableModalDialog.field_Z, false, true, 91);
-              tc.a(var12, var9, var13, var14, param0 ^ -515994062, var8, var7, var17);
+              KeyboardInputHandler.projectMeshAndQueueFaces(LevelBackgroundSprites.field_a, var17, false, ResizableModalDialog.field_Z, false, true, 91);
+              ArchiveLoadStep.drawLitMeshFaces(var12, var9, var13, var14, param0 ^ -515994062, var8, var7, var17);
               var15++;
               continue scanLoop1;
             }

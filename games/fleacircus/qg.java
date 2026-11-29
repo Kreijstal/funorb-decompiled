@@ -33,8 +33,8 @@ final class qg {
         try {
           java.net.URL var3 = null;
           if (param2 != 0) {
-            ih var4 = (ih) null;
-            qg.readPackedShortArray((byte) 102, (short[]) null, -60, (ih) null);
+            BitPacketBuffer var4 = (BitPacketBuffer) null;
+            qg.readPackedShortArray((byte) 102, (short[]) null, -60, (BitPacketBuffer) null);
           }
           try {
             var3 = new java.net.URL(param1.getCodeBase(), param0);
@@ -50,7 +50,7 @@ final class qg {
         }
     }
 
-    final static short[] readPackedShortArray(byte param0, short[] param1, int param2, ih param3) {
+    final static short[] readPackedShortArray(byte param0, short[] param1, int param2, BitPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -66,7 +66,7 @@ final class qg {
         RuntimeException var4 = null;
         var8 = fleas.field_A ? 1 : 0;
         try {
-          var4_int = param3.b(param2, (byte) -87);
+          var4_int = param3.readBits(param2, (byte) -87);
           if (var4_int == 0) {
             return null;
           }
@@ -74,14 +74,14 @@ final class qg {
             param1.length != var4_int) {
             param1 = new short[var4_int];
           }
-          var5 = param3.b(4, (byte) -87);
+          var5 = param3.readBits(4, (byte) -87);
           if (param0 != 125) {
             field_a = (int[]) null;
           }
-          var6 = (short)param3.b(16, (byte) -87);
+          var6 = (short)param3.readBits(16, (byte) -87);
           if (var5 > 0) {
             for (var7 = 0; var7 < var4_int; var7++) {
-              param1[var7] = (short)(param3.b(var5, (byte) -87) + var6);
+              param1[var7] = (short)(param3.readBits(var5, (byte) -87) + var6);
             }
           } else {
             for (var7 = 0; var7 < var4_int; var7++) {

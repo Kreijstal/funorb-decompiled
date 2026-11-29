@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class re {
+final class MeshMaterial {
     int field_a;
     static String field_b;
 
-    final static void a(int param0) {
+    final static void showConnectionLostNotice(int param0) {
         fh.a(-55);
         if (param0 != -17634) {
           return;
@@ -18,14 +18,14 @@ final class re {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 >= -26) {
-          re.clearStaticReferences((byte) 91);
+          MeshMaterial.clearStaticReferences((byte) 91);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final static String a(byte param0, int param1, ResourceArchive param2, String param3, String param4) {
+    final static String formatArchiveGroupProgressById(byte param0, int param1, ResourceArchive param2, String param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;
@@ -85,7 +85,7 @@ final class re {
           return (param0 + var3) / param1 - var3;
         }
         String var4 = (String) null;
-        re.a((byte) 110, 3, (ResourceArchive) null, (String) null, (String) null);
+        MeshMaterial.formatArchiveGroupProgressById((byte) 110, 3, (ResourceArchive) null, (String) null, (String) null);
         var3Lifetime1 = param0 >>> 31;
         return (param0 + var3Lifetime1) / param1 - var3Lifetime1;
     }

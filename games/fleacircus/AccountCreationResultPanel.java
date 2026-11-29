@@ -128,7 +128,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          ih.l(255);
+          BitPacketBuffer.l(255);
           this.closeDialog(param3 ^ -22669);
           if (param3 != 248) {
             field_xb = (String) null;

@@ -73,11 +73,11 @@ final class pd extends IntrusiveNode {
     final static void a(boolean param0, boolean param1, int param2) {
         if (param1) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_d, SoftwareRasterizer.field_k, 0, 192);
-          kb.a(param2, param1);
+          RecentAwardUnlock.drawDialogLayers(param2, param1);
           return;
         }
         SoftwareRasterizer.clearRaster();
-        kb.a(param2, param1);
+        RecentAwardUnlock.drawDialogLayers(param2, param1);
     }
 
     final static CoverageBitmapFont a(byte[] param0, boolean param1) {

@@ -252,7 +252,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_i[var2] = ik.bitwiseXor(ik.bitwiseXor(re.bitwiseAnd((long)this.field_c[6 + var3], 255L) << 8, ik.bitwiseXor(re.bitwiseAnd((long)this.field_c[var3 + 5] << 16, 16711680L), ik.bitwiseXor(ik.bitwiseXor(re.bitwiseAnd(255L, (long)this.field_c[3 + var3]) << 32, ik.bitwiseXor(ik.bitwiseXor(re.bitwiseAnd((long)this.field_c[1 + var3], 255L) << 48, (long)this.field_c[var3] << 56), re.bitwiseAnd(255L, (long)this.field_c[2 + var3]) << 40)), re.bitwiseAnd(255L, (long)this.field_c[4 + var3]) << 24))), re.bitwiseAnd((long)this.field_c[7 + var3], 255L));
+          this.field_i[var2] = LevelSelectionList.bitwiseXor(LevelSelectionList.bitwiseXor(MeshMaterial.bitwiseAnd((long)this.field_c[6 + var3], 255L) << 8, LevelSelectionList.bitwiseXor(MeshMaterial.bitwiseAnd((long)this.field_c[var3 + 5] << 16, 16711680L), LevelSelectionList.bitwiseXor(LevelSelectionList.bitwiseXor(MeshMaterial.bitwiseAnd(255L, (long)this.field_c[3 + var3]) << 32, LevelSelectionList.bitwiseXor(LevelSelectionList.bitwiseXor(MeshMaterial.bitwiseAnd((long)this.field_c[1 + var3], 255L) << 48, (long)this.field_c[var3] << 56), MeshMaterial.bitwiseAnd(255L, (long)this.field_c[2 + var3]) << 40)), MeshMaterial.bitwiseAnd(255L, (long)this.field_c[4 + var3]) << 24))), MeshMaterial.bitwiseAnd((long)this.field_c[7 + var3], 255L));
           var3 += 8;
           var2++;
         }
@@ -260,7 +260,7 @@ final class WhirlpoolHasher {
           dupTemp$0 = this.field_j[var2Lifetime1];
           arrayValue$1 = this.field_i[var2Lifetime1];
           this.field_b[var2Lifetime1] = dupTemp$0;
-          this.field_h[var2Lifetime1] = ik.bitwiseXor(arrayValue$1, dupTemp$0);
+          this.field_h[var2Lifetime1] = LevelSelectionList.bitwiseXor(arrayValue$1, dupTemp$0);
         }
         for (var2Lifetime2 = 1; 10 >= var2Lifetime2; var2Lifetime2++) {
           for (var3Lifetime1 = 0; var3Lifetime1 < 8; var3Lifetime1++) {
@@ -268,7 +268,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_e[var3Lifetime1] = ik.bitwiseXor(this.field_e[var3Lifetime1], BufferedSocket.field_f[var4][sc.bitwiseAnd(255, (int)(this.field_b[sc.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
+              this.field_e[var3Lifetime1] = LevelSelectionList.bitwiseXor(this.field_e[var3Lifetime1], BufferedSocket.field_f[var4][sc.bitwiseAnd(255, (int)(this.field_b[sc.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
               var4++;
               var5 -= 8;
             }
@@ -276,14 +276,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_b[var3Lifetime1Lifetime1] = this.field_e[var3Lifetime1Lifetime1];
           }
-          this.field_b[0] = ik.bitwiseXor(this.field_b[0], BufferedSocket.field_c[var2Lifetime2]);
+          this.field_b[0] = LevelSelectionList.bitwiseXor(this.field_b[0], BufferedSocket.field_c[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_e[var3Lifetime1Lifetime2] = this.field_b[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_e[var3Lifetime1Lifetime2] = ik.bitwiseXor(this.field_e[var3Lifetime1Lifetime2], BufferedSocket.field_f[var7][sc.bitwiseAnd((int)(this.field_h[sc.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1), 255)]);
+              this.field_e[var3Lifetime1Lifetime2] = LevelSelectionList.bitwiseXor(this.field_e[var3Lifetime1Lifetime2], BufferedSocket.field_f[var7][sc.bitwiseAnd((int)(this.field_h[sc.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1), 255)]);
               var5Lifetime1 -= 8;
               var7++;
             }
@@ -296,7 +296,7 @@ final class WhirlpoolHasher {
           WhirlpoolHasher.clearStaticReferences(31);
         }
         for (var2Lifetime3 = 0; 8 > var2Lifetime3; var2Lifetime3++) {
-          this.field_j[var2Lifetime3] = ik.bitwiseXor(this.field_j[var2Lifetime3], ik.bitwiseXor(this.field_h[var2Lifetime3], this.field_i[var2Lifetime3]));
+          this.field_j[var2Lifetime3] = LevelSelectionList.bitwiseXor(this.field_j[var2Lifetime3], LevelSelectionList.bitwiseXor(this.field_h[var2Lifetime3], this.field_i[var2Lifetime3]));
         }
     }
 

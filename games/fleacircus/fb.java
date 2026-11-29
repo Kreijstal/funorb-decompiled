@@ -10,7 +10,7 @@ final class fb {
     static int field_c;
     static String field_f;
 
-    final static int b(int param0) {
+    final static int pollAccountInterfaceInput(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -59,7 +59,7 @@ final class fb {
         }
     }
 
-    final static boolean a(byte param0, ih param1) {
+    final static boolean readBitFlag(byte param0, BitPacketBuffer param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -68,7 +68,7 @@ final class fb {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 98) {
-            stackIn_6_0 = (1 == param1.b(1, (byte) -87));
+            stackIn_6_0 = (1 == param1.readBits(1, (byte) -87));
             return stackIn_6_0;
           }
           return false;
@@ -95,7 +95,7 @@ final class fb {
         int var1 = 101 % ((param0 + 55) / 52);
     }
 
-    final static IndexedSprite[] a(ResourceArchive param0, byte param1, String param2, String param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(ResourceArchive param0, byte param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

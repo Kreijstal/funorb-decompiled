@@ -8,8 +8,8 @@ final class s {
 
     final static void a(oa param0, int param1, boolean param2) {
         int var4 = 0;
-        ih var5 = ud.field_b;
-        var5.e(8, param1);
+        BitPacketBuffer var5 = ud.field_b;
+        var5.writeCipheredByte(8, param1);
         if (param2) {
           return;
         }
@@ -42,15 +42,15 @@ final class s {
     }
 
     final static void a(int param0, int param1, bh param2) {
-        ih var8 = null;
-        ih var9 = null;
+        BitPacketBuffer var8 = null;
+        BitPacketBuffer var9 = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = fleas.field_A ? 1 : 0;
         try {
           var8 = ud.field_b;
           var9 = var8;
-          var9.e(param0 ^ -4479, param1);
+          var9.writeCipheredByte(param0 ^ -4479, param1);
           var9.position = var9.position + 1;
           var4 = var9.position;
           if (param0 != -4471) {

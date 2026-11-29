@@ -51,19 +51,19 @@ class DualLinkNode extends IntrusiveNode {
             var3 = 1;
             var4 = (int)(32.0 * ma.a((double)PacketBuffer.field_j / 50.0, 73));
             if (tj.field_a == 0) {
-              ej.field_a[0].field_l = 380;
-              ej.field_a[0].field_a = 30;
-              ej.field_a[0].drawTooltip(103);
+              QuickChatPhraseRepository.field_a[0].field_l = 380;
+              QuickChatPhraseRepository.field_a[0].field_a = 30;
+              QuickChatPhraseRepository.field_a[0].drawTooltip(103);
             }
             if (tj.field_a == 1) {
-              ej.field_a[1].field_l = 70;
-              ej.field_a[1].field_a = 140;
-              ej.field_a[1].drawTooltip(51);
+              QuickChatPhraseRepository.field_a[1].field_l = 70;
+              QuickChatPhraseRepository.field_a[1].field_a = 140;
+              QuickChatPhraseRepository.field_a[1].drawTooltip(51);
             }
             if (tj.field_a == 2) {
-              ej.field_a[2].field_l = 380;
-              ej.field_a[2].field_a = 30;
-              ej.field_a[2].drawTooltip(95);
+              QuickChatPhraseRepository.field_a[2].field_l = 380;
+              QuickChatPhraseRepository.field_a[2].field_a = 30;
+              QuickChatPhraseRepository.field_a[2].drawTooltip(95);
               var2 = 20;
               var1_int = 4;
               if (IntHashTable.field_c[var2][var1_int] != 0) {
@@ -72,16 +72,16 @@ class DualLinkNode extends IntrusiveNode {
               }
             }
             if (tj.field_a == 3) {
-              ej.field_a[3].field_a = 27;
-              ej.field_a[3].field_l = 133;
-              ej.field_a[3].drawTooltip(-93);
+              QuickChatPhraseRepository.field_a[3].field_a = 27;
+              QuickChatPhraseRepository.field_a[3].field_l = 133;
+              QuickChatPhraseRepository.field_a[3].drawTooltip(-93);
             }
             if (tj.field_a == 4) {
-              ej.field_a[4].field_a = 150;
-              ej.field_a[4].field_l = 30;
+              QuickChatPhraseRepository.field_a[4].field_a = 150;
+              QuickChatPhraseRepository.field_a[4].field_l = 30;
               var2Lifetime1 = 18;
               var1_intLifetime1 = 13;
-              ej.field_a[4].drawTooltip(75);
+              QuickChatPhraseRepository.field_a[4].drawTooltip(75);
               ea.a(var4, (byte) 77, var1_intLifetime1, 1, 1, var2Lifetime1);
               for (var2Lifetime1Lifetime1 = 19; var2Lifetime1Lifetime1 < 33; var2Lifetime1Lifetime1++) {
                 MenuSelectionInput.drawAnimatedTileMarker(var1_intLifetime1, -67, var2Lifetime1Lifetime1);
@@ -97,37 +97,37 @@ class DualLinkNode extends IntrusiveNode {
               }
             }
             if (tj.field_a == 5) {
-              ej.field_a[5].field_a = 210;
-              ej.field_a[5].field_l = 210;
+              QuickChatPhraseRepository.field_a[5].field_a = 210;
+              QuickChatPhraseRepository.field_a[5].field_l = 210;
               var2Lifetime2 = 12;
               var1_intLifetime2 = 19;
-              ej.field_a[5].drawTooltip(118);
+              QuickChatPhraseRepository.field_a[5].drawTooltip(118);
               ea.a(var4, (byte) -124, var1_intLifetime2, 1, 1, var2Lifetime2);
             }
             if (6 == tj.field_a) {
-              ej.field_a[6].field_a = 150;
-              ej.field_a[6].field_l = 200;
-              ej.field_a[6].drawTooltip(-101);
+              QuickChatPhraseRepository.field_a[6].field_a = 150;
+              QuickChatPhraseRepository.field_a[6].field_l = 200;
+              QuickChatPhraseRepository.field_a[6].drawTooltip(-101);
               var1_intLifetime3 = 13;
               var2Lifetime3 = 11;
               ea.a(var4, (byte) 112, var1_intLifetime3, 3, 1, var2Lifetime3);
             }
             if (7 == tj.field_a) {
-              ej.field_a[7].field_a = 150;
-              ej.field_a[7].field_l = 280;
+              QuickChatPhraseRepository.field_a[7].field_a = 150;
+              QuickChatPhraseRepository.field_a[7].field_l = 280;
               var1_intLifetime4 = 2;
               var2Lifetime4 = 7;
-              ej.field_a[7].drawTooltip(-97);
+              QuickChatPhraseRepository.field_a[7].drawTooltip(-97);
               ea.a(var4, (byte) 92, var1_intLifetime4, 18, 1, var2Lifetime4);
             }
             if (tj.field_a != 9) {
               return;
             }
-            ej.field_a[9].field_a = 120;
-            ej.field_a[9].field_l = 200;
+            QuickChatPhraseRepository.field_a[9].field_a = 120;
+            QuickChatPhraseRepository.field_a[9].field_l = 200;
             var1_intLifetime5 = 4;
             var2Lifetime5 = 17;
-            ej.field_a[9].drawTooltip(94);
+            QuickChatPhraseRepository.field_a[9].drawTooltip(94);
             ea.a(var4, (byte) -90, var1_intLifetime5, 2, 1, var2Lifetime5);
             var2Lifetime6 = 24;
             var1_intLifetime6 = 4;

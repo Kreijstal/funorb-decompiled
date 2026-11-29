@@ -23,7 +23,7 @@ final class GameMenuController {
             return false;
           }
           if (param1 == 2 &&
-            SocketArchiveNetworkClient.field_s == -1 + kb.field_k.length) {
+            SocketArchiveNetworkClient.field_s == -1 + RecentAwardUnlock.field_k.length) {
             return false;
           }
         }
@@ -35,7 +35,7 @@ final class GameMenuController {
         if ((fleas.field_E != 0 ||
           !(ResourceArchive.field_c.field_x >= 15) ||
           !DiskArchiveRequest.c((byte) 62) &&
-          !(0 >= MusicPatch.field_q)) && ResourceArchive.field_c.a(ResourceArchive.field_c.field_x, 98)) {
+          !(0 >= MusicPatch.field_q)) && ResourceArchive.field_c.isLevelEnabled(ResourceArchive.field_c.field_x, 98)) {
           return true;
         }
         return false;
@@ -494,7 +494,7 @@ final class GameMenuController {
           } else if (8 == var4) {
             var2Lifetime1 = a.field_f;
           } else if (var4 == 3) {
-            var2Lifetime1 = aj.field_v;
+            var2Lifetime1 = QuickChatPhraseDefinition.field_v;
             var3 = ek.field_c;
           } else if (2 == var4) {
             var2Lifetime1 = ViewportSizingController.field_g;
@@ -620,7 +620,7 @@ final class GameMenuController {
         int var6Lifetime1;
         var11 = fleas.field_A ? 1 : 0;
         RegistrationAgreementPane.a(ResourceArchive.field_c.field_a + 22, ad.field_b, 93, -4 + ResourceArchive.field_c.field_l, ResourceArchive.field_c.field_d - 17, ResourceArchive.field_c.field_n + 9);
-        ResourceArchive.field_c.c(-1);
+        ResourceArchive.field_c.drawLevelList(-1);
         if (ResourceArchive.field_c.field_i) {
           SoftwareRasterizer.drawRectangleOutlineAlpha(ResourceArchive.field_c.field_l, ResourceArchive.field_c.field_D.field_N + ResourceArchive.field_c.field_a, ResourceArchive.field_c.field_n + 1, ResourceArchive.field_c.field_d - ResourceArchive.field_c.field_D.field_N + 1, 32928, 256);
         }
@@ -674,7 +674,7 @@ final class GameMenuController {
           var5 = var5 + var9.field_N;
           var9.drawCentred(ModalDialog.substituteIndexedPlaceholders(fleas.field_H, new String[]{Integer.toString((int) var8.field_e)}, true), var4 + var6Lifetime1 / 2, var5, 1, -1);
         } else {
-          var10 = ej.field_b;
+          var10 = QuickChatPhraseRepository.field_b;
           var5 += 10;
           if (var3 != 0) {
             var10 = ri.field_u;
@@ -809,7 +809,7 @@ final class GameMenuController {
         if (this.field_b.isActivationRequested(120) &&
           var5 != 12 &&
           var5 != 13) {
-          ik.a(FrameTimer.field_b[0], (byte) -84);
+          LevelSelectionList.playSoundEffect(FrameTimer.field_b[0], (byte) -84);
         }
         regionExit1: {
           var6 = var5;
@@ -893,7 +893,7 @@ final class GameMenuController {
                             }
                             if (var4 != CrossfadingMidiPcmStream.field_D) {
                               WeightedCacheEntry.field_w.field_A = CrossfadingMidiPcmStream.field_D;
-                              ik.a(FrameTimer.field_b[1], (byte) -84);
+                              LevelSelectionList.playSoundEffect(FrameTimer.field_b[1], (byte) -84);
                               break regionExit1;
                             }
                           } else {
@@ -968,8 +968,8 @@ final class GameMenuController {
                                   MenuControl.field_p = new GameScoreTracker();
                                   tj.field_a = ResourceArchive.field_c.field_x;
                                   if (ResourceArchive.field_c.field_x <= hj.field_a[fleas.field_E] &&
-                                    ResourceArchive.field_c.a(ResourceArchive.field_c.field_x, 110)) {
-                                    ej.a((byte) -39);
+                                    ResourceArchive.field_c.isLevelEnabled(ResourceArchive.field_c.field_x, 110)) {
+                                    QuickChatPhraseRepository.startSelectedLevel((byte) -39);
                                     stackIn_187_0 = (tj.field_a == 0);
                                     tg.field_g = stackIn_187_0;
                                     oa.switchMenuScreen(-1, param0, 45);
@@ -1047,7 +1047,7 @@ final class GameMenuController {
                                     if (DiskArchiveRequest.c((byte) 68)) {
                                       if ((DiskArchiveRequest.c((byte) 72) ||
                                         !(MusicPatch.field_q > 0)) &&
-                                        IsaacRandom.a(true)) {
+                                        IsaacRandom.hasProgressToSave(true)) {
                                         stackIn_124_0 = 6;
                                       } else {
                                         stackIn_124_0 = 0;
@@ -1065,7 +1065,7 @@ final class GameMenuController {
                                     if (MusicPatch.field_q > 0) {
                                       ImageProducerRasterBuffer.field_m = 0;
                                     } else {
-                                      if (!IsaacRandom.a(true)) {
+                                      if (!IsaacRandom.hasProgressToSave(true)) {
                                         ImageProducerRasterBuffer.field_m = 0;
                                       } else {
                                         stackIn_131_0 = 7;
@@ -1106,7 +1106,7 @@ final class GameMenuController {
                           }
                           if (ByteArrayPoolSupport.field_d != var4) {
                             ModalDialogHost.field_G.field_A = ByteArrayPoolSupport.field_d;
-                            ik.a(FrameTimer.field_b[1], (byte) -84);
+                            LevelSelectionList.playSoundEffect(FrameTimer.field_b[1], (byte) -84);
                             break regionExit1;
                           }
                         }
@@ -1177,7 +1177,7 @@ final class GameMenuController {
           fleas.field_L = 0;
         }
         if (this.field_i == 8) {
-          ResourceArchive.field_c.e(param0 ^ 121);
+          ResourceArchive.field_c.updateLevelListInput(param0 ^ 121);
           if (ResourceArchive.field_c.field_J) {
             HighscoreTableRequest.renderSelectedLevelPreview(param0 ^ 330);
           }
@@ -1250,7 +1250,7 @@ final class GameMenuController {
     private final void handleMenuKeyEvent(byte param0) {
         int stackIn_30_0 = 0;
         int stackIn_33_0 = 0;
-        ik stackIn_56_0 = null;
+        LevelSelectionList stackIn_56_0 = null;
         boolean stackIn_57_1 = false;
         int var2;
         int var3;
@@ -1315,7 +1315,7 @@ final class GameMenuController {
         }
         stackIn_30_0 = (SocketArchiveNetworkClient.field_s != 0) ? 0 : 1;
         var2 = stackIn_30_0;
-        stackIn_33_0 = (kb.field_k.length - 1 != SocketArchiveNetworkClient.field_s) ? 0 : 1;
+        stackIn_33_0 = (RecentAwardUnlock.field_k.length - 1 != SocketArchiveNetworkClient.field_s) ? 0 : 1;
         var3 = stackIn_33_0;
         if ((var2 != 0 ||
           var3 != 0) && (96 == ji.field_a ||
@@ -1364,11 +1364,11 @@ final class GameMenuController {
         var9 = ve.field_d;
         var10 = var9;
         this.drawMenuPreviewSprite(2, SocketArchiveNetworkClient.field_s);
-        var10.drawRightAligned(NanoFrameTimer.a((byte) 85, 1 + SocketArchiveNetworkClient.field_s, kb.field_k.length), 530, 110, 1, 16777215);
+        var10.drawRightAligned(NanoFrameTimer.a((byte) 85, 1 + SocketArchiveNetworkClient.field_s, RecentAwardUnlock.field_k.length), 530, 110, 1, 16777215);
         AgeValidator.field_s[6][3] = 310;
         MatchingFieldValidator.field_p.drawString(ValidationStatusWidget.field_R[SocketArchiveNetworkClient.field_s], 95, 145, 0, -1);
-        for (var3 = 0; var3 < kb.field_k[SocketArchiveNetworkClient.field_s].length; var3++) {
-          var9.drawParagraph(kb.field_k[SocketArchiveNetworkClient.field_s][var3], 95 + ib.field_a[SocketArchiveNetworkClient.field_s][var3], AgeValidator.field_s[SocketArchiveNetworkClient.field_s][var3], -ib.field_a[SocketArchiveNetworkClient.field_s][var3] + 450, 50, 2105392, -1, 0, 0, var10.field_N);
+        for (var3 = 0; var3 < RecentAwardUnlock.field_k[SocketArchiveNetworkClient.field_s].length; var3++) {
+          var9.drawParagraph(RecentAwardUnlock.field_k[SocketArchiveNetworkClient.field_s][var3], 95 + ib.field_a[SocketArchiveNetworkClient.field_s][var3], AgeValidator.field_s[SocketArchiveNetworkClient.field_s][var3], -ib.field_a[SocketArchiveNetworkClient.field_s][var3] + 450, 50, 2105392, -1, 0, 0, var10.field_N);
         }
         stackIn_6_0 = ((19 & PacketBuffer.field_j) >>> 4 != 0) ? 0 : 1;
         var3Lifetime1 = stackIn_6_0;
@@ -1383,10 +1383,10 @@ final class GameMenuController {
         } else {
           boolean decompiledFrameRemainder0 = true;
           if (SocketArchiveNetworkClient.field_s == 1) {
-            aj.field_t[2].draw(105, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] - 2);
+            QuickChatPhraseDefinition.field_t[2].draw(105, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] - 2);
             MidiNoteMask.a(AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] + 2, 0, 109, var4);
-            aj.field_t[3].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2] + 1);
-            aj.field_t[4].draw(116, 1 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2]);
+            QuickChatPhraseDefinition.field_t[3].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2] + 1);
+            QuickChatPhraseDefinition.field_t[4].draw(116, 1 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2]);
             for (var5 = 4; var5 <= 6; var5++) {
               var6 = 88 + ib.field_a[SocketArchiveNetworkClient.field_s][var5];
               var7 = AgeValidator.field_s[SocketArchiveNetworkClient.field_s][var5] + 7;
@@ -1394,14 +1394,14 @@ final class GameMenuController {
             }
           } else {
             if (2 == SocketArchiveNetworkClient.field_s) {
-              aj.field_t[1].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] + 3);
-              aj.field_t[2].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2] + 3);
+              QuickChatPhraseDefinition.field_t[1].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] + 3);
+              QuickChatPhraseDefinition.field_t[2].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2] + 3);
               MidiNoteMask.a(AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2] + 7, 0, 99, var4);
-              aj.field_t[3].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][3] + 3);
-              aj.field_t[11].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4] + 12);
-              aj.field_t[5].draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4]);
-              aj.field_t[6].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][5] + 6);
-              stackIn_41_0 = aj.field_t;
+              QuickChatPhraseDefinition.field_t[3].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][3] + 3);
+              QuickChatPhraseDefinition.field_t[11].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4] + 12);
+              QuickChatPhraseDefinition.field_t[5].draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4]);
+              QuickChatPhraseDefinition.field_t[6].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][5] + 6);
+              stackIn_41_0 = QuickChatPhraseDefinition.field_t;
               if (var3Lifetime1 != 0) {
                 stackIn_42_1 = 8;
               } else {
@@ -1422,50 +1422,50 @@ final class GameMenuController {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  aj.field_t[19].draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1]);
-                  aj.field_t[20].draw(111, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2]);
-                  aj.field_t[23].draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2]);
-                  aj.field_t[21].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][3] + 3);
-                  stackIn_31_0 = aj.field_t;
+                  QuickChatPhraseDefinition.field_t[19].draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1]);
+                  QuickChatPhraseDefinition.field_t[20].draw(111, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2]);
+                  QuickChatPhraseDefinition.field_t[23].draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2]);
+                  QuickChatPhraseDefinition.field_t[21].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][3] + 3);
+                  stackIn_31_0 = QuickChatPhraseDefinition.field_t;
                   if (var3Lifetime1 == 0) {
                     stackIn_32_1 = 26;
                   } else {
                     stackIn_32_1 = 22;
                   }
                   ((RgbSprite) (Object) stackIn_31_0[stackIn_32_1]).draw(95, 6 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4]);
-                  aj.field_t[24].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][5] + 3);
-                  aj.field_t[25].draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][6]);
+                  QuickChatPhraseDefinition.field_t[24].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][5] + 3);
+                  QuickChatPhraseDefinition.field_t[25].draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][6]);
                 }
               } else {
-                aj.field_t[10].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] + 3);
-                stackIn_14_0 = aj.field_t;
+                QuickChatPhraseDefinition.field_t[10].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] + 3);
+                stackIn_14_0 = QuickChatPhraseDefinition.field_t;
                 if (var3Lifetime1 != 0) {
                   stackIn_15_1 = 13;
                 } else {
                   stackIn_15_1 = 27;
                 }
                 ((RgbSprite) (Object) stackIn_14_0[stackIn_15_1]).draw(95, -5 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2]);
-                stackIn_17_0 = aj.field_t;
+                stackIn_17_0 = QuickChatPhraseDefinition.field_t;
                 if (var3Lifetime1 != 0) {
                   stackIn_18_1 = 14;
                 } else {
                   stackIn_18_1 = 28;
                 }
                 ((RgbSprite) (Object) stackIn_17_0[stackIn_18_1]).draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][3] + 3);
-                aj.field_t[30].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4] + 3);
+                QuickChatPhraseDefinition.field_t[30].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4] + 3);
                 var5 = (int)((double)PacketBuffer.field_j / 2.0 % 16.0 * 2.0);
                 if (var5 > 16) {
                   var5 = -var5 + 32;
                 }
-                aj.field_t[15].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4] + (3 + var5));
-                stackIn_23_0 = aj.field_t;
+                QuickChatPhraseDefinition.field_t[15].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4] + (3 + var5));
+                stackIn_23_0 = QuickChatPhraseDefinition.field_t;
                 if (var3Lifetime1 != 0) {
                   stackIn_24_1 = 16;
                 } else {
                   stackIn_24_1 = 29;
                 }
                 ((RgbSprite) (Object) stackIn_23_0[stackIn_24_1]).draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][5]);
-                stackIn_26_0 = aj.field_t;
+                stackIn_26_0 = QuickChatPhraseDefinition.field_t;
                 if (var3Lifetime1 != 0) {
                   stackIn_27_1 = 17;
                 } else {

@@ -9,7 +9,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     static byte[] field_G;
     private InteractiveWidget field_J;
     private InteractiveWidget field_L;
-    static ej field_F;
+    static QuickChatPhraseRepository field_F;
 
     private final boolean canSubmitDisplayName(byte param0) {
         if (param0 > -46) {

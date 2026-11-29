@@ -32,7 +32,7 @@ final class hh {
           gm.e((byte) -82);
           StrongCacheEntry.closeArchiveAndCacheServices((byte) 60);
           if (VolumeSlider.b((byte) 127)) {
-            ud.field_b.e(8, 1);
+            ud.field_b.writeCipheredByte(8, 1);
             SingleChildWidgetContainer.b((byte) 41, 0);
             BufferedRandomAccessFile.c(-28354);
             return;
@@ -47,7 +47,7 @@ final class hh {
           BufferedRandomAccessFile.c(-28354);
           return;
         }
-        ud.field_b.e(8, 1);
+        ud.field_b.writeCipheredByte(8, 1);
         SingleChildWidgetContainer.b((byte) 41, 0);
         BufferedRandomAccessFile.c(-28354);
     }

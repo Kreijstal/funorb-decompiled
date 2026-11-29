@@ -86,10 +86,10 @@ final class BufferedSocket implements Runnable {
               var3 = new ql(fleas.field_E, -1 + hj.field_a[fleas.field_E], 0, 0, 0, 0);
               if (!DiskArchiveRequest.c((byte) 38)) {
                 MouseInputHandler.a(var3, 79, 5);
-                ej.a((byte) -39);
+                QuickChatPhraseRepository.startSelectedLevel((byte) -39);
               } else {
                 TextHotspotBounds.field_r.addLast(false, var3);
-                ej.a((byte) -39);
+                QuickChatPhraseRepository.startSelectedLevel((byte) -39);
               }
             }
           }
@@ -500,7 +500,7 @@ final class BufferedSocket implements Runnable {
         var0 = var15;
         while (var15 <= 10) {
             var1 = -8 + var15 * 8;
-            field_c[var15] = ik.bitwiseXor(re.bitwiseAnd(field_f[7][var1 + 7], 255L), ik.bitwiseXor(re.bitwiseAnd(65280L, field_f[6][var1 + 6]), ik.bitwiseXor(ik.bitwiseXor(ik.bitwiseXor(re.bitwiseAnd(field_f[3][var1 + 3], 1095216660480L), ik.bitwiseXor(ik.bitwiseXor(re.bitwiseAnd(-72057594037927936L, field_f[0][var1]), re.bitwiseAnd(71776119061217280L, field_f[1][var1 + 1])), re.bitwiseAnd(field_f[2][2 + var1], 280375465082880L))), re.bitwiseAnd(field_f[4][4 + var1], 4278190080L)), re.bitwiseAnd(field_f[5][var1 + 5], 16711680L))));
+            field_c[var15] = LevelSelectionList.bitwiseXor(MeshMaterial.bitwiseAnd(field_f[7][var1 + 7], 255L), LevelSelectionList.bitwiseXor(MeshMaterial.bitwiseAnd(65280L, field_f[6][var1 + 6]), LevelSelectionList.bitwiseXor(LevelSelectionList.bitwiseXor(LevelSelectionList.bitwiseXor(MeshMaterial.bitwiseAnd(field_f[3][var1 + 3], 1095216660480L), LevelSelectionList.bitwiseXor(LevelSelectionList.bitwiseXor(MeshMaterial.bitwiseAnd(-72057594037927936L, field_f[0][var1]), MeshMaterial.bitwiseAnd(71776119061217280L, field_f[1][var1 + 1])), MeshMaterial.bitwiseAnd(field_f[2][2 + var1], 280375465082880L))), MeshMaterial.bitwiseAnd(field_f[4][4 + var1], 4278190080L)), MeshMaterial.bitwiseAnd(field_f[5][var1 + 5], 16711680L))));
             var15++;
         }
     }

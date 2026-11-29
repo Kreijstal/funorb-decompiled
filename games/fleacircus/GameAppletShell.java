@@ -413,7 +413,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     final static void a(int param0, int param1, int param2) {
         try {
-          kb.field_r = param2;
+          RecentAwardUnlock.field_r = param2;
           ArchiveIndex.field_a = param1;
           if (param0 != -25343) {
             GameAppletShell.c(true);
@@ -677,7 +677,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 ea.recordMaximumHeapMegabytes(8216);
                 this.c(116);
-                ArchiveProvider.field_b = kb.a((java.awt.Component) ((Object) ol.field_e), ki.field_a, gm.field_nb, 1024);
+                ArchiveProvider.field_b = RecentAwardUnlock.createComponentRasterBuffer((java.awt.Component) ((Object) ol.field_e), ki.field_a, gm.field_nb, 1024);
                 this.initializeClient((byte) -14);
                 l.field_b = SecondaryNodeDeque.c(0);
                 do {
@@ -698,7 +698,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(ArchiveNetworkClient.field_r > var3)) {
                       this.renderAppletFrame(-11);
-                      aj.postAwtWakeupEvent((byte) -60, ol.field_e, ReflectionCheckRequest.field_q);
+                      QuickChatPhraseDefinition.postAwtWakeupEvent((byte) -60, ol.field_e, ReflectionCheckRequest.field_q);
                       break;
                     }
                     this.processClientTick(false);

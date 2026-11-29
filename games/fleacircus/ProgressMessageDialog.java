@@ -161,7 +161,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int var24 = 0;
         int var25 = 0;
         int var26 = 0;
-        ih var28 = null;
+        BitPacketBuffer var28 = null;
         int var25Lifetime1;
         int var25Lifetime2;
         var26 = fleas.field_A ? 1 : 0;
@@ -301,7 +301,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.field_rb = false;
         }
         this.field_lb.setColours((byte) 92, 4210752, 2121792);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_qb, kb.field_m);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_qb, RecentAwardUnlock.field_m);
         var2.addActionButton(SecondaryNodeDequeIterator.field_f, -23493, 15);
         this.replaceContent(var2, 26034);
     }

@@ -5,8 +5,8 @@ final class qb {
     static int field_a;
 
     final static void a(int param0, byte param1, ql param2) {
-        ih var5 = ud.field_b;
-        var5.e(8, param0);
+        BitPacketBuffer var5 = ud.field_b;
+        var5.writeCipheredByte(8, param0);
         var5.position = var5.position + 1;
         int var4 = var5.position;
         var5.writeByte(-11, 1);

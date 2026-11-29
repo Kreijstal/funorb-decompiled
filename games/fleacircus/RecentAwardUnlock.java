@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kb extends IntrusiveNode {
+final class RecentAwardUnlock extends IntrusiveNode {
     static int field_i;
     int field_q;
     static fh field_l;
@@ -13,14 +13,14 @@ final class kb extends IntrusiveNode {
     static String field_m;
     static int field_p;
 
-    final static void a(int param0, PcmStreamMixer param1, ResourceArchive param2, int param3) {
+    final static void initializeStartupLogoAssets(int param0, PcmStreamMixer param1, ResourceArchive param2, int param3) {
         SecondaryNodeDeque.field_c = DialogMessagePane.getTargetFrameRate((byte) 73) * param3 / 1000;
         IntHashTable.preloadStartupLogoAudio((byte) 101, param2);
         if (param0 != -1) {
           return;
         }
         try {
-          IntrusiveDeque.a((byte) 125, param2);
+          IntrusiveDeque.loadStartupLogoMeshesAndMaterials((byte) 125, param2);
           ed.a(param2, (byte) -111);
           kl.b(param0 ^ -31208);
           aa.c((byte) -65);
@@ -50,7 +50,7 @@ final class kb extends IntrusiveNode {
         try {
           if (param2 <= 84) {
             var8 = (java.awt.Component) null;
-            kb.a((java.awt.Component) null, -7, -95, 67);
+            RecentAwardUnlock.createComponentRasterBuffer((java.awt.Component) null, -7, -95, 67);
           }
           if (param3 > 0) {
             var9 = new byte[param1];
@@ -84,7 +84,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    kb(int param0) {
+    RecentAwardUnlock(int param0) {
         this.field_q = param0;
     }
 
@@ -98,7 +98,7 @@ final class kb extends IntrusiveNode {
           field_k = (String[][]) null;
           return;
         }
-        kb.clearStaticReferences(true);
+        RecentAwardUnlock.clearStaticReferences(true);
         field_o = null;
         field_m = null;
         field_l = null;
@@ -106,11 +106,11 @@ final class kb extends IntrusiveNode {
         field_k = (String[][]) null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawDialogLayers(int param0, boolean param1) {
         nb.field_a.drawAllLayers(param0 ^ 0, param0, 0);
     }
 
-    final static AwtRasterBuffer a(java.awt.Component param0, int param1, int param2, int param3) {
+    final static AwtRasterBuffer createComponentRasterBuffer(java.awt.Component param0, int param1, int param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -128,7 +128,7 @@ final class kb extends IntrusiveNode {
             try {
               if (param3 != 1024) {
                 var6 = (java.awt.Component) null;
-                kb.a((java.awt.Component) null, 73, 77, -125);
+                RecentAwardUnlock.createComponentRasterBuffer((java.awt.Component) null, 73, 77, -125);
               }
               var4 = Class.forName("BufferedImageRasterBuffer");
               var5 = (AwtRasterBuffer) (var4.newInstance());

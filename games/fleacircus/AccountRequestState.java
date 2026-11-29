@@ -6,7 +6,7 @@ final class AccountRequestState {
     static MusicTrack field_b;
     static int field_c;
     static int field_e;
-    static ih field_a;
+    static BitPacketBuffer field_a;
 
     final static void a(int param0, String param1) {
         if (param0 < 107) {
@@ -21,7 +21,7 @@ final class AccountRequestState {
 
     final static void a(boolean param0, byte param1) {
         if (param1 < 86) {
-          field_a = (ih) null;
+          field_a = (BitPacketBuffer) null;
           WhirlpoolHasher.a(param0, false, -96);
           return;
         }

@@ -96,7 +96,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 cf.field_c = StripedProgressWidget.createLoginCredentials(param1, false, (byte) -35, param3);
               } else {
                 var10 = (String) null;
-                cf.field_c = TextFieldValidator.createCredentialsForLoginType(false, aj.field_w, (byte) 84, (String) null, param1);
+                cf.field_c = TextFieldValidator.createCredentialsForLoginType(false, QuickChatPhraseDefinition.field_w, (byte) 84, (String) null, param1);
               }
               ud.field_b.position = 0;
               ud.field_b.writeByte(-11, 14);
@@ -151,7 +151,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
             if (HighscoreTableRequest.field_r == ResourceArchive.field_k &&
               ByteArrayPoolSupport.hasCompleteIncomingPacket(-128)) {
-              aj.field_w = AccountRequestState.field_a.readLong(-109);
+              QuickChatPhraseDefinition.field_w = AccountRequestState.field_a.readLong(-109);
               DirectByteStorage.field_k = AccountRequestState.field_a.readUnsignedByte(false);
               AccountRequestState.field_a.readUnsignedByte(false);
               MusicPatch.field_q = AccountRequestState.field_a.readUnsignedShort((byte) -116);
@@ -204,7 +204,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", new Object[]{ResourceArchive.decodeBase37DisplayName((byte) -70, aj.field_w)}, -11745, BoundedRandomAccessFile.getApplet((byte) -126));
+                  JavaScriptBridge.callWithArguments("zap", new Object[]{ResourceArchive.decodeBase37DisplayName((byte) -70, QuickChatPhraseDefinition.field_w)}, -11745, BoundedRandomAccessFile.getApplet((byte) -126));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -213,11 +213,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               if (0 < MusicPatch.field_q) {
                 ViewportSizingController.field_m = true;
               }
-              ud.field_b.a(ue.field_a, (byte) 12);
+              ud.field_b.initializeIsaacCipher(ue.field_a, (byte) 12);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
                 ue.field_a[var8Lifetime1] = ue.field_a[var8Lifetime1] + 50;
               }
-              AccountRequestState.field_a.a(ue.field_a, (byte) 12);
+              AccountRequestState.field_a.initializeIsaacCipher(ue.field_a, (byte) 12);
               stackIn_75_0 = be.field_a;
               return stackIn_75_0;
             }
@@ -339,7 +339,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         super(0, 0, 476, 225, (ComponentLayout) null);
         this.field_J = new InteractiveWidget(qk.field_h, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(DropTargetWidgetContainer.field_J, (WidgetEventListener) null);
-        this.field_I = new InteractiveWidget(tc.field_g, (WidgetEventListener) null);
+        this.field_I = new InteractiveWidget(ArchiveLoadStep.field_g, (WidgetEventListener) null);
         ri var1 = new ri();
         this.field_J.field_p = (ComponentLayout) ((Object) var1);
         this.field_F.field_p = (ComponentLayout) ((Object) var1);
@@ -368,7 +368,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           return;
         }
         try {
-          aj.field_q = param7;
+          QuickChatPhraseDefinition.field_q = param7;
           GameMenuController.field_d = param0;
           LevelDefinition.field_d = param5;
           WhirlpoolHasher.field_m = param4;

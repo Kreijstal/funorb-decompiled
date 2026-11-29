@@ -296,7 +296,7 @@ final class MenuSelectionInput {
             this.field_k = -1;
           }
         } else {
-          this.field_h = kb.field_p;
+          this.field_h = RecentAwardUnlock.field_p;
           this.field_a = ProxySocketConnector.field_r;
           this.field_b = ProxySocketConnector.field_r;
           this.field_k = param1;

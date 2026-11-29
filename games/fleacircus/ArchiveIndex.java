@@ -261,7 +261,7 @@ final class ArchiveIndex {
             if (param2.length != 64) {
               throw new RuntimeException();
             }
-            this.field_b = kb.whirlpoolDigest(param0, param0.length, (byte) 111, 0);
+            this.field_b = RecentAwardUnlock.whirlpoolDigest(param0, param0.length, (byte) 111, 0);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (this.field_b[var4_int] != param2[var4_int]) {
                 throw new RuntimeException();

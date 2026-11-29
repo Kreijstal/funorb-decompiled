@@ -41,7 +41,7 @@ final class pb {
         }
     }
 
-    final static void b(byte param0) {
+    final static void compactFaceDepthBuckets(byte param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;

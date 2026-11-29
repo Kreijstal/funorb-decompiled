@@ -17,9 +17,9 @@ final class GzipDecompressor {
     final static int a(boolean param0, int param1, int param2, int param3) {
         if (param2 != 10) {
           GzipDecompressor.a(109);
-          return fb.b(-122);
+          return fb.pollAccountInterfaceInput(-122);
         }
-        return fb.b(-122);
+        return fb.pollAccountInterfaceInput(-122);
     }
 
     final static void a(int param0) {

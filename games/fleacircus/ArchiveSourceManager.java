@@ -126,7 +126,7 @@ final class ArchiveSourceManager {
         if (var5.length != 65) {
           throw new RuntimeException();
         }
-        var15 = kb.whirlpoolDigest(var10.payload, -5 + var10.position - var13.length, (byte) 122, 5);
+        var15 = RecentAwardUnlock.whirlpoolDigest(var10.payload, -5 + var10.position - var13.length, (byte) 122, 5);
         for (var7 = 0; var7 < 64; var7++) {
           if (var5[var7 + 1] != var15[var7]) {
             throw new RuntimeException();

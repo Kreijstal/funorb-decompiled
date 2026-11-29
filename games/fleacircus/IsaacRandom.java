@@ -193,7 +193,7 @@ final class IsaacRandom {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean hasProgressToSave(boolean param0) {
         String var2;
         boolean stackIn_9_0 = false;
         if (!param0) {

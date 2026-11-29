@@ -166,9 +166,9 @@ final class ByteArrayPoolSupport {
     }
 
     final static void a(int param0) {
-        ih var2 = null;
+        BitPacketBuffer var2 = null;
         vh var1 = (vh) (al.field_e.beginForward((byte) 47));
-        ih var2Lifetime1;
+        BitPacketBuffer var2Lifetime1;
         if (param0 > -5) {
           ByteArrayPoolSupport.clearStaticReferences(126);
           if (var1 == null) {

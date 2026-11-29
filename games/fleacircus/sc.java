@@ -19,11 +19,11 @@ final class sc {
     }
 
     final static void a(int param0, hi param1, int param2) {
-        ih var5 = null;
+        BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
           var5 = ud.field_b;
-          var5.e(param2 + 7, param0);
+          var5.writeCipheredByte(param2 + 7, param0);
           var5.position = var5.position + 1;
           var4 = var5.position;
           var5.writeByte(param2 ^ -12, param2);
@@ -51,7 +51,7 @@ final class sc {
         try {
           var1 = ResourceArchive.field_f;
           synchronized (var1) {
-            MatchingFieldValidator.field_o = tc.field_h;
+            MatchingFieldValidator.field_o = ArchiveLoadStep.field_h;
             lg.field_d = lg.field_d + 1;
             if (~ProxyAuthenticationRequiredException.field_f > param0) {
               var5 = 0;
@@ -72,7 +72,7 @@ final class sc {
                 MidiPcmStream.field_H[~var2] = false;
               }
             }
-            tc.field_h = ak.field_e;
+            ArchiveLoadStep.field_h = ak.field_e;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

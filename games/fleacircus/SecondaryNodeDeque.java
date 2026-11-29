@@ -43,7 +43,7 @@ final class SecondaryNodeDeque implements Iterable {
         }
         var1 = ResourceArchive.field_f;
         synchronized (var1) {
-          if (MatchingFieldValidator.field_o == tc.field_h) {
+          if (MatchingFieldValidator.field_o == ArchiveLoadStep.field_h) {
             return false;
           }
           ji.field_a = hj.field_b[MatchingFieldValidator.field_o];

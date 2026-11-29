@@ -52,7 +52,7 @@ final class se {
           }
           ProxyAuthenticationRequiredException.field_g.setProgress(param0, param3, param2, -122);
           SoftwareRasterizer.clearRaster();
-          kb.a(0, true);
+          RecentAwardUnlock.drawDialogLayers(0, true);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "se.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -70,7 +70,7 @@ final class se {
         int var5_int = 0;
         int[] var6 = null;
         int var8 = 0;
-        ih var10 = null;
+        BitPacketBuffer var10 = null;
         int[] var11 = null;
         int[] var12 = null;
         var8 = fleas.field_A ? 1 : 0;

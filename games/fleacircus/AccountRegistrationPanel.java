@@ -424,7 +424,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void a(int param0, int param1, TriangleMesh param2, boolean param3, boolean param4) {
+    final static void bucketVisibleMeshFacesByDepth(int param0, int param1, TriangleMesh param2, boolean param3, boolean param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_12_0 = false;
         int stackIn_26_0 = 0;
@@ -464,11 +464,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (param3) {
             return;
           }
-          AsyncUrlDownload.b((byte) -80);
+          AsyncUrlDownload.clearMeshDepthBucketCounts((byte) -80);
           var7 = -10 + var5_int;
           if (param2.field_h > 0 &&
             param2.field_J != null) {
-            ik.d(109);
+            LevelSelectionList.clearMeshPriorityBucketCounts(109);
           }
           IntrusiveDeque.field_d = 0;
           var8 = 0;
@@ -482,10 +482,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             stackIn_12_0 = stackOut_11_0;
             if (var19 == 0) {
               if (stackIn_12_0) {
-                var12 = kb.field_o[var9];
+                var12 = RecentAwardUnlock.field_o[var9];
                 var13 = il.field_c[var9];
-                var14 = -var12 + kb.field_o[var10];
-                var15 = -var12 + kb.field_o[var11];
+                var14 = -var12 + RecentAwardUnlock.field_o[var10];
+                var15 = -var12 + RecentAwardUnlock.field_o[var11];
                 var16 = il.field_c[var10] - var13;
                 var17 = -var13 + il.field_c[var11];
               }
@@ -737,7 +737,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RuntimeException var6 = null;
         try {
           if (this.field_R == param4) {
-            ej.a(param3 - 232);
+            QuickChatPhraseRepository.showAccountNoticeInLoginDialog(param3 - 232);
             if ((fleas.field_A) &&
               (param4 == this.field_I)) {
               discarded$0 = this.submitRegistration(127);
