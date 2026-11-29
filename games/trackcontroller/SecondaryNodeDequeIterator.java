@@ -54,10 +54,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
         int var4 = 0;
         String var4_ref_String = null;
         String var5 = null;
-        ve var5_ref = null;
-        ve var6 = null;
+        SocialContactEntry var5_ref = null;
+        SocialContactEntry var6 = null;
         String var6_ref = null;
-        ve var7 = null;
+        SocialContactEntry var7 = null;
         String var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
@@ -93,7 +93,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
               }
             }
             if (var5_ref == null) {
-              var5_ref = new ve();
+              var5_ref = new SocialContactEntry();
               ug.field_cb.put(var5_ref, (long)var7_ref.hashCode(), param0 ^ 240);
               fieldTemp$1 = SoundCache.field_c;
               SoundCache.field_c = SoundCache.field_c + 1;
@@ -146,7 +146,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             }
           }
           if (var6 == null) {
-            var6 = new ve();
+            var6 = new SocialContactEntry();
             ag.field_d.put(var6, (long)r.a((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), -105);
             fieldTemp$0 = ei.field_o;
             ei.field_o = ei.field_o + 1;
@@ -159,10 +159,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var6.field_ib = (String) (var3Lifetime1);
           var6.field_jb = var4_ref_StringLifetime1;
           var6.unlink(-104);
-          var7 = (ve) (oj.field_d.first(2));
+          var7 = (SocialContactEntry) (oj.field_d.first(2));
           while (var7 != null) {
-            if (aj.a(true, var7, var6)) {
-              var7 = (ve) (oj.field_d.next(10));
+            if (PendingHighscoreSubmission.sortsAfterContact(true, var7, var6)) {
+              var7 = (SocialContactEntry) (oj.field_d.next(10));
               if (var8 == 0) {
                 continue;
               }
@@ -215,7 +215,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         String var1 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!vg.field_o) {
+          if (!SavedRasterState.field_o) {
             throw new IllegalStateException();
           }
           if (null != kb.field_a) {
@@ -268,7 +268,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         RuntimeException var1 = null;
         try {
           if (LoginPanel.field_N == 10 ||
-            !ij.b(1)) {
+            !ij.alwaysTrue(1)) {
             AccountServiceResult.a(-27958);
             LoginPanel.field_N = 11;
           }

@@ -11,7 +11,7 @@ final class ActiveLevel extends LevelGrid {
     private int field_cb;
     private int phase;
     private int field_C;
-    private cd field_A;
+    private MenuSelectionState field_A;
     private int field_X;
     private int field_x;
     private int field_R;
@@ -47,13 +47,13 @@ final class ActiveLevel extends LevelGrid {
           return;
         }
         int var4 = 1 << param1;
-        if ((th.field_l & var4) != 0) {
+        if ((PendingAchievementQuery.field_l & var4) != 0) {
           return;
         }
-        th.field_l = th.field_l | var4;
+        PendingAchievementQuery.field_l = PendingAchievementQuery.field_l | var4;
         IntHashTable.field_e = IntHashTable.field_e | var4;
         this.field_s = this.field_s | var4;
-        ka.field_d.addLast((byte) -123, new cf(param1, param0, this.field_R, this.field_bb, this.field_cb, this.field_E));
+        ka.field_d.addLast((byte) -123, new PendingAchievementSubmission(param1, param0, this.field_R, this.field_bb, this.field_cb, this.field_E));
     }
 
     private final void a(IntrusiveDeque param0, int param1, IntrusiveDeque param2, MovingBlock param3) {
@@ -185,7 +185,7 @@ final class ActiveLevel extends LevelGrid {
         int var5;
         int var6;
         int var7;
-        dh var7_ref_dh;
+        PendingProgressSubmission var7_ref_dh;
         int var9;
         int var6Lifetime1;
         var9 = TrackController.field_F ? 1 : 0;
@@ -209,7 +209,7 @@ final class ActiveLevel extends LevelGrid {
           var5 = this.level.field_v + var4;
           this.field_R = this.field_R + var5;
           this.score = this.score + var5;
-          this.field_y = dh.substituteIndexedPlaceholders((byte) -127, new String[]{Integer.toString(this.level.field_v), Integer.toString(var4), Integer.toString(var5)}, QuickChatPhraseDefinition.field_o);
+          this.field_y = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -127, new String[]{Integer.toString(this.level.field_v), Integer.toString(var4), Integer.toString(var5)}, QuickChatPhraseDefinition.field_o);
           this.field_Y = 156;
           var6 = DisplayNameSelectionPanel.font.stringWidth(this.field_y) + 4;
           if (this.field_Y < var6) {
@@ -242,11 +242,11 @@ final class ActiveLevel extends LevelGrid {
           this.field_A.a(-1, this.field_A.field_a, (byte) 100);
           if (ArchiveIndex.field_i + 1 == this.level.levelIndex) {
             ArchiveIndex.field_i = this.level.levelIndex;
-            var7_ref_dh = new dh(0, -1 + this.level.levelIndex, this.field_R, this.field_bb, this.field_cb, this.field_E);
+            var7_ref_dh = new PendingProgressSubmission(0, -1 + this.level.levelIndex, this.field_R, this.field_bb, this.field_cb, this.field_E);
             if (!ProgressMessageDialog.s(param0 - 205)) {
-              ij.a(var7_ref_dh, 5, -124);
+              ij.enqueueAndWriteProgressSubmission(var7_ref_dh, 5, -124);
             } else {
-              cd.field_h.addLast((byte) -97, var7_ref_dh);
+              MenuSelectionState.field_h.addLast((byte) -97, var7_ref_dh);
             }
           }
           if (ArchiveIndex.field_i != 5) {
@@ -353,7 +353,7 @@ final class ActiveLevel extends LevelGrid {
         this.field_p = 0;
         this.field_F = true;
         this.field_bb = 16777219;
-        this.field_A = new cd(1);
+        this.field_A = new MenuSelectionState(1);
         this.field_z = false;
         this.field_bb = GrowableIntArray.field_b.levelIndex;
         this.field_R = -692867528;
@@ -419,7 +419,7 @@ final class ActiveLevel extends LevelGrid {
         }
         if (param1) {
           var4Lifetime1 = 0;
-          while (mh.e(127)) {
+          while (MidiInstrumentPatch.e(127)) {
             this.field_A.b((byte) -107);
             if (!this.field_A.b(false)) {
               continue;
@@ -663,7 +663,7 @@ final class ActiveLevel extends LevelGrid {
         int var6;
         int var7_int;
         MovingBlock var7;
-        oc var7_ref;
+        PackedTrackCellDirection var7_ref;
         int var8;
         int var9;
         int var10;
@@ -1020,7 +1020,7 @@ final class ActiveLevel extends LevelGrid {
           }
           var7 = (MovingBlock) (var4.next(10));
         }
-        var7_ref = (oc) (this.field_M.first(2));
+        var7_ref = (PackedTrackCellDirection) (this.field_M.first(2));
         while (var7_ref != null) {
           var8Lifetime1 = var7_ref.field_l >> 24 & 255;
           var9Lifetime1 = (var7_ref.field_l & 16760288) >> 16;
@@ -1035,7 +1035,7 @@ final class ActiveLevel extends LevelGrid {
               this.a(var11Lifetime1, var8Lifetime1, 1, var10Lifetime1, var9Lifetime1, (byte) -90);
             }
           }
-          var7_ref = (oc) (this.field_M.next(10));
+          var7_ref = (PackedTrackCellDirection) (this.field_M.next(10));
         }
         var7Lifetime1 = (MovingBlock) (var5.first(2));
         scanLoop1: while (true) {
@@ -1098,7 +1098,7 @@ final class ActiveLevel extends LevelGrid {
             }
           }
           cl.a(NameSuggestionsPanel.field_L, 58, 98, 376, 332, 4);
-          DisplayNameSelectionPanel.font.drawParagraph(ki.field_a, 73, -DisplayNameSelectionPanel.font.field_G + 386 + DisplayNameSelectionPanel.font.field_G, 302, 1000, 5, -1, 0, 0, 26);
+          DisplayNameSelectionPanel.font.drawParagraph(QuickChatPhraseCache.field_a, 73, -DisplayNameSelectionPanel.font.field_G + 386 + DisplayNameSelectionPanel.font.field_G, 302, 1000, 5, -1, 0, 0, 26);
           return;
         }
         var3Lifetime1 = null;
@@ -1143,7 +1143,7 @@ final class ActiveLevel extends LevelGrid {
             }
           } else if ((this.tileFlags[5][8] == 0 ||
             this.tileFlags[4][8] == 0) && !param0) {
-            var3Lifetime1 = sk.field_g;
+            var3Lifetime1 = ArchiveLoadingProgress.field_g;
           }
         } else {
           if (!param0) {
@@ -1220,7 +1220,7 @@ final class ActiveLevel extends LevelGrid {
           this.field_u = null;
           this.field_t = -1000;
           ModalDialogHost.n(-27145);
-          vg.field_p = true;
+          SavedRasterState.field_p = true;
           this.field_A.field_e = 0;
           this.field_z = false;
           fe.a(true, Model.field_P[1], 256);
@@ -1324,7 +1324,7 @@ final class ActiveLevel extends LevelGrid {
             }
             if (0 != var5 ||
               0 != var6) {
-              var2.addLast((byte) -98, new oc(var3 << 24 | var4 << 16 | var5 << 8 & 65280 | 255 & var6));
+              var2.addLast((byte) -98, new PackedTrackCellDirection(var3 << 24 | var4 << 16 | var5 << 8 & 65280 | 255 & var6));
             }
           }
         }
@@ -1400,7 +1400,7 @@ final class ActiveLevel extends LevelGrid {
         int var3Lifetime1;
         int var3Lifetime2;
         var7 = TrackController.field_F ? 1 : 0;
-        cl.a(ha.field_m, 6, 436, 38, 436, 4);
+        cl.a(MidiVoice.field_m, 6, 436, 38, 436, 4);
         UiWidget.field_z[0].drawTransparent(41, 1);
         if (null == this.field_u) {
           this.b(true, param0 - 53447);
@@ -1771,7 +1771,7 @@ final class ActiveLevel extends LevelGrid {
         int var3Lifetime1;
         var8 = TrackController.field_F ? 1 : 0;
         if (GameScreen.mouseMoved) {
-          vg.field_p = false;
+          SavedRasterState.field_p = false;
         }
         ak.field_b = -1;
         var2 = this.field_f;
@@ -1866,7 +1866,7 @@ final class ActiveLevel extends LevelGrid {
         if (NanoFrameTimer.a(467, fg.mouseY, 10, 156, 98, kf.mouseX, 26)) {
           ak.field_b = 10;
         }
-        if (vg.field_p ||
+        if (SavedRasterState.field_p ||
           TextHotspotBounds.field_i) {
           ak.field_b = -1;
         }
@@ -1882,13 +1882,13 @@ final class ActiveLevel extends LevelGrid {
         }
         AsyncRequest.field_r = null;
         RotarySelectorRenderer.field_k = false;
-        if (!vg.field_o) {
+        if (!SavedRasterState.field_o) {
           var1 = si.field_d;
           if (var1 > 0) {
             if (var1 == 1) {
               AsyncRequest.field_r = QuickChatPhraseDefinition.field_x;
             } else {
-              AsyncRequest.field_r = dh.substituteIndexedPlaceholders((byte) -75, new String[]{Integer.toString(var1)}, PacketBuffer.field_l);
+              AsyncRequest.field_r = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -75, new String[]{Integer.toString(var1)}, PacketBuffer.field_l);
             }
             AsyncRequest.field_r = TextHotspotBounds.a(116, new CharSequence[]{(CharSequence) ((Object) AsyncRequest.field_r), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) MouseInputHandler.field_e)});
           }

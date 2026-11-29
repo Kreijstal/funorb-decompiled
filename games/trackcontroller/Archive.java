@@ -307,7 +307,7 @@ final class Archive {
         if (param0 >= -50) {
           Archive.clearStaticReferences(-33);
         }
-        return vg.field_o;
+        return SavedRasterState.field_o;
     }
 
     final int getFileCapacity(int param0, byte param1) {
@@ -393,7 +393,7 @@ final class Archive {
           0 > param2 ||
           this.field_b.field_a.length <= param1 ||
           param2 >= this.field_b.field_a[param1]) {
-          if (sk.field_b) {
+          if (ArchiveLoadingProgress.field_b) {
             throw new IllegalArgumentException(param1 + " " + param2);
           }
           return false;
@@ -446,7 +446,7 @@ final class Archive {
           var3 = 91 % ((13 - param0) / 52);
           return true;
         }
-        if (!sk.field_b) {
+        if (!ArchiveLoadingProgress.field_b) {
           return false;
         }
         throw new IllegalArgumentException(Integer.toString(param1));

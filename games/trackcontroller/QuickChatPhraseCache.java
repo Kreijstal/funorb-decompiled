@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ki {
+final class QuickChatPhraseCache {
     private Archive field_g;
     private hb field_d;
     static java.awt.Canvas field_f;
@@ -14,7 +14,7 @@ final class ki {
 
     final static void a(boolean param0, int param1, boolean param2) {
         if (param1 != 0) {
-          ki.a(false, -67, false);
+          QuickChatPhraseCache.a(false, -67, false);
           if (param0) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.field_k, 0, 192);
             DiskArchiveRequest.a(param0, -94);
@@ -73,7 +73,7 @@ final class ki {
         return var5;
     }
 
-    private ki() throws Throwable {
+    private QuickChatPhraseCache() throws Throwable {
         throw new Error();
     }
 

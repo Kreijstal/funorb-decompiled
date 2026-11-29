@@ -74,7 +74,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
               } else {
                 if (var6 < 20) {
                   var8 = 256 * var6 / 20;
-                  ha.field_E.drawAdditiveWithIntensity(var3, var4, var8);
+                  MidiVoice.field_E.drawAdditiveWithIntensity(var3, var4, var8);
                   var6 = fb.field_a - 140;
                   if (var6 > 0) {
                     var8 = 256;
@@ -85,7 +85,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
                   }
                 } else {
                   if (30 > var6) {
-                    ha.field_E.drawAdditiveWithIntensity(var3, var4, 256);
+                    MidiVoice.field_E.drawAdditiveWithIntensity(var3, var4, 256);
                     var6 = fb.field_a - 140;
                     if (var6 > 0) {
                       var8 = 256;
@@ -96,7 +96,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
                     }
                   } else {
                     var8 = (-(256 * var6) + 12800) / 20;
-                    ha.field_E.drawAdditiveWithIntensity(var3, var4, var8);
+                    MidiVoice.field_E.drawAdditiveWithIntensity(var3, var4, var8);
                     var6 = fb.field_a - 140;
                     if (var6 > 0) {
                       var8 = 256;
@@ -119,13 +119,13 @@ final class NetworkArchiveRequest extends AsyncRequest {
           var6Lifetime1 < 50) {
           if (var6Lifetime1 < 20) {
             var8Lifetime1 = 256 * var6Lifetime1 / 20;
-            ha.field_E.drawAdditiveWithIntensity(var3, var4, var8Lifetime1);
+            MidiVoice.field_E.drawAdditiveWithIntensity(var3, var4, var8Lifetime1);
           } else {
             if (30 > var6Lifetime1) {
-              ha.field_E.drawAdditiveWithIntensity(var3, var4, 256);
+              MidiVoice.field_E.drawAdditiveWithIntensity(var3, var4, 256);
             } else {
               var8Lifetime1 = (-(256 * var6Lifetime1) + 12800) / 20;
-              ha.field_E.drawAdditiveWithIntensity(var3, var4, var8Lifetime1);
+              MidiVoice.field_E.drawAdditiveWithIntensity(var3, var4, var8Lifetime1);
             }
           }
         }

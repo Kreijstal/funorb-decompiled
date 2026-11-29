@@ -148,22 +148,22 @@ final class hb {
     }
 
     final Object a(long param0, byte param1) {
-        ad var7 = null;
-        vh var8 = (vh) (this.field_e.get(param0, 20));
+        StrongObjectCacheEntry var7 = null;
+        WeightedObjectCacheEntry var8 = (WeightedObjectCacheEntry) (this.field_e.get(param0, 20));
         int var5 = 79 / ((param1 + 50) / 50);
         if (var8 == null) {
           return null;
         }
-        Object var6 = var8.a((byte) 52);
+        Object var6 = var8.getValue((byte) 52);
         if (var6 != null) {
-          if (!var8.f(-19429)) {
+          if (!var8.isSoftReference(-19429)) {
             this.field_h.addLast(var8, 8466);
             var8.field_m = 0L;
           } else {
-            var7 = new ad(var6, var8.field_o);
+            var7 = new StrongObjectCacheEntry(var6, var8.field_o);
             this.field_e.put(var7, var8.key, -1);
             this.field_h.addLast(var7, 8466);
-            ((vh) ((Object) var7)).field_m = 0L;
+            ((WeightedObjectCacheEntry) ((Object) var7)).field_m = 0L;
             var8.unlink(-57);
             var8.unlinkSecondary(0);
           }
@@ -175,7 +175,7 @@ final class hb {
         return null;
     }
 
-    private final void a(byte param0, vh param1) {
+    private final void a(byte param0, WeightedObjectCacheEntry param1) {
         RuntimeException var3 = null;
         String var4 = null;
         RuntimeException stackIn_7_0 = null;
@@ -209,7 +209,7 @@ final class hb {
     }
 
     private final void a(long param0, int param1) {
-        vh var4 = (vh) (this.field_e.get(param0, 20));
+        WeightedObjectCacheEntry var4 = (WeightedObjectCacheEntry) (this.field_e.get(param0, 20));
         if (param1 < -68) {
           this.a((byte) -108, var4);
           return;
@@ -219,8 +219,8 @@ final class hb {
     }
 
     private final void a(int param0, int param1, long param2, Object param3) {
-        vh var8 = null;
-        ad var6 = null;
+        WeightedObjectCacheEntry var8 = null;
+        StrongObjectCacheEntry var6 = null;
         int var7 = TrackController.field_F ? 1 : 0;
         if (this.field_b < param0) {
           throw new IllegalStateException();
@@ -228,17 +228,17 @@ final class hb {
         this.a(param2, -89);
         this.field_g = this.field_g - param0;
         while (this.field_g < 0) {
-          var8 = (vh) (this.field_h.removeFirst(65));
+          var8 = (WeightedObjectCacheEntry) (this.field_h.removeFirst(65));
           this.a((byte) -103, var8);
         }
         if (param1 >= -53) {
           return;
         }
         try {
-          var6 = new ad(param3, param0);
+          var6 = new StrongObjectCacheEntry(param3, param0);
           this.field_e.put(var6, param2, -1);
           this.field_h.addLast(var6, 8466);
-          ((vh) ((Object) var6)).field_m = 0L;
+          ((WeightedObjectCacheEntry) ((Object) var6)).field_m = 0L;
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "hb.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

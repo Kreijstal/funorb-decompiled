@@ -563,17 +563,17 @@ final class PcmOutputWorker implements Runnable {
         return (byte) var2Lifetime2;
     }
 
-    final static ti a(int param0, int param1, int param2, int param3, byte param4) {
+    final static PendingRankingTableRequest a(int param0, int param1, int param2, int param3, byte param4) {
         int var6 = TrackController.field_F ? 1 : 0;
-        ti var5 = (ti) (LevelData.field_s.first(2));
+        PendingRankingTableRequest var5 = (PendingRankingTableRequest) (LevelData.field_s.first(2));
         while (var5 != null) {
           if (var5.field_i == param1) {
             return var5;
           }
-          var5 = (ti) (LevelData.field_s.next(param4 + 112));
+          var5 = (PendingRankingTableRequest) (LevelData.field_s.next(param4 + 112));
         }
         if (param4 == -102) {
-          var5 = new ti();
+          var5 = new PendingRankingTableRequest();
           var5.field_l = param3;
           var5.field_k = param2;
           var5.field_i = param1;
@@ -581,7 +581,7 @@ final class PcmOutputWorker implements Runnable {
           DropTargetWidgetContainer.a(false, param0, var5);
           return var5;
         }
-        return (ti) null;
+        return (PendingRankingTableRequest) null;
     }
 
     PcmOutputWorker() {

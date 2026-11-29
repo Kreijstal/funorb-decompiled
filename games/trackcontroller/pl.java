@@ -74,11 +74,11 @@ final class pl {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        ti var4 = null;
+        PendingRankingTableRequest var4 = null;
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
-        aj var6_ref_aj = null;
+        PendingHighscoreSubmission var6_ref_aj = null;
         int var7 = 0;
         String[][] var8 = null;
         String[][] var9 = null;
@@ -106,10 +106,10 @@ final class pl {
           var2 = var27.readUnsignedByte(16383);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort((byte) -48);
-            var4 = (ti) (LevelData.field_s.first(2));
+            var4 = (PendingRankingTableRequest) (LevelData.field_s.first(2));
             while (var4 != null) {
               if (var4.field_i != var3) {
-                var4 = (ti) (LevelData.field_s.next(10));
+                var4 = (PendingRankingTableRequest) (LevelData.field_s.next(10));
                 continue;
               }
               break;
@@ -203,10 +203,10 @@ final class pl {
           } else if (var2 == 1) {
             var3 = var27.readUnsignedShort((byte) -127);
             var4_long = var27.readLong((byte) 108);
-            var6_ref_aj = (aj) (ImageProducerRasterBuffer.field_e.first(2));
+            var6_ref_aj = (PendingHighscoreSubmission) (ImageProducerRasterBuffer.field_e.first(2));
             while (var6_ref_aj != null) {
               if (~var6_ref_aj.field_q != ~var3) {
-                var6_ref_aj = (aj) (ImageProducerRasterBuffer.field_e.next(param0 ^ -3580));
+                var6_ref_aj = (PendingHighscoreSubmission) (ImageProducerRasterBuffer.field_e.next(param0 ^ -3580));
                 continue;
               }
               break;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class th extends IntrusiveNode {
+final class PendingAchievementQuery extends IntrusiveNode {
     int field_m;
     static String field_i;
     static String field_n;
@@ -9,7 +9,7 @@ final class th extends IntrusiveNode {
     static int field_l;
     boolean field_j;
 
-    final static void d(int param0) {
+    final static void clearClientFeatureFlags(int param0) {
         if (param0 != -31574) {
           field_i = (String) null;
           Model.field_U = 0;
@@ -18,19 +18,19 @@ final class th extends IntrusiveNode {
         Model.field_U = 0;
     }
 
-    final static kh f(int param0) {
+    final static kh buildAccountValidationIdentifier(int param0) {
         String var1 = EmailFormatValidator.h(0);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
         if (param0 >= 36) {
-          return new kh(EmailFormatValidator.h(0), cf.a((byte) 41));
+          return new kh(EmailFormatValidator.h(0), PendingAchievementSubmission.isAccountNameValidationActive((byte) 41));
         }
         return (kh) null;
     }
 
-    th() {
+    PendingAchievementQuery() {
         this.field_j = false;
     }
 

@@ -6,16 +6,16 @@ final class o {
     static String field_b;
 
     final static void a(byte param0) {
-        IntrusiveDeque.field_c[15] = nh.field_d;
+        IntrusiveDeque.field_c[15] = LoginCredentialKind.field_d;
         IntrusiveDeque.field_c[17] = IntHashTable.field_d;
         IntrusiveDeque.field_c[2] = ConfirmedEmailAvailabilityValidator.field_r;
         IntrusiveDeque.field_c[25] = ModalDialogHost.field_J;
         IntrusiveDeque.field_c[9] = ButtonWidget.field_H;
         IntrusiveDeque.field_c[5] = q.field_j;
-        IntrusiveDeque.field_c[11] = nh.field_d;
+        IntrusiveDeque.field_c[11] = LoginCredentialKind.field_d;
         IntrusiveDeque.field_c[18] = IntHashTable.field_d;
         IntrusiveDeque.field_c[1] = jd.field_h;
-        IntrusiveDeque.field_c[20] = rd.field_i;
+        IntrusiveDeque.field_c[20] = WidgetThemeAndTooltipStyle.field_i;
         IntrusiveDeque.field_c[12] = null;
         IntrusiveDeque.field_c[8] = ButtonWidget.field_H;
         IntrusiveDeque.field_c[26] = ag.field_a;
@@ -24,40 +24,40 @@ final class o {
         IntrusiveDeque.field_c[6] = ButtonWidget.field_H;
         if (param0 == -46) {
           IntrusiveDeque.field_c[21] = AccountNameAvailabilityValidator.field_n;
-          IntrusiveDeque.field_c[14] = nh.field_d;
+          IntrusiveDeque.field_c[14] = LoginCredentialKind.field_d;
           IntrusiveDeque.field_c[13] = ValidationStatusIcon.field_K;
           IntrusiveDeque.field_c[4] = DraggableWidgetContainer.field_R;
           IntrusiveDeque.field_c[19] = IntrusiveNode.field_a;
           IntrusiveDeque.field_c[3] = c.field_b;
           IntrusiveDeque.field_c[27] = ProxyAuthenticationRequiredException.field_a;
-          IntrusiveDeque.field_c[10] = nh.field_d;
+          IntrusiveDeque.field_c[10] = LoginCredentialKind.field_d;
           IntrusiveDeque.field_c[0] = jd.field_h;
           IntrusiveDeque.field_c[24] = AccountCreationResultPanel.field_qb;
           IntrusiveDeque.field_c[23] = mj.field_f;
           IntrusiveDeque.field_c[16] = oi.field_c;
           NodeHashTable.field_i = ka.field_e;
-          GzipDecompressor.field_a = IsaacRandom.field_h + ad.field_s + ".";
+          GzipDecompressor.field_a = IsaacRandom.field_h + StrongObjectCacheEntry.field_s + ".";
           IntrusiveDeque.field_c[5] = q.field_j;
-          ud.field_b = ag.field_g + ad.field_s + ".";
+          ud.field_b = ag.field_g + StrongObjectCacheEntry.field_s + ".";
           return;
         }
         o.a((byte) -99);
         IntrusiveDeque.field_c[21] = AccountNameAvailabilityValidator.field_n;
-        IntrusiveDeque.field_c[14] = nh.field_d;
+        IntrusiveDeque.field_c[14] = LoginCredentialKind.field_d;
         IntrusiveDeque.field_c[13] = ValidationStatusIcon.field_K;
         IntrusiveDeque.field_c[4] = DraggableWidgetContainer.field_R;
         IntrusiveDeque.field_c[19] = IntrusiveNode.field_a;
         IntrusiveDeque.field_c[3] = c.field_b;
         IntrusiveDeque.field_c[27] = ProxyAuthenticationRequiredException.field_a;
-        IntrusiveDeque.field_c[10] = nh.field_d;
+        IntrusiveDeque.field_c[10] = LoginCredentialKind.field_d;
         IntrusiveDeque.field_c[0] = jd.field_h;
         IntrusiveDeque.field_c[24] = AccountCreationResultPanel.field_qb;
         IntrusiveDeque.field_c[23] = mj.field_f;
         IntrusiveDeque.field_c[16] = oi.field_c;
         NodeHashTable.field_i = ka.field_e;
-        GzipDecompressor.field_a = IsaacRandom.field_h + ad.field_s + ".";
+        GzipDecompressor.field_a = IsaacRandom.field_h + StrongObjectCacheEntry.field_s + ".";
         IntrusiveDeque.field_c[5] = q.field_j;
-        ud.field_b = ag.field_g + ad.field_s + ".";
+        ud.field_b = ag.field_g + StrongObjectCacheEntry.field_s + ".";
     }
 
     public static void b(byte param0) {

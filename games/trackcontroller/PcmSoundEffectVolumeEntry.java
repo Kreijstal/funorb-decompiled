@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class li extends IntrusiveNode {
+final class PcmSoundEffectVolumeEntry extends IntrusiveNode {
     IntrusiveNode field_k;
     int field_m;
     static String field_l;
     PcmSampleStream field_j;
     static boolean field_i;
 
-    final static String d(int param0) {
+    final static String getAccountDisplayName(int param0) {
         if (IntrusiveDequeCursor.field_a == null) {
           return "";
         }
@@ -24,7 +24,7 @@ final class li extends IntrusiveNode {
         int var1 = -101 % ((param0 - 0) / 63);
     }
 
-    li(PcmSampleStream param0, IntrusiveNode param1) {
+    PcmSoundEffectVolumeEntry(PcmSampleStream param0, IntrusiveNode param1) {
         try {
           this.field_j = param0;
           this.field_m = param0.getTargetVolume();

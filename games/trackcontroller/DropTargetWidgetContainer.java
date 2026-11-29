@@ -52,7 +52,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(boolean param0, int param1, ti param2) {
+    final static void a(boolean param0, int param1, PendingRankingTableRequest param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = LevelView.field_C;

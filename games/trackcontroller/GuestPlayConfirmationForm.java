@@ -195,11 +195,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 fk.field_e = param1;
                 var2 = TextLineMetrics.a(0, "loginm3");
                 if (var2 != null) {
-                  nk.field_j = ta.a(32200, var2);
+                  PendingProgressQuery.field_j = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "loginm2");
                 if (null != var2) {
-                  cf.field_m = ta.a(32200, var2);
+                  PendingAchievementSubmission.field_m = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "loginm1");
                 if (null != var2) {
@@ -207,7 +207,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "idlemessage20min");
                 if (var2 != null) {
-                  oc.field_k = ta.a(32200, var2);
+                  PackedTrackCellDirection.field_k = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "error_js5crc");
                 if (null != var2) {
@@ -1191,7 +1191,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "reloadgame");
                 if (null != var2) {
-                  dh.field_r = ta.a(32200, var2);
+                  PendingProgressSubmission.field_r = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "toserverlist");
                 if (null != var2) {
@@ -1445,7 +1445,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "create");
                 if (var2 != null) {
-                  dh.field_i = ta.a(32200, var2);
+                  PendingProgressSubmission.field_i = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "create_pleasechooseapassword");
                 if (null != var2) {
@@ -1561,7 +1561,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "create_password_confirm");
                 if (null != var2) {
-                  ti.field_r = ta.a(32200, var2);
+                  PendingRankingTableRequest.field_r = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "create_email");
                 if (null != var2) {
@@ -1701,7 +1701,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "create_age_tooltip");
                 if (var2 != null) {
-                  ti.field_p = ta.a(32200, var2);
+                  PendingRankingTableRequest.field_p = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "create_optin_news_tooltip");
                 if (var2 != null) {
@@ -2121,7 +2121,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "menu");
                 if (var2 != null) {
-                  nh.field_d = ta.a(32200, var2);
+                  LoginCredentialKind.field_d = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "selectlevel");
                 if (null != var2) {
@@ -2217,7 +2217,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "returntogame");
                 if (var2 != null) {
-                  sg.field_e = ta.a(32200, var2);
+                  ArchiveLoadingStage.field_e = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "endgameresign");
                 if (var2 != null) {
@@ -2904,7 +2904,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "hs_friend_tip");
                 if (var2 != null) {
-                  ad.field_s = ta.a(32200, var2);
+                  StrongObjectCacheEntry.field_s = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "hs_friend_tip_multi");
                 if (var2 != null) {
@@ -2912,15 +2912,15 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "hs_mode_name,0");
                 if (var2 != null) {
-                  mh.field_k[0] = ta.a(32200, var2);
+                  MidiInstrumentPatch.field_k[0] = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "hs_mode_name,1");
                 if (null != var2) {
-                  mh.field_k[1] = ta.a(32200, var2);
+                  MidiInstrumentPatch.field_k[1] = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "hs_mode_name,2");
                 if (null != var2) {
-                  mh.field_k[2] = ta.a(32200, var2);
+                  MidiInstrumentPatch.field_k[2] = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "rating_mode_name,0");
                 if (var2 != null) {
@@ -3056,7 +3056,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "discard");
                 if (null != var2) {
-                  rd.field_i = ta.a(32200, var2);
+                  WidgetThemeAndTooltipStyle.field_i = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "mustlogin4,1");
                 if (var2 != null) {

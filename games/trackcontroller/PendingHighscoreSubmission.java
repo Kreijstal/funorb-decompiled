@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj extends IntrusiveNode {
+final class PendingHighscoreSubmission extends IntrusiveNode {
     int field_q;
     int field_n;
     int field_i;
@@ -13,7 +13,7 @@ final class aj extends IntrusiveNode {
     static int field_m;
     int field_r;
 
-    final static boolean a(boolean param0, ve param1, ve param2) {
+    final static boolean sortsAfterContact(boolean param0, SocialContactEntry param1, SocialContactEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -64,7 +64,7 @@ final class aj extends IntrusiveNode {
         }
     }
 
-    final static String a(byte param0) {
+    final static String readSessionCookiePacketValue(byte param0) {
         if (param0 != 107) {
           field_m = 13;
           return HyperlinkRenderer.field_a.readString(0);
@@ -72,7 +72,7 @@ final class aj extends IntrusiveNode {
         return HyperlinkRenderer.field_a.readString(0);
     }
 
-    final static void a(byte param0, String param1) {
+    final static void updateTooltipState(byte param0, String param1) {
         int stackIn_19_0 = 0;
         RuntimeException stackIn_42_0 = null;
         StringBuilder stackIn_42_1 = null;
@@ -88,8 +88,8 @@ final class aj extends IntrusiveNode {
             field_m = -86;
           }
           if (-1 == j.field_c &&
-            nk.field_l == -1) {
-            nk.field_l = fg.mouseY;
+            PendingProgressQuery.field_l == -1) {
+            PendingProgressQuery.field_l = fg.mouseY;
             j.field_c = kf.mouseX;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -99,7 +99,7 @@ final class aj extends IntrusiveNode {
             decompiledFrameRemainder0 = (ClientException.field_f == null);
           }
           if (decompiledFrameRemainder0) {
-            if (!cd.field_j) {
+            if (!MenuSelectionState.field_j) {
               if (ModalDialogHost.field_H >= ib.field_d) {
                 stackIn_19_0 = (kj.field_r + ib.field_d > ModalDialogHost.field_H) ? 1 : 0;
               } else {
@@ -112,7 +112,7 @@ final class aj extends IntrusiveNode {
             if (param1 == null) {
               ModalDialogHost.field_H = 0;
             } else {
-              if (cd.field_j) {
+              if (MenuSelectionState.field_j) {
                 ModalDialogHost.field_H = ib.field_d;
               } else {
                 if (var2_int == 0) {
@@ -122,30 +122,30 @@ final class aj extends IntrusiveNode {
                 }
               }
             }
-            field_m = nk.field_l;
+            field_m = PendingProgressQuery.field_l;
             if (param1 != null) {
-              cd.field_j = false;
+              MenuSelectionState.field_j = false;
             } else {
               if (var2_int != 0) {
-                cd.field_j = true;
+                MenuSelectionState.field_j = true;
               }
             }
             r.field_j = j.field_c;
           }
           ClientException.field_f = param1;
-          if (!cd.field_j &&
+          if (!MenuSelectionState.field_j &&
             ib.field_d > ModalDialogHost.field_H &&
             GameScreen.mouseMoved) {
             r.field_j = j.field_c;
             ModalDialogHost.field_H = 0;
-            field_m = nk.field_l;
+            field_m = PendingProgressQuery.field_l;
           }
-          nk.field_l = -1;
+          PendingProgressQuery.field_l = -1;
           j.field_c = -1;
-          if (cd.field_j &&
+          if (MenuSelectionState.field_j &&
             ModalDialogHost.field_H == ib.field_f) {
             ModalDialogHost.field_H = 0;
-            cd.field_j = false;
+            MenuSelectionState.field_j = false;
             return;
           }
           return;
@@ -163,7 +163,7 @@ final class aj extends IntrusiveNode {
         }
     }
 
-    aj(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    PendingHighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           fieldTemp$0 = BitPacketBuffer.field_o;

@@ -107,7 +107,7 @@ final class IntHashTable {
           LabeledWidgetContainer.field_Q = c.a("", param4 + 59176);
           LabeledWidgetContainer.field_Q.a(false, true);
           ak.a(param3, param1, param2, 127);
-          jh.a(-128);
+          jh.initializeAccountDialogHost(-128);
           IndexedSpriteState.field_h = DiskArchiveStore.field_f;
           if (param4 != -28484) {
             CharSequence var6 = (CharSequence) null;

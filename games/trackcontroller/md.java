@@ -42,7 +42,7 @@ final class md {
           LevelView.field_C.writeInt(false, ContentTransitionDialog.field_Z);
           LevelView.field_C.writeLong(sb.field_a, 2147483647);
           var6 = 0;
-          if (oc.field_i) {
+          if (PackedTrackCellDirection.field_i) {
             var6 = var6 | 1;
           }
           if (FullscreenNoticeType.field_c) {
@@ -81,7 +81,7 @@ final class md {
         }
     }
 
-    final static void a(int param0, cf param1, int param2) {
+    final static void a(int param0, PendingAchievementSubmission param1, int param2) {
         BitPacketBuffer var6 = null;
         int var5 = 0;
         try {

@@ -6,7 +6,7 @@ final class DisplayMode {
     int field_b;
     int field_g;
     int field_f;
-    static nh field_a;
+    static LoginCredentialKind field_a;
     static String field_e;
     static String field_d;
 
@@ -35,11 +35,11 @@ final class DisplayMode {
         try {
           if (10 > AlphaWidgetContainer.field_I) {
             var3_int = 0;
-            if (vh.field_q) {
-              vh.field_q = false;
+            if (WeightedObjectCacheEntry.field_q) {
+              WeightedObjectCacheEntry.field_q = false;
               var3_int = 1;
             }
-            fb.drawStartupProgressBar(var3_int != 0, ie.a(122), StripedProgressWidget.field_E, ei.a((byte) 116), (byte) -103);
+            fb.drawStartupProgressBar(var3_int != 0, ie.a(122), StripedProgressWidget.field_E, ei.formatClientLoadingStatus((byte) 116), (byte) -103);
           } else {
             if (!DefaultTextWidgetRenderer.a(false)) {
               SoftwareRasterizer.clearRaster();
@@ -47,7 +47,7 @@ final class DisplayMode {
               qd.drawRasterToCanvas(param2, 0, 0, 2901);
             } else {
               if (LoginPanel.field_N == 0) {
-                ki.a(false, 0, param1);
+                QuickChatPhraseCache.a(false, 0, param1);
                 qd.drawRasterToCanvas(param2, 0, 0, 2901);
               } else {
                 EmailFormatValidator.a((byte) 85, param2);
@@ -71,7 +71,7 @@ final class DisplayMode {
     }
 
     static {
-        field_a = new nh(2);
+        field_a = new LoginCredentialKind(2);
         field_e = "Unpacking music";
         field_d = "to keep fullscreen or";
     }
@@ -90,11 +90,11 @@ final class DisplayMode {
         try {
           if (10 > AlphaWidgetContainer.field_I) {
             var3_int = 0;
-            if (vh.field_q) {
-              vh.field_q = false;
+            if (WeightedObjectCacheEntry.field_q) {
+              WeightedObjectCacheEntry.field_q = false;
               var3_int = 1;
             }
-            fb.drawStartupProgressBar(var3_int != 0, ie.a(122), StripedProgressWidget.field_E, ei.a((byte) 116), (byte) -103);
+            fb.drawStartupProgressBar(var3_int != 0, ie.a(122), StripedProgressWidget.field_E, ei.formatClientLoadingStatus((byte) 116), (byte) -103);
           } else {
             if (!DefaultTextWidgetRenderer.a(false)) {
               SoftwareRasterizer.clearRaster();
@@ -102,7 +102,7 @@ final class DisplayMode {
               qd.drawRasterToCanvas(param2, 0, 0, 2901);
             } else {
               if (LoginPanel.field_N == 0) {
-                ki.a(false, 0, param1);
+                QuickChatPhraseCache.a(false, 0, param1);
                 qd.drawRasterToCanvas(param2, 0, 0, 2901);
               } else {
                 EmailFormatValidator.a((byte) 85, param2);

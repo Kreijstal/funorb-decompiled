@@ -5,19 +5,19 @@ final class bd {
     static String[] field_a;
     static GzipDecompressor field_b;
 
-    final static li a(int param0, PcmSampleStream param1) {
-        li var2 = null;
+    final static PcmSoundEffectVolumeEntry a(int param0, PcmSampleStream param1) {
+        PcmSoundEffectVolumeEntry var2 = null;
         RuntimeException var2_ref = null;
-        li stackIn_2_0 = null;
-        li stackIn_4_0 = null;
+        PcmSoundEffectVolumeEntry stackIn_2_0 = null;
+        PcmSoundEffectVolumeEntry stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = new li(param1, param1);
+          var2 = new PcmSoundEffectVolumeEntry(param1, param1);
           if (param0 != -31085) {
-            stackIn_2_0 = (li) null;
+            stackIn_2_0 = (PcmSoundEffectVolumeEntry) null;
             return stackIn_2_0;
           }
           LoginCredentials.field_a.addLast((byte) -122, var2);

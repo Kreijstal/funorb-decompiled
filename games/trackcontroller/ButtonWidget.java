@@ -138,7 +138,7 @@ class ButtonWidget extends UiWidget {
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (0L != vh.encodeBase37AccountName((byte) -84, var3)) {
+            if (0L != WeightedObjectCacheEntry.encodeBase37AccountName((byte) -84, var3)) {
               if (param1 != 33) {
                 field_E = (String) null;
               }

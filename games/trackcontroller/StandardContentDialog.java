@@ -52,14 +52,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
         }
         if (!param0) {
-          li.field_l = NameSuggestionsPanel.readHuffmanCompressedText(-101, var8, 80);
+          PcmSoundEffectVolumeEntry.field_l = NameSuggestionsPanel.readHuffmanCompressedText(-101, var8, 80);
           NetworkArchiveRequest.field_A = null;
           return new q(param0);
         }
         var5 = var8.readUnsignedShort((byte) -67);
         try {
           var9 = od.field_a.a(98, var5);
-          li.field_l = var9.formatPhrasePreview((byte) 2);
+          PcmSoundEffectVolumeEntry.field_l = var9.formatPhrasePreview((byte) 2);
           if (o.field_b.equals(IntrusiveDequeCursor.field_a)) {
             stackIn_24_0 = null;
           } else {
@@ -70,7 +70,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
           hb.reportClientError((Throwable) ((Object) var6), param1 ^ 21552, "CC1");
-          li.field_l = null;
+          PcmSoundEffectVolumeEntry.field_l = null;
           NetworkArchiveRequest.field_A = null;
           return new q(param0);
         }
@@ -113,11 +113,11 @@ final class StandardContentDialog extends ContentTransitionDialog {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!sk.a(param1, param0, 1, param3)) {
+          if (!ArchiveLoadingProgress.decodeArchivedSpriteSheet(param1, param0, 1, param3)) {
             return null;
           }
           if (param2 < -123) {
-            stackIn_7_0 = kj.a((byte) 106);
+            stackIn_7_0 = kj.buildFirstDecodedIndexedSprite((byte) 106);
             return stackIn_7_0;
           }
           stackIn_5_0 = (IndexedSprite) null;

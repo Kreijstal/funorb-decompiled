@@ -4,13 +4,13 @@
 final class jh {
     static int field_a;
 
-    final static void a(int param0) {
+    final static void initializeAccountDialogHost(int param0) {
         EditableTextField.field_O = AccountRequestState.a(-1461);
         if (param0 >= -54) {
           return;
         }
         AlphaWidgetContainer.field_E = new ModalDialogHost();
-        nk.a(true, 41, true);
+        PendingProgressQuery.openAccountLoginPanel(true, 41, true);
     }
 
     final static int a(BitmapFont param0, String param1, int param2, boolean param3) {
@@ -32,7 +32,7 @@ final class jh {
         try {
           var4_int = 0;
           if (param3) {
-            jh.a(91);
+            jh.initializeAccountDialogHost(91);
           }
           var5 = 0;
           var6 = param1.length();

@@ -25,7 +25,7 @@ abstract class LoginCredentials {
         }
     }
 
-    abstract nh getCredentialKind(boolean param0);
+    abstract LoginCredentialKind getCredentialKind(boolean param0);
 
     static {
         field_b = new IntrusiveDeque();

@@ -19,7 +19,7 @@ final class pb {
         RuntimeException decompiledCaughtException = null;
         try {
           var5_int = -30 % ((param4 - 10) / 43);
-          if (!sk.a(param1, param2, 1, param0)) {
+          if (!ArchiveLoadingProgress.decodeArchivedSpriteSheet(param1, param2, 1, param0)) {
             return null;
           }
           stackIn_4_0 = BufferedSocket.a(12587, param3.getFile(param0, param1, (byte) -25));

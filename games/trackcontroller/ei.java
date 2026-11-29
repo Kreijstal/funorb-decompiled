@@ -14,7 +14,7 @@ final class ei extends IntrusiveNode {
         try {
           if (param0 >= -119) {
             Sprite var3 = (Sprite) null;
-            ei.a((Sprite) null, -127);
+            ei.padSpriteDimensionsToMultipleOfFour((Sprite) null, -127);
           }
           param1.addMouseListener(ConfirmedEmailAvailabilityValidator.mouseHandler);
           param1.addMouseMotionListener(ConfirmedEmailAvailabilityValidator.mouseHandler);
@@ -24,7 +24,7 @@ final class ei extends IntrusiveNode {
         }
     }
 
-    final static IndexedSprite a(int param0, IndexedSprite param1, int[] param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(int param0, IndexedSprite param1, int[] param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_1_0 = null;
@@ -74,7 +74,7 @@ final class ei extends IntrusiveNode {
         int var1 = -82 % ((param0 - 20) / 52);
     }
 
-    final static String a(byte param0) {
+    final static String formatClientLoadingStatus(byte param0) {
         if (!(AlphaWidgetContainer.field_I >= 2)) {
           return NodeHashTableIterator.field_f;
         }
@@ -90,11 +90,11 @@ final class ei extends IntrusiveNode {
         if (!field_i.tryLoadGroupByName("commonui", (byte) -3)) {
           return gj.field_e + " - " + field_i.getGroupLoadPercentByName("commonui", 0) + "%";
         }
-        if (!ha.field_x.ensureIndexLoaded(-50)) {
+        if (!MidiVoice.field_x.ensureIndexLoaded(-50)) {
           return IndexedSpriteState.field_f;
         }
-        if (!ha.field_x.tryLoadGroupByName("commonui", (byte) -3)) {
-          return DebouncedFieldValidator.field_c + " - " + ha.field_x.getGroupLoadPercentByName("commonui", 0) + "%";
+        if (!MidiVoice.field_x.tryLoadGroupByName("commonui", (byte) -3)) {
+          return DebouncedFieldValidator.field_c + " - " + MidiVoice.field_x.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!SingleChildWidgetContainer.field_G.ensureIndexLoaded(117)) {
           return LevelView.field_w;
@@ -108,7 +108,7 @@ final class ei extends IntrusiveNode {
         return f.field_d;
     }
 
-    final static void a(Sprite param0, int param1) {
+    final static void padSpriteDimensionsToMultipleOfFour(Sprite param0, int param1) {
         int var6 = 0;
         int var7 = 0;
         RuntimeException stackIn_13_0 = null;
@@ -155,13 +155,13 @@ final class ei extends IntrusiveNode {
         }
     }
 
-    final static void d(int param0) {
+    final static void shutDownClientServices(int param0) {
         oj.a(-108);
-        if (null != ki.field_f) {
-          r.a(param0 - 14051, ki.field_f);
+        if (null != QuickChatPhraseCache.field_f) {
+          r.a(param0 - 14051, QuickChatPhraseCache.field_f);
         }
         PasswordValidator.g(95);
-        ij.a(13809);
+        ij.releaseMouseInputHandler(13809);
         ValidationStatusWidget.k(10228);
         if (wf.a(-28510)) {
           LevelView.field_C.writeCipheredByte(1, 7);

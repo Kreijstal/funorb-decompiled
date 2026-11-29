@@ -229,7 +229,7 @@ final class RichTextLayout extends TextLayout {
     }
 
     final static void a(boolean param0, int param1, int param2) {
-        nk.field_l = param2;
+        PendingProgressQuery.field_l = param2;
         if (!param0) {
           RichTextLayout.clearDeclaredStaticReferences(-89);
         }
@@ -266,7 +266,7 @@ final class RichTextLayout extends TextLayout {
             var2.drawMask(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          ha.field_E.bindAsRenderTarget();
+          MidiVoice.field_E.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           GameShell.m(124);
         } catch (RuntimeException runtimeException) {

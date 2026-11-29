@@ -1,46 +1,46 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sk {
+final class ArchiveLoadingProgress {
     float field_i;
     private int field_f;
     private int field_c;
     static String field_g;
     static boolean field_b;
     static String field_h;
-    private sg[] field_d;
+    private ArchiveLoadingStage[] field_d;
     String field_a;
     private int field_e;
     static Archive field_j;
 
-    final boolean a(boolean param0) {
+    final boolean pollArchiveLoadingStages(boolean param0) {
         int var3;
-        sg var4;
+        ArchiveLoadingStage var4;
         var3 = TrackController.field_F ? 1 : 0;
         if (!param0) {
-          sk.clearStaticReferences((byte) 43);
+          ArchiveLoadingProgress.clearStaticReferences((byte) 43);
         }
         while (this.field_f < this.field_c) {
           var4 = this.field_d[this.field_f];
           if (!var4.field_c.ensureIndexLoaded(113)) {
-            this.a(-1, 0, var4);
+            this.updateArchiveLoadingProgress(-1, 0, var4);
             return false;
           }
           if (var4.field_h >= 0 &&
             !var4.field_c.tryLoadGroup((byte) -40, var4.field_h)) {
-            this.a(-1, var4.field_c.getGroupLoadPercent(var4.field_h, -24214), var4);
+            this.updateArchiveLoadingProgress(-1, var4.field_c.getGroupLoadPercent(var4.field_h, -24214), var4);
             return false;
           }
           if (null != var4.field_f &&
             !var4.field_c.tryLoadGroupByName(var4.field_f, (byte) -3)) {
-            this.a(-1, var4.field_c.getGroupLoadPercentByName(var4.field_f, 0), var4);
+            this.updateArchiveLoadingProgress(-1, var4.field_c.getGroupLoadPercentByName(var4.field_f, 0), var4);
             return false;
           }
           if (var4.field_h < 0 &&
             null == var4.field_f &&
             null != var4.field_b &&
             !var4.field_c.tryLoadAllGroups((byte) 48)) {
-            this.a(-1, var4.field_c.getArchiveLoadPercent(true), var4);
+            this.updateArchiveLoadingProgress(-1, var4.field_c.getArchiveLoadPercent(true), var4);
             return false;
           }
           this.field_f = this.field_f + 1;
@@ -59,7 +59,7 @@ final class sk {
         field_g = null;
     }
 
-    private final void a(int param0, int param1, sg param2) {
+    private final void updateArchiveLoadingProgress(int param0, int param1, ArchiveLoadingStage param2) {
         float var4_float = 0.0f;
         try {
           var4_float = (float)(1 + this.field_f) + (float)param1 / 100.0f;
@@ -74,7 +74,7 @@ final class sk {
         }
     }
 
-    final static boolean a(int param0, Archive param1, int param2, int param3) {
+    final static boolean decodeArchivedSpriteSheet(int param0, Archive param1, int param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         Archive var5 = null;
@@ -88,12 +88,12 @@ final class sk {
           var4 = var6;
           if (param2 != 1) {
             var5 = (Archive) null;
-            sk.a(-44, (Archive) null, 17, 118);
+            ArchiveLoadingProgress.decodeArchivedSpriteSheet(-44, (Archive) null, 17, 118);
           }
           if (var6 == null) {
             return false;
           }
-          ve.a((byte) -28, var6);
+          SocialContactEntry.a((byte) -28, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -109,7 +109,7 @@ final class sk {
         }
     }
 
-    private sk() throws Throwable {
+    private ArchiveLoadingProgress() throws Throwable {
         throw new Error();
     }
 

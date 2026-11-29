@@ -6,7 +6,7 @@ import java.io.*;
 final class uj {
     static QuickChatParameterType field_a;
     static jb field_b;
-    static rd field_c;
+    static WidgetThemeAndTooltipStyle field_c;
 
     final static String a(int param0) {
         String var1 = "";
@@ -15,7 +15,7 @@ final class uj {
             var1 = LevelView.field_y.getAccountIdentifier(true);
           }
           if (var1.length() == 0) {
-            var1 = li.d(-579139480);
+            var1 = PcmSoundEffectVolumeEntry.getAccountDisplayName(-579139480);
           }
           if (0 == var1.length()) {
             var1 = ib.field_b;
@@ -75,7 +75,7 @@ final class uj {
         field_c = null;
         field_a = null;
         if (param0 != 0) {
-          field_c = (rd) null;
+          field_c = (WidgetThemeAndTooltipStyle) null;
           field_b = null;
           return;
         }
@@ -104,9 +104,9 @@ final class uj {
             ViewportSizingController.field_o = param9;
             uk.field_b = param3;
             if (!param8) {
-              field_c = (rd) null;
+              field_c = (WidgetThemeAndTooltipStyle) null;
             }
-            oc.field_i = param13;
+            PackedTrackCellDirection.field_i = param13;
             FullscreenNoticeType.field_c = param10;
             sb.field_a = param1;
             if (null == ViewportSizingController.field_o.field_p) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ad extends vh {
+final class StrongObjectCacheEntry extends WeightedObjectCacheEntry {
     static String field_s;
     private Object field_r;
 
@@ -9,14 +9,14 @@ final class ad extends vh {
         dd.field_o = 1;
         IsaacRandom.field_e = param1;
         if (param2 > -22) {
-          ad.releaseDeclaredStaticReferences(-126);
+          StrongObjectCacheEntry.releaseDeclaredStaticReferences(-126);
           jh.field_a = param0;
           return;
         }
         jh.field_a = param0;
     }
 
-    final Object a(byte param0) {
+    final Object getValue(byte param0) {
         int var2 = -30 % ((param0 + 35) / 39);
         return this.field_r;
     }
@@ -30,15 +30,15 @@ final class ad extends vh {
         field_s = null;
     }
 
-    final boolean f(int param0) {
+    final boolean isSoftReference(int param0) {
         if (param0 != -19429) {
-          this.f(26);
+          this.isSoftReference(26);
           return false;
         }
         return false;
     }
 
-    ad(Object param0, int param1) {
+    StrongObjectCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_r = param0;

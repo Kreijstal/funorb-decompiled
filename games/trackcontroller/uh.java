@@ -43,7 +43,7 @@ final class uh {
           int var6_int = 43 % ((49 - param3) / 32);
           SecondaryNodeQueueWithCursor.field_c = param4;
           NineSliceFrame.field_e = param2;
-          nh.field_c = param1;
+          LoginCredentialKind.field_c = param1;
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "uh.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }

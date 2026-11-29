@@ -254,7 +254,7 @@ final class AsyncUrlDownload implements Runnable {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = -55 % ((-73 - param1) / 38);
-          stackIn_1_0 = rd.parseIntInRadix(8058, true, param2, param0);
+          stackIn_1_0 = WidgetThemeAndTooltipStyle.parseIntInRadix(8058, true, param2, param0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

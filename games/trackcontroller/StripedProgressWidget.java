@@ -251,7 +251,7 @@ final class StripedProgressWidget extends UiWidget {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!sk.a(param2, param3, 1, param1)) {
+          if (!ArchiveLoadingProgress.decodeArchivedSpriteSheet(param2, param3, 1, param1)) {
             return null;
           }
           if (param0) {

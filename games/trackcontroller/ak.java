@@ -55,8 +55,8 @@ final class ak {
           fk.field_a = (BitmapFont) ((Object) kh.a(param2, "arezzo12", param1, "commonui", 1));
           gk.field_c = (BitmapFont) ((Object) kh.a(param2, "arezzo14", param1, "commonui", 1));
           p.field_a = (BitmapFont) ((Object) kh.a(param2, "arezzo14bold", param1, "commonui", 1));
-          var17 = new Sprite(param0.getFileByName("button.gif", -1, ""), (java.awt.Component) ((Object) ki.field_f));
-          ti.a("dropdown", param1, "commonui", 17);
+          var17 = new Sprite(param0.getFileByName("button.gif", -1, ""), (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
+          PendingRankingTableRequest.loadNamedIndexedSprite("dropdown", param1, "commonui", 17);
           var5 = ie.a("commonui", param1, "screen_options", 124);
           DraggableWidgetContainer.field_M = new IndexedSprite[4];
           UiWidget.field_j = new IndexedSprite[4];
@@ -77,11 +77,11 @@ final class ak {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var14.length > var11_int; var11_int++) {
-              var14[var11_int] = ei.a(0, var5[var9], var19[var11_int]);
+              var14[var11_int] = ei.copyIndexedSpriteWithPalette(0, var5[var9], var19[var11_int]);
             }
           }
           var9Lifetime1 = var17.field_q;
-          nk.b(false);
+          PendingProgressQuery.pushRasterState(false);
           if (param3 <= 124) {
             field_a = (String) null;
           }

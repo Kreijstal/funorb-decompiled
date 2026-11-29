@@ -106,7 +106,7 @@ final class ClientException extends RuntimeException {
             if (0 <= var4) {
               var1_int = var1_int + NineSliceFrame.field_e;
               if (var4 == GzipDecompressor.field_f.field_e) {
-                stackIn_45_0 = nh.field_c;
+                stackIn_45_0 = LoginCredentialKind.field_c;
               } else {
                 stackIn_45_0 = FullscreenNoticeType.field_a;
               }
@@ -118,7 +118,7 @@ final class ClientException extends RuntimeException {
             }
             if (0 > var4) {
               r.field_k.drawString(var6, var8Lifetime1, ai.field_h + var1_int, var5, -1);
-              var1_int = var1_int + dh.field_l;
+              var1_int = var1_int + PendingProgressSubmission.field_l;
             } else {
               FullscreenNoticeType.field_b.drawString(var6, var8Lifetime1, dk.field_a + var1_int, var5, -1);
               var1_int = var1_int + (NineSliceFrame.field_e + AlternateBase37LoginCredentials.field_f + ArchiveIndex.field_m);

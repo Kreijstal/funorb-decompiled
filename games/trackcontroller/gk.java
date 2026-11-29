@@ -119,9 +119,9 @@ final class gk {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               mf.readPackedScoreRow(14, var15);
               if (var6_intLifetime1 == 0) {
-                sg.a(kf.field_c, var6_intLifetime1, ai.field_d, fe.field_Q, nh.field_a, -733);
+                ArchiveLoadingStage.appendRankingWorkspaceRow(kf.field_c, var6_intLifetime1, ai.field_d, fe.field_Q, LoginCredentialKind.field_a, -733);
               } else {
-                sg.a(kf.field_c, var6_intLifetime1, ai.field_d, fe.field_Q, nh.field_a, -733);
+                ArchiveLoadingStage.appendRankingWorkspaceRow(kf.field_c, var6_intLifetime1, ai.field_d, fe.field_Q, LoginCredentialKind.field_a, -733);
               }
             }
             SecondaryNodeHashTableWithCursor.a(0, var5);

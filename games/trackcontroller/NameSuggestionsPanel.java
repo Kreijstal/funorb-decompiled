@@ -6,7 +6,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
     private NameSuggestionListener field_J;
     private String[] field_D;
     static int[] field_F;
-    static nh field_M;
+    static LoginCredentialKind field_M;
     static int[] field_G;
     static String field_I;
     static String field_H;
@@ -86,7 +86,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
             var5 = (PacketBuffer) null;
             NameSuggestionsPanel.readHuffmanCompressedText(83, (PacketBuffer) null, -120);
           }
-          if (sk.a(param1, param0, 1, param2)) {
+          if (ArchiveLoadingProgress.decodeArchivedSpriteSheet(param1, param0, 1, param2)) {
             stackIn_6_0 = MovingBlock.d(-104);
             return stackIn_6_0;
           }
@@ -331,7 +331,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
 
     static {
         field_F = new int[4];
-        field_M = new nh(3);
+        field_M = new LoginCredentialKind(3);
         field_G = new int[13];
         field_H = "Log in";
         field_I = "No highscores";

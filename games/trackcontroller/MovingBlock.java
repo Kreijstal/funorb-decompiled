@@ -22,7 +22,7 @@ final class MovingBlock extends IntrusiveNode {
         int var2 = 0;
         int var3 = 112 / ((-44 - param0) / 39);
         while (var2 < StatefulWidgetTheme.field_o) {
-          var1[var2] = new IndexedSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], cf.field_p[var2], j.field_f[var2], qk.field_M[var2], CrossfadingMidiPcmStream.field_z);
+          var1[var2] = new IndexedSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], j.field_f[var2], qk.field_M[var2], CrossfadingMidiPcmStream.field_z);
           var2++;
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(112);
@@ -76,7 +76,7 @@ final class MovingBlock extends IntrusiveNode {
         this.row = this.row + this.rowStep;
     }
 
-    final static void a(dh param0, int param1, int param2) {
+    final static void a(PendingProgressSubmission param0, int param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -265,7 +265,7 @@ final class MovingBlock extends IntrusiveNode {
             if (255 == uk.field_c) {
               var10_ref_String = HyperlinkRenderer.field_a.readOptionalString(19016);
               if (var10_ref_String != null) {
-                dh.writeAppletSettingsCookie(-19136, var10_ref_String, CachedArchiveSource.b((byte) 77));
+                PendingProgressSubmission.writeAppletSettingsCookie(-19136, var10_ref_String, CachedArchiveSource.b((byte) 77));
               }
             } else {
               TextHotspotBounds.field_t = HyperlinkRenderer.field_a.readString(0);
@@ -278,9 +278,9 @@ final class MovingBlock extends IntrusiveNode {
           if (null == r.field_i) {
             if (kg.field_f) {
               if (SecondaryNodeHashTableWithCursor.getGameSocketIdleMillis(-21676) <= 30000L) {
-                TextHotspotBounds.field_t = cf.field_m;
+                TextHotspotBounds.field_t = PendingAchievementSubmission.field_m;
               } else {
-                TextHotspotBounds.field_t = nk.field_j;
+                TextHotspotBounds.field_t = PendingProgressQuery.field_j;
               }
               kg.field_f = false;
               stackIn_63_0 = 249;

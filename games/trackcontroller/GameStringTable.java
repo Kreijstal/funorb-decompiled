@@ -129,7 +129,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime7 = DualLinkNode.a("button_bkspc_key", -523);
           if (var2Lifetime7 != null) {
-            th.field_i = ta.a(32200, var2Lifetime7);
+            PendingAchievementQuery.field_i = ta.a(32200, var2Lifetime7);
           }
           var2Lifetime8 = DualLinkNode.a("level_bonus", param0 ^ -522);
           if (null != var2Lifetime8) {
@@ -141,7 +141,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime10 = DualLinkNode.a("hint_level3", -523);
           if (var2Lifetime10 != null) {
-            ki.field_a = ta.a(32200, var2Lifetime10);
+            QuickChatPhraseCache.field_a = ta.a(32200, var2Lifetime10);
           }
           var2Lifetime11 = DualLinkNode.a("hint_oops", -523);
           if (null != var2Lifetime11) {
@@ -164,7 +164,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime15 = DualLinkNode.a("hint_finish", -523);
           if (null != var2Lifetime15) {
-            sk.field_g = ta.a(param0 + 32197, var2Lifetime15);
+            ArchiveLoadingProgress.field_g = ta.a(param0 + 32197, var2Lifetime15);
           }
           var2Lifetime16 = DualLinkNode.a("hint_tooltips", param0 - 526);
           if (null != var2Lifetime16) {

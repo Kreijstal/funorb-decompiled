@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cd {
+final class MenuSelectionState {
     private int field_k;
     private int field_l;
     int field_e;
@@ -499,7 +499,7 @@ final class cd {
         return 96 == this.field_f ? true : false;
     }
 
-    cd(int param0) {
+    MenuSelectionState(int param0) {
         this.field_e = 0;
         this.field_a = false;
         this.field_i = param0;

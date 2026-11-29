@@ -21,7 +21,7 @@ final class fb {
         Throwable decompiledCaughtException = null;
         try {
           try {
-            var9 = ki.field_f.getGraphics();
+            var9 = QuickChatPhraseCache.field_f.getGraphics();
             if (dc.field_s == null) {
               dc.field_s = new java.awt.Font("Helvetica", 1, 13);
             }
@@ -37,7 +37,7 @@ final class fb {
             }
             try {
               if (hb.field_i == null) {
-                hb.field_i = ki.field_f.createImage(304, 34);
+                hb.field_i = QuickChatPhraseCache.field_f.createImage(304, 34);
               }
               var10 = hb.field_i.getGraphics();
               var10.setColor(param2);
@@ -75,7 +75,7 @@ final class fb {
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var5 = (Exception) (Object) decompiledCaughtException;
-            ki.field_f.repaint();
+            QuickChatPhraseCache.field_f.repaint();
             return;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {

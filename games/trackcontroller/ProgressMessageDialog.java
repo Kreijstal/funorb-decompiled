@@ -49,7 +49,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
               var6.addListenerButton(param2 ^ 4, (WidgetEventListener) (this), ib.field_c);
             }
           } else {
-            var6.addActionButton(param2 - 17030, dh.field_r, 11);
+            var6.addActionButton(param2 - 17030, PendingProgressSubmission.field_r, 11);
             var6.addActionButton(-17040, MeshMaterial.field_b, 17);
           }
           if (3 != param0) {
@@ -173,7 +173,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
         this.field_eb.setColours(4210752, 2121792, (byte) -33);
         int var3 = -36 % ((-22 - param0) / 60);
         DialogMessagePane var2 = new DialogMessagePane(this, this.field_gb, ViewportSizingController.field_a);
-        var2.addActionButton(-17040, sg.field_e, 15);
+        var2.addActionButton(-17040, ArchiveLoadingStage.field_e, 15);
         this.replaceContent(var2, -78);
     }
 

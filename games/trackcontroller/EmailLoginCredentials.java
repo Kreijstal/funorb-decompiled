@@ -71,7 +71,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           if (var11.status != 2) {
             return var7;
           }
-          sg.exitFullscreenAndDisposeFrame(var7, (byte) -105, param0);
+          ArchiveLoadingStage.exitFullscreenAndDisposeFrame(var7, (byte) -105, param0);
           stackIn_38_0 = null;
           return (java.awt.Frame) (stackIn_38_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -119,9 +119,9 @@ final class EmailLoginCredentials extends LoginCredentials {
         return param0 & 255;
     }
 
-    final nh getCredentialKind(boolean param0) {
+    final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
-          return (nh) null;
+          return (LoginCredentialKind) null;
         }
         return NameSuggestionsPanel.field_M;
     }

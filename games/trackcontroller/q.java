@@ -58,7 +58,7 @@ final class q {
         return 1;
     }
 
-    final static void a(boolean param0) {
+    final static void writeReadyReflectionCheckResponses(boolean param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
@@ -109,7 +109,7 @@ final class q {
         this.field_d = o.field_b;
         this.field_b = jb.field_d;
         this.field_f = ka.field_c;
-        this.field_n = li.field_l;
+        this.field_n = PcmSoundEffectVolumeEntry.field_l;
     }
 
     final static void reloadAppletPage(java.applet.Applet param0, int param1) {
@@ -129,7 +129,7 @@ final class q {
           try {
             try {
               if (param1 != -1) {
-                q.a(false);
+                q.writeReadyReflectionCheckResponses(false);
               }
               var2 = param0.getDocumentBase().getFile();
               var4 = var2;

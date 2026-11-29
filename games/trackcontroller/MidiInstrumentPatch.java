@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mh extends IntrusiveNode {
+final class MidiInstrumentPatch extends IntrusiveNode {
     static String[] field_k;
     short[] field_q;
     byte[] field_l;
@@ -123,7 +123,7 @@ final class mh extends IntrusiveNode {
         field_k = null;
     }
 
-    mh(byte[] param0) {
+    MidiInstrumentPatch(byte[] param0) {
         int var11_int = 0;
         int incrementValue$0 = 0;
         uh dupTemp$8 = null;

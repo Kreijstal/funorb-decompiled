@@ -33,7 +33,7 @@ final class ql extends dd {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearTextWidgetReferences(int param0) {
         if (param0 != 42) {
           byte[] var2 = (byte[]) null;
           ql.computeCrc32Prefix(39, (byte[]) null, 29);
@@ -52,7 +52,7 @@ final class ql extends dd {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            ql.c(-93);
+            ql.clearTextWidgetReferences(-93);
           }
           stackIn_3_0 = cl.computeCrc32(1, param2, 0, param1);
           return stackIn_3_0;

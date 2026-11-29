@@ -43,11 +43,11 @@ final class kc {
         int var8 = 0;
         int[] var9 = null;
         int[] var10 = null;
-        cf var11 = null;
+        PendingAchievementSubmission var11 = null;
         BitPacketBuffer var12 = null;
         int[] var13 = null;
-        th var14 = null;
-        th var15 = null;
+        PendingAchievementQuery var14 = null;
+        PendingAchievementQuery var15 = null;
         int[] var16 = null;
         var8 = TrackController.field_F ? 1 : 0;
         try {
@@ -68,7 +68,7 @@ final class kc {
             for (var7 = 0; var6 > var7; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) 113);
             }
-            var14 = (th) (ByteStorage.field_b.first(2));
+            var14 = (PendingAchievementQuery) (ByteStorage.field_b.first(2));
             if (var14 == null) {
               GameKeyHandler.a((byte) 116);
               return;
@@ -80,7 +80,7 @@ final class kc {
             return;
           }
           if (var2 == 1) {
-            var11 = (cf) (LoginCredentials.field_b.first(2));
+            var11 = (PendingAchievementSubmission) (LoginCredentials.field_b.first(2));
             if (var11 != null) {
               var11.unlink(-77);
               return;
@@ -93,7 +93,7 @@ final class kc {
             GameKeyHandler.a((byte) 120);
             return;
           }
-          var15 = (th) (ByteStorage.field_b.first(2));
+          var15 = (PendingAchievementQuery) (ByteStorage.field_b.first(2));
           if (var15 == null) {
             GameKeyHandler.a((byte) 125);
             return;

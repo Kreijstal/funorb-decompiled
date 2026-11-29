@@ -28,7 +28,7 @@ final class LoginMethod {
           if (param1 != -4) {
             field_a = (Sprite) null;
           }
-          dh.a(this.field_e, 31536000L, param0, "jagex-last-login-method", param1 + 1004);
+          PendingProgressSubmission.writeBrowserCookie(this.field_e, 31536000L, param0, "jagex-last-login-method", param1 + 1004);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "bl.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -111,10 +111,10 @@ final class LoginMethod {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = ve.resolveTypeDescriptor((byte) 11, var10[var17]);
+                      var12[var17] = SocialContactEntry.resolveTypeDescriptor((byte) 11, var10[var17]);
                       var17++;
                     }
-                    var18.field_v[var5] = param2.requestDeclaredMethod(var8, var12, 0, ve.resolveTypeDescriptor((byte) 11, var20));
+                    var18.field_v[var5] = param2.requestDeclaredMethod(var8, var12, 0, SocialContactEntry.resolveTypeDescriptor((byte) 11, var20));
                     var18.field_p[var5] = var21;
                   }
                 } else {
@@ -128,7 +128,7 @@ final class LoginMethod {
                   }
                   var18.field_m[var5] = var6_int;
                   var18.field_u[var5] = var9;
-                  var18.field_j[var5] = param2.requestDeclaredField(ma.bitwiseXor(param0, -26462), var15, ve.resolveTypeDescriptor((byte) 11, var16));
+                  var18.field_j[var5] = param2.requestDeclaredField(ma.bitwiseXor(param0, -26462), var15, SocialContactEntry.resolveTypeDescriptor((byte) 11, var16));
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

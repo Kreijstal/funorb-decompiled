@@ -143,7 +143,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             fe.field_L = 0;
           }
-          ha.field_z = kf.mouseX;
+          MidiVoice.field_z = kf.mouseX;
           kj.field_o = fg.mouseY;
           if (param0 == -1) {
             if (var2 != 0) {
@@ -162,7 +162,7 @@ final class ProxySocketConnector extends SocketConnector {
           GameScreen.mouseMoved) {
           fe.field_L = 0;
           kj.field_o = fg.mouseY;
-          ha.field_z = kf.mouseX;
+          MidiVoice.field_z = kf.mouseX;
         }
         if (GameApplet.field_k &&
           ProgressDialog.field_Y == fe.field_L) {

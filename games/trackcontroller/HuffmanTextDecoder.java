@@ -17,7 +17,7 @@ final class HuffmanTextDecoder {
     }
 
     final static void clearSpriteDecodeBuffers(int param0) {
-        cf.field_p = null;
+        PendingAchievementSubmission.field_p = null;
         ka.field_f = null;
         CrossfadingMidiPcmStream.field_z = null;
         vb.field_a = null;

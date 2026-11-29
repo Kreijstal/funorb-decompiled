@@ -22,7 +22,7 @@ final class kh {
             var5 = (java.applet.Applet) null;
             kh.getCookieValue((String) null, 123, (java.applet.Applet) null);
           }
-          if (sk.a(param2, param3, 1, param1)) {
+          if (ArchiveLoadingProgress.decodeArchivedSpriteSheet(param2, param3, 1, param1)) {
             stackIn_6_0 = Base37LoginCredentials.buildFirstDecodedRgbSprite(0);
             return stackIn_6_0;
           }

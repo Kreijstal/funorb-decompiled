@@ -41,7 +41,7 @@ final class ed extends ButtonWidget {
           ProgressDialog.field_X = RichTextLayout.field_e;
           if (param1 == 255) {
             stackIn_5_0 = !(SocketArchiveRequestConnection.field_o >= 13);
-            ByteStorage.field_c = oc.createAccountSuccessResult(stackIn_5_0, -21017);
+            ByteStorage.field_c = PackedTrackCellDirection.createAccountSuccessResult(stackIn_5_0, -21017);
             var7 = (String[]) null;
             gk.a((String[]) null, (byte) -93);
             return;
@@ -82,7 +82,7 @@ final class ed extends ButtonWidget {
         if (!ag.b(15)) {
           return;
         }
-        ij.a((byte) 111, 4, false);
+        ij.showSessionMenu((byte) 111, 4, false);
         if (param0 > -91) {
           field_I = (Archive) null;
         }

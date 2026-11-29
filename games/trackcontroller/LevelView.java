@@ -116,7 +116,7 @@ final class LevelView extends LevelGrid {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
-          var2 = new BinaryBitmapFont(param1, ka.field_f, vb.field_a, cf.field_p, j.field_f, qk.field_M);
+          var2 = new BinaryBitmapFont(param1, ka.field_f, vb.field_a, PendingAchievementSubmission.field_p, j.field_f, qk.field_M);
           if (param0 != -502) {
             field_v = 93;
           }

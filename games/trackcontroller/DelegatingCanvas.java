@@ -46,10 +46,10 @@ final class DelegatingCanvas extends java.awt.Canvas {
           }
           ug.attachKeyboardListeners(82, (java.awt.Component) ((Object) param1));
           ei.attachMouseListeners((byte) -125, (java.awt.Component) ((Object) param1));
-          if (rd.field_l == null) {
+          if (WidgetThemeAndTooltipStyle.field_l == null) {
             return;
           }
-          rd.field_l.attach((java.awt.Component) ((Object) param1), false);
+          WidgetThemeAndTooltipStyle.field_l.attach((java.awt.Component) ((Object) param1), false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

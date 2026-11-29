@@ -10,7 +10,7 @@ final class jf extends IntrusiveNode {
 
     final static void e(int param0) {
         RotarySelectorRenderer.field_k = false;
-        vg.field_o = false;
+        SavedRasterState.field_o = false;
         ProxySocketConnector.b(-1, (byte) -42);
         if (param0 != 640) {
           return;

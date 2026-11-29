@@ -11,7 +11,7 @@ abstract class SpriteState extends DualLinkNode {
     int field_q;
     int field_o;
     int field_r;
-    static ti field_w;
+    static PendingRankingTableRequest field_w;
     int field_s;
 
     final static int g(int param0) {
@@ -111,7 +111,7 @@ abstract class SpriteState extends DualLinkNode {
         field_u = null;
         field_x = null;
         if (param0 != 12) {
-          field_w = (ti) null;
+          field_w = (PendingRankingTableRequest) null;
         }
     }
 

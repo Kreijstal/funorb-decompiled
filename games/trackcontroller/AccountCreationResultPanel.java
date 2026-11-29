@@ -93,7 +93,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addListenerButton(-14, (WidgetEventListener) (this), ConfirmedEmailAvailabilityValidator.field_m);
             } else {
               if (param1.statusCode == 5) {
-                var5.addActionButton(-17040, dh.field_r, 11);
+                var5.addActionButton(-17040, PendingProgressSubmission.field_r, 11);
                 var5.addActionButton(-17040, MeshMaterial.field_b, 17);
               } else {
                 var5.addActionButton(param2 ^ -17033, LevelData.field_p, -1);
@@ -128,11 +128,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(ButtonWidget param0, int param1, int param2, int param3, int param4) {
         if (this.field_lb) {
-          nk.a(true, -126, false);
+          PendingProgressQuery.openAccountLoginPanel(true, -126, false);
           return;
         }
         try {
-          nh.a((byte) 122);
+          LoginCredentialKind.a((byte) 122);
           this.closeDialog(20252);
           if (param4 != -27322) {
             this.field_ob = true;

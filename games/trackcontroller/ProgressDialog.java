@@ -13,7 +13,7 @@ final class ProgressDialog extends ResizableModalDialog {
     private boolean field_U;
     static int field_ab;
     static long field_eb;
-    static aj field_bb;
+    static PendingHighscoreSubmission field_bb;
 
     final void setProgress(String param0, byte param1, boolean param2, float param3) {
         try {
@@ -213,7 +213,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           var1_int = 0;
           var2 = 0;
-          while (mh.e(param0 + 128)) {
+          while (MidiInstrumentPatch.e(param0 + 128)) {
             GzipDecompressor.field_f.b((byte) -84);
             if (GzipDecompressor.field_f.d(0)) {
               var1_int = 1;
@@ -232,14 +232,14 @@ final class ProgressDialog extends ResizableModalDialog {
             GzipDecompressor.field_f.field_e >= 0) {
             var3 = ac.field_c[GzipDecompressor.field_f.field_e];
             if (var3 == 2) {
-              vh.h(-2532);
+              WeightedObjectCacheEntry.clearSessionMenuState(-2532);
             } else if (var3 == 5) {
-              vh.h(-2532);
+              WeightedObjectCacheEntry.clearSessionMenuState(-2532);
             }
           } else {
             if (var2 != 0 &&
               2 != TextFieldValidator.field_h) {
-              vh.h(-2532);
+              WeightedObjectCacheEntry.clearSessionMenuState(-2532);
             }
           }
           if (var3 == 0 &&
@@ -248,7 +248,7 @@ final class ProgressDialog extends ResizableModalDialog {
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
               var3 = 2;
-              ij.a((byte) 70, 5, true);
+              ij.showSessionMenu((byte) 70, 5, true);
             }
           }
           stackIn_27_0 = var3;

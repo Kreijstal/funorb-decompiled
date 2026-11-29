@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class PacketBuffer extends IntrusiveNode {
-    static nh field_m;
+    static LoginCredentialKind field_m;
     static String field_l;
     byte[] payload;
     static int field_i;
@@ -82,7 +82,7 @@ class PacketBuffer extends IntrusiveNode {
             throw new IllegalArgumentException("");
           }
           var5 = (CharSequence) ((Object) param1);
-          this.position = this.position + sg.encodeCp1252Subsequence(this.position, var5, this.payload, 87, 0, param1.length());
+          this.position = this.position + ArchiveLoadingStage.encodeCp1252Subsequence(this.position, var5, this.payload, 87, 0, param1.length());
           fieldTemp$0 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
@@ -273,7 +273,7 @@ class PacketBuffer extends IntrusiveNode {
           param1 = param1 >> 8;
         }
         if (param0 != -98) {
-          field_m = (nh) null;
+          field_m = (LoginCredentialKind) null;
         }
         if (param1 < -16) {
           var2Lifetime1 += 4;
@@ -296,7 +296,7 @@ class PacketBuffer extends IntrusiveNode {
           return null;
         }
         if (param0 != 19016) {
-          field_m = (nh) null;
+          field_m = (LoginCredentialKind) null;
         }
         return this.readString(0);
     }
@@ -311,7 +311,7 @@ class PacketBuffer extends IntrusiveNode {
           var4_int = this.position;
           this.position = 0;
           if (param2) {
-            field_m = (nh) null;
+            field_m = (LoginCredentialKind) null;
           }
           var5 = new byte[var4_int];
           this.readBytes(111, var5, 0, var4_int);
@@ -529,7 +529,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
           var4 = (CharSequence) ((Object) param0);
-          this.position = this.position + sg.encodeCp1252Subsequence(this.position, var4, this.payload, 70, 0, param0.length());
+          this.position = this.position + ArchiveLoadingStage.encodeCp1252Subsequence(this.position, var4, this.payload, 70, 0, param0.length());
           fieldTemp$1 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$1] = (byte) 0;
@@ -930,7 +930,7 @@ class PacketBuffer extends IntrusiveNode {
 
     static {
         field_l = "You have <%0> unread messages!";
-        field_m = new nh(0);
+        field_m = new LoginCredentialKind(0);
         field_i = 0;
     }
 }

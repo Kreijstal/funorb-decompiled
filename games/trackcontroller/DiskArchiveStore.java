@@ -29,7 +29,7 @@ final class DiskArchiveStore {
         RuntimeException var21 = null;
         NineSliceFrame var22 = null;
         try {
-          ha.a(param7, 2, param2, param0);
+          MidiVoice.a(param7, 2, param2, param0);
           vb.a(param1, param16, -74, param11, param5);
           jk.a(param20, -114, param12);
           uh.a(param8, param10, param17, -97, param13, param14);

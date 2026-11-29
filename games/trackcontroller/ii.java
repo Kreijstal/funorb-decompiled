@@ -10,19 +10,19 @@ class ii extends DualLinkNode {
 
     final static int b(boolean param0) {
         if (param0) {
-          ii.a((byte) 79);
+          ii.serviceAudioAndPruneFinishedEffects((byte) 79);
           return oi.field_b;
         }
         return oi.field_b;
     }
 
-    final static void a(byte param0) {
-        li var1 = null;
+    final static void serviceAudioAndPruneFinishedEffects(byte param0) {
+        PcmSoundEffectVolumeEntry var1 = null;
         int var2 = 0;
         boolean stackIn_20_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1_ref = null;
-        li var1Lifetime1;
+        PcmSoundEffectVolumeEntry var1Lifetime1;
         var2 = TrackController.field_F ? 1 : 0;
         try {
           sb.field_b.serviceOutput();
@@ -33,20 +33,20 @@ class ii extends DualLinkNode {
           NodeHashTable.field_e = NodeHashTable.field_e - 1;
           if (0 == NodeHashTable.field_e) {
             NodeHashTable.field_e = 200;
-            var1 = (li) (LoginCredentials.field_a.first(2));
+            var1 = (PcmSoundEffectVolumeEntry) (LoginCredentials.field_a.first(2));
             while (var1 != null) {
               if (!var1.field_k.isLinked(10000536)) {
                 var1.unlink(-40);
               }
-              var1 = (li) (LoginCredentials.field_a.next(10));
+              var1 = (PcmSoundEffectVolumeEntry) (LoginCredentials.field_a.next(10));
             }
             if (jk.field_c != null) {
-              var1Lifetime1 = (li) (jk.field_c.first(2));
+              var1Lifetime1 = (PcmSoundEffectVolumeEntry) (jk.field_c.first(2));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_k.isLinked(10000536)) {
                   var1Lifetime1.unlink(-29);
                 }
-                var1Lifetime1 = (li) (jk.field_c.next(10));
+                var1Lifetime1 = (PcmSoundEffectVolumeEntry) (jk.field_c.next(10));
               }
             }
           }

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc extends IntrusiveNode {
+final class PackedTrackCellDirection extends IntrusiveNode {
     static oi field_j;
     static ba field_m;
     int field_l;
     static String field_k;
     static boolean field_i;
 
-    final static void a(String param0, byte param1, String param2) {
+    final static void replaceContentWithLoginForm(String param0, byte param1, String param2) {
         try {
           if (kb.field_a != null) {
             kb.field_a.closeDialog(20252);
@@ -29,13 +29,13 @@ final class oc extends IntrusiveNode {
           var2.field_f = param0 ? true : false;
           return var2;
         }
-        oc.clearStaticReferences((byte) -68);
+        PackedTrackCellDirection.clearStaticReferences((byte) -68);
         var2Lifetime1 = new AccountServiceResult(true);
         var2Lifetime1.field_f = param0 ? true : false;
         return var2Lifetime1;
     }
 
-    oc(int param0) {
+    PackedTrackCellDirection(int param0) {
         this.field_l = param0;
     }
 

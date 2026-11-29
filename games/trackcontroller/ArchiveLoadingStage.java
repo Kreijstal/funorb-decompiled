@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sg {
+final class ArchiveLoadingStage {
     String field_g;
     Archive field_c;
     String field_f;
@@ -24,7 +24,7 @@ final class sg {
         var4 = TrackController.field_F ? 1 : 0;
         try {
           if (param1 != -105) {
-            sg.a(97, 56, -128, -60, -109, -37);
+            ArchiveLoadingStage.appendRankingWorkspaceRow(97, 56, -128, -60, -109, -37);
           }
           while (true) {
             var3 = param2.requestFullscreenExit(param0, -59);
@@ -60,8 +60,8 @@ final class sg {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
-        ti.field_j[IntHashTable.field_c] = param1;
+    final static void appendRankingWorkspaceRow(int param0, int param1, int param2, int param3, int param4, int param5) {
+        PendingRankingTableRequest.field_j[IntHashTable.field_c] = param1;
         ValidatedTextField.field_Y[IntHashTable.field_c] = IntHashTable.field_c;
         if (param5 != -733) {
           return;
@@ -226,7 +226,7 @@ final class sg {
         }
     }
 
-    private sg() throws Throwable {
+    private ArchiveLoadingStage() throws Throwable {
         throw new Error();
     }
 
@@ -234,7 +234,7 @@ final class sg {
         field_d = null;
         field_e = null;
         if (param0 != -8217) {
-          sg.clearStaticReferences(-34);
+          ArchiveLoadingStage.clearStaticReferences(-34);
         }
         field_a = null;
     }

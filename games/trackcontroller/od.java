@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class od {
-    static ki field_a;
+    static QuickChatPhraseCache field_a;
     static SoundCache field_d;
     static String field_b;
     static int[] field_c;
@@ -10,7 +10,7 @@ final class od {
     final static void a(byte param0, int param1) {
         ia.b(false);
         if (param0 > -56) {
-          field_a = (ki) null;
+          field_a = (QuickChatPhraseCache) null;
         }
     }
 
@@ -20,7 +20,7 @@ final class od {
         field_c = null;
         field_a = null;
         if (param0 != 8192) {
-          field_a = (ki) null;
+          field_a = (QuickChatPhraseCache) null;
         }
     }
 

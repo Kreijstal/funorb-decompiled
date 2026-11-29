@@ -20,24 +20,24 @@ final class rf {
 
     final static void a(int param0, int param1) {
         int var3 = 0;
-        aj var4 = null;
-        ti var5 = null;
+        PendingHighscoreSubmission var4 = null;
+        PendingRankingTableRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = TrackController.field_F ? 1 : 0;
         try {
-          var4 = (aj) (ImageProducerRasterBuffer.field_e.first(param1 + 2));
+          var4 = (PendingHighscoreSubmission) (ImageProducerRasterBuffer.field_e.first(param1 + 2));
           while (var4 != null) {
             we.a(param0, var4, (byte) -47);
-            var4 = (aj) (ImageProducerRasterBuffer.field_e.next(10));
+            var4 = (PendingHighscoreSubmission) (ImageProducerRasterBuffer.field_e.next(10));
           }
           if (param1 != 0) {
             field_d = (String) null;
           }
-          var5 = (ti) (LevelData.field_s.first(2));
+          var5 = (PendingRankingTableRequest) (LevelData.field_s.first(2));
           while (var5 != null) {
             DropTargetWidgetContainer.a(false, param0, var5);
-            var5 = (ti) (LevelData.field_s.next(10));
+            var5 = (PendingRankingTableRequest) (LevelData.field_s.next(10));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -64,8 +64,8 @@ final class rf {
           return;
         }
         ClientException.field_f = null;
-        cd.field_j = false;
-        aj.field_m = -1;
+        MenuSelectionState.field_j = false;
+        PendingHighscoreSubmission.field_m = -1;
         ModalDialogHost.field_H = 0;
     }
 

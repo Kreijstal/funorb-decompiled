@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nh {
+final class LoginCredentialKind {
     int field_b;
     static NineSliceFrame field_c;
     static int field_a;
@@ -25,7 +25,7 @@ final class nh {
         int var1 = -113 % ((param0 - 15) / 60);
     }
 
-    nh(int param0) {
+    LoginCredentialKind(int param0) {
         this.field_b = param0;
     }
 

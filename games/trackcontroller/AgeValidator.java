@@ -85,10 +85,10 @@ final class AgeValidator extends TextFieldValidator {
     final static void a(boolean param0, int param1) {
         if (param1 != -131) {
           AgeValidator.a(false, 96);
-          ki.a(true, 0, param0);
+          QuickChatPhraseCache.a(true, 0, param0);
           return;
         }
-        ki.a(true, 0, param0);
+        QuickChatPhraseCache.a(true, 0, param0);
     }
 
     static {

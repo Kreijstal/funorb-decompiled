@@ -45,7 +45,7 @@ final class NodeHashTableIterator implements Iterator {
 
     final static void a(java.math.BigInteger param0, PacketBuffer param1, java.math.BigInteger param2, int param3, PacketBuffer param4) {
         try {
-          ha.a(param2, param0, param4.position, param4.payload, param3, (byte) 77, param1);
+          MidiVoice.a(param2, param0, param4.position, param4.payload, param3, (byte) 77, param1);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ee.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

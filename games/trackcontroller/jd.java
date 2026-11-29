@@ -97,7 +97,7 @@ final class jd implements WidgetRenderer {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_4_0 = oc.field_j;
+            stackIn_4_0 = PackedTrackCellDirection.field_j;
             return stackIn_4_0;
           }
           if (param1 < var2_int) {
@@ -106,7 +106,7 @@ final class jd implements WidgetRenderer {
           }
           var3 = DelegatingCanvas.a(param0, '.', (byte) -67);
           if (2 > var3.length) {
-            stackIn_12_0 = oc.field_j;
+            stackIn_12_0 = PackedTrackCellDirection.field_j;
             return stackIn_12_0;
           }
           var4 = var3;
@@ -150,12 +150,12 @@ final class jd implements WidgetRenderer {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!sk.a(param1, param3, param0 - 4763, param2)) {
+          if (!ArchiveLoadingProgress.decodeArchivedSpriteSheet(param1, param3, param0 - 4763, param2)) {
             stackIn_2_0 = null;
             return (Sprite[]) (stackIn_2_0);
           }
           if (param0 == 4764) {
-            stackIn_7_0 = dh.e(param0 ^ 4766);
+            stackIn_7_0 = PendingProgressSubmission.buildDecodedRgbOrArgbSprites(param0 ^ 4766);
             return stackIn_7_0;
           }
           stackIn_5_0 = (Sprite[]) null;

@@ -89,7 +89,7 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
         super(param0, param1);
     }
 
-    final nh getCredentialKind(boolean param0) {
+    final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           AlternateBase37LoginCredentials.publishInputState((byte) 60);
           return PacketBuffer.field_m;

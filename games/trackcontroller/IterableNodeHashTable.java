@@ -36,7 +36,7 @@ final class IterableNodeHashTable implements Iterable {
         if (0 >= si.field_d) {
           return false;
         }
-        if (!ij.b(1)) {
+        if (!ij.alwaysTrue(1)) {
           return true;
         }
         return false;

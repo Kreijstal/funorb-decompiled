@@ -28,8 +28,8 @@ final class kj extends IntrusiveNode {
         field_t = null;
     }
 
-    final static IndexedSprite a(byte param0) {
-        IndexedSprite var1 = new IndexedSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[0], vb.field_a[0], cf.field_p[0], j.field_f[0], qk.field_M[0], CrossfadingMidiPcmStream.field_z);
+    final static IndexedSprite buildFirstDecodedIndexedSprite(byte param0) {
+        IndexedSprite var1 = new IndexedSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[0], vb.field_a[0], PendingAchievementSubmission.field_p[0], j.field_f[0], qk.field_M[0], CrossfadingMidiPcmStream.field_z);
         if (param0 < 51) {
           return (IndexedSprite) null;
         }
@@ -37,7 +37,7 @@ final class kj extends IntrusiveNode {
         return var1;
     }
 
-    final static void d(int param0) {
+    final static void advanceStartupLogoTick(int param0) {
         if (-GzipDecompressor.field_c + 0 != fb.field_a &&
           -GzipDecompressor.field_c + 250 == fb.field_a) {
         }
@@ -67,12 +67,12 @@ final class kj extends IntrusiveNode {
             kj.pollAccountNameCheck((String) null, 50);
           }
           if (ProgressDialog.field_X == RichTextLayout.field_e &&
-            param0.equals(vh.field_p)) {
+            param0.equals(WeightedObjectCacheEntry.field_p)) {
             ProgressDialog.field_X = DiskArchiveStore.field_f;
             stackIn_11_0 = ByteStorage.field_c;
             return stackIn_11_0;
           }
-          vh.field_p = param0;
+          WeightedObjectCacheEntry.field_p = param0;
           ByteStorage.field_c = null;
           ProgressDialog.field_X = IntHashTable.field_b;
           stackIn_9_0 = null;
@@ -95,7 +95,7 @@ final class kj extends IntrusiveNode {
         int var3 = 0;
         int var2 = param1 & 255;
         if (param0 >= -3) {
-          kj.a((byte) 117);
+          kj.buildFirstDecodedIndexedSprite((byte) 117);
         }
         if (var2 == 0) {
           throw new IllegalArgumentException("" + Integer.toString(var2, 16));

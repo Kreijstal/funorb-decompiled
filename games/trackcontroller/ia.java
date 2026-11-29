@@ -33,7 +33,7 @@ final class ia {
           }
           AlphaWidgetContainer.field_E.processPointerInput(DiskArchiveStore.field_d, true, param0, LevelView.field_z);
           AlphaWidgetContainer.field_E.advanceDialogs(true);
-          while (mh.e(127)) {
+          while (MidiInstrumentPatch.e(127)) {
             AlphaWidgetContainer.field_E.processKeyInput(md.field_d, 3931, kg.field_d);
           }
           if (LevelView.field_v != -1) {

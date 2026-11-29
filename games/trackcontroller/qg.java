@@ -7,7 +7,7 @@ final class qg {
     static String field_a;
 
     final static String b(int param0) {
-        if (!cd.field_j && ModalDialogHost.field_H >= ib.field_d &&
+        if (!MenuSelectionState.field_j && ModalDialogHost.field_H >= ib.field_d &&
           !(kj.field_r + ib.field_d <= ModalDialogHost.field_H)) {
           return ClientException.field_f;
         }

@@ -10,9 +10,9 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
     static Sprite[][] avatarSprites;
     static int field_o;
 
-    final static li a(PcmSample param0, int param1, byte param2) {
+    final static PcmSoundEffectVolumeEntry a(PcmSample param0, int param1, byte param2) {
         RuntimeException var3 = null;
-        li stackIn_3_0 = null;
+        PcmSoundEffectVolumeEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -98,9 +98,9 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               LevelView.field_C.writeByte(14, (byte) -72);
               LevelView.field_C.writeByte(AccountNameAvailabilityValidator.field_o.getCredentialKind(false).field_b, (byte) -100);
               MovingBlock.a(-1, -1);
-              SoundCache.field_a = sg.field_d;
+              SoundCache.field_a = ArchiveLoadingStage.field_d;
             }
-            if (SoundCache.field_a == sg.field_d &&
+            if (SoundCache.field_a == ArchiveLoadingStage.field_d &&
               DiskArchiveStore.a(1, false)) {
               var6_int = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               if (var6_int == 0) {
@@ -184,11 +184,11 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                   SpriteBackedWidgetStyle.field_f.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
                 }
               } else {
-                rd.field_o.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
+                WidgetThemeAndTooltipStyle.field_o.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
               }
               kg.field_f = false;
               if (var6 != null) {
-                dh.writeAppletSettingsCookie(-19136, var6, CachedArchiveSource.b((byte) 77));
+                PendingProgressSubmission.writeAppletSettingsCookie(-19136, var6, CachedArchiveSource.b((byte) 77));
               }
               if (SocketConnector.field_d <= 0 &&
                 !IndexedSpriteState.field_i) {
@@ -207,7 +207,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                 }
               }
               if (SocketConnector.field_d > 0) {
-                oc.field_i = true;
+                PackedTrackCellDirection.field_i = true;
               }
               LevelView.field_C.setCipherSeed((byte) -83, pl.field_a);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
@@ -237,9 +237,9 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
             if (r.field_i == null) {
               if (kg.field_f) {
                 if (SecondaryNodeHashTableWithCursor.getGameSocketIdleMillis(-21676) <= 30000L) {
-                  TextHotspotBounds.field_t = cf.field_m;
+                  TextHotspotBounds.field_t = PendingAchievementSubmission.field_m;
                 } else {
-                  TextHotspotBounds.field_t = nk.field_j;
+                  TextHotspotBounds.field_t = PendingProgressQuery.field_j;
                 }
                 kg.field_f = false;
                 stackIn_97_0 = 3;
@@ -341,16 +341,16 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
     }
 
     final static void a(int param0, byte param1) {
-        li var2 = null;
+        PcmSoundEffectVolumeEntry var2 = null;
         int var3 = 0;
         boolean stackIn_13_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
-        li var2Lifetime1;
+        PcmSoundEffectVolumeEntry var2Lifetime1;
         var3 = TrackController.field_F ? 1 : 0;
         try {
           qd.field_d = param0;
-          var2 = (li) (LoginCredentials.field_a.first(2));
+          var2 = (PcmSoundEffectVolumeEntry) (LoginCredentials.field_a.first(2));
           if (param1 != -74) {
             avatarSprites = (Sprite[][]) null;
           }
@@ -360,10 +360,10 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
             } else {
               var2.unlink(-76);
             }
-            var2 = (li) (LoginCredentials.field_a.next(param1 ^ -68));
+            var2 = (PcmSoundEffectVolumeEntry) (LoginCredentials.field_a.next(param1 ^ -68));
           }
           if (jk.field_c != null) {
-            var2Lifetime1 = (li) (jk.field_c.first(2));
+            var2Lifetime1 = (PcmSoundEffectVolumeEntry) (jk.field_c.first(2));
             while (var2Lifetime1 != null) {
               stackIn_13_0 = var2Lifetime1.field_k.isLinked(param1 ^ -10000594);
               if (!stackIn_13_0) {
@@ -371,7 +371,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               } else {
                 var2Lifetime1.field_j.setVolume(128 + qd.field_d * var2Lifetime1.field_m >> 8);
               }
-              var2Lifetime1 = (li) (jk.field_c.next(10));
+              var2Lifetime1 = (PcmSoundEffectVolumeEntry) (jk.field_c.next(10));
             }
             return;
           }

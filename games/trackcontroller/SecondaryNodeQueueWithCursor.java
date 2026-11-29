@@ -127,7 +127,7 @@ final class SecondaryNodeQueueWithCursor {
     }
 
     final static void pushRasterClip(int param0, int param1, int param2, byte param3, int param4) {
-        nk.b(false);
+        PendingProgressQuery.pushRasterState(false);
         SoftwareRasterizer.intersectClip(param0, param1, param4, param2);
         int var5 = -22 % ((param3 - 51) / 54);
     }
@@ -135,7 +135,7 @@ final class SecondaryNodeQueueWithCursor {
     final static void pushSpriteRasterTarget(byte param0, Sprite param1) {
         try {
           int var2_int = 45 / ((64 - param0) / 53);
-          nk.b(false);
+          PendingProgressQuery.pushRasterState(false);
           SoftwareRasterizer.setRasterBuffer(param1.pixels, param1.field_s, param1.field_v);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "mb.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

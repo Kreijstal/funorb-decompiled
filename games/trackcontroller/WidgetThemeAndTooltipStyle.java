@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rd {
+final class WidgetThemeAndTooltipStyle {
     static int[] field_f;
     WidgetRenderer field_k;
     int field_t;
@@ -392,7 +392,7 @@ final class rd {
         field_f = null;
         field_s = null;
         if (param0 != 3) {
-          rd.a(-15);
+          WidgetThemeAndTooltipStyle.a(-15);
         }
         field_o = null;
         field_l = null;
@@ -413,7 +413,7 @@ final class rd {
         }
     }
 
-    public rd() {
+    public WidgetThemeAndTooltipStyle() {
         this.field_r = true;
     }
 

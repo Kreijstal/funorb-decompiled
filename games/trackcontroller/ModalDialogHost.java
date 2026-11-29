@@ -28,7 +28,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         GameApplet.field_k = false;
         fe.field_L = 0;
         SpriteState.field_y = -1;
-        ha.field_z = -1;
+        MidiVoice.field_z = -1;
         if (param0 != -27145) {
           String var2 = (String) null;
           ModalDialogHost.a(124, (String) null);
@@ -57,7 +57,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           field_K = (Sprite) null;
         }
         String var2 = (String) null;
-        oc.a("", (byte) -90, (String) null);
+        PackedTrackCellDirection.replaceContentWithLoginForm("", (byte) -90, (String) null);
     }
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
@@ -132,7 +132,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
               var5 = jh.a(GameApplet.field_c, param1, var5 / var7, false);
               var6 = var6 * var7;
             }
-            var9 = ha.field_z;
+            var9 = MidiVoice.field_z;
             if (var5 + var9 + 6 > SoftwareRasterizer.stride) {
               var9 = -6 - var5 + SoftwareRasterizer.stride;
             }

@@ -8,12 +8,12 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final void a(PlatformTaskDispatcher param0, int param1) {
+    final void exitFullscreen(PlatformTaskDispatcher param0, int param1) {
         try {
-          sg.exitFullscreenAndDisposeFrame(this.field_a, (byte) -105, param0);
+          ArchiveLoadingStage.exitFullscreenAndDisposeFrame(this.field_a, (byte) -105, param0);
           if (param1 != 5474) {
             PlatformTaskDispatcher var4 = (PlatformTaskDispatcher) null;
-            this.a((PlatformTaskDispatcher) null, -112);
+            this.exitFullscreen((PlatformTaskDispatcher) null, -112);
           }
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ih.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

@@ -30,7 +30,7 @@ final class tf {
         try {
           var2_int = param1.length();
           if (param0 == var2_int) {
-            stackIn_4_0 = oc.field_j;
+            stackIn_4_0 = PackedTrackCellDirection.field_j;
             return stackIn_4_0;
           }
           if (var2_int > 64) {

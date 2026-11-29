@@ -50,7 +50,7 @@ final class ArchiveSourceManager {
     }
 
     final static void a(int param0, boolean param1) {
-        nk.a(false, 40, param1);
+        PendingProgressQuery.openAccountLoginPanel(false, 40, param1);
         if (param0 >= -99) {
           ArchiveSourceManager.a(-69, false);
         }
@@ -100,7 +100,7 @@ final class ArchiveSourceManager {
         if (65 != var5.length) {
           throw new RuntimeException();
         }
-        var15 = cf.whirlpoolDigest(5, var10.payload, -5 + var10.position - var13.length, -6196);
+        var15 = PendingAchievementSubmission.whirlpoolDigest(5, var10.payload, -5 + var10.position - var13.length, -6196);
         if (param0 > -62) {
           this.pollArchiveSources((byte) -115);
         }

@@ -46,10 +46,10 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static aj a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int[] param7, int param8) {
-        aj var9 = null;
+    final static PendingHighscoreSubmission a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int[] param7, int param8) {
+        PendingHighscoreSubmission var9 = null;
         RuntimeException var9_ref = null;
-        aj stackIn_3_0 = null;
+        PendingHighscoreSubmission stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -58,7 +58,7 @@ final class DiskCacheWorker implements Runnable {
           if (!param4) {
             DiskCacheWorker.resetStaticState((byte) 126);
           }
-          var9 = new aj(param3, param2, param5, param6, param0, param8, param7);
+          var9 = new PendingHighscoreSubmission(param3, param2, param5, param6, param0, param8, param7);
           ImageProducerRasterBuffer.field_e.addLast((byte) -114, var9);
           we.a(param1, var9, (byte) 125);
           stackIn_3_0 = var9;

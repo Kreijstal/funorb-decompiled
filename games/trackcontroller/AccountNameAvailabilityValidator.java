@@ -126,7 +126,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             kb.field_a.field_E) {
             var3_int = 1;
             if (param1 == 8) {
-              if (vg.field_o) {
+              if (SavedRasterState.field_o) {
                 param2 = GzipDecompressor.field_e;
               } else {
                 param2 = ba.field_d;
@@ -140,7 +140,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
             if (var3_int != 0) {
               if (u.field_i) {
-                param2 = dh.substituteIndexedPlaceholders((byte) -73, new String[]{param2}, od.field_b);
+                param2 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -73, new String[]{param2}, od.field_b);
               }
               if (ArchiveIndex.field_h) {
                 param2 = MouseInputHandler.field_a;
@@ -149,7 +149,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
             if (param1 != 256 &&
               10 != param1 &&
-              !vg.field_o) {
+              !SavedRasterState.field_o) {
               LevelView.field_y.clearCredentials((byte) 121);
             }
           }

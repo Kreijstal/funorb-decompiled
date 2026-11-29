@@ -15,24 +15,24 @@ final class pa {
 
     final static void a(int param0, byte param1) {
         int var3 = 0;
-        dh var4 = null;
-        nk var5 = null;
+        PendingProgressSubmission var4 = null;
+        PendingProgressQuery var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = TrackController.field_F ? 1 : 0;
         try {
-          var4 = (dh) (field_c.first(param1 - 38));
+          var4 = (PendingProgressSubmission) (field_c.first(param1 - 38));
           while (var4 != null) {
             MovingBlock.a(var4, 0, param0);
-            var4 = (dh) (field_c.next(param1 - 30));
+            var4 = (PendingProgressSubmission) (field_c.next(param1 - 30));
           }
           if (param1 != 40) {
             pa.b((byte) 41);
           }
-          var5 = (nk) (GrowableIntArray.field_e.first(param1 ^ 42));
+          var5 = (PendingProgressQuery) (GrowableIntArray.field_e.first(param1 ^ 42));
           while (var5 != null) {
             gj.a(2, var5, param0);
-            var5 = (nk) (GrowableIntArray.field_e.next(10));
+            var5 = (PendingProgressQuery) (GrowableIntArray.field_e.next(10));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -66,10 +66,10 @@ final class ie {
           if (!ei.field_i.tryLoadGroupByName("commonui", (byte) -3)) {
             return 40;
           }
-          if (!ha.field_x.ensureIndexLoaded(-63)) {
+          if (!MidiVoice.field_x.ensureIndexLoaded(-63)) {
             return 50;
           }
-          if (!ha.field_x.tryLoadGroupByName("commonui", (byte) -3)) {
+          if (!MidiVoice.field_x.tryLoadGroupByName("commonui", (byte) -3)) {
             return 60;
           }
           if (!SingleChildWidgetContainer.field_G.ensureIndexLoaded(88)) {
@@ -97,10 +97,10 @@ final class ie {
         if (!ei.field_i.tryLoadGroupByName("commonui", (byte) -3)) {
           return 57;
         }
-        if (!ha.field_x.ensureIndexLoaded(116)) {
+        if (!MidiVoice.field_x.ensureIndexLoaded(116)) {
           return 71;
         }
-        if (!ha.field_x.tryLoadGroupByName("commonui", (byte) -3)) {
+        if (!MidiVoice.field_x.tryLoadGroupByName("commonui", (byte) -3)) {
           return 80;
         }
         if (!SingleChildWidgetContainer.field_G.ensureIndexLoaded(94)) {

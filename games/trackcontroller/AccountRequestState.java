@@ -15,11 +15,11 @@ final class AccountRequestState {
         }
     }
 
-    final static rd a(int param0) {
+    final static WidgetThemeAndTooltipStyle a(int param0) {
         if (param0 != -1461) {
           field_a = (String) null;
           if (null == uj.field_c) {
-            uj.field_c = new rd();
+            uj.field_c = new WidgetThemeAndTooltipStyle();
             uj.field_c.a(13421772, gk.field_c);
             uj.field_c.field_m = 0;
             uj.field_c.field_p = 6;
@@ -36,7 +36,7 @@ final class AccountRequestState {
         if (null != uj.field_c) {
           return uj.field_c;
         }
-        uj.field_c = new rd();
+        uj.field_c = new WidgetThemeAndTooltipStyle();
         uj.field_c.a(13421772, gk.field_c);
         uj.field_c.field_m = 0;
         uj.field_c.field_p = 6;

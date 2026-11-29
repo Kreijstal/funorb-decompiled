@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cf extends IntrusiveNode {
+final class PendingAchievementSubmission extends IntrusiveNode {
     int field_i;
     int field_j;
     static String field_m;
@@ -11,7 +11,7 @@ final class cf extends IntrusiveNode {
     int field_l;
     int field_n;
 
-    final static boolean a(byte param0) {
+    final static boolean isAccountNameValidationActive(byte param0) {
         if (param0 != 41) {
           field_p = (int[]) null;
         }
@@ -78,7 +78,7 @@ final class cf extends IntrusiveNode {
         }
     }
 
-    cf(int param0, int param1, int param2, int param3, int param4, int param5) {
+    PendingAchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_n = param3;
         this.field_j = param0;
         this.field_o = param5;

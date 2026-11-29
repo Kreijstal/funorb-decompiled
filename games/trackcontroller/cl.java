@@ -9,10 +9,10 @@ final class cl {
         int var3 = 0;
         int var4 = 0;
         try {
-          var2 = new Sprite(param0.getFileByName("final_frame.jpg", -1, ""), (java.awt.Component) ((Object) ki.field_f));
+          var2 = new Sprite(param0.getFileByName("final_frame.jpg", -1, ""), (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
           var3 = var2.field_t;
           var4 = var2.field_q;
-          nk.b(false);
+          PendingProgressQuery.pushRasterState(false);
           AsyncUrlDownload.field_d = new Sprite(var3, var4 * 3 / 4);
           AsyncUrlDownload.field_d.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
@@ -206,7 +206,7 @@ final class cl {
           }
           var5 = (jf) (ei.field_m.first(param0 - 5));
           while (var5 != null) {
-            rd.a(var5, param0 - 3, param1);
+            WidgetThemeAndTooltipStyle.a(var5, param0 - 3, param1);
             var5 = (jf) (ei.field_m.next(10));
           }
           return;

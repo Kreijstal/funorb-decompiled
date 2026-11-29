@@ -67,7 +67,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             }
           } else {
             stackIn_5_0 = !(SocketArchiveRequestConnection.field_o >= 13);
-            MouseWheelInput.field_c = oc.createAccountSuccessResult(stackIn_5_0, -21017);
+            MouseWheelInput.field_c = PackedTrackCellDirection.createAccountSuccessResult(stackIn_5_0, -21017);
           }
           if (param3 >= 93) {
             return;

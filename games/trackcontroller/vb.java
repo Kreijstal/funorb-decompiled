@@ -16,14 +16,14 @@ final class vb {
           dk.field_a = param3;
           ai.field_h = param0;
           ArchiveIndex.field_m = param1;
-          dh.field_l = param4;
+          PendingProgressSubmission.field_l = param4;
           return;
         }
         field_a = (int[]) null;
         dk.field_a = param3;
         ai.field_h = param0;
         ArchiveIndex.field_m = param1;
-        dh.field_l = param4;
+        PendingProgressSubmission.field_l = param4;
     }
 
     final static void a(int param0) {

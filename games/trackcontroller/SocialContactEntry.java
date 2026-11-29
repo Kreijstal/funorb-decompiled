@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve extends ug {
+final class SocialContactEntry extends ug {
     String field_jb;
     int field_R;
     String field_ib;
@@ -39,7 +39,7 @@ final class ve extends ug {
             return stackIn_15_0;
           }
           if (param0 != 11) {
-            ve.a(-101, 122, 42, (Model) null, false);
+            SocialContactEntry.a(-101, 122, 42, (Model) null, false);
           }
           if (param1.equals("Z")) {
             stackIn_22_0 = Boolean.TYPE;
@@ -276,7 +276,7 @@ final class ve extends ug {
           fk.field_d = new byte[StatefulWidgetTheme.field_o][];
           ka.field_f = new int[StatefulWidgetTheme.field_o];
           j.field_f = new int[StatefulWidgetTheme.field_o];
-          cf.field_p = new int[StatefulWidgetTheme.field_o];
+          PendingAchievementSubmission.field_p = new int[StatefulWidgetTheme.field_o];
           IterableNodeHashTable.field_b = new boolean[StatefulWidgetTheme.field_o];
           qk.field_M = new byte[StatefulWidgetTheme.field_o][];
           vb.field_a = new int[StatefulWidgetTheme.field_o];
@@ -306,7 +306,7 @@ final class ve extends ug {
               var4 = 0;
               break;
             }
-            cf.field_p[var4] = var2.readUnsignedShort((byte) -66);
+            PendingAchievementSubmission.field_p[var4] = var2.readUnsignedShort((byte) -66);
             var4++;
           } while (var15 == 0);
           do {
@@ -338,14 +338,14 @@ final class ve extends ug {
             stackIn_42_1 = -28;
           }
           if (stackIn_42_0 != stackIn_42_1) {
-            ve.a((byte) -62, (byte[]) null);
+            SocialContactEntry.a((byte) -62, (byte[]) null);
           }
           var2.position = 0;
           var4 = 0;
           scanLoop1: while (true) {
             stackIn_47_0 = var4;
             if (stackIn_47_0 < StatefulWidgetTheme.field_o) {
-              var5 = cf.field_p[var4];
+              var5 = PendingAchievementSubmission.field_p[var4];
               var6 = j.field_f[var4];
               var7 = var6 * var5;
               var8 = new byte[var7];
@@ -451,7 +451,7 @@ final class ve extends ug {
         }
     }
 
-    ve() {
+    SocialContactEntry() {
         super(0L, (ug) null);
     }
 

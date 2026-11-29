@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dh extends IntrusiveNode {
+final class PendingProgressSubmission extends IntrusiveNode {
     static int field_l;
     int field_n;
     static String field_r;
@@ -13,8 +13,8 @@ final class dh extends IntrusiveNode {
     int field_o;
     int field_j;
 
-    final static nk a(int param0, int param1, int param2, int param3) {
-        nk var4 = new nk();
+    final static PendingProgressQuery createAndQueueProgressQuery(int param0, int param1, int param2, int param3) {
+        PendingProgressQuery var4 = new PendingProgressQuery();
         var4.field_i = param2;
         var4.field_m = new int[param3];
         GrowableIntArray.field_e.addLast((byte) -93, var4);
@@ -25,7 +25,7 @@ final class dh extends IntrusiveNode {
         return var4;
     }
 
-    final static void a(String param0, long param1, java.applet.Applet param2, String param3, int param4) {
+    final static void writeBrowserCookie(String param0, long param1, java.applet.Applet param2, String param3, int param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -97,15 +97,15 @@ final class dh extends IntrusiveNode {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearProgressClassReferences(int param0) {
         field_r = null;
         field_i = null;
         if (param0 > -5) {
-          dh.a(95, -52, 22, 106);
+          PendingProgressSubmission.createAndQueueProgressQuery(95, -52, 22, 106);
         }
     }
 
-    final static Sprite[] e(int param0) {
+    final static Sprite[] buildDecodedRgbOrArgbSprites(int param0) {
         int var2 = 0;
         int var6_int = 0;
         int var7 = 0;
@@ -125,7 +125,7 @@ final class dh extends IntrusiveNode {
           field_p = -49;
         }
         for (var2 = 0; var2 < StatefulWidgetTheme.field_o; var2++) {
-          var3 = cf.field_p[var2] * j.field_f[var2];
+          var3 = PendingAchievementSubmission.field_p[var2] * j.field_f[var2];
           var20 = qk.field_M[var2];
           if (!IterableNodeHashTable.field_b[var2]) {
             var9 = new int[var3];
@@ -133,7 +133,7 @@ final class dh extends IntrusiveNode {
             for (var6_int = 0; var3 > var6_int; var6_int++) {
               var9[var6_int] = CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd((int) var20[var6_int], 255)];
             }
-            var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], cf.field_p[var2], j.field_f[var2], var21);
+            var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], j.field_f[var2], var21);
           } else {
             var22 = fk.field_d[var2];
             var16 = new int[var3];
@@ -142,7 +142,7 @@ final class dh extends IntrusiveNode {
             for (var7 = 0; var3 > var7; var7++) {
               var6[var7] = SingleChildWidgetContainer.bitwiseOr(RandomAccessCacheFile.bitwiseAnd(var22[var7] << 24, -16777216), CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd(255, (int) var20[var7])]);
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], cf.field_p[var2], j.field_f[var2], var16));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], j.field_f[var2], var16));
           }
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(param0 + 46);
@@ -332,7 +332,7 @@ final class dh extends IntrusiveNode {
         }
     }
 
-    dh(int param0, int param1, int param2, int param3, int param4, int param5) {
+    PendingProgressSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_j = param4;
         this.field_o = param3;
         this.field_k = param0;

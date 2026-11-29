@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class vh extends DualLinkNode {
+abstract class WeightedObjectCacheEntry extends DualLinkNode {
     int field_o;
     static String field_p;
     static volatile boolean field_q;
 
-    final static void h(int param0) {
+    final static void clearSessionMenuState(int param0) {
         DisplayNameSelectionPanel.field_J = null;
         jf.field_i = null;
         IntrusiveDequeCursor.field_c = null;
-        mh.field_i = false;
+        MidiInstrumentPatch.field_i = false;
         RichTextWidget.field_O = null;
         if (param0 != -2532) {
           String var2 = (String) null;
-          vh.a((String) null, 32, (String) null);
+          WeightedObjectCacheEntry.submitLoginFields((String) null, 32, (String) null);
           return;
         }
     }
@@ -326,11 +326,11 @@ abstract class vh extends DualLinkNode {
         return '_';
     }
 
-    vh(int param0) {
+    WeightedObjectCacheEntry(int param0) {
         this.field_o = param0;
     }
 
-    final static Archive a(int param0, int param1, boolean param2, int param3, boolean param4) {
+    final static Archive createConfiguredArchive(int param0, int param1, boolean param2, int param3, boolean param4) {
         if (param1 == 98) {
           return ByteStorage.a(param4, param0, param2, false, param3, -122);
         }
@@ -338,7 +338,7 @@ abstract class vh extends DualLinkNode {
         return ByteStorage.a(param4, param0, param2, false, param3, -122);
     }
 
-    final static void a(String param0, int param1, String param2) {
+    final static void submitLoginFields(String param0, int param1, String param2) {
         try {
           IsaacRandom.a(false, param2, param0, (byte) -105);
           if (param1 != 224) {
@@ -349,9 +349,9 @@ abstract class vh extends DualLinkNode {
         }
     }
 
-    abstract boolean f(int param0);
+    abstract boolean isSoftReference(int param0);
 
-    abstract Object a(byte param0);
+    abstract Object getValue(byte param0);
 
     static {
         field_q = true;

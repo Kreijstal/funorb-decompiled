@@ -5,7 +5,7 @@ class EditableTextField extends ButtonWidget {
     static boolean field_M;
     private int field_L;
     private long field_R;
-    static rd field_O;
+    static WidgetThemeAndTooltipStyle field_O;
     private boolean field_K;
     private long field_I;
     private boolean field_P;

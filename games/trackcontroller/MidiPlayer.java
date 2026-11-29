@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MidiPlayer extends PcmStream {
-    private ha[][] field_n;
+    private MidiVoice[][] field_n;
     private NodeHashTable field_r;
     private int[] field_t;
     private int[] field_E;
@@ -23,7 +23,7 @@ final class MidiPlayer extends PcmStream {
     private int[] field_K;
     private int[] field_x;
     int[] field_R;
-    private ha[][] field_L;
+    private MidiVoice[][] field_L;
     private int[] field_F;
     private int[] field_O;
     private int[] field_U;
@@ -67,10 +67,10 @@ final class MidiPlayer extends PcmStream {
 
     final synchronized void b(boolean param0) {
         int var3 = TrackController.field_F ? 1 : 0;
-        mh var4 = (mh) (this.field_r.first(-48));
+        MidiInstrumentPatch var4 = (MidiInstrumentPatch) (this.field_r.first(-48));
         while (var4 != null) {
           var4.f(21645);
-          var4 = (mh) (this.field_r.next((byte) 91));
+          var4 = (MidiInstrumentPatch) (this.field_r.next((byte) 91));
         }
         if (!param0) {
           this.field_C = -59L;
@@ -187,7 +187,7 @@ final class MidiPlayer extends PcmStream {
         }
     }
 
-    final boolean isVoiceInactive(int param0, ha param1) {
+    final boolean isVoiceInactive(int param0, MidiVoice param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -238,15 +238,15 @@ final class MidiPlayer extends PcmStream {
     }
 
     private final void resetChannelVoicePhases(int param0, int param1) {
-        ha var3 = null;
+        MidiVoice var3 = null;
         int var4 = TrackController.field_F ? 1 : 0;
         if ((4 & this.field_I[param0]) != 0) {
-          var3 = (ha) (this.field_G.field_q.first(2));
+          var3 = (MidiVoice) (this.field_G.field_q.first(2));
           while (var3 != null) {
             if (var3.field_D == param0) {
               var3.field_C = 0;
             }
-            var3 = (ha) (this.field_G.field_q.next(10));
+            var3 = (MidiVoice) (this.field_G.field_q.next(10));
           }
         }
         if (param1 != 0) {
@@ -254,7 +254,7 @@ final class MidiPlayer extends PcmStream {
         }
     }
 
-    private final int computeNoteSampleStep(ha param0, byte param1) {
+    private final int computeNoteSampleStep(MidiVoice param0, byte param1) {
         int stackIn_11_0 = 0;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -351,9 +351,9 @@ final class MidiPlayer extends PcmStream {
     }
 
     private final void noteOff(int param0, int param1, int param2, int param3) {
-        ha var6 = null;
+        MidiVoice var6 = null;
         int var7 = TrackController.field_F ? 1 : 0;
-        ha var8 = this.field_L[param3][param0];
+        MidiVoice var8 = this.field_L[param3][param0];
         if (var8 == null) {
           return;
         }
@@ -364,7 +364,7 @@ final class MidiPlayer extends PcmStream {
         if ((this.field_I[param3] & 2) == 0) {
           var8.field_v = 0;
         } else {
-          var6 = (ha) (this.field_G.field_q.first(2));
+          var6 = (MidiVoice) (this.field_G.field_q.first(2));
           while (var6 != null) {
             if (var8.field_D == var6.field_D &&
               var6.field_v < 0 &&
@@ -372,7 +372,7 @@ final class MidiPlayer extends PcmStream {
               var8.field_v = 0;
               break;
             }
-            var6 = (ha) (this.field_G.field_q.next(10));
+            var6 = (MidiVoice) (this.field_G.field_q.next(10));
           }
         }
     }
@@ -655,18 +655,18 @@ final class MidiPlayer extends PcmStream {
     private final void noteOn(byte param0, int param1, int param2, int param3) {
         boolean stackIn_16_1 = false;
         boolean stackIn_17_2 = false;
-        ha var5_ref_ha;
+        MidiVoice var5_ref_ha;
         int var5;
         int var6_int;
-        mh var6;
+        MidiInstrumentPatch var6;
         PcmSample var7;
-        ha var8;
-        ha var9;
+        MidiVoice var8;
+        MidiVoice var9;
         int var10;
         var10 = TrackController.field_F ? 1 : 0;
         this.noteOff(param2, -27205, 64, param3);
         if ((2 & this.field_I[param3]) != 0) {
-          var5_ref_ha = (ha) (this.field_G.field_q.last((byte) 95));
+          var5_ref_ha = (MidiVoice) (this.field_G.field_q.last((byte) 95));
           while (var5_ref_ha != null) {
             if (~param3 == ~var5_ref_ha.field_D &&
               0 > var5_ref_ha.field_v) {
@@ -679,11 +679,11 @@ final class MidiPlayer extends PcmStream {
               var5_ref_ha.field_p = var6_int - var5_ref_ha.field_A;
               return;
             }
-            var5_ref_ha = (ha) (this.field_G.field_q.previous(100));
+            var5_ref_ha = (MidiVoice) (this.field_G.field_q.previous(100));
           }
         }
         var5 = -7 % ((57 - param0) / 55);
-        var6 = (mh) (this.field_r.get(8434, (long)this.field_N[param3]));
+        var6 = (MidiInstrumentPatch) (this.field_r.get(8434, (long)this.field_N[param3]));
         if (var6 == null) {
           return;
         }
@@ -691,7 +691,7 @@ final class MidiPlayer extends PcmStream {
         if (var7 == null) {
           return;
         }
-        var8 = new ha();
+        var8 = new MidiVoice();
         var8.field_n = var7;
         var8.field_B = var6;
         var8.field_D = param3;
@@ -731,7 +731,7 @@ final class MidiPlayer extends PcmStream {
         return;
     }
 
-    final boolean updateVoice(int param0, int[] param1, int param2, int param3, ha param4) {
+    final boolean updateVoice(int param0, int[] param1, int param2, int param3, MidiVoice param4) {
         RuntimeException stackIn_69_0 = null;
         StringBuilder stackIn_69_1 = null;
         String stackIn_70_2 = null;
@@ -874,10 +874,10 @@ final class MidiPlayer extends PcmStream {
     }
 
     private final void removeChannelVoices(int param0, boolean param1) {
-        ha var3;
+        MidiVoice var3;
         int var4;
         var4 = TrackController.field_F ? 1 : 0;
-        var3 = (ha) (this.field_G.field_q.first(2));
+        var3 = (MidiVoice) (this.field_G.field_q.first(2));
         while (var3 != null) {
           if (0 > param0 ||
             param0 == var3.field_D) {
@@ -893,7 +893,7 @@ final class MidiPlayer extends PcmStream {
             }
             var3.unlink(-36);
           }
-          var3 = (ha) (this.field_G.field_q.next(10));
+          var3 = (MidiVoice) (this.field_G.field_q.next(10));
         }
         if (!param1) {
           this.noteOff(-59, -83, 120, 85);
@@ -931,7 +931,7 @@ final class MidiPlayer extends PcmStream {
         return null;
     }
 
-    final void a(boolean param0, boolean param1, ha param2) {
+    final void a(boolean param0, boolean param1, MidiVoice param2) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -986,13 +986,13 @@ final class MidiPlayer extends PcmStream {
           MidiPlayer.a((String) null, false, 38);
         }
         for (var2 = 0; var2 < StatefulWidgetTheme.field_o; var2++) {
-          var3 = j.field_f[var2] * cf.field_p[var2];
+          var3 = j.field_f[var2] * PendingAchievementSubmission.field_p[var2];
           var4 = qk.field_M[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], cf.field_p[var2], j.field_f[var2], var5);
+          var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], j.field_f[var2], var5);
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(119);
         return var1;
@@ -1026,7 +1026,7 @@ final class MidiPlayer extends PcmStream {
         try {
           RotarySelectorRenderer.field_k = true;
           ArchiveIndex.field_h = param1 ? true : false;
-          kb.field_a = new ProgressMessageDialog(AlphaWidgetContainer.field_E, p.field_a, param0, vg.field_o, ArchiveIndex.field_h);
+          kb.field_a = new ProgressMessageDialog(AlphaWidgetContainer.field_E, p.field_a, param0, SavedRasterState.field_o, ArchiveIndex.field_h);
           if (param2 != -16257) {
             field_s = (int[]) null;
           }
@@ -1037,22 +1037,22 @@ final class MidiPlayer extends PcmStream {
     }
 
     private final void releaseUnmappedVoices(int param0, int param1) {
-        ha var3;
+        MidiVoice var3;
         int var4;
         var4 = TrackController.field_F ? 1 : 0;
         if ((2 & this.field_I[param1]) != 0) {
-          var3 = (ha) (this.field_G.field_q.first(2));
+          var3 = (MidiVoice) (this.field_G.field_q.first(2));
           while (var3 != null) {
             if (~var3.field_D == ~param1) {
               if (null != this.field_L[param1][var3.field_i]) {
-                var3 = (ha) (this.field_G.field_q.next(10));
+                var3 = (MidiVoice) (this.field_G.field_q.next(10));
                 continue;
               }
               if (var3.field_v < 0) {
                 var3.field_v = 0;
               }
             }
-            var3 = (ha) (this.field_G.field_q.next(10));
+            var3 = (MidiVoice) (this.field_G.field_q.next(10));
           }
         }
         if (param0 != -22803) {
@@ -1064,7 +1064,7 @@ final class MidiPlayer extends PcmStream {
         return (PcmStream) ((Object) this.field_G);
     }
 
-    private final int computeNoteVolume(ha param0, int param1) {
+    private final int computeNoteVolume(MidiVoice param0, int param1) {
         RuntimeException var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -1149,7 +1149,7 @@ final class MidiPlayer extends PcmStream {
         }
     }
 
-    private final int computeNotePan(ha param0, byte param1) {
+    private final int computeNotePan(MidiVoice param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
@@ -1201,8 +1201,8 @@ final class MidiPlayer extends PcmStream {
         MidiInstrumentNoteUsage var8 = null;
         int var9 = 0;
         int var11 = 0;
-        mh var12 = null;
-        mh var13 = null;
+        MidiInstrumentPatch var12 = null;
+        MidiInstrumentPatch var13 = null;
         var11 = TrackController.field_F ? 1 : 0;
         try {
           param4.buildPatchUsage();
@@ -1218,7 +1218,7 @@ final class MidiPlayer extends PcmStream {
           while (var8 != null) {
             boolean decompiledFrameRemainder0 = true;
             var9 = (int)var8.key;
-            var12 = (mh) (this.field_r.get(8434, (long)var9));
+            var12 = (MidiInstrumentPatch) (this.field_r.get(8434, (long)var9));
             if (var12 == null) {
               var13 = kf.a(-97, param0, var9);
               if (var13 == null) {
@@ -1273,26 +1273,26 @@ final class MidiPlayer extends PcmStream {
         if (param1 < 82) {
           return;
         }
-        ha var3 = (ha) (this.field_G.field_q.first(2));
+        MidiVoice var3 = (MidiVoice) (this.field_G.field_q.first(2));
         while (var3 != null) {
           if ((param0 < 0 || var3.field_D == param0) &&
             !(var3.field_v >= 0)) {
             this.field_L[var3.field_D][var3.field_i] = null;
             var3.field_v = 0;
           }
-          var3 = (ha) (this.field_G.field_q.next(10));
+          var3 = (MidiVoice) (this.field_G.field_q.next(10));
         }
     }
 
     public MidiPlayer() {
         this.field_t = new int[16];
-        this.field_n = new ha[16][128];
+        this.field_n = new MidiVoice[16][128];
         this.field_S = new int[16];
         this.field_y = new int[16];
         this.field_E = new int[16];
         this.field_w = 256;
         this.field_Q = new int[16];
-        this.field_L = new ha[16][128];
+        this.field_L = new MidiVoice[16][128];
         this.field_M = new int[16];
         this.field_R = new int[16];
         this.field_I = new int[16];

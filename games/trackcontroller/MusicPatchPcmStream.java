@@ -16,12 +16,12 @@ final class MusicPatchPcmStream extends PcmStream {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        ha var6 = null;
+        MidiVoice var6 = null;
         int var7 = 0;
         var7 = TrackController.field_F ? 1 : 0;
         try {
           this.field_o.mix(param0, param1, param2);
-          var6 = (ha) (this.field_q.first(2));
+          var6 = (MidiVoice) (this.field_q.first(2));
           while (var6 != null) {
             if (!this.field_p.isVoiceInactive(-39, var6)) {
               var4_int = param1;
@@ -37,7 +37,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 var5 = var5 - var6.field_w;
               } while (!this.field_p.updateVoice(var5, param0, var4_int, 1, var6));
             }
-            var6 = (ha) (this.field_q.next(10));
+            var6 = (MidiVoice) (this.field_q.next(10));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -54,7 +54,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    private final void skipVoiceFrames(ha param0, int param1, int param2) {
+    private final void skipVoiceFrames(MidiVoice param0, int param1, int param2) {
         MidiPlayer stackIn_7_0 = null;
         boolean stackIn_7_1 = false;
         boolean stackIn_8_2 = false;
@@ -112,11 +112,11 @@ final class MusicPatchPcmStream extends PcmStream {
 
     final void skip(int param0) {
         int var2;
-        ha var3;
+        MidiVoice var3;
         int var4;
         var4 = TrackController.field_F ? 1 : 0;
         this.field_o.skip(param0);
-        var3 = (ha) (this.field_q.first(2));
+        var3 = (MidiVoice) (this.field_q.first(2));
         while (var3 != null) {
           if (!this.field_p.isVoiceInactive(-93, var3)) {
             var2 = param0;
@@ -130,12 +130,12 @@ final class MusicPatchPcmStream extends PcmStream {
               var2 = var2 - var3.field_w;
             } while (!this.field_p.updateVoice(var2, (int[]) null, 0, 1, var3));
           }
-          var3 = (ha) (this.field_q.next(10));
+          var3 = (MidiVoice) (this.field_q.next(10));
         }
     }
 
     final PcmStream firstChildStream() {
-        ha var1 = (ha) (this.field_q.first(2));
+        MidiVoice var1 = (MidiVoice) (this.field_q.first(2));
         if (var1 == null) {
           return null;
         }
@@ -145,7 +145,7 @@ final class MusicPatchPcmStream extends PcmStream {
         return (PcmStream) ((Object) var1.field_l);
     }
 
-    private final void renderVoiceFrames(int[] param0, int param1, byte param2, int param3, ha param4, int param5) {
+    private final void renderVoiceFrames(int[] param0, int param1, byte param2, int param3, MidiVoice param4, int param5) {
         MidiPlayer stackIn_13_0 = null;
         boolean stackIn_13_1 = false;
         boolean stackIn_14_2 = false;
@@ -231,9 +231,9 @@ final class MusicPatchPcmStream extends PcmStream {
     }
 
     final PcmStream nextChildStream() {
-        ha var1_ref = null;
+        MidiVoice var1_ref = null;
         do {
-          var1_ref = (ha) (this.field_q.next(10));
+          var1_ref = (MidiVoice) (this.field_q.next(10));
           if (var1_ref == null) {
             return null;
           }

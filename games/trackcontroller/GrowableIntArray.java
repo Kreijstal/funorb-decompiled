@@ -58,7 +58,7 @@ final class GrowableIntArray {
             var6 = (Archive) null;
             GrowableIntArray.a((Archive) null, -65, (Archive) null, -113, 27);
           }
-          if (sk.a(param3, param2, param4 + 11949, param1)) {
+          if (ArchiveLoadingProgress.decodeArchivedSpriteSheet(param3, param2, param4 + 11949, param1)) {
             stackIn_6_0 = LevelView.a(param4 + 11446, param0.getFile(param1, param3, (byte) -67));
             return stackIn_6_0;
           }

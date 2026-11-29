@@ -189,12 +189,12 @@ abstract class LevelGrid {
                   ii.tileSprites[ActiveLevel.field_H[this.field_m]].drawTransparent(param0, param1);
                   break regionExit1;
                 case 6:
-                  ii.tileSprites[ki.field_c[this.field_m]].drawFlippedVertical(param0, param1);
+                  ii.tileSprites[QuickChatPhraseCache.field_c[this.field_m]].drawFlippedVertical(param0, param1);
                   break regionExit1;
                 default:
                   break regionExit1;
                 case 5:
-                  ii.tileSprites[ki.field_c[this.field_m]].drawTransparent(param0, param1);
+                  ii.tileSprites[QuickChatPhraseCache.field_c[this.field_m]].drawTransparent(param0, param1);
                   break regionExit1;
               }
             }
@@ -213,13 +213,13 @@ abstract class LevelGrid {
         this.tickCount = this.tickCount + 1;
     }
 
-    final static th a(int param0, int param1) {
-        th var2 = new th();
+    final static PendingAchievementQuery a(int param0, int param1) {
+        PendingAchievementQuery var2 = new PendingAchievementQuery();
         if (param1 > -89) {
-          return (th) null;
+          return (PendingAchievementQuery) null;
         }
         ByteStorage.field_b.addLast((byte) -122, var2);
-        nk.a(param0, -108);
+        PendingProgressQuery.writeAchievementQueryPacket(param0, -108);
         return var2;
     }
 

@@ -5,7 +5,7 @@ import java.util.*;
 
 final class GzipDecompressor {
     private java.util.zip.Inflater field_b;
-    static cd field_f;
+    static MenuSelectionState field_f;
     static int field_c;
     static String field_a;
     static String field_e;
@@ -21,7 +21,7 @@ final class GzipDecompressor {
           field_a = null;
           return;
         }
-        field_f = (cd) null;
+        field_f = (MenuSelectionState) null;
         field_e = null;
         field_f = null;
         field_a = null;
@@ -63,7 +63,7 @@ final class GzipDecompressor {
     }
 
     static {
-        field_f = new cd(1);
+        field_f = new MenuSelectionState(1);
         field_e = "Invalid password.";
     }
 }

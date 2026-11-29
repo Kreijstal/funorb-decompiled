@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ha extends IntrusiveNode {
+final class MidiVoice extends IntrusiveNode {
     int field_s;
     int field_t;
     PcmSampleStream field_l;
@@ -13,7 +13,7 @@ final class ha extends IntrusiveNode {
     static int field_z;
     PcmSample field_n;
     int field_p;
-    mh field_B;
+    MidiInstrumentPatch field_B;
     static Sprite[] field_m;
     int field_q;
     int field_y;
@@ -150,12 +150,12 @@ final class ha extends IntrusiveNode {
             param0.length() != 0) {
             var2_int = param0.indexOf('@');
             if (var2_int == -1) {
-              stackIn_7_0 = oc.field_j;
+              stackIn_7_0 = PackedTrackCellDirection.field_j;
               return stackIn_7_0;
             }
             if (param1 > -106) {
               var6 = (BitmapFont) null;
-              ha.a((BitmapFont) null, 98, -93, (BitmapFont) null);
+              MidiVoice.a((BitmapFont) null, 98, -93, (BitmapFont) null);
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
@@ -207,7 +207,7 @@ final class ha extends IntrusiveNode {
         }
     }
 
-    ha() {
+    MidiVoice() {
     }
 
     static {

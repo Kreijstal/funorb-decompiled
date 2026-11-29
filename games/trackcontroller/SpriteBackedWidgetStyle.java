@@ -380,7 +380,7 @@ final class SpriteBackedWidgetStyle {
         if (param0 != 19664) {
           SpriteBackedWidgetStyle.a(-67, -64, (byte) 51, -120, 50);
         }
-        return new LoginMethod[]{rd.field_o, field_f, oi.field_a};
+        return new LoginMethod[]{WidgetThemeAndTooltipStyle.field_o, field_f, oi.field_a};
     }
 
     final static void a(String param0, int param1) {

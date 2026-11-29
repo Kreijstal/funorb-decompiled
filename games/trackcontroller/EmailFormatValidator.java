@@ -11,25 +11,25 @@ final class EmailFormatValidator extends TextFieldValidator {
 
     final static String h(int param0) {
         if (IndexedSpriteState.field_h == IntHashTable.field_b) {
-          return th.field_n;
+          return PendingAchievementQuery.field_n;
         }
         if (param0 != 0) {
           field_m = (ba) null;
           if (IntHashTable.field_b == ProgressDialog.field_X) {
-            return vh.field_p;
+            return WeightedObjectCacheEntry.field_p;
           }
           if (LabeledWidgetContainer.field_Q.b((byte) 121)) {
             return qg.field_c;
           }
-          return vh.field_p;
+          return WeightedObjectCacheEntry.field_p;
         }
         if (IntHashTable.field_b == ProgressDialog.field_X) {
-          return vh.field_p;
+          return WeightedObjectCacheEntry.field_p;
         }
         if (LabeledWidgetContainer.field_Q.b((byte) 121)) {
           return qg.field_c;
         }
-        return vh.field_p;
+        return WeightedObjectCacheEntry.field_p;
     }
 
     final ud getValidationStatus(int param0, String param1) {
@@ -47,7 +47,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_2_0 = (ud) null;
             return stackIn_2_0;
           }
-          stackIn_6_0 = (ha.a(param1, -125) != null) ? 0 : 1;
+          stackIn_6_0 = (MidiVoice.a(param1, -125) != null) ? 0 : 1;
           var3_int = stackIn_6_0;
           if (var3_int != 0) {
             return TrackController.field_G;
@@ -181,22 +181,22 @@ final class EmailFormatValidator extends TextFieldValidator {
     final static void a(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        cf var4 = null;
+        PendingAchievementSubmission var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = TrackController.field_F ? 1 : 0;
         try {
-          var4 = (cf) (LoginCredentials.field_b.first(param0 + 30424));
+          var4 = (PendingAchievementSubmission) (LoginCredentials.field_b.first(param0 + 30424));
           if (param0 != -30422) {
             return;
           }
           while (var4 != null) {
             md.a(param1, var4, 99);
-            var4 = (cf) (LoginCredentials.field_b.next(10));
+            var4 = (PendingAchievementSubmission) (LoginCredentials.field_b.next(10));
           }
           var2 = ByteStorage.field_b.first(2);
           while (var2 != null) {
-            nk.a(param1, -120);
+            PendingProgressQuery.writeAchievementQueryPacket(param1, -120);
             var2 = ByteStorage.field_b.next(param0 ^ -30432);
           }
           return;

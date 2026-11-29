@@ -1,32 +1,32 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nk extends IntrusiveNode {
+final class PendingProgressQuery extends IntrusiveNode {
     boolean field_k;
     static int field_l;
     int[] field_m;
     int field_i;
     static String field_j;
 
-    final static void b(boolean param0) {
-        vg var1 = (vg) (CachedArchiveSource.field_q.removeLast((byte) -123));
+    final static void pushRasterState(boolean param0) {
+        SavedRasterState var1 = (SavedRasterState) (CachedArchiveSource.field_q.removeLast((byte) -123));
         if (!param0) {
           if (var1 == null) {
-            var1 = new vg();
+            var1 = new SavedRasterState();
           }
-          var1.a(SoftwareRasterizer.clipBottom, SoftwareRasterizer.stride, 11033, SoftwareRasterizer.pixels, SoftwareRasterizer.clipLeft, SoftwareRasterizer.clipRight, SoftwareRasterizer.field_k, SoftwareRasterizer.clipTop);
+          var1.captureRasterState(SoftwareRasterizer.clipBottom, SoftwareRasterizer.stride, 11033, SoftwareRasterizer.pixels, SoftwareRasterizer.clipLeft, SoftwareRasterizer.clipRight, SoftwareRasterizer.field_k, SoftwareRasterizer.clipTop);
           RichTextLayout.field_j.addLast((byte) -97, var1);
           return;
         }
-        nk.clearStaticReferences(-35);
+        PendingProgressQuery.clearStaticReferences(-35);
         if (var1 == null) {
-          var1 = new vg();
+          var1 = new SavedRasterState();
         }
-        var1.a(SoftwareRasterizer.clipBottom, SoftwareRasterizer.stride, 11033, SoftwareRasterizer.pixels, SoftwareRasterizer.clipLeft, SoftwareRasterizer.clipRight, SoftwareRasterizer.field_k, SoftwareRasterizer.clipTop);
+        var1.captureRasterState(SoftwareRasterizer.clipBottom, SoftwareRasterizer.stride, 11033, SoftwareRasterizer.pixels, SoftwareRasterizer.clipLeft, SoftwareRasterizer.clipRight, SoftwareRasterizer.field_k, SoftwareRasterizer.clipTop);
         RichTextLayout.field_j.addLast((byte) -97, var1);
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeAchievementQueryPacket(int param0, int param1) {
         BitPacketBuffer var2 = LevelView.field_C;
         var2.writeCipheredByte(param0, 7);
         var2.writeByte(1, (byte) -70);
@@ -44,13 +44,13 @@ final class nk extends IntrusiveNode {
         field_j = null;
     }
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void openAccountLoginPanel(boolean param0, int param1, boolean param2) {
         String var4 = (String) null;
         jb.a((String) null, param0, param2, 0);
         int var3 = 88 % ((-51 - param1) / 44);
     }
 
-    nk() {
+    PendingProgressQuery() {
     }
 
     static {

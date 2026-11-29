@@ -40,8 +40,8 @@ final class mf {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        nk var5_ref_nk = null;
-        dh var6 = null;
+        PendingProgressQuery var5_ref_nk = null;
+        PendingProgressSubmission var6 = null;
         int var6_int = 0;
         int[] var7 = null;
         int var9 = 0;
@@ -55,7 +55,7 @@ final class mf {
           var3 = var10.readUnsignedByte(16383);
           var4 = -16 / ((38 - param0) / 45);
           if (0 == var2) {
-            var5_ref_nk = (nk) (GrowableIntArray.field_e.first(2));
+            var5_ref_nk = (PendingProgressQuery) (GrowableIntArray.field_e.first(2));
             if (var5_ref_nk == null) {
               GameKeyHandler.a((byte) 113);
               return;
@@ -80,11 +80,11 @@ final class mf {
             return;
           }
           var5 = var10.readSignedSmart(118);
-          var6 = (dh) (pa.field_c.first(2));
+          var6 = (PendingProgressSubmission) (pa.field_c.first(2));
           while (var6 != null) {
             if (var3 != var6.field_k ||
               var5 != var6.field_q) {
-              var6 = (dh) (pa.field_c.next(10));
+              var6 = (PendingProgressSubmission) (pa.field_c.next(10));
               continue;
             }
             break;
@@ -150,9 +150,9 @@ final class mf {
             mf.resetStaticState((byte) 127);
           }
           var2_intLifetime2 = param1.readUnsignedByte(param0 ^ 16369);
-          nh.field_a = var2_intLifetime2 << 16 & 65536;
+          LoginCredentialKind.field_a = var2_intLifetime2 << 16 & 65536;
           fe.field_Q = fe.field_Q + (var2_intLifetime2 >> 1);
-          nh.field_a = nh.field_a + param1.readUnsignedShort((byte) -50);
+          LoginCredentialKind.field_a = LoginCredentialKind.field_a + param1.readUnsignedShort((byte) -50);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "mf.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

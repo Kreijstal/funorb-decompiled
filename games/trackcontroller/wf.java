@@ -35,7 +35,7 @@ final class wf {
           }
           WhirlpoolDigest.field_f = param2;
           TextHotspotBounds.field_l = param3;
-          th.field_n = param1;
+          PendingAchievementQuery.field_n = param1;
           MouseWheelInput.field_c = null;
           DebouncedFieldValidator.field_e = param5;
           IndexedSpriteState.field_h = IntHashTable.field_b;

@@ -98,17 +98,17 @@ abstract class TextLayout {
     }
 
     final static String formatCookieExpiryDate(long param0, byte param1) {
-        ki.field_e.setTime(new Date(param0));
-        int var3 = ki.field_e.get(7);
+        QuickChatPhraseCache.field_e.setTime(new Date(param0));
+        int var3 = QuickChatPhraseCache.field_e.get(7);
         if (param1 > -95) {
           field_a = (DiskCacheWorker) null;
         }
-        int var4 = ki.field_e.get(5);
-        int var5 = ki.field_e.get(2);
-        int var6 = ki.field_e.get(1);
-        int var7 = ki.field_e.get(11);
-        int var8 = ki.field_e.get(12);
-        int var9 = ki.field_e.get(13);
+        int var4 = QuickChatPhraseCache.field_e.get(5);
+        int var5 = QuickChatPhraseCache.field_e.get(2);
+        int var6 = QuickChatPhraseCache.field_e.get(1);
+        int var7 = QuickChatPhraseCache.field_e.get(11);
+        int var8 = QuickChatPhraseCache.field_e.get(12);
+        int var9 = QuickChatPhraseCache.field_e.get(13);
         return fg.field_b[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + AsyncUrlDownload.field_f[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 

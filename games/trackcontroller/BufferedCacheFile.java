@@ -5,7 +5,7 @@ import java.io.*;
 
 final class BufferedCacheFile {
     private int field_c;
-    static th field_e;
+    static PendingAchievementQuery field_e;
     private long field_d;
     private byte[] field_h;
     private long field_g;

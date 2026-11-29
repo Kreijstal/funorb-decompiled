@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ti extends IntrusiveNode {
+final class PendingRankingTableRequest extends IntrusiveNode {
     long[][] field_q;
     int[][] field_n;
     String[][] field_m;
@@ -16,8 +16,8 @@ final class ti extends IntrusiveNode {
     final static void setTargetFrameRate(int param0, int param1) {
         ba.field_f = 1000000000L / (long)param1;
         if (param0 > -103) {
-          cf var3 = (cf) null;
-          ti.a(-55, (byte) 107, (cf) null);
+          PendingAchievementSubmission var3 = (PendingAchievementSubmission) null;
+          PendingRankingTableRequest.enqueueAndWriteAchievementSubmission(-55, (byte) 107, (PendingAchievementSubmission) null);
         }
     }
 
@@ -28,10 +28,10 @@ final class ti extends IntrusiveNode {
         field_r = null;
     }
 
-    final static void a(int param0, byte param1, cf param2) {
+    final static void enqueueAndWriteAchievementSubmission(int param0, byte param1, PendingAchievementSubmission param2) {
         try {
           if (param1 < 17) {
-            ti.setTargetFrameRate(-51, -77);
+            PendingRankingTableRequest.setTargetFrameRate(-51, -77);
           }
           LoginCredentials.field_b.addLast((byte) -120, param2);
           md.a(param0, param2, 118);
@@ -40,7 +40,7 @@ final class ti extends IntrusiveNode {
         }
     }
 
-    final static IndexedSprite a(String param0, Archive param1, String param2, int param3) {
+    final static IndexedSprite loadNamedIndexedSprite(String param0, Archive param1, String param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -95,11 +95,11 @@ final class ti extends IntrusiveNode {
           return;
         }
         String var2 = (String) null;
-        ti.a((String) null, (Archive) null, (String) null, -73);
+        PendingRankingTableRequest.loadNamedIndexedSprite((String) null, (Archive) null, (String) null, -73);
         ProxySocketConnector.b(17, (byte) -42);
     }
 
-    ti() {
+    PendingRankingTableRequest() {
     }
 
     static {

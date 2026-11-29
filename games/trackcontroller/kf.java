@@ -14,12 +14,12 @@ final class kf {
         }
     }
 
-    final static mh a(int param0, Archive param1, int param2) {
+    final static MidiInstrumentPatch a(int param0, Archive param1, int param2) {
         byte[] var3 = null;
         RuntimeException var3_ref = null;
         byte[] var4 = null;
         Object stackIn_2_0 = null;
-        mh stackIn_6_0 = null;
+        MidiInstrumentPatch stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -29,12 +29,12 @@ final class kf {
           var3 = var4;
           if (var4 == null) {
             stackIn_2_0 = null;
-            return (mh) (stackIn_2_0);
+            return (MidiInstrumentPatch) (stackIn_2_0);
           }
           if (param0 > -45) {
             kf.a(false);
           }
-          stackIn_6_0 = new mh(var4);
+          stackIn_6_0 = new MidiInstrumentPatch(var4);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -69,7 +69,7 @@ final class kf {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_4_0 = oc.field_j;
+            stackIn_4_0 = PackedTrackCellDirection.field_j;
             return stackIn_4_0;
           }
           if (var2_int > 63) {

@@ -35,9 +35,9 @@ abstract class AsyncRequest extends DualLinkNode {
     abstract int getProgressPercent(byte param0);
 
     final static void a(int param0, int param1, int param2) {
-        if (null == ti.field_j ||
-          !(ti.field_j.length >= param0)) {
-          ti.field_j = new int[param0 * 2];
+        if (null == PendingRankingTableRequest.field_j ||
+          !(PendingRankingTableRequest.field_j.length >= param0)) {
+          PendingRankingTableRequest.field_j = new int[param0 * 2];
         }
         if (SpriteState.field_u == null) {
           SpriteState.field_u = new int[2 * param0];

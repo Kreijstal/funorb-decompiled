@@ -7,7 +7,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private ValidatedTextField field_I;
     private ButtonWidget field_H;
     private ButtonWidget field_C;
-    static nk field_G;
+    static PendingProgressQuery field_G;
     private ValidatedTextField field_F;
     private ed field_O;
     NameSuggestionsPanel field_N;
@@ -54,14 +54,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_L = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
         this.field_O = new ed("", (WidgetEventListener) null, var1 != 0);
-        this.field_C = new ButtonWidget(dh.field_i, (WidgetEventListener) null);
+        this.field_C = new ButtonWidget(PendingProgressSubmission.field_i, (WidgetEventListener) null);
         this.field_H = new ButtonWidget(UiWidget.field_v, (WidgetEventListener) null);
         this.field_F.field_n = ak.field_c;
         this.field_M.field_n = AccountCreationResultPanel.field_nb;
         this.field_I.field_n = GrowableIntArray.field_c;
         this.field_J.field_n = jd.field_f;
         this.field_E.field_n = hb.field_d;
-        this.field_L.field_n = ti.field_p;
+        this.field_L.field_n = PendingRankingTableRequest.field_p;
         this.field_O.field_n = pl.field_d;
         this.field_F.setFieldValidator(1, new AccountNameAvailabilityValidator(this.field_F));
         this.field_M.setFieldValidator(1, new EmailFormatValidator(this.field_M));
@@ -81,12 +81,12 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         ql dupTemp$1 = new ql(10000536);
         this.field_E.field_y = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_J.field_y = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = dh.substituteIndexedPlaceholders((byte) -56, new String[]{this.getLinkOpenMarkup(-9700), this.getLinkCloseMarkup(true)}, oi.field_d);
+        String var2 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -56, new String[]{this.getLinkOpenMarkup(-9700), this.getLinkCloseMarkup(true)}, oi.field_d);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, we.field_b, 5, var3, this.field_M);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", 20, kl.field_b, this.field_I, 170, -1, var3) + 5);
         var3 = var3 + this.addLabeledField(170, rf.field_d, 5, var3, this.field_J);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, ti.field_r, 127, 170, SecondaryNodeHashTableWithCursor.field_c, this.field_E) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, PendingRankingTableRequest.field_r, 127, 170, SecondaryNodeHashTableWithCursor.field_c, this.field_E) + 5);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, pb.field_b, 127, 170, rg.field_a, this.field_F) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon((byte) -128, 170, this.field_L, var3, TextFieldValidator.field_j);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_O, true, -120 + this.field_x, 5, fk.field_a, 11579568, GameKeyHandler.field_c);
@@ -305,7 +305,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           }
           GameScreen.field_b.processPointerInput(FullscreenStatusDialog.field_T, true, false, LoginMethod.field_b);
           GameScreen.field_b.advanceDialogs(true);
-          while (mh.e(127)) {
+          while (MidiInstrumentPatch.e(127)) {
             GameScreen.field_b.processKeyInput(md.field_d, 3931, kg.field_d);
           }
           if (param0 < 87) {

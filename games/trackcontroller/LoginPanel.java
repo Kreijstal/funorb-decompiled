@@ -37,7 +37,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var6 = param3;
           } else {
             var7 = (CharSequence) ((Object) param3);
-            var4_long = vh.encodeBase37AccountName((byte) -81, var7);
+            var4_long = WeightedObjectCacheEntry.encodeBase37AccountName((byte) -81, var7);
           }
           stackIn_6_0 = ie.a(var4_long, param2, param1, (String) (var6), (byte) -124);
           return stackIn_6_0;
@@ -205,7 +205,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var8 = ai.field_i;
           var9 = gj.readRememberedLoginMethod(100, CachedArchiveSource.b((byte) 77));
-          if (rd.field_o != var9) {
+          if (WidgetThemeAndTooltipStyle.field_o != var9) {
             if (SpriteBackedWidgetStyle.field_f == var9) {
               var8 = MidiPlayer.field_q;
             }
@@ -318,7 +318,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (Archive.isPasswordOnlyLogin((byte) -128) ||
           !(0 >= this.field_H.field_s.length()) &&
           !(this.field_F.field_s.length() <= 0)) {
-          vh.a(this.field_H.field_s, 224, this.field_F.field_s);
+          WeightedObjectCacheEntry.submitLoginFields(this.field_H.field_s, 224, this.field_F.field_s);
         }
         if (param0) {
           this.submitLogin(true);
@@ -362,7 +362,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                     ModalDialog.m(param4 ^ 1217388583);
                   }
                 } else {
-                  ti.a((byte) -58);
+                  PendingRankingTableRequest.a((byte) -58);
                 }
               }
             } else {

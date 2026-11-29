@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class FrameTimer {
-    static sk field_b;
+    static ArchiveLoadingProgress field_b;
     static Sprite[] field_a;
 
     abstract void resetTiming(int param0);
@@ -63,7 +63,7 @@ abstract class FrameTimer {
             return;
           }
           if (ag.field_b) {
-            ij.a((byte) 111, var3, param1);
+            ij.showSessionMenu((byte) 111, var3, param1);
           }
           return;
         }
@@ -91,7 +91,7 @@ abstract class FrameTimer {
         if (!ag.field_b) {
           return;
         }
-        ij.a((byte) 111, var3Lifetime1, param1);
+        ij.showSessionMenu((byte) 111, var3Lifetime1, param1);
     }
 
     public static void clearStaticReferences(int param0) {

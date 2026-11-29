@@ -16,7 +16,7 @@ final class gj {
         return SocketArchiveRequestConnection.field_o;
     }
 
-    final static void a(int param0, nk param1, int param2) {
+    final static void a(int param0, PendingProgressQuery param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = LevelView.field_C;

@@ -11,7 +11,7 @@ final class AccountServiceResult {
 
     final static void a(int param0) {
         jf.e(640);
-        vg.field_o = true;
+        SavedRasterState.field_o = true;
         u.field_i = true;
         AlphaWidgetContainer.field_E.closeAllDialogs(24910);
         MidiPlayer.a(oj.field_c, false, -16257);
@@ -33,14 +33,14 @@ final class AccountServiceResult {
         dc.field_s = null;
     }
 
-    final static ve a(byte param0, String param1) {
+    final static SocialContactEntry a(byte param0, String param1) {
         String var2 = null;
-        ve var3 = null;
+        SocialContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        ve stackIn_17_0 = null;
+        SocialContactEntry stackIn_17_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -59,7 +59,7 @@ final class AccountServiceResult {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (ve) (ug.field_cb.getFirstNodeWithMatchingKey(-1, (long)var2.hashCode()));
+          var3 = (SocialContactEntry) (ug.field_cb.getFirstNodeWithMatchingKey(-1, (long)var2.hashCode()));
           while (true) {
             if (var3 == null) {
               return null;
@@ -70,7 +70,7 @@ final class AccountServiceResult {
               var4 = var3.field_jb;
             }
             if (!var4.equals(var2)) {
-              var3 = (ve) (ug.field_cb.nextNodeWithMatchingKey(-1));
+              var3 = (SocialContactEntry) (ug.field_cb.nextNodeWithMatchingKey(-1));
               continue;
             }
             break;

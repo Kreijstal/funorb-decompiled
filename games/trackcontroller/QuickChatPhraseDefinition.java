@@ -102,7 +102,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           if (param0 != 209) {
             field_w = (String) null;
           }
-          dh.a(var3, var4, param1, var2, 1000);
+          PendingProgressSubmission.writeBrowserCookie(var3, var4, param1, var2, 1000);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ob.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -193,17 +193,17 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final static ve a(int param0, String param1) {
+    final static SocialContactEntry a(int param0, String param1) {
         int var2_int = 0;
         String var3 = null;
-        ve var4 = null;
+        SocialContactEntry var4 = null;
         String var5 = null;
         int var6 = 0;
         CharSequence var7 = null;
         CharSequence var8 = null;
         Object stackIn_7_0 = null;
         Object stackIn_10_0 = null;
-        ve stackIn_16_0 = null;
+        SocialContactEntry stackIn_16_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -219,16 +219,16 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           }
           if (param1.length() == 0) {
             stackIn_7_0 = null;
-            return (ve) (stackIn_7_0);
+            return (SocialContactEntry) (stackIn_7_0);
           }
           var2_int = -100 % ((-10 - param0) / 50);
           var7 = (CharSequence) ((Object) param1);
           var3 = r.a(var7, -11133);
           if (var3 == null) {
             stackIn_10_0 = null;
-            return (ve) (stackIn_10_0);
+            return (SocialContactEntry) (stackIn_10_0);
           }
-          var4 = (ve) (ag.field_d.getFirstNodeWithMatchingKey(-1, (long)var3.hashCode()));
+          var4 = (SocialContactEntry) (ag.field_d.getFirstNodeWithMatchingKey(-1, (long)var3.hashCode()));
           while (true) {
             if (var4 == null) {
               return null;
@@ -236,7 +236,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             var8 = (CharSequence) ((Object) var4.field_jb);
             var5 = r.a(var8, -11133);
             if (!var5.equals(var3)) {
-              var4 = (ve) (ag.field_d.nextNodeWithMatchingKey(-1));
+              var4 = (SocialContactEntry) (ag.field_d.nextNodeWithMatchingKey(-1));
               continue;
             }
             break;
@@ -321,7 +321,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             stackIn_2_0 = (String) null;
             return stackIn_2_0;
           }
-          var2 = IntrusiveDequeCursor.decodeBase37DisplayName(vh.encodeBase37AccountName((byte) -127, param1), (byte) 76);
+          var2 = IntrusiveDequeCursor.decodeBase37DisplayName(WeightedObjectCacheEntry.encodeBase37AccountName((byte) -127, param1), (byte) 76);
           if (var2 == null) {
             var2 = "";
           }

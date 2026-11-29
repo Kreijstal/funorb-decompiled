@@ -27,7 +27,7 @@ final class uk {
           if (param1 != 10) {
             clickButton = 70;
           }
-          stackIn_3_0 = rd.parseIntInRadix(8058, true, param0, 10);
+          stackIn_3_0 = WidgetThemeAndTooltipStyle.parseIntInRadix(8058, true, param0, 10);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

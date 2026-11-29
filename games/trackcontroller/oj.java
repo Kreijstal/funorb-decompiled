@@ -140,7 +140,7 @@ final class oj {
                   var25Lifetime1 = param3.field_D[var23Lifetime2];
                   var26Lifetime1 = param3.field_B[var23Lifetime2];
                   u.field_l[var23Lifetime2] = (var26Lifetime1 * var18 + (var25Lifetime1 * var15 + var24Lifetime1 * var12) >> 16) + var9;
-                  rd.field_s[var23Lifetime2] = (var26Lifetime1 * var19 + (var16 * var25Lifetime1 + var13 * var24Lifetime1) >> 16) + var10;
+                  WidgetThemeAndTooltipStyle.field_s[var23Lifetime2] = (var26Lifetime1 * var19 + (var16 * var25Lifetime1 + var13 * var24Lifetime1) >> 16) + var10;
                   ValidatedTextField.field_X[var23Lifetime2] = (var25Lifetime1 * var17 + (var14 * var24Lifetime1 + var26Lifetime1 * var20) >> 16) + var11;
                   var24Lifetime1 = param3.field_v[var23Lifetime2];
                   var25Lifetime1 = param3.field_z[var23Lifetime2];
@@ -188,7 +188,7 @@ final class oj {
             }
             break;
           }
-          ve.a(stackIn_62_0, stackIn_62_1, var8, param3, param2);
+          SocialContactEntry.a(stackIn_62_0, stackIn_62_1, var8, param3, param2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -255,7 +255,7 @@ final class oj {
             return;
           }
           r.a(-32652, AccountCreationResultPanel.field_rb);
-          AccountCreationResultPanel.field_rb.a(rg.field_c, 5474);
+          AccountCreationResultPanel.field_rb.exitFullscreen(rg.field_c, 5474);
           AccountCreationResultPanel.field_rb = null;
           if (param0 > -74) {
             field_b = (java.security.SecureRandom) null;
@@ -263,7 +263,7 @@ final class oj {
           if (AsyncRequest.field_u != null) {
             AsyncRequest.field_u.restoreWindowedSize(6391);
           }
-          ki.field_f.requestFocus();
+          QuickChatPhraseCache.field_f.requestFocus();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
