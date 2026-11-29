@@ -10,12 +10,12 @@ final class IntrusiveNodeHashTable {
     private int field_c;
     private IntrusiveNode field_a;
 
-    final static void a(int param0, Sprite param1) {
+    final static void pushSpriteRenderTarget(int param0, Sprite param1) {
         try {
           ClientScreenState.pushRasterState((byte) -52);
           if (param0 != 1) {
             Sprite var3 = (Sprite) null;
-            IntrusiveNodeHashTable.a(74, (Sprite) null);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(74, (Sprite) null);
           }
           SoftwareRasterizer.setRasterBuffer(param1.pixels, param1.field_q, param1.field_u);
         } catch (RuntimeException runtimeException) {
@@ -48,7 +48,7 @@ final class IntrusiveNodeHashTable {
         int var1 = 117 / ((50 - param0) / 52);
     }
 
-    final static Sprite a(String param0, String param1, Archive param2, int param3) {
+    final static Sprite loadNamedSprite(String param0, String param1, Archive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -190,7 +190,7 @@ final class IntrusiveNodeHashTable {
         return var9;
     }
 
-    final static byte[] a(byte param0, String param1) {
+    final static byte[] loadGameTextBytes(byte param0, String param1) {
         RuntimeException var2 = null;
         Archive var3 = null;
         byte[] stackIn_3_0 = null;
@@ -201,7 +201,7 @@ final class IntrusiveNodeHashTable {
         try {
           if (param0 < 70) {
             var3 = (Archive) null;
-            IntrusiveNodeHashTable.a((String) null, (String) null, (Archive) null, -14);
+            IntrusiveNodeHashTable.loadNamedSprite((String) null, (String) null, (Archive) null, -14);
           }
           stackIn_3_0 = DirectByteStorage.field_i.getFileByName("", param1, -21653);
           return stackIn_3_0;

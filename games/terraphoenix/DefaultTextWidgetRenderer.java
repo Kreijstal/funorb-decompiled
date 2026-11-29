@@ -204,7 +204,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
             var15 = stackIn_20_0;
             FrameTimer.field_c.fillWidgetRectangleAlpha(this.field_r, this.getUnalignedTextOriginX(var14, param3, param2, (byte) 126), var13.field_e + param3.field_v + (this.field_b + param1) + param3.y, this.field_r >>> 24, param0 ^ 2, var13.field_a, var15 - var14);
           }
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -294,7 +294,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             TextFieldValidator.a(param2.x + (param3 + param2.width), param1 + param2.y, param4 ^ -17264, param2.height + (param2.y + param1), param3 + param2.x);
             FrameTimer.field_c.drawWidgetLine(this.field_g, var10, var10, var12, var11, true);
-            MessageKeys.a(false);
+            MessageKeys.popRasterState(false);
           }
           if (param4 == -32135) {
             return;
@@ -402,7 +402,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
               this.field_j.drawString(this.resolveDisplayText(param5, 32032), this.getUnalignedTextOriginX(param2, param5, param3, (byte) 126), this.getUnalignedTextOriginY(param5, (byte) -33, param1, param4) + var11, param0, param7);
             }
           }
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class se {
+final class BattleIndicator {
     static int field_j;
     int field_b;
     static boolean field_h;
@@ -15,7 +15,7 @@ final class se {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -1) {
-          se.clearStaticReferences(74);
+          BattleIndicator.clearStaticReferences(74);
           field_c = null;
           return;
         }
@@ -40,7 +40,7 @@ final class se {
         }
     }
 
-    se() {
+    BattleIndicator() {
         this.field_f = -1;
         this.field_e = -1;
     }

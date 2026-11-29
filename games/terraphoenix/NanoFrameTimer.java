@@ -71,12 +71,12 @@ final class NanoFrameTimer extends FrameTimer {
     final static void a(boolean param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        cc var4 = null;
+        CampaignSaveRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = Terraphoenix.field_V;
         try {
-          var4 = (cc) (qb.field_a.beginBackward(9272));
+          var4 = (CampaignSaveRequest) (qb.field_a.beginBackward(9272));
           do {
             if (var4 == null) {
               if (param0) {
@@ -85,7 +85,7 @@ final class NanoFrameTimer extends FrameTimer {
               break;
             }
             AccountNameAvailabilityValidator.a(param1, var4, -118);
-            var4 = (cc) (qb.field_a.nextBackward((byte) -119));
+            var4 = (CampaignSaveRequest) (qb.field_a.nextBackward((byte) -119));
           } while (var3 == 0);
           var2 = qc.field_a.beginBackward(9272);
           while (var2 != null) {

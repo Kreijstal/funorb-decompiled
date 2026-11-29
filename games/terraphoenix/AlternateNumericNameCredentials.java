@@ -16,7 +16,7 @@ final class AlternateNumericNameCredentials extends NumericNameCredentials {
             return null;
           }
           if (!(SquadMemberProfile.field_j >= MusicPatch.field_l + TooltipTheme.field_h)) {
-            return cc.field_j;
+            return CampaignSaveRequest.field_j;
           }
           return null;
         }
@@ -27,7 +27,7 @@ final class AlternateNumericNameCredentials extends NumericNameCredentials {
           return null;
         }
         if (!(SquadMemberProfile.field_j >= MusicPatch.field_l + TooltipTheme.field_h)) {
-          return cc.field_j;
+          return CampaignSaveRequest.field_j;
         }
         return null;
     }

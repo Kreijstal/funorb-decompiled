@@ -33,7 +33,7 @@ final class sl {
               AccountNameAvailabilityValidator.drawRasterToCanvas(0, param0, 0, (byte) 113);
             } else {
               if (q.field_Jb != 0) {
-                EditableTextField.a(-12966, param0);
+                EditableTextField.drawLoadingFrame(-12966, param0);
               } else {
                 TutorialController.drawIntroOverlay(param1, 0, false);
                 AccountNameAvailabilityValidator.drawRasterToCanvas(0, param0, 0, (byte) 126);

@@ -354,7 +354,7 @@ public final class Terraphoenix extends GameShell {
                       MusicPatch.playIndexedSoundEffectWithIntGuard(25, 34);
                       ClientScreenState.field_i = 0;
                       ProxyAuthenticationRequiredException.field_g = 20;
-                      if (!se.field_h) {
+                      if (!BattleIndicator.field_h) {
                         this.openHighscoreLogin(16777215);
                       }
                       GameShell.field_y = null;
@@ -390,7 +390,7 @@ public final class Terraphoenix extends GameShell {
                       MusicPatch.playIndexedSoundEffectWithIntGuard(87, 34);
                       ProxyAuthenticationRequiredException.field_g = 20;
                       ClientScreenState.field_i = 0;
-                      if (!se.field_h) {
+                      if (!BattleIndicator.field_h) {
                         this.openHighscoreLogin(16777215);
                       }
                       GameShell.field_y = null;
@@ -446,7 +446,7 @@ public final class Terraphoenix extends GameShell {
                         ProxyAuthenticationRequiredException.field_g = 20;
                         ClientScreenState.field_i = 0;
                         GameShell.field_y = null;
-                        if (!se.field_h) {
+                        if (!BattleIndicator.field_h) {
                           this.openHighscoreLogin(16777215);
                         }
                         if (0 < TutorialText.field_a) {
@@ -466,7 +466,7 @@ public final class Terraphoenix extends GameShell {
                     MusicPatch.playIndexedSoundEffectWithIntGuard(54, 34);
                     ClientScreenState.field_i = 0;
                     ProxyAuthenticationRequiredException.field_g = 20;
-                    if (!se.field_h) {
+                    if (!BattleIndicator.field_h) {
                       this.openHighscoreLogin(16777215);
                     }
                     if (0 >= TutorialText.field_a) {
@@ -537,10 +537,10 @@ public final class Terraphoenix extends GameShell {
             if (var3Lifetime1 == 1) {
               this.field_xb = 0;
               ClientScreenState.field_i = 0;
-              se.field_h = true;
+              BattleIndicator.field_h = true;
             }
             if (var3Lifetime1 == 2) {
-              se.field_h = true;
+              BattleIndicator.field_h = true;
               ClientScreenState.field_i = 0;
               this.field_xb = -1;
             }
@@ -619,7 +619,7 @@ public final class Terraphoenix extends GameShell {
                 ClientScreenState.field_i = 0;
                 this.field_Gb = false;
                 ProxyAuthenticationRequiredException.field_g = 20;
-                se.field_h = true;
+                BattleIndicator.field_h = true;
                 if (var8 == 0) {
                   continue;
                 }
@@ -1347,7 +1347,7 @@ public final class Terraphoenix extends GameShell {
               this.initializeNewCampaign((byte) -121);
               this.restoreCampaignProgress(ProgressMessageDialog.field_ib, false, true);
               stackIn_64_0 = !(me.field_o <= 0);
-              se.field_h = stackIn_64_0;
+              BattleIndicator.field_h = stackIn_64_0;
               ConfirmedEmailAvailabilityValidator.field_q = 0;
               ClientScreenState.field_i = 1;
               if (this.field_Bb >= 3) {
@@ -1368,7 +1368,7 @@ public final class Terraphoenix extends GameShell {
             var3 == 0) {
             this.initializeNewCampaign((byte) 42);
             stackIn_89_0 = !(me.field_o <= 0);
-            se.field_h = stackIn_89_0;
+            BattleIndicator.field_h = stackIn_89_0;
           }
           var5++;
           if (this.field_kb > 1) {
@@ -2125,7 +2125,7 @@ public final class Terraphoenix extends GameShell {
         var4 = field_V;
         try {
           this.initializeFramework(8, 5000, 9, 0, 10, false, 26, 11);
-          RichTextWidget.g(0);
+          RichTextWidget.initializeEquipmentDefinitions(0);
           ByteStorage.b(false);
           wi.h(-4168);
           var2_int = 49 % ((-60 - param0) / 46);
@@ -2662,17 +2662,17 @@ public final class Terraphoenix extends GameShell {
                   stackIn_77_0 = null;
                 }
                 if (stackIn_77_0 != ((SquadMemberProfile) (var11)).field_b) {
-                  var12Lifetime1 = cc.field_i[((SquadMemberProfile) (var11)).field_b.field_g];
+                  var12Lifetime1 = CampaignSaveRequest.field_i[((SquadMemberProfile) (var11)).field_b.field_g];
                   var12Lifetime1.drawScaled(25 + (-(var12Lifetime1.field_p / 2) + (-(var12Lifetime1.field_r / 4) + 460)), 50 - var12Lifetime1.field_v / 2 + 281 - var12Lifetime1.field_t / 4, 50, 100);
                 }
                 if (null != ((SquadMemberProfile) (var11)).field_A) {
-                  var12Lifetime2 = cc.field_i[((SquadMemberProfile) (var11)).field_A.field_g];
+                  var12Lifetime2 = CampaignSaveRequest.field_i[((SquadMemberProfile) (var11)).field_A.field_g];
                   var12Lifetime2.drawScaled(25 + (-(var12Lifetime2.field_r / 4) + 570) - var12Lifetime2.field_p / 2, -(var12Lifetime2.field_t / 4) + 281 - (var12Lifetime2.field_v / 2 - 50), 50, 100);
                 }
                 if (((SquadMemberProfile) (var11)).field_i == null) {
                   break;
                 }
-                var12Lifetime3 = cc.field_i[((SquadMemberProfile) (var11)).field_i.field_g];
+                var12Lifetime3 = CampaignSaveRequest.field_i[((SquadMemberProfile) (var11)).field_i.field_g];
                 var12Lifetime3.draw(523, 352);
                 break;
               }
@@ -2789,10 +2789,10 @@ public final class Terraphoenix extends GameShell {
             var4_int = 640 - SquadInventory.field_c;
           }
           SoftwareRasterizer.addRadialGlow(param2 << 4, param1 << 4, 2900, var4_int, MusicPatchNode.field_E);
-          AccountRequestState.field_f.drawParagraphAlpha(cc.field_l, -(SquadInventory.field_c / 2) + 320, -600 - (-(24 * ((0 + HighscoreQuery.field_k) % 50)) - 120), 12, 240, wa.field_s, 0, 64, 1, 1, 24);
-          AccountRequestState.field_f.drawParagraphAlpha(cc.field_l, -(SquadInventory.field_c / 2) + 320, 120 + (-25 + (HighscoreQuery.field_k + 25) % 50) * 24, 12, 240, wa.field_s, 0, 64, 1, 1, 24);
-          AccountRequestState.field_f.drawParagraphAlpha(cc.field_l, 320 - (-(SquadInventory.field_c / 2) + 12), 120 + (HighscoreQuery.field_k + 12) % 50 * 24 - 600, 12, 240, wa.field_s, 0, 64, 1, 1, 24);
-          AccountRequestState.field_f.drawParagraphAlpha(cc.field_l, SquadInventory.field_c / 2 + 320 - 12, 120 + (-25 + (HighscoreQuery.field_k + 37) % 50) * 24, 12, 240, wa.field_s, 0, 64, 1, 1, 24);
+          AccountRequestState.field_f.drawParagraphAlpha(CampaignSaveRequest.field_l, -(SquadInventory.field_c / 2) + 320, -600 - (-(24 * ((0 + HighscoreQuery.field_k) % 50)) - 120), 12, 240, wa.field_s, 0, 64, 1, 1, 24);
+          AccountRequestState.field_f.drawParagraphAlpha(CampaignSaveRequest.field_l, -(SquadInventory.field_c / 2) + 320, 120 + (-25 + (HighscoreQuery.field_k + 25) % 50) * 24, 12, 240, wa.field_s, 0, 64, 1, 1, 24);
+          AccountRequestState.field_f.drawParagraphAlpha(CampaignSaveRequest.field_l, 320 - (-(SquadInventory.field_c / 2) + 12), 120 + (HighscoreQuery.field_k + 12) % 50 * 24 - 600, 12, 240, wa.field_s, 0, 64, 1, 1, 24);
+          AccountRequestState.field_f.drawParagraphAlpha(CampaignSaveRequest.field_l, SquadInventory.field_c / 2 + 320 - 12, 120 + (-25 + (HighscoreQuery.field_k + 37) % 50) * 24, 12, 240, wa.field_s, 0, 64, 1, 1, 24);
           var5 = 0;
           do {
             if (var5 >= 640) {
@@ -4254,7 +4254,7 @@ public final class Terraphoenix extends GameShell {
           if (param0 <= 64) {
             this.drawOptionsButton((byte) 120);
           }
-          re.clearStaticReferences(52);
+          EquipmentDefinition.clearStaticReferences(52);
           lg.resetStaticState(-2);
           AchievementNotification.clearStaticReferences((byte) 107);
           IntrusiveDeque.clearStaticReferences(-22208);
@@ -4275,7 +4275,7 @@ public final class Terraphoenix extends GameShell {
           Archive.clearStaticReferences(127);
           GameShell.clearStaticReferences(-119);
           ClientException.resetStaticState(0);
-          GameApplet.c(-25);
+          GameApplet.clearAppletShellStatics(-25);
           AsyncUrlDownload.b((byte) 67);
           MouseInputHandler.clearStaticReferences((byte) 110);
           MouseWheelInput.resetStaticState(false);
@@ -4316,7 +4316,7 @@ public final class Terraphoenix extends GameShell {
           EquipmentInstance.clearStaticReferences(6);
           ArmorSelection.clearStaticReferences(12653);
           BattleUnit.clearStaticReferences(1);
-          se.clearStaticReferences(-1);
+          BattleIndicator.clearStaticReferences(-1);
           MapTile.clearTileStaticReferences(-32);
           rl.clearStaticReferences(-19959);
           PcmPlayerPump.clearStaticReferences((byte) -120);
@@ -4388,7 +4388,7 @@ public final class Terraphoenix extends GameShell {
           ByteStorage.clearStaticReferences(false);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences((byte) -105);
-          MessageKeys.a(77);
+          MessageKeys.clearClientTextReferences(77);
           FullscreenStatusDialog.l(0);
           kd.clearStaticReferences(true);
           DefaultTextWidgetRenderer.resetStaticState(69);
@@ -4422,21 +4422,21 @@ public final class Terraphoenix extends GameShell {
           vf.a(29227);
           oe.clearStaticReferences(-82);
           WeightedObjectCache.clearStaticReferences(1);
-          lf.b(true);
+          lf.clearKeyboardAndMenuStatics(true);
           sa.clearStaticReferences(false);
           ge.resetStaticState(-114);
-          pb.a(-22970);
+          pb.clearRasterSnapshotPool(-22970);
           NanoFrameTimer.clearStaticReferences(1);
           ImageProducerRasterBuffer.clearStaticReferences(77);
           ve.clearStaticReferences(0);
           DisplayMode.clearStaticReferences(31955);
           LabeledWidgetContainer.resetStaticState(-5981);
           ValidatedTextField.b(false);
-          EditableTextField.m(14653);
+          EditableTextField.clearArchiveAndUiReferences(14653);
           ContentTransitionDialog.releaseDeclaredStaticReferences(-22);
           StripedProgressWidget.clearStaticReferences(true);
           NameSuggestionsPanel.clearStaticReferences((byte) 114);
-          RichTextWidget.h(-32015);
+          RichTextWidget.clearWidgetSharedResources(-32015);
           ValidationStatusIcon.clearDeclaredStaticReferences((byte) 121);
           ValidationStatusWidget.clearDeclaredStaticReferences((byte) -112);
           df.clearDeclaredStaticReferences((byte) -106);
@@ -4452,8 +4452,8 @@ public final class Terraphoenix extends GameShell {
           GrowableIntArray.clearStaticReferences((byte) -114);
           DraggableWidgetContainer.clearStaticReferences(true);
           DropTargetWidgetContainer.clearStaticReferences((byte) -120);
-          rh.clearStaticReferences(33);
-          IterableNodeHashTable.a(-1);
+          QuickChatParameterType.clearStaticReferences(33);
+          IterableNodeHashTable.clearSharedTableText(-1);
           SecondaryNodeDeque.clearStaticReferences(-112);
           StrongCacheEntry.clearStaticReferences((byte) 100);
           bl.a(false);
@@ -4471,14 +4471,14 @@ public final class Terraphoenix extends GameShell {
           AlphaWidgetContainer.clearStaticReferences((byte) -128);
           q.resetDeclaredStaticState(0);
           ClientScreenState.clearStaticReferences(3);
-          bb.a(-1);
+          bb.clearNoticeMenuStatics(-1);
           eg.resetStaticState((byte) 29);
           jh.d((byte) -122);
-          cc.clearStaticReferences((byte) -17);
+          CampaignSaveRequest.clearStaticReferences((byte) -17);
           BattleMessage.clearStaticReferences(102);
           AccountRequestState.clearStaticReferences(8934);
           AccountServiceResult.a((byte) 122);
-          ec.clearStaticReferences((byte) -82);
+          TextValidationResult.clearStaticReferences((byte) -82);
           o.resetStaticState(0);
           ra.clearStaticReferences(7876);
           DialogMessagePane.clearStaticReferences((byte) 124);
@@ -4487,7 +4487,7 @@ public final class Terraphoenix extends GameShell {
           AlternateNumericNameCredentials.clearStaticReferences((byte) 53);
           TextNameCredentials.clearStaticReferences((byte) -118);
           FullscreenNoticeType.a(127);
-          aa.clearStaticReferences(true);
+          RasterStateSnapshot.clearStaticReferences(true);
           me.resetStaticState(true);
           vi.clearStaticReferences((byte) -113);
           WidgetStyleLayer.clearStaticReferences(-103);
@@ -4543,7 +4543,7 @@ public final class Terraphoenix extends GameShell {
         int var3 = 0;
         int var4 = 0;
         int var5_int = 0;
-        cc var5 = null;
+        CampaignSaveRequest var5 = null;
         int var6 = 0;
         int var7 = 0;
         Object stackIn_212_0Lifetime1;
@@ -4849,9 +4849,9 @@ public final class Terraphoenix extends GameShell {
             if ((8 != ClientScreenState.field_i ||
               !(me.field_o <= 0)) && var4 != 0) {
               ProgressMessageDialog.field_ib = this.encodeCampaignProgress((byte) -61);
-              var5 = new cc(ProgressMessageDialog.field_ib);
+              var5 = new CampaignSaveRequest(ProgressMessageDialog.field_ib);
               if (!bk.isOfflineInterfaceActive(-25704)) {
-                SquadMemberProfile.a((byte) 7, 6, var5);
+                SquadMemberProfile.queueAndSendCampaignSave((byte) 7, 6, var5);
               }
             }
           }
@@ -5144,7 +5144,7 @@ public final class Terraphoenix extends GameShell {
               stackIn_45_0 = !(PacketBuffer.field_j);
               PacketBuffer.field_j = stackIn_45_0;
             }
-            if (lf.field_c == rh.field_c) {
+            if (lf.field_c == QuickChatParameterType.field_c) {
               stackIn_53_0 = !(BrowserCookieSupport.field_c);
               BrowserCookieSupport.field_c = stackIn_53_0;
             }
@@ -5369,7 +5369,7 @@ public final class Terraphoenix extends GameShell {
             }
             if (decompiledFrameRemainder0) {
               if (GameShell.field_y == null) {
-                GameShell.field_y = aa.getOrRequestHighscores(8166, 1, 23, 3, 10);
+                GameShell.field_y = RasterStateSnapshot.getOrRequestHighscores(8166, 1, 23, 3, 10);
               }
               var6Lifetime1 = FrameTimer.field_f;
               var7 = 0;
@@ -5558,7 +5558,7 @@ public final class Terraphoenix extends GameShell {
           if (ConfirmedEmailAvailabilityValidator.field_q == 4) {
             ConfirmedEmailAvailabilityValidator.field_q = 0;
           }
-          RichTextWidget.g(0);
+          RichTextWidget.initializeEquipmentDefinitions(0);
           var2_int = 17 / ((param0 + 75) / 37);
           ByteStorage.b(false);
           wi.h(-4168);
@@ -7940,15 +7940,15 @@ public final class Terraphoenix extends GameShell {
             return;
           }
           if (!ba.field_h) {
-            EditableTextField.a(param0 ^ 13053, var2);
+            EditableTextField.drawLoadingFrame(param0 ^ 13053, var2);
             return;
           }
           if (GuestPlayConfirmationForm.field_K != null) {
-            EditableTextField.a(-12966, var2);
+            EditableTextField.drawLoadingFrame(-12966, var2);
             return;
           }
           if (EditableTextField.field_M != null) {
-            EditableTextField.a(-12966, var2);
+            EditableTextField.drawLoadingFrame(-12966, var2);
             return;
           }
           SoftwareRasterizer.clearRaster();
@@ -8143,7 +8143,7 @@ public final class Terraphoenix extends GameShell {
               stackIn_193_1 = false;
               stackIn_194_2 = (ge.field_e != 0);
               stackIn_198_3 = (TutorialText.field_a != 0);
-              ((BinaryBitmapFont) (Object) stackIn_193_0).drawCentred(MessageKeys.a(stackIn_193_1, stackIn_194_2, stackIn_198_3, 2), 320, var8, 16777215, 0);
+              ((BinaryBitmapFont) (Object) stackIn_193_0).drawCentred(MessageKeys.getDiscardResultsSuffix(stackIn_193_1, stackIn_194_2, stackIn_198_3, 2), 320, var8, 16777215, 0);
               var8 += 24;
               if (this.drawTextMenuButtonAndTestPointer(false, 224, (byte) -44, var8, vf.field_b)) {
               }
@@ -8537,13 +8537,13 @@ public final class Terraphoenix extends GameShell {
               if (var10 != 0) {
                 SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
                 SoftwareRasterizer.fillRectangle(320 - (LevelEditor.getSharedPanelWidth(-1) / 2 + 12), 240 - mc.a(param0 ^ 45) / 2 - 12, LevelEditor.getSharedPanelWidth(param0 ^ 88) + 24, mc.a(40) + 24, 0);
-                SquadMemberProfile.d(-6513);
+                SquadMemberProfile.drawSharedPanelFrame(-6513);
               }
             }
           } else {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
             SoftwareRasterizer.fillRectangle(320 - (LevelEditor.getSharedPanelWidth(-1) / 2 + 12), 240 - mc.a(param0 ^ 45) / 2 - 12, LevelEditor.getSharedPanelWidth(param0 ^ 88) + 24, mc.a(40) + 24, 0);
-            SquadMemberProfile.d(-6513);
+            SquadMemberProfile.drawSharedPanelFrame(-6513);
           }
           if (mm.field_e >= 2) {
             var3 = Runtime.getRuntime();
@@ -8641,162 +8641,162 @@ public final class Terraphoenix extends GameShell {
           var2 = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "screenshots", "member_benefits");
           if (me.field_o <= 0) {
             NanoFrameTimer.a(112, ByteStorage.field_d, TextFieldValidator.field_i);
-            wa.a(IntrusiveNodeHashTable.a("mbfg", "member_benefits", ab.field_a, -1), (byte) 27, RandomAccessCacheFile.field_c);
+            wa.a(IntrusiveNodeHashTable.loadNamedSprite("mbfg", "member_benefits", ab.field_a, -1), (byte) 27, RandomAccessCacheFile.field_c);
             ArmorSelection.setMembershipLogoSprite(TutorialText.field_e, 40);
-            va.a(0, 0, 16777215, IntrusiveNodeHashTable.a("mbpb", "member_benefits", ab.field_a, -1), FrameTimer.field_f, 135, 0, 0, false, 135, 1500);
+            va.a(0, 0, 16777215, IntrusiveNodeHashTable.loadNamedSprite("mbpb", "member_benefits", ab.field_a, -1), FrameTimer.field_f, 135, 0, 0, false, 135, 1500);
             QuickChatMenu.setMembershipSlideshowSprites(true, var2);
             li.a(22957, dc.field_e, 0, -1, 16777215, (java.applet.Applet) (this));
           }
           TextFieldValidator.field_i = null;
           kk.a(50, 100);
           var3 = new IndexedSprite[1];
-          var3[0] = qb.a("sightingpic", (byte) -36, "", ab.field_a);
+          var3[0] = qb.loadNamedIndexedSprite("sightingpic", (byte) -36, "", ab.field_a);
           AccountRequestState.field_f.setInlineSprites(var3, (int[]) null);
-          wg.field_f = IntrusiveNodeHashTable.a("options", "", ab.field_a, -1);
-          IntrusiveNodeHashTable.a("help", "", ab.field_a, -1);
-          aa.field_j = IntrusiveNodeHashTable.a("next", "", ab.field_a, param0 + 2019);
-          DiskCacheWorker.field_e = IntrusiveNodeHashTable.a("prev", "", ab.field_a, -1);
+          wg.field_f = IntrusiveNodeHashTable.loadNamedSprite("options", "", ab.field_a, -1);
+          IntrusiveNodeHashTable.loadNamedSprite("help", "", ab.field_a, -1);
+          RasterStateSnapshot.field_j = IntrusiveNodeHashTable.loadNamedSprite("next", "", ab.field_a, param0 + 2019);
+          DiskCacheWorker.field_e = IntrusiveNodeHashTable.loadNamedSprite("prev", "", ab.field_a, -1);
           jh.field_q = new IndexedSprite[22];
           var4 = 0;
           incrementValue$22 = var4;
           var4++;
-          jh.field_q[incrementValue$22] = qb.a("deathact1", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$22] = qb.loadNamedIndexedSprite("deathact1", (byte) -36, "", ab.field_a);
           incrementValue$23 = var4;
           var4++;
-          jh.field_q[incrementValue$23] = qb.a("deathact2", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$23] = qb.loadNamedIndexedSprite("deathact2", (byte) -36, "", ab.field_a);
           incrementValue$24 = var4;
           var4++;
-          jh.field_q[incrementValue$24] = qb.a("deathact3", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$24] = qb.loadNamedIndexedSprite("deathact3", (byte) -36, "", ab.field_a);
           incrementValue$25 = var4;
           var4++;
-          jh.field_q[incrementValue$25] = qb.a("deathact4", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$25] = qb.loadNamedIndexedSprite("deathact4", (byte) -36, "", ab.field_a);
           incrementValue$26 = var4;
           var4++;
-          jh.field_q[incrementValue$26] = qb.a("finale_1", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$26] = qb.loadNamedIndexedSprite("finale_1", (byte) -36, "", ab.field_a);
           incrementValue$27 = var4;
           var4++;
-          jh.field_q[incrementValue$27] = qb.a("finale_2", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$27] = qb.loadNamedIndexedSprite("finale_2", (byte) -36, "", ab.field_a);
           incrementValue$28 = var4;
           var4++;
-          jh.field_q[incrementValue$28] = qb.a("finale_3", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$28] = qb.loadNamedIndexedSprite("finale_3", (byte) -36, "", ab.field_a);
           incrementValue$29 = var4;
           var4++;
-          jh.field_q[incrementValue$29] = qb.a("victory", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$29] = qb.loadNamedIndexedSprite("victory", (byte) -36, "", ab.field_a);
           incrementValue$30 = var4;
           var4++;
-          jh.field_q[incrementValue$30] = qb.a("intro1", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$30] = qb.loadNamedIndexedSprite("intro1", (byte) -36, "", ab.field_a);
           incrementValue$31 = var4;
           var4++;
-          jh.field_q[incrementValue$31] = qb.a("intro2", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$31] = qb.loadNamedIndexedSprite("intro2", (byte) -36, "", ab.field_a);
           incrementValue$32 = var4;
           var4++;
-          jh.field_q[incrementValue$32] = qb.a("intro3", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$32] = qb.loadNamedIndexedSprite("intro3", (byte) -36, "", ab.field_a);
           incrementValue$33 = var4;
           var4++;
-          jh.field_q[incrementValue$33] = qb.a("intro4", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$33] = qb.loadNamedIndexedSprite("intro4", (byte) -36, "", ab.field_a);
           incrementValue$34 = var4;
           var4++;
-          jh.field_q[incrementValue$34] = qb.a("intro5", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$34] = qb.loadNamedIndexedSprite("intro5", (byte) -36, "", ab.field_a);
           incrementValue$35 = var4;
           var4++;
-          jh.field_q[incrementValue$35] = qb.a("act2start1", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$35] = qb.loadNamedIndexedSprite("act2start1", (byte) -36, "", ab.field_a);
           incrementValue$36 = var4;
           var4++;
-          jh.field_q[incrementValue$36] = qb.a("act2start2", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$36] = qb.loadNamedIndexedSprite("act2start2", (byte) -36, "", ab.field_a);
           incrementValue$37 = var4;
           var4++;
-          jh.field_q[incrementValue$37] = qb.a("act2start3", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$37] = qb.loadNamedIndexedSprite("act2start3", (byte) -36, "", ab.field_a);
           incrementValue$38 = var4;
           var4++;
-          jh.field_q[incrementValue$38] = qb.a("act2start4", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$38] = qb.loadNamedIndexedSprite("act2start4", (byte) -36, "", ab.field_a);
           incrementValue$39 = var4;
           var4++;
-          jh.field_q[incrementValue$39] = qb.a("act3start1", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$39] = qb.loadNamedIndexedSprite("act3start1", (byte) -36, "", ab.field_a);
           incrementValue$40 = var4;
           var4++;
-          jh.field_q[incrementValue$40] = qb.a("act3start2", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$40] = qb.loadNamedIndexedSprite("act3start2", (byte) -36, "", ab.field_a);
           incrementValue$41 = var4;
           var4++;
-          jh.field_q[incrementValue$41] = qb.a("act4start1", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$41] = qb.loadNamedIndexedSprite("act4start1", (byte) -36, "", ab.field_a);
           incrementValue$42 = var4;
           var4++;
-          jh.field_q[incrementValue$42] = qb.a("act4start2", (byte) -36, "", ab.field_a);
+          jh.field_q[incrementValue$42] = qb.loadNamedIndexedSprite("act4start2", (byte) -36, "", ab.field_a);
           incrementValue$43 = var4;
           var4++;
-          jh.field_q[incrementValue$43] = qb.a("act4start3", (byte) -36, "", ab.field_a);
-          bj.field_e = IntrusiveNodeHashTable.a("instructionbbar", "menu_graphics", ab.field_a, -1);
-          FrameTimer.field_e = IntrusiveNodeHashTable.a("interfacebbar", "menu_graphics", ab.field_a, param0 ^ 2019);
-          ValidationStatusWidget.field_T = IntrusiveNodeHashTable.a("interfacevbar", "menu_graphics", ab.field_a, -1);
-          SectorCacheStore.field_b = IntrusiveNodeHashTable.a("ingametop", "", ab.field_a, -1);
-          TooltipTheme.field_c = IntrusiveNodeHashTable.a("unachieved", "basic", ByteStorage.field_d, param0 + 2019);
-          ByteStorage.field_b = IntrusiveNodeHashTable.a("locked", "basic", ByteStorage.field_d, param0 + 2019);
-          IsaacCipher.field_k = IntrusiveNodeHashTable.a("orbcoin", "basic", ByteStorage.field_d, param0 ^ 2019);
+          jh.field_q[incrementValue$43] = qb.loadNamedIndexedSprite("act4start3", (byte) -36, "", ab.field_a);
+          bj.field_e = IntrusiveNodeHashTable.loadNamedSprite("instructionbbar", "menu_graphics", ab.field_a, -1);
+          FrameTimer.field_e = IntrusiveNodeHashTable.loadNamedSprite("interfacebbar", "menu_graphics", ab.field_a, param0 ^ 2019);
+          ValidationStatusWidget.field_T = IntrusiveNodeHashTable.loadNamedSprite("interfacevbar", "menu_graphics", ab.field_a, -1);
+          SectorCacheStore.field_b = IntrusiveNodeHashTable.loadNamedSprite("ingametop", "", ab.field_a, -1);
+          TooltipTheme.field_c = IntrusiveNodeHashTable.loadNamedSprite("unachieved", "basic", ByteStorage.field_d, param0 + 2019);
+          ByteStorage.field_b = IntrusiveNodeHashTable.loadNamedSprite("locked", "basic", ByteStorage.field_d, param0 + 2019);
+          IsaacCipher.field_k = IntrusiveNodeHashTable.loadNamedSprite("orbcoin", "basic", ByteStorage.field_d, param0 ^ 2019);
           ByteStorage.field_d = null;
           this.field_ab = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "icon_missions", "");
-          this.field_U = qb.a("icon_briefing", (byte) -36, "", ab.field_a);
-          this.field_T = qb.a("icon_loss", (byte) -36, "", ab.field_a);
-          this.field_sb = qb.a("icon_victory", (byte) -36, "", ab.field_a);
-          this.field_lb = IntrusiveNodeHashTable.a("icon_undo", "", ab.field_a, -1);
-          this.field_Q = IntrusiveNodeHashTable.a("icon_beginmission", "", ab.field_a, param0 ^ 2019);
+          this.field_U = qb.loadNamedIndexedSprite("icon_briefing", (byte) -36, "", ab.field_a);
+          this.field_T = qb.loadNamedIndexedSprite("icon_loss", (byte) -36, "", ab.field_a);
+          this.field_sb = qb.loadNamedIndexedSprite("icon_victory", (byte) -36, "", ab.field_a);
+          this.field_lb = IntrusiveNodeHashTable.loadNamedSprite("icon_undo", "", ab.field_a, -1);
+          this.field_Q = IntrusiveNodeHashTable.loadNamedSprite("icon_beginmission", "", ab.field_a, param0 ^ 2019);
           pf.field_a = new Sprite[8];
-          pf.field_a[0] = IntrusiveNodeHashTable.a("instr0", "", ab.field_a, -1);
-          pf.field_a[1] = IntrusiveNodeHashTable.a("instr1", "", ab.field_a, sl.bitwiseXor(param0, 2019));
-          pf.field_a[2] = IntrusiveNodeHashTable.a("instr2", "", ab.field_a, param0 + 2019);
-          pf.field_a[3] = IntrusiveNodeHashTable.a("instr3", "", ab.field_a, -1);
-          pf.field_a[7] = IntrusiveNodeHashTable.a("instr7", "", ab.field_a, -1);
-          od.field_e = qb.a("map0", (byte) -36, "menu_graphics", ab.field_a);
-          s.field_b = IntrusiveNodeHashTable.a("shield", "", ab.field_a, param0 ^ 2019);
-          qh.field_b = IntrusiveNodeHashTable.a("exitgfx", "", ab.field_a, -1);
-          TutorialText.field_e = IntrusiveNodeHashTable.a("titlebig", "menu_graphics", ab.field_a, -1);
-          fg.field_f = qb.a("title_highscores", (byte) -36, "menu_graphics", ab.field_a);
-          lm.field_g = qb.a("title_instructions", (byte) -36, "menu_graphics", ab.field_a);
-          qb.field_c = qb.a("title_achievements", (byte) -36, "menu_graphics", ab.field_a);
-          ArmorSelection.field_e = qb.a("title_missionbrief", (byte) -36, "menu_graphics", ab.field_a);
-          ValidationStatusWidget.field_ab = qb.a("title_missionselect", (byte) -36, "menu_graphics", ab.field_a);
-          AgeValidator.field_p = qb.a("title_debriefing", (byte) -36, "menu_graphics", ab.field_a);
-          PcmResampler.field_g = IntrusiveNodeHashTable.a("introbase", "menu_graphics", ab.field_a, -1);
+          pf.field_a[0] = IntrusiveNodeHashTable.loadNamedSprite("instr0", "", ab.field_a, -1);
+          pf.field_a[1] = IntrusiveNodeHashTable.loadNamedSprite("instr1", "", ab.field_a, sl.bitwiseXor(param0, 2019));
+          pf.field_a[2] = IntrusiveNodeHashTable.loadNamedSprite("instr2", "", ab.field_a, param0 + 2019);
+          pf.field_a[3] = IntrusiveNodeHashTable.loadNamedSprite("instr3", "", ab.field_a, -1);
+          pf.field_a[7] = IntrusiveNodeHashTable.loadNamedSprite("instr7", "", ab.field_a, -1);
+          od.field_e = qb.loadNamedIndexedSprite("map0", (byte) -36, "menu_graphics", ab.field_a);
+          s.field_b = IntrusiveNodeHashTable.loadNamedSprite("shield", "", ab.field_a, param0 ^ 2019);
+          qh.field_b = IntrusiveNodeHashTable.loadNamedSprite("exitgfx", "", ab.field_a, -1);
+          TutorialText.field_e = IntrusiveNodeHashTable.loadNamedSprite("titlebig", "menu_graphics", ab.field_a, -1);
+          fg.field_f = qb.loadNamedIndexedSprite("title_highscores", (byte) -36, "menu_graphics", ab.field_a);
+          lm.field_g = qb.loadNamedIndexedSprite("title_instructions", (byte) -36, "menu_graphics", ab.field_a);
+          qb.field_c = qb.loadNamedIndexedSprite("title_achievements", (byte) -36, "menu_graphics", ab.field_a);
+          ArmorSelection.field_e = qb.loadNamedIndexedSprite("title_missionbrief", (byte) -36, "menu_graphics", ab.field_a);
+          ValidationStatusWidget.field_ab = qb.loadNamedIndexedSprite("title_missionselect", (byte) -36, "menu_graphics", ab.field_a);
+          AgeValidator.field_p = qb.loadNamedIndexedSprite("title_debriefing", (byte) -36, "menu_graphics", ab.field_a);
+          PcmResampler.field_g = IntrusiveNodeHashTable.loadNamedSprite("introbase", "menu_graphics", ab.field_a, -1);
           u.field_e = ig.loadNamedRgbSpriteFrames(ab.field_a, param0 ^ -2020, "zmasks", "");
           LoginCredentials.field_d = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "combatbuttons", "");
           bl.field_b = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "researchbuttons", "menu_graphics");
           StatefulWidgetStyle.field_w = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "achievements", "menu_graphics");
-          vk.field_d = IntrusiveNodeHashTable.a("soldierscreen", "menu_graphics", ab.field_a, -1);
-          BattleState.field_g = IntrusiveNodeHashTable.a("equipbox", "menu_graphics", ab.field_a, param0 ^ 2019);
-          bj.field_g = IntrusiveNodeHashTable.a("researchbox", "menu_graphics", ab.field_a, -1);
-          StandardContentDialog.field_hb = IntrusiveNodeHashTable.a("equipslider", "menu_graphics", ab.field_a, -1);
+          vk.field_d = IntrusiveNodeHashTable.loadNamedSprite("soldierscreen", "menu_graphics", ab.field_a, -1);
+          BattleState.field_g = IntrusiveNodeHashTable.loadNamedSprite("equipbox", "menu_graphics", ab.field_a, param0 ^ 2019);
+          bj.field_g = IntrusiveNodeHashTable.loadNamedSprite("researchbox", "menu_graphics", ab.field_a, -1);
+          StandardContentDialog.field_hb = IntrusiveNodeHashTable.loadNamedSprite("equipslider", "menu_graphics", ab.field_a, -1);
           qc.field_f = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "equipbuttons", "menu_graphics");
           NumericNameCredentials.field_p = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "selectors", "");
-          WhirlpoolHasher.field_e = IntrusiveNodeHashTable.a("equipbar", "menu_graphics", ab.field_a, -1);
+          WhirlpoolHasher.field_e = IntrusiveNodeHashTable.loadNamedSprite("equipbar", "menu_graphics", ab.field_a, -1);
           SingleChildWidgetContainer.field_G = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "frame", "");
           sl.field_b = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "framedark", "");
           sj.field_e = ig.loadNamedRgbSpriteFrames(ab.field_a, param0 ^ -2020, "framelight", "");
-          wa.field_r = lf.a(true, "", "armour0", ab.field_a);
-          f.field_i = lf.a(true, "", "armour1", ab.field_a);
-          ArmorSelection.field_c = lf.a(true, "", "armour2", ab.field_a);
-          DualLinkNode.field_k = lf.a(true, "", "aimdir", ab.field_a);
-          ModalDialogHost.field_N = lf.a(true, "", "menaimdir", ab.field_a);
-          me.field_l = lf.a(true, "", "weaponsdir", ab.field_a);
-          GrowableIntArray.field_i = lf.a(true, "", "weaponsdiralien", ab.field_a);
-          TextFieldValidator.field_f = lf.a(true, "", "aimshield", ab.field_a);
-          FullscreenStatusDialog.field_W = lf.a(true, "", "alienwalk_aliens", ab.field_a);
-          ba.field_e = lf.a(true, "", "alienwalk_brutes", ab.field_a);
-          ByteStorage.field_a = lf.a(true, "", "manwalk", ab.field_a);
-          LoginCredentials.field_f = lf.a(true, "", "menwalk", ab.field_a);
+          wa.field_r = lf.loadNamedIndexedSpriteFrames(true, "", "armour0", ab.field_a);
+          f.field_i = lf.loadNamedIndexedSpriteFrames(true, "", "armour1", ab.field_a);
+          ArmorSelection.field_c = lf.loadNamedIndexedSpriteFrames(true, "", "armour2", ab.field_a);
+          DualLinkNode.field_k = lf.loadNamedIndexedSpriteFrames(true, "", "aimdir", ab.field_a);
+          ModalDialogHost.field_N = lf.loadNamedIndexedSpriteFrames(true, "", "menaimdir", ab.field_a);
+          me.field_l = lf.loadNamedIndexedSpriteFrames(true, "", "weaponsdir", ab.field_a);
+          GrowableIntArray.field_i = lf.loadNamedIndexedSpriteFrames(true, "", "weaponsdiralien", ab.field_a);
+          TextFieldValidator.field_f = lf.loadNamedIndexedSpriteFrames(true, "", "aimshield", ab.field_a);
+          FullscreenStatusDialog.field_W = lf.loadNamedIndexedSpriteFrames(true, "", "alienwalk_aliens", ab.field_a);
+          ba.field_e = lf.loadNamedIndexedSpriteFrames(true, "", "alienwalk_brutes", ab.field_a);
+          ByteStorage.field_a = lf.loadNamedIndexedSpriteFrames(true, "", "manwalk", ab.field_a);
+          LoginCredentials.field_f = lf.loadNamedIndexedSpriteFrames(true, "", "menwalk", ab.field_a);
           if (QuickChatPhrase.hasGameFeatureFlag(0, 108)) {
-            SquadInventory.field_e = lf.a(true, "", "zombiewalk", ab.field_a);
-            ProxyAuthenticationRequiredException.field_h = lf.a(true, "", "zombie_deaths", ab.field_a);
+            SquadInventory.field_e = lf.loadNamedIndexedSpriteFrames(true, "", "zombiewalk", ab.field_a);
+            ProxyAuthenticationRequiredException.field_h = lf.loadNamedIndexedSpriteFrames(true, "", "zombie_deaths", ab.field_a);
           }
-          AdminCheatOverlay.field_a = lf.a(true, "", "aliens_deaths", ab.field_a);
-          lf.field_e = lf.a(true, "", "men_deaths", ab.field_a);
-          BattleProjectile.field_j = lf.a(true, "", "explosion", ab.field_a);
-          BattleUnit.field_M = lf.a(true, "", "alienaimdir", ab.field_a);
-          BattleMessage.field_i = IntrusiveNodeHashTable.a("darktab", "", ab.field_a, -1);
-          SquadEquipmentScreen.field_c = IntrusiveNodeHashTable.a("lighttab", "", ab.field_a, -1);
-          cc.field_i = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "weapons", "");
+          AdminCheatOverlay.field_a = lf.loadNamedIndexedSpriteFrames(true, "", "aliens_deaths", ab.field_a);
+          lf.field_e = lf.loadNamedIndexedSpriteFrames(true, "", "men_deaths", ab.field_a);
+          BattleProjectile.field_j = lf.loadNamedIndexedSpriteFrames(true, "", "explosion", ab.field_a);
+          BattleUnit.field_M = lf.loadNamedIndexedSpriteFrames(true, "", "alienaimdir", ab.field_a);
+          BattleMessage.field_i = IntrusiveNodeHashTable.loadNamedSprite("darktab", "", ab.field_a, -1);
+          SquadEquipmentScreen.field_c = IntrusiveNodeHashTable.loadNamedSprite("lighttab", "", ab.field_a, -1);
+          CampaignSaveRequest.field_i = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "weapons", "");
           Bzip2State.field_a = ig.loadNamedRgbSpriteFrames(ab.field_a, param0 ^ -2020, "armour", "");
-          TextLineMetrics.field_c = IntrusiveNodeHashTable.a("researchscreen", "menu_graphics", ab.field_a, param0 ^ 2019);
+          TextLineMetrics.field_c = IntrusiveNodeHashTable.loadNamedSprite("researchscreen", "menu_graphics", ab.field_a, param0 ^ 2019);
           aj.field_a = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "floors", "");
           dm.field_a = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "testwall", "");
-          se.field_c = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "trees", "");
+          BattleIndicator.field_c = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "trees", "");
           ji.field_j = ig.loadNamedRgbSpriteFrames(ab.field_a, 0, "debris", "");
           bk.field_a = new Sprite[dm.field_a.length];
           var4Lifetime1 = 0;
@@ -8808,9 +8808,9 @@ public final class Terraphoenix extends GameShell {
             }
           }
           SocketArchiveNetworkClient.field_r = ig.loadNamedRgbSpriteFrames(ab.field_a, param0 + 2020, "objects", "");
-          rh.field_b = ig.loadNamedRgbSpriteFrames(ab.field_a, param0 + 2020, "icons", "");
+          QuickChatParameterType.field_b = ig.loadNamedRgbSpriteFrames(ab.field_a, param0 + 2020, "icons", "");
           PcmPlayerPump.field_g = ig.loadNamedRgbSpriteFrames(ab.field_a, param0 ^ param0, "faces", "");
-          ic.field_t = IntrusiveNodeHashTable.a("combatview", "", ab.field_a, -1);
+          ic.field_t = IntrusiveNodeHashTable.loadNamedSprite("combatview", "", ab.field_a, -1);
           ab.field_a = null;
           aj.field_b = null;
           MatchingFieldValidator.a(12, 12, SingleChildWidgetContainer.field_G, 12, 240, 88, 16777215, 12, 16711680, SingleChildWidgetContainer.field_G, 16744576, 6, FrameTimer.field_f, 320, SingleChildWidgetContainer.field_G);
@@ -8838,9 +8838,9 @@ public final class Terraphoenix extends GameShell {
           stackIn_4_1 = -107;
           stackIn_5_2 = (null != ClientSharedState.field_b);
           this.serviceFramework(stackIn_4_1, stackIn_5_2);
-          if (rh.field_d) {
+          if (QuickChatParameterType.field_d) {
             this.initializeGameArchives(-37);
-            rh.field_d = false;
+            QuickChatParameterType.field_d = false;
           }
           if (null != ClientSharedState.field_b &&
             ClientSharedState.field_b.field_d) {

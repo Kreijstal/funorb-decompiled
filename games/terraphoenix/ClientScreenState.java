@@ -63,10 +63,10 @@ final class ClientScreenState extends IntrusiveNode {
     }
 
     final static void pushRasterState(byte param0) {
-        aa var1 = (aa) (pb.field_a.removeFirst((byte) 105));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (pb.field_a.removeFirst((byte) 105));
         int var2 = 53 % ((5 - param0) / 43);
         if (var1 == null) {
-          var1 = new aa();
+          var1 = new RasterStateSnapshot();
         }
         var1.captureRasterState(SoftwareRasterizer.field_b, SoftwareRasterizer.field_i, SoftwareRasterizer.field_f, SoftwareRasterizer.field_k, SoftwareRasterizer.field_d, SoftwareRasterizer.field_c, 83, SoftwareRasterizer.field_j);
         SquadEquipmentScreen.field_i.addFirst(var1, -16611);
@@ -248,16 +248,16 @@ final class ClientScreenState extends IntrusiveNode {
             }
             ArchiveIndex.field_c = new String[var5];
             ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, 0, ArchiveIndex.field_c, 0, var5);
-            ec.field_d = new String[-1 + var4 - var5];
-            ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, var5 + 1, ec.field_d, 0, -var5 + (var4 - 1));
+            TextValidationResult.field_d = new String[-1 + var4 - var5];
+            ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, var5 + 1, TextValidationResult.field_d, 0, -var5 + (var4 - 1));
             if (AccountNameAvailabilityValidator.field_r.length >= ArchiveIndex.field_c.length) {
               stackIn_58_0 = AccountNameAvailabilityValidator.field_r.length;
             } else {
               stackIn_58_0 = ArchiveIndex.field_c.length;
             }
             var6 = stackIn_58_0;
-            if (ec.field_d.length > kj.field_c.length) {
-              stackIn_61_0 = ec.field_d.length;
+            if (TextValidationResult.field_d.length > kj.field_c.length) {
+              stackIn_61_0 = TextValidationResult.field_d.length;
             } else {
               stackIn_61_0 = kj.field_c.length;
             }
@@ -295,11 +295,11 @@ final class ClientScreenState extends IntrusiveNode {
               stackIn_73_0 = rb.field_d;
               stackIn_73_1 = var6 + 7 + var9Lifetime3;
               stackIn_73_2 = ~var9Lifetime3;
-              stackIn_73_3 = ~ec.field_d.length;
+              stackIn_73_3 = ~TextValidationResult.field_d.length;
               if (stackIn_73_2 <= stackIn_73_3) {
                 stackIn_76_2 = "";
               } else {
-                stackIn_76_2 = ec.field_d[var9Lifetime3];
+                stackIn_76_2 = TextValidationResult.field_d[var9Lifetime3];
               }
               stackIn_73_0[stackIn_73_1] = stackIn_76_2;
             }
@@ -357,9 +357,9 @@ final class ClientScreenState extends IntrusiveNode {
               var9Lifetime1 = -(var8Lifetime2 >> 1) + HighscoreQuery.field_r;
               var6Lifetime3 = var6Lifetime3 + FullscreenStatusDialog.field_ab;
               BrowserCookieSupport.field_d[var5Lifetime3] = new int[4];
-              BrowserCookieSupport.field_d[var5Lifetime3][0] = -se.field_j + var9Lifetime1;
+              BrowserCookieSupport.field_d[var5Lifetime3][0] = -BattleIndicator.field_j + var9Lifetime1;
               BrowserCookieSupport.field_d[var5Lifetime3][1] = var6Lifetime3;
-              BrowserCookieSupport.field_d[var5Lifetime3][2] = var8Lifetime2 + (se.field_j << 1);
+              BrowserCookieSupport.field_d[var5Lifetime3][2] = var8Lifetime2 + (BattleIndicator.field_j << 1);
               var6Lifetime3 = var6Lifetime3 + (lm.field_d + ((dc.field_b << 1) + FullscreenStatusDialog.field_ab));
               BrowserCookieSupport.field_d[var5Lifetime3][3] = (dc.field_b << 1) + lm.field_d;
             } else {
@@ -370,7 +370,7 @@ final class ClientScreenState extends IntrusiveNode {
           if (pe.field_e == 2) {
             ai.field_i.initializeMenuSelection(-1, param1, -1, -85);
           } else {
-            ai.field_i.initializeMenuSelection(0, param1, bb.a(-93, MouseWheelInput.field_b, DisplayMode.field_j), -85);
+            ai.field_i.initializeMenuSelection(0, param1, bb.findNoticeMenuItemAt(-93, MouseWheelInput.field_b, DisplayMode.field_j), -85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

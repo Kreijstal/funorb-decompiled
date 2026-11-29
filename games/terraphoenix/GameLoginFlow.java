@@ -34,7 +34,7 @@ final class GameLoginFlow {
             ig.notifyBrowserOfWindowResize(2, 12);
           }
           if (null != ClientSharedState.field_b) {
-            NameSuggestionsPanel.a((byte) -114, ClientSharedState.field_b);
+            NameSuggestionsPanel.attachCanvasInputListeners((byte) -114, ClientSharedState.field_b);
             var2 = 2;
           } else {
             var2 = 3;
@@ -237,7 +237,7 @@ final class GameLoginFlow {
             }
             if (null == ig.field_e) {
               if (RichTextWidget.field_Q) {
-                if (30000L >= IterableNodeHashTable.b(1)) {
+                if (30000L >= IterableNodeHashTable.getGameConnectionElapsedMillis(1)) {
                   AsyncUrlDownload.field_d = RegistrationAgreementPane.field_I;
                 } else {
                   AsyncUrlDownload.field_d = WeightedObjectCache.field_f;

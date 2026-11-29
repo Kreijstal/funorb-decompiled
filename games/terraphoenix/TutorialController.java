@@ -451,7 +451,7 @@ final class TutorialController {
             return false;
           }
         }
-        var2Lifetime2 = -aa.field_j.field_r + 534;
+        var2Lifetime2 = -RasterStateSnapshot.field_j.field_r + 534;
         if (this.field_a) {
           return true;
         }
@@ -598,7 +598,7 @@ final class TutorialController {
             var5 = 640 - DiskCacheWorker.field_e.field_r;
           }
           if (this.field_a) {
-            aa.field_j.draw(var5, var3 + var2);
+            RasterStateSnapshot.field_j.draw(var5, var3 + var2);
             if (this.field_g >= var5 &&
               this.field_g < DiskCacheWorker.field_e.field_r + var5 &&
               var3 + var2 <= this.field_c &&

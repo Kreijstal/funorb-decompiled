@@ -39,14 +39,14 @@ final class ResearchScreen {
           SoftwareRasterizer.intersectClip(57 + (this.field_i + 2), param5 + 2, 321 + this.field_i, 66 + param5);
           if (param0 != 5 &&
             param0 != 11) {
-            cc.field_i[param0].a(192, 128, this.field_i + 164, 2 + param5 + 50, (byte) 21);
+            CampaignSaveRequest.field_i[param0].a(192, 128, this.field_i + 164, 2 + param5 + 50, (byte) 21);
           } else {
             var7_int = 0;
             var8 = 4;
             if (param0 == 5) {
               var7_int -= 10;
             }
-            cc.field_i[param0].a(192, 128, 164 + this.field_i + (-64 + var7_int), var8 + (2 + param5 + 50), (byte) 21);
+            CampaignSaveRequest.field_i[param0].a(192, 128, 164 + this.field_i + (-64 + var7_int), var8 + (2 + param5 + 50), (byte) 21);
           }
           SoftwareRasterizer.setClip(this.field_i + 57, 62, 323 + this.field_i, 415);
           AccountRequestState.field_f.drawString(od.field_c[param0].field_j, 65 + this.field_i, 82 + param5, param1, -1);
@@ -195,11 +195,11 @@ final class ResearchScreen {
         }
     }
 
-    final static rh[] getQuickChatParameterTypes(int param0) {
+    final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         if (param0 > -35) {
-          return (rh[]) null;
+          return (QuickChatParameterType[]) null;
         }
-        return new rh[]{RichTextWidget.field_K, ArchiveRequest.field_z, lf.field_f, ArchiveRequest.field_u, fl.field_e, BitPacketBuffer.field_p, BitPacketBuffer.field_n, oe.field_d, GameApplet.field_f, EmailFormatValidator.field_p, ai.field_b, BattleState.field_l, AgeValidator.field_n, wg.field_b};
+        return new QuickChatParameterType[]{RichTextWidget.field_K, ArchiveRequest.field_z, lf.field_f, ArchiveRequest.field_u, fl.field_e, BitPacketBuffer.field_p, BitPacketBuffer.field_n, oe.field_d, GameApplet.field_f, EmailFormatValidator.field_p, ai.field_b, BattleState.field_l, AgeValidator.field_n, wg.field_b};
     }
 
     final void drawResearchScreen(int param0, Terraphoenix param1) {
@@ -641,7 +641,7 @@ final class ResearchScreen {
                     this.field_b = true;
                   }
                 }
-                cc.field_i[var6_int].draw(-cc.field_i[var6_int].field_p + (362 - this.field_i), 100 - cc.field_i[var6_int].field_v);
+                CampaignSaveRequest.field_i[var6_int].draw(-CampaignSaveRequest.field_i[var6_int].field_p + (362 - this.field_i), 100 - CampaignSaveRequest.field_i[var6_int].field_v);
                 param1.drawCenteredTextWithOutline(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, param0 - 28085, od.field_c[var6_int].field_k);
                 var7 = AccountRequestState.field_f.lineCount(od.field_c[var6_int].field_i, 263);
                 SoftwareRasterizer.fillRectangleAlpha(360 - this.field_i, -90 + (397 - 14 * var7 + 8), 268, 14 * var7 + 4, 0, 96);
@@ -652,9 +652,9 @@ final class ResearchScreen {
                 bl.field_b[1].draw(357 - this.field_i, 386);
                 if (var6_int != 5 &&
                   var6_int != 11) {
-                  cc.field_i[var6_int].draw(362 + (-cc.field_i[var6_int].field_p - this.field_i), 100 - cc.field_i[var6_int].field_v);
+                  CampaignSaveRequest.field_i[var6_int].draw(362 + (-CampaignSaveRequest.field_i[var6_int].field_p - this.field_i), 100 - CampaignSaveRequest.field_i[var6_int].field_v);
                 } else {
-                  var7_ref_ci = cc.field_i[var6_int].copy();
+                  var7_ref_ci = CampaignSaveRequest.field_i[var6_int].copy();
                   var7_ref_ci.rotateClockwise();
                   var7_ref_ci.draw(362 - (var7_ref_ci.field_p + this.field_i) + 16, 16 + (-var7_ref_ci.field_v + 100));
                 }
@@ -818,14 +818,14 @@ final class ResearchScreen {
           var9 = (int[]) null;
           ResearchScreen.fillHalfBlendSpan(-64, -120, 87, (int[]) null, 24);
         }
-        IntrusiveNodeHashTable.a(1, StandardContentDialog.field_ib);
+        IntrusiveNodeHashTable.pushSpriteRenderTarget(1, StandardContentDialog.field_ib);
         RasterViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         DebouncedFieldValidator.drawStartupLogoMeshes(-2766);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j, 0, 256 - var5);
         }
-        MessageKeys.a(false);
+        MessageKeys.popRasterState(false);
         if (kf.field_f >= 150) {
           AchievementNotification.field_l.drawWithOpacity(var3 + 15, 10 + var4, var5);
         } else {

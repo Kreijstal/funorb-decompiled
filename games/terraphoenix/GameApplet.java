@@ -6,7 +6,7 @@ import java.io.*;
 public abstract class GameApplet extends java.applet.Applet implements Runnable, java.awt.event.FocusListener, java.awt.event.WindowListener {
     static String[] field_k;
     static boolean field_m;
-    static rh field_f;
+    static QuickChatParameterType field_f;
     boolean field_i;
     static Sprite field_b;
     static PcmSample[] field_g;
@@ -146,7 +146,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    public static void c(int param0) {
+    public static void clearAppletShellStatics(int param0) {
         try {
           field_f = null;
           field_g = null;
@@ -304,7 +304,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 oa.recordMaximumHeapMegabytes((byte) -119);
-                this.d(0);
+                this.recreateGameCanvas(0);
                 DequeCursor.field_f = bi.a(ClientScreenState.field_j, -126, WeightedCacheEntry.field_p, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
                 this.initializeClient(-120);
                 ea.field_k = qc.a(-1);
@@ -515,7 +515,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             UiWidget.field_k = ((var6_int >> 1) + 32000) / var6_int;
           }
           if (param0 != 0) {
-            GameApplet.a(108, (PacketBuffer) null);
+            GameApplet.writeClientRandomSeed(108, (PacketBuffer) null);
           }
           FullscreenFocusCanvas.field_b = FullscreenFocusCanvas.field_b + 1 & 31;
           fieldTemp$1 = q.field_Db;
@@ -617,7 +617,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     abstract void initializeClient(int param0);
 
-    final synchronized void d(int param0) {
+    final synchronized void recreateGameCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -851,7 +851,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowIconified(java.awt.event.WindowEvent param0) {
     }
 
-    final static void a(int param0, PacketBuffer param1) {
+    final static void writeClientRandomSeed(int param0, PacketBuffer param1) {
         try {
           RuntimeException runtimeException = null;
           byte[] var2 = null;
@@ -945,7 +945,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         this.field_i = false;
     }
 
-    final static void a(int param0, String[] param1) {
+    final static void publishAccountNameSuggestions(int param0, String[] param1) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -959,7 +959,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             RichTextLayout.field_s.field_N.setNameSuggestions(-11678, param1);
           }
           if (param0 != -32202) {
-            GameApplet.a(-61, (String[]) null);
+            GameApplet.publishAccountNameSuggestions(-61, (String[]) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -979,7 +979,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     static {
         field_k = new String[255];
         field_m = false;
-        field_f = new rh(10, 2, 2, 0);
+        field_f = new QuickChatParameterType(10, 2, 2, 0);
         field_d = 0;
     }
 

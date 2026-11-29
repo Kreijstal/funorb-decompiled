@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh {
+final class QuickChatParameterType {
     static boolean field_d;
     static Sprite[] field_b;
     static int field_c;
@@ -19,7 +19,7 @@ final class rh {
         throw new IllegalStateException();
     }
 
-    rh(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_a = param3;
         this.field_e = param0;
     }

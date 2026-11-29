@@ -1189,15 +1189,15 @@ final class BattleProjectile {
         try {
           BattleState.field_p = ig.loadNamedRgbSpriteFrames(param0, 0, "frame_top", "commonui");
           qb.field_f = ig.loadNamedRgbSpriteFrames(param0, 0, "frame_bottom", "commonui");
-          AchievementNotification.field_o = IntrusiveNodeHashTable.a("jagex_logo_grey", "commonui", param0, param3 + 2039);
+          AchievementNotification.field_o = IntrusiveNodeHashTable.loadNamedSprite("jagex_logo_grey", "commonui", param0, param3 + 2039);
           i.field_c = ig.loadNamedRgbSpriteFrames(param0, 0, "button", "commonui");
-          AccountRequestState.field_c = IterableNodeHashTable.a("validation", (byte) -90, "commonui", param0);
-          ra.field_l = (BitmapFont) ((Object) ec.a("commonui", 8192, param1, param0, "arezzo12"));
-          WeightedObjectCache.field_e = (BitmapFont) ((Object) ec.a("commonui", 8192, param1, param0, "arezzo14"));
-          StrongCacheEntry.field_x = (BitmapFont) ((Object) ec.a("commonui", param3 + 10232, param1, param0, "arezzo14bold"));
+          AccountRequestState.field_c = IterableNodeHashTable.loadNamedSpriteFrames("validation", (byte) -90, "commonui", param0);
+          ra.field_l = (BitmapFont) ((Object) TextValidationResult.loadNamedBitmapFont("commonui", 8192, param1, param0, "arezzo12"));
+          WeightedObjectCache.field_e = (BitmapFont) ((Object) TextValidationResult.loadNamedBitmapFont("commonui", 8192, param1, param0, "arezzo14"));
+          StrongCacheEntry.field_x = (BitmapFont) ((Object) TextValidationResult.loadNamedBitmapFont("commonui", param3 + 10232, param1, param0, "arezzo14bold"));
           var18 = new Sprite(param2.getFileByName("button.gif", "", -21653), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
-          qb.a("dropdown", (byte) -36, "commonui", param0);
-          var5 = lf.a(true, "commonui", "screen_options", param0);
+          qb.loadNamedIndexedSprite("dropdown", (byte) -36, "commonui", param0);
+          var5 = lf.loadNamedIndexedSpriteFrames(true, "commonui", "screen_options", param0);
           MissionResult.field_d = new IndexedSprite[4];
           ng.field_u = new IndexedSprite[4];
           o.field_c = new IndexedSprite[4];
@@ -1221,7 +1221,7 @@ final class BattleProjectile {
             var15 = var6[var9];
             IndexedSprite[] var10 = var15;
             for (var11_int = 0; var11_int < var15.length; var11_int++) {
-              var15[var11_int] = lf.a(var20[var11_int], var5[var9], param3 + 2040);
+              var15[var11_int] = lf.copyIndexedSpriteWithPalette(var20[var11_int], var5[var9], param3 + 2040);
             }
           }
           var9Lifetime1 = var18.field_t;
@@ -1238,7 +1238,7 @@ final class BattleProjectile {
           var12 = new Sprite(-(var9Lifetime1 * 2) + var18.field_r, var9Lifetime1);
           var12.bindAsRenderTarget();
           var18.drawOpaque(-var9Lifetime1, 0);
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           i.field_c = new Sprite[]{var16, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "gi.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

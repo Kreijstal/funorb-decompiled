@@ -176,7 +176,7 @@ final class ig {
           }
           var4_int = param0.getGroupIdByName(-1, param3);
           var5 = param0.getFileIdByName(-104, var4_int, param2);
-          stackIn_3_0 = pb.a(var4_int, false, var5, param0);
+          stackIn_3_0 = pb.loadSpriteFramesById(var4_int, false, var5, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

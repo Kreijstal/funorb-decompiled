@@ -27,7 +27,7 @@ final class sa {
             if (param2.length() <= var3_int) {
               return true;
             }
-            if (qb.a(param2.charAt(var3_int), (byte) 61)) {
+            if (qb.isAllowedAccountNameCharacter(param2.charAt(var3_int), (byte) 61)) {
               var3_int++;
               continue;
             }

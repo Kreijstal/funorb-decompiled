@@ -6,7 +6,7 @@ final class wg {
     private bb[] field_d;
     private int field_a;
     private int field_j;
-    static rh field_b;
+    static QuickChatParameterType field_b;
     static String field_k;
     float field_c;
     private int field_i;
@@ -86,7 +86,7 @@ final class wg {
 
     static {
         field_k = "Left click to move to destination";
-        field_b = new rh(15, 0, 1, 0);
+        field_b = new QuickChatParameterType(15, 0, 1, 0);
         field_g = "Select grenades";
     }
 }

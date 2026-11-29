@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class fl {
-    static rh field_e;
+    static QuickChatParameterType field_e;
     static String field_a;
     static oe field_c;
     static int field_b;
@@ -94,14 +94,14 @@ final class fl {
             stackIn_11_1 = !(wf.field_q >= 13);
             ArchiveNetworkClient.field_c = AccountNameAvailabilityValidator.createAccountSuccessResult(stackIn_10_0, stackIn_11_1);
             var6 = (String[]) null;
-            GameApplet.a(-32202, (String[]) null);
+            GameApplet.publishAccountNameSuggestions(-32202, (String[]) null);
           } else {
             if (param3 < 100) {
               ArchiveNetworkClient.field_c = aj.createAccountErrorResult(param3, (byte) -21, param0);
             } else {
               if (param3 <= 105) {
                 var7 = param2;
-                GameApplet.a(-32202, var7);
+                GameApplet.publishAccountNameSuggestions(-32202, var7);
                 ArchiveNetworkClient.field_c = ValidatedTextField.createAccountSuggestionsResult(true, param2);
               } else {
                 ArchiveNetworkClient.field_c = aj.createAccountErrorResult(param3, (byte) -21, param0);
@@ -137,6 +137,6 @@ final class fl {
         field_a = "Email address is unavailable";
         field_b = 48;
         field_d = "OUT OF AMMO";
-        field_e = new rh(6, 0, 4, 2);
+        field_e = new QuickChatParameterType(6, 0, 4, 2);
     }
 }

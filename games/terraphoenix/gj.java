@@ -59,7 +59,7 @@ final class gj {
           nc.field_c.writeInt(ab.field_g[1], 8959);
           nc.field_c.writeInt(ab.field_g[2], 8959);
           nc.field_c.writeInt(ab.field_g[3], 8959);
-          GameApplet.a(9371, nc.field_c);
+          GameApplet.writeClientRandomSeed(9371, nc.field_c);
           nc.field_c.writeShort(-1564407352, param1);
           param3.writeCredentials((byte) -2, nc.field_c);
           TextFieldValidator.field_l.position = 0;

@@ -120,7 +120,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (!param0) {
           return;
         }
-        FrameTimer.field_a.a(param1, -125);
+        FrameTimer.field_a.recordValidationResponse(param1, -125);
     }
 
     abstract im evaluateValidationStatus(int param0);

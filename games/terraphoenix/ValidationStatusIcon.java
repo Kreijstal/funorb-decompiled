@@ -178,23 +178,23 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var10 = var16.field_u << 1;
             if (TextLayout.field_c == null) {
               TextLayout.field_c = new Sprite(var9, var10);
-              IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+              IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
             } else {
               if (var9 > TextLayout.field_c.field_r) {
                 TextLayout.field_c = new Sprite(var9, var10);
-                IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+                IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
               } else {
                 if (var10 <= TextLayout.field_c.field_t) {
-                  IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+                  IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
                   SoftwareRasterizer.clearRaster();
                 } else {
                   TextLayout.field_c = new Sprite(var9, var10);
-                  IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+                  IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
                 }
               }
             }
             var16.drawRotatedAbout(112, 144, var16.field_q << 4, var16.field_u << 4, -this.field_P << 10, 4096);
-            MessageKeys.a(false);
+            MessageKeys.popRasterState(false);
             TextLayout.field_c.drawAdditive(var5 - var16.field_q, -var16.field_u + var6, 256);
             return;
           }
@@ -217,14 +217,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (TextLayout.field_c != null &&
             var9Lifetime3 <= TextLayout.field_c.field_r &&
             var10Lifetime3 <= TextLayout.field_c.field_t) {
-            IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
             SoftwareRasterizer.clearRaster();
           } else {
             TextLayout.field_c = new Sprite(var9Lifetime3, var10Lifetime3);
-            IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
           }
           var15.drawRotatedAbout(112, 144, var15.field_q << 4, var15.field_u << 4, -this.field_P << 10, 4096);
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           TextLayout.field_c.drawAdditive(var5 - var15.field_q, -var15.field_u + var6, 256);
           return;
         }
@@ -237,23 +237,23 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var10Lifetime1 = var20.field_u << 1;
           if (TextLayout.field_c == null) {
             TextLayout.field_c = new Sprite(var9Lifetime1, var10Lifetime1);
-            IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
           } else {
             if (var9Lifetime1 > TextLayout.field_c.field_r) {
               TextLayout.field_c = new Sprite(var9Lifetime1, var10Lifetime1);
-              IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+              IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
             } else {
               if (var10Lifetime1 <= TextLayout.field_c.field_t) {
-                IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+                IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
                 SoftwareRasterizer.clearRaster();
               } else {
                 TextLayout.field_c = new Sprite(var9Lifetime1, var10Lifetime1);
-                IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+                IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
               }
             }
           }
           var20.drawRotatedAbout(112, 144, var20.field_q << 4, var20.field_u << 4, -this.field_P << 10, 4096);
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           TextLayout.field_c.drawAdditive(var5 - var20.field_q, -var20.field_u + var6Lifetime1, 256);
           return;
         }
@@ -275,19 +275,19 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var10Lifetime2 = var19.field_u << 1;
         if (TextLayout.field_c == null) {
           TextLayout.field_c = new Sprite(var9Lifetime2, var10Lifetime2);
-          IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+          IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
         } else {
           if (var9Lifetime2 <= TextLayout.field_c.field_r &&
             var10Lifetime2 <= TextLayout.field_c.field_t) {
-            IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
             SoftwareRasterizer.clearRaster();
           } else {
             TextLayout.field_c = new Sprite(var9Lifetime2, var10Lifetime2);
-            IntrusiveNodeHashTable.a(1, TextLayout.field_c);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, TextLayout.field_c);
           }
         }
         var19.drawRotatedAbout(112, 144, var19.field_q << 4, var19.field_u << 4, -this.field_P << 10, 4096);
-        MessageKeys.a(false);
+        MessageKeys.popRasterState(false);
         TextLayout.field_c.drawAdditive(var5 - var19.field_q, -var19.field_u + var6Lifetime1, 256);
     }
 

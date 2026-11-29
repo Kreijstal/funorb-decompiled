@@ -18,12 +18,12 @@ final class ProxyAuthenticationRequiredException extends IOException {
         ea.field_m = -1;
         SquadMemberProfile.field_j = 0;
         if (param0 > 77) {
-          cc.field_j = null;
+          CampaignSaveRequest.field_j = null;
           lb.field_b = -1;
           return;
         }
         ProxyAuthenticationRequiredException.clearStaticReferences(27);
-        cc.field_j = null;
+        CampaignSaveRequest.field_j = null;
         lb.field_b = -1;
     }
 

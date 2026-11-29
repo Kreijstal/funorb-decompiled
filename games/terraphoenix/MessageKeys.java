@@ -1213,7 +1213,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("changedisplayname", false);
                 if (var2 != null) {
-                  ec.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  TextValidationResult.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("returntohomepage", false);
                 if (null != var2) {
@@ -1618,7 +1618,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_more_suggestions", false);
                 if (null != var2) {
-                  re.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  EquipmentDefinition.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_select_alternative", false);
                 if (null != var2) {
@@ -3219,7 +3219,7 @@ final class MessageKeys {
         decompiledBody.run();
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, int param3) {
+    final static String getDiscardResultsSuffix(boolean param0, boolean param1, boolean param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         String stackIn_15_0 = null;
@@ -3247,12 +3247,12 @@ final class MessageKeys {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void popRasterState(boolean param0) {
         RuntimeException runtimeException = null;
-        aa var1 = null;
+        RasterStateSnapshot var1 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var1 = (aa) (SquadEquipmentScreen.field_i.removeFirst((byte) -79));
+          var1 = (RasterStateSnapshot) (SquadEquipmentScreen.field_i.removeFirst((byte) -79));
           if (var1 == null) {
             throw new IllegalStateException();
           }
@@ -3271,7 +3271,7 @@ final class MessageKeys {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearClientTextReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

@@ -182,7 +182,7 @@ final class NodeHashTableIterator implements Iterator {
                 return;
               }
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(bb.a((byte) 126, var2, param1), "_top");
+              param1.getAppletContext().showDocument(bb.applyAppletSessionSettingsToUrl((byte) 126, var2, param1), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

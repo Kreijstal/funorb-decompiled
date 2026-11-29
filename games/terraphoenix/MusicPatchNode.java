@@ -103,8 +103,8 @@ final class MusicPatchNode extends IntrusiveNode {
                 stackIn_19_0 = ArchiveIndex.field_c.length;
               }
               var7 = stackIn_19_0;
-              if (kj.field_c.length < ec.field_d.length) {
-                stackIn_22_0 = ec.field_d.length;
+              if (kj.field_c.length < TextValidationResult.field_d.length) {
+                stackIn_22_0 = TextValidationResult.field_d.length;
               } else {
                 stackIn_22_0 = kj.field_c.length;
               }
@@ -144,7 +144,7 @@ final class MusicPatchNode extends IntrusiveNode {
               var9 = stackIn_45_0;
               var1_int = var1_int + FullscreenStatusDialog.field_ab;
               if (var9 != null) {
-                var9.drawFrame(var7Lifetime1 + (se.field_j << 1), var8Lifetime1 - se.field_j, lm.field_d + (dc.field_b << 1), 0, var1_int);
+                var9.drawFrame(var7Lifetime1 + (BattleIndicator.field_j << 1), var8Lifetime1 - BattleIndicator.field_j, lm.field_d + (dc.field_b << 1), 0, var1_int);
               }
               var1_int = var1_int + dc.field_b;
             }

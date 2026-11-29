@@ -41,7 +41,7 @@ final class lk {
             var1 = QuickChatPhrase.field_s.getAccountIdentifier(false);
           }
           if (var1.length() == 0) {
-            var1 = EditableTextField.g((byte) 123);
+            var1 = EditableTextField.getRegistrationAgreementText((byte) 123);
           }
           if (var1.length() == 0) {
             var1 = AchievementNotification.field_k;
@@ -54,7 +54,7 @@ final class lk {
           var1Lifetime1 = QuickChatPhrase.field_s.getAccountIdentifier(false);
         }
         if (var1Lifetime1.length() == 0) {
-          var1Lifetime1 = EditableTextField.g((byte) 123);
+          var1Lifetime1 = EditableTextField.getRegistrationAgreementText((byte) 123);
         }
         if (var1Lifetime1.length() == 0) {
           var1Lifetime1 = AchievementNotification.field_k;

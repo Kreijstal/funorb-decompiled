@@ -45,7 +45,7 @@ final class bb {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findNoticeMenuItemAt(int param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -68,7 +68,7 @@ final class bb {
               var6 = bb.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var3_int]);
               var7 = -(var6 >> 1) + HighscoreQuery.field_r;
               var4 = var4 + FullscreenStatusDialog.field_ab;
-              if (WidgetContainer.a(var7 - se.field_j, var4, param2, (byte) 76, param1, var6 + (se.field_j << 1), (dc.field_b << 1) + lm.field_d)) {
+              if (WidgetContainer.a(var7 - BattleIndicator.field_j, var4, param2, (byte) 76, param1, var6 + (BattleIndicator.field_j << 1), (dc.field_b << 1) + lm.field_d)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }
@@ -88,21 +88,21 @@ final class bb {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearNoticeMenuStatics(int param0) {
         field_h = null;
         field_f = null;
         if (param0 != -1) {
-          bb.a(97, 79, 46);
+          bb.findNoticeMenuItemAt(97, 79, 46);
         }
     }
 
-    final static void a(Archive param0, int param1, int param2, PcmStreamMixer param3) {
+    final static void initializeStartupLogo(Archive param0, int param1, int param2, PcmStreamMixer param3) {
         try {
           IntrusiveNode.field_e = BitPacketBuffer.getTicksPerSecond((byte) -127) * param2 / 1000;
           StartupMesh.decodeStartupLogoAudio((byte) 51, param0);
           IsaacCipher.loadStartupLogoMeshesAndMaterials(-28664, param0);
           if (param1 >= -60) {
-            bb.a(2);
+            bb.clearNoticeMenuStatics(2);
           }
           ik.a(param0, (byte) 100);
           GuestPlayConfirmationForm.f((byte) -75);
@@ -113,16 +113,16 @@ final class bb {
         }
     }
 
-    final static void b(int param0) {
+    final static void resetArchiveConnectionErrors(int param0) {
         StandardContentDialog.field_kb.field_i = 0;
         if (param0 != 3287) {
           PcmStreamMixer var2 = (PcmStreamMixer) null;
-          bb.a((Archive) null, 113, -67, (PcmStreamMixer) null);
+          bb.initializeStartupLogo((Archive) null, 113, -67, (PcmStreamMixer) null);
         }
         StandardContentDialog.field_kb.field_l = 0;
     }
 
-    final static java.net.URL a(byte param0, java.net.URL param1, java.applet.Applet param2) {
+    final static java.net.URL applyAppletSessionSettingsToUrl(byte param0, java.net.URL param1, java.applet.Applet param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_10_0 = null;
@@ -136,7 +136,7 @@ final class bb {
           var3 = null;
           var4 = null;
           if (param0 < 105) {
-            bb.b(96);
+            bb.resetArchiveConnectionErrors(96);
           }
           if (null != va.field_g &&
             !va.field_g.equals(param2.getParameter("settings"))) {

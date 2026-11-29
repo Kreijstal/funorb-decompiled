@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cc extends IntrusiveNode {
+final class CampaignSaveRequest extends IntrusiveNode {
     static String field_l;
     byte[] field_h;
     static Sprite[] field_i;
@@ -21,7 +21,7 @@ final class cc extends IntrusiveNode {
         field_j = null;
     }
 
-    cc(byte[] param0) {
+    CampaignSaveRequest(byte[] param0) {
         try {
           this.field_h = param0;
         } catch (RuntimeException runtimeException) {

@@ -72,7 +72,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 var6.addActionButton(9, GrowableIntArray.field_b, (byte) -111);
               } else {
                 if (param2 == 9) {
-                  var6.addListenerButton((byte) 23, (WidgetEventListener) (this), ec.field_c);
+                  var6.addListenerButton((byte) 23, (WidgetEventListener) (this), TextValidationResult.field_c);
                 }
               }
             } else {
@@ -107,7 +107,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var6_int = 37 / ((-5 - param4) / 57);
           if (!this.field_jb) {
-            nl.a((byte) 8, "tochangedisplayname.ws", dg.a(false));
+            nl.openAppletRelativePage((byte) 8, "tochangedisplayname.ws", dg.a(false));
             return;
           }
           NineSliceFrame.setAccountWorkflowState(3, (byte) 1);

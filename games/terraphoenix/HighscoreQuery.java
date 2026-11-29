@@ -174,7 +174,7 @@ final class HighscoreQuery extends IntrusiveNode {
                   var24Lifetime1Lifetime1 = param0.field_Q[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param0.field_i[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_w[var23Lifetime2];
-                  ec.field_a[var23Lifetime2] = var9 + (var12 * var24Lifetime1Lifetime1 + var15 * var25Lifetime1Lifetime1 + var18 * var26Lifetime1Lifetime1 >> 16);
+                  TextValidationResult.field_a[var23Lifetime2] = var9 + (var12 * var24Lifetime1Lifetime1 + var15 * var25Lifetime1Lifetime1 + var18 * var26Lifetime1Lifetime1 >> 16);
                   MapTile.field_f[var23Lifetime2] = (var26Lifetime1Lifetime1 * var19 + (var24Lifetime1Lifetime1 * var13 + var25Lifetime1Lifetime1 * var16) >> 16) + var10;
                   lm.field_a[var23Lifetime2] = (var26Lifetime1Lifetime1 * var20 + (var14 * var24Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var17) >> 16) + var11;
                   var24Lifetime1Lifetime1 = param0.field_c[var23Lifetime2];

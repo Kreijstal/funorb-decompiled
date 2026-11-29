@@ -6,7 +6,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     boolean field_x;
     static oa field_w;
     boolean field_C;
-    static rh field_u;
+    static QuickChatParameterType field_u;
     static int field_v;
     static String field_y;
     static String field_s;
@@ -14,7 +14,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     static boolean field_r;
     static String field_t;
     static AdminCheatOverlay[] field_B;
-    static rh field_z;
+    static QuickChatParameterType field_z;
     static String field_q;
 
     public static void a(boolean param0) {
@@ -72,9 +72,9 @@ abstract class ArchiveRequest extends DualLinkNode {
         field_y = "As you are under 13, we won't save your email address on our systems. Your email address will still be used to log in, but you won't recieve any emails from Jagex. For more information, please check the relevant parts of our <%0><hotspot=0>Terms and Conditions</hotspot><%1> and <%0><hotspot=1>Privacy Policy</hotspot><%1>.";
         field_s = "OBJECTIVE FAILED";
         field_t = "Undo troop placement";
-        field_u = new rh(4, 1, 1, 1);
+        field_u = new QuickChatParameterType(4, 1, 1, 1);
         field_B = new AdminCheatOverlay[]{new AdminCheatOverlay(0), new AdminCheatOverlay(1), new AdminCheatOverlay(2), new AdminCheatOverlay(3), new AdminCheatOverlay(4), new AdminCheatOverlay(5), new AdminCheatOverlay(6), new AdminCheatOverlay(7), new AdminCheatOverlay(8)};
-        field_z = new rh(1, 2, 2, 0);
+        field_z = new QuickChatParameterType(1, 2, 2, 0);
         field_q = "Reload ";
     }
 }

@@ -70,7 +70,7 @@ final class kj implements WidgetActionListener {
             PcmResampler.field_e = bj.a(new CharSequence[]{(CharSequence) ((Object) PcmResampler.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) mm.field_h)}, (byte) -103);
           }
           LoginCredentials.field_b.closeDialog((byte) -126);
-          RichTextWidget.a(param0 ^ -24476);
+          RichTextWidget.showPostLoginMessageDialog(param0 ^ -24476);
           return;
         }
         field_b = (PcmStreamMixer) null;
@@ -89,7 +89,7 @@ final class kj implements WidgetActionListener {
             PcmResampler.field_e = bj.a(new CharSequence[]{(CharSequence) ((Object) PcmResampler.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) mm.field_h)}, (byte) -103);
           }
           LoginCredentials.field_b.closeDialog((byte) -126);
-          RichTextWidget.a(param0 ^ -24476);
+          RichTextWidget.showPostLoginMessageDialog(param0 ^ -24476);
         }
     }
 

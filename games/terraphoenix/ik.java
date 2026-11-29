@@ -31,7 +31,7 @@ final class ik {
           int var5 = -112 % ((param1 + 32) / 48);
           var2.drawOpaque(0, -AchievementNotification.field_l.field_t);
           ValidatedTextField.field_Y.field_v = AchievementNotification.field_l.field_t;
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ik.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

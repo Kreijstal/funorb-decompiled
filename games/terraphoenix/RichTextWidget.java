@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class RichTextWidget extends InteractiveWidget {
-    static rh field_K;
+    static QuickChatParameterType field_K;
     static String field_L;
     static int field_P;
     private TextHotspotBounds field_N;
@@ -52,7 +52,7 @@ class RichTextWidget extends InteractiveWidget {
         var6 = Terraphoenix.field_V;
         var4 = (TextHotspotBounds) (this.field_R.beginBackward(9272));
         if (param0 != 2) {
-          field_K = (rh) null;
+          field_K = (QuickChatParameterType) null;
         }
         while (var4 != null) {
           var5 = var4;
@@ -70,7 +70,7 @@ class RichTextWidget extends InteractiveWidget {
         return null;
     }
 
-    final static void g(int param0) {
+    final static void initializeEquipmentDefinitions(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -78,7 +78,7 @@ class RichTextWidget extends InteractiveWidget {
         var2 = Terraphoenix.field_V;
         try {
           for (var1_int = param0; 21 > var1_int; var1_int++) {
-            od.field_c[var1_int] = new re(var1_int);
+            od.field_c[var1_int] = new EquipmentDefinition(var1_int);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -118,7 +118,7 @@ class RichTextWidget extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 2) {
-            RichTextWidget.a(103);
+            RichTextWidget.showPostLoginMessageDialog(103);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -135,7 +135,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0) {
+    final static void showPostLoginMessageDialog(int param0) {
         if (param0 != -24517) {
           field_L = (String) null;
         }
@@ -225,7 +225,7 @@ class RichTextWidget extends InteractiveWidget {
 
     String getTooltipText(int param0) {
         if (param0 <= 70) {
-          field_K = (rh) null;
+          field_K = (QuickChatParameterType) null;
         }
         if (this.field_N == null) {
           return null;
@@ -279,16 +279,16 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    public static void h(int param0) {
+    public static void clearWidgetSharedResources(int param0) {
         field_L = null;
         if (param0 != -32015) {
-          RichTextWidget.a(true, false, -10, (byte) -18, -113);
+          RichTextWidget.openStartupArchive(true, false, -10, (byte) -18, -113);
         }
         field_O = null;
         field_K = null;
     }
 
-    final static Archive a(boolean param0, boolean param1, int param2, byte param3, int param4) {
+    final static Archive openStartupArchive(boolean param0, boolean param1, int param2, byte param3, int param4) {
         if (param3 != 62) {
           field_L = (String) null;
         }
@@ -309,6 +309,6 @@ class RichTextWidget extends InteractiveWidget {
     static {
         field_L = "Orb coins: <%0>";
         field_O = new String[]{"Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"};
-        field_K = new rh(0, 2, 2, 1);
+        field_K = new QuickChatParameterType(0, 2, 2, 1);
     }
 }

@@ -76,17 +76,17 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract im getValidationStatus(String param0, int param1);
 
-    final static rh a(byte param0, int param1) {
-        rh[] var2;
+    final static QuickChatParameterType a(byte param0, int param1) {
+        QuickChatParameterType[] var2;
         int var3;
         int var4;
-        rh[] var5;
+        QuickChatParameterType[] var5;
         var4 = Terraphoenix.field_V;
         var5 = ResearchScreen.getQuickChatParameterTypes(param0 ^ -71);
         var2 = var5;
         var3 = 0;
         if (param0 != 33) {
-          return (rh) null;
+          return (QuickChatParameterType) null;
         }
         while (var3 < var5.length) {
           if (param1 == var5[var3].field_e) {

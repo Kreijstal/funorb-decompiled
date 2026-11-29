@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class BitPacketBuffer extends PacketBuffer {
-    static rh field_n;
+    static QuickChatParameterType field_n;
     private int field_o;
-    static rh field_p;
+    static QuickChatParameterType field_p;
     static int field_r;
     private IsaacCipher field_m;
     static String field_q;
@@ -12,7 +12,7 @@ final class BitPacketBuffer extends PacketBuffer {
     public static void clearStaticReferences(int param0) {
         field_p = null;
         if (param0 >= -104) {
-          field_n = (rh) null;
+          field_n = (QuickChatParameterType) null;
         }
         field_q = null;
         field_n = null;
@@ -67,7 +67,7 @@ final class BitPacketBuffer extends PacketBuffer {
 
     final static int getTicksPerSecond(byte param0) {
         if (param0 > -124) {
-          field_p = (rh) null;
+          field_p = (QuickChatParameterType) null;
         }
         return (int)(1000000000L / dm.field_f);
     }
@@ -101,7 +101,7 @@ final class BitPacketBuffer extends PacketBuffer {
         for (var2 = param0; var2 < kf.field_b; var2++) {
           var3 = ArchiveRequest.field_p[var2] * MidiNoteMask.field_m[var2];
           var21 = qc.field_b[var2];
-          if (!aa.field_k[var2]) {
+          if (!RasterStateSnapshot.field_k[var2]) {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var3 > var6; var6++) {
@@ -208,9 +208,9 @@ final class BitPacketBuffer extends PacketBuffer {
     }
 
     static {
-        field_n = new rh(8, 0, 4, 1);
+        field_n = new QuickChatParameterType(8, 0, 4, 1);
         field_r = -1;
-        field_p = new rh(7, 0, 1, 1);
+        field_p = new QuickChatParameterType(7, 0, 1, 1);
         field_q = "Create a free account to save your game.<br>Saved games can be continued from the title menu.<br><br><col=ff0000>If you do not save your game, your progress will be lost when you leave.";
     }
 }

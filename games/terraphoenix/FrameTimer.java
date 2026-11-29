@@ -10,13 +10,13 @@ abstract class FrameTimer {
     static String field_b;
     static TooltipTheme field_c;
     static BinaryBitmapFont field_f;
-    static ec field_a;
+    static TextValidationResult field_a;
 
     abstract void resetTiming(int param0);
 
     final int waitAndCountTicks(long param0, int param1) {
         if (param1 >= -45) {
-          field_a = (ec) null;
+          field_a = (TextValidationResult) null;
         }
         long var4 = this.getDelayMillis(120);
         if (var4 > 0L) {
@@ -74,7 +74,7 @@ abstract class FrameTimer {
             if (0 > var2_int) {
               WidgetContainer.g(-17464);
             } else {
-              if (30000L >= IterableNodeHashTable.b(1)) {
+              if (30000L >= IterableNodeHashTable.getGameConnectionElapsedMillis(1)) {
                 return false;
               }
               WidgetContainer.g(-17464);
@@ -97,7 +97,7 @@ abstract class FrameTimer {
         int var3 = 0;
         int var4 = Terraphoenix.field_V;
         Sprite var1 = new Sprite(540, 140);
-        IntrusiveNodeHashTable.a(1, var1);
+        IntrusiveNodeHashTable.pushSpriteRenderTarget(1, var1);
         RasterViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         if (!param0) {
@@ -113,7 +113,7 @@ abstract class FrameTimer {
           }
           s.field_a.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          MessageKeys.a(!param0 ? true : false);
+          MessageKeys.popRasterState(!param0 ? true : false);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "vc.M(" + param0 + ')');
         }

@@ -84,7 +84,7 @@ final class qc {
         String stackIn_33_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (NameSuggestionsPanel.a(param1, true)) {
+          if (NameSuggestionsPanel.containsNonAsciiAlphanumeric(param1, true)) {
             return false;
           }
           if (DisplayMode.isRepeatedCharacterString((byte) -77, param1)) {

@@ -6,7 +6,7 @@ final class nl {
     static int field_a;
     static int field_b;
 
-    final static CoverageBitmapFont a(Archive param0, Archive param1, byte param2, int param3, int param4) {
+    final static CoverageBitmapFont loadBitmapFontById(Archive param0, Archive param1, byte param2, int param3, int param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         CoverageBitmapFont stackIn_5_0 = null;
@@ -48,7 +48,7 @@ final class nl {
         }
     }
 
-    final static void a(byte param0, String param1, java.applet.Applet param2) {
+    final static void openAppletRelativePage(byte param0, String param1, java.applet.Applet param2) {
         try {
           int var3_int = 0;
           java.net.URL var4 = null;
@@ -64,7 +64,7 @@ final class nl {
             try {
               var3_int = -19 / ((param0 + 28) / 32);
               var4 = new java.net.URL(param2.getCodeBase(), param1);
-              var4 = bb.a((byte) 119, var4, param2);
+              var4 = bb.applyAppletSessionSettingsToUrl((byte) 119, var4, param2);
               PcmResampler.a(param2, true, var4.toString(), 0);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -102,7 +102,7 @@ final class nl {
         if (param0 >= 72) {
           ArchiveRequest.field_B[bk.getSelectedVisibleMenuIndex(23196)].a(0, 0, 102);
           SoftwareRasterizer.drawRectangleOutline(0, 74, 640, 406, 16777215);
-          aa.field_j.draw(120, 76);
+          RasterStateSnapshot.field_j.draw(120, 76);
           if (DisplayMode.field_j >= 120 &&
             MouseWheelInput.field_b >= 76 &&
             220 >= DisplayMode.field_j) {
@@ -181,7 +181,7 @@ final class nl {
         nl.a(105);
         ArchiveRequest.field_B[bk.getSelectedVisibleMenuIndex(23196)].a(0, 0, 102);
         SoftwareRasterizer.drawRectangleOutline(0, 74, 640, 406, 16777215);
-        aa.field_j.draw(120, 76);
+        RasterStateSnapshot.field_j.draw(120, 76);
         if (DisplayMode.field_j < 120) {
           if (ArchiveRequest.field_B[7].field_d) {
             DiskCacheWorker.field_e.draw(20, 76);

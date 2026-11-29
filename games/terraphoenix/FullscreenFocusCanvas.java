@@ -27,7 +27,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static void queueBattleIndicator(se param0, int param1) {
+    final static void queueBattleIndicator(BattleIndicator param0, int param1) {
         try {
           p.field_a[RichTextLayout.field_t] = param0;
           RichTextLayout.field_t = RichTextLayout.field_t + 1;

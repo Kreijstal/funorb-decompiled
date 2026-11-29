@@ -304,7 +304,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         return var2Lifetime1;
     }
 
-    final static void a(int param0, cc param1, int param2) {
+    final static void a(int param0, CampaignSaveRequest param1, int param2) {
         int var4 = 0;
         BitPacketBuffer var5 = TextFieldValidator.field_l;
         BitPacketBuffer var3 = var5;

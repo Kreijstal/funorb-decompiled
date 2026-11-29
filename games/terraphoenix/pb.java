@@ -6,7 +6,7 @@ final class pb {
     static String field_c;
     static int field_b;
 
-    final static Sprite[] a(int param0, boolean param1, int param2, Archive param3) {
+    final static Sprite[] loadSpriteFramesById(int param0, boolean param1, int param2, Archive param3) {
         RuntimeException var4 = null;
         Sprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -18,7 +18,7 @@ final class pb {
             return null;
           }
           if (param1) {
-            pb.a((byte) 72);
+            pb.getActiveAccountName((byte) 72);
           }
           stackIn_6_0 = dj.c(-9);
           return stackIn_6_0;
@@ -36,7 +36,7 @@ final class pb {
         }
     }
 
-    final static String a(byte param0) {
+    final static String getActiveAccountName(byte param0) {
         if (IsaacCipher.field_f == SectorCacheStore.field_d) {
           return ra.field_m;
         }
@@ -46,17 +46,17 @@ final class pb {
         if (pe.field_a == SectorCacheStore.field_d) {
           return DualLinkNode.field_l;
         }
-        if (FrameTimer.field_a.a(param0 ^ 78)) {
+        if (FrameTimer.field_a.hasValidationResponse(param0 ^ 78)) {
           return VerticalScrollbar.field_Hb;
         }
         return DualLinkNode.field_l;
     }
 
-    public static void a(int param0) {
+    public static void clearRasterSnapshotPool(int param0) {
         field_c = null;
         field_a = null;
         if (param0 != -22970) {
-          pb.a((byte) -7);
+          pb.getActiveAccountName((byte) -7);
         }
     }
 

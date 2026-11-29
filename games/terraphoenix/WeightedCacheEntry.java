@@ -12,7 +12,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
     abstract boolean isSoftReference(int param0);
 
     final static void a(BattleState param0, int param1, int param2, int param3) {
-        se dupTemp$0 = null;
+        BattleIndicator dupTemp$0 = null;
         int stackIn_61_0 = 0;
         int stackIn_64_0 = 0;
         int stackIn_67_0 = 0;
@@ -224,12 +224,12 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                         if (var9Lifetime1 != 4 &&
                           7 != var9Lifetime1 &&
                           var9Lifetime1 != 8) {
-                          rh.field_b[var9Lifetime1].drawAdditive(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e, 128);
+                          QuickChatParameterType.field_b[var9Lifetime1].drawAdditive(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e, 128);
                           break regionExit2;
                         }
                       }
                     }
-                    rh.field_b[var9Lifetime1].draw(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e);
+                    QuickChatParameterType.field_b[var9Lifetime1].draw(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e);
                   }
                 }
                 if (((p.field_a[var4_intLifetime1].field_d == param0.field_q)) &&
@@ -260,10 +260,10 @@ abstract class WeightedCacheEntry extends DualLinkNode {
               if (DefaultTextWidgetRenderer.field_o) {
                 if (var5Lifetime1 != 0 && (param0.field_q == null ||
                   !param0.map.hasUnitLineOfSight((byte) -93, param0.field_q, p.field_a[var4_intLifetime1].field_d))) {
-                  rh.field_b[p.field_a[var4_intLifetime1].field_b].drawAdditive(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e, 128);
+                  QuickChatParameterType.field_b[p.field_a[var4_intLifetime1].field_b].drawAdditive(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e, 128);
                   break regionExit1;
                 }
-                rh.field_b[p.field_a[var4_intLifetime1].field_b].draw(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e);
+                QuickChatParameterType.field_b[p.field_a[var4_intLifetime1].field_b].draw(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e);
                 if (param0.field_q != null &&
                   param0.map.hasUnitLineOfSight((byte) -93, param0.field_q, p.field_a[var4_intLifetime1].field_d)) {
                   SoftwareRasterizer.drawCircleOutline(16 + p.field_a[var4_intLifetime1].field_f, 16 + p.field_a[var4_intLifetime1].field_e, 16, 16711680);
@@ -273,10 +273,10 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             }
             if (DefaultTextWidgetRenderer.field_o) {
               if (var8Lifetime1 == 1) {
-                rh.field_b[9].draw(p.field_a[var4_intLifetime1].field_f, -8 + p.field_a[var4_intLifetime1].field_e);
+                QuickChatParameterType.field_b[9].draw(p.field_a[var4_intLifetime1].field_f, -8 + p.field_a[var4_intLifetime1].field_e);
               }
               if (var8Lifetime1 == -1) {
-                rh.field_b[10].draw(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e + 8);
+                QuickChatParameterType.field_b[10].draw(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e + 8);
               }
             }
             if ((!(2 < p.field_a[var4_intLifetime1].field_b) ||
@@ -388,7 +388,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
     final static int c(int param0) {
         i.field_a.pollArchiveSources(param0);
         if (!StandardContentDialog.field_kb.pollNetwork(true)) {
-          return SquadMemberProfile.a(param0 ^ -108);
+          return SquadMemberProfile.pollArchiveConnection(param0 ^ -108);
         }
         return 0;
     }

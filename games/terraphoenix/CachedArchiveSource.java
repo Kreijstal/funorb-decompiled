@@ -273,7 +273,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
           if (ig.field_e == null) {
             if (RichTextWidget.field_Q) {
-              if (30000L < IterableNodeHashTable.b(1)) {
+              if (30000L < IterableNodeHashTable.getGameConnectionElapsedMillis(1)) {
                 AsyncUrlDownload.field_d = WeightedObjectCache.field_f;
               } else {
                 AsyncUrlDownload.field_d = RegistrationAgreementPane.field_I;

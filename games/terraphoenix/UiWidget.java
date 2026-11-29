@@ -23,9 +23,9 @@ class UiWidget extends IntrusiveNode {
     int x;
     String text;
 
-    final static ec b(String param0, int param1) {
+    final static TextValidationResult b(String param0, int param1) {
         RuntimeException var2 = null;
-        ec stackIn_3_0 = null;
+        TextValidationResult stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -34,7 +34,7 @@ class UiWidget extends IntrusiveNode {
           if (param1 != 20) {
             UiWidget.resetStaticState(true);
           }
-          stackIn_3_0 = new ec(param0);
+          stackIn_3_0 = new TextValidationResult(param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

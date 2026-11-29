@@ -28,7 +28,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9 = Terraphoenix.field_V;
         int var2 = this.height >> 1;
         Sprite var3 = new Sprite(var2, this.height);
-        IntrusiveNodeHashTable.a(1, var3);
+        IntrusiveNodeHashTable.pushSpriteRenderTarget(1, var3);
         for (var4 = param0; var4 < this.height; var4++) {
           for (var5 = 0; var5 < var2; var5++) {
             var6 = (double)var5 * (double)var5 / (double)((this.height - var4) * var4);
@@ -40,7 +40,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 16 | (var8 | var8 << 8));
           }
         }
-        MessageKeys.a(false);
+        MessageKeys.popRasterState(false);
         return var3;
     }
 
@@ -58,7 +58,7 @@ final class StripedProgressWidget extends UiWidget {
         if (65536 > this.field_M) {
           TextFieldValidator.a(var5 + this.width, var6, 16105, var6 + this.height, (this.field_M * this.width >> 16) + var5);
           this.drawStripeTexture(this.field_D[1], var6, var5, -1);
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
         }
     }
 
@@ -83,7 +83,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        IntrusiveNodeHashTable.a(1, var14);
+        IntrusiveNodeHashTable.pushSpriteRenderTarget(1, var14);
         int var5 = this.height >> 1;
         if (param1 != -27888) {
           return (Sprite) null;
@@ -103,7 +103,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(this.field_K + var7, var6, this.field_K, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(var7 - this.field_K, var6, this.field_K, var12Lifetime1);
         }
-        MessageKeys.a(false);
+        MessageKeys.popRasterState(false);
         return var14;
     }
 
@@ -129,23 +129,23 @@ final class StripedProgressWidget extends UiWidget {
           for (var6 = -this.field_A + param2; var6 < var5_int; var6 = var6 + param0.field_r) {
             param0.draw(var6, param1);
           }
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           if (SoftwareRasterizer.field_b <= param2 + this.field_C.field_r) {
-            IntrusiveNodeHashTable.a(1, this.field_I);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, this.field_I);
             param0.draw(-this.field_A, 0);
             param0.draw(2 * this.field_K - this.field_A, 0);
             this.field_z.drawMultiply(0, 0);
-            MessageKeys.a(false);
+            MessageKeys.popRasterState(false);
             this.field_I.draw(param2, param1);
           }
           if (SoftwareRasterizer.field_f >= -this.field_C.field_r + var5_int) {
-            IntrusiveNodeHashTable.a(1, this.field_I);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, this.field_I);
             for (var7 = -this.field_C.field_r + (this.width + this.field_A); 2 * this.field_K < var7; var7 = var7 - 2 * this.field_K) {
             }
             param0.draw(-var7, 0);
             param0.draw(-var7 + this.field_K * 2, 0);
             this.field_C.drawMultiply(0, 0);
-            MessageKeys.a(false);
+            MessageKeys.popRasterState(false);
             this.field_I.draw(-this.field_C.field_r + var5_int, param1);
             return;
           }

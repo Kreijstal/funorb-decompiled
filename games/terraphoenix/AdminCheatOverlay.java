@@ -147,13 +147,13 @@ final class AdminCheatOverlay {
                     param0 = 320;
                     param0 = 64;
                     param2 += 64;
-                    rh.field_b[5].draw(32, param2 - 16);
+                    QuickChatParameterType.field_b[5].draw(32, param2 - 16);
                     sj.a(16777215, 20, param2, 608, 14, param0, DialogMessagePane.field_M[1], 0);
                     param2 += 64;
-                    rh.field_b[7].draw(32, -16 + param2);
+                    QuickChatParameterType.field_b[7].draw(32, -16 + param2);
                     sj.a(16777215, 20, param2, 608, 14, param0, DialogMessagePane.field_M[2], 0);
                     param2 += 64;
-                    rh.field_b[8].draw(32, param2 - 16);
+                    QuickChatParameterType.field_b[8].draw(32, param2 - 16);
                     sj.a(16777215, param1 + 20, param2, 608, 14, param0, DialogMessagePane.field_M[3], 0);
                   } else {
                     if (var5 != 6) {
@@ -266,22 +266,22 @@ final class AdminCheatOverlay {
                   param0 = 96;
                   param2 += 48;
                   sj.a(16777215, 20, param2, 610, 14, param0, MessageKeys.field_a[1], 0);
-                  rh.field_b[11].draw(32, param2 - 16);
+                  QuickChatParameterType.field_b[11].draw(32, param2 - 16);
                   param2 += 48;
-                  rh.field_b[0].draw(32, param2 - 16);
+                  QuickChatParameterType.field_b[0].draw(32, param2 - 16);
                   sj.a(16777215, 20, param2, 608, 14, param0, MessageKeys.field_a[2], 0);
                   param2 += 48;
-                  rh.field_b[1].draw(32, param2 - 16);
+                  QuickChatParameterType.field_b[1].draw(32, param2 - 16);
                   sj.a(16777215, 20, param2, 608, 14, param0, MessageKeys.field_a[3], 0);
                   param2 += 48;
-                  rh.field_b[3].draw(32, -16 + param2);
+                  QuickChatParameterType.field_b[3].draw(32, -16 + param2);
                   sj.a(16777215, 20, param2, 608, 14, param0, MessageKeys.field_a[4], 0);
                   param2 += 48;
-                  rh.field_b[6].draw(32, -16 + param2);
+                  QuickChatParameterType.field_b[6].draw(32, -16 + param2);
                   sj.a(16777215, 20, param2, 608, 14, param0, MessageKeys.field_a[5], 0);
                   param2 += 48;
-                  rh.field_b[9].draw(32, -16 + param2);
-                  rh.field_b[10].draw(32, 4 + param2);
+                  QuickChatParameterType.field_b[9].draw(32, -16 + param2);
+                  QuickChatParameterType.field_b[10].draw(32, 4 + param2);
                   param2 += 16;
                   sj.a(16777215, 20, param2, 608, 14, param0, MessageKeys.field_a[6], 0);
                 }

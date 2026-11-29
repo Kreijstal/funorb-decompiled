@@ -13,11 +13,11 @@ final class df extends InteractiveWidget {
         RuntimeException var2 = null;
         var3 = Terraphoenix.field_V;
         try {
-          re.a(pb.field_b, (byte) -26, ok.field_j, StripedProgressWidget.field_L, true, 0, param1);
+          EquipmentDefinition.a(pb.field_b, (byte) -26, ok.field_j, StripedProgressWidget.field_L, true, 0, param1);
           for (var2_int = param0; var2_int < pb.field_b; var2_int++) {
             pf.field_b[var2_int + param1] = var2_int;
           }
-          re.a(pb.field_b + param1, (byte) -117, ClientException.field_d, WidgetStyleLayer.field_a, false, param1, param1 + param1);
+          EquipmentDefinition.a(pb.field_b + param1, (byte) -117, ClientException.field_d, WidgetStyleLayer.field_a, false, param1, param1 + param1);
           if (pb.field_b > param1) {
             pb.field_b = param1;
           }

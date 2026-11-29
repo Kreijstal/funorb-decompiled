@@ -5,7 +5,7 @@ final class oe {
     static int field_c;
     private Archive field_e;
     static String field_a;
-    static rh field_d;
+    static QuickChatParameterType field_d;
     static String[] field_b;
     private Archive field_g;
     private WeightedObjectCache field_f;
@@ -91,7 +91,7 @@ final class oe {
     static {
         field_b = new String[]{"£3.20", "€4.25", "US$ 5.00", "Can$ 4.95", "Aus$ 6.50", "Krn 29.95", "", "Rp 160", "Rng 17.95", "NZ$ 7.95", "SG$ 6.95", "Krn 44.95", "R$ 7,00"};
         field_c = 100;
-        field_d = new rh(9, 0, 4, 1);
+        field_d = new QuickChatParameterType(9, 0, 4, 1);
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */

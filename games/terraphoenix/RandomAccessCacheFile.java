@@ -169,9 +169,9 @@ final class RandomAccessCacheFile {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {
-            decompiledFrameRemainder0 = !(param1.equals(cc.field_j));
+            decompiledFrameRemainder0 = !(param1.equals(CampaignSaveRequest.field_j));
           } else {
-            decompiledFrameRemainder0 = (null == cc.field_j);
+            decompiledFrameRemainder0 = (null == CampaignSaveRequest.field_j);
           }
           if (decompiledFrameRemainder0) {
             if (!ArchiveProvider.field_c) {
@@ -210,7 +210,7 @@ final class RandomAccessCacheFile {
             lb.field_b = BrowserCookieSupport.field_a;
             ea.field_m = BufferedSocket.field_k;
           }
-          cc.field_j = param1;
+          CampaignSaveRequest.field_j = param1;
           BrowserCookieSupport.field_a = -1;
           var2_intLifetime1 = 92 / ((param0 + 28) / 44);
           if (ArchiveProvider.field_c &&
@@ -300,7 +300,7 @@ final class RandomAccessCacheFile {
           MidiNoteMask.field_m = new int[kf.field_b];
           DropTargetWidgetContainer.field_K = new int[kf.field_b];
           ConfirmedEmailAvailabilityValidator.field_s = new int[kf.field_b];
-          aa.field_k = new boolean[kf.field_b];
+          RasterStateSnapshot.field_k = new boolean[kf.field_b];
           qc.field_b = new byte[kf.field_b][];
           ArchiveRequest.field_p = new int[kf.field_b];
           var18.position = param0.length + (-7 - kf.field_b * 8);
@@ -389,7 +389,7 @@ final class RandomAccessCacheFile {
                 }
               }
             }
-            aa.field_k[var4Lifetime5] = var10 != 0;
+            RasterStateSnapshot.field_k[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -100,11 +100,11 @@ final class SquadEquipmentScreen {
         if (SectorCacheStore.field_d == IsaacCipher.field_f) {
           return oe.field_a;
         }
-        if (!FrameTimer.field_a.a(-113)) {
-          return FrameTimer.field_a.b(-123);
+        if (!FrameTimer.field_a.hasValidationResponse(-113)) {
+          return FrameTimer.field_a.getSubmittedText(-123);
         }
         if (pe.field_a == SectorCacheStore.field_d) {
-          return FrameTimer.field_a.b(-121);
+          return FrameTimer.field_a.getSubmittedText(-121);
         }
         return VerticalScrollbar.field_Hb;
     }
@@ -349,14 +349,14 @@ final class SquadEquipmentScreen {
                 SoftwareRasterizer.intersectClip(59 + this.field_f, 2 + var4, this.field_f + 321, var4 + 66);
                 if (var6 != 5 &&
                   11 != var6) {
-                  cc.field_i[var6].a(192, 128, 164 + this.field_f, 50 + (var4 + 2), (byte) 21);
+                  CampaignSaveRequest.field_i[var6].a(192, 128, 164 + this.field_f, 50 + (var4 + 2), (byte) 21);
                 } else {
                   var7 = 0;
                   if (var6 == 5) {
                     var7 -= 10;
                   }
                   var8 = 4;
-                  cc.field_i[var6].a(192, 128, var7 + (this.field_f + 164) - 64, 50 + (var4 + 2 + var8), (byte) 21);
+                  CampaignSaveRequest.field_i[var6].a(192, 128, var7 + (this.field_f + 164) - 64, 50 + (var4 + 2 + var8), (byte) 21);
                 }
                 SoftwareRasterizer.setClip(this.field_f + 57, 84, this.field_f + 323, 364);
                 if (param1.field_I.field_a[var6] > 50) {
@@ -712,14 +712,14 @@ final class SquadEquipmentScreen {
             PcmPlayerPump.field_g[param1.field_nb[param1.field_qb].field_d].draw(10, -this.field_f + 9 + var4);
             Bzip2State.drawWrappedSquadLabel(120, 24, -this.field_f + 630, param1.field_nb[param1.field_qb].getRecruitNameWithRank(1), -this.field_f + 362, 88, 65280);
             if (param1.field_nb[param1.field_qb].field_b != null) {
-              var16 = cc.field_i[param1.field_nb[param1.field_qb].field_b.field_g];
+              var16 = CampaignSaveRequest.field_i[param1.field_nb[param1.field_qb].field_b.field_g];
               var9_ref_ci = var16;
               var10 = -(3 * var16.field_p / 4) + (-(3 * var16.field_r / 8) + 398);
               var11 = -(var16.field_v * 3 / 4) + 213 - 3 * var16.field_t / 8;
               var9_ref_ci.drawScaled(-this.field_f + var10, var11, 75, 150);
             }
             if (param1.field_nb[param1.field_qb].field_A != null) {
-              var17 = cc.field_i[param1.field_nb[param1.field_qb].field_A.field_g];
+              var17 = CampaignSaveRequest.field_i[param1.field_nb[param1.field_qb].field_A.field_g];
               var9_ref_ci = var17;
               var10 = -(var17.field_p * 3 / 4) + (-(3 * var17.field_r / 8) + 593);
               var11 = 194 - var17.field_t * 3 / 8 - 3 * var17.field_v / 4;
@@ -730,7 +730,7 @@ final class SquadEquipmentScreen {
               Bzip2State.field_a[param1.field_nb[param1.field_qb].field_m.field_f].drawScaled(-this.field_f + 453, 139, 87, 87);
             }
             if (null != param1.field_nb[param1.field_qb].field_i) {
-              var18 = cc.field_i[param1.field_nb[param1.field_qb].field_i.field_g].copy();
+              var18 = CampaignSaveRequest.field_i[param1.field_nb[param1.field_qb].field_i.field_g].copy();
               var18.rotateClockwise();
               var10 = -(var18.field_p * 3 / 4) + (597 - 3 * var18.field_r / 8);
               var11 = -(var18.field_v * 3 / 4) - 3 * var18.field_t / 8 + 297;

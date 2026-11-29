@@ -16,7 +16,7 @@ final class BattleState {
     BattleUnit[] units;
     int field_k;
     MissionResult field_e;
-    static rh field_l;
+    static QuickChatParameterType field_l;
     boolean field_M;
     BattleMessage field_n;
     private int field_z;
@@ -1525,7 +1525,7 @@ final class BattleState {
             DefaultTextWidgetRenderer.field_o = stackIn_66_0;
           }
           if (this.field_J &&
-            ~rh.field_c == ~param1 &&
+            ~QuickChatParameterType.field_c == ~param1 &&
             !this.field_q.field_S && (!ConfirmedEmailAvailabilityValidator.field_o ||
             11 <= this.field_B) && this.field_q.field_B == 0) {
             var3_int = this.field_q.getReadyModeActionCost(12384);
@@ -4032,12 +4032,12 @@ final class BattleState {
                   var7Lifetime1 == eg.field_p && (var8_ref_dl.field_z ||
                   !var8_ref_dl.field_d)) {
                   if (var8_ref_dl.field_v == 4) {
-                    rh.field_b[9].draw(-16 + var4Lifetime1, var6Lifetime1 + (-36 - 48 * var7Lifetime1));
-                    rh.field_b[9].draw(-16 + var4Lifetime1, var6Lifetime1 - 36 + (-(var7Lifetime1 * 48) + 8));
+                    QuickChatParameterType.field_b[9].draw(-16 + var4Lifetime1, var6Lifetime1 + (-36 - 48 * var7Lifetime1));
+                    QuickChatParameterType.field_b[9].draw(-16 + var4Lifetime1, var6Lifetime1 - 36 + (-(var7Lifetime1 * 48) + 8));
                   }
                   if (5 == var8_ref_dl.field_v) {
-                    rh.field_b[10].draw(-16 + var4Lifetime1, -(var7Lifetime1 * 48) - 36 + var6Lifetime1);
-                    rh.field_b[10].draw(var4Lifetime1 - 16, 8 + (var6Lifetime1 - (36 + var7Lifetime1 * 48)));
+                    QuickChatParameterType.field_b[10].draw(-16 + var4Lifetime1, -(var7Lifetime1 * 48) - 36 + var6Lifetime1);
+                    QuickChatParameterType.field_b[10].draw(var4Lifetime1 - 16, 8 + (var6Lifetime1 - (36 + var7Lifetime1 * 48)));
                   }
                 }
               }
@@ -4187,12 +4187,12 @@ final class BattleState {
                             if (this.field_q.field_Z.field_b.field_g != 17) {
                               break regionExit4;
                             }
-                            cc.field_i[17].a(192, 93, 367, 10 + (var8 + 36), (byte) 21);
+                            CampaignSaveRequest.field_i[17].a(192, 93, 367, 10 + (var8 + 36), (byte) 21);
                             if (var19 == 0) {
                               break regionExit4;
                             }
                           }
-                          cc.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, 383, var8 + 46, (byte) 21);
+                          CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, 383, var8 + 46, (byte) 21);
                           if (this.field_q.field_nb == var9_refLifetime2) {
                             SoftwareRasterizer.drawRectangleOutline(310, var8 + 10, 148, 73, 16777215);
                             if (this.field_L == 1) {
@@ -4285,12 +4285,12 @@ final class BattleState {
                         }
                         SoftwareRasterizer.setClip(stackIn_329_0, stackIn_329_1, stackIn_329_2, stackIn_329_3 + stackIn_329_4);
                         if (((EquipmentInstance) (var9_refLifetime2)).field_g == 0) {
-                          cc.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 81, var8 + 46, (byte) 21);
+                          CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 81, var8 + 46, (byte) 21);
                           if (var19 != 0) {
-                            cc.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
+                            CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
                           }
                         } else {
-                          cc.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
+                          CampaignSaveRequest.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
                         }
                         SoftwareRasterizer.resetClip();
                         if (var9_refLifetime2 == this.field_q.field_nb) {
@@ -4357,7 +4357,7 @@ final class BattleState {
                       }
                       if (null != this.field_q.field_b) {
                         SoftwareRasterizer.setClip(547, 35 + var8, 595, 48 + var8 + 35);
-                        var10 = cc.field_i[this.field_q.field_b.field_g].copy();
+                        var10 = CampaignSaveRequest.field_i[this.field_q.field_b.field_g].copy();
                         var10.rotateClockwise();
                         if (this.field_q.field_b.field_g == 5) {
                           var10.draw(547 - var10.field_p + 6, 26 + (var8 + var10.field_v / 2));
@@ -4865,7 +4865,7 @@ final class BattleState {
               var9Lifetime1 = 472;
             }
             while (var8_ref_th != null) {
-              rh.field_b[11].drawScaled(0, -14 + var9Lifetime1, 16, 16);
+              QuickChatParameterType.field_b[11].drawScaled(0, -14 + var9Lifetime1, 16, 16);
               stackIn_782_0 = var8_ref_th.field_h;
               if (var19 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -10126,7 +10126,7 @@ final class BattleState {
                         this.field_k = lg.field_c;
                         this.field_E = eg.field_p;
                         eg.field_p = this.units[var5].field_E;
-                        this.field_K = this.units[var5].field_Z.getRecruitNameWithRank(1) + aa.field_r;
+                        this.field_K = this.units[var5].field_Z.getRecruitNameWithRank(1) + RasterStateSnapshot.field_r;
                         if (this.units[var5].field_T <= 0) {
                             statePc = 659;
                             continue scanLoop1;
@@ -13181,7 +13181,7 @@ final class BattleState {
     static {
         field_t = new int[4];
         field_o = null;
-        field_l = new rh(13, 0, 1, 0);
+        field_l = new QuickChatParameterType(13, 0, 1, 0);
     }
 
     @SuppressWarnings("unchecked")

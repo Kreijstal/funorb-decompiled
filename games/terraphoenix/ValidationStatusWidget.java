@@ -74,13 +74,13 @@ final class ValidationStatusWidget extends RichTextWidget {
             null != dm.field_d &&
             dm.field_d.ensureIndexLoaded(param0 ^ 28418) &&
             dm.field_d.tryLoadGroupByName(param0 ^ -28417, "benefits")) {
-            dg.field_a = IntrusiveNodeHashTable.a("headline", "benefits", sj.field_f, -1);
-            NumericNameCredentials.field_m = IntrusiveNodeHashTable.a("blurbpane", "benefits", sj.field_f, -1);
-            lm.field_e = IntrusiveNodeHashTable.a("button", "benefits", sj.field_f, -1);
-            MidiNoteMask.field_p = IntrusiveNodeHashTable.a("signup_text", "benefits", sj.field_f, -1);
-            ArmorSelection.field_d = IntrusiveNodeHashTable.a("menu_text", "benefits", sj.field_f, -1);
-            IntrusiveNode.field_f = IntrusiveNodeHashTable.a("button_frame", "benefits", sj.field_f, -1);
-            ig.field_a = IntrusiveNodeHashTable.a("arrow", "benefits", sj.field_f, -1);
+            dg.field_a = IntrusiveNodeHashTable.loadNamedSprite("headline", "benefits", sj.field_f, -1);
+            NumericNameCredentials.field_m = IntrusiveNodeHashTable.loadNamedSprite("blurbpane", "benefits", sj.field_f, -1);
+            lm.field_e = IntrusiveNodeHashTable.loadNamedSprite("button", "benefits", sj.field_f, -1);
+            MidiNoteMask.field_p = IntrusiveNodeHashTable.loadNamedSprite("signup_text", "benefits", sj.field_f, -1);
+            ArmorSelection.field_d = IntrusiveNodeHashTable.loadNamedSprite("menu_text", "benefits", sj.field_f, -1);
+            IntrusiveNode.field_f = IntrusiveNodeHashTable.loadNamedSprite("button_frame", "benefits", sj.field_f, -1);
+            ig.field_a = IntrusiveNodeHashTable.loadNamedSprite("arrow", "benefits", sj.field_f, -1);
             Archive.field_i = (BitmapFont) ((Object) ByteArrayPoolSupport.a((byte) 94, dm.field_d, "benefits", sj.field_f, "large_font"));
             ClientScreenState.field_m = (BitmapFont) ((Object) ByteArrayPoolSupport.a((byte) 94, dm.field_d, "benefits", sj.field_f, "small_font"));
             var27 = SoftwareRasterizer.field_i;
@@ -433,14 +433,14 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (this.field_U != null &&
             this.field_U.field_r >= var11 &&
             this.field_U.field_t >= var12) {
-            IntrusiveNodeHashTable.a(1, this.field_U);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, this.field_U);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_U = new Sprite(var11, var12);
-            IntrusiveNodeHashTable.a(1, this.field_U);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, this.field_U);
           }
           var16.drawRotatedAbout(112, 144, var16.field_q << 4, var16.field_u << 4, -this.field_W << 10, 4096);
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           this.field_U.drawAdditive(-(var16.field_q >> 1) + var9, -var16.field_u + var10, 256);
         }
     }

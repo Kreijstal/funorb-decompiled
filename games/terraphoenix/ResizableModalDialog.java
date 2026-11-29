@@ -396,18 +396,18 @@ abstract class ResizableModalDialog extends ModalDialog {
         return super.advanceDialogAnimation((byte) -121);
     }
 
-    final static ec a(int param0, String param1) {
+    final static TextValidationResult a(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
-        ec stackIn_5_0 = null;
+        TextValidationResult stackIn_5_0 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -124 % ((param0 - 26) / 49);
-          if (FrameTimer.field_a.a(-71) &&
-            !param1.equals(FrameTimer.field_a.b(-110))) {
+          if (FrameTimer.field_a.hasValidationResponse(-71) &&
+            !param1.equals(FrameTimer.field_a.getSubmittedText(-110))) {
             FrameTimer.field_a = UiWidget.b(param1, 20);
           }
           stackIn_5_0 = FrameTimer.field_a;

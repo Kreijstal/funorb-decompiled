@@ -381,7 +381,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_5_0 = ModalDialog.field_M;
             return stackIn_5_0;
           }
-          if (NameSuggestionsPanel.a(var5, true)) {
+          if (NameSuggestionsPanel.containsNonAsciiAlphanumeric(var5, true)) {
             stackIn_9_0 = ClientSharedState.field_a;
             return stackIn_9_0;
           }

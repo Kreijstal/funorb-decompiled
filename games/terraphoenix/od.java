@@ -3,7 +3,7 @@
  */
 final class od {
     static ba[] field_h;
-    static re[] field_c;
+    static EquipmentDefinition[] field_c;
     static String field_b;
     static IndexedSprite field_e;
     static boolean field_a;
@@ -83,7 +83,7 @@ final class od {
 
     static {
         int var0 = 0;
-        field_c = new re[21];
+        field_c = new EquipmentDefinition[21];
         field_b = "Waiting for music";
         field_h = new ba[255];
         for (var0 = 0; field_h.length > var0; var0++) {

@@ -4,7 +4,7 @@
 final class EmailFormatValidator extends TextFieldValidator {
     static int field_q;
     static String field_n;
-    static rh field_p;
+    static QuickChatParameterType field_p;
     static MovementPathStep field_m;
     static String field_o;
 
@@ -93,6 +93,6 @@ final class EmailFormatValidator extends TextFieldValidator {
 
     static {
         field_n = "Equip ";
-        field_p = new rh(11, 0, 1, 2);
+        field_p = new QuickChatParameterType(11, 0, 1, 2);
     }
 }

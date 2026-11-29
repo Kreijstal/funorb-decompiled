@@ -14,7 +14,7 @@ final class IterableNodeHashTable implements Iterable {
         return (Iterator) ((Object) new NodeHashTableIterator(this));
     }
 
-    final static Sprite[] a(String param0, byte param1, String param2, Archive param3) {
+    final static Sprite[] loadNamedSpriteFrames(String param0, byte param1, String param2, Archive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -31,7 +31,7 @@ final class IterableNodeHashTable implements Iterable {
         try {
           if (param1 > -70) {
             var6 = (Archive) null;
-            IterableNodeHashTable.a((String) null, (byte) 73, (String) null, (Archive) null);
+            IterableNodeHashTable.loadNamedSpriteFrames((String) null, (byte) 73, (String) null, (Archive) null);
           }
           var4_int = param3.getGroupIdByName(-1, param2);
           var5 = param3.getFileIdByName(-103, var4_int, param0);
@@ -63,7 +63,7 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static long b(int param0) {
+    final static long getGameConnectionElapsedMillis(int param0) {
         if (param0 != 1) {
           field_d = (String) null;
           return BrowserCookieSupport.correctedCurrentTimeMillis(1000) - dm.field_c;
@@ -71,9 +71,9 @@ final class IterableNodeHashTable implements Iterable {
         return BrowserCookieSupport.correctedCurrentTimeMillis(1000) - dm.field_c;
     }
 
-    public static void a(int param0) {
+    public static void clearSharedTableText(int param0) {
         if (param0 != -1) {
-          IterableNodeHashTable.b(-112);
+          IterableNodeHashTable.getGameConnectionElapsedMillis(-112);
           field_d = null;
           return;
         }
@@ -100,7 +100,7 @@ final class IterableNodeHashTable implements Iterable {
           if (obfuscationGuard <= -49) {
             return;
           }
-          IterableNodeHashTable.a(-9);
+          IterableNodeHashTable.clearSharedTableText(-9);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

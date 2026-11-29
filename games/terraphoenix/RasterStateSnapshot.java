@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aa extends IntrusiveNode {
+final class RasterStateSnapshot extends IntrusiveNode {
     int field_o;
     static Sprite field_j;
     int field_h;
@@ -58,12 +58,12 @@ final class aa extends IntrusiveNode {
           WidgetContainer.writeHighscoreQuery((byte) 15, var5, param3);
           return var5;
         }
-        aa.getOrRequestHighscores(2, 40, -127, -46, 80);
+        RasterStateSnapshot.getOrRequestHighscores(2, 40, -127, -46, 80);
         WidgetContainer.writeHighscoreQuery((byte) 15, var5, param3);
         return var5;
     }
 
-    aa() {
+    RasterStateSnapshot() {
     }
 
     static {

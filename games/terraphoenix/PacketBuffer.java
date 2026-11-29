@@ -52,7 +52,7 @@ class PacketBuffer extends IntrusiveNode {
           try {
             try {
               var4 = param0.getCodeBase();
-              var3 = bb.a((byte) 122, var4, param0).getFile();
+              var3 = bb.applyAppletSessionSettingsToUrl((byte) 122, var4, param0).getFile();
               JavaScriptBridge.callWithArguments(param0, "updatelinks", new Object[]{"home", var3 + "home.ws"}, 10056);
               JavaScriptBridge.callWithArguments(param0, "updatelinks", new Object[]{"gamelist", var3 + "togamelist.ws"}, 10056);
               JavaScriptBridge.callWithArguments(param0, "updatelinks", new Object[]{"serverlist", var3 + "toserverlist.ws"}, 10056);

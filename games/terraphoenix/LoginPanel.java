@@ -31,7 +31,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
         try {
           ViewportSizingController.field_q = param1;
-          se.field_j = param5;
+          BattleIndicator.field_j = param5;
           dc.field_b = param2;
           sa.field_c = param0;
         } catch (RuntimeException runtimeException) {

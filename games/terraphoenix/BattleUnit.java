@@ -10,7 +10,7 @@ final class BattleUnit {
     int field_i;
     String field_K;
     int field_u;
-    se field_g;
+    BattleIndicator field_g;
     static IntrusiveDeque field_j;
     private int field_e;
     private int field_D;
@@ -1868,14 +1868,14 @@ final class BattleUnit {
     }
 
     final void drawBattleUnit(byte param0) {
-        se stackIn_15_0 = null;
+        BattleIndicator stackIn_15_0 = null;
         int stackIn_15_1 = 0;
         int stackIn_16_2 = 0;
         int stackIn_31_0 = 0;
-        se stackIn_93_0 = null;
+        BattleIndicator stackIn_93_0 = null;
         int stackIn_93_1 = 0;
         int stackIn_96_2 = 0;
-        se stackIn_107_0 = null;
+        BattleIndicator stackIn_107_0 = null;
         int stackIn_107_1 = 0;
         int stackIn_110_2 = 0;
         int var2;
@@ -1918,7 +1918,7 @@ final class BattleUnit {
             stackIn_15_0 = this.field_g;
             stackIn_15_1 = var6_int;
             stackIn_16_2 = (this.field_s) ? 5 : 3;
-            ((se) (Object) stackIn_15_0).a(stackIn_15_1, stackIn_16_2, var5, -22899, this);
+            ((BattleIndicator) (Object) stackIn_15_0).a(stackIn_15_1, stackIn_16_2, var5, -22899, this);
             FullscreenFocusCanvas.queueBattleIndicator(this.field_g, -31661);
           }
           if (!this.field_k &&
@@ -2041,7 +2041,7 @@ final class BattleUnit {
             } else {
               stackIn_96_2 = 4;
             }
-            ((se) (Object) stackIn_93_0).a(stackIn_93_1, stackIn_96_2, var8, -22899, this);
+            ((BattleIndicator) (Object) stackIn_93_0).a(stackIn_93_1, stackIn_96_2, var8, -22899, this);
             FullscreenFocusCanvas.queueBattleIndicator(this.field_g, -31661);
             if (var10 == 0) {
               return;
@@ -2074,7 +2074,7 @@ final class BattleUnit {
           } else {
             stackIn_110_2 = 5;
           }
-          ((se) (Object) stackIn_107_0).a(stackIn_107_1, stackIn_110_2, var8Lifetime1, -22899, this);
+          ((BattleIndicator) (Object) stackIn_107_0).a(stackIn_107_1, stackIn_110_2, var8Lifetime1, -22899, this);
           if (this.field_t == 9) {
             this.field_g.field_b = 12;
           }
@@ -3836,7 +3836,7 @@ final class BattleUnit {
         this.field_nb = null;
         this.field_Z = null;
         this.field_eb = null;
-        this.field_g = new se();
+        this.field_g = new BattleIndicator();
         this.field_x = (int)(16777215.0 * Math.random());
         this.field_s = false;
         this.field_C = 1;
@@ -4121,7 +4121,7 @@ final class BattleUnit {
         this.field_Z = null;
         this.field_eb = null;
         try {
-          this.field_g = new se();
+          this.field_g = new BattleIndicator();
           this.field_Z = param0;
           this.field_s = false;
           this.field_db = true;

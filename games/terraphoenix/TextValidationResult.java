@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ec {
+final class TextValidationResult {
     private boolean field_f;
     static int[] field_a;
     static String[] field_d;
@@ -9,14 +9,14 @@ final class ec {
     private String field_b;
     private boolean field_e;
 
-    final boolean a(boolean param0) {
+    final boolean isAccepted(boolean param0) {
         if (!param0) {
           return false;
         }
         return this.field_e;
     }
 
-    final static CoverageBitmapFont a(String param0, int param1, Archive param2, Archive param3, String param4) {
+    final static CoverageBitmapFont loadNamedBitmapFont(String param0, int param1, Archive param2, Archive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -39,7 +39,7 @@ final class ec {
           }
           var5_int = param3.getGroupIdByName(param1 ^ -8193, param0);
           var6 = param3.getFileIdByName(-94, var5_int, param4);
-          stackIn_4_0 = nl.a(param2, param3, (byte) 90, var6, var5_int);
+          stackIn_4_0 = nl.loadBitmapFontById(param2, param3, (byte) 90, var6, var5_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -77,14 +77,14 @@ final class ec {
         field_d = null;
         field_c = null;
         if (param0 >= -64) {
-          ec.clearStaticReferences((byte) -113);
+          TextValidationResult.clearStaticReferences((byte) -113);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    final boolean a(int param0) {
+    final boolean hasValidationResponse(int param0) {
         if (param0 > -50) {
           field_d = (String[]) null;
           return this.field_f;
@@ -92,20 +92,20 @@ final class ec {
         return this.field_f;
     }
 
-    final String b(int param0) {
+    final String getSubmittedText(int param0) {
         if (param0 > -56) {
           return (String) null;
         }
         return this.field_b;
     }
 
-    final void a(boolean param0, int param1) {
+    final void recordValidationResponse(boolean param0, int param1) {
         this.field_f = true;
         int var3 = 47 % ((29 - param1) / 33);
         this.field_e = param0 ? true : false;
     }
 
-    ec(String param0) {
+    TextValidationResult(String param0) {
         this.field_f = false;
         this.field_e = false;
         try {

@@ -10,25 +10,25 @@ final class qh implements WidgetActionListener {
     private BitmapFont field_e;
 
     final static gd a(boolean param0) {
-        String var1 = pb.a((byte) -47);
+        String var1 = pb.getActiveAccountName((byte) -47);
         if (!param0) {
           qh.a(false);
           if (var1 != null) {
             if (!(var1.indexOf('@') < 0)) {
               var1 = "";
             }
-            return new gd(pb.a((byte) -47), ValidationStatusIcon.f((byte) 105));
+            return new gd(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.f((byte) 105));
           }
-          return new gd(pb.a((byte) -47), ValidationStatusIcon.f((byte) 105));
+          return new gd(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.f((byte) 105));
         }
         if (var1 == null) {
-          return new gd(pb.a((byte) -47), ValidationStatusIcon.f((byte) 105));
+          return new gd(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.f((byte) 105));
         }
         if (var1.indexOf('@') >= 0) {
           var1 = "";
-          return new gd(pb.a((byte) -47), ValidationStatusIcon.f((byte) 105));
+          return new gd(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.f((byte) 105));
         }
-        return new gd(pb.a((byte) -47), ValidationStatusIcon.f((byte) 105));
+        return new gd(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.f((byte) 105));
     }
 
     public final void paintWidget(int param0, UiWidget param1, int param2, int param3, boolean param4) {

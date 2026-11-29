@@ -106,7 +106,7 @@ final class GrowableIntArray {
                 GrowableIntArray.writeUnitSilhouetteDepthMask(-76, (Sprite) null, -49, -91, 0);
               }
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(bb.a((byte) 112, var2, param0), "_top");
+              param0.getAppletContext().showDocument(bb.applyAppletSessionSettingsToUrl((byte) 112, var2, param0), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

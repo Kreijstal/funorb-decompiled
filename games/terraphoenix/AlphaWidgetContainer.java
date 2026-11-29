@@ -111,9 +111,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         int var3 = 0;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
-        se var1 = null;
+        BattleIndicator var1 = null;
         RuntimeException var1_ref = null;
-        se var5 = null;
+        BattleIndicator var5 = null;
         var4 = Terraphoenix.field_V;
         try {
           if (param0 > -33) {
@@ -330,9 +330,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           AlphaWidgetContainer.clearStaticReferences((byte) -79);
         }
         Sprite var6 = new Sprite(this.field_F.width, this.field_F.height);
-        IntrusiveNodeHashTable.a(1, var6);
+        IntrusiveNodeHashTable.pushSpriteRenderTarget(1, var6);
         this.field_F.drawWidget(0, -128, param2, 0);
-        MessageKeys.a(false);
+        MessageKeys.popRasterState(false);
         var6.drawWithOpacity(param0 + this.x, param3 + this.y, this.field_J);
     }
 

@@ -12,7 +12,7 @@ final class uk {
         int var2 = 0;
         int var3 = 0;
         jh var3_ref_jh = null;
-        cc var4 = null;
+        CampaignSaveRequest var4 = null;
         int var4_int = 0;
         Object var5 = null;
         int var6 = 0;
@@ -28,10 +28,10 @@ final class uk {
           if (0 != var2) {
             if (var2 == 1) {
               var3 = var8.readInt((byte) -107);
-              var4 = (cc) (qb.field_a.beginBackward(9272));
+              var4 = (CampaignSaveRequest) (qb.field_a.beginBackward(9272));
               while (var4 != null) {
                 if (var3 != var4.field_k) {
-                  var4 = (cc) (qb.field_a.nextBackward((byte) -119));
+                  var4 = (CampaignSaveRequest) (qb.field_a.nextBackward((byte) -119));
                   continue;
                 }
                 break;

@@ -42,20 +42,20 @@ class EditableTextField extends InteractiveWidget {
         this.deleteSelection((byte) 71);
     }
 
-    public static void m(int param0) {
+    public static void clearArchiveAndUiReferences(int param0) {
         field_R = null;
         field_N = null;
         if (param0 != 14653) {
-          EditableTextField.f((byte) 110);
+          EditableTextField.getRequestedPolicyPage((byte) 110);
           field_M = null;
           return;
         }
         field_M = null;
     }
 
-    final static String f(byte param0) {
+    final static String getRequestedPolicyPage(byte param0) {
         if (param0 != -30) {
-          EditableTextField.g((byte) -11);
+          EditableTextField.getRegistrationAgreementText((byte) -11);
           return fg.field_e;
         }
         return fg.field_e;
@@ -109,7 +109,7 @@ class EditableTextField extends InteractiveWidget {
         if (param0 >= 121) {
           return;
         }
-        EditableTextField.f((byte) 77);
+        EditableTextField.getRequestedPolicyPage((byte) 77);
     }
 
     private final void submitText(int param0) {
@@ -127,7 +127,7 @@ class EditableTextField extends InteractiveWidget {
         ((TextFieldListener) (this.field_r)).onTextSubmitted(this, false);
     }
 
-    final static void a(int param0, int param1, PacketBuffer param2, int param3, int param4) {
+    final static void writeClientVersionHeader(int param0, int param1, PacketBuffer param2, int param3, int param4) {
         java.awt.Canvas var6 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -141,7 +141,7 @@ class EditableTextField extends InteractiveWidget {
           param2.writeShort(param1 ^ 1564382701, param4);
           if (param1 != -25563) {
             var6 = (java.awt.Canvas) null;
-            EditableTextField.a(-21, (java.awt.Canvas) null);
+            EditableTextField.drawLoadingFrame(-21, (java.awt.Canvas) null);
             param2.writeByte(param3, 24);
           } else {
             param2.writeByte(param3, 24);
@@ -253,7 +253,7 @@ class EditableTextField extends InteractiveWidget {
           return this.text.substring(var2, var3);
         }
         PacketBuffer var4 = (PacketBuffer) null;
-        EditableTextField.a(-116, -28, (PacketBuffer) null, 31, 71);
+        EditableTextField.writeClientVersionHeader(-116, -28, (PacketBuffer) null, 31, 71);
         var3Lifetime1 = this.field_T < this.field_K ? this.field_K : this.field_T;
         return this.text.substring(var2, var3Lifetime1);
     }
@@ -335,7 +335,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 < 25) {
-            EditableTextField.m(-23);
+            EditableTextField.clearArchiveAndUiReferences(-23);
           }
           super.updatePointer(param0, param1, param2, 86);
           this.scrollCaretIntoView((byte) 105);
@@ -461,10 +461,10 @@ class EditableTextField extends InteractiveWidget {
         this.notifyTextChanged(122);
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void drawLoadingFrame(int param0, java.awt.Canvas param1) {
         try {
           if (param0 != -12966) {
-            EditableTextField.g((byte) -119);
+            EditableTextField.getRegistrationAgreementText((byte) -119);
           }
           if (11 == q.field_Jb) {
             ta.a(54);
@@ -546,7 +546,7 @@ class EditableTextField extends InteractiveWidget {
         return var2;
     }
 
-    final static String g(byte param0) {
+    final static String getRegistrationAgreementText(byte param0) {
         if (kj.field_f == null) {
           return "";
         }

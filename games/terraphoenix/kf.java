@@ -113,10 +113,10 @@ final class kf {
 
     final static boolean a(boolean param0) {
         if (!param0) {
-          return !FrameTimer.field_a.a(-121) ? true : false;
+          return !FrameTimer.field_a.hasValidationResponse(-121) ? true : false;
         }
         field_f = -47;
-        return !FrameTimer.field_a.a(-121) ? true : false;
+        return !FrameTimer.field_a.hasValidationResponse(-121) ? true : false;
     }
 
     final void rememberLoginMethod(java.applet.Applet param0, byte param1) {

@@ -89,7 +89,7 @@ final class im {
               stackIn_13_0 = (String) null;
               return stackIn_13_0;
             }
-            if (qb.a(param0.charAt(var4), (byte) -76)) {
+            if (qb.isAllowedAccountNameCharacter(param0.charAt(var4), (byte) -76)) {
               var4++;
               continue;
             }

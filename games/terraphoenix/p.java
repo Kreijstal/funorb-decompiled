@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class p {
-    static se[] field_a;
+    static BattleIndicator[] field_a;
     static String field_g;
     static String field_b;
     static Sprite field_e;
@@ -26,7 +26,7 @@ final class p {
 
     static {
         field_z = "p.A(";
-        field_a = new se[100];
+        field_a = new BattleIndicator[100];
         field_g = "Enter the name you'd prefer. This is the name displayed to other players.";
         field_b = "Please send me news and updates (I can unsubscribe at any time)";
         field_d = "Alien sighted";

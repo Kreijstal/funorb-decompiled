@@ -41,78 +41,78 @@ abstract class ModalDialog extends WidgetContainer {
         if (StatefulWidgetStyle.field_y == null) {
           StatefulWidgetStyle.field_y = new Sprite(this.width, this.height);
           if (param1 <= -106) {
-            IntrusiveNodeHashTable.a(1, StatefulWidgetStyle.field_y);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, StatefulWidgetStyle.field_y);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) 82);
             super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
-            MessageKeys.a(false);
+            MessageKeys.popRasterState(false);
             StatefulWidgetStyle.field_y.drawWithOpacity(param0 + this.x, param3 + this.y, this.field_G);
             return;
           }
           this.field_G = 14;
-          IntrusiveNodeHashTable.a(1, StatefulWidgetStyle.field_y);
+          IntrusiveNodeHashTable.pushSpriteRenderTarget(1, StatefulWidgetStyle.field_y);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) 82);
           super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           StatefulWidgetStyle.field_y.drawWithOpacity(param0 + this.x, param3 + this.y, this.field_G);
           return;
         }
         if (this.width > StatefulWidgetStyle.field_y.field_r) {
           StatefulWidgetStyle.field_y = new Sprite(this.width, this.height);
           if (param1 <= -106) {
-            IntrusiveNodeHashTable.a(1, StatefulWidgetStyle.field_y);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, StatefulWidgetStyle.field_y);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) 82);
             super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
-            MessageKeys.a(false);
+            MessageKeys.popRasterState(false);
             StatefulWidgetStyle.field_y.drawWithOpacity(param0 + this.x, param3 + this.y, this.field_G);
             return;
           }
           this.field_G = 14;
-          IntrusiveNodeHashTable.a(1, StatefulWidgetStyle.field_y);
+          IntrusiveNodeHashTable.pushSpriteRenderTarget(1, StatefulWidgetStyle.field_y);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) 82);
           super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           StatefulWidgetStyle.field_y.drawWithOpacity(param0 + this.x, param3 + this.y, this.field_G);
           return;
         }
         if (this.height > StatefulWidgetStyle.field_y.field_t) {
           StatefulWidgetStyle.field_y = new Sprite(this.width, this.height);
           if (param1 <= -106) {
-            IntrusiveNodeHashTable.a(1, StatefulWidgetStyle.field_y);
+            IntrusiveNodeHashTable.pushSpriteRenderTarget(1, StatefulWidgetStyle.field_y);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) 82);
             super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
-            MessageKeys.a(false);
+            MessageKeys.popRasterState(false);
             StatefulWidgetStyle.field_y.drawWithOpacity(param0 + this.x, param3 + this.y, this.field_G);
             return;
           }
           this.field_G = 14;
-          IntrusiveNodeHashTable.a(1, StatefulWidgetStyle.field_y);
+          IntrusiveNodeHashTable.pushSpriteRenderTarget(1, StatefulWidgetStyle.field_y);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) 82);
           super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           StatefulWidgetStyle.field_y.drawWithOpacity(param0 + this.x, param3 + this.y, this.field_G);
           return;
         }
         if (param1 <= -106) {
-          IntrusiveNodeHashTable.a(1, StatefulWidgetStyle.field_y);
+          IntrusiveNodeHashTable.pushSpriteRenderTarget(1, StatefulWidgetStyle.field_y);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) 82);
           super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           StatefulWidgetStyle.field_y.drawWithOpacity(param0 + this.x, param3 + this.y, this.field_G);
           return;
         }
         this.field_G = 14;
-        IntrusiveNodeHashTable.a(1, StatefulWidgetStyle.field_y);
+        IntrusiveNodeHashTable.pushSpriteRenderTarget(1, StatefulWidgetStyle.field_y);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, (byte) 82);
         super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
-        MessageKeys.a(false);
+        MessageKeys.popRasterState(false);
         StatefulWidgetStyle.field_y.drawWithOpacity(param0 + this.x, param3 + this.y, this.field_G);
     }
 

@@ -62,7 +62,7 @@ final class wf extends IntrusiveNode {
         if (param0 != 25501) {
           return;
         }
-        ec.field_d = null;
+        TextValidationResult.field_d = null;
         ArchiveIndex.field_c = null;
     }
 

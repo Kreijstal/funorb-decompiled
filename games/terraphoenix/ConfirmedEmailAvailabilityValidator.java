@@ -13,7 +13,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     private String field_t;
 
     final im getValidationStatus(String param0, int param1) {
-        ec var3 = null;
+        TextValidationResult var3 = null;
         RuntimeException var3_ref = null;
         im stackIn_3_0 = null;
         im stackIn_9_0 = null;
@@ -29,12 +29,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param0.equals(this.field_t)) {
             var3 = ResizableModalDialog.a(-110, param0);
-            if (!var3.a(-72)) {
+            if (!var3.hasValidationResponse(-72)) {
               stackIn_9_0 = EquipmentInstance.field_b;
               return stackIn_9_0;
             }
             this.field_t = param0;
-            this.field_u = var3.a(true);
+            this.field_u = var3.isAccepted(true);
           }
           if (!this.field_u) {
             stackIn_14_0 = FullscreenNoticeType.field_d;

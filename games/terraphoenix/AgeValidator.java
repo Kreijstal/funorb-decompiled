@@ -5,7 +5,7 @@ import java.io.*;
 
 final class AgeValidator extends TextFieldValidator {
     static TutorialController field_q;
-    static rh field_n;
+    static QuickChatParameterType field_n;
     static String field_m;
     static java.applet.Applet field_r;
     static String[] field_o;
@@ -299,7 +299,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           ab.a((byte) -128);
           ArchiveRequest.d((byte) 93);
-          lf.a(param0);
+          lf.closeArchiveAndCacheServices(param0);
           if (od.b(255)) {
             TextFieldValidator.field_l.writeCipheredByte(-17410, 1);
             IntHashTable.a(0, 0);
@@ -315,7 +315,7 @@ final class AgeValidator extends TextFieldValidator {
         }
         ab.a((byte) -128);
         ArchiveRequest.d((byte) 93);
-        lf.a(param0);
+        lf.closeArchiveAndCacheServices(param0);
         if (!od.b(255)) {
           WidgetContainer.g(-17464);
           return;
@@ -359,7 +359,7 @@ final class AgeValidator extends TextFieldValidator {
               wf.field_n = stackIn_12_0;
               BitPacketBuffer.field_r = stackIn_12_0;
               var5.position = 0;
-              EditableTextField.a(BattleProjectile.field_v, -25563, TextFieldValidator.field_l, MessageKeys.field_d, NumericNameCredentials.field_i);
+              EditableTextField.writeClientVersionHeader(BattleProjectile.field_v, -25563, TextFieldValidator.field_l, MessageKeys.field_d, NumericNameCredentials.field_i);
               IntHashTable.a(-1, 0);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -381,7 +381,7 @@ final class AgeValidator extends TextFieldValidator {
     static {
         field_m = "Please enter your age in years";
         field_o = new String[]{"Showing by rating", "Showing by win percentage"};
-        field_n = new rh(14, 0, 4, 1);
+        field_n = new QuickChatParameterType(14, 0, 4, 1);
         field_s = new int[]{3, 3, 3, 55, 7, 7, 7, -1, 8, 9, 10, 11, -1, -1, -1, -1, -1, -1, -1, -1, 23, 23, 23, 55, 27, 27, 27, -1, 31, 31, 31, 68, 35, 35, 35, -1, -1, -1, -1, -1, -1, -1, -1, -1, 47, 47, 47, -1, 51, 51, 51, -1, 55, 55, 55, -1, 59, 59, 59, -1, 63, 63, 63, -1, 67, 67, 67, -1, 71, 71, 71, -1, 72, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1};
     }
 }

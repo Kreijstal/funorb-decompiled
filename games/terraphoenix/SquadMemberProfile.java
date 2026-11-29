@@ -33,7 +33,7 @@ final class SquadMemberProfile {
     static String field_a;
     static int field_c;
 
-    final static int a(int param0) {
+    final static int pollArchiveConnection(int param0) {
         try {
           int stackIn_14_0 = 0;
           int stackIn_26_0 = 0;
@@ -70,7 +70,7 @@ final class SquadMemberProfile {
             if (StripedProgressWidget.field_N == 2) {
               BattleProjectile.field_l = new BufferedSocket((java.net.Socket) (bj.field_c.result), mc.field_b);
               var2 = new PacketBuffer(13);
-              EditableTextField.a(ng.field_y, -25563, var2, AccountCreationResultPanel.field_wb, ai.field_c);
+              EditableTextField.writeClientVersionHeader(ng.field_y, -25563, var2, AccountCreationResultPanel.field_wb, ai.field_c);
               var2.writeByte(15, -121);
               var2.writeInt(ArchiveRequest.field_v, 8959);
               BattleProjectile.field_l.enqueueWrite(13, 0, (byte) -97, var2.payload);
@@ -243,7 +243,7 @@ final class SquadMemberProfile {
         DisplayNameSelectionPanel.field_G.requestFocus();
     }
 
-    final static void d(int param0) {
+    final static void drawSharedPanelFrame(int param0) {
         int var1 = LevelEditor.getSharedPanelWidth(-1);
         int var2 = mc.a(55);
         FullscreenFocusCanvas.field_a.drawFrame(var1 + (LoginCredentials.field_e << 1), vi.field_o - LoginCredentials.field_e, var2 + (InteractiveWidget.field_D << 1), 0, -InteractiveWidget.field_D + jh.field_m);
@@ -306,7 +306,7 @@ final class SquadMemberProfile {
         }
     }
 
-    final static IndexedSprite[] a(byte param0, int param1, Archive param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(byte param0, int param1, Archive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
@@ -337,11 +337,11 @@ final class SquadMemberProfile {
         }
     }
 
-    final static void a(byte param0, int param1, cc param2) {
+    final static void queueAndSendCampaignSave(byte param0, int param1, CampaignSaveRequest param2) {
         try {
           qb.field_a.addFirst(param2, -16611);
           if (param0 != 7) {
-            SquadMemberProfile.d(113);
+            SquadMemberProfile.drawSharedPanelFrame(113);
           }
           AccountNameAvailabilityValidator.a(param1, param2, -74);
         } catch (RuntimeException runtimeException) {

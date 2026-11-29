@@ -5,13 +5,13 @@ import java.io.*;
 
 final class lf {
     static IndexedSprite[] field_e;
-    static rh field_f;
+    static QuickChatParameterType field_f;
     static String field_b;
     static int[] field_a;
     static String field_d;
     static int field_c;
 
-    final static IndexedSprite[] a(boolean param0, String param1, String param2, Archive param3) {
+    final static IndexedSprite[] loadNamedIndexedSpriteFrames(boolean param0, String param1, String param2, Archive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -32,7 +32,7 @@ final class lf {
           }
           var4_int = param3.getGroupIdByName(-1, param1);
           var5 = param3.getFileIdByName(-79, var4_int, param2);
-          stackIn_4_0 = SquadMemberProfile.a((byte) 103, var5, param3, var4_int);
+          stackIn_4_0 = SquadMemberProfile.loadIndexedSpriteFramesById((byte) 103, var5, param3, var4_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -60,7 +60,7 @@ final class lf {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void closeArchiveAndCacheServices(boolean param0) {
         try {
           int var1_int = 0;
           int var3 = Terraphoenix.field_V;
@@ -72,7 +72,7 @@ final class lf {
               GzipDecompressor.field_c.shutdown(-109);
             }
             if (!param0) {
-              lf.a(true);
+              lf.closeArchiveAndCacheServices(true);
             }
             if (null != TutorialController.field_x) {
               try {
@@ -100,7 +100,7 @@ final class lf {
         }
     }
 
-    final static IndexedSprite a(int[] param0, IndexedSprite param1, int param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(int[] param0, IndexedSprite param1, int param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_1_0 = null;
@@ -142,11 +142,11 @@ final class lf {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearKeyboardAndMenuStatics(boolean param0) {
         field_b = null;
         if (!param0) {
           IndexedSprite var2 = (IndexedSprite) null;
-          lf.a((int[]) null, (IndexedSprite) null, 106);
+          lf.copyIndexedSpriteWithPalette((int[]) null, (IndexedSprite) null, 106);
         }
         field_e = null;
         field_d = null;
@@ -155,7 +155,7 @@ final class lf {
     }
 
     static {
-        field_f = new rh(2, 4, 4, 0);
+        field_f = new QuickChatParameterType(2, 4, 4, 0);
         field_d = "Cancel";
         field_b = "Decrease grenade number";
         field_a = new int[]{-1, -1, -1, -1, -1, -1, -1, -1, 85, 80, 84, -1, 91, -1, -1, -1, 81, 82, 86, -1, -1, -1, -1, -1, -1, -1, -1, 13, -1, -1, -1, -1, 83, 104, 105, 103, 102, 96, 98, 97, 99, -1, -1, -1, -1, -1, -1, -1, 25, 16, 17, 18, 19, 20, 21, 22, 23, 24, -1, -1, -1, -1, -1, -1, -1, 48, 68, 66, 50, 34, 51, 52, 53, 39, 54, 55, 56, 70, 69, 40, 41, 32, 35, 49, 36, 38, 67, 33, 65, 37, 64, -1, -1, -1, -1, -1, 228, 231, 227, 233, 224, 219, 225, 230, 226, 232, 89, 87, -1, 88, 229, 90, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, -1, -1, -1, 101, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 100, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1};

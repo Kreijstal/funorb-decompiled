@@ -123,7 +123,7 @@ abstract class GameShell extends GameApplet {
         if (q.field_Gb) {
           return -1;
         }
-        int var2 = GameLoginFlow.pollGameLogin(true, 29398, AgeValidator.a(false), pb.a((byte) -47), this.field_o, this.field_r);
+        int var2 = GameLoginFlow.pollGameLogin(true, 29398, AgeValidator.a(false), pb.getActiveAccountName((byte) -47), this.field_o, this.field_r);
         if (var2 == -1) {
           return -1;
         }
@@ -159,7 +159,7 @@ abstract class GameShell extends GameApplet {
         pe.a(this.field_B, this.field_w, param6, this.field_A, this.field_v, PasswordValidator.field_o, 128, DirectByteStorage.field_l, this.field_x);
         wd.a(false);
         lk.field_d = TutorialController.createMouseWheelInput(-3109);
-        NameSuggestionsPanel.a((byte) 29, DisplayNameSelectionPanel.field_G);
+        NameSuggestionsPanel.attachCanvasInputListeners((byte) 29, DisplayNameSelectionPanel.field_G);
         f.field_g = param7;
         fg.field_b = param4;
         WeightedCacheEntry.field_s = param2;
@@ -202,7 +202,7 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = BattleProjectile.pollAccountCreation(this.field_o, AgeValidator.a(false), cm.a(-125), 3, ab.b(-27737), SquadEquipmentScreen.getAccountFormName(3), pb.a((byte) -47));
+            var5Lifetime1 = BattleProjectile.pollAccountCreation(this.field_o, AgeValidator.a(false), cm.a(-125), 3, ab.b(-27737), SquadEquipmentScreen.getAccountFormName(3), pb.getActiveAccountName((byte) -47));
             if (var5Lifetime1 != -1) {
               bi.a(var5Lifetime1, AsyncUrlDownload.field_d, RasterBuffer.field_a, -14);
               RasterBuffer.field_a = null;
@@ -213,12 +213,12 @@ abstract class GameShell extends GameApplet {
             if (IntrusiveDeque.field_f != -1 &&
               IntrusiveDeque.field_f != 0) {
               IntrusiveDeque.field_f = -1;
-              bb.b(3287);
+              bb.resetArchiveConnectionErrors(3287);
             }
             if (param1) {
               q.field_Gb = false;
             } else {
-              var5Lifetime2 = GameLoginFlow.pollGameLogin(false, 29398, AgeValidator.a(false), pb.a((byte) -47), this.field_o, this.field_r);
+              var5Lifetime2 = GameLoginFlow.pollGameLogin(false, 29398, AgeValidator.a(false), pb.getActiveAccountName((byte) -47), this.field_o, this.field_r);
               if (var5Lifetime2 != -1) {
                 if (0 == var5Lifetime2) {
                   pf.field_c = SpriteState.field_y;
@@ -264,7 +264,7 @@ abstract class GameShell extends GameApplet {
             MapTile.reloadAppletPage(dg.a(false), -6242);
           }
           if (var4 == 12) {
-            nl.a((byte) 122, EditableTextField.f((byte) -30), dg.a(false));
+            nl.openAppletRelativePage((byte) 122, EditableTextField.getRequestedPolicyPage((byte) -30), dg.a(false));
           }
           if (var4 == 13) {
             try {
@@ -421,7 +421,7 @@ abstract class GameShell extends GameApplet {
           if (-1 != IntrusiveDeque.field_f &&
             IntrusiveDeque.field_f != 0) {
             IntrusiveDeque.field_f = -1;
-            bb.b(3287);
+            bb.resetArchiveConnectionErrors(3287);
           }
         }
         if (0 == IntrusiveDeque.field_f &&
@@ -436,9 +436,9 @@ abstract class GameShell extends GameApplet {
           if (0 != PasswordValidator.field_o) {
             bl.field_a = va.a(WeightedCacheEntry.field_s, -120);
           }
-          bi.field_d = RichTextWidget.a(false, true, TextLayout.field_d, (byte) 62, 1);
-          PasswordValidator.field_q = RichTextWidget.a(false, true, ik.field_b, (byte) 62, 1);
-          ResearchScreen.field_g = RichTextWidget.a(false, true, f.field_g, (byte) 62, 1);
+          bi.field_d = RichTextWidget.openStartupArchive(false, true, TextLayout.field_d, (byte) 62, 1);
+          PasswordValidator.field_q = RichTextWidget.openStartupArchive(false, true, ik.field_b, (byte) 62, 1);
+          ResearchScreen.field_g = RichTextWidget.openStartupArchive(false, true, f.field_g, (byte) 62, 1);
           LoginPanel.field_H = 2;
           TextFieldValidator.field_i = PasswordValidator.field_q;
           ByteStorage.field_d = bi.field_d;
@@ -467,7 +467,7 @@ abstract class GameShell extends GameApplet {
           DropTargetWidgetContainer.clearStaticReferences(-7958);
           TutorialController.field_e = TextHotspotBounds.field_k;
           wd.field_b = false;
-          NameSuggestionsPanel.a(ResearchScreen.field_g, DelegatingCanvas.field_c, PasswordValidator.field_q, bi.field_d, (byte) -22);
+          NameSuggestionsPanel.initializeAccountInterface(ResearchScreen.field_g, DelegatingCanvas.field_c, PasswordValidator.field_q, bi.field_d, (byte) -22);
           if (ea.field_j ||
             i.field_d != null) {
             stackIn_103_0 = !(ea.field_j);
@@ -482,7 +482,7 @@ abstract class GameShell extends GameApplet {
             kj.field_b = TextFieldValidator.f(-25177);
             sa.field_d = qa.a((byte) -110);
           }
-          bb.a(ResearchScreen.field_g, -94, sa.field_d, kj.field_b);
+          bb.initializeStartupLogo(ResearchScreen.field_g, -94, sa.field_d, kj.field_b);
           ResearchScreen.field_g = null;
           bi.field_d = null;
           PasswordValidator.field_q = null;
@@ -504,12 +504,12 @@ abstract class GameShell extends GameApplet {
             decompiledFrameRemainder0 = false;
           }
           else {
-            rh.field_d = true;
+            QuickChatParameterType.field_d = true;
             LoginPanel.field_H = 12;
           }
         }
         if (LoginPanel.field_H == 12 &&
-          !rh.field_d) {
+          !QuickChatParameterType.field_d) {
           LoginPanel.field_H = 13;
         }
         if (13 == LoginPanel.field_H) {
@@ -526,8 +526,8 @@ abstract class GameShell extends GameApplet {
         if (!param1 &&
           ai.field_h) {
           MissionResult.detachCanvasInputListeners(DisplayNameSelectionPanel.field_G, (byte) 112);
-          this.d(0);
-          NameSuggestionsPanel.a((byte) -128, DisplayNameSelectionPanel.field_G);
+          this.recreateGameCanvas(0);
+          NameSuggestionsPanel.attachCanvasInputListeners((byte) -128, DisplayNameSelectionPanel.field_G);
         }
         var3Lifetime3 = -108 / ((-17 - param0) / 32);
         if (WhirlpoolHasher.field_c[8]) {
@@ -626,7 +626,7 @@ abstract class GameShell extends GameApplet {
                         }
                       }
                     } else {
-                      qb.b(0);
+                      qb.handleRankingResponsePacket(0);
                     }
                   } else {
                     uk.a(true);

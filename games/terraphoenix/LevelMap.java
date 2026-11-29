@@ -587,7 +587,7 @@ final class LevelMap {
         int stackIn_33_1Lifetime1;
         var6 = Terraphoenix.field_V;
         try {
-          var2_int = aa.field_m;
+          var2_int = RasterStateSnapshot.field_m;
           var3 = -(eg.field_p * 2) + AccountServiceResult.field_h;
           if (param0 != -96) {
             this.findCostedPathToTile(29, 74, -97, 18, 98, 87, true);
@@ -3408,10 +3408,10 @@ final class LevelMap {
             SoftwareRasterizer.fillRectangle(var6, -11 + var7, 12, 12, 16777215);
             AccountRequestState.field_f.drawString(rj.field_b, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
-            rh.field_b[0].drawHalfSize(-2 + var6, -13 + var7);
+            QuickChatParameterType.field_b[0].drawHalfSize(-2 + var6, -13 + var7);
             AccountRequestState.field_f.drawString(StripedProgressWidget.field_H, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
-            rh.field_b[6].drawHalfSize(-2 + var6, -13 + var7);
+            QuickChatParameterType.field_b[6].drawHalfSize(-2 + var6, -13 + var7);
             AccountRequestState.field_f.drawString(f.field_h, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
           }
@@ -3692,25 +3692,25 @@ final class LevelMap {
                         var16.field_s) {
                         if (var16.field_C == 0 &&
                           null == var16.field_Z) {
-                          rh.field_b[6].drawQuarterSize(-2 + var6Lifetime1Lifetime2, -2 + var7Lifetime1Lifetime2);
+                          QuickChatParameterType.field_b[6].drawQuarterSize(-2 + var6Lifetime1Lifetime2, -2 + var7Lifetime1Lifetime2);
                         }
                         if (var16.field_Z != null &&
                           var16.tile != null &&
                           var16 == var16.tile.unit) {
-                          rh.field_b[0].drawQuarterSize(-2 + var6Lifetime1Lifetime2, -2 + var7Lifetime1Lifetime2);
+                          QuickChatParameterType.field_b[0].drawQuarterSize(-2 + var6Lifetime1Lifetime2, -2 + var7Lifetime1Lifetime2);
                           if (var16 == this.state.field_q) {
-                            rh.field_b[0].drawHalfSize(var6Lifetime1Lifetime2 - 6, var7Lifetime1Lifetime2 - 6);
+                            QuickChatParameterType.field_b[0].drawHalfSize(var6Lifetime1Lifetime2 - 6, var7Lifetime1Lifetime2 - 6);
                           }
                         }
                         if ((var16.field_C == 1)) {
                           if (var16.field_t != 0) {
                             if (var16.field_t != 9) {
-                              rh.field_b[2].drawQuarterSize(var6Lifetime1Lifetime2 - 2, -2 + var7Lifetime1Lifetime2);
+                              QuickChatParameterType.field_b[2].drawQuarterSize(var6Lifetime1Lifetime2 - 2, -2 + var7Lifetime1Lifetime2);
                             } else {
-                              rh.field_b[12].drawQuarterSize(var6Lifetime1Lifetime2 - 2, -2 + var7Lifetime1Lifetime2);
+                              QuickChatParameterType.field_b[12].drawQuarterSize(var6Lifetime1Lifetime2 - 2, -2 + var7Lifetime1Lifetime2);
                             }
                           } else {
-                            rh.field_b[1].drawQuarterSize(var6Lifetime1Lifetime2 - 2, -2 + var7Lifetime1Lifetime2);
+                            QuickChatParameterType.field_b[1].drawQuarterSize(var6Lifetime1Lifetime2 - 2, -2 + var7Lifetime1Lifetime2);
                           }
                           if (((null != this.state.field_q)) &&
                             (!(!this.state.map.hasUnitLineOfSight((byte) -93, this.state.field_q, var16)))) {
@@ -3725,10 +3725,10 @@ final class LevelMap {
                           var7Lifetime1Lifetime2 = var5 + 5 * var16.field_gb;
                           var6Lifetime1Lifetime2 = 5 * var16.field_i + var4_int;
                           if (var16.field_C == 0) {
-                            rh.field_b[6].drawQuarterSize(-2 + var6Lifetime1Lifetime2, var7Lifetime1Lifetime2 - 2);
+                            QuickChatParameterType.field_b[6].drawQuarterSize(-2 + var6Lifetime1Lifetime2, var7Lifetime1Lifetime2 - 2);
                           }
                           if (1 == var16.field_C) {
-                            rh.field_b[3].drawQuarterSize(var6Lifetime1Lifetime2 - 2, var7Lifetime1Lifetime2 - 2);
+                            QuickChatParameterType.field_b[3].drawQuarterSize(var6Lifetime1Lifetime2 - 2, var7Lifetime1Lifetime2 - 2);
                           }
                         }
                       }
@@ -3757,23 +3757,23 @@ final class LevelMap {
                   var16Lifetime1.field_s) {
                   if (var16Lifetime1.field_C == 0 &&
                     var16Lifetime1.field_Z == null) {
-                    rh.field_b[6].drawQuarterSize(-2 + var6Lifetime1Lifetime3, var7Lifetime1Lifetime3 - 2);
+                    QuickChatParameterType.field_b[6].drawQuarterSize(-2 + var6Lifetime1Lifetime3, var7Lifetime1Lifetime3 - 2);
                   }
                   if (null != var16Lifetime1.field_Z) {
-                    rh.field_b[0].drawQuarterSize(-2 + var6Lifetime1Lifetime3, var7Lifetime1Lifetime3 - 2);
+                    QuickChatParameterType.field_b[0].drawQuarterSize(-2 + var6Lifetime1Lifetime3, var7Lifetime1Lifetime3 - 2);
                     if (this.state.field_q == var16Lifetime1) {
-                      rh.field_b[0].drawHalfSize(var6Lifetime1Lifetime3 - 6, -6 + var7Lifetime1Lifetime3);
+                      QuickChatParameterType.field_b[0].drawHalfSize(var6Lifetime1Lifetime3 - 6, -6 + var7Lifetime1Lifetime3);
                     }
                   }
                   if ((var16Lifetime1.field_C == 1)) {
                     if (var16Lifetime1.field_t != 0) {
                       if (var16Lifetime1.field_t == 9) {
-                        rh.field_b[12].drawQuarterSize(-2 + var6Lifetime1Lifetime3, var7Lifetime1Lifetime3 - 2);
+                        QuickChatParameterType.field_b[12].drawQuarterSize(-2 + var6Lifetime1Lifetime3, var7Lifetime1Lifetime3 - 2);
                       } else {
-                        rh.field_b[2].drawQuarterSize(var6Lifetime1Lifetime3 - 2, var7Lifetime1Lifetime3 - 2);
+                        QuickChatParameterType.field_b[2].drawQuarterSize(var6Lifetime1Lifetime3 - 2, var7Lifetime1Lifetime3 - 2);
                       }
                     } else {
-                      rh.field_b[1].drawQuarterSize(-2 + var6Lifetime1Lifetime3, -2 + var7Lifetime1Lifetime3);
+                      QuickChatParameterType.field_b[1].drawQuarterSize(-2 + var6Lifetime1Lifetime3, -2 + var7Lifetime1Lifetime3);
                     }
                     if (((null != this.state.field_q)) &&
                       (!(!this.state.map.hasUnitLineOfSight((byte) -93, this.state.field_q, var16Lifetime1)))) {
@@ -3788,10 +3788,10 @@ final class LevelMap {
                     var6Lifetime1Lifetime3 = var4_int + 5 * var16Lifetime1.field_i;
                     var7Lifetime1Lifetime3 = var16Lifetime1.field_gb * 5 + var5;
                     if (var16Lifetime1.field_C == 0) {
-                      rh.field_b[6].drawQuarterSize(-2 + var6Lifetime1Lifetime3, var7Lifetime1Lifetime3 - 2);
+                      QuickChatParameterType.field_b[6].drawQuarterSize(-2 + var6Lifetime1Lifetime3, var7Lifetime1Lifetime3 - 2);
                     }
                     if (1 == var16Lifetime1.field_C) {
-                      rh.field_b[3].drawQuarterSize(var6Lifetime1Lifetime3 - 2, -2 + var7Lifetime1Lifetime3);
+                      QuickChatParameterType.field_b[3].drawQuarterSize(var6Lifetime1Lifetime3 - 2, -2 + var7Lifetime1Lifetime3);
                     }
                   }
                 }

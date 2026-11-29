@@ -77,7 +77,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             }
           }
           this.field_v.drawWidgetStyleLayer(param0, param1, param2, 1, this);
-          MessageKeys.a(false);
+          MessageKeys.popRasterState(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

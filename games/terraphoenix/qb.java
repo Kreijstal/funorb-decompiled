@@ -11,7 +11,7 @@ final class qb {
     static String field_e;
     static int field_g;
 
-    final static IndexedSprite a(String param0, byte param1, String param2, Archive param3) {
+    final static IndexedSprite loadNamedIndexedSprite(String param0, byte param1, String param2, Archive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -26,7 +26,7 @@ final class qb {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -36) {
-            qb.a('ﾓ', (byte) -10);
+            qb.isAllowedAccountNameCharacter('ﾓ', (byte) -10);
           }
           var4_int = param3.getGroupIdByName(-1, param2);
           var5 = param3.getFileIdByName(param1 - 90, var4_int, param0);
@@ -71,7 +71,7 @@ final class qb {
         field_c = null;
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedAccountNameCharacter(char param0, byte param1) {
         if (Character.isISOControl(param0)) {
           return false;
         }
@@ -88,7 +88,7 @@ final class qb {
         return true;
     }
 
-    final static void b(int param0) {
+    final static void handleRankingResponsePacket(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class re {
+final class EquipmentDefinition {
     boolean field_q;
     static String[] field_h;
     int field_m;
@@ -86,7 +86,7 @@ final class re {
             var7_int = (param3 >> 1) + (param2 >> 1) + (param3 & param2 & 1);
             var8 = param5;
             if (param1 >= -19) {
-              re.isSupportedCp1252KeyCharacter(-91, '\n');
+              EquipmentDefinition.isSupportedCp1252KeyCharacter(-91, '\n');
             }
             var9 = param2;
             var10 = param3;
@@ -112,8 +112,8 @@ final class re {
                 }
               }
             }
-            re.a(var8, (byte) -77, param2, var9, param4, param5, param6);
-            re.a(param0, (byte) -62, var10, param3, param4, var8, param6);
+            EquipmentDefinition.a(var8, (byte) -77, param2, var9, param4, param5, param6);
+            EquipmentDefinition.a(param0, (byte) -62, var10, param3, param4, var8, param6);
             return;
           }
           for (var7_intLifetime1 = -1 + param0; var7_intLifetime1 > param5; var7_intLifetime1--) {
@@ -176,7 +176,7 @@ final class re {
         }
     }
 
-    re(int param0) {
+    EquipmentDefinition(int param0) {
         int var2;
         this.field_b = new int[3];
         this.field_g = new int[5];

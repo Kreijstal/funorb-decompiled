@@ -26,13 +26,13 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         field_K = null;
     }
 
-    final static void a(Archive param0, boolean param1, Archive param2, Archive param3, byte param4) {
+    final static void initializeAccountInterface(Archive param0, boolean param1, Archive param2, Archive param3, byte param4) {
         try {
           FrameTimer.field_a = UiWidget.b("", 20);
-          FrameTimer.field_a.a(false, param4 + 87);
+          FrameTimer.field_a.recordValidationResponse(false, param4 + 87);
           if (param4 != -22) {
             java.awt.Canvas var6 = (java.awt.Canvas) null;
-            NameSuggestionsPanel.a((byte) 119, (java.awt.Canvas) null);
+            NameSuggestionsPanel.attachCanvasInputListeners((byte) 119, (java.awt.Canvas) null);
           }
           BattleProjectile.loadCommonInterfaceAssets(param3, param2, param0, param4 - 2018);
           HighscoreQuery.initializeClientDialogRoot((byte) -11);
@@ -78,7 +78,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
     }
 
-    final static void g(byte param0) {
+    final static void clearMeshDepthBucketCounts(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -113,7 +113,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
     }
 
-    final static void a(byte param0, java.awt.Canvas param1) {
+    final static void attachCanvasInputListeners(byte param0, java.awt.Canvas param1) {
         int var2_int = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -175,7 +175,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
               this.field_L[var5].setBounds(16 * var5 + 20, (byte) 117, 80, 0, 15);
               this.addChild((byte) 95, this.field_L[var5]);
             }
-            this.field_L[var3_int] = new InteractiveWidget(re.field_d, (WidgetEventListener) (this));
+            this.field_L[var3_int] = new InteractiveWidget(EquipmentDefinition.field_d, (WidgetEventListener) (this));
             this.field_L[var3_int].listener = (WidgetActionListener) ((Object) var4);
             this.field_L[var3_int].setBounds(var3_int * 16 + 16 + 20, (byte) 127, 100, 0, 15);
             this.addChild((byte) 95, this.field_L[var3_int]);
@@ -250,7 +250,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
     }
 
-    final static boolean a(String param0, boolean param1) {
+    final static boolean containsNonAsciiAlphanumeric(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -264,7 +264,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         try {
           if (!param1) {
             var5 = (Archive) null;
-            NameSuggestionsPanel.a((Archive) null, false, (Archive) null, (Archive) null, (byte) 59);
+            NameSuggestionsPanel.initializeAccountInterface((Archive) null, false, (Archive) null, (Archive) null, (byte) 59);
           }
           for (var2_int = 0; param0.length() > var2_int; var2_int++) {
             var3 = param0.charAt(var2_int);

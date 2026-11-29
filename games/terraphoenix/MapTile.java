@@ -41,7 +41,7 @@ final class MapTile {
           }
           try {
             var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
-            param1.getAppletContext().showDocument(bb.a((byte) 119, var2, param1), "_top");
+            param1.getAppletContext().showDocument(bb.applyAppletSessionSettingsToUrl((byte) 119, var2, param1), "_top");
           } catch (Exception exception) {
             exception.printStackTrace();
           }
@@ -377,7 +377,7 @@ final class MapTile {
               var4Lifetime2 = var4Lifetime2 + var2.substring(var3);
             }
             var5 = new java.net.URL(param0.getCodeBase(), var4Lifetime2);
-            param0.getAppletContext().showDocument(bb.a((byte) 124, var5, param0), "_self");
+            param0.getAppletContext().showDocument(bb.applyAppletSessionSettingsToUrl((byte) 124, var5, param0), "_self");
           } catch (Exception exception) {
             exception.printStackTrace();
           }
@@ -879,7 +879,7 @@ final class MapTile {
               if (this.field_j != 7) {
                 SocketArchiveNetworkClient.field_r[this.field_j].drawWithOpacity(-32 + param0, var8 - 64, 128);
               } else {
-                se.field_c[(this.field_n * 3 + this.field_A) % se.field_c.length].drawWithOpacity(-32 + param0, -112 + var8, 128);
+                BattleIndicator.field_c[(this.field_n * 3 + this.field_A) % BattleIndicator.field_c.length].drawWithOpacity(-32 + param0, -112 + var8, 128);
               }
             }
             if (null != this.field_C) {
@@ -1270,7 +1270,7 @@ final class MapTile {
                   stackIn_456_0 = this;
                   stackIn_456_1 = param0 - 32;
                   stackIn_456_2 = -112 + var8Lifetime1;
-                  stackIn_456_3 = se.field_c[(3 * this.field_n + this.field_A) % se.field_c.length];
+                  stackIn_456_3 = BattleIndicator.field_c[(3 * this.field_n + this.field_A) % BattleIndicator.field_c.length];
                   stackIn_456_4 = 17335;
                   if (this.field_a) {
                     stackIn_457_0 = this;
@@ -1291,7 +1291,7 @@ final class MapTile {
                   stackIn_450_0 = this;
                   stackIn_450_1 = 32;
                   stackIn_450_2 = 12;
-                  stackIn_450_3 = se.field_c[(this.field_A + 3 * this.field_n) % se.field_c.length];
+                  stackIn_450_3 = BattleIndicator.field_c[(this.field_A + 3 * this.field_n) % BattleIndicator.field_c.length];
                   stackIn_450_4 = 17335;
                   if (this.field_a) {
                     stackIn_451_0 = this;
@@ -1363,10 +1363,10 @@ final class MapTile {
               } else {
                 if (var9Lifetime1 != null) {
                   ((Sprite) (var9Lifetime1)).bindAsRenderTarget();
-                  se.field_c[(this.field_n * 3 + this.field_A) % se.field_c.length].draw(32, 12);
+                  BattleIndicator.field_c[(this.field_n * 3 + this.field_A) % BattleIndicator.field_c.length].draw(32, 12);
                   DequeCursor.field_f.setAsRasterTarget(0);
                 } else {
-                  se.field_c[(this.field_A + 3 * this.field_n) % se.field_c.length].draw(param0 - 32, var8Lifetime1 - 112);
+                  BattleIndicator.field_c[(this.field_A + 3 * this.field_n) % BattleIndicator.field_c.length].draw(param0 - 32, var8Lifetime1 - 112);
                 }
               }
             }
@@ -1385,7 +1385,7 @@ final class MapTile {
                 var11_intLifetime2 = 3;
               }
               if (7 == this.field_j) {
-                this.map.state.writeTallSceneryDepthMask((byte) -101, var8Lifetime1 - 112, param0 - 32, se.field_c[(this.field_n * 3 + this.field_A) % se.field_c.length]);
+                this.map.state.writeTallSceneryDepthMask((byte) -101, var8Lifetime1 - 112, param0 - 32, BattleIndicator.field_c[(this.field_n * 3 + this.field_A) % BattleIndicator.field_c.length]);
               } else {
                 this.map.state.writeSceneryDepthMask(this.field_r, -32 + param0, (byte) -118, var11_intLifetime2, -64 + var8Lifetime1, SocketArchiveNetworkClient.field_r[this.field_j]);
               }
