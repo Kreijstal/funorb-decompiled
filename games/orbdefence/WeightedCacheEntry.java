@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class nf extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     int field_m;
     static String field_k;
     static String field_n;
     static String field_l;
 
-    final static boolean e(int param0) {
+    final static boolean pollKeyboardEvent(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         boolean stackIn_8_0 = false;
         Throwable decompiledCaughtException = null;
-        var1 = ad.field_b;
+        var1 = ArchiveLoadStage.field_b;
         synchronized (var1) {
           if (ProxySocketConnector.field_g == LoginPanel.field_H) {
             return false;
@@ -28,7 +28,7 @@ abstract class nf extends DualLinkNode {
         return stackIn_8_0;
     }
 
-    nf(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_m = param0;
     }
 
@@ -116,9 +116,9 @@ abstract class nf extends DualLinkNode {
         }
     }
 
-    abstract Object f(int param0);
+    abstract Object getValue(int param0);
 
-    abstract boolean g(int param0);
+    abstract boolean isSoftReference(int param0);
 
     static {
         field_k = "This game has been updated! Please reload this page.";

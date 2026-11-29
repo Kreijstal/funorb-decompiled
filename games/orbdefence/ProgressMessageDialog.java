@@ -189,11 +189,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           if (param1 != 3) {
             if (param1 == 4) {
-              var7.addActionButton(l.field_a, 8, -15858);
+              var7.addActionButton(StagedArchiveLoader.field_a, 8, -15858);
             } else {
               if (param1 != 6) {
                 if (param1 == 9) {
-                  var7.addListenerButton(fk.field_d, -34, (WidgetEventListener) (this));
+                  var7.addListenerButton(LoginCredentialKind.field_d, -34, (WidgetEventListener) (this));
                 }
               } else {
                 var7.addActionButton(qf.field_k, 9, -15858);

@@ -156,7 +156,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               var3_int = param0;
             }
             var4 = new byte[var3_int];
-            param2.position = param2.position + TextHotspotBounds.field_k.a(param2.position, var4, -1, 0, param2.payload, var3_int);
+            param2.position = param2.position + TextHotspotBounds.field_k.decodeHuffmanBytes(param2.position, var4, -1, 0, param2.payload, var3_int);
             var5 = GrowableIntArray.decodeCp1252String(var3_int, 0, 0, var4);
             var6 = 44 / ((-38 - param1) / 47);
             stackIn_3_0 = var5;
@@ -213,7 +213,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           var1_int = 0;
           var2 = 0;
-          while (nf.e(32722)) {
+          while (WeightedCacheEntry.pollKeyboardEvent(32722)) {
             ab.field_j.handleVerticalNavigation((byte) -74);
             if (ab.field_j.isActivationRequested((byte) -1)) {
               var1_int = 1;
@@ -248,7 +248,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
               var3 = 2;
-              gb.a(true, 5, true);
+              WeightedLruCache.showClientNotice(true, 5, true);
             }
           }
           stackIn_28_0 = var3;

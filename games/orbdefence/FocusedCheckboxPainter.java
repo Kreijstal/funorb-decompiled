@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fi implements WidgetRenderer {
+final class FocusedCheckboxPainter implements WidgetRenderer {
     static String field_a;
 
     public final void paintWidget(int param0, int param1, UiWidget param2, int param3, boolean param4) {
@@ -17,7 +17,7 @@ final class fi implements WidgetRenderer {
           var6_int = param1 + param2.field_s;
           var7 = param0 + param2.field_n;
           if (param3 != -4394) {
-            fi.clearStaticReferences(-11);
+            FocusedCheckboxPainter.clearStaticReferences(-11);
           }
           tl.a(param2.field_r, var7, var6_int, param2.field_m, 127);
           var8 = wd.field_C[1];
@@ -44,7 +44,7 @@ final class fi implements WidgetRenderer {
         }
     }
 
-    final static String a(int param0, CharSequence param1, boolean param2) {
+    final static String getDisplayNameValidationError(int param0, CharSequence param1, boolean param2) {
         int var4 = 0;
         String var3 = null;
         RuntimeException var3_ref = null;

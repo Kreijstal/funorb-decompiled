@@ -81,7 +81,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "idlemessage20min");
                 if (null != var2) {
-                  oe.field_m = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
+                  QuickChatPhrase.field_m = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "error_js5crc");
                 if (null != var2) {
@@ -101,7 +101,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "login_gameupdated");
                 if (null != var2) {
-                  nf.field_k = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  WeightedCacheEntry.field_k = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_unable");
                 if (var2 != null) {
@@ -1051,7 +1051,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "invaliduserorpass");
                 if (null != var2) {
-                  ii.field_e = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  UsernameLoginCredentials.field_e = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "pleasetryagain");
                 if (null != var2) {
@@ -1063,7 +1063,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "playfreeversion");
                 if (null != var2) {
-                  l.field_a = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
+                  StagedArchiveLoader.field_a = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "reloadgame");
                 if (var2 != null) {
@@ -1079,7 +1079,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "changedisplayname");
                 if (var2 != null) {
-                  fk.field_d = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  LoginCredentialKind.field_d = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "returntohomepage");
                 if (null != var2) {
@@ -1566,7 +1566,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_password_confirm_tooltip");
                 if (var2 != null) {
-                  fk.field_a = ProxyAuthenticationRequiredException.a(var2, param0 ^ -12485);
+                  LoginCredentialKind.field_a = ProxyAuthenticationRequiredException.a(var2, param0 ^ -12485);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_email_tooltip");
                 if (null != var2) {
@@ -1854,7 +1854,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "loading_instruments");
                 if (null != var2) {
-                  ii.field_d = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  UsernameLoginCredentials.field_d = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "loading_levels");
                 if (null != var2) {
@@ -1922,7 +1922,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "sound_colon");
                 if (var2 != null) {
-                  l.field_j = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  StagedArchiveLoader.field_j = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "music_colon");
                 if (null != var2) {
@@ -1946,7 +1946,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "achievements");
                 if (null != var2) {
-                  nf.field_l = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  WeightedCacheEntry.field_l = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "achievementsthisgame");
                 if (null != var2) {
@@ -2552,7 +2552,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "keychar_the_character_under_questionmark");
                 if (null != var2) {
-                  l.decodeCp1252Byte(91, var2[0]);
+                  StagedArchiveLoader.decodeCp1252Byte(91, var2[0]);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "rating_noratings");
                 if (null != var2) {
@@ -2680,11 +2680,11 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "fs_button_accept");
                 if (null != var2) {
-                  lc.field_s = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  StrongCacheEntry.field_s = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "fs_accept_afteraccept");
                 if (var2 != null) {
-                  ii.field_a = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
+                  UsernameLoginCredentials.field_a = ProxyAuthenticationRequiredException.a(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "fs_button_cancel");
                 if (null != var2) {
@@ -2724,7 +2724,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "fs_focus");
                 if (var2 != null) {
-                  fi.field_a = ProxyAuthenticationRequiredException.a(var2, param0 ^ -12485);
+                  FocusedCheckboxPainter.field_a = ProxyAuthenticationRequiredException.a(var2, param0 ^ -12485);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "fs_focus_or_resolution");
                 if (var2 != null) {

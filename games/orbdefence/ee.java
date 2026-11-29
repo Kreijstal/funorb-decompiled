@@ -73,7 +73,7 @@ final class ee {
         if (!rl.a((byte) 109)) {
           return;
         }
-        gb.a(true, param0, false);
+        WeightedLruCache.showClientNotice(true, param0, false);
     }
 
     final String a(boolean param0) {

@@ -119,7 +119,7 @@ final class od {
         int var7;
         int var9;
         var11 = OrbDefence.field_D ? 1 : 0;
-        var3 = -120 + 2 * lc.field_o;
+        var3 = -120 + 2 * StrongCacheEntry.field_o;
         this.field_g = 75;
         if (ArchiveRequest.field_m == 3) {
           this.field_g = this.field_g + 370;

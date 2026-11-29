@@ -133,7 +133,7 @@ final class uk {
               ce.field_e[0].field_a = null;
               ce.field_e[0].field_c = false;
               var7 = var4.field_n;
-              ce.field_e[0].field_d = gb.field_h;
+              ce.field_e[0].field_d = WeightedLruCache.field_h;
               for (var8_int = 1; var8_int < var5; var8_int++) {
                 ce.field_e[var8_int].field_d = var27.readString(2);
                 ce.field_e[var8_int].field_c = false;
@@ -179,7 +179,7 @@ final class uk {
                   }
                   if (var21 != null &&
                     DirectByteStorage.a((byte) -127, var21)) {
-                    var8[1][var13] = gb.field_h;
+                    var8[1][var13] = WeightedLruCache.field_h;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
                     var27.position = var24;

@@ -128,7 +128,7 @@ final class BitPacketBuffer extends PacketBuffer {
         int var3_intLifetime1;
         int var3_intLifetime2;
         try {
-          oe.field_p = false;
+          QuickChatPhrase.field_p = false;
           IntrusiveNode.field_b = false;
           if (oj.field_q != null &&
             oj.field_q.field_A) {
@@ -136,7 +136,7 @@ final class BitPacketBuffer extends PacketBuffer {
               if (vh.field_j) {
                 param0 = IntrusiveDequeCursor.field_b;
               } else {
-                param0 = ii.field_e;
+                param0 = UsernameLoginCredentials.field_e;
               }
               param2 = 2;
               AccountCreationResultPanel.field_ib.setAccountAndClearPassword(127, vh.field_k);

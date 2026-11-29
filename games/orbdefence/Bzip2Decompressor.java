@@ -72,8 +72,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_L = 1;
-        if (ke.field_d == null) {
-          ke.field_d = new int[param0.field_L * 100000];
+        if (AppletBrowserSupport.field_d == null) {
+          AppletBrowserSupport.field_d = new int[param0.field_L * 100000];
         }
         var26 = 1;
         while (true) {
@@ -244,14 +244,14 @@ final class Bzip2Decompressor {
                 param0.field_u[var4] = param0.field_u[var4] + param0.field_u[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(ke.field_d[var4] & 255);
+                var1 = (byte)(AppletBrowserSupport.field_d[var4] & 255);
                 dupTemp$1 = param0.field_u[var1 & 255];
-                ke.field_d[dupTemp$1] = ke.field_d[dupTemp$1] | var4 << 8;
+                AppletBrowserSupport.field_d[dupTemp$1] = AppletBrowserSupport.field_d[dupTemp$1] | var4 << 8;
                 param0.field_u[var1 & 255] = param0.field_u[var1 & 255] + 1;
               }
-              param0.field_w = ke.field_d[param0.field_l] >> 8;
+              param0.field_w = AppletBrowserSupport.field_d[param0.field_l] >> 8;
               param0.field_H = 0;
-              param0.field_w = ke.field_d[param0.field_w];
+              param0.field_w = AppletBrowserSupport.field_d[param0.field_w];
               param0.field_p = (byte)(param0.field_w & 255);
               param0.field_w = param0.field_w >> 8;
               param0.field_H = param0.field_H + 1;
@@ -315,7 +315,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_J[var1 & 255] & 255;
               param0.field_I[dupTemp$0] = param0.field_I[dupTemp$0] + 1;
-              ke.field_d[var14] = param0.field_J[var1 & 255] & 255;
+              AppletBrowserSupport.field_d[var14] = param0.field_J[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -372,7 +372,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_J[param0.field_j[param0.field_i[0]] & 255];
             param0.field_I[var1 & 255] = param0.field_I[var1 & 255] + var15;
             while (var15 > 0) {
-              ke.field_d[var14] = var1 & 255;
+              AppletBrowserSupport.field_d[var14] = var1 & 255;
               var14++;
               var15--;
             }
@@ -412,7 +412,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_q;
         var4 = param0.field_H;
         var5 = param0.field_p;
-        var15 = ke.field_d;
+        var15 = AppletBrowserSupport.field_d;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_w;
@@ -514,7 +514,7 @@ final class Bzip2Decompressor {
         param0.field_q = var3;
         param0.field_H = var4;
         param0.field_p = var5;
-        ke.field_d = var6;
+        AppletBrowserSupport.field_d = var6;
         param0.field_w = var7;
         param0.field_t = var8;
         param0.field_s = var9;

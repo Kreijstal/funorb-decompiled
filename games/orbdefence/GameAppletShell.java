@@ -665,7 +665,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           fieldTemp$1 = DualLinkDequeIterator.field_j;
           DualLinkDequeIterator.field_j = DualLinkDequeIterator.field_j + 1;
           if (50 < fieldTemp$1) {
-            hh.field_c = true;
+            EmailLoginCredentials.field_c = true;
             DualLinkDequeIterator.field_j = DualLinkDequeIterator.field_j - 50;
             field_f.setSize(RichTextLayout.field_k, th.field_e);
             field_f.setVisible(true);
@@ -746,7 +746,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (this == aj.field_b &&
             !RichTextWidget.field_G) {
-            hh.field_c = true;
+            EmailLoginCredentials.field_c = true;
             if (d.field_g &&
               ji.correctedCurrentTimeMillis(123) - dc.field_j > 1000L) {
               var2 = param0.getClipBounds();
@@ -837,7 +837,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           field_f.requestFocus();
           ti.field_cb = true;
           EmailFormatValidator.field_o = true;
-          hh.field_c = true;
+          EmailLoginCredentials.field_c = true;
           WhirlpoolHasher.field_a = false;
           dc.field_j = ji.correctedCurrentTimeMillis(107);
           return;
@@ -881,7 +881,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           ti.field_cb = true;
-          hh.field_c = true;
+          EmailLoginCredentials.field_c = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

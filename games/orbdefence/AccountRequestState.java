@@ -585,15 +585,15 @@ final class AccountRequestState {
           }
           var2Lifetime66 = ViewportSizingController.loadGameTextBytes(1, "scoreis");
           if (var2Lifetime66 != null) {
-            ke.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime66, -12465);
+            AppletBrowserSupport.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime66, -12465);
           }
           var2Lifetime67 = ViewportSizingController.loadGameTextBytes(1, "timenom");
           if (var2Lifetime67 != null) {
-            cf.field_g = ProxyAuthenticationRequiredException.a(var2Lifetime67, -12465);
+            HuffmanDecoder.field_g = ProxyAuthenticationRequiredException.a(var2Lifetime67, -12465);
           }
           var2Lifetime68 = ViewportSizingController.loadGameTextBytes(1, "wave");
           if (null != var2Lifetime68) {
-            gb.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime68, -12465);
+            WeightedLruCache.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime68, -12465);
           }
           var2Lifetime69 = ViewportSizingController.loadGameTextBytes(1, "thingboss");
           if (null != var2Lifetime69) {
@@ -665,7 +665,7 @@ final class AccountRequestState {
           }
           var2Lifetime86 = ViewportSizingController.loadGameTextBytes(1, "orbsomewin");
           if (null != var2Lifetime86) {
-            oe.field_q = ProxyAuthenticationRequiredException.a(var2Lifetime86, -12465);
+            QuickChatPhrase.field_q = ProxyAuthenticationRequiredException.a(var2Lifetime86, -12465);
           }
           var2Lifetime87 = ViewportSizingController.loadGameTextBytes(1, "youwon");
           if (null != var2Lifetime87) {
@@ -693,7 +693,7 @@ final class AccountRequestState {
           }
           var2Lifetime93 = ViewportSizingController.loadGameTextBytes(1, "myhs");
           if (var2Lifetime93 != null) {
-            hh.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime93, -12465);
+            EmailLoginCredentials.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime93, -12465);
           }
           var2Lifetime94 = ViewportSizingController.loadGameTextBytes(1, "allhs");
           if (var2Lifetime94 != null) {
@@ -705,7 +705,7 @@ final class AccountRequestState {
           }
           var2Lifetime96 = ViewportSizingController.loadGameTextBytes(1, "orbcoin");
           if (var2Lifetime96 != null) {
-            nf.field_n = ProxyAuthenticationRequiredException.a(var2Lifetime96, -12465);
+            WeightedCacheEntry.field_n = ProxyAuthenticationRequiredException.a(var2Lifetime96, -12465);
           }
           var2Lifetime97 = ViewportSizingController.loadGameTextBytes(1, "unknownstuff");
           if (null != var2Lifetime97) {
@@ -785,7 +785,7 @@ final class AccountRequestState {
           }
           var2Lifetime116 = ViewportSizingController.loadGameTextBytes(1, "levelselect");
           if (null != var2Lifetime116) {
-            lc.field_u = ProxyAuthenticationRequiredException.a(var2Lifetime116, -12465);
+            StrongCacheEntry.field_u = ProxyAuthenticationRequiredException.a(var2Lifetime116, -12465);
           }
           var2Lifetime117 = ViewportSizingController.loadGameTextBytes(1, "startfreegame");
           if (var2Lifetime117 != null) {
@@ -1029,27 +1029,27 @@ final class AccountRequestState {
           }
           var2Lifetime177 = ViewportSizingController.loadGameTextBytes(1, "levelnames,0");
           if (var2Lifetime177 != null) {
-            gb.field_g[0] = ProxyAuthenticationRequiredException.a(var2Lifetime177, -12465);
+            WeightedLruCache.field_g[0] = ProxyAuthenticationRequiredException.a(var2Lifetime177, -12465);
           }
           var2Lifetime178 = ViewportSizingController.loadGameTextBytes(1, "levelnames,1");
           if (null != var2Lifetime178) {
-            gb.field_g[1] = ProxyAuthenticationRequiredException.a(var2Lifetime178, -12465);
+            WeightedLruCache.field_g[1] = ProxyAuthenticationRequiredException.a(var2Lifetime178, -12465);
           }
           var2Lifetime179 = ViewportSizingController.loadGameTextBytes(1, "levelnames,2");
           if (var2Lifetime179 != null) {
-            gb.field_g[2] = ProxyAuthenticationRequiredException.a(var2Lifetime179, -12465);
+            WeightedLruCache.field_g[2] = ProxyAuthenticationRequiredException.a(var2Lifetime179, -12465);
           }
           var2Lifetime180 = ViewportSizingController.loadGameTextBytes(1, "levelnames,3");
           if (var2Lifetime180 != null) {
-            gb.field_g[3] = ProxyAuthenticationRequiredException.a(var2Lifetime180, -12465);
+            WeightedLruCache.field_g[3] = ProxyAuthenticationRequiredException.a(var2Lifetime180, -12465);
           }
           var2Lifetime181 = ViewportSizingController.loadGameTextBytes(1, "levelnames,4");
           if (null != var2Lifetime181) {
-            gb.field_g[4] = ProxyAuthenticationRequiredException.a(var2Lifetime181, -12465);
+            WeightedLruCache.field_g[4] = ProxyAuthenticationRequiredException.a(var2Lifetime181, -12465);
           }
           var2Lifetime182 = ViewportSizingController.loadGameTextBytes(1, "levelnames,5");
           if (null != var2Lifetime182) {
-            gb.field_g[5] = ProxyAuthenticationRequiredException.a(var2Lifetime182, -12465);
+            WeightedLruCache.field_g[5] = ProxyAuthenticationRequiredException.a(var2Lifetime182, -12465);
           }
           var2Lifetime183 = ViewportSizingController.loadGameTextBytes(1, "benefits,0");
           if (null != var2Lifetime183) {

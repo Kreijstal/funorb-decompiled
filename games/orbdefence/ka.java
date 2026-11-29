@@ -9,7 +9,7 @@ final class ka {
         if (bl.field_n == null) {
           return -1;
         }
-        if (gb.field_d > param1) {
+        if (WeightedLruCache.field_d > param1) {
           if (ce.field_a > param1) {
             return -1;
           }
@@ -24,7 +24,7 @@ final class ka {
           }
           return 1;
         }
-        if (param1 >= gb.field_d + bl.field_n.field_o) {
+        if (param1 >= WeightedLruCache.field_d + bl.field_n.field_o) {
           if (ce.field_a > param1) {
             return -1;
           }

@@ -81,7 +81,7 @@ final class ab implements WidgetRenderer {
         var5 = OrbDefence.field_D ? 1 : 0;
         try {
           var1_int = -43 % ((-78 - param0) / 46);
-          var2 = ad.field_b;
+          var2 = ArchiveLoadStage.field_b;
           synchronized (var2) {
             ProxySocketConnector.field_g = LoginPanel.field_H;
             ji.field_c = ji.field_c + 1;

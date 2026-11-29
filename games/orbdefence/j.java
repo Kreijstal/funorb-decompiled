@@ -95,7 +95,7 @@ final class j {
             var8Lifetime1 = -(var7Lifetime1 >> 1) + fd.field_c;
             if (0 <= var4) {
               if (var4 == ab.field_j.field_h) {
-                stackIn_46_0 = lc.field_v;
+                stackIn_46_0 = StrongCacheEntry.field_v;
               } else {
                 stackIn_46_0 = gj.field_g;
               }

@@ -37,7 +37,7 @@ final class id {
         int var1;
         int var2;
         var2 = OrbDefence.field_D ? 1 : 0;
-        oe.field_p = param0;
+        QuickChatPhrase.field_p = param0;
         bm.field_a = null;
         if (vh.field_j) {
           oj.field_q.showConnectionFailure((byte) -62);

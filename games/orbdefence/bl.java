@@ -299,31 +299,31 @@ final class bl {
         MusicPatchPcmStream.field_n[11] = qf.field_h;
         MusicPatchPcmStream.field_n[15] = ha.field_j;
         MusicPatchPcmStream.field_n[6] = ArchiveProvider.field_a;
-        MusicPatchPcmStream.field_n[14] = nf.field_l;
+        MusicPatchPcmStream.field_n[14] = WeightedCacheEntry.field_l;
         MusicPatchPcmStream.field_n[16] = bm.field_c;
         MusicPatchPcmStream.field_n[5] = ArchiveProvider.field_a;
-        MusicPatchPcmStream.field_n[12] = l.field_j;
+        MusicPatchPcmStream.field_n[12] = StagedArchiveLoader.field_j;
         MusicPatchPcmStream.field_n[0] = k.field_e;
         MusicPatchPcmStream.field_n[4] = MusicPatchEnvelope.field_i;
         MusicPatchPcmStream.field_n[7] = dk.field_b;
         MusicPatchPcmStream.field_n[2] = BoundedRandomAccessFile.field_f;
         MusicPatchPcmStream.field_n[1] = vg.field_s;
         MusicPatchPcmStream.field_n[13] = BoundedRandomAccessFile.field_a;
-        MusicPatchPcmStream.field_n[24] = gb.field_g[5];
+        MusicPatchPcmStream.field_n[24] = WeightedLruCache.field_g[5];
         MusicPatchPcmStream.field_n[9] = eg.field_w[1];
         if (param0 < 14) {
           bl.clearStaticReferences(-55);
         }
-        MusicPatchPcmStream.field_n[20] = gb.field_g[1];
-        MusicPatchPcmStream.field_n[23] = gb.field_g[4];
+        MusicPatchPcmStream.field_n[20] = WeightedLruCache.field_g[1];
+        MusicPatchPcmStream.field_n[23] = WeightedLruCache.field_g[4];
         MusicPatchPcmStream.field_n[18] = AccountServiceResult.field_g;
-        MusicPatchPcmStream.field_n[21] = gb.field_g[2];
+        MusicPatchPcmStream.field_n[21] = WeightedLruCache.field_g[2];
         MusicPatchPcmStream.field_n[10] = eg.field_w[2];
         MusicPatchPcmStream.field_n[8] = eg.field_w[0];
-        MusicPatchPcmStream.field_n[19] = gb.field_g[0];
+        MusicPatchPcmStream.field_n[19] = WeightedLruCache.field_g[0];
         MusicPatchPcmStream.field_n[26] = wh.field_d;
         MusicPatchPcmStream.field_n[17] = mi.field_d;
-        MusicPatchPcmStream.field_n[22] = gb.field_g[3];
+        MusicPatchPcmStream.field_n[22] = WeightedLruCache.field_g[3];
         MusicPatchPcmStream.field_n[25] = TextHotspotBounds.field_m;
     }
 

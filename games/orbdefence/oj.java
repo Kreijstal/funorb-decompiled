@@ -14,7 +14,7 @@ final class oj extends IntrusiveNode {
     private int field_k;
     private int field_l;
     static ProgressMessageDialog field_q;
-    static fk field_j;
+    static LoginCredentialKind field_j;
     static IntrusiveDeque field_r;
 
     final void a(byte param0) {
@@ -277,7 +277,7 @@ final class oj extends IntrusiveNode {
 
     static {
         field_o = "BIG SHOT";
-        field_j = new fk(2);
+        field_j = new LoginCredentialKind(2);
         field_r = new IntrusiveDeque();
     }
 }

@@ -8,7 +8,7 @@ final class sd {
     static String field_d;
     static int field_g;
     static volatile int field_c;
-    static l field_b;
+    static StagedArchiveLoader field_b;
     static int[] field_e;
 
     final static String a(boolean param0, boolean param1, boolean param2, int param3) {

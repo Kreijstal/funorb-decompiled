@@ -49,11 +49,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (null != MidiPcmStream.field_N &&
             var9 <= MidiPcmStream.field_N.field_o &&
             MidiPcmStream.field_N.field_k >= var10) {
-            de.a(-128, MidiPcmStream.field_N);
+            de.bindSpriteRasterBuffer(-128, MidiPcmStream.field_N);
             SoftwareRasterizer.clearRaster();
           } else {
             MidiPcmStream.field_N = new RgbSprite(var9, var10);
-            de.a(param2 ^ -1048454, MidiPcmStream.field_N);
+            de.bindSpriteRasterBuffer(param2 ^ -1048454, MidiPcmStream.field_N);
           }
           var12.drawRotatedAboutBilinear(112, 144, var12.field_s << 4, var12.field_t << 4, -this.field_G << 10, 4096);
           ValidatedTextField.g((byte) -105);

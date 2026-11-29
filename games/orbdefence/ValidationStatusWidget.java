@@ -52,7 +52,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final static int a(int param0, int param1) {
         int var3 = OrbDefence.field_D ? 1 : 0;
-        cf.field_a = null;
+        HuffmanDecoder.field_a = null;
         DraggableWidgetContainer.field_A = null;
         MidiNoteMask.field_j = 0;
         if (param0 != -30179) {
@@ -157,11 +157,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != this.field_W &&
             var11 <= this.field_W.field_o &&
             this.field_W.field_k >= var12) {
-            de.a(-123, this.field_W);
+            de.bindSpriteRasterBuffer(-123, this.field_W);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_W = new RgbSprite(var11, var12);
-            de.a(param2 - 1048697, this.field_W);
+            de.bindSpriteRasterBuffer(param2 - 1048697, this.field_W);
           }
           var16.drawRotatedAboutBilinear(112, 144, var16.field_s << 4, var16.field_t << 4, -this.field_Q << 10, 4096);
           ValidatedTextField.g((byte) -105);
@@ -264,7 +264,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (vh.a(false, param0, param1)) {
             return false;
           }
-          if (!l.a(117, param1, param0)) {
+          if (!StagedArchiveLoader.containsNameOrReverseWithoutUnderscores(117, param1, param0)) {
             return true;
           }
           return false;

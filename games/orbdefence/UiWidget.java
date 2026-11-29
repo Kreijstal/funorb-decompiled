@@ -357,7 +357,7 @@ class UiWidget extends IntrusiveNode {
           if (param0 != 0) {
             field_o = (String[]) null;
           }
-          lc.field_w = param1;
+          StrongCacheEntry.field_w = param1;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "pj.WA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

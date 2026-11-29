@@ -26,17 +26,17 @@ final class FullscreenNoticeType {
           tg.field_c = kf.field_d;
           if (param3 == 255) {
             stackIn_7_0 = !(13 <= ae.field_a);
-            DiskArchiveRequest.field_q = fk.createAccountSuccessResult(stackIn_7_0, (byte) -68);
+            DiskArchiveRequest.field_q = LoginCredentialKind.createAccountSuccessResult(stackIn_7_0, (byte) -68);
             var7 = (String[]) null;
             gi.a((String[]) null, (byte) -73);
             return;
           }
           if (100 > param3) {
-            DiskArchiveRequest.field_q = oe.createAccountErrorResult(param3, param1, -3);
+            DiskArchiveRequest.field_q = QuickChatPhrase.createAccountErrorResult(param3, param1, -3);
             return;
           }
           if (param3 > 105) {
-            DiskArchiveRequest.field_q = oe.createAccountErrorResult(param3, param1, -3);
+            DiskArchiveRequest.field_q = QuickChatPhrase.createAccountErrorResult(param3, param1, -3);
             return;
           }
           var8 = param2;

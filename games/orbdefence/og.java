@@ -77,7 +77,7 @@ final class og {
         } else {
           this.field_i = n.field_c;
         }
-        this.field_f = gb.field_b;
+        this.field_f = WeightedLruCache.field_b;
     }
 
     static {

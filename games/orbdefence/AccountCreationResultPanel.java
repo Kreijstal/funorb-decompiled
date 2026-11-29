@@ -21,7 +21,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (this.field_lb) {
             return super.advanceDialogAnimation(false);
           }
-          var2 = l.pollAccountCreationResult((byte) -20);
+          var2 = StagedArchiveLoader.pollAccountCreationResult((byte) -20);
           if (var2 != null) {
             this.showAccountCreationResult(false, (byte) 126, var2);
             return super.advanceDialogAnimation(false);
@@ -34,7 +34,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (this.field_lb) {
           return super.advanceDialogAnimation(false);
         }
-        var2Lifetime1 = l.pollAccountCreationResult((byte) -20);
+        var2Lifetime1 = StagedArchiveLoader.pollAccountCreationResult((byte) -20);
         if (var2Lifetime1 != null) {
           this.showAccountCreationResult(false, (byte) 126, var2Lifetime1);
           return super.advanceDialogAnimation(false);
@@ -155,7 +155,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final void showAccountCreationConnectionFailure(byte param0) {
         int var2 = -19 % ((-21 - param0) / 42);
-        this.showAccountCreationResult(true, (byte) 122, oe.createAccountErrorResult(248, tb.field_a, -3));
+        this.showAccountCreationResult(true, (byte) 122, QuickChatPhrase.createAccountErrorResult(248, tb.field_a, -3));
     }
 
     static {

@@ -6,7 +6,7 @@ final class de {
     static PcmStreamMixer field_a;
     static String field_c;
 
-    final static CoverageBitmapFont a(ResourceArchive param0, int param1, boolean param2, int param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadBitmapFontFromArchives(ResourceArchive param0, int param1, boolean param2, int param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         Object stackIn_4_0 = null;
         CoverageBitmapFont stackIn_6_0 = null;
@@ -46,7 +46,7 @@ final class de {
         }
     }
 
-    final static void a(int param0, RgbSprite param1) {
+    final static void bindSpriteRasterBuffer(int param0, RgbSprite param1) {
         try {
           LabeledWidgetContainer.k(125);
           SoftwareRasterizer.setRasterBuffer(param1.field_v, param1.field_s, param1.field_t);

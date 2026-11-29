@@ -135,7 +135,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
           if (null != DefenceGameView.field_q) {
             nl.field_d = 0;
             bl.field_g = -1;
-            ic.field_g = -1;
+            AlternateUsernameLoginCredentials.field_g = -1;
             GameAppletShell.field_m = true;
           }
           return;
@@ -224,7 +224,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
           if (DefenceGameView.field_q != null) {
             nl.field_d = 0;
             bl.field_g = param0.getX();
-            ic.field_g = param0.getY();
+            AlternateUsernameLoginCredentials.field_g = param0.getY();
             GameAppletShell.field_m = true;
           }
           return;
@@ -343,7 +343,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
           if (DefenceGameView.field_q != null) {
             nl.field_d = 0;
             bl.field_g = param0.getX();
-            ic.field_g = param0.getY();
+            AlternateUsernameLoginCredentials.field_g = param0.getY();
             GameAppletShell.field_m = true;
           }
           return;
@@ -366,7 +366,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
           if (DefenceGameView.field_q != null) {
             nl.field_d = 0;
             bl.field_g = param0.getX();
-            ic.field_g = param0.getY();
+            AlternateUsernameLoginCredentials.field_g = param0.getY();
             GameAppletShell.field_m = true;
           }
         } catch (RuntimeException runtimeException) {

@@ -104,7 +104,7 @@ final class BufferedRandomAccessFile {
         try {
           sd.field_f = p.a(13863, "commonui", param2, "frame_top");
           MusicPatchNode.field_y = p.a(13863, "commonui", param2, "frame_bottom");
-          DualLinkDeque.field_c = fk.a(param2, "jagex_logo_grey", 91, "commonui");
+          DualLinkDeque.field_c = LoginCredentialKind.loadFirstBitmapSpriteByName(param2, "jagex_logo_grey", 91, "commonui");
           FullscreenFocusCanvas.field_b = p.a(13863, "commonui", param2, "button");
           wd.field_C = CrossfadingMidiPcmStream.a("commonui", param2, "validation", -69);
           StandardContentDialog.field_bb = (BitmapFont) ((Object) wl.a("arezzo12", (byte) -124, "commonui", param2, param3));

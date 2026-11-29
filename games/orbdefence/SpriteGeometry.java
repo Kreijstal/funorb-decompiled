@@ -14,7 +14,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     static int field_n;
     static String[] field_r;
 
-    final static boolean a(ResourceArchive param0, int param1) {
+    final static boolean tryLoadAllArchiveGroups(ResourceArchive param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;

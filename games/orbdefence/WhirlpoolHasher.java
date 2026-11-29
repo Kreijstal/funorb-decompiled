@@ -36,7 +36,7 @@ final class WhirlpoolHasher {
         var13 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param0 < 2) {
-            WhirlpoolHasher.b(101);
+            WhirlpoolHasher.handleFriendListPacket(101);
           }
           var5_int = 0;
           var6 = 7 & 8 - ((int)param2 & 7);
@@ -122,7 +122,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void b(int param0) {
+    final static void handleFriendListPacket(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_12_0 = 0;
@@ -181,7 +181,7 @@ final class WhirlpoolHasher {
               fieldTemp$0 = rl.field_e;
               rl.field_e = rl.field_e + 1;
               var6.field_ab = fieldTemp$0;
-              ii.field_c.addLast(-109, var6);
+              UsernameLoginCredentials.field_c.addLast(-109, var6);
             }
             var6.field_db = var5_ref_String;
             return;
@@ -314,7 +314,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearLoginSupportReferences(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -357,7 +357,7 @@ final class WhirlpoolHasher {
           do {
             if (8 <= var2_int) {
               if (param0) {
-                WhirlpoolHasher.a((byte) -46);
+                WhirlpoolHasher.clearLoginSupportReferences((byte) -46);
               }
               break;
             }
@@ -444,7 +444,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static int a(boolean param0, int param1, int param2, String param3, boolean param4, String param5) {
+    final static int pollGameLogin(boolean param0, int param1, int param2, String param3, boolean param4, String param5) {
         try {
           int stackIn_8_0 = 0;
           int stackIn_55_0 = 0;
@@ -492,7 +492,7 @@ final class WhirlpoolHasher {
               }
               uk.field_b.position = 0;
               uk.field_b.writeByte(14, -111);
-              uk.field_b.writeByte(InteractiveWidget.field_A.a(10277).field_c, -53);
+              uk.field_b.writeByte(InteractiveWidget.field_A.getCredentialKind(10277).field_c, -53);
               bh.a(-1, -1);
               ProgressMessageDialog.field_bb = nh.field_c;
             }
@@ -569,10 +569,10 @@ final class WhirlpoolHasher {
                 NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
                 NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
                 NetworkArchiveRequest.field_t.readInt(0);
-                cf.field_c = NetworkArchiveRequest.field_t.readUnsignedShort(98203176);
-                ImageProducerRasterBuffer.field_h = new byte[cf.field_c];
+                HuffmanDecoder.field_c = NetworkArchiveRequest.field_t.readUnsignedShort(98203176);
+                ImageProducerRasterBuffer.field_h = new byte[HuffmanDecoder.field_c];
                 var8 = 0;
-                while (!(cf.field_c <= var8)) {
+                while (!(HuffmanDecoder.field_c <= var8)) {
                   ImageProducerRasterBuffer.field_h[var8] = NetworkArchiveRequest.field_t.readByte(-20398);
                   var8++;
                   if (var9 != 0) {
@@ -582,13 +582,13 @@ final class WhirlpoolHasher {
                 }
               }
               if (decompiledFrameCompleted0) {
-                gb.field_h = NetworkArchiveRequest.field_t.readString(2);
-                ModalDialog.field_E = ua.a(90, (CharSequence) ((Object) gb.field_h));
+                WeightedLruCache.field_h = NetworkArchiveRequest.field_t.readString(2);
+                ModalDialog.field_E = ua.a(90, (CharSequence) ((Object) WeightedLruCache.field_h));
                 BufferedSocket.field_j = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
                 ProgressMessageDialog.field_bb = Bzip2State.field_r;
               }
-              if (InteractiveWidget.field_A.a(10277) != ci.field_b) {
-                if (InteractiveWidget.field_A.a(10277) == oj.field_j) {
+              if (InteractiveWidget.field_A.getCredentialKind(10277) != ci.field_b) {
+                if (InteractiveWidget.field_A.getCredentialKind(10277) == oj.field_j) {
                   vh.field_s.rememberLoginMethod(12423, AsyncUrlDownload.b((byte) -120));
                   if (var9 != 0) {
                     mj.field_l.rememberLoginMethod(12423, AsyncUrlDownload.b((byte) -120));

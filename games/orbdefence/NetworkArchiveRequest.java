@@ -141,7 +141,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         if (200 < ji.field_b) {
           var5 = (250 - ji.field_b << 8) / 50;
         }
-        de.a(-121, kf.field_a);
+        de.bindSpriteRasterBuffer(-121, kf.field_a);
         wi.c();
         SoftwareRasterizer.clearRaster();
         RadialSelectorWidget.j(97);

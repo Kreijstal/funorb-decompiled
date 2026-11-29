@@ -70,7 +70,7 @@ final class df {
             java.applet.Applet var4 = (java.applet.Applet) null;
             this.rememberLoginMethod(70, (java.applet.Applet) null);
           }
-          ke.a(849743536, "jagex-last-login-method", param1, this.field_h, 31536000L);
+          AppletBrowserSupport.writeBrowserCookie(849743536, "jagex-last-login-method", param1, this.field_h, 31536000L);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "df.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

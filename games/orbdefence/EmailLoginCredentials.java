@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hh extends sh {
+final class EmailLoginCredentials extends LoginCredentials {
     private String field_a;
     private String field_b;
     static volatile boolean field_c;
@@ -18,7 +18,7 @@ final class hh extends sh {
         field_e = null;
     }
 
-    final fk a(int param0) {
+    final LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 10277) {
           this.field_a = (String) null;
           return ci.field_b;
@@ -26,7 +26,7 @@ final class hh extends sh {
         return ci.field_b;
     }
 
-    hh(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_a = param1;
           this.field_b = param0;
@@ -35,22 +35,22 @@ final class hh extends sh {
         }
     }
 
-    final static void c(int param0) {
+    final static void resetArchiveSocketRetryCounters(int param0) {
         kg.field_h.field_b = 0;
         if (param0 != 24060) {
-          hh.c(-57);
+          EmailLoginCredentials.resetArchiveSocketRetryCounters(-57);
           kg.field_h.field_n = 0;
           return;
         }
         kg.field_h.field_n = 0;
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentialPayload(PacketBuffer param0, int param1) {
         try {
           param0.writePrefixedString(false, this.field_b);
           if (param1 != 27557) {
             PacketBuffer var4 = (PacketBuffer) null;
-            this.a((PacketBuffer) null, 15);
+            this.writeCredentialPayload((PacketBuffer) null, 15);
           }
           param0.writeBase38String((byte) -127, this.field_a);
         } catch (RuntimeException runtimeException) {

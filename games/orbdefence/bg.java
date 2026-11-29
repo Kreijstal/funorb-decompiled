@@ -39,7 +39,7 @@ final class bg {
 
     final static void a(boolean param0) {
         try {
-          oe.field_p = param0;
+          QuickChatPhrase.field_p = param0;
           vh.field_j = false;
           il.a(-1, 0);
           qc.field_g = tl.field_h;
@@ -208,7 +208,7 @@ final class bg {
                   var24Lifetime1 = param1.field_E[var23Lifetime2];
                   var25Lifetime1 = param1.field_I[var23Lifetime2];
                   var26Lifetime1 = param1.field_f[var23Lifetime2];
-                  cf.field_b[var23Lifetime2] = (var25Lifetime1 * var15 + (var24Lifetime1 * var12 + var18 * var26Lifetime1) >> 16) + var9;
+                  HuffmanDecoder.field_b[var23Lifetime2] = (var25Lifetime1 * var15 + (var24Lifetime1 * var12 + var18 * var26Lifetime1) >> 16) + var9;
                   sd.field_e[var23Lifetime2] = (var13 * var24Lifetime1 - (-(var25Lifetime1 * var16) - var19 * var26Lifetime1) >> 16) + var10;
                   fm.field_d[var23Lifetime2] = var11 + (var26Lifetime1 * var20 + var25Lifetime1 * var17 + var24Lifetime1 * var14 >> 16);
                   var23Lifetime2++;
@@ -241,7 +241,7 @@ final class bg {
                   var20 = param1.field_H[var18];
                   var21Lifetime2 = param1.field_G[var18];
                   ee.field_g[var18] = var12 * var20 + (var9 * var19 + var21Lifetime2 * var15) >> 16;
-                  cf.field_e[var18] = var16 * var21Lifetime2 + (var13 * var20 + var19 * var10) >> 16;
+                  HuffmanDecoder.field_e[var18] = var16 * var21Lifetime2 + (var13 * var20 + var19 * var10) >> 16;
                   ue.field_H[var18] = var19 * var11 + var14 * var20 + var21Lifetime2 * var17 >> 16;
                   var18++;
                 }

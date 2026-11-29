@@ -262,7 +262,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var4 = OrbDefence.field_D ? 1 : 0;
         try {
           var1 = new RgbSprite(540, 140);
-          de.a(-128, var1);
+          de.bindSpriteRasterBuffer(-128, var1);
           wi.c();
           SoftwareRasterizer.clearRaster();
           ji.field_b = 0;
@@ -483,7 +483,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param7 != 23) {
             return;
           }
-          var61 = cf.field_e;
+          var61 = HuffmanDecoder.field_e;
           var63 = ue.field_H;
           for (var13 = 0; var13 < param1.field_w; var13++) {
             var14 = param0 * var61[var13] + param6 * var62[var13] + var63[var13] * param3 >> 8;

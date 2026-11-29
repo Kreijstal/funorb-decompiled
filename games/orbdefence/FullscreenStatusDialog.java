@@ -30,7 +30,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           }
           fe.a(param2, param5, param12, param15, param20, -81);
           e.a(false, param4, param6, param17);
-          l.a(0, param14, param19, param0);
+          StagedArchiveLoader.a(0, param14, param19, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -98,9 +98,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (jm.field_a == param1) {
             var3 = StripedProgressWidget.field_C;
           } else {
-            if (hh.field_d == param1) {
+            if (EmailLoginCredentials.field_d == param1) {
               this.field_r = this.field_r + 10;
-              var3 = fi.field_a;
+              var3 = FocusedCheckboxPainter.field_a;
               if (MusicPatchEnvelope.b(-38)) {
                 var3 = AccountRequestState.field_a;
                 this.field_r = this.field_r + 20;

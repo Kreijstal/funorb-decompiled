@@ -437,7 +437,7 @@ final class ResourceArchive {
           if (param0 != -1) {
             field_f = (int[]) null;
           }
-          stackIn_3_0 = fi.a(1, param1, false);
+          stackIn_3_0 = FocusedCheckboxPainter.getDisplayNameValidationError(1, param1, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -568,7 +568,7 @@ final class ResourceArchive {
             return false;
           }
           try {
-            var36 = nf.decompressArchiveContainer(var9, param1 ^ 895);
+            var36 = WeightedCacheEntry.decompressArchiveContainer(var9, param1 ^ 895);
             var27 = var36;
             var23 = var27;
             var43 = var23;

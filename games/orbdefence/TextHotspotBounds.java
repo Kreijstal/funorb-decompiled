@@ -12,7 +12,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     int field_n;
     int field_g;
     int field_s;
-    static cf field_k;
+    static HuffmanDecoder field_k;
     static PalettedBitmapFont field_t;
     static od field_f;
     static int[] field_j;

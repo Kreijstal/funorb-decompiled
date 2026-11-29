@@ -6,7 +6,7 @@ final class ci implements WidgetRenderer {
     private int field_g;
     private int field_c;
     private int field_j;
-    static fk field_b;
+    static LoginCredentialKind field_b;
     private int field_o;
     private int field_e;
     private int field_i;
@@ -126,7 +126,7 @@ final class ci implements WidgetRenderer {
 
     static {
         field_p = "Visit the Account Management section on the main site to view.";
-        field_b = new fk(3);
+        field_b = new LoginCredentialKind(3);
         field_m = "+10k";
     }
 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class l {
+final class StagedArchiveLoader {
     private int field_i;
     static String field_a;
     private int field_b;
@@ -10,7 +10,7 @@ final class l {
     float field_h;
     static String field_j;
     private int field_g;
-    private ad[] field_e;
+    private ArchiveLoadStage[] field_e;
     static int field_c;
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
@@ -67,7 +67,7 @@ final class l {
           return (char)var2Lifetime3;
         }
         var4 = (String) null;
-        l.a(-18, (String) null, (String) null);
+        StagedArchiveLoader.containsNameOrReverseWithoutUnderscores(-18, (String) null, (String) null);
         var2Lifetime1 = 255 & param1;
         if (0 == var2Lifetime1) {
           throw new IllegalArgumentException("" + Integer.toString(var2Lifetime1, 16));
@@ -93,13 +93,13 @@ final class l {
           mf.field_c = param2;
           return;
         }
-        l.pollAccountCreationResult((byte) 0);
+        StagedArchiveLoader.pollAccountCreationResult((byte) 0);
         lf.field_e = param3;
         MusicPatchNode.field_C = param1;
         mf.field_c = param2;
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void attachCanvasInputListeners(java.awt.Canvas param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         RuntimeException stackIn_5_0 = null;
@@ -129,33 +129,33 @@ final class l {
         }
     }
 
-    final boolean a(boolean param0) {
-        ad var2;
+    final boolean pollArchiveStages(boolean param0) {
+        ArchiveLoadStage var2;
         int var3;
-        ad var4;
+        ArchiveLoadStage var4;
         var3 = OrbDefence.field_D ? 1 : 0;
         while (this.field_i > this.field_b) {
           var4 = this.field_e[this.field_b];
           var2 = var4;
           if (!var4.field_g.ensureIndexLoaded(-1)) {
-            this.a(var4, (byte) 0, 0);
+            this.updateStageProgress(var4, (byte) 0, 0);
             return false;
           }
           if (0 <= var4.field_a &&
             !var4.field_g.tryLoadGroup((byte) 103, var4.field_a)) {
-            this.a(var2, (byte) 0, var4.field_g.getGroupLoadPercent((byte) -69, var4.field_a));
+            this.updateStageProgress(var2, (byte) 0, var4.field_g.getGroupLoadPercent((byte) -69, var4.field_a));
             return false;
           }
           if (null != var4.field_f &&
             !var4.field_g.tryLoadGroupByName((byte) -128, var4.field_f)) {
-            this.a(var2, (byte) 0, var4.field_g.getGroupLoadPercentByName((byte) -52, var4.field_f));
+            this.updateStageProgress(var2, (byte) 0, var4.field_g.getGroupLoadPercentByName((byte) -52, var4.field_f));
             return false;
           }
           if (var4.field_a < 0 &&
             null == var4.field_f &&
             null != var4.field_c &&
             !var4.field_g.tryLoadAllGroups(7715)) {
-            this.a(var2, (byte) 0, var4.field_g.getArchiveLoadPercent(20147));
+            this.updateStageProgress(var2, (byte) 0, var4.field_g.getArchiveLoadPercent(20147));
             return false;
           }
           this.field_b = this.field_b + 1;
@@ -165,7 +165,7 @@ final class l {
         return true;
     }
 
-    private final void a(ad param0, byte param1, int param2) {
+    private final void updateStageProgress(ArchiveLoadStage param0, byte param1, int param2) {
         float var4_float = 0.0f;
         if (param1 != 0) {
           return;
@@ -199,7 +199,7 @@ final class l {
         return stackIn_7_0;
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(int param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -212,7 +212,7 @@ final class l {
         try {
           param2 = th.replaceCharacter(param2, 119, '_', "");
           if (param0 <= 113) {
-            l.a(-42, 28, 113, 9);
+            StagedArchiveLoader.a(-42, 28, 113, 9);
           }
           var3 = qc.reverseString(param2, 1);
           stackIn_7_0 = (param1.indexOf(param2) != -1) || (param1.indexOf(var3) != -1);
@@ -237,7 +237,7 @@ final class l {
         }
     }
 
-    private l() throws Throwable {
+    private StagedArchiveLoader() throws Throwable {
         throw new Error();
     }
 

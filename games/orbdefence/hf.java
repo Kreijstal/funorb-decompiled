@@ -13,8 +13,8 @@ final class hf extends IntrusiveNode {
     final static void attachKeyboardListeners(boolean param0, java.awt.Component param1) {
         try {
           param1.setFocusTraversalKeysEnabled(param0);
-          param1.addKeyListener(ad.field_b);
-          param1.addFocusListener(ad.field_b);
+          param1.addKeyListener(ArchiveLoadStage.field_b);
+          param1.addFocusListener(ArchiveLoadStage.field_b);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "hf.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

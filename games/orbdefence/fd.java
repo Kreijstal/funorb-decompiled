@@ -17,12 +17,12 @@ final class fd {
         Throwable var3 = null;
         Throwable decompiledCaughtException = null;
         var1 = -57 / ((param0 - 13) / 46);
-        if (ad.field_b == null) {
+        if (ArchiveLoadStage.field_b == null) {
           return;
         }
-        var2 = ad.field_b;
+        var2 = ArchiveLoadStage.field_b;
         synchronized (var2) {
-          ad.field_b = null;
+          ArchiveLoadStage.field_b = null;
         }
     }
 

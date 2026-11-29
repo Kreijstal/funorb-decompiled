@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ad {
+final class ArchiveLoadStage {
     String field_d;
     String field_c;
     static KeyboardListener field_b;
@@ -10,7 +10,7 @@ final class ad {
     ResourceArchive field_g;
     static RgbSprite field_e;
 
-    final static void a(int param0) {
+    final static void handleRankingResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -55,7 +55,7 @@ final class ad {
           var4 = var15.readUnsignedByte((byte) 90);
           if (var4 != 0) {
             var5 = var3.field_i;
-            qd.field_c[0] = gb.field_h;
+            qd.field_c[0] = WeightedLruCache.field_h;
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               qd.field_c[var6_int] = var13.readString(2);
             }
@@ -119,7 +119,7 @@ final class ad {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isSavedAchievementStateReady(byte param0) {
         boolean stackIn_7_0 = false;
         if (param0 != -72) {
           return true;
@@ -128,7 +128,7 @@ final class ad {
         return stackIn_7_0;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void clearSessionAndReloadApplet(int param0, java.applet.Applet param1) {
         if (param0 != 0) {
           return;
         }
@@ -148,7 +148,7 @@ final class ad {
         field_b = null;
     }
 
-    private ad() throws Throwable {
+    private ArchiveLoadStage() throws Throwable {
         throw new Error();
     }
 

@@ -368,12 +368,12 @@ final class DefenceGameView {
                   continue;
                 }
               } else {
-                if (l.field_c <= 0) {
+                if (StagedArchiveLoader.field_c <= 0) {
                   break;
                 }
               }
               var3_int = 16711680;
-              if ((4 & l.field_c) == 0) {
+              if ((4 & StagedArchiveLoader.field_c) == 0) {
                 var3_int = 16729156;
               }
               var4 = 8 + jd.field_c.stringWidth(ArchiveIndex.field_j);
@@ -450,8 +450,8 @@ final class DefenceGameView {
           var6 = 0;
         }
         var7 = 39;
-        ad.field_e.draw(-var7 - var5 % ad.field_e.field_s, 358);
-        ad.field_e.draw(-(var5 % ad.field_e.field_s) - (var7 - ad.field_e.field_s), 358);
+        ArchiveLoadStage.field_e.draw(-var7 - var5 % ArchiveLoadStage.field_e.field_s, 358);
+        ArchiveLoadStage.field_e.draw(-(var5 % ArchiveLoadStage.field_e.field_s) - (var7 - ArchiveLoadStage.field_e.field_s), 358);
         if (var6 != 0) {
           var8 = 276;
           var9 = 358;
@@ -521,7 +521,7 @@ final class DefenceGameView {
         RegistrationAgreementPane.field_I.drawRightAligned(Integer.toString(var4), 200, 24, 16777215, -1);
         boolean decompiledSharedTail3 = !(0 < ActiveDefenceRunState.field_c.field_e[0].field_f);
         if (!decompiledSharedTail3) {
-          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_d)}, ke.field_a), 400, 32, 16777215, -1);
+          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_d)}, AppletBrowserSupport.field_a), 400, 32, 16777215, -1);
           var4 = 32;
           var5 = 526;
           if (ArchiveRequest.field_m == 1) {
@@ -532,7 +532,7 @@ final class DefenceGameView {
           decompiledSharedTail3 = (var20 != 0);
         }
         if (decompiledSharedTail3) {
-          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_d)}, ke.field_a), 400, 32, 16777215, -1);
+          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_d)}, AppletBrowserSupport.field_a), 400, 32, 16777215, -1);
         }
         var31 = new String[][]{new String[]{MusicPatchPcmStream.field_l, MusicPatchPcmStream.field_l + " I", MusicPatchPcmStream.field_l + " II", MusicPatchPcmStream.field_l + " III", nd.field_f, RegistrationAgreementPane.field_L}, new String[]{am.field_g, am.field_g + " I", am.field_g + " II", am.field_g + " III", p.field_e, DefenceTileMap.field_b}, new String[]{oj.field_o, oj.field_o + " I", oj.field_o + " II", oj.field_o + " III", MatchingFieldValidator.field_o, NetworkArchiveRequest.field_r}, new String[]{fd.field_g, fd.field_g + " I", fd.field_g + " II", fd.field_g + " III", ConfirmedEmailAvailabilityValidator.field_q, ua.field_b}, new String[]{ByteArrayPoolSupport.field_c, ByteArrayPoolSupport.field_c + " I", ByteArrayPoolSupport.field_c + " II", ByteArrayPoolSupport.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}, new String[]{kg.field_l, kg.field_l + " I", kg.field_l + " II", kg.field_l + " III", de.field_c, ua.field_d}, new String[]{BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c + " II", BoundedRandomAccessFile.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}};
         var5 = this.field_f;
@@ -1982,8 +1982,8 @@ final class DefenceGameView {
         if (ActiveDefenceRunState.field_c.field_f.field_k == 0) {
           ActiveDefenceRunState.field_c.field_k = true;
         }
-        if (l.field_c > 0) {
-          l.field_c = l.field_c - 1;
+        if (StagedArchiveLoader.field_c > 0) {
+          StagedArchiveLoader.field_c = StagedArchiveLoader.field_c - 1;
         }
         if (ActiveDefenceRunState.field_c.field_k) {
           if (this.field_o == 0) {
@@ -2395,7 +2395,7 @@ final class DefenceGameView {
         AccountNameAvailabilityValidator.field_r = AccountNameAvailabilityValidator.field_r - ua.field_a;
         SocketArchiveNetworkClient.field_r = SocketArchiveNetworkClient.field_r - DiskCacheWorker.field_d;
         if (param1) {
-          while (nf.e(32722)) {
+          while (WeightedCacheEntry.pollKeyboardEvent(32722)) {
             this.handleGameplayKey(true);
             if (var19 != 0) {
               return;
@@ -2466,7 +2466,7 @@ final class DefenceGameView {
                 if (var4Lifetime3Lifetime1 >= 0 &&
                   var4Lifetime3Lifetime1 < ActiveDefenceRunState.field_c.field_f.field_i &&
                   ActiveDefenceRunState.field_c.field_f.field_o[var4Lifetime3Lifetime1] == 7) {
-                  l.field_c = -1;
+                  StagedArchiveLoader.field_c = -1;
                   var23 = ActiveDefenceRunState.field_c.findTurretAtTile(var4Lifetime3Lifetime1, param0 - 28908);
                   SectorCacheStore.field_a = var23.field_g;
                   uh.field_b = var23.field_h;
@@ -2518,7 +2518,7 @@ final class DefenceGameView {
                           if (wl.field_a > 512) {
                             wl.field_a = 512;
                           }
-                          l.field_c = 100;
+                          StagedArchiveLoader.field_c = 100;
                           decompiledFrameRemainder0 = (var19 != 0);
                         }
                         if (decompiledFrameRemainder0) {
@@ -2530,7 +2530,7 @@ final class DefenceGameView {
                             if (wl.field_a < 128) {
                               wl.field_a = 128;
                             }
-                            l.field_c = 100;
+                            StagedArchiveLoader.field_c = 100;
                             decompiledFrameRemainder0 = !(wl.field_a <= 512);
                             if (decompiledFrameRemainder0) {
                               wl.field_a = 512;
@@ -2539,7 +2539,7 @@ final class DefenceGameView {
                           if ((decompiledFrameRemainder0) &&
                             (!(var5Lifetime1Lifetime1 < var6Lifetime1) ||
                             var19 != 0)) {
-                            l.field_c = -1;
+                            StagedArchiveLoader.field_c = -1;
                             var9_ref_kb = ActiveDefenceRunState.field_c.findTurretAtTile(var4Lifetime3Lifetime1, -116);
                             var5Lifetime1Lifetime1 = var5Lifetime1Lifetime1 - var6Lifetime1;
                             if (var9_ref_kb != null) {
@@ -2758,7 +2758,7 @@ final class DefenceGameView {
                       if (ActiveDefenceRunState.field_c.field_f.field_o[var4Lifetime3Lifetime1] != 7) {
                         break regionExit2;
                       }
-                      l.field_c = -1;
+                      StagedArchiveLoader.field_c = -1;
                       var26 = ActiveDefenceRunState.field_c.findTurretAtTile(var4Lifetime3Lifetime1, -120);
                       var9_ref_kb = var26;
                       uh.field_b = var26.field_h;
@@ -3100,10 +3100,10 @@ final class DefenceGameView {
         RuntimeException decompiledCaughtException = null;
         var2 = OrbDefence.field_D ? 1 : 0;
         try {
-          bm.field_d.processPointerInput(PasswordValidator.field_o, false, true, ke.field_b);
+          bm.field_d.processPointerInput(PasswordValidator.field_o, false, true, AppletBrowserSupport.field_b);
           bm.field_d.advanceDialogs(123);
           do {
-            if (!nf.e(32722)) {
+            if (!WeightedCacheEntry.pollKeyboardEvent(32722)) {
               if (MidiNoteMask.field_g != -1) {
                 var1_int = MidiNoteMask.field_g;
                 il.a(-1, 0);
@@ -3117,7 +3117,7 @@ final class DefenceGameView {
           if (param0 >= -93) {
             field_w = (tl) null;
           }
-          if (oe.field_p) {
+          if (QuickChatPhrase.field_p) {
             stackIn_14_0 = 3;
             return stackIn_14_0;
           }

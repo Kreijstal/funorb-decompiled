@@ -87,7 +87,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         if (this.field_A != 256) {
           var5 = new RgbSprite(this.field_y.field_m, this.field_y.field_r);
-          de.a(-128, var5);
+          de.bindSpriteRasterBuffer(-128, var5);
           this.field_y.drawWidget(0, param1, param2, 0);
           ValidatedTextField.g((byte) -105);
           var5.drawWithOpacity(this.field_s + param3, param0 + this.field_n, this.field_A);
@@ -136,7 +136,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               var3 = new java.net.URL(param2.getCodeBase(), param0);
               var3 = DefenceRun.applyAppletSessionSettingsToUrl(param2, var3, -95);
               var4 = 106 / ((param1 + 46) / 47);
-              ke.a(var3.toString(), true, (byte) -100, param2);
+              AppletBrowserSupport.openExternalUrl(var3.toString(), true, (byte) -100, param2);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -170,15 +170,15 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static String l(int param0) {
-        if (null == gb.field_h) {
+        if (null == WeightedLruCache.field_h) {
           return "";
         }
         if (param0 < -94) {
-          return gb.field_h;
+          return WeightedLruCache.field_h;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
         AlphaWidgetContainer.a((String) null, (byte) 69, (java.applet.Applet) null);
-        return gb.field_h;
+        return WeightedLruCache.field_h;
     }
 
     static {

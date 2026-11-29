@@ -93,7 +93,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_O.field_i = ce.field_b;
         this.field_G.field_i = AccountNameAvailabilityValidator.field_s;
         this.field_D.field_i = ba.field_g;
-        this.field_J.field_i = fk.field_a;
+        this.field_J.field_i = LoginCredentialKind.field_a;
         this.field_E.field_i = df.field_c;
         this.field_P.field_i = OrbDefence.field_C;
         this.field_B.setFieldValidator(new AccountNameAvailabilityValidator(this.field_B), 67);
@@ -110,7 +110,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_G.field_j = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_O.field_j = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_E.field_j = (WidgetRenderer) ((Object) new fg(10000536));
-        this.field_P.field_j = (WidgetRenderer) ((Object) new fi());
+        this.field_P.field_j = (WidgetRenderer) ((Object) new FocusedCheckboxPainter());
         eg dupTemp$1 = new eg(10000536);
         this.field_J.field_j = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_D.field_j = (WidgetRenderer) ((Object) dupTemp$1);

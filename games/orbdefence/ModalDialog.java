@@ -74,7 +74,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           !(WorldParticle.field_f.field_k >= this.field_r)) {
           WorldParticle.field_f = new RgbSprite(this.field_m, this.field_r);
         }
-        de.a(param2 ^ -1048454, WorldParticle.field_f);
+        de.bindSpriteRasterBuffer(param2 ^ -1048454, WorldParticle.field_f);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, -9111);
         super.drawWidget(-param0 - this.field_n, param1, param2, -this.field_s - param3);

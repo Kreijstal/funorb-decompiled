@@ -22,14 +22,14 @@ final class hb {
           }
           if (PacketBuffer.field_k != null) {
             var2 = 2;
-            l.a(PacketBuffer.field_k, -80);
+            StagedArchiveLoader.attachCanvasInputListeners(PacketBuffer.field_k, -80);
           } else {
             var2 = 3;
           }
         }
         if (null == ne.field_b &&
           RasterBuffer.field_c) {
-          gb.a(true, var2, param0);
+          WeightedLruCache.showClientNotice(true, var2, param0);
         }
         if (param1 > -119) {
           hb.clearStaticReferences(108);

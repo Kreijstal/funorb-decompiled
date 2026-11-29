@@ -6,7 +6,7 @@ final class lg {
     static ResourceArchive field_c;
     static String field_b;
 
-    final static void a(int param0, int param1, sh param2, boolean param3, boolean param4) {
+    final static void a(int param0, int param1, LoginCredentials param2, boolean param3, boolean param4) {
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -27,7 +27,7 @@ final class lg {
           pg.field_c.writeInt(og.field_n[3], -1);
           Turret.writeClientRandomSeed(pg.field_c, false);
           pg.field_c.writeShort((byte) -60, param1);
-          param2.a(pg.field_c, 27557);
+          param2.writeCredentialPayload(pg.field_c, 27557);
           uk.field_b.position = 0;
           if (param3) {
             uk.field_b.writeByte(18, -55);

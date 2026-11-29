@@ -17,7 +17,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     private long field_w;
     private boolean field_t;
 
-    private final void c(int param0, boolean param1) {
+    private final void enableCommonPacketHandlers(int param0, boolean param1) {
         vk.field_w[16] = true;
         vk.field_w[7] = true;
         vk.field_w[3] = true;
@@ -33,7 +33,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3 = -120 / ((54 - param0) / 43);
     }
 
-    private final void k(int param0) {
+    private final void enablePacketTwo(int param0) {
         if (param0 != 3) {
           this.field_r = true;
         }
@@ -55,7 +55,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         nc.a(ArchiveRequest.field_m, this.field_y, param7, this.field_n, (byte) 93, this.field_q, this.field_s, wc.field_c, this.field_p);
         k.initializePunctuationKeyMappings(0);
         mj.field_i = de.createMouseWheelInput((byte) -112);
-        l.a(GameAppletShell.field_f, 59);
+        StagedArchiveLoader.attachCanvasInputListeners(GameAppletShell.field_f, 59);
         UiWidget.field_p = param3;
         BufferedSocket.field_e = param5;
         ProgressDialog.field_Q = param6;
@@ -65,7 +65,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         tl.b(103);
     }
 
-    private final void l(int param0) {
+    private final void handleOpenUrlPacket(int param0) {
         int var2 = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
         int var3 = (1 & var2) != 0 ? 1 : 0;
         if (param0 >= -108) {
@@ -74,7 +74,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = GameAppletShell.field_c - 1;
         byte[] var5 = new byte[var4];
         NetworkArchiveRequest.field_t.readCipheredBytes(-29, 0, var5, var4);
-        ke.a(ProxyAuthenticationRequiredException.a(var5, -12465), var3 != 0, (byte) -94, AsyncUrlDownload.b((byte) -120));
+        AppletBrowserSupport.openExternalUrl(ProxyAuthenticationRequiredException.a(var5, -12465), var3 != 0, (byte) -94, AsyncUrlDownload.b((byte) -120));
     }
 
     final void startWithDefaultSize(int param0, String param1, byte param2) {
@@ -131,12 +131,12 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (DualLinkNode.field_j != -1 &&
               DualLinkNode.field_j != 0) {
               DualLinkNode.field_j = -1;
-              hh.c(param1 ^ -24061);
+              EmailLoginCredentials.resetArchiveSocketRetryCounters(param1 ^ -24061);
             }
             if (param0) {
               fa.field_a = false;
             } else {
-              var5_intLifetime2 = WhirlpoolHasher.a(this.field_z, this.field_o, param1 ^ 77, am.b(param1 ^ 60), false, uh.b(4));
+              var5_intLifetime2 = WhirlpoolHasher.pollGameLogin(this.field_z, this.field_o, param1 ^ 77, am.b(param1 ^ 60), false, uh.b(4));
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   BitPacketBuffer.showLobbyDialog(ValidationStatusWidget.field_Y, (byte) -115, var5_intLifetime2);
@@ -152,7 +152,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 4) {
             if (DefaultTextWidgetRenderer.field_b) {
-              ad.a(0, AsyncUrlDownload.b((byte) -120));
+              ArchiveLoadStage.clearSessionAndReloadApplet(0, AsyncUrlDownload.b((byte) -120));
             } else {
               TextFieldValidator.field_k = 10;
               d.field_k = true;
@@ -169,7 +169,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             GameAppletShell.openServerListPage(AsyncUrlDownload.b((byte) -120), -6407);
           }
           if (var4 == 8) {
-            ad.a(~param1, AsyncUrlDownload.b((byte) -120));
+            ArchiveLoadStage.clearSessionAndReloadApplet(~param1, AsyncUrlDownload.b((byte) -120));
           }
           if (var4 == 9) {
             ka.openSupportPage(AsyncUrlDownload.b((byte) -120), 1);
@@ -224,21 +224,21 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
     }
 
-    private final void n(int param0) {
+    private final void enablePacketFour(int param0) {
         vk.field_w[4] = true;
         if (param0 != 18495) {
           this.field_z = false;
         }
     }
 
-    private final void m(int param0) {
+    private final void enablePacketOne(int param0) {
         if (param0 > -61) {
           this.field_y = 25;
         }
         vk.field_w[1] = true;
     }
 
-    final static void b(boolean param0) {
+    final static void increaseSoundEffectsVolume(boolean param0) {
         int var1 = 0;
         if (ck.field_f >= 224) {
           ce.a(256, (byte) -118);
@@ -277,7 +277,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 if (var2 != 4) {
                   if (var2 != 5) {
                     if (var2 == 6) {
-                      ad.a(90);
+                      ArchiveLoadStage.handleRankingResponse(90);
                     } else {
                       if (var2 != 7) {
                         if (var2 != 8) {
@@ -285,11 +285,11 @@ abstract class NetworkGameClient extends GameAppletShell {
                             if (11 != var2 &&
                               12 != var2) {
                               if (var2 == 13) {
-                                WhirlpoolHasher.b(-48);
+                                WhirlpoolHasher.handleFriendListPacket(-48);
                                 return;
                               }
                               if (var2 == 17) {
-                                this.l(-119);
+                                this.handleOpenUrlPacket(-119);
                                 return;
                               }
                               if (var2 == 18) {
@@ -301,10 +301,10 @@ abstract class NetworkGameClient extends GameAppletShell {
                               return;
                             }
                             stackIn_34_0 = (var2 == 12);
-                            var3 = oe.a(stackIn_34_0, (byte) -53);
+                            var3 = QuickChatPhrase.readIncomingChatMessage(stackIn_34_0, (byte) -53);
                             fm.a(var3, (byte) 126);
                           } else {
-                            gb.b(-122);
+                            WeightedLruCache.readUpdatedDisplayName(-122);
                           }
                         } else {
                           fb.a(NetworkArchiveRequest.field_t, GameAppletShell.field_c, -31, wc.field_c);
@@ -458,7 +458,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         PacketBuffer.d((byte) -107);
         if (!eg.c((byte) -126) &&
           11 != TextFieldValidator.field_k) {
-          cf.a((byte) 109);
+          HuffmanDecoder.processFullscreenDialogInput((byte) 109);
         }
         if (null != mj.field_i) {
           CheckboxWidget.field_K = mj.field_i.pollRotation(1);
@@ -471,8 +471,8 @@ abstract class NetworkGameClient extends GameAppletShell {
             this.field_r = false;
             th.a(111);
             ProxySocketConnector.b((byte) 42);
-            BitPacketBuffer.showLobbyDialog(oe.field_m, (byte) -79, 2);
-            ke.a(-92);
+            BitPacketBuffer.showLobbyDialog(QuickChatPhrase.field_m, (byte) -79, 2);
+            AppletBrowserSupport.a(-92);
             fa.field_a = true;
             lm.field_c = 15000L + ji.correctedCurrentTimeMillis(-103);
           }
@@ -508,7 +508,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                     if (DualLinkNode.field_j != 5) {
                       BitPacketBuffer.showLobbyDialog(NodeHashTableIterator.field_h, (byte) 63, 256);
                     } else {
-                      BitPacketBuffer.showLobbyDialog(nf.field_k, (byte) -82, 5);
+                      BitPacketBuffer.showLobbyDialog(WeightedCacheEntry.field_k, (byte) -82, 5);
                     }
                   }
                 }
@@ -545,7 +545,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (DualLinkNode.field_j != -1 &&
             0 != DualLinkNode.field_j) {
             DualLinkNode.field_j = -1;
-            hh.c(24060);
+            EmailLoginCredentials.resetArchiveSocketRetryCounters(24060);
           }
         }
         if (0 == DualLinkNode.field_j &&
@@ -586,7 +586,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (vh.field_n == 3 &&
           dk.areStartupUiAssetsReady(1, og.field_g, DebouncedFieldValidator.field_b, am.field_b) &&
-          SpriteGeometry.a(DebouncedFieldValidator.field_b, 26810)) {
+          SpriteGeometry.tryLoadAllArchiveGroups(DebouncedFieldValidator.field_b, 26810)) {
           CachedArchiveSource.b(22176);
           IterableNodeHashTable.a(-96);
           tl.field_e = cj.field_c;
@@ -605,9 +605,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (null == de.field_a) {
             de.field_a = fb.c(false);
-            cf.field_d = RichTextWidget.j(2);
+            HuffmanDecoder.field_d = RichTextWidget.j(2);
           }
-          hf.a(de.field_a, DebouncedFieldValidator.field_b, cf.field_d, 1000);
+          hf.a(de.field_a, DebouncedFieldValidator.field_b, HuffmanDecoder.field_d, 1000);
           og.field_g = null;
           DebouncedFieldValidator.field_b = null;
           am.field_b = null;
@@ -641,7 +641,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (vh.field_n == 13) {
           var4 = 1;
           if (sd.field_b != null) {
-            stackIn_135_0 = (!sd.field_b.a(false)) ? 0 : 1;
+            stackIn_135_0 = (!sd.field_b.pollArchiveStages(false)) ? 0 : 1;
             var4 = stackIn_135_0;
             j.a(sd.field_b.field_h, sd.field_b.field_d, (byte) 106);
           }
@@ -653,14 +653,14 @@ abstract class NetworkGameClient extends GameAppletShell {
           WhirlpoolHasher.field_a) {
           ContentTransitionDialog.a(GameAppletShell.field_f, 118);
           this.e(99);
-          l.a(GameAppletShell.field_f, -123);
+          StagedArchiveLoader.attachCanvasInputListeners(GameAppletShell.field_f, -123);
         }
         if (vk.field_w[8]) {
           od.a(192);
         }
     }
 
-    private final void f(int param0) {
+    private final void enablePacketFive(int param0) {
         int discarded$0 = 0;
         if (param0 != -2) {
           discarded$0 = this.attemptReconnect(122);
@@ -668,19 +668,19 @@ abstract class NetworkGameClient extends GameAppletShell {
         vk.field_w[5] = true;
     }
 
-    final void a(boolean param0, boolean param1, boolean param2, boolean param3, boolean param4) {
-        this.c(18, param3);
+    final void configureOptionalPacketHandlers(boolean param0, boolean param1, boolean param2, boolean param3, boolean param4) {
+        this.enableCommonPacketHandlers(18, param3);
         if (param1) {
-          this.m(-109);
+          this.enablePacketOne(-109);
         }
         if (param2) {
-          this.k(3);
+          this.enablePacketTwo(3);
         }
         if (param4) {
-          this.n(18495);
+          this.enablePacketFour(18495);
         }
         if (param0) {
-          this.f(-2);
+          this.enablePacketFive(-2);
         }
     }
 
@@ -695,7 +695,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         tg.field_b[11] = -1;
         tg.field_b[17] = -1;
         if (param0 <= 26) {
-          this.l(-120);
+          this.handleOpenUrlPacket(-120);
         }
         tg.field_b[2] = -2;
         tg.field_b[12] = -1;
@@ -713,7 +713,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         return this.processAccountUiActions(true, -1, param0);
     }
 
-    final void c(boolean param0) {
+    final void advanceAccountAndLoadingFlow(boolean param0) {
         int discarded$4 = 0;
         int discarded$5 = 0;
         int var3;
@@ -762,7 +762,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (fa.field_a) {
           return -1;
         }
-        var2 = WhirlpoolHasher.a(this.field_z, this.field_o, -114, am.b(-70), true, uh.b(4));
+        var2 = WhirlpoolHasher.pollGameLogin(this.field_z, this.field_o, -114, am.b(-70), true, uh.b(4));
         if (var2 == -1) {
           return -1;
         }
@@ -785,7 +785,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             BitPacketBuffer.showLobbyDialog(ValidationStatusWidget.field_Y, (byte) -81, var2);
             fa.field_a = true;
             if (param0 != -10125) {
-              this.n(-13);
+              this.enablePacketFour(-13);
             }
             lm.field_c = ji.correctedCurrentTimeMillis(param0 ^ 10203) + 15000L;
           }

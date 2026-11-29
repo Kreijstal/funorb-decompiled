@@ -10,7 +10,7 @@ class RichTextWidget extends InteractiveWidget {
     private TextHotspotBounds field_H;
     static String[] field_N;
     private IntrusiveDeque field_I;
-    static fk field_M;
+    static LoginCredentialKind field_M;
 
     final void setTextBounds(int param0, byte param1, int param2, int param3) {
         if (param1 != 53) {
@@ -287,6 +287,6 @@ class RichTextWidget extends InteractiveWidget {
         field_G = false;
         field_N = new String[]{"Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"};
         field_L = "Please enter your age in years";
-        field_M = new fk(0);
+        field_M = new LoginCredentialKind(0);
     }
 }

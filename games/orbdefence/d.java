@@ -49,20 +49,20 @@ final class d extends IntrusiveNode {
           }
           try {
             if (MidiNoteMask.field_j == 0) {
-              cf.field_a = lh.field_b.requestDirectSocket(DequeWidgetContainer.field_z, 0, fm.field_c);
+              HuffmanDecoder.field_a = lh.field_b.requestDirectSocket(DequeWidgetContainer.field_z, 0, fm.field_c);
               MidiNoteMask.field_j = MidiNoteMask.field_j + 1;
             }
             if (MidiNoteMask.field_j == 1) {
-              if (cf.field_a.status == 2) {
+              if (HuffmanDecoder.field_a.status == 2) {
                 stackIn_17_0 = ValidationStatusWidget.a(-30179, -1);
                 return stackIn_17_0;
               }
-              if (1 == cf.field_a.status) {
+              if (1 == HuffmanDecoder.field_a.status) {
                 MidiNoteMask.field_j = MidiNoteMask.field_j + 1;
               }
             }
             if (2 == MidiNoteMask.field_j) {
-              DraggableWidgetContainer.field_A = new BufferedSocket((java.net.Socket) (cf.field_a.result), lh.field_b);
+              DraggableWidgetContainer.field_A = new BufferedSocket((java.net.Socket) (HuffmanDecoder.field_a.result), lh.field_b);
               var2 = new PacketBuffer(13);
               nl.a(20994, hc.field_f, SpriteGeometry.field_m, var2, InteractiveWidget.field_x);
               var2.writeByte(15, -49);
@@ -92,7 +92,7 @@ final class d extends IntrusiveNode {
             }
             kg.field_h.attachSocket(DraggableWidgetContainer.field_A, 20, il.field_a);
             DraggableWidgetContainer.field_A = null;
-            cf.field_a = null;
+            HuffmanDecoder.field_a = null;
             MidiNoteMask.field_j = 0;
             stackIn_34_0 = 0;
             return stackIn_34_0;

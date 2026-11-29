@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ii extends sh {
+class UsernameLoginCredentials extends LoginCredentials {
     static String field_d;
     private long field_b;
     private String field_f;
@@ -9,7 +9,7 @@ class ii extends sh {
     static IntrusiveDeque field_c;
     static String field_e;
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentialPayload(PacketBuffer param0, int param1) {
         try {
           param0.writeLong(this.field_b, -16943);
           if (param1 != 27557) {
@@ -26,22 +26,22 @@ class ii extends sh {
         field_d = null;
         field_e = null;
         if (param0 != -26268) {
-          ii.clearStaticReferences(-100);
+          UsernameLoginCredentials.clearStaticReferences(-100);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    fk a(int param0) {
+    LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 10277) {
-          ii.clearStaticReferences(77);
+          UsernameLoginCredentials.clearStaticReferences(77);
           return oj.field_j;
         }
         return oj.field_j;
     }
 
-    ii(long param0, String param1) {
+    UsernameLoginCredentials(long param0, String param1) {
         try {
           this.field_b = param0;
           this.field_f = param1;

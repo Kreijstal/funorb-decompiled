@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ke {
+final class AppletBrowserSupport {
     static String field_a;
     static int[] field_d;
     static int field_b;
     static RgbSprite field_c;
 
-    public static void a(byte param0) {
+    public static void clearBrowserSupportReferences(byte param0) {
         field_c = null;
         if (param0 != -80) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          ke.a((String) null, false, (byte) 42, (java.applet.Applet) null);
+          AppletBrowserSupport.openExternalUrl((String) null, false, (byte) 42, (java.applet.Applet) null);
         }
         field_a = null;
         field_d = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int[] param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeHalfBlendedRgbTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int[] param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -282,7 +282,7 @@ final class ke {
               }
             }
             if (param16 != 1551567504) {
-              ke.a(-111);
+              AppletBrowserSupport.a(-111);
             }
             if (0 > param14) {
               param14 = -param14;
@@ -351,7 +351,7 @@ final class ke {
         }
     }
 
-    final static void a(int param0, String param1, java.applet.Applet param2, String param3, long param4) {
+    final static void writeBrowserCookie(int param0, String param1, java.applet.Applet param2, String param3, long param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -373,7 +373,7 @@ final class ke {
           try {
             try {
               if (param0 != 849743536) {
-                ke.a(67);
+                AppletBrowserSupport.a(67);
               }
               var8 = param2.getParameter("cookiehost");
               var7 = var8;
@@ -423,7 +423,7 @@ final class ke {
         }
     }
 
-    final static void a(String param0, boolean param1, byte param2, java.applet.Applet param3) {
+    final static void openExternalUrl(String param0, boolean param1, byte param2, java.applet.Applet param3) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;

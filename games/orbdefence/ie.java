@@ -24,7 +24,7 @@ class ie extends DualLinkNode {
           if (param1 != -10031) {
             return false;
           }
-          if (fk.a(param1 + 11144)) {
+          if (LoginCredentialKind.isAppletStartupMarkerSet(param1 + 11144)) {
             var8.showAccountCreationConnectionFailure((byte) 121);
             return true;
           }

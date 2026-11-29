@@ -40,9 +40,9 @@ final class nd {
         try {
           if (vh.field_n < 10) {
             var3_int = 0;
-            if (hh.field_c) {
+            if (EmailLoginCredentials.field_c) {
               var3_int = 1;
-              hh.field_c = false;
+              EmailLoginCredentials.field_c = false;
             }
             hc.drawStartupProgressBar((byte) -96, var3_int != 0, GrowableIntArray.a(-112), IntrusiveNode.a(false), ModalDialogHost.field_H);
           } else {

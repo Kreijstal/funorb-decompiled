@@ -160,7 +160,7 @@ final class wd {
                 return stackIn_64_0;
               }
             }
-            while (nf.e(32722)) {
+            while (WeightedCacheEntry.pollKeyboardEvent(32722)) {
               ArchiveRequest.field_k.handleArrowNavigation(27163, 0);
               if (ArchiveRequest.field_k.isActivationRequested((byte) -1)) {
                 if (ArchiveRequest.field_k.field_h == 0) {

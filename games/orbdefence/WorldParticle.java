@@ -235,7 +235,7 @@ final class WorldParticle extends IntrusiveNode {
         if (param0 >= -4) {
           return -53;
         }
-        return lc.field_q - ha.field_o;
+        return StrongCacheEntry.field_q - ha.field_o;
     }
 
     final static void c(boolean param0) {

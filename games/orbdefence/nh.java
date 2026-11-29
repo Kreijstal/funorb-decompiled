@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class nh {
-    private gb field_f;
+    private WeightedLruCache field_f;
     private ResourceArchive field_g;
     static tl field_c;
     static String field_e;
@@ -91,12 +91,12 @@ final class nh {
         return stackIn_50_0;
     }
 
-    final oe b(int param0, int param1) {
+    final QuickChatPhrase b(int param0, int param1) {
         byte[] var4 = null;
         if (param0 != -11244) {
-          return (oe) null;
+          return (QuickChatPhrase) null;
         }
-        oe var3 = (oe) (this.field_f.a((long)param1, 0));
+        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_f.getCachedValue((long)param1, 0));
         if (var3 != null) {
           return var3;
         }
@@ -105,14 +105,14 @@ final class nh {
         } else {
           var4 = this.field_d.getFile(1, false, param1);
         }
-        var3 = new oe();
+        var3 = new QuickChatPhrase();
         if (var4 != null) {
-          var3.a((byte) 67, new PacketBuffer(var4));
+          var3.decodeQuickChatPhrase((byte) 67, new PacketBuffer(var4));
         }
         if (param1 >= 32768) {
-          var3.b((byte) -77);
+          var3.markRepliesAsGlobalPhrases((byte) -77);
         }
-        this.field_f.a(var3, (byte) -100, (long)param1);
+        this.field_f.putCachedValue(var3, (byte) -100, (long)param1);
         return var3;
     }
 

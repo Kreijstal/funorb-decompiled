@@ -243,7 +243,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_27_0 = am.field_f;
             return stackIn_27_0;
           }
-          if (!l.a(122, var5, var6)) {
+          if (!StagedArchiveLoader.containsNameOrReverseWithoutUnderscores(122, var5, var6)) {
             stackIn_32_0 = ModalDialog.field_F;
             return stackIn_32_0;
           }

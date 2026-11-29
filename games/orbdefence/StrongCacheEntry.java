@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lc extends nf {
+final class StrongCacheEntry extends WeightedCacheEntry {
     static int field_t;
     static int field_q;
     static int field_o;
@@ -13,7 +13,7 @@ final class lc extends nf {
     static String field_s;
     private Object field_p;
 
-    lc(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_p = param0;
@@ -22,7 +22,7 @@ final class lc extends nf {
         }
     }
 
-    final boolean g(int param0) {
+    final boolean isSoftReference(int param0) {
         if (param0 != 9) {
           return false;
         }
@@ -37,7 +37,7 @@ final class lc extends nf {
         int var1 = -51 % ((7 - param0) / 56);
     }
 
-    final Object f(int param0) {
+    final Object getValue(int param0) {
         if (param0 != 0) {
           return (Object) null;
         }

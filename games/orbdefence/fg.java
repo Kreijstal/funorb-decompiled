@@ -94,8 +94,8 @@ class fg extends DefaultTextWidgetRenderer {
 
     final static void detachKeyboardListeners(byte param0, java.awt.Component param1) {
         try {
-          param1.removeKeyListener(ad.field_b);
-          param1.removeFocusListener(ad.field_b);
+          param1.removeKeyListener(ArchiveLoadStage.field_b);
+          param1.removeFocusListener(ArchiveLoadStage.field_b);
           EmailFormatValidator.field_p = -1;
           if (param0 != 51) {
             MidiPcmStream var3 = (MidiPcmStream) null;

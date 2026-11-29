@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gb {
+final class WeightedLruCache {
     static int field_b;
     static int field_d;
     static String field_e;
@@ -12,7 +12,7 @@ final class gb {
     private IterableNodeHashTable field_i;
     private int field_f;
 
-    private final void a(nf param0, int param1) {
+    private final void removeEntry(WeightedCacheEntry param0, int param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -42,47 +42,47 @@ final class gb {
         }
     }
 
-    private final void a(int param0, Object param1, int param2, long param3) {
-        nf var6 = null;
-        lc var6_ref = null;
+    private final void putWeightedValue(int param0, Object param1, int param2, long param3) {
+        WeightedCacheEntry var6 = null;
+        StrongCacheEntry var6_ref = null;
         int var7 = OrbDefence.field_D ? 1 : 0;
         try {
           if (this.field_a < param2) {
             throw new IllegalStateException();
           }
-          this.a(2, param3);
+          this.removeValueByKey(2, param3);
           this.field_f = this.field_f - param2;
           while (this.field_f < 0) {
-            var6 = (nf) (this.field_c.a(-39));
-            this.a(var6, param0 ^ 0);
+            var6 = (WeightedCacheEntry) (this.field_c.a(-39));
+            this.removeEntry(var6, param0 ^ 0);
           }
-          var6_ref = new lc(param1, param2);
+          var6_ref = new StrongCacheEntry(param1, param2);
           this.field_i.put(var6_ref, param0 - 124, param3);
           this.field_c.a(var6_ref, 21693);
-          ((nf) ((Object) var6_ref)).field_h = (long)param0;
+          ((WeightedCacheEntry) ((Object) var6_ref)).field_h = (long)param0;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "gb.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    final Object a(long param0, int param1) {
-        lc var6 = null;
-        nf var7 = (nf) (this.field_i.get(param0, param1 - 1));
+    final Object getCachedValue(long param0, int param1) {
+        StrongCacheEntry var6 = null;
+        WeightedCacheEntry var7 = (WeightedCacheEntry) (this.field_i.get(param0, param1 - 1));
         if (var7 == null) {
           return null;
         }
-        Object var5 = var7.f(param1);
+        Object var5 = var7.getValue(param1);
         if (var5 == null) {
           var7.unlink(57);
           var7.unlinkSecondary(-1);
           this.field_f = this.field_f + var7.field_m;
           return null;
         }
-        if (var7.g(param1 ^ 9)) {
-          var6 = new lc(var5, var7.field_m);
+        if (var7.isSoftReference(param1 ^ 9)) {
+          var6 = new StrongCacheEntry(var5, var7.field_m);
           this.field_i.put(var6, -128, var7.field_d);
           this.field_c.a(var6, 21693);
-          ((nf) ((Object) var6)).field_h = 0L;
+          ((WeightedCacheEntry) ((Object) var6)).field_h = 0L;
           var7.unlink(57);
           var7.unlinkSecondary(-1);
         } else {
@@ -92,24 +92,24 @@ final class gb {
         return var5;
     }
 
-    private final void a(int param0, long param1) {
-        nf var4 = (nf) (this.field_i.get(param1, -1));
+    private final void removeValueByKey(int param0, long param1) {
+        WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_i.get(param1, -1));
         if (param0 != 2) {
           this.field_c = (DualLinkDeque) null;
         }
-        this.a(var4, 0);
+        this.removeEntry(var4, 0);
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_g = null;
         field_h = null;
         if (param0 != 2867) {
-          gb.b(-52);
+          WeightedLruCache.readUpdatedDisplayName(-52);
         }
         field_e = null;
     }
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void showClientNotice(boolean param0, int param1, boolean param2) {
         boolean stackIn_4_0 = false;
         int stackIn_33_0 = 0;
         int stackIn_36_0 = 0;
@@ -215,7 +215,7 @@ final class gb {
               DraggableWidgetContainer.field_B[-1 + var4] = 0;
               FullscreenStatusDialog.field_O[0] = 5;
             } else if (4 == kg.field_m) {
-              var3_int = th.a(jd.field_a, fi.field_a, li.field_c, EditableTextField.field_I, -89);
+              var3_int = th.a(jd.field_a, FocusedCheckboxPainter.field_a, li.field_c, EditableTextField.field_I, -89);
               var4 = var3_int + 2;
               FullscreenFocusCanvas.field_d = new String[var4];
               DraggableWidgetContainer.field_B = new int[var4];
@@ -306,12 +306,12 @@ final class gb {
             }
             FullscreenFocusCanvas.field_d[0] = WidgetStyleLayer.field_g;
             DraggableWidgetContainer.field_B[1] = 0;
-            FullscreenFocusCanvas.field_d[1] = lc.field_s;
+            FullscreenFocusCanvas.field_d[1] = StrongCacheEntry.field_s;
             FullscreenStatusDialog.field_O = new int[2];
             FullscreenFocusCanvas.field_d[3] = mj.field_k;
             DraggableWidgetContainer.field_B[3] = 1;
             FullscreenFocusCanvas.field_d[4] = RichTextWidget.field_J;
-            FullscreenFocusCanvas.field_d[2] = ii.field_a;
+            FullscreenFocusCanvas.field_d[2] = UsernameLoginCredentials.field_a;
             FullscreenStatusDialog.field_O[1] = 2;
             FullscreenStatusDialog.field_O[0] = 5;
             FullscreenFocusCanvas.field_d[5] = "";
@@ -370,7 +370,7 @@ final class gb {
             }
           }
           ha.field_o = -(var3_intLifetime1 >> 1) + fd.field_c;
-          lc.field_q = -(var3_intLifetime1 >> 1) + (fd.field_c + var3_intLifetime1);
+          StrongCacheEntry.field_q = -(var3_intLifetime1 >> 1) + (fd.field_c + var3_intLifetime1);
           AccountRegistrationPanel.field_C = (FullscreenStatusDialog.field_N + DualLinkDequeIterator.field_b << 1) * ab.field_j.field_i;
           for (var4Lifetime2 = 0; var4Lifetime2 < FullscreenFocusCanvas.field_d.length; var4Lifetime2++) {
             stackIn_116_0 = AccountRegistrationPanel.field_C;
@@ -415,25 +415,25 @@ final class gb {
         }
     }
 
-    final void a(Object param0, byte param1, long param2) {
+    final void putCachedValue(Object param0, byte param1, long param2) {
         try {
-          this.a(0, param0, 1, param2);
+          this.putWeightedValue(0, param0, 1, param2);
           int var5_int = -24 % ((-26 - param1) / 63);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "gb.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static void b(int param0) {
+    final static void readUpdatedDisplayName(int param0) {
         field_h = NetworkArchiveRequest.field_t.readString(2);
         CharSequence var2 = (CharSequence) ((Object) field_h);
         ModalDialog.field_E = ua.a(-88, var2);
         if (param0 > -27) {
-          gb.b(-121);
+          WeightedLruCache.readUpdatedDisplayName(-121);
         }
     }
 
-    private gb() throws Throwable {
+    private WeightedLruCache() throws Throwable {
         throw new Error();
     }
 

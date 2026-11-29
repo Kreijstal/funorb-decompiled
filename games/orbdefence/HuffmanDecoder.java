@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cf {
+final class HuffmanDecoder {
     static int field_c;
     static int[] field_b;
     static String field_g;
@@ -23,7 +23,7 @@ final class cf {
         field_e = null;
     }
 
-    final static void a(byte param0) {
+    final static void processFullscreenDialogInput(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -34,14 +34,14 @@ final class cf {
             if (PacketBuffer.field_k != null &&
               PacketBuffer.field_k.field_e) {
               DefencePlayerState.exitFullscreen(true);
-              ConfirmedEmailAvailabilityValidator.field_n.showDialog((byte) 74, (UiWidget) (new FullscreenStatusDialog(ConfirmedEmailAvailabilityValidator.field_n, hh.field_d)));
+              ConfirmedEmailAvailabilityValidator.field_n.showDialog((byte) 74, (UiWidget) (new FullscreenStatusDialog(ConfirmedEmailAvailabilityValidator.field_n, EmailLoginCredentials.field_d)));
             }
             return;
           }
-          ConfirmedEmailAvailabilityValidator.field_n.processPointerInput(PasswordValidator.field_q, false, true, lc.field_t);
+          ConfirmedEmailAvailabilityValidator.field_n.processPointerInput(PasswordValidator.field_q, false, true, StrongCacheEntry.field_t);
           ConfirmedEmailAvailabilityValidator.field_n.advanceDialogs(117);
           var1_int = 17 % ((param0 - 53) / 47);
-          while (nf.e(32722)) {
+          while (WeightedCacheEntry.pollKeyboardEvent(32722)) {
             ConfirmedEmailAvailabilityValidator.field_n.processKeyInput(od.field_k, true, RegistrationAgreementPane.field_K);
           }
           return;
@@ -52,11 +52,11 @@ final class cf {
         }
     }
 
-    private cf() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 
-    final int a(int param0, byte[] param1, int param2, int param3, byte[] param4, int param5) {
+    final int decodeHuffmanBytes(int param0, byte[] param1, int param2, int param3, byte[] param4, int param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;

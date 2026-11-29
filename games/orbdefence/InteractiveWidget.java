@@ -5,7 +5,7 @@ import java.util.*;
 
 class InteractiveWidget extends UiWidget {
     static int field_x;
-    static sh field_A;
+    static LoginCredentials field_A;
     private boolean field_z;
     private boolean field_B;
     static String[] field_E;

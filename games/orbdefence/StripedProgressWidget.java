@@ -46,7 +46,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           ValidatedTextField.g((byte) -105);
           if (this.field_L.field_o + param2 >= SoftwareRasterizer.field_i) {
-            de.a(-128, this.field_G);
+            de.bindSpriteRasterBuffer(-128, this.field_G);
             param3.draw(-this.field_A, 0);
             param3.draw(-this.field_A + 2 * this.field_D, 0);
             this.field_F.drawMultiply(0, 0);
@@ -54,7 +54,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_G.draw(param2, param1);
           }
           if (SoftwareRasterizer.field_e >= -this.field_L.field_o + var5_int) {
-            de.a(-127, this.field_G);
+            de.bindSpriteRasterBuffer(-127, this.field_G);
             for (var7 = this.field_A + this.field_m - this.field_L.field_o; this.field_D * 2 < var7; var7 = var7 - 2 * this.field_D) {
             }
             param3.draw(-var7, 0);
@@ -98,7 +98,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param0 < 33) {
           return (RgbSprite) null;
         }
-        de.a(-125, var3);
+        de.bindSpriteRasterBuffer(-125, var3);
         for (var4 = 0; var4 < this.field_r; var4++) {
           for (var5 = 0; var5 < var2; var5++) {
             var6 = (double)var5 * (double)var5 / (double)(var4 * (-var4 + this.field_r));
@@ -130,7 +130,7 @@ final class StripedProgressWidget extends UiWidget {
           this.field_J = 82;
         }
         RgbSprite var14 = new RgbSprite(2 * this.field_D, this.field_r);
-        de.a(-127, var14);
+        de.bindSpriteRasterBuffer(-127, var14);
         int var5 = this.field_r >> 1;
         for (var6 = 0; var6 < this.field_r; var6++) {
           var7 = (var6 >> 1) * (2 * this.field_D - 1) % (this.field_D * 2);

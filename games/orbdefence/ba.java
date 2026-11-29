@@ -69,8 +69,8 @@ final class ba {
           SoftwareRasterizer.setClip(300, 0, 640, 480);
           ProgressMessageDialog.field_X.draw(210 - ProgressMessageDialog.field_X.field_s / 2, 0);
           SoftwareRasterizer.resetClip();
-          RegistrationAgreementPane.field_I.drawRightAligned(gb.field_e, 85, 30, 16777215, -1);
-          jd.field_c.drawRightAligned(cf.field_g, 200, 40, 16777215, -1);
+          RegistrationAgreementPane.field_I.drawRightAligned(WeightedLruCache.field_e, 85, 30, 16777215, -1);
+          jd.field_c.drawRightAligned(HuffmanDecoder.field_g, 200, 40, 16777215, -1);
           RegistrationAgreementPane.field_I.drawRightAligned(nh.field_a, 339, 30, 16777215, -1);
           SoftwareRasterizer.setClip(0, 0, 640, 2);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 480, 11184810, 4605510);

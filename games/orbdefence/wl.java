@@ -33,7 +33,7 @@ final class wl {
           if (param1 >= -86) {
             field_b = (String) null;
           }
-          stackIn_3_0 = de.a(param3, var5_int, true, var6, param4);
+          stackIn_3_0 = de.loadBitmapFontFromArchives(param3, var5_int, true, var6, param4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -79,7 +79,7 @@ final class wl {
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          ke.a(849743536, var2, param0, var3, var4);
+          AppletBrowserSupport.writeBrowserCookie(849743536, var2, param0, var3, var4);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "wl.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

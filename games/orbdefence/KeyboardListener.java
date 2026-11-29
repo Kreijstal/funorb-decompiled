@@ -23,7 +23,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ad.field_b == null) {
+          if (ArchiveLoadStage.field_b == null) {
             return;
           }
           EmailFormatValidator.field_p = -1;
@@ -50,7 +50,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ad.field_b != null) {
+          if (ArchiveLoadStage.field_b != null) {
             ji.field_c = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -94,7 +94,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (null != ad.field_b) {
+          if (null != ArchiveLoadStage.field_b) {
             ji.field_c = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
@@ -163,7 +163,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (ad.field_b != null) {
+          if (ArchiveLoadStage.field_b != null) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               var2_int != 65535 &&

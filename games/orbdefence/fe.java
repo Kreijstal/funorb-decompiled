@@ -25,7 +25,7 @@ final class fe {
           DualLinkDequeIterator.field_b = param1;
           mj.field_f = param4;
           FullscreenStatusDialog.field_N = param0;
-          lc.field_v = param2;
+          StrongCacheEntry.field_v = param2;
           if (param5 > -36) {
             fe.clearStaticReferences((byte) 54);
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fk {
+final class LoginCredentialKind {
     static String field_d;
     static RgbSprite field_b;
     static String field_a;
@@ -13,7 +13,7 @@ final class fk {
           var2.field_d = param0 ? true : false;
           return var2;
         }
-        fk.a(-117);
+        LoginCredentialKind.isAppletStartupMarkerSet(-117);
         var2.field_d = param0 ? true : false;
         return var2;
     }
@@ -23,11 +23,11 @@ final class fk {
         field_b = null;
         field_d = null;
         if (param0 != -102) {
-          fk.clearStaticReferences((byte) 29);
+          LoginCredentialKind.clearStaticReferences((byte) 29);
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isAppletStartupMarkerSet(int param0) {
         if (param0 != 1113) {
           field_a = (String) null;
           return tl.isAppletStartupMarkerSet(AsyncUrlDownload.b((byte) -120), 61);
@@ -35,7 +35,7 @@ final class fk {
         return tl.isAppletStartupMarkerSet(AsyncUrlDownload.b((byte) -120), 61);
     }
 
-    final static RgbSprite a(ResourceArchive param0, String param1, int param2, String param3) {
+    final static RgbSprite loadFirstBitmapSpriteByName(ResourceArchive param0, String param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -85,7 +85,7 @@ final class fk {
         throw new IllegalStateException();
     }
 
-    fk(int param0) {
+    LoginCredentialKind(int param0) {
         this.field_c = param0;
     }
 

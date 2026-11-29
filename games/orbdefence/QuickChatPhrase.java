@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oe extends DualLinkNode {
+final class QuickChatPhrase extends DualLinkNode {
     private int[][] field_l;
     private int[] field_k;
     private int[] field_o;
@@ -10,7 +10,7 @@ final class oe extends DualLinkNode {
     private String[] field_n;
     static String field_m;
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void decodeQuickChatPhrase(byte param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         String var5 = null;
@@ -24,14 +24,14 @@ final class oe extends DualLinkNode {
           while (true) {
             var3_int = param1.readUnsignedByte((byte) 90);
             if (var3_int != 0) {
-              this.a(param1, var3_int, -3);
+              this.decodeQuickChatPhraseField(param1, var3_int, -3);
               continue;
             }
             break;
           }
           if (param0 != 67) {
             var5 = (String) null;
-            oe.createAccountErrorResult(-111, (String) null, -88);
+            QuickChatPhrase.createAccountErrorResult(-111, (String) null, -88);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -48,7 +48,7 @@ final class oe extends DualLinkNode {
         }
     }
 
-    private final void a(PacketBuffer param0, int param1, int param2) {
+    private final void decodeQuickChatPhraseField(PacketBuffer param0, int param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_23_0 = null;
@@ -66,7 +66,7 @@ final class oe extends DualLinkNode {
         try {
           if (param2 != -3) {
             var10 = (String) null;
-            oe.createAccountErrorResult(-30, (String) null, -63);
+            QuickChatPhrase.createAccountErrorResult(-30, (String) null, -63);
           }
           if (param1 == 1) {
             this.field_n = NanoFrameTimer.a(87, '<', param0.readString(2));
@@ -122,7 +122,7 @@ final class oe extends DualLinkNode {
         field_q = null;
     }
 
-    private final String e(int param0) {
+    private final String getPhrasePreviewText(int param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -143,7 +143,7 @@ final class oe extends DualLinkNode {
         return var2.toString();
     }
 
-    final static og a(boolean param0, byte param1) {
+    final static og readIncomingChatMessage(boolean param0, byte param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_24_0 = null;
@@ -155,7 +155,7 @@ final class oe extends DualLinkNode {
         Exception var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
-        oe var9 = null;
+        QuickChatPhrase var9 = null;
         var7 = OrbDefence.field_D ? 1 : 0;
         var8 = NetworkArchiveRequest.field_t;
         var2 = var8;
@@ -167,18 +167,18 @@ final class oe extends DualLinkNode {
         GameAppletShell.field_l = var8.readLong((byte) -89);
         if (DebouncedFieldValidator.field_d == 2) {
           StandardContentDialog.field_X = var8.readUnsignedShort(98203176);
-          gb.field_b = var8.readUnsignedMedium((byte) -30);
+          WeightedLruCache.field_b = var8.readUnsignedMedium((byte) -30);
         } else {
           StandardContentDialog.field_X = 0;
-          gb.field_b = 0;
+          WeightedLruCache.field_b = 0;
         }
         stackIn_9_0 = (var8.readUnsignedByte((byte) 90) != 1) ? 0 : 1;
         var4 = stackIn_9_0;
-        l.field_f = var8.readString(2);
+        StagedArchiveLoader.field_f = var8.readString(2);
         if (var4 != 0) {
           vk.field_v = var8.readString(2);
         } else {
-          vk.field_v = l.field_f;
+          vk.field_v = StagedArchiveLoader.field_f;
         }
         if (param1 > -52) {
           return (og) null;
@@ -192,8 +192,8 @@ final class oe extends DualLinkNode {
           var5 = var8.readUnsignedShort(98203176);
           try {
             var9 = FrameTimer.field_d.b(-11244, var5);
-            vj.field_a = var9.e(-50);
-            if (vk.field_v.equals(gb.field_h)) {
+            vj.field_a = var9.getPhrasePreviewText(-50);
+            if (vk.field_v.equals(WeightedLruCache.field_h)) {
               stackIn_24_0 = null;
             } else {
               stackIn_24_0 = var9.field_o;
@@ -213,7 +213,7 @@ final class oe extends DualLinkNode {
         return new og(param0);
     }
 
-    oe() {
+    QuickChatPhrase() {
     }
 
     final static AccountServiceResult createAccountErrorResult(int param0, String param1, int param2) {
@@ -247,7 +247,7 @@ final class oe extends DualLinkNode {
         }
     }
 
-    final void b(byte param0) {
+    final void markRepliesAsGlobalPhrases(byte param0) {
         int var2 = 0;
         int var3 = OrbDefence.field_D ? 1 : 0;
         int var2Lifetime1;

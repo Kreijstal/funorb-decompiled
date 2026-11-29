@@ -65,13 +65,13 @@ final class fm {
             null != sf.field_q &&
             sf.field_q.ensureIndexLoaded(param0 - 242) &&
             sf.field_q.tryLoadGroupByName((byte) -100, "benefits")) {
-            vg.field_i = fk.a(WorldParticle.field_g, "headline", -114, "benefits");
-            nl.field_e = fk.a(WorldParticle.field_g, "blurbpane", -63, "benefits");
-            rl.field_a = fk.a(WorldParticle.field_g, "button", -53, "benefits");
-            rh.field_b = fk.a(WorldParticle.field_g, "signup_text", param0 - 143, "benefits");
-            ArchiveIndex.field_e = fk.a(WorldParticle.field_g, "menu_text", -109, "benefits");
-            bl.field_n = fk.a(WorldParticle.field_g, "button_frame", -76, "benefits");
-            field_b = fk.a(WorldParticle.field_g, "arrow", param0 - 201, "benefits");
+            vg.field_i = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "headline", -114, "benefits");
+            nl.field_e = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "blurbpane", -63, "benefits");
+            rl.field_a = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "button", -53, "benefits");
+            rh.field_b = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "signup_text", param0 - 143, "benefits");
+            ArchiveIndex.field_e = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "menu_text", -109, "benefits");
+            bl.field_n = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "button_frame", -76, "benefits");
+            field_b = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "arrow", param0 - 201, "benefits");
             MidiPcmStream.field_m = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.a("large_font", "benefits", -121, sf.field_q, WorldParticle.field_g));
             MusicPatchEnvelope.field_a = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.a("small_font", "benefits", -114, sf.field_q, WorldParticle.field_g));
             var28 = SoftwareRasterizer.field_b;
@@ -102,12 +102,12 @@ final class fm {
               ProgressDialog.a(3, il.field_e[var7].field_k, il.field_e[var7], il.field_e[var7].field_o, 1, 0, (byte) 61, 0);
             }
             tb.field_c = null;
-            ke.field_c = rh.field_b.copy();
-            ke.field_c.bindAsRenderTarget();
+            AppletBrowserSupport.field_c = rh.field_b.copy();
+            AppletBrowserSupport.field_c.bindAsRenderTarget();
             ld.a(SoftwareRasterizer.field_f, 103, 64, 0, 0, 2 * SoftwareRasterizer.field_l / 3);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(rh.field_e);
-            gb.field_d = (-bl.field_n.field_o + rl.field_a.field_o) / 2 + 231;
+            WeightedLruCache.field_d = (-bl.field_n.field_o + rl.field_a.field_o) / 2 + 231;
             ua.field_c = (rl.field_a.field_k - bl.field_n.field_k) / 2 + 390;
             ce.field_a = (rl.field_a.field_o - bl.field_n.field_o) / 2 + 434;
             WorldParticle.field_g = null;
@@ -199,24 +199,24 @@ final class fm {
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime2, var3Lifetime2);
             SoftwareRasterizer.restoreClip(rh.field_e);
           }
-          if (lc.field_w != null &&
+          if (StrongCacheEntry.field_w != null &&
             null != MusicPatchEnvelope.field_a) {
             var31 = SoftwareRasterizer.field_b;
             var2Lifetime3 = SoftwareRasterizer.field_f;
             var3Lifetime3 = SoftwareRasterizer.field_l;
             SoftwareRasterizer.saveClip(rh.field_e);
             var4 = MusicPatchEnvelope.field_a.maxLineWidth(FrameTimer.field_b, 640) + 6;
-            var5Lifetime1 = 20 + (var4 + lc.field_w.field_s);
+            var5Lifetime1 = 20 + (var4 + StrongCacheEntry.field_w.field_s);
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
-            var7Lifetime2 = lc.field_w.field_s + (var6Lifetime2 + 20);
+            var7Lifetime2 = StrongCacheEntry.field_w.field_s + (var6Lifetime2 + 20);
             hc.field_l.bindAsRenderTarget();
             MusicPatchEnvelope.field_a.drawString(FrameTimer.field_b, var7Lifetime2 - hc.field_l.field_p, MusicPatchEnvelope.field_a.field_B + 155 - (hc.field_l.field_u - MusicPatchEnvelope.field_a.field_H), 16777215, -1);
             ProgressDialog.a(3, 50, hc.field_l, var4, 1, -hc.field_l.field_p + (var7Lifetime2 - 4), (byte) 64, 155 - hc.field_l.field_u);
-            var8Lifetime1 = -hc.field_l.field_u + (155 - (-MusicPatchEnvelope.field_a.field_B - MusicPatchEnvelope.field_a.field_H - 3 + lc.field_w.field_t) / 2);
-            lc.field_w.draw(-hc.field_l.field_p + var6Lifetime2, var8Lifetime1);
+            var8Lifetime1 = -hc.field_l.field_u + (155 - (-MusicPatchEnvelope.field_a.field_B - MusicPatchEnvelope.field_a.field_H - 3 + StrongCacheEntry.field_w.field_t) / 2);
+            StrongCacheEntry.field_w.draw(-hc.field_l.field_p + var6Lifetime2, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var31, var2Lifetime3, var3Lifetime3);
             SoftwareRasterizer.restoreClip(rh.field_e);
-            lc.field_w = null;
+            StrongCacheEntry.field_w = null;
           }
           SoftwareRasterizer.saveClip(rh.field_e);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, uh.field_a, ArchiveIndex.field_t);
@@ -239,7 +239,7 @@ final class fm {
             rl.field_a.draw(231, 390);
             var1 = rh.field_b;
             if (ArchiveRequest.field_k.field_h == 0) {
-              var1 = ke.field_c;
+              var1 = AppletBrowserSupport.field_c;
             }
             var1.draw(0, 0);
             stackIn_49_0 = 40;
@@ -263,7 +263,7 @@ final class fm {
             stackIn_55_0 = 8;
             stackIn_55_1 = ua.field_c;
             stackIn_56_2 = (ArchiveRequest.field_k.field_h == 0);
-            RasterBuffer.drawBenefitsButtonFrameWithIntGuard(stackIn_55_0, stackIn_55_1, stackIn_56_2, gb.field_d);
+            RasterBuffer.drawBenefitsButtonFrameWithIntGuard(stackIn_55_0, stackIn_55_1, stackIn_56_2, WeightedLruCache.field_d);
           }
           if (null != rl.field_a &&
             bl.field_n != null) {

@@ -70,7 +70,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = OrbDefence.field_D ? 1 : 0;
         try {
-          var17 = new PacketBuffer(nf.decompressArchiveContainer(param1, -2));
+          var17 = new PacketBuffer(WeightedCacheEntry.decompressArchiveContainer(param1, -2));
           var4 = var17.readUnsignedByte((byte) 90);
           if (var4 >= 5 &&
             7 >= var4) {

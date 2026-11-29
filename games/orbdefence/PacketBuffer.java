@@ -250,7 +250,7 @@ class PacketBuffer extends IntrusiveNode {
           if (param0 >= -13) {
             PacketBuffer.a(-118, (byte) -31);
           }
-          DiskCacheWorker.field_d = ic.field_g;
+          DiskCacheWorker.field_d = AlternateUsernameLoginCredentials.field_g;
           DefenceTileMap.field_d = GameAppletShell.field_m;
           GameAppletShell.field_m = false;
           gi.field_e = SectorCacheStore.field_c;
