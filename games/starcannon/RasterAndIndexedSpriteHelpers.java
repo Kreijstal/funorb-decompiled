@@ -147,7 +147,7 @@ final class RasterAndIndexedSpriteHelpers {
         }
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
+    final static void sortRankingRange(int param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
         int var12 = 0;
         int incrementValue$0 = 0;
         int stackIn_23_0 = 0;
@@ -200,8 +200,8 @@ final class RasterAndIndexedSpriteHelpers {
                 }
               }
             }
-            RasterAndIndexedSpriteHelpers.a(param0, param1, var8, (byte) -124, param4, param5, var9);
-            RasterAndIndexedSpriteHelpers.a(var11, var8, param2, (byte) -128, param4, param5, param6);
+            RasterAndIndexedSpriteHelpers.sortRankingRange(param0, param1, var8, (byte) -124, param4, param5, var9);
+            RasterAndIndexedSpriteHelpers.sortRankingRange(var11, var8, param2, (byte) -128, param4, param5, param6);
             return;
           }
           for (var7_intLifetime1 = -1 + param2; param1 < var7_intLifetime1; var7_intLifetime1--) {

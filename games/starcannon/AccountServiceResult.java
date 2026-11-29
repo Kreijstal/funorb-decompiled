@@ -12,7 +12,7 @@ final class AccountServiceResult {
     boolean success;
     boolean field_g;
 
-    final static void a(byte param0, int param1, boolean param2) {
+    final static void showSessionMenu(byte param0, int param1, boolean param2) {
         int stackIn_30_0 = 0;
         int stackIn_33_0 = 0;
         String[] stackIn_40_0 = null;
@@ -315,7 +315,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static LoginIdentifier b(int param0) {
+    final static LoginIdentifier buildAccountValidationIdentifier(int param0) {
         String var1 = QuickChatPhraseDefinition.getCurrentLoginIdentifier(param0 ^ -1006262947);
         if (param0 != -1006263007) {
           field_h = -54;

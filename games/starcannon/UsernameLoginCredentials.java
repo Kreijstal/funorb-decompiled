@@ -17,7 +17,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -2) {
-            UsernameLoginCredentials.c((byte) -112);
+            UsernameLoginCredentials.clearSessionMenuState((byte) -112);
           }
           stackIn_5_0 = (1 == param1.readBits(8, 1));
           return stackIn_5_0;
@@ -120,7 +120,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           ValidationStatusWidget.field_L = param1;
           if (StarCannon.field_z != -1) {
             if (StarCannon.field_z == 7) {
-              DirectByteStorage.a(0, param2);
+              DirectByteStorage.resetMembershipSlideshow(0, param2);
             }
             if (param1 >= 0) {
               IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].initializeMenuSelection(param2, 0);
@@ -133,7 +133,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           } else {
             MeshProjectionAndWidgetDefaults.field_c = 25;
             if (StarCannon.field_z == 7) {
-              DirectByteStorage.a(0, param2);
+              DirectByteStorage.resetMembershipSlideshow(0, param2);
             }
             if (param1 >= 0) {
               IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].initializeMenuSelection(param2, 0);
@@ -150,7 +150,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           ValidationStatusWidget.field_L = param1;
           if (StarCannon.field_z != -1) {
             if (StarCannon.field_z == 7) {
-              DirectByteStorage.a(0, param2);
+              DirectByteStorage.resetMembershipSlideshow(0, param2);
             }
             if (param1 >= 0) {
               IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].initializeMenuSelection(param2, 0);
@@ -163,7 +163,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           } else {
             MeshProjectionAndWidgetDefaults.field_c = 25;
             if (StarCannon.field_z == 7) {
-              DirectByteStorage.a(0, param2);
+              DirectByteStorage.resetMembershipSlideshow(0, param2);
             }
             if (param1 >= 0) {
               IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].initializeMenuSelection(param2, 0);
@@ -178,10 +178,10 @@ class UsernameLoginCredentials extends LoginCredentials {
         if (7 != ProgressDialog.field_cb) {
           return;
         }
-        DirectByteStorage.a(0, true);
+        DirectByteStorage.resetMembershipSlideshow(0, true);
     }
 
-    final static void c(byte param0) {
+    final static void clearSessionMenuState(byte param0) {
         ChatRecordAndNameSuggestionText.field_c = null;
         RichTextLayout.field_n = null;
         BaseMenuWidgetStyle.field_q = null;

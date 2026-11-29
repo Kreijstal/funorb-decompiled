@@ -388,11 +388,11 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                     DequeWidgetContainer.openServerListPage(-59);
                   }
                 } else {
-                  ArchiveRequest.g(17);
+                  ArchiveRequest.completeAccountDialogWithResult(17);
                 }
               }
             } else {
-              IncomingChatAndAccountDialog.b(106);
+              IncomingChatAndAccountDialog.showAccountRegistrationPanel(106);
             }
           } else {
             this.submitLogin(-100);

@@ -25,13 +25,13 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             return;
           }
           if (param0 == this.field_y) {
-            IncomingChatAndAccountDialog.b(73);
+            IncomingChatAndAccountDialog.showAccountRegistrationPanel(73);
             return;
           }
           if (this.field_z != param0) {
             return;
           }
-          PasswordErrorAndFrameResources.a((byte) -64);
+          PasswordErrorAndFrameResources.showAccountConnectionProgress((byte) -64);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

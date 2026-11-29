@@ -24,19 +24,19 @@ final class ScoreMilestoneState extends IntrusiveNode {
             }
             if (param0) {
               if (50000 <= ScoreAndInputEventState.field_a) {
-                ProgressMessageDialog.a(243, false, 12);
+                ProgressMessageDialog.unlockAchievement(243, false, 12);
               }
               if (100000 > ScoreAndInputEventState.field_a) {
                 if (ScoreAndInputEventState.field_a >= 200000) {
-                  ProgressMessageDialog.a(241, false, 14);
+                  ProgressMessageDialog.unlockAchievement(241, false, 14);
                 }
                 return;
               }
-              ProgressMessageDialog.a(242, false, 13);
+              ProgressMessageDialog.unlockAchievement(242, false, 13);
               if (ScoreAndInputEventState.field_a < 200000) {
                 return;
               }
-              ProgressMessageDialog.a(241, false, 14);
+              ProgressMessageDialog.unlockAchievement(241, false, 14);
             }
             return;
           }
@@ -48,18 +48,18 @@ final class ScoreMilestoneState extends IntrusiveNode {
           return;
         }
         if (50000 <= ScoreAndInputEventState.field_a) {
-          ProgressMessageDialog.a(243, false, 12);
+          ProgressMessageDialog.unlockAchievement(243, false, 12);
         }
         if (100000 > ScoreAndInputEventState.field_a) {
           if (ScoreAndInputEventState.field_a < 200000) {
             return;
           }
-          ProgressMessageDialog.a(241, false, 14);
+          ProgressMessageDialog.unlockAchievement(241, false, 14);
           return;
         }
-        ProgressMessageDialog.a(242, false, 13);
+        ProgressMessageDialog.unlockAchievement(242, false, 13);
         if (ScoreAndInputEventState.field_a >= 200000) {
-          ProgressMessageDialog.a(241, false, 14);
+          ProgressMessageDialog.unlockAchievement(241, false, 14);
         }
     }
 

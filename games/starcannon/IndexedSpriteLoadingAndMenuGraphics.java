@@ -73,7 +73,7 @@ final class IndexedSpriteLoadingAndMenuGraphics {
           AccountMenuAndOfferState.field_c = new HighscoreAndBackdropResources(param1);
           TextFieldValidator.field_g = param2;
           FullscreenFocusCanvas.field_g = param3;
-          GzipDecompressor.a((byte) 83);
+          GzipDecompressor.drawSessionMenuOverlay((byte) 83);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fg.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

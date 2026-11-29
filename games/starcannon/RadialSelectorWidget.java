@@ -103,7 +103,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         if (param1 != 22396) {
           return (Sprite[]) null;
         }
-        return SolidSpriteFactoryAndAppletState.a(-1, param0, 1, param2, param3);
+        return SolidSpriteFactoryAndAppletState.createTwoTonePanelSprites(-1, param0, 1, param2, param3);
     }
 
     final boolean pointerPressed(UiWidget param0, int param1, int param2, int param3, byte param4, int param5, int param6) {

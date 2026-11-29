@@ -19,7 +19,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         super(param0, param1, 33, 20, 30);
     }
 
-    public static void m(int param0) {
+    public static void clearContentDialogReferences(int param0) {
         field_fb = null;
         if (param0 == -11147) {
           field_ib = null;
@@ -27,12 +27,12 @@ final class StandardContentDialog extends ContentTransitionDialog {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        StandardContentDialog.a(true, (ResourceArchive) null);
+        StandardContentDialog.loadStartupLogoFinalFrame(true, (ResourceArchive) null);
         field_ib = null;
         field_hb = null;
     }
 
-    final static void a(boolean param0, ResourceArchive param1) {
+    final static void loadStartupLogoFinalFrame(boolean param0, ResourceArchive param1) {
         Sprite var2 = null;
         int var3 = 0;
         int var4 = 0;

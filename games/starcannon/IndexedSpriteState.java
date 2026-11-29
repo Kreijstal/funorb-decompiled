@@ -18,7 +18,7 @@ abstract class IndexedSpriteState {
     final static void setCredentialsAndStartLogin(boolean param0, String param1, String param2, int param3) {
         try {
           if (param3 != 150) {
-            IndexedSpriteState.a(-9, -29);
+            IndexedSpriteState.setSlideshowTimingScale(-9, -29);
           }
           StandardContentDialog.field_hb = param2;
           ClientExceptionSupport.field_b = param1;
@@ -54,7 +54,7 @@ abstract class IndexedSpriteState {
         field_a = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void setSlideshowTimingScale(int param0, int param1) {
         if (param1 >= 6) {
           ByteStorage.field_a = param0 * 100 / 150;
           ByteStorage.field_c = param0 * 400 / 150;

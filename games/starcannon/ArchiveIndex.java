@@ -615,7 +615,7 @@ final class ArchiveIndex {
                     if (var39 == 0) {
                       if (var38 >= 0 &&
                         var38 < RasterProjectionTables.field_f) {
-                        PendingAchievementSubmission.a(0, var38 + var37Lifetime2, 0, var29, var25, 68, var39, param6, var21, 0);
+                        PendingAchievementSubmission.drawHalfBlendedRgbSpan(0, var38 + var37Lifetime2, 0, var29, var25, 68, var39, param6, var21, 0);
                       }
                     } else {
                       var40 = (-var21 + var22) / var39;
@@ -625,9 +625,9 @@ final class ArchiveIndex {
                         var39 = RasterProjectionTables.field_f - var38 - 1;
                       }
                       if (var38 >= 0) {
-                        PendingAchievementSubmission.a(var42, var37Lifetime2 + var38, var40, var29, var25, -18, var39, param6, var21, var41);
+                        PendingAchievementSubmission.drawHalfBlendedRgbSpan(var42, var37Lifetime2 + var38, var40, var29, var25, -18, var39, param6, var21, var41);
                       } else {
-                        PendingAchievementSubmission.a(var42, var37Lifetime2, var40, var29 - var42 * var38, -(var38 * var41) + var25, -39, var38 + var39, param6, var21 - var38 * var40, var41);
+                        PendingAchievementSubmission.drawHalfBlendedRgbSpan(var42, var37Lifetime2, var40, var29 - var42 * var38, -(var38 * var41) + var25, -39, var38 + var39, param6, var21 - var38 * var40, var41);
                       }
                     }
                   }
@@ -702,7 +702,7 @@ final class ArchiveIndex {
                 if (var38Lifetime1 == 0) {
                   if (var37Lifetime1 >= 0 &&
                     RasterProjectionTables.field_f > var37Lifetime1) {
-                    PendingAchievementSubmission.a(0, var37Lifetime1 + var36Lifetime1, 0, var29, var25, 77, var38Lifetime1, param6, var21, 0);
+                    PendingAchievementSubmission.drawHalfBlendedRgbSpan(0, var37Lifetime1 + var36Lifetime1, 0, var29, var25, 77, var38Lifetime1, param6, var21, 0);
                   }
                 } else {
                   var39Lifetime1 = (var22 - var21) / var38Lifetime1;
@@ -712,9 +712,9 @@ final class ArchiveIndex {
                     var38Lifetime1 = RasterProjectionTables.field_f - var37Lifetime1 - 1;
                   }
                   if (var37Lifetime1 >= 0) {
-                    PendingAchievementSubmission.a(var41Lifetime1, var36Lifetime1 + var37Lifetime1, var39Lifetime1, var29, var25, -22, var38Lifetime1, param6, var21, var40Lifetime1);
+                    PendingAchievementSubmission.drawHalfBlendedRgbSpan(var41Lifetime1, var36Lifetime1 + var37Lifetime1, var39Lifetime1, var29, var25, -22, var38Lifetime1, param6, var21, var40Lifetime1);
                   } else {
-                    PendingAchievementSubmission.a(var41Lifetime1, var36Lifetime1, var39Lifetime1, -(var37Lifetime1 * var41Lifetime1) + var29, var25 - var40Lifetime1 * var37Lifetime1, -58, var38Lifetime1 + var37Lifetime1, param6, -(var37Lifetime1 * var39Lifetime1) + var21, var40Lifetime1);
+                    PendingAchievementSubmission.drawHalfBlendedRgbSpan(var41Lifetime1, var36Lifetime1, var39Lifetime1, -(var37Lifetime1 * var41Lifetime1) + var29, var25 - var40Lifetime1 * var37Lifetime1, -58, var38Lifetime1 + var37Lifetime1, param6, -(var37Lifetime1 * var39Lifetime1) + var21, var40Lifetime1);
                   }
                 }
               }

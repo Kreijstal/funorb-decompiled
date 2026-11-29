@@ -34,14 +34,14 @@ final class CharacterEncodingAndFrameState {
           } else {
             if (StartupAndTriangleRenderingSupport.isStartupLogoAnimationFinished(param0 - 436)) {
               if (LoginScreenState.field_a != 0) {
-                TextHotspotBounds.a(param1, (byte) 67);
+                TextHotspotBounds.drawLoadingDialogToCanvas(param1, (byte) 67);
               } else {
                 NodeHashTableWithCursor.drawLoadingOverlay(param2, false, (byte) 114);
                 ClientClockAndFramePresentation.drawRasterToCanvas(param1, 0, 0, -23466);
               }
             } else {
               SoftwareRasterizer.clearRaster();
-              MusicTrackData.a(240, (byte) -95, 320);
+              MusicTrackData.drawStartupLogoFrame(240, (byte) -95, 320);
               ClientClockAndFramePresentation.drawRasterToCanvas(param1, 0, 0, param0 - 23786);
             }
           }

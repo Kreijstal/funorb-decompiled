@@ -12,14 +12,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     private boolean field_jb;
     private boolean field_lb;
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void unlockAchievement(int param0, boolean param1, int param2) {
         int var3 = 1 << param2;
         if ((var3 & BenefitsScreenResources.field_c) != 0) {
           return;
         }
         BenefitsScreenResources.field_c = BenefitsScreenResources.field_c | var3;
         if (param1) {
-          ProgressMessageDialog.a(-49, false, 94);
+          ProgressMessageDialog.unlockAchievement(-49, false, 94);
           ValidationStatusIcon.field_H = ValidationStatusIcon.field_H | var3;
           PasswordErrorAndFrameResources.field_a.addLast(90, new AchievementUnlockNotice(param2));
           if (PowerupDescriptionsAndTypes.field_a) {
@@ -74,7 +74,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         if (this.field_lb) {
-          ValidatedTextField.h((byte) -58);
+          ValidatedTextField.reopenLoginWithPreviousIdentifier((byte) -58);
           return;
         }
     }
@@ -95,7 +95,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!param2) {
             return;
           }
-          ProgressMessageDialog.a(-104, false, -124);
+          ProgressMessageDialog.unlockAchievement(-104, false, -124);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

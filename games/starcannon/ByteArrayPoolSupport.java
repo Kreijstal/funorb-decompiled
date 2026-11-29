@@ -13,7 +13,7 @@ final class ByteArrayPoolSupport {
     static int[] field_j;
     static String field_e;
 
-    public static void a(byte param0) {
+    public static void clearBytePoolAndTextReferences(byte param0) {
         if (param0 != 40) {
           String var2 = (String) null;
           ByteArrayPoolSupport.matchesLocalDisplayName((String) null, 80);
@@ -75,7 +75,7 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__;
         }
         if (param0 != 65536) {
-          ByteArrayPoolSupport.a((byte) 100);
+          ByteArrayPoolSupport.clearBytePoolAndTextReferences((byte) 100);
         }
         if (5000 == param1 &&
           WidgetThemeAndAccountAlphabet.field_q > 0) {
@@ -109,7 +109,7 @@ final class ByteArrayPoolSupport {
         return new byte[param1];
     }
 
-    final static void a(int param0, Sprite[] param1, int param2, int param3, int param4, int param5) {
+    final static void drawTintedHorizontalThreeSlice(int param0, Sprite[] param1, int param2, int param3, int param4, int param5) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -129,7 +129,7 @@ final class ByteArrayPoolSupport {
             var7 = param1[2].field_x;
             var8 = param1[1].field_x;
             if (param0 != 100) {
-              ByteArrayPoolSupport.a((byte) 61);
+              ByteArrayPoolSupport.clearBytePoolAndTextReferences((byte) 61);
             }
             param1[0].drawTintedGray(param3, param5, param4);
             param1[2].drawTintedGray(param2 + (param3 - var7), param5, param4);

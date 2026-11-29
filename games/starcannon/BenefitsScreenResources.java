@@ -83,7 +83,7 @@ final class BenefitsScreenResources {
             var11 = new Sprite(4 + AccountCreationPhaseAndText.field_b.field_u, 4 + AccountCreationPhaseAndText.field_b.field_v);
             var11.bindAsRenderTarget();
             AccountCreationPhaseAndText.field_b.drawGrayModulated(2, 2, ByteArrayPoolSupport.field_c);
-            LoginCredentials.a(0, 0, 2, var11.field_v, false, 1, var11, var11.field_u);
+            LoginCredentials.expandSpriteOutline(0, 0, 2, var11.field_v, false, 1, var11, var11.field_u);
             AccountCreationPhaseAndText.field_b = var11;
             LoginIdentifier.field_b = AccountCreationPhaseAndText.field_b.copyMirroredHorizontally();
             var12 = new Sprite(195, 221);
@@ -95,13 +95,13 @@ final class BenefitsScreenResources {
             QuickChatHelpAndProjection.field_d.drawCentred(ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(InstructionsAndAchievementResources.field_a, -15, new String[]{ClientException.field_c}), var6, 130, 16777215, -1);
             HighscoreAndBackdropResources.field_b.drawCentred(PulsePowerAndExclusiveText.field_a, var6, 180, 16777215, -1);
             QuickChatHelpAndProjection.field_d.drawCentred(RegistrationAndArchiveErrorText.field_a, var6, 200, 16777215, -1);
-            LoginCredentials.a(0, 0, 3, var12.field_v, false, 1, var12, var12.field_u);
+            LoginCredentials.expandSpriteOutline(0, 0, 3, var12.field_v, false, 1, var12, var12.field_u);
             ConfirmedEmailAvailabilityValidator.field_q.bindAsRenderTarget();
             var12.draw(18 - ConfirmedEmailAvailabilityValidator.field_q.field_w, -ConfirmedEmailAvailabilityValidator.field_q.field_y + 241);
             for (var7 = 0; var7 < ReflectionCheckRequest.field_t.length; var7++) {
               ValidationStatusWidget.field_I[var7].bindAsRenderTarget();
               QuickChatHelpAndProjection.field_d.drawParagraph(ReflectionCheckRequest.field_t[var7], 3, 3, ValidationStatusWidget.field_I[var7].field_u - 6, ValidationStatusWidget.field_I[var7].field_v - 6, ByteArrayPoolSupport.field_c, -1, 1, 1, QuickChatHelpAndProjection.field_d.field_p + QuickChatHelpAndProjection.field_d.field_q);
-              LoginCredentials.a(0, 0, 3, ValidationStatusWidget.field_I[var7].field_v, false, 1, ValidationStatusWidget.field_I[var7], ValidationStatusWidget.field_I[var7].field_u);
+              LoginCredentials.expandSpriteOutline(0, 0, 3, ValidationStatusWidget.field_I[var7].field_v, false, 1, ValidationStatusWidget.field_I[var7], ValidationStatusWidget.field_I[var7].field_u);
             }
             ReflectionCheckRequest.field_t = null;
             SecondaryNodeQueueWithCursor.field_a = PendingHighscoreSubmission.field_f.copy();
@@ -173,7 +173,7 @@ final class BenefitsScreenResources {
             var9 = new Sprite(PendingHighscoreSubmission.field_l.field_x, PendingHighscoreSubmission.field_l.field_q);
             var9.bindAsRenderTarget();
             HighscoreAndBackdropResources.field_b.drawParagraph(var14, BoundedRandomAccessFile.field_f, ResourceArchive.field_e, AccountNameAvailabilityValidator.field_k, BufferedRandomAccessFile.field_p, 16777215, -1, 1, 1, HighscoreAndBackdropResources.field_b.field_q + HighscoreAndBackdropResources.field_b.field_p);
-            LoginCredentials.a(0, 0, 3, var9.field_q, false, 1, var9, var9.field_x);
+            LoginCredentials.expandSpriteOutline(0, 0, 3, var9.field_q, false, 1, var9, var9.field_x);
             PendingHighscoreSubmission.field_l.bindAsRenderTarget();
             var9.draw(0, 0);
             MusicTrackData.field_N = new Sprite(640, 480);
@@ -195,7 +195,7 @@ final class BenefitsScreenResources {
             ArchiveRequest.field_q = null;
             var16.bindAsRenderTarget();
             QuickChatHelpAndProjection.field_d.drawParagraph(var17, 3, 3, var16.field_u - 6, var16.field_v - 6, 16777215, -1, 0, 1, QuickChatHelpAndProjection.field_d.field_q + QuickChatHelpAndProjection.field_d.field_p);
-            LoginCredentials.a(0, 0, 3, var16.field_v, false, 1, var16, var16.field_u);
+            LoginCredentials.expandSpriteOutline(0, 0, 3, var16.field_v, false, 1, var16, var16.field_u);
             IntrusiveDequeIterator.field_c.bindAsRenderTarget();
             var16.draw(-IntrusiveDequeIterator.field_c.field_w + 199, 83 - IntrusiveDequeIterator.field_c.field_y);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime2, var3Lifetime2);
@@ -213,7 +213,7 @@ final class BenefitsScreenResources {
             var7Lifetime2 = 20 + (var6Lifetime2 + SoundCache.field_e.field_x);
             IntrusiveDequeIterator.field_c.bindAsRenderTarget();
             QuickChatHelpAndProjection.field_d.drawString(RichTextLayout.field_t, -IntrusiveDequeIterator.field_c.field_w + var7Lifetime2, QuickChatHelpAndProjection.field_d.field_q + QuickChatHelpAndProjection.field_d.field_p + (155 - IntrusiveDequeIterator.field_c.field_y), 16777215, -1);
-            LoginCredentials.a(-4 + (var7Lifetime2 - IntrusiveDequeIterator.field_c.field_w), 155 - IntrusiveDequeIterator.field_c.field_y, 3, 50, false, 1, IntrusiveDequeIterator.field_c, var4);
+            LoginCredentials.expandSpriteOutline(-4 + (var7Lifetime2 - IntrusiveDequeIterator.field_c.field_w), 155 - IntrusiveDequeIterator.field_c.field_y, 3, 50, false, 1, IntrusiveDequeIterator.field_c, var4);
             var8Lifetime1 = 155 - (IntrusiveDequeIterator.field_c.field_y + (-QuickChatHelpAndProjection.field_d.field_q + (SoundCache.field_e.field_q + (-3 - QuickChatHelpAndProjection.field_d.field_p))) / 2);
             SoundCache.field_e.draw(var6Lifetime2 - IntrusiveDequeIterator.field_c.field_w, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var31, var2Lifetime3, var3Lifetime3);

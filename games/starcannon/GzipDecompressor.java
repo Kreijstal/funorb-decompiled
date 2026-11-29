@@ -10,7 +10,7 @@ final class GzipDecompressor {
     static String field_a;
     private java.util.zip.Inflater field_b;
 
-    final static void a(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -59,7 +59,7 @@ final class GzipDecompressor {
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_lb = SliderTrackRenderer.field_g[var3];
             var4_ref_lb.ensureBounds((byte) -3);
-            RegistrationAndArchiveErrorText.a(var3, 8710);
+            RegistrationAndArchiveErrorText.updateLogoRotationTransform(var3, 8710);
             var5 = var4_ref_lb.field_p + var4_ref_lb.field_M >> 1;
             var6 = var4_ref_lb.field_w + var4_ref_lb.field_F >> 1;
             var7 = var4_ref_lb.field_k + var4_ref_lb.field_v >> 1;
@@ -104,7 +104,7 @@ final class GzipDecompressor {
             }
             var21[var16] = -2147483648;
             var17 = SliderTrackRenderer.field_g[var16];
-            RegistrationAndArchiveErrorText.a(var16, 8710);
+            RegistrationAndArchiveErrorText.updateLogoRotationTransform(var16, 8710);
             for (var18 = 0; var18 < 3; var18++) {
               PowerupGuideAndOverlaySupport.field_d[var18] = PowerupGuideAndOverlaySupport.field_d[var18] + PcmOutputWorker.field_h[var15][var18];
             }
@@ -403,11 +403,11 @@ final class GzipDecompressor {
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void drawSessionMenuOverlay(byte param0) {
         if (param0 < 45) {
           return;
         }
-        int var1 = ClientException.a(6940);
+        int var1 = ClientException.getOverlayContentWidth(6940);
         int var2 = GameTitleAndFullscreenText.d(20);
         AccountMenuAndOfferState.field_c.drawFrame(-TextFieldValidator.field_g + WeaponInstructionsAndLoginMethod.field_g, (TextFieldValidator.field_g << 1) + var1, 122, AccountNameAvailabilityValidator.field_m - FullscreenFocusCanvas.field_g, var2 + (FullscreenFocusCanvas.field_g << 1));
         KeyboardInput.drawMenuChoices(1000);

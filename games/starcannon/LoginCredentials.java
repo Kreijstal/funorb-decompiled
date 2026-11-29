@@ -42,7 +42,7 @@ abstract class LoginCredentials {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5, Sprite param6, int param7) {
+    final static void expandSpriteOutline(int param0, int param1, int param2, int param3, boolean param4, int param5, Sprite param6, int param7) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException stackIn_44_0 = null;
@@ -144,12 +144,12 @@ abstract class LoginCredentials {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearCredentialClassReferences(byte param0) {
         field_b = null;
         field_d = null;
         if (param0 != -22) {
           Sprite var2 = (Sprite) null;
-          LoginCredentials.a(-84, 78, -115, 23, true, 78, (Sprite) null, -53);
+          LoginCredentials.expandSpriteOutline(-84, 78, -115, 23, true, 78, (Sprite) null, -53);
         }
     }
 

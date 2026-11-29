@@ -5,7 +5,7 @@ final class SpriteAlignmentAndEntityQueue {
     static byte[][] field_a;
     static ResourceArchive field_b;
 
-    final static void a(Sprite param0, byte param1) {
+    final static void padSpriteToFourPixelAlignment(Sprite param0, byte param1) {
         int var7 = 0;
         int var8 = 0;
         int incrementValue$0 = 0;
@@ -74,7 +74,7 @@ final class SpriteAlignmentAndEntityQueue {
         field_b = null;
     }
 
-    final static void a(int param0, PlayfieldEntity param1) {
+    final static void insertPlayfieldCompanion(int param0, PlayfieldEntity param1) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -131,7 +131,7 @@ final class SpriteAlignmentAndEntityQueue {
         }
     }
 
-    final static void a(int param0) {
+    final static void releaseMouseInputHandler(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;

@@ -15,7 +15,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     private SecondaryNodeDeque field_e;
     static int[] field_c;
 
-    final static void a(int param0) {
+    final static void transitionToLeaderboardLoginStage(int param0) {
         int var1;
         var1 = -85 / ((54 - param0) / 61);
         if (LoginScreenState.field_a == 10 ||
@@ -98,7 +98,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         field_c = null;
         field_a = null;
         if (param0 != -18147) {
-          SecondaryNodeDequeIterator.a(102);
+          SecondaryNodeDequeIterator.transitionToLeaderboardLoginStage(102);
         }
     }
 

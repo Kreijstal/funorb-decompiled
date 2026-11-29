@@ -92,7 +92,7 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
           }
           var5 = (AccountIdentifierAndBytePoolState) (LoginIdentifier.field_h.beginForward(-3905));
           while (var5 != null) {
-            PowerupGuideAndOverlaySupport.a(0, var5, param0);
+            PowerupGuideAndOverlaySupport.writeProgressQuery(0, var5, param0);
             var5 = (AccountIdentifierAndBytePoolState) (LoginIdentifier.field_h.nextForward(param1 - 25013));
           }
           return;

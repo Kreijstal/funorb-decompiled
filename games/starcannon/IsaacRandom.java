@@ -22,7 +22,7 @@ final class IsaacRandom {
         field_c = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isAccountSessionConnected(int param0) {
         int var1;
         boolean stackIn_4_0 = false;
         var1 = -9 / ((param0 + 66) / 52);

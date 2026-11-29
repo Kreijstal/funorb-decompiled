@@ -83,7 +83,7 @@ final class RegistrationAndArchiveErrorText {
         }
     }
 
-    final static void a(int param0) {
+    final static void resetArchiveConnectionErrors(int param0) {
         SecondaryNodeQueueWithCursor.field_b.field_p = 0;
         if (param0 != -30294) {
           java.applet.Applet var2 = (java.applet.Applet) null;
@@ -149,7 +149,7 @@ final class RegistrationAndArchiveErrorText {
             try {
               var4 = param1.getCodeBase();
               if (param0 != 816415832) {
-                RegistrationAndArchiveErrorText.a(16, -122);
+                RegistrationAndArchiveErrorText.updateLogoRotationTransform(16, -122);
               }
               var3 = NodeHashTableIterator.applySessionOverridesToUrl(127, var4, param1).getFile();
               JavaScriptBridge.callWithArguments(new Object[]{"home", var3 + "home.ws"}, param1, "updatelinks", param0 ^ -816443192);
@@ -182,14 +182,14 @@ final class RegistrationAndArchiveErrorText {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateLogoRotationTransform(int param0, int param1) {
         int var2;
         int var3;
         int var4;
         int var5;
         var2 = 0;
         if (param1 != 8710) {
-          RegistrationAndArchiveErrorText.a(-73, -1);
+          RegistrationAndArchiveErrorText.updateLogoRotationTransform(-73, -1);
         }
         var3 = AccountValidationResult.field_h;
         if (var3 < 5) {

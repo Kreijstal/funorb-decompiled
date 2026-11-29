@@ -10,7 +10,7 @@ final class ClientErrorReportingAndSignupText {
     static int field_b;
     static boolean[] field_a;
 
-    public static void a(boolean param0) {
+    public static void clearErrorReporterReferences(boolean param0) {
         if (!param0) {
           field_a = null;
           field_e = null;
@@ -130,7 +130,7 @@ final class ClientErrorReportingAndSignupText {
               }
               var3 = var3 + param1;
             }
-            AppletWindowAndBenefitsState.a((byte) -126, var3);
+            AppletWindowAndBenefitsState.printClientError((byte) -126, var3);
             var6 = DelayedPcmStream.replaceSubstring(-1, var3, "%3a", ":");
             var7 = DelayedPcmStream.replaceSubstring(-1, var6, "%40", "@");
             var8 = DelayedPcmStream.replaceSubstring(-1, var7, "%26", "&");

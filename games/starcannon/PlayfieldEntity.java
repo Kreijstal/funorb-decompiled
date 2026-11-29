@@ -73,21 +73,21 @@ final class PlayfieldEntity extends IntrusiveNode {
                   if (2 == this.field_q) {
                     BrowserCookieAndGameResources.field_e = BrowserCookieAndGameResources.field_e + 1;
                     if (BrowserCookieAndGameResources.field_e == 50) {
-                      ProgressMessageDialog.a(246, false, 9);
+                      ProgressMessageDialog.unlockAchievement(246, false, 9);
                     }
                     if (BrowserCookieAndGameResources.field_e == 150) {
-                      ProgressMessageDialog.a(245, false, 10);
+                      ProgressMessageDialog.unlockAchievement(245, false, 10);
                     }
                   }
                   if (this.field_q == 12) {
                     TextFieldValidator.field_h = TextFieldValidator.field_h + 1;
                     if (TextFieldValidator.field_h == 10) {
-                      ProgressMessageDialog.a(248, false, 7);
+                      ProgressMessageDialog.unlockAchievement(248, false, 7);
                     }
                     if (TextFieldValidator.field_h != 30) {
                       return true;
                     }
-                    ProgressMessageDialog.a(247, false, 8);
+                    ProgressMessageDialog.unlockAchievement(247, false, 8);
                   }
                   return true;
                 }
@@ -1454,7 +1454,7 @@ final class PlayfieldEntity extends IntrusiveNode {
               PcmOutputWorker.field_g.writeInt((byte) -95, AgeValidator.field_l.nextInt());
               stackIn_9_0 = PcmOutputWorker.field_g;
               stackIn_9_1 = false;
-              if (param5.c(param3 ^ 6)) {
+              if (param5.shouldIncludeIdentifierInRequest(param3 ^ 6)) {
                 stackIn_10_2 = var13;
               } else {
                 stackIn_10_2 = "";
@@ -1462,7 +1462,7 @@ final class PlayfieldEntity extends IntrusiveNode {
               ((PacketBuffer) (Object) stackIn_9_0).writePrefixedString(stackIn_9_1, stackIn_10_2);
               stackIn_12_0 = PcmOutputWorker.field_g;
               stackIn_12_1 = false;
-              if (param4.c(0)) {
+              if (param4.shouldIncludeIdentifierInRequest(0)) {
                 stackIn_13_2 = var8;
               } else {
                 stackIn_13_2 = "";

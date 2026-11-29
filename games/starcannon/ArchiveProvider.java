@@ -45,7 +45,7 @@ abstract class ArchiveProvider {
         try {
           var4 = (ReflectionReplyAndUiResources) (PowerupDescriptionsAndTypes.field_f.beginForward(-3905));
           while (var4 != null) {
-            UtcCalendarAndPacketHelpers.a(param1, 121, var4);
+            UtcCalendarAndPacketHelpers.writeShortValueRequest(param1, 121, var4);
             var4 = (ReflectionReplyAndUiResources) (PowerupDescriptionsAndTypes.field_f.nextForward(-16913));
           }
           if (param0 > 32) {

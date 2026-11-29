@@ -16,7 +16,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         super(param0, param1, param2);
     }
 
-    final static void h(byte param0) {
+    final static void reopenLoginWithPreviousIdentifier(byte param0) {
         int var1 = -66 / ((param0 - 23) / 56);
         String var2 = (String) null;
         LoginDialogAndElapsedTime.replaceLoginDialog((String) null, LoginAccountCreationResources.field_c, (byte) 92);

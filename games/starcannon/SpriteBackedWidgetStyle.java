@@ -111,7 +111,7 @@ final class SpriteBackedWidgetStyle {
         }
     }
 
-    final SpriteBackedWidgetStyle a(byte param0, int param1) {
+    final SpriteBackedWidgetStyle withTextShadowColor(byte param0, int param1) {
         this.field_l = param1;
         if (param0 > -77) {
           Sprite[] var4 = (Sprite[]) null;
@@ -121,7 +121,7 @@ final class SpriteBackedWidgetStyle {
         return this;
     }
 
-    final SpriteBackedWidgetStyle c(int param0, int param1) {
+    final SpriteBackedWidgetStyle withTextColor(int param0, int param1) {
         if (param1 != 2) {
           return (SpriteBackedWidgetStyle) null;
         }

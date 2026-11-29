@@ -6,7 +6,7 @@ final class AccountNameNormalization {
     static String field_b;
     static int field_a;
 
-    final static String a(boolean param0, CharSequence param1, byte param2) {
+    final static String getDisplayNameStructureError(boolean param0, CharSequence param1, byte param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_8_0 = null;

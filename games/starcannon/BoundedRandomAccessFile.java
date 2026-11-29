@@ -164,14 +164,14 @@ final class BoundedRandomAccessFile {
             }
             NodeHashTableWithCursor.ensureRankingWorkspace(var5, false, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              PowerupType.a(-20954, var15);
+              PowerupType.decodePackedRankingMetrics(-20954, var15);
               if (var6_intLifetime1 != 0) {
                 StripedProgressWidget.appendRankingWorkspaceRow(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, QuickChatDefinitionCache.field_e, -106);
               } else {
                 StripedProgressWidget.appendRankingWorkspaceRow(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, QuickChatDefinitionCache.field_e, 12);
               }
             }
-            ByteStorage.a(var5, 42);
+            ByteStorage.sortRankingWorkspace(var5, 42);
             var6 = new String[2][var5];
             var19 = new int[2][var5 * 4];
             var8 = DelayedPcmStream.field_p;
@@ -253,7 +253,7 @@ final class BoundedRandomAccessFile {
         if (param0) {
           BoundedRandomAccessFile.refreshSessionRetryAndCheckLoginStage(true);
         }
-        return AccountNameAvailabilityValidator.b(true);
+        return AccountNameAvailabilityValidator.beginSessionRetryAndCheckStageEleven(true);
     }
 
     BoundedRandomAccessFile(File param0, String param1, long param2) throws IOException {

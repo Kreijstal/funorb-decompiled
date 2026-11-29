@@ -227,7 +227,7 @@ final class WidgetThemeAndAccountAlphabet {
           this.field_l = param1;
           this.field_b = -1;
           this.field_r = 3;
-          var4.createStateStyle(0, (byte) -76).c(15658734, 2).setFrameSprites(RadialSelectorWidget.createBeveledButtonFrame(10066329, 22396, 7829367, 8947848), (byte) -74);
+          var4.createStateStyle(0, (byte) -76).withTextColor(15658734, 2).setFrameSprites(RadialSelectorWidget.createBeveledButtonFrame(10066329, 22396, 7829367, 8947848), (byte) -74);
           var4.createStateStyle(1, (byte) -76).setFrameSprites(RadialSelectorWidget.createBeveledButtonFrame(10066329, 22396, 13421772, 11184810), (byte) -74);
           var4.createStateStyle(3, (byte) -76).setFrameSprites(RadialSelectorWidget.createBeveledButtonFrame(7829367, 22396, 10066329, 8947848), (byte) -74).setTextLeftInset(1, -86).setContentVerticalOffset(256, 1);
           var5 = new Sprite[9];
@@ -238,20 +238,20 @@ final class WidgetThemeAndAccountAlphabet {
           }
           var5[4] = (Sprite) ((Object) var19);
           var4.createStateStyle(4, (byte) -76).setFlushBeforeApply(-38, true).setFrameSprites(var5, (byte) -74);
-          var4.createStateStyle(5, (byte) -76).setFrameSprites(RichTextWidget.createSolidFrameSprites(0, -25343, 0, 0, 65793), (byte) -74).setFlushBeforeApply(-52, true).c(-1, 2);
+          var4.createStateStyle(5, (byte) -76).setFrameSprites(RichTextWidget.createSolidFrameSprites(0, -25343, 0, 0, 65793), (byte) -74).setFlushBeforeApply(-52, true).withTextColor(-1, 2);
           this.field_d = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetTheme(var4, true);
           var6.field_h = 0;
           var7 = new StatefulWidgetTheme(var4, true);
           var7.field_h = 0;
           var7.setSharedFrameSprites((byte) 68, HighscoreAndBackdropResources.createCenterOnlyFrameSprites(4477, 8947848));
-          var7.createStateStyle(1, (byte) -76).setFrameSprites(HighscoreAndBackdropResources.createCenterOnlyFrameSprites(4477, 11184810), (byte) -74).c(2236962, 2);
+          var7.createStateStyle(1, (byte) -76).setFrameSprites(HighscoreAndBackdropResources.createCenterOnlyFrameSprites(4477, 11184810), (byte) -74).withTextColor(2236962, 2);
           this.field_p = (WidgetRenderer) ((Object) new CheckBoxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new RotarySelectorRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new SliderTrackRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetTheme();
           var18.copyStyleTo(-121, var8);
-          var8.createStateStyle(0, (byte) -76).setFrameSprites(RadialSelectorWidget.createBeveledButtonFrame(7829367, 22396, 10066329, 15658734), (byte) -74).c(1118481, 2).a((byte) -104, -1);
+          var8.createStateStyle(0, (byte) -76).setFrameSprites(RadialSelectorWidget.createBeveledButtonFrame(7829367, 22396, 10066329, 15658734), (byte) -74).withTextColor(1118481, 2).withTextShadowColor((byte) -104, -1);
           var8.createStateStyle(4, (byte) -76).setFlushBeforeApply(-120, true).setFrameSprites(var5, (byte) -74);
           this.field_c = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];

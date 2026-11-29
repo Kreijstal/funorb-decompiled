@@ -51,7 +51,7 @@ final class PowerupType {
         }
     }
 
-    final static void a(int param0, PacketBuffer param1) {
+    final static void decodePackedRankingMetrics(int param0, PacketBuffer param1) {
         QuickChatDefinitionCache.field_e = param1.readUnsignedShort(-1174051992) << 5;
         int var2_int = param1.readUnsignedByte(7909);
         ByteArrayPoolSupport.field_f = (var2_int & 7) << 18;

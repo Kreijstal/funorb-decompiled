@@ -89,7 +89,7 @@ final class PendingAchievementSubmission extends IntrusiveNode {
         this.field_f = param0;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8, int param9) {
+    final static void drawHalfBlendedRgbSpan(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8, int param9) {
         int[] var17 = null;
         int[] var10 = null;
         int var11 = 0;

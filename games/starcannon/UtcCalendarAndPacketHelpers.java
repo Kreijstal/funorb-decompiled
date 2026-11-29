@@ -89,7 +89,7 @@ final class UtcCalendarAndPacketHelpers {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, ReflectionReplyAndUiResources param2) {
+    final static void writeShortValueRequest(int param0, int param1, ReflectionReplyAndUiResources param2) {
         BitPacketBuffer var3 = null;
         if (param1 <= 40) {
           return;

@@ -36,7 +36,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         var6.drawWithOpacity(this.field_s + param1, this.field_j + param3, this.field_w);
     }
 
-    public static void h(int param0) {
+    public static void clearAccountUiReferences(int param0) {
         field_y = null;
         field_x = null;
         if (param0 == 24288) {
@@ -45,7 +45,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         String[] var2 = (String[]) null;
-        AlphaWidgetContainer.a(-11, (String) null, (String[]) null, -43);
+        AlphaWidgetContainer.applyAccountValidationReply(-11, (String) null, (String[]) null, -43);
         field_A = null;
         field_B = null;
     }
@@ -61,7 +61,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, String param1, String[] param2, int param3) {
+    final static void applyAccountValidationReply(int param0, String param1, String[] param2, int param3) {
         String[] var4 = null;
         RuntimeException var4_ref = null;
         String[] var5 = null;

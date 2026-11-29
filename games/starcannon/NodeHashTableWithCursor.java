@@ -129,7 +129,7 @@ final class NodeHashTableWithCursor {
 
     final static void a(int param0, Sprite[] param1, int param2, int param3, Sprite[] param4, int param5, BitmapFont param6, int param7, BitmapFont param8, int param9, int param10, int param11, int param12, int param13) {
         try {
-          SecondaryNodeDequeIterator.a(123);
+          SecondaryNodeDequeIterator.transitionToLeaderboardLoginStage(123);
           if (param12 != 25574) {
             NodeHashTableWithCursor.clearStaticReferences(-124);
           }

@@ -27,7 +27,7 @@ abstract class FrameTimer {
           RasterProjectionTables.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           AccountValidationResult.field_h = 0;
-          GzipDecompressor.a(-1196777214);
+          GzipDecompressor.drawStartupLogoMeshes(-1196777214);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);

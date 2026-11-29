@@ -418,7 +418,7 @@ final class RichTextLayout extends TextLayout {
             }
             if (NameSuggestionsPanel.field_B == null &&
               LevelFourAndEmailValidation.field_b) {
-              AccountServiceResult.a((byte) 61, var2, param0);
+              AccountServiceResult.showSessionMenu((byte) 61, var2, param0);
               return;
             }
             return;
@@ -429,7 +429,7 @@ final class RichTextLayout extends TextLayout {
           }
           if (NameSuggestionsPanel.field_B == null &&
             LevelFourAndEmailValidation.field_b) {
-            AccountServiceResult.a((byte) 61, var2Lifetime2, param0);
+            AccountServiceResult.showSessionMenu((byte) 61, var2Lifetime2, param0);
             return;
           }
           return;
@@ -445,7 +445,7 @@ final class RichTextLayout extends TextLayout {
           if (param1 == 480) {
             if (NameSuggestionsPanel.field_B == null &&
               LevelFourAndEmailValidation.field_b) {
-              AccountServiceResult.a((byte) 61, var2Lifetime1, param0);
+              AccountServiceResult.showSessionMenu((byte) 61, var2Lifetime1, param0);
               return;
             }
             return;
@@ -464,7 +464,7 @@ final class RichTextLayout extends TextLayout {
         if (!LevelFourAndEmailValidation.field_b) {
           return;
         }
-        AccountServiceResult.a((byte) 61, var2Lifetime1, param0);
+        AccountServiceResult.showSessionMenu((byte) 61, var2Lifetime1, param0);
     }
 
     public RichTextLayout() {

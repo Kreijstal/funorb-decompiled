@@ -18,22 +18,22 @@ final class PasswordErrorAndFrameResources {
         field_b = null;
     }
 
-    final static void a(byte param0) {
+    final static void showAccountConnectionProgress(byte param0) {
         EventQueueAndGameDataSupport.showConnectionProgressDialog(-123);
         if (param0 != -64) {
-          PasswordErrorAndFrameResources.a((byte) 86);
+          PasswordErrorAndFrameResources.showAccountConnectionProgress((byte) 86);
           GraphicsAndResumeMenuLabels.setAccountDialogResult(4, 0);
           return;
         }
         GraphicsAndResumeMenuLabels.setAccountDialogResult(4, 0);
     }
 
-    final static void b(int param0) {
+    final static void openOfflineLoginPanelAtStage(int param0) {
         if (!NodeHashTableWithCursor.field_c) {
           throw new IllegalStateException();
         }
         FullscreenNoticeResources.field_t = true;
-        LoginIdentifier.a(true, 0);
+        LoginIdentifier.openLoginPanelWithMode(true, 0);
         LoginScreenState.field_a = param0;
     }
 

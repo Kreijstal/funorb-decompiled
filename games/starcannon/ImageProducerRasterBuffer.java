@@ -143,7 +143,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void a(boolean param0, SolidSpriteFactoryAndAppletState param1, int param2) {
+    final static void writeRankingRequestPacket(boolean param0, SolidSpriteFactoryAndAppletState param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           if (!param0) {

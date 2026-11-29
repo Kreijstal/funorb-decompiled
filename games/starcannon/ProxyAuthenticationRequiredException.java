@@ -83,15 +83,15 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static void b(int param0) {
+    final static void dismissSessionMenu(int param0) {
         if (!CheckBoxWidget.f(-23093)) {
           return;
         }
-        AccountServiceResult.a((byte) 94, 4, false);
+        AccountServiceResult.showSessionMenu((byte) 94, 4, false);
         int var1 = 71 / ((param0 + 80) / 40);
     }
 
-    final static boolean c(int param0) {
+    final static boolean shouldShowClientLoadingView(int param0) {
         if (param0 != 4) {
           field_a = -36;
           if (IntrusiveDeque.field_d < 20) {

@@ -57,7 +57,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static void i(int param0) {
+    final static void settleAccountDialogAnimations(int param0) {
         int var1 = -33 % ((58 - param0) / 42);
         CalendarAndArchiveResources.snapAccountDialogsAndFreezeProgress(21975);
     }

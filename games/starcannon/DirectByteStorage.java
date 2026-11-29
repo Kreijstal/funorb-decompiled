@@ -5,7 +5,7 @@ final class DirectByteStorage extends ByteStorage {
     static PlatformTaskDispatcher field_f;
     private java.nio.ByteBuffer buffer;
 
-    final static void a(int param0, boolean param1) {
+    final static void resetMembershipSlideshow(int param0, boolean param1) {
         IntrusiveDeque.field_a = ByteStorage.field_a;
         NetworkGameClient.field_o = 0;
         PcmOutputWorker.field_f = 0;
@@ -82,7 +82,7 @@ final class DirectByteStorage extends ByteStorage {
     DirectByteStorage() {
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void clearSessionCookieAndReload(int param0, java.applet.Applet param1) {
         try {
           DelegatingCanvas.writeAppletSessionCookie(0, "", param1);
           if (param0 != 18065) {

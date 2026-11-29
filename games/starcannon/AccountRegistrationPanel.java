@@ -201,7 +201,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingRankingRequests(int param0, int param1) {
         int var3 = 0;
         SolidSpriteFactoryAndAppletState var4 = null;
         RuntimeException decompiledCaughtException = null;
@@ -209,11 +209,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = StarCannon.field_A;
         try {
           if (param0 != -1143) {
-            AccountRegistrationPanel.a(-96, 60);
+            AccountRegistrationPanel.resendPendingRankingRequests(-96, 60);
           }
           var4 = (SolidSpriteFactoryAndAppletState) (DebouncedFieldValidator.field_b.beginForward(param0 - 2762));
           while (var4 != null) {
-            ImageProducerRasterBuffer.a(true, var4, param1);
+            ImageProducerRasterBuffer.writeRankingRequestPacket(true, var4, param1);
             var4 = (SolidSpriteFactoryAndAppletState) (DebouncedFieldValidator.field_b.nextForward(param0 - 15770));
           }
           return;
@@ -447,7 +447,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         return WhirlpoolHasher.beginAccountCreation(this.field_D.field_z, this.field_L.field_k, this.field_J.field_k, var2, this.field_z.field_k, 0, this);
     }
 
-    final static void a(int[] param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
+    final static void blurRasterHorizontally(int[] param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
         int var19 = 0;
         int incrementValue$0 = 0;
         int incrementValue$5 = 0;

@@ -31,7 +31,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             return (LoginCredentials) ((Object) stackIn_6_0);
           }
           if (param1 != -66) {
-            ArchiveRequest.g(-104);
+            ArchiveRequest.completeAccountDialogWithResult(-104);
           }
           stackIn_12_0 = new UsernameLoginCredentials(param2, param0);
           return (LoginCredentials) ((Object) stackIn_12_0);
@@ -57,7 +57,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract int getProgressPercent(int param0);
 
-    final static void g(int param0) {
+    final static void completeAccountDialogWithResult(int param0) {
         GraphicsAndResumeMenuLabels.setAccountDialogResult(param0, 0);
     }
 

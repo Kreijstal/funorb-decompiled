@@ -52,15 +52,15 @@ final class PowerupGuideAndOverlaySupport {
         return var3 + ((param2 >>> 31) + param2) % param1;
     }
 
-    final static void a(int param0) {
+    final static void shutDownGameClient(int param0) {
         PendingHighscoreSubmission.a(param0 ^ param0);
         if (DialogMessagePane.field_E != null) {
           AchievementUnlockNotice.detachCanvasInputListeners(DialogMessagePane.field_E, false);
         }
         NameValidationAndMenuSelection.releaseKeyboardInputLock((byte) 98);
-        SpriteAlignmentAndEntityQueue.a(1392);
+        SpriteAlignmentAndEntityQueue.releaseMouseInputHandler(1392);
         LevelFourAndEmailValidation.closeArchiveConnections(79);
-        if (IsaacRandom.b(param0 - 127)) {
+        if (IsaacRandom.isAccountSessionConnected(param0 - 127)) {
           PlayfieldEffect.field_b.writeCipheredByte((byte) 76, 1);
           WhirlpoolHasher.flushPendingGamePackets(0, (byte) 95);
         }
@@ -73,7 +73,7 @@ final class PowerupGuideAndOverlaySupport {
         int var1 = -33 / ((param0 + 66) / 38);
     }
 
-    final static void a(int param0, AccountIdentifierAndBytePoolState param1, int param2) {
+    final static void writeProgressQuery(int param0, AccountIdentifierAndBytePoolState param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = PlayfieldEffect.field_b;

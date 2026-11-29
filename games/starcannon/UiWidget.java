@@ -550,7 +550,7 @@ class UiWidget extends IntrusiveNode {
           this.drawWidget(var5_int, param0, (byte) 49, param2);
           var5_int++;
         }
-        String var5 = MeshVertexData.a(-110);
+        String var5 = MeshVertexData.getTooltipTextAtPointer(-110);
         if (var5 != null) {
           ArchiveNetworkClient.field_j.drawTooltip(Windows1252AndPowerupState.field_a, -128, var5, ArchiveProvider.field_c);
         }

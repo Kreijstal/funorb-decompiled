@@ -76,7 +76,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void cropSoundSampleSegment(int param0, int param1, int param2, int param3) {
         PcmSample var10 = PulseLaserAndInputState.field_c[param3];
         PcmSample var11 = var10;
         int var5 = var11.field_j * param0 / 1000;
@@ -172,7 +172,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean beginSessionRetryAndCheckStageEleven(boolean param0) {
         DefaultTextWidgetRenderer.field_p = param0 ? true : false;
         HyperlinkRendererAndOfferParameters.field_a = 15000L + ClientClockAndFramePresentation.correctedCurrentTimeMillis(109);
         return LoginScreenState.field_a == 11 ? true : false;
@@ -204,7 +204,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void b(int param0, byte param1) {
+    final static void resendSavedDataRequests(int param0, byte param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         ArchiveDataAndUnreadMessageState var4 = null;

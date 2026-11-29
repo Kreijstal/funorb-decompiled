@@ -4,7 +4,7 @@
 final class IncomingChatAndAccountDialog {
     static AccountCreationPhaseAndText field_a;
 
-    final static void b(int param0) {
+    final static void showAccountRegistrationPanel(int param0) {
         int var1 = -66 % ((param0 + 11) / 59);
         BufferedSocket.field_g = new AccountRegistrationPanel();
         CachedArchiveSource.field_h.replaceContent(20317, BufferedSocket.field_g);

@@ -240,7 +240,7 @@ final class CommonUiAndMeshRenderingSupport {
               var32 = var30 & 65280;
               var33 = -1895760128 & var28 * var32 >>> 8 | -402718465 & var31 * var28 >>> 8;
               var33 = var33 + var29 * 65793;
-              StartupAndTriangleRenderingSupport.a(var25, var26, var23, (16711422 & var33) >> 1, var22, var27, (byte) 48, var24);
+              StartupAndTriangleRenderingSupport.drawFlatShadedTriangle(var25, var26, var23, (16711422 & var33) >> 1, var22, var27, (byte) 48, var24);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];
@@ -262,7 +262,7 @@ final class CommonUiAndMeshRenderingSupport {
               var37 = var37 + 65793 * var31;
               var39 = 1778450176 & var36 * var30 >>> 8 | var35 * var30 >>> 8 & 1258225919;
               var39 = var39 + var33 * 65793;
-              LogoMeshAndSoftwareDrawing.a((byte) 24, var37 >> 16, var38 & 255, var24, var23, var27, 255 & var38 >> 8, (65348 & var39) >> 8, var37 >> 8 & 255, var22, var26, var25, var39 >> 16, 255 & var39, var38 >> 16, 255 & var37);
+              LogoMeshAndSoftwareDrawing.drawHalfBlendedShadedTriangle((byte) 24, var37 >> 16, var38 & 255, var24, var23, var27, 255 & var38 >> 8, (65348 & var39) >> 8, var37 >> 8 & 255, var22, var26, var25, var39 >> 16, 255 & var39, var38 >> 16, 255 & var37);
             }
             var44++;
           }

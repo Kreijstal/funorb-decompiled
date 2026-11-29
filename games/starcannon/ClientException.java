@@ -23,7 +23,7 @@ final class ClientException extends RuntimeException {
     public static void clearStaticReferences(byte param0) {
         field_c = null;
         if (param0 <= 40) {
-          ClientException.a(78);
+          ClientException.getOverlayContentWidth(78);
         }
     }
 
@@ -32,7 +32,7 @@ final class ClientException extends RuntimeException {
         this.field_a = param0;
     }
 
-    final static int a(int param0) {
+    final static int getOverlayContentWidth(int param0) {
         if (param0 != 6940) {
           field_c = (String) null;
           return -WeaponInstructionsAndLoginMethod.field_g + LastLoginAndArchiveState.field_d;

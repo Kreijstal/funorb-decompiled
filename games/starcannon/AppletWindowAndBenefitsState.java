@@ -17,7 +17,7 @@ final class AppletWindowAndBenefitsState {
         field_c = null;
     }
 
-    final static void a(byte param0, String param1) {
+    final static void printClientError(byte param0, String param1) {
         System.out.println("Error: " + DelayedPcmStream.replaceSubstring(-1, param1, "\n", "%0a"));
         if (param0 >= -95) {
           field_a = false;

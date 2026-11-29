@@ -13,7 +13,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     static String field_j;
     TextHotspotBounds field_o;
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void drawLoadingDialogToCanvas(java.awt.Canvas param0, byte param1) {
         try {
           if (11 == LoginScreenState.field_a) {
             RichTextWidget.clearStaticReferences((byte) -114);
@@ -48,7 +48,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         this.field_m = param0;
     }
 
-    public static void a(boolean param0) {
+    public static void clearTooltipAndInputReferences(boolean param0) {
         field_i = null;
         field_n = null;
         field_j = null;

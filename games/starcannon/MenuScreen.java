@@ -796,7 +796,7 @@ final class MenuScreen {
                             if (this.field_e.isActivationRequested(-84)) {
                               if (MenuSelectionInput.field_a == null) {
                                 var5 = param1 ? 1 : 0;
-                                NanoFrameTimer.a(240, 12, 22, DisplayMode.field_f, 18, 320, DisplayMode.field_f, 12, PowerupDescriptionsAndTypes.field_b, -11, 12, var5 != 0);
+                                NanoFrameTimer.applyAccountOverlayTheme(240, 12, 22, DisplayMode.field_f, 18, 320, DisplayMode.field_f, 12, PowerupDescriptionsAndTypes.field_b, -11, 12, var5 != 0);
                               } else {
                                 PendingHighscoreSubmission.a(0);
                               }
@@ -908,7 +908,7 @@ final class MenuScreen {
                 } else {
                   if (this.field_e.isActivationRequested(-84)) {
                     UsernameLoginCredentials.transitionToMenu(-98, 7, param1);
-                    DirectByteStorage.a(0, true);
+                    DirectByteStorage.resetMembershipSlideshow(0, true);
                     ValidationStatusIcon.field_H = 0;
                     BenefitsScreenResources.field_c = 0;
                     SecondaryNodeDeque.field_e.clear(23505);
@@ -923,7 +923,7 @@ final class MenuScreen {
                 stackIn_72_0 = (AccountMenuAndOfferState.field_d > 0) ? 0 : 7;
                 ProgressDialog.field_cb = stackIn_72_0;
                 if (ProgressDialog.field_cb == 7) {
-                  DirectByteStorage.a(0, true);
+                  DirectByteStorage.resetMembershipSlideshow(0, true);
                 }
                 LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
               }
@@ -936,7 +936,7 @@ final class MenuScreen {
               stackIn_42_0 = (AccountMenuAndOfferState.field_d <= 0) ? 7 : 0;
               ProgressDialog.field_cb = stackIn_42_0;
               if (ProgressDialog.field_cb == 7) {
-                DirectByteStorage.a(0, true);
+                DirectByteStorage.resetMembershipSlideshow(0, true);
               }
               StartupAssetLoadingSequence.field_e = 0;
               ScoreAndInputEventState.field_a = 0;
@@ -1483,7 +1483,7 @@ final class MenuScreen {
             if (ProgressDialog.field_cb != 7) {
               continue;
             }
-            DirectByteStorage.a(param0 + 0, true);
+            DirectByteStorage.resetMembershipSlideshow(param0 + 0, true);
             continue;
           }
           if (this.field_f == 6) {

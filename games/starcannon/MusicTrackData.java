@@ -47,7 +47,7 @@ final class MusicTrackData {
     static String field_n;
     int field_m;
 
-    public static void a(byte param0) {
+    public static void clearTrackClassReferences(byte param0) {
         field_g = null;
         field_N = null;
         field_n = null;
@@ -58,7 +58,7 @@ final class MusicTrackData {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void drawStartupLogoFrame(int param0, byte param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -83,7 +83,7 @@ final class MusicTrackData {
         ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(LoginAccountCreationResources.field_g, 26095);
         RasterProjectionTables.syncRasterClip();
         SoftwareRasterizer.clearRaster();
-        GzipDecompressor.a(-1196777214);
+        GzipDecompressor.drawStartupLogoMeshes(-1196777214);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f, 0, 256 - var5);
         }
@@ -117,12 +117,12 @@ final class MusicTrackData {
           NodeHashTableWithCursor.field_g.drawWithOpacity(var3 + 15, 10 + var4, var5 * var7Lifetime1 >> 8);
         }
         if (param1 > -43) {
-          MusicTrackData.a((byte) 88);
+          MusicTrackData.clearTrackClassReferences((byte) 88);
         }
         return;
     }
 
-    private final void b(byte param0) {
+    private final void resolveTrackInstrumentSamples(byte param0) {
         int var3 = 0;
         int var2;
         int var4;
@@ -365,7 +365,7 @@ final class MusicTrackData {
               }
             }
           }
-          this.b((byte) 123);
+          this.resolveTrackInstrumentSamples((byte) 123);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "lh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

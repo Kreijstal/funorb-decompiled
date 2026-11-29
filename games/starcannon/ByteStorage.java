@@ -10,7 +10,7 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(int param0);
 
-    final static void a(int param0, int param1) {
+    final static void sortRankingWorkspace(int param0, int param1) {
         int var2_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -18,11 +18,11 @@ abstract class ByteStorage {
           if (param1 < 10) {
             field_d = 21;
           }
-          RasterAndIndexedSpriteHelpers.a(MusicTrackData.field_s, 0, DelayedPcmStream.field_p, (byte) 44, true, param0, FullscreenAndMenuSpriteState.field_b);
+          RasterAndIndexedSpriteHelpers.sortRankingRange(MusicTrackData.field_s, 0, DelayedPcmStream.field_p, (byte) 44, true, param0, FullscreenAndMenuSpriteState.field_b);
           for (var2_int = 0; var2_int < DelayedPcmStream.field_p; var2_int++) {
             DisplayMode.field_c[param0 + var2_int] = var2_int;
           }
-          RasterAndIndexedSpriteHelpers.a(EmailFormatValidator.field_j, param0, param0 + DelayedPcmStream.field_p, (byte) 121, false, param0 + param0, CachedArchiveSource.field_u);
+          RasterAndIndexedSpriteHelpers.sortRankingRange(EmailFormatValidator.field_j, param0, param0 + DelayedPcmStream.field_p, (byte) 121, false, param0 + param0, CachedArchiveSource.field_u);
           if (param0 < DelayedPcmStream.field_p) {
             DelayedPcmStream.field_p = param0;
           }
@@ -36,7 +36,7 @@ abstract class ByteStorage {
 
     abstract void setBytes(int param0, byte[] param1);
 
-    final static boolean b(byte param0) {
+    final static boolean isAccountCreationCheckboxSelected(byte param0) {
         int var1 = -38 / ((param0 + 9) / 44);
         return PasswordRuleResultAndLinePainter.field_b;
     }
@@ -68,6 +68,6 @@ abstract class ByteStorage {
     }
 
     static {
-        IndexedSpriteState.a(50, 89);
+        IndexedSpriteState.setSlideshowTimingScale(50, 89);
     }
 }

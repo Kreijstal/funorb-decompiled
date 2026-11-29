@@ -99,21 +99,21 @@ final class NanoFrameTimer extends FrameTimer {
         return var6 / (long)this.field_j;
     }
 
-    final static void a(int param0, int param1, int param2, Sprite[] param3, int param4, int param5, Sprite[] param6, int param7, BitmapFont param8, int param9, int param10, boolean param11) {
+    final static void applyAccountOverlayTheme(int param0, int param1, int param2, Sprite[] param3, int param4, int param5, Sprite[] param6, int param7, BitmapFont param8, int param9, int param10, boolean param11) {
         try {
           FullscreenFocusCanvas.a(param3, param4, param2, param6, param4, -109, param2, param7, param11, param5, param0, param8, param10, param1, param8);
           if (param9 != -11) {
-            NanoFrameTimer.b(-126);
+            NanoFrameTimer.clearTimerClassSpriteReference(-126);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hf.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ',' + param9 + ',' + param10 + ',' + param11 + ')');
         }
     }
 
-    public static void b(int param0) {
+    public static void clearTimerClassSpriteReference(int param0) {
         if (param0 != -22720) {
           BitmapFont var2 = (BitmapFont) null;
-          NanoFrameTimer.a(91, -55, 77, (Sprite[]) null, -30, 57, (Sprite[]) null, 31, (BitmapFont) null, 69, -32, false);
+          NanoFrameTimer.applyAccountOverlayTheme(91, -55, 77, (Sprite[]) null, -30, 57, (Sprite[]) null, 31, (BitmapFont) null, 69, -32, false);
         }
         field_i = null;
     }

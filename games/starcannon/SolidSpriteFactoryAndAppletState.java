@@ -9,7 +9,7 @@ final class SolidSpriteFactoryAndAppletState extends IntrusiveNode {
     static String field_k;
     static java.applet.Applet field_f;
 
-    final static int a(int param0) {
+    final static int getPendingRequestTickCount(int param0) {
         if (param0 > -15) {
           field_k = (String) null;
           return ScoreMilestoneState.field_g;
@@ -38,7 +38,7 @@ final class SolidSpriteFactoryAndAppletState extends IntrusiveNode {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] createTwoTonePanelSprites(int param0, int param1, int param2, int param3, int param4) {
         Sprite[] var6 = new Sprite[9];
         Sprite[] var5 = var6;
         Sprite dupTemp$0 = SolidSpriteFactoryAndAppletState.createSolidSquareSprite(0, param1, param2);

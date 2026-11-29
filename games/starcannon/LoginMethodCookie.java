@@ -20,7 +20,7 @@ final class LoginMethodCookie {
         RuntimeException var3_ref = null;
         var5 = StarCannon.field_A;
         try {
-          var3 = AccountNameNormalization.a(param1, param2, (byte) -81);
+          var3 = AccountNameNormalization.getDisplayNameStructureError(param1, param2, (byte) -81);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;

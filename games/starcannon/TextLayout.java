@@ -88,12 +88,12 @@ abstract class TextLayout {
             var3 = UsernameLoginCredentials.field_h[SoundCache.field_c.field_k];
             if (var3 == 2 ||
               var3 == 5) {
-              UsernameLoginCredentials.c((byte) 104);
+              UsernameLoginCredentials.clearSessionMenuState((byte) 104);
             }
           } else {
             if (var2 != 0 &&
               SecondaryNodeDeque.field_a != 2) {
-              UsernameLoginCredentials.c((byte) 104);
+              UsernameLoginCredentials.clearSessionMenuState((byte) 104);
             }
           }
           if (var3 == 0 &&
@@ -101,7 +101,7 @@ abstract class TextLayout {
             var4 = -DropTargetWidgetContainer.field_x + ClientClockAndFramePresentation.correctedCurrentTimeMillis(125);
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
-              AccountServiceResult.a((byte) 63, 5, true);
+              AccountServiceResult.showSessionMenu((byte) 63, 5, true);
               var3 = 2;
             }
           }

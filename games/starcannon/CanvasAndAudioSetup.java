@@ -101,19 +101,19 @@ final class CanvasAndAudioSetup {
         field_c = null;
     }
 
-    final static void a(byte param0) {
+    final static void startOfflineAccountLogin(byte param0) {
         if (!NodeHashTableWithCursor.field_c) {
           throw new IllegalStateException();
         }
         FullscreenNoticeResources.field_t = true;
         if (param0 == -58) {
-          LoginIdentifier.a(false, param0 + 58);
+          LoginIdentifier.openLoginPanelWithMode(false, param0 + 58);
           LoginScreenState.field_a = 0;
           return;
         }
         java.awt.Component var2 = (java.awt.Component) null;
         CanvasAndAudioSetup.createComponentRasterBuffer(24, (java.awt.Component) null, 34, 123);
-        LoginIdentifier.a(false, param0 + 58);
+        LoginIdentifier.openLoginPanelWithMode(false, param0 + 58);
         LoginScreenState.field_a = 0;
     }
 

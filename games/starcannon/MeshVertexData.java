@@ -314,7 +314,7 @@ final class MeshVertexData {
 
     final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(byte param0) {
         if (param0 != -127) {
-          MeshVertexData.a(-62);
+          MeshVertexData.getTooltipTextAtPointer(-62);
         }
         if (null == PlayfieldEffect.field_l) {
           PlayfieldEffect.field_l = new DefaultTextWidgetRenderer(LogoMeshAndSoftwareDrawing.field_b, 20, 0, 0, 0, 11579568, -1, 0, 0, LogoMeshAndSoftwareDrawing.field_b.field_p, -1, 2147483647, true);
@@ -368,7 +368,7 @@ final class MeshVertexData {
         this.invalidateBounds(104);
     }
 
-    final static String a(int param0) {
+    final static String getTooltipTextAtPointer(int param0) {
         if (!RotarySelectorRenderer.field_h && AgeValidator.field_m >= ProxyAuthenticationRequiredException.field_a &&
           !(NanoFrameTimer.field_l + ProxyAuthenticationRequiredException.field_a <= AgeValidator.field_m)) {
           return AccountSessionAndAchievementIconState.field_c;

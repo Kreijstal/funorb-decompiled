@@ -9,7 +9,7 @@ final class StartupAndTriangleRenderingSupport {
     static Sprite field_a;
     static PendingHighscoreSubmission field_f;
 
-    public static void b(int param0) {
+    public static void clearStartupAndRasterReferences(int param0) {
         field_d = null;
         field_a = null;
         if (param0 < -32) {
@@ -22,7 +22,7 @@ final class StartupAndTriangleRenderingSupport {
         field_f = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7) {
+    final static void drawFlatShadedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7) {
         int var9 = StarCannon.field_A;
         if (param6 < 16) {
           return;

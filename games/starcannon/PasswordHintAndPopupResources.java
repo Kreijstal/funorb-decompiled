@@ -6,7 +6,7 @@ final class PasswordHintAndPopupResources {
     static Sprite field_a;
     static String field_b;
 
-    final static void a(int param0) {
+    final static void initializeMainMenuActionLayouts(int param0) {
         int var2 = 0;
         int var2Lifetime1;
         ArchiveIndex.field_e = PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[12]);

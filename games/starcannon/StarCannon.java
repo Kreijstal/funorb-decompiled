@@ -1095,10 +1095,10 @@ public final class StarCannon extends NetworkGameClient {
               UtcCalendarAndPacketHelpers.field_c = UtcCalendarAndPacketHelpers.field_c + 1;
               AccountRequestState.field_d = AccountRequestState.field_d + 1;
               if (UtcCalendarAndPacketHelpers.field_c == 5) {
-                SpriteAlignmentAndEntityQueue.a(-115, new PlayfieldEntity(0, -128, -40, 14));
-                SpriteAlignmentAndEntityQueue.a(-126, new PlayfieldEntity(0, -128, 40, 14));
+                SpriteAlignmentAndEntityQueue.insertPlayfieldCompanion(-115, new PlayfieldEntity(0, -128, -40, 14));
+                SpriteAlignmentAndEntityQueue.insertPlayfieldCompanion(-126, new PlayfieldEntity(0, -128, 40, 14));
                 if (LoginCredentials.field_c == 1) {
-                  ProgressMessageDialog.a(249, false, 6);
+                  ProgressMessageDialog.unlockAchievement(249, false, 6);
                 }
               }
               FullscreenCountdownAndTooltipState.field_l = 0;
@@ -1109,8 +1109,8 @@ public final class StarCannon extends NetworkGameClient {
         } else {
           AccountRequestState.field_d = AccountRequestState.field_d + 1;
           UtcCalendarAndPacketHelpers.field_c = 1;
-          SpriteAlignmentAndEntityQueue.a(-119, new PlayfieldEntity(0, -128, -24, 6));
-          SpriteAlignmentAndEntityQueue.a(param0 ^ -124, new PlayfieldEntity(0, -128, 24, 6));
+          SpriteAlignmentAndEntityQueue.insertPlayfieldCompanion(-119, new PlayfieldEntity(0, -128, -24, 6));
+          SpriteAlignmentAndEntityQueue.insertPlayfieldCompanion(param0 ^ -124, new PlayfieldEntity(0, -128, 24, 6));
           FullscreenCountdownAndTooltipState.field_l = 0;
           LoginMethodCookie.playSoundEffect(96, 12, 0, 31, 100);
           LoginMethodCookie.playSoundEffect(255, 12, 1200, 36, 100);
@@ -1133,12 +1133,12 @@ public final class StarCannon extends NetworkGameClient {
             if (PlayfieldEntity.field_w >= 4) {
               if (LoginCredentials.field_c == 0) {
                 LoginCredentials.field_c = 1;
-                SpriteAlignmentAndEntityQueue.a(param0 ^ 18960, new PlayfieldEntity(0, -128, 0, 13));
+                SpriteAlignmentAndEntityQueue.insertPlayfieldCompanion(param0 ^ 18960, new PlayfieldEntity(0, -128, 0, 13));
                 FullscreenCountdownAndTooltipState.field_l = 0;
                 LoginMethodCookie.playSoundEffect(96, 12, 0, 46, 100);
                 LoginMethodCookie.playSoundEffect(255, param0 ^ -19045, 1200, 38, 100);
                 if (UtcCalendarAndPacketHelpers.field_c == 5) {
-                  ProgressMessageDialog.a(249, false, 6);
+                  ProgressMessageDialog.unlockAchievement(249, false, 6);
                 }
               }
             } else {
@@ -1158,7 +1158,7 @@ public final class StarCannon extends NetworkGameClient {
         } else {
           PlayfieldEntity.field_w = 1;
           AccountRequestState.field_d = AccountRequestState.field_d + 1;
-          SpriteAlignmentAndEntityQueue.a(-121, new PlayfieldEntity(0, -128, 0, 8));
+          SpriteAlignmentAndEntityQueue.insertPlayfieldCompanion(-121, new PlayfieldEntity(0, -128, 0, 8));
           FullscreenCountdownAndTooltipState.field_l = 0;
           LoginMethodCookie.playSoundEffect(96, 12, 0, 29, 100);
           LoginMethodCookie.playSoundEffect(255, param0 ^ -19045, 1200, 40, 100);
@@ -1538,7 +1538,7 @@ public final class StarCannon extends NetworkGameClient {
         if (null != MenuSelectionInput.field_a &&
           MenuSelectionInput.field_a.focusLost) {
           PendingHighscoreSubmission.a(0);
-          ProxyAuthenticationRequiredException.b(-36);
+          ProxyAuthenticationRequiredException.dismissSessionMenu(-36);
         }
         stackIn_6_1 = (MenuSelectionInput.field_a != null);
         this.serviceFramework(stackIn_6_1, -1);
@@ -1549,9 +1549,9 @@ public final class StarCannon extends NetworkGameClient {
           this.reopenAssetArchives(-23523);
           StripedProgressWidget.field_E = false;
         }
-        if (ProxyAuthenticationRequiredException.c(4)) {
+        if (ProxyAuthenticationRequiredException.shouldShowClientLoadingView(4)) {
           this.updateLoginFlow((byte) -90);
-          if (ProxyAuthenticationRequiredException.c(4)) {
+          if (ProxyAuthenticationRequiredException.shouldShowClientLoadingView(4)) {
             if (!NodeHashTableWithCursor.isLoadingViewReady((byte) -78)) {
               return;
             }
@@ -1567,7 +1567,7 @@ public final class StarCannon extends NetworkGameClient {
               BenefitsScreenResources.field_c = BenefitsScreenResources.field_c | RankedRowsAndReconnectState.field_a.field_k;
               ValidationStatusIcon.field_H = ValidationStatusIcon.field_H & ~RankedRowsAndReconnectState.field_a.field_k;
               RankedRowsAndReconnectState.field_a = null;
-              RegistrationAgreementPane.i(122);
+              RegistrationAgreementPane.settleAccountDialogAnimations(122);
               ConfirmedEmailAvailabilityValidator.initializeGameMenuScreens((byte) -117);
               if (field_z == 5 &&
                 ValidationStatusIcon.field_H == 0) {
@@ -1604,7 +1604,7 @@ public final class StarCannon extends NetworkGameClient {
                   PendingHighscoreSubmission.a(0);
                 }
                 if (var2 == 3) {
-                  NanoFrameTimer.a(240, 12, 22, DisplayMode.field_f, 18, 320, DisplayMode.field_f, 12, PowerupDescriptionsAndTypes.field_b, param0 - 331, 12, true);
+                  NanoFrameTimer.applyAccountOverlayTheme(240, 12, 22, DisplayMode.field_f, 18, 320, DisplayMode.field_f, 12, PowerupDescriptionsAndTypes.field_b, param0 - 331, 12, true);
                 }
                 if (var2 == 4) {
                   PendingRankingTableRequest.a(0, (byte) 60, 0);
@@ -1702,7 +1702,7 @@ public final class StarCannon extends NetworkGameClient {
                       if (!param0) {
                         return;
                       }
-                      RegistrationAgreementPane.i(param1 ^ -1478);
+                      RegistrationAgreementPane.settleAccountDialogAnimations(param1 ^ -1478);
                       PulseLaserAndInputState.field_c = new PcmSample[48];
                       PulseLaserAndInputState.field_c[0] = SynthesizedSoundEffect.loadByName(RegistrationAndArchiveErrorText.field_h, "", "SC_bossdamage").toPcmSample();
                       PulseLaserAndInputState.field_c[1] = SynthesizedSoundEffect.loadByName(RegistrationAndArchiveErrorText.field_h, "", "SC_bossdestroy").toPcmSample();
@@ -1752,12 +1752,12 @@ public final class StarCannon extends NetworkGameClient {
                       PulseLaserAndInputState.field_c[36] = VorbisSample.loadByName(AccountNameAvailabilityValidator.field_p, "", "SC_VOC_side cannons upgraded").decodeAllToPcm();
                       PulseLaserAndInputState.field_c[37] = VorbisSample.loadByName(AccountNameAvailabilityValidator.field_p, "", "SC_VOC_thrusters upgraded").decodeAllToPcm();
                       PulseLaserAndInputState.field_c[38] = VorbisSample.loadByName(AccountNameAvailabilityValidator.field_p, "", "SC_VOC_zenon beam operational").decodeAllToPcm();
-                      AccountNameAvailabilityValidator.a(272, -3763, 3278, 39);
-                      AccountNameAvailabilityValidator.a(0, -3763, 300, 11);
-                      AccountNameAvailabilityValidator.a(0, -3763, 300, 12);
-                      AccountNameAvailabilityValidator.a(50, -3763, 300, 16);
-                      AccountNameAvailabilityValidator.a(0, param1 - 2319, 100, 17);
-                      AccountNameAvailabilityValidator.a(0, param1 ^ 2833, 100, 18);
+                      AccountNameAvailabilityValidator.cropSoundSampleSegment(272, -3763, 3278, 39);
+                      AccountNameAvailabilityValidator.cropSoundSampleSegment(0, -3763, 300, 11);
+                      AccountNameAvailabilityValidator.cropSoundSampleSegment(0, -3763, 300, 12);
+                      AccountNameAvailabilityValidator.cropSoundSampleSegment(50, -3763, 300, 16);
+                      AccountNameAvailabilityValidator.cropSoundSampleSegment(0, param1 - 2319, 100, 17);
+                      AccountNameAvailabilityValidator.cropSoundSampleSegment(0, param1 ^ 2833, 100, 18);
                       ModalDialogHost.j(param1 ^ -1412);
                       return;
                     }
@@ -1941,9 +1941,9 @@ public final class StarCannon extends NetworkGameClient {
         var4_array[0] = DropTargetWidgetContainer.field_w[16 + AccountValidationResult.field_e];
         DropTargetWidgetContainer.field_y.setInlineSprites(var4_array, (int[]) null);
         ProgressDialog.field_V = DequeWidgetContainer.loadNamedSprite("basic", 111, "unachieved", FrameTimer.field_f);
-        SpriteAlignmentAndEntityQueue.a(ProgressDialog.field_V, (byte) -100);
+        SpriteAlignmentAndEntityQueue.padSpriteToFourPixelAlignment(ProgressDialog.field_V, (byte) -100);
         AccountSessionAndAchievementIconState.field_a = DequeWidgetContainer.loadNamedSprite("basic", param1 ^ -1517, "locked", FrameTimer.field_f);
-        SpriteAlignmentAndEntityQueue.a(AccountSessionAndAchievementIconState.field_a, (byte) -100);
+        SpriteAlignmentAndEntityQueue.padSpriteToFourPixelAlignment(AccountSessionAndAchievementIconState.field_a, (byte) -100);
         var21 = DequeWidgetContainer.loadNamedSprite("basic", 104, "orbcoin", FrameTimer.field_f);
         var6 = PowerupDescriptionsAndTypes.field_b.field_p + PowerupDescriptionsAndTypes.field_b.field_q;
         RadialSelectorWidget.field_J = new Sprite(var6, var6);
@@ -1954,7 +1954,7 @@ public final class StarCannon extends NetworkGameClient {
         var22 = LoadingTextAndAchievementArtwork.field_c;
         for (var8 = 0; var8 < var22.length; var8++) {
           var23 = var22[var8];
-          SpriteAlignmentAndEntityQueue.a(var23, (byte) -100);
+          SpriteAlignmentAndEntityQueue.padSpriteToFourPixelAlignment(var23, (byte) -100);
         }
         DisplayNameSelectionPanel.field_y.setAsRasterTarget(-83);
         MenuScreen.field_j = 5;
@@ -1990,15 +1990,15 @@ public final class StarCannon extends NetworkGameClient {
         ResizableModalDialog.field_P = RotarySelectorRenderer.field_f;
         ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
         ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
-        IndexedSpriteState.a(50, 39);
+        IndexedSpriteState.setSlideshowTimingScale(50, 39);
         ModalDialog.setTargetFrameRate(1, 50);
         IndexedSpriteLoadingAndMenuGraphics.field_a = new MenuScreen[8];
-        PasswordHintAndPopupResources.a(-5695);
+        PasswordHintAndPopupResources.initializeMainMenuActionLayouts(-5695);
         for (var7 = 0; var7 < 8; var7++) {
           IndexedSpriteLoadingAndMenuGraphics.field_a[var7] = new MenuScreen(var7);
         }
         if (!MouseInput.isOfflineMode(45)) {
-          RankedRowsAndReconnectState.field_a = FullscreenAndMenuSpriteState.a(4, (byte) 113);
+          RankedRowsAndReconnectState.field_a = FullscreenAndMenuSpriteState.queueAchievementQuery(4, (byte) 113);
         }
         ContactListEntry.field_ib = true;
         ModalDialogHost.j(param1 + 1476);
@@ -2333,7 +2333,7 @@ public final class StarCannon extends NetworkGameClient {
                   stackIn_157_0 = (var3Lifetime1Lifetime1 >= 38) ? -128 : -256;
                   var5_intLifetime1Lifetime1 = stackIn_157_0;
                   var13 = new PlayfieldEntity(var4Lifetime1Lifetime1, var5_intLifetime1Lifetime1, var4Lifetime1Lifetime1, 22);
-                  SpriteAlignmentAndEntityQueue.a(-126, var13);
+                  SpriteAlignmentAndEntityQueue.insertPlayfieldCompanion(-126, var13);
                   var13.field_l = var3Lifetime1Lifetime1;
                   var13.field_n = 0;
                   var13.field_z = 32;
@@ -3161,7 +3161,7 @@ public final class StarCannon extends NetworkGameClient {
             }
           } else {
             var13 = new PlayfieldEntity(var3, -64, var4, 22);
-            SpriteAlignmentAndEntityQueue.a(param0 - 207, var13);
+            SpriteAlignmentAndEntityQueue.insertPlayfieldCompanion(param0 - 207, var13);
             var13.field_n = FullscreenNoticeResources.nextGameplayRandomInt(-128, 16) - 8;
             var13.field_z = FullscreenNoticeResources.nextGameplayRandomInt(-127, 64) + 32;
             var13.field_l = FullscreenNoticeResources.nextGameplayRandomInt(param0 - 219, 36);
@@ -3172,7 +3172,7 @@ public final class StarCannon extends NetworkGameClient {
             }
             var11_int = stackIn_47_0;
             var14 = new PlayfieldEntity(var11_int, -128, var4, 22);
-            SpriteAlignmentAndEntityQueue.a(-120, var14);
+            SpriteAlignmentAndEntityQueue.insertPlayfieldCompanion(-120, var14);
             var14.field_n = FullscreenNoticeResources.nextGameplayRandomInt(51, 16) - 8;
             var14.field_z = FullscreenNoticeResources.nextGameplayRandomInt(-126, 64) + 32;
             var14.field_l = FullscreenNoticeResources.nextGameplayRandomInt(-126, 36);
@@ -3224,8 +3224,8 @@ public final class StarCannon extends NetworkGameClient {
         PlayfieldEntity.resetStaticState(15415);
         PlayfieldEffect.clearEffectSupportReferences(32);
         MenuScreen.clearStaticReferences(0);
-        StartupAndTriangleRenderingSupport.b(-98);
-        MusicTrackData.a((byte) -113);
+        StartupAndTriangleRenderingSupport.clearStartupAndRasterReferences(-98);
+        MusicTrackData.clearTrackClassReferences((byte) -113);
         TrackerMusicPlayer.clearStaticReferences();
         AudioOutput.clearStaticReferences();
         ArchiveNetworkClient.clearArchiveClientReferences((byte) 101);
@@ -3251,7 +3251,7 @@ public final class StarCannon extends NetworkGameClient {
         ModalDialogHost.clearStaticReferences(-14528);
         AccountCreationResultPanel.clearStaticReferences((byte) -90);
         ProgressDialog.clearStaticReferences(false);
-        StandardContentDialog.m(-11147);
+        StandardContentDialog.clearContentDialogReferences(-11147);
         ProgressMessageDialog.clearDeclaredStaticReferences(-1);
         AccountRegistrationPanel.clearStaticReferences((byte) 126);
         GuestPlayConfirmationForm.clearStaticReferences(-117);
@@ -3274,11 +3274,11 @@ public final class StarCannon extends NetworkGameClient {
         BitPacketBuffer.clearStaticReferences(36);
         DialogFrameAndLogoTiming.resetStaticState(20811);
         AccountMenuAndOfferState.resetStaticState(2);
-        ClientErrorReportingAndSignupText.a(false);
+        ClientErrorReportingAndSignupText.clearErrorReporterReferences(false);
         HighscoreAndAccountCharacterSupport.clearStaticReferences(30334);
         BossSpritesAndAccountHints.clearStaticReferences((byte) -63);
         LoginCredentialType.clearStaticReferences((byte) -104);
-        LoginCredentials.a((byte) -22);
+        LoginCredentials.clearCredentialClassReferences((byte) -22);
         SocketArchiveNetworkClient.clearStaticReferences((byte) -98);
         SecondaryNodeQueueWithCursor.clearLoginAndLeaderboardReferences(126);
         NetworkArchiveRequest.clearDeclaredStaticReferences((byte) 108);
@@ -3312,7 +3312,7 @@ public final class StarCannon extends NetworkGameClient {
         Bzip2Decompressor.clearStaticReferences();
         Bzip2State.clearStaticReferences(-4918);
         ReflectionCheckRequest.clearStaticReferences((byte) 80);
-        ByteArrayPoolSupport.a((byte) 40);
+        ByteArrayPoolSupport.clearBytePoolAndTextReferences((byte) 40);
         EventQueueAndGameDataSupport.clearStaticReferences((byte) 48);
         CheckBoxRenderer.clearStaticReferences(-81);
         StatefulWidgetTheme.clearStaticReferences(3);
@@ -3338,7 +3338,7 @@ public final class StarCannon extends NetworkGameClient {
         LoginAccountCreationResources.a(false);
         SocketConnector.clearSocketConnectorReferences(12);
         ProxyAuthenticationRequiredException.clearStaticReferences(-11434);
-        NanoFrameTimer.b(-22720);
+        NanoFrameTimer.clearTimerClassSpriteReference(-22720);
         ImageProducerRasterBuffer.clearStaticReferences(0);
         DisplayMode.clearStaticReferences(-124);
         WhirlpoolHasher.clearStaticReferences(-109);
@@ -3377,7 +3377,7 @@ public final class StarCannon extends NetworkGameClient {
         LoginFieldRenderer.clearStaticReferences((byte) -46);
         FullscreenNoticeResources.b(4);
         CheckMarkBoxRenderer.clearStaticReferences(18172);
-        AlphaWidgetContainer.h(24288);
+        AlphaWidgetContainer.clearAccountUiReferences(24288);
         PendingRankingTableRequest.clearStaticReferences((byte) 35);
         PendingHighscoreSubmission.clearStaticReferences(0);
         LeaderboardFilterAndInputState.resetStaticState((byte) -45);
@@ -3409,7 +3409,7 @@ public final class StarCannon extends NetworkGameClient {
         AgeValidator.clearDeclaredStaticReferences(24979);
         MatchingFieldValidator.clearGameTextAndSpriteReferences((byte) 114);
         FullscreenAndMenuSpriteState.clearStaticReferences((byte) 92);
-        TextHotspotBounds.a(false);
+        TextHotspotBounds.clearTooltipAndInputReferences(false);
         WeaponInstructionsAndLoginMethod.clearStaticReferences(11);
         DebouncedFieldValidator.clearStaticReferences(1);
         PasswordRuleResultAndLinePainter.a(false);
@@ -3438,7 +3438,7 @@ public final class StarCannon extends NetworkGameClient {
           stackIn_3_0 = DialogMessagePane.field_E;
         }
         var2 = stackIn_3_0;
-        if (ProxyAuthenticationRequiredException.c(4)) {
+        if (ProxyAuthenticationRequiredException.shouldShowClientLoadingView(4)) {
           stackIn_7_0 = 320;
           stackIn_7_1 = var2;
           if (MenuSelectionInput.field_a != null) {
@@ -3453,12 +3453,12 @@ public final class StarCannon extends NetworkGameClient {
           this.spawnWaveForModeOne((byte) -102);
         }
         if (!ContactListEntry.field_ib) {
-          TextHotspotBounds.a((java.awt.Canvas) (var2), (byte) -128);
+          TextHotspotBounds.drawLoadingDialogToCanvas((java.awt.Canvas) (var2), (byte) -128);
           return;
         }
         if (RankedRowsAndReconnectState.field_a != null) {
           LoginIdentifier.setLoadingProgress(DelayedIncomingPacket.field_i, -13923, 100.0f);
-          TextHotspotBounds.a((java.awt.Canvas) (var2), (byte) 72);
+          TextHotspotBounds.drawLoadingDialogToCanvas((java.awt.Canvas) (var2), (byte) 72);
           return;
         }
         if (FullscreenFocusCanvas.field_d == 0) {
@@ -3572,13 +3572,13 @@ public final class StarCannon extends NetworkGameClient {
         }
         if (CheckBoxWidget.f(-23093)) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
-          SoftwareRasterizer.fillRectangle(-12 + (-(ClientException.a(6940) / 2) + 320), -12 - GameTitleAndFullscreenText.d(20) / 2 + 240, 24 + ClientException.a(6940), 24 + GameTitleAndFullscreenText.d(20), 0);
+          SoftwareRasterizer.fillRectangle(-12 + (-(ClientException.getOverlayContentWidth(6940) / 2) + 320), -12 - GameTitleAndFullscreenText.d(20) / 2 + 240, 24 + ClientException.getOverlayContentWidth(6940), 24 + GameTitleAndFullscreenText.d(20), 0);
           IndexedSpriteLoadingAndMenuGraphics.setMenuFrameStyle(32513, DisplayMode.field_f, 12, 12);
         }
         if (BoundedRandomAccessFile.refreshSessionRetryAndCheckLoginStage(false) &&
           !CheckBoxWidget.f(param0 ^ -23075)) {
           stackIn_88_0 = (MenuSelectionInput.field_a != null);
-          MediumDifficultyPromptAndScratchBuffer.a(stackIn_88_0, param0 ^ 106);
+          MediumDifficultyPromptAndScratchBuffer.drawDimmedLoadingOverlay(stackIn_88_0, param0 ^ 106);
         }
         ClientClockAndFramePresentation.drawRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -23466);
         return;
@@ -3630,7 +3630,7 @@ public final class StarCannon extends NetworkGameClient {
         if (null != EventQueueAndGameDataSupport.field_d) {
           EventQueueAndGameDataSupport.field_d.dispose();
         }
-        PowerupGuideAndOverlaySupport.a(2);
+        PowerupGuideAndOverlaySupport.shutDownGameClient(2);
         if (param0 != -25109) {
           this.updateGameplayTick((byte) 25);
         }
@@ -3699,9 +3699,9 @@ public final class StarCannon extends NetworkGameClient {
             IsaacRandom.field_e = IsaacRandom.field_e + 1;
             if (IsaacRandom.field_e == 50) {
               if (!CheckBoxWidget.f(-23093)) {
-                PasswordErrorAndFrameResources.b(0);
+                PasswordErrorAndFrameResources.openOfflineLoginPanelAtStage(0);
               } else {
-                CanvasAndAudioSetup.a((byte) -58);
+                CanvasAndAudioSetup.startOfflineAccountLogin((byte) -58);
               }
               TextLineMetrics.field_e = 2;
             }
@@ -3715,12 +3715,12 @@ public final class StarCannon extends NetworkGameClient {
               if (MouseInput.isOfflineMode(77)) {
                 field_z = FullscreenStatusDialog.field_ab;
               } else {
-                RankedRowsAndReconnectState.field_a = FullscreenAndMenuSpriteState.a(4, (byte) 113);
+                RankedRowsAndReconnectState.field_a = FullscreenAndMenuSpriteState.queueAchievementQuery(4, (byte) 113);
                 HighscoreAndAccountCharacterSupport.a(WhirlpoolHasher.field_l + ScoreAndInputEventState.field_a * 3, 23820);
                 field_z = QuickChatPhraseDefinition.field_o;
               }
               if (CheckBoxWidget.f(-23093)) {
-                NanoFrameTimer.a(240, 12, 22, DisplayMode.field_f, 18, 320, DisplayMode.field_f, 12, PowerupDescriptionsAndTypes.field_b, -11, 12, false);
+                NanoFrameTimer.applyAccountOverlayTheme(240, 12, 22, DisplayMode.field_f, 18, 320, DisplayMode.field_f, 12, PowerupDescriptionsAndTypes.field_b, -11, 12, false);
               }
               TextLineMetrics.field_e = 3;
               ValidationStatusWidget.field_L = field_z;

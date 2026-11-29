@@ -42,14 +42,14 @@ final class LoginIdentifier {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void openLoginPanelWithMode(boolean param0, int param1) {
         IntrusiveDequeIterator.openAccountLoginPanel(false, param0, param1 ^ 2);
         if (param1 != 0) {
           LoginIdentifier.isFirstReflectionCheckReady(-10);
         }
     }
 
-    final boolean c(int param0) {
+    final boolean shouldIncludeIdentifierInRequest(int param0) {
         if (param0 != 0) {
           field_f = (String) null;
         }
