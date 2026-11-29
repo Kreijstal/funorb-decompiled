@@ -32,7 +32,7 @@ final class cb {
         field_h = (int[][]) null;
     }
 
-    final static void a(byte param0) {
+    final static void applyQueuedKeyboardChanges(byte param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;

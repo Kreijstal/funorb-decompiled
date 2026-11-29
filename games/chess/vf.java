@@ -32,7 +32,7 @@ final class vf implements WidgetRenderer {
             pd.field_Sb.clear(-31023);
             pd.field_Sb = null;
           }
-          cm.field_v = null;
+          CacheEntry.field_v = null;
           if (null != d.field_Mb) {
             var3 = (LobbyPlayerRow) (d.field_Mb.first(false));
             while (var3 != null) {

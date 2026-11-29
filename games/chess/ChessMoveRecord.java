@@ -24,8 +24,8 @@ final class ChessMoveRecord {
           GzipInflater.b(-6446, param3);
         }
         if (2 == param0 &&
-          param2 != v.field_d) {
-          v.field_d = param2;
+          param2 != WeightedLruCache.field_d) {
+          WeightedLruCache.field_d = param2;
           EmailFormatValidator.field_l = true;
           GzipInflater.b(param1 - 6347, param3);
         }
@@ -74,7 +74,7 @@ final class ChessMoveRecord {
             stackIn_10_0 = ok.field_Ob;
             return stackIn_10_0;
           }
-          var3 = gl.a((byte) -118, '.', param0);
+          var3 = gl.splitOnCharacter((byte) -118, '.', param0);
           if (var3.length < 2) {
             stackIn_13_0 = AchievementNotification.field_j;
             return stackIn_13_0;
@@ -87,7 +87,7 @@ final class ChessMoveRecord {
               return stackIn_21_0;
             }
             var6 = var4[var5];
-            var7 = ie.a(var6, (byte) -55);
+            var7 = ie.validateEmailDomainLabel(var6, (byte) -55);
             if (var7 == null) {
               var5++;
               continue;

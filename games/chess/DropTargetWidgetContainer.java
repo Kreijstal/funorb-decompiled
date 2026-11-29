@@ -254,7 +254,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               }
               LobbyWidget.field_J = tk.field_h.readString(0);
               var12 = (CharSequence) ((Object) LobbyWidget.field_J);
-              NetworkArchiveRequest.field_A = ad.a(var12, -2);
+              NetworkArchiveRequest.field_A = DualLinkDeque.a(var12, -2);
               FrameTimer.field_d = tk.field_h.readUnsignedByte(-114);
               tb.field_f = NodeHashTableIterator.field_e;
               if (ModalDialog.field_K.getCredentialType((byte) 31) == PasswordLoginCredentials.field_i) {

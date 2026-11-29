@@ -122,7 +122,7 @@ final class hf {
         try {
           var6 = (CharSequence) ((Object) param2);
           if (!AccountRequestState.a(var6, 21257)) {
-            stackIn_3_0 = qj.field_a;
+            stackIn_3_0 = IntrusiveDequeIterator.field_a;
             return stackIn_3_0;
           }
           if (LobbyChatMessage.field_g != 2) {

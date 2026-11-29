@@ -170,7 +170,7 @@ final class ChessMatchSession {
           }
           stackIn_6_2[stackIn_6_3] = stackIn_7_4;
           var11 = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_6_0, stackIn_6_1, (byte) -92);
-          stackIn_9_0 = v.field_j;
+          stackIn_9_0 = WeightedLruCache.field_j;
           stackIn_9_1 = var11;
           stackIn_9_2 = 370;
           stackIn_9_3 = 240;
@@ -428,12 +428,12 @@ final class ChessMatchSession {
           if (this.field_t.isKingInCheck(0, 65)) {
             SoftwareRasterizer.fillRoundedRectangleAlpha(548, var17Lifetime2, 89, 50, 9, 1, 128);
             SoftwareRasterizer.drawRoundedRectangleOutline(548, var17Lifetime2, 89, 50, 9, 1);
-            v.field_j.drawParagraphAlpha(DualLinkNode.field_k, 548, var17Lifetime2, 89, 50, 16777215, 0, var15, 1, 1, v.field_j.field_C);
+            WeightedLruCache.field_j.drawParagraphAlpha(DualLinkNode.field_k, 548, var17Lifetime2, 89, 50, 16777215, 0, var15, 1, 1, WeightedLruCache.field_j.field_C);
           }
           if (this.field_t.isKingInCheck(4096, param0 + 217)) {
             SoftwareRasterizer.fillRoundedRectangleAlpha(548, var17Lifetime2, 89, 50, 9, 16777215, 128);
             SoftwareRasterizer.drawRoundedRectangleOutline(548, var17Lifetime2, 89, 50, 9, 16777215);
-            v.field_j.drawParagraphAlpha(sj.field_c, 548, var17Lifetime2, 89, 50, 0, 16777215, var15, 1, 1, v.field_j.field_C);
+            WeightedLruCache.field_j.drawParagraphAlpha(sj.field_c, 548, var17Lifetime2, 89, 50, 0, 16777215, var15, 1, 1, WeightedLruCache.field_j.field_C);
           }
           if (!this.field_b) {
             if (this.field_B.field_l != 0) {
@@ -446,7 +446,7 @@ final class ChessMatchSession {
             jj.field_b.drawCentredAlpha(var18, 592, 152, var14, var13, var15);
           } else {
             if (0 <= this.field_B.field_l) {
-              var19_ref_c = v.field_k;
+              var19_ref_c = WeightedLruCache.field_k;
               var20_ref_String = this.field_B.field_i[this.field_B.field_l];
               var30 = MatchingFieldValidator.substituteIndexedPlaceholders(rc.field_f, new String[]{var20_ref_String}, (byte) -43);
               var18 = var30;
@@ -473,13 +473,13 @@ final class ChessMatchSession {
           for (var19Lifetime1 = -1 + var33.length; var19Lifetime1 > 0; var19Lifetime1--) {
             var33[var19Lifetime1] = 340;
           }
-          var19Lifetime1Lifetime1 = v.field_j.wrapText(var16_ref_String, var36, var17_ref_String__);
-          var20Lifetime1 = -(var19Lifetime1Lifetime1 * v.field_j.field_C) + (-v.field_j.field_t + 474);
-          var21Lifetime1 = (int)(((double)var19Lifetime1Lifetime1 + 0.5) * (double)v.field_j.field_C);
-          var22Lifetime1 = v.field_j.field_C / 2 - 1;
+          var19Lifetime1Lifetime1 = WeightedLruCache.field_j.wrapText(var16_ref_String, var36, var17_ref_String__);
+          var20Lifetime1 = -(var19Lifetime1Lifetime1 * WeightedLruCache.field_j.field_C) + (-WeightedLruCache.field_j.field_t + 474);
+          var21Lifetime1 = (int)(((double)var19Lifetime1Lifetime1 + 0.5) * (double)WeightedLruCache.field_j.field_C);
+          var22Lifetime1 = WeightedLruCache.field_j.field_C / 2 - 1;
           SoftwareRasterizer.fillRoundedRectangleAlpha(-var22Lifetime1 + 150, var20Lifetime1, var22Lifetime1 * 2 + 340, var21Lifetime1, var22Lifetime1, var13, 128);
           SoftwareRasterizer.drawRoundedRectangleOutline(150 - var22Lifetime1, var20Lifetime1, 340 + 2 * var22Lifetime1, var21Lifetime1, var22Lifetime1, var13);
-          v.field_j.drawParagraphAlpha(var16_ref_String, 150, var20Lifetime1, 340, var21Lifetime1, var14, var13, var15 / 2 + 128, 1, 1, v.field_j.field_C);
+          WeightedLruCache.field_j.drawParagraphAlpha(var16_ref_String, 150, var20Lifetime1, 340, var21Lifetime1, var14, var13, var15 / 2 + 128, 1, 1, WeightedLruCache.field_j.field_C);
         }
         if (param0 != -106) {
           return;
@@ -906,7 +906,7 @@ final class ChessMatchSession {
                 }
               }
             }
-            var10 = v.field_k;
+            var10 = WeightedLruCache.field_k;
             var11 = var6;
             var12 = ((BitmapFont) ((Object) var10)).stringWidth(var9) + 2 * var7;
             var13 = -var12 + (PasswordLoginCredentials.field_d.field_i + PasswordLoginCredentials.field_d.field_l);

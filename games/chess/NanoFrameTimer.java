@@ -281,7 +281,7 @@ final class NanoFrameTimer extends FrameTimer {
                     var7 = MusicPatchPcmStream.a(param0 ^ 134217710, var3_longLifetime2);
                     if (var7 == null) {
                       var7 = new LobbyPlayerRow(var24, var25, var3_longLifetime2);
-                      cm.field_v.put(true, var7, var3_longLifetime2);
+                      CacheEntry.field_v.put(true, var7, var3_longLifetime2);
                       pd.field_Rb.field_Xb = pd.field_Rb.field_Xb + 1;
                     }
                     var7.field_Pb = ((PacketBuffer) ((Object) var1)).readUnsignedShort(param0 ^ 674914993);
@@ -496,7 +496,7 @@ final class NanoFrameTimer extends FrameTimer {
           BoundedRandomAccessFile.field_i = param2 * MusicPatchNode.d(-31137) / 1000;
           fd.loadLogoAudio((byte) -103, param3);
           ChessScreenController.loadChessLogoMeshes(-8428, param3);
-          cd.loadLogoFinalFrame((byte) 127, param3);
+          ChessReplayButton.loadLogoFinalFrame((byte) 127, param3);
           tl.a(false);
           ie.b(540);
           if (param0 > -121) {

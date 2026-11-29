@@ -131,7 +131,7 @@ final class GrowableIntArray {
         return var3;
     }
 
-    final static void a(byte param0, LobbyChatMessage param1) {
+    final static void appendBoundedChatHistory(byte param0, LobbyChatMessage param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -363,7 +363,7 @@ final class GrowableIntArray {
         field_f = null;
     }
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean containsTextOrReverse(String param0, String param1, int param2) {
         String var3 = null;
         boolean stackIn_12_0 = false;
         RuntimeException stackIn_15_0 = null;

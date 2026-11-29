@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class v {
+final class WeightedLruCache {
     private SecondaryNodeDeque field_l;
     private IterableNodeHashTable field_f;
     static String field_h;
@@ -16,35 +16,35 @@ final class v {
     static BinaryBitmapFont field_j;
     static long field_a;
 
-    private final void a(int param0, Object param1, int param2, long param3) {
-        cm var6 = null;
-        el var6_ref = null;
+    private final void putWeightedEntry(int param0, Object param1, int param2, long param3) {
+        CacheEntry var6 = null;
+        StrongCacheEntry var6_ref = null;
         int var7 = Chess.field_G;
         if (param0 > this.field_g) {
           throw new IllegalStateException();
         }
-        this.a(param3, (byte) 91);
+        this.removeByKey(param3, (byte) 91);
         this.field_c = this.field_c - param0;
         if (param2 != -10043) {
           return;
         }
         try {
           while (this.field_c < 0) {
-            var6 = (cm) (this.field_l.removeFirst(-14336));
-            this.a(1, var6);
+            var6 = (CacheEntry) (this.field_l.removeFirst(-14336));
+            this.unlinkEntryAndRestoreWeight(1, var6);
           }
-          var6_ref = new el(param1, param0);
+          var6_ref = new StrongCacheEntry(param1, param0);
           this.field_f.put(var6_ref, param3, 31313);
           this.field_l.addLast(var6_ref, false);
-          ((cm) ((Object) var6_ref)).secondaryKey = 0L;
+          ((CacheEntry) ((Object) var6_ref)).secondaryKey = 0L;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "v.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    private final void a(int param0, cm param1) {
+    private final void unlinkEntryAndRestoreWeight(int param0, CacheEntry param1) {
         RuntimeException var3 = null;
-        cm var4 = null;
+        CacheEntry var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -58,8 +58,8 @@ final class v {
           if (param0 == 1) {
             return;
           }
-          var4 = (cm) null;
-          this.a(-33, (cm) null);
+          var4 = (CacheEntry) null;
+          this.unlinkEntryAndRestoreWeight(-33, (CacheEntry) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -75,17 +75,17 @@ final class v {
         }
     }
 
-    v(int param0) {
+    WeightedLruCache(int param0) {
         this(param0, param0);
     }
 
-    final Object a(byte param0, long param1) {
-        el var6 = null;
-        cm var7 = (cm) (this.field_f.get(param1, (byte) -127));
+    final Object get(byte param0, long param1) {
+        StrongCacheEntry var6 = null;
+        CacheEntry var7 = (CacheEntry) (this.field_f.get(param1, (byte) -127));
         if (var7 == null) {
           return null;
         }
-        Object var5 = var7.f(param0 + 67);
+        Object var5 = var7.getValue(param0 + 67);
         if (var5 == null) {
           var7.unlink(param0 - 2116);
           var7.unlinkSecondary(-1);
@@ -93,14 +93,14 @@ final class v {
           return null;
         }
         if (param0 == -77) {
-          if (!var7.g(-113)) {
+          if (!var7.isSoftReference(-113)) {
             this.field_l.addLast(var7, false);
             var7.secondaryKey = 0L;
           } else {
-            var6 = new el(var5, var7.field_q);
+            var6 = new StrongCacheEntry(var5, var7.field_q);
             this.field_f.put(var6, var7.key, 31313);
             this.field_l.addLast(var6, false);
-            ((cm) ((Object) var6)).secondaryKey = 0L;
+            ((CacheEntry) ((Object) var6)).secondaryKey = 0L;
             var7.unlink(-2193);
             var7.unlinkSecondary(-1);
           }
@@ -121,7 +121,7 @@ final class v {
         field_k = null;
     }
 
-    private v(int param0, int param1) {
+    private WeightedLruCache(int param0, int param1) {
         int var3;
         this.field_l = new SecondaryNodeDeque();
         this.field_g = param0;
@@ -142,19 +142,19 @@ final class v {
         return;
     }
 
-    private final void a(long param0, byte param1) {
-        cm var6 = null;
+    private final void removeByKey(long param0, byte param1) {
+        CacheEntry var6 = null;
         Object var4 = null;
-        cm var6Lifetime1;
+        CacheEntry var6Lifetime1;
         if (param1 > 55) {
-          var6 = (cm) (this.field_f.get(param0, (byte) 112));
-          this.a(1, var6);
+          var6 = (CacheEntry) (this.field_f.get(param0, (byte) 112));
+          this.unlinkEntryAndRestoreWeight(1, var6);
           return;
         }
-        cm var5 = (cm) null;
-        this.a(-68, (cm) null);
-        var6Lifetime1 = (cm) (this.field_f.get(param0, (byte) 112));
-        this.a(1, var6Lifetime1);
+        CacheEntry var5 = (CacheEntry) null;
+        this.unlinkEntryAndRestoreWeight(-68, (CacheEntry) null);
+        var6Lifetime1 = (CacheEntry) (this.field_f.get(param0, (byte) 112));
+        this.unlinkEntryAndRestoreWeight(1, var6Lifetime1);
     }
 
     final static void a(int param0, int param1, String param2, String[] param3) {
@@ -216,9 +216,9 @@ final class v {
         }
     }
 
-    final void a(long param0, int param1, Object param2) {
+    final void put(long param0, int param1, Object param2) {
         try {
-          this.a(param1, param2, -10043, param0);
+          this.putWeightedEntry(param1, param2, -10043, param0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "v.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

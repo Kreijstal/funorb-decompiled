@@ -103,7 +103,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           var18 = var17 & 16773120;
           var19 = var17 & -16773121;
           if (var18 != 0) {
-            var20 = ad.field_f[var19];
+            var20 = DualLinkDeque.field_f[var19];
             var21 = ig.field_f[var19];
             var22 = GzipInflater.field_c[var19];
           } else {

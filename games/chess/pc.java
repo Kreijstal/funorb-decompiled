@@ -174,7 +174,7 @@ final class pc extends LobbyWidget {
                 stackIn_8_0Lifetime1 = this;
                 stackIn_8_1Lifetime1 = null;
                 stackIn_8_2Lifetime1 = null;
-                stackIn_8_5 = h.field_m;
+                stackIn_8_5 = SavedRasterState.field_m;
               }
               this.field_Kb = new he(stackIn_7_3, stackIn_7_4, stackIn_8_5);
               this.field_Eb.addChildWidget((byte) 127, this.field_Kb);
@@ -625,7 +625,7 @@ final class pc extends LobbyWidget {
                 }
               }
               ChessScreenController.field_g.a(var9, BirthDateValidator.field_k.field_M - var9, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
-              ChessScreenController.field_g.field_db = fl.field_k.toUpperCase();
+              ChessScreenController.field_g.field_db = ReflectionCheckRequest.field_k.toUpperCase();
               var8 = ChessScreenController.field_g;
               stackIn_19_0 = ChessScreenController.field_g;
               stackIn_20_1 = (param2) && (0L == BoundedRandomAccessFile.field_e);

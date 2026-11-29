@@ -105,7 +105,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         if (param0 != -3750) {
           return;
         }
-        if (!ad.field_b) {
+        if (!DualLinkDeque.field_b) {
           throw new IllegalStateException();
         }
         vh.field_e = true;

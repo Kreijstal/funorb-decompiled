@@ -85,20 +85,20 @@ final class LobbyPlayerRow extends LobbyWidget {
           this.field_Lb = param1;
           this.field_Rb = param2;
           var5 = (CharSequence) ((Object) this.field_Rb);
-          ad.a(var5, -2);
+          DualLinkDeque.a(var5, -2);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "r.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
     final static void pushRasterTarget(int param0) {
-        h var1 = null;
+        SavedRasterState var1 = null;
         if (param0 == 3029) {
-          var1 = (h) (ni.field_c.removeFirst(101));
+          var1 = (SavedRasterState) (ni.field_c.removeFirst(101));
           if (var1 == null) {
-            var1 = new h();
+            var1 = new SavedRasterState();
           }
-          var1.a(SoftwareRasterizer.field_h, SoftwareRasterizer.field_c, 0, SoftwareRasterizer.field_d, SoftwareRasterizer.field_j, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b, SoftwareRasterizer.field_a);
+          var1.captureRasterState(SoftwareRasterizer.field_h, SoftwareRasterizer.field_c, 0, SoftwareRasterizer.field_d, SoftwareRasterizer.field_j, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b, SoftwareRasterizer.field_a);
           DisplayMode.field_a.addFirst((IntrusiveNode) (var1), (byte) -39);
           return;
         }
@@ -125,7 +125,7 @@ final class LobbyPlayerRow extends LobbyWidget {
           this.field_Rb = param0;
           this.field_Yb = param2;
           var6 = (CharSequence) ((Object) this.field_Rb);
-          ad.a(var6, -2);
+          DualLinkDeque.a(var6, -2);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "r.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

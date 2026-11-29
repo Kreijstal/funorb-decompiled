@@ -180,7 +180,7 @@ final class mk {
                 var12.field_fc.addChildWidget((byte) 125, var12.field_kc);
               }
               var12.field_Eb = new LobbyWidget(0L, (LobbyWidget) null);
-              if ((1 << qj.field_f & var14) != 0) {
+              if ((1 << IntrusiveDequeIterator.field_f & var14) != 0) {
                 var12.field_fc.addChildWidget((byte) 125, var12.field_Eb);
               }
               var12.field_Ib = new LobbyWidget(0L, (LobbyWidget) null);
@@ -376,7 +376,7 @@ final class mk {
                 var12.field_kc.a(var34_int, var50_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
                 var34_int = var34_int + (var50_ref.field_v + qc.field_e);
               }
-              if ((var14Lifetime1 & 1 << qj.field_f) != 0) {
+              if ((var14Lifetime1 & 1 << IntrusiveDequeIterator.field_f) != 0) {
                 if (!var12.field_Pb) {
                   stackIn_81_0 = (var12.field_dc) ? 1 : 0;
                 } else {
@@ -401,7 +401,7 @@ final class mk {
                 var34_int = var34_int + (var52_ref.field_v + qc.field_e);
               }
               if ((var14Lifetime1 & 1 << IsaacCipher.field_d) != 0) {
-                stackIn_89_0 = ad.field_c;
+                stackIn_89_0 = DualLinkDeque.field_c;
                 if (var12.field_lc) {
                   stackIn_92_1 = 1;
                 } else {
@@ -491,7 +491,7 @@ final class mk {
               var12.field_N = var31 - var12.field_pb;
             }
             if (var13 != 0) {
-              LobbyWidget.field_zb.field_Kb.a(true, (LobbyWidget) (var11), 2, var12);
+              LobbyWidget.field_zb.field_Kb.positionWidgetBelow(true, (LobbyWidget) (var11), 2, var12);
             }
             for (var34_intLifetime2 = 0; qa.field_e > var34_intLifetime2; var34_intLifetime2++) {
               if (var12.field_Ob[var34_intLifetime2].field_F) {

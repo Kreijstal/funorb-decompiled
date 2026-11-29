@@ -74,34 +74,34 @@ class RichTextWidget extends InteractiveWidget {
           var16 = var11 / 10;
           var17 = var11 % 10;
           if ((4 & param8) != 0) {
-            param1[var16].a(param2, param3, param6, param0);
+            param1[var16].drawTinted(param2, param3, param6, param0);
             param2 = param2 + (param4 + param1[var16].field_j);
-            param1[var17].a(param2, param3, param6, param0);
+            param1[var17].drawTinted(param2, param3, param6, param0);
             param2 = param2 + (param4 + param1[var17].field_j);
             if ((param8 & 64) == 0) {
-              param9.a(param2, param3, param6, param0);
+              param9.drawTinted(param2, param3, param6, param0);
             } else {
               if ((param7 & 1) == 0) {
-                param9.a(param2, param3, param6, param0);
+                param9.drawTinted(param2, param3, param6, param0);
               }
             }
             param2 = param2 + (param9.field_j + param4);
           }
           if ((2 & param8) != 0) {
-            param1[var14].a(param2, param3, param6, param0);
+            param1[var14].drawTinted(param2, param3, param6, param0);
             param2 = param2 + (param4 + param1[var14].field_j);
-            param1[var15].a(param2, param3, param6, param0);
+            param1[var15].drawTinted(param2, param3, param6, param0);
             param2 = param2 + (param1[var15].field_j + param4);
             if ((32 & param8) == 0 ||
               (1 & param7) == 0) {
-              param9.a(param2, param3, param6, param0);
+              param9.drawTinted(param2, param3, param6, param0);
             }
             param2 = param2 + (param9.field_j + param4);
           }
           if (0 != (1 & param8)) {
-            param1[var12].a(param2, param3, param6, param0);
+            param1[var12].drawTinted(param2, param3, param6, param0);
             param2 = param2 + (param4 + param1[var12].field_j);
-            param1[var13].a(param2, param3, param6, param0);
+            param1[var13].drawTinted(param2, param3, param6, param0);
             param2 = param2 + (param1[var13].field_j + param4);
           }
           return;

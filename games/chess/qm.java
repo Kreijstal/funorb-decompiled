@@ -390,7 +390,7 @@ final class qm {
           var3_int = param1.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = ad.a(param1, -2);
+            var4 = DualLinkDeque.a(param1, -2);
             if (var4 == null) {
               return false;
             }

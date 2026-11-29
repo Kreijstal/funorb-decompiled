@@ -451,7 +451,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (lg.a((byte) 88, (CharSequence) ((Object) var4)) &&
-                        !(fn.a((CharSequence) ((Object) var4), 0) >= 10)) {
+                        !(fn.parseDecimalInteger((CharSequence) ((Object) var4), 0) >= 10)) {
                         this.showErrorPage("wrongjava", -58);
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -508,10 +508,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   }
                 }
                 bb.recordMaximumHeapMegabytes(75);
-                this.d((byte) 125);
-                EncodedNameLoginCredentials.field_j = ad.a((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, LogoMeshData.field_O, DisplayMode.field_c);
+                this.recreateAppletCanvas((byte) 125);
+                EncodedNameLoginCredentials.field_j = DualLinkDeque.createComponentRasterBuffer((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, LogoMeshData.field_O, DisplayMode.field_c);
                 this.initializeGame(2);
-                v.field_e = dj.h(-13154);
+                WeightedLruCache.field_e = dj.h(-13154);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != mk.field_b) {
@@ -523,7 +523,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    hk.field_M = v.field_e.waitAndCountTicks(DropTargetWidgetContainer.field_U, -102);
+                    hk.field_M = WeightedLruCache.field_e.waitAndCountTicks(DropTargetWidgetContainer.field_U, -102);
                     stackIn_95_0 = 0;
                   }
                   var3 = stackIn_95_0;
@@ -889,7 +889,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     public final void windowDeactivated(java.awt.event.WindowEvent param0) {
     }
 
-    final synchronized void d(byte param0) {
+    final synchronized void recreateAppletCanvas(byte param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;

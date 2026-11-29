@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cd extends pk {
+final class ChessReplayButton extends MatchPointerControl {
     private boolean field_w;
     private int field_v;
     private String field_m;
@@ -40,7 +40,7 @@ final class cd extends pk {
         }
     }
 
-    final static byte[] a(String param0, int param1) {
+    final static byte[] readNamedGameTextBytes(String param0, int param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -69,7 +69,7 @@ final class cd extends pk {
 
     private final boolean c(int param0) {
         int var2 = 71 / ((-5 - param0) / 50);
-        if (!this.a((byte) -9)) {
+        if (!this.containsPointer((byte) -9)) {
           return false;
         }
         if (wh.field_f != 1) {
@@ -84,7 +84,7 @@ final class cd extends pk {
         return true;
     }
 
-    final boolean a(byte param0) {
+    final boolean containsPointer(byte param0) {
         if (param0 == -9) {
           return this.field_q.containsOpaquePixel(this.field_i, this.field_k, BufferedSocket.field_k, rf.field_b);
         }
@@ -120,7 +120,7 @@ final class cd extends pk {
               return;
             }
             var4 = (byte[]) null;
-            cd.a(67, (byte[]) null, true, -63, -46, 41);
+            ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
             return;
           }
           if (!this.c(82)) {
@@ -128,7 +128,7 @@ final class cd extends pk {
               return;
             }
             var4Lifetime3 = (byte[]) null;
-            cd.a(67, (byte[]) null, true, -63, -46, 41);
+            ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
             return;
           }
           stackIn_77_1 = !(this.field_d);
@@ -137,16 +137,16 @@ final class cd extends pk {
             return;
           }
           var4Lifetime4 = (byte[]) null;
-          cd.a(67, (byte[]) null, true, -63, -46, 41);
+          ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
           return;
         }
-        if (!this.a((byte) -9)) {
+        if (!this.containsPointer((byte) -9)) {
           this.field_v = MusicPatchPcmStream.field_r;
           if (this.field_y) {
             if (!this.c(82)) {
               if (param0 != 34) {
                 var4Lifetime1 = (byte[]) null;
-                cd.a(67, (byte[]) null, true, -63, -46, 41);
+                ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
               }
               return;
             }
@@ -170,14 +170,14 @@ final class cd extends pk {
               }
               if (param0 != 34) {
                 var4Lifetime1 = (byte[]) null;
-                cd.a(67, (byte[]) null, true, -63, -46, 41);
+                ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
               }
               return;
             }
             if (!this.c(82)) {
               if (param0 != 34) {
                 var4Lifetime1 = (byte[]) null;
-                cd.a(67, (byte[]) null, true, -63, -46, 41);
+                ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
               }
               return;
             }
@@ -193,14 +193,14 @@ final class cd extends pk {
               }
               if (param0 != 34) {
                 var4Lifetime1 = (byte[]) null;
-                cd.a(67, (byte[]) null, true, -63, -46, 41);
+                ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
               }
               return;
             }
             if (!this.c(82)) {
               if (param0 != 34) {
                 var4Lifetime1 = (byte[]) null;
-                cd.a(67, (byte[]) null, true, -63, -46, 41);
+                ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
               }
               return;
             }
@@ -212,7 +212,7 @@ final class cd extends pk {
           return;
         }
         var4Lifetime2 = (byte[]) null;
-        cd.a(67, (byte[]) null, true, -63, -46, 41);
+        ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
     }
 
     final static void loadLogoFinalFrame(byte param0, ResourceArchive param1) {
@@ -224,17 +224,17 @@ final class cd extends pk {
           var3 = var2.field_w;
           var4 = var2.field_t;
           LobbyPlayerRow.pushRasterTarget(3029);
-          v.field_i = new RgbSprite(var3, 3 * var4 / 4);
-          v.field_i.bindAsRenderTarget();
+          WeightedLruCache.field_i = new RgbSprite(var3, 3 * var4 / 4);
+          WeightedLruCache.field_i.bindAsRenderTarget();
           if (param0 < 125) {
             String var5 = (String) null;
-            cd.a((String) null, -127);
+            ChessReplayButton.readNamedGameTextBytes((String) null, -127);
           }
           var2.drawOpaque(0, 0);
-          TextHotspotBounds.field_u = new RgbSprite(var3, -v.field_i.field_t + var4);
+          TextHotspotBounds.field_u = new RgbSprite(var3, -WeightedLruCache.field_i.field_t + var4);
           TextHotspotBounds.field_u.bindAsRenderTarget();
-          var2.drawOpaque(0, -v.field_i.field_t);
-          TextHotspotBounds.field_u.field_r = v.field_i.field_t;
+          var2.drawOpaque(0, -WeightedLruCache.field_i.field_t);
+          TextHotspotBounds.field_u.field_r = WeightedLruCache.field_i.field_t;
           fd.restoreRasterTargetFromStack(28773);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "cd.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -274,16 +274,16 @@ final class cd extends pk {
         }
     }
 
-    final void b(int param0) {
+    final void updateReplayButtonInput(int param0) {
         this.d((byte) 34);
         this.field_u = wh.field_f == 1 ? true : false;
         if (param0 > -70) {
-          cd.resetStaticState(18);
+          ChessReplayButton.resetStaticState(18);
           return;
         }
     }
 
-    cd(int param0, int param1, IndexedSprite param2, IndexedSprite param3, IndexedSprite param4, boolean param5, boolean param6) {
+    ChessReplayButton(int param0, int param1, IndexedSprite param2, IndexedSprite param3, IndexedSprite param4, boolean param5, boolean param6) {
         this.field_o = 1;
         this.field_w = false;
         this.field_u = false;

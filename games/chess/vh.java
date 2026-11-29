@@ -51,7 +51,7 @@ final class vh {
           return;
         }
         String var2 = (String) null;
-        vh.a((byte) 46, (String) null);
+        vh.readLocalizedGameTextBytes((byte) 46, (String) null);
         field_a = null;
     }
 
@@ -88,7 +88,7 @@ final class vh {
         }
     }
 
-    final static byte[] a(byte param0, String param1) {
+    final static byte[] readLocalizedGameTextBytes(byte param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

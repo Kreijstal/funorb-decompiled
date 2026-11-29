@@ -107,7 +107,7 @@ class LobbyWidget extends LobbyWidgetNode {
         this.field_N = var8 - var7;
     }
 
-    final void a(LobbyWidget param0, int param1) {
+    final void inheritDefinedStyleProperties(LobbyWidget param0, int param1) {
         boolean stackIn_83_1 = false;
         RuntimeException stackIn_103_0 = null;
         StringBuilder stackIn_103_1 = null;
@@ -362,9 +362,9 @@ class LobbyWidget extends LobbyWidgetNode {
         var21 = this.field_C + var19;
         var22 = var20 + this.field_H;
         if (this.field_w) {
-          LogoMeshData.a(param1, var16, param4, param10, 24599, param8);
+          LogoMeshData.drawNineSliceFrame(param1, var16, param4, param10, 24599, param8);
         } else {
-          LogoMeshData.a(this.field_wb, var16, this.field_M, this.field_U, 24599, this.field_pb);
+          LogoMeshData.drawNineSliceFrame(this.field_wb, var16, this.field_M, this.field_U, 24599, this.field_pb);
         }
         if (var17 != null) {
           var23_int = var21 + this.field_U;
@@ -532,14 +532,14 @@ class LobbyWidget extends LobbyWidgetNode {
 
     final static boolean g(int param0) {
         int var2 = 0;
-        fl var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        fl var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Chess.field_G;
         try {
-          var4 = (fl) (AwtRasterBuffer.field_c.beginBackward(-18110));
+          var4 = (ReflectionCheckRequest) (AwtRasterBuffer.field_c.beginBackward(-18110));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -569,7 +569,7 @@ class LobbyWidget extends LobbyWidgetNode {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    final static ResourceArchive a(int param0, int param1, int param2, boolean param3, boolean param4, boolean param5) {
+    final static ResourceArchive createCachedResourceArchive(int param0, int param1, int param2, boolean param3, boolean param4, boolean param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -830,7 +830,7 @@ class LobbyWidget extends LobbyWidgetNode {
         this.field_tb = true;
     }
 
-    final void a(boolean param0, LobbyWidget param1, int param2, LobbyWidget param3) {
+    final void positionWidgetBelow(boolean param0, LobbyWidget param1, int param2, LobbyWidget param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -892,7 +892,7 @@ class LobbyWidget extends LobbyWidgetNode {
           this.field_V = param3;
           this.key = param0;
           this.field_M = param4;
-          this.a(param1, -2147483648);
+          this.inheritDefinedStyleProperties(param1, -2147483648);
           if (param6 != null) {
             this.field_db = param6;
           }

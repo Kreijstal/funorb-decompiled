@@ -117,7 +117,7 @@ final class nc extends InteractiveWidget {
           if (StripedProgressWidget.field_Q < 10) {
             return false;
           }
-          if (!ad.field_b) {
+          if (!DualLinkDeque.field_b) {
             return !TextLayout.a(21549) ? true : false;
           }
           return false;
@@ -125,7 +125,7 @@ final class nc extends InteractiveWidget {
         if (StripedProgressWidget.field_Q < 10) {
           return false;
         }
-        if (!ad.field_b) {
+        if (!DualLinkDeque.field_b) {
           return !TextLayout.a(21549) ? true : false;
         }
         return false;

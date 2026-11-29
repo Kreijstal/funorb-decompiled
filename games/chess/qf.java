@@ -64,21 +64,21 @@ final class qf {
           DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, 85, (ScrollableLobbyPanel) null, param0, param1, (int[]) null, -1, (String) null);
           if (param0 == 0) {
             var12 = pi.field_d;
-            var14 = el.field_z[0];
+            var14 = StrongCacheEntry.field_z[0];
             var23 = var14;
             var32 = var23;
             var23Lifetime2 = var14;
             var13 = ClientContextException.field_d;
             var12.field_b.addContextMenuItemWithIcon((byte) -110, var13, var14, 11);
             var15 = pi.field_d;
-            var17 = el.field_z[1];
+            var17 = StrongCacheEntry.field_z[1];
             var23Lifetime3 = var17;
             var32Lifetime3 = var23Lifetime3;
             var23Lifetime4 = var17;
             var16 = lk.field_f;
             var15.field_b.addContextMenuItemWithIcon((byte) -110, var16, var17, 12);
             var18 = pi.field_d;
-            var20 = el.field_z[2];
+            var20 = StrongCacheEntry.field_z[2];
             var23Lifetime5 = var20;
             var32Lifetime4 = var23Lifetime5;
             var23Lifetime6 = var20;
@@ -90,19 +90,19 @@ final class qf {
           }
           if (param0 == 1) {
             var21 = pi.field_d;
-            var23Lifetime1 = el.field_z[0];
+            var23Lifetime1 = StrongCacheEntry.field_z[0];
             var32Lifetime1 = var23Lifetime1;
             var32Lifetime1Lifetime1 = var23Lifetime1;
             var22 = th.field_e;
             var21.field_b.addContextMenuItemWithIcon((byte) -110, var22, var23Lifetime1, 11);
             var24 = pi.field_d;
-            var26 = el.field_z[1];
+            var26 = StrongCacheEntry.field_z[1];
             var32Lifetime1Lifetime2 = var26;
             var32Lifetime1Lifetime3 = var26;
             var25 = ProxySocketConnector.field_l;
             var24.field_b.addContextMenuItemWithIcon((byte) -110, var25, var26, 12);
             var27 = pi.field_d;
-            var29 = el.field_z[2];
+            var29 = StrongCacheEntry.field_z[2];
             var32Lifetime1Lifetime4 = var29;
             var32Lifetime1Lifetime5 = var29;
             var28 = ChessMatchSession.field_i;
@@ -110,15 +110,15 @@ final class qf {
           }
           if (param0 == 2) {
             var30 = pi.field_d;
-            var32Lifetime2 = el.field_z[0];
+            var32Lifetime2 = StrongCacheEntry.field_z[0];
             var31 = fg.field_a;
             var30.field_b.addContextMenuItemWithIcon((byte) -110, var31, var32Lifetime2, 11);
             var33 = pi.field_d;
-            var35 = el.field_z[1];
+            var35 = StrongCacheEntry.field_z[1];
             var34 = va.field_b;
             var33.field_b.addContextMenuItemWithIcon((byte) -110, var34, var35, 12);
             var36 = pi.field_d;
-            var38 = el.field_z[2];
+            var38 = StrongCacheEntry.field_z[2];
             var37 = in.field_e;
             var36.field_b.addContextMenuItemWithIcon((byte) -110, var37, var38, 13);
           }

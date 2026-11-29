@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class el extends cm {
+final class StrongCacheEntry extends CacheEntry {
     static RgbSprite[] field_z;
     static String field_x;
     static MusicTrack[] field_y;
     private Object field_A;
 
-    el(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_A = param0;
@@ -36,7 +36,7 @@ final class el extends cm {
         field_x = null;
     }
 
-    final boolean g(int param0) {
+    final boolean isSoftReference(int param0) {
         if (param0 > -87) {
           this.field_A = (Object) null;
           return false;
@@ -44,9 +44,9 @@ final class el extends cm {
         return false;
     }
 
-    final Object f(int param0) {
+    final Object getValue(int param0) {
         if (param0 != -10) {
-          el.clearStaticReferences((byte) 45);
+          StrongCacheEntry.clearStaticReferences((byte) 45);
           return this.field_A;
         }
         return this.field_A;

@@ -99,7 +99,7 @@ final class ki extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearMeshFaceBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

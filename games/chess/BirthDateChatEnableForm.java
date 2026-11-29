@@ -127,10 +127,10 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
 
     final static int m(int param0) {
         if (param0 >= 32) {
-          return v.field_d + ((GuestPlayConfirmationForm.field_Q << 2) + (sg.field_d << 4));
+          return WeightedLruCache.field_d + ((GuestPlayConfirmationForm.field_Q << 2) + (sg.field_d << 4));
         }
         BirthDateChatEnableForm.clearDeclaredStaticReferences(5);
-        return v.field_d + ((GuestPlayConfirmationForm.field_Q << 2) + (sg.field_d << 4));
+        return WeightedLruCache.field_d + ((GuestPlayConfirmationForm.field_Q << 2) + (sg.field_d << 4));
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

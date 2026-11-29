@@ -644,27 +644,27 @@ final class ResourceArchive {
     }
 
     final static void initializeChessWidgets(int param0) {
-        cd[] stackIn_9_0;
+        ChessReplayButton[] stackIn_9_0;
         int stackIn_9_1;
-        cd stackIn_9_2;
-        cd stackIn_9_3;
+        ChessReplayButton stackIn_9_2;
+        ChessReplayButton stackIn_9_3;
         int stackIn_9_4;
         int stackIn_9_5;
         IndexedSprite stackIn_9_6;
         IndexedSprite stackIn_9_7;
         Object stackIn_9_8;
-        cd stackIn_10_2 = null;
-        cd stackIn_10_3 = null;
+        ChessReplayButton stackIn_10_2 = null;
+        ChessReplayButton stackIn_10_3 = null;
         boolean stackIn_10_9 = false;
-        cd stackIn_14_2;
-        cd stackIn_14_3;
+        ChessReplayButton stackIn_14_2;
+        ChessReplayButton stackIn_14_3;
         boolean stackIn_14_10;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
-        cd stackIn_10_2Lifetime1;
-        cd stackIn_10_3Lifetime1;
+        ChessReplayButton stackIn_10_2Lifetime1;
+        ChessReplayButton stackIn_10_3Lifetime1;
         int var1_intLifetime1;
         var2 = Chess.field_G;
         try {
@@ -709,10 +709,10 @@ final class ResourceArchive {
               stackIn_14_3 = null;
               stackIn_14_10 = true;
             }
-            stackIn_9_0[stackIn_9_1] = new cd(stackIn_9_4, stackIn_9_5, stackIn_9_6, stackIn_9_7, (IndexedSprite) (stackIn_9_8), stackIn_10_9, stackIn_14_10);
+            stackIn_9_0[stackIn_9_1] = new ChessReplayButton(stackIn_9_4, stackIn_9_5, stackIn_9_6, stackIn_9_7, (IndexedSprite) (stackIn_9_8), stackIn_10_9, stackIn_14_10);
           }
-          var1_intLifetime1 = v.field_j.field_t + (v.field_j.field_H + 4);
-          ChessMatchStatsSubmission.field_m[7] = v.field_j.field_C + (200 + v.field_j.field_t) + var1_intLifetime1;
+          var1_intLifetime1 = WeightedLruCache.field_j.field_t + (WeightedLruCache.field_j.field_H + 4);
+          ChessMatchStatsSubmission.field_m[7] = WeightedLruCache.field_j.field_C + (200 + WeightedLruCache.field_j.field_t) + var1_intLifetime1;
           ChessMatchStatsSubmission.field_y[7] = 30 + 2 * var1_intLifetime1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -286,7 +286,7 @@ final class ArchiveIndex {
           vk.field_g = 2;
           FullscreenNoticeType.field_c = param0;
           var5 = (CharSequence) ((Object) param0);
-          PasswordLoginCredentials.field_f = ad.a(var5, -2);
+          PasswordLoginCredentials.field_f = DualLinkDeque.a(var5, -2);
           TextHotspotBounds.field_p = param1;
           int var4_int = -59 % ((param2 - 54) / 48);
           WhirlpoolHasher.a(true);

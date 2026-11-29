@@ -349,7 +349,7 @@ final class RichTextLayout extends TextLayout {
             fi.a(-393711775);
             param2 = false;
           }
-          ai.a(param2, 3, param4);
+          WidgetAppearance.a(param2, 3, param4);
           kj.a(param2, param6, 4239);
           param2 = false;
         }

@@ -178,7 +178,7 @@ final class od extends InteractiveWidget {
         var0 = var15;
         while (var15 <= 10) {
             var1 = 8 * (-1 + var15);
-            field_N[var15] = la.bitwiseXor(cd.bitwiseAnd(field_O[7][var1 + 7], 255L), la.bitwiseXor(cd.bitwiseAnd(65280L, field_O[6][6 + var1]), la.bitwiseXor(la.bitwiseXor(cd.bitwiseAnd(field_O[4][4 + var1], 4278190080L), la.bitwiseXor(cd.bitwiseAnd(1095216660480L, field_O[3][3 + var1]), la.bitwiseXor(la.bitwiseXor(cd.bitwiseAnd(-72057594037927936L, field_O[0][var1]), cd.bitwiseAnd(71776119061217280L, field_O[1][1 + var1])), cd.bitwiseAnd(280375465082880L, field_O[2][var1 + 2])))), cd.bitwiseAnd(16711680L, field_O[5][var1 + 5]))));
+            field_N[var15] = la.bitwiseXor(ChessReplayButton.bitwiseAnd(field_O[7][var1 + 7], 255L), la.bitwiseXor(ChessReplayButton.bitwiseAnd(65280L, field_O[6][6 + var1]), la.bitwiseXor(la.bitwiseXor(ChessReplayButton.bitwiseAnd(field_O[4][4 + var1], 4278190080L), la.bitwiseXor(ChessReplayButton.bitwiseAnd(1095216660480L, field_O[3][3 + var1]), la.bitwiseXor(la.bitwiseXor(ChessReplayButton.bitwiseAnd(-72057594037927936L, field_O[0][var1]), ChessReplayButton.bitwiseAnd(71776119061217280L, field_O[1][1 + var1])), ChessReplayButton.bitwiseAnd(280375465082880L, field_O[2][var1 + 2])))), ChessReplayButton.bitwiseAnd(16711680L, field_O[5][var1 + 5]))));
             var15++;
         }
         field_X = "Please enter a year between <%0> and <%1>";

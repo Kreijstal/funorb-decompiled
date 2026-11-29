@@ -20,9 +20,9 @@ final class MusicPatchEnvelope {
     final static IndexedSprite[] a(int param0) {
         int var2 = 0;
         int var3 = Chess.field_G;
-        IndexedSprite[] var1 = new IndexedSprite[h.field_n];
-        for (var2 = 0; var2 < h.field_n; var2++) {
-          var1[var2] = new IndexedSprite(cd.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], vk.field_d[var2], AccountNameAvailabilityValidator.field_r);
+        IndexedSprite[] var1 = new IndexedSprite[SavedRasterState.field_n];
+        for (var2 = 0; var2 < SavedRasterState.field_n; var2++) {
+          var1[var2] = new IndexedSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], vk.field_d[var2], AccountNameAvailabilityValidator.field_r);
         }
         if (param0 != -15326) {
           MusicPatchEnvelope.a(-33);

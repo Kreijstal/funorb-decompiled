@@ -40,7 +40,7 @@ final class sh {
         if (param3 != 935) {
           return (ResourceArchive) null;
         }
-        return LobbyWidget.a(param3 ^ -16417, param1, param0, param4, false, param2);
+        return LobbyWidget.createCachedResourceArchive(param3 ^ -16417, param1, param0, param4, false, param2);
     }
 
     final static void a(int param0) {

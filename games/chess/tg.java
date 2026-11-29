@@ -78,9 +78,9 @@ final class tg {
           this.field_l = 3;
           var4.field_i = 15658734;
           this.field_n = 3;
-          var4.a(117, 0).a(15658734, false).a((byte) 125, hk.a(8947848, 1, 7829367, 10066329));
-          var4.a(param1 - 7829289, 1).a((byte) 108, hk.a(11184810, param1 ^ 7829366, 13421772, 10066329));
-          var4.a(113, 3).a((byte) 126, hk.a(8947848, 1, 10066329, param1)).a(1, param1 ^ 7806832).a((byte) -128, 1);
+          var4.a(117, 0).a(15658734, false).setFrameSprites((byte) 125, hk.a(8947848, 1, 7829367, 10066329));
+          var4.a(param1 - 7829289, 1).setFrameSprites((byte) 108, hk.a(11184810, param1 ^ 7829366, 13421772, 10066329));
+          var4.a(113, 3).setFrameSprites((byte) 126, hk.a(8947848, 1, 10066329, param1)).setHorizontalContentOffset(1, param1 ^ 7806832).a((byte) -128, 1);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -88,22 +88,22 @@ final class tg {
             var16.field_x[var7_int] = 1077952576;
           }
           var5[4] = (RgbSprite) ((Object) var18);
-          var4.a(param1 - 7829249, 4).a((byte) -84, true).a((byte) 108, var5);
-          var4.a(87, 5).a((byte) 115, be.a(65793, false, 0, 0, 0)).a((byte) -107, true).a(-1, false);
+          var4.a(param1 - 7829249, 4).a((byte) -84, true).setFrameSprites((byte) 108, var5);
+          var4.a(87, 5).setFrameSprites((byte) 115, be.a(65793, false, 0, 0, 0)).a((byte) -107, true).a(-1, false);
           this.field_a = (WidgetRenderer) ((Object) var4);
           var6 = new nj(var4, true);
           var6.field_l = 0;
           var7 = new nj(var4, true);
           var7.field_l = 0;
-          var7.a((byte) -6, MidiNoteMask.a(-31056, 8947848));
-          var7.a(81, 1).a((byte) 86, MidiNoteMask.a(-31056, 11184810)).a(2236962, false);
+          var7.setFrameSpritesForAllStates((byte) -6, MidiNoteMask.a(-31056, 8947848));
+          var7.a(81, 1).setFrameSprites((byte) 86, MidiNoteMask.a(-31056, 11184810)).a(2236962, false);
           this.field_k = (WidgetRenderer) ((Object) new nd(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new ka(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new sj(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new nj();
           var17.copyStyleTo(var8, -1053);
-          var8.a(110, 0).a((byte) 84, hk.a(15658734, param1 ^ 7829366, 10066329, 7829367)).a(1118481, false).a(-1, (byte) -82);
-          var8.a(67, 4).a((byte) -112, true).a((byte) 101, var5);
+          var8.a(110, 0).setFrameSprites((byte) 84, hk.a(15658734, param1 ^ 7829366, 10066329, 7829367)).a(1118481, false).a(-1, (byte) -82);
+          var8.a(67, 4).a((byte) -112, true).setFrameSprites((byte) 101, var5);
           this.field_o = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];
           var9[4] = new RgbSprite(2, 1);
@@ -119,16 +119,16 @@ final class tg {
           var13 = new RgbSprite(7, 4);
           var13.field_x = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
           var14 = new nj(var4, true);
-          var14.a(var13.copy(), -4755);
+          var14.setIconForAllStates(var13.copy(), -4755);
           var13.rotateClockwise();
           var14Lifetime1 = new nj(var4, true);
-          var14Lifetime1.a(var13.copy(), -4755);
+          var14Lifetime1.setIconForAllStates(var13.copy(), -4755);
           var13.rotateClockwise();
           var14Lifetime2 = new nj(var4, true);
-          var14Lifetime2.a(var13.copy(), -4755);
+          var14Lifetime2.setIconForAllStates(var13.copy(), -4755);
           var13.rotateClockwise();
           var19 = new nj(var4, true);
-          var19.a(var13, -4755);
+          var19.setIconForAllStates(var13, -4755);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "tg.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

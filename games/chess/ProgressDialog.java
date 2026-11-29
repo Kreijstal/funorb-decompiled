@@ -50,7 +50,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static IndexedSprite a(boolean param0, int[] param1, IndexedSprite param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(boolean param0, int[] param1, IndexedSprite param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_3_0 = null;
@@ -112,7 +112,7 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           if (param3 > -124) {
             IndexedSprite var6 = (IndexedSprite) null;
-            ProgressDialog.a(true, (int[]) null, (IndexedSprite) null);
+            ProgressDialog.copyIndexedSpriteWithPalette(true, (int[]) null, (IndexedSprite) null);
           }
           this.field_hb.field_L = (int)(param1 / 100.0f * 65536.0f);
           this.field_ib = param0;

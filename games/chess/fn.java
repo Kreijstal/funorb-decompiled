@@ -38,7 +38,7 @@ final class fn {
         try {
           if (param3 <= 12) {
             var8 = (CharSequence) null;
-            fn.a((CharSequence) null, -47);
+            fn.parseDecimalInteger((CharSequence) null, -47);
           }
           var9 = in.a(param0, param4, param5, param2, 3160, param1);
           var6 = var9;
@@ -67,7 +67,7 @@ final class fn {
         }
     }
 
-    final static int a(CharSequence param0, int param1) {
+    final static int parseDecimalInteger(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

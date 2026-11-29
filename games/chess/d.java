@@ -23,8 +23,8 @@ final class d extends LobbyWidget {
           AudioOutput.configureAudio(param1, param5, 10);
           mh.field_d = AudioOutput.createOutput(param3, param4, 0, 22050);
           SingleChildWidgetContainer.field_F = AudioOutput.createOutput(param3, param4, 1, 2048);
-          h.field_s = new PcmStreamMixer();
-          SingleChildWidgetContainer.field_F.setRootStream(h.field_s);
+          SavedRasterState.field_s = new PcmStreamMixer();
+          SingleChildWidgetContainer.field_F.setRootStream(SavedRasterState.field_s);
           SpriteGeometry.field_q = param2;
           SpriteGeometry.field_q.setMasterVolume(64 * bc.field_b / 80, (byte) -100);
           mh.field_d.setRootStream(SpriteGeometry.field_q);
@@ -33,7 +33,7 @@ final class d extends LobbyWidget {
           }
           ka.field_a = param0;
           ka.field_a.setMasterVolume(AlphaWidgetContainer.field_S * 64 / 80, (byte) -100);
-          h.field_s.addChildStream(ka.field_a);
+          SavedRasterState.field_s.addChildStream(ka.field_a);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "d.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ')');
         }
@@ -218,11 +218,11 @@ final class d extends LobbyWidget {
           if (param1.field_l != null) {
             ca.field_i = param1.field_l;
             FullscreenFocusCanvas.field_f = param1.field_m;
-            v.field_b = param1.field_i;
+            WeightedLruCache.field_b = param1.field_i;
             BufferedSocket.field_s = param1.field_k;
           }
           var2_intLifetime1 = 79 / ((92 - param0) / 33);
-          GrowableIntArray.a((byte) 90, param1);
+          GrowableIntArray.appendBoundedChatHistory((byte) 90, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

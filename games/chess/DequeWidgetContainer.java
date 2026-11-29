@@ -14,24 +14,24 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     private final void refreshChildLayouts(boolean param0) {
         int var4 = Chess.field_G;
-        qj var2 = new qj(this.field_I);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_I);
         if (!param0) {
           return;
         }
         UiWidget var3 = (UiWidget) (var2.c(-20229));
         while (var3 != null) {
           var3.refreshLayout((byte) 119);
-          var3 = (UiWidget) (var2.b(8922));
+          var3 = (UiWidget) (var2.nextBackward(8922));
         }
     }
 
     final boolean focusPreviousChild(UiWidget param0, int param1) {
         RuntimeException var3 = null;
         UiWidget var4 = null;
-        qj var5 = null;
+        IntrusiveDequeIterator var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
-        qj var8 = null;
+        IntrusiveDequeIterator var8 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -41,15 +41,15 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (this.field_I.isEmpty(-93)) {
             return false;
           }
-          var8 = new qj(this.field_I);
+          var8 = new IntrusiveDequeIterator(this.field_I);
           if (param1 != 27964) {
             this.blur(-95);
           }
           var4 = (UiWidget) (var8.a((byte) -20));
           while (var4 != null) {
             if (var4.isFocused((byte) -67)) {
-              var5 = new qj(this.field_I);
-              var5.a(var4, (byte) 127);
+              var5 = new IntrusiveDequeIterator(this.field_I);
+              var5.beginForwardAt(var4, (byte) 127);
               var6 = (UiWidget) (var5.b((byte) -69));
               while (var6 != null) {
                 if (!var6.takeFocus(0, param0)) {
@@ -88,11 +88,11 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     UiWidget getFocusedChild(byte param0) {
-        qj var2;
+        IntrusiveDequeIterator var2;
         UiWidget var3;
         int var4;
         var4 = Chess.field_G;
-        var2 = new qj(this.field_I);
+        var2 = new IntrusiveDequeIterator(this.field_I);
         if (param0 != 19) {
           return (UiWidget) null;
         }
@@ -101,7 +101,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var3.isFocused((byte) -67)) {
             return var3;
           }
-          var3 = (UiWidget) (var2.b(param0 + 8903));
+          var3 = (UiWidget) (var2.nextBackward(param0 + 8903));
         }
         return null;
     }
@@ -145,7 +145,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final void pointerReleased(int param0, UiWidget param1, int param2, int param3, int param4, int param5) {
         RuntimeException runtimeException = null;
-        qj var7 = null;
+        IntrusiveDequeIterator var7 = null;
         UiWidget var8 = null;
         int var9 = 0;
         RuntimeException stackIn_10_0 = null;
@@ -154,7 +154,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var9 = Chess.field_G;
         try {
-          var7 = new qj(this.field_I);
+          var7 = new IntrusiveDequeIterator(this.field_I);
           if (param4 != 0) {
             return;
           }
@@ -162,7 +162,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           while (var8 != null) {
             if (var8.isLinked(20478)) {
               var8.pointerReleased(param0, param1, this.field_u + param2, param3, 0, this.field_r + param5);
-              var8 = (UiWidget) (var7.b(param4 + 8922));
+              var8 = (UiWidget) (var7.nextBackward(param4 + 8922));
               continue;
             }
             break;
@@ -184,18 +184,18 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final void blur(int param0) {
         int var5 = Chess.field_G;
-        qj var2 = new qj(this.field_I);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_I);
         UiWidget var3 = (UiWidget) (var2.c(-20229));
         int var4 = -94 % ((param0 - 34) / 57);
         while (var3 != null) {
           var3.blur(102);
-          var3 = (UiWidget) (var2.b(8922));
+          var3 = (UiWidget) (var2.nextBackward(8922));
         }
     }
 
     void updatePointer(int param0, int param1, UiWidget param2, int param3) {
         RuntimeException runtimeException = null;
-        qj var5 = null;
+        IntrusiveDequeIterator var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -205,7 +205,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         var7 = Chess.field_G;
         try {
           super.updatePointer(param0, -89, param2, param3);
-          var5 = new qj(this.field_I);
+          var5 = new IntrusiveDequeIterator(this.field_I);
           var6 = (UiWidget) (var5.c(-20229));
           if (param1 >= -6) {
             return;
@@ -213,7 +213,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           while (var6 != null) {
             if (var6.isLinked(20478)) {
               var6.updatePointer(this.field_u + param0, -54, param2, param3 + this.field_r);
-              var6 = (UiWidget) (var5.b(8922));
+              var6 = (UiWidget) (var5.nextBackward(8922));
               continue;
             }
             break;
@@ -239,7 +239,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           null != this.field_n) {
           this.field_n.paintWidget((byte) 107, param3, param0, true, (UiWidget) (this));
         }
-        qj var5 = new qj(this.field_I);
+        IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_I);
         UiWidget var6 = (UiWidget) (var5.a((byte) -11));
         if (param2 > -80) {
           return;
@@ -254,14 +254,14 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var5 = 0;
         int var6 = Chess.field_G;
         int var2 = 0;
-        qj var3 = new qj(this.field_I);
+        IntrusiveDequeIterator var3 = new IntrusiveDequeIterator(this.field_I);
         UiWidget var4 = (UiWidget) (var3.c(-20229));
         while (var4 != null) {
           var5 = var4.getMaximumRenderLayer(true);
           if (var2 < var5) {
             var2 = var5;
           }
-          var4 = (UiWidget) (var3.b(8922));
+          var4 = (UiWidget) (var3.nextBackward(8922));
         }
         if (!param0) {
           this.blur(58);
@@ -279,10 +279,10 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     final boolean focusNextChild(UiWidget param0, byte param1) {
         RuntimeException var3 = null;
         UiWidget var4 = null;
-        qj var5 = null;
+        IntrusiveDequeIterator var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
-        qj var8 = null;
+        IntrusiveDequeIterator var8 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -292,21 +292,21 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (this.field_I.isEmpty(-25)) {
             return false;
           }
-          var8 = new qj(this.field_I);
+          var8 = new IntrusiveDequeIterator(this.field_I);
           var4 = (UiWidget) (var8.c(-20229));
           while (var4 != null) {
             if (var4.isFocused((byte) -67)) {
-              var5 = new qj(this.field_I);
-              var5.a(false, var4);
-              var6 = (UiWidget) (var5.b(8922));
+              var5 = new IntrusiveDequeIterator(this.field_I);
+              var5.beginBackwardAt(false, var4);
+              var6 = (UiWidget) (var5.nextBackward(8922));
               while (var6 != null) {
                 if (var6.takeFocus(0, param0)) {
                   return true;
                 }
-                var6 = (UiWidget) (var5.b(8922));
+                var6 = (UiWidget) (var5.nextBackward(8922));
               }
             }
-            var4 = (UiWidget) (var8.b(8922));
+            var4 = (UiWidget) (var8.nextBackward(8922));
           }
           if (param1 == -73) {
             return false;
@@ -369,13 +369,13 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     String getTooltipText(int param0) {
-        qj var2;
+        IntrusiveDequeIterator var2;
         UiWidget var3;
         String var4;
         int var5;
         StringBuilder var6;
         var5 = Chess.field_G;
-        var2 = new qj(this.field_I);
+        var2 = new IntrusiveDequeIterator(this.field_I);
         if (param0 != 0) {
           var6 = (StringBuilder) null;
           this.appendChildDebugTrees(125, (byte) -28, (Hashtable) null, (StringBuilder) null);
@@ -386,7 +386,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var4 != null) {
             return var4;
           }
-          var3 = (UiWidget) (var2.b(8922));
+          var3 = (UiWidget) (var2.nextBackward(8922));
         }
         return null;
     }
@@ -402,7 +402,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final boolean handleWheel(int param0, int param1, int param2, UiWidget param3, int param4, int param5, int param6) {
-        qj var8 = null;
+        IntrusiveDequeIterator var8 = null;
         RuntimeException var8_ref = null;
         UiWidget var9 = null;
         int var10 = 0;
@@ -412,7 +412,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var10 = Chess.field_G;
         try {
-          var8 = new qj(this.field_I);
+          var8 = new IntrusiveDequeIterator(this.field_I);
           var9 = (UiWidget) (var8.c(-20229));
           while (var9 != null) {
             if (var9.isLinked(20478)) {
@@ -420,7 +420,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 var9.handleWheel(73, param1, param2, param3, param4, param5, param6)) {
                 return true;
               }
-              var9 = (UiWidget) (var8.b(8922));
+              var9 = (UiWidget) (var8.nextBackward(8922));
               continue;
             }
             break;
@@ -458,7 +458,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         StringBuilder discarded$3 = null;
         int var7 = 0;
         StringBuilder discarded$4 = null;
-        qj var5 = null;
+        IntrusiveDequeIterator var5 = null;
         UiWidget var6 = null;
         int var8 = 0;
         RuntimeException stackIn_11_0 = null;
@@ -470,7 +470,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException var5_ref = null;
         var8 = Chess.field_G;
         try {
-          var5 = new qj(this.field_I);
+          var5 = new IntrusiveDequeIterator(this.field_I);
           var6 = (UiWidget) (var5.c(-20229));
           if (param1 != 26) {
             return;
@@ -481,7 +481,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               discarded$4 = param3.append(' ');
             }
             var6.appendDebugTree(param2, 1 + param0, param3, 1);
-            var6 = (UiWidget) (var5.b(8922));
+            var6 = (UiWidget) (var5.nextBackward(8922));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -505,7 +505,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final boolean takeFocus(int param0, UiWidget param1) {
-        qj var3 = null;
+        IntrusiveDequeIterator var3 = null;
         RuntimeException var3_ref = null;
         UiWidget var4 = null;
         int var5 = 0;
@@ -516,7 +516,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var5 = Chess.field_G;
         try {
-          var3 = new qj(this.field_I);
+          var3 = new IntrusiveDequeIterator(this.field_I);
           var4 = (UiWidget) (var3.c(-20229));
           if (param0 != 0) {
             var6 = (UiWidget) null;
@@ -527,7 +527,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               return false;
             }
             if (!var4.takeFocus(0, param1)) {
-              var4 = (UiWidget) (var3.b(8922));
+              var4 = (UiWidget) (var3.nextBackward(8922));
               continue;
             }
             break;
@@ -551,21 +551,21 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException var8 = null;
         UiWidget var9 = null;
         int var10 = 0;
-        qj var11 = null;
+        IntrusiveDequeIterator var11 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         var10 = Chess.field_G;
         try {
-          var11 = new qj(this.field_I);
+          var11 = new IntrusiveDequeIterator(this.field_I);
           var9 = (UiWidget) (var11.c(-20229));
           while (var9 != null) {
             if (var9.isLinked(20478)) {
               if (var9.pointerPressed(param0, param1, param2, (byte) 88, param4, param5 + this.field_r, this.field_u + param6)) {
                 return true;
               }
-              var9 = (UiWidget) (var11.b(8922));
+              var9 = (UiWidget) (var11.nextBackward(8922));
               continue;
             }
             break;
@@ -594,7 +594,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var6 = 0;
         int var7 = 0;
         UiWidget var8 = null;
-        qj var9 = null;
+        IntrusiveDequeIterator var9 = null;
         boolean stackIn_17_0 = false;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
@@ -602,7 +602,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var7 = Chess.field_G;
         try {
-          var9 = new qj(this.field_I);
+          var9 = new IntrusiveDequeIterator(this.field_I);
           var8 = (UiWidget) (var9.c(-20229));
           while (var8 != null) {
             if (var8.isLinked(param2 + 20479)) {
@@ -610,7 +610,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 var8.handleKey(param0, param1, -1, param3)) {
                 return true;
               }
-              var8 = (UiWidget) (var9.b(8922));
+              var8 = (UiWidget) (var9.nextBackward(8922));
               continue;
             }
             break;

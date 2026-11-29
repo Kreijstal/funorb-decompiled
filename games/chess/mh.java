@@ -34,16 +34,16 @@ final class mh {
         if (!(sg.field_d <= 2)) {
           sg.field_d = 2;
         }
-        v.field_d = 3 & param1;
+        WeightedLruCache.field_d = 3 & param1;
         if (2 >= GuestPlayConfirmationForm.field_Q) {
-          if (!(v.field_d <= param0)) {
-            v.field_d = 2;
+          if (!(WeightedLruCache.field_d <= param0)) {
+            WeightedLruCache.field_d = 2;
           }
           return;
         }
         GuestPlayConfirmationForm.field_Q = 2;
-        if (!(v.field_d <= param0)) {
-          v.field_d = 2;
+        if (!(WeightedLruCache.field_d <= param0)) {
+          WeightedLruCache.field_d = 2;
         }
     }
 

@@ -80,7 +80,7 @@ final class ie {
         }
     }
 
-    final static sa a(String param0, byte param1) {
+    final static sa validateEmailDomainLabel(String param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;

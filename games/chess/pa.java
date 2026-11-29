@@ -53,14 +53,14 @@ final class pa extends IntrusiveNode {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          fl var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           byte[][] var21 = null;
           int var13Lifetime1;
           var14 = Chess.field_G;
           try {
-            var18 = new fl();
+            var18 = new ReflectionCheckRequest();
             var18.field_l = param2.readUnsignedByte(-82);
             var18.field_t = param2.readInt((byte) -102);
             var18.field_v = new int[var18.field_l];

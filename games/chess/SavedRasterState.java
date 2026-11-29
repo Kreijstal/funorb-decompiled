@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class h extends IntrusiveNode {
+final class SavedRasterState extends IntrusiveNode {
     static String field_m;
     int field_p;
     int field_o;
@@ -13,7 +13,7 @@ final class h extends IntrusiveNode {
     static PcmStreamMixer field_s;
     int field_r;
 
-    final void a(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7) {
+    final void captureRasterState(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7) {
         this.field_l = param5;
         this.field_j = param0;
         this.field_k = param6;
@@ -35,7 +35,7 @@ final class h extends IntrusiveNode {
         field_s = null;
         if (param0 != 1187598372) {
           int[] var2 = (int[]) null;
-          h.a((byte[]) null, -55, 110, (int[]) null, 44);
+          SavedRasterState.groupMeshFacesByPriority((byte[]) null, -55, 110, (int[]) null, 44);
         }
     }
 
@@ -62,7 +62,7 @@ final class h extends IntrusiveNode {
         }
     }
 
-    final static void a(byte[] param0, int param1, int param2, int[] param3, int param4) {
+    final static void groupMeshFacesByPriority(byte[] param0, int param1, int param2, int[] param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -83,7 +83,7 @@ final class h extends IntrusiveNode {
           while (true) {
             if (var5_int >= FullscreenStatusDialog.field_eb.length) {
               if (param2 != 1187598372) {
-                h.a(104);
+                SavedRasterState.a(104);
               }
               return;
             }
@@ -125,7 +125,7 @@ final class h extends IntrusiveNode {
         }
     }
 
-    h() {
+    SavedRasterState() {
     }
 
     static {

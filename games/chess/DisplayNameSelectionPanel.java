@@ -502,7 +502,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               var12.field_N = var19 - var12.field_pb;
             }
             if (var13 != 0) {
-              param1.field_Kb.a(true, (LobbyWidget) (var11), 2, var12);
+              param1.field_Kb.positionWidgetBelow(true, (LobbyWidget) (var11), 2, var12);
             }
             if (var12.field_L != 0 &&
               !var12.isOutsidePlayerList(param0 ^ 21486)) {

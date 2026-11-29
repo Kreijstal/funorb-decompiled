@@ -212,9 +212,9 @@ final class MusicPatchPcmStream extends PcmStream {
     final static LobbyPlayerRow a(int param0, long param1) {
         if (param0 != 134217727) {
           field_o = (String) null;
-          return (LobbyPlayerRow) (cm.field_v.get(param1, 3000));
+          return (LobbyPlayerRow) (CacheEntry.field_v.get(param1, 3000));
         }
-        return (LobbyPlayerRow) (cm.field_v.get(param1, 3000));
+        return (LobbyPlayerRow) (CacheEntry.field_v.get(param1, 3000));
     }
 
     final static void a(byte param0, boolean param1) {
@@ -266,10 +266,10 @@ final class MusicPatchPcmStream extends PcmStream {
           stackIn_5_2 = 14;
           stackIn_5_3 = 11;
           stackIn_5_4 = param1;
-          stackIn_5_5 = fl.field_p;
+          stackIn_5_5 = ReflectionCheckRequest.field_p;
           stackIn_5_6 = 13;
           stackIn_5_7 = 0;
-          stackIn_6_8 = (50 >= fl.field_n) ? false : true;
+          stackIn_6_8 = (50 >= ReflectionCheckRequest.field_n) ? false : true;
           stackIn_9_9 = var2;
           stackIn_9_10 = true;
           stackIn_11_11 = (ArchiveSourceManager.field_i) || (DefaultTextWidgetRenderer.field_h);
@@ -282,10 +282,10 @@ final class MusicPatchPcmStream extends PcmStream {
             stackIn_36_2 = 14;
             stackIn_36_3 = 11;
             stackIn_36_4 = param1;
-            stackIn_36_5 = fl.field_p;
+            stackIn_36_5 = ReflectionCheckRequest.field_p;
             stackIn_36_6 = 13;
             stackIn_36_7 = 0;
-            stackIn_37_8 = (50 >= fl.field_n) ? false : true;
+            stackIn_37_8 = (50 >= ReflectionCheckRequest.field_n) ? false : true;
             stackIn_40_9 = var2;
             stackIn_40_10 = true;
             stackIn_42_11 = (ArchiveSourceManager.field_i) || (DefaultTextWidgetRenderer.field_h);
@@ -307,10 +307,10 @@ final class MusicPatchPcmStream extends PcmStream {
           stackIn_21_2 = 14;
           stackIn_21_3 = 11;
           stackIn_21_4 = param1;
-          stackIn_21_5 = fl.field_p;
+          stackIn_21_5 = ReflectionCheckRequest.field_p;
           stackIn_21_6 = 13;
           stackIn_21_7 = 0;
-          stackIn_22_8 = (50 >= fl.field_n) ? false : true;
+          stackIn_22_8 = (50 >= ReflectionCheckRequest.field_n) ? false : true;
           stackIn_25_9 = var2;
           stackIn_25_10 = true;
           stackIn_27_11 = (ArchiveSourceManager.field_i) || (DefaultTextWidgetRenderer.field_h);

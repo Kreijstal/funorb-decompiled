@@ -5,7 +5,7 @@ final class gl {
     static MusicTrack field_b;
     static String field_a;
 
-    final static String[] a(byte param0, char param1, String param2) {
+    final static String[] splitOnCharacter(byte param0, char param1, String param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -24,7 +24,7 @@ final class gl {
         var9 = Chess.field_G;
         try {
           var10 = (CharSequence) ((Object) param2);
-          var3_int = sg.a(var10, (byte) 124, param1);
+          var3_int = sg.countCharacterOccurrences(var10, (byte) 124, param1);
           var4 = new String[var3_int + 1];
           var5 = 0;
           var6 = 0;

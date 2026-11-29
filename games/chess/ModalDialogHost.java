@@ -14,19 +14,19 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     static boolean field_V;
 
     final ModalDialog getTopOpenDialog(int param0) {
-        qj var2;
+        IntrusiveDequeIterator var2;
         ModalDialog var3;
         int var4;
         int var5;
         var5 = Chess.field_G;
-        var2 = new qj(this.field_N);
+        var2 = new IntrusiveDequeIterator(this.field_N);
         var3 = (ModalDialog) (var2.c(-20229));
         var4 = 115 / ((param0 + 77) / 42);
         while (var3 != null) {
           if (var3.field_P) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.b(8922));
+          var3 = (ModalDialog) (var2.nextBackward(8922));
         }
         return null;
     }
@@ -36,7 +36,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (this.field_n != null) {
           this.field_n.paintWidget((byte) 66, param3, param0, true, (UiWidget) (this));
         }
-        qj var5 = new qj(this.field_N);
+        IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_N);
         if (param2 >= -80) {
           this.getFocusedChild(55);
         }
@@ -49,14 +49,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void closeAllDialogs(int param0) {
         int var4 = Chess.field_G;
-        qj var2 = new qj(this.field_N);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_N);
         if (param0 != 0) {
           this.getFocusedChild(-52);
         }
         ModalDialog var3 = (ModalDialog) (var2.c(-20229));
         while (var3 != null) {
           var3.field_P = false;
-          var3 = (ModalDialog) (var2.b(8922));
+          var3 = (ModalDialog) (var2.nextBackward(8922));
         }
         this.field_M = null;
     }
@@ -80,13 +80,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void snapAndPruneDialogs(int param0) {
         int var4 = Chess.field_G;
-        qj var2 = new qj(this.field_N);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_N);
         ModalDialog var3 = (ModalDialog) (var2.c(-20229));
         while (var3 != null) {
           if (var3.snapDialogAnimation(param0 - 10812)) {
             var3.unlink(-2193);
           }
-          var3 = (ModalDialog) (var2.b(8922));
+          var3 = (ModalDialog) (var2.nextBackward(8922));
         }
         if (param0 != 10907) {
           this.closeAllDialogs(35);
@@ -99,11 +99,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final UiWidget getFocusedChild(int param0) {
-        qj var2;
+        IntrusiveDequeIterator var2;
         ModalDialog var3;
         int var4;
         var4 = Chess.field_G;
-        var2 = new qj(this.field_N);
+        var2 = new IntrusiveDequeIterator(this.field_N);
         var3 = (ModalDialog) (var2.c(-20229));
         if (param0 != 0) {
           return (UiWidget) null;
@@ -112,7 +112,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.field_P) {
             return var3.getFocusedChild((byte) 19);
           }
-          var3 = (ModalDialog) (var2.b(param0 ^ 8922));
+          var3 = (ModalDialog) (var2.nextBackward(param0 ^ 8922));
         }
         return null;
     }
@@ -120,13 +120,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     final void advanceDialogs(byte param0) {
         int var5 = Chess.field_G;
         int var3 = -125 / ((-55 - param0) / 55);
-        qj var2 = new qj(this.field_N);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_N);
         ModalDialog var4 = (ModalDialog) (var2.c(-20229));
         while (var4 != null) {
           if (var4.advanceDialogAnimation((byte) -73)) {
             var4.unlink(-2193);
           }
-          var4 = (ModalDialog) (var2.b(8922));
+          var4 = (ModalDialog) (var2.nextBackward(8922));
         }
         this.field_M = (UiWidget) ((Object) this.getTopOpenDialog(-122));
     }

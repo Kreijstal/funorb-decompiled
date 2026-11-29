@@ -94,22 +94,22 @@ final class CachedArchiveSource extends ArchiveProvider {
           AccountNameAvailabilityValidator.field_m = new LobbyWidget(0L, param3);
           DropTargetWidgetContainer.field_N = new LobbyWidget(0L, param6);
           if (param9) {
-            CachedArchiveSource.a((String) null, (String) null, (ResourceArchive) null, -40);
+            CachedArchiveSource.formatArchiveLoadingProgress((String) null, (String) null, (ResourceArchive) null, -40);
           }
           AccountNameAvailabilityValidator.field_m.addChildWidget((byte) 125, DropTargetWidgetContainer.field_N);
           var17 = new LobbyWidget(0L, (LobbyWidget) null);
           var17.field_I = new IntrusiveDeque();
           ChessAchievementSubmission.field_j = new ScrollableLobbyPanel(0L, var17, param1, param4);
           DropTargetWidgetContainer.field_N.addChildWidget((byte) 123, ChessAchievementSubmission.field_j);
-          qj.field_e = new LobbyWidget(0L, param2);
-          DropTargetWidgetContainer.field_N.addChildWidget((byte) 126, qj.field_e);
+          IntrusiveDequeIterator.field_e = new LobbyWidget(0L, param2);
+          DropTargetWidgetContainer.field_N.addChildWidget((byte) 126, IntrusiveDequeIterator.field_e);
           BoundedRandomAccessFile.field_f = new LobbyWidget(0L, param5);
           BoundedRandomAccessFile.field_f.field_xb = sc.field_a;
-          qj.field_e.addChildWidget((byte) 125, BoundedRandomAccessFile.field_f);
-          qj.field_e.h(0);
+          IntrusiveDequeIterator.field_e.addChildWidget((byte) 125, BoundedRandomAccessFile.field_f);
+          IntrusiveDequeIterator.field_e.h(0);
           uc.field_c = new LobbyWidget(0L, (LobbyWidget) null);
           uc.field_c.field_Ab = var16;
-          qj.field_e.addChildWidget((byte) 124, uc.field_c);
+          IntrusiveDequeIterator.field_e.addChildWidget((byte) 124, uc.field_c);
           NameSuggestionsPanel.field_K = new LobbyWidget[5];
           ig.field_i = new LobbyWidget[5];
           UiWidget.field_l = new LobbyWidget[5];
@@ -363,14 +363,14 @@ final class CachedArchiveSource extends ArchiveProvider {
                 wg.field_B = var9;
                 if (var13 != 0) {
                   tk.a(50, lg.a((byte) -122));
-                  uc.field_b = new Boolean(fi.a(param5 + 68, tk.field_h));
+                  uc.field_b = new Boolean(fi.readBooleanByte(param5 + 68, tk.field_h));
                   tk.field_h.position = 0;
                   sa.field_b = new String[-100 + var9];
                   tb.field_f = vf.field_a;
                 }
               } else {
                 tk.a(50, lg.a((byte) -122));
-                uc.field_b = new Boolean(fi.a(param5 + 68, tk.field_h));
+                uc.field_b = new Boolean(fi.readBooleanByte(param5 + 68, tk.field_h));
                 tk.field_h.position = 0;
                 if (var13 != 0) {
                   sa.field_b = new String[-100 + var9];
@@ -709,7 +709,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static String a(String param0, String param1, ResourceArchive param2, int param3) {
+    final static String formatArchiveLoadingProgress(String param0, String param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         String stackIn_4_0 = null;

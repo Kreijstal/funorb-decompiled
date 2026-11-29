@@ -280,7 +280,7 @@ final class IntrusiveDeque {
         }
         fd.restoreRasterTargetFromStack(28773);
         if (sl.field_a >= 150) {
-          v.field_i.drawWithOpacity(15 + var3, var4 + 10, var5);
+          WeightedLruCache.field_i.drawWithOpacity(15 + var3, var4 + 10, var5);
         } else {
           gf.field_f.drawHalfSize(var3, var4);
         }

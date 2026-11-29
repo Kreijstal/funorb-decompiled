@@ -53,7 +53,7 @@ final class NineSlicePanelSprites {
 
     final void drawNineSlicePanelFrame(int param0, int param1, int param2, boolean param3, int param4) {
         try {
-          LogoMeshData.a(param4, this.field_a, param1, param0, 24599, param2);
+          LogoMeshData.drawNineSliceFrame(param4, this.field_a, param1, param0, 24599, param2);
           if (!param3) {
             field_c = (String) null;
           }
@@ -94,7 +94,7 @@ final class NineSlicePanelSprites {
             !jd.b((byte) 75)) {
             boolean decompiledSharedTail0 = !(RichTextLayout.a(PasswordLoginCredentials.field_f, 75));
             if (!decompiledSharedTail0) {
-              var2 = MatchingFieldValidator.substituteIndexedPlaceholders(el.field_x, new String[]{FullscreenNoticeType.field_c}, (byte) -57);
+              var2 = MatchingFieldValidator.substituteIndexedPlaceholders(StrongCacheEntry.field_x, new String[]{FullscreenNoticeType.field_c}, (byte) -57);
               decompiledSharedTail0 = (var10 != 0);
             }
             if (decompiledSharedTail0) {
@@ -106,7 +106,7 @@ final class NineSlicePanelSprites {
             }
           }
           if (var2 == null &&
-            !fl.field_j &&
+            !ReflectionCheckRequest.field_j &&
             ChessAchievementSubmission.field_l == null) {
             var2 = SecondaryNodeHashTable.field_e;
           }
@@ -135,7 +135,7 @@ final class NineSlicePanelSprites {
                   var4 = "[" + DirectByteStorage.field_c + "] ";
                 }
                 if (pd.field_Rb != null) {
-                  if (!qj.field_d ||
+                  if (!IntrusiveDequeIterator.field_d ||
                     DraggableWidgetContainer.field_P == null) {
                     var4 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{pd.field_Rb.field_Gb}, (byte) -112) + "] ";
                     if (var10 != 0) {
@@ -274,7 +274,7 @@ final class NineSlicePanelSprites {
             if (var10 == 0) {
               if (stackIn_33_0 <= stackIn_33_1) {
                 if (~nj.field_u.field_h == ~var4) {
-                  var5 = cm.field_w;
+                  var5 = CacheEntry.field_w;
                 } else {
                   var5 = ni.field_d;
                 }

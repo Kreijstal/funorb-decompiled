@@ -112,11 +112,11 @@ final class jd {
           }
           return ChessBoardState.field_a;
         }
-        if (!fl.field_m.ensureIndexLoaded((byte) 121)) {
+        if (!ReflectionCheckRequest.field_m.ensureIndexLoaded((byte) 121)) {
           return NetworkGameClient.field_o;
         }
-        if (!fl.field_m.tryLoadGroupByName("commonui", 100)) {
-          return ResizableModalDialog.field_V + " - " + fl.field_m.getGroupLoadPercentByName("commonui", 0) + "%";
+        if (!ReflectionCheckRequest.field_m.tryLoadGroupByName("commonui", 100)) {
+          return ResizableModalDialog.field_V + " - " + ReflectionCheckRequest.field_m.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!Chess.field_B.ensureIndexLoaded((byte) 119)) {
           return HuffmanCodec.field_d;

@@ -7,10 +7,10 @@ abstract class ArchiveNetworkClient {
     static int field_q;
     static String field_j;
     static String field_i;
-    ad field_o;
-    ad field_e;
-    ad field_f;
-    ad field_p;
+    DualLinkDeque field_o;
+    DualLinkDeque field_e;
+    DualLinkDeque field_f;
+    DualLinkDeque field_p;
     int field_m;
     PacketBuffer field_l;
     long field_d;
@@ -29,7 +29,7 @@ abstract class ArchiveNetworkClient {
 
     final int getPrefetchRequestCount(int param0) {
         if (param0 != -3151) {
-          this.field_p = (ad) null;
+          this.field_p = (DualLinkDeque) null;
         }
         return this.field_f.c(-19099) + this.field_p.c(-19099);
     }
@@ -100,10 +100,10 @@ abstract class ArchiveNetworkClient {
           ClientContextException.field_b = param12;
           ConfirmedEmailAvailabilityValidator.field_m = param8;
           mk.field_c = param1;
-          sh.field_b = ao.a(param5, "gameprivacy", param2 + 2993, "lobby");
-          ad.field_c = ao.a(param5, "ratedgame", 2993, "lobby");
-          sa.field_c = ao.a(param5, "opentome", 2993, "lobby");
-          gi.field_c = ao.a(param5, "allowspectators", param2 + 2993, "lobby");
+          sh.field_b = ao.loadSpriteFramesByName(param5, "gameprivacy", param2 + 2993, "lobby");
+          DualLinkDeque.field_c = ao.loadSpriteFramesByName(param5, "ratedgame", 2993, "lobby");
+          sa.field_c = ao.loadSpriteFramesByName(param5, "opentome", 2993, "lobby");
+          gi.field_c = ao.loadSpriteFramesByName(param5, "allowspectators", param2 + 2993, "lobby");
           gf.field_a = new String[5];
           gf.field_a[4] = be.field_g;
           gf.field_a[1] = jh.field_c;
@@ -119,7 +119,7 @@ abstract class ArchiveNetworkClient {
             ArrayWidgetContainer.field_G.addChildWidget((byte) 127, ChessBoardState.field_c);
           }
           ArrayWidgetContainer.field_G.addChildWidget((byte) 123, ib.field_c);
-          ib.field_c.field_Jb.a(EditableTextField.field_P, -2147483648);
+          ib.field_c.field_Jb.inheritDefinedStyleProperties(EditableTextField.field_P, -2147483648);
           ib.field_c.field_Jb.field_cb = 1;
           var23 = ib.field_c.field_Jb;
           var24 = var23;
@@ -131,7 +131,7 @@ abstract class ArchiveNetworkClient {
           oh.field_a = new LobbyWidget(0L, DefaultTextWidgetRenderer.field_d);
           ue.field_d = new LobbyWidget(0L, bo.field_e, ByteArrayPoolSupport.field_b);
           in.field_b = new LobbyWidget(0L, DialogMessagePane.field_M, ChessScreenTransitionSupport.field_a);
-          ca.field_g = new LobbyWidget(0L, DialogMessagePane.field_M, qj.field_h);
+          ca.field_g = new LobbyWidget(0L, DialogMessagePane.field_M, IntrusiveDequeIterator.field_h);
           NanoFrameTimer.field_l = new LobbyWidget(0L, DialogMessagePane.field_M, uj.field_l);
           lg.field_c = new LobbyWidget(0L, DialogMessagePane.field_M, vh.field_d);
           vk.field_i = new LobbyWidget(0L, DualLinkNode.field_j, RegistrationAgreementPane.field_R);
@@ -176,7 +176,7 @@ abstract class ArchiveNetworkClient {
           la.field_c.addChildWidget((byte) 127, AgeValidator.field_o);
           la.field_c.addChildWidget((byte) 123, MenuSelectionInput.field_i);
           ao.field_b = new LobbyWidget(0L, FrameTimer.field_b);
-          ao.field_b.a(EditableTextField.field_P, -2147483648);
+          ao.field_b.inheritDefinedStyleProperties(EditableTextField.field_P, -2147483648);
           var16 = ao.field_b;
           ao.field_b.field_cb = 1;
           var16.field_fb = 1;
@@ -266,7 +266,7 @@ abstract class ArchiveNetworkClient {
           uj.field_j = new LobbyWidget(0L, nj.field_x);
           ChessScreenController.field_g = new LobbyWidget(0L, nj.field_x);
           tn.field_j = new LobbyWidget(0L, ic.field_c);
-          tn.field_j.a(EditableTextField.field_P, -2147483648);
+          tn.field_j.inheritDefinedStyleProperties(EditableTextField.field_P, -2147483648);
           var17 = tn.field_j;
           tn.field_j.field_cb = 1;
           var17.field_fb = 1;
@@ -552,21 +552,21 @@ abstract class ArchiveNetworkClient {
           if (!(this.getPrefetchRequestCount(-3151) < 20)) {
             throw new RuntimeException();
           }
-          this.field_f.a(0, var8);
+          this.field_f.addLast(0, var8);
         } else {
           if (this.getPriorityRequestCount(14562) >= 20) {
             throw new RuntimeException();
           }
-          this.field_o.a(0, var8);
+          this.field_o.addLast(0, var8);
         }
         return var8;
     }
 
     ArchiveNetworkClient() {
-        this.field_o = new ad();
-        this.field_e = new ad();
-        this.field_f = new ad();
-        this.field_p = new ad();
+        this.field_o = new DualLinkDeque();
+        this.field_e = new DualLinkDeque();
+        this.field_f = new DualLinkDeque();
+        this.field_p = new DualLinkDeque();
         this.field_l = new PacketBuffer(6);
         this.field_k = (byte) 0;
         this.field_g = 0;

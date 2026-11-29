@@ -82,7 +82,7 @@ final class sj implements WidgetRenderer {
           ChessMatchStatsSubmission var2 = (ChessMatchStatsSubmission) null;
           sj.a(50, 74, (ChessMatchStatsSubmission) null);
         }
-        return fl.c((byte) 70);
+        return ReflectionCheckRequest.c((byte) 70);
     }
 
     public static void clearStaticReferences(boolean param0) {

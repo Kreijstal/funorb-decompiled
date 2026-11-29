@@ -3,20 +3,20 @@
  */
 final class nj extends DefaultTextWidgetRenderer {
     static hg field_v;
-    private ai field_s;
+    private WidgetAppearance field_s;
     static int field_t;
-    private ai[] field_y;
+    private WidgetAppearance[] field_y;
     static StandardContentDialog field_w;
     static MenuSelectionInput field_u;
     static String field_z;
     static LobbyWidget field_x;
 
-    final void a(RgbSprite param0, int param1) {
+    final void setIconForAllStates(RgbSprite param0, int param1) {
         int var4 = 0;
-        ai[] var3 = null;
-        ai var5 = null;
+        WidgetAppearance[] var3 = null;
+        WidgetAppearance var5 = null;
         int var6 = 0;
-        ai[] var7 = null;
+        WidgetAppearance[] var7 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -57,13 +57,13 @@ final class nj extends DefaultTextWidgetRenderer {
         String stackIn_31_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        ai var7 = null;
-        ai var9 = null;
+        WidgetAppearance var7 = null;
+        WidgetAppearance var9 = null;
         InteractiveWidget var10 = null;
-        ai var11 = null;
-        ai var12 = null;
-        ai var13 = null;
-        ai var14 = null;
+        WidgetAppearance var11 = null;
+        WidgetAppearance var12 = null;
+        WidgetAppearance var13 = null;
+        WidgetAppearance var14 = null;
         try {
           if (param4 instanceof InteractiveWidget) {
             stackIn_3_0 = (UiWidget) (param4);
@@ -166,11 +166,11 @@ final class nj extends DefaultTextWidgetRenderer {
     }
 
     public nj() {
-        this.field_y = new ai[6];
-        this.field_s = new ai();
-        ai dupTemp$0 = new ai();
+        this.field_y = new WidgetAppearance[6];
+        this.field_s = new WidgetAppearance();
+        WidgetAppearance dupTemp$0 = new WidgetAppearance();
         this.field_y[0] = dupTemp$0;
-        ai var1 = dupTemp$0;
+        WidgetAppearance var1 = dupTemp$0;
         var1.a((byte) 102);
     }
 
@@ -206,12 +206,12 @@ final class nj extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(byte param0, RgbSprite[] param1) {
+    final void setFrameSpritesForAllStates(byte param0, RgbSprite[] param1) {
         int var4 = 0;
-        ai[] var3 = null;
-        ai var5 = null;
+        WidgetAppearance[] var3 = null;
+        WidgetAppearance var5 = null;
         int var6 = 0;
-        ai[] var7 = null;
+        WidgetAppearance[] var7 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -337,7 +337,7 @@ final class nj extends DefaultTextWidgetRenderer {
         }
         try {
           if (this.field_y[var4_int] == null) {
-            this.field_y[var4_int] = new ai();
+            this.field_y[var4_int] = new WidgetAppearance();
           }
           this.field_y[param1].field_e = param2;
         } catch (RuntimeException runtimeException) {
@@ -347,19 +347,19 @@ final class nj extends DefaultTextWidgetRenderer {
 
     private final void a(boolean param0, byte param1, nj param2) {
         int var4_int = 0;
-        ai dupTemp$0 = null;
-        ai stackIn_10_0 = null;
-        ai stackIn_11_1 = null;
+        WidgetAppearance dupTemp$0 = null;
+        WidgetAppearance stackIn_10_0 = null;
+        WidgetAppearance stackIn_11_1 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        ai var5 = null;
-        ai var6 = null;
+        WidgetAppearance var5 = null;
+        WidgetAppearance var6 = null;
         int var7 = 0;
-        ai var6Lifetime1;
-        ai var6Lifetime2;
+        WidgetAppearance var6Lifetime1;
+        WidgetAppearance var6Lifetime2;
         var7 = Chess.field_G;
         try {
           super.copyStyleTo(param2, -1053);
@@ -380,11 +380,11 @@ final class nj extends DefaultTextWidgetRenderer {
               if (var6Lifetime2 != null) {
                 stackIn_11_1 = var6Lifetime2;
               } else {
-                dupTemp$0 = new ai();
+                dupTemp$0 = new WidgetAppearance();
                 param2.field_y[var4_int] = dupTemp$0;
                 stackIn_11_1 = dupTemp$0;
               }
-              ((ai) (Object) stackIn_10_0).a(stackIn_11_1, (byte) -103);
+              ((WidgetAppearance) (Object) stackIn_10_0).copyStyleTo(stackIn_11_1, (byte) -103);
             } else {
               param2.field_y[var4_int] = null;
             }
@@ -404,15 +404,15 @@ final class nj extends DefaultTextWidgetRenderer {
         }
     }
 
-    final ai a(int param0, int param1) {
-        ai dupTemp$0 = null;
+    final WidgetAppearance a(int param0, int param1) {
+        WidgetAppearance dupTemp$0 = null;
         if (param0 > 59) {
-          dupTemp$0 = new ai();
+          dupTemp$0 = new WidgetAppearance();
           this.field_y[param1] = dupTemp$0;
           return dupTemp$0;
         }
         field_u = (MenuSelectionInput) null;
-        ai dupTemp$1 = new ai();
+        WidgetAppearance dupTemp$1 = new WidgetAppearance();
         this.field_y[param1] = dupTemp$1;
         return dupTemp$1;
     }

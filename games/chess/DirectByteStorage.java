@@ -52,11 +52,11 @@ final class DirectByteStorage extends ByteStorage {
           hb.field_a.addChildWidget((byte) 123, MusicPatch.field_t);
           hb.field_a.addChildWidget((byte) 125, ValidationStatusWidget.field_bb);
           hb.field_a.addChildWidget((byte) 127, SecondaryNodeHashTable.field_h);
-          ValidationStatusWidget.field_bb.field_Kb.field_Jb.a(EditableTextField.field_P, param1 + 2147483647);
+          ValidationStatusWidget.field_bb.field_Kb.field_Jb.inheritDefinedStyleProperties(EditableTextField.field_P, param1 + 2147483647);
           var2 = ValidationStatusWidget.field_bb.field_Kb.field_Jb;
           ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_cb = 1;
           var2.field_fb = 1;
-          fg.field_d.field_Kb.field_Jb.a(EditableTextField.field_P, -2147483648);
+          fg.field_d.field_Kb.field_Jb.inheritDefinedStyleProperties(EditableTextField.field_P, -2147483648);
           var3 = fg.field_d.field_Kb.field_Jb;
           fg.field_d.field_Kb.field_Jb.field_cb = 1;
           var3.field_fb = 1;
@@ -166,7 +166,7 @@ final class DirectByteStorage extends ByteStorage {
         try {
           var5_int = ByteArrayPoolSupport.bitLength(-116, 3 * (-param3 + param1));
           var6 = 3 * param3;
-          ki.a(0);
+          ki.clearMeshFaceBucketCounts(0);
           var7 = var5_int - 10;
           if (param0.field_j > 0 &&
             null != param0.field_y) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class cm extends DualLinkNode {
+abstract class CacheEntry extends DualLinkNode {
     static int field_w;
     int field_q;
     static FullscreenNoticeType field_t;
@@ -10,9 +10,9 @@ abstract class cm extends DualLinkNode {
     static IndexedSprite field_s;
     static SecondaryNodeHashTable field_v;
 
-    abstract boolean g(int param0);
+    abstract boolean isSoftReference(int param0);
 
-    abstract Object f(int param0);
+    abstract Object getValue(int param0);
 
     final static void d(byte param0) {
         int var1 = 0;
@@ -26,7 +26,7 @@ abstract class cm extends DualLinkNode {
         var1Lifetime1 = 4 % ((-52 - param0) / 51);
     }
 
-    cm(int param0) {
+    CacheEntry(int param0) {
         this.field_q = param0;
     }
 
@@ -35,7 +35,7 @@ abstract class cm extends DualLinkNode {
         field_t = null;
         field_v = null;
         if (param0) {
-          cm.clearStaticReferences(false);
+          CacheEntry.clearStaticReferences(false);
           field_r = null;
           return;
         }

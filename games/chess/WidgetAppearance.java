@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ai {
+final class WidgetAppearance {
     RgbSprite field_k;
     private boolean field_i;
     private int field_d;
@@ -28,7 +28,7 @@ final class ai {
         Object var23 = null;
         if (me.field_a == null) {
           if (param1 != 3) {
-            ai.encodeCp1252Character((byte) 43, '�');
+            WidgetAppearance.encodeCp1252Character((byte) 43, '�');
             return;
           }
           return;
@@ -38,16 +38,16 @@ final class ai {
           if (param1 == 3) {
             return;
           }
-          ai.encodeCp1252Character((byte) 43, '�');
+          WidgetAppearance.encodeCp1252Character((byte) 43, '�');
           return;
         }
         if (var3 == 2 &&
           null != me.field_a.field_db) {
           if (me.field_a.field_db.equals("")) {
-            pk.field_b = -1;
+            MatchPointerControl.field_b = -1;
             me.field_a = null;
             if (param1 != 3) {
-              ai.encodeCp1252Character((byte) 43, '�');
+              WidgetAppearance.encodeCp1252Character((byte) 43, '�');
               return;
             }
             return;
@@ -56,37 +56,37 @@ final class ai {
             var4 = me.field_a.field_db;
           } else {
             var31 = (CharSequence) ((Object) me.field_a.field_db);
-            var4 = ad.a(var31, -2);
+            var4 = DualLinkDeque.a(var31, -2);
           }
           var5 = null;
-          if (pk.field_b == 0) {
+          if (MatchPointerControl.field_b == 0) {
             var5 = hf.a(param2, 79, var4);
           }
-          if (pk.field_b == 1) {
+          if (MatchPointerControl.field_b == 1) {
             var5 = ArchiveRequest.removeFriendByName(param2, param1 + 21247, var4);
           }
-          if (pk.field_b == 2) {
+          if (MatchPointerControl.field_b == 2) {
             var5 = FullscreenFocusCanvas.a(param2, var4, (byte) 64);
           }
-          if (3 == pk.field_b) {
+          if (3 == MatchPointerControl.field_b) {
             var5 = MenuSelectionInput.removeIgnoredPlayer(var4, param2, var4, -1);
           }
           if (var5 != null) {
             String var6 = (String) null;
             BufferedRandomAccessFile.a(var4, (String) null, 2, 0, (String) (var5), false);
-            pk.field_b = -1;
+            MatchPointerControl.field_b = -1;
             me.field_a = null;
             if (param1 != 3) {
-              ai.encodeCp1252Character((byte) 43, '�');
+              WidgetAppearance.encodeCp1252Character((byte) 43, '�');
               return;
             }
             return;
           }
         }
-        pk.field_b = -1;
+        MatchPointerControl.field_b = -1;
         me.field_a = null;
         if (param1 != 3) {
-          ai.encodeCp1252Character((byte) 43, '�');
+          WidgetAppearance.encodeCp1252Character((byte) 43, '�');
           return;
         }
     }
@@ -396,9 +396,9 @@ final class ai {
         return (byte) var2;
     }
 
-    final ai a(byte param0, RgbSprite[] param1) {
+    final WidgetAppearance setFrameSprites(byte param0, RgbSprite[] param1) {
         RuntimeException var3 = null;
-        ai stackIn_2_0 = null;
+        WidgetAppearance stackIn_2_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -408,7 +408,7 @@ final class ai {
           if (param0 >= 72) {
             return this;
           }
-          stackIn_2_0 = (ai) null;
+          stackIn_2_0 = (WidgetAppearance) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -424,23 +424,23 @@ final class ai {
         }
     }
 
-    final ai a(byte param0, boolean param1) {
+    final WidgetAppearance a(byte param0, boolean param1) {
         if (param0 >= -36) {
-          return (ai) null;
+          return (WidgetAppearance) null;
         }
         this.field_i = param1 ? true : false;
         return this;
     }
 
-    final ai a(int param0, int param1) {
+    final WidgetAppearance setHorizontalContentOffset(int param0, int param1) {
         if (param1 != 26631) {
-          return (ai) null;
+          return (WidgetAppearance) null;
         }
         this.field_g = param0;
         return this;
     }
 
-    final void a(UiWidget param0, ai param1, int param2, int param3, nj param4, int param5) {
+    final void a(UiWidget param0, WidgetAppearance param1, int param2, int param3, nj param4, int param5) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -471,7 +471,7 @@ final class ai {
             param1.field_g = this.field_g;
           }
           if (param3 != -22160) {
-            this.a(16, -69);
+            this.setHorizontalContentOffset(16, -69);
           }
           if (this.field_c != -2147483648) {
             param1.field_c = this.field_c;
@@ -506,18 +506,18 @@ final class ai {
         }
     }
 
-    final ai a(byte param0, int param1) {
+    final WidgetAppearance a(byte param0, int param1) {
         if (param0 == -128) {
           this.field_c = param1;
           return this;
         }
         RgbSprite[] var4 = (RgbSprite[]) null;
-        this.a((byte) 114, (RgbSprite[]) null);
+        this.setFrameSprites((byte) 114, (RgbSprite[]) null);
         this.field_c = param1;
         return this;
     }
 
-    final void a(ai param0, byte param1) {
+    final void copyStyleTo(WidgetAppearance param0, byte param1) {
         try {
           param0.field_d = this.field_d;
           param0.field_b = this.field_b;
@@ -535,7 +535,7 @@ final class ai {
         }
     }
 
-    final ai a(int param0, byte param1) {
+    final WidgetAppearance a(int param0, byte param1) {
         this.field_b = param0;
         if (param1 >= -31) {
           this.field_f = -126;
@@ -554,7 +554,7 @@ final class ai {
         field_h = null;
     }
 
-    final static RgbSprite[] a(int param0, String param1, String param2, ResourceArchive param3) {
+    final static RgbSprite[] loadTrimmedNineSliceFramesByName(int param0, String param1, String param2, ResourceArchive param3) {
         RgbSprite[] var4 = null;
         RuntimeException var4_ref = null;
         RgbSprite[] var5 = null;
@@ -568,7 +568,7 @@ final class ai {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var5 = ao.a(param3, param1, param0 ^ 24985, param2);
+          var5 = ao.loadSpriteFramesByName(param3, param1, param0 ^ 24985, param2);
           var4 = var5;
           if (param0 != 27176) {
             field_j = -12;
@@ -622,7 +622,7 @@ final class ai {
         this.field_e = null;
     }
 
-    final ai a(int param0, boolean param1) {
+    final WidgetAppearance a(int param0, boolean param1) {
         this.field_f = param0;
         if (param1) {
           this.field_g = 24;
@@ -658,7 +658,7 @@ final class ai {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          LogoMeshData.a(param4 + param3.field_r, this.field_e, param3.field_y, param0 + param3.field_u, 24599, param3.field_C);
+          LogoMeshData.drawNineSliceFrame(param4 + param3.field_r, this.field_e, param3.field_y, param0 + param3.field_u, 24599, param3.field_C);
           if (null != this.field_k) {
             var6_int = this.field_g + (param3.field_u + param0);
             if (param1.field_l == 1) {
@@ -733,7 +733,7 @@ final class ai {
         }
     }
 
-    ai() {
+    WidgetAppearance() {
         this.field_g = -2147483648;
         this.field_b = -2;
         this.field_k = null;

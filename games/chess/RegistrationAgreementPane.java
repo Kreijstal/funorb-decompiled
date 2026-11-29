@@ -90,7 +90,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var12 = Chess.field_G;
         var4 = 24 / ((param2 + 31) / 58);
         var3 = 1;
-        if (!fl.field_j &&
+        if (!ReflectionCheckRequest.field_j &&
           ChessAchievementSubmission.field_l == null) {
           var3 = 0;
         }
@@ -183,7 +183,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                   }
                   return true;
                 }
-                if (!qj.field_d) {
+                if (!IntrusiveDequeIterator.field_d) {
                   var8 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{pd.field_Rb.field_Gb}, (byte) -125) + "] ";
                 } else {
                   if (null == DraggableWidgetContainer.field_P) {
@@ -208,7 +208,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               var8 = "[" + DirectByteStorage.field_c + "] ";
             }
             if (null != pd.field_Rb) {
-              if (!qj.field_d) {
+              if (!IntrusiveDequeIterator.field_d) {
                 var29 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{pd.field_Rb.field_Gb}, (byte) -125) + "] ";
                 var30 = var29 + var19 + ": ";
                 var6Lifetime1 = var6Lifetime1 - sc.field_a.stringWidth(var30);

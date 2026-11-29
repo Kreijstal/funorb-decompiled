@@ -4,7 +4,7 @@
 final class DiskCacheWorker implements Runnable {
     static int field_d;
     static int field_h;
-    private ad field_g;
+    private DualLinkDeque field_g;
     static int field_e;
     private Thread field_b;
     private boolean field_f;
@@ -50,7 +50,7 @@ final class DiskCacheWorker implements Runnable {
             SectorCacheStore var5 = (SectorCacheStore) null;
             this.requestWrite((byte[]) null, -10, 42, (SectorCacheStore) null);
           }
-          this.field_g.a(0, param1);
+          this.field_g.addLast(0, param1);
           this.field_c = this.field_c + 1;
           this.field_g.notifyAll();
         }
@@ -276,7 +276,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_g = new ad();
+        this.field_g = new DualLinkDeque();
         this.field_f = false;
         this.field_c = 0;
         try {

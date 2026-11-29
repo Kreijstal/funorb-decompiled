@@ -11,8 +11,8 @@ final class FullscreenNoticeType {
 
     final static void a(ResourceArchive param0, boolean param1, ResourceArchive param2, byte param3) {
         try {
-          CachedArchiveSource.a(fi.field_b, LobbyPlayerRow.field_Tb, ic.field_c, ContentTransitionDialog.field_eb, Bzip2State.field_o, EditableTextField.field_P, ChessMatchState.field_o, tk.field_d, param1, false, sj.field_k, pk.field_a);
-          el.field_z = ao.a(param2, "chatfilter", 2993, "lobby");
+          CachedArchiveSource.a(fi.field_b, LobbyPlayerRow.field_Tb, ic.field_c, ContentTransitionDialog.field_eb, Bzip2State.field_o, EditableTextField.field_P, ChessMatchState.field_o, tk.field_d, param1, false, sj.field_k, MatchPointerControl.field_a);
+          StrongCacheEntry.field_z = ao.loadSpriteFramesByName(param2, "chatfilter", 2993, "lobby");
           BitPacketBuffer.field_x[2] = GuestPlayConfirmationForm.field_K;
           BitPacketBuffer.field_x[1] = ViewportSizingController.field_g;
           if (param3 <= 70) {
@@ -20,7 +20,7 @@ final class FullscreenNoticeType {
             FullscreenNoticeType.a((ResourceArchive) null, false, (ResourceArchive) null, (byte) 17);
           }
           BitPacketBuffer.field_x[0] = ModalDialogHost.field_Q;
-          LoginCredentials.a(v.field_k, param0, 1513239);
+          LoginCredentials.a(WeightedLruCache.field_k, param0, 1513239);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ij.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

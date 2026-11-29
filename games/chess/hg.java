@@ -84,7 +84,7 @@ final class hg {
           }
           pd.field_Sb = param4.field_I;
           pd.field_Sb.clear(-31023);
-          cm.field_v = new SecondaryNodeHashTable(param3);
+          CacheEntry.field_v = new SecondaryNodeHashTable(param3);
           BoundedRandomAccessFile.field_e = 0L;
           ig.field_g = param7;
           return;

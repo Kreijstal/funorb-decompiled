@@ -46,15 +46,15 @@ final class ChessMatchState {
         if (param0 > -86) {
           field_o = (LobbyWidget) null;
         }
-        RgbSprite[] var1 = new RgbSprite[h.field_n];
-        for (var2 = 0; h.field_n > var2; var2++) {
+        RgbSprite[] var1 = new RgbSprite[SavedRasterState.field_n];
+        for (var2 = 0; SavedRasterState.field_n > var2; var2++) {
           var3 = b.field_c[var2] * ArchiveNetworkClient.field_b[var2];
           var4 = vk.field_d[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = AccountNameAvailabilityValidator.field_r[ce.bitwiseAnd(255, (int) var4[var6])];
           }
-          var1[var2] = new RgbSprite(cd.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], var5);
+          var1[var2] = new RgbSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], var5);
         }
         ProgressDialog.k(4210752);
         return var1;

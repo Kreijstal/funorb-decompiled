@@ -22,7 +22,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         MusicPatchPcmStream.field_t = new String[TextHotspotBounds.field_j];
         MusicPatchPcmStream.field_t[5] = sa.field_f;
         MusicPatchPcmStream.field_t[11] = GuestPlayConfirmationForm.field_N;
-        MusicPatchPcmStream.field_t[17] = fl.field_s;
+        MusicPatchPcmStream.field_t[17] = ReflectionCheckRequest.field_s;
         MusicPatchPcmStream.field_t[6] = SingleChildWidgetContainer.field_E;
         MusicPatchPcmStream.field_t[20] = ProxySocketConnector.field_j;
         MusicPatchPcmStream.field_t[9] = sj.field_f;

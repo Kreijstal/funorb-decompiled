@@ -54,7 +54,7 @@ final class b {
                   decompiledFrameCompleted2 = false;
                   break;
                 }
-                pk.field_g = true;
+                MatchPointerControl.field_g = true;
                 decompiledFrameCompleted1 = false;
                 break;
               }
@@ -165,7 +165,7 @@ final class b {
                     param5 = var11;
                   }
                   b.a(param0, -56, param2, param3 + 1, param4, param5, param6, param7);
-                  if (pk.field_g) {
+                  if (MatchPointerControl.field_g) {
                     return;
                   }
                 }
@@ -205,7 +205,7 @@ final class b {
                 b.a(param0, -43, param2, param3 + 1, param4, param5, param6, param7);
                 var10Lifetime1 = 1;
               }
-              if (pk.field_g) {
+              if (MatchPointerControl.field_g) {
                 return;
               }
               var11++;
@@ -298,31 +298,31 @@ final class b {
           var16 = new PacketBuffer(param1);
           var17 = var16;
           var17.position = -2 + param1.length;
-          h.field_n = var17.readUnsignedShort(674914976);
-          ArchiveNetworkClient.field_b = new int[h.field_n];
-          FullscreenFocusCanvas.field_c = new int[h.field_n];
-          ViewportSizingController.field_y = new byte[h.field_n][];
-          in.field_c = new boolean[h.field_n];
-          vk.field_d = new byte[h.field_n][];
-          be.field_a = new int[h.field_n];
-          field_c = new int[h.field_n];
-          var17.position = -(8 * h.field_n) - 7 + param1.length;
-          cd.field_p = var17.readUnsignedShort(674914976);
+          SavedRasterState.field_n = var17.readUnsignedShort(674914976);
+          ArchiveNetworkClient.field_b = new int[SavedRasterState.field_n];
+          FullscreenFocusCanvas.field_c = new int[SavedRasterState.field_n];
+          ViewportSizingController.field_y = new byte[SavedRasterState.field_n][];
+          in.field_c = new boolean[SavedRasterState.field_n];
+          vk.field_d = new byte[SavedRasterState.field_n][];
+          be.field_a = new int[SavedRasterState.field_n];
+          field_c = new int[SavedRasterState.field_n];
+          var17.position = -(8 * SavedRasterState.field_n) - 7 + param1.length;
+          ChessReplayButton.field_p = var17.readUnsignedShort(674914976);
           MouseWheelInput.field_a = var17.readUnsignedShort(674914976);
           var3 = (var17.readUnsignedByte(-127) & 255) + 1;
-          for (var4 = 0; var4 < h.field_n; var4++) {
+          for (var4 = 0; var4 < SavedRasterState.field_n; var4++) {
             be.field_a[var4] = var16.readUnsignedShort(674914976);
           }
-          for (var4Lifetime1 = 0; var4Lifetime1 < h.field_n; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; var4Lifetime1 < SavedRasterState.field_n; var4Lifetime1++) {
             FullscreenFocusCanvas.field_c[var4Lifetime1] = var17.readUnsignedShort(674914976);
           }
-          for (var4Lifetime2 = 0; var4Lifetime2 < h.field_n; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; var4Lifetime2 < SavedRasterState.field_n; var4Lifetime2++) {
             ArchiveNetworkClient.field_b[var4Lifetime2] = var17.readUnsignedShort(674914976);
           }
-          for (var4Lifetime3 = 0; h.field_n > var4Lifetime3; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; SavedRasterState.field_n > var4Lifetime3; var4Lifetime3++) {
             field_c[var4Lifetime3] = var17.readUnsignedShort(674914976);
           }
-          var17.position = -(h.field_n * 8) - 7 + (param1.length - 3 * (-1 + var3));
+          var17.position = -(SavedRasterState.field_n * 8) - 7 + (param1.length - 3 * (-1 + var3));
           AccountNameAvailabilityValidator.field_r = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
             AccountNameAvailabilityValidator.field_r[var4Lifetime4] = var17.readUnsignedMedium(1389913160);
@@ -335,7 +335,7 @@ final class b {
           if (param0 <= 104) {
             return;
           }
-          while (var4Lifetime5 < h.field_n) {
+          while (var4Lifetime5 < SavedRasterState.field_n) {
             var5 = ArchiveNetworkClient.field_b[var4Lifetime5];
             var6 = field_c[var4Lifetime5];
             var7 = var6 * var5;

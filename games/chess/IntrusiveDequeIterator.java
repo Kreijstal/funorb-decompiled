@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qj {
+final class IntrusiveDequeIterator {
     static int field_f;
     private IntrusiveNode field_c;
     private IntrusiveDeque field_b;
@@ -19,7 +19,7 @@ final class qj {
         field_e = null;
     }
 
-    final IntrusiveNode a(boolean param0, IntrusiveNode param1) {
+    final IntrusiveNode beginBackwardAt(boolean param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_6_0 = null;
@@ -41,7 +41,7 @@ final class qj {
           }
           this.field_c = var3.previous;
           if (param0) {
-            qj.clearStaticReferences(89);
+            IntrusiveDequeIterator.clearStaticReferences(89);
           }
           stackIn_10_0 = var3;
           return stackIn_10_0;
@@ -59,7 +59,7 @@ final class qj {
         }
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, byte param1) {
+    final IntrusiveNode beginForwardAt(IntrusiveNode param0, byte param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -108,12 +108,12 @@ final class qj {
           this.field_c = var2.next;
           return var2;
         }
-        qj.clearStaticReferences(92);
+        IntrusiveDequeIterator.clearStaticReferences(92);
         this.field_c = var2.next;
         return var2;
     }
 
-    qj(IntrusiveDeque param0) {
+    IntrusiveDequeIterator(IntrusiveDeque param0) {
         try {
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {
@@ -121,7 +121,7 @@ final class qj {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, byte param2, ResourceArchive param3) {
+    final static RgbSprite[] loadSpriteFramesById(int param0, int param1, byte param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -162,7 +162,7 @@ final class qj {
         return var2;
     }
 
-    final IntrusiveNode b(int param0) {
+    final IntrusiveNode nextBackward(int param0) {
         IntrusiveNode var2 = this.field_c;
         if (this.field_b.sentinel == var2) {
           this.field_c = null;

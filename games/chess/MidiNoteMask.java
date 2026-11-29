@@ -12,7 +12,7 @@ final class MidiNoteMask extends IntrusiveNode {
     static String[] field_n;
     static String field_m;
 
-    final static void a(NineSlicePanelSprites param0, int param1, int param2, int param3) {
+    final static void configureMenuFrameAndSpacing(NineSlicePanelSprites param0, int param1, int param2, int param3) {
         try {
           if (param3 != 200) {
             MidiNoteMask.resetStaticState(40);
@@ -33,7 +33,7 @@ final class MidiNoteMask extends IntrusiveNode {
           return var2;
         }
         NineSlicePanelSprites var3 = (NineSlicePanelSprites) null;
-        MidiNoteMask.a((NineSlicePanelSprites) null, -77, -59, -123);
+        MidiNoteMask.configureMenuFrameAndSpacing((NineSlicePanelSprites) null, -77, -59, -123);
         var4[4] = rd.a(64, param1, 14727);
         return var2;
     }

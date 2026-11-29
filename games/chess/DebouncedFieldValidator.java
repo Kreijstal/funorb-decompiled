@@ -27,7 +27,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var1 = LoginCredentialType.field_b * LoginCredentialType.field_b;
           var2 = var1 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;
           var3 = cb.field_a + var2 * (-cb.field_a + Chess.field_E) / var1;
-          AccountNameAvailabilityValidator.field_m.a(fl.field_x, 640, -2147483648, 120, var3);
+          AccountNameAvailabilityValidator.field_m.a(ReflectionCheckRequest.field_x, 640, -2147483648, 120, var3);
           ga.a(5, 640, 0, 22478, BirthDateValidator.field_g, -24 + Chess.field_E, qc.field_e);
           return;
         }
@@ -35,7 +35,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         var1Lifetime1 = LoginCredentialType.field_b * LoginCredentialType.field_b;
         var2Lifetime1 = var1Lifetime1 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;
         var3Lifetime1 = cb.field_a + var2Lifetime1 * (-cb.field_a + Chess.field_E) / var1Lifetime1;
-        AccountNameAvailabilityValidator.field_m.a(fl.field_x, 640, -2147483648, 120, var3Lifetime1);
+        AccountNameAvailabilityValidator.field_m.a(ReflectionCheckRequest.field_x, 640, -2147483648, 120, var3Lifetime1);
         ga.a(5, 640, 0, 22478, BirthDateValidator.field_g, -24 + Chess.field_E, qc.field_e);
     }
 

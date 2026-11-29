@@ -101,356 +101,356 @@ final class ChessTextAndInterfaceSupport {
         byte[] var2Lifetime86;
         try {
           jj.field_e = param1;
-          var2 = vh.a((byte) 115, "TUTORIAL_SHARED,0");
+          var2 = vh.readLocalizedGameTextBytes((byte) 115, "TUTORIAL_SHARED,0");
           if (var2 != null) {
-            ProgressMessageDialog.field_ub[0] = ad.a(LoginCredentials.bitwiseXor(param0, -29413), var2);
+            ProgressMessageDialog.field_ub[0] = DualLinkDeque.decodeCp1252Bytes(LoginCredentials.bitwiseXor(param0, -29413), var2);
           }
-          var2Lifetime1 = vh.a((byte) 113, "TUTORIAL_SHARED,1");
+          var2Lifetime1 = vh.readLocalizedGameTextBytes((byte) 113, "TUTORIAL_SHARED,1");
           if (null != var2Lifetime1) {
-            ProgressMessageDialog.field_ub[1] = ad.a(-29410, var2Lifetime1);
+            ProgressMessageDialog.field_ub[1] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime1);
           }
-          var2Lifetime2 = vh.a((byte) 50, "HELP_HEAD_MAIN");
+          var2Lifetime2 = vh.readLocalizedGameTextBytes((byte) 50, "HELP_HEAD_MAIN");
           if (null != var2Lifetime2) {
-            sg.field_a = ad.a(param0 - 29415, var2Lifetime2);
+            sg.field_a = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime2);
           }
-          var2Lifetime3 = vh.a((byte) 122, "HELP_HEAD,0");
+          var2Lifetime3 = vh.readLocalizedGameTextBytes((byte) 122, "HELP_HEAD,0");
           if (var2Lifetime3 != null) {
-            IntrusiveNode.field_i[0] = ad.a(-29410, var2Lifetime3);
+            IntrusiveNode.field_i[0] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime3);
           }
-          var2Lifetime4 = vh.a((byte) 104, "HELP_HEAD,1");
+          var2Lifetime4 = vh.readLocalizedGameTextBytes((byte) 104, "HELP_HEAD,1");
           if (var2Lifetime4 != null) {
-            IntrusiveNode.field_i[1] = ad.a(-29410, var2Lifetime4);
+            IntrusiveNode.field_i[1] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime4);
           }
-          var2Lifetime5 = vh.a((byte) 87, "HELP_HEAD,2");
+          var2Lifetime5 = vh.readLocalizedGameTextBytes((byte) 87, "HELP_HEAD,2");
           if (null != var2Lifetime5) {
-            IntrusiveNode.field_i[2] = ad.a(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime5);
+            IntrusiveNode.field_i[2] = DualLinkDeque.decodeCp1252Bytes(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime5);
           }
-          var2Lifetime6 = vh.a((byte) 53, "HELP_HEAD,3");
+          var2Lifetime6 = vh.readLocalizedGameTextBytes((byte) 53, "HELP_HEAD,3");
           if (var2Lifetime6 != null) {
-            IntrusiveNode.field_i[3] = ad.a(-29410, var2Lifetime6);
+            IntrusiveNode.field_i[3] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime6);
           }
-          var2Lifetime7 = vh.a((byte) 42, "HELP_HEAD,4");
+          var2Lifetime7 = vh.readLocalizedGameTextBytes((byte) 42, "HELP_HEAD,4");
           if (var2Lifetime7 != null) {
-            IntrusiveNode.field_i[4] = ad.a(-29410, var2Lifetime7);
+            IntrusiveNode.field_i[4] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime7);
           }
-          var2Lifetime8 = vh.a((byte) 69, "HELP_HEAD,5");
+          var2Lifetime8 = vh.readLocalizedGameTextBytes((byte) 69, "HELP_HEAD,5");
           if (null != var2Lifetime8) {
-            IntrusiveNode.field_i[5] = ad.a(param0 - 29415, var2Lifetime8);
+            IntrusiveNode.field_i[5] = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime8);
           }
-          var2Lifetime9 = vh.a((byte) 120, "HELP_MAIN");
+          var2Lifetime9 = vh.readLocalizedGameTextBytes((byte) 120, "HELP_MAIN");
           if (var2Lifetime9 != null) {
-            ArchiveNetworkClient.field_i = ad.a(-29410, var2Lifetime9);
+            ArchiveNetworkClient.field_i = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime9);
           }
-          var2Lifetime10 = vh.a((byte) 82, "HELP,0");
+          var2Lifetime10 = vh.readLocalizedGameTextBytes((byte) 82, "HELP,0");
           if (null != var2Lifetime10) {
-            pa.field_j[0] = ad.a(-29410, var2Lifetime10);
+            pa.field_j[0] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime10);
           }
-          var2Lifetime11 = vh.a((byte) 61, "HELP,1");
+          var2Lifetime11 = vh.readLocalizedGameTextBytes((byte) 61, "HELP,1");
           if (var2Lifetime11 != null) {
-            pa.field_j[1] = ad.a(-29410, var2Lifetime11);
+            pa.field_j[1] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime11);
           }
-          var2Lifetime12 = vh.a((byte) 70, "HELP,2");
+          var2Lifetime12 = vh.readLocalizedGameTextBytes((byte) 70, "HELP,2");
           if (var2Lifetime12 != null) {
-            pa.field_j[2] = ad.a(param0 - 29415, var2Lifetime12);
+            pa.field_j[2] = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime12);
           }
-          var2Lifetime13 = vh.a((byte) 111, "HELP,3");
+          var2Lifetime13 = vh.readLocalizedGameTextBytes((byte) 111, "HELP,3");
           if (null != var2Lifetime13) {
-            pa.field_j[3] = ad.a(-29410, var2Lifetime13);
+            pa.field_j[3] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime13);
           }
-          var2Lifetime14 = vh.a((byte) 104, "HELP,4");
+          var2Lifetime14 = vh.readLocalizedGameTextBytes((byte) 104, "HELP,4");
           if (null != var2Lifetime14) {
-            pa.field_j[4] = ad.a(-29410, var2Lifetime14);
+            pa.field_j[4] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime14);
           }
-          var2Lifetime15 = vh.a((byte) 88, "HELP,5");
+          var2Lifetime15 = vh.readLocalizedGameTextBytes((byte) 88, "HELP,5");
           if (var2Lifetime15 != null) {
-            pa.field_j[5] = ad.a(-29410, var2Lifetime15);
+            pa.field_j[5] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime15);
           }
-          var2Lifetime16 = vh.a((byte) 76, "achievement_names,0");
+          var2Lifetime16 = vh.readLocalizedGameTextBytes((byte) 76, "achievement_names,0");
           if (null != var2Lifetime16) {
-            CachedArchiveSource.field_m[0] = ad.a(-29410, var2Lifetime16);
+            CachedArchiveSource.field_m[0] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime16);
           }
-          var2Lifetime17 = vh.a((byte) 80, "achievement_names,1");
+          var2Lifetime17 = vh.readLocalizedGameTextBytes((byte) 80, "achievement_names,1");
           if (null != var2Lifetime17) {
-            CachedArchiveSource.field_m[1] = ad.a(-29410, var2Lifetime17);
+            CachedArchiveSource.field_m[1] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime17);
           }
-          var2Lifetime18 = vh.a((byte) 119, "achievement_names,2");
+          var2Lifetime18 = vh.readLocalizedGameTextBytes((byte) 119, "achievement_names,2");
           if (null != var2Lifetime18) {
-            CachedArchiveSource.field_m[2] = ad.a(-29410, var2Lifetime18);
+            CachedArchiveSource.field_m[2] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime18);
           }
-          var2Lifetime19 = vh.a((byte) 83, "achievement_names,3");
+          var2Lifetime19 = vh.readLocalizedGameTextBytes((byte) 83, "achievement_names,3");
           if (null != var2Lifetime19) {
-            CachedArchiveSource.field_m[3] = ad.a(-29410, var2Lifetime19);
+            CachedArchiveSource.field_m[3] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime19);
           }
-          var2Lifetime20 = vh.a((byte) 53, "achievement_names,4");
+          var2Lifetime20 = vh.readLocalizedGameTextBytes((byte) 53, "achievement_names,4");
           if (var2Lifetime20 != null) {
-            CachedArchiveSource.field_m[4] = ad.a(-29410, var2Lifetime20);
+            CachedArchiveSource.field_m[4] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime20);
           }
-          var2Lifetime21 = vh.a((byte) 102, "achievement_names,5");
+          var2Lifetime21 = vh.readLocalizedGameTextBytes((byte) 102, "achievement_names,5");
           if (null != var2Lifetime21) {
-            CachedArchiveSource.field_m[5] = ad.a(-29410, var2Lifetime21);
+            CachedArchiveSource.field_m[5] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime21);
           }
-          var2Lifetime22 = vh.a((byte) 50, "achievement_names,6");
+          var2Lifetime22 = vh.readLocalizedGameTextBytes((byte) 50, "achievement_names,6");
           if (var2Lifetime22 != null) {
-            CachedArchiveSource.field_m[6] = ad.a(-29410, var2Lifetime22);
+            CachedArchiveSource.field_m[6] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime22);
           }
-          var2Lifetime23 = vh.a((byte) 77, "achievement_names,7");
+          var2Lifetime23 = vh.readLocalizedGameTextBytes((byte) 77, "achievement_names,7");
           if (null != var2Lifetime23) {
-            CachedArchiveSource.field_m[7] = ad.a(param0 - 29415, var2Lifetime23);
+            CachedArchiveSource.field_m[7] = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime23);
           }
-          var2Lifetime24 = vh.a((byte) 75, "achievement_names,8");
+          var2Lifetime24 = vh.readLocalizedGameTextBytes((byte) 75, "achievement_names,8");
           if (null != var2Lifetime24) {
-            CachedArchiveSource.field_m[8] = ad.a(-29410, var2Lifetime24);
+            CachedArchiveSource.field_m[8] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime24);
           }
-          var2Lifetime25 = vh.a((byte) 42, "achievement_names,9");
+          var2Lifetime25 = vh.readLocalizedGameTextBytes((byte) 42, "achievement_names,9");
           if (null != var2Lifetime25) {
-            CachedArchiveSource.field_m[9] = ad.a(-29410, var2Lifetime25);
+            CachedArchiveSource.field_m[9] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime25);
           }
-          var2Lifetime26 = vh.a((byte) 56, "achievement_names,10");
+          var2Lifetime26 = vh.readLocalizedGameTextBytes((byte) 56, "achievement_names,10");
           if (var2Lifetime26 != null) {
-            CachedArchiveSource.field_m[10] = ad.a(-29410, var2Lifetime26);
+            CachedArchiveSource.field_m[10] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime26);
           }
-          var2Lifetime27 = vh.a((byte) 61, "achievement_criteria,0");
+          var2Lifetime27 = vh.readLocalizedGameTextBytes((byte) 61, "achievement_criteria,0");
           if (null != var2Lifetime27) {
-            ai.field_a[0] = ad.a(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime27);
+            WidgetAppearance.field_a[0] = DualLinkDeque.decodeCp1252Bytes(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime27);
           }
-          var2Lifetime28 = vh.a((byte) 100, "achievement_criteria,1");
+          var2Lifetime28 = vh.readLocalizedGameTextBytes((byte) 100, "achievement_criteria,1");
           if (var2Lifetime28 != null) {
-            ai.field_a[1] = ad.a(-29410, var2Lifetime28);
+            WidgetAppearance.field_a[1] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime28);
           }
-          var2Lifetime29 = vh.a((byte) 61, "achievement_criteria,2");
+          var2Lifetime29 = vh.readLocalizedGameTextBytes((byte) 61, "achievement_criteria,2");
           if (null != var2Lifetime29) {
-            ai.field_a[2] = ad.a(-29410, var2Lifetime29);
+            WidgetAppearance.field_a[2] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime29);
           }
-          var2Lifetime30 = vh.a((byte) 97, "achievement_criteria,3");
+          var2Lifetime30 = vh.readLocalizedGameTextBytes((byte) 97, "achievement_criteria,3");
           if (null != var2Lifetime30) {
-            ai.field_a[3] = ad.a(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime30);
+            WidgetAppearance.field_a[3] = DualLinkDeque.decodeCp1252Bytes(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime30);
           }
-          var2Lifetime31 = vh.a((byte) 71, "achievement_criteria,4");
+          var2Lifetime31 = vh.readLocalizedGameTextBytes((byte) 71, "achievement_criteria,4");
           if (null != var2Lifetime31) {
-            ai.field_a[4] = ad.a(-29410, var2Lifetime31);
+            WidgetAppearance.field_a[4] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime31);
           }
-          var2Lifetime32 = vh.a((byte) 83, "achievement_criteria,5");
+          var2Lifetime32 = vh.readLocalizedGameTextBytes((byte) 83, "achievement_criteria,5");
           if (null != var2Lifetime32) {
-            ai.field_a[5] = ad.a(-29410, var2Lifetime32);
+            WidgetAppearance.field_a[5] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime32);
           }
-          var2Lifetime33 = vh.a((byte) 93, "achievement_criteria,6");
+          var2Lifetime33 = vh.readLocalizedGameTextBytes((byte) 93, "achievement_criteria,6");
           if (null != var2Lifetime33) {
-            ai.field_a[6] = ad.a(-29410, var2Lifetime33);
+            WidgetAppearance.field_a[6] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime33);
           }
-          var2Lifetime34 = vh.a((byte) 46, "achievement_criteria,7");
+          var2Lifetime34 = vh.readLocalizedGameTextBytes((byte) 46, "achievement_criteria,7");
           if (var2Lifetime34 != null) {
-            ai.field_a[7] = ad.a(-29410, var2Lifetime34);
+            WidgetAppearance.field_a[7] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime34);
           }
-          var2Lifetime35 = vh.a((byte) 58, "achievement_criteria,8");
+          var2Lifetime35 = vh.readLocalizedGameTextBytes((byte) 58, "achievement_criteria,8");
           if (null != var2Lifetime35) {
-            ai.field_a[8] = ad.a(-29410, var2Lifetime35);
+            WidgetAppearance.field_a[8] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime35);
           }
-          var2Lifetime36 = vh.a((byte) 89, "achievement_criteria,9");
+          var2Lifetime36 = vh.readLocalizedGameTextBytes((byte) 89, "achievement_criteria,9");
           if (null != var2Lifetime36) {
-            ai.field_a[9] = ad.a(-29410, var2Lifetime36);
+            WidgetAppearance.field_a[9] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime36);
           }
-          var2Lifetime37 = vh.a((byte) 76, "achievement_criteria,10");
+          var2Lifetime37 = vh.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,10");
           if (null != var2Lifetime37) {
-            ai.field_a[10] = ad.a(-29410, var2Lifetime37);
+            WidgetAppearance.field_a[10] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime37);
           }
-          var2Lifetime38 = vh.a((byte) 46, "gameoptlabels,0");
+          var2Lifetime38 = vh.readLocalizedGameTextBytes((byte) 46, "gameoptlabels,0");
           if (var2Lifetime38 != null) {
-            MouseWheelInput.field_f[0] = ad.a(-29410, var2Lifetime38);
+            MouseWheelInput.field_f[0] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime38);
           }
-          var2Lifetime39 = vh.a((byte) 106, "gameoptnames,0,0");
+          var2Lifetime39 = vh.readLocalizedGameTextBytes((byte) 106, "gameoptnames,0,0");
           if (var2Lifetime39 != null) {
-            wh.field_g[0][0] = ad.a(-29410, var2Lifetime39);
+            wh.field_g[0][0] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime39);
           }
-          var2Lifetime40 = vh.a((byte) 86, "gameoptnames,0,1");
+          var2Lifetime40 = vh.readLocalizedGameTextBytes((byte) 86, "gameoptnames,0,1");
           if (var2Lifetime40 != null) {
-            wh.field_g[0][1] = ad.a(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime40);
+            wh.field_g[0][1] = DualLinkDeque.decodeCp1252Bytes(LoginCredentials.bitwiseXor(param0, -29413), var2Lifetime40);
           }
-          var2Lifetime41 = vh.a((byte) 87, "gameoptnames,0,2");
+          var2Lifetime41 = vh.readLocalizedGameTextBytes((byte) 87, "gameoptnames,0,2");
           if (var2Lifetime41 != null) {
-            wh.field_g[0][2] = ad.a(-29410, var2Lifetime41);
+            wh.field_g[0][2] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime41);
           }
-          var2Lifetime42 = vh.a((byte) 75, "gameoptnames,0,3");
+          var2Lifetime42 = vh.readLocalizedGameTextBytes((byte) 75, "gameoptnames,0,3");
           if (null != var2Lifetime42) {
-            wh.field_g[0][3] = ad.a(-29410, var2Lifetime42);
+            wh.field_g[0][3] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime42);
           }
-          var2Lifetime43 = vh.a((byte) 47, "gameoptnames,0,4");
+          var2Lifetime43 = vh.readLocalizedGameTextBytes((byte) 47, "gameoptnames,0,4");
           if (null != var2Lifetime43) {
-            wh.field_g[0][4] = ad.a(-29410, var2Lifetime43);
+            wh.field_g[0][4] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime43);
           }
-          var2Lifetime44 = vh.a((byte) 68, "gameoptnames,0,5");
+          var2Lifetime44 = vh.readLocalizedGameTextBytes((byte) 68, "gameoptnames,0,5");
           if (var2Lifetime44 != null) {
-            wh.field_g[0][5] = ad.a(-29410, var2Lifetime44);
+            wh.field_g[0][5] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime44);
           }
-          var2Lifetime45 = vh.a((byte) 99, "gameoptnames,0,6");
+          var2Lifetime45 = vh.readLocalizedGameTextBytes((byte) 99, "gameoptnames,0,6");
           if (var2Lifetime45 != null) {
-            wh.field_g[0][6] = ad.a(param0 - 29415, var2Lifetime45);
+            wh.field_g[0][6] = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime45);
           }
-          var2Lifetime46 = vh.a((byte) 85, "VICTORY_WHITE");
+          var2Lifetime46 = vh.readLocalizedGameTextBytes((byte) 85, "VICTORY_WHITE");
           if (null != var2Lifetime46) {
-            IntrusiveNodeHashTable.field_l = ad.a(-29410, var2Lifetime46);
+            IntrusiveNodeHashTable.field_l = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime46);
           }
-          var2Lifetime47 = vh.a((byte) 44, "VICTORY_BLACK");
+          var2Lifetime47 = vh.readLocalizedGameTextBytes((byte) 44, "VICTORY_BLACK");
           if (null != var2Lifetime47) {
-            he.field_Eb = ad.a(-29410, var2Lifetime47);
+            he.field_Eb = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime47);
           }
-          var2Lifetime48 = vh.a((byte) 64, "VICTORY_NONE");
+          var2Lifetime48 = vh.readLocalizedGameTextBytes((byte) 64, "VICTORY_NONE");
           if (var2Lifetime48 != null) {
-            pe.field_d = ad.a(-29410, var2Lifetime48);
+            pe.field_d = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime48);
           }
-          var2Lifetime49 = vh.a((byte) 66, "VICTORY_STALEMATE");
+          var2Lifetime49 = vh.readLocalizedGameTextBytes((byte) 66, "VICTORY_STALEMATE");
           if (var2Lifetime49 != null) {
-            ok.field_Nb = ad.a(param0 - 29415, var2Lifetime49);
+            ok.field_Nb = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime49);
           }
-          var2Lifetime50 = vh.a((byte) 74, "USER_RAN_OUT_OF_TIME");
+          var2Lifetime50 = vh.readLocalizedGameTextBytes((byte) 74, "USER_RAN_OUT_OF_TIME");
           if (null != var2Lifetime50) {
-            ad.a(-29410, var2Lifetime50);
+            DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime50);
           }
-          var2Lifetime51 = vh.a((byte) 50, "WHITE_IN_CHECK");
+          var2Lifetime51 = vh.readLocalizedGameTextBytes((byte) 50, "WHITE_IN_CHECK");
           if (var2Lifetime51 != null) {
-            DualLinkNode.field_k = ad.a(-29410, var2Lifetime51);
+            DualLinkNode.field_k = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime51);
           }
-          var2Lifetime52 = vh.a((byte) 88, "BLACK_IN_CHECK");
+          var2Lifetime52 = vh.readLocalizedGameTextBytes((byte) 88, "BLACK_IN_CHECK");
           if (var2Lifetime52 != null) {
-            sj.field_c = ad.a(-29410, var2Lifetime52);
+            sj.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime52);
           }
-          var2Lifetime53 = vh.a((byte) 59, "MENU_TEXT_GENERAL_INFO");
+          var2Lifetime53 = vh.readLocalizedGameTextBytes((byte) 59, "MENU_TEXT_GENERAL_INFO");
           if (null != var2Lifetime53) {
-            ti.field_a = ad.a(-29410, var2Lifetime53);
+            ti.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime53);
           }
-          var2Lifetime54 = vh.a((byte) 94, "MENU_TEXT_PAWN");
+          var2Lifetime54 = vh.readLocalizedGameTextBytes((byte) 94, "MENU_TEXT_PAWN");
           if (null != var2Lifetime54) {
-            sh.field_c = ad.a(-29410, var2Lifetime54);
+            sh.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime54);
           }
-          var2Lifetime55 = vh.a((byte) 121, "MENU_TEXT_ROOK");
+          var2Lifetime55 = vh.readLocalizedGameTextBytes((byte) 121, "MENU_TEXT_ROOK");
           if (var2Lifetime55 != null) {
-            PasswordLoginCredentials.field_g = ad.a(-29410, var2Lifetime55);
+            PasswordLoginCredentials.field_g = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime55);
           }
-          var2Lifetime56 = vh.a((byte) 81, "MENU_TEXT_KNIGHT");
+          var2Lifetime56 = vh.readLocalizedGameTextBytes((byte) 81, "MENU_TEXT_KNIGHT");
           if (var2Lifetime56 != null) {
-            RichTextWidget.field_Z = ad.a(-29410, var2Lifetime56);
+            RichTextWidget.field_Z = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime56);
           }
-          var2Lifetime57 = vh.a((byte) 112, "MENU_TEXT_BISHOP");
+          var2Lifetime57 = vh.readLocalizedGameTextBytes((byte) 112, "MENU_TEXT_BISHOP");
           if (null != var2Lifetime57) {
-            LoginPanel.field_P = ad.a(-29410, var2Lifetime57);
+            LoginPanel.field_P = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime57);
           }
-          var2Lifetime58 = vh.a((byte) 119, "MENU_TEXT_QUEEN");
+          var2Lifetime58 = vh.readLocalizedGameTextBytes((byte) 119, "MENU_TEXT_QUEEN");
           if (var2Lifetime58 != null) {
-            DequeWidgetContainer.field_H = ad.a(param0 ^ -29413, var2Lifetime58);
+            DequeWidgetContainer.field_H = DualLinkDeque.decodeCp1252Bytes(param0 ^ -29413, var2Lifetime58);
           }
-          var2Lifetime59 = vh.a((byte) 52, "MENU_TEXT_KING");
+          var2Lifetime59 = vh.readLocalizedGameTextBytes((byte) 52, "MENU_TEXT_KING");
           if (null != var2Lifetime59) {
-            ChessAchievementSubmission.field_p = ad.a(param0 ^ -29413, var2Lifetime59);
+            ChessAchievementSubmission.field_p = DualLinkDeque.decodeCp1252Bytes(param0 ^ -29413, var2Lifetime59);
           }
           if (param0 != 5) {
             return;
           }
-          var2Lifetime60 = vh.a((byte) 96, "MENU_TEXT_MOVES_COLON");
+          var2Lifetime60 = vh.readLocalizedGameTextBytes((byte) 96, "MENU_TEXT_MOVES_COLON");
           if (var2Lifetime60 != null) {
-            ArchiveSourceManager.field_k = ad.a(-29410, var2Lifetime60);
+            ArchiveSourceManager.field_k = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime60);
           }
-          var2Lifetime61 = vh.a((byte) 77, "MENU_TEXT_GRAPHICS_FASTEST");
+          var2Lifetime61 = vh.readLocalizedGameTextBytes((byte) 77, "MENU_TEXT_GRAPHICS_FASTEST");
           if (var2Lifetime61 != null) {
-            LoginCredentials.field_a = ad.a(-29410, var2Lifetime61);
+            LoginCredentials.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime61);
           }
-          var2Lifetime62 = vh.a((byte) 50, "MENU_TEXT_GRAPHICS_MEDIUM");
+          var2Lifetime62 = vh.readLocalizedGameTextBytes((byte) 50, "MENU_TEXT_GRAPHICS_MEDIUM");
           if (null != var2Lifetime62) {
-            sj.field_t = ad.a(-29410, var2Lifetime62);
+            sj.field_t = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime62);
           }
-          var2Lifetime63 = vh.a((byte) 81, "MENU_TEXT_GRAPHICS_BEST");
+          var2Lifetime63 = vh.readLocalizedGameTextBytes((byte) 81, "MENU_TEXT_GRAPHICS_BEST");
           if (null != var2Lifetime63) {
-            pk.field_h = ad.a(-29410, var2Lifetime63);
+            MatchPointerControl.field_h = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime63);
           }
-          var2Lifetime64 = vh.a((byte) 77, "YOUR_MOVE");
+          var2Lifetime64 = vh.readLocalizedGameTextBytes((byte) 77, "YOUR_MOVE");
           if (null != var2Lifetime64) {
-            ad.a(-29410, var2Lifetime64);
+            DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime64);
           }
-          var2Lifetime65 = vh.a((byte) 42, "WHITE_TO_MOVE");
+          var2Lifetime65 = vh.readLocalizedGameTextBytes((byte) 42, "WHITE_TO_MOVE");
           if (var2Lifetime65 != null) {
-            mh.field_e = ad.a(-29410, var2Lifetime65);
+            mh.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime65);
           }
-          var2Lifetime66 = vh.a((byte) 99, "BLACK_TO_MOVE");
+          var2Lifetime66 = vh.readLocalizedGameTextBytes((byte) 99, "BLACK_TO_MOVE");
           if (var2Lifetime66 != null) {
-            FullscreenNoticeType.field_f = ad.a(-29410, var2Lifetime66);
+            FullscreenNoticeType.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime66);
           }
-          var2Lifetime67 = vh.a((byte) 52, "PLAYER_TO_MOVE");
+          var2Lifetime67 = vh.readLocalizedGameTextBytes((byte) 52, "PLAYER_TO_MOVE");
           if (var2Lifetime67 != null) {
-            rc.field_f = ad.a(-29410, var2Lifetime67);
+            rc.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime67);
           }
-          var2Lifetime68 = vh.a((byte) 85, "SEL_PIECE_CANNOT_MOVE");
+          var2Lifetime68 = vh.readLocalizedGameTextBytes((byte) 85, "SEL_PIECE_CANNOT_MOVE");
           if (var2Lifetime68 != null) {
-            RegistrationAgreementPane.field_N = ad.a(-29410, var2Lifetime68);
+            RegistrationAgreementPane.field_N = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime68);
           }
-          var2Lifetime69 = vh.a((byte) 49, "YOU_ARE_PLAYING_AS");
+          var2Lifetime69 = vh.readLocalizedGameTextBytes((byte) 49, "YOU_ARE_PLAYING_AS");
           if (var2Lifetime69 != null) {
-            IsaacCipher.field_e = ad.a(-29410, var2Lifetime69);
+            IsaacCipher.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime69);
           }
-          var2Lifetime70 = vh.a((byte) 57, "PLAYER");
+          var2Lifetime70 = vh.readLocalizedGameTextBytes((byte) 57, "PLAYER");
           if (null != var2Lifetime70) {
-            ao.field_j = ad.a(param0 ^ -29413, var2Lifetime70);
+            ao.field_j = DualLinkDeque.decodeCp1252Bytes(param0 ^ -29413, var2Lifetime70);
           }
-          var2Lifetime71 = vh.a((byte) 73, "RATING");
+          var2Lifetime71 = vh.readLocalizedGameTextBytes((byte) 73, "RATING");
           if (var2Lifetime71 != null) {
-            tk.field_f = ad.a(param0 ^ -29413, var2Lifetime71);
+            tk.field_f = DualLinkDeque.decodeCp1252Bytes(param0 ^ -29413, var2Lifetime71);
           }
-          var2Lifetime72 = vh.a((byte) 126, "PLAYED");
+          var2Lifetime72 = vh.readLocalizedGameTextBytes((byte) 126, "PLAYED");
           if (var2Lifetime72 != null) {
-            ChessBoardRenderer.field_y = ad.a(-29410, var2Lifetime72);
+            ChessBoardRenderer.field_y = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime72);
           }
-          var2Lifetime73 = vh.a((byte) 79, "RATING_PER_WON");
+          var2Lifetime73 = vh.readLocalizedGameTextBytes((byte) 79, "RATING_PER_WON");
           if (null != var2Lifetime73) {
-            ModalDialogHost.field_O = ad.a(-29410, var2Lifetime73);
+            ModalDialogHost.field_O = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime73);
           }
-          var2Lifetime74 = vh.a((byte) 75, "RATING_PER_LOST");
+          var2Lifetime74 = vh.readLocalizedGameTextBytes((byte) 75, "RATING_PER_LOST");
           if (var2Lifetime74 != null) {
-            mh.field_g = ad.a(param0 - 29415, var2Lifetime74);
+            mh.field_g = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime74);
           }
-          var2Lifetime75 = vh.a((byte) 48, "RATING_PER_DRAWN");
+          var2Lifetime75 = vh.readLocalizedGameTextBytes((byte) 48, "RATING_PER_DRAWN");
           if (var2Lifetime75 != null) {
-            IntrusiveNodeHashTable.field_a = ad.a(-29410, var2Lifetime75);
+            IntrusiveNodeHashTable.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime75);
           }
-          var2Lifetime76 = vh.a((byte) 84, "PERCENT");
+          var2Lifetime76 = vh.readLocalizedGameTextBytes((byte) 84, "PERCENT");
           if (null != var2Lifetime76) {
-            LoginPanel.field_S = ad.a(-29410, var2Lifetime76);
+            LoginPanel.field_S = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime76);
           }
-          var2Lifetime77 = vh.a((byte) 83, "NA");
+          var2Lifetime77 = vh.readLocalizedGameTextBytes((byte) 83, "NA");
           if (null != var2Lifetime77) {
-            Chess.field_C = ad.a(-29410, var2Lifetime77);
+            Chess.field_C = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime77);
           }
-          var2Lifetime78 = vh.a((byte) 102, "COLSTR_WHITE");
+          var2Lifetime78 = vh.readLocalizedGameTextBytes((byte) 102, "COLSTR_WHITE");
           if (var2Lifetime78 != null) {
-            lg.field_e = ad.a(-29410, var2Lifetime78);
+            lg.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime78);
           }
-          var2Lifetime79 = vh.a((byte) 95, "COLSTR_BLACK");
+          var2Lifetime79 = vh.readLocalizedGameTextBytes((byte) 95, "COLSTR_BLACK");
           if (null != var2Lifetime79) {
-            wj.field_e = ad.a(param0 ^ -29413, var2Lifetime79);
+            wj.field_e = DualLinkDeque.decodeCp1252Bytes(param0 ^ -29413, var2Lifetime79);
           }
-          var2Lifetime80 = vh.a((byte) 64, "OTHER_PLAYER_RESIGNED_BEFORE_FIRST_MOVE");
+          var2Lifetime80 = vh.readLocalizedGameTextBytes((byte) 64, "OTHER_PLAYER_RESIGNED_BEFORE_FIRST_MOVE");
           if (var2Lifetime80 != null) {
-            ad.a(-29410, var2Lifetime80);
+            DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime80);
           }
-          var2Lifetime81 = vh.a((byte) 56, "BOTH_PLAYERS_RESIGNED_BEFORE_FIRST_MOVE");
+          var2Lifetime81 = vh.readLocalizedGameTextBytes((byte) 56, "BOTH_PLAYERS_RESIGNED_BEFORE_FIRST_MOVE");
           if (null != var2Lifetime81) {
-            ad.a(-29410, var2Lifetime81);
+            DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime81);
           }
-          var2Lifetime82 = vh.a((byte) 63, "GAME_FINISHED_BEFORE_FIRST_MOVE");
+          var2Lifetime82 = vh.readLocalizedGameTextBytes((byte) 63, "GAME_FINISHED_BEFORE_FIRST_MOVE");
           if (null != var2Lifetime82) {
-            wc.field_F = ad.a(-29410, var2Lifetime82);
+            wc.field_F = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime82);
           }
-          var2Lifetime83 = vh.a((byte) 60, "PLAYERNAME_YOU");
+          var2Lifetime83 = vh.readLocalizedGameTextBytes((byte) 60, "PLAYERNAME_YOU");
           if (var2Lifetime83 != null) {
-            vg.field_b = ad.a(-29410, var2Lifetime83);
+            vg.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime83);
           }
-          var2Lifetime84 = vh.a((byte) 66, "PLAYERNAME_YOUR_FRIEND");
+          var2Lifetime84 = vh.readLocalizedGameTextBytes((byte) 66, "PLAYERNAME_YOUR_FRIEND");
           if (null != var2Lifetime84) {
-            ChessBoardAndInterfaceAssets.field_c = ad.a(-29410, var2Lifetime84);
+            ChessBoardAndInterfaceAssets.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime84);
           }
-          var2Lifetime85 = vh.a((byte) 119, "_2D_MODE");
+          var2Lifetime85 = vh.readLocalizedGameTextBytes((byte) 119, "_2D_MODE");
           if (var2Lifetime85 != null) {
-            vh.field_f = ad.a(-29410, var2Lifetime85);
+            vh.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime85);
           }
-          var2Lifetime86 = vh.a((byte) 121, "_3D_MODE");
+          var2Lifetime86 = vh.readLocalizedGameTextBytes((byte) 121, "_3D_MODE");
           if (var2Lifetime86 != null) {
-            NodeHashTableIterator.field_f = ad.a(param0 - 29415, var2Lifetime86);
+            NodeHashTableIterator.field_f = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime86);
           }
           jj.field_e = null;
           return;
@@ -599,7 +599,7 @@ final class ChessTextAndInterfaceSupport {
             field_c = (String) null;
           }
           while (null != var2) {
-            el.a(4, param0);
+            StrongCacheEntry.a(4, param0);
             var2 = ArrayWidgetContainer.field_D.nextBackward((byte) -117);
             if (var3 != 0) {
               return;
@@ -661,7 +661,7 @@ final class ChessTextAndInterfaceSupport {
                   qf.a(var4_int, var5, (byte) 62);
                 }
                 var6 = lg.a(99, var4_int);
-                ig.field_i[var4_int].field_jb = el.field_z[var6];
+                ig.field_i[var4_int].field_jb = StrongCacheEntry.field_z[var6];
                 UiWidget.field_l[var4_int].field_db = BitPacketBuffer.field_x[var6];
               }
               var4_int++;

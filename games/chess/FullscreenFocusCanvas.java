@@ -48,7 +48,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         try {
           var6 = (CharSequence) ((Object) param1);
           if (!AccountRequestState.a(var6, 21257)) {
-            stackIn_3_0 = qj.field_a;
+            stackIn_3_0 = IntrusiveDequeIterator.field_a;
             return stackIn_3_0;
           }
           if (MusicPatchNode.a((byte) 13, param1)) {

@@ -23,11 +23,11 @@ final class th implements ui {
     final static void c(int param0) {
         DebouncedFieldValidator.a((byte) -89);
         int var1 = -107 % ((param0 + 14) / 54);
-        rn.a(sc.field_e, -128, el.field_z[0].field_v, BirthDateValidator.field_g, DiskCacheWorker.field_e, SoundCache.field_g);
+        rn.a(sc.field_e, -128, StrongCacheEntry.field_z[0].field_v, BirthDateValidator.field_g, DiskCacheWorker.field_e, SoundCache.field_g);
     }
 
-    final static IndexedSprite b(int param0) {
-        IndexedSprite var1 = new IndexedSprite(cd.field_p, MouseWheelInput.field_a, be.field_a[0], FullscreenFocusCanvas.field_c[param0], ArchiveNetworkClient.field_b[0], b.field_c[0], vk.field_d[0], AccountNameAvailabilityValidator.field_r);
+    final static IndexedSprite takeFirstDecodedIndexedSprite(int param0) {
+        IndexedSprite var1 = new IndexedSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, be.field_a[0], FullscreenFocusCanvas.field_c[param0], ArchiveNetworkClient.field_b[0], b.field_c[0], vk.field_d[0], AccountNameAvailabilityValidator.field_r);
         ProgressDialog.k(4210752);
         return var1;
     }

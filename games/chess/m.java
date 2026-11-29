@@ -47,7 +47,7 @@ final class m {
                 stackIn_3_0 = (String) null;
                 return stackIn_3_0;
               }
-              var5 = gl.a((byte) -118, ';', var4);
+              var5 = gl.splitOnCharacter((byte) -118, ';', var4);
               for (var6 = 0; var6 < var5.length; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&

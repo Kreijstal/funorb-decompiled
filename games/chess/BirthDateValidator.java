@@ -162,7 +162,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         if (param1 < 126) {
           return (ResourceArchive) null;
         }
-        return LobbyWidget.a(-17288, param0, 1, false, false, true);
+        return LobbyWidget.createCachedResourceArchive(-17288, param0, 1, false, false, true);
     }
 
     static {

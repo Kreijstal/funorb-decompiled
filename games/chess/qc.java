@@ -3,7 +3,7 @@
  */
 final class qc {
     static RgbSprite[][] field_d;
-    private v field_f;
+    private WeightedLruCache field_f;
     static long field_a;
     private ResourceArchive field_g;
     private ResourceArchive field_b;
@@ -14,7 +14,7 @@ final class qc {
         dj var3;
         byte[] var4;
         dj var3Lifetime1;
-        var3 = (dj) (this.field_f.a((byte) -77, (long)param1));
+        var3 = (dj) (this.field_f.get((byte) -77, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -33,7 +33,7 @@ final class qc {
         if (param1 >= 32768) {
           var3Lifetime1.f(32768);
         }
-        this.field_f.a((long)param1, param0 ^ 78, var3Lifetime1);
+        this.field_f.put((long)param1, param0 ^ 78, var3Lifetime1);
         return var3Lifetime1;
     }
 
@@ -65,7 +65,7 @@ final class qc {
           var3_int = param0.length();
           if (1 <= var3_int &&
             12 >= var3_int) {
-            var4 = ad.a(param0, -2);
+            var4 = DualLinkDeque.a(param0, -2);
             if (param2 < 63) {
               var9 = (CharSequence) null;
               qc.a((CharSequence) null, false, (byte) 34);
@@ -134,7 +134,7 @@ final class qc {
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
-        this.field_f = new v(64);
+        this.field_f = new WeightedLruCache(64);
         try {
           this.field_g = param1;
           this.field_b = param2;

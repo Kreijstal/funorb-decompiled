@@ -87,7 +87,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         if (param0 != 12082) {
           return;
         }
-        if (!ad.field_b) {
+        if (!DualLinkDeque.field_b) {
           throw new IllegalStateException();
         }
         vh.field_e = true;
@@ -118,7 +118,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             stackIn_10_0 = ie.field_c;
             return stackIn_10_0;
           }
-          stackIn_8_0 = v.field_h;
+          stackIn_8_0 = WeightedLruCache.field_h;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

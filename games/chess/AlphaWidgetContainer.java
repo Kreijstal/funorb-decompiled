@@ -112,7 +112,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           if (var44.field_y != null &&
             1 < var44.field_j) {
             var60 = var44.field_y;
-            h.a(var60, 0, param4 ^ 1187586933, BufferedRandomAccessFile.field_n, 0);
+            SavedRasterState.groupMeshFacesByPriority(var60, 0, param4 ^ 1187586933, BufferedRandomAccessFile.field_n, 0);
           } else {
             d.l(465918340);
           }
@@ -315,10 +315,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           AlphaWidgetContainer.a(40, (LogoMeshData) null, 32, -29, 40, -127, 89, -102);
         }
         if (RichTextWidget.field_V == 0) {
-          if (!fl.field_m.ensureIndexLoaded((byte) 123)) {
+          if (!ReflectionCheckRequest.field_m.ensureIndexLoaded((byte) 123)) {
             return 20;
           }
-          if (!fl.field_m.tryLoadGroupByName("commonui", 100)) {
+          if (!ReflectionCheckRequest.field_m.tryLoadGroupByName("commonui", 100)) {
             return 40;
           }
           if (!Chess.field_B.ensureIndexLoaded((byte) 127)) {
@@ -346,10 +346,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             return 29;
           }
         }
-        if (!fl.field_m.ensureIndexLoaded((byte) 124)) {
+        if (!ReflectionCheckRequest.field_m.ensureIndexLoaded((byte) 124)) {
           return 43;
         }
-        if (!fl.field_m.tryLoadGroupByName("commonui", 100)) {
+        if (!ReflectionCheckRequest.field_m.tryLoadGroupByName("commonui", 100)) {
           return 57;
         }
         if (!Chess.field_B.ensureIndexLoaded((byte) 126)) {

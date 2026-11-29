@@ -66,7 +66,7 @@ abstract class SpriteGeometry extends DualLinkNode {
 
     final static void a(boolean param0, int param1) {
         FullscreenFocusCanvas.field_d = false;
-        id.a(240, 320, 2, gh.field_b, param0, (byte) -105, v.field_j, 8, gh.field_b, 8, -4 + (v.field_j.field_t + v.field_j.field_H), v.field_j.field_H);
+        id.a(240, 320, 2, gh.field_b, param0, (byte) -105, WeightedLruCache.field_j, 8, gh.field_b, 8, -4 + (WeightedLruCache.field_j.field_t + WeightedLruCache.field_j.field_H), WeightedLruCache.field_j.field_H);
         if (param1 != 15) {
           field_q = (MidiPcmStream) null;
         }
@@ -82,7 +82,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     SpriteGeometry() {
     }
 
-    final void a(int param0, int param1, int param2, int param3, byte param4) {
+    final void drawTransformedSpriteAt(int param0, int param1, int param2, int param3, byte param4) {
         int var6 = this.field_v << 3;
         int var7 = this.field_u << 3;
         param2 = (15 & var6) + (param2 << 4);

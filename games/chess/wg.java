@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wg extends pk {
+final class wg extends MatchPointerControl {
     private int field_s;
     private int field_u;
     private IndexedSprite field_n;
@@ -56,7 +56,7 @@ final class wg extends pk {
           FullscreenNoticeType.field_c = param0;
           vk.field_g = 2;
           var5 = (CharSequence) ((Object) param0);
-          PasswordLoginCredentials.field_f = ad.a(var5, -2);
+          PasswordLoginCredentials.field_f = DualLinkDeque.a(var5, -2);
           TextHotspotBounds.field_p = param2;
           if (param1 > -74) {
             wg.resetStaticState(88);
@@ -67,7 +67,7 @@ final class wg extends pk {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean containsPointer(byte param0) {
         int stackIn_16_0 = 0;
         int stackIn_24_0 = 0;
         int stackIn_33_0 = 0;

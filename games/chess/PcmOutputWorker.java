@@ -12,9 +12,9 @@ final class PcmOutputWorker implements Runnable {
     final static boolean a(int param0) {
         if (param0 != -3) {
           PcmOutputWorker.a(68);
-          return ad.field_b;
+          return DualLinkDeque.field_b;
         }
-        return ad.field_b;
+        return DualLinkDeque.field_b;
     }
 
     final static boolean areCommonUiAssetsReady(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {

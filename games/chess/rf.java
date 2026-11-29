@@ -37,8 +37,8 @@ final class rf {
         byte[] var21;
         int[] var22;
         var8 = Chess.field_G;
-        var1 = new RgbSprite[h.field_n];
-        for (var2 = 0; var2 < h.field_n; var2++) {
+        var1 = new RgbSprite[SavedRasterState.field_n];
+        for (var2 = 0; var2 < SavedRasterState.field_n; var2++) {
           var3 = b.field_c[var2] * ArchiveNetworkClient.field_b[var2];
           var21 = vk.field_d[var2];
           if (!in.field_c[var2]) {
@@ -47,7 +47,7 @@ final class rf {
             for (var6 = 0; var3 > var6; var6++) {
               var10[var6] = AccountNameAvailabilityValidator.field_r[ce.bitwiseAnd((int) var21[var6], 255)];
             }
-            var1[var2] = new RgbSprite(cd.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], var22);
+            var1[var2] = new RgbSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], var22);
           } else {
             var15 = ViewportSizingController.field_y[var2];
             var11 = var15;
@@ -59,7 +59,7 @@ final class rf {
             for (var7 = 0; var3 > var7; var7++) {
               var6_ref_int__[var7] = DisplayNameSelectionPanel.bitwiseOr(ce.bitwiseAnd((int) var15[var7], 255) << 24, AccountNameAvailabilityValidator.field_r[ce.bitwiseAnd((int) var21[var7], 255)]);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(cd.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], var17));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], var17));
           }
         }
         if (param0 != 8) {
@@ -104,9 +104,9 @@ final class rf {
         if (param0 >= -56) {
           return;
         }
-        if (null != cd.field_x &&
-          cd.field_x.a(-23647, param1)) {
-          cd.field_x = null;
+        if (null != ChessReplayButton.field_x &&
+          ChessReplayButton.field_x.a(-23647, param1)) {
+          ChessReplayButton.field_x = null;
         }
     }
 

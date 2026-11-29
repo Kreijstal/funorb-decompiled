@@ -28,10 +28,10 @@ final class NumericDateInputWidget extends DateInputWidget {
     final static void a(int param0, int param1) {
         if (param1 <= 1) {
           NumericDateInputWidget.a(46, -13);
-          pk.a(param0, -66);
+          MatchPointerControl.a(param0, -66);
           return;
         }
-        pk.a(param0, -66);
+        MatchPointerControl.a(param0, -66);
     }
 
     NumericDateInputWidget(WidgetRenderer param0, boolean param1, int param2, int param3, int param4, int param5) {

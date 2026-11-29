@@ -53,12 +53,12 @@ final class jj {
     final static boolean b(int param0) {
         if (param0 != 7) {
           field_c = (SoftwareModelMesh[]) null;
-          if (cd.field_x == null) {
+          if (ChessReplayButton.field_x == null) {
             return an.field_c ? true : false;
           }
           return true;
         }
-        if (cd.field_x != null) {
+        if (ChessReplayButton.field_x != null) {
           return true;
         }
         if (!an.field_c) {

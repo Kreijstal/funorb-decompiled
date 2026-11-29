@@ -546,7 +546,7 @@ final class di extends LobbyWidget {
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_em = LobbyWidgetNode.field_v[var3];
-            var4_ref_em.a(32767);
+            var4_ref_em.computeMeshBoundsIfNeeded(32767);
             SecondaryNodeDeque.a((byte) 25, var3);
             var5 = var4_ref_em.field_K + var4_ref_em.field_P >> 1;
             var6 = var4_ref_em.field_v + var4_ref_em.field_I >> 1;

@@ -93,7 +93,7 @@ final class BufferedRandomAccessFile {
     }
 
     final static void a(int param0) {
-        cd.field_x = new w(ki.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k);
+        ChessReplayButton.field_x = new w(ki.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k);
         int var1 = -28 % ((param0 - 15) / 59);
     }
 
@@ -206,7 +206,7 @@ final class BufferedRandomAccessFile {
           if (param5) {
             field_n = (int[]) null;
           }
-          GrowableIntArray.a((byte) 29, var6);
+          GrowableIntArray.appendBoundedChatHistory((byte) 29, var6);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "lc.K(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }

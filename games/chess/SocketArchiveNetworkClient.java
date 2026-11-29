@@ -36,7 +36,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         int var2 = Chess.field_G;
         int var1_intLifetime1;
         try {
-          v.field_e.resetTiming((byte) 40);
+          WeightedLruCache.field_e.resetTiming((byte) 40);
           for (var1_int = 0; var1_int < 32; var1_int++) {
             AwtRasterBuffer.field_f[var1_int] = 0L;
           }
@@ -90,7 +90,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             while (true) {
               var4_ref = (NetworkArchiveRequest) (this.field_e.a((byte) -75));
               if (var4_ref != null) {
-                this.field_o.a(0, var4_ref);
+                this.field_o.addLast(0, var4_ref);
                 continue;
               }
               break;
@@ -98,7 +98,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             while (true) {
               var4_refLifetime1 = (NetworkArchiveRequest) (this.field_p.a((byte) -75));
               if (var4_refLifetime1 != null) {
-                this.field_f.a(0, var4_refLifetime1);
+                this.field_f.addLast(0, var4_refLifetime1);
                 continue;
               }
               break;
@@ -325,7 +325,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               this.field_l.writeByte(1, (byte) -52);
               this.field_l.writeLong40(var2.secondaryKey, 1392038664);
               this.field_s.queueWrite(0, this.field_l.data.length, (byte) -92, this.field_l.data);
-              this.field_e.a(0, var2);
+              this.field_e.addLast(0, var2);
               var2 = (NetworkArchiveRequest) (this.field_o.b((byte) -73));
             }
             var2Lifetime1 = (NetworkArchiveRequest) (this.field_f.b(-22585));
@@ -334,7 +334,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               this.field_l.writeByte(0, (byte) -110);
               this.field_l.writeLong40(var2Lifetime1.secondaryKey, 1392038664);
               this.field_s.queueWrite(0, this.field_l.data.length, (byte) -92, this.field_l.data);
-              this.field_p.a(0, var2Lifetime1);
+              this.field_p.addLast(0, var2Lifetime1);
               var2Lifetime1 = (NetworkArchiveRequest) (this.field_f.b((byte) -93));
             }
             for (var2_int = 0; var2_int < 100; var2_int++) {

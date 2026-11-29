@@ -24,7 +24,7 @@ final class ca {
             ca.a(-24);
           }
           ni.field_d = param0;
-          cm.field_w = param3;
+          CacheEntry.field_w = param3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -233,7 +233,7 @@ final class ca {
                     var7.field_N = var9 - var7.field_pb;
                   }
                   if (var8 != 0) {
-                    ValidationStatusWidget.field_bb.field_Fb.a(true, (LobbyWidget) (var6), 2, var7);
+                    ValidationStatusWidget.field_bb.field_Fb.positionWidgetBelow(true, (LobbyWidget) (var6), 2, var7);
                   }
                   if (var7.field_Eb == null ||
                     !var7.field_Eb.field_F) {
@@ -271,13 +271,13 @@ final class ca {
                 }
               }
               if (decompiledFrameRemainder0) {
-                pk.field_b = 0;
+                MatchPointerControl.field_b = 0;
               }
               if (ValidationStatusWidget.field_bb.field_Mb.field_L == 0) {
                 break;
               }
               me.field_a = new kd(ValidationStatusWidget.field_bb.field_Mb.field_U, ValidationStatusWidget.field_bb.field_Mb.field_wb, ValidationStatusWidget.field_bb.field_Mb.field_M, ValidationStatusWidget.field_bb.field_Mb.field_pb, FullscreenFocusCanvas.field_i, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
-              pk.field_b = 1;
+              MatchPointerControl.field_b = 1;
               break;
             }
           }
@@ -306,7 +306,7 @@ final class ca {
           if (param4 != 113) {
             field_e = (String) null;
           }
-          rh.a(cm.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, qb.field_b, param11, ni.field_d, (byte) -123, param5, bb.field_b);
+          rh.a(CacheEntry.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, qb.field_b, param11, ni.field_d, (byte) -123, param5, bb.field_b);
           cg.a((byte) -25, param8, param0, param14, param12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ok extends LobbyWidget {
-    static cd[] field_Ib;
+    static ChessReplayButton[] field_Ib;
     LobbyWidget field_Fb;
     LobbyWidget field_Hb;
     static sa field_Ob;
@@ -77,7 +77,7 @@ final class ok extends LobbyWidget {
     }
 
     static {
-        field_Ib = new cd[5];
+        field_Ib = new ChessReplayButton[5];
         field_Ob = new sa();
         field_Eb = "Invite";
         field_Gb = "Open in popup window";

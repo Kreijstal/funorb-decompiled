@@ -173,20 +173,20 @@ final class TextLineMetrics {
         if (EmailFormatValidator.field_l) {
           EmailFormatValidator.field_l = false;
           ChessAchievementSubmission.field_j.field_Kb.field_V = -ChessAchievementSubmission.field_j.field_Kb.field_pb + ChessAchievementSubmission.field_j.field_Jb.field_pb;
-          fl.field_j = true;
+          ReflectionCheckRequest.field_j = true;
           ChessAchievementSubmission.field_j.field_Kb.field_vb = 0;
         }
         if (SingleChildWidgetContainer.field_L &&
           ChessAchievementSubmission.field_l != null) {
-          fl.field_j = true;
+          ReflectionCheckRequest.field_j = true;
         }
         var9Lifetime1 = -ChessAchievementSubmission.field_j.field_Kb.field_pb - ChessAchievementSubmission.field_j.field_Kb.field_N + ChessAchievementSubmission.field_j.field_Jb.field_pb;
-        if (fl.field_j) {
+        if (ReflectionCheckRequest.field_j) {
           ChessAchievementSubmission.field_j.field_Kb.field_vb = var9Lifetime1 - ChessAchievementSubmission.field_j.field_Kb.field_V;
         }
         ChessAchievementSubmission.field_j.updateLobbyScrollPosition((byte) -109, param2, true, param1 * 2 * param2);
         stackIn_50_0 = (ChessAchievementSubmission.field_j.field_Kb.field_V + ChessAchievementSubmission.field_j.field_Kb.field_vb == var9Lifetime1);
-        fl.field_j = stackIn_50_0;
+        ReflectionCheckRequest.field_j = stackIn_50_0;
         return (LobbyChatMessage) (var4);
     }
 

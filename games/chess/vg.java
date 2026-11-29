@@ -126,10 +126,10 @@ final class vg {
               stackIn_39_0.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_40_1, new String[]{ChessScreenController.field_g.field_db}, (byte) -77);
               sc.field_d.field_tb = true;
               tn.field_j.field_db = jl.field_b;
-              pk.field_g = true;
+              MatchPointerControl.field_g = true;
               if (IndexedSpriteState.field_n != null) {
                 d.field_Gb = false;
-                pk.field_g = false;
+                MatchPointerControl.field_g = false;
                 if (d.field_Jb == null) {
                   bi.field_d = new boolean[qa.field_e];
                   d.field_Jb = new byte[qa.field_e];
@@ -143,10 +143,10 @@ final class vg {
                 b.a(-1, -43, 0, -1, qa.field_e, -1, ib.field_d, true);
                 if (!(2 > sk.field_t) &&
                   ok.field_Jb[12]) {
-                  pk.field_g = true;
+                  MatchPointerControl.field_g = true;
                 }
               }
-              if (!pk.field_g) {
+              if (!MatchPointerControl.field_g) {
                 ChessScreenController.field_g.field_tb = false;
                 if (ChessScreenController.field_g.field_Db) {
                   var9 = null;

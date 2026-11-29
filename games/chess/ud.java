@@ -11,9 +11,9 @@ final class ud {
         PlatformTaskDispatcher var3 = null;
         long var1 = System.currentTimeMillis();
         PlatformTaskDispatcher var3Lifetime1;
-        if (v.field_a > var1) {
-          cl.field_b = cl.field_b + (-var1 + v.field_a);
-          v.field_a = var1;
+        if (WeightedLruCache.field_a > var1) {
+          cl.field_b = cl.field_b + (-var1 + WeightedLruCache.field_a);
+          WeightedLruCache.field_a = var1;
           if (param0 != 2) {
             var3 = (PlatformTaskDispatcher) null;
             ud.enumerateDisplayModes(-100, (PlatformTaskDispatcher) null);
@@ -21,7 +21,7 @@ final class ud {
           }
           return var1 + cl.field_b;
         }
-        v.field_a = var1;
+        WeightedLruCache.field_a = var1;
         if (param0 == 2) {
           return var1 + cl.field_b;
         }

@@ -96,7 +96,7 @@ final class am {
           }
           if (vk.field_g == 2 &&
             PasswordLoginCredentials.field_f != null &&
-            PasswordLoginCredentials.field_f.equals(ad.a((CharSequence) ((Object) param1), -2))) {
+            PasswordLoginCredentials.field_f.equals(DualLinkDeque.a((CharSequence) ((Object) param1), -2))) {
             return true;
           }
           return false;
@@ -221,7 +221,7 @@ final class am {
             }
             var6 = hh.a(param0 ^ -15069, var4_ref_String);
             var7 = var1.readString(0);
-            var8 = ad.a((CharSequence) ((Object) var4_ref_String), param0 ^ -115);
+            var8 = DualLinkDeque.a((CharSequence) ((Object) var4_ref_String), param0 ^ -115);
             if (var8 == null) {
               var8 = var4_ref_String;
             }
@@ -283,12 +283,12 @@ final class am {
           if (null == var6Lifetime1) {
             var6Lifetime1 = ProxySocketConnector.findFriendByName(-1, var5Lifetime1);
             if (null != var6Lifetime1) {
-              DateInputWidget.field_M.put(true, var6Lifetime1, (long)ad.a((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
+              DateInputWidget.field_M.put(true, var6Lifetime1, (long)DualLinkDeque.a((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
             }
           }
           if (null == var6Lifetime1) {
             var6Lifetime1 = new ContactListRow();
-            DateInputWidget.field_M.put(true, var6Lifetime1, (long)ad.a((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
+            DateInputWidget.field_M.put(true, var6Lifetime1, (long)DualLinkDeque.a((CharSequence) ((Object) var4_ref_StringLifetime1), -2).hashCode());
             fieldTemp$1 = wg.field_w;
             wg.field_w = wg.field_w + 1;
             var6Lifetime1.field_Ib = fieldTemp$1;

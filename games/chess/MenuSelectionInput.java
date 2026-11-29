@@ -128,7 +128,7 @@ final class MenuSelectionInput {
         try {
           var8 = (CharSequence) ((Object) param2);
           if (!AccountRequestState.a(var8, 21257)) {
-            stackIn_2_0 = qj.field_a;
+            stackIn_2_0 = IntrusiveDequeIterator.field_a;
             return stackIn_2_0;
           }
           if (2 != LobbyChatMessage.field_g) {
@@ -247,7 +247,7 @@ final class MenuSelectionInput {
               }
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(true, "getcookies", param0));
-              var4 = gl.a((byte) -118, ';', var3);
+              var4 = gl.splitOnCharacter((byte) -118, ';', var3);
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (0 <= var6 &&

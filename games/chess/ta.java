@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ta extends pk {
+final class ta extends MatchPointerControl {
     private int field_r;
     private boolean field_s;
     private boolean field_n;
@@ -18,7 +18,7 @@ final class ta extends pk {
 
     private final boolean c(byte param0) {
         int var2 = 69 / ((-53 - param0) / 44);
-        if (!this.a((byte) -9)) {
+        if (!this.containsPointer((byte) -9)) {
           return false;
         }
         if (wh.field_f != 1) {
@@ -55,7 +55,7 @@ final class ta extends pk {
         if (param0) {
           return;
         }
-        ta.b(85);
+        ta.resetArchiveConnectionFailureCounters(85);
     }
 
     final void a(int param0) {
@@ -87,7 +87,7 @@ final class ta extends pk {
           }
         } else {
           boolean decompiledFrameRemainder0 = true;
-          if (!this.a((byte) -9)) {
+          if (!this.containsPointer((byte) -9)) {
             this.field_q = TextLineMetrics.field_c;
             if (!this.field_s) {
               if (!this.c((byte) -126)) {
@@ -146,7 +146,7 @@ final class ta extends pk {
         this.a(false);
     }
 
-    final boolean a(byte param0) {
+    final boolean containsPointer(byte param0) {
         if (param0 == -9) {
           return this.field_m.isOpaqueAtScreenPosition(this.field_i, this.field_k, BufferedSocket.field_k, rf.field_b);
         }
@@ -166,7 +166,7 @@ final class ta extends pk {
         try {
           param0.unlink(-2193);
           if (param1 >= -73) {
-            ta.b(29);
+            ta.resetArchiveConnectionFailureCounters(29);
           }
           var2 = (LobbyPlayerRow) (bb.field_d.beginBackward(-18110));
           while (var2 != null) {
@@ -215,7 +215,7 @@ final class ta extends pk {
         }
     }
 
-    final static void b(int param0) {
+    final static void resetArchiveConnectionFailureCounters(int param0) {
         IntHashTable.field_c.field_g = param0;
         IntHashTable.field_c.field_c = 0;
     }

@@ -48,7 +48,7 @@ final class WhirlpoolHasher {
         var2 = param0;
         var3 = 0;
         while (8 > var2) {
-          this.field_m[var2] = la.bitwiseXor(la.bitwiseXor(la.bitwiseXor(la.bitwiseXor(cd.bitwiseAnd(4278190080L, (long)this.field_j[4 + var3] << 24), la.bitwiseXor(cd.bitwiseAnd(1095216660480L, (long)this.field_j[var3 + 3] << 32), la.bitwiseXor(la.bitwiseXor(cd.bitwiseAnd(71776119061217280L, (long)this.field_j[1 + var3] << 48), (long)this.field_j[var3] << 56), cd.bitwiseAnd(280375465082880L, (long)this.field_j[2 + var3] << 40)))), cd.bitwiseAnd((long)this.field_j[var3 + 5], 255L) << 16), cd.bitwiseAnd((long)this.field_j[var3 + 6], 255L) << 8), cd.bitwiseAnd(255L, (long)this.field_j[var3 + 7]));
+          this.field_m[var2] = la.bitwiseXor(la.bitwiseXor(la.bitwiseXor(la.bitwiseXor(ChessReplayButton.bitwiseAnd(4278190080L, (long)this.field_j[4 + var3] << 24), la.bitwiseXor(ChessReplayButton.bitwiseAnd(1095216660480L, (long)this.field_j[var3 + 3] << 32), la.bitwiseXor(la.bitwiseXor(ChessReplayButton.bitwiseAnd(71776119061217280L, (long)this.field_j[1 + var3] << 48), (long)this.field_j[var3] << 56), ChessReplayButton.bitwiseAnd(280375465082880L, (long)this.field_j[2 + var3] << 40)))), ChessReplayButton.bitwiseAnd((long)this.field_j[var3 + 5], 255L) << 16), ChessReplayButton.bitwiseAnd((long)this.field_j[var3 + 6], 255L) << 8), ChessReplayButton.bitwiseAnd(255L, (long)this.field_j[var3 + 7]));
           var3 += 8;
           var2++;
         }

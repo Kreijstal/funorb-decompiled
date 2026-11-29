@@ -277,7 +277,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               var3 = NineSlicePanelSprites.field_d;
               this.field_C = this.field_C + 20;
             } else {
-              if (cm.field_t == param1) {
+              if (CacheEntry.field_t == param1) {
                 this.field_C = this.field_C + 30;
                 var3 = AccountCreationResultPanel.field_Gb;
               }

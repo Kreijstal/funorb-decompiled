@@ -265,7 +265,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (param8 > -91) {
               field_M = (char[]) null;
             }
-            cm.field_u = param6;
+            CacheEntry.field_u = param6;
             TextLayout.field_e = param3;
             NetworkGameClient.field_s = param13;
             fn.field_b = param12;

@@ -10,12 +10,12 @@ final class fd extends IntrusiveNode {
     static String field_l;
 
     final static void restoreRasterTargetFromStack(int param0) {
-        h var1_ref = null;
+        SavedRasterState var1_ref = null;
         Object var1 = null;
-        h var1_refLifetime1;
+        SavedRasterState var1_refLifetime1;
         if (param0 != 28773) {
           fd.a(66, -74, -52L);
-          var1_ref = (h) (DisplayMode.field_a.removeFirst(56));
+          var1_ref = (SavedRasterState) (DisplayMode.field_a.removeFirst(56));
           if (var1_ref == null) {
             throw new IllegalStateException();
           }
@@ -25,7 +25,7 @@ final class fd extends IntrusiveNode {
           ni.field_c.addFirst((IntrusiveNode) (var1_ref), (byte) 105);
           return;
         }
-        var1_refLifetime1 = (h) (DisplayMode.field_a.removeFirst(56));
+        var1_refLifetime1 = (SavedRasterState) (DisplayMode.field_a.removeFirst(56));
         if (var1_refLifetime1 == null) {
           throw new IllegalStateException();
         }

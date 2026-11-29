@@ -253,7 +253,7 @@ final class ChessScreenController {
                   break scanLoop1;
                 }
                 MouseWheelInput.a(16777215, 155, 50 + var2, 10, ChessMatchStatsSubmission.field_m[this.field_c] - 30, 0, (byte) 63, var2 + 590);
-                v.field_j.drawParagraph(ad.field_d, var2 + 50, 155, 540, 480, 16444375, -1, 0, 0, v.field_j.field_q);
+                WeightedLruCache.field_j.drawParagraph(DualLinkDeque.field_d, var2 + 50, 155, 540, 480, 16444375, -1, 0, 0, WeightedLruCache.field_j.field_q);
                 if (var10 == 0) {
                   break scanLoop1;
                 }
@@ -525,7 +525,7 @@ final class ChessScreenController {
         if (var7 == 26) {
           if (rn.field_b != 0) {
             if (rn.field_b != 1) {
-              var9_ref_StringLifetime1 = pk.field_h;
+              var9_ref_StringLifetime1 = MatchPointerControl.field_h;
               if (var14 != 0) {
                 var9_ref_StringLifetime1 = sj.field_t;
                 var9_ref_StringLifetime1 = LoginCredentials.field_a;
@@ -547,7 +547,7 @@ final class ChessScreenController {
           var8 = "{<col=b0b0b0>" + var8 + "</col>}";
         }
         var10 = 2043695;
-        v.field_j.drawString(var8, var6, v.field_j.field_C + param2, var9, var10);
+        WeightedLruCache.field_j.drawString(var8, var6, WeightedLruCache.field_j.field_C + param2, var9, var10);
         if (var7 == 14 ||
           var7 == 15) {
           var11 = 75 + var6;
@@ -578,7 +578,7 @@ final class ChessScreenController {
             var13 = 0;
             while (!(ok.field_Ib.length <= var13)) {
               ok.field_Ib[var13].field_i = var12_ref_wg.field_i + 22 * var13;
-              ok.field_Ib[var13].field_k = v.field_j.field_q + (param2 + 6);
+              ok.field_Ib[var13].field_k = WeightedLruCache.field_j.field_q + (param2 + 6);
               var13++;
               if (var14 != 0) {
                 return;
@@ -676,7 +676,7 @@ final class ChessScreenController {
         }
         tb.field_a.draw(-param0, 0);
         SoftwareRasterizer.drawRectangleShadow(tb.field_a.field_s + 1 - param0, tb.field_a.field_r + 1, tb.field_a.field_w - 1, tb.field_a.field_t - 1, 1);
-        v.field_j.drawString(var4, 15 - param0, v.field_j.field_q + 155, 4096, -1);
+        WeightedLruCache.field_j.drawString(var4, 15 - param0, WeightedLruCache.field_j.field_q + 155, 4096, -1);
         jj.field_d.drawParagraph(var3, 15 - param0, 165, 250, 640, 4096, -1, 0, 0, -1 + jj.field_d.field_q);
         if (var5 != -1) {
           var6 = jd.field_c[var5];
@@ -787,7 +787,7 @@ final class ChessScreenController {
           while (var4 < var3) {
             var5 = LobbyWidgetNode.field_v[var4];
             var5.scaleMeshVertices(6, 6, (byte) -70, 6, 1);
-            var5.a(param0 ^ -24341);
+            var5.computeMeshBoundsIfNeeded(param0 ^ -24341);
             var6 = new int[]{var5.field_K + var5.field_P >> 1, var5.field_I + var5.field_v >> 1, var5.field_x + var5.field_n >> 1};
             ByteArrayPoolSupport.field_a[var4] = var6;
             var5.translateMeshVertices(-var6[1], -var6[0], -var6[2], (byte) -81);
@@ -1065,7 +1065,7 @@ final class ChessScreenController {
                               break regionExit2;
                             }
                           }
-                          ca.a(0, v.field_j.field_t + (v.field_j.field_H - 2), v.field_j.field_H, gh.field_b, (byte) 113, 320, 240, gh.field_b, an.field_d, 8, 2, v.field_j, param0, 8, true);
+                          ca.a(0, WeightedLruCache.field_j.field_t + (WeightedLruCache.field_j.field_H - 2), WeightedLruCache.field_j.field_H, gh.field_b, (byte) 113, 320, 240, gh.field_b, an.field_d, 8, 2, WeightedLruCache.field_j, param0, 8, true);
                           if (var11 == 0) {
                             break regionExit2;
                           }
@@ -1368,7 +1368,7 @@ final class ChessScreenController {
                     }
                   }
                   if (this.field_e.isLeftPressed(param1 ^ -99)) {
-                    cm.d((byte) -104);
+                    CacheEntry.d((byte) -104);
                   }
                   if (this.field_e.isRightPressed(97)) {
                     cl.a((byte) 27);
@@ -1525,14 +1525,14 @@ final class ChessScreenController {
                   if (this.field_e.isPreviousOptionRequested(0)) {
                     tk.field_e = tk.field_e - 1;
                     if (tk.field_e < 0) {
-                      tk.field_e = -1 + cm.field_r.length;
+                      tk.field_e = -1 + CacheEntry.field_r.length;
                     }
                   }
                   if (!this.field_e.isNextOptionRequested(84)) {
                     break regionExit1;
                   }
                   tk.field_e = tk.field_e + 1;
-                  if (cm.field_r.length != tk.field_e) {
+                  if (CacheEntry.field_r.length != tk.field_e) {
                     break regionExit1;
                   }
                   tk.field_e = 0;
@@ -1702,7 +1702,7 @@ final class ChessScreenController {
         var3 = Chess.field_G;
         var2 = 0;
         while (var2 < 5) {
-          ok.field_Ib[var2].b(-108);
+          ok.field_Ib[var2].updateReplayButtonInput(-108);
           var2++;
           if (var3 == 0) {
             continue;
@@ -1767,7 +1767,7 @@ final class ChessScreenController {
         }
         this.field_e.initializeSelection(param2, this.findMenuItemAtPointer(BufferedSocket.field_k, (byte) -89, rf.field_b), param1, 0);
         if (param0 >= 92) {
-          ad.field_a = -1;
+          DualLinkDeque.field_a = -1;
           qf.field_e = -1;
           return;
         }
@@ -1822,7 +1822,7 @@ final class ChessScreenController {
         int var10Lifetime1;
         int var13Lifetime1;
         var18 = Chess.field_G;
-        var19 = v.field_j;
+        var19 = WeightedLruCache.field_j;
         var21 = var19;
         var5 = param2 + 90;
         var24 = new int[4];
@@ -1865,7 +1865,7 @@ final class ChessScreenController {
           }
           var9 = stackIn_21_0;
           var10Lifetime1 = var5 + 10;
-          ad.field_a = -1;
+          DualLinkDeque.field_a = -1;
           var11 = 146;
           if ((1024 & var9) == 0 &&
             qm.field_g != 1) {
@@ -1892,15 +1892,15 @@ final class ChessScreenController {
               boolean decompiledFrameRemainder0 = true;
               if (stackIn_28_0 ||
                 0 != (var9 & 1 << var13)) {
-                if (-1 == ad.field_a &&
+                if (-1 == DualLinkDeque.field_a &&
                   BufferedSocket.field_k >= var10Lifetime1 &&
                   var10Lifetime1 + var12 >= BufferedSocket.field_k &&
                   rf.field_b >= var11 &&
                   rf.field_b <= var11 + 32) {
-                  ad.field_a = var13;
+                  DualLinkDeque.field_a = var13;
                   if (1 == this.field_d) {
-                    if (qf.field_e != ad.field_a) {
-                      qf.field_e = ad.field_a;
+                    if (qf.field_e != DualLinkDeque.field_a) {
+                      qf.field_e = DualLinkDeque.field_a;
                     } else {
                       qf.field_e = -1;
                     }
@@ -1912,7 +1912,7 @@ final class ChessScreenController {
                   if (decompiledFrameRemainder0) {
                     if (var13 == qf.field_e) {
                       ArchiveIndex.field_n.drawQuarterSizeAveraged(6 + var10Lifetime1 + param2, var11);
-                    } else if (var13 != ad.field_a) {
+                    } else if (var13 != DualLinkDeque.field_a) {
                       ArchiveIndex.field_n.drawQuarterSizeAveraged(param2 + 6 + var10Lifetime1, var11);
                     } else {
                       ArchiveIndex.field_n.drawQuarterSizeAveraged(6 + (var10Lifetime1 + param2), var11);
@@ -1922,7 +1922,7 @@ final class ChessScreenController {
                   me.field_c[var13].drawQuarterSizeAveraged(6 + var10Lifetime1, var11);
                 }
                 if (decompiledFrameRemainder0) {
-                  if (ad.field_a == var13) {
+                  if (DualLinkDeque.field_a == var13) {
                     SoftwareRasterizer.drawRectangleOutlineAlpha(var10Lifetime1 + 6, var11, 32, 32, 3100495, 64);
                   }
                   if (var13 == qf.field_e) {
@@ -1938,7 +1938,7 @@ final class ChessScreenController {
             break;
           }
           if (stackIn_63_0 == ~qf.field_e) {
-            stackIn_66_0 = ad.field_a;
+            stackIn_66_0 = DualLinkDeque.field_a;
           } else {
             stackIn_66_0 = qf.field_e;
           }
@@ -1962,7 +1962,7 @@ final class ChessScreenController {
             var21.drawString(var15_ref_String, var10Lifetime1, ArchiveIndex.field_n.field_h + var11 + var21.field_q, 1, -1);
             var10Lifetime1 = var10Lifetime1 + (16 + ArchiveIndex.field_n.field_k + 20);
             var16 = 460 + var5;
-            var19.drawParagraph(ai.field_a[var13Lifetime1], var10Lifetime1, var11, -var10Lifetime1 + (-10 + var16), 480, 1, -1, 0, 0, var21.field_C);
+            var19.drawParagraph(WidgetAppearance.field_a[var13Lifetime1], var10Lifetime1, var11, -var10Lifetime1 + (-10 + var16), 480, 1, -1, 0, 0, var21.field_C);
             var11 += 7;
             var21.drawString(pd.field_Ob + DequeWidgetContainer.field_J[var13Lifetime1], var10Lifetime1, var11 + 4 * var21.field_q, 1, -1);
             var11 = var11 + (-(ao.field_e.field_h / 4) + 128);
@@ -2081,7 +2081,7 @@ final class ChessScreenController {
         int var9Lifetime1;
         int var17Lifetime1;
         var29 = Chess.field_G;
-        var31 = v.field_j;
+        var31 = WeightedLruCache.field_j;
         ChessMatchStatsSubmission.field_y[4] = ChessMatchStatsSubmission.field_y[6];
         if (param0 != -481) {
           return;
@@ -2241,10 +2241,10 @@ final class ChessScreenController {
             var12 = 100 + var31.field_C + 140;
             var31.drawCentred(var11_ref_String, param1 + 330, var12, 1, -1);
             if (var29 != 0) {
-              v.field_j.drawCentred(DateInputWidget.field_N, param1 + 320, 240, 1, -1);
+              WeightedLruCache.field_j.drawCentred(DateInputWidget.field_N, param1 + 320, 240, 1, -1);
             }
           } else {
-            v.field_j.drawCentred(DateInputWidget.field_N, param1 + 320, 240, 1, -1);
+            WeightedLruCache.field_j.drawCentred(DateInputWidget.field_N, param1 + 320, 240, 1, -1);
           }
           var10 = new int[]{1, 16777215, 3100495, 3100495, 3100495};
           var11 = 4;
@@ -2384,7 +2384,7 @@ final class ChessScreenController {
           var8 = AccountNameAvailabilityValidator.i(param0 + 5234).field_t.field_L;
           if (var8 == null ||
             0 == var8.length) {
-            var9 = v.field_j.field_t + v.field_j.field_C;
+            var9 = WeightedLruCache.field_j.field_t + WeightedLruCache.field_j.field_C;
             var10_ref_String = wc.field_F;
             var11_ref_String__ = new String[50];
             var20 = new int[50];
@@ -2397,14 +2397,14 @@ final class ChessScreenController {
                   continue;
                 }
               } else {
-                var13 = v.field_j.wrapText(var10_ref_String, var20, var11_ref_String__);
+                var13 = WeightedLruCache.field_j.wrapText(var10_ref_String, var20, var11_ref_String__);
               }
               break;
             }
             var14 = var13 * var9 + var9 / 2;
             SoftwareRasterizer.fillRoundedRectangleAlpha(331, 191, 218, 18 + var14, 9, 13421772, 96);
             SoftwareRasterizer.fillRoundedRectangleAlpha(335, 195, 210, var14 + 10, 9, 1, 170);
-            v.field_j.drawParagraph(var10_ref_String, 340, 200, 200, var14, 16777215, 1, 1, 1, var9);
+            WeightedLruCache.field_j.drawParagraph(var10_ref_String, 340, 200, 200, var14, 16777215, 1, 1, 1, var9);
             decompiledFrameRemainder1 = (var15 != 0);
           }
           if (decompiledFrameRemainder1) {
@@ -2420,10 +2420,10 @@ final class ChessScreenController {
                 decompiledFrameRemainder3 = (var15 == 0);
                 if ((decompiledFrameRemainder3) &&
                   (stackIn_51_0 < stackIn_51_1)) {
-                  var10 = (var11 - var9Lifetime1) * v.field_j.field_q + var6;
+                  var10 = (var11 - var9Lifetime1) * WeightedLruCache.field_j.field_q + var6;
                   var12 = 256 * (-var7 + var10) / (var6 - var7);
                   if (var12 >= 0) {
-                    v.field_j.drawStringAlpha(var8[var11], ChessMatchStatsSubmission.field_k[10], var10 + v.field_j.field_C, 16777215, 1, var12);
+                    WeightedLruCache.field_j.drawStringAlpha(var8[var11], ChessMatchStatsSubmission.field_k[10], var10 + WeightedLruCache.field_j.field_C, 16777215, 1, var12);
                   }
                   var11--;
                   continue;
@@ -2448,7 +2448,7 @@ final class ChessScreenController {
         ScrollableLobbyPanel.updateReplayPositionAndResult(0, 25);
         IntHashTable.field_b.field_J = (BitmapFont) ((Object) jj.field_b);
         stackIn_57_0 = IntHashTable.field_b;
-        stackIn_59_1 = (DefaultTextWidgetRenderer.field_h) || (pk.field_j);
+        stackIn_59_1 = (DefaultTextWidgetRenderer.field_h) || (MatchPointerControl.field_j);
         stackIn_57_0.field_C = stackIn_59_1;
         IntHashTable.field_b.d((byte) -2);
     }

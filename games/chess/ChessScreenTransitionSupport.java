@@ -39,10 +39,10 @@ final class ChessScreenTransitionSupport {
           ObjectInputStream var11 = null;
           int var12 = 0;
           BitPacketBuffer var13 = null;
-          fl var14 = null;
+          ReflectionCheckRequest var14 = null;
           Object var17 = null;
           java.lang.reflect.Field var17_ref = null;
-          fl var18 = null;
+          ReflectionCheckRequest var18 = null;
           Object var19 = null;
           Object var20 = null;
           java.lang.reflect.Field var21 = null;
@@ -61,7 +61,7 @@ final class ChessScreenTransitionSupport {
           var24 = null;
           var12 = Chess.field_G;
           try {
-            var14 = (fl) (AwtRasterBuffer.field_c.beginBackward(param1 ^ -18175));
+            var14 = (ReflectionCheckRequest) (AwtRasterBuffer.field_c.beginBackward(param1 ^ -18175));
             var18 = var14;
             if (var18 == null) {
               return;

@@ -39,7 +39,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static void a(int param0, int param1, int param2, NineSlicePanelSprites param3, NineSlicePanelSprites param4, int param5) {
+    final static void configureNoticeChoiceFrames(int param0, int param1, int param2, NineSlicePanelSprites param3, NineSlicePanelSprites param4, int param5) {
         ig.field_b = param3;
         UiWidget.field_z = param1;
         uc.field_g = param4;

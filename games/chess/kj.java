@@ -3,7 +3,7 @@
  */
 final class kj {
     private ResourceArchive field_e;
-    private v field_d;
+    private WeightedLruCache field_d;
     private ResourceArchive field_b;
     static int field_c;
     static BufferedRandomAccessFile field_a;
@@ -48,7 +48,7 @@ final class kj {
 
     final j a(int param0, int param1) {
         byte[] var4 = null;
-        j var3 = (j) (this.field_d.a((byte) -77, (long)param0));
+        j var3 = (j) (this.field_d.get((byte) -77, (long)param0));
         if (param1 != 0) {
           return (j) null;
         }
@@ -65,18 +65,18 @@ final class kj {
           var5.a(new PacketBuffer(var4), param1 ^ 0);
           if (param0 >= 32768) {
             var5.f(0);
-            this.field_d.a((long)param0, 1, var5);
+            this.field_d.put((long)param0, 1, var5);
             return var5;
           }
-          this.field_d.a((long)param0, 1, var5);
+          this.field_d.put((long)param0, 1, var5);
           return var5;
         }
         if (param0 < 32768) {
-          this.field_d.a((long)param0, 1, var5);
+          this.field_d.put((long)param0, 1, var5);
           return var5;
         }
         var5.f(0);
-        this.field_d.a((long)param0, 1, var5);
+        this.field_d.put((long)param0, 1, var5);
         return var5;
     }
 
@@ -95,7 +95,7 @@ final class kj {
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
-        this.field_d = new v(64);
+        this.field_d = new WeightedLruCache(64);
         try {
           this.field_e = param1;
           this.field_b = param2;

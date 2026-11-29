@@ -13,7 +13,7 @@ final class ao {
     static String field_j;
     static LobbyWidget field_a;
 
-    final static RgbSprite[] a(ResourceArchive param0, String param1, int param2, String param3) {
+    final static RgbSprite[] loadSpriteFramesByName(ResourceArchive param0, String param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -34,7 +34,7 @@ final class ao {
             return stackIn_2_0;
           }
           var5 = param0.getFileIdByName(param1, 7, var4_int);
-          stackIn_4_0 = qj.a(var5, var4_int, (byte) 108, param0);
+          stackIn_4_0 = IntrusiveDequeIterator.loadSpriteFramesById(var5, var4_int, (byte) 108, param0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -122,10 +122,10 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         if (var6 == 0) {
           var8 = IntrusiveNodeHashTable.field_l;
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, param1 - 3, 198, 96, 6, 1, 170);
-          var6 = 32 + (10 - (-param1 - v.field_j.field_C / 2));
-          v.field_j.drawCentred(var8, 120, var6, 16777215, -1);
+          var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
+          WeightedLruCache.field_j.drawCentred(var8, 120, var6, 16777215, -1);
           if (var3 != null) {
-            jj.field_b.drawCentred((String) (var3), 120, var6 - (-v.field_j.field_C - v.field_j.field_t), 16777215, -1);
+            jj.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
           }
           if (param0 != 0) {
             field_Fb = (wg) null;
@@ -135,10 +135,10 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         if (var6 == 1) {
           var9 = he.field_Eb;
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, param1 - 3, 198, 96, 6, 1, 170);
-          var6 = 32 + (10 - (-param1 - v.field_j.field_C / 2));
-          v.field_j.drawCentred(var9, 120, var6, 16777215, -1);
+          var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
+          WeightedLruCache.field_j.drawCentred(var9, 120, var6, 16777215, -1);
           if (var3 != null) {
-            jj.field_b.drawCentred((String) (var3), 120, var6 - (-v.field_j.field_C - v.field_j.field_t), 16777215, -1);
+            jj.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
           }
           if (param0 == 0) {
             return;
@@ -149,10 +149,10 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         if (var6 == -1) {
           var10 = pe.field_d;
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, param1 - 3, 198, 96, 6, 1, 170);
-          var6 = 32 + (10 - (-param1 - v.field_j.field_C / 2));
-          v.field_j.drawCentred(var10, 120, var6, 16777215, -1);
+          var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
+          WeightedLruCache.field_j.drawCentred(var10, 120, var6, 16777215, -1);
           if (var3 != null) {
-            jj.field_b.drawCentred((String) (var3), 120, var6 - (-v.field_j.field_C - v.field_j.field_t), 16777215, -1);
+            jj.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
           }
           if (param0 == 0) {
             return;
@@ -163,10 +163,10 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         if (var6 != -3) {
           var12 = pe.field_d;
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, param1 - 3, 198, 96, 6, 1, 170);
-          var6 = 32 + (10 - (-param1 - v.field_j.field_C / 2));
-          v.field_j.drawCentred(var12, 120, var6, 16777215, -1);
+          var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
+          WeightedLruCache.field_j.drawCentred(var12, 120, var6, 16777215, -1);
           if (var3 != null) {
-            jj.field_b.drawCentred((String) (var3), 120, var6 - (-v.field_j.field_C - v.field_j.field_t), 16777215, -1);
+            jj.field_b.drawCentred((String) (var3), 120, var6 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
           }
           if (param0 == 0) {
             return;
@@ -176,10 +176,10 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         }
         var11 = ok.field_Nb;
         SoftwareRasterizer.fillRoundedRectangleAlpha(21, param1 - 3, 198, 96, 6, 1, 170);
-        var6Lifetime1 = 32 + (10 - (-param1 - v.field_j.field_C / 2));
-        v.field_j.drawCentred(var11, 120, var6Lifetime1, 16777215, -1);
+        var6Lifetime1 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
+        WeightedLruCache.field_j.drawCentred(var11, 120, var6Lifetime1, 16777215, -1);
         if (var3 != null) {
-          jj.field_b.drawCentred((String) (var3), 120, var6Lifetime1 - (-v.field_j.field_C - v.field_j.field_t), 16777215, -1);
+          jj.field_b.drawCentred((String) (var3), 120, var6Lifetime1 - (-WeightedLruCache.field_j.field_C - WeightedLruCache.field_j.field_t), 16777215, -1);
         }
         if (param0 == 0) {
           return;

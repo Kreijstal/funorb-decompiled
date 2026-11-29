@@ -213,7 +213,7 @@ final class SectorCacheStore {
               hh.field_o = param1 ? -2 : -1;
               var5.position = 0;
               tb.field_f = ca.field_h;
-              LobbyContextMenuController.a(fn.field_b, 11, cm.field_u, TextLayout.field_e, EditableTextField.field_U);
+              LobbyContextMenuController.a(fn.field_b, 11, CacheEntry.field_u, TextLayout.field_e, EditableTextField.field_U);
               vh.a(-1, (byte) -35);
             } catch (IOException iOException) {
               tb.field_f = gh.field_c;
@@ -232,7 +232,7 @@ final class SectorCacheStore {
         if (param0 != 5) {
           return -100;
         }
-        return -ai.field_j + ca.field_j;
+        return -WidgetAppearance.field_j + ca.field_j;
     }
 
     private final boolean writeSectorChain(byte[] param0, int param1, boolean param2, int param3, int param4) {

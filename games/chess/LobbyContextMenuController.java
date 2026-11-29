@@ -228,7 +228,7 @@ final class LobbyContextMenuController {
         if (param0 != 19) {
           return false;
         }
-        fl.a(this.field_e, this.field_j, this.field_a, this.field_i, (byte) 113);
+        ReflectionCheckRequest.a(this.field_e, this.field_j, this.field_a, this.field_i, (byte) 113);
         return true;
     }
 
@@ -252,7 +252,7 @@ final class LobbyContextMenuController {
             this.field_b.addContextMenuItem((byte) -12, ChessMatchSession.field_i, 13);
           }
           if (param1.field_k == 2) {
-            if (v.field_d == 0) {
+            if (WeightedLruCache.field_d == 0) {
               this.field_b.addContextMenuItem((byte) -12, LoginPanel.field_X, 12);
             }
             this.field_b.addContextMenuItem((byte) -12, in.field_e, 13);

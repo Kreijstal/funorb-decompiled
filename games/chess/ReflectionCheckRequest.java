@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fl extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     PlatformTask[] field_u;
     static int field_n;
     static String field_k;
@@ -34,7 +34,7 @@ final class fl extends IntrusiveNode {
           qf.field_a = qf.field_a + 1;
           BufferedSocket.field_k = IntrusiveNode.field_b;
           if (!param0) {
-            fl.clearStaticReferences(true);
+            ReflectionCheckRequest.clearStaticReferences(true);
           }
           rf.field_b = cb.field_b;
           AlphaWidgetContainer.field_O = rc.field_d;
@@ -75,12 +75,12 @@ final class fl extends IntrusiveNode {
           }
           if (param4 <= 99) {
             var7 = (String) null;
-            fl.a((int[]) null, -126L, 111, (String) null, (byte) 60);
+            ReflectionCheckRequest.a((int[]) null, -126L, 111, (String) null, (byte) 60);
           }
           vk.field_g = param2;
           FullscreenNoticeType.field_c = param3;
           var8 = (CharSequence) ((Object) param3);
-          PasswordLoginCredentials.field_f = ad.a(var8, -2);
+          PasswordLoginCredentials.field_f = DualLinkDeque.a(var8, -2);
           TextHotspotBounds.field_p = param1;
           var6 = dn.a(va.field_d, param0, AwtRasterBuffer.field_g, wk.field_c, 13911);
           pg.a((byte) -18, var6);
@@ -105,7 +105,7 @@ final class fl extends IntrusiveNode {
         }
     }
 
-    fl() {
+    ReflectionCheckRequest() {
     }
 
     static {

@@ -33,7 +33,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           var3_int = 28 % ((param0 + 49) / 62);
           var6 = (CharSequence) ((Object) param1);
-          var4 = fn.a(var6, 0);
+          var4 = fn.parseDecimalInteger(var6, 0);
           if (var4 > 0 &&
             var4 <= 130) {
             stackIn_10_0 = ProxyAuthenticationRequiredException.field_a;

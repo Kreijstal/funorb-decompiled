@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eb extends pk {
+final class eb extends MatchPointerControl {
     static String field_t;
     int field_w;
     static int field_y;
@@ -100,7 +100,7 @@ final class eb extends pk {
             this.field_d = false;
             return;
           }
-          stackIn_23_1 = (this.a((byte) -9)) && (wh.field_f == 0) && (this.field_f);
+          stackIn_23_1 = (this.containsPointer((byte) -9)) && (wh.field_f == 0) && (this.field_f);
           this.field_d = stackIn_23_1;
           stackIn_26_1 = (wh.field_f != 0);
           this.field_f = stackIn_26_1;
@@ -117,7 +117,7 @@ final class eb extends pk {
           this.field_d = false;
           return;
         }
-        stackIn_10_1 = (this.a((byte) -9)) && (wh.field_f == 0) && (this.field_f);
+        stackIn_10_1 = (this.containsPointer((byte) -9)) && (wh.field_f == 0) && (this.field_f);
         this.field_d = stackIn_10_1;
         stackIn_13_1 = (wh.field_f != 0);
         this.field_f = stackIn_13_1;
@@ -162,7 +162,7 @@ final class eb extends pk {
           return;
         }
         int var9 = 56 % ((-64 - param0) / 58);
-        if (!this.a((byte) -9)) {
+        if (!this.containsPointer((byte) -9)) {
           var5 = this.field_z & bk.field_k;
           var3 = this.field_B >>> uc.field_d;
           var4 = this.field_M;

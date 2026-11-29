@@ -240,10 +240,10 @@ final class BufferedSocket implements Runnable {
         int var13 = Chess.field_G;
         int var8Lifetime1;
         int var9Lifetime1;
-        IntrusiveDeque.field_d = ao.a(param3, "frame_top", 2993, "commonui");
-        ej.field_e = ao.a(param3, "frame_bottom", 2993, "commonui");
+        IntrusiveDeque.field_d = ao.loadSpriteFramesByName(param3, "frame_top", 2993, "commonui");
+        ej.field_e = ao.loadSpriteFramesByName(param3, "frame_bottom", 2993, "commonui");
         vk.field_a = wk.a(param3, 1, "jagex_logo_grey", "commonui");
-        ContentTransitionDialog.field_db = ao.a(param3, "button", 2993, "commonui");
+        ContentTransitionDialog.field_db = ao.loadSpriteFramesByName(param3, "button", 2993, "commonui");
         AccountNameAvailabilityValidator.field_p = AccountRegistrationPanel.a(param3, "validation", "commonui", (byte) -117);
         rc.field_a = (BitmapFont) ((Object) rc.a("commonui", 19131, "arezzo12", param3, param1));
         rb.field_b = (BitmapFont) ((Object) rc.a("commonui", 19131, "arezzo14", param3, param1));
@@ -274,7 +274,7 @@ final class BufferedSocket implements Runnable {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = ProgressDialog.a(true, var19[var11_int], var5[var9]);
+              var14[var11_int] = ProgressDialog.copyIndexedSpriteWithPalette(true, var19[var11_int], var5[var9]);
             }
           }
           var9Lifetime1 = var17.field_t;

@@ -276,7 +276,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   ProxyAuthenticationRequiredException.b(-16586);
                 } else {
                   if (!this.field_K) {
-                    el.h(-117);
+                    StrongCacheEntry.h(-117);
                   } else {
                     qf.a(108);
                   }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ad {
+final class DualLinkDeque {
     static RgbSprite[] field_c;
     static String field_d;
     private DualLinkNode field_g;
@@ -33,7 +33,7 @@ final class ad {
         DualLinkNode var2 = this.field_g.secondaryNext;
         if (param0 != -75) {
           byte[] var3 = (byte[]) null;
-          ad.a(74, (byte[]) null);
+          DualLinkDeque.decodeCp1252Bytes(74, (byte[]) null);
           if (this.field_g != var2) {
             var2.unlinkSecondary(-1);
             return var2;
@@ -47,7 +47,7 @@ final class ad {
         return null;
     }
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -81,7 +81,7 @@ final class ad {
         field_d = null;
     }
 
-    final static AwtRasterBuffer a(java.awt.Component param0, byte param1, int param2, int param3) {
+    final static AwtRasterBuffer createComponentRasterBuffer(java.awt.Component param0, byte param1, int param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -130,7 +130,7 @@ final class ad {
         }
     }
 
-    final void a(int param0, DualLinkNode param1) {
+    final void addLast(int param0, DualLinkNode param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -163,7 +163,7 @@ final class ad {
         }
     }
 
-    public ad() {
+    public DualLinkDeque() {
         this.field_g = new DualLinkNode();
         this.field_g.secondaryNext = this.field_g;
         this.field_g.secondaryPrevious = this.field_g;
@@ -273,7 +273,7 @@ final class ad {
           return var2;
         }
         DualLinkNode var3 = (DualLinkNode) null;
-        this.a(-31, (DualLinkNode) null);
+        this.addLast(-31, (DualLinkNode) null);
         this.field_e = var2.secondaryNext;
         return var2;
     }

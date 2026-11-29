@@ -282,7 +282,7 @@ final class IntHashTable {
             }
           }
           ca.field_j = -(var3_intLifetime1 >> 1) + (var3_intLifetime1 + SocketArchiveNetworkClient.field_C);
-          ai.field_j = SocketArchiveNetworkClient.field_C - (var3_intLifetime1 >> 1);
+          WidgetAppearance.field_j = SocketArchiveNetworkClient.field_C - (var3_intLifetime1 >> 1);
           in.field_i = (IntrusiveNodeHashTable.field_i + MouseWheelInput.field_b << 1) * AccountRegistrationPanel.field_R.field_f;
           for (var4Lifetime2 = 0; ka.field_g.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_116_0 = in.field_i;

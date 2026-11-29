@@ -49,12 +49,12 @@ final class AccountServiceResult {
         LobbyWidget.field_J = tk.field_h.readString(param0 ^ 49);
         if (param0 == 49) {
           var3 = (CharSequence) ((Object) LobbyWidget.field_J);
-          NetworkArchiveRequest.field_A = ad.a(var3, -2);
+          NetworkArchiveRequest.field_A = DualLinkDeque.a(var3, -2);
           return;
         }
         field_d = (String) null;
         CharSequence var2 = (CharSequence) ((Object) LobbyWidget.field_J);
-        NetworkArchiveRequest.field_A = ad.a(var2, -2);
+        NetworkArchiveRequest.field_A = DualLinkDeque.a(var2, -2);
     }
 
     final static LobbyWidget a(boolean param0) {

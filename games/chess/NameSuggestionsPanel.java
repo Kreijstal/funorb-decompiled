@@ -382,7 +382,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 stackIn_215_0 = 1;
               }
               var16Lifetime1 = stackIn_215_0;
-              pk.field_g = true;
+              MatchPointerControl.field_g = true;
               if (var16Lifetime1 == 0 &&
                 var9 >= 0 &&
                 IndexedSpriteState.field_n != null && (!param1 ||
@@ -392,16 +392,16 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   bi.field_d = new boolean[qa.field_e];
                   d.field_Jb = new byte[qa.field_e];
                 }
-                pk.field_g = false;
+                MatchPointerControl.field_g = false;
                 for (var17_int = 0; var7 > var17_int; var17_int++) {
                   bi.field_d[var17_int] = false;
                 }
                 b.a(var9, -78, 0, -1, var7, -1, param0, param1);
                 if (sk.field_t >= 2 &&
                   ok.field_Jb[12]) {
-                  pk.field_g = true;
+                  MatchPointerControl.field_g = true;
                 }
-                if (!pk.field_g) {
+                if (!MatchPointerControl.field_g) {
                   var16Lifetime1 = 1;
                 }
               }
@@ -503,7 +503,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   }
                 }
                 if (var4_int != 0 &&
-                  !pk.field_g) {
+                  !MatchPointerControl.field_g) {
                   var22 = null;
                   if (d.field_Gb) {
                     var22 = "</col>" + DisplayMode.field_h + "<col=A00000>";
@@ -551,7 +551,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               }
               if (!param1) {
                 stackIn_328_0 = var17;
-                stackIn_329_1 = (pk.field_g) && (param0.field_sc[var7] == (byte)var9);
+                stackIn_329_1 = (MatchPointerControl.field_g) && (param0.field_sc[var7] == (byte)var9);
                 stackIn_328_0.field_gb = stackIn_329_1;
               } else {
                 if (-1 == var9) {

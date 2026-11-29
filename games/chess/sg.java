@@ -10,7 +10,7 @@ final class sg {
     static String field_e;
     static ag field_f;
 
-    final static int a(CharSequence param0, byte param1, char param2) {
+    final static int countCharacterOccurrences(CharSequence param0, byte param1, char param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;

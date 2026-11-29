@@ -267,7 +267,7 @@ class UiWidget extends IntrusiveNode {
         regionExit1: {
           var5 = this.isFocused((byte) -67) ? 1 : 0;
           if (param3) {
-            if (0 != fl.field_p) {
+            if (0 != ReflectionCheckRequest.field_p) {
               if (var5 == 0) {
                 if (0 == th.field_d) {
                   if (((wh.field_f == 0)) &&
@@ -308,7 +308,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 break regionExit1;
               }
-              this.handleWheel(78, fl.field_p, param1, this, param2, rf.field_b, BufferedSocket.field_k);
+              this.handleWheel(78, ReflectionCheckRequest.field_p, param1, this, param2, rf.field_b, BufferedSocket.field_k);
             }
             if (0 == th.field_d) {
               if (((wh.field_f == 0)) &&

@@ -149,7 +149,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var2 = -56 % ((param0 + 30) / 39);
         bk var3 = new bk();
         ArrayWidgetContainer.field_D.addFirst((IntrusiveNode) (var3), (byte) 109);
-        el.a(4, param1);
+        StrongCacheEntry.a(4, param1);
         return var3;
     }
 
@@ -246,7 +246,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var6.field_N = -var6.field_pb + SoundCache.field_g;
             }
             if (var7 != 0) {
-              fg.field_d.field_Fb.a(true, (LobbyWidget) (var5), 2, var6);
+              fg.field_d.field_Fb.positionWidgetBelow(true, (LobbyWidget) (var5), 2, var6);
             }
             if (null != var6.field_Eb &&
               var6.field_Eb.field_F) {
@@ -272,13 +272,13 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           if (fg.field_d.field_Hb.field_L != 0) {
             me.field_a = new kd(fg.field_d.field_Hb.field_U, fg.field_d.field_Hb.field_wb, fg.field_d.field_Hb.field_M, fg.field_d.field_Hb.field_pb, ki.field_N, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
-            pk.field_b = 2;
+            MatchPointerControl.field_b = 2;
           }
           if (fg.field_d.field_Mb.field_L == 0) {
             return;
           }
           me.field_a = new kd(fg.field_d.field_Mb.field_U, fg.field_d.field_Mb.field_wb, fg.field_d.field_Mb.field_M, fg.field_d.field_Mb.field_pb, sc.field_b, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
-          pk.field_b = 3;
+          MatchPointerControl.field_b = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

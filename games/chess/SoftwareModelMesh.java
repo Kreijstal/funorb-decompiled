@@ -283,7 +283,7 @@ final class SoftwareModelMesh extends kk {
                 break regionExit1;
               }
               if (param1 &&
-                this.isPointInTriangleBounds(tb.field_d + TriangleRasterizer.field_n, v.field_m + TriangleRasterizer.field_f, field_G[var9], field_G[var10], field_G[var11], var12, var13, var14_int)) {
+                this.isPointInTriangleBounds(tb.field_d + TriangleRasterizer.field_n, WeightedLruCache.field_m + TriangleRasterizer.field_f, field_G[var9], field_G[var10], field_G[var11], var12, var13, var14_int)) {
                 fieldTemp$13 = MusicPatchPcmStream.field_v;
                 MusicPatchPcmStream.field_v = MusicPatchPcmStream.field_v + 1;
                 pd.field_Nb[fieldTemp$13] = param2;

@@ -94,7 +94,7 @@ final class tb {
               mk.field_c != SocketConnector.field_d[0]) {
               mk.field_c = SocketConnector.field_d[0];
             }
-            cd.a(0, mc.field_a, true, param0, mk.field_c, 121);
+            ChessReplayButton.a(0, mc.field_a, true, param0, mk.field_c, 121);
           }
           if (MenuSelectionInput.field_i.field_L != 0) {
             ModalDialogHost.field_V = false;
@@ -133,13 +133,13 @@ final class tb {
           if (1 == SocketConnector.field_d.length &&
             mk.field_c != SocketConnector.field_d[0]) {
             mk.field_c = SocketConnector.field_d[0];
-            cd.a(0, mc.field_a, true, param0, mk.field_c, 121);
+            ChessReplayButton.a(0, mc.field_a, true, param0, mk.field_c, 121);
             if (MenuSelectionInput.field_i.field_L != 0) {
               ModalDialogHost.field_V = false;
             }
             return;
           }
-          cd.a(0, mc.field_a, true, param0, mk.field_c, 121);
+          ChessReplayButton.a(0, mc.field_a, true, param0, mk.field_c, 121);
         }
         if (MenuSelectionInput.field_i.field_L == 0) {
           return;

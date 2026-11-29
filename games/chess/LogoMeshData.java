@@ -127,9 +127,9 @@ final class LogoMeshData {
           }
         }
         if (param2) {
-          fl.field_x = LobbyTableRow.field_rc;
+          ReflectionCheckRequest.field_x = LobbyTableRow.field_rc;
         } else {
-          fl.field_x = (PcmOutputWorker.field_d - 640) / 2;
+          ReflectionCheckRequest.field_x = (PcmOutputWorker.field_d - 640) / 2;
         }
         FullscreenStatusDialog.a(false, param2);
         if (param1 != 2) {
@@ -161,7 +161,7 @@ final class LogoMeshData {
         DelegatingCanvas.field_c = DelegatingCanvas.field_c + 1;
     }
 
-    final void a(int param0) {
+    final void computeMeshBoundsIfNeeded(int param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -215,7 +215,7 @@ final class LogoMeshData {
         this.field_v = var6;
     }
 
-    final static void a(int param0, RgbSprite[] param1, int param2, int param3, int param4, int param5) {
+    final static void drawNineSliceFrame(int param0, RgbSprite[] param1, int param2, int param3, int param4, int param5) {
         int var21 = 0;
         int stackIn_10_0 = 0;
         int stackIn_13_0 = 0;
