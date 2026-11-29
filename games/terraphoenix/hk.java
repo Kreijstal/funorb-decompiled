@@ -5,7 +5,7 @@ final class hk {
     int field_m;
     static IndexedSprite[] field_d;
     int field_i;
-    rk field_l;
+    SquadInventory field_l;
     int field_k;
     static char[] field_a;
     int field_b;
@@ -239,7 +239,7 @@ final class hk {
         this.field_j = 0;
         this.field_f = 0;
         this.field_g = 0;
-        this.field_l = new rk();
+        this.field_l = new SquadInventory();
     }
 
     static {

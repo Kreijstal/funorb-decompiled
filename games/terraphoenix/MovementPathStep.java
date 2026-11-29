@@ -7,7 +7,7 @@ final class MovementPathStep {
     int field_a;
     int field_c;
 
-    final int a(boolean param0) {
+    final int getTotalPathCost(boolean param0) {
         int var4 = Terraphoenix.field_V;
         Object var2 = this;
         int var3 = ((MovementPathStep) (var2)).field_c;
@@ -21,7 +21,7 @@ final class MovementPathStep {
         return var3;
     }
 
-    final void a(int param0, int param1, int param2, byte param3) {
+    final void appendMovementStep(int param0, int param1, int param2, byte param3) {
         int var5;
         MovementPathStep var6;
         int var7;
@@ -45,7 +45,7 @@ final class MovementPathStep {
         }
     }
 
-    final void a(int param0, MovementPathStep param1) {
+    final void appendMovementPath(int param0, MovementPathStep param1) {
         MovementPathStep var3 = null;
         int var4 = 0;
         RuntimeException stackIn_12_0 = null;

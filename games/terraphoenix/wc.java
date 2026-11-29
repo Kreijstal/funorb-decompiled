@@ -69,7 +69,7 @@ abstract class wc extends DualLinkNode {
         try {
           for (var4_int = 0; param2 >= var4_int; var4_int++) {
             for (var5 = 0; var5 <= param1; var5++) {
-              pc.field_b[var4_int][var5] = false;
+              ArmorSelection.field_b[var4_int][var5] = false;
             }
           }
           if (param3 != -11669) {
@@ -100,7 +100,7 @@ abstract class wc extends DualLinkNode {
               var5Lifetime1 = 0;
             }
             if (var5Lifetime1 != 0 &&
-              pc.field_b[p.field_a[var4_intLifetime1].field_g][p.field_a[var4_intLifetime1].field_a]) {
+              ArmorSelection.field_b[p.field_a[var4_intLifetime1].field_g][p.field_a[var4_intLifetime1].field_a]) {
               var7 = 1;
               var6 = 1;
               var5Lifetime1 = 0;
@@ -127,7 +127,7 @@ abstract class wc extends DualLinkNode {
               }
               for (var15 = var11; var12 >= var15; var15 = var15 + var6) {
                 for (var16 = var13; var14 >= var16; var16 = var16 + var7) {
-                  if (!pc.field_b[var15][var16]) {
+                  if (!ArmorSelection.field_b[var15][var16]) {
                     var17 = Math.abs(var15 - p.field_a[var4_intLifetime1].field_g) + Math.abs(var16 - p.field_a[var4_intLifetime1].field_a);
                     if (var10 > var17) {
                       var9 = var16;
@@ -180,7 +180,7 @@ abstract class wc extends DualLinkNode {
               var13Lifetime2 = stackIn_70_0;
               for (var15Lifetime2 = var11Lifetime2; var15Lifetime2 <= var12Lifetime2; var15Lifetime2++) {
                 for (var16Lifetime2 = var13Lifetime2; var16Lifetime2 <= var14Lifetime2; var16Lifetime2++) {
-                  pc.field_b[var15Lifetime2][var16Lifetime2] = true;
+                  ArmorSelection.field_b[var15Lifetime2][var16Lifetime2] = true;
                 }
               }
             } else {
@@ -331,11 +331,11 @@ abstract class wc extends DualLinkNode {
                 p.field_a[var4_intLifetime1].field_d != param0.field_q) {
                 var9Lifetime3 = 9013641;
               }
-              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.b(1), p.field_a[var4_intLifetime1].field_f + 16, -1 + (6 + (16 + p.field_a[var4_intLifetime1].field_e)), 0, -1);
-              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.b(param3 + 11670), 16 + p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e + 16 + 6 + 1, 0, -1);
-              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.b(1), -1 + (p.field_a[var4_intLifetime1].field_f + 16), 6 + (16 + p.field_a[var4_intLifetime1].field_e), 0, -1);
-              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.b(param3 + 11670), 16 + (p.field_a[var4_intLifetime1].field_f + 1), 16 + p.field_a[var4_intLifetime1].field_e + 6, 0, -1);
-              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.b(param3 + 11670), 16 + p.field_a[var4_intLifetime1].field_f, 22 + p.field_a[var4_intLifetime1].field_e, var9Lifetime3, -1);
+              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(1), p.field_a[var4_intLifetime1].field_f + 16, -1 + (6 + (16 + p.field_a[var4_intLifetime1].field_e)), 0, -1);
+              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(param3 + 11670), 16 + p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e + 16 + 6 + 1, 0, -1);
+              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(1), -1 + (p.field_a[var4_intLifetime1].field_f + 16), 6 + (16 + p.field_a[var4_intLifetime1].field_e), 0, -1);
+              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(param3 + 11670), 16 + (p.field_a[var4_intLifetime1].field_f + 1), 16 + p.field_a[var4_intLifetime1].field_e + 6, 0, -1);
+              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(param3 + 11670), 16 + p.field_a[var4_intLifetime1].field_f, 22 + p.field_a[var4_intLifetime1].field_e, var9Lifetime3, -1);
             }
             if (6 == p.field_a[var4_intLifetime1].field_b &&
               p.field_a[var4_intLifetime1].field_d != null &&

@@ -1982,7 +1982,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("loading_soundeffects", false);
                 if (null != var2) {
-                  rk.field_b = ll.a(param0 ^ 3, var2);
+                  SquadInventory.field_b = ll.a(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.a("loading_music", false);
                 if (var2 != null) {

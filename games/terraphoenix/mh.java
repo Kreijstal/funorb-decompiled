@@ -80,13 +80,13 @@ final class mh {
         try {
           SoftwareRasterizer.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
-          if (rk.field_f == null) {
+          if (SquadInventory.field_f == null) {
             if (null != ja.field_m) {
               ja.field_m.drawParagraph(TextHotspotBounds.field_k, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
-          var6 = rk.field_f[vi.field_q];
+          var6 = SquadInventory.field_f[vi.field_q];
           if (var6 == null) {
             if (null != ja.field_m) {
               ja.field_m.drawParagraph(TextHotspotBounds.field_k, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
@@ -95,7 +95,7 @@ final class mh {
             var6.draw(245, 199);
           }
           if (vi.field_p < ByteStorage.field_c) {
-            var7 = rk.field_f[hd.field_h];
+            var7 = SquadInventory.field_f[hd.field_h];
             if (var7 != null) {
               var2_int = vi.field_p * (60 + var7.field_q) / ByteStorage.field_c;
               var3 = var2_int - 30;
@@ -110,8 +110,8 @@ final class mh {
             var2 = null;
             var5 = 0;
             var3Lifetime1 = var5;
-            while (var5 < rk.field_f.length) {
-              var8 = rk.field_f[var5];
+            while (var5 < SquadInventory.field_f.length) {
+              var8 = SquadInventory.field_f[var5];
               if (var8 != null && (var8.field_q != 365 ||
                 var8.field_u != 139)) {
                 if (var2 != null) {

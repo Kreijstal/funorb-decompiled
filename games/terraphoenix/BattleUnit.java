@@ -69,7 +69,7 @@ final class BattleUnit {
     static int field_V;
     static byte[] field_O;
 
-    final void b(byte param0) {
+    final void updateSquadSightDistances(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -83,7 +83,7 @@ final class BattleUnit {
         if (null == this.field_Z) {
           return;
         }
-        if (this.field_jb + this.field_q < this.c(false)) {
+        if (this.field_jb + this.field_q < this.getWeaponActionCost(false)) {
           return;
         }
         var2 = this.field_F;
@@ -149,7 +149,7 @@ final class BattleUnit {
         return;
     }
 
-    private final Sprite a(byte param0) {
+    private final Sprite buildSquadUnitSprite(byte param0) {
         IndexedSprite[] stackIn_23_0 = null;
         int stackIn_25_1 = 0;
         IndexedSprite[] stackIn_31_0 = null;
@@ -291,19 +291,19 @@ final class BattleUnit {
             var3 = 10;
             decompiledFrameRemainder0 = (this.field_B == 1);
             if ((decompiledFrameRemainder0) &&
-              (decompiledFrameRemainder0 = !(!this.f((byte) 117)))) {
+              (decompiledFrameRemainder0 = !(!this.canCrouchInCover((byte) 117)))) {
               var4 = 0;
               decompiledFrameRemainder0 = (var10 != 0);
             }
           }
           if ((decompiledFrameRemainder0) &&
             (this.field_B == 1 &&
-            this.f((byte) 123))) {
+            this.canCrouchInCover((byte) 123))) {
             var4 = 11;
             if (var10 != 0) {
               var3 = 0;
               if (this.field_B == 1 &&
-                this.f((byte) 123)) {
+                this.canCrouchInCover((byte) 123)) {
                 var4 = 11;
               }
             }
@@ -311,7 +311,7 @@ final class BattleUnit {
         } else {
           var3 = 0;
           if (this.field_B == 1 &&
-            this.f((byte) 123)) {
+            this.canCrouchInCover((byte) 123)) {
             var4 = 11;
           }
         }
@@ -320,7 +320,7 @@ final class BattleUnit {
         if (this.field_U == 0) {
           stackIn_23_0 = DualLinkNode.field_k;
           if (1 == this.field_B &&
-            this.f((byte) -105)) {
+            this.canCrouchInCover((byte) -105)) {
             stackIn_25_1 = 15;
           } else {
             stackIn_25_1 = 0;
@@ -330,7 +330,7 @@ final class BattleUnit {
         if (this.field_U == 1) {
           stackIn_31_0 = DualLinkNode.field_k;
           if (this.field_B == 1 &&
-            this.f((byte) 71)) {
+            this.canCrouchInCover((byte) 71)) {
             stackIn_32_1 = 15;
           } else {
             stackIn_32_1 = 0;
@@ -340,7 +340,7 @@ final class BattleUnit {
         if (this.field_U == 2) {
           stackIn_38_0 = DualLinkNode.field_k;
           if (this.field_B == 1 &&
-            this.f((byte) 117)) {
+            this.canCrouchInCover((byte) 117)) {
             stackIn_39_1 = 15;
           } else {
             stackIn_39_1 = 0;
@@ -350,7 +350,7 @@ final class BattleUnit {
         if (this.field_U == 3) {
           stackIn_45_0 = DualLinkNode.field_k;
           if (1 == this.field_B &&
-            this.f((byte) 120)) {
+            this.canCrouchInCover((byte) 120)) {
             stackIn_46_1 = 15;
           } else {
             stackIn_46_1 = 0;
@@ -362,7 +362,7 @@ final class BattleUnit {
           stackIn_52_1 = var3;
           stackIn_52_2 = 3;
           if (this.field_B == 1 &&
-            this.f((byte) -71)) {
+            this.canCrouchInCover((byte) -71)) {
             stackIn_54_3 = 15;
           } else {
             stackIn_54_3 = 0;
@@ -374,7 +374,7 @@ final class BattleUnit {
           stackIn_60_1 = var3;
           stackIn_60_2 = 4;
           if (this.field_B == 1 &&
-            this.f((byte) -75)) {
+            this.canCrouchInCover((byte) -75)) {
             stackIn_62_3 = 15;
           } else {
             stackIn_62_3 = 0;
@@ -386,7 +386,7 @@ final class BattleUnit {
           stackIn_67_1 = 3;
           stackIn_67_2 = var3;
           if (1 == this.field_B &&
-            this.f((byte) 127)) {
+            this.canCrouchInCover((byte) 127)) {
             stackIn_69_3 = 15;
           } else {
             stackIn_69_3 = 0;
@@ -396,7 +396,7 @@ final class BattleUnit {
         if (this.field_U == 7) {
           stackIn_75_0 = DualLinkNode.field_k;
           if (this.field_B == 1 &&
-            this.f((byte) -113)) {
+            this.canCrouchInCover((byte) -113)) {
             stackIn_76_1 = 15;
           } else {
             stackIn_76_1 = 0;
@@ -404,7 +404,7 @@ final class BattleUnit {
           var6 = ((IndexedSprite) (Object) stackIn_75_0[stackIn_76_1 + 2 + var3]).copyFlippedHorizontal().toRgbSprite();
         }
         if (this.field_B == 1) {
-          stackIn_83_0 = (this.f((byte) -117)) ? 1 : 0;
+          stackIn_83_0 = (this.canCrouchInCover((byte) -117)) ? 1 : 0;
         } else {
           stackIn_83_0 = 0;
         }
@@ -639,47 +639,47 @@ final class BattleUnit {
           }
           if (this.field_Z.field_m.field_f == 3) {
             if (var8 == 0) {
-              stackIn_282_0 = pc.field_c;
+              stackIn_282_0 = ArmorSelection.field_c;
               stackIn_282_1 = var3;
               stackIn_282_2 = 1;
               stackIn_283_3 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_282_0[stackIn_282_1 + (stackIn_282_2 + stackIn_283_3)]).copyFlippedHorizontal().draw(0, 0);
             }
             if (1 == var8) {
-              stackIn_288_0 = pc.field_c;
+              stackIn_288_0 = ArmorSelection.field_c;
               stackIn_288_1 = var3 + 0;
               stackIn_289_2 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_288_0[stackIn_288_1 + stackIn_289_2]).draw(0, 0);
             }
             if (var8 == 2) {
-              stackIn_294_0 = pc.field_c;
+              stackIn_294_0 = ArmorSelection.field_c;
               stackIn_295_1 = (var7 == 0) ? 0 : 15;
               ((IndexedSprite) (Object) stackIn_294_0[stackIn_295_1 + var3 + 1]).draw(0, 0);
             }
             if (var8 == 3) {
-              stackIn_299_0 = pc.field_c;
+              stackIn_299_0 = ArmorSelection.field_c;
               stackIn_300_1 = (var7 == 0) ? 0 : 15;
               ((IndexedSprite) (Object) stackIn_299_0[stackIn_300_1 + (2 + var3)]).draw(0, 0);
             }
             if (var8 == 4) {
-              stackIn_305_0 = pc.field_c;
+              stackIn_305_0 = ArmorSelection.field_c;
               stackIn_306_1 = (var7 == 0) ? 0 : 15;
               ((IndexedSprite) (Object) stackIn_305_0[stackIn_306_1 + var3 + 3]).draw(0, 0);
             }
             if (5 == var8) {
-              stackIn_311_0 = pc.field_c;
+              stackIn_311_0 = ArmorSelection.field_c;
               stackIn_311_1 = var3 + 4;
               stackIn_312_2 = (var7 == 0) ? 0 : 15;
               ((IndexedSprite) (Object) stackIn_311_0[stackIn_311_1 + stackIn_312_2]).draw(0, 0);
             }
             if (var8 == 6) {
-              stackIn_317_0 = pc.field_c;
+              stackIn_317_0 = ArmorSelection.field_c;
               stackIn_317_1 = 3 + var3;
               stackIn_318_2 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_317_0[stackIn_317_1 + stackIn_318_2]).copyFlippedHorizontal().draw(0, 0);
             }
             if (var8 == 7) {
-              stackIn_323_0 = pc.field_c;
+              stackIn_323_0 = ArmorSelection.field_c;
               stackIn_324_1 = (var7 != 0) ? 15 : 0;
               ((IndexedSprite) (Object) stackIn_323_0[stackIn_324_1 + (var3 + 2)]).copyFlippedHorizontal().draw(0, 0);
             }
@@ -768,7 +768,7 @@ final class BattleUnit {
         return var12;
     }
 
-    private final void a(int param0, byte param1) {
+    private final void spawnEquipmentProjectile(int param0, byte param1) {
         double var4;
         double var6;
         double var8;
@@ -823,7 +823,7 @@ final class BattleUnit {
         var8 = (double)(100 * (-this.field_H + this.field_n));
         var10 = 100 * this.field_E + 87;
         if (this.field_B == 1 &&
-          this.f((byte) -89) &&
+          this.canCrouchInCover((byte) -89) &&
           this.field_N == this.field_E) {
           var10 = 66 + this.field_E * 100;
         }
@@ -833,7 +833,7 @@ final class BattleUnit {
           param0 == 3) {
           var10 = 75 + 100 * this.field_E;
           if (this.field_B == 1 &&
-            this.f((byte) -68) &&
+            this.canCrouchInCover((byte) -68) &&
             this.field_E == this.field_N) {
             var10 = 52 + 100 * this.field_E;
           }
@@ -890,7 +890,7 @@ final class BattleUnit {
             var21 = Math.sqrt((4.0 * var23 - Math.sqrt(var25)) / 8.0);
           }
         }
-        var23Lifetime1 = this.d(false);
+        var23Lifetime1 = this.computeWeaponAccuracy(false);
         var25Lifetime1 = -Math.sqrt((double)this.field_y * var23Lifetime1) + 100.0;
         if (5.0 > var25Lifetime1) {
           var25Lifetime1 = 5.0;
@@ -1006,7 +1006,7 @@ final class BattleUnit {
         if (0 != var38.field_s) {
           if (2 != var38.field_s) {
             if (var38.field_s != 4) {
-              var38.a((byte) 11);
+              var38.advanceProjectile((byte) 11);
               decompiledFrameRemainder0 = false;
             }
             else {
@@ -1040,12 +1040,12 @@ final class BattleUnit {
             (8 & this.tile.field_e) == 8) {
             var38.field_d = 5;
           }
-          var38.a((byte) 11);
+          var38.advanceProjectile((byte) 11);
         }
 
     }
 
-    private final Sprite e(int param0) {
+    private final Sprite buildEnemyUnitSprite(int param0) {
         Sprite var2;
         int var3;
         int var4;
@@ -1207,12 +1207,12 @@ final class BattleUnit {
         return var2;
     }
 
-    final int c(int param0) {
+    final int getCollisionHalfWidth(int param0) {
         int var2 = 86 / ((-83 - param0) / 43);
         return 35;
     }
 
-    final boolean f(byte param0) {
+    final boolean canCrouchInCover(byte param0) {
         boolean stackIn_29_0 = false;
         int var2;
         if (null != this.field_nb && (this.field_nb.field_g == 6 ||
@@ -1249,7 +1249,7 @@ final class BattleUnit {
         return stackIn_29_0;
     }
 
-    private final Sprite j(int param0) {
+    private final Sprite buildZombieSprite(int param0) {
         Sprite var2;
         int var3;
         int var4;
@@ -1263,29 +1263,29 @@ final class BattleUnit {
             if (this.field_d != 0) {
               if (this.field_d != 5) {
                 if (this.field_U == 0) {
-                  rk.field_e[this.field_e + 4].drawFlippedHorizontal(0, 0);
+                  SquadInventory.field_e[this.field_e + 4].drawFlippedHorizontal(0, 0);
                 }
                 if (this.field_U == 1) {
-                  rk.field_e[this.field_e + 0].drawOpaque(0, 0);
+                  SquadInventory.field_e[this.field_e + 0].drawOpaque(0, 0);
                 }
                 if (2 == this.field_U) {
-                  rk.field_e[4 + this.field_e].drawOpaque(0, 0);
+                  SquadInventory.field_e[4 + this.field_e].drawOpaque(0, 0);
                 }
                 if (3 == this.field_U) {
-                  rk.field_e[this.field_e + 8].drawOpaque(0, 0);
+                  SquadInventory.field_e[this.field_e + 8].drawOpaque(0, 0);
                 }
                 if (this.field_U == 4) {
-                  rk.field_e[12 + this.field_e].drawOpaque(0, 0);
+                  SquadInventory.field_e[12 + this.field_e].drawOpaque(0, 0);
                 }
                 if (5 == this.field_U) {
-                  rk.field_e[this.field_e + 16].drawOpaque(0, 0);
+                  SquadInventory.field_e[this.field_e + 16].drawOpaque(0, 0);
                 }
                 if (this.field_U == 6) {
-                  rk.field_e[12 + this.field_e].drawFlippedHorizontal(0, 0);
+                  SquadInventory.field_e[12 + this.field_e].drawFlippedHorizontal(0, 0);
                 }
                 decompiledFrameRemainder0 = (7 == this.field_U);
                 if (decompiledFrameRemainder0) {
-                  rk.field_e[this.field_e + 8].drawFlippedHorizontal(0, 0);
+                  SquadInventory.field_e[this.field_e + 8].drawFlippedHorizontal(0, 0);
                   decompiledFrameRemainder0 = (var5 != 0);
                 }
               }
@@ -1303,86 +1303,86 @@ final class BattleUnit {
             }
             if (decompiledFrameRemainder0) {
               if (0 == this.field_U) {
-                rk.field_e[24 + this.field_e].drawFlippedHorizontal(0, 0);
+                SquadInventory.field_e[24 + this.field_e].drawFlippedHorizontal(0, 0);
               }
               if (this.field_U == 1) {
-                rk.field_e[20 + this.field_e].drawOpaque(0, 0);
+                SquadInventory.field_e[20 + this.field_e].drawOpaque(0, 0);
               }
               if (2 == this.field_U) {
-                rk.field_e[24 + this.field_e].drawOpaque(0, 0);
+                SquadInventory.field_e[24 + this.field_e].drawOpaque(0, 0);
               }
               if (this.field_U == 3) {
-                rk.field_e[this.field_e + 28].drawOpaque(0, 0);
+                SquadInventory.field_e[this.field_e + 28].drawOpaque(0, 0);
               }
               if (this.field_U == 4) {
-                rk.field_e[this.field_e + 32].drawOpaque(0, 0);
+                SquadInventory.field_e[this.field_e + 32].drawOpaque(0, 0);
               }
               if (5 == this.field_U) {
-                rk.field_e[36 + this.field_e].drawOpaque(0, 0);
+                SquadInventory.field_e[36 + this.field_e].drawOpaque(0, 0);
               }
               if (this.field_U == 6) {
-                rk.field_e[32 + this.field_e].drawFlippedHorizontal(0, 0);
+                SquadInventory.field_e[32 + this.field_e].drawFlippedHorizontal(0, 0);
               }
               decompiledFrameRemainder0 = (this.field_U == 7);
               if (decompiledFrameRemainder0) {
-                rk.field_e[28 + this.field_e].drawFlippedHorizontal(0, 0);
+                SquadInventory.field_e[28 + this.field_e].drawFlippedHorizontal(0, 0);
                 decompiledFrameRemainder0 = (var5 != 0);
               }
             }
           }
           if (decompiledFrameRemainder0) {
             if (this.field_U == 0) {
-              rk.field_e[4 + this.field_e].drawFlippedHorizontal(0, 0);
+              SquadInventory.field_e[4 + this.field_e].drawFlippedHorizontal(0, 0);
             }
             if (this.field_U == 1) {
-              rk.field_e[this.field_e + 0].drawOpaque(0, 0);
+              SquadInventory.field_e[this.field_e + 0].drawOpaque(0, 0);
             }
             if (this.field_U == 2) {
-              rk.field_e[4 + this.field_e].drawOpaque(0, 0);
+              SquadInventory.field_e[4 + this.field_e].drawOpaque(0, 0);
             }
             if (this.field_U == 3) {
-              rk.field_e[this.field_e + 8].drawOpaque(0, 0);
+              SquadInventory.field_e[this.field_e + 8].drawOpaque(0, 0);
             }
             if (this.field_U == 4) {
-              rk.field_e[12 + this.field_e].drawOpaque(0, 0);
+              SquadInventory.field_e[12 + this.field_e].drawOpaque(0, 0);
             }
             if (5 == this.field_U) {
-              rk.field_e[this.field_e + 16].drawOpaque(0, 0);
+              SquadInventory.field_e[this.field_e + 16].drawOpaque(0, 0);
             }
             if (6 == this.field_U) {
-              rk.field_e[12 + this.field_e].drawFlippedHorizontal(0, 0);
+              SquadInventory.field_e[12 + this.field_e].drawFlippedHorizontal(0, 0);
             }
             decompiledFrameRemainder0 = (7 == this.field_U);
             if (decompiledFrameRemainder0) {
-              rk.field_e[8 + this.field_e].drawFlippedHorizontal(0, 0);
+              SquadInventory.field_e[8 + this.field_e].drawFlippedHorizontal(0, 0);
               decompiledFrameRemainder0 = (var5 != 0);
             }
           }
         }
         if (decompiledFrameRemainder0) {
           if (this.field_U == 0) {
-            rk.field_e[this.field_e + 4].drawFlippedHorizontal(0, 0);
+            SquadInventory.field_e[this.field_e + 4].drawFlippedHorizontal(0, 0);
           }
           if (this.field_U == 1) {
-            rk.field_e[0 + this.field_e].drawOpaque(0, 0);
+            SquadInventory.field_e[0 + this.field_e].drawOpaque(0, 0);
           }
           if (this.field_U == 2) {
-            rk.field_e[this.field_e + 4].drawOpaque(0, 0);
+            SquadInventory.field_e[this.field_e + 4].drawOpaque(0, 0);
           }
           if (3 == this.field_U) {
-            rk.field_e[8 + this.field_e].drawOpaque(0, 0);
+            SquadInventory.field_e[8 + this.field_e].drawOpaque(0, 0);
           }
           if (4 == this.field_U) {
-            rk.field_e[this.field_e + 12].drawOpaque(0, 0);
+            SquadInventory.field_e[this.field_e + 12].drawOpaque(0, 0);
           }
           if (this.field_U == 5) {
-            rk.field_e[this.field_e + 16].drawOpaque(0, 0);
+            SquadInventory.field_e[this.field_e + 16].drawOpaque(0, 0);
           }
           if (this.field_U == 6) {
-            rk.field_e[12 + this.field_e].drawFlippedHorizontal(0, 0);
+            SquadInventory.field_e[12 + this.field_e].drawFlippedHorizontal(0, 0);
           }
           if (this.field_U == 7) {
-            rk.field_e[8 + this.field_e].drawFlippedHorizontal(0, 0);
+            SquadInventory.field_e[8 + this.field_e].drawFlippedHorizontal(0, 0);
           }
         }
         if (param0 != 32) {
@@ -1400,10 +1400,10 @@ final class BattleUnit {
         return var2;
     }
 
-    final void a(byte param0, int param1) {
-        this.a((byte) 123, param1, 0);
+    final void applyDamage(byte param0, int param1) {
+        this.applyArmorAndHealthDamage((byte) 123, param1, 0);
         if (param0 >= -8) {
-          this.a(false, (byte) -84);
+          this.advanceUnitAction(false, (byte) -84);
         }
     }
 
@@ -1421,17 +1421,17 @@ final class BattleUnit {
         }
     }
 
-    private final void l(int param0) {
+    private final void executeThrow(int param0) {
         if (this.field_Z != null) {
           this.tile.map.state.client.field_Ab = false;
           this.tile.map.state.client.field_H = false;
         }
         if (!this.tile.map.hasTileLineOfSight(this.field_E, this.field_H, this.field_N, this.field_X, -17402, this.field_F, this.field_n)) {
-          this.d((byte) -11);
+          this.spawnLobbedProjectile((byte) -11);
         } else {
-          this.a(this.field_b.field_g, (byte) 73);
+          this.spawnEquipmentProjectile(this.field_b.field_g, (byte) 73);
           if (Terraphoenix.field_V != 0) {
-            this.d((byte) -11);
+            this.spawnLobbedProjectile((byte) -11);
           }
         }
         this.field_b.field_d = this.field_b.field_d - 1;
@@ -1444,7 +1444,7 @@ final class BattleUnit {
         }
     }
 
-    private final Sprite b(boolean param0) {
+    private final Sprite buildGruntSprite(boolean param0) {
         IndexedSprite[] stackIn_28_0 = null;
         int stackIn_30_1 = 0;
         IndexedSprite[] stackIn_36_0 = null;
@@ -1515,7 +1515,7 @@ final class BattleUnit {
           var3 = 0;
           decompiledFrameRemainder0 = (this.field_B == 1);
           if ((decompiledFrameRemainder0) &&
-            (decompiledFrameRemainder0 = !(!this.f((byte) 110)))) {
+            (decompiledFrameRemainder0 = !(!this.canCrouchInCover((byte) 110)))) {
             var4 = 11;
             decompiledFrameRemainder0 = (var8 != 0);
           }
@@ -1524,11 +1524,11 @@ final class BattleUnit {
           if (this.field_nb.field_g != 4 &&
             18 != this.field_nb.field_g) {
             if (1 == this.field_B &&
-              this.f((byte) 75)) {
+              this.canCrouchInCover((byte) 75)) {
               var4 = 11;
               if (var8 != 0) {
                 if (this.field_B == 1 &&
-                  this.f((byte) -78)) {
+                  this.canCrouchInCover((byte) -78)) {
                   var4 = 11;
                 }
                 var3 = 10;
@@ -1536,7 +1536,7 @@ final class BattleUnit {
             }
           } else {
             if (this.field_B == 1 &&
-              this.f((byte) -78)) {
+              this.canCrouchInCover((byte) -78)) {
               var4 = 11;
             }
             var3 = 10;
@@ -1553,7 +1553,7 @@ final class BattleUnit {
             if (this.field_U == 0) {
               stackIn_28_0 = ModalDialogHost.field_N;
               if (this.field_B == 1 &&
-                this.f((byte) 67)) {
+                this.canCrouchInCover((byte) 67)) {
                 stackIn_30_1 = 15;
               } else {
                 stackIn_30_1 = 0;
@@ -1564,7 +1564,7 @@ final class BattleUnit {
               stackIn_36_0 = ModalDialogHost.field_N;
               stackIn_36_1 = 0 + var3;
               if (this.field_B == 1 &&
-                this.f((byte) 89)) {
+                this.canCrouchInCover((byte) 89)) {
                 stackIn_38_2 = 15;
               } else {
                 stackIn_38_2 = 0;
@@ -1576,7 +1576,7 @@ final class BattleUnit {
               stackIn_43_1 = var3;
               stackIn_43_2 = 1;
               if (1 == this.field_B &&
-                this.f((byte) 90)) {
+                this.canCrouchInCover((byte) 90)) {
                 stackIn_45_3 = 15;
               } else {
                 stackIn_45_3 = 0;
@@ -1586,7 +1586,7 @@ final class BattleUnit {
             if (this.field_U == 3) {
               stackIn_51_0 = ModalDialogHost.field_N;
               if (this.field_B == 1 &&
-                this.f((byte) 76)) {
+                this.canCrouchInCover((byte) 76)) {
                 stackIn_52_1 = 15;
               } else {
                 stackIn_52_1 = 0;
@@ -1598,7 +1598,7 @@ final class BattleUnit {
               stackIn_58_1 = var3;
               stackIn_58_2 = 3;
               if (1 == this.field_B &&
-                this.f((byte) -111)) {
+                this.canCrouchInCover((byte) -111)) {
                 stackIn_60_3 = 15;
               } else {
                 stackIn_60_3 = 0;
@@ -1608,7 +1608,7 @@ final class BattleUnit {
             if (this.field_U == 5) {
               stackIn_66_0 = ModalDialogHost.field_N;
               if (this.field_B == 1 &&
-                this.f((byte) -120)) {
+                this.canCrouchInCover((byte) -120)) {
                 stackIn_68_1 = 15;
               } else {
                 stackIn_68_1 = 0;
@@ -1620,7 +1620,7 @@ final class BattleUnit {
               stackIn_73_1 = var3;
               stackIn_73_2 = 3;
               if (1 == this.field_B &&
-                this.f((byte) -72)) {
+                this.canCrouchInCover((byte) -72)) {
                 stackIn_75_3 = 15;
               } else {
                 stackIn_75_3 = 0;
@@ -1633,7 +1633,7 @@ final class BattleUnit {
             stackIn_81_0 = ModalDialogHost.field_N;
             stackIn_81_1 = var3 + 2;
             if (this.field_B == 1 &&
-              this.f((byte) 111)) {
+              this.canCrouchInCover((byte) 111)) {
               stackIn_83_2 = 15;
             } else {
               stackIn_83_2 = 0;
@@ -1650,7 +1650,7 @@ final class BattleUnit {
                   stackIn_92_0 = ModalDialogHost.field_N;
                   stackIn_92_1 = var3 + 1;
                   if (this.field_B == 1 &&
-                    this.f((byte) -64)) {
+                    this.canCrouchInCover((byte) -64)) {
                     stackIn_94_2 = 15;
                   } else {
                     stackIn_94_2 = 0;
@@ -1661,7 +1661,7 @@ final class BattleUnit {
                   stackIn_99_0 = ModalDialogHost.field_N;
                   stackIn_99_1 = var3 + 0;
                   if (this.field_B == 1 &&
-                    this.f((byte) -115)) {
+                    this.canCrouchInCover((byte) -115)) {
                     stackIn_100_2 = 15;
                   } else {
                     stackIn_100_2 = 0;
@@ -1672,7 +1672,7 @@ final class BattleUnit {
                   stackIn_105_0 = ModalDialogHost.field_N;
                   stackIn_105_1 = 1 + var3;
                   if (this.field_B == 1 &&
-                    this.f((byte) -72)) {
+                    this.canCrouchInCover((byte) -72)) {
                     stackIn_106_2 = 15;
                   } else {
                     stackIn_106_2 = 0;
@@ -1683,7 +1683,7 @@ final class BattleUnit {
                   stackIn_111_0 = ModalDialogHost.field_N;
                   stackIn_111_1 = var3 + 2;
                   if (this.field_B == 1 &&
-                    this.f((byte) -114)) {
+                    this.canCrouchInCover((byte) -114)) {
                     stackIn_113_2 = 15;
                   } else {
                     stackIn_113_2 = 0;
@@ -1695,7 +1695,7 @@ final class BattleUnit {
                   stackIn_119_1 = 3;
                   stackIn_119_2 = -var3;
                   if (1 == this.field_B &&
-                    this.f((byte) -79)) {
+                    this.canCrouchInCover((byte) -79)) {
                     stackIn_120_3 = 15;
                   } else {
                     stackIn_120_3 = 0;
@@ -1707,7 +1707,7 @@ final class BattleUnit {
                   stackIn_125_1 = 4;
                   stackIn_125_2 = -var3;
                   if (1 == this.field_B &&
-                    this.f((byte) 69)) {
+                    this.canCrouchInCover((byte) 69)) {
                     stackIn_127_3 = 15;
                   } else {
                     stackIn_127_3 = 0;
@@ -1719,7 +1719,7 @@ final class BattleUnit {
                   stackIn_133_1 = 3;
                   stackIn_133_2 = var3;
                   if (this.field_B == 1 &&
-                    this.f((byte) -122)) {
+                    this.canCrouchInCover((byte) -122)) {
                     stackIn_135_3 = 15;
                   } else {
                     stackIn_135_3 = 0;
@@ -1733,7 +1733,7 @@ final class BattleUnit {
                 stackIn_141_1 = var3;
                 stackIn_141_2 = 2;
                 if (1 == this.field_B &&
-                  this.f((byte) 125)) {
+                  this.canCrouchInCover((byte) 125)) {
                   stackIn_143_3 = 15;
                 } else {
                   stackIn_143_3 = 0;
@@ -1867,7 +1867,7 @@ final class BattleUnit {
         return var2;
     }
 
-    final void e(byte param0) {
+    final void drawBattleUnit(byte param0) {
         se stackIn_15_0 = null;
         int stackIn_15_1 = 0;
         int stackIn_16_2 = 0;
@@ -1988,7 +1988,7 @@ final class BattleUnit {
             GameShell.field_p.bindAsRenderTarget();
           }
           if (this.field_t == 0) {
-            var6 = this.b(false);
+            var6 = this.buildGruntSprite(false);
           }
           if (this.field_t == 1 ||
             this.field_t == 2 ||
@@ -1996,14 +1996,14 @@ final class BattleUnit {
             this.field_t == 4 ||
             5 == this.field_t ||
             this.field_t == 6) {
-            var6 = this.e(2);
+            var6 = this.buildEnemyUnitSprite(2);
           }
           if (null != this.field_Z ||
             this.field_t == 7) {
-            var6 = this.a((byte) 69);
+            var6 = this.buildSquadUnitSprite((byte) 69);
           }
           if (this.field_t == 9) {
-            var6 = this.j(32);
+            var6 = this.buildZombieSprite(32);
           }
           if (WhirlpoolHasher.field_l >= this.field_E &&
             var6 != null) {
@@ -2155,7 +2155,7 @@ final class BattleUnit {
         }
     }
 
-    final int g(int param0) {
+    final int getReadyModeActionCost(int param0) {
         int var2;
         if (od.field_c[this.field_nb.field_g].field_p != 0) {
           var2 = -od.field_c[this.field_nb.field_g].field_b[1] + od.field_c[this.field_nb.field_g].field_b[0];
@@ -2166,7 +2166,7 @@ final class BattleUnit {
           var2 = 25;
         }
         if (param0 != 12384) {
-          this.b(120, (byte) 65);
+          this.updateNearbyEnemyReactions(120, (byte) 65);
         }
         var2 = var2 * this.field_v / 100;
         if (0 == this.field_B) {
@@ -2175,7 +2175,7 @@ final class BattleUnit {
         return var2;
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void applyArmorAndHealthDamage(byte param0, int param1, int param2) {
         int var4;
         int var5;
         int var7;
@@ -2386,7 +2386,7 @@ final class BattleUnit {
               this.field_n = this.field_n - 1;
               this.field_X = this.field_X + 1;
             }
-            this.a(11, (byte) -33);
+            this.spawnEquipmentProjectile(11, (byte) -33);
             if (var7 != 0) {
               if (null == this.field_Z &&
                 this.field_t != 0 &&
@@ -2415,18 +2415,18 @@ final class BattleUnit {
         }
     }
 
-    final int h(int param0) {
+    final int getCollisionHeight(int param0) {
         if (param0 != 13) {
           return 122;
         }
         if (this.field_B == 1 &&
-          this.f((byte) -60)) {
+          this.canCrouchInCover((byte) -60)) {
           return 60;
         }
         return 95;
     }
 
-    final void a(boolean param0, int param1, int param2) {
+    final void faceTile(boolean param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -2474,7 +2474,7 @@ final class BattleUnit {
         }
     }
 
-    private final void d(int param0) {
+    private final void fireEquippedWeapon(int param0) {
         Sprite discarded$0 = null;
         int var2 = 0;
         int var3 = 0;
@@ -2491,7 +2491,7 @@ final class BattleUnit {
           this.tile.map.state.client.field_E = false;
         }
         if (param0 != 5813) {
-          discarded$0 = this.j(88);
+          discarded$0 = this.buildZombieSprite(88);
         }
         if (this.field_nb.field_c <= 0) {
           return;
@@ -2502,12 +2502,12 @@ final class BattleUnit {
         boolean decompiledFrameCompleted0 = true;
         boolean decompiledFrameRemainder0 = true;
         boolean decompiledFrameCompleted1 = true;
-        this.a(this.field_nb.field_g, (byte) 23);
+        this.spawnEquipmentProjectile(this.field_nb.field_g, (byte) 23);
         this.field_nb.field_a = true;
         if (this.field_nb.field_g == 1) {
           var2 = 0;
           while (var2 < 19) {
-            this.a(this.field_nb.field_g, (byte) -119);
+            this.spawnEquipmentProjectile(this.field_nb.field_g, (byte) -119);
             var2++;
             if (var3 != 0) {
               decompiledFrameCompleted1 = false;
@@ -2521,7 +2521,7 @@ final class BattleUnit {
         if (decompiledFrameRemainder0) {
           var2Lifetime1 = 0;
           while (4 > var2Lifetime1) {
-            this.a(this.field_nb.field_g, (byte) -112);
+            this.spawnEquipmentProjectile(this.field_nb.field_g, (byte) -112);
             var2Lifetime1++;
             if (var3 != 0) {
               decompiledFrameCompleted0 = false;
@@ -2535,7 +2535,7 @@ final class BattleUnit {
 
     }
 
-    final void a(boolean param0, byte param1) {
+    final void advanceUnitAction(boolean param0, byte param1) {
         int var3;
         int var4;
         int var5_int;
@@ -2577,7 +2577,7 @@ final class BattleUnit {
             0 != this.field_C) {
             if ((this.field_d == 0)) {
               this.field_D = this.field_D + 1;
-              if (!(this.a(14019))) {
+              if (!(this.advanceUnitMovement(14019))) {
                 this.field_S = false;
               }
             }
@@ -2587,7 +2587,7 @@ final class BattleUnit {
             if (this.field_ab != 0) {
               if ((this.field_d == 0)) {
                 this.field_D = this.field_D + 1;
-                if (!(this.a(14019))) {
+                if (!(this.advanceUnitMovement(14019))) {
                   this.field_S = false;
                 }
               }
@@ -2597,7 +2597,7 @@ final class BattleUnit {
               if (q.field_Ib) {
                 if ((this.field_d == 0)) {
                   this.field_D = this.field_D + 1;
-                  if (!(this.a(14019))) {
+                  if (!(this.advanceUnitMovement(14019))) {
                     this.field_S = false;
                   }
                 }
@@ -2608,7 +2608,7 @@ final class BattleUnit {
                   this.field_d != 1) {
                   if ((this.field_d == 0)) {
                     this.field_D = this.field_D + 1;
-                    if (!(this.a(14019))) {
+                    if (!(this.advanceUnitMovement(14019))) {
                       this.field_S = false;
                     }
                   }
@@ -2629,7 +2629,7 @@ final class BattleUnit {
                       Math.abs(-lg.field_c + var4) <= 32) {
                       if ((this.field_d == 0)) {
                         this.field_D = this.field_D + 1;
-                        if (!(this.a(14019))) {
+                        if (!(this.advanceUnitMovement(14019))) {
                           this.field_S = false;
                         }
                       }
@@ -2648,13 +2648,13 @@ final class BattleUnit {
         if ((decompiledFrameRemainder0) &&
           (this.field_d == 0)) {
           this.field_D = this.field_D + 1;
-          if (!this.a(14019)) {
+          if (!this.advanceUnitMovement(14019)) {
             this.field_S = false;
           }
         }
         if (this.field_d == 1) {
           this.field_D = this.field_D + 2;
-          if (!this.a(14019)) {
+          if (!this.advanceUnitMovement(14019)) {
             this.field_S = false;
           }
         }
@@ -2689,8 +2689,8 @@ final class BattleUnit {
         }
         if (2 == this.field_d) {
           var3Lifetime1 = this.field_U;
-          this.a(true, this.field_X, this.field_n);
-          var4Lifetime1 = this.c(false);
+          this.faceTile(true, this.field_X, this.field_n);
+          var4Lifetime1 = this.getWeaponActionCost(false);
           if (Math.abs(-this.field_U + var3Lifetime1) >= 2 &&
             Math.abs(var3Lifetime1 - this.field_U) <= 6) {
             this.field_ab = 0;
@@ -2767,7 +2767,7 @@ final class BattleUnit {
               this.field_S = false;
               return;
             }
-            this.b(1, (byte) -45);
+            this.updateNearbyEnemyReactions(1, (byte) -45);
             this.field_jb = this.field_jb - 1;
             if (var7 != 0) {
               this.field_q = this.field_q - 1;
@@ -2788,12 +2788,12 @@ final class BattleUnit {
               this.field_A = this.field_A - 1;
               return;
             }
-            this.d(5813);
+            this.fireEquippedWeapon(5813);
           }
           if (this.field_A >= var4Lifetime1) {
             var5_intLifetime3 = this.field_nb.field_g;
             if (od.field_c[var5_intLifetime3].field_p == 2) {
-              var6Lifetime2 = (int)this.d(false) - this.field_ab;
+              var6Lifetime2 = (int)this.computeWeaponAccuracy(false) - this.field_ab;
               this.field_ab = this.field_ab + od.field_c[var5_intLifetime3].field_g[2];
               if (this.field_ab + var6Lifetime2 > od.field_c[var5_intLifetime3].field_g[4 - this.field_B]) {
                 this.field_ab = od.field_c[var5_intLifetime3].field_g[4 - this.field_B] - var6Lifetime2;
@@ -2804,7 +2804,7 @@ final class BattleUnit {
         }
         var3Lifetime2 = 41 % ((-59 - param1) / 62);
         if (4 == this.field_d) {
-          this.a(true, this.field_X, this.field_n);
+          this.faceTile(true, this.field_X, this.field_n);
           if (this.field_Z == null &&
             this.field_C == 1 &&
             !q.field_Ib &&
@@ -2860,7 +2860,7 @@ final class BattleUnit {
               this.field_S = false;
               return;
             }
-            this.b(1, (byte) -61);
+            this.updateNearbyEnemyReactions(1, (byte) -61);
             this.field_jb = this.field_jb - 1;
           }
           if (this.field_A != 15) {
@@ -2918,7 +2918,7 @@ final class BattleUnit {
             q.field_Ib = true;
             return;
           }
-          this.l(6);
+          this.executeThrow(6);
           if (this.field_A >= 15) {
             this.field_S = false;
           }
@@ -2969,14 +2969,14 @@ final class BattleUnit {
         }
     }
 
-    final int c(byte param0) {
+    final int getWeaponAccuracyPercent(byte param0) {
         if (param0 != -16) {
           return -29;
         }
-        return (int)this.d(false);
+        return (int)this.computeWeaponAccuracy(false);
     }
 
-    final void b(int param0, byte param1) {
+    final void updateNearbyEnemyReactions(int param0, byte param1) {
         int stackIn_14_0 = 0;
         int stackIn_15_1 = 0;
         BattleState var3;
@@ -3031,7 +3031,7 @@ final class BattleUnit {
                 }
                 var6.field_q = var6.field_q + var8;
                 var6.field_jb = var6.field_jb - var8;
-                if (var6.field_q >= var6.c(false)) {
+                if (var6.field_q >= var6.getWeaponActionCost(false)) {
                   var6.field_S = true;
                   var6.field_n = this.field_H;
                   var6.field_q = var6.field_q + 10;
@@ -3049,7 +3049,7 @@ final class BattleUnit {
         return;
     }
 
-    final static String i(int param0) {
+    final static String formatInboundPacketDiagnostic(int param0) {
         String stackIn_16_0 = null;
         String var1 = null;
         int var2 = 0;
@@ -3100,7 +3100,7 @@ final class BattleUnit {
         return stackIn_16_0;
     }
 
-    private final void d(byte param0) {
+    private final void spawnLobbedProjectile(byte param0) {
         double var3;
         double var5;
         int var7;
@@ -3121,7 +3121,7 @@ final class BattleUnit {
         this.field_db = true;
         this.field_i = this.field_F;
         if (param0 != -11) {
-          this.l(4);
+          this.executeThrow(4);
         }
         boolean decompiledFrameRemainder0 = true;
         this.field_h = true;
@@ -3130,7 +3130,7 @@ final class BattleUnit {
         var5 = (double)((-this.field_H + this.field_n) * 100);
         var7 = 87;
         if (this.field_B == 1) {
-          if (this.f((byte) 122)) {
+          if (this.canCrouchInCover((byte) 122)) {
             var7 = 66;
             if (this.tile.field_c == null) {
               if (((this.tile.field_C != null)) &&
@@ -3237,7 +3237,7 @@ final class BattleUnit {
         var25.field_g.addActiveProjectile(var25, -51);
     }
 
-    final void a(boolean param0) {
+    final void revealSurroundingTiles(boolean param0) {
         int stackIn_3_0 = 0;
         Object var2 = null;
         MapTile var2_ref = null;
@@ -3279,7 +3279,7 @@ final class BattleUnit {
         return;
     }
 
-    final void b(int param0) {
+    final void resetUnitForTurn(int param0) {
         int stackIn_20_0 = 0;
         int var2;
         Sprite var3;
@@ -3315,7 +3315,7 @@ final class BattleUnit {
           }
         }
         if (od.field_c[this.field_nb.field_g].field_g[2] > 0 &&
-          this.field_jb > this.c(false) / 2 &&
+          this.field_jb > this.getWeaponActionCost(false) / 2 &&
           this.field_ab == 0) {
           this.field_ab = 1;
         }
@@ -3348,8 +3348,8 @@ final class BattleUnit {
           this.field_jb = this.field_jb - this.field_q;
         }
         var2 = (int)(Math.random() * (double)this.field_jb);
-        if (this.c(false) < var2) {
-          var2 = this.c(false);
+        if (this.getWeaponActionCost(false) < var2) {
+          var2 = this.getWeaponActionCost(false);
         }
         if (param0 < 61) {
           return;
@@ -3364,7 +3364,7 @@ final class BattleUnit {
         }
     }
 
-    final void a(byte param0, boolean param1) {
+    final void updateForwardFieldOfView(byte param0, boolean param1) {
         int stackIn_4_0 = 0;
         int stackIn_4_1 = 0;
         MapTile stackIn_51_0 = null;
@@ -3461,7 +3461,7 @@ final class BattleUnit {
         return;
     }
 
-    private final boolean a(int param0) {
+    private final boolean advanceUnitMovement(int param0) {
         int stackIn_3_0 = 0;
         int stackIn_111_0 = 0;
         int var2;
@@ -3733,7 +3733,7 @@ final class BattleUnit {
             this.field_G = this.field_G + var5;
             this.tile.unit = this;
             this.field_jb = this.field_jb - this.field_r.field_c;
-            this.b(this.field_r.field_c, (byte) -77);
+            this.updateNearbyEnemyReactions(this.field_r.field_c, (byte) -77);
             this.field_r = this.field_r.field_d;
             if (null != this.field_Z) {
               ok.field_i = true;
@@ -3762,7 +3762,7 @@ final class BattleUnit {
         return true;
     }
 
-    final int c(boolean param0) {
+    final int getWeaponActionCost(boolean param0) {
         int var2;
         if (od.field_c[this.field_nb.field_g].field_p == 0) {
           var2 = od.field_c[this.field_nb.field_g].field_b[0];
@@ -3793,7 +3793,7 @@ final class BattleUnit {
         return var2;
     }
 
-    private final double d(boolean param0) {
+    private final double computeWeaponAccuracy(boolean param0) {
         double var2 = 0.0;
         if (1 == this.field_B) {
           var2 = (double)od.field_c[this.field_nb.field_g].field_g[0];
@@ -3802,7 +3802,7 @@ final class BattleUnit {
           var2 = (double)od.field_c[this.field_nb.field_g].field_g[1];
         }
         if (param0) {
-          this.a((byte) 27, 16);
+          this.applyDamage((byte) 27, 16);
         }
         if (od.field_c[this.field_nb.field_g].field_p == 2) {
           var2 = var2 + (double)this.field_ab;
@@ -4132,7 +4132,7 @@ final class BattleUnit {
           this.field_fb = this.field_u;
           this.field_m = sj.field_a[this.field_Z.field_m.field_f].field_d;
           this.field_J = this.field_m;
-          this.field_Z.d((byte) 35);
+          this.field_Z.recalculateEquipmentLoad((byte) 35);
           this.field_jb = this.field_Z.field_w;
           this.field_nb = this.field_Z.field_b;
           this.field_eb = this.field_Z.field_A;

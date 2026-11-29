@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rk {
+final class SquadInventory {
     static String field_b;
     int[] field_a;
     static IndexedSprite[] field_e;
@@ -23,7 +23,7 @@ final class rk {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
-          rk.clearStaticReferences(-124);
+          SquadInventory.clearStaticReferences(-124);
           field_e = null;
           field_b = null;
           field_f = null;
@@ -34,7 +34,7 @@ final class rk {
         field_f = null;
     }
 
-    rk(int param0) {
+    SquadInventory(int param0) {
         int var2;
         this.field_d = new int[]{0, 0, 0, 0};
         this.field_a = new int[]{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
@@ -68,7 +68,7 @@ final class rk {
         }
     }
 
-    rk() {
+    SquadInventory() {
         this.field_d = new int[]{0, 0, 0, 0};
         this.field_a = new int[]{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
     }

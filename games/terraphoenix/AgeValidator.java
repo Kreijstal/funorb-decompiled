@@ -293,7 +293,7 @@ final class AgeValidator extends TextFieldValidator {
     final static void b(boolean param0) {
         if (!param0) {
           AgeValidator.a(-62, 72, true);
-          SquadMemberProfile.b((byte) 111);
+          SquadMemberProfile.exitFullscreen((byte) 111);
           if (null != DisplayNameSelectionPanel.field_G) {
             hk.a(DisplayNameSelectionPanel.field_G, (byte) 6);
           }
@@ -309,7 +309,7 @@ final class AgeValidator extends TextFieldValidator {
           WidgetContainer.g(-17464);
           return;
         }
-        SquadMemberProfile.b((byte) 111);
+        SquadMemberProfile.exitFullscreen((byte) 111);
         if (null != DisplayNameSelectionPanel.field_G) {
           hk.a(DisplayNameSelectionPanel.field_G, (byte) 6);
         }

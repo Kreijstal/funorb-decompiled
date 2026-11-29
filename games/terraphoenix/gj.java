@@ -71,7 +71,7 @@ final class gj {
           TextFieldValidator.field_l.position = TextFieldValidator.field_l.position + 2;
           var5_int = TextFieldValidator.field_l.position;
           TextFieldValidator.field_l.writeInt(nd.field_i, 8959);
-          TextFieldValidator.field_l.writeLong(pc.field_a, 21);
+          TextFieldValidator.field_l.writeLong(ArmorSelection.field_a, 21);
           var6 = 0;
           if (DelegatingCanvas.field_c) {
             var6 = var6 | 1;

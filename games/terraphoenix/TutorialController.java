@@ -1010,7 +1010,7 @@ final class TutorialController {
                             this.field_b = ((StringBuilder) (Object) stackIn_90_1).append(stackIn_91_2).toString();
                             this.field_i.field_I.field_a[18] = this.field_i.field_I.field_a[18] - 1;
                             this.field_i.field_nb[2].field_b = new EquipmentInstance(18);
-                            this.field_i.field_nb[2].d((byte) -113);
+                            this.field_i.field_nb[2].recalculateEquipmentLoad((byte) -113);
                           } else {
                             if (var3_int != 8) {
                               if (var3_int != 9) {
@@ -1042,7 +1042,7 @@ final class TutorialController {
                                 this.field_b = ((StringBuilder) (Object) stackIn_104_1).append(stackIn_105_2).toString();
                                 this.field_i.field_I.field_a[18] = this.field_i.field_I.field_a[18] + 1;
                                 this.field_i.field_nb[2].field_b = null;
-                                this.field_i.field_nb[2].d((byte) -100);
+                                this.field_i.field_nb[2].recalculateEquipmentLoad((byte) -100);
                               }
                             } else {
                               this.field_o = TutorialText.field_d[38];

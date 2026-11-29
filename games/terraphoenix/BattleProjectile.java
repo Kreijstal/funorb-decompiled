@@ -28,7 +28,7 @@ final class BattleProjectile {
     static int field_h;
     private boolean field_n;
 
-    final void c(int param0) {
+    final void drawProjectileAndImpact(int param0) {
         int var2;
         int var3;
         int var4;
@@ -361,7 +361,7 @@ final class BattleProjectile {
                 if (var11 != null &&
                   var11.unit != null &&
                   0 < var11.unit.field_P) {
-                  var11.unit.a((byte) -51, this.field_o);
+                  var11.unit.applyDamage((byte) -51, this.field_o);
                   if (var11.unit.field_P <= 0 &&
                     var11.unit.field_Z == null &&
                     var11.unit.field_t != 7 &&
@@ -394,7 +394,7 @@ final class BattleProjectile {
         }
     }
 
-    final BattleProjectile a(byte param0) {
+    final BattleProjectile advanceProjectile(byte param0) {
         int var2;
         int var3;
         MapTile var4;
@@ -418,7 +418,7 @@ final class BattleProjectile {
         }
         var2 = 1;
         if (param0 != 11) {
-          this.a((byte) -35);
+          this.advanceProjectile((byte) -35);
         }
         if (this.field_s == 0) {
           var2 = 2;
@@ -664,8 +664,8 @@ final class BattleProjectile {
           if (this.field_s == 7) {
             continue;
           }
-          var6 = var4.unit.c(param0 ^ -117);
-          var7 = var4.unit.h(13);
+          var6 = var4.unit.getCollisionHalfWidth(param0 ^ -117);
+          var7 = var4.unit.getCollisionHeight(13);
           if (!((double)var7 > this.field_p)) {
             continue;
           }
@@ -695,14 +695,14 @@ final class BattleProjectile {
             this.field_s != 6 &&
             this.field_s != 5 &&
             this.field_s != 7) {
-            var4.unit.a((byte) 114, this.field_o, this.field_s);
+            var4.unit.applyArmorAndHealthDamage((byte) 114, this.field_o, this.field_s);
           }
         } else {
           if (this.field_s != 1 &&
             this.field_s != 6 &&
             this.field_s != 5 &&
             this.field_s != 7) {
-            var4.unit.a((byte) 114, this.field_o, this.field_s);
+            var4.unit.applyArmorAndHealthDamage((byte) 114, this.field_o, this.field_s);
           }
         }
         if (var4.unit.field_P <= 0 &&
@@ -850,7 +850,7 @@ final class BattleProjectile {
         field_l = null;
     }
 
-    final static void d(int param0) {
+    final static void handleHighscoreResponsePacket(int param0) {
         int var9_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -1013,7 +1013,7 @@ final class BattleProjectile {
             var7_ref_fb.unlink((byte) 12);
             return;
           }
-          bd.reportClientError((Throwable) null, "HS1: " + BattleUnit.i(-15465), -60);
+          bd.reportClientError((Throwable) null, "HS1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -60);
           WidgetContainer.g(-17464);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

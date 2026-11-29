@@ -46,7 +46,7 @@ final class uk {
               }
             }
             if (decompiledFrameRemainder0) {
-              bd.reportClientError((Throwable) null, "A1: " + BattleUnit.i(-15465), 117);
+              bd.reportClientError((Throwable) null, "A1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), 117);
               WidgetContainer.g(-17464);
             }
           } else {

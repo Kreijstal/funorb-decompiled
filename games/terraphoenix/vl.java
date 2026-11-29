@@ -701,16 +701,16 @@ final class vl {
             } else {
               if (var9 != param1.field_qb) {
                 BattleMessage.field_i.draw(-BattleMessage.field_i.field_r + (var11 + var10), 370 - this.field_f);
-                AccountRequestState.field_f.drawString(param1.field_nb[var9].a(-1426, -8 + var10), var11, -this.field_f + var4, 52224, -1);
+                AccountRequestState.field_f.drawString(param1.field_nb[var9].formatRecruitNameToWidth(-1426, -8 + var10), var11, -this.field_f + var4, 52224, -1);
               } else {
                 field_c.draw(var10 + var11 - field_c.field_r, -this.field_f + 370);
-                AccountRequestState.field_f.drawString(param1.field_nb[var9].a(-1426, -8 + var10), var11, -this.field_f + var4, 65280, -1);
+                AccountRequestState.field_f.drawString(param1.field_nb[var9].formatRecruitNameToWidth(-1426, -8 + var10), var11, -this.field_f + var4, 65280, -1);
               }
             }
           }
           if (null != param1.field_nb[param1.field_qb]) {
             PcmPlayerPump.field_g[param1.field_nb[param1.field_qb].field_d].draw(10, -this.field_f + 9 + var4);
-            Bzip2State.a(120, 24, -this.field_f + 630, param1.field_nb[param1.field_qb].b(1), -this.field_f + 362, 88, 65280);
+            Bzip2State.a(120, 24, -this.field_f + 630, param1.field_nb[param1.field_qb].getRecruitNameWithRank(1), -this.field_f + 362, 88, 65280);
             if (param1.field_nb[param1.field_qb].field_b != null) {
               var16 = cc.field_i[param1.field_nb[param1.field_qb].field_b.field_g];
               var9_ref_ci = var16;
@@ -750,7 +750,7 @@ final class vl {
               var10 += 6;
               var9 += 23;
             }
-            param1.field_nb[param1.field_qb].d((byte) 37);
+            param1.field_nb[param1.field_qb].recalculateEquipmentLoad((byte) 37);
             AccountRequestState.field_f.drawString(Integer.toString(param1.field_nb[param1.field_qb].field_e), var9, 406 - this.field_f, 16777215, -1);
             SoftwareRasterizer.setClip(var9, 0, param1.field_nb[param1.field_qb].field_t * 3 + var9, 640);
             WhirlpoolHasher.field_e.drawGrayModulated(var10, 416 - this.field_f, 16711680);

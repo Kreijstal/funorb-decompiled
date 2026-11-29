@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class pc {
+final class ArmorSelection {
     static boolean[][] field_b;
     static Sprite field_d;
     static IndexedSprite field_e;
@@ -95,7 +95,7 @@ final class pc {
         var11Lifetime2 = var5;
         BufferedReader var6 = new BufferedReader((Reader) ((Object) new StringReader(var5)));
         if (param1 != 0) {
-          pc.a(51, -88, -81);
+          ArmorSelection.a(51, -88, -81);
         } else {
           var25 = var6.readLine();
           var11Lifetime3 = var25;
@@ -200,7 +200,7 @@ final class pc {
         return var2Lifetime5;
     }
 
-    pc() {
+    ArmorSelection() {
         this.field_f = 0;
     }
 
@@ -209,7 +209,7 @@ final class pc {
         field_c = null;
         field_b = (boolean[][]) null;
         if (param0 != 12653) {
-          pc.clearStaticReferences(53);
+          ArmorSelection.clearStaticReferences(53);
           field_e = null;
           return;
         }

@@ -74,8 +74,8 @@ final class QuickChatMenu {
           if (!param0) {
             field_d = (String[]) null;
           }
-          rk.field_f = param1;
-          if (rk.field_f != null &&
+          SquadInventory.field_f = param1;
+          if (SquadInventory.field_f != null &&
             param1.length < 3) {
             throw new IllegalArgumentException("");
           }

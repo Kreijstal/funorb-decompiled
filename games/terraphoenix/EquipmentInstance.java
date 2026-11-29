@@ -60,7 +60,7 @@ final class EquipmentInstance {
         }
     }
 
-    final EquipmentInstance a(rk param0, rk param1, int param2) {
+    final EquipmentInstance a(SquadInventory param0, SquadInventory param1, int param2) {
         Object stackIn_10_0 = null;
         Object stackIn_19_0 = null;
         Object stackIn_27_0 = null;
@@ -75,7 +75,7 @@ final class EquipmentInstance {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        rk var6 = null;
+        SquadInventory var6 = null;
         int var4_intLifetime1;
         int var4_intLifetime2;
         int var4_intLifetime3;
@@ -83,8 +83,8 @@ final class EquipmentInstance {
         var5 = Terraphoenix.field_V;
         try {
           if (param2 != 8) {
-            var6 = (rk) null;
-            this.a((rk) null, (rk) null, -102);
+            var6 = (SquadInventory) null;
+            this.a((SquadInventory) null, (SquadInventory) null, -102);
           }
           boolean decompiledFrameRemainder2 = true;
           if (this.field_a) {

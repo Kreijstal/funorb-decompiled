@@ -312,7 +312,7 @@ final class ee {
               return;
             }
             if (var2 != 4) {
-              bd.reportClientError((Throwable) null, "F1: " + BattleUnit.i(-15465), 111);
+              bd.reportClientError((Throwable) null, "F1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), 111);
               WidgetContainer.g(-17464);
               return;
             }

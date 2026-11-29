@@ -78,7 +78,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             hb.field_m = IntrusiveNodeHashTable.a("blurbpane", "benefits", sj.field_f, -1);
             lm.field_e = IntrusiveNodeHashTable.a("button", "benefits", sj.field_f, -1);
             MidiNoteMask.field_p = IntrusiveNodeHashTable.a("signup_text", "benefits", sj.field_f, -1);
-            pc.field_d = IntrusiveNodeHashTable.a("menu_text", "benefits", sj.field_f, -1);
+            ArmorSelection.field_d = IntrusiveNodeHashTable.a("menu_text", "benefits", sj.field_f, -1);
             IntrusiveNode.field_f = IntrusiveNodeHashTable.a("button_frame", "benefits", sj.field_f, -1);
             ig.field_a = IntrusiveNodeHashTable.a("arrow", "benefits", sj.field_f, -1);
             Archive.field_i = (BitmapFont) ((Object) ByteArrayPoolSupport.a((byte) 94, dm.field_d, "benefits", sj.field_f, "large_font"));
@@ -275,7 +275,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != lm.field_e &&
             null != IntrusiveNode.field_f) {
             lm.field_e.draw(434, 390);
-            pc.field_d.draw(0, 0);
+            ArmorSelection.field_d.draw(0, 0);
             if (1 == ProgressMessageDialog.field_ob.field_h) {
               TextHotspotBounds.a(lm.field_e.field_r - 4, (byte) 123, 7 * lm.field_e.field_t / 12, 436, 64, 392);
             }

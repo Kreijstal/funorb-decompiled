@@ -67,25 +67,25 @@ abstract class ResizableModalDialog extends ModalDialog {
             field_R = false;
           }
           var2_int = -1;
-          if (rk.field_f == null) {
+          if (SquadInventory.field_f == null) {
             if (wg.field_l != null) {
               var2_int = wg.field_l.length;
             }
           } else {
-            var2_int = rk.field_f.length;
+            var2_int = SquadInventory.field_f.length;
           }
           if (-1 != var2_int) {
             boolean decompiledFrameRemainder0 = true;
             if (ByteStorage.field_f > vi.field_p) {
               vi.field_p = vi.field_p + 1;
-              if (ByteStorage.field_c < vi.field_p && (null == rk.field_f ||
-                null == rk.field_f[vi.field_q])) {
+              if (ByteStorage.field_c < vi.field_p && (null == SquadInventory.field_f ||
+                null == SquadInventory.field_f[vi.field_q])) {
                 vi.field_p = vi.field_p - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (vi.field_p >= ByteStorage.field_f &&
-                  rk.field_f[(1 + vi.field_q) % var2_int] == null) {
+                  SquadInventory.field_f[(1 + vi.field_q) % var2_int] == null) {
                   vi.field_p = vi.field_p - 1;
                 }
               }
@@ -505,25 +505,25 @@ abstract class ResizableModalDialog extends ModalDialog {
             field_R = false;
           }
           var2_int = -1;
-          if (rk.field_f == null) {
+          if (SquadInventory.field_f == null) {
             if (wg.field_l != null) {
               var2_int = wg.field_l.length;
             }
           } else {
-            var2_int = rk.field_f.length;
+            var2_int = SquadInventory.field_f.length;
           }
           if (-1 != var2_int) {
             boolean decompiledFrameRemainder0 = true;
             if (ByteStorage.field_f > vi.field_p) {
               vi.field_p = vi.field_p + 1;
-              if (ByteStorage.field_c < vi.field_p && (null == rk.field_f ||
-                null == rk.field_f[vi.field_q])) {
+              if (ByteStorage.field_c < vi.field_p && (null == SquadInventory.field_f ||
+                null == SquadInventory.field_f[vi.field_q])) {
                 vi.field_p = vi.field_p - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (vi.field_p >= ByteStorage.field_f &&
-                  rk.field_f[(1 + vi.field_q) % var2_int] == null) {
+                  SquadInventory.field_f[(1 + vi.field_q) % var2_int] == null) {
                   vi.field_p = vi.field_p - 1;
                 }
               }

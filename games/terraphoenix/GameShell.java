@@ -234,7 +234,7 @@ abstract class GameShell extends GameApplet {
           }
           if (var4 == 4) {
             if (DelegatingCanvas.field_c) {
-              rk.a(dg.a(false), true);
+              SquadInventory.a(dg.a(false), true);
             } else {
               q.field_Jb = 10;
               ResizableModalDialog.field_R = true;
@@ -252,7 +252,7 @@ abstract class GameShell extends GameApplet {
             be.openServerListPage(dg.a(false), -65);
           }
           if (8 == var4) {
-            rk.a(dg.a(false), true);
+            SquadInventory.a(dg.a(false), true);
           }
           if (var4 == 9) {
             MapTile.openSupportPage(23943, dg.a(false));
@@ -611,7 +611,7 @@ abstract class GameShell extends GameApplet {
                                 AsyncUrlDownload.b(-80);
                                 return;
                               }
-                              bd.reportClientError((Throwable) null, "MGS1: " + BattleUnit.i(-15465), -87);
+                              bd.reportClientError((Throwable) null, "MGS1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -87);
                               WidgetContainer.g(-17464);
                               return;
                             }
@@ -636,12 +636,12 @@ abstract class GameShell extends GameApplet {
                 }
               }
             } else {
-              BattleProjectile.d(127);
+              BattleProjectile.handleHighscoreResponsePacket(127);
             }
           }
           return;
         }
-        bd.reportClientError((Throwable) null, "MGS2: " + BattleUnit.i(-15465), -109);
+        bd.reportClientError((Throwable) null, "MGS2: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -109);
         WidgetContainer.g(-17464);
     }
 

@@ -536,7 +536,7 @@ final class LevelMap {
                       }
                     } else {
                       if (null != var15) {
-                        ((MovementPathStep) (var15)).a(this.field_d[var19][var20] - var18, var17, var16, (byte) -48);
+                        ((MovementPathStep) (var15)).appendMovementStep(this.field_d[var19][var20] - var18, var17, var16, (byte) -48);
                         if (var21 != 0) {
                           var15 = new MovementPathStep(var16, var17, -var18 + this.field_d[var19][var20]);
                         }
@@ -734,11 +734,11 @@ final class LevelMap {
                   return false;
                 }
               }
-              param2.a(true, (int)(var7 / 100.0 + (double)param2.field_F), (int)((double)param2.field_H + var9 / 100.0));
+              param2.faceTile(true, (int)(var7 / 100.0 + (double)param2.field_F), (int)((double)param2.field_H + var9 / 100.0));
               var12 = 87 + 100 * param2.field_E;
               var13 = param2.field_nb.field_g;
               if (param2.field_B == 1 &&
-                param2.f((byte) 91) &&
+                param2.canCrouchInCover((byte) 91) &&
                 param2.field_N == param2.field_E) {
                 var12 = 100 * var11 + 66;
               }
@@ -748,7 +748,7 @@ final class LevelMap {
                 var13 == 3) {
                 var12 = 75 + var11 * 100;
                 if (param2.field_B == 1 &&
-                  param2.f((byte) 120) &&
+                  param2.canCrouchInCover((byte) 120) &&
                   ~param2.field_N == ~param2.field_E) {
                   var12 = 100 * var11 + 52;
                 }
@@ -1078,8 +1078,8 @@ final class LevelMap {
                           }
                         }
                         if (var38Lifetime1Lifetime1.unit != null) {
-                          var39 = var38Lifetime1Lifetime1.unit.c(-127);
-                          var40 = var38Lifetime1Lifetime1.unit.h(13);
+                          var39 = var38Lifetime1Lifetime1.unit.getCollisionHalfWidth(-127);
+                          var40 = var38Lifetime1Lifetime1.unit.getCollisionHeight(13);
                           if ((double)var40 > var19 &&
                             (double)(-var39) < var17 &&
                             var17 < (double)var39 &&
@@ -2114,7 +2114,7 @@ final class LevelMap {
             if (var15Lifetime1 > param5) {
               var15Lifetime1--;
             }
-            var14.a(-19020, this.findRouteAcrossLayers(param0, param1, var11, -128, param4, param5, var15Lifetime1, param7, var10_int));
+            var14.appendMovementPath(-19020, this.findRouteAcrossLayers(param0, param1, var11, -128, param4, param5, var15Lifetime1, param7, var10_int));
             stackIn_199_0 = var14;
             return stackIn_199_0;
           }
@@ -2166,7 +2166,7 @@ final class LevelMap {
             }
             if (null != var2 &&
               var2.field_P > 0) {
-              var2.b((byte) -27);
+              var2.updateSquadSightDistances((byte) -27);
             }
             var3Lifetime2++;
           }
@@ -2756,10 +2756,10 @@ final class LevelMap {
                         if (var16 == null) {
                           var16 = new MovementPathStep(var17Lifetime1, var18Lifetime1, this.tiles[var20][var21].getMovementCostAtLevel(var18Lifetime1, 1000, param3, var17Lifetime1));
                           if (var22 != 0) {
-                            ((MovementPathStep) (var16)).a(-var19Lifetime1 + this.field_d[var20][var21], var18Lifetime1, var17Lifetime1, (byte) -91);
+                            ((MovementPathStep) (var16)).appendMovementStep(-var19Lifetime1 + this.field_d[var20][var21], var18Lifetime1, var17Lifetime1, (byte) -91);
                           }
                         } else {
-                          ((MovementPathStep) (var16)).a(-var19Lifetime1 + this.field_d[var20][var21], var18Lifetime1, var17Lifetime1, (byte) -91);
+                          ((MovementPathStep) (var16)).appendMovementStep(-var19Lifetime1 + this.field_d[var20][var21], var18Lifetime1, var17Lifetime1, (byte) -91);
                         }
                         var20 = var20 + var17Lifetime1;
                         var21 = var21 + var18Lifetime1;

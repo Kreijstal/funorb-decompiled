@@ -20,7 +20,7 @@ final class SquadMemberProfile {
     static java.math.BigInteger field_o;
     int field_g;
     String field_n;
-    pc field_m;
+    ArmorSelection field_m;
     int field_s;
     EquipmentInstance field_i;
     int field_h;
@@ -117,7 +117,7 @@ final class SquadMemberProfile {
         }
     }
 
-    final int d(byte param0) {
+    final int recalculateEquipmentLoad(byte param0) {
         int var2 = 0;
         if (this.field_b != null) {
           var2 = var2 + od.field_c[this.field_b.field_g].field_s;
@@ -148,7 +148,7 @@ final class SquadMemberProfile {
         return this.field_x;
     }
 
-    final void a(rk param0, int param1) {
+    final void replenishCarriedEquipment(SquadInventory param0, int param1) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -156,7 +156,7 @@ final class SquadMemberProfile {
         RuntimeException var3 = null;
         try {
           if (param1 != -1) {
-            this.field_m = (pc) null;
+            this.field_m = (ArmorSelection) null;
           }
           if (null != this.field_b) {
             this.field_b.field_d = 8;
@@ -185,7 +185,7 @@ final class SquadMemberProfile {
         }
     }
 
-    final void c(byte param0) {
+    final void deriveRecruitPortraitIndex(byte param0) {
         int var2;
         var2 = 97 % ((-19 - param0) / 58);
         this.field_d = (this.field_f + this.field_g) % 12;
@@ -227,7 +227,7 @@ final class SquadMemberProfile {
         }
     }
 
-    final static void b(byte param0) {
+    final static void exitFullscreen(byte param0) {
         if (null == a.field_b) {
           return;
         }
@@ -253,7 +253,7 @@ final class SquadMemberProfile {
         MusicPatchNode.a(param0 ^ 6512);
     }
 
-    private final void a(byte param0) {
+    private final void generateRecruitName(byte param0) {
         String[] var2;
         int var3;
         int var4;
@@ -349,7 +349,7 @@ final class SquadMemberProfile {
         }
     }
 
-    final void c(int param0) {
+    final void restoreRecruitName(int param0) {
         this.field_y = (128 & this.field_g) > 0 ? true : false;
         if (param0 != 50) {
           this.field_g = 19;
@@ -370,7 +370,7 @@ final class SquadMemberProfile {
         this.field_z = DebouncedFieldValidator.field_d[var4];
     }
 
-    final String a(int param0, int param1) {
+    final String formatRecruitNameToWidth(int param0, int param1) {
         int stackIn_17_0 = 0;
         int stackIn_17_1 = 0;
         int stackIn_39_0 = 0;
@@ -476,7 +476,7 @@ final class SquadMemberProfile {
         return var3Lifetime2;
     }
 
-    final String b(int param0) {
+    final String getRecruitNameWithRank(int param0) {
         if (param0 == this.field_h) {
           return AccountRequestState.field_g + this.field_n + " " + this.field_z;
         }
@@ -506,8 +506,8 @@ final class SquadMemberProfile {
         this.field_v = this.field_v + 8 * ConfirmedEmailAvailabilityValidator.field_q;
         this.field_B = this.field_B + ConfirmedEmailAvailabilityValidator.field_q * 5;
         this.field_d = (int)(12.0 * Math.random());
-        this.a((byte) 85);
-        this.c((byte) 41);
+        this.generateRecruitName((byte) 85);
+        this.deriveRecruitPortraitIndex((byte) 41);
         this.field_b = new EquipmentInstance((int)(2.0 * Math.random()) + 2);
         this.field_b.field_d = 8;
         this.field_A = new EquipmentInstance(0);
@@ -517,7 +517,7 @@ final class SquadMemberProfile {
         this.field_i.field_c = 2;
         this.field_u = this.field_v;
         this.field_i.field_d = 2;
-        this.field_m = new pc();
+        this.field_m = new ArmorSelection();
     }
 
     static {
