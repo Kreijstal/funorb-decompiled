@@ -779,7 +779,7 @@ final class MenuScreen {
         while (var10 < var9_ref_kh__.length) {
           var11_ref_kh = var9_ref_kh__[var10];
           if (var11_ref_kh != null) {
-            var8.a(var11_ref_kh, ValidationStatusIcon.field_D);
+            var8.updateTransformedMeshVertices(var11_ref_kh, ValidationStatusIcon.field_D);
           }
           var10++;
           if (var16 == 0) {
@@ -797,7 +797,7 @@ final class MenuScreen {
             var10 = vf.field_j[IntArrayReadRequest.field_j][1];
             break;
           }
-          var8.a(var9, 80, 1365, -1, -12, 12);
+          var8.lightMeshSlotIfNeeded(var9, 80, 1365, -1, -12, 12);
           var9++;
         } while (var16 == 0);
         var11 = vf.field_j[IntArrayReadRequest.field_j][2];
@@ -820,7 +820,7 @@ final class MenuScreen {
           hi.field_h[var12].drawScaled(0, 0, 160, 120);
         }
         TriangleRasterizer.setClip(0, 0, 160, 120);
-        var8.a(ne.field_a);
+        var8.renderScene(ne.field_a);
         if (var7.field_k != null) {
           var18 = var7.field_k;
           var14 = 0;

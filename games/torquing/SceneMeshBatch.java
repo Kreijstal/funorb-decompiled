@@ -41,7 +41,7 @@ final class SceneMeshBatch {
         field_b.field_k = (LitModelMesh) (new MeshGeometry(0, 0, 0).createModel(0, 0, 1, 0, 0));
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void setMeshSlotPosition(int param0, int param1, int param2, int param3) {
         this.field_F[param0] = param1;
         this.field_h[param0] = param2;
         this.field_i[param0] = param3;
@@ -71,7 +71,7 @@ final class SceneMeshBatch {
         }
     }
 
-    private final void c(int param0, int param1) {
+    private final void drawMeshFace(int param0, int param1) {
         int stackIn_3_0 = 0;
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
@@ -89,7 +89,7 @@ final class SceneMeshBatch {
         int stackIn_58_1 = 0;
         int stackIn_59_0 = 0;
         LitModelMesh var3;
-        mp var4;
+        MeshRenderCache var4;
         int var5;
         int var6;
         int var7;
@@ -138,7 +138,7 @@ final class SceneMeshBatch {
         field_d[2] = this.field_u[param0][var10];
         if (var8 == var9 &&
           var8 == var10) {
-          this.c(var7);
+          this.drawProjectedObjectSprite(var7);
           return;
         }
         var11 = var3.field_f[param1];
@@ -148,15 +148,15 @@ final class SceneMeshBatch {
           var14_int = var3.field_h[var5];
           var15 = var3.field_g[var5];
           var16_int = var3.field_i[var5];
-          g.field_b[0] = this.field_v[param0][var14_int];
-          g.field_b[1] = this.field_v[param0][var15];
-          g.field_b[2] = this.field_v[param0][var16_int];
-          g.field_c[0] = this.field_c[param0][var14_int];
-          g.field_c[1] = this.field_c[param0][var15];
-          g.field_c[2] = this.field_c[param0][var16_int];
-          g.field_a[0] = this.field_u[param0][var14_int];
-          g.field_a[1] = this.field_u[param0][var15];
-          g.field_a[2] = this.field_u[param0][var16_int];
+          TextureProjectionBasis.field_b[0] = this.field_v[param0][var14_int];
+          TextureProjectionBasis.field_b[1] = this.field_v[param0][var15];
+          TextureProjectionBasis.field_b[2] = this.field_v[param0][var16_int];
+          TextureProjectionBasis.field_c[0] = this.field_c[param0][var14_int];
+          TextureProjectionBasis.field_c[1] = this.field_c[param0][var15];
+          TextureProjectionBasis.field_c[2] = this.field_c[param0][var16_int];
+          TextureProjectionBasis.field_a[0] = this.field_u[param0][var14_int];
+          TextureProjectionBasis.field_a[1] = this.field_u[param0][var15];
+          TextureProjectionBasis.field_a[2] = this.field_u[param0][var16_int];
         }
         var14 = TriangleRasterizer.field_c;
         var15Lifetime1 = 0;
@@ -187,16 +187,16 @@ final class SceneMeshBatch {
               stackIn_41_0 = var11;
               stackIn_41_1 = 64;
               stackIn_42_2 = (var5 != -1);
-              var11 = SceneMeshBatch.a(stackIn_41_0, stackIn_41_1, stackIn_42_2);
+              var11 = SceneMeshBatch.applyFaceLightness(stackIn_41_0, stackIn_41_1, stackIn_42_2);
               if ((var6 != 0)) {
                 stackIn_45_0 = var12;
                 stackIn_45_1 = 64;
                 stackIn_46_2 = (var5 != -1);
-                var12 = SceneMeshBatch.a(stackIn_45_0, stackIn_45_1, stackIn_46_2);
+                var12 = SceneMeshBatch.applyFaceLightness(stackIn_45_0, stackIn_45_1, stackIn_46_2);
                 stackIn_48_0 = var13;
                 stackIn_48_1 = 64;
                 stackIn_49_2 = (var5 != -1);
-                var13 = SceneMeshBatch.a(stackIn_48_0, stackIn_48_1, stackIn_49_2);
+                var13 = SceneMeshBatch.applyFaceLightness(stackIn_48_0, stackIn_48_1, stackIn_49_2);
               }
             }
             decompiledFrameRemainder0 = false;
@@ -211,7 +211,7 @@ final class SceneMeshBatch {
                 TriangleRasterizer.field_c = var16.getShadedFlatColorTexture(var11, -114);
                 var11 = 128;
                 if (var15Lifetime1 == 0) {
-                  g.a(field_k, field_n, field_d, new int[]{415, 415, 3680}, new int[]{415, 3680, 3680});
+                  TextureProjectionBasis.computeTextureBasis(field_k, field_n, field_d, new int[]{415, 415, 3680}, new int[]{415, 3680, 3680});
                   var5 = 0;
                   decompiledFrameRemainder0 = false;
                 }
@@ -232,11 +232,11 @@ final class SceneMeshBatch {
           stackIn_59_0 = (var6 == 0) ? 1 : 0;
         }
         var17Lifetime1 = stackIn_59_0;
-        nf.a(var17Lifetime1, var7, field_k, field_n, field_d, var11, var12, var13);
+        SceneTriangleRenderer.drawCameraSpaceTriangle(var17Lifetime1, var7, field_k, field_n, field_d, var11, var12, var13);
         TriangleRasterizer.field_c = var14;
     }
 
-    private final void c(int param0) {
+    private final void drawProjectedObjectSprite(int param0) {
         int var2;
         int var3;
         int var4;
@@ -293,7 +293,7 @@ final class SceneMeshBatch {
         if (var7Lifetime1 < 0) {
           System.err.println(var5_int + "\t" + var6 + "\t" + var7Lifetime1);
         }
-        SceneMeshBatch.a(var3 - (var8.field_w >> 1), var4 - (var8.field_u >> 1), var5_int, var8, var6, var9, var7Lifetime1, var10);
+        SceneMeshBatch.drawBlendedSpriteMasks(var3 - (var8.field_w >> 1), var4 - (var8.field_u >> 1), var5_int, var8, var6, var9, var7Lifetime1, var10);
         return;
     }
 
@@ -302,7 +302,7 @@ final class SceneMeshBatch {
         int var3 = var2.field_p[param0];
         int var4 = var2.field_u[param0];
         int var5 = var2.field_t[param0];
-        mp var6 = this.field_g[0].field_q;
+        MeshRenderCache var6 = this.field_g[0].field_q;
         int[] var23 = var6.field_s[0];
         int[] var24 = var6.field_s[1];
         int[] var25 = var6.field_s[2];
@@ -313,14 +313,14 @@ final class SceneMeshBatch {
         return new TriangleShadowMask(var10, var11, var12, var13);
     }
 
-    private final static int a(int param0, int param1, boolean param2) {
+    private final static int applyFaceLightness(int param0, int param1, boolean param2) {
         if (param2) {
           return LitModelMesh.clampHslLightness(param1);
         }
         return LitModelMesh.scaleHslLightness(param0, param1);
     }
 
-    final void b(lm param0) {
+    final void removeTerrainShadowCaster(lm param0) {
         int var3 = 0;
         TriangleShadowMask[] var2;
         TriangleShadowMask var4;
@@ -336,7 +336,7 @@ final class SceneMeshBatch {
         }
     }
 
-    final void a(int[] param0) {
+    final void renderScene(int[] param0) {
         int var21 = 0;
         int var2 = 0;
         int var3 = 0;
@@ -411,14 +411,14 @@ final class SceneMeshBatch {
           }
         }
         try {
-          this.b();
+          this.drawFacesInDepthOrder();
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var14 = decompiledCaughtException;
         }
     }
 
-    private final static void a(int[] param0, int param1, int[] param2, int param3, int[] param4, int param5, int[] param6, int param7, int param8, int param9, int param10, int param11, int param12) {
+    private final static void addBlendedSpriteMaskPixels(int[] param0, int param1, int[] param2, int param3, int[] param4, int param5, int[] param6, int param7, int param8, int param9, int param10, int param11, int param12) {
         int var14 = 0;
         int var15 = 0;
         int incrementValue$0 = 0;
@@ -455,15 +455,15 @@ final class SceneMeshBatch {
         }
     }
 
-    final void a(int param0, Model param1) {
-        mp dupTemp$4 = null;
+    final void setMeshSlotModel(int param0, Model param1) {
+        MeshRenderCache dupTemp$4 = null;
         int stackIn_3_0 = 0;
         int stackIn_6_0 = 0;
         int var3;
         int var4;
         Object var5;
-        mp var6;
-        mp var7;
+        MeshRenderCache var6;
+        MeshRenderCache var7;
         if (param1.field_k == null) {
           stackIn_3_0 = param1.field_l.field_f;
         } else {
@@ -494,7 +494,7 @@ final class SceneMeshBatch {
         this.field_g[param0] = param1;
         var6 = param1.field_q;
         if (var6 == null) {
-          dupTemp$4 = new mp();
+          dupTemp$4 = new MeshRenderCache();
           var6 = dupTemp$4;
           param1.field_q = dupTemp$4;
         }
@@ -504,12 +504,12 @@ final class SceneMeshBatch {
           var5 = new int[]{0, 0, 0, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535};
         }
         if (var5 != null) {
-          this.a(param1, (int[]) (var5));
+          this.updateTransformedMeshVertices(param1, (int[]) (var5));
         }
         if (param1.field_l == null &&
           var6.field_t == null) {
           var6.field_t = new int[]{0, 0, 0, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535};
-          this.a(param1);
+          this.copyLitMeshVerticesToCache(param1);
         }
         this.field_x[param0] = false;
         if (param0 != 0) {
@@ -519,11 +519,11 @@ final class SceneMeshBatch {
     }
 
     final void disableMeshSlot(int param0) {
-        this.a(param0, field_b);
+        this.setMeshSlotModel(param0, field_b);
         this.field_x[param0] = true;
     }
 
-    private final int b(int param0, int param1) {
+    private final int getFaceRelativeDepth(int param0, int param1) {
         LitModelMesh var3 = this.field_g[param0].field_k;
         int var4 = var3.field_p[param1];
         int var5 = var3.field_u[param1];
@@ -534,19 +534,19 @@ final class SceneMeshBatch {
         return Math.max(Math.max(var7, var8), var9) - this.field_j;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void lightMeshSlotIfNeeded(int param0, int param1, int param2, int param3, int param4, int param5) {
         if (this.field_g[param0].field_k == null) {
-          SceneMeshBatch.a(this.field_g[param0], param1, param2, param3, param4, param5);
+          SceneMeshBatch.applyDirectionalLighting(this.field_g[param0], param1, param2, param3, param4, param5);
           return;
         }
     }
 
-    final void a(lm param0) {
+    final void addTerrainShadowCaster(lm param0) {
         boolean[] stackIn_10_0 = null;
         int stackIn_10_1 = 0;
         boolean stackIn_11_2 = false;
         LitModelMesh var2;
-        mp var3;
+        MeshRenderCache var3;
         int var10;
         int var11;
         boolean[] var12;
@@ -649,7 +649,7 @@ final class SceneMeshBatch {
         return var3;
     }
 
-    private final boolean a(int param0, LitModelMesh param1, int param2) {
+    private final boolean shouldCullFace(int param0, LitModelMesh param1, int param2) {
         boolean stackIn_8_0 = false;
         int var4;
         int var5;
@@ -760,7 +760,7 @@ final class SceneMeshBatch {
         return false;
     }
 
-    private final static void a(int param0, int param1, int param2, Sprite param3, int param4, Sprite param5, int param6, Sprite param7) {
+    private final static void drawBlendedSpriteMasks(int param0, int param1, int param2, Sprite param3, int param4, Sprite param5, int param6, Sprite param7) {
         int var13 = 0;
         int var8 = 0;
         int var9 = param3.field_t;
@@ -798,15 +798,15 @@ final class SceneMeshBatch {
             return;
           }
           var13Lifetime3 = param0 + param1 * SoftwareRasterizer.field_j;
-          SceneMeshBatch.a(SoftwareRasterizer.field_e, param2, param3.field_y, param4, param5.field_y, param6, param7.field_y, var8, var13Lifetime3, var10, var9, var11, var12);
+          SceneMeshBatch.addBlendedSpriteMaskPixels(SoftwareRasterizer.field_e, param2, param3.field_y, param4, param5.field_y, param6, param7.field_y, var8, var13Lifetime3, var10, var9, var11, var12);
           return;
         }
     }
 
-    final void a(Model param0, int[] param1) {
+    final void updateTransformedMeshVertices(Model param0, int[] param1) {
         int var6 = 0;
         int var11 = 0;
-        mp var3;
+        MeshRenderCache var3;
         int var4;
         int var5;
         int[] var8;
@@ -898,7 +898,7 @@ final class SceneMeshBatch {
         field_w = null;
     }
 
-    private final void e(int param0) {
+    private final void sortVisibleMeshFacesByDepth(int param0) {
         int var2_int = 0;
         int dupTemp$4 = 0;
         short[] arrayValue$5 = null;
@@ -929,8 +929,8 @@ final class SceneMeshBatch {
         var3 = var2.field_x;
         var4_int = 0;
         while (var4_int < var3) {
-          if (!this.a(param0, var2, var4_int)) {
-            var5 = this.b(param0, var4_int);
+          if (!this.shouldCullFace(param0, var2, var4_int)) {
+            var5 = this.getFaceRelativeDepth(param0, var4_int);
             dupTemp$4 = field_E[var5 / 768];
             arrayValue$5 = field_r[var5 / 768];
             field_E[var5 / 768] = dupTemp$4 + 1;
@@ -949,7 +949,7 @@ final class SceneMeshBatch {
             }
             for (var7Lifetime1 = 0; var7Lifetime1 < field_E[var6]; var7Lifetime1++) {
               var8 = field_r[var6][var7Lifetime1];
-              var9 = this.b(param0, var8);
+              var9 = this.getFaceRelativeDepth(param0, var8);
               dupTemp$2 = field_z[var9 % 768];
               arrayValue$3 = field_B[var9 % 768];
               field_z[var9 % 768] = dupTemp$2 + 1;
@@ -974,7 +974,7 @@ final class SceneMeshBatch {
         }
     }
 
-    private final boolean a(int param0, int param1) {
+    private final boolean isNextFaceFarther(int param0, int param1) {
         return this.field_m[param0] > this.field_m[param1];
     }
 
@@ -987,8 +987,8 @@ final class SceneMeshBatch {
         return var1;
     }
 
-    private final void a(Model param0) {
-        mp var2 = null;
+    private final void copyLitMeshVerticesToCache(Model param0) {
+        MeshRenderCache var2 = null;
         int var3 = 0;
         int[] var20 = null;
         int[] var21 = null;
@@ -1027,13 +1027,13 @@ final class SceneMeshBatch {
         }
     }
 
-    final static void a(Model param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void applyDirectionalLighting(Model param0, int param1, int param2, int param3, int param4, int param5) {
         dd dupTemp$0 = null;
         dd dupTemp$1 = null;
         dd dupTemp$2 = null;
         int stackIn_56_0 = 0;
         MeshGeometry var6;
-        mp var7;
+        MeshRenderCache var7;
         int var10;
         int var11;
         int var12;
@@ -1270,7 +1270,7 @@ final class SceneMeshBatch {
                   var32Lifetime1 = var32Lifetime1 * 256 / var34;
                   var33Lifetime1 = var33Lifetime1 * 256 / var34;
                   var35 = param1 + (param3 * var31Lifetime1 + param4 * var32Lifetime1 + param5 * var33Lifetime1) / (var13 + var13 / 2);
-                  var15.field_f[var20Lifetime1] = SceneMeshBatch.a((int) var6.field_m[var20Lifetime1], var35, var24Lifetime1 != 0);
+                  var15.field_f[var20Lifetime1] = SceneMeshBatch.applyFaceLightness((int) var6.field_m[var20Lifetime1], var35, var24Lifetime1 != 0);
                   var15.field_l[var20Lifetime1] = -1;
                   break regionExit1;
                 }
@@ -1285,23 +1285,23 @@ final class SceneMeshBatch {
             }
             var43 = var6.field_l[var21Lifetime1];
             var26Lifetime1Lifetime1 = param1 + (param3 * var43.field_g + param4 * var43.field_a + param5 * var43.field_h) / (var13 * var43.field_f);
-            var15.field_f[var20Lifetime1] = SceneMeshBatch.a(var27Lifetime1Lifetime1, var26Lifetime1Lifetime1, var24Lifetime1 != 0);
+            var15.field_f[var20Lifetime1] = SceneMeshBatch.applyFaceLightness(var27Lifetime1Lifetime1, var26Lifetime1Lifetime1, var24Lifetime1 != 0);
             if (var6.field_l[var22Lifetime1].field_f != 0) {
             }
             var44 = var6.field_l[var22Lifetime1];
             var26Lifetime1Lifetime2 = param1 + (param3 * var44.field_g + param4 * var44.field_a + param5 * var44.field_h) / (var13 * var44.field_f);
-            var15.field_s[var20Lifetime1] = SceneMeshBatch.a(var27Lifetime1Lifetime1, var26Lifetime1Lifetime2, var24Lifetime1 != 0);
+            var15.field_s[var20Lifetime1] = SceneMeshBatch.applyFaceLightness(var27Lifetime1Lifetime1, var26Lifetime1Lifetime2, var24Lifetime1 != 0);
             if (var6.field_l[var23Lifetime1].field_f != 0) {
             }
             var45 = var6.field_l[var23Lifetime1];
             var26Lifetime1Lifetime3 = param1 + (param3 * var45.field_g + param4 * var45.field_a + param5 * var45.field_h) / (var13 * var45.field_f);
-            var15.field_l[var20Lifetime1] = SceneMeshBatch.a(var27Lifetime1Lifetime1, var26Lifetime1Lifetime3, var24Lifetime1 != 0);
+            var15.field_l[var20Lifetime1] = SceneMeshBatch.applyFaceLightness(var27Lifetime1Lifetime1, var26Lifetime1Lifetime3, var24Lifetime1 != 0);
           }
         }
         return;
     }
 
-    private final void b() {
+    private final void drawFacesInDepthOrder() {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int[] stackIn_10_0 = null;
@@ -1324,7 +1324,7 @@ final class SceneMeshBatch {
         for (var1 = 0; var1 < this.field_g.length; var1++) {
           {
             if (!this.field_x[var1]) {
-              this.e(var1);
+              this.sortVisibleMeshFacesByDepth(var1);
               this.field_p[var1] = this.field_G[var1].length - 1;
               while (this.field_p[var1] >= 0) {
                 if (this.field_G[var1][this.field_p[var1]] != -1) {
@@ -1339,7 +1339,7 @@ final class SceneMeshBatch {
           stackIn_10_0 = this.field_m;
           stackIn_10_1 = var1;
           if (this.field_p[var1] != -1) {
-            stackIn_11_2 = this.b(var1, this.field_G[var1][this.field_p[var1]]);
+            stackIn_11_2 = this.getFaceRelativeDepth(var1, this.field_G[var1][this.field_p[var1]]);
           } else {
             stackIn_11_2 = -2147483648;
           }
@@ -1348,7 +1348,7 @@ final class SceneMeshBatch {
           var2 = var1;
           var3 = (var1 - 1) / 2;
           while (var2 > 0) {
-            if (this.a(this.field_q[var2], this.field_q[var3])) {
+            if (this.isNextFaceFarther(this.field_q[var2], this.field_q[var3])) {
               var4 = this.field_q[var2];
               this.field_q[var2] = this.field_q[var3];
               this.field_q[var3] = var4;
@@ -1365,7 +1365,7 @@ final class SceneMeshBatch {
           }
           var1Lifetime1 = this.field_q[0];
           var2Lifetime1 = this.field_G[var1Lifetime1][this.field_p[var1Lifetime1]];
-          this.c(var1Lifetime1, var2Lifetime1);
+          this.drawMeshFace(var1Lifetime1, var2Lifetime1);
           dupTemp$0 = this.field_p[var1Lifetime1];
           this.field_p[var1Lifetime1] = dupTemp$0 - 1;
           stackIn_22_0 = this.field_m;
@@ -1373,7 +1373,7 @@ final class SceneMeshBatch {
           if (dupTemp$0 <= 0) {
             stackIn_23_2 = -2147483648;
           } else {
-            dupTemp$1 = this.b(var1Lifetime1, this.field_G[var1Lifetime1][this.field_p[var1Lifetime1]]);
+            dupTemp$1 = this.getFaceRelativeDepth(var1Lifetime1, this.field_G[var1Lifetime1][this.field_p[var1Lifetime1]]);
             this.field_m[var1Lifetime1] = dupTemp$1;
             stackIn_23_2 = dupTemp$1;
           }
@@ -1386,7 +1386,7 @@ final class SceneMeshBatch {
               if (var5 >= this.field_q.length) {
                 break;
               }
-              if (!this.a(this.field_q[var5], var1Lifetime1)) {
+              if (!this.isNextFaceFarther(this.field_q[var5], var1Lifetime1)) {
                 break;
               }
               this.field_q[var3Lifetime1] = this.field_q[var5];
@@ -1394,11 +1394,11 @@ final class SceneMeshBatch {
               var3Lifetime1 = var5;
               continue;
             }
-            if (this.a(var1Lifetime1, this.field_q[var4Lifetime1])) {
+            if (this.isNextFaceFarther(var1Lifetime1, this.field_q[var4Lifetime1])) {
               if (var5 >= this.field_q.length) {
                 break;
               }
-              if (!this.a(this.field_q[var5], var1Lifetime1)) {
+              if (!this.isNextFaceFarther(this.field_q[var5], var1Lifetime1)) {
                 break;
               }
               this.field_q[var3Lifetime1] = this.field_q[var5];
@@ -1407,7 +1407,7 @@ final class SceneMeshBatch {
               continue;
             }
             if (var5 < this.field_q.length &&
-              this.a(this.field_q[var5], this.field_q[var4Lifetime1])) {
+              this.isNextFaceFarther(this.field_q[var5], this.field_q[var4Lifetime1])) {
               stackIn_36_0 = var5;
             } else {
               stackIn_36_0 = var4Lifetime1;

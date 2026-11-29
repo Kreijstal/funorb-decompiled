@@ -40,14 +40,14 @@ final class dj {
           AccountNameAvailabilityValidator.field_p[1] = param8;
           AccountNameAvailabilityValidator.field_p[0] = param10;
           AccountNameAvailabilityValidator.field_p[2] = param6;
-          g.a(po.field_x, cl.field_e, DirectByteStorage.field_e, GameKeyHandler.field_d, AccountNameAvailabilityValidator.field_p);
+          TextureProjectionBasis.computeTextureBasis(po.field_x, cl.field_e, DirectByteStorage.field_e, GameKeyHandler.field_d, AccountNameAvailabilityValidator.field_p);
           cd.a(param3, -19729, 3);
-          var20 = g.field_b;
+          var20 = TextureProjectionBasis.field_b;
           var17 = var20;
           var16 = var17;
           var11 = var16;
-          var25 = g.field_c;
-          var26 = g.field_a;
+          var25 = TextureProjectionBasis.field_c;
+          var26 = TextureProjectionBasis.field_a;
           param7 = param3.findOrAddVertex(var20[0], var25[0], var26[0]);
           param0 = param3.findOrAddVertex(var20[param9], var25[1], var26[1]);
           param1 = param3.findOrAddVertex(var20[2], var25[2], var26[2]);

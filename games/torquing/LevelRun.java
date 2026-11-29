@@ -101,11 +101,11 @@ final class LevelRun {
           for (var7 = 0; var7 < var6_ref_kh__.length; var7++) {
             var8 = var6_ref_kh__[var7];
             if (var8 != null) {
-              this.field_C.a(var8, var4);
+              this.field_C.updateTransformedMeshVertices(var8, var4);
             }
           }
           for (var5_intLifetime1 = 0; var5_intLifetime1 < this.field_C.field_y; var5_intLifetime1++) {
-            this.field_C.a(var5_intLifetime1, 80, 1365, -1, -12, 12);
+            this.field_C.lightMeshSlotIfNeeded(var5_intLifetime1, 80, 1365, -1, -12, 12);
           }
           this.setObjectType31FaceValues(false, 0);
           this.field_w = false;
@@ -956,7 +956,7 @@ final class LevelRun {
               ProxySocketConnector.field_i[1] = (int)((double)ProxySocketConnector.field_i[1] + this.field_K);
             }
           }
-          this.field_C.a(this.field_P.field_c, this.field_H, this.field_E, -1, -12, 12);
+          this.field_C.lightMeshSlotIfNeeded(this.field_P.field_c, this.field_H, this.field_E, -1, -12, 12);
           if (!this.field_J &&
             this.field_c >= 0) {
             this.field_P.refreshCollisionShape(1);
@@ -969,25 +969,25 @@ final class LevelRun {
             var5_intLifetime1 = var13[var4Lifetime1];
             if (null != this.field_D[var5_intLifetime1]) {
               this.field_D[var5_intLifetime1].refreshCollisionShape(1);
-              this.field_C.a(this.field_D[var5_intLifetime1].field_c, 80, 1365, -1, -12, 12);
+              this.field_C.lightMeshSlotIfNeeded(this.field_D[var5_intLifetime1].field_c, 80, 1365, -1, -12, 12);
             }
           }
-          SceneMeshBatch.a(this.field_C.field_g[this.field_P.field_c], 80, 1365, -1, -12, 12);
-          SceneMeshBatch.a(MouseWheelInput.field_c[1], 80, 1365, -1, -12, 12);
+          SceneMeshBatch.applyDirectionalLighting(this.field_C.field_g[this.field_P.field_c], 80, 1365, -1, -12, 12);
+          SceneMeshBatch.applyDirectionalLighting(MouseWheelInput.field_c[1], 80, 1365, -1, -12, 12);
           if (param0) {
             this.enableGyroBrake(14);
           }
-          SceneMeshBatch.a(MouseWheelInput.field_c[7], 80, 1365, -1, -12, 12);
+          SceneMeshBatch.applyDirectionalLighting(MouseWheelInput.field_c[7], 80, 1365, -1, -12, 12);
           var10 = (Model) (on.field_e.first((byte) -122));
           while (var10 != null) {
-            SceneMeshBatch.a(var10, 80, 1365, -1, -12, 12);
+            SceneMeshBatch.applyDirectionalLighting(var10, 80, 1365, -1, -12, 12);
             var10 = (Model) (on.field_e.next((byte) -110));
           }
           for (var3Lifetime1 = 9; var3Lifetime1 <= 16; var3Lifetime1++) {
             discarded$0 = this.field_C;
-            SceneMeshBatch.a(MouseWheelInput.field_c[var3Lifetime1], 80, 1365, -1, -12, 12);
+            SceneMeshBatch.applyDirectionalLighting(MouseWheelInput.field_c[var3Lifetime1], 80, 1365, -1, -12, 12);
           }
-          this.field_C.a(ProxySocketConnector.field_i);
+          this.field_C.renderScene(ProxySocketConnector.field_i);
           var11 = (FloatingLevelText) (this.field_e.beginBackward(0));
           while (var11 != null) {
             var11.draw(-103);
@@ -1284,14 +1284,14 @@ final class LevelRun {
           this.field_a[3] = var8;
           this.field_a[9] = var9_int;
           this.field_a[5] = -var9_int;
-          this.field_P.field_h.a(MouseWheelInput.field_c[1], this.field_a);
+          this.field_P.field_h.updateTransformedMeshVertices(MouseWheelInput.field_c[1], this.field_a);
           var38 = (Model) (on.field_e.first((byte) -119));
           while (var38 != null) {
-            this.field_P.field_h.a(var38, this.field_a);
+            this.field_P.field_h.updateTransformedMeshVertices(var38, this.field_a);
             var38 = (Model) (on.field_e.next((byte) 72));
           }
           for (var10 = 9; var10 <= 16; var10++) {
-            this.field_P.field_h.a(MouseWheelInput.field_c[var10], this.field_a);
+            this.field_P.field_h.updateTransformedMeshVertices(MouseWheelInput.field_c[var10], this.field_a);
           }
           this.field_a[0] = 1 + var7_int;
           if (0 == (7 & var7_int)) {
@@ -1434,7 +1434,7 @@ final class LevelRun {
               this.field_P.field_g[7] = var16.field_d;
               this.field_P.field_g[9] = var16.field_e;
               this.field_P.updateMeshTransformFromPose(0);
-              this.field_P.field_h.a(this.field_P.field_h.field_g[this.field_P.field_c], this.field_P.field_f);
+              this.field_P.field_h.updateTransformedMeshVertices(this.field_P.field_h.field_g[this.field_P.field_c], this.field_P.field_f);
             }
           }
           if (ig.field_q == this.field_d) {

@@ -162,7 +162,7 @@ public final class Torquing extends NetworkGameClient {
           ag.clearStaticReferences(18945);
           SceneMeshBatch.clearStaticReferences();
           dd.clearStaticReferences((byte) -127);
-          g.clearStaticReferences();
+          TextureProjectionBasis.clearStaticReferences();
           Model.a(param0 ^ 24993);
           TriangleShadowMask.clearStaticReferences(false);
           jn.clearStaticReferences((byte) 60);
@@ -279,7 +279,7 @@ public final class Torquing extends NetworkGameClient {
           ShadowTexture.clearStaticReferences();
           wi.clearStaticReferences(-126);
           FloatingLevelText.clearStaticReferences(31238);
-          nf.clearStaticReferences();
+          SceneTriangleRenderer.clearStaticReferences();
           ej.clearStaticReferences();
           ug.clearStaticReferences(false);
           LabeledWidgetContainer.clearStaticReferences(0);

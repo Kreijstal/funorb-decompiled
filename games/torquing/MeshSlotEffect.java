@@ -147,7 +147,7 @@ final class MeshSlotEffect {
           this.field_a.field_z[0] = (short)param2;
           var5 = new Model();
           var5.field_k = this.field_a;
-          param0.a(param1, var5);
+          param0.setMeshSlotModel(param1, var5);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "kg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

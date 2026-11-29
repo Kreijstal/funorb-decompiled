@@ -39,7 +39,7 @@ final class pm extends IntrusiveNode {
         short[] var32 = null;
         short[] var23 = null;
         short[] var12 = null;
-        mp var13 = null;
+        MeshRenderCache var13 = null;
         byte[] var33 = null;
         byte[] var24 = null;
         byte[] var14 = null;

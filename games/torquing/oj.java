@@ -99,7 +99,7 @@ final class oj implements WidgetRenderer {
         int var24 = 0;
         int var25 = 0;
         int var26_int = 0;
-        mp var26 = null;
+        MeshRenderCache var26 = null;
         int var27 = 0;
         int var28 = 0;
         MeshGeometry var29 = null;

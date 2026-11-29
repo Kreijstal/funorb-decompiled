@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nf {
+final class SceneTriangleRenderer {
     private static boolean field_m;
     private static int[] field_c;
     private static int[] field_j;
@@ -21,7 +21,7 @@ final class nf {
     private static int field_r;
     private static int field_d;
 
-    private final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final static void drawVisibleFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if ((param3 >= 0 ||
           param4 >= 0 ||
           param5 >= 0) &&
@@ -39,10 +39,10 @@ final class nf {
         }
     }
 
-    private final static void a() {
+    private final static void drawPreparedTriangle() {
         int var0;
         if (field_h) {
-          nf.b();
+          SceneTriangleRenderer.clipAndDrawNearPlaneTriangle();
           return;
         }
         TriangleRasterizer.field_q = field_m;
@@ -52,21 +52,21 @@ final class nf {
           if (var0 != 1) {
             if (var0 != 2) {
               if (var0 == 3) {
-                nf.a(field_j[0], field_j[1], field_j[2], field_q[0], field_q[1], field_q[2], field_f, field_f, field_f, field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
+                SceneTriangleRenderer.drawVisibleTexturedTriangle(field_j[0], field_j[1], field_j[2], field_q[0], field_q[1], field_q[2], field_f, field_f, field_f, field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
               }
             } else {
-              nf.a(field_j[0], field_j[1], field_j[2], field_q[0], field_q[1], field_q[2], field_f, field_i, field_d, field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
+              SceneTriangleRenderer.drawVisibleTexturedTriangle(field_j[0], field_j[1], field_j[2], field_q[0], field_q[1], field_q[2], field_f, field_i, field_d, field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
             }
           } else {
-            nf.a(field_j[0], field_j[1], field_j[2], field_q[0], field_q[1], field_q[2], TriangleRasterizer.field_a[field_f]);
+            SceneTriangleRenderer.drawVisibleFlatTriangle(field_j[0], field_j[1], field_j[2], field_q[0], field_q[1], field_q[2], TriangleRasterizer.field_a[field_f]);
           }
         } else {
-          nf.a(field_j[0], field_j[1], field_j[2], field_q[0], field_q[1], field_q[2], field_f, field_i, field_d);
+          SceneTriangleRenderer.drawVisibleShadedTriangle(field_j[0], field_j[1], field_j[2], field_q[0], field_q[1], field_q[2], field_f, field_i, field_d);
         }
         return;
     }
 
-    private final static void b() {
+    private final static void clipAndDrawNearPlaneTriangle() {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -209,16 +209,16 @@ final class nf {
             if (var12 != 1) {
               if (var12 != 2) {
                 if (var12 == 3) {
-                  nf.a(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_f, field_f, field_f, field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
+                  SceneTriangleRenderer.drawVisibleTexturedTriangle(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_f, field_f, field_f, field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
                 }
               } else {
-                nf.a(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_a[0], field_a[1], field_a[2], field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
+                SceneTriangleRenderer.drawVisibleTexturedTriangle(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_a[0], field_a[1], field_a[2], field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
               }
             } else {
-              nf.a(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, TriangleRasterizer.field_a[field_f]);
+              SceneTriangleRenderer.drawVisibleFlatTriangle(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, TriangleRasterizer.field_a[field_f]);
             }
           } else {
-            nf.a(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_a[0], field_a[1], field_a[2]);
+            SceneTriangleRenderer.drawVisibleShadedTriangle(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_a[0], field_a[1], field_a[2]);
           }
         }
         if (var2 == 4) {
@@ -229,26 +229,26 @@ final class nf {
             if (var12Lifetime1 != 1) {
               if (var12Lifetime1 != 2) {
                 if (var12Lifetime1 == 3) {
-                  nf.a(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_f, field_f, field_f, field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
-                  nf.a(var9Lifetime3, var11, field_o[3], var6Lifetime3, var8Lifetime3, field_g[3], field_f, field_f, field_f, field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
+                  SceneTriangleRenderer.drawVisibleTexturedTriangle(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_f, field_f, field_f, field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
+                  SceneTriangleRenderer.drawVisibleTexturedTriangle(var9Lifetime3, var11, field_o[3], var6Lifetime3, var8Lifetime3, field_g[3], field_f, field_f, field_f, field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
                 }
               } else {
-                nf.a(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_a[0], field_a[1], field_a[2], field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
-                nf.a(var9Lifetime3, var11, field_o[3], var6Lifetime3, var8Lifetime3, field_g[3], field_a[0], field_a[2], field_a[3], field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
+                SceneTriangleRenderer.drawVisibleTexturedTriangle(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_a[0], field_a[1], field_a[2], field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
+                SceneTriangleRenderer.drawVisibleTexturedTriangle(var9Lifetime3, var11, field_o[3], var6Lifetime3, var8Lifetime3, field_g[3], field_a[0], field_a[2], field_a[3], field_e[0], field_e[1], field_e[2], field_n[0], field_n[1], field_n[2], field_k[0], field_k[1], field_k[2], field_l);
               }
             } else {
               var13 = TriangleRasterizer.field_a[field_f];
-              nf.a(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, var13);
-              nf.a(var9Lifetime3, var11, field_o[3], var6Lifetime3, var8Lifetime3, field_g[3], var13);
+              SceneTriangleRenderer.drawVisibleFlatTriangle(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, var13);
+              SceneTriangleRenderer.drawVisibleFlatTriangle(var9Lifetime3, var11, field_o[3], var6Lifetime3, var8Lifetime3, field_g[3], var13);
             }
           } else {
-            nf.a(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_a[0], field_a[1], field_a[2]);
-            nf.a(var9Lifetime3, var11, field_o[3], var6Lifetime3, var8Lifetime3, field_g[3], field_a[0], field_a[2], field_a[3]);
+            SceneTriangleRenderer.drawVisibleShadedTriangle(var9Lifetime3, var10, var11, var6Lifetime3, var7Lifetime3, var8Lifetime3, field_a[0], field_a[1], field_a[2]);
+            SceneTriangleRenderer.drawVisibleShadedTriangle(var9Lifetime3, var11, field_o[3], var6Lifetime3, var8Lifetime3, field_g[3], field_a[0], field_a[2], field_a[3]);
           }
         }
     }
 
-    private final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    private final static void drawVisibleShadedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         if ((param3 >= 0 ||
           param4 >= 0 ||
           param5 >= 0) &&
@@ -266,7 +266,7 @@ final class nf {
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, int[] param3, int[] param4, int param5, int param6, int param7) {
+    final static void drawCameraSpaceTriangle(int param0, int param1, int[] param2, int[] param3, int[] param4, int param5, int param6, int param7) {
         int var8 = 0;
         int var9 = 0;
         int var10_int = 0;
@@ -310,7 +310,7 @@ final class nf {
             stackIn_18_0 = !(var10_int >= SoftwareRasterizer.field_k) || !(var11 >= SoftwareRasterizer.field_k) || !(var12 >= SoftwareRasterizer.field_k) || !(var10_int <= SoftwareRasterizer.field_a) || !(var11 <= SoftwareRasterizer.field_a) || !(var12 <= SoftwareRasterizer.field_a);
             field_m = stackIn_18_0;
           }
-          nf.a();
+          SceneTriangleRenderer.drawPreparedTriangle();
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var10 = decompiledCaughtException;
@@ -331,7 +331,7 @@ final class nf {
         field_a = null;
     }
 
-    private final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16, int param17, int param18) {
+    private final static void drawVisibleTexturedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16, int param17, int param18) {
         if ((param3 >= 0 ||
           param4 >= 0 ||
           param5 >= 0) &&
@@ -351,14 +351,14 @@ final class nf {
 
     static {
         field_c = new int[3];
-        field_n = g.field_c;
+        field_n = TextureProjectionBasis.field_c;
         field_o = new int[10];
         field_j = new int[3];
-        field_k = g.field_a;
+        field_k = TextureProjectionBasis.field_a;
         field_p = new int[3];
         field_g = new int[10];
         field_b = new int[3];
-        field_e = g.field_b;
+        field_e = TextureProjectionBasis.field_b;
         field_a = new int[10];
         field_q = new int[3];
     }

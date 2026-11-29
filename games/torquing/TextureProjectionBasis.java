@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class g {
+final class TextureProjectionBasis {
     static int[] field_a;
     static int[] field_c;
     static int[] field_b;
 
-    final static void a(int[] param0, int[] param1, int[] param2, int[] param3, int[] param4) {
+    final static void computeTextureBasis(int[] param0, int[] param1, int[] param2, int[] param3, int[] param4) {
         int var5 = param3[0];
         int var6 = param4[0];
         int var7 = param3[1];

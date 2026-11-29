@@ -324,7 +324,7 @@ final class lc extends ro {
               TriangleRasterizer.useRasterClip();
               var17_ref_kh = MouseWheelInput.field_c[var10];
               var18 = new SceneMeshBatch(1);
-              var18.a(0, var17_ref_kh);
+              var18.setMeshSlotModel(0, var17_ref_kh);
               var19 = new int[]{0, 0, 0, 65535, 0, 0, 0, var12, var11_int, 0, -var11_int, var12};
               if (var10 == 1) {
                 var20 = new int[]{0, 0, 0, 0, 0, 65536, 0, 65536, 0, 65536, 0, 0};
@@ -340,10 +340,10 @@ final class lc extends ro {
                 }
                 var19 = var21_ref_int__;
               }
-              var18.a(var17_ref_kh, var19);
-              SceneMeshBatch.a(var17_ref_kh, 80, 1365, -1, -12, 12);
+              var18.updateTransformedMeshVertices(var17_ref_kh, var19);
+              SceneMeshBatch.applyDirectionalLighting(var17_ref_kh, 80, 1365, -1, -12, 12);
               TriangleRasterizer.field_b = -var14;
-              var18.a(new int[]{0, 0, -1024, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535});
+              var18.renderScene(new int[]{0, 0, -1024, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535});
               if (var10 == 0) {
                 var36 = new Sprite(60, var15_int - (var14 + 31));
                 var21 = (-31 + (var15_int - var14)) / 2;
@@ -366,7 +366,7 @@ final class lc extends ro {
           var1Lifetime3 = var39;
           ModalDialogHost.a(0, dd.field_c.field_x, var39, (byte) -58);
           var40 = new Model(new MeshGeometry(8, 2, 2));
-          var40.field_q = new mp(2);
+          var40.field_q = new MeshRenderCache(2);
           var40.field_l.findOrAddVertex(-60, -60, 0);
           var40.field_l.findOrAddVertex(60, -60, 0);
           var40.field_l.findOrAddVertex(-60, 60, 0);
@@ -377,8 +377,8 @@ final class lc extends ro {
           var10 = TriangleRasterizer.field_o[1664];
           TriangleRasterizer.field_g = 40;
           var11 = new SceneMeshBatch(1);
-          var11.a(0, var40);
-          var11.a(var40, new int[]{0, 0, 0, 65535, 0, 0, 0, var10, var9, 0, -var9, var10});
+          var11.setMeshSlotModel(0, var40);
+          var11.updateTransformedMeshVertices(var40, new int[]{0, 0, 0, 65535, 0, 0, 0, var10, var9, 0, -var9, var10});
           var12 = 99999;
           var13 = -99999;
           for (var14Lifetime1 = 0; var40.field_l.field_f > var14Lifetime1; var14Lifetime1++) {
@@ -402,9 +402,9 @@ final class lc extends ro {
             var40.field_l.field_m[1] = (short)TriangleRasterizer.field_c.getAverageTextureColor((int) var3[var14Lifetime2]);
             var40.field_q.field_v = null;
             var40.field_k = null;
-            var11.a(0, 80, 1365, 0, -1, 0);
+            var11.lightMeshSlotIfNeeded(0, 80, 1365, 0, -1, 0);
             TriangleRasterizer.field_b = -var12;
-            var11.a(new int[]{0, 0, -1024, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535});
+            var11.renderScene(new int[]{0, 0, -1024, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535});
             var41 = rh.a((byte) 120, var1Lifetime3, var15, ClientException.field_d[var3[var14Lifetime2]]);
             var1Lifetime3 = var41;
             ModalDialogHost.a(0, dd.field_c.field_x, var41, (byte) -58);

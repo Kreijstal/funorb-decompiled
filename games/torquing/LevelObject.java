@@ -426,7 +426,7 @@ final class LevelObject extends LevelEntity {
         if (this.isMovingRepulsionObject(25468)) {
           this.field_g = hl.a(param1, qd.field_h, false, param0 - 6076, false, false, 30.0, 0.0, this.field_a, this.field_g, qd.field_h);
           this.updateMeshTransformFromPose(0);
-          this.field_h.a(this.getObjectModel(-2), this.field_f);
+          this.field_h.updateTransformedMeshVertices(this.getObjectModel(-2), this.field_f);
         }
         return VectorMath3D.dotProduct3(this.field_g, 0, re.field_d, 0);
     }

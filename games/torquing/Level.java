@@ -362,14 +362,14 @@ final class Level {
         }
         if (null == this.field_g) {
           this.field_g = new SceneMeshBatch(1);
-          this.field_g.a(0, this.getTerrainModel(-100, true));
+          this.field_g.setMeshSlotModel(0, this.getTerrainModel(-100, true));
           return false;
         }
         if (0 < this.field_a.size(false)) {
           var2 = km.correctedCurrentTimeMillis(-1);
           var4 = (lm) ((Object) this.field_a.beginBackward(0));
           while (var4 != null) {
-            this.field_g.a(var4);
+            this.field_g.addTerrainShadowCaster(var4);
             ((IntrusiveNode) ((Object) var4)).unlink(0);
             if (50L >= -var2 + km.correctedCurrentTimeMillis(-1)) {
               var4 = (lm) ((Object) this.field_a.nextBackward(-24059));
@@ -1104,7 +1104,7 @@ final class Level {
     final Model getTerrainModel(int param0, boolean param1) {
         int var9 = 0;
         Model var4;
-        mp var5;
+        MeshRenderCache var5;
         int var6;
         int var7;
         int var8;
@@ -1126,7 +1126,7 @@ final class Level {
           var16.releaseSkinData();
           var16.field_G = null;
           var16.field_r = null;
-          var5 = new mp(2 * (this.field_r * this.field_v));
+          var5 = new MeshRenderCache(2 * (this.field_r * this.field_v));
           var4.field_q = var5;
           for (var6 = this.field_v - 1; 0 <= var6; var6--) {
             var7 = -1;

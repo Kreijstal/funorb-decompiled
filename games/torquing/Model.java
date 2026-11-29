@@ -6,7 +6,7 @@ final class Model extends IntrusiveNode {
     LitModelMesh field_k;
     static int[] field_m;
     static AccountRequestState field_o;
-    mp field_q;
+    MeshRenderCache field_q;
     static Sprite field_r;
     static String[] field_n;
     static String field_j;
@@ -19,7 +19,7 @@ final class Model extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int var3 = 0;
-        mp var4 = null;
+        MeshRenderCache var4 = null;
         MeshGeometry var5 = null;
         int var3Lifetime1;
         int var3Lifetime2;
@@ -103,7 +103,7 @@ final class Model extends IntrusiveNode {
         try {
           this.field_k = null;
           this.field_l = param0;
-          this.field_q = new mp();
+          this.field_q = new MeshRenderCache();
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "kh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
@@ -113,7 +113,7 @@ final class Model extends IntrusiveNode {
         try {
           this.field_l = new MeshGeometry(param0.field_l, param1, param2, param3, param4);
           this.field_k = null;
-          this.field_q = new mp();
+          this.field_q = new MeshRenderCache();
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "kh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }

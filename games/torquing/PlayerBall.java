@@ -310,15 +310,15 @@ final class PlayerBall extends LevelEntity {
           }
           var4 = param1.getTerrainModel(-100, true);
           this.field_h = new SceneMeshBatch(3 + var9.length);
-          this.field_h.a(0, var4);
-          this.field_h.a(1, tp.field_a);
+          this.field_h.setMeshSlotModel(0, var4);
+          this.field_h.setMeshSlotModel(1, tp.field_a);
           if (param0 >= -52) {
             this.enableSpikeAttachment(19);
           }
           this.field_c = 1;
-          this.field_h.a(var9.length + 2, param1.getTerrainSkirtModel(-20561));
+          this.field_h.setMeshSlotModel(var9.length + 2, param1.getTerrainSkirtModel(-20561));
           for (var5 = 0; var5 < var9.length; var5++) {
-            this.field_h.a(2 + var5, var9[var5].getObjectModel(-2));
+            this.field_h.setMeshSlotModel(2 + var5, var9[var5].getObjectModel(-2));
             var9[var5].field_c = var5 + 2;
           }
           if (param1.field_k != null) {
@@ -385,7 +385,7 @@ final class PlayerBall extends LevelEntity {
           if (this.field_m) {
             param1 = this.createModelWithSpikes(-1, param1);
           }
-          this.field_h.a(this.field_c, param1);
+          this.field_h.setMeshSlotModel(this.field_c, param1);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "vg.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -429,7 +429,7 @@ final class PlayerBall extends LevelEntity {
           this.field_n[1] = 0.0;
           this.field_n[2] = 0.0;
           this.updateMeshTransformFromPose(param4 ^ 0);
-          this.field_h.a(this.field_h.field_g[this.field_c], this.field_f);
+          this.field_h.updateTransformedMeshVertices(this.field_h.field_g[this.field_c], this.field_f);
           stackIn_4_0 = VectorMath3D.dotProduct3(this.field_g, 0, re.field_d, 0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -505,7 +505,7 @@ final class PlayerBall extends LevelEntity {
           var5[0] = 0.0;
           he.a(this.field_a, 0.08, this.field_g, 16777215, 30.0);
           this.updateMeshTransformFromPose(param1 ^ param1);
-          this.field_h.a(tp.field_a, this.field_f);
+          this.field_h.updateTransformedMeshVertices(tp.field_a, this.field_f);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "vg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -40,11 +40,11 @@ abstract class LevelEntity {
         lm var2;
         var2 = this.createCollisionShape((byte) -57);
         if (this.field_d == null) {
-          this.field_h.a(var2);
+          this.field_h.addTerrainShadowCaster(var2);
         } else {
           if (!this.field_d.a(var2)) {
-            this.field_h.b(this.field_d);
-            this.field_h.a(var2);
+            this.field_h.removeTerrainShadowCaster(this.field_d);
+            this.field_h.addTerrainShadowCaster(var2);
           }
         }
         this.field_d = var2;
@@ -110,12 +110,12 @@ abstract class LevelEntity {
         }
         if (param0 == 80) {
           this.field_h.disableMeshSlot(this.field_c);
-          this.field_h.b(this.field_d);
+          this.field_h.removeTerrainShadowCaster(this.field_d);
           return;
         }
         this.field_a = (Level) null;
         this.field_h.disableMeshSlot(this.field_c);
-        this.field_h.b(this.field_d);
+        this.field_h.removeTerrainShadowCaster(this.field_d);
     }
 
     final void updateMeshTransformFromPose(int param0) {
@@ -132,7 +132,7 @@ abstract class LevelEntity {
         this.field_g[8] = IntrusiveDeque.field_c.field_b;
         this.field_g[6] = IntrusiveDeque.field_c.field_a;
         IntrusiveDeque.field_c.writeFixedPointRotationMatrix(this.field_f, (byte) 118);
-        this.field_h.a(this.field_c, this.field_f[0], this.field_f[1], this.field_f[2]);
+        this.field_h.setMeshSlotPosition(this.field_c, this.field_f[0], this.field_f[1], this.field_f[2]);
     }
 
     static {
