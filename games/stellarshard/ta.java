@@ -32,11 +32,11 @@ final class ta extends IntrusiveNode {
         nk.field_c = 0;
         ValidationStatusWidget.field_L = new qd(2);
         if (param1 == 713) {
-          ValidationStatusWidget.field_L.a(af.a(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
+          ValidationStatusWidget.field_L.a(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
           return;
         }
         ta.a(false, -126);
-        ValidationStatusWidget.field_L.a(af.a(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
+        ValidationStatusWidget.field_L.a(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
     }
 
     public static void clearStaticReferences(boolean param0) {

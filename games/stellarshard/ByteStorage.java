@@ -16,7 +16,7 @@ abstract class ByteStorage {
           if (param1 >= -96) {
             field_a = 100;
           }
-          nb.a(b.field_v, RadialSelectorWidget.field_K, am.field_i, (byte) -120);
+          nb.a(b.field_v, RadialSelectorWidget.field_K, LoginIdentifier.field_i, (byte) -120);
           RichTextLayout.drawRasterToCanvas(param0, 0, 0, (byte) -79);
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "i.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

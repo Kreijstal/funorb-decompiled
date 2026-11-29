@@ -14,19 +14,19 @@ class Base37LoginCredentials extends LoginCredentials {
 
     final static boolean pollGameConnectionRequest(int param0, boolean param1) {
         long dupTemp$2 = 0L;
-        if (null == am.field_c) {
-          am.field_c = il.field_v.requestDirectSocket(df.field_j, (byte) 34, ue.field_d);
+        if (null == LoginIdentifier.field_c) {
+          LoginIdentifier.field_c = il.field_v.requestDirectSocket(df.field_j, (byte) 34, ue.field_d);
         }
-        if (param0 == ~am.field_c.status) {
+        if (param0 == ~LoginIdentifier.field_c.status) {
           return false;
         }
         dupTemp$2 = ih.correctedCurrentTimeMillis((byte) -98);
         t.field_d = dupTemp$2;
         PacketBuffer.field_o = dupTemp$2;
-        if (am.field_c.status != 1) {
+        if (LoginIdentifier.field_c.status != 1) {
         }
         GzipDecompressor.field_d = ArchiveIndex.field_n;
-        am.field_c = null;
+        LoginIdentifier.field_c = null;
         return true;
     }
 

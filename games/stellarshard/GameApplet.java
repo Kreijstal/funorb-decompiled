@@ -34,8 +34,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             try {
               var8_int = -5 / ((-44 - param4) / 51);
               if (ProxySocketConnector.field_j != null) {
-                aj.field_b = aj.field_b + 1;
-                if (3 > aj.field_b) {
+                ClientFrameRateSupport.field_b = ClientFrameRateSupport.field_b + 1;
+                if (3 > ClientFrameRateSupport.field_b) {
                   this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                   return;
                 }
@@ -353,8 +353,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Object var6 = null;
         try {
           var2_long = ih.correctedCurrentTimeMillis((byte) -98);
-          var4 = ce.field_c[qi.field_b];
-          ce.field_c[qi.field_b] = var2_long;
+          var4 = FrameTimingHistory.field_c[qi.field_b];
+          FrameTimingHistory.field_c[qi.field_b] = var2_long;
           if (var4 != 0L &&
             var4 >= var2_long) {
           }
@@ -827,16 +827,16 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             return;
           }
           var2_long = ih.correctedCurrentTimeMillis((byte) -98);
-          var4 = vg.field_t[bl.field_b];
-          vg.field_t[bl.field_b] = var2_long;
-          bl.field_b = bl.field_b + 1 & 31;
+          var4 = vg.field_t[KeyboardMappingSupport.field_b];
+          vg.field_t[KeyboardMappingSupport.field_b] = var2_long;
+          KeyboardMappingSupport.field_b = KeyboardMappingSupport.field_b + 1 & 31;
           if (var4 != 0L &&
             var2_long > var4) {
           }
-          fieldTemp$1 = ab.field_a;
-          ab.field_a = ab.field_a + 1;
+          fieldTemp$1 = StartupAndAchievementQueries.field_a;
+          StartupAndAchievementQueries.field_a = StartupAndAchievementQueries.field_a + 1;
           if (fieldTemp$1 > 50) {
-            ab.field_a = ab.field_a - 50;
+            StartupAndAchievementQueries.field_a = StartupAndAchievementQueries.field_a - 50;
             DropTargetWidgetContainer.field_F = true;
             qd.field_j.setSize(TextFieldValidator.field_j, td.field_d);
             qd.field_j.setVisible(true);

@@ -50,7 +50,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_i[var2] = ue.bitwiseXor(stellarshard.a((long)this.field_h[var3 + 7], 255L), ue.bitwiseXor(ue.bitwiseXor(stellarshard.a(16711680L, (long)this.field_h[var3 + 5] << 16), ue.bitwiseXor(ue.bitwiseXor(ue.bitwiseXor(ue.bitwiseXor(stellarshard.a((long)this.field_h[1 + var3], 255L) << 48, (long)this.field_h[var3] << 56), stellarshard.a(255L, (long)this.field_h[2 + var3]) << 40), stellarshard.a(1095216660480L, (long)this.field_h[3 + var3] << 32)), stellarshard.a(255L, (long)this.field_h[var3 + 4]) << 24)), stellarshard.a(65280L, (long)this.field_h[var3 + 6] << 8)));
+          this.field_i[var2] = ue.bitwiseXor(stellarshard.bitwiseAnd((long)this.field_h[var3 + 7], 255L), ue.bitwiseXor(ue.bitwiseXor(stellarshard.bitwiseAnd(16711680L, (long)this.field_h[var3 + 5] << 16), ue.bitwiseXor(ue.bitwiseXor(ue.bitwiseXor(ue.bitwiseXor(stellarshard.bitwiseAnd((long)this.field_h[1 + var3], 255L) << 48, (long)this.field_h[var3] << 56), stellarshard.bitwiseAnd(255L, (long)this.field_h[2 + var3]) << 40), stellarshard.bitwiseAnd(1095216660480L, (long)this.field_h[3 + var3] << 32)), stellarshard.bitwiseAnd(255L, (long)this.field_h[var3 + 4]) << 24)), stellarshard.bitwiseAnd(65280L, (long)this.field_h[var3 + 6] << 8)));
           var3 += 8;
           var2++;
         }
@@ -186,8 +186,8 @@ final class WhirlpoolHasher {
     final static void a(boolean param0, int param1, String param2) {
         try {
           ProgressMessageDialog.field_db = true;
-          ak.field_a = param0 ? true : false;
-          ModalDialogHost.field_G = new ProgressMessageDialog(IsaacRandom.field_d, DualLinkDequeIterator.field_c, param2, SoundCache.field_a, ak.field_a);
+          ArchiveGroupLoadingStatus.field_a = param0 ? true : false;
+          ModalDialogHost.field_G = new ProgressMessageDialog(IsaacRandom.field_d, DualLinkDequeIterator.field_c, param2, SoundCache.field_a, ArchiveGroupLoadingStatus.field_a);
           if (param1 != 12757) {
             field_e = (String) null;
           }
@@ -294,7 +294,7 @@ final class WhirlpoolHasher {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
-          var2 = new BinaryBitmapFont(param0, ak.field_c, RasterBuffer.field_c, vc.field_b, ih.field_d, ih.field_b);
+          var2 = new BinaryBitmapFont(param0, ArchiveGroupLoadingStatus.field_c, RasterBuffer.field_c, vc.field_b, ih.field_d, ih.field_b);
           ResizableModalDialog.f((byte) -128);
           if (param1 != 1) {
             WhirlpoolHasher.a((byte) 22);

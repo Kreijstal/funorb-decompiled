@@ -54,7 +54,7 @@ final class mb {
           ih.field_b = new byte[sb.field_b][];
           vc.field_b = new int[sb.field_b];
           DisplayNameSelectionPanel.field_D = new byte[sb.field_b][];
-          ak.field_c = new int[sb.field_b];
+          ArchiveGroupLoadingStatus.field_c = new int[sb.field_b];
           LoginCredentials.field_c = new boolean[sb.field_b];
           RasterBuffer.field_c = new int[sb.field_b];
           var17.position = param1.length + (-7 - sb.field_b * 8);
@@ -62,7 +62,7 @@ final class mb {
           wd.field_b = var17.readUnsignedShort((byte) 39);
           var3 = 1 + (var17.readUnsignedByte(4) & 255);
           for (var4 = 0; sb.field_b > var4; var4++) {
-            ak.field_c[var4] = var16.readUnsignedShort((byte) 30);
+            ArchiveGroupLoadingStatus.field_c[var4] = var16.readUnsignedShort((byte) 30);
           }
           for (var4Lifetime1 = 0; sb.field_b > var4Lifetime1; var4Lifetime1++) {
             RasterBuffer.field_c[var4Lifetime1] = var17.readUnsignedShort((byte) 95);

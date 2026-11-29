@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class am {
+final class LoginIdentifier {
     static String field_i;
     static int field_f;
     static PlatformTask field_c;
@@ -12,16 +12,16 @@ final class am {
     private String field_h;
     static String field_e;
 
-    am(String param0) {
+    LoginIdentifier(String param0) {
         this(param0, false);
     }
 
-    final String a(byte param0) {
+    final String getIdentifier(byte param0) {
         int var2 = -64 % ((53 - param0) / 50);
         return this.field_h;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void beginMenuScreenTransition(int param0, int param1, int param2) {
         MatchingFieldValidator.field_p = param1;
         RadialSelectorWidget.field_O = param0;
         int var3 = 21 % ((-58 - param2) / 59);
@@ -48,7 +48,7 @@ final class am {
         field_e = null;
     }
 
-    final boolean a(int param0) {
+    final boolean shouldIncludeIdentifierInRequest(int param0) {
         if (param0 != 5) {
           field_g = (ResourceArchive) null;
           return this.field_a;
@@ -56,7 +56,7 @@ final class am {
         return this.field_a;
     }
 
-    am(String param0, boolean param1) {
+    LoginIdentifier(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;

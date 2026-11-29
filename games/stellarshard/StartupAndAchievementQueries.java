@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ab {
+final class StartupAndAchievementQueries {
     static int field_a;
 
-    final static he a(int param0, int param1) {
+    final static he queueAchievementQuery(int param0, int param1) {
         he var2 = null;
         if (param0 == -5094) {
           var2 = new he();
@@ -15,7 +15,7 @@ final class ab {
         return (he) null;
     }
 
-    final static void a(ResourceArchive param0, boolean param1, int param2, PcmStreamMixer param3) {
+    final static void initializeStartupLogoAnimation(ResourceArchive param0, boolean param1, int param2, PcmStreamMixer param3) {
         try {
           StatefulSpriteWidgetRenderer.field_p = param2 * MatchingFieldValidator.f((byte) -106) / 1000;
           hj.a(param0, 23987);

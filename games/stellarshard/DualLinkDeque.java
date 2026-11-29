@@ -49,10 +49,10 @@ final class DualLinkDeque implements Iterable {
         fj.field_b[BufferedSocket.field_b] = BufferedSocket.field_b;
         GuestPlayConfirmationForm.field_B[BufferedSocket.field_b] = param1;
         if (param1 < ta.field_q) {
-          af.field_k = param1;
+          PendingProgressQuery.field_k = param1;
           if (param0 >= 73) {
             if (param1 > oe.field_c) {
-              ce.field_b = param1;
+              FrameTimingHistory.field_b = param1;
             }
             PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
             wb.field_e[BufferedSocket.field_b] = param3;
@@ -68,7 +68,7 @@ final class DualLinkDeque implements Iterable {
             var8 = (String) null;
             DualLinkDeque.a(-95, -87, 106, 102, (PlatformTaskDispatcher) null, 54, (String) null, 31, -43);
             if (param1 > oe.field_c) {
-              ce.field_b = param1;
+              FrameTimingHistory.field_b = param1;
             }
             PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
             wb.field_e[BufferedSocket.field_b] = param3;
@@ -82,18 +82,18 @@ final class DualLinkDeque implements Iterable {
             var7 = stackIn_24_0;
           }
           ArchiveSourceManager.field_h[BufferedSocket.field_b] = var7;
-          if (ce.field_b < var7) {
-            ce.field_b = var7;
+          if (FrameTimingHistory.field_b < var7) {
+            FrameTimingHistory.field_b = var7;
           }
           BufferedSocket.field_b = BufferedSocket.field_b + 1;
-          if (af.field_k > var7) {
-            af.field_k = var7;
+          if (PendingProgressQuery.field_k > var7) {
+            PendingProgressQuery.field_k = var7;
           }
           return;
         }
         if (param0 >= 73) {
           if (param1 > oe.field_c) {
-            ce.field_b = param1;
+            FrameTimingHistory.field_b = param1;
           }
           PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
           wb.field_e[BufferedSocket.field_b] = param3;
@@ -106,19 +106,19 @@ final class DualLinkDeque implements Iterable {
           }
           var7Lifetime1 = stackIn_57_0;
           ArchiveSourceManager.field_h[BufferedSocket.field_b] = var7Lifetime1;
-          if (ce.field_b < var7Lifetime1) {
-            ce.field_b = var7Lifetime1;
+          if (FrameTimingHistory.field_b < var7Lifetime1) {
+            FrameTimingHistory.field_b = var7Lifetime1;
           }
           BufferedSocket.field_b = BufferedSocket.field_b + 1;
-          if (af.field_k > var7Lifetime1) {
-            af.field_k = var7Lifetime1;
+          if (PendingProgressQuery.field_k > var7Lifetime1) {
+            PendingProgressQuery.field_k = var7Lifetime1;
           }
           return;
         }
         var8Lifetime1 = (String) null;
         DualLinkDeque.a(-95, -87, 106, 102, (PlatformTaskDispatcher) null, 54, (String) null, 31, -43);
         if (param1 > oe.field_c) {
-          ce.field_b = param1;
+          FrameTimingHistory.field_b = param1;
         }
         PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
         wb.field_e[BufferedSocket.field_b] = param3;
@@ -131,12 +131,12 @@ final class DualLinkDeque implements Iterable {
         }
         var7Lifetime2 = stackIn_41_0;
         ArchiveSourceManager.field_h[BufferedSocket.field_b] = var7Lifetime2;
-        if (ce.field_b < var7Lifetime2) {
-          ce.field_b = var7Lifetime2;
+        if (FrameTimingHistory.field_b < var7Lifetime2) {
+          FrameTimingHistory.field_b = var7Lifetime2;
         }
         BufferedSocket.field_b = BufferedSocket.field_b + 1;
-        if (af.field_k > var7Lifetime2) {
-          af.field_k = var7Lifetime2;
+        if (PendingProgressQuery.field_k > var7Lifetime2) {
+          PendingProgressQuery.field_k = var7Lifetime2;
         }
         return;
     }

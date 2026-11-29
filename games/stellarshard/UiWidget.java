@@ -719,7 +719,7 @@ class UiWidget extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        StartupLogoMesh.field_i.drawTooltip(var5, h.field_c, am.field_f, (byte) 127);
+        StartupLogoMesh.field_i.drawTooltip(var5, h.field_c, LoginIdentifier.field_f, (byte) 127);
     }
 
     StringBuilder appendDebugTree(int param0, boolean param1, StringBuilder param2, Hashtable param3) {
@@ -1053,12 +1053,12 @@ class UiWidget extends IntrusiveNode {
             }
           }
           ta.field_q = 2147483647;
-          ce.field_b = -2147483648;
+          FrameTimingHistory.field_b = -2147483648;
           BufferedSocket.field_b = 0;
           if (param0 > -13) {
             UiWidget.alignLengthToEightBytes((byte) 107, 88);
           }
-          af.field_k = 2147483647;
+          PendingProgressQuery.field_k = 2147483647;
           oe.field_c = -2147483648;
           return;
         }
@@ -1092,12 +1092,12 @@ class UiWidget extends IntrusiveNode {
           ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
         }
         ta.field_q = 2147483647;
-        ce.field_b = -2147483648;
+        FrameTimingHistory.field_b = -2147483648;
         BufferedSocket.field_b = 0;
         if (param0 > -13) {
           UiWidget.alignLengthToEightBytes((byte) 107, 88);
         }
-        af.field_k = 2147483647;
+        PendingProgressQuery.field_k = 2147483647;
         oe.field_c = -2147483648;
     }
 

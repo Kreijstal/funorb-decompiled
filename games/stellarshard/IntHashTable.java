@@ -9,12 +9,12 @@ final class IntHashTable {
         kl var8 = new kl(param5, param6, param3, param4, param0, param1);
         if (param2 == 15) {
           SocketConnector.field_e.addLast(-127, var8);
-          ca.a(param7, var8, (byte) -70);
+          LocalizedTextAndPacketSupport.writeProgressSubmissionPacket(param7, var8, (byte) -70);
           return var8;
         }
         field_b = (String) null;
         SocketConnector.field_e.addLast(-127, var8);
-        ca.a(param7, var8, (byte) -70);
+        LocalizedTextAndPacketSupport.writeProgressSubmissionPacket(param7, var8, (byte) -70);
         return var8;
     }
 

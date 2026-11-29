@@ -30,7 +30,7 @@ abstract class SpriteState extends DualLinkNode {
             }
             return;
           }
-          SingleChildWidgetContainer.field_z.processPointerInput(true, (byte) -128, li.field_d, af.field_q);
+          SingleChildWidgetContainer.field_z.processPointerInput(true, (byte) -128, li.field_d, PendingProgressQuery.field_q);
           if (param0 >= -33) {
             return;
           }

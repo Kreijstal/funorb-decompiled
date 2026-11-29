@@ -344,7 +344,7 @@ final class ProjectileAndImpactEffect {
               if (5 == this.field_l) {
                 var3.field_p = 5 - var2;
               }
-              var4 = dc.a(true);
+              var4 = RewardAndProjectileSupport.findLastFreeProjectileSlot(true);
               if (var4 > -1) {
                 wk.field_b[var4] = var3;
               }

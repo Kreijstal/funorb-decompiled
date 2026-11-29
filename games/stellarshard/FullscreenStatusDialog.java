@@ -79,10 +79,10 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (!ArchiveProvider.field_e.tryLoadGroupByName("commonui", (byte) -109)) {
             return 60;
           }
-          if (!am.field_g.ensureIndexLoaded((byte) -36)) {
+          if (!LoginIdentifier.field_g.ensureIndexLoaded((byte) -36)) {
             return 70;
           }
-          if (!am.field_g.tryLoadAllGroups((byte) -111)) {
+          if (!LoginIdentifier.field_g.tryLoadAllGroups((byte) -111)) {
             return 80;
           }
         } else {
@@ -109,10 +109,10 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (!ArchiveProvider.field_e.tryLoadGroupByName("commonui", (byte) -109)) {
             return 80;
           }
-          if (!am.field_g.ensureIndexLoaded((byte) -36)) {
+          if (!LoginIdentifier.field_g.ensureIndexLoaded((byte) -36)) {
             return 82;
           }
-          if (!am.field_g.tryLoadAllGroups((byte) -111)) {
+          if (!LoginIdentifier.field_g.tryLoadAllGroups((byte) -111)) {
             return 86;
           }
         }

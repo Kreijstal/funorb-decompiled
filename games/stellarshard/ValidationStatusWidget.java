@@ -94,7 +94,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           AccountRequestState.field_c.writeInt(0, dj.field_b[1]);
           AccountRequestState.field_c.writeInt(0, dj.field_b[2]);
           AccountRequestState.field_c.writeInt(0, dj.field_b[3]);
-          ca.a(AccountRequestState.field_c, -23074);
+          LocalizedTextAndPacketSupport.writeClientRandomSeed(AccountRequestState.field_c, -23074);
           AccountRequestState.field_c.writeShort(param3, -113);
           param2.writeCredentials(95, AccountRequestState.field_c);
           StandardContentDialog.field_fb.position = 0;
@@ -491,7 +491,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return lg.field_e;
         }
         if (!TextFieldValidator.field_i.tryLoadGroupByName("commonui", (byte) -109)) {
-          return am.field_e + " - " + TextFieldValidator.field_i.getGroupLoadPercentByName(0, "commonui") + "%";
+          return LoginIdentifier.field_e + " - " + TextFieldValidator.field_i.getGroupLoadPercentByName(0, "commonui") + "%";
         }
         if (!ArchiveProvider.field_e.ensureIndexLoaded((byte) -36)) {
           return mb.field_c;
@@ -502,11 +502,11 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (!ArchiveProvider.field_e.tryLoadGroupByName("commonui", (byte) -109)) {
           return le.field_l + " - " + ArchiveProvider.field_e.getGroupLoadPercentByName(0, "commonui") + "%";
         }
-        if (!am.field_g.ensureIndexLoaded((byte) -36)) {
+        if (!LoginIdentifier.field_g.ensureIndexLoaded((byte) -36)) {
           return ve.field_b;
         }
-        if (!am.field_g.tryLoadAllGroups((byte) -111)) {
-          return DisplayNameSelectionPanel.field_B + " - " + am.field_g.getArchiveLoadPercent((byte) 1) + "%";
+        if (!LoginIdentifier.field_g.tryLoadAllGroups((byte) -111)) {
+          return DisplayNameSelectionPanel.field_B + " - " + LoginIdentifier.field_g.getArchiveLoadPercent((byte) 1) + "%";
         }
         return ContentTransitionDialog.field_W;
     }

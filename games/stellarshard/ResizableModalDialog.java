@@ -136,7 +136,7 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     final static void f(byte param0) {
         ih.field_b = (byte[][]) null;
-        ak.field_c = null;
+        ArchiveGroupLoadingStatus.field_c = null;
         if (param0 <= -33) {
           ih.field_d = null;
           ObjectCacheEntry.field_w = null;
@@ -227,12 +227,12 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.resizeCompleted(-21);
     }
 
-    final static am g(byte param0) {
+    final static LoginIdentifier g(byte param0) {
         if (param0 == 118) {
-          return new am(NetworkGameClient.j(5), IntHashTable.b(18596));
+          return new LoginIdentifier(NetworkGameClient.j(5), IntHashTable.b(18596));
         }
         field_K = 94;
-        return new am(NetworkGameClient.j(5), IntHashTable.b(18596));
+        return new LoginIdentifier(NetworkGameClient.j(5), IntHashTable.b(18596));
     }
 
     static {

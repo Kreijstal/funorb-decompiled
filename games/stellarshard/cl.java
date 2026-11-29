@@ -67,7 +67,7 @@ final class cl {
                 }
               }
             }
-            am.field_f = TextLayout.field_b;
+            LoginIdentifier.field_f = TextLayout.field_b;
             if (param0 == null) {
               if (var2_int != 0) {
                 wk.field_c = true;
@@ -80,7 +80,7 @@ final class cl {
           if (!wk.field_c &&
             BufferedRandomAccessFile.field_g > ArchiveRequest.field_v &&
             qc.field_a) {
-            am.field_f = TextLayout.field_b;
+            LoginIdentifier.field_f = TextLayout.field_b;
             ArchiveRequest.field_v = 0;
             h.field_c = ClientException.field_c;
           }

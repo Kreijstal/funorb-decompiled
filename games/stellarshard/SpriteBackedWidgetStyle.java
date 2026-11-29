@@ -153,7 +153,7 @@ final class SpriteBackedWidgetStyle {
         if (SoundCache.field_a) {
           ModalDialogHost.field_G.showConnectionFailure((byte) 52);
         } else {
-          var2 = ag.field_c;
+          var2 = EmailDomainLabelValidator.field_c;
           if (0 < var2) {
             if (var2 == 1) {
               ValidationStatusIcon.field_F = DisplayNameSelectionPanel.field_C;

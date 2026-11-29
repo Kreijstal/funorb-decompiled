@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj {
+final class ClientFrameRateSupport {
     static int field_a;
     static int field_b;
     static MeshData[] field_c;
@@ -19,10 +19,10 @@ final class aj {
         if (param1 == 11236) {
           return;
         }
-        aj.clearStaticReferences((byte) -89);
+        ClientFrameRateSupport.clearStaticReferences((byte) -89);
     }
 
-    final static void a(int[] param0, boolean param1, int param2, int param3, int param4) {
+    final static void drawHalfBlendedFlatSpan(int[] param0, boolean param1, int param2, int param3, int param4) {
         int[] var5 = null;
         int var6 = 0;
         int var7 = 0;

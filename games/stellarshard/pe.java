@@ -54,21 +54,21 @@ final class pe {
           if (param1) {
             var4++;
             var5 = -101 % ((25 - param2) / 39);
-            return bl.field_a[var4];
+            return KeyboardMappingSupport.field_a[var4];
           }
           var5Lifetime3 = -101 % ((25 - param2) / 39);
-          return bl.field_a[var4];
+          return KeyboardMappingSupport.field_a[var4];
         }
         if (param0) {
           var4 += 2;
         }
         if (!param1) {
           var5Lifetime1 = -101 % ((25 - param2) / 39);
-          return bl.field_a[var4];
+          return KeyboardMappingSupport.field_a[var4];
         }
         var4++;
         var5Lifetime2 = -101 % ((25 - param2) / 39);
-        return bl.field_a[var4];
+        return KeyboardMappingSupport.field_a[var4];
     }
 
     static {
@@ -91,20 +91,20 @@ final class pe {
           if (param1) {
             var4++;
             var5 = -101 % ((25 - param2) / 39);
-            return bl.field_a[var4];
+            return KeyboardMappingSupport.field_a[var4];
           }
           var5Lifetime3 = -101 % ((25 - param2) / 39);
-          return bl.field_a[var4];
+          return KeyboardMappingSupport.field_a[var4];
         }
         if (param0) {
           var4 += 2;
         }
         if (!param1) {
           var5Lifetime1 = -101 % ((25 - param2) / 39);
-          return bl.field_a[var4];
+          return KeyboardMappingSupport.field_a[var4];
         }
         var4++;
         var5Lifetime2 = -101 % ((25 - param2) / 39);
-        return bl.field_a[var4];
+        return KeyboardMappingSupport.field_a[var4];
     }
 }

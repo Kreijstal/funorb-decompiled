@@ -144,7 +144,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           GameApplet.field_e = GameApplet.field_e + 1;
           ni.field_e = StandardContentDialog.field_gb;
-          KeyHandler.field_a = ak.field_e;
+          KeyHandler.field_a = ArchiveGroupLoadingStatus.field_e;
           qc.field_a = DelegatingCanvas.field_a;
           DelegatingCanvas.field_a = false;
           gh.field_c = tg.field_b;

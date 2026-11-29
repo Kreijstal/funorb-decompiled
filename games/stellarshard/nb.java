@@ -25,7 +25,7 @@ final class nb extends InteractiveWidget {
           }
           PcmOutputWorker.field_d.setProgress(param0, param1, true, param2);
           SoftwareRasterizer.clearRaster();
-          af.a(true, (byte) -79);
+          PendingProgressQuery.drawDialogLayers(true, (byte) -79);
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "nb.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

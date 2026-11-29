@@ -670,7 +670,7 @@ final class ResourceArchive {
         if (this.field_a) {
           this.field_f[param1] = this.field_e.takeGroupData((byte) 35, param1);
         } else {
-          this.field_f[param1] = ch.storeBytes(136, false, this.field_e.takeGroupData((byte) 35, param1));
+          this.field_f[param1] = MenuAndResultText.storeBytes(136, false, this.field_e.takeGroupData((byte) 35, param1));
         }
     }
 
@@ -888,7 +888,7 @@ final class ResourceArchive {
                 if (this.field_g != 0) {
                   var7[var18] = var40[var17];
                 } else {
-                  var7[var18] = ch.storeBytes(136, false, var40[var17]);
+                  var7[var18] = MenuAndResultText.storeBytes(136, false, var40[var17]);
                 }
               }
             }
@@ -899,7 +899,7 @@ final class ResourceArchive {
               var11 = 0;
             }
             if (this.field_g == 0) {
-              var7[var11] = ch.storeBytes(ih.bitwiseXor(param0, 136), false, var36);
+              var7[var11] = MenuAndResultText.storeBytes(ih.bitwiseXor(param0, 136), false, var36);
               return true;
             }
             var7[var11] = var43;

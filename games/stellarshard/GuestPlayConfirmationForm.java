@@ -87,7 +87,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           }
           var4 = (kl) (SocketConnector.field_e.beginForward(-103));
           while (var4 != null) {
-            ca.a(param0, var4, (byte) 93);
+            LocalizedTextAndPacketSupport.writeProgressSubmissionPacket(param0, var4, (byte) 93);
             var4 = (kl) (SocketConnector.field_e.nextForward((byte) 117));
           }
           var2 = ValidatedTextField.field_W.beginForward(-79);

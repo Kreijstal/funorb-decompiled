@@ -35,7 +35,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
           if (sf.field_c != null) {
             GameApplet.field_e = 0;
             StandardContentDialog.field_gb = -1;
-            ak.field_e = -1;
+            ArchiveGroupLoadingStatus.field_e = -1;
             DelegatingCanvas.field_a = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -99,7 +99,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
           if (null != sf.field_c) {
             GameApplet.field_e = 0;
             StandardContentDialog.field_gb = param0.getX();
-            ak.field_e = param0.getY();
+            ArchiveGroupLoadingStatus.field_e = param0.getY();
             DelegatingCanvas.field_a = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -151,7 +151,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
           if (null != sf.field_c) {
             GameApplet.field_e = 0;
             StandardContentDialog.field_gb = param0.getX();
-            ak.field_e = param0.getY();
+            ArchiveGroupLoadingStatus.field_e = param0.getY();
             DelegatingCanvas.field_a = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -236,7 +236,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
           if (sf.field_c != null) {
             GameApplet.field_e = 0;
             StandardContentDialog.field_gb = param0.getX();
-            ak.field_e = param0.getY();
+            ArchiveGroupLoadingStatus.field_e = param0.getY();
             DelegatingCanvas.field_a = true;
           }
         } catch (RuntimeException runtimeException) {

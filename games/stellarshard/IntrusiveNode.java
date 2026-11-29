@@ -9,7 +9,7 @@ class IntrusiveNode {
     static int field_d;
     static int field_i;
     static byte[] field_e;
-    static af field_f;
+    static PendingProgressQuery field_f;
     IntrusiveNode next;
     static int[] field_h;
 

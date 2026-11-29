@@ -154,16 +154,16 @@ final class Bzip2State {
                     if (var18 == 0) {
                       if (var17 >= 0 &&
                         var17 < TriangleRasterizer.field_m) {
-                        aj.a(param5, true, var18, param2, var17 + var16Lifetime2);
+                        ClientFrameRateSupport.drawHalfBlendedFlatSpan(param5, true, var18, param2, var17 + var16Lifetime2);
                       }
                     } else {
                       if (var18 + var17 >= TriangleRasterizer.field_m) {
                         var18 = -var17 + TriangleRasterizer.field_m - 1;
                       }
                       if (var17 >= 0) {
-                        aj.a(param5, true, var18, param2, var17 + var16Lifetime2);
+                        ClientFrameRateSupport.drawHalfBlendedFlatSpan(param5, true, var18, param2, var17 + var16Lifetime2);
                       } else {
-                        aj.a(param5, true, var17 + var18, param2, var16Lifetime2);
+                        ClientFrameRateSupport.drawHalfBlendedFlatSpan(param5, true, var17 + var18, param2, var16Lifetime2);
                       }
                     }
                   }
@@ -205,16 +205,16 @@ final class Bzip2State {
                 if (0 == var17Lifetime1) {
                   if (var16Lifetime1 >= 0 &&
                     TriangleRasterizer.field_m > var16Lifetime1) {
-                    aj.a(param5, true, var17Lifetime1, param2, var16Lifetime1 + var15Lifetime1);
+                    ClientFrameRateSupport.drawHalfBlendedFlatSpan(param5, true, var17Lifetime1, param2, var16Lifetime1 + var15Lifetime1);
                   }
                 } else {
                   if (var17Lifetime1 + var16Lifetime1 >= TriangleRasterizer.field_m) {
                     var17Lifetime1 = -var16Lifetime1 + (TriangleRasterizer.field_m - 1);
                   }
                   if (var16Lifetime1 < 0) {
-                    aj.a(param5, true, var16Lifetime1 + var17Lifetime1, param2, var15Lifetime1);
+                    ClientFrameRateSupport.drawHalfBlendedFlatSpan(param5, true, var16Lifetime1 + var17Lifetime1, param2, var15Lifetime1);
                   } else {
-                    aj.a(param5, true, var17Lifetime1, param2, var15Lifetime1 + var16Lifetime1);
+                    ClientFrameRateSupport.drawHalfBlendedFlatSpan(param5, true, var17Lifetime1, param2, var15Lifetime1 + var16Lifetime1);
                   }
                 }
               }

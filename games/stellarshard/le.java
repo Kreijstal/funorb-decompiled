@@ -287,7 +287,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime37 = ImageProducerRasterBuffer.a(false, "sndoff");
           if (var2Lifetime37 != null) {
-            ch.field_d = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime37);
+            MenuAndResultText.field_d = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime37);
           }
           var2Lifetime38 = ImageProducerRasterBuffer.a(false, "soundspaces");
           if (var2Lifetime38 != null) {
@@ -327,7 +327,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime47 = ImageProducerRasterBuffer.a(false, "controls");
           if (null != var2Lifetime47) {
-            cm.field_e = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime47);
+            FlightControlTextAndShipSprites.field_e = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime47);
           }
           var2Lifetime48 = ImageProducerRasterBuffer.a(false, "turnship");
           if (null != var2Lifetime48) {
@@ -447,7 +447,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime77 = ImageProducerRasterBuffer.a(false, "scorecol");
           if (null != var2Lifetime77) {
-            ce.field_f = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime77);
+            FrameTimingHistory.field_f = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime77);
           }
           var2Lifetime78 = ImageProducerRasterBuffer.a(false, "pressesc");
           if (null != var2Lifetime78) {

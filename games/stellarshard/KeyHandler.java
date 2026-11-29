@@ -95,7 +95,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
         int var3Lifetime1;
         try {
           if (pk.field_e != null) {
-            ce.field_e = 0;
+            FrameTimingHistory.field_e = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               hd.field_a.length > var2_int) {
@@ -154,7 +154,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
         RuntimeException decompiledCaughtException = null;
         try {
           if (null != pk.field_e) {
-            ce.field_e = 0;
+            FrameTimingHistory.field_e = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               hd.field_a.length > var2_int) {

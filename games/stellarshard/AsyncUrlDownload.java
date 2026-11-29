@@ -183,7 +183,7 @@ final class AsyncUrlDownload implements Runnable {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        af var4 = null;
+        PendingProgressQuery var4 = null;
         int var4_int = 0;
         int var5 = 0;
         fk var5_ref_fk = null;
@@ -199,7 +199,7 @@ final class AsyncUrlDownload implements Runnable {
           var2 = var10.readUnsignedByte(4);
           var3 = var10.readUnsignedByte(4);
           if (var2 == 0) {
-            var4 = (af) (ResourceArchive.field_b.beginForward(-79));
+            var4 = (PendingProgressQuery) (ResourceArchive.field_b.beginForward(-79));
             if (var4 == null) {
               IntrusiveDeque.c(-2290);
               return;

@@ -105,12 +105,12 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             if (8 != param0) {
             } else {
               if (SoundCache.field_a) {
-                param2 = ce.field_g;
+                param2 = FrameTimingHistory.field_g;
               } else {
                 param2 = dd.field_f;
               }
               param0 = 2;
-              af.field_r.setAccountAndClearPassword(FullscreenFocusCanvas.field_a, 15);
+              PendingProgressQuery.field_r.setAccountAndClearPassword(FullscreenFocusCanvas.field_a, 15);
             }
             if (param0 == 10) {
               var3_int = 0;
@@ -120,7 +120,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               if (SpriteState.field_r) {
                 param2 = h.substituteIndexedPlaceholders(AlphaWidgetContainer.field_F, 0, new String[]{param2});
               }
-              if (ak.field_a) {
+              if (ArchiveGroupLoadingStatus.field_a) {
                 param2 = RegistrationAgreementPane.field_E;
               }
               ModalDialogHost.field_G.showResult(param2, param0, param1 + 8517);
@@ -130,7 +130,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               if (SoundCache.field_a) {
                 return;
               }
-              af.field_r.clearCredentials((byte) 41);
+              PendingProgressQuery.field_r.clearCredentials((byte) 41);
             }
           }
         } catch (RuntimeException runtimeException) {

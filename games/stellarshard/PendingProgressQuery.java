@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class af extends IntrusiveNode {
+final class PendingProgressQuery extends IntrusiveNode {
     static Sprite field_n;
     static int field_q;
     static int field_k;
@@ -12,7 +12,7 @@ final class af extends IntrusiveNode {
     static int field_o;
     int field_p;
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite[] param4, int param5) {
+    final static void drawTintedThreePieceFrame(int param0, int param1, int param2, int param3, Sprite[] param4, int param5) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -67,16 +67,16 @@ final class af extends IntrusiveNode {
         field_n = null;
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void drawDialogLayers(boolean param0, byte param1) {
         if (param1 >= -41) {
-          af.a(true, (byte) 62);
+          PendingProgressQuery.drawDialogLayers(true, (byte) 62);
           IsaacRandom.field_d.drawAllLayers(0, 0, 0);
           return;
         }
         IsaacRandom.field_d.drawAllLayers(0, 0, 0);
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findGameTabAt(int param0, int param1, int param2) {
         if (ModalDialog.field_F == null) {
           return -1;
         }
@@ -90,10 +90,10 @@ final class af extends IntrusiveNode {
         } else {
           field_l = 68;
           if (param1 < CachedArchiveSource.field_y) {
-            if (param1 < cm.field_a) {
+            if (param1 < FlightControlTextAndShipSprites.field_a) {
               return -1;
             }
-            if (param1 >= ModalDialog.field_F.field_v + cm.field_a) {
+            if (param1 >= ModalDialog.field_F.field_v + FlightControlTextAndShipSprites.field_a) {
               return -1;
             }
             if (param2 < field_l) {
@@ -105,10 +105,10 @@ final class af extends IntrusiveNode {
             return 1;
           }
           if (param1 >= ModalDialog.field_F.field_v + CachedArchiveSource.field_y) {
-            if (param1 < cm.field_a) {
+            if (param1 < FlightControlTextAndShipSprites.field_a) {
               return -1;
             }
-            if (param1 >= ModalDialog.field_F.field_v + cm.field_a) {
+            if (param1 >= ModalDialog.field_F.field_v + FlightControlTextAndShipSprites.field_a) {
               return -1;
             }
             if (param2 < field_l) {
@@ -124,10 +124,10 @@ final class af extends IntrusiveNode {
             return 0;
           }
         }
-        if (param1 < cm.field_a) {
+        if (param1 < FlightControlTextAndShipSprites.field_a) {
           return -1;
         }
-        if (param1 >= ModalDialog.field_F.field_v + cm.field_a) {
+        if (param1 >= ModalDialog.field_F.field_v + FlightControlTextAndShipSprites.field_a) {
           return -1;
         }
         if (param2 < field_l) {
@@ -139,7 +139,7 @@ final class af extends IntrusiveNode {
         return -1;
     }
 
-    af() {
+    PendingProgressQuery() {
     }
 
     static {

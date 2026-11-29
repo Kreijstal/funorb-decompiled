@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ca {
+final class LocalizedTextAndPacketSupport {
     static String field_a;
 
     public static void clearStaticReferences(boolean param0) {
@@ -13,7 +13,7 @@ final class ca {
         }
     }
 
-    final static jj a(int param0, int param1, int param2, ResourceArchive param3, SoundCache param4) {
+    final static jj loadTrackerModuleById(int param0, int param1, int param2, ResourceArchive param3, SoundCache param4) {
         byte[] var5 = null;
         RuntimeException var5_ref = null;
         byte[] var6 = null;
@@ -59,7 +59,7 @@ final class ca {
         }
     }
 
-    final static void a(int param0, kl param1, byte param2) {
+    final static void writeProgressSubmissionPacket(int param0, kl param1, byte param2) {
         CipheredBitPacketBuffer var4 = null;
         int var5 = 0;
         try {
@@ -82,7 +82,7 @@ final class ca {
         }
     }
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] readNamedGameTextBytes(int param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -109,7 +109,7 @@ final class ca {
         }
     }
 
-    final static void a(PacketBuffer param0, int param1) {
+    final static void writeClientRandomSeed(PacketBuffer param0, int param1) {
         try {
           int var4 = 0;
           RuntimeException runtimeException = null;

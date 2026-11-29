@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ch {
+final class MenuAndResultText {
     static String field_a;
     static String field_c;
     static String field_d;
@@ -63,7 +63,7 @@ final class ch {
         }
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, int param3) {
+    final static String getSaveResultsRequirementLine(boolean param0, boolean param1, boolean param2, int param3) {
         int var4 = param3;
         if (param1) {
           var4 += 4;

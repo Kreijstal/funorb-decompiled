@@ -111,7 +111,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (AgeValidator.field_k == var9) {
             var8 = dd.field_h;
           } else {
-            if (var9 == ak.field_d) {
+            if (var9 == ArchiveGroupLoadingStatus.field_d) {
               var8 = SecondaryNodeQueue.field_e;
             }
           }

@@ -58,20 +58,20 @@ final class vc {
           vc.a((byte) 54);
           if (!param2) {
             SoftwareRasterizer.clearRaster();
-            af.a(param2, (byte) -98);
+            PendingProgressQuery.drawDialogLayers(param2, (byte) -98);
             return;
           }
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b, 0, 192);
-          af.a(param2, (byte) -98);
+          PendingProgressQuery.drawDialogLayers(param2, (byte) -98);
           return;
         }
         if (!param2) {
           SoftwareRasterizer.clearRaster();
-          af.a(param2, (byte) -98);
+          PendingProgressQuery.drawDialogLayers(param2, (byte) -98);
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b, 0, 192);
-        af.a(param2, (byte) -98);
+        PendingProgressQuery.drawDialogLayers(param2, (byte) -98);
     }
 
     final static int a(byte param0) {

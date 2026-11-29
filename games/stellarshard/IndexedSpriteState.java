@@ -283,7 +283,7 @@ abstract class IndexedSpriteState {
             e.field_e = 10;
           }
           if (param0.field_c == 16) {
-            ag.field_a = 0;
+            EmailDomainLabelValidator.field_a = 0;
             AccountServiceResult.field_h = AccountServiceResult.field_h + 1;
             gf.field_c = 0;
             if (AccountServiceResult.field_h == 20 &&

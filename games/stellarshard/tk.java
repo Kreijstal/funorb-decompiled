@@ -13,9 +13,9 @@ final class tk {
             ModalDialogHost.field_G.closeDialog(3);
           }
           var1 = kl.a((byte) 124);
-          af.field_r = new LoginPanel(var1, (String) null, true, false, false);
+          PendingProgressQuery.field_r = new LoginPanel(var1, (String) null, true, false, false);
           IsaacRandom.field_d.showDialog((byte) 107, (UiWidget) (sf.field_f));
-          sf.field_f.replaceContent(af.field_r, 23143);
+          sf.field_f.replaceContent(PendingProgressQuery.field_r, 23143);
           sf.field_f.finishResize(3642);
           int var2 = -85 / ((61 - param0) / 57);
           return;

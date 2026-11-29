@@ -36,7 +36,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         this.field_F.drawParagraph(this.field_G, var5 + var7 + this.field_C, this.field_C + var6, -this.field_C + this.field_I, this.field_t - this.field_C * 2, this.field_B, -1, !this.field_A ? 2 : 0, 1, this.field_F.field_N);
     }
 
-    final static void a(int param0, af param1, boolean param2) {
+    final static void a(int param0, PendingProgressQuery param1, boolean param2) {
         CipheredBitPacketBuffer var3 = null;
         try {
           var3 = StandardContentDialog.field_fb;

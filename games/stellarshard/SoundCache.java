@@ -22,7 +22,7 @@ final class SoundCache {
         }
     }
 
-    final static int a(int param0, boolean param1, am param2, String param3, int param4, am param5, boolean param6) {
+    final static int a(int param0, boolean param1, LoginIdentifier param2, String param3, int param4, LoginIdentifier param5, boolean param6) {
         int var12 = 0;
         int stackIn_3_0 = 0;
         int stackIn_8_0 = 0;
@@ -69,10 +69,10 @@ final class SoundCache {
             stackIn_3_0 = 110;
             return stackIn_3_0;
           }
-          var14 = param2.a((byte) 125);
+          var14 = param2.getIdentifier((byte) 125);
           var11_ref_String = var14;
           var11_ref_StringLifetime1 = var14;
-          var8 = param5.a((byte) -22);
+          var8 = param5.getIdentifier((byte) -22);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == ob.field_b &&
@@ -114,7 +114,7 @@ final class SoundCache {
               AccountRequestState.field_c.writeInt(0, ValidatedTextField.field_P.nextInt());
               stackIn_14_0 = AccountRequestState.field_c;
               stackIn_14_1 = 96;
-              if (!param2.a(5)) {
+              if (!param2.shouldIncludeIdentifierInRequest(5)) {
                 stackIn_15_2 = "";
               } else {
                 stackIn_15_2 = var14;
@@ -122,7 +122,7 @@ final class SoundCache {
               ((PacketBuffer) (Object) stackIn_14_0).writePrefixedString(stackIn_14_1, stackIn_15_2);
               stackIn_17_0 = AccountRequestState.field_c;
               stackIn_17_1 = 126;
-              if (!param5.a(5)) {
+              if (!param5.shouldIncludeIdentifierInRequest(5)) {
                 stackIn_18_2 = "";
               } else {
                 stackIn_18_2 = var8;

@@ -21,9 +21,9 @@ final class GameEntity {
     double x;
 
     final static int pollAccountCreation(String param0, boolean param1, boolean param2, String param3, int param4, String param5, int param6) {
-        am var7 = null;
+        LoginIdentifier var7 = null;
         RuntimeException var7_ref = null;
-        am var8 = null;
+        LoginIdentifier var8 = null;
         Throwable var9 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -35,12 +35,12 @@ final class GameEntity {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new am(param0);
+          var7 = new LoginIdentifier(param0);
           if (!param2) {
             var9 = (Throwable) null;
             GameEntity.reportClientError(-90, (String) null, (Throwable) null);
           }
-          var8 = new am(param3);
+          var8 = new LoginIdentifier(param3);
           stackIn_3_0 = SoundCache.a(param4, param1, var7, param5, param6, var8, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1250,21 +1250,21 @@ final class GameEntity {
             ((BinaryBitmapFont) (Object) stackIn_230_0).drawCentred(stackIn_230_1, stackIn_230_2, stackIn_230_3, stackIn_231_4, 0);
           }
         } else {
-          if (aj.field_c == null) {
-            aj.field_c = new MeshData[7];
+          if (ClientFrameRateSupport.field_c == null) {
+            ClientFrameRateSupport.field_c = new MeshData[7];
             ProjectileAndImpactEffect.field_r = new bj[7];
             for (var4 = 0; var4 < 7; var4++) {
-              aj.field_c[var4] = new MeshData(rh.field_b, false, false, false, false);
-              aj.field_c[var4].transformVertices(new int[]{0, 0, 0, -65536, 0, 0, 0, -65536, 0, 0, 0, 65536});
-              aj.field_c[var4].transformVertices(new int[]{0, 0, 0, 65536, 0, 0, 0, 0, -65536, 0, 65536, 0});
+              ClientFrameRateSupport.field_c[var4] = new MeshData(rh.field_b, false, false, false, false);
+              ClientFrameRateSupport.field_c[var4].transformVertices(new int[]{0, 0, 0, -65536, 0, 0, 0, -65536, 0, 0, 0, 65536});
+              ClientFrameRateSupport.field_c[var4].transformVertices(new int[]{0, 0, 0, 65536, 0, 0, 0, 0, -65536, 0, 65536, 0});
               var5 = (int)(65536.0 * Math.cos(3.141592653589793 * (double)(16 * (-3 + var4)) / 256.0));
               var6 = (int)(Math.sin(3.141592653589793 * (double)((-3 + var4) * 16) / 256.0) * 65536.0);
-              aj.field_c[var4].transformVertices(new int[]{0, 0, 0, var5, 0, -var6, 0, 65536, 0, var6, 0, var5});
+              ClientFrameRateSupport.field_c[var4].transformVertices(new int[]{0, 0, 0, var5, 0, -var6, 0, 65536, 0, var6, 0, var5});
               var7 = 50;
               var8 = 50;
               var9 = -50;
-              ProjectileAndImpactEffect.field_r[var4] = aj.field_c[var4].createModel(32, 346, var7, var8, var9);
-              aj.field_c[var4] = null;
+              ProjectileAndImpactEffect.field_r[var4] = ClientFrameRateSupport.field_c[var4].createModel(32, 346, var7, var8, var9);
+              ClientFrameRateSupport.field_c[var4] = null;
             }
           }
           var4 = 0;
@@ -1965,7 +1965,7 @@ final class GameEntity {
         if (this.kind != 11 &&
           this.kind != -1 &&
           StripedProgressWidget.field_H != 4) {
-          var7_int = dc.a(-118);
+          var7_int = RewardAndProjectileSupport.consumeCollectedRewardComponents(-118);
           if (var7_int <= -1) {
             if (pk.a(-12663, 0)) {
               if ((qi.level < q.field_a) &&
@@ -2308,7 +2308,7 @@ final class GameEntity {
           this.heading = (int)(Math.random() * 256.0);
         }
         if (param0 < 0) {
-          this.field_f = cm.field_d;
+          this.field_f = FlightControlTextAndShipSprites.field_d;
         }
         if (0 <= param0 &&
           param0 < 8) {

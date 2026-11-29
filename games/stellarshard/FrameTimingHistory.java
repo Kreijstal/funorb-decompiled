@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ce {
+final class FrameTimingHistory {
     static String field_f;
     static long[] field_c;
     static volatile int field_e;

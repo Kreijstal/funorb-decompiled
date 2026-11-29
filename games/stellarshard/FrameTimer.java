@@ -127,7 +127,7 @@ abstract class FrameTimer {
               var5 = (String) null;
               FrameTimer.replaceCharacter((String) null, 'ￛ', (String) null, -48);
             }
-            ce.field_e = ce.field_e + 1;
+            FrameTimingHistory.field_e = FrameTimingHistory.field_e + 1;
             FullscreenNoticeType.field_a = q.field_c;
             if (GuestPlayConfirmationForm.field_H < 0) {
               for (var2 = 0; var2 < 112; var2++) {

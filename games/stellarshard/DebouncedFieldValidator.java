@@ -102,7 +102,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     final static void a(int param0, int param1) {
         int var3 = 0;
         fk var4 = null;
-        af var5 = null;
+        PendingProgressQuery var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = stellarshard.field_B;
@@ -115,10 +115,10 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (param1 < 30) {
             return;
           }
-          var5 = (af) (ResourceArchive.field_b.beginForward(-110));
+          var5 = (PendingProgressQuery) (ResourceArchive.field_b.beginForward(-110));
           while (var5 != null) {
             LabeledWidgetContainer.a(param0, var5, false);
-            var5 = (af) (ResourceArchive.field_b.nextForward((byte) 87));
+            var5 = (PendingProgressQuery) (ResourceArchive.field_b.nextForward((byte) 87));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

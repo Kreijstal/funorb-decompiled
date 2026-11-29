@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ak {
+final class ArchiveGroupLoadingStatus {
     static boolean field_a;
     static volatile int field_e;
     static bh field_d;
@@ -17,7 +17,7 @@ final class ak {
         }
     }
 
-    final static String a(String param0, String param1, ResourceArchive param2, byte param3, String param4) {
+    final static String formatArchiveGroupLoadingProgress(String param0, String param1, ResourceArchive param2, byte param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_3_0 = null;
         String stackIn_6_0 = null;

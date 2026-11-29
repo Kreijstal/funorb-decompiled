@@ -54,7 +54,7 @@ final class ScorePopup {
           }
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = var4[var5];
-            var7 = ag.a(-1, var6);
+            var7 = EmailDomainLabelValidator.validateEmailDomainLabel(-1, var6);
             if (var7 != null) {
               stackIn_19_0 = var7;
               return stackIn_19_0;

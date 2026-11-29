@@ -110,7 +110,7 @@ class RichTextWidget extends InteractiveWidget {
             vg.field_t[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-            ce.field_c[var1_intLifetime1] = 0L;
+            FrameTimingHistory.field_c[var1_intLifetime1] = 0L;
           }
           GrowableIntArray.field_c = 0;
         } catch (RuntimeException runtimeException) {

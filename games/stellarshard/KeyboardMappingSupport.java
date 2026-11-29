@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bl {
+final class KeyboardMappingSupport {
     static int field_d;
     static int field_b;
     static String[] field_a;
@@ -23,7 +23,7 @@ final class bl {
           hd.field_a[61] = 27;
           return;
         }
-        bl.a(true);
+        KeyboardMappingSupport.clearKeyboardMappingReferences(true);
         hd.field_a[46] = 72;
         hd.field_a[93] = 43;
         hd.field_a[91] = 42;
@@ -38,11 +38,11 @@ final class bl {
         hd.field_a[61] = 27;
     }
 
-    public static void a(boolean param0) {
+    public static void clearKeyboardMappingReferences(boolean param0) {
         field_c = null;
         field_a = null;
         if (param0) {
-          bl.initializePunctuationKeyMappings((byte) -70);
+          KeyboardMappingSupport.initializePunctuationKeyMappings((byte) -70);
         }
     }
 

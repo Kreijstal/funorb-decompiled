@@ -148,7 +148,7 @@ final class jj {
         if (param0 != -1) {
           return (bh[]) null;
         }
-        return new bh[]{AgeValidator.field_k, ak.field_d, ma.field_m};
+        return new bh[]{AgeValidator.field_k, ArchiveGroupLoadingStatus.field_d, ma.field_m};
     }
 
     jj(PacketBuffer param0, SoundCache param1) {

@@ -62,7 +62,7 @@ final class kf implements WidgetRenderer {
         if (param0 != 65280) {
           field_c = (String) null;
         }
-        return ce.field_e;
+        return FrameTimingHistory.field_e;
     }
 
     public static void clearStaticReferences(byte param0) {

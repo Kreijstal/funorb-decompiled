@@ -113,11 +113,11 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (null != ModalDialogHost.field_G) {
             ModalDialogHost.field_G.closeDialog(3);
           }
-          af.field_r = new LoginPanel(param1, param0, false, true, true);
+          PendingProgressQuery.field_r = new LoginPanel(param1, param0, false, true, true);
           if (param2 <= 30) {
             AccountRegistrationPanel.l(116);
           }
-          sf.field_f.replaceContent(af.field_r, 23143);
+          sf.field_f.replaceContent(PendingProgressQuery.field_r, 23143);
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "mj.RA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -434,7 +434,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         String var2 = h.substituteIndexedPlaceholders(PendingRankingTableRequest.field_v, 0, new String[]{this.getLinkOpenMarkup(120), this.getLinkCloseMarkup((byte) 100)});
         int var3 = 20;
         var3 = var3 + this.addLabeledField(-31909, t.field_b, this.field_H, var3, 170);
-        var3 = var3 + (this.addLabeledFieldWithValidationMessage("", var3, ca.field_a, this.field_K, 170, 20, -2) + 5);
+        var3 = var3 + (this.addLabeledFieldWithValidationMessage("", var3, LocalizedTextAndPacketSupport.field_a, this.field_K, 170, 20, -2) + 5);
         var3 = var3 + this.addLabeledField(-31909, th.field_b, this.field_G, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, this.field_B, var3, (byte) -113, u.field_l, ta.field_l) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, this.field_N, var3, (byte) -113, nk.field_h, si.field_I));

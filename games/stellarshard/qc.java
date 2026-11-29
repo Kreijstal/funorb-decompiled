@@ -111,7 +111,7 @@ final class qc {
           if (!param1) {
             return 0;
           }
-          ValidationStatusWidget.field_L.a(af.a(1, ni.field_e, KeyHandler.field_a), af.a(1, FullscreenNoticeType.field_b, oc.field_e), -1);
+          ValidationStatusWidget.field_L.a(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), PendingProgressQuery.findGameTabAt(1, FullscreenNoticeType.field_b, oc.field_e), -1);
           if (ValidationStatusWidget.field_L.c(-18)) {
             if (0 == ValidationStatusWidget.field_L.field_f) {
               stackIn_65_0 = 3;
@@ -348,7 +348,7 @@ final class qc {
               RegistrationAgreementPane.field_J[var8] = -1;
             }
             RegistrationAgreementPane.field_J[1] = 0;
-            stellarshard.field_L[1] = am.field_b;
+            stellarshard.field_L[1] = LoginIdentifier.field_b;
             pk.field_j = new int[2];
             stellarshard.field_L[0] = AlphaWidgetContainer.field_B;
             pk.field_j[0] = 5;

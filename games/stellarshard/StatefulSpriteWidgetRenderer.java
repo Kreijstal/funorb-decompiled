@@ -41,7 +41,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
           if (param2) {
             field_u = (java.applet.Applet) null;
           }
-          ca.a(param1, param0, (byte) 71);
+          LocalizedTextAndPacketSupport.writeProgressSubmissionPacket(param1, param0, (byte) 71);
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "tc.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

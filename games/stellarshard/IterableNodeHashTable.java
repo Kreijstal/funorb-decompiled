@@ -14,7 +14,7 @@ final class IterableNodeHashTable implements Iterable {
 
     final static void a(byte param0) {
         AccountNameValidationResult.showLoginDialogWithCredentials(12, kc.field_c, true, sb.field_a);
-        ak.field_a = true;
+        ArchiveGroupLoadingStatus.field_a = true;
         if (param0 <= 62) {
           String var2 = (String) null;
           IterableNodeHashTable.a((String) null, (String) null, (String) null, -14);
@@ -114,8 +114,8 @@ final class IterableNodeHashTable implements Iterable {
         try {
           jf.d(param1 ^ 0);
           IsaacRandom.field_d.closeAllDialogs((byte) 16);
-          af.field_r = new LoginPanel(FullscreenFocusCanvas.field_a, (String) null, SoundCache.field_a, param3, param0);
-          sf.field_f = new StandardContentDialog(IsaacRandom.field_d, af.field_r);
+          PendingProgressQuery.field_r = new LoginPanel(FullscreenFocusCanvas.field_a, (String) null, SoundCache.field_a, param3, param0);
+          sf.field_f = new StandardContentDialog(IsaacRandom.field_d, PendingProgressQuery.field_r);
           IsaacRandom.field_d.showDialog((byte) -128, (UiWidget) (sf.field_f));
           if (param1 != -1) {
             IterableNodeHashTable.resetStaticState(100);

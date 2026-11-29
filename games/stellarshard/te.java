@@ -58,7 +58,7 @@ final class te {
           t.field_a = param0;
           IntrusiveDequeCursor.field_f = param4;
           RasterBuffer.field_d = param3;
-          bl.field_d = param2;
+          KeyboardMappingSupport.field_d = param2;
           if (param7 <= 59) {
             field_c = 117;
           }

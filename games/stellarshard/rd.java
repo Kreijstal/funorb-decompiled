@@ -7,7 +7,7 @@ final class rd {
 
     final static void a(byte param0, float param1, String param2) {
         try {
-          am.field_i = param2;
+          LoginIdentifier.field_i = param2;
           RadialSelectorWidget.field_K = param1;
           if (param0 >= -37) {
             String var4 = (String) null;
@@ -44,7 +44,7 @@ final class rd {
         try {
           if (param0 != null &&
             param0.length() >= DraggableWidgetContainer.field_G) {
-            if (param0.length() > ce.field_d) {
+            if (param0.length() > FrameTimingHistory.field_d) {
               return true;
             }
             var2_int = 29 % ((-74 - param1) / 46);

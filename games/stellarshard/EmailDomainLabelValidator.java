@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ag {
+final class EmailDomainLabelValidator {
     static int field_a;
     static int field_c;
     static int[][] field_b;
@@ -13,7 +13,7 @@ final class ag {
         field_b = (int[][]) null;
     }
 
-    final static wb a(int param0, String param1) {
+    final static wb validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;

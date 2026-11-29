@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cm {
+final class FlightControlTextAndShipSprites {
     static IntrusiveDeque field_c;
     static int field_a;
     static Sprite[] field_d;
@@ -18,7 +18,7 @@ final class cm {
 
     final static void a(byte param0) {
         if (param0 > -53) {
-          cm.clearStaticReferences(22);
+          FlightControlTextAndShipSprites.clearStaticReferences(22);
         }
     }
 

@@ -126,7 +126,7 @@ final class ByteArrayPoolSupport {
         boolean decompiledFrameRemainder0 = true;
         var1 = -125 / ((-2 - param0) / 47);
         if (DiskCacheWorker.field_f >= 20 &&
-          IntHashTable.a(25424) && (!(ag.field_c > 0) ||
+          IntHashTable.a(25424) && (!(EmailDomainLabelValidator.field_c > 0) ||
           fa.a(-54))) {
           stackIn_7_0 = false;
           decompiledFrameRemainder0 = false;
@@ -137,8 +137,8 @@ final class ByteArrayPoolSupport {
         return stackIn_7_0;
     }
 
-    final static af a(int param0, int param1, byte param2, int param3) {
-        af var4 = new af();
+    final static PendingProgressQuery a(int param0, int param1, byte param2, int param3) {
+        PendingProgressQuery var4 = new PendingProgressQuery();
         var4.field_p = param1;
         var4.field_s = new int[param3];
         if (param2 >= -108) {

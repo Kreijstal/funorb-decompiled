@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dc {
-    final static int a(int param0) {
+final class RewardAndProjectileSupport {
+    final static int consumeCollectedRewardComponents(int param0) {
         if (4 == StripedProgressWidget.field_H) {
           return -1;
         }
@@ -100,7 +100,7 @@ final class dc {
         return 9;
     }
 
-    final static int a(am param0, int param1, am param2) {
+    final static int pollAccountDetailsValidation(LoginIdentifier param0, int param1, LoginIdentifier param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_2_0 = 0;
@@ -139,7 +139,7 @@ final class dc {
         }
     }
 
-    final static int a(boolean param0) {
+    final static int findLastFreeProjectileSlot(boolean param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -188,7 +188,7 @@ final class dc {
         var6 = stellarshard.field_B;
         try {
           if (param1 != 2) {
-            dc.a(true);
+            RewardAndProjectileSupport.findLastFreeProjectileSlot(true);
           }
           var3_int = 0;
           var4 = param0.length();

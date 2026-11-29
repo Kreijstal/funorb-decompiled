@@ -506,7 +506,7 @@ final class StartupLogoMesh {
             fieldTemp$0 = ProxySocketConnector.field_i;
             ProxySocketConnector.field_i = ProxySocketConnector.field_i + 1;
             var6.field_ob = fieldTemp$0;
-            cm.field_c.addLast(-99, var6);
+            FlightControlTextAndShipSprites.field_c.addLast(-99, var6);
           }
           if (null != var3Lifetime1) {
             var3Lifetime1 = ((String) (var3Lifetime1)).intern();
@@ -514,7 +514,7 @@ final class StartupLogoMesh {
           var6.field_pb = (String) (var3Lifetime1);
           var6.field_rb = var4_ref_StringLifetime1;
           var6.unlink(param0 ^ 16);
-          var7 = (fd) (cm.field_c.beginForward(param0 - 95));
+          var7 = (fd) (FlightControlTextAndShipSprites.field_c.beginForward(param0 - 95));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7 != null) {
@@ -524,7 +524,7 @@ final class StartupLogoMesh {
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
                 (stackIn_54_0)) {
-                var7 = (fd) (cm.field_c.nextForward((byte) -35));
+                var7 = (fd) (FlightControlTextAndShipSprites.field_c.nextForward((byte) -35));
                 continue;
               }
             }
@@ -540,7 +540,7 @@ final class StartupLogoMesh {
             }
             break;
           }
-          cm.field_c.addLast(param0 - 85, var6);
+          FlightControlTextAndShipSprites.field_c.addLast(param0 - 85, var6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -589,10 +589,10 @@ final class StartupLogoMesh {
         }
     }
 
-    final static am buildAccountNameLookupIdentifier(int param0) {
+    final static LoginIdentifier buildAccountNameLookupIdentifier(int param0) {
         String var1 = null;
         RuntimeException var1_ref = null;
-        am stackIn_9_0 = null;
+        LoginIdentifier stackIn_9_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 20) {
@@ -603,7 +603,7 @@ final class StartupLogoMesh {
             var1.indexOf('@') >= 0) {
             var1 = "";
           }
-          stackIn_9_0 = new am(StatefulSpriteWidgetRenderer.getAccountLoginIdentifier(-5), DirectByteStorage.a((byte) 105));
+          stackIn_9_0 = new LoginIdentifier(StatefulSpriteWidgetRenderer.getAccountLoginIdentifier(-5), DirectByteStorage.a((byte) 105));
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
