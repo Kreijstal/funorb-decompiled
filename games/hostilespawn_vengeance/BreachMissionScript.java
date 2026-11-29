@@ -251,7 +251,7 @@ final class BreachMissionScript extends MissionScript {
     }
 
     final void onMissionEnded(int param0) {
-        if (!wk.field_h) {
+        if (!BinarySubmissionAndPickupResources.field_h) {
           LinkTextWidgetRenderer.unlockAchievement(232, (byte) -123, 23);
         }
         if (param0 != 0) {

@@ -82,7 +82,7 @@ final class ShadedMeshRenderer {
           var41 = var49;
           var8 = var41;
           var64 = new int[param2.field_L];
-          var62 = oa.field_c;
+          var62 = HighscoreSubmissionAndContactSupport.field_c;
           var61 = FrameTimer.field_c;
           var63 = MusicPatchPcmStream.field_o;
           for (var13 = 0; param2.field_L > var13; var13++) {
@@ -113,23 +113,23 @@ final class ShadedMeshRenderer {
             var64[var13] = var15Lifetime2;
           }
           for (var13Lifetime1 = 0; var13Lifetime1 < ScrollableMenuPane.field_Lb; var13Lifetime1++) {
-            var14Lifetime1 = lh.field_d[var13Lifetime1];
+            var14Lifetime1 = AchievementPagesAndMeshScratch.field_d[var13Lifetime1];
             var15Lifetime1 = param2.field_i[var14Lifetime1];
             var16 = param2.field_P[var14Lifetime1];
             var17 = param2.field_z[var14Lifetime1];
-            if (param2.field_m[var14Lifetime1] >= oa.field_c.length) {
+            if (param2.field_m[var14Lifetime1] >= HighscoreSubmissionAndContactSupport.field_c.length) {
               stackIn_25_0 = -1;
             } else {
               stackIn_25_0 = param2.field_m[var14Lifetime1];
             }
             var18 = stackIn_25_0;
-            if (param2.field_y[var14Lifetime1] >= oa.field_c.length) {
+            if (param2.field_y[var14Lifetime1] >= HighscoreSubmissionAndContactSupport.field_c.length) {
               stackIn_28_0 = -1;
             } else {
               stackIn_28_0 = param2.field_y[var14Lifetime1];
             }
             var19 = stackIn_28_0;
-            if (oa.field_c.length > param2.field_q[var14Lifetime1]) {
+            if (HighscoreSubmissionAndContactSupport.field_c.length > param2.field_q[var14Lifetime1]) {
               stackIn_31_0 = param2.field_q[var14Lifetime1];
             } else {
               stackIn_31_0 = -1;
@@ -146,11 +146,11 @@ final class ShadedMeshRenderer {
             }
             var21 = stackIn_39_0;
             var22 = TickedSliderWidget.field_K[var15Lifetime1];
-            var23 = lc.field_c[var15Lifetime1];
+            var23 = PowerLinkedEntitySupport.field_c[var15Lifetime1];
             var24 = TickedSliderWidget.field_K[var16];
-            var25 = lc.field_c[var16];
+            var25 = PowerLinkedEntitySupport.field_c[var16];
             var26 = TickedSliderWidget.field_K[var17];
-            var27 = lc.field_c[var17];
+            var27 = PowerLinkedEntitySupport.field_c[var17];
             if (var18 == var19 &&
               var20 == var19) {
               var28 = var54[var18];

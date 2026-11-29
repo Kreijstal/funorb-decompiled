@@ -149,7 +149,7 @@ final class VorbisFloor {
         var2 = this.field_c.length;
         System.arraycopy(this.field_c, 0, field_g, 0, var2);
         var3 = field_b[this.field_j - 1];
-        var4 = vf.bitLength(-69, var3 - 1);
+        var4 = CheckboxWidget.bitLength(-69, var3 - 1);
         field_f[0] = VorbisSample.readBits(var4);
         field_f[1] = VorbisSample.readBits(var4);
         var5 = 2;

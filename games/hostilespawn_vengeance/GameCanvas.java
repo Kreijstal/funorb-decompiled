@@ -185,25 +185,25 @@ final class GameCanvas extends java.awt.Canvas {
             if (26 == param3.field_i) {
               LogoMeshMaterial.spawnRadialEffects(-1, param3.field_j, true, 16, param3.field_l, 28);
             }
-            AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(int)(Math.random() * 256.0);
-            AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3.field_j);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param3.field_l, -28860);
-            AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
-            AlphaWidgetContainer.field_F[ib.field_c].field_h = 1;
-            AlphaWidgetContainer.field_F[ib.field_c].field_i = 12;
-            ib.field_c = ib.field_c + 1;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = (double)(int)(Math.random() * 256.0);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, param3.field_j);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(param3.field_l, -28860);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 0;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 1;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = 12;
+            LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
             if (5 == param3.field_e) {
               CredentialPayloadWriter.applyNearbyPlayerKnockback((byte) 64, param3);
             }
             LogoMeshMaterial.spawnRadialEffects(-1, param3.field_j, true, 16, param3.field_l, 35);
           } else {
-            AlphaWidgetContainer.field_F[ib.field_c].field_c = param3.field_c;
-            AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3.field_j);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param3.field_l, -28860);
-            AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
-            AlphaWidgetContainer.field_F[ib.field_c].field_h = 5;
-            AlphaWidgetContainer.field_F[ib.field_c].field_i = 17;
-            ib.field_c = ib.field_c + 1;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = param3.field_c;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, param3.field_j);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(param3.field_l, -28860);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 0;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 5;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = 17;
+            LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
           }
           if (param3.field_e > 4) {
             param3.field_e = param3.field_e + 1;
@@ -232,7 +232,7 @@ final class GameCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(byte param0) {
+    final static void queueLoginWorkflowAction(byte param0) {
         RadialSelectorWidget.setAccountUiAction((byte) -119, 4);
         if (param0 != -1) {
           field_i = (int[]) null;

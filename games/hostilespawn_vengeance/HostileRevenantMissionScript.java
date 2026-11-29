@@ -151,7 +151,7 @@ final class HostileRevenantMissionScript extends MissionScript {
               stackIn_36_0 = this.field_j;
               stackIn_36_1 = 18;
               stackIn_36_2 = 8360;
-              if (om.field_b) {
+              if (AccountNameNormalizationSupport.field_b) {
                 stackIn_37_3 = 237;
               } else {
                 stackIn_37_3 = -1;
@@ -200,7 +200,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             }
             for (var5Lifetime2 = 1; var5Lifetime2 < 5; var5Lifetime2++) {
               for (var6Lifetime1 = 0; 256 >= var6Lifetime1; var6Lifetime1 += 16) {
-                var12 = AlphaWidgetContainer.field_F[ib.field_c];
+                var12 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c];
                 var12.field_c = (double)var6Lifetime1;
                 var12.field_j.copyCoordinatesFrom((byte) 46, this.field_n.field_j);
                 var12.field_l.setCoordinates(0.0, 0.0, 1);
@@ -209,7 +209,7 @@ final class HostileRevenantMissionScript extends MissionScript {
                 var12.field_e = 0;
                 var12.field_l.offsetAlongHeading(4 * var5Lifetime2, (byte) 94, var12.field_c);
                 var12.turnTowardHeading(225, -10.0 + (var12.field_c + Math.random() * 20.0), 50);
-                ib.field_c = ib.field_c + 1;
+                LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
               }
             }
           }
@@ -244,7 +244,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           }
           if (MusicPatchPcmStream.field_l) {
             if (this.field_e <= 0) {
-              mf.a(false, 3);
+              AccountNameAndAchievementSupport.awardMissionAchievement(false, 3);
             } else {
               this.field_e = this.field_e - 1;
             }
@@ -285,7 +285,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           var4Lifetime5Lifetime1 = SocketArchiveNetworkClient.manhattanDistance(this.field_q, (byte) -127, var3);
           if (var4Lifetime5Lifetime1 < 3) {
             ReflectionCheckRequest.field_k = true;
-            mf.a(false, 3);
+            AccountNameAndAchievementSupport.awardMissionAchievement(false, 3);
             LinkTextWidgetRenderer.unlockAchievement(225, (byte) -110, 30);
           }
         }
@@ -293,7 +293,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           this.field_h = this.field_h - 1;
         }
         if (TextLineMetrics.field_h &&
-          om.field_b &&
+          AccountNameNormalizationSupport.field_b &&
           this.field_j != null &&
           AccountSessionSnapshot.field_a.field_g[var3.getClampedTileIndex(-4)] == 2) {
           LinkTextWidgetRenderer.unlockAchievement(this.field_j.field_g, (byte) -111, this.field_j.field_e);
@@ -365,7 +365,7 @@ final class HostileRevenantMissionScript extends MissionScript {
         if (22 < var10.length) {
           this.field_u = new MissionTextPrompt(MissionMapEditor.field_c, 24 * var10[22], 24 * var10[23]);
         }
-        if (!om.field_b) {
+        if (!AccountNameNormalizationSupport.field_b) {
           var6 = 0;
           var3Lifetime1 = var6;
           while (AccountSessionSnapshot.field_a.field_g.length > var6) {
@@ -410,7 +410,7 @@ final class HostileRevenantMissionScript extends MissionScript {
         if (param0 != 0) {
           return;
         }
-        if (!om.field_b) {
+        if (!AccountNameNormalizationSupport.field_b) {
           LinkTextWidgetRenderer.unlockAchievement(224, (byte) 40, 31);
         } else {
           LinkTextWidgetRenderer.unlockAchievement(214, (byte) -114, 41);

@@ -48,7 +48,7 @@ final class EmailFormatValidator extends TextFieldValidator {
 
     final static void a(int param0, WorldObject param1, int param2, int param3) {
         try {
-          AccountServiceResult.field_j[0].a((double)param2, (double)param0, false, (double)param3 + param1.field_c, 128);
+          AccountServiceResult.field_j[0].drawRotatedAroundCenterSubpixel((double)param2, (double)param0, false, (double)param3 + param1.field_c, 128);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ka.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
@@ -89,7 +89,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4) {
+    final static boolean isPointerInsideRectangle(int param0, int param1, int param2, int param3, int param4) {
         if (param1 != 0) {
           return true;
         }

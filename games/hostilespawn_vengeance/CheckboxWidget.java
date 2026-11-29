@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vf extends InteractiveWidget {
+final class CheckboxWidget extends InteractiveWidget {
     static RgbSprite field_H;
     static String field_G;
     static String field_I;
     static String field_J;
 
-    final static boolean l(int param0) {
+    final static boolean getRegistrationUpdatesOptIn(int param0) {
         if (param0 != -1) {
           return true;
         }
         return EncodedNameCredentials.field_o;
     }
 
-    final static void j(int param0) {
+    final static void processFullscreenDialogInput(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -44,7 +44,7 @@ final class vf extends InteractiveWidget {
         }
     }
 
-    vf(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_A = param2 ? true : false;
@@ -53,7 +53,7 @@ final class vf extends InteractiveWidget {
         }
     }
 
-    private vf(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, GamePacketDiagnostics.field_e.field_e, param1);
         try {
           this.field_h = GamePacketDiagnostics.field_e.field_n;
@@ -62,7 +62,7 @@ final class vf extends InteractiveWidget {
         }
     }
 
-    private vf(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_h = GamePacketDiagnostics.field_e.field_n;
@@ -183,7 +183,7 @@ final class vf extends InteractiveWidget {
         try {
           if (!param1) {
             var3 = (String[]) null;
-            vf.createAccountSuggestionsResult((String[]) null, false);
+            CheckboxWidget.createAccountSuggestionsResult((String[]) null, false);
           }
           var2 = new AccountServiceResult(false);
           var2.suggestions = args;
@@ -263,7 +263,7 @@ final class vf extends InteractiveWidget {
         return var2 + param1;
     }
 
-    final static void k(int param0) {
+    final static void submitDeferredIntegerRecordUpdates(int param0) {
         int var2 = 0;
         String[] var3 = null;
         PendingIntegerRecordUpdate var4 = null;
@@ -273,15 +273,15 @@ final class vf extends InteractiveWidget {
         try {
           var4 = (PendingIntegerRecordUpdate) (DelayedPacket.field_q.beginForward(param0 + 8183));
           while (var4 != null) {
-            om.enqueueAndSendIntegerRecordUpdate(var4, 5, param0 + 8140);
+            AccountNameNormalizationSupport.enqueueAndSendIntegerRecordUpdate(var4, 5, param0 + 8140);
             var4 = (PendingIntegerRecordUpdate) (DelayedPacket.field_q.nextForward(12684));
           }
           ProxySocketFactory.field_h[0] = ScoreLookupAndRoutefindingState.queueScoreLookup(128, 5, 0, 1);
           ProxySocketFactory.field_h[1] = ScoreLookupAndRoutefindingState.queueScoreLookup(128, 5, 1, 1);
-          LabeledWidgetContainer.field_L = RichTextWidget.a(6, 5);
+          LabeledWidgetContainer.field_L = RichTextWidget.queueByteArrayRead(6, 5);
           if (param0 != -8255) {
             var3 = (String[]) null;
-            vf.createAccountSuggestionsResult((String[]) null, false);
+            CheckboxWidget.createAccountSuggestionsResult((String[]) null, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

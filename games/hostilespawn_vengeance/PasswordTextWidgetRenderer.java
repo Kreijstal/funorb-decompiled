@@ -7,7 +7,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
     static RgbSprite[] field_A;
     static String field_x;
 
-    final static void a(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5) {
+    final static void drawTintedHorizontalThreeSlice(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -56,7 +56,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
         }
     }
 
-    final static void a(PendingScoreLookup param0, int param1, int param2) {
+    final static void writeIntegerLookupRequest(PendingScoreLookup param0, int param1, int param2) {
         CipherPacketBuffer var3 = null;
         String var4 = null;
         RuntimeException stackIn_5_0 = null;
@@ -72,7 +72,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
           var3.writeByte(param1 ^ -19780, param0.field_l);
           if (param1 != -19746) {
             var4 = (String) null;
-            PasswordTextWidgetRenderer.a((String) null, true, -0.6628716588020325f, (byte) -73);
+            PasswordTextWidgetRenderer.showLoadingProgressDialog((String) null, true, -0.6628716588020325f, (byte) -73);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -99,7 +99,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
         field_A = null;
     }
 
-    final static void a(String param0, boolean param1, float param2, byte param3) {
+    final static void showLoadingProgressDialog(String param0, boolean param1, float param2, byte param3) {
         try {
           if (null == QuickChatPhraseDefinition.field_t) {
             QuickChatPhraseDefinition.field_t = new ProgressDialog(ModalDialogUiState.field_e, GameAppletShell.field_g);
@@ -132,7 +132,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
         try {
           if (param1 != 3) {
             var4 = (RgbSprite[]) null;
-            PasswordTextWidgetRenderer.a(-66, -3, -19, (RgbSprite[]) null, -48, -1);
+            PasswordTextWidgetRenderer.drawTintedHorizontalThreeSlice(-66, -3, -19, (RgbSprite[]) null, -48, -1);
           }
           stackIn_3_0 = ValidationStatusIcon.buildCharacterFilledString(param0.field_n.length(), 512, '*');
           return stackIn_3_0;

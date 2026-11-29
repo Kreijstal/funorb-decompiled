@@ -11,7 +11,7 @@ final class TileLightingAndMenuResources {
     final static void requestInitialMissionScores(int param0) {
         ProxySocketFactory.field_h[0] = ScoreLookupAndRoutefindingState.queueScoreLookup(128, 5, 0, 1);
         ProxySocketFactory.field_h[1] = ScoreLookupAndRoutefindingState.queueScoreLookup(128, 5, 1, 1);
-        LabeledWidgetContainer.field_L = RichTextWidget.a(6, param0);
+        LabeledWidgetContainer.field_L = RichTextWidget.queueByteArrayRead(6, param0);
     }
 
     public static void clearStaticReferences(byte param0) {

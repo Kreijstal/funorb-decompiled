@@ -53,10 +53,10 @@ final class PendingScoreSubmission extends IntrusiveNode {
         RuntimeException var2_ref = null;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var5 = (PendingBinarySubmission) (wk.field_g.beginForward(-107));
+          var5 = (PendingBinarySubmission) (BinarySubmissionAndPickupResources.field_g.beginForward(-107));
           while (var5 != null) {
             VerticalScrollbar.writeBinarySubmission(param0, var5, true);
-            var5 = (PendingBinarySubmission) (wk.field_g.nextForward(12684));
+            var5 = (PendingBinarySubmission) (BinarySubmissionAndPickupResources.field_g.nextForward(12684));
           }
           if (param1 != 65535) {
             var4 = (String) null;

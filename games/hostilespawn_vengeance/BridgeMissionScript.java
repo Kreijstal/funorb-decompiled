@@ -154,7 +154,7 @@ final class BridgeMissionScript extends MissionScript {
         var6 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (MissionSelectionAndResourceAccess.field_c == 9 &&
-            om.field_b &&
+            AccountNameNormalizationSupport.field_b &&
             AccountTextAndPasswordRules.field_e.length > 0) {
             var7 = AccountTextAndPasswordRules.field_e;
             for (var2 = 0; var7.length > var2; var2++) {
@@ -571,7 +571,7 @@ final class BridgeMissionScript extends MissionScript {
         }
         CrossfadingMidiPcmStream.selectObjectiveWaypoint(9, param0 ^ 1);
         LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_l);
-        if (om.field_b) {
+        if (AccountNameNormalizationSupport.field_b) {
           TextHotspotBounds.field_m[0].field_j.copyCoordinatesFrom((byte) 46, this.field_l);
           VolumeRampingMidiPcmStream.field_Q[1] = true;
           VolumeRampingMidiPcmStream.field_U[0] = 1;
@@ -668,7 +668,7 @@ final class BridgeMissionScript extends MissionScript {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                mf.a(false, 2);
+                AccountNameAndAchievementSupport.awardMissionAchievement(false, 2);
               }
             }
           }

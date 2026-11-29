@@ -54,7 +54,7 @@ abstract class TextLayout {
         return this.field_d.length;
     }
 
-    final static void a(AccountSessionSnapshot param0, boolean param1) {
+    final static void appendUniqueChatMessage(AccountSessionSnapshot param0, boolean param1) {
         int var2_int = 0;
         AccountSessionSnapshot var3 = null;
         int var4 = 0;
@@ -85,7 +85,7 @@ abstract class TextLayout {
           }
           stackIn_19_0 = (AccountSessionSnapshot) (param0);
           stackIn_20_1 = !(param1);
-          IntrusiveNodeHashTable.a(stackIn_19_0, stackIn_20_1);
+          IntrusiveNodeHashTable.appendBoundedChatHistory(stackIn_19_0, stackIn_20_1);
           if (!param1) {
             field_f = (LogoMeshMaterial[]) null;
           }

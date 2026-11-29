@@ -60,7 +60,7 @@ final class TickedSliderWidget extends InteractiveWidget {
           var3_int = param0.length();
           if (1 <= var3_int &&
             var3_int <= 12) {
-            var4 = mf.a(false, param0);
+            var4 = AccountNameAndAchievementSupport.normalizeAccountName(false, param0);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!IntHashTable.isAccountNameSeparator((byte) -109, var4.charAt(0)) &&

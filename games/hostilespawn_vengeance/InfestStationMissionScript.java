@@ -377,7 +377,7 @@ final class InfestStationMissionScript extends MissionScript {
             }
           }
           this.field_i = new MissionTextPrompt(MembershipExpansionPanel.field_k, 0, 0);
-          this.field_k = new MissionTextPrompt(vf.field_I, 24 * this.field_j.field_e, 24 * (-4 + this.field_j.field_g), 200);
+          this.field_k = new MissionTextPrompt(CheckboxWidget.field_I, 24 * this.field_j.field_e, 24 * (-4 + this.field_j.field_g), 200);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -399,7 +399,7 @@ final class InfestStationMissionScript extends MissionScript {
             stackIn_6_0 = ActiveMissionAndAudioState.field_l;
             return stackIn_6_0;
           }
-          stackIn_8_0 = tc.field_c;
+          stackIn_8_0 = GamePacketOpcodeAndMissionText.field_c;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

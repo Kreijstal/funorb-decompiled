@@ -104,7 +104,7 @@ final class PendingBinarySubmission extends IntrusiveNode {
         if (!param0) {
           field_q = 69;
         }
-        return -MissionMusicAndPacketState.field_c + hn.correctedCurrentTimeMillis((byte) 80);
+        return -MissionMusicAndPacketState.field_c + CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
     }
 
     private PendingBinarySubmission() throws Throwable {

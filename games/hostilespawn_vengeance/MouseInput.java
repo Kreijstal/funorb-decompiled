@@ -15,7 +15,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     static String field_f;
     static AccountConnectionPhase field_h;
 
-    final static void a(int param0) {
+    final static void openLoginWorkflow(int param0) {
         if (param0 != -1) {
           return;
         }
@@ -32,7 +32,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (null != MeshFaceBucketsAndSoundEffects.field_b) {
             ArchiveSourceManager.field_o = 0;
-            lc.field_d = param0.getX();
+            PowerLinkedEntitySupport.field_d = param0.getX();
             ScoreLookupAndRoutefindingState.field_b = param0.getY();
             IntHashTable.field_e = true;
           }
@@ -51,7 +51,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int hashCp1252Text(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -67,10 +67,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           var2_int = param1.length();
           var3 = 0;
           for (var4 = 0; var4 < var2_int; var4++) {
-            var3 = (var3 << 5) + (-var3 + nl.encodeCp1252Character(false, param1.charAt(var4)));
+            var3 = (var3 << 5) + (-var3 + MissionSelectAndCp1252Support.encodeCp1252Character(false, param1.charAt(var4)));
           }
           if (param0 >= -30) {
-            MouseInput.b(99);
+            MouseInput.clearMouseInputStatics(99);
           }
           stackIn_7_0 = var3;
           return stackIn_7_0;
@@ -88,7 +88,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static RgbSprite a(String param0, int param1, String param2, ResourceArchive param3) {
+    final static RgbSprite loadNamedSprite(String param0, int param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -146,7 +146,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             ArchiveSourceManager.field_o = 0;
             LabeledCheckboxRenderer.field_o = param0.getX();
             LockdownMissionScript.field_l = param0.getY();
-            hn.correctedCurrentTimeMillis((byte) 80);
+            CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               StartupLogoAndProgressDisplay.field_d = 1;
               AccountRegistrationPanel.field_I = 1;
@@ -156,13 +156,13 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             }
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {
-              cg.field_d = cg.field_d | 1;
+              GameMenuInputDispatcher.field_d = GameMenuInputDispatcher.field_d | 1;
             }
             if (0 != (var2_int & 8)) {
-              cg.field_d = cg.field_d | 2;
+              GameMenuInputDispatcher.field_d = GameMenuInputDispatcher.field_d | 2;
             }
             if ((4 & var2_int) != 0) {
-              cg.field_d = cg.field_d | 4;
+              GameMenuInputDispatcher.field_d = GameMenuInputDispatcher.field_d | 4;
             }
             IntHashTable.field_e = true;
           }
@@ -193,7 +193,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (MeshFaceBucketsAndSoundEffects.field_b != null) {
             ArchiveSourceManager.field_o = 0;
-            lc.field_d = param0.getX();
+            PowerLinkedEntitySupport.field_d = param0.getX();
             ScoreLookupAndRoutefindingState.field_b = param0.getY();
             IntHashTable.field_e = true;
           }
@@ -221,7 +221,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (MeshFaceBucketsAndSoundEffects.field_b != null) {
             ArchiveSourceManager.field_o = 0;
-            lc.field_d = -1;
+            PowerLinkedEntitySupport.field_d = -1;
             ScoreLookupAndRoutefindingState.field_b = -1;
             IntHashTable.field_e = true;
           }
@@ -265,7 +265,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void applyPlayerPressureEffect(int param0, int param1) {
         int var2 = 0;
         if (MusicPatchPcmStream.field_l) {
           return;
@@ -318,7 +318,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (MeshFaceBucketsAndSoundEffects.field_b != null) {
             ArchiveSourceManager.field_o = 0;
-            lc.field_d = param0.getX();
+            PowerLinkedEntitySupport.field_d = param0.getX();
             ScoreLookupAndRoutefindingState.field_b = param0.getY();
             IntHashTable.field_e = true;
           }
@@ -340,7 +340,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static void a(int param0, int param1, PendingAchievementScoreLookup param2) {
+    final static void writeAchievementScoreLookup(int param0, int param1, PendingAchievementScoreLookup param2) {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -349,7 +349,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           var5.field_i = var5.field_i + 1;
           var4 = var5.field_i;
           if (param1 != 2) {
-            MouseInput.b(-16);
+            MouseInput.clearMouseInputStatics(-16);
           }
           var5.writeByte(114, 1);
           var5.writeByte(94, param2.field_m);
@@ -365,7 +365,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    public static void b(int param0) {
+    public static void clearMouseInputStatics(int param0) {
         field_e = null;
         field_i = null;
         field_l = null;
@@ -379,7 +379,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         field_j = null;
         field_b = null;
         if (param0 >= -1) {
-          MouseInput.a(-124);
+          MouseInput.openLoginWorkflow(-124);
         }
     }
 
@@ -397,13 +397,13 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             IntHashTable.field_e = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {
-              cg.field_d = cg.field_d & -2;
+              GameMenuInputDispatcher.field_d = GameMenuInputDispatcher.field_d & -2;
             }
             if ((var2_int & 8) != 0) {
-              cg.field_d = cg.field_d & -3;
+              GameMenuInputDispatcher.field_d = GameMenuInputDispatcher.field_d & -3;
             }
             if (0 != (var2_int & 4)) {
-              cg.field_d = cg.field_d & -5;
+              GameMenuInputDispatcher.field_d = GameMenuInputDispatcher.field_d & -5;
             }
           }
           if (param0.isPopupTrigger()) {

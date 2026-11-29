@@ -35,7 +35,7 @@ final class WidgetStyleLayer {
               ValidationStatusIcon.field_H = BreachMissionScript.createAccountErrorResult(param3, -10, param1);
             } else {
               if (param3 <= 105) {
-                ValidationStatusIcon.field_H = vf.createAccountSuggestionsResult(param2, true);
+                ValidationStatusIcon.field_H = CheckboxWidget.createAccountSuggestionsResult(param2, true);
               } else {
                 ValidationStatusIcon.field_H = BreachMissionScript.createAccountErrorResult(param3, -10, param1);
               }
@@ -398,7 +398,7 @@ final class WidgetStyleLayer {
             }
             break;
           }
-          stackIn_10_0 = wk.field_e;
+          stackIn_10_0 = BinarySubmissionAndPickupResources.field_e;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

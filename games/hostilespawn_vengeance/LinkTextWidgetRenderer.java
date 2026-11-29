@@ -66,7 +66,7 @@ final class LinkTextWidgetRenderer implements WidgetRenderer {
         QuickChatPhraseArchive.field_i.addLast(new AchievementNotification(param2), 90);
         if (!StandardContentDialog.isGuestSession(3)) {
           HudTextAndScoreLookupSupport.queueScoreLookup(FrameTimer.field_b, RememberedLoginMethod.field_a, true, 4, NanoFrameTimer.field_m, param0, ActiveMissionAndAudioState.field_n, param2);
-          ArchiveSourceManager.field_j = wk.queueIntegerArrayRequest(4, -2178);
+          ArchiveSourceManager.field_j = BinarySubmissionAndPickupResources.queueIntegerArrayRequest(4, -2178);
           return;
         }
         IntrusiveDeque.field_c.addLast(new PendingAchievementScoreLookup(param2, param0, ActiveMissionAndAudioState.field_n, FrameTimer.field_b, NanoFrameTimer.field_m, RememberedLoginMethod.field_a), 89);

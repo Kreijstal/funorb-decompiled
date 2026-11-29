@@ -17,7 +17,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
 
     final static void a(int param0, int param1, WorldObject param2, byte param3) {
         try {
-          ProgressDialog.field_fb[4].a(true, 128, (int)param2.field_c, param0 + 8, 8 + param1);
+          ProgressDialog.field_fb[4].drawRotatedAroundCenter(true, 128, (int)param2.field_c, param0 + 8, 8 + param1);
           if (param3 != 107) {
             field_n = -58;
           }
@@ -134,7 +134,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
             stackIn_7_0 = StrongReferenceCacheEntry.field_v;
             return stackIn_7_0;
           }
-          var3 = RichTextWidget.a(param0, -57, '.');
+          var3 = RichTextWidget.splitOnCharacter(param0, -57, '.');
           if (var3.length < 2) {
             stackIn_10_0 = GamePacketDiagnostics.field_f;
             return stackIn_10_0;

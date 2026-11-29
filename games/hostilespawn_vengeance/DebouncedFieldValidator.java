@@ -40,7 +40,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput((byte) 73)) {
           return FieldValidationStatus.field_g;
         }
-        if (hn.correctedCurrentTimeMillis((byte) 80) >= (350L + this.field_c)) {
+        if (CorrectedClientClock.correctedCurrentTimeMillis((byte) 80) >= (350L + this.field_c)) {
           return this.evaluateValidationStatus(11269);
         }
         return MissionStatisticsAndMenuDefaults.field_c;
@@ -52,7 +52,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (this.hasMissingInput((byte) -70)) {
             return null;
           }
-          if ((350L + this.field_c) <= hn.correctedCurrentTimeMillis((byte) 80)) {
+          if ((350L + this.field_c) <= CorrectedClientClock.correctedCurrentTimeMillis((byte) 80)) {
             return this.evaluateValidationMessage((byte) 18);
           }
           return null;
@@ -60,14 +60,14 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput((byte) -70)) {
           return null;
         }
-        if ((350L + this.field_c) <= hn.correctedCurrentTimeMillis((byte) 80)) {
+        if ((350L + this.field_c) <= CorrectedClientClock.correctedCurrentTimeMillis((byte) 80)) {
           return this.evaluateValidationMessage((byte) 18);
         }
         return null;
     }
 
     public final void recordInputChange(boolean param0) {
-        this.field_c = hn.correctedCurrentTimeMillis((byte) 80);
+        this.field_c = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
         if (!param0) {
           DebouncedFieldValidator.c((byte) -120);
         }

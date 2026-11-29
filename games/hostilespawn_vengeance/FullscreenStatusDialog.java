@@ -39,7 +39,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           SocketArchiveNetworkClient.field_x.addLast(param2, 98);
           int var3_int = -116 / ((param0 - 59) / 53);
-          MouseInput.a(param1, 2, param2);
+          MouseInput.writeAchievementScoreLookup(param1, 2, param2);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "jh.P(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

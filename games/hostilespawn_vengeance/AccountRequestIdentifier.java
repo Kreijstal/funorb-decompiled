@@ -16,9 +16,9 @@ final class AccountRequestIdentifier {
           AudioOutput.configureAudio(param3, param6, 10);
           PendingByteArrayRead.field_m = AudioOutput.createOutput(param1, param5, 0, param0);
           ClientAwtAndPacketSupport.field_e = AudioOutput.createOutput(param1, param5, 1, param2);
-          oa.field_b = new PcmStreamMixer();
+          HighscoreSubmissionAndContactSupport.field_b = new PcmStreamMixer();
           MusicPatchNode.field_v = param2;
-          ClientAwtAndPacketSupport.field_e.setRootStream(oa.field_b);
+          ClientAwtAndPacketSupport.field_e.setRootStream(HighscoreSubmissionAndContactSupport.field_b);
           StatefulWidgetRenderer.field_w = param4;
           if (param7 >= -84) {
             java.awt.Component var9 = (java.awt.Component) null;

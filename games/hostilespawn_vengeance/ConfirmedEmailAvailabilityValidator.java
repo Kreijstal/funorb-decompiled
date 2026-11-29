@@ -145,7 +145,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           DisplayMode.field_f = 0;
           FullscreenStatusDialog.field_db = 0;
           WeightedCacheEntry.field_q = 0;
-          nl.field_b = 0;
+          MissionSelectAndCp1252Support.field_b = 0;
           var3 = ProxySocketFactory.field_j;
           var4 = AccountSessionSnapshot.field_a.field_d;
           var5 = TextHotspotBounds.field_m[0];
@@ -252,15 +252,15 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                       var25 = 5;
                     }
                     if (var39Lifetime2.field_p >= var25) {
-                      cg.field_b = cg.field_b + 1;
+                      GameMenuInputDispatcher.field_b = GameMenuInputDispatcher.field_b + 1;
                       var39Lifetime2.field_z = var39Lifetime2.field_z + 1;
                       var39Lifetime2.field_p = 0;
                       if (MenuWidgetNode.field_q.length <= var39Lifetime2.field_z) {
                         var39Lifetime2.field_z = 0;
                       }
                       if (ReflectionCheckRequest.field_p[LabeledWidgetContainer.field_H] != null &&
-                        cg.field_b >= ReflectionCheckRequest.field_p[LabeledWidgetContainer.field_H].length) {
-                        cg.field_b = 0;
+                        GameMenuInputDispatcher.field_b >= ReflectionCheckRequest.field_p[LabeledWidgetContainer.field_H].length) {
+                        GameMenuInputDispatcher.field_b = 0;
                       }
                       WeightedObjectCache.field_b = WeightedObjectCache.field_b + 1;
                       if (WeightedObjectCache.field_i == ClientLookupTables.field_d &&
@@ -353,7 +353,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                                 var39Lifetime2.field_I = 10;
                                                 var39Lifetime2.field_b = true;
                                                 var39Lifetime2.field_i = 1;
-                                                var39Lifetime2.field_C = l.a(-28, var39Lifetime2.field_i);
+                                                var39Lifetime2.field_C = Base37AccountNames.a(-28, var39Lifetime2.field_i);
                                               }
                                             } else {
                                               if (var26 == 8) {
@@ -435,7 +435,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                                                               0 == MissionSelectionAndResourceAccess.field_c) {
                                                                               var39Lifetime2.field_I = 100;
                                                                             } else {
-                                                                              lc.deactivatePowerLinkedEntity(var39Lifetime2, param0 ^ 46);
+                                                                              PowerLinkedEntitySupport.deactivatePowerLinkedEntity(var39Lifetime2, param0 ^ 46);
                                                                             }
                                                                           }
                                                                         } else {
@@ -504,15 +504,15 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                       var26 = var39Lifetime2.field_j.field_g * 24;
                       if (PendingByteArrayRead.field_p.field_g - 24 <= var26 &&
                         var26 < 480 + PendingByteArrayRead.field_p.field_g) {
-                        AlphaWidgetContainer.field_F[ib.field_c].field_c = 256.0 * Math.random();
-                        AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, var39Lifetime2.field_j);
-                        AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(var39Lifetime2.field_l, -28860);
-                        dupTemp$2 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
+                        AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = 256.0 * Math.random();
+                        AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, var39Lifetime2.field_j);
+                        AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(var39Lifetime2.field_l, -28860);
+                        dupTemp$2 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l;
                         dupTemp$2.field_f = dupTemp$2.field_f + (Math.random() + -0.5);
-                        AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
-                        AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
-                        AlphaWidgetContainer.field_F[ib.field_c].field_i = 6;
-                        ib.field_c = ib.field_c + 1;
+                        AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 0;
+                        AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 0;
+                        AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = 6;
+                        LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                       }
                       AccountSessionSnapshot.field_a.field_c[var39Lifetime2.field_j.getClampedTileIndex(FieldValidationStatus.bitwiseXor((int) param0, -63))] = 4;
                       if (0 == (TickCounterAndSoundEffects.field_c & 7)) {
@@ -668,15 +668,15 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (RasterAndMixerState.field_g > 0 &&
             1 == CredentialPayloadWriter.field_e) {
-            if (nl.field_b < 100 &&
+            if (MissionSelectAndCp1252Support.field_b < 100 &&
               StatefulWidgetRenderer.field_t == 3) {
-              nl.field_b = 100;
+              MissionSelectAndCp1252Support.field_b = 100;
             }
-            if (nl.field_b > RichTextLayout.field_s.field_u) {
-              RichTextLayout.field_s.field_u = Math.min(nl.field_b, RichTextLayout.field_s.field_u + 8);
+            if (MissionSelectAndCp1252Support.field_b > RichTextLayout.field_s.field_u) {
+              RichTextLayout.field_s.field_u = Math.min(MissionSelectAndCp1252Support.field_b, RichTextLayout.field_s.field_u + 8);
             } else {
-              if (nl.field_b < RichTextLayout.field_s.field_u) {
-                RichTextLayout.field_s.field_u = Math.max(nl.field_b, -8 + RichTextLayout.field_s.field_u);
+              if (MissionSelectAndCp1252Support.field_b < RichTextLayout.field_s.field_u) {
+                RichTextLayout.field_s.field_u = Math.max(MissionSelectAndCp1252Support.field_b, -8 + RichTextLayout.field_s.field_u);
               }
             }
           }
@@ -905,7 +905,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               }
               if (var6 >= 2) {
                 param2.field_I = 0;
-                MouseInput.a(100, 55);
+                MouseInput.applyPlayerPressureEffect(100, 55);
               }
             }
             if (InfestStationMissionScript.field_v == 4) {
@@ -1098,19 +1098,19 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                       if (var9 != 0 &&
                         var8 == 0 &&
                         LabeledWidgetContainer.field_H == 1 &&
-                        6 != cg.field_b &&
-                        7 != cg.field_b &&
-                        cg.field_b != 18 &&
-                        cg.field_b != 19) {
+                        6 != GameMenuInputDispatcher.field_b &&
+                        7 != GameMenuInputDispatcher.field_b &&
+                        GameMenuInputDispatcher.field_b != 18 &&
+                        GameMenuInputDispatcher.field_b != 19) {
                         VerticalScrollbar.field_Pb = param2.field_c;
                         var9 = 0;
                       }
                       if (var9 != 0) {
                         if (var8 != 1 &&
                           4 != var8) {
-                          cg.field_b = 0;
+                          GameMenuInputDispatcher.field_b = 0;
                         } else {
-                          cg.field_b = 6;
+                          GameMenuInputDispatcher.field_b = 6;
                         }
                         LabeledWidgetContainer.field_H = var8;
                       }
@@ -1155,19 +1155,19 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               if (var9Lifetime1 != 0 &&
                 var8 == 0 &&
                 LabeledWidgetContainer.field_H == 1 &&
-                6 != cg.field_b &&
-                7 != cg.field_b &&
-                cg.field_b != 18 &&
-                cg.field_b != 19) {
+                6 != GameMenuInputDispatcher.field_b &&
+                7 != GameMenuInputDispatcher.field_b &&
+                GameMenuInputDispatcher.field_b != 18 &&
+                GameMenuInputDispatcher.field_b != 19) {
                 VerticalScrollbar.field_Pb = param2.field_c;
                 var9Lifetime1 = 0;
               }
               if (var9Lifetime1 != 0) {
                 if (var8 != 1 &&
                   4 != var8) {
-                  cg.field_b = 0;
+                  GameMenuInputDispatcher.field_b = 0;
                 } else {
-                  cg.field_b = 6;
+                  GameMenuInputDispatcher.field_b = 6;
                 }
                 LabeledWidgetContainer.field_H = var8;
               }
@@ -1183,11 +1183,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               VerticalScrollbar.field_Pb = 0.0;
             }
             if (LabeledWidgetContainer.field_H != 0) {
-              if (cg.field_b == 3 &&
+              if (GameMenuInputDispatcher.field_b == 3 &&
                 param2.field_p == 0) {
                 RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[11], 100, EncodedNameCredentials.field_i);
               } else {
-                if (cg.field_b == 15 &&
+                if (GameMenuInputDispatcher.field_b == 15 &&
                   param2.field_p == 1 &&
                   PendingByteArrayRead.field_l == 1) {
                   RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[12], 100, EncodedNameCredentials.field_i);
@@ -1196,7 +1196,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
             param2.field_p = param2.field_p + 1;
             if (GameMenuController.field_l) {
-              wk.b(192);
+              BinarySubmissionAndPickupResources.spawnThreeShotSpread(192);
             }
             QuickChatParameterType.updateAmbientSoundLoops(AccountSessionSnapshot.field_a.field_h[param3], param2, param4 + 18459);
           }

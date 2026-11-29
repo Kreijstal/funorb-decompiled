@@ -72,7 +72,7 @@ final class ResourceArchive {
           var4 = 120 / ((param0 - 77) / 40);
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_l.findIndex(true, MouseInput.a(-114, var5));
+          var3_int = this.field_g.field_l.findIndex(true, MouseInput.hashCp1252Text(-114, var5));
           stackIn_4_0 = this.getGroupLoadPercent(-8102, var3_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -221,7 +221,7 @@ final class ResourceArchive {
               if (0 == param2.length()) {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var5Lifetime6 = var7 + "; Expires=" + DualLinkNode.formatCookieExpiryDate((byte) -41, 94608000000L + hn.correctedCurrentTimeMillis((byte) 80)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + DualLinkNode.formatCookieExpiryDate((byte) -41, 94608000000L + CorrectedClientClock.correctedCurrentTimeMillis((byte) 80)) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate(param1, 17467, "document.cookie=\"" + var5Lifetime6 + "\"");
             } catch (Throwable throwable) {
@@ -241,8 +241,8 @@ final class ResourceArchive {
         if (param0 <= 14) {
           return;
         }
-        ik.field_d = new AccountRegistrationPanel();
-        ThemedButtonRenderer.field_s.replaceContent(ik.field_d, (byte) 110);
+        RegistrationAndIntegerParsing.field_d = new AccountRegistrationPanel();
+        ThemedButtonRenderer.field_s.replaceContent(RegistrationAndIntegerParsing.field_d, (byte) 110);
     }
 
     final static void drawRotatedEntityEffect(int param0, byte param1, WorldObject param2, int param3) {
@@ -259,10 +259,10 @@ final class ResourceArchive {
         try {
           if (param2.field_e > 0) {
             if (param2.field_e <= 5) {
-              ProgressDialog.field_fb[6].a(true, 128, (int)param2.field_c, 8 + param3, 8 + param0);
+              ProgressDialog.field_fb[6].drawRotatedAroundCenter(true, 128, (int)param2.field_c, 8 + param3, 8 + param0);
             } else {
               if (param2.field_e <= 10) {
-                ProgressDialog.field_fb[7].a(true, 128, (int)param2.field_c, 8 + param3, param0 + 8);
+                ProgressDialog.field_fb[7].drawRotatedAroundCenter(true, 128, (int)param2.field_c, 8 + param3, param0 + 8);
               }
             }
           } else {
@@ -270,10 +270,10 @@ final class ResourceArchive {
               var7 = new RgbSprite(64, 64);
               var8 = var7;
               var7.bindAsRenderTarget();
-              ProgressDialog.field_fb[12].a(true, 128, (int)param2.field_c, 32, 32);
+              ProgressDialog.field_fb[12].drawRotatedAroundCenter(true, 128, (int)param2.field_c, 32, 32);
               TormentMissionScript.field_n.setAsRasterTarget((byte) 119);
               var8.drawWithOpacity(-32 + param3, -32 + param0, 64);
-              ProgressDialog.field_fb[8].a(true, 128, (int)param2.field_c, param3, param0);
+              ProgressDialog.field_fb[8].drawRotatedAroundCenter(true, 128, (int)param2.field_c, param3, param0);
             }
           }
           if (param1 != 81) {
@@ -369,12 +369,12 @@ final class ResourceArchive {
           param1 = param1.toLowerCase();
           param2 = param2.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_l.findIndex(true, MouseInput.a(-49, var6));
+          var4_int = this.field_g.field_l.findIndex(true, MouseInput.hashCp1252Text(-49, var6));
           if (!this.validateGroupId((byte) -113, var4_int)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param2);
-          var5 = this.field_g.field_h[var4_int].findIndex(true, MouseInput.a(-118, var7));
+          var5 = this.field_g.field_h[var4_int].findIndex(true, MouseInput.hashCp1252Text(-118, var7));
           stackIn_10_0 = this.tryLoadFile(var5, var4_int, (byte) 107);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -412,7 +412,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_l.findIndex(true, MouseInput.a(-118, var5));
+          var3_int = this.field_g.field_l.findIndex(true, MouseInput.hashCp1252Text(-118, var5));
           var4 = 66 % ((param1 - 60) / 54);
           if (var3_int >= 0) {
             return true;
@@ -477,12 +477,12 @@ final class ResourceArchive {
           param1 = param1.toLowerCase();
           param0 = param0.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_l.findIndex(true, MouseInput.a(-57, var6));
+          var4_int = this.field_g.field_l.findIndex(true, MouseInput.hashCp1252Text(-57, var6));
           if (!this.validateGroupId((byte) -62, var4_int)) {
             return null;
           }
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_g.field_h[var4_int].findIndex(true, MouseInput.a(-86, var7));
+          var5 = this.field_g.field_h[var4_int].findIndex(true, MouseInput.hashCp1252Text(-86, var7));
           if (param2 == 0) {
             stackIn_10_0 = this.getFile(false, var5, var4_int);
             return stackIn_10_0;
@@ -780,7 +780,7 @@ final class ResourceArchive {
             field_a = (ResourceArchive) null;
           }
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_l.findIndex(true, MouseInput.a(-34, var4));
+          var3_int = this.field_g.field_l.findIndex(true, MouseInput.hashCp1252Text(-34, var4));
           if (this.validateGroupId((byte) -71, var3_int)) {
             return var3_int;
           }
@@ -821,7 +821,7 @@ final class ResourceArchive {
             this.getFile(false, -33, ((int[]) (this.field_d[32]))[0]);
           }
           var5 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_h[param0].findIndex(true, MouseInput.a(param2 ^ 120, var5));
+          var4_int = this.field_g.field_h[param0].findIndex(true, MouseInput.hashCp1252Text(param2 ^ 120, var5));
           if (this.validateFileId(param0, (byte) 26, var4_int)) {
             stackIn_10_0 = var4_int;
             return stackIn_10_0;
@@ -884,7 +884,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_l.findIndex(true, MouseInput.a(-46, var4));
+          var3_int = this.field_g.field_l.findIndex(true, MouseInput.hashCp1252Text(-46, var4));
           stackIn_6_0 = this.tryLoadGroup(var3_int, (byte) 8);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

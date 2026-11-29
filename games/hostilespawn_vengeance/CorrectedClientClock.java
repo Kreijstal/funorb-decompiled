@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hn {
+final class CorrectedClientClock {
     static String field_c;
     static String field_d;
     static RgbSprite field_e;
@@ -25,12 +25,12 @@ final class hn {
         return 95L;
     }
 
-    public static void a(boolean param0) {
+    public static void clearClockAndMenuStatics(boolean param0) {
         field_c = null;
         field_d = null;
         field_e = null;
         if (param0) {
-          hn.correctedCurrentTimeMillis((byte) 43);
+          CorrectedClientClock.correctedCurrentTimeMillis((byte) 43);
         }
     }
 

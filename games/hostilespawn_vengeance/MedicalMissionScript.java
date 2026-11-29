@@ -156,7 +156,7 @@ final class MedicalMissionScript extends MissionScript {
               return AwtRasterBuffer.field_a;
             }
             if (var2 == 0) {
-              return wk.field_f;
+              return BinarySubmissionAndPickupResources.field_f;
             }
             return null;
           }
@@ -168,7 +168,7 @@ final class MedicalMissionScript extends MissionScript {
             return AwtRasterBuffer.field_a;
           }
           if (var2Lifetime1 == 0) {
-            return wk.field_f;
+            return BinarySubmissionAndPickupResources.field_f;
           }
           return null;
         }

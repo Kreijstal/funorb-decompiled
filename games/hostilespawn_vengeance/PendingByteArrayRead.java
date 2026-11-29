@@ -105,7 +105,7 @@ final class PendingByteArrayRead extends IntrusiveNode {
           if (param1 != 18719) {
             PendingByteArrayRead.clearStaticReferences(33);
           }
-          var2 = TextLineMetrics.decodeBase37DisplayName(l.encodeBase37AccountName(param0, (byte) 114), (byte) 100);
+          var2 = TextLineMetrics.decodeBase37DisplayName(Base37AccountNames.encodeBase37AccountName(param0, (byte) 114), (byte) 100);
           if (var2 == null) {
             var2 = "";
           }

@@ -99,7 +99,7 @@ abstract class FrameTimer {
           var4_int = param1.field_e / param0;
           if (var4_int >= 0 &&
             MissionMap.field_p.length > var4_int) {
-            MissionMap.field_p[var4_int].a(true, 128, (int)param1.field_c, param3, param2);
+            MissionMap.field_p[var4_int].drawRotatedAroundCenter(true, 128, (int)param1.field_c, param3, param2);
             return;
           }
           return;

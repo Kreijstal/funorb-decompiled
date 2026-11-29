@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nl {
+final class MissionSelectAndCp1252Support {
     static int field_d;
     static int field_b;
     static IndexedSprite[] field_e;

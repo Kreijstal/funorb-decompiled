@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh {
+final class ArchiveChecksumErrorResources {
     static String field_b;
     static RgbSprite field_a;
     private static String field_z;
@@ -10,7 +10,7 @@ final class oh {
         field_b = null;
         field_a = null;
         if (param0 != -32278) {
-          oh.clearStaticReferences(-61);
+          ArchiveChecksumErrorResources.clearStaticReferences(-61);
         }
     }
 

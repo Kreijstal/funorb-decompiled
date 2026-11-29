@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oa {
+final class HighscoreSubmissionAndContactSupport {
     static String field_j;
     static RgbSprite[] field_m;
     static PcmStreamMixer field_b;
@@ -92,7 +92,7 @@ final class oa {
             return stackIn_2_0;
           }
           var9 = new PendingScoreSubmission(param2, param6, param4, param3, param7, param8, param0);
-          ib.field_a.addLast(var9, 117);
+          LoginPanelAndScoreState.field_a.addLast(var9, 117);
           CanvasInputAndScoreSubmissionSupport.writeHighscoreSubmission(var9, param1, 62);
           stackIn_4_0 = var9;
           return stackIn_4_0;
@@ -131,14 +131,14 @@ final class oa {
           }
           var3 = -23 / ((34 - param0) / 41);
           var7 = (CharSequence) ((Object) param1);
-          var2 = mf.a(false, var7);
+          var2 = AccountNameAndAchievementSupport.normalizeAccountName(false, var7);
           if (var2 == null) {
             var2 = param1;
           }
           var4 = (ContactListEntry) (AccountNameAvailabilityValidator.field_t.findFirstWithKey((long)var2.hashCode(), -30828));
           while (var4 != null) {
             var8 = (CharSequence) ((Object) var4.field_Ib);
-            var5 = mf.a(false, var8);
+            var5 = AccountNameAndAchievementSupport.normalizeAccountName(false, var8);
             if (var5 == null) {
               var5 = var4.field_Ib;
             }

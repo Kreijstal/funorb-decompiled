@@ -200,7 +200,7 @@ class EditableTextField extends InteractiveWidget {
             if (this.field_J != this.field_K) {
               var8.paintSelection(param1, (byte) 41, this.field_K, (UiWidget) (this), param0, this.field_J);
             }
-            var6 = hn.correctedCurrentTimeMillis((byte) 80);
+            var6 = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
             if ((-this.field_M + var6) % 1000L < 500L) {
               var8.paintCaret(param0, (UiWidget) (this), this.field_J, 0, param1);
             }
@@ -235,7 +235,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_6_1 = var8_int;
           }
           this.moveCaret(stackIn_6_1, param4 ^ 12);
-          var8_long = hn.correctedCurrentTimeMillis((byte) 80);
+          var8_long = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
           stackIn_9_1 = !(250L <= -this.field_Q + var8_long);
           this.field_I = stackIn_9_1;
           if (this.field_I) {
@@ -453,7 +453,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          this.field_M = hn.correctedCurrentTimeMillis((byte) 80);
+          this.field_M = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
           if (param3 != 60 &&
             62 != param3) {
             if (param3 >= 32 &&
@@ -740,7 +740,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_J = var6;
               }
             }
-            this.field_M = hn.correctedCurrentTimeMillis((byte) 80);
+            this.field_M = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -767,7 +767,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_P = param2;
           this.setText((byte) 57, true, param0);
           this.field_G = true;
-          this.field_M = hn.correctedCurrentTimeMillis((byte) 80);
+          this.field_M = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ig.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

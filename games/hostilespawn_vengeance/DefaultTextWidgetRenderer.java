@@ -205,7 +205,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
 
     final static void configureOverlayFontsAndLayout(int param0, BitmapFont param1, int param2, BitmapFont param3) {
         try {
-          cg.field_a = param2;
+          GameMenuInputDispatcher.field_a = param2;
           WeightedCacheEntry.field_u = param1;
           WidgetTheme.field_c = param3;
           if (param0 <= 125) {

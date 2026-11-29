@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ik {
+final class RegistrationAndIntegerParsing {
     static AccountRegistrationPanel field_d;
     static boolean field_b;
     static int field_a;
@@ -29,7 +29,7 @@ final class ik {
             param0 <= 36) {
             if (param2 != -6514) {
               var12 = (CharSequence) null;
-              ik.parseIntInRadix(-63, false, -47, (CharSequence) null);
+              RegistrationAndIntegerParsing.parseIntInRadix(-63, false, -47, (CharSequence) null);
             }
             var4_int = 0;
             var5 = 0;

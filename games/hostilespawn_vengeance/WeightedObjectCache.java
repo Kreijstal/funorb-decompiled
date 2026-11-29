@@ -146,7 +146,7 @@ final class WeightedObjectCache {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 106 / ((-24 - param2) / 54);
-          stackIn_1_0 = ik.parseIntInRadix(param1, true, -6514, param0);
+          stackIn_1_0 = RegistrationAndIntegerParsing.parseIntInRadix(param1, true, -6514, param0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

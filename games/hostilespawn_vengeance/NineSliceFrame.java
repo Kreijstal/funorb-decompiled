@@ -35,7 +35,7 @@ final class NineSliceFrame {
         try {
           if (!param2.field_n) {
             if (!ClientContextException.isMarkedTileNearPlayer((byte) -124, param2.field_j)) {
-              nl.field_b = 180;
+              MissionSelectAndCp1252Support.field_b = 180;
               param2.field_I = 1000;
               return;
             }
@@ -44,7 +44,7 @@ final class NineSliceFrame {
             param2.field_n = true;
             StartupAudioAndSamplePlayback.playSoundEffect(1, MeshFaceBucketsAndSoundEffects.field_c, 31, true);
           }
-          nl.field_b = 256;
+          MissionSelectAndCp1252Support.field_b = 256;
           if (param2.field_e > 0) {
             param2.field_e = param2.field_e - 1;
           } else {
@@ -225,7 +225,7 @@ final class NineSliceFrame {
         try {
           var5 = (PendingAchievementScoreLookup) (SocketArchiveNetworkClient.field_x.beginForward(-77));
           while (var5 != null) {
-            MouseInput.a(param1, 2, var5);
+            MouseInput.writeAchievementScoreLookup(param1, 2, var5);
             var5 = (PendingAchievementScoreLookup) (SocketArchiveNetworkClient.field_x.nextForward(12684));
           }
           var2_int = 109 / ((param0 + 73) / 52);

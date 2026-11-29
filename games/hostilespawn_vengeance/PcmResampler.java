@@ -165,10 +165,10 @@ final class PcmResampler {
                 if (0 < RasterAndMixerState.field_g) {
                   var12_ref_bd__ = ReflectionCheckRequest.field_p[LabeledWidgetContainer.field_H];
                   if (var12_ref_bd__ != null) {
-                    if (cg.field_b >= var12_ref_bd__.length) {
-                      cg.field_b = 0;
+                    if (GameMenuInputDispatcher.field_b >= var12_ref_bd__.length) {
+                      GameMenuInputDispatcher.field_b = 0;
                     }
-                    var12_ref_bd__[cg.field_b].a((double)var11, (double)var10, false, VerticalScrollbar.field_Pb, 128);
+                    var12_ref_bd__[GameMenuInputDispatcher.field_b].drawRotatedAroundCenterSubpixel((double)var11, (double)var10, false, VerticalScrollbar.field_Pb, 128);
                   }
                   if (null != ClientLookupTables.field_d) {
                     var13_double = var8.field_c;
@@ -179,7 +179,7 @@ final class PcmResampler {
                       LabeledWidgetContainer.field_H == 0) {
                       WeightedObjectCache.field_b = 0;
                     }
-                    ClientLookupTables.field_d[WeightedObjectCache.field_b].a(true, 128, (int)var13_double, var10, var11);
+                    ClientLookupTables.field_d[WeightedObjectCache.field_b].drawRotatedAroundCenter(true, 128, (int)var13_double, var10, var11);
                   }
                 } else {
                   var12 = FullscreenNoticeType.field_c / 25;
@@ -188,7 +188,7 @@ final class PcmResampler {
                   }
                   if (null != BitWidthAndAppletSessionSupport.field_d &&
                     var12 < BitWidthAndAppletSessionSupport.field_d.length) {
-                    BitWidthAndAppletSessionSupport.field_d[var12].a(true, 128, (int)var8.field_c, var10, var11);
+                    BitWidthAndAppletSessionSupport.field_d[var12].drawRotatedAroundCenter(true, 128, (int)var8.field_c, var10, var11);
                   }
                 }
                 if (0 <= InfestStationMissionScript.field_v &&
@@ -201,7 +201,7 @@ final class PcmResampler {
                   var16_double = 2.1561944901923447;
                   var12Lifetime2 = (int)((double)var12Lifetime2 + 28.0 * (Math.sin(var16_double + var14_double) + Math.cos(var16_double + var14_double)));
                   var13 = (int)((double)var13 + 28.0 * (Math.cos(var14_double + var16_double) - Math.sin(var16_double + var14_double)));
-                  GrowableIntArray.field_g[1 & InfestStationMissionScript.field_v].a(true, 128, (int)var8.field_c, var12Lifetime2, var13);
+                  GrowableIntArray.field_g[1 & InfestStationMissionScript.field_v].drawRotatedAroundCenter(true, 128, (int)var8.field_c, var12Lifetime2, var13);
                 }
                 if (4 <= InfestStationMissionScript.field_v &&
                   InfestStationMissionScript.field_v <= 5) {
@@ -211,7 +211,7 @@ final class PcmResampler {
                   var16_doubleLifetime1 = 2.1561944901923447;
                   var12Lifetime3 = (int)((double)var12Lifetime3 + (Math.sin(var14_doubleLifetime1 + var16_doubleLifetime1) + Math.cos(var16_doubleLifetime1 + var14_doubleLifetime1)) * 28.0);
                   var13Lifetime2 = (int)((double)var13Lifetime2 + (Math.cos(var16_doubleLifetime1 + var14_doubleLifetime1) - Math.sin(var14_doubleLifetime1 + var16_doubleLifetime1)) * 28.0);
-                  GrowableIntArray.field_g[0].a(true, 128, (int)var8.field_c, var12Lifetime3, var13Lifetime2);
+                  GrowableIntArray.field_g[0].drawRotatedAroundCenter(true, 128, (int)var8.field_c, var12Lifetime3, var13Lifetime2);
                 }
                 if (InfestStationMissionScript.field_v >= 10 &&
                   12 > InfestStationMissionScript.field_v) {
@@ -221,7 +221,7 @@ final class PcmResampler {
                   var16_doubleLifetime2 = 2.1761944901923447;
                   var12Lifetime4 = (int)((double)var12Lifetime4 + (Math.sin(var16_doubleLifetime2 + var14_doubleLifetime2) + Math.cos(var14_doubleLifetime2 + var16_doubleLifetime2)) * 28.0);
                   var13Lifetime3 = (int)((double)var13Lifetime3 + (Math.cos(var14_doubleLifetime2 + var16_doubleLifetime2) - Math.sin(var16_doubleLifetime2 + var14_doubleLifetime2)) * 28.0);
-                  GrowableIntArray.field_g[3 - (1 & InfestStationMissionScript.field_v)].a(true, 128, (int)var8.field_c, var12Lifetime4, var13Lifetime3);
+                  GrowableIntArray.field_g[3 - (1 & InfestStationMissionScript.field_v)].drawRotatedAroundCenter(true, 128, (int)var8.field_c, var12Lifetime4, var13Lifetime3);
                 }
               }
               if (FullscreenFocusCanvas.field_d == 0) {
@@ -232,33 +232,33 @@ final class PcmResampler {
                     if (var11Lifetime1 != 18) {
                       if (var11Lifetime1 == 19) {
                         var21 = AccountServicePacketHandlers.field_a[var8.field_w][var8.field_z % AccountServicePacketHandlers.field_a[var8.field_w].length];
-                        var21.a(true, 128, (int)var8.field_c, var3 - 12, -12 + var4);
+                        var21.drawRotatedAroundCenter(true, 128, (int)var8.field_c, var3 - 12, -12 + var4);
                       } else {
                         if (var11Lifetime1 == 3) {
                           var22 = WhirlpoolHasher.field_f[var8.field_w][var8.field_z % WhirlpoolHasher.field_f[var8.field_w].length];
-                          var22.a(true, 171, (int)var8.field_c, var3, var4);
+                          var22.drawRotatedAroundCenter(true, 171, (int)var8.field_c, var3, var4);
                         } else {
                           if (var11Lifetime1 != 4) {
                             if (var11Lifetime1 == 8) {
                               var23 = GameMenuController.field_D[var8.field_w][var8.field_z % GameMenuController.field_D[var8.field_w].length];
-                              var23.a(true, 128, (int)var8.field_c, var3 - 12, -12 + var4);
+                              var23.drawRotatedAroundCenter(true, 128, (int)var8.field_c, var3 - 12, -12 + var4);
                             } else {
                               if (var11Lifetime1 != 12 &&
                                 var11Lifetime1 != 13 &&
                                 var11Lifetime1 != 14) {
                                 if (var11Lifetime1 == 26) {
                                   var24 = FullscreenStatusDialog.field_eb[var8.field_w][var8.field_z % FullscreenStatusDialog.field_eb[var8.field_w].length];
-                                  var24.a(true, 128, (int)var8.field_c, var3 - 12, var4 - 12);
+                                  var24.drawRotatedAroundCenter(true, 128, (int)var8.field_c, var3 - 12, var4 - 12);
                                 } else {
                                   if (var11Lifetime1 != 23) {
                                     if (var11Lifetime1 == 25) {
                                       var26 = DequeWidgetContainer.field_y[var8.field_w][var8.field_z % DequeWidgetContainer.field_y[var8.field_w].length];
-                                      var26.a(true, 128, (int)var8.field_c, -12 + var3, -12 + var4);
+                                      var26.drawRotatedAroundCenter(true, 128, (int)var8.field_c, -12 + var3, -12 + var4);
                                     } else {
                                       if (var11Lifetime1 != 27) {
                                         if (28 == var11Lifetime1) {
                                           var28 = ClientLookupTables.field_c[var8.field_w][var8.field_z % ClientLookupTables.field_c[var8.field_w].length];
-                                          var28.a(true, 128, (int)var8.field_c, var3 - 12, -12 + var4);
+                                          var28.drawRotatedAroundCenter(true, 128, (int)var8.field_c, var3 - 12, -12 + var4);
                                         } else {
                                           if (var11Lifetime1 != 24 &&
                                             225 != var11Lifetime1 &&
@@ -268,20 +268,20 @@ final class PcmResampler {
                                               for (var11Lifetime1 = RoutefindingAndMeshBuckets.field_c; var11Lifetime1 >= 1; var11Lifetime1--) {
                                                 var12Lifetime1 = (int)(24.0 * ((double)PacketBuffer.field_p[var11Lifetime1].field_j.field_e + PacketBuffer.field_p[var11Lifetime1].field_l.field_f)) - var5;
                                                 var13Lifetime1 = -var6 + (int)(24.0 * (PacketBuffer.field_p[var11Lifetime1].field_l.field_a + (double)PacketBuffer.field_p[var11Lifetime1].field_j.field_g));
-                                                PositionalAmbientSoundLoop.field_q.a(true, 128, (int)(64.0 + PacketBuffer.field_p[var11Lifetime1].field_c), 24 + var12Lifetime1 - 12, 24 + var13Lifetime1 - 12);
+                                                PositionalAmbientSoundLoop.field_q.drawRotatedAroundCenter(true, 128, (int)(64.0 + PacketBuffer.field_p[var11Lifetime1].field_c), 24 + var12Lifetime1 - 12, 24 + var13Lifetime1 - 12);
                                               }
                                             }
-                                            MissionBriefingScreen.field_v.a(true, 128, (int)(var8.field_c + 64.0), -12 + (var3 + 24), 12 + var4);
+                                            MissionBriefingScreen.field_v.drawRotatedAroundCenter(true, 128, (int)(var8.field_c + 64.0), -12 + (var3 + 24), 12 + var4);
                                           }
                                         }
                                       } else {
                                         var27 = LockdownMissionScript.field_i[var8.field_w][var8.field_z % LockdownMissionScript.field_i[var8.field_w].length];
-                                        var27.a(true, 171, (int)var8.field_c, -12 + var3, var4 - 12);
+                                        var27.drawRotatedAroundCenter(true, 171, (int)var8.field_c, -12 + var3, var4 - 12);
                                       }
                                     }
                                   } else {
                                     var25 = Bzip2State.field_y[var8.field_w][var8.field_z % Bzip2State.field_y[var8.field_w].length];
-                                    var25.a(true, 128, (int)var8.field_c, -12 + var3, var4 - 12);
+                                    var25.drawRotatedAroundCenter(true, 128, (int)var8.field_c, -12 + var3, var4 - 12);
                                   }
                                 }
                               }
@@ -292,12 +292,12 @@ final class PcmResampler {
                     } else {
                       if (var8.field_n) {
                         var20 = ConnectionAndRoutefindingState.field_b[var8.field_w][var8.field_z % ConnectionAndRoutefindingState.field_b[var8.field_w].length];
-                        var20.a(true, 128, (int)var8.field_c, -12 + var3, var4 - 12);
+                        var20.drawRotatedAroundCenter(true, 128, (int)var8.field_c, -12 + var3, var4 - 12);
                       }
                     }
                   } else {
                     var19 = ArchiveIndex.field_f[var8.field_w][var8.field_z % ArchiveIndex.field_f[var8.field_w].length];
-                    var19.a(true, 128, (int)var8.field_c, -12 + var3, -12 + var4);
+                    var19.drawRotatedAroundCenter(true, 128, (int)var8.field_c, -12 + var3, -12 + var4);
                   }
                 } else {
                   if (var8.field_p == 0) {

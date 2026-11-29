@@ -52,7 +52,7 @@ final class QuickChatPhraseArchive {
           if (param2 >= 0) {
             field_j = (int[]) null;
           }
-          stackIn_6_0 = UiWidget.d((byte) 51);
+          stackIn_6_0 = UiWidget.buildFirstDecodedColorSprite((byte) 51);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -137,7 +137,7 @@ final class QuickChatPhraseArchive {
                         if (var12 != 1) {
                           if (var12 != 2) {
                             if (var12 == 4) {
-                              if (om.field_b) {
+                              if (AccountNameNormalizationSupport.field_b) {
                                 DualLinkNodeDeque.field_g[18] = AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{AchievementNamesAndMissionText.field_b[18]}, 82, TextInputField.field_Y);
                                 AccountTextAndPasswordRules.field_e = new MissionTextPrompt[1];
                                 TextLineMetrics.field_h = true;
@@ -244,8 +244,8 @@ final class QuickChatPhraseArchive {
         try {
           PendingScoreLookup.resetAccountFlowState(param2 ^ 0);
           ModalDialogUiState.field_e.closeAllDialogs((byte) 32);
-          ib.field_e = new LoginPanel(LabeledCheckboxRenderer.field_e, (String) null, MatchingFieldValidator.field_o, param1, param0);
-          ThemedButtonRenderer.field_s = new StandardContentDialog(ModalDialogUiState.field_e, ib.field_e);
+          LoginPanelAndScoreState.field_e = new LoginPanel(LabeledCheckboxRenderer.field_e, (String) null, MatchingFieldValidator.field_o, param1, param0);
+          ThemedButtonRenderer.field_s = new StandardContentDialog(ModalDialogUiState.field_e, LoginPanelAndScoreState.field_e);
           ModalDialogUiState.field_e.showDialog(ThemedButtonRenderer.field_s, param2 ^ -116);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ac.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

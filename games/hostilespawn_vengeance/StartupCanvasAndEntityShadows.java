@@ -12,7 +12,7 @@ final class StartupCanvasAndEntityShadows {
           if (RememberedLoginMethod.field_c == 11) {
             StartupCanvasAndEntityShadows.clearDeclaredStaticReferences(95);
           }
-          PasswordTextWidgetRenderer.a(HighscorePlayerNameEntry.field_c, LogoMeshDecoder.field_d, LoginCredentialKind.field_f, (byte) 125);
+          PasswordTextWidgetRenderer.showLoadingProgressDialog(HighscorePlayerNameEntry.field_c, LogoMeshDecoder.field_d, LoginCredentialKind.field_f, (byte) 125);
           if (param1) {
             field_c = (String) null;
           }

@@ -156,7 +156,7 @@ final class BoundedRandomAccessFile {
                 AchievementNotification.field_i = AccountRegistrationPanel.createCredentialsFromIdentifier(false, param5, 113, param4);
               } else {
                 var11 = (String) null;
-                AchievementNotification.field_i = ModalDialog.createLoginCredentials(false, (String) null, ib.field_d, param5, 112);
+                AchievementNotification.field_i = ModalDialog.createLoginCredentials(false, (String) null, LoginPanelAndScoreState.field_d, param5, 112);
               }
               AccountRequestIdentifier.field_b.field_i = 0;
               AccountRequestIdentifier.field_b.writeByte(94, 14);
@@ -211,7 +211,7 @@ final class BoundedRandomAccessFile {
             }
             if (HuffmanDecoder.field_a == ValidationStatusIcon.field_N &&
               ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
-              ib.field_d = AsyncUrlDownload.field_g.readLong(10818);
+              LoginPanelAndScoreState.field_d = AsyncUrlDownload.field_g.readLong(10818);
               MatchingFieldValidator.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               AsyncUrlDownload.field_g.readUnsignedByte(32270);
               ResizableModalDialog.field_S = AsyncUrlDownload.field_g.readUnsignedShort(8);
@@ -232,15 +232,15 @@ final class BoundedRandomAccessFile {
                 AsyncUrlDownload.field_g.readUnsignedByte(32270);
                 AsyncUrlDownload.field_g.readUnsignedByte(32270);
                 AsyncUrlDownload.field_g.readInt(8195);
-                l.field_a = AsyncUrlDownload.field_g.readUnsignedShort(8);
-                EntityMovementAndScoreRequests.field_h = new byte[l.field_a];
-                for (var8 = 0; l.field_a > var8; var8++) {
+                Base37AccountNames.field_a = AsyncUrlDownload.field_g.readUnsignedShort(8);
+                EntityMovementAndScoreRequests.field_h = new byte[Base37AccountNames.field_a];
+                for (var8 = 0; Base37AccountNames.field_a > var8; var8++) {
                   EntityMovementAndScoreRequests.field_h[var8] = AsyncUrlDownload.field_g.readSignedByte(0);
                 }
               }
               PositionalAmbientSoundLoop.field_r = AsyncUrlDownload.field_g.readString(32);
               var13 = (CharSequence) ((Object) PositionalAmbientSoundLoop.field_r);
-              GameAppletShell.field_c = mf.a(false, var13);
+              GameAppletShell.field_c = AccountNameAndAchievementSupport.normalizeAccountName(false, var13);
               LoginCredentials.field_a = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               HuffmanDecoder.field_a = MouseInput.field_d;
               if (AchievementNotification.field_i.getCredentialKind(false) == ArchiveProvider.field_a) {
@@ -264,7 +264,7 @@ final class BoundedRandomAccessFile {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(BufferedRandomAccessFile.getActiveApplet(-1), new Object[]{TextLineMetrics.decodeBase37DisplayName(ib.field_d, (byte) 100)}, "zap", -13730);
+                  JavaScriptBridge.callWithArguments(BufferedRandomAccessFile.getActiveApplet(-1), new Object[]{TextLineMetrics.decodeBase37DisplayName(LoginPanelAndScoreState.field_d, (byte) 100)}, "zap", -13730);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

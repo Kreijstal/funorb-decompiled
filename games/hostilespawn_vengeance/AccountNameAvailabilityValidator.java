@@ -116,7 +116,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             stackIn_16_0 = SecondaryNodeDequeIterator.field_a;
             return stackIn_16_0;
           }
-          stackIn_14_0 = om.field_f;
+          stackIn_14_0 = AccountNameNormalizationSupport.field_f;
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

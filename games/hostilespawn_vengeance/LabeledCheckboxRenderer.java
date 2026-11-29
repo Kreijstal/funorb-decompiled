@@ -85,14 +85,14 @@ final class LabeledCheckboxRenderer implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        vf var11 = null;
+        CheckboxWidget var11 = null;
         try {
-          if (param3 instanceof vf) {
+          if (param3 instanceof CheckboxWidget) {
             stackIn_3_0 = (UiWidget) (param3);
           } else {
             stackIn_3_0 = null;
           }
-          var11 = (vf) (stackIn_3_0);
+          var11 = (CheckboxWidget) (stackIn_3_0);
           if (var11 != null) {
             param4 = param4 & var11.field_D;
           }

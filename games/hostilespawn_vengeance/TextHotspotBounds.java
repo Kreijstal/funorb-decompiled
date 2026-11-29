@@ -101,7 +101,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                 case 1: {
                     try {
                         AccountValidationError.field_a = 0;
-                        ib.field_c = 0;
+                        LoginPanelAndScoreState.field_c = 0;
                         HuffmanDecoder.field_e = 0;
                         DualLinkNode.field_o = 0;
                         ProxySocketFactory.field_j = 1;

@@ -29,7 +29,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
 
     final static void a(PendingBinarySubmission param0, int param1, int param2) {
         try {
-          wk.field_g.addLast(param0, 124);
+          BinarySubmissionAndPickupResources.field_g.addLast(param0, 124);
           VerticalScrollbar.writeBinarySubmission(param1, param0, true);
           if (param2 != -7347) {
             RadialSelectorWidget.clearDeclaredStaticReferences(101);

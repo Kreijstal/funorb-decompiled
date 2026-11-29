@@ -351,14 +351,14 @@ final class SoundCache {
                         TriangleRasterizer.field_a = true;
                       } else {
                         if (MissionSelectionAndResourceAccess.field_c == 9) {
-                          mf.a(false, 3);
+                          AccountNameAndAchievementSupport.awardMissionAchievement(false, 3);
                           LinkTextWidgetRenderer.unlockAchievement(253, (byte) -122, 2);
                         } else {
                           if (2 == MissionSelectionAndResourceAccess.field_c) {
-                            mf.a(false, 2);
+                            AccountNameAndAchievementSupport.awardMissionAchievement(false, 2);
                             LinkTextWidgetRenderer.unlockAchievement(255, (byte) -112, 0);
                           } else {
-                            mf.a(false, 2);
+                            AccountNameAndAchievementSupport.awardMissionAchievement(false, 2);
                             if (6 == MissionSelectionAndResourceAccess.field_c) {
                               LinkTextWidgetRenderer.unlockAchievement(254, (byte) -10, 1);
                             }
@@ -386,7 +386,7 @@ final class SoundCache {
                 if (4 > NameSuggestionsPanel.field_I) {
                   RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[17], 100, 2 * EncodedNameCredentials.field_i);
                 }
-                mf.a(false, 4);
+                AccountNameAndAchievementSupport.awardMissionAchievement(false, 4);
               }
             }
             var11Lifetime1 = var3 / 24;
@@ -438,7 +438,7 @@ final class SoundCache {
               var6_ref_oc.field_e = var11Lifetime1;
               while (var13Lifetime1 >= var6_ref_oc.field_e) {
                 var7Lifetime2 = var6_ref_oc.getClampedTileIndex(-4);
-                vf.a(-63, var7Lifetime2);
+                CheckboxWidget.a(-63, var7Lifetime2);
                 if (18 <= var40[var7Lifetime2] &&
                   21 >= var40[var7Lifetime2] &&
                   16 > var41[var7Lifetime2]) {
@@ -499,7 +499,7 @@ final class SoundCache {
             } else {
               AmbientSoundLoop.drawEntityShadows((byte) -122);
             }
-            vf.a(var1_int, var2, var11Lifetime1, 28, var12Lifetime1, var14Lifetime1, var13Lifetime1);
+            CheckboxWidget.a(var1_int, var2, var11Lifetime1, 28, var12Lifetime1, var14Lifetime1, var13Lifetime1);
             NanoFrameTimer.drawSceneryLayer(var4, 0, 1, var3);
             SocketArchiveNetworkClient.drawAnimatedScenery(-15587, var1_int);
             ByteStorage.a(11178);
@@ -508,7 +508,7 @@ final class SoundCache {
             TileLightingAndSpriteDecoding.drawTerrainLighting(var11Lifetime1, 18, var12Lifetime1, var13Lifetime1, var14Lifetime1, var1_int, var2);
             DelayedPacket.d(-114);
             if (null != LogoMesh.field_I) {
-              MissionMap.field_A.drawCentred(LogoMesh.field_I, lh.field_a, -8 + SpriteBase.field_d, 16772608, 0);
+              MissionMap.field_A.drawCentred(LogoMesh.field_I, AchievementPagesAndMeshScratch.field_a, -8 + SpriteBase.field_d, 16772608, 0);
             }
             BridgeMissionScript.drawContextualGameplayPrompts(-125);
             decompiledFrameRemainder0 = (null == ActiveMissionAndAudioState.field_g ||

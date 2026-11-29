@@ -24,7 +24,7 @@ final class SpriteSheetAndEffectSupport {
             return stackIn_2_0;
           }
           if (MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param0, param1, param2)) {
-            stackIn_7_0 = LockdownMissionScript.h(14);
+            stackIn_7_0 = LockdownMissionScript.buildDecodedRgbSpriteFrames(14);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;

@@ -281,7 +281,7 @@ final class ProxySocketFactory extends SocketFactory {
               if (var30 == 0) {
                 if (stackIn_69_0 >= stackIn_69_1) {
                   TickedSliderWidget.field_K[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
-                  lc.field_c[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
+                  PowerLinkedEntitySupport.field_c[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var8 < var29Lifetime1) {
                     var8 = var29Lifetime1;
                   }
@@ -323,7 +323,7 @@ final class ProxySocketFactory extends SocketFactory {
                   var26Lifetime1 = param4.field_M[var23Lifetime2];
                   LoginPanel.field_M[var23Lifetime2] = (var25Lifetime1 * var15 + (var24Lifetime1 * var12 + var26Lifetime1 * var18) >> 16) + var9;
                   ProjectileUpdateSupport.field_c[var23Lifetime2] = (var13 * var24Lifetime1 + var16 * var25Lifetime1 + var19 * var26Lifetime1 >> 16) + var10;
-                  l.field_c[var23Lifetime2] = (var25Lifetime1 * var17 + var24Lifetime1 * var14 + var20 * var26Lifetime1 >> 16) + var11;
+                  Base37AccountNames.field_c[var23Lifetime2] = (var25Lifetime1 * var17 + var24Lifetime1 * var14 + var20 * var26Lifetime1 >> 16) + var11;
                   var24Lifetime1 = param4.field_h[var23Lifetime2];
                   var25Lifetime1 = param4.field_l[var23Lifetime2];
                   var26Lifetime1 = param4.field_F[var23Lifetime2];
@@ -348,7 +348,7 @@ final class ProxySocketFactory extends SocketFactory {
                 var17 = param0[11];
                 var18 = 0;
                 while (!(var18 >= param4.field_L)) {
-                  stackIn_69_0 = ~oa.field_c.length;
+                  stackIn_69_0 = ~HighscoreSubmissionAndContactSupport.field_c.length;
                   stackIn_69_1 = ~var18;
                   if (var30 != 0) {
                     break scanLoop1;
@@ -359,7 +359,7 @@ final class ProxySocketFactory extends SocketFactory {
                   var19 = param4.field_u[var18];
                   var20 = param4.field_w[var18];
                   var21Lifetime2 = param4.field_r[var18];
-                  oa.field_c[var18] = var9 * var19 - (-(var20 * var12) - var15 * var21Lifetime2) >> 16;
+                  HighscoreSubmissionAndContactSupport.field_c[var18] = var9 * var19 - (-(var20 * var12) - var15 * var21Lifetime2) >> 16;
                   FrameTimer.field_c[var18] = var21Lifetime2 * var16 + (var13 * var20 + var10 * var19) >> 16;
                   MusicPatchPcmStream.field_o[var18] = var20 * var14 + var19 * var11 + var17 * var21Lifetime2 >> 16;
                   var18++;
@@ -406,7 +406,7 @@ final class ProxySocketFactory extends SocketFactory {
         RuntimeException var4 = null;
         try {
           if (param1.field_e >= 0) {
-            AccountHandshakeAndMissionMusic.field_e.a(true, 128, (int)param1.field_c, param0, param3);
+            AccountHandshakeAndMissionMusic.field_e.drawRotatedAroundCenter(true, 128, (int)param1.field_c, param0, param3);
           }
           if (param2 > -86) {
             ProxySocketFactory.projectMeshAndQueueFaces((int[]) null, (int[]) null, 87, true, (LogoMesh) null, true, true);

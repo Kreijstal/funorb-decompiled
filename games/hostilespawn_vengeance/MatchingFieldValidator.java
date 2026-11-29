@@ -68,7 +68,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static CoverageBitmapFont a(byte[] param0, int param1) {
+    final static CoverageBitmapFont buildColorBitmapFontFromDecodedGlyphs(byte[] param0, int param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         CoverageBitmapFont stackIn_2_0 = null;

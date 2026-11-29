@@ -130,7 +130,7 @@ final class GrowableIntArray {
             param7.field_z = 4;
             if (!MusicPatchEnvelope.field_l) {
               if (RasterAndMixerState.field_g > 0) {
-                MouseInput.a(1, 46);
+                MouseInput.applyPlayerPressureEffect(1, 46);
                 if (1 != PendingByteArrayRead.field_l) {
                 }
               }

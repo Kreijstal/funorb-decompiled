@@ -44,7 +44,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
             var8.showAccountCreationConnectionFailure(-104);
             return true;
           }
-          cg.field_e = param4;
+          GameMenuInputDispatcher.field_e = param4;
           VerticalScrollbar.field_Sb = param6;
           DialogMessagePane.field_G = param3;
           DropTargetWidgetContainer.field_I = LinkTextWidgetRenderer.field_b;

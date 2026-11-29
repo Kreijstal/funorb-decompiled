@@ -55,7 +55,7 @@ final class OverlayMenuAndArchiveSetup {
           TextInputField.field_U = true;
           MenuSelectionInput.field_e = param1;
           if (MenuSelectionInput.field_e == 0) {
-            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 113, WeightedCacheEntry.field_u, PendingIntegerRecordUpdate.field_p);
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, GameMenuInputDispatcher.field_a, 113, WeightedCacheEntry.field_u, PendingIntegerRecordUpdate.field_p);
             var4 = var3_int + 3;
             FullscreenNoticeType.field_b = new int[var4];
             ByteArrayPoolSupport.field_d = new String[var4];
@@ -67,14 +67,14 @@ final class OverlayMenuAndArchiveSetup {
               ByteArrayPoolSupport.field_d[var5] = GamePacketDiagnostics.field_c[var5];
             }
             ByteArrayPoolSupport.field_d[-3 + var4] = "";
-            ByteArrayPoolSupport.field_d[var4 - 2] = lh.field_c;
+            ByteArrayPoolSupport.field_d[var4 - 2] = AchievementPagesAndMeshScratch.field_c;
             FullscreenNoticeType.field_b[var4 - 2] = 0;
             FullscreenFocusCanvas.field_k[0] = 4;
             ByteArrayPoolSupport.field_d[var4 - 1] = IsaacGenerator.field_n;
             FullscreenNoticeType.field_b[var4 - 1] = 1;
             FullscreenFocusCanvas.field_k[1] = 5;
           } else if (MenuSelectionInput.field_e == 1) {
-            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 105, WeightedCacheEntry.field_u, PendingIntegerRecordUpdate.field_p);
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, GameMenuInputDispatcher.field_a, 105, WeightedCacheEntry.field_u, PendingIntegerRecordUpdate.field_p);
             var4 = var3_int + 2;
             ByteArrayPoolSupport.field_d = new String[var4];
             FullscreenNoticeType.field_b = new int[var4];
@@ -92,9 +92,9 @@ final class OverlayMenuAndArchiveSetup {
           } else if (2 != MenuSelectionInput.field_e) {
             if (MenuSelectionInput.field_e == 3) {
               if (GamePacketDiagnostics.field_b.privilegedTasksEnabled) {
-                var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 98, WeightedCacheEntry.field_u, ClientContextException.field_e);
+                var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, GameMenuInputDispatcher.field_a, 98, WeightedCacheEntry.field_u, ClientContextException.field_e);
               } else {
-                var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 50, WeightedCacheEntry.field_u, MissionMusicFader.field_z);
+                var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, GameMenuInputDispatcher.field_a, 50, WeightedCacheEntry.field_u, MissionMusicFader.field_z);
               }
               var4 = var3_int + 2;
               ByteArrayPoolSupport.field_d = new String[var4];
@@ -111,7 +111,7 @@ final class OverlayMenuAndArchiveSetup {
               FullscreenNoticeType.field_b[-1 + var4] = 0;
               FullscreenFocusCanvas.field_k[0] = 5;
             } else if (4 == MenuSelectionInput.field_e) {
-              var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 119, WeightedCacheEntry.field_u, StatefulWidgetRenderer.field_y);
+              var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, GameMenuInputDispatcher.field_a, param0 ^ 119, WeightedCacheEntry.field_u, StatefulWidgetRenderer.field_y);
               var4 = 2 + var3_int;
               FullscreenNoticeType.field_b = new int[var4];
               ByteArrayPoolSupport.field_d = new String[var4];
@@ -130,7 +130,7 @@ final class OverlayMenuAndArchiveSetup {
               if (5 != MenuSelectionInput.field_e) {
                 throw new IllegalArgumentException();
               }
-              var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 62, WeightedCacheEntry.field_u, InteractiveWidget.field_y);
+              var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, GameMenuInputDispatcher.field_a, 62, WeightedCacheEntry.field_u, InteractiveWidget.field_y);
               var4 = 3 + var3_int;
               ByteArrayPoolSupport.field_d = new String[var4];
               FullscreenNoticeType.field_b = new int[var4];
@@ -150,7 +150,7 @@ final class OverlayMenuAndArchiveSetup {
               FullscreenFocusCanvas.field_k[1] = 5;
             }
           } else {
-            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 53, WeightedCacheEntry.field_u, AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, GameMenuInputDispatcher.field_a, 53, WeightedCacheEntry.field_u, AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {
@@ -166,7 +166,7 @@ final class OverlayMenuAndArchiveSetup {
             ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 0, EmailFormatValidator.field_o, 0, var4);
             WorldObject.field_k = new String[-1 - var4 + var3_int];
             ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 1 + var4, WorldObject.field_k, 0, -var4 + (var3_int - 1));
-            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 102, WeightedCacheEntry.field_u, AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, MeshFaceBucketsAndSoundEffects.field_d));
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, GameMenuInputDispatcher.field_a, param0 ^ 102, WeightedCacheEntry.field_u, AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, MeshFaceBucketsAndSoundEffects.field_d));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {
@@ -233,7 +233,7 @@ final class OverlayMenuAndArchiveSetup {
               }
               stackIn_81_0[stackIn_81_1] = stackIn_82_2;
             }
-            VerticalScrollbar.field_Rb = hn.correctedCurrentTimeMillis((byte) 80);
+            VerticalScrollbar.field_Rb = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
           }
           NameSuggestionsPanel.field_F.field_b = FullscreenFocusCanvas.field_k.length;
           var3_intLifetime1 = 0;
@@ -264,8 +264,8 @@ final class OverlayMenuAndArchiveSetup {
               }
             }
           }
-          RoutefindingAndMeshBuckets.field_d = -(var3_intLifetime1 >> 1) + (wk.field_c + var3_intLifetime1);
-          CredentialPayloadWriter.field_f = -(var3_intLifetime1 >> 1) + wk.field_c;
+          RoutefindingAndMeshBuckets.field_d = -(var3_intLifetime1 >> 1) + (BinarySubmissionAndPickupResources.field_c + var3_intLifetime1);
+          CredentialPayloadWriter.field_f = -(var3_intLifetime1 >> 1) + BinarySubmissionAndPickupResources.field_c;
           ArchiveIndex.field_m = (ProxyAuthenticationRequiredException.field_b + PendingServerRequest.field_l << 1) * NameSuggestionsPanel.field_F.field_b;
           for (var4Lifetime2 = 0; var4Lifetime2 < ByteArrayPoolSupport.field_d.length; var4Lifetime2++) {
             stackIn_112_0 = ArchiveIndex.field_m;
@@ -290,7 +290,7 @@ final class OverlayMenuAndArchiveSetup {
             } else {
               var7Lifetime2 = ResizableModalDialog.measureMenuTextWidth(103, true, ByteArrayPoolSupport.field_d[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + PendingServerRequest.field_l;
-              var8Lifetime1 = -(var7Lifetime2 >> 1) + wk.field_c;
+              var8Lifetime1 = -(var7Lifetime2 >> 1) + BinarySubmissionAndPickupResources.field_c;
               ActiveMissionAndAudioState.field_e[var4Lifetime3] = new int[4];
               ActiveMissionAndAudioState.field_e[var4Lifetime3][0] = -PendingScoreSubmission.field_l + var8Lifetime1;
               ActiveMissionAndAudioState.field_e[var4Lifetime3][1] = var5Lifetime3;
@@ -315,7 +315,7 @@ final class OverlayMenuAndArchiveSetup {
 
     final static void initializeArchiveServices(int param0, int param1, PlatformTaskDispatcher param2, int param3, String param4, int param5, int param6, int param7, int param8) {
         try {
-          hn.field_a = param6;
+          CorrectedClientClock.field_a = param6;
           AccountServiceResult.field_k = param2;
           AccountRequestState.field_a = param4;
           if (param8 != -1) {
@@ -324,7 +324,7 @@ final class OverlayMenuAndArchiveSetup {
           RichTextLayout.field_p = param1;
           ProxyAuthenticationRequiredException.field_c = param7;
           ByteStorage.field_a = param0;
-          ik.field_a = param3;
+          RegistrationAndIntegerParsing.field_a = param3;
           TextHotspotBounds.field_s = param5;
           EditableTextField.field_N = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           GameCanvas.field_c = new DiskCacheWorker(param2);
@@ -521,13 +521,13 @@ final class OverlayMenuAndArchiveSetup {
             if (param1.field_i == 27) {
               LogoMeshMaterial.spawnRadialEffects(30, param1.field_j, true, 48, param1.field_l, 28);
             }
-            AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(int)(Math.random() * 256.0);
-            AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param1.field_l, -28860);
-            AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
-            AlphaWidgetContainer.field_F[ib.field_c].field_h = 1;
-            AlphaWidgetContainer.field_F[ib.field_c].field_i = 12;
-            ib.field_c = ib.field_c + 1;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = (double)(int)(Math.random() * 256.0);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(param1.field_l, -28860);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 0;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 1;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = 12;
+            LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
             LogoMeshMaterial.spawnRadialEffects(-1, param1.field_j, true, 32, param1.field_l, 35);
             param1.field_i = -1;
             if (PendingByteArrayRead.field_l == 1) {

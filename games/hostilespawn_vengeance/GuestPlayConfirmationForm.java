@@ -16,7 +16,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (AxisScrollbar.field_Kb < 2) {
             return 0;
           }
-          if (nl.field_c == 0) {
+          if (MissionSelectAndCp1252Support.field_c == 0) {
             if (!ModalDialogUiState.field_c.ensureIndexLoaded(-15879)) {
               return 20;
             }
@@ -53,7 +53,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (AxisScrollbar.field_Kb < 2) {
             return 0;
           }
-          if (nl.field_c == 0) {
+          if (MissionSelectAndCp1252Support.field_c == 0) {
             if (!ModalDialogUiState.field_c.ensureIndexLoaded(-15879)) {
               return 20;
             }
@@ -212,7 +212,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (param3 != this.field_H) {
             if (this.field_G != param3) {
               if (param3 == this.field_K) {
-                MouseInput.a(-1);
+                MouseInput.openLoginWorkflow(-1);
               }
             } else {
               ResourceArchive.showAccountCreationForm(62);

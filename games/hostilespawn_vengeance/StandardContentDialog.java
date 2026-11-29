@@ -57,21 +57,21 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           ReflectionCheckRequest.field_k = false;
           Math.random();
-          cg.field_b = 0;
+          GameMenuInputDispatcher.field_b = 0;
           AccountNameAvailabilityValidator.field_o = false;
           MusicPatchPcmStream.field_l = false;
           ClientLookupTables.field_d = PasswordTextWidgetRenderer.field_A;
           TextLineMetrics.field_d = 26;
-          nl.field_d = 0;
+          MissionSelectAndCp1252Support.field_d = 0;
           DialogMessagePane.field_J = 0;
           WeightedObjectCache.field_b = 0;
           PacketBuffer.field_p = null;
-          om.field_a = false;
+          AccountNameNormalizationSupport.field_a = false;
           LabeledWidgetContainer.field_H = 0;
-          wk.field_h = false;
+          BinarySubmissionAndPickupResources.field_h = false;
           TickedSliderWidget.field_N = 0;
           HudTextAndScoreLookupSupport.setAlternateMovementKeysWithIntGuard(-123, SavedRasterState.field_q);
-          ib.a((byte) -72);
+          LoginPanelAndScoreState.hasActiveResultCountdown((byte) -72);
           MissionSelectionAndResourceAccess.field_c = param1;
           stackIn_5_0 = (FieldValidationStatus.field_c == 0) && (9 == MissionSelectionAndResourceAccess.field_c);
           boolean decompiledFrameRemainder0 = true;
@@ -106,7 +106,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 PlanetsideMissionScript.field_d[8 * var3 + (var2_int + 424)].drawOpaque(24 * var2_int, var3 * 24);
               }
             }
-            InvasionMissionScript.field_e[0].a(true, 128, 192, 36, 36);
+            InvasionMissionScript.field_e[0].drawRotatedAroundCenter(true, 128, 192, 36, 36);
             TormentMissionScript.field_n.setAsRasterTarget((byte) 125);
           } else {
             if (MissionSelectionAndResourceAccess.field_c == OverlayMenuAndArchiveSetup.field_d ||
@@ -131,7 +131,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                   PlanetsideMissionScript.field_d[var3 * 8 + var2_int + 139].drawOpaque(var2_int * 24, 24 * var3);
                 }
               }
-              InvasionMissionScript.field_e[0].a(true, 128, 192, 36, 36);
+              InvasionMissionScript.field_e[0].drawRotatedAroundCenter(true, 128, 192, 36, 36);
               TormentMissionScript.field_n.setAsRasterTarget((byte) 127);
             } else {
               FullscreenNoticeType.field_d = 50;
@@ -157,7 +157,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             ModalDialog.field_L = -1;
           }
           AccountValidationError.field_a = 0;
-          ib.field_c = 0;
+          LoginPanelAndScoreState.field_c = 0;
           DualLinkNode.field_o = 0;
           for (var2_intLifetime1 = 0; 3000 > var2_intLifetime1; var2_intLifetime1++) {
             TextHotspotBounds.field_m[var2_intLifetime1] = null;
@@ -193,7 +193,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           TormentMissionScript.field_n.setAsRasterTarget((byte) -111);
           MenuWidget.field_D = 0;
-          if (!om.field_b) {
+          if (!AccountNameNormalizationSupport.field_b) {
             if (FieldValidationStatus.field_c == 0 &&
               MissionSelectionAndResourceAccess.field_c == 9) {
               MenuWidget.field_D = 7500;
@@ -206,7 +206,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           } else {
             MenuWidget.field_D = 100 * AccountConnectionPhase.field_a[FieldValidationStatus.field_c][MissionSelectionAndResourceAccess.field_c] + 1500;
           }
-          if (om.field_b &&
+          if (AccountNameNormalizationSupport.field_b &&
             0 == FieldValidationStatus.field_c) {
             if (MissionSelectionAndResourceAccess.field_c == 3) {
               DestructibleTileSupport.field_b[AccountValidationError.field_a].field_c = 0.0;
@@ -363,7 +363,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           RichTextLayout.field_s.fadeToDefaultPreset(500, 8000);
           DestructibleTileSupport.field_f = true;
-          if (!om.field_b) {
+          if (!AccountNameNormalizationSupport.field_b) {
             if (VolumeRampingMidiPcmStream.field_ab.matchesMission(FieldValidationStatus.field_c, -28, MissionSelectionAndResourceAccess.field_c)) {
               VolumeRampingMidiPcmStream.field_ab.restoreCheckpoint(64);
             } else {

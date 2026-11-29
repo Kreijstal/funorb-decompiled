@@ -21,7 +21,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (this == RegistrationAgreementPane.field_E &&
             !SecondaryNodeDequeIterator.field_c) {
-            MusicPatch.field_n = hn.correctedCurrentTimeMillis((byte) 80);
+            MusicPatch.field_n = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
             InvasionMissionScript.sleepMillis(5000L, (byte) -49);
             WeightedCacheEntry.field_t = null;
             this.shutdownApplet(0, false);
@@ -90,7 +90,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ReflectionCheckPacketReader.field_i = true;
           RoutefindingAndMeshBuckets.field_a = true;
           SocketArchiveNetworkClient.field_s = false;
-          StartupLogoMeshRenderer.field_c = hn.correctedCurrentTimeMillis((byte) 80);
+          StartupLogoMeshRenderer.field_c = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
           if (param0 >= -35) {
             field_h = (java.awt.Canvas) null;
           }
@@ -137,7 +137,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (this == RegistrationAgreementPane.field_E &&
             !SecondaryNodeDequeIterator.field_c) {
-            MusicPatch.field_n = hn.correctedCurrentTimeMillis((byte) 80) + 4000L;
+            MusicPatch.field_n = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80) + 4000L;
             return;
           }
           return;
@@ -160,7 +160,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param0 > -8) {
             field_c = (String) null;
           }
-          var2_long = hn.correctedCurrentTimeMillis((byte) 80);
+          var2_long = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
           var4 = FieldValidationStatus.field_d[VerticalScrollbar.field_Lb];
           FieldValidationStatus.field_d[VerticalScrollbar.field_Lb] = var2_long;
           VerticalScrollbar.field_Lb = 1 + VerticalScrollbar.field_Lb & 31;
@@ -205,7 +205,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           synchronized (var1) {
             ArchiveSourceManager.field_o = ArchiveSourceManager.field_o + 1;
             EditableTextField.field_L = AccountRegistrationPanel.field_I;
-            MousePositionAndCp1252Input.field_c = lc.field_d;
+            MousePositionAndCp1252Input.field_c = PowerLinkedEntitySupport.field_d;
             CachedArchiveSource.field_m = ScoreLookupAndRoutefindingState.field_b;
             SectorCacheStore.field_d = IntHashTable.field_e;
             IntHashTable.field_e = param0;
@@ -213,7 +213,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             HudTextAndScoreLookupSupport.field_a = LabeledCheckboxRenderer.field_o;
             HuffmanDecoder.field_b = LockdownMissionScript.field_l;
             StartupLogoAndProgressDisplay.field_d = 0;
-            ProxySocketFactory.field_m = cg.field_d;
+            ProxySocketFactory.field_m = GameMenuInputDispatcher.field_d;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -611,13 +611,13 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = hn.correctedCurrentTimeMillis((byte) 80);
-          var4 = ProxySocketFactory.field_e[oa.field_f];
-          ProxySocketFactory.field_e[oa.field_f] = var2_long;
+          var2_long = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
+          var4 = ProxySocketFactory.field_e[HighscoreSubmissionAndContactSupport.field_f];
+          ProxySocketFactory.field_e[HighscoreSubmissionAndContactSupport.field_f] = var2_long;
           if (0L != var4 &&
             var4 >= var2_long) {
           }
-          oa.field_f = 31 & 1 + oa.field_f;
+          HighscoreSubmissionAndContactSupport.field_f = 31 & 1 + HighscoreSubmissionAndContactSupport.field_f;
           var6 = this;
           synchronized (var6) {
             PcmResampler.field_a = ReflectionCheckPacketReader.field_i;
@@ -786,7 +786,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (MusicPatch.field_n != 0L) {
-                    stackIn_102_0 = compareLongs(hn.correctedCurrentTimeMillis((byte) 80), MusicPatch.field_n);
+                    stackIn_102_0 = compareLongs(CorrectedClientClock.correctedCurrentTimeMillis((byte) 80), MusicPatch.field_n);
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_102_0 >= 0)) {
@@ -922,7 +922,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !SecondaryNodeDequeIterator.field_c) {
             RoutefindingAndMeshBuckets.field_a = true;
             if (DelayedPacket.field_i &&
-              hn.correctedCurrentTimeMillis((byte) 80) - StartupLogoMeshRenderer.field_c > 1000L) {
+              CorrectedClientClock.correctedCurrentTimeMillis((byte) 80) - StartupLogoMeshRenderer.field_c > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (var2.width < WidgetStyleLayer.field_m) {

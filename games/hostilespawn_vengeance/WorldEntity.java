@@ -122,7 +122,7 @@ class WorldEntity extends WorldObject {
         var9 = HostileSpawn.field_I ? 1 : 0;
         try {
           this.field_i = param3;
-          this.field_C = l.a(-28, this.field_i);
+          this.field_C = Base37AccountNames.a(-28, this.field_i);
           this.field_j.copyCoordinatesFrom((byte) 46, param5);
           this.field_l.setCoordinates(0.0, 0.0, 1);
           this.field_G = 0;
@@ -1106,7 +1106,7 @@ class WorldEntity extends WorldObject {
             }
           } else {
             this.field_E = (int)(4.0 * (Math.random() * 24.0)) + 168;
-            if (om.field_b) {
+            if (AccountNameNormalizationSupport.field_b) {
               this.field_E = this.field_E + 48;
             }
           }
@@ -1127,7 +1127,7 @@ class WorldEntity extends WorldObject {
               }
             }
           }
-          if (om.field_b) {
+          if (AccountNameNormalizationSupport.field_b) {
             var8Lifetime1 = this.field_i;
             if (var8Lifetime1 != 19) {
               if (!((var8Lifetime1 != 225) &&
@@ -1362,11 +1362,11 @@ class WorldEntity extends WorldObject {
     }
 
     final void onEntityDestroyed(byte param0) {
-        if (nl.field_d < 100 && (this.field_i == 24 ||
+        if (MissionSelectAndCp1252Support.field_d < 100 && (this.field_i == 24 ||
           this.field_i == 4 ||
           this.field_i == 25)) {
-          wk.field_h = true;
-          nl.field_d = 100;
+          BinarySubmissionAndPickupResources.field_h = true;
+          MissionSelectAndCp1252Support.field_d = 100;
         }
         if (param0 != -49) {
           this.canTakeDamageFrom(-93, -36);

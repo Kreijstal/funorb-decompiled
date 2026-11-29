@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class l {
+final class Base37AccountNames {
     static int[] field_c;
     static int field_a;
     static String field_b;

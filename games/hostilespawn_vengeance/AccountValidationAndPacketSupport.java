@@ -250,7 +250,7 @@ final class AccountValidationAndPacketSupport {
             param3.field_e = 1;
             var9_int = 16;
             for (var10 = 0; var10 < var9_int; var10++) {
-              var13 = AlphaWidgetContainer.field_F[ib.field_c];
+              var13 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c];
               var13.field_c = Math.random() * 256.0;
               if (!(var13.field_c < 0.0)) {
                 if (256.0 <= var13.field_c) {
@@ -264,7 +264,7 @@ final class AccountValidationAndPacketSupport {
               var13.field_h = 0;
               var13.field_i = 37;
               var13.field_e = 0;
-              ib.field_c = ib.field_c + 1;
+              LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
             }
           } else {
             param3.field_l.offsetAlongHeading(6, (byte) 94, param3.field_c);
@@ -278,7 +278,7 @@ final class AccountValidationAndPacketSupport {
             if (param3.field_i != 14) {
               var9_intLifetime1 = 16;
               for (var10Lifetime1 = 0; var9_intLifetime1 > var10Lifetime1; var10Lifetime1++) {
-                var14 = AlphaWidgetContainer.field_F[ib.field_c];
+                var14 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c];
                 var14.field_c = 256.0 * Math.random();
                 if (!(0.0 > var14.field_c)) {
                   if (var14.field_c >= 256.0) {
@@ -289,7 +289,7 @@ final class AccountValidationAndPacketSupport {
                 }
                 var14.field_j.copyCoordinatesFrom((byte) 46, param3.field_j);
                 var14.field_l.copyFrom(param3.field_l, -28860);
-                ib.field_c = ib.field_c + 1;
+                LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                 var14.field_i = 37;
                 var14.field_e = 0;
                 var14.field_h = 0;

@@ -24,7 +24,7 @@ class AudioPresetFader {
         if (param0 != -24) {
           return;
         }
-        long var2 = hn.correctedCurrentTimeMillis((byte) 80);
+        long var2 = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
         double var4 = this.field_i * (double)(-this.field_c + var2);
         this.field_c = var2;
         if (0.0 == var4) {
@@ -103,7 +103,7 @@ class AudioPresetFader {
         if (param0 < 84) {
           return;
         }
-        l.field_d = -1;
+        Base37AccountNames.field_d = -1;
         HostileRevenantMissionScript.field_l = 0;
     }
 

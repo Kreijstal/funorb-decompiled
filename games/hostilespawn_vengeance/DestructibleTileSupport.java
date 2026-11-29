@@ -73,7 +73,7 @@ final class DestructibleTileSupport {
             AccountSessionSnapshot.field_a.field_f[param1] = 1;
           }
           if (148 == AccountSessionSnapshot.field_a.field_y[param1]) {
-            mf.a(!param0, 4);
+            AccountNameAndAchievementSupport.awardMissionAchievement(!param0, 4);
           }
           if (!param0) {
             return;

@@ -193,7 +193,7 @@ final class AsyncUrlDownload implements Runnable {
         LogoMeshMaterial.field_f = new String[34];
         LogoMeshMaterial.field_f[4] = GzipDecompressor.field_e;
         LogoMeshMaterial.field_f[16] = AudioPresetFader.field_d;
-        LogoMeshMaterial.field_f[1] = hn.field_d;
+        LogoMeshMaterial.field_f[1] = CorrectedClientClock.field_d;
         LogoMeshMaterial.field_f[14] = NightmareMissionScript.field_E;
         LogoMeshMaterial.field_f[12] = WidgetTheme.field_q;
         LogoMeshMaterial.field_f[0] = NanoFrameTimer.field_l;
@@ -265,14 +265,14 @@ final class AsyncUrlDownload implements Runnable {
           var4_int = 0;
           var5 = 0;
           while (0 == param1.field_e) {
-            AlphaWidgetContainer.field_F[ib.field_c].field_c = 256.0 * Math.random();
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = 256.0 * Math.random();
             var4_int++;
-            AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param1.field_l, -28860);
-            AlphaWidgetContainer.field_F[ib.field_c].field_e = -var4_int;
-            AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
-            AlphaWidgetContainer.field_F[ib.field_c].field_i = 6;
-            ib.field_c = ib.field_c + 1;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(param1.field_l, -28860);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = -var4_int;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 0;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = 6;
+            LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
             param1.field_l.offsetAlongHeading(5, (byte) 94, param1.field_c);
             param1.normalizeGridCoordinates(8573);
             param2[param0] = 0;
@@ -294,7 +294,7 @@ final class AsyncUrlDownload implements Runnable {
                 var11 > var8Lifetime1 &&
                 var9.field_I > 0 && (var10 < 12 ||
                 var10 >= 18)) {
-                AlphaWidgetContainer.field_F[ib.field_c - 1].field_i = 1;
+                AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c - 1].field_i = 1;
                 stackIn_28_0 = (var9.field_I <= 0) ? 0 : 1;
                 var12 = stackIn_28_0;
                 if (var9.canTakeDamageFrom(param1.field_i, -101)) {
@@ -333,7 +333,7 @@ final class AsyncUrlDownload implements Runnable {
                   }
                 }
                 var9.field_F = 255;
-                AlphaWidgetContainer.field_F[-1 + ib.field_c].field_e = 1;
+                AlphaWidgetContainer.field_F[-1 + LoginPanelAndScoreState.field_c].field_e = 1;
                 if (var9.field_I <= 0) {
                   var9.field_I = 0;
                   if (var9.field_b &&
@@ -349,7 +349,7 @@ final class AsyncUrlDownload implements Runnable {
                       LinkTextWidgetRenderer.unlockAchievement(245, (byte) -6, 10);
                     }
                   }
-                  AlphaWidgetContainer.field_F[-1 + ib.field_c].field_i = 3;
+                  AlphaWidgetContainer.field_F[-1 + LoginPanelAndScoreState.field_c].field_i = 3;
                 }
                 LabeledWidgetContainer.a(var9, -29966);
               }

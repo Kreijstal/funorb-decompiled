@@ -42,7 +42,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           boolean decompiledFrameRemainder0 = true;
           this.field_bb = param0;
-          if (this.field_ab != oa.field_k) {
+          if (this.field_ab != HighscoreSubmissionAndContactSupport.field_k) {
             if (this.field_ab != WhirlpoolHasher.field_j) {
               this.field_ab = WhirlpoolHasher.field_j;
               this.field_gb = 0;
@@ -85,23 +85,23 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           IOException var2_ref = null;
           int stackIn_11_0 = 0;
           Throwable decompiledCaughtException = null;
-          if (null == oa.field_l) {
-            oa.field_l = PendingByteArrayRead.field_k.requestDirectSocket(StartupLogoMeshRenderer.field_d, 101, DualLinkNodeHashTable.field_c);
+          if (null == HighscoreSubmissionAndContactSupport.field_l) {
+            HighscoreSubmissionAndContactSupport.field_l = PendingByteArrayRead.field_k.requestDirectSocket(StartupLogoMeshRenderer.field_d, 101, DualLinkNodeHashTable.field_c);
           }
           if (param1 < 87) {
             return true;
           }
-          if (oa.field_l.status == 0) {
+          if (HighscoreSubmissionAndContactSupport.field_l.status == 0) {
             return false;
           }
-          dupTemp$1 = hn.correctedCurrentTimeMillis((byte) 80);
+          dupTemp$1 = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
           GamePacketDiagnostics.field_h = dupTemp$1;
           MissionMusicAndPacketState.field_c = dupTemp$1;
-          if (oa.field_l.status != 1) {
+          if (HighscoreSubmissionAndContactSupport.field_l.status != 1) {
             HuffmanDecoder.field_a = ArchiveSourceManager.field_c;
           } else {
             try {
-              UiWidget.field_t = new BufferedSocket((java.net.Socket) (oa.field_l.result), PendingByteArrayRead.field_k);
+              UiWidget.field_t = new BufferedSocket((java.net.Socket) (HighscoreSubmissionAndContactSupport.field_l.result), PendingByteArrayRead.field_k);
               AccountRequestIdentifier.field_b.field_i = 0;
               var2 = AsyncUrlDownload.field_g;
               stackIn_11_0 = (param0) ? -2 : -1;
@@ -117,15 +117,15 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               var2_ref = (IOException) (Object) decompiledCaughtException;
               HuffmanDecoder.field_a = ArchiveSourceManager.field_c;
               if (!HostileSpawn.field_I) {
-                oa.field_l = null;
+                HighscoreSubmissionAndContactSupport.field_l = null;
                 return true;
               }
               HuffmanDecoder.field_a = ArchiveSourceManager.field_c;
-              oa.field_l = null;
+              HighscoreSubmissionAndContactSupport.field_l = null;
               return true;
             }
           }
-          oa.field_l = null;
+          HighscoreSubmissionAndContactSupport.field_l = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -185,7 +185,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             return super.advanceDialogAnimation(65393);
           }
-          this.field_ab = oa.field_k;
+          this.field_ab = HighscoreSubmissionAndContactSupport.field_k;
           this.resizeDialog(this.field_eb, 12 + this.field_bb.field_s, 121, this.field_bb.field_x + this.field_cb + 12);
           this.field_gb = 0;
           this.field_fb.field_D = 0;
@@ -243,7 +243,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.field_ab = null;
           return super.advanceDialogAnimation(65393);
         }
-        this.field_ab = oa.field_k;
+        this.field_ab = HighscoreSubmissionAndContactSupport.field_k;
         this.resizeDialog(this.field_eb, 12 + this.field_bb.field_s, 121, this.field_bb.field_x + this.field_cb + 12);
         this.field_gb = 0;
         this.field_fb.field_D = 0;

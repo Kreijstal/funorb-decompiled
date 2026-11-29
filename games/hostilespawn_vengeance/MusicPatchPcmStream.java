@@ -245,11 +245,11 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("idlemessage20min", 24);
                 if (null != var2) {
-                  vf.field_G = PcmResampler.decodeCp1252Bytes(122, var2);
+                  CheckboxWidget.field_G = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("error_js5crc", 24);
                 if (null != var2) {
-                  oh.field_b = PcmResampler.decodeCp1252Bytes(122, var2);
+                  ArchiveChecksumErrorResources.field_b = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("error_js5io", 24);
                 if (null != var2) {
@@ -864,7 +864,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("loading", 24);
                 if (var2 != null) {
-                  l.field_e = PcmResampler.decodeCp1252Bytes(125, var2);
+                  Base37AccountNames.field_e = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("offline", 24);
                 if (var2 != null) {
@@ -1646,7 +1646,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_more_suggestions", 24);
                 if (null != var2) {
-                  oa.field_h = PcmResampler.decodeCp1252Bytes(122, var2);
+                  HighscoreSubmissionAndContactSupport.field_h = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_select_alternative", 24);
                 if (null != var2) {
@@ -1774,7 +1774,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_username_unavailable", 24);
                 if (var2 != null) {
-                  om.field_f = PcmResampler.decodeCp1252Bytes(126, var2);
+                  AccountNameNormalizationSupport.field_f = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_username_available", 24);
                 if (null != var2) {
@@ -1786,7 +1786,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_alert_namechars", 24);
                 if (var2 != null) {
-                  wk.field_e = PcmResampler.decodeCp1252Bytes(125, var2);
+                  BinarySubmissionAndPickupResources.field_e = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_alert_nameleadingspace", 24);
                 if (null != var2) {
@@ -1850,7 +1850,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_passwordvalid", 24);
                 if (null != var2) {
-                  l.field_b = PcmResampler.decodeCp1252Bytes(123, var2);
+                  Base37AccountNames.field_b = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_emailvalid", 24);
                 if (var2 != null) {
@@ -1858,7 +1858,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_account_success", 24);
                 if (null != var2) {
-                  vf.field_J = PcmResampler.decodeCp1252Bytes(127, var2);
+                  CheckboxWidget.field_J = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("invalid_name", 24);
                 if (var2 != null) {
@@ -1966,7 +1966,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("waitingfor_soundeffects", 24);
                 if (var2 != null) {
-                  hn.field_c = PcmResampler.decodeCp1252Bytes(123, var2);
+                  CorrectedClientClock.field_c = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("waitingfor_music", 24);
                 if (var2 != null) {
@@ -2182,7 +2182,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("resumegame", 24);
                 if (null != var2) {
-                  hn.field_d = PcmResampler.decodeCp1252Bytes(123, var2);
+                  CorrectedClientClock.field_d = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("resumetutorial", 24);
                 if (var2 != null) {
@@ -2876,7 +2876,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("fs_button_members", 24);
                 if (null != var2) {
-                  lh.field_c = PcmResampler.decodeCp1252Bytes(124, var2);
+                  AchievementPagesAndMeshScratch.field_c = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("fs_unavailable", 24);
                 if (null != var2) {
@@ -2964,11 +2964,11 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("rating_mode_name,0", 24);
                 if (null != var2) {
-                  ib.field_b[0] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  LoginPanelAndScoreState.field_b[0] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("rating_mode_name,1", 24);
                 if (null != var2) {
-                  ib.field_b[1] = PcmResampler.decodeCp1252Bytes(122, var2);
+                  LoginPanelAndScoreState.field_b[1] = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("rating_mode_long_name,0", 24);
                 if (null != var2) {

@@ -75,18 +75,18 @@ final class MissionMusicFader extends AudioPresetFader {
             -24 < var12 &&
             var12 < 24) {
             param4.field_F = param4.field_F - 1;
-            AlphaWidgetContainer.field_F[ib.field_c].field_c = 256.0 * Math.random();
-            AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param4.field_l, -28860);
-            AlphaWidgetContainer.field_F[ib.field_c].field_e = 1;
-            AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
-            AlphaWidgetContainer.field_F[ib.field_c].field_i = 1;
-            dupTemp$0 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = 256.0 * Math.random();
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(param4.field_l, -28860);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 1;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 0;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = 1;
+            dupTemp$0 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l;
             dupTemp$0.field_f = dupTemp$0.field_f + 0.5;
-            dupTemp$1 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
+            dupTemp$1 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l;
             dupTemp$1.field_a = dupTemp$1.field_a + 0.5;
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading((int)(Math.random() * 10.0), (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
-            ib.field_c = ib.field_c + 1;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.offsetAlongHeading((int)(Math.random() * 10.0), (byte) 94, AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c);
+            LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
           }
           if ((7 & TickCounterAndSoundEffects.field_c) == 0 &&
             PendingByteArrayRead.field_l == 1) {
@@ -145,7 +145,7 @@ final class MissionMusicFader extends AudioPresetFader {
             24 > var8) {
             param1.field_z = 4;
             param1.field_F = 255;
-            MouseInput.a(1, 76);
+            MouseInput.applyPlayerPressureEffect(1, 76);
             LabeledWidgetContainer.a(param1, -29966);
           }
           param0.field_e = param0.field_e + 2;

@@ -77,7 +77,7 @@ final class MusicPatchEnvelope {
           }
           else {
             if (param1.field_n &&
-              0 < nl.field_d) {
+              0 < MissionSelectAndCp1252Support.field_d) {
               if (ValidationStatusWidget.field_Q < 160) {
                 ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
                 FullscreenStatusDialog.playSoundSampleVariant(3 * EncodedNameCredentials.field_i / 2, (byte) 69, 41, MeshFaceBucketsAndSoundEffects.field_c, 6);
@@ -166,7 +166,7 @@ final class MusicPatchEnvelope {
           if (var3_int > 12) {
             return false;
           }
-          var4 = mf.a(false, param2);
+          var4 = AccountNameAndAchievementSupport.normalizeAccountName(false, param2);
           if (var4 != null &&
             var4.length() >= 1) {
             if (!IntHashTable.isAccountNameSeparator((byte) -109, var4.charAt(0)) &&

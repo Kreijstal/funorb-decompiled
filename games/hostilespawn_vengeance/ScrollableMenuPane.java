@@ -22,7 +22,7 @@ final class ScrollableMenuPane extends MenuWidget {
         if (param0 <= 120) {
           return -96;
         }
-        RichTextLayout.field_p = hn.field_a;
+        RichTextLayout.field_p = CorrectedClientClock.field_a;
         if (param1 == 51) {
           EditableTextField.field_N.field_e = 2;
         } else {
@@ -32,7 +32,7 @@ final class ScrollableMenuPane extends MenuWidget {
             EditableTextField.field_N.field_e = 5;
           }
         }
-        hn.field_a = var2;
+        CorrectedClientClock.field_a = var2;
         EditableTextField.field_N.field_k = EditableTextField.field_N.field_k + 1;
         if (2 <= EditableTextField.field_N.field_k &&
           param1 == 51) {
@@ -183,7 +183,7 @@ final class ScrollableMenuPane extends MenuWidget {
           var5_int = param0.getGroupIdByName((byte) -2, param4);
           var6 = -53 / ((param1 + 52) / 49);
           var7 = param0.getFileIdByName(var5_int, param2, -1);
-          stackIn_1_0 = RichTextWidget.a(param3, 7844, var7, param0, var5_int);
+          stackIn_1_0 = RichTextWidget.loadColorBitmapFontById(param3, 7844, var7, param0, var5_int);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

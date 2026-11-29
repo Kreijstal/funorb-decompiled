@@ -113,7 +113,7 @@ final class HudTextAndScoreLookupSupport {
     final static PendingAchievementScoreLookup queueScoreLookup(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6, int param7) {
         PendingAchievementScoreLookup var8 = new PendingAchievementScoreLookup(param7, param5, param6, param0, param4, param1);
         SocketArchiveNetworkClient.field_x.addLast(var8, 119);
-        MouseInput.a(param3, 2, var8);
+        MouseInput.writeAchievementScoreLookup(param3, 2, var8);
         if (!param2) {
           field_d = (byte[]) null;
         }

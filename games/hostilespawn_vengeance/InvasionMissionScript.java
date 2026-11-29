@@ -147,7 +147,7 @@ final class InvasionMissionScript extends MissionScript {
           return PlanetsideMissionScript.field_n;
         }
         if (var2 == 16) {
-          return cg.field_c;
+          return GameMenuInputDispatcher.field_c;
         }
         return NameSuggestionsPanel.field_L;
     }

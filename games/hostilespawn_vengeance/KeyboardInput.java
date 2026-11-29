@@ -98,11 +98,11 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               }
             }
             if (var2_int >= 0) {
-              var3 = 127 & 1 + oa.field_a;
+              var3 = 127 & 1 + HighscoreSubmissionAndContactSupport.field_a;
               if (var3 != BoundedRandomAccessFile.field_e) {
-                ScoreLookupAndRoutefindingState.field_a[oa.field_a] = var2_int;
-                ProgressDialog.field_db[oa.field_a] = (char)0;
-                oa.field_a = var3;
+                ScoreLookupAndRoutefindingState.field_a[HighscoreSubmissionAndContactSupport.field_a] = var2_int;
+                ProgressDialog.field_db[HighscoreSubmissionAndContactSupport.field_a] = (char)0;
+                HighscoreSubmissionAndContactSupport.field_a = var3;
               }
             }
             var3Lifetime1 = param0.getModifiers();
@@ -146,11 +146,11 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             if (var2_int != 0 &&
               65535 != var2_int &&
               MousePositionAndCp1252Input.isSupportedCp1252KeyCharacter(false, (char) var2_int)) {
-              var3 = 1 + oa.field_a & 127;
+              var3 = 1 + HighscoreSubmissionAndContactSupport.field_a & 127;
               if (BoundedRandomAccessFile.field_e != var3) {
-                ScoreLookupAndRoutefindingState.field_a[oa.field_a] = -1;
-                ProgressDialog.field_db[oa.field_a] = (char)var2_int;
-                oa.field_a = var3;
+                ScoreLookupAndRoutefindingState.field_a[HighscoreSubmissionAndContactSupport.field_a] = -1;
+                ProgressDialog.field_db[HighscoreSubmissionAndContactSupport.field_a] = (char)var2_int;
+                HighscoreSubmissionAndContactSupport.field_a = var3;
               }
             }
           }
@@ -174,7 +174,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var1_intLifetime1;
         var2 = HostileSpawn.field_I ? 1 : 0;
         try {
-          ModalDialogUiState.field_e.processPointerInput(PendingIntegerArrayRequest.field_n, 8799, true, mf.field_b);
+          ModalDialogUiState.field_e.processPointerInput(PendingIntegerArrayRequest.field_n, 8799, true, AccountNameAndAchievementSupport.field_b);
           ModalDialogUiState.field_e.advanceDialogs((byte) 114);
           while (AlphaWidgetContainer.pollKeyboardEvent((byte) -79)) {
             ModalDialogUiState.field_e.processKeyInput(InfestStationMissionScript.field_e, SpriteBase.field_e, 80);
@@ -255,11 +255,11 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
     final static void setTooltipAnchor(int param0, int param1, int param2) {
         if (param0 > -98) {
           field_e = (String) null;
-          hn.field_b = param1;
+          CorrectedClientClock.field_b = param1;
           MissionMapEditor.field_s = param2;
           return;
         }
-        hn.field_b = param1;
+        CorrectedClientClock.field_b = param1;
         MissionMapEditor.field_s = param2;
     }
 

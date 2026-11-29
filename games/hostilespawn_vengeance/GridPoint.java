@@ -110,14 +110,14 @@ final class GridPoint {
             if (var3_int != 0) {
               var1.readString(32);
             }
-            var5 = oa.findPrimaryContactByName((byte) 117, var4_ref_String);
+            var5 = HighscoreSubmissionAndContactSupport.findPrimaryContactByName((byte) 117, var4_ref_String);
             var6 = var1.readString(32);
-            var7 = mf.a(false, (CharSequence) ((Object) var4_ref_String));
+            var7 = AccountNameAndAchievementSupport.normalizeAccountName(false, (CharSequence) ((Object) var4_ref_String));
             if (null == var7) {
               var7 = var4_ref_String;
             }
             if (null == var5) {
-              var5 = oa.findPrimaryContactByName((byte) 90, var6);
+              var5 = HighscoreSubmissionAndContactSupport.findPrimaryContactByName((byte) 90, var6);
               if (null != var5) {
                 AccountNameAvailabilityValidator.field_t.put((long)var7.hashCode(), var5, 320);
               }
@@ -172,12 +172,12 @@ final class GridPoint {
           if (var6_ref == null) {
             var6_ref = AxisScrollbar.findSecondaryContactByName(var5_ref, (byte) -120);
             if (var6_ref != null) {
-              SecondaryNodeDequeIterator.field_g.put((long)mf.a(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
+              SecondaryNodeDequeIterator.field_g.put((long)AccountNameAndAchievementSupport.normalizeAccountName(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
             }
           }
           if (null == var6_ref) {
             var6_ref = new ContactListEntry();
-            SecondaryNodeDequeIterator.field_g.put((long)mf.a(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
+            SecondaryNodeDequeIterator.field_g.put((long)AccountNameAndAchievementSupport.normalizeAccountName(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
             fieldTemp$1 = HuffmanDecoder.field_d;
             HuffmanDecoder.field_d = HuffmanDecoder.field_d + 1;
             var6_ref.field_Gb = fieldTemp$1;

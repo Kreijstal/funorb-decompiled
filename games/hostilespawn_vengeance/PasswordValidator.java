@@ -54,7 +54,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_16_0;
           }
           if (0 >= var7.length()) {
-            stackIn_19_0 = l.field_b;
+            stackIn_19_0 = Base37AccountNames.field_b;
             return stackIn_19_0;
           }
           if (ClientContextException.containsTextOrReverse(var6, true, var7)) {

@@ -25,8 +25,8 @@ final class AccountServiceResult {
           if (param0 != -112) {
             return;
           }
-          if (ik.field_d != null) {
-            ik.field_d.field_J.setNameSuggestions(param1, (byte) -118);
+          if (RegistrationAndIntegerParsing.field_d != null) {
+            RegistrationAndIntegerParsing.field_d.field_J.setNameSuggestions(param1, (byte) -118);
           }
           if (null == RegistrationAgreementPane.field_M) {
             return;
@@ -92,13 +92,13 @@ final class AccountServiceResult {
             ArchiveNetworkClient.d((byte) 90)) {
             RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i / 2);
           }
-          AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(int)(Math.random() * 256.0);
-          AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
-          AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param1.field_l, -28860);
-          AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
-          AlphaWidgetContainer.field_F[ib.field_c].field_h = 1;
-          AlphaWidgetContainer.field_F[ib.field_c].field_i = 12;
-          ib.field_c = ib.field_c + 1;
+          AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = (double)(int)(Math.random() * 256.0);
+          AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
+          AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(param1.field_l, -28860);
+          AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 0;
+          AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 1;
+          AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = 12;
+          LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
           CredentialPayloadWriter.applyNearbyPlayerKnockback((byte) 64, param1);
           LogoMeshMaterial.spawnRadialEffects(-1, param1.field_j, true, param0, param1.field_l, 31);
           param1.field_i = -1;

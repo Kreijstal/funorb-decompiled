@@ -231,7 +231,7 @@ final class CursorNodeHashTable {
                 ((WorldEntity) (var15)).field_I = 0;
               }
               if (((WorldEntity) (var15)).field_i == 0) {
-                MouseInput.a(25, 60);
+                MouseInput.applyPlayerPressureEffect(25, 60);
               }
               ((WorldEntity) (var15)).field_F = 255;
               param3.field_e = 1;

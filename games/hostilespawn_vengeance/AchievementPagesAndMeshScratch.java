@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lh {
+final class AchievementPagesAndMeshScratch {
     static int[] field_d;
     static int field_a;
     static int[][] field_b;

@@ -236,9 +236,9 @@ final class ViewportSizingController {
               var12 = var10.field_i;
               if (var12 == 0) {
                 LogoMesh.clearIntArray(var14.field_D, false);
-                TileLightingAndSpriteDecoding.field_g[var10.field_h + 1].a(true, 128, (int)var10.field_c, param1, param4);
+                TileLightingAndSpriteDecoding.field_g[var10.field_h + 1].drawRotatedAroundCenter(true, 128, (int)var10.field_c, param1, param4);
                 var14.bindAsRenderTarget();
-                TileLightingAndSpriteDecoding.field_g[1 + var10.field_h].a(true, 128, (int)var10.field_c, 32, 32);
+                TileLightingAndSpriteDecoding.field_g[1 + var10.field_h].drawRotatedAroundCenter(true, 128, (int)var10.field_c, 32, 32);
                 TormentMissionScript.field_n.setAsRasterTarget((byte) 117);
                 for (var12 = 0; var14.field_D.length > var12; var12++) {
                   if (var14.field_D[var12] != 0) {
@@ -260,16 +260,16 @@ final class ViewportSizingController {
                     LogoMesh.field_I = LabeledCheckboxRenderer.field_s[0];
                   }
                   SpriteBase.field_d = 8 + param4;
-                  lh.field_a = param1;
+                  AchievementPagesAndMeshScratch.field_a = param1;
                 }
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (var12 == 1) {
                   LogoMesh.clearIntArray(var14.field_D, false);
-                  OverlayMenuAndArchiveSetup.field_a[var10.field_h].a(true, 128, (int)var10.field_c, param1, param4);
+                  OverlayMenuAndArchiveSetup.field_a[var10.field_h].drawRotatedAroundCenter(true, 128, (int)var10.field_c, param1, param4);
                   var14.bindAsRenderTarget();
-                  OverlayMenuAndArchiveSetup.field_a[var10.field_h].a(true, 128, (int)var10.field_c, 32, 32);
+                  OverlayMenuAndArchiveSetup.field_a[var10.field_h].drawRotatedAroundCenter(true, 128, (int)var10.field_c, 32, 32);
                   TormentMissionScript.field_n.setAsRasterTarget((byte) 110);
                   for (var12 = 0; var14.field_D.length > var12; var12++) {
                     if (var14.field_D[var12] != 0) {
@@ -285,7 +285,7 @@ final class ViewportSizingController {
                     (!(MousePositionAndCp1252Input.field_c > param1 + 24)) &&
                     (!(CachedArchiveSource.field_m > 24 + param4))) {
                     LogoMesh.field_I = NanoFrameTimer.field_n[var10.field_h];
-                    lh.field_a = param1;
+                    AchievementPagesAndMeshScratch.field_a = param1;
                     SpriteBase.field_d = param4 + 8;
                   }
                   decompiledFrameRemainder0 = false;
@@ -293,9 +293,9 @@ final class ViewportSizingController {
                 else {
                   if (var12 == 2) {
                     LogoMesh.clearIntArray(var14.field_D, false);
-                    wk.field_b[var10.field_h].a(true, 128, (int)var10.field_c, param1, param4);
+                    BinarySubmissionAndPickupResources.field_b[var10.field_h].drawRotatedAroundCenter(true, 128, (int)var10.field_c, param1, param4);
                     var14.bindAsRenderTarget();
-                    wk.field_b[var10.field_h].a(true, 128, (int)var10.field_c, 32, 32);
+                    BinarySubmissionAndPickupResources.field_b[var10.field_h].drawRotatedAroundCenter(true, 128, (int)var10.field_c, 32, 32);
                     TormentMissionScript.field_n.setAsRasterTarget((byte) -88);
                     for (var12 = 0; var14.field_D.length > var12; var12++) {
                       if (var14.field_D[var12] != 0) {
@@ -311,7 +311,7 @@ final class ViewportSizingController {
                       !(param1 + 24 < MousePositionAndCp1252Input.field_c) &&
                       !(CachedArchiveSource.field_m > 24 + param4)) {
                       LogoMesh.field_I = FieldValidationStatus.field_e[var10.field_h];
-                      lh.field_a = param1;
+                      AchievementPagesAndMeshScratch.field_a = param1;
                       SpriteBase.field_d = 8 + param4;
                     }
                   }

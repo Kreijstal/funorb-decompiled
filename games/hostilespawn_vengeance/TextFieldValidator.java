@@ -52,7 +52,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           }
           var4 = PendingByteArrayRead.field_p.field_e + 24;
           var5 = PendingByteArrayRead.field_p.field_g;
-          for (var1_int = 0; var1_int < ib.field_c; var1_int++) {
+          for (var1_int = 0; var1_int < LoginPanelAndScoreState.field_c; var1_int++) {
             var6 = AlphaWidgetContainer.field_F[var1_int];
             var3 = -var5 + (int)(((double)var6.field_j.field_g + var6.field_l.field_a) * 24.0);
             var2 = (int)(24.0 * ((double)var6.field_j.field_e + var6.field_l.field_f)) - var4;
@@ -120,7 +120,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -110 / ((27 - param0) / 54);
-          stackIn_1_0 = ik.parseIntInRadix(10, true, -6514, param1);
+          stackIn_1_0 = RegistrationAndIntegerParsing.parseIntInRadix(10, true, -6514, param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

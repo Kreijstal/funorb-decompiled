@@ -31,9 +31,9 @@ final class IncomingGamePacketReader {
           if (MouseInput.field_d != HuffmanDecoder.field_a) {
             return false;
           }
-          var2_long = hn.correctedCurrentTimeMillis((byte) 80);
+          var2_long = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
           if (LoginCredentialKind.field_b != 0 &&
-            tc.field_a < 0) {
+            GamePacketOpcodeAndMissionText.field_a < 0) {
             var4_ref_ei = (DelayedPacket) (Bzip2State.field_u.beginForward(-69));
             if (var4_ref_ei != null &&
               var4_ref_ei.field_j < var2_long) {
@@ -54,14 +54,14 @@ final class IncomingGamePacketReader {
             return true;
           }
           while (true) {
-            if (tc.field_a < 0) {
+            if (GamePacketOpcodeAndMissionText.field_a < 0) {
               AsyncUrlDownload.field_g.field_i = 0;
               if (!GameMenuController.readPendingGameSocketBytes((byte) 33, 1)) {
                 return false;
               }
-              tc.field_a = AsyncUrlDownload.field_g.readCipheredByte(param0 - 23214);
+              GamePacketOpcodeAndMissionText.field_a = AsyncUrlDownload.field_g.readCipheredByte(param0 - 23214);
               AsyncUrlDownload.field_g.field_i = 0;
-              PendingScoreSubmission.field_q = param1[tc.field_a];
+              PendingScoreSubmission.field_q = param1[GamePacketOpcodeAndMissionText.field_a];
             }
             if (!ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
               return false;
@@ -70,8 +70,8 @@ final class IncomingGamePacketReader {
               DebouncedFieldValidator.field_f = ArchiveRequest.field_u;
               ArchiveRequest.field_u = PendingIntegerRecordUpdate.field_o;
               PendingIntegerRecordUpdate.field_o = ImageProducerRasterBuffer.field_k;
-              ImageProducerRasterBuffer.field_k = tc.field_a;
-              tc.field_a = -1;
+              ImageProducerRasterBuffer.field_k = GamePacketOpcodeAndMissionText.field_a;
+              GamePacketOpcodeAndMissionText.field_a = -1;
               return true;
             }
             var4 = LoginCredentialKind.field_b;
@@ -81,12 +81,12 @@ final class IncomingGamePacketReader {
                 var4 = 0;
               }
             }
-            var5 = new DelayedPacket(var2_long + (long)var4, tc.field_a, new byte[PendingScoreSubmission.field_q]);
+            var5 = new DelayedPacket(var2_long + (long)var4, GamePacketOpcodeAndMissionText.field_a, new byte[PendingScoreSubmission.field_q]);
             for (var6 = 0; PendingScoreSubmission.field_q > var6; var6++) {
               var5.field_r[var6] = AsyncUrlDownload.field_g.field_n[var6];
             }
             Bzip2State.field_u.addLast(var5, 111);
-            tc.field_a = -1;
+            GamePacketOpcodeAndMissionText.field_a = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

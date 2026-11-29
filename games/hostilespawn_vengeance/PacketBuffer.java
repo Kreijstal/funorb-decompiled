@@ -633,10 +633,10 @@ class PacketBuffer extends IntrusiveNode {
           if (var2 == 1) {
             var3Lifetime1 = var28.readUnsignedShort(8);
             var4_long = var28.readLong(10818);
-            var6_ref_jd = (PendingScoreSubmission) (ib.field_a.beginForward(param0 ^ -67));
+            var6_ref_jd = (PendingScoreSubmission) (LoginPanelAndScoreState.field_a.beginForward(param0 ^ -67));
             while (var6_ref_jd != null) {
               if (var3Lifetime1 != var6_ref_jd.field_u) {
-                var6_ref_jd = (PendingScoreSubmission) (ib.field_a.nextForward(param0 ^ 12748));
+                var6_ref_jd = (PendingScoreSubmission) (LoginPanelAndScoreState.field_a.nextForward(param0 ^ 12748));
                 continue;
               }
               break;

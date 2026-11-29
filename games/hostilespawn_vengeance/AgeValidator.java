@@ -7,7 +7,7 @@ final class AgeValidator extends TextFieldValidator {
     static RgbSprite field_p;
     static RgbSprite field_o;
 
-    final static void a(int param0, byte param1, BitmapFont param2, String param3, TextLineMetrics param4) {
+    final static void computeJustifiedCaretPositions(int param0, byte param1, BitmapFont param2, String param3, TextLineMetrics param4) {
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -80,7 +80,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           if (param1 != -84) {
             TextLineMetrics var8 = (TextLineMetrics) null;
-            AgeValidator.a(-5, (byte) -60, (BitmapFont) null, (String) null, (TextLineMetrics) null);
+            AgeValidator.computeJustifiedCaretPositions(-5, (byte) -60, (BitmapFont) null, (String) null, (TextLineMetrics) null);
           }
           var6_int = param4.field_u << 3;
           param3 = (param3 << 4) + (15 & var6_int);
@@ -167,7 +167,7 @@ final class AgeValidator extends TextFieldValidator {
           var3 = 0;
           if (param0 >= -5) {
             var9 = (TextLineMetrics) null;
-            AgeValidator.a(20, (byte) 120, (BitmapFont) null, (String) null, (TextLineMetrics) null);
+            AgeValidator.computeJustifiedCaretPositions(20, (byte) 120, (BitmapFont) null, (String) null, (TextLineMetrics) null);
           }
           var4 = 0;
           if (param1 == 1 &&
@@ -234,12 +234,12 @@ final class AgeValidator extends TextFieldValidator {
                             RasterAndMixerState.field_c.playSample(TextInputField.field_V[39], var5_int, var6);
                           }
                         } else {
-                          om.field_a = true;
+                          AccountNameNormalizationSupport.field_a = true;
                           RasterAndMixerState.field_c.playSample(TextInputField.field_V[ObjectiveWaypointIndicator.field_b + 28], var5_int, var6);
                         }
                       }
                     } else {
-                      om.field_a = true;
+                      AccountNameNormalizationSupport.field_a = true;
                       RasterAndMixerState.field_c.playSample(TextInputField.field_V[(int)(Math.random() * 4.0) + 31], var5_int, var6);
                     }
                   }
@@ -251,7 +251,7 @@ final class AgeValidator extends TextFieldValidator {
             }
           }
           ByteArrayPoolSupport.field_i = param1;
-          var10 = AlphaWidgetContainer.field_F[ib.field_c];
+          var10 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c];
           var12 = var10;
           var13 = var12;
           var12Lifetime1 = var10;
@@ -263,18 +263,18 @@ final class AgeValidator extends TextFieldValidator {
                 dupTemp$0 = BreachMissionScript.field_r[param1];
                 VolumeRampingMidiPcmStream.field_ib[dupTemp$0] = VolumeRampingMidiPcmStream.field_ib[dupTemp$0] - 9;
                 for (var6Lifetime1 = -17; 17 >= var6Lifetime1; var6Lifetime1 += 4) {
-                  var13Lifetime1 = AlphaWidgetContainer.field_F[ib.field_c];
+                  var13Lifetime1 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c];
                   MissionTrackAndProjectileSupport.initializePlayerProjectile(var6Lifetime1, param1, var13Lifetime1, -5, var11);
-                  ib.field_c = ib.field_c + 1;
+                  LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                 }
                 InfestStationMissionScript.field_v = 4;
               } else {
                 if (var6Lifetime1 == 3) {
                   for (var6Lifetime1 = -1; var6Lifetime1 <= 1; var6Lifetime1++) {
-                    var14 = AlphaWidgetContainer.field_F[ib.field_c];
+                    var14 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c];
                     var5 = var14;
                     MissionTrackAndProjectileSupport.initializePlayerProjectile(var6Lifetime1, param1, var14, -5, var11);
-                    ib.field_c = ib.field_c + 1;
+                    LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                   }
                 } else {
                   if (4 != var6Lifetime1) {
@@ -287,10 +287,10 @@ final class AgeValidator extends TextFieldValidator {
                         if (0.5 > Math.random()) {
                           var5.field_f = true;
                         }
-                        ib.field_c = ib.field_c + 1;
+                        LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                       } else {
                         MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
-                        ib.field_c = ib.field_c + 1;
+                        LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                         if (!(10 <= InfestStationMissionScript.field_v) ||
                           !(InfestStationMissionScript.field_v < 12)) {
                           InfestStationMissionScript.field_v = 10;
@@ -298,13 +298,13 @@ final class AgeValidator extends TextFieldValidator {
                       }
                     } else {
                       MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
-                      ib.field_c = ib.field_c + 1;
+                      LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                     }
                   } else {
                     dupTemp$1 = BreachMissionScript.field_r[param1];
                     VolumeRampingMidiPcmStream.field_ib[dupTemp$1] = VolumeRampingMidiPcmStream.field_ib[dupTemp$1] - 4;
                     MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
-                    ib.field_c = ib.field_c + 1;
+                    LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                     KeyboardInput.field_l = (int)((0.5 + ((double)var10.field_j.field_g + var10.field_l.field_a)) * 24.0);
                     IntrusiveNode.field_e = (int)(24.0 * (0.5 + (var10.field_l.field_f + (double)var10.field_j.field_e)));
                   }
@@ -312,12 +312,12 @@ final class AgeValidator extends TextFieldValidator {
               }
             } else {
               MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
-              ib.field_c = ib.field_c + 1;
-              var12Lifetime2 = AlphaWidgetContainer.field_F[ib.field_c];
+              LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
+              var12Lifetime2 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c];
               var13Lifetime1 = var12Lifetime2;
               var13Lifetime1 = var12Lifetime2;
               MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var12Lifetime2, -5, var11);
-              ib.field_c = ib.field_c + 1;
+              LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
               if (InfestStationMissionScript.field_v == -1 ||
                 !(3 > InfestStationMissionScript.field_v)) {
                 InfestStationMissionScript.field_v = 0;
@@ -328,7 +328,7 @@ final class AgeValidator extends TextFieldValidator {
             }
           } else {
             MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
-            ib.field_c = ib.field_c + 1;
+            LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
           }
           if (0 == param1 &&
             WeightedObjectCache.field_j < 2) {
@@ -405,7 +405,7 @@ final class AgeValidator extends TextFieldValidator {
     final static void a(boolean param0, int param1) {
         if (param0) {
           TextLineMetrics var3 = (TextLineMetrics) null;
-          AgeValidator.a(-17, (byte) 69, (BitmapFont) null, (String) null, (TextLineMetrics) null);
+          AgeValidator.computeJustifiedCaretPositions(-17, (byte) 69, (BitmapFont) null, (String) null, (TextLineMetrics) null);
         }
         if (WorldObject.field_m[param1] == null) {
           WorldObject.field_m[param1] = HighscoreRequestAndHudAssets.getOrRequestHighscores(10, 6413, 3, EmailFormatValidator.field_p[param1], 1);

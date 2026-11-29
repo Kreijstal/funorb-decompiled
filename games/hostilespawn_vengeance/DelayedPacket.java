@@ -194,30 +194,30 @@ final class DelayedPacket extends IntrusiveNode {
                               param9.field_p == 2) {
                               param9.field_e = 50;
                               StartupAudioAndSamplePlayback.playSoundEffect(3, MeshFaceBucketsAndSoundEffects.field_c, 62, true);
-                              AlphaWidgetContainer.field_F[ib.field_c].field_c = param9.field_c;
-                              AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param2);
-                              AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param4, -28860);
-                              dupTemp$1 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
+                              AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = param9.field_c;
+                              AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, param2);
+                              AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(param4, -28860);
+                              dupTemp$1 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l;
                               dupTemp$1.field_f = dupTemp$1.field_f - 0.5;
-                              dupTemp$2 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
+                              dupTemp$2 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l;
                               dupTemp$2.field_a = dupTemp$2.field_a - 0.5;
-                              if (0.0 > AlphaWidgetContainer.field_F[ib.field_c].field_l.field_f) {
-                                dupTemp$3 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
+                              if (0.0 > AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.field_f) {
+                                dupTemp$3 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l;
                                 dupTemp$3.field_f = dupTemp$3.field_f + 1.0;
-                                dupTemp$4 = AlphaWidgetContainer.field_F[ib.field_c].field_j;
+                                dupTemp$4 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j;
                                 dupTemp$4.field_e = dupTemp$4.field_e - 1;
                               }
-                              if (AlphaWidgetContainer.field_F[ib.field_c].field_l.field_a < 0.0) {
-                                dupTemp$5 = AlphaWidgetContainer.field_F[ib.field_c].field_l;
+                              if (AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.field_a < 0.0) {
+                                dupTemp$5 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l;
                                 dupTemp$5.field_a = dupTemp$5.field_a + 1.0;
-                                dupTemp$6 = AlphaWidgetContainer.field_F[ib.field_c].field_j;
+                                dupTemp$6 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j;
                                 dupTemp$6.field_g = dupTemp$6.field_g - 1;
                               }
-                              AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
-                              AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
-                              AlphaWidgetContainer.field_F[ib.field_c].field_i = 13;
-                              AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
-                              ib.field_c = ib.field_c + 1;
+                              AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 0;
+                              AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 0;
+                              AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = 13;
+                              AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.offsetAlongHeading(20, (byte) 94, AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c);
+                              LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                               if (Math.random() < 0.5) {
                                 param9.field_c = param9.field_c + 64.0;
                                 param9.moveWithEntityCollision(-27757, (int)(Math.random() * 10.0), AccountSessionSnapshot.field_a);
@@ -239,7 +239,7 @@ final class DelayedPacket extends IntrusiveNode {
                                   RasterAndMixerState.field_g > 0 &&
                                   Math.abs(param11) <= 48 &&
                                   Math.abs(param15) <= 48) {
-                                  MouseInput.a(1, 45);
+                                  MouseInput.applyPlayerPressureEffect(1, 45);
                                   if (PendingByteArrayRead.field_l == 1 &&
                                     0 >= param9.field_e) {
                                     param9.field_e = 30;
@@ -286,7 +286,7 @@ final class DelayedPacket extends IntrusiveNode {
                                 RasterAndMixerState.field_g > 0 &&
                                 Math.abs(param11) <= 48 &&
                                 48 >= Math.abs(param15)) {
-                                MouseInput.a(3, 126);
+                                MouseInput.applyPlayerPressureEffect(3, 126);
                                 if (1 == PendingByteArrayRead.field_l &&
                                   param9.field_e <= 0) {
                                 }
@@ -943,7 +943,7 @@ final class DelayedPacket extends IntrusiveNode {
               }
             }
             if (var4 != 0) {
-              InvasionMissionScript.field_e[0].a(true, 128, 192, var1 + MusicPatchPcmStream.field_n.field_z / 2, MusicPatchPcmStream.field_n.field_z / 2 + var2);
+              InvasionMissionScript.field_e[0].drawRotatedAroundCenter(true, 128, 192, var1 + MusicPatchPcmStream.field_n.field_z / 2, MusicPatchPcmStream.field_n.field_z / 2 + var2);
               if (var3 == 0) {
                 if (FullscreenNoticeType.field_d >= 40) {
                   MusicPatchPcmStream.field_n.drawScaledAlpha(-((50 - FullscreenNoticeType.field_d) / 2) + var1, -((-FullscreenNoticeType.field_d + 50) / 2) + var2, -FullscreenNoticeType.field_d + MusicPatchPcmStream.field_n.field_u + 50, 50 + MusicPatchPcmStream.field_n.field_r - FullscreenNoticeType.field_d, -(25 * FullscreenNoticeType.field_d) + 1250);

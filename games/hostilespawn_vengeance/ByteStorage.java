@@ -57,7 +57,7 @@ abstract class ByteStorage {
           var14 = var15;
           var6 = var14;
           var7 = 0;
-          for (var1_int = 0; ib.field_c > var1_int; var1_int++) {
+          for (var1_int = 0; LoginPanelAndScoreState.field_c > var1_int; var1_int++) {
             regionExit1: {
               var8_ref_p = AlphaWidgetContainer.field_F[var1_int];
               var9 = var8_ref_p.field_j.getClampedTileIndex(-4);
@@ -81,7 +81,7 @@ abstract class ByteStorage {
                     23 != var12) {
                     switch (var12) {
                       case 32:
-                        oa.a(-17652, var3, var8_ref_p, var2);
+                        HighscoreSubmissionAndContactSupport.a(-17652, var3, var8_ref_p, var2);
                         break regionExit1;
                       case 1:
                         var11 = var8_ref_p.field_e / 2;
@@ -102,7 +102,7 @@ abstract class ByteStorage {
                         if (var11 <= 0) {
                           break regionExit1;
                         }
-                        ContentTransitionDialog.field_ib[var11].a(true, 128, (int)var8_ref_p.field_c, var2, var3);
+                        ContentTransitionDialog.field_ib[var11].drawRotatedAroundCenter(true, 128, (int)var8_ref_p.field_c, var2, var3);
                         break regionExit1;
                       case 2:
                         var10 = 16711680;
@@ -187,7 +187,7 @@ abstract class ByteStorage {
                                         if (var11 < 0) {
                                           var11 = 0;
                                         }
-                                        AccountSessionSnapshot.field_m[var11].a((double)var3, (double)var2, false, var8_ref_p.field_c, 256);
+                                        AccountSessionSnapshot.field_m[var11].drawRotatedAroundCenterSubpixel((double)var3, (double)var2, false, var8_ref_p.field_c, 256);
                                         break regionExit1;
                                       case 13:
                                         EmailFormatValidator.a(var2, var8_ref_p, var3, 128);
@@ -230,7 +230,7 @@ abstract class ByteStorage {
             var3 = var6[1 + var8];
             var2 = var15[var8];
             var9 = var6[2 + var8];
-            FullscreenFocusCanvas.field_c.a(true, 128, var9, var2, var3);
+            FullscreenFocusCanvas.field_c.drawRotatedAroundCenter(true, 128, var9, var2, var3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

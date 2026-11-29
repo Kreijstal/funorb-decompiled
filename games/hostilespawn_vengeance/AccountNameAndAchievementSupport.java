@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mf {
+final class AccountNameAndAchievementSupport {
     static int field_b;
     static String field_a;
 
-    final static void a(boolean param0, int param1) {
+    final static void awardMissionAchievement(boolean param0, int param1) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -13,7 +13,7 @@ final class mf {
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param0) {
-            mf.a(68);
+            AccountNameAndAchievementSupport.getMouseSnapshotCount(68);
           }
           if (~param1 != ~NameSuggestionsPanel.field_I) {
             NameSuggestionsPanel.field_I = param1;
@@ -171,7 +171,7 @@ final class mf {
         }
     }
 
-    final static int a(int param0) {
+    final static int getMouseSnapshotCount(int param0) {
         RuntimeException var1 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -188,7 +188,7 @@ final class mf {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearSharedAchievementText(int param0) {
         try {
           field_a = null;
           int var1_int = -16 / ((39 - param0) / 62);
@@ -197,7 +197,7 @@ final class mf {
         }
     }
 
-    final static String a(boolean param0, CharSequence param1) {
+    final static String normalizeAccountName(boolean param0, CharSequence param1) {
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;
         boolean stackIn_7_0 = false;
@@ -293,7 +293,7 @@ final class mf {
               stackIn_34_0 = stackOut_33_0;
               if (var9 == 0) {
                 if (stackIn_34_0) {
-                  var8 = om.normalizeAccountNameCharacter((byte) -115, (char) var7);
+                  var8 = AccountNameNormalizationSupport.normalizeAccountNameCharacter((byte) -115, (char) var7);
                   if (var8 != 0) {
                     discarded$0 = var5.append((char) var8);
                   }

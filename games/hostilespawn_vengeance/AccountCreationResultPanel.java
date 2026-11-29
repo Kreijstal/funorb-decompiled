@@ -214,7 +214,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           stackIn_4_1 = (param1);
           this.field_vb = stackIn_4_1;
           if (param0.success) {
-            var4 = vf.field_J;
+            var4 = CheckboxWidget.field_J;
           } else {
             if (null == param0.suggestions) {
               var4 = param0.message;
@@ -226,7 +226,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var4 = ProgressMessageDialog.field_sb;
               }
             } else {
-              var4 = om.field_f;
+              var4 = AccountNameNormalizationSupport.field_f;
               if (null != this.field_xb) {
                 stackIn_10_0 = this.field_xb;
                 stackIn_11_1 = !(param1);

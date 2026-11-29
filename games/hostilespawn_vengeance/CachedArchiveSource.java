@@ -356,7 +356,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 }
                 decompiledFrameRemainder1 = (this.field_f);
                 if ((decompiledFrameRemainder1) &&
-                  (decompiledFrameRemainder0 = !(this.field_k > hn.correctedCurrentTimeMillis((byte) 80)))) {
+                  (decompiledFrameRemainder0 = !(this.field_k > CorrectedClientClock.correctedCurrentTimeMillis((byte) 80)))) {
                   var2 = (ArchiveRequest) (this.field_i.first(-93));
                   while (var2 != null) {
                     if (!var2.field_v) {
@@ -391,7 +391,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
           decompiledFrameRemainder1 = (this.field_f);
           if ((decompiledFrameRemainder1) &&
-            (decompiledFrameRemainder0 = !(this.field_k > hn.correctedCurrentTimeMillis((byte) 80)))) {
+            (decompiledFrameRemainder0 = !(this.field_k > CorrectedClientClock.correctedCurrentTimeMillis((byte) 80)))) {
             var2Lifetime1 = (ArchiveRequest) (this.field_i.first(-93));
             while (var2Lifetime1 != null) {
               if (!var2Lifetime1.field_v) {
@@ -410,7 +410,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
         if ((decompiledFrameRemainder1) &&
           (decompiledFrameRemainder0)) {
-          this.field_k = 1000L + hn.correctedCurrentTimeMillis((byte) 80);
+          this.field_k = 1000L + CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
         }
 
     }

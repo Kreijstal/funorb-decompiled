@@ -142,7 +142,7 @@ final class TormentMissionScript extends MissionScript {
           this.field_h[0].field_g + 5 >= var3.field_g &&
           var3.field_e > -2 + this.field_h[0].field_e &&
           var3.field_e < 6 + this.field_h[0].field_e) {
-          mf.a(false, 2);
+          AccountNameAndAchievementSupport.awardMissionAchievement(false, 2);
         }
     }
 

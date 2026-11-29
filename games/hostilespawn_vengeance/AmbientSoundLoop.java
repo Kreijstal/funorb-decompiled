@@ -42,7 +42,7 @@ class AmbientSoundLoop {
                 576 >= var3) {
                 ArrayBlockSupport.clearInts(RasterAndMixerState.field_a.field_D, 0, RasterAndMixerState.field_a.field_D.length);
                 RasterAndMixerState.field_a.bindAsRenderTarget();
-                var9.a(true, 128, (int)var6.field_c, 48, 48);
+                var9.drawRotatedAroundCenter(true, 128, (int)var6.field_c, 48, 48);
                 for (var7 = 0; RasterAndMixerState.field_a.field_D.length > var7; var7++) {
                   if (RasterAndMixerState.field_a.field_D[var7] != 0) {
                     RasterAndMixerState.field_a.field_D[var7] = 1;

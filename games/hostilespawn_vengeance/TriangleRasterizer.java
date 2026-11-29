@@ -416,7 +416,7 @@ final class TriangleRasterizer {
           if (null != GameAppletShell.field_h) {
             MissionTextPrompt.attachCanvasInputListeners(67, GameAppletShell.field_h);
           }
-          SpriteGeometry.c((byte) -118);
+          SpriteGeometry.clearSharedKeyboardHandler((byte) -118);
           WeightedCacheEntry.d((byte) 114);
           DirectByteStorage.closeArchiveServicesAndCacheFiles(51);
           if (DebouncedFieldValidator.c((byte) -29)) {

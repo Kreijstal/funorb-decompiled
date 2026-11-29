@@ -14,7 +14,7 @@ final class ScoreLookupAndRoutefindingState {
         var4.field_l = param2;
         var4.field_h = new int[param3];
         ThemedButtonRenderer.field_B.addLast(var4, 103);
-        PasswordTextWidgetRenderer.a(var4, param0 - 19874, param1);
+        PasswordTextWidgetRenderer.writeIntegerLookupRequest(var4, param0 - 19874, param1);
         return var4;
     }
 
@@ -42,7 +42,7 @@ final class ScoreLookupAndRoutefindingState {
           if (ViewportSizingController.field_k[param0] <= param2) {
             ViewportSizingController.field_k[param0] = 1 + param2;
           }
-          om.enqueueAndSendIntegerRecordUpdate(var3, 5, -119);
+          AccountNameNormalizationSupport.enqueueAndSendIntegerRecordUpdate(var3, 5, -119);
         } else {
           DelayedPacket.field_q.addLast(var3, 87);
         }

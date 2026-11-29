@@ -80,7 +80,7 @@ final class InvalidFieldStatusAndEffectRendering {
                 if (var8.field_e < 0) {
                   var7 = (384000 + 128 * var8.field_e) / 3000;
                 }
-                ((RgbSprite) (var9)).a(true, var7, (int)var8.field_c, var5, var6);
+                ((RgbSprite) (var9)).drawRotatedAroundCenter(true, var7, (int)var8.field_c, var5, var6);
               }
             }
             var4_int++;
@@ -144,7 +144,7 @@ final class InvalidFieldStatusAndEffectRendering {
           } else {
             stackIn_3_4 = 0;
           }
-          ((RgbSprite) (Object) stackIn_2_0).a(stackIn_2_1, stackIn_2_2, stackIn_2_3, (double)stackIn_3_4 + param0.field_c, 128);
+          ((RgbSprite) (Object) stackIn_2_0).drawRotatedAroundCenterSubpixel(stackIn_2_1, stackIn_2_2, stackIn_2_3, (double)stackIn_3_4 + param0.field_c, 128);
           if (param3 <= -4) {
             return;
           }

@@ -13,7 +13,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     private BitmapFont field_L;
     static int field_J;
 
-    final static IndexedSprite[] a(int param0, byte param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, byte param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         IndexedSprite[] stackIn_6_0 = null;
@@ -151,7 +151,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static void b(int param0, byte param1) {
+    final static void setMusicVolume(int param0, byte param1) {
         PackedByteArrayReader.field_b = param0;
         if (EncodedNameCredentials.field_l != null) {
           EncodedNameCredentials.field_l.setMasterVolume((byte) -93, param0);
@@ -175,7 +175,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           return;
         }
         ResourceArchive var6 = (ResourceArchive) null;
-        DialogMessagePane.a(79, (byte) 30, -49, (ResourceArchive) null);
+        DialogMessagePane.loadIndexedSpriteFramesById(79, (byte) 30, -49, (ResourceArchive) null);
         super.drawWidget(param0, param1, (byte) 80, param3);
         this.field_L.drawParagraph(this.field_I, param1 - (-this.field_v - 14), this.field_m + param0 + 10, this.field_s - 28, this.field_x, 16777215, -1, 0, 0, this.field_L.field_y);
     }

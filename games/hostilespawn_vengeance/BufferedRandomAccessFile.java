@@ -26,11 +26,11 @@ final class BufferedRandomAccessFile {
         return this.field_f;
     }
 
-    final static String b(int param0) {
+    final static String getLoginNameWithFallback(int param0) {
         int var1 = -119 % ((25 - param0) / 59);
         String var2 = "";
-        if (null != ib.field_e) {
-          var2 = ib.field_e.getAccountIdentifier(80);
+        if (null != LoginPanelAndScoreState.field_e) {
+          var2 = LoginPanelAndScoreState.field_e.getAccountIdentifier(80);
         }
         if (var2.length() == 0) {
           var2 = SpriteBase.getPlayerDisplayName(-30519);

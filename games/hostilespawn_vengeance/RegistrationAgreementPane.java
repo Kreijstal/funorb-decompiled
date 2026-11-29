@@ -132,17 +132,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             field_E = (GameAppletShell) null;
           }
           if (param1 == 0) {
-            l.requestAccountPage("terms.ws", (byte) 127);
+            Base37AccountNames.requestAccountPage("terms.ws", (byte) 127);
             return;
           }
           if (param1 == 1) {
-            l.requestAccountPage("privacy.ws", (byte) 114);
+            Base37AccountNames.requestAccountPage("privacy.ws", (byte) 114);
             return;
           }
           if (param1 != 2) {
             return;
           }
-          l.requestAccountPage("conduct.ws", (byte) -123);
+          Base37AccountNames.requestAccountPage("conduct.ws", (byte) -123);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tc {
+final class GamePacketOpcodeAndMissionText {
     static int field_a;
     static RgbSprite field_b;
     static String field_c;

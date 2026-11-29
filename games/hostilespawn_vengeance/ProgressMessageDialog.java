@@ -21,7 +21,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_F = false;
         if (this.field_kb) {
-          IntrusiveNodeHashTable.b(0);
+          IntrusiveNodeHashTable.showLoginFormWithRememberedName(0);
           return;
         }
         if (!this.field_pb) {

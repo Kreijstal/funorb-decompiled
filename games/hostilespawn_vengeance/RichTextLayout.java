@@ -121,7 +121,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_38_0 = this.computeJustificationStep(param4.stringWidth(var13), param2, 41, var13);
               }
-              AgeValidator.a(stackIn_38_0, (byte) 98, param4, var13, var14);
+              AgeValidator.computeJustifiedCaretPositions(stackIn_38_0, (byte) 98, param4, var13, var14);
             }
             this.field_d[var12Lifetime1] = var14;
             var11 = var11 + param7;
@@ -287,7 +287,7 @@ final class RichTextLayout extends TextLayout {
           }
           var8.field_b[0] = param1;
           var9.field_b[param2.length()] = param3.stringWidth(param2) + param1;
-          AgeValidator.a(0, (byte) -69, param3, param2, var9);
+          AgeValidator.computeJustifiedCaretPositions(0, (byte) -69, param3, param2, var9);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "mb.L(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -319,7 +319,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_b[0] = -param0.stringWidth(param4) + param3;
           var9.field_b[param4.length()] = param3;
-          AgeValidator.a(0, (byte) 65, param0, param4, var9);
+          AgeValidator.computeJustifiedCaretPositions(0, (byte) 65, param0, param4, var9);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "mb.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -335,13 +335,13 @@ final class RichTextLayout extends TextLayout {
           if (null != UiWidget.field_t && (0 > param0 ||
             MouseInput.field_d == HuffmanDecoder.field_a)) {
             if (AccountRequestIdentifier.field_b.field_i == 0 &&
-              10000L + GamePacketDiagnostics.field_h < hn.correctedCurrentTimeMillis((byte) 80)) {
+              10000L + GamePacketDiagnostics.field_h < CorrectedClientClock.correctedCurrentTimeMillis((byte) 80)) {
               AccountRequestIdentifier.field_b.writeCipheredByte(param1 + 41689, param0);
             }
             if (AccountRequestIdentifier.field_b.field_i > 0) {
               try {
                 UiWidget.field_t.queueWrite(AccountRequestIdentifier.field_b.field_i, AccountRequestIdentifier.field_b.field_n, (byte) 112, 0);
-                GamePacketDiagnostics.field_h = hn.correctedCurrentTimeMillis((byte) 80);
+                GamePacketDiagnostics.field_h = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -416,7 +416,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param4.stringWidth(param1);
           var8.field_b[0] = -(var7 >> 1) + param2;
           var8.field_b[param1.length()] = param2 + (var7 >> 1);
-          AgeValidator.a(0, (byte) -54, param4, param1, var8);
+          AgeValidator.computeJustifiedCaretPositions(0, (byte) -54, param4, param1, var8);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "mb.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

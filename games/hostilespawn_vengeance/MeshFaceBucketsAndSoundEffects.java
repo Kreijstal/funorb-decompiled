@@ -57,11 +57,11 @@ final class MeshFaceBucketsAndSoundEffects {
               }
               incrementValue$1 = var6;
               var6++;
-              param2 = lh.field_d[incrementValue$1];
+              param2 = AchievementPagesAndMeshScratch.field_d[incrementValue$1];
               dupTemp$2 = param3[param2];
               dupTemp$3 = param0[dupTemp$2];
               param0[dupTemp$2] = dupTemp$3 + 1;
-              lh.field_d[dupTemp$3] = param2;
+              AchievementPagesAndMeshScratch.field_d[dupTemp$3] = param2;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -128,7 +128,7 @@ final class MeshFaceBucketsAndSoundEffects {
           }
           while (AudioChannelLevels.field_a.length > var2) {
             var3 = AudioChannelLevels.field_a[var2];
-            ArrayBlockSupport.copyIntRange(lh.field_d, var2 << 4, lh.field_d, var1_int, var3);
+            ArrayBlockSupport.copyIntRange(AchievementPagesAndMeshScratch.field_d, var2 << 4, AchievementPagesAndMeshScratch.field_d, var1_int, var3);
             var1_int = var1_int + var3;
             var2++;
           }

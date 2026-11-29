@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ib {
+final class LoginPanelAndScoreState {
     static LoginPanel field_e;
     static String[] field_b;
     static long field_d;
     static int field_c;
     static IntrusiveDeque field_a;
 
-    final static boolean a(byte param0) {
+    final static boolean hasActiveResultCountdown(byte param0) {
         RuntimeException var1 = null;
         boolean stackIn_10_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -25,7 +25,7 @@ final class ib {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void submitMissionResult(int param0, int param1, int param2, int param3) {
         RuntimeException runtimeException = null;
         int var4_int = 0;
         int var5 = 0;
@@ -39,7 +39,7 @@ final class ib {
             return;
           }
           if (param3 <= 92) {
-            ib.a(-63);
+            LoginPanelAndScoreState.clearLoginAndScoreStatics(-63);
           }
           if (StandardContentDialog.isGuestSession(3)) {
             return;
@@ -50,7 +50,7 @@ final class ib {
           var5 = stackIn_14_0;
           stackIn_18_0 = (param0 != 0) ? 65534 : 65532;
           var6 = stackIn_18_0;
-          AudioPresetFader.field_h = oa.queueAndSendScoreSubmission(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, StartupResourceLoadTracker.field_d, false, var6, var4_int + LogoMeshMaterial.field_e, MidiPcmStream.field_r + TrackedSoundNode.field_k);
+          AudioPresetFader.field_h = HighscoreSubmissionAndContactSupport.queueAndSendScoreSubmission(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, StartupResourceLoadTracker.field_d, false, var6, var4_int + LogoMeshMaterial.field_e, MidiPcmStream.field_r + TrackedSoundNode.field_k);
           AgeValidator.a(false, param0);
           param1 = 0;
           LogoMeshMaterial.field_e = LogoMeshMaterial.field_e - (StartupResourceLoadTracker.field_d + MidiPcmStream.field_r);
@@ -143,7 +143,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("menu_title_mission_select", (byte) -127);
                 if (var2 != null) {
-                  nl.field_f = PcmResampler.decodeCp1252Bytes(126, var2);
+                  MissionSelectAndCp1252Support.field_f = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("menu_title_briefing", (byte) -127);
                 if (var2 != null) {
@@ -155,7 +155,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("menu_title_level_complete", (byte) -125);
                 if (null != var2) {
-                  tc.field_d = PcmResampler.decodeCp1252Bytes(122, var2);
+                  GamePacketOpcodeAndMissionText.field_d = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("menu_title_mission_failed", (byte) -124);
                 if (var2 != null) {
@@ -287,7 +287,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("totaltimecolon", (byte) -123);
                 if (var2 != null) {
-                  oa.field_j = PcmResampler.decodeCp1252Bytes(124, var2);
+                  HighscoreSubmissionAndContactSupport.field_j = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("newtag0", (byte) -125);
                 if (var2 != null) {
@@ -1132,7 +1132,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV1_reachlift", (byte) -125);
                 if (var2 != null) {
-                  wk.field_f = PcmResampler.decodeCp1252Bytes(127, var2);
+                  BinarySubmissionAndPickupResources.field_f = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V2_found_grenade_launcher", (byte) -120);
                 if (var2 != null) {
@@ -1180,7 +1180,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V4_lift_needs_power", (byte) -127);
                 if (null != var2) {
-                  vf.field_I = PcmResampler.decodeCp1252Bytes(123, var2);
+                  CheckboxWidget.field_I = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V4_notice_turrets", (byte) -120);
                 if (null != var2) {
@@ -1200,7 +1200,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV4_reachlift", (byte) -128);
                 if (var2 != null) {
-                  tc.field_c = PcmResampler.decodeCp1252Bytes(125, var2);
+                  GamePacketOpcodeAndMissionText.field_c = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV4_activatereactor", (byte) -125);
                 if (null != var2) {
@@ -1288,7 +1288,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV7_plantcharges", (byte) -120);
                 if (null != var2) {
-                  cg.field_c = PcmResampler.decodeCp1252Bytes(125, var2);
+                  GameMenuInputDispatcher.field_c = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV7_reachlift", (byte) -123);
                 if (var2 != null) {
@@ -1312,7 +1312,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV9_reachlift", (byte) -127);
                 if (null != var2) {
-                  tc.field_e = PcmResampler.decodeCp1252Bytes(124, var2);
+                  GamePacketOpcodeAndMissionText.field_e = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V10_escape", (byte) -121);
                 if (var2 != null) {
@@ -1396,7 +1396,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("desc_explosive_charge", (byte) -123);
                 if (var2 != null) {
-                  mf.field_a = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AccountNameAndAchievementSupport.field_a = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("desc_powerup_security_pass", (byte) -119);
                 if (null != var2) {
@@ -1640,7 +1640,7 @@ final class ib {
         decompiledBody.run();
     }
 
-    public static void a(int param0) {
+    public static void clearLoginAndScoreStatics(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

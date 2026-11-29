@@ -248,10 +248,10 @@ final class HuffmanDecoder {
           if (var2 != 0) {
             if (var2 == 1) {
               var3 = var9.readInt(param0 ^ 8193);
-              var4 = (PendingBinarySubmission) (wk.field_g.beginForward(-90));
+              var4 = (PendingBinarySubmission) (BinarySubmissionAndPickupResources.field_g.beginForward(-90));
               while (var4 != null) {
                 if (~var3 != ~var4.field_o) {
-                  var4 = (PendingBinarySubmission) (wk.field_g.nextForward(12684));
+                  var4 = (PendingBinarySubmission) (BinarySubmissionAndPickupResources.field_g.nextForward(12684));
                   continue;
                 }
                 break;

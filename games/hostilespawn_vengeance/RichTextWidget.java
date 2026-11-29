@@ -24,7 +24,7 @@ class RichTextWidget extends InteractiveWidget {
           var4 = -1L;
           RoutefindingAndMeshBuckets.setBrowserCookie(var3, var2, true, var4, param0);
           if (param1 != 0) {
-            RichTextWidget.a(20, false);
+            RichTextWidget.completeEmailAvailabilityRequest(20, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -57,7 +57,7 @@ class RichTextWidget extends InteractiveWidget {
         return this.field_H[this.field_J.field_r];
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, int param1, int param2, ResourceArchive param3, int param4) {
+    final static CoverageBitmapFont loadColorBitmapFontById(ResourceArchive param0, int param1, int param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -73,7 +73,7 @@ class RichTextWidget extends InteractiveWidget {
           if (!MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param3, param4, param2)) {
             return null;
           }
-          stackIn_6_0 = MatchingFieldValidator.a(param0.getFile(false, param2, param4), 5116);
+          stackIn_6_0 = MatchingFieldValidator.buildColorBitmapFontFromDecodedGlyphs(param0.getFile(false, param2, param4), 5116);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -118,7 +118,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static String[] a(String param0, int param1, char param2) {
+    final static String[] splitOnCharacter(String param0, int param1, char param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -152,7 +152,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           if (param1 >= -5) {
             var10 = (ResourceArchive) null;
-            RichTextWidget.a((ResourceArchive) null, 50, 61, (ResourceArchive) null, -88);
+            RichTextWidget.loadColorBitmapFontById((ResourceArchive) null, 50, 61, (ResourceArchive) null, -88);
           }
           var4[var3_int] = param0.substring(var6);
           stackIn_10_0 = var4;
@@ -230,7 +230,7 @@ class RichTextWidget extends InteractiveWidget {
     final void setTextBounds(boolean param0, int param1, int param2, int param3) {
         this.setBounds(param1, param3, 0, param2, ((TextWidgetRenderer) ((Object) this.field_h)).getPreferredHeight((UiWidget) (this), (byte) -83));
         if (!param0) {
-          RichTextWidget.a(89, false);
+          RichTextWidget.completeEmailAvailabilityRequest(89, false);
         }
     }
 
@@ -265,7 +265,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static PendingByteArrayRead a(int param0, int param1) {
+    final static PendingByteArrayRead queueByteArrayRead(int param0, int param1) {
         if (param1 != 5) {
           field_K = (String) null;
         }
@@ -350,7 +350,7 @@ class RichTextWidget extends InteractiveWidget {
         var6 = HostileSpawn.field_I ? 1 : 0;
         if (param0 != -2) {
           var7 = (ResourceArchive) null;
-          RichTextWidget.a((ResourceArchive) null, 119, -67, (ResourceArchive) null, 52);
+          RichTextWidget.loadColorBitmapFontById((ResourceArchive) null, 119, -67, (ResourceArchive) null, 52);
         }
         var4 = (TextHotspotBounds) (this.field_G.beginForward(-109));
         while (var4 != null) {
@@ -369,7 +369,7 @@ class RichTextWidget extends InteractiveWidget {
         return null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void completeEmailAvailabilityRequest(int param0, boolean param1) {
         if (param0 < 55) {
           field_I = 21;
         }

@@ -18,7 +18,7 @@ abstract class SpriteGeometry extends DualLinkNode {
 
     final static String getAccountLoginIdentifier(int param0) {
         if (DropTargetWidgetContainer.field_I == LinkTextWidgetRenderer.field_b) {
-          return cg.field_e;
+          return GameMenuInputDispatcher.field_e;
         }
         if (LinkTextWidgetRenderer.field_b == StartupProgressAndStatusResources.field_f) {
           return EncodedNameCredentials.field_g;
@@ -36,7 +36,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         return EncodedNameCredentials.field_g;
     }
 
-    final static void c(byte param0) {
+    final static void clearSharedKeyboardHandler(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
@@ -52,7 +52,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
     }
 
-    private final void a(int param0, int param1, int param2, boolean param3, int param4) {
+    private final void drawRotatedAroundCenterFixedPoint(int param0, int param1, int param2, boolean param3, int param4) {
         int var7 = 0;
         int var6 = this.field_u << 3;
         param0 = (var6 & 15) + (param0 << 4);
@@ -74,7 +74,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           field_C = null;
           return;
         }
-        SpriteGeometry.c((byte) -25);
+        SpriteGeometry.clearSharedKeyboardHandler((byte) -25);
         field_x = null;
         field_q = null;
         field_B = null;
@@ -82,15 +82,15 @@ abstract class SpriteGeometry extends DualLinkNode {
         field_C = null;
     }
 
-    final void a(double param0, double param1, boolean param2, double param3, int param4) {
+    final void drawRotatedAroundCenterSubpixel(double param0, double param1, boolean param2, double param3, int param4) {
         this.drawRotatedAboutNearest(this.field_u << 3, this.field_r << 3, (int)Math.floor(0.5 + param1 * 16.0), (int)Math.floor(0.5 + param0 * 16.0), (int)Math.floor(0.5 + param3 * 256.0), param4 << 5);
         if (param2) {
-          SpriteGeometry.c((byte) -94);
+          SpriteGeometry.clearSharedKeyboardHandler((byte) -94);
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4) {
-        this.a(param3, param2 << 8, param4, false, param1 << 5);
+    final void drawRotatedAroundCenter(boolean param0, int param1, int param2, int param3, int param4) {
+        this.drawRotatedAroundCenterFixedPoint(param3, param2 << 8, param4, false, param1 << 5);
         if (!param0) {
           field_v = (IndexedSprite) null;
         }

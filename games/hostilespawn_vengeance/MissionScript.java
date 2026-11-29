@@ -18,7 +18,7 @@ class MissionScript {
           if (1 + LabeledWidgetContainer.field_E.field_g == var3 &&
             var4 >= -1 + LabeledWidgetContainer.field_E.field_e &&
             var4 <= LabeledWidgetContainer.field_E.field_e + 1) {
-            mf.a(false, 2);
+            AccountNameAndAchievementSupport.awardMissionAchievement(false, 2);
           }
         }
     }

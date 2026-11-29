@@ -53,7 +53,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
               var4 = -61 % ((param0 - 31) / 58);
               if (var3 == 0 &&
                 MenuSelectionInput.field_e == 2) {
-                var5 = hn.correctedCurrentTimeMillis((byte) 80) - VerticalScrollbar.field_Rb;
+                var5 = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80) - VerticalScrollbar.field_Rb;
                 var7 = (int)((-var5 + 10999L) / 1000L);
                 if (var7 <= 0) {
                   var3 = 2;
@@ -72,7 +72,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           var4Lifetime1 = -61 % ((param0 - 31) / 58);
           if (var3 == 0 &&
             MenuSelectionInput.field_e == 2) {
-            var5Lifetime1 = hn.correctedCurrentTimeMillis((byte) 80) - VerticalScrollbar.field_Rb;
+            var5Lifetime1 = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80) - VerticalScrollbar.field_Rb;
             var7Lifetime1 = (int)((-var5Lifetime1 + 10999L) / 1000L);
             if (var7Lifetime1 <= 0) {
               var3 = 2;
@@ -229,13 +229,13 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                   stackIn_53_0 = (var43Lifetime2.field_I <= 0) ? 0 : 1;
                   var32 = stackIn_53_0;
                   if (var26 == 0) {
-                    MouseInput.a(5, 58);
+                    MouseInput.applyPlayerPressureEffect(5, 58);
                   }
                   if (var26 > 0 &&
                     8 != var43Lifetime2.field_i &&
                     var43Lifetime2.canTakeDamageFrom(19, -100)) {
                     if (var43Lifetime2.field_i == 0) {
-                      MouseInput.a(15, 102);
+                      MouseInput.applyPlayerPressureEffect(15, 102);
                     } else {
                       var43Lifetime2.field_I = var43Lifetime2.field_I - 15;
                     }

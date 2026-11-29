@@ -74,14 +74,14 @@ final class NanoFrameTimer extends FrameTimer {
                         } else {
                           stackIn_26_0 = MissionCheckpointState.field_l[12];
                         }
-                        ((RgbSprite) (Object) stackIn_26_0).a(true, 128, (int)var13.field_c, var5 - 8, -8 + var6);
+                        ((RgbSprite) (Object) stackIn_26_0).drawRotatedAroundCenter(true, 128, (int)var13.field_c, var5 - 8, -8 + var6);
                       } else {
                         if (var13.field_i != 30) {
                           if (var13.field_i == 230) {
-                            SceneryObject.field_P.a(true, 128, (int)var13.field_c, -8 + var5, -8 + var6);
+                            SceneryObject.field_P.drawRotatedAroundCenter(true, 128, (int)var13.field_c, -8 + var5, -8 + var6);
                           }
                         } else {
-                          KerrusDebriefAndSceneryResources.field_f[TickCounterAndSoundEffects.field_c / 2 % KerrusDebriefAndSceneryResources.field_f.length].a(true, 128, (int)var13.field_c, var5, var6);
+                          KerrusDebriefAndSceneryResources.field_f[TickCounterAndSoundEffects.field_c / 2 % KerrusDebriefAndSceneryResources.field_f.length].drawRotatedAroundCenter(true, 128, (int)var13.field_c, var5, var6);
                         }
                       }
                     } else {
@@ -90,7 +90,7 @@ final class NanoFrameTimer extends FrameTimer {
                       } else {
                         stackIn_17_0 = MouseInput.field_b;
                       }
-                      ((RgbSprite) (Object) stackIn_17_0).a(true, 128, (int)var13.field_c, var5 - 8, var6 - 8);
+                      ((RgbSprite) (Object) stackIn_17_0).drawRotatedAroundCenter(true, 128, (int)var13.field_c, var5 - 8, var6 - 8);
                     }
                   }
                   if (FullscreenFocusCanvas.field_d == 0) {
@@ -102,10 +102,10 @@ final class NanoFrameTimer extends FrameTimer {
                         var13.field_i != 131 &&
                         var13.field_i != 132 &&
                         133 != var13.field_i) {
-                        var13.field_u.a(true, 128, (int)var13.field_c, var5, var6);
+                        var13.field_u.drawRotatedAroundCenter(true, 128, (int)var13.field_c, var5, var6);
                       }
                     } else {
-                      MissionCheckpointState.field_l[13].a((double)var6, (double)var5, false, var13.field_c, 128);
+                      MissionCheckpointState.field_l[13].drawRotatedAroundCenterSubpixel((double)var6, (double)var5, false, var13.field_c, 128);
                     }
                   }
                   if (246 == var13.field_i) {
@@ -193,7 +193,7 @@ final class NanoFrameTimer extends FrameTimer {
                   } else {
                     stackIn_104_0 = MouseInput.field_b;
                   }
-                  ((RgbSprite) (Object) stackIn_104_0).a(true, 128, (int)var14.field_c, -8 + var5, -8 + var6);
+                  ((RgbSprite) (Object) stackIn_104_0).drawRotatedAroundCenter(true, 128, (int)var14.field_c, -8 + var5, -8 + var6);
                 }
               } else {
                 if (var14.field_i == 5) {
@@ -209,7 +209,7 @@ final class NanoFrameTimer extends FrameTimer {
                     } else {
                       stackIn_95_0 = MissionSelectionAndResourceAccess.field_d;
                     }
-                    ((RgbSprite) (Object) stackIn_95_0).a(true, 128, (int)var14.field_c, -8 + var5, -8 + var6);
+                    ((RgbSprite) (Object) stackIn_95_0).drawRotatedAroundCenter(true, 128, (int)var14.field_c, -8 + var5, -8 + var6);
                   }
                 } else {
                   if (var14.field_i == 24 ||
@@ -221,7 +221,7 @@ final class NanoFrameTimer extends FrameTimer {
                       (decompiledFrameRemainder0 = !(var6 < -96)) &&
                       (decompiledFrameRemainder0 = !(var5 > 736)) &&
                       (decompiledFrameRemainder0 = !(var6 > 576))) {
-                      MissionCheckpointState.field_l[10].a(true, 128, (int)var14.field_c, var5, var6);
+                      MissionCheckpointState.field_l[10].drawRotatedAroundCenter(true, 128, (int)var14.field_c, var5, var6);
                     }
                   }
                 }
@@ -235,7 +235,7 @@ final class NanoFrameTimer extends FrameTimer {
                     -96 <= var6 &&
                     var5 <= 736 &&
                     var6 <= 576) {
-                    MissionCheckpointState.field_l[13].a(true, 128, 0, var5, var6);
+                    MissionCheckpointState.field_l[13].drawRotatedAroundCenter(true, 128, 0, var5, var6);
                   }
                 } else {
                   if (var14.field_u != null &&
@@ -251,7 +251,7 @@ final class NanoFrameTimer extends FrameTimer {
                       var6 >= -96 &&
                       var5 <= 736 &&
                       var6 <= 576) {
-                      var14.field_u.a((double)var6, (double)var5, false, var14.field_c, 128);
+                      var14.field_u.drawRotatedAroundCenterSubpixel((double)var6, (double)var5, false, var14.field_c, 128);
                     }
                   }
                 }

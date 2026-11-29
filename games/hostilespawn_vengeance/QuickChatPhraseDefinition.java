@@ -83,7 +83,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             this.field_v = (String[]) null;
           }
           if (1 == param0) {
-            this.field_v = RichTextWidget.a(param2.readString(32), -14, '<');
+            this.field_v = RichTextWidget.splitOnCharacter(param2.readString(32), -14, '<');
           } else {
             if (param0 == 2) {
               var4_int = param2.readUnsignedByte(param1 ^ 13041);
@@ -204,13 +204,13 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               param3 <= 105) {
               var4 = args;
               AccountServiceResult.updateDisplayNameSuggestions((byte) -112, var4);
-              nl.field_a = vf.createAccountSuggestionsResult(args, true);
+              MissionSelectAndCp1252Support.field_a = CheckboxWidget.createAccountSuggestionsResult(args, true);
               return;
             }
-            nl.field_a = BreachMissionScript.createAccountErrorResult(param3, -10, param1);
+            MissionSelectAndCp1252Support.field_a = BreachMissionScript.createAccountErrorResult(param3, -10, param1);
           } else {
             stackIn_7_0 = !(13 <= MissionCheckpointState.field_h);
-            nl.field_a = DialogMessagePane.createAccountSuccessResult(stackIn_7_0, false);
+            MissionSelectAndCp1252Support.field_a = DialogMessagePane.createAccountSuccessResult(stackIn_7_0, false);
             var6 = (String[]) null;
             AccountServiceResult.updateDisplayNameSuggestions((byte) -112, (String[]) null);
           }

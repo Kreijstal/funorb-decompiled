@@ -43,9 +43,9 @@ final class LogoMeshMaterial {
               8 == PacketBuffer.field_p[0].field_i &&
               PacketBuffer.field_p[0].field_I > 0) {
               if (!PacketBuffer.field_p[0].field_n) {
-                nl.field_b = 180;
+                MissionSelectAndCp1252Support.field_b = 180;
               } else {
-                nl.field_b = 256;
+                MissionSelectAndCp1252Support.field_b = 256;
               }
             }
           }
@@ -91,24 +91,24 @@ final class LogoMeshMaterial {
           var6_int = 256 / param3;
           var7 = (int)((double)var6_int * Math.random());
           for (var8 = 0; var8 < 256; var8 = var8 + var6_int) {
-            AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(var7 + var8);
-            AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param4, -28860);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(12.0, (double)var8, 118);
-            AlphaWidgetContainer.field_F[ib.field_c].normalizeSubtilePosition((byte) 117);
-            AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
-            AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
-            AlphaWidgetContainer.field_F[ib.field_c].field_i = param5;
-            ib.field_c = ib.field_c + 1;
-            AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(var8 + var7);
-            AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param4, -28860);
-            AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(12.0, (double)var8, 126);
-            AlphaWidgetContainer.field_F[ib.field_c].normalizeSubtilePosition((byte) 117);
-            AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
-            AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
-            AlphaWidgetContainer.field_F[ib.field_c].field_i = param0;
-            ib.field_c = ib.field_c + 1;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = (double)(var7 + var8);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(param4, -28860);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.offsetAlongHeading(12.0, (double)var8, 118);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].normalizeSubtilePosition((byte) 117);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 0;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 0;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = param5;
+            LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = (double)(var8 + var7);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(param4, -28860);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.offsetAlongHeading(12.0, (double)var8, 126);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].normalizeSubtilePosition((byte) 117);
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 0;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 0;
+            AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = param0;
+            LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
           }
           if (param2) {
             return;

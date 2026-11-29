@@ -90,7 +90,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (param0 >= -59) {
           ValidationStatusIcon.getSharedPcmMixer((byte) 105);
         }
-        return oa.field_b;
+        return HighscoreSubmissionAndContactSupport.field_b;
     }
 
     final boolean takeFocus(byte param0, UiWidget param1) {
@@ -304,7 +304,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             CrossfadingMidiPcmStream.field_v.setDryGain(PcmOutputWorker.moveFloatTowardTarget((byte) -56, ContactListEntry.field_Jb, var1_floatLifetime5, 0.009999999776482582f));
           }
           ClientAwtAndPacketSupport.field_e.setRootStream(CrossfadingMidiPcmStream.field_v);
-          ik.field_b = false;
+          RegistrationAndIntegerParsing.field_b = false;
           var2 = AccountSessionSnapshot.field_a.field_d;
           var3 = AccountSessionSnapshot.field_a.field_a;
           var4 = AccountSessionSnapshot.field_a.field_n;
@@ -315,13 +315,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (ImageProducerRasterBuffer.a(false)) {
             ResizableModalDialog.field_R = ResizableModalDialog.field_R - 1;
           }
-          if (0 < nl.field_d) {
-            nl.field_d = nl.field_d - 1;
+          if (0 < MissionSelectAndCp1252Support.field_d) {
+            MissionSelectAndCp1252Support.field_d = MissionSelectAndCp1252Support.field_d - 1;
           }
           if (0 <= InfestStationMissionScript.field_v) {
-            ik.field_c = ik.field_c + 1;
-            if (ik.field_c > 2) {
-              ik.field_c = 0;
+            RegistrationAndIntegerParsing.field_c = RegistrationAndIntegerParsing.field_c + 1;
+            if (RegistrationAndIntegerParsing.field_c > 2) {
+              RegistrationAndIntegerParsing.field_c = 0;
               InfestStationMissionScript.field_v = InfestStationMissionScript.field_v + 1;
               if (InfestStationMissionScript.field_v == 4) {
                 InfestStationMissionScript.field_v = -1;
@@ -492,13 +492,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 var13_ref_oc.field_e = var13_ref_oc.field_e + (int)(-25.0 + 50.0 * Math.random());
                 var13_ref_oc.field_g = var13_ref_oc.field_g + (int)(-25.0 + Math.random() * 50.0);
                 for (var14Lifetime1 = 0; 10 > var14Lifetime1; var14Lifetime1++) {
-                  AlphaWidgetContainer.field_F[ib.field_c].field_c = Math.random() * 255.0;
-                  AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, var13_ref_oc);
-                  AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(var10, -28860);
-                  AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
-                  AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
-                  AlphaWidgetContainer.field_F[ib.field_c].field_i = 8;
-                  ib.field_c = ib.field_c + 1;
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = Math.random() * 255.0;
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, var13_ref_oc);
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(var10, -28860);
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 0;
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 0;
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = 8;
+                  LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                 }
                 var14Lifetime1Lifetime1 = -1;
                 var15_intLifetime1 = (int)(3.0 * Math.random());
@@ -521,17 +521,17 @@ final class ValidationStatusIcon extends InteractiveWidget {
               for (var13_intLifetime1Lifetime1 = 0; var13_intLifetime1Lifetime1 < 5; var13_intLifetime1Lifetime1++) {
                 stackIn_162_0 = compareDoublesNaNResultNegative(Math.random() * 512.0, (double)MenuWidget.field_D);
                 if (stackIn_162_0 > 0) {
-                  AlphaWidgetContainer.field_F[ib.field_c].field_c = Math.random() * 255.0;
-                  AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, var6);
-                  dupTemp$0 = AlphaWidgetContainer.field_F[ib.field_c].field_j;
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c = Math.random() * 255.0;
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j.copyCoordinatesFrom((byte) 46, var6);
+                  dupTemp$0 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j;
                   dupTemp$0.field_e = dupTemp$0.field_e + (int)(50.0 * Math.random() - 25.0);
-                  dupTemp$1 = AlphaWidgetContainer.field_F[ib.field_c].field_j;
+                  dupTemp$1 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j;
                   dupTemp$1.field_g = dupTemp$1.field_g + (int)(-25.0 + Math.random() * 50.0);
-                  AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(var10, -28860);
-                  AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
-                  AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
-                  AlphaWidgetContainer.field_F[ib.field_c].field_i = 8;
-                  ib.field_c = ib.field_c + 1;
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l.copyFrom(var10, -28860);
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e = 0;
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h = 0;
+                  AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i = 8;
+                  LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                 }
               }
             }
@@ -541,7 +541,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 ArchiveNetworkClient.d((byte) 57)) {
                 RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[8], 100, EncodedNameCredentials.field_i);
               }
-              mf.a(false, 5);
+              AccountNameAndAchievementSupport.awardMissionAchievement(false, 5);
             }
           }
           if (MenuWidget.field_D == 1 &&
@@ -637,7 +637,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 if (CredentialPayloadWriter.field_e == 0) {
                   stackIn_246_0 = BridgeMissionScript.field_o;
                   stackIn_246_1 = 10;
-                  if (om.field_b) {
+                  if (AccountNameNormalizationSupport.field_b) {
                     stackIn_247_2 = PcmResampler.field_c;
                   } else {
                     stackIn_247_2 = StartupResourceLoadTracker.field_h;
@@ -735,7 +735,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 stackIn_285_0 = BridgeMissionScript.field_o;
                 stackIn_285_1 = 10;
-                if (om.field_b) {
+                if (AccountNameNormalizationSupport.field_b) {
                   stackIn_286_2 = PcmResampler.field_c;
                 } else {
                   stackIn_286_2 = StartupResourceLoadTracker.field_h;

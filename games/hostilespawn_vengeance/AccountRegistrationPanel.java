@@ -3,7 +3,7 @@
  */
 final class AccountRegistrationPanel extends DequeWidgetContainer implements TextHotspotListener, WidgetActivationListener, NameSuggestionListener {
     static String field_Q;
-    private vf field_G;
+    private CheckboxWidget field_G;
     private TextInputField field_P;
     static int field_H;
     static boolean[] field_O;
@@ -225,7 +225,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var7 = null;
           if (param3.indexOf('@') == -1) {
             var8 = (CharSequence) ((Object) param3);
-            var5 = l.encodeBase37AccountName(var8, (byte) 123);
+            var5 = Base37AccountNames.encodeBase37AccountName(var8, (byte) 123);
           } else {
             var7 = param3;
           }
@@ -285,7 +285,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_U = new TextInputField("", (WidgetEventListener) null, 20);
         this.field_F = new TextInputField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_G = new vf("", (WidgetEventListener) null, var1 != 0);
+        this.field_G = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_S = new InteractiveWidget(PendingIntegerArrayRequest.field_i, (WidgetEventListener) null);
         this.field_R = new InteractiveWidget(DualLinkNode.field_l, (WidgetEventListener) null);
         this.field_P.field_i = LogoMeshMaterial.field_g;
@@ -424,17 +424,17 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             field_H = -115;
           }
           if (0 == param1) {
-            l.requestAccountPage("terms.ws", (byte) -104);
+            Base37AccountNames.requestAccountPage("terms.ws", (byte) -104);
             return;
           }
           if (param1 == 1) {
-            l.requestAccountPage("privacy.ws", (byte) 97);
+            Base37AccountNames.requestAccountPage("privacy.ws", (byte) 97);
             return;
           }
           if (2 != param1) {
             return;
           }
-          l.requestAccountPage("conduct.ws", (byte) -83);
+          Base37AccountNames.requestAccountPage("conduct.ws", (byte) -83);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

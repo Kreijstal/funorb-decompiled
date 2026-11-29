@@ -33,7 +33,7 @@ final class RasterAndKeyboardOperations {
                 MissionMapEditor.field_m[var2] = true;
               }
             }
-            PcmResampler.field_j = oa.field_a;
+            PcmResampler.field_j = HighscoreSubmissionAndContactSupport.field_a;
           }
           if (param0 != -113) {
             var5 = (RgbSprite) null;

@@ -258,7 +258,7 @@ final class MembershipExpansionPanel {
         var5 = HostileSpawn.field_I ? 1 : 0;
         if (this.field_p == null) {
           if (AudioChannelLevels.field_e != null) {
-            AudioChannelLevels.field_e.drawParagraph(l.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
+            AudioChannelLevels.field_e.drawParagraph(Base37AccountNames.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
           }
           return;
         }
@@ -268,7 +268,7 @@ final class MembershipExpansionPanel {
           var6.drawOpaque(9, 58);
         } else {
           if (AudioChannelLevels.field_e != null) {
-            AudioChannelLevels.field_e.drawParagraph(l.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
+            AudioChannelLevels.field_e.drawParagraph(Base37AccountNames.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
           }
         }
         if (param0 != 9) {
@@ -541,7 +541,7 @@ final class MembershipExpansionPanel {
           PendingServerRequest.field_i.tryLoadGroupByName(-8088, "arialish12") &&
           PendingServerRequest.field_i.tryLoadGroupByName(param0 ^ 8149, "pump32")) {
           ModalDialogUiState.field_g = SceneryObject.loadNamedIndexedSprite("members_expansion_screen", param0 + 67, "frame", AccountNameAndMenuSupport.field_c);
-          CursorNodeHashTable.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", AccountNameAndMenuSupport.field_c);
+          CursorNodeHashTable.field_b = MouseInput.loadNamedSprite("members_expansion_screen", param0 + 181, "arrow", AccountNameAndMenuSupport.field_c);
           AudioChannelLevels.field_e = ArchiveIndex.loadNamedCoverageFont("arialish12", PendingServerRequest.field_i, 84, AccountNameAndMenuSupport.field_c, "");
           RadialSelectorRenderer.field_e = ScrollableMenuPane.loadNamedColorBitmapFont(AccountNameAndMenuSupport.field_c, 126, "", PendingServerRequest.field_i, "pump32");
           FullscreenFocusCanvas.field_j = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "benefit_orbs", AccountNameAndMenuSupport.field_c, false);

@@ -53,7 +53,7 @@ class MenuWidgetNode extends DualLinkNode {
           InvalidFieldStatusAndEffectRendering.field_h = SceneryObject.openGameplayResourceArchive(1, 6);
           MissionMusicFader.field_t = SceneryObject.openGameplayResourceArchive(1, 12);
           RegistrationAgreementPane.field_J = SceneryObject.openGameplayResourceArchive(1, 8);
-          if (nl.field_c == 0) {
+          if (MissionSelectAndCp1252Support.field_c == 0) {
             AsyncUrlDownload.a((byte) 118);
           }
           if (ResizableModalDialog.field_S <= 0) {
@@ -61,7 +61,7 @@ class MenuWidgetNode extends DualLinkNode {
           }
           return;
         }
-        ib.loadGameInterfaceText(EncodedNameCredentials.field_m, (byte) 35);
+        LoginPanelAndScoreState.loadGameInterfaceText(EncodedNameCredentials.field_m, (byte) 35);
         EncodedNameCredentials.field_m = null;
         MissionScript.resetGameTiming(8036);
         var1Lifetime1 = -33 % ((param0 + 22) / 61);
@@ -74,7 +74,7 @@ class MenuWidgetNode extends DualLinkNode {
         InvalidFieldStatusAndEffectRendering.field_h = SceneryObject.openGameplayResourceArchive(1, 6);
         MissionMusicFader.field_t = SceneryObject.openGameplayResourceArchive(1, 12);
         RegistrationAgreementPane.field_J = SceneryObject.openGameplayResourceArchive(1, 8);
-        if (nl.field_c == 0) {
+        if (MissionSelectAndCp1252Support.field_c == 0) {
           AsyncUrlDownload.a((byte) 118);
         }
         if (ResizableModalDialog.field_S <= 0) {

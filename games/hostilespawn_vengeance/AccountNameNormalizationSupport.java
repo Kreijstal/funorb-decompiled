@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class om {
+final class AccountNameNormalizationSupport {
     static boolean field_b;
     static boolean field_a;
     static String field_f;
@@ -120,7 +120,7 @@ final class om {
           }
           return '_';
         }
-        om.normalizeAccountNameCharacter((byte) -103, 'ﾻ');
+        AccountNameNormalizationSupport.normalizeAccountNameCharacter((byte) -103, 'ﾻ');
         var2Lifetime1 = param1;
         if (32 != var2Lifetime1) {
           if (var2Lifetime1 == 160) {

@@ -105,7 +105,7 @@ final class LogoMesh {
             var4_int = -1 + ContentTransitionDialog.field_ib.length;
           }
           if (!CrossfadingMidiPcmStream.field_t) {
-            ContentTransitionDialog.field_ib[var4_int].a(true, 128, (int)param2.field_c, param3, param0);
+            ContentTransitionDialog.field_ib[var4_int].drawRotatedAroundCenter(true, 128, (int)param2.field_c, param3, param0);
           } else {
             ByteStorage.a(param3, 128, param0, 22173, ContentTransitionDialog.field_ib[var4_int], (int)param2.field_c);
           }
@@ -265,7 +265,7 @@ final class LogoMesh {
           field_j = (int[]) null;
         }
         WidgetTheme.field_b = true;
-        DiskCacheWorker.field_c = 15000L + hn.correctedCurrentTimeMillis((byte) 80);
+        DiskCacheWorker.field_c = 15000L + CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
         return 11 == RememberedLoginMethod.field_c ? true : false;
     }
 

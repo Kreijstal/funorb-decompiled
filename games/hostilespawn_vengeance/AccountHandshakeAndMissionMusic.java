@@ -77,14 +77,14 @@ final class AccountHandshakeAndMissionMusic {
               var2 = new PacketBuffer(13);
               PendingAchievementScoreLookup.writeProtocolHandshakeHeader(ProxyAuthenticationRequiredException.field_c, TextHotspotBounds.field_s, var2, ByteStorage.field_a, 4122);
               var2.writeByte(87, 15);
-              var2.writeInt(ik.field_a, 25251);
+              var2.writeInt(RegistrationAndIntegerParsing.field_a, 25251);
               MenuSelectionInput.field_g.queueWrite(13, var2.field_n, (byte) -70, 0);
               TextLayout.field_e = TextLayout.field_e + 1;
-              DualLinkNodeHashTable.field_e = hn.correctedCurrentTimeMillis((byte) 80) + 30000L;
+              DualLinkNodeHashTable.field_e = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80) + 30000L;
             }
             if (3 == TextLayout.field_e) {
               if (MenuSelectionInput.field_g.availableBytes((byte) 53) <= 0) {
-                if (hn.correctedCurrentTimeMillis((byte) 80) > DualLinkNodeHashTable.field_e) {
+                if (CorrectedClientClock.correctedCurrentTimeMillis((byte) 80) > DualLinkNodeHashTable.field_e) {
                   stackIn_32_0 = ScrollableMenuPane.handleAccountConnectionFailure((byte) 127, -2);
                   return stackIn_32_0;
                 }

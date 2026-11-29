@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lc {
+final class PowerLinkedEntitySupport {
     static int[] field_c;
     static volatile int field_d;
     static RgbSprite field_a;
     static RgbSprite field_b;
 
-    public static void a(int param0) {
+    public static void clearEntitySupportSprites(int param0) {
         try {
           field_c = null;
           field_a = null;

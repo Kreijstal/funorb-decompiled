@@ -236,7 +236,7 @@ final class AxisScrollbar extends MenuWidget {
             field_Kb = 14;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = mf.a(false, var6);
+          var2 = AccountNameAndAchievementSupport.normalizeAccountName(false, var6);
           if (var2 == null) {
             return null;
           }
@@ -246,7 +246,7 @@ final class AxisScrollbar extends MenuWidget {
               return null;
             }
             var7 = (CharSequence) ((Object) var3.field_Ib);
-            var4 = mf.a(false, var7);
+            var4 = AccountNameAndAchievementSupport.normalizeAccountName(false, var7);
             if (!var4.equals(var2)) {
               var3 = (ContactListEntry) (SecondaryNodeDequeIterator.field_g.findNextWithKey(-118));
               continue;

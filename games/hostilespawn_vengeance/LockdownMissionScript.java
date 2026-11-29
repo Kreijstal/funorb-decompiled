@@ -248,8 +248,8 @@ final class LockdownMissionScript extends MissionScript {
                   }
                 }
                 if (((WorldEntity) (var20)).field_b) {
-                  fieldTemp$0 = ib.field_c;
-                  ib.field_c = ib.field_c + 1;
+                  fieldTemp$0 = LoginPanelAndScoreState.field_c;
+                  LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
                   var57 = AlphaWidgetContainer.field_F[fieldTemp$0];
                   var36 = var57;
                   var36.field_i = 36;
@@ -381,7 +381,7 @@ final class LockdownMissionScript extends MissionScript {
         }
     }
 
-    final static RgbSprite[] h(int param0) {
+    final static RgbSprite[] buildDecodedRgbSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;

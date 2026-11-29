@@ -19,8 +19,8 @@ final class DisplayMode {
           if (null != AccountServiceResult.field_d) {
             AccountServiceResult.field_d.closeDialog((byte) -122);
           }
-          ib.field_e = new LoginPanel(param2, param1, param0, true, true);
-          ThemedButtonRenderer.field_s.replaceContent(ib.field_e, (byte) 110);
+          LoginPanelAndScoreState.field_e = new LoginPanel(param2, param1, param0, true, true);
+          ThemedButtonRenderer.field_s.replaceContent(LoginPanelAndScoreState.field_e, (byte) 110);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ak.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

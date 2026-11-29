@@ -137,10 +137,10 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
         RuntimeException var2 = null;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var4 = (PendingScoreSubmission) (ib.field_a.beginForward(-48));
+          var4 = (PendingScoreSubmission) (LoginPanelAndScoreState.field_a.beginForward(-48));
           while (var4 != null) {
             CanvasInputAndScoreSubmissionSupport.writeHighscoreSubmission(var4, param1, 70);
-            var4 = (PendingScoreSubmission) (ib.field_a.nextForward(12684));
+            var4 = (PendingScoreSubmission) (LoginPanelAndScoreState.field_a.nextForward(12684));
           }
           if (param0 != -21) {
             field_k = (boolean[]) null;

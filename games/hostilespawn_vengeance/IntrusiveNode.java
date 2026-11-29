@@ -56,9 +56,9 @@ class IntrusiveNode {
         try {
           HostileRevenantMissionScript.field_l = HostileRevenantMissionScript.field_l + 1;
           if (MissionMapEditor.field_s == -1 &&
-            hn.field_b == -1) {
+            CorrectedClientClock.field_b == -1) {
             MissionMapEditor.field_s = MousePositionAndCp1252Input.field_c;
-            hn.field_b = CachedArchiveSource.field_m;
+            CorrectedClientClock.field_b = CachedArchiveSource.field_m;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param0 != null) {
@@ -87,8 +87,8 @@ class IntrusiveNode {
                 HostileRevenantMissionScript.field_l = DualLinkDeque.field_e;
               }
             }
-            MissionMapEditor.field_q = hn.field_b;
-            l.field_d = MissionMapEditor.field_s;
+            MissionMapEditor.field_q = CorrectedClientClock.field_b;
+            Base37AccountNames.field_d = MissionMapEditor.field_s;
             if (param0 != null) {
               GameMenuController.field_k = false;
             } else {
@@ -101,11 +101,11 @@ class IntrusiveNode {
           if (!GameMenuController.field_k &&
             HostileRevenantMissionScript.field_l < DualLinkDeque.field_e &&
             SectorCacheStore.field_d) {
-            MissionMapEditor.field_q = hn.field_b;
-            l.field_d = MissionMapEditor.field_s;
+            MissionMapEditor.field_q = CorrectedClientClock.field_b;
+            Base37AccountNames.field_d = MissionMapEditor.field_s;
             HostileRevenantMissionScript.field_l = 0;
           }
-          hn.field_b = -1;
+          CorrectedClientClock.field_b = -1;
           if (param1 != -82) {
             return;
           }
@@ -218,7 +218,7 @@ class IntrusiveNode {
           }
           for (var3Lifetime2 = 1; var3Lifetime2 < 5; var3Lifetime2++) {
             for (var4_intLifetime1 = 0; var4_intLifetime1 <= 256; var4_intLifetime1 += 16) {
-              var9 = AlphaWidgetContainer.field_F[ib.field_c];
+              var9 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c];
               var9.field_c = (double)var4_intLifetime1;
               var9.field_j.setCoordinates((int)(-4.0 + 6.0 * Math.random()) + param0 % var2_int, 8360, (int)(-4.0 + 6.0 * Math.random()) + param0 / var2_int);
               var9.field_l.setCoordinates(0.0, 0.0, 1);
@@ -227,7 +227,7 @@ class IntrusiveNode {
               var9.field_h = var3Lifetime2;
               var9.field_l.offsetAlongHeading(var3Lifetime2 * 4, (byte) 94, var9.field_c);
               var9.turnTowardHeading(225, var9.field_c + 20.0 * Math.random() - 10.0, 50);
-              ib.field_c = ib.field_c + 1;
+              LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
             }
           }
           if (1 == FieldValidationStatus.field_c &&

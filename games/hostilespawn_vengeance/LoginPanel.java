@@ -67,7 +67,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   StartupProgressAndStatusResources.a(-1);
                 } else {
                   if (!this.field_J) {
-                    GameCanvas.a((byte) -1);
+                    GameCanvas.queueLoginWorkflowAction((byte) -1);
                   } else {
                     AudioChannelLevels.showGuestPlayConfirmation((byte) -126);
                   }

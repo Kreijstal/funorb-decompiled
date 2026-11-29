@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wk {
+final class BinarySubmissionAndPickupResources {
     static boolean field_h;
     static String field_f;
     static int[] field_d;
@@ -112,7 +112,7 @@ final class wk {
         return var2;
     }
 
-    final static void b(int param0) {
+    final static void spawnThreeShotSpread(int param0) {
         int var3 = 0;
         RuntimeException var1 = null;
         WorldEntity var2 = null;
@@ -123,7 +123,7 @@ final class wk {
         try {
           var2 = TextHotspotBounds.field_m[0];
           for (var3 = -10; var3 <= 10; var3 += 10) {
-            var5 = AlphaWidgetContainer.field_F[ib.field_c];
+            var5 = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c];
             var5.field_i = 16;
             var5.field_c = var2.field_c + (double)var3;
             var5.field_j.copyCoordinatesFrom((byte) 46, var2.field_j);
@@ -134,12 +134,12 @@ final class wk {
             var5.field_l.field_a = var5.field_l.field_a - 0.5;
             var5.field_l.offsetAlongHeading(6, (byte) 94, var5.field_c + 192.0);
             var5.field_l.offsetAlongHeading(20, (byte) 94, var5.field_c);
-            ib.field_c = ib.field_c + 1;
+            LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c + 1;
           }
           if (param0 == 192) {
             return;
           }
-          wk.queueIntegerArrayRequest(61, -59);
+          BinarySubmissionAndPickupResources.queueIntegerArrayRequest(61, -59);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

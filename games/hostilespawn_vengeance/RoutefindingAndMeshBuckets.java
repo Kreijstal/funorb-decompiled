@@ -82,13 +82,13 @@ final class RoutefindingAndMeshBuckets {
                         if (50 > GrowableIntArray.field_c) {
                             /* Inlined CFG state: 4. */
                             {
-                                if (ik.field_b) {
+                                if (RegistrationAndIntegerParsing.field_b) {
                                     statePc = 9;
                                     continue scanLoop1;
                                 } else {
                                     /* Inlined CFG state: 5. */
                                     {
-                                        ik.field_b = true;
+                                        RegistrationAndIntegerParsing.field_b = true;
                                         fieldTemp$0 = BitWidthAndAppletSessionSupport.field_f + 1;
                                         BitWidthAndAppletSessionSupport.field_f = BitWidthAndAppletSessionSupport.field_f + 1;
                                         if (fieldTemp$0 >= 10) {
@@ -2725,7 +2725,7 @@ final class RoutefindingAndMeshBuckets {
           if (param4 <= 79) {
             return;
           }
-          var5_int = vf.bitLength(123, (param0 - param1) * 3);
+          var5_int = CheckboxWidget.bitLength(123, (param0 - param1) * 3);
           var6 = 3 * param1;
           LoginPanel.l(74);
           var7 = var5_int - 10;
@@ -2746,11 +2746,11 @@ final class RoutefindingAndMeshBuckets {
             if (var19 == 0) {
               if (stackIn_13_0) {
                 var12 = TickedSliderWidget.field_K[var9];
-                var13 = lc.field_c[var9];
+                var13 = PowerLinkedEntitySupport.field_c[var9];
                 var14 = TickedSliderWidget.field_K[var10] - var12;
                 var15 = -var12 + TickedSliderWidget.field_K[var11];
-                var16 = lc.field_c[var10] - var13;
-                var17 = -var13 + lc.field_c[var11];
+                var16 = PowerLinkedEntitySupport.field_c[var10] - var13;
+                var17 = -var13 + PowerLinkedEntitySupport.field_c[var11];
               }
               if (!stackIn_13_0 ||
                 !(var17 * var14 - var16 * var15 >= 0)) {
@@ -2782,7 +2782,7 @@ final class RoutefindingAndMeshBuckets {
                         }
                         stackIn_38_0Lifetime1 = (var16 << 4) + var17;
                         var18 = stackIn_38_0Lifetime1;
-                        lh.field_d[var18] = var8;
+                        AchievementPagesAndMeshScratch.field_d[var18] = var8;
                         AudioChannelLevels.field_a[var16] = 1 + var17;
                         if (param3.field_f > 0 &&
                           null != param3.field_x) {
@@ -2855,7 +2855,7 @@ final class RoutefindingAndMeshBuckets {
           if (param0 != 14088) {
             RoutefindingAndMeshBuckets.openAccountLoginForm(true, true, true);
           }
-          stackIn_4_0 = GameAppletShell.field_c.equals(mf.a(false, (CharSequence) ((Object) param1)));
+          stackIn_4_0 = GameAppletShell.field_c.equals(AccountNameAndAchievementSupport.normalizeAccountName(false, (CharSequence) ((Object) param1)));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2897,7 +2897,7 @@ final class RoutefindingAndMeshBuckets {
               }
               if (param3 >= 0L ||
                 HostileSpawn.field_I) {
-                var7 = var7 + "; Expires=" + DualLinkNode.formatCookieExpiryDate((byte) -41, 1000L * param3 + hn.correctedCurrentTimeMillis((byte) 80)) + "; Max-Age=" + param3;
+                var7 = var7 + "; Expires=" + DualLinkNode.formatCookieExpiryDate((byte) -41, 1000L * param3 + CorrectedClientClock.correctedCurrentTimeMillis((byte) 80)) + "; Max-Age=" + param3;
               }
               JavaScriptBridge.evaluate(param4, 17467, "document.cookie=\"" + var7 + "\"");
             } catch (java.lang.Throwable decompiledCaughtParameter0) {

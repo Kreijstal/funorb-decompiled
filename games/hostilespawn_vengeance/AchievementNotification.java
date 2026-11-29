@@ -55,7 +55,7 @@ final class AchievementNotification extends IntrusiveNode {
           field_k = (String[]) null;
         }
         CharSequence var2 = (CharSequence) ((Object) PositionalAmbientSoundLoop.field_r);
-        GameAppletShell.field_c = mf.a(false, var2);
+        GameAppletShell.field_c = AccountNameAndAchievementSupport.normalizeAccountName(false, var2);
     }
 
     final static void c(int param0) {

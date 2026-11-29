@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cg {
+final class GameMenuInputDispatcher {
     static String field_e;
     static volatile int field_d;
     static int field_b;
     static String field_c;
     static int field_a;
 
-    final static void a(int param0) {
+    final static void dispatchGameMenuInput(int param0) {
         int stackIn_7_0 = 0;
         boolean stackIn_8_1 = false;
         RuntimeException decompiledCaughtException = null;

@@ -42,7 +42,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           NetworkArchiveRequest var2Lifetime1;
           var16 = HostileSpawn.field_I ? 1 : 0;
           if (null != this.field_t) {
-            var2_long = hn.correctedCurrentTimeMillis((byte) 80);
+            var2_long = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
             var4 = (int)(-this.field_c + var2_long);
             if (var4 > 200) {
               var4 = 200;
@@ -362,7 +362,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             this.field_f = 0;
-            this.field_c = hn.correctedCurrentTimeMillis((byte) 80);
+            this.field_c = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
@@ -428,8 +428,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   if (var8 >= 6) {
                     var8 = 5;
                   }
-                  var7.field_H[var8].a(true, 128, 0, var3, var4);
-                  var7.field_u.a(true, 128, 0, var3, var4);
+                  var7.field_H[var8].drawRotatedAroundCenter(true, 128, 0, var3, var4);
+                  var7.field_u.drawRotatedAroundCenter(true, 128, 0, var3, var4);
                 }
                 decompiledFrameRemainder0 = false;
               }
@@ -441,8 +441,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 if (var8Lifetime1 >= 6) {
                   var8Lifetime1 = 5;
                 }
-                var7.field_H[var8Lifetime1].a(true, 128, 64, var3, var4);
-                var7.field_u.a(true, 128, 0, var3, var4);
+                var7.field_H[var8Lifetime1].drawRotatedAroundCenter(true, 128, 64, var3, var4);
+                var7.field_u.drawRotatedAroundCenter(true, 128, 0, var3, var4);
               }
             }
           }

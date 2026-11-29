@@ -33,10 +33,10 @@ class InteractiveWidget extends UiWidget {
           if (BoundedRandomAccessFile.field_b == StartupProgressAndStatusResources.field_f &&
             param0.equals(EncodedNameCredentials.field_g)) {
             StartupProgressAndStatusResources.field_f = MembershipExpansionPanel.field_q;
-            stackIn_11_0 = nl.field_a;
+            stackIn_11_0 = MissionSelectAndCp1252Support.field_a;
             return stackIn_11_0;
           }
-          nl.field_a = null;
+          MissionSelectAndCp1252Support.field_a = null;
           StartupProgressAndStatusResources.field_f = LinkTextWidgetRenderer.field_b;
           EncodedNameCredentials.field_g = param0;
           stackIn_9_0 = null;

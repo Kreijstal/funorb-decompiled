@@ -79,7 +79,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           var1_int = AccountRequestIdentifier.field_g;
           var2 = 0;
           if (2 == MenuSelectionInput.field_e) {
-            var3_long = -VerticalScrollbar.field_Rb + hn.correctedCurrentTimeMillis((byte) 80);
+            var3_long = -VerticalScrollbar.field_Rb + CorrectedClientClock.correctedCurrentTimeMillis((byte) 80);
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -137,7 +137,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             stackIn_37_0 = 91;
             stackIn_38_1 = !(var5 < 0);
             var8Lifetime1 = ResizableModalDialog.measureMenuTextWidth(stackIn_37_0, stackIn_38_1, var7);
-            var9Lifetime1 = wk.field_c - (var8Lifetime1 >> 1);
+            var9Lifetime1 = BinarySubmissionAndPickupResources.field_c - (var8Lifetime1 >> 1);
             if (var5 >= 0) {
               var1_int = var1_int + PendingServerRequest.field_l;
               if (NameSuggestionsPanel.field_F.field_f == var5) {

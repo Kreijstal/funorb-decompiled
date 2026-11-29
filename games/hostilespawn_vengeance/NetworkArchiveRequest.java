@@ -118,21 +118,21 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         int var11 = 0;
         var11 = HostileSpawn.field_I ? 1 : 0;
         try {
-          oa.field_d.field_i = 13;
-          oa.field_d.field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
-          oa.field_d.field_l.setCoordinates(param1.field_l.field_a - 0.5, param1.field_l.field_f - 0.5, 1);
-          if (0.0 > oa.field_d.field_l.field_a) {
-            oa.field_d.field_l.field_a = oa.field_d.field_l.field_a + 1.0;
-            oa.field_d.field_j.field_g = oa.field_d.field_j.field_g - 1;
+          HighscoreSubmissionAndContactSupport.field_d.field_i = 13;
+          HighscoreSubmissionAndContactSupport.field_d.field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
+          HighscoreSubmissionAndContactSupport.field_d.field_l.setCoordinates(param1.field_l.field_a - 0.5, param1.field_l.field_f - 0.5, 1);
+          if (0.0 > HighscoreSubmissionAndContactSupport.field_d.field_l.field_a) {
+            HighscoreSubmissionAndContactSupport.field_d.field_l.field_a = HighscoreSubmissionAndContactSupport.field_d.field_l.field_a + 1.0;
+            HighscoreSubmissionAndContactSupport.field_d.field_j.field_g = HighscoreSubmissionAndContactSupport.field_d.field_j.field_g - 1;
           }
-          if (0.0 > oa.field_d.field_l.field_f) {
-            oa.field_d.field_l.field_f = oa.field_d.field_l.field_f + 1.0;
-            oa.field_d.field_j.field_e = oa.field_d.field_j.field_e - 1;
+          if (0.0 > HighscoreSubmissionAndContactSupport.field_d.field_l.field_f) {
+            HighscoreSubmissionAndContactSupport.field_d.field_l.field_f = HighscoreSubmissionAndContactSupport.field_d.field_l.field_f + 1.0;
+            HighscoreSubmissionAndContactSupport.field_d.field_j.field_e = HighscoreSubmissionAndContactSupport.field_d.field_j.field_e - 1;
           }
-          oa.field_d.field_c = LabeledWidgetContainer.getWorldObjectHeading(-12149, param1, param0);
+          HighscoreSubmissionAndContactSupport.field_d.field_c = LabeledWidgetContainer.getWorldObjectHeading(-12149, param1, param0);
           var3_double = param0.field_l.field_f + (double)param0.field_j.field_e;
           var5 = param0.field_l.field_a + (double)param0.field_j.field_g;
-          oa.field_d.field_l.offsetAlongHeading(20, (byte) 94, oa.field_d.field_c);
+          HighscoreSubmissionAndContactSupport.field_d.field_l.offsetAlongHeading(20, (byte) 94, HighscoreSubmissionAndContactSupport.field_d.field_c);
           var7 = 0;
           var8 = param0.field_j.getClampedTileIndex(-4);
           var9 = AccountSessionSnapshot.field_a.field_c[var8];
@@ -141,11 +141,11 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             field_z = (java.math.BigInteger) null;
           }
           for (var10 = 0; var10 < 100; var10++) {
-            oa.field_d.normalizeGridCoordinates(8573);
-            var7 = AccountSessionSnapshot.field_a.field_c[oa.field_d.field_j.getClampedTileIndex(-4)];
+            HighscoreSubmissionAndContactSupport.field_d.normalizeGridCoordinates(8573);
+            var7 = AccountSessionSnapshot.field_a.field_c[HighscoreSubmissionAndContactSupport.field_d.field_j.getClampedTileIndex(-4)];
             if (var7 != 2 &&
-              !oa.field_d.isWithinPickupReach(var3_double, var5, 29821)) {
-              oa.field_d.field_l.offsetAlongHeading(2, (byte) 94, oa.field_d.field_c);
+              !HighscoreSubmissionAndContactSupport.field_d.isWithinPickupReach(var3_double, var5, 29821)) {
+              HighscoreSubmissionAndContactSupport.field_d.field_l.offsetAlongHeading(2, (byte) 94, HighscoreSubmissionAndContactSupport.field_d.field_c);
               continue;
             }
             break;

@@ -32,9 +32,9 @@ final class PlanetsideMissionScript extends MissionScript {
     final String getMissionBriefingText(boolean param0) {
         if (param0) {
           this.updateMission(90);
-          return tc.field_e;
+          return GamePacketOpcodeAndMissionText.field_e;
         }
-        return tc.field_e;
+        return GamePacketOpcodeAndMissionText.field_e;
     }
 
     final void initializeMission(int param0) {
@@ -72,19 +72,19 @@ final class PlanetsideMissionScript extends MissionScript {
         if (param0 == -1) {
           TextLineMetrics.field_d = (AccountSessionSnapshot.field_a.field_d - var2.field_e) * 26 / AccountSessionSnapshot.field_a.field_d;
           if (!(SocketArchiveNetworkClient.manhattanDistance(var2, (byte) -109, LabeledWidgetContainer.field_E) >= 2)) {
-            mf.a(false, 2);
+            AccountNameAndAchievementSupport.awardMissionAchievement(false, 2);
           }
           return;
         }
         field_i = (int[]) null;
         TextLineMetrics.field_d = (AccountSessionSnapshot.field_a.field_d - var2.field_e) * 26 / AccountSessionSnapshot.field_a.field_d;
         if (!(SocketArchiveNetworkClient.manhattanDistance(var2, (byte) -109, LabeledWidgetContainer.field_E) >= 2)) {
-          mf.a(false, 2);
+          AccountNameAndAchievementSupport.awardMissionAchievement(false, 2);
         }
     }
 
     final void onMissionEnded(int param0) {
-        if (!om.field_a) {
+        if (!AccountNameNormalizationSupport.field_a) {
           LinkTextWidgetRenderer.unlockAchievement(226, (byte) 95, 29);
         }
         if (param0 != 0) {

@@ -80,7 +80,7 @@ final class ArchiveSourceManager {
             return stackIn_2_0;
           }
           var5 = param2.getFileIdByName(var4_int, param3, -1);
-          stackIn_4_0 = DialogMessagePane.a(var4_int, (byte) 118, var5, param2);
+          stackIn_4_0 = DialogMessagePane.loadIndexedSpriteFramesById(var4_int, (byte) 118, var5, param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -155,7 +155,7 @@ final class ArchiveSourceManager {
           var12 = var9.field_a;
           var14 = (double)var7 + var10;
           var16 = (double)var8 + var12;
-          for (var18 = 0; var18 < ib.field_c; var18++) {
+          for (var18 = 0; var18 < LoginPanelAndScoreState.field_c; var18++) {
             var19 = AlphaWidgetContainer.field_F[var18];
             var20 = var19.field_i;
             var21 = var19.field_j.field_e - var7;
@@ -350,15 +350,15 @@ final class ArchiveSourceManager {
               }
             }
           }
-          for (var18 = -1 + ib.field_c; var18 >= 0; var18--) {
+          for (var18 = -1 + LoginPanelAndScoreState.field_c; var18 >= 0; var18--) {
             if (-1 == AlphaWidgetContainer.field_F[var18].field_i) {
-              ib.field_c = ib.field_c - 1;
-              AlphaWidgetContainer.field_F[var18].field_c = AlphaWidgetContainer.field_F[ib.field_c].field_c;
-              AlphaWidgetContainer.field_F[var18].field_l.copyFrom(AlphaWidgetContainer.field_F[ib.field_c].field_l, -28860);
-              AlphaWidgetContainer.field_F[var18].field_j.copyCoordinatesFrom((byte) 46, AlphaWidgetContainer.field_F[ib.field_c].field_j);
-              AlphaWidgetContainer.field_F[var18].field_h = AlphaWidgetContainer.field_F[ib.field_c].field_h;
-              AlphaWidgetContainer.field_F[var18].field_e = AlphaWidgetContainer.field_F[ib.field_c].field_e;
-              AlphaWidgetContainer.field_F[var18].field_i = AlphaWidgetContainer.field_F[ib.field_c].field_i;
+              LoginPanelAndScoreState.field_c = LoginPanelAndScoreState.field_c - 1;
+              AlphaWidgetContainer.field_F[var18].field_c = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_c;
+              AlphaWidgetContainer.field_F[var18].field_l.copyFrom(AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_l, -28860);
+              AlphaWidgetContainer.field_F[var18].field_j.copyCoordinatesFrom((byte) 46, AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_j);
+              AlphaWidgetContainer.field_F[var18].field_h = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_h;
+              AlphaWidgetContainer.field_F[var18].field_e = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_e;
+              AlphaWidgetContainer.field_F[var18].field_i = AlphaWidgetContainer.field_F[LoginPanelAndScoreState.field_c].field_i;
             }
           }
           if (!param0) {

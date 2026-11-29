@@ -11,7 +11,7 @@ final class IntrusiveNodeHashTable implements Iterable {
     static String field_d;
     int field_b;
 
-    final static void a(AccountSessionSnapshot param0, boolean param1) {
+    final static void appendBoundedChatHistory(AccountSessionSnapshot param0, boolean param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -42,7 +42,7 @@ final class IntrusiveNodeHashTable implements Iterable {
           RadialSelectorRenderer.field_i[dupTemp$0] = RadialSelectorRenderer.field_i[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           if (param1) {
-            IntrusiveNodeHashTable.b(-18);
+            IntrusiveNodeHashTable.showLoginFormWithRememberedName(-18);
           }
           for (var3 = 0; var3 < TrackedSoundNode.field_i; var3++) {
             boolean decompiledFrameRemainder0 = true;
@@ -91,21 +91,21 @@ final class IntrusiveNodeHashTable implements Iterable {
         field_a = null;
     }
 
-    final static void b(int param0) {
+    final static void showLoginFormWithRememberedName(int param0) {
         if (!MatchingFieldValidator.field_o) {
           throw new IllegalStateException();
         }
         if (param0 != 0) {
           AccountSessionSnapshot var2 = (AccountSessionSnapshot) null;
-          IntrusiveNodeHashTable.a((AccountSessionSnapshot) null, true);
+          IntrusiveNodeHashTable.appendBoundedChatHistory((AccountSessionSnapshot) null, true);
         }
         if (null != AccountServiceResult.field_d) {
           AccountServiceResult.field_d.closeDialog((byte) -19);
         }
-        String var1 = BufferedRandomAccessFile.b(-104);
-        ib.field_e = new LoginPanel(var1, (String) null, true, false, false);
+        String var1 = BufferedRandomAccessFile.getLoginNameWithFallback(-104);
+        LoginPanelAndScoreState.field_e = new LoginPanel(var1, (String) null, true, false, false);
         ModalDialogUiState.field_e.showDialog(ThemedButtonRenderer.field_s, 86);
-        ThemedButtonRenderer.field_s.replaceContent(ib.field_e, (byte) 110);
+        ThemedButtonRenderer.field_s.replaceContent(LoginPanelAndScoreState.field_e, (byte) 110);
         ThemedButtonRenderer.field_s.finishResize(param0 ^ -108);
     }
 
@@ -145,7 +145,7 @@ final class IntrusiveNodeHashTable implements Iterable {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void setSoundEffectsVolume(int param0, byte param1) {
         TrackedSoundNode var2 = null;
         int var3 = 0;
         boolean stackIn_14_0 = false;

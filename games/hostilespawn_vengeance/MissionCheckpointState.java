@@ -194,7 +194,7 @@ final class MissionCheckpointState {
               if (param0.field_i != 35 &&
                 param0.field_e < 40 &&
                 var11 < RasterAndMixerState.field_g) {
-                MouseInput.a(-var11 + RasterAndMixerState.field_g, 125);
+                MouseInput.applyPlayerPressureEffect(-var11 + RasterAndMixerState.field_g, 125);
               }
             }
           }

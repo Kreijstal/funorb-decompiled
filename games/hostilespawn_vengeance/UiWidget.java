@@ -30,7 +30,7 @@ class UiWidget extends IntrusiveNode {
         return false;
     }
 
-    final static RgbSprite d(byte param0) {
+    final static RgbSprite buildFirstDecodedColorSprite(byte param0) {
         int var1;
         Object var3;
         int[] var5_ref_int__;
@@ -131,7 +131,7 @@ class UiWidget extends IntrusiveNode {
             if (param1 == 8799) {
               return param2;
             }
-            UiWidget.d((byte) 54);
+            UiWidget.buildFirstDecodedColorSprite((byte) 54);
             return param2;
           }
           if (LogoMesh.field_o == 0) {
@@ -140,7 +140,7 @@ class UiWidget extends IntrusiveNode {
             if (param1 == 8799) {
               return param2;
             }
-            UiWidget.d((byte) 54);
+            UiWidget.buildFirstDecodedColorSprite((byte) 54);
             return param2;
           }
           this.blur((byte) -82);
@@ -150,7 +150,7 @@ class UiWidget extends IntrusiveNode {
             if (param1 == 8799) {
               return param2;
             }
-            UiWidget.d((byte) 54);
+            UiWidget.buildFirstDecodedColorSprite((byte) 54);
             return param2;
           }
         }
@@ -165,7 +165,7 @@ class UiWidget extends IntrusiveNode {
             if (param1 == 8799) {
               return param2;
             }
-            UiWidget.d((byte) 54);
+            UiWidget.buildFirstDecodedColorSprite((byte) 54);
             return param2;
           }
           if (AudioChannelLevels.field_c == 0) {
@@ -174,7 +174,7 @@ class UiWidget extends IntrusiveNode {
             if (param1 == 8799) {
               return param2;
             }
-            UiWidget.d((byte) 54);
+            UiWidget.buildFirstDecodedColorSprite((byte) 54);
             return param2;
           }
           this.pointerReleased(MousePositionAndCp1252Input.field_c, param0, param3, CachedArchiveSource.field_m, this, param1 - 8799);
@@ -190,7 +190,7 @@ class UiWidget extends IntrusiveNode {
           if (param1 == 8799) {
             return param2;
           }
-          UiWidget.d((byte) 54);
+          UiWidget.buildFirstDecodedColorSprite((byte) 54);
           return param2;
         }
         if (this.pointerPressed(HudTextAndScoreLookupSupport.field_a, param3, param0, HuffmanDecoder.field_b, (byte) 110, this, LogoMesh.field_o)) {
@@ -202,7 +202,7 @@ class UiWidget extends IntrusiveNode {
               if (param1 == 8799) {
                 return param2;
               }
-              UiWidget.d((byte) 54);
+              UiWidget.buildFirstDecodedColorSprite((byte) 54);
               return param2;
             }
             if (AudioChannelLevels.field_c == 0) {
@@ -211,7 +211,7 @@ class UiWidget extends IntrusiveNode {
               if (param1 == 8799) {
                 return param2;
               }
-              UiWidget.d((byte) 54);
+              UiWidget.buildFirstDecodedColorSprite((byte) 54);
               return param2;
             }
             this.pointerReleased(MousePositionAndCp1252Input.field_c, param0, param3, CachedArchiveSource.field_m, this, param1 - 8799);
@@ -227,7 +227,7 @@ class UiWidget extends IntrusiveNode {
             if (param1 == 8799) {
               return param2;
             }
-            UiWidget.d((byte) 54);
+            UiWidget.buildFirstDecodedColorSprite((byte) 54);
             return param2;
           }
         }
@@ -244,7 +244,7 @@ class UiWidget extends IntrusiveNode {
                 AudioChannelLevels.field_c = EditableTextField.field_L;
                 IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
                 if (param1 != 8799) {
-                  UiWidget.d((byte) 54);
+                  UiWidget.buildFirstDecodedColorSprite((byte) 54);
                 }
                 return param2;
               }
@@ -256,7 +256,7 @@ class UiWidget extends IntrusiveNode {
           if (param1 == 8799) {
             return param2;
           }
-          UiWidget.d((byte) 54);
+          UiWidget.buildFirstDecodedColorSprite((byte) 54);
           return param2;
         }
         if (EditableTextField.field_L != 0) {
@@ -265,7 +265,7 @@ class UiWidget extends IntrusiveNode {
           if (param1 == 8799) {
             return param2;
           }
-          UiWidget.d((byte) 54);
+          UiWidget.buildFirstDecodedColorSprite((byte) 54);
           return param2;
         }
         if (AudioChannelLevels.field_c == 0) {
@@ -274,7 +274,7 @@ class UiWidget extends IntrusiveNode {
           if (param1 == 8799) {
             return param2;
           }
-          UiWidget.d((byte) 54);
+          UiWidget.buildFirstDecodedColorSprite((byte) 54);
           return param2;
         }
         this.pointerReleased(MousePositionAndCp1252Input.field_c, param0, param3, CachedArchiveSource.field_m, this, param1 - 8799);
@@ -290,7 +290,7 @@ class UiWidget extends IntrusiveNode {
         if (param1 == 8799) {
           return param2;
         }
-        UiWidget.d((byte) 54);
+        UiWidget.buildFirstDecodedColorSprite((byte) 54);
         return param2;
     }
 
@@ -314,7 +314,7 @@ class UiWidget extends IntrusiveNode {
         var6 = 55 % ((87 - param2) / 35);
         var5 = EmailAvailabilityRequest.getVisibleTooltipText((byte) 72);
         if (var5 != null) {
-          GamePacketDiagnostics.field_e.drawTooltip(MissionMapEditor.field_q, var5, l.field_d, 94);
+          GamePacketDiagnostics.field_e.drawTooltip(MissionMapEditor.field_q, var5, Base37AccountNames.field_d, 94);
         }
     }
 
@@ -342,10 +342,10 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearSharedUiReferences(int param0) {
         field_t = null;
         if (param0 != 5956) {
-          UiWidget.d((byte) -93);
+          UiWidget.buildFirstDecodedColorSprite((byte) -93);
           field_j = null;
           return;
         }
