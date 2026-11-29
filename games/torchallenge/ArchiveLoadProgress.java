@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class r {
+final class ArchiveLoadProgress {
     static boolean[][][] field_i;
     static int[][] field_h;
     private int field_g;
@@ -53,7 +53,7 @@ final class r {
           }
           if (param3 != 8) {
             var10 = (byte[]) null;
-            r.decodeCp1252String(-89, -120, (byte[]) null, (byte) -36);
+            ArchiveLoadProgress.decodeCp1252String(-89, -120, (byte[]) null, (byte) -36);
           }
           stackIn_16_0 = new String(var12, 0, var5);
           return stackIn_16_0;
@@ -80,7 +80,7 @@ final class r {
         field_a = null;
     }
 
-    private final void a(int param0, int param1, ni param2) {
+    private final void updateArchiveLoadingProgress(int param0, int param1, ni param2) {
         float var4_float = 0.0f;
         try {
           var4_float = (float)(this.field_b + param1) + (float)param0 / 100.0f;
@@ -95,31 +95,31 @@ final class r {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean pollArchiveRequirements(int param0) {
         int var3;
         ni var4;
         var3 = TorChallenge.field_F ? 1 : 0;
         while (this.field_b < this.field_g) {
           var4 = this.field_e[this.field_b];
           if (!var4.field_a.ensureIndexLoaded(-7957)) {
-            this.a(0, 1, var4);
+            this.updateArchiveLoadingProgress(0, 1, var4);
             return false;
           }
           if (0 <= var4.field_c &&
             !var4.field_a.tryLoadGroup(true, var4.field_c)) {
-            this.a(var4.field_a.getGroupLoadPercent(var4.field_c, (byte) 12), 1, var4);
+            this.updateArchiveLoadingProgress(var4.field_a.getGroupLoadPercent(var4.field_c, (byte) 12), 1, var4);
             return false;
           }
           if (null != var4.field_e &&
             !var4.field_a.tryLoadGroupByName(5, var4.field_e)) {
-            this.a(var4.field_a.getGroupLoadPercentByName(118, var4.field_e), param0 ^ 1, var4);
+            this.updateArchiveLoadingProgress(var4.field_a.getGroupLoadPercentByName(118, var4.field_e), param0 ^ 1, var4);
             return false;
           }
           if (var4.field_c < 0 &&
             var4.field_e == null &&
             var4.field_j != null &&
             !var4.field_a.tryLoadAllGroups((byte) 79)) {
-            this.a(var4.field_a.getArchiveLoadPercent(53), 1, var4);
+            this.updateArchiveLoadingProgress(var4.field_a.getArchiveLoadPercent(53), 1, var4);
             return false;
           }
           this.field_b = this.field_b + 1;
@@ -131,7 +131,7 @@ final class r {
         return true;
     }
 
-    private r() throws Throwable {
+    private ArchiveLoadProgress() throws Throwable {
         throw new Error();
     }
 

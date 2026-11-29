@@ -99,7 +99,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var18 = 0;
           var19 = 0;
           var20 = 0;
-          if (!pl.a(var14, -4346, var15)) {
+          if (!pl.isRegisteredPassageEndpoint(var14, -4346, var15)) {
             var22 = SingleChildWidgetContainer.field_E[var15][var14];
             if ((var22 & 1) <= 0) {
               if ((var22 & 2) > 0) {
@@ -118,7 +118,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var20Lifetime1 = 64;
           }
           var22Lifetime1 = var14 + 1;
-          var21 = pl.a(var22Lifetime1, -4346, var15) ? 1 : 0;
+          var21 = pl.isRegisteredPassageEndpoint(var22Lifetime1, -4346, var15) ? 1 : 0;
           var23 = 0;
           if (var21 == 0 &&
             var20Lifetime1 == 64 &&

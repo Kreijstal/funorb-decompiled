@@ -226,10 +226,10 @@ final class LevelDecoder {
             MusicPatchPcmStream.d(0);
             qk.field_lb = 0;
             wj.field_a = 0;
-            cb.field_c = new int[DualLinkNode.field_m][4];
+            TowerPassageAndCombatState.field_c = new int[DualLinkNode.field_m][4];
             for (var5Lifetime2Lifetime2 = 0; DualLinkNode.field_m > var5Lifetime2Lifetime2; var5Lifetime2Lifetime2++) {
               for (var17 = 0; var17 < 4; var17++) {
-                cb.field_c[var5Lifetime2Lifetime2][var17] = -1;
+                TowerPassageAndCombatState.field_c[var5Lifetime2Lifetime2][var17] = -1;
               }
             }
             ch.a(bl.field_O[0], bl.field_O[1], 0);

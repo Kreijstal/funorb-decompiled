@@ -123,8 +123,8 @@ final class p {
               }
               ul.field_j = RadialSelectorWidget.field_X;
               RadialSelectorWidget.field_X = NodeHashTableIterator.field_i;
-              NodeHashTableIterator.field_i = cb.field_g;
-              cb.field_g = var4_ref_lc.field_i;
+              NodeHashTableIterator.field_i = TowerPassageAndCombatState.field_g;
+              TowerPassageAndCombatState.field_g = var4_ref_lc.field_i;
               return true;
             }
           }
@@ -144,8 +144,8 @@ final class p {
             if (IntrusiveDeque.field_b == 0) {
               ul.field_j = RadialSelectorWidget.field_X;
               RadialSelectorWidget.field_X = NodeHashTableIterator.field_i;
-              NodeHashTableIterator.field_i = cb.field_g;
-              cb.field_g = StandardContentDialog.field_tb;
+              NodeHashTableIterator.field_i = TowerPassageAndCombatState.field_g;
+              TowerPassageAndCombatState.field_g = StandardContentDialog.field_tb;
               StandardContentDialog.field_tb = -1;
               return true;
             }

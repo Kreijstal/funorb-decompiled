@@ -224,14 +224,14 @@ final class IsaacRandom {
               ea.field_g[var2_intLifetime2] = ea.field_g[var2_intLifetime2].tickLevelEntity((byte) 29, param1);
               if (ea.field_g[var2_intLifetime2] != null &&
                 vg.a(ea.field_g[var2_intLifetime2].type, -1)) {
-                ea.field_g[var2_intLifetime2].l(0);
+                ea.field_g[var2_intLifetime2].updateEnemyAnimationFrame(0);
               }
             }
           }
           if (hc.field_Q &&
             ub.field_n >= 0) {
             ub.field_n = ub.field_n - 1;
-            cb.a(25, BufferedSocket.field_p.y, (byte) 93, BufferedSocket.field_p.x);
+            TowerPassageAndCombatState.updateNearestRocketeerActivity(25, BufferedSocket.field_p.y, (byte) 93, BufferedSocket.field_p.x);
           }
           LoginCredentials.tickTransientEffectTimers(true);
           hk.a(126);

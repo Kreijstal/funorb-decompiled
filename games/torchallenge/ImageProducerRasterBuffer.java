@@ -108,7 +108,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             return;
           }
           ea.field_a[PcmOutputWorker.field_c] = param5;
-          cb.field_e[PcmOutputWorker.field_c] = param4;
+          TowerPassageAndCombatState.field_e[PcmOutputWorker.field_c] = param4;
           var6_int = param4 + (param0 + param5);
           if (var6_int == 0) {
             stackIn_13_0 = 0;

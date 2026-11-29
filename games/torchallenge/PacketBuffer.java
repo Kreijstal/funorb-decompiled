@@ -140,7 +140,7 @@ class PacketBuffer extends IntrusiveNode {
         if (var5 == 0) {
           return "";
         }
-        return r.decodeCp1252String(var5, var4, this.payload, (byte) 8);
+        return ArchiveLoadProgress.decodeCp1252String(var5, var4, this.payload, (byte) 8);
     }
 
     final void writeByte(int param0, byte param1) {
@@ -223,7 +223,7 @@ class PacketBuffer extends IntrusiveNode {
               ProgressDialog.a((byte) 124, 1)) {
               var6_int = id.field_b.readUnsignedByte(-115);
               if (var6_int != 0) {
-                cb.field_g = var6_int;
+                TowerPassageAndCombatState.field_g = var6_int;
                 PcmOutputWorker.field_i = -1;
                 aj.field_c = qc.field_f;
               } else {
@@ -247,7 +247,7 @@ class PacketBuffer extends IntrusiveNode {
               ProgressDialog.a((byte) 80, 1)) {
               var6_intLifetime1 = id.field_b.readUnsignedByte(-97);
               le.field_c = null;
-              cb.field_g = var6_intLifetime1;
+              TowerPassageAndCombatState.field_g = var6_intLifetime1;
               id.field_b.position = 0;
               if (var6_intLifetime1 != 0 &&
                 1 != var6_intLifetime1) {
@@ -337,24 +337,24 @@ class PacketBuffer extends IntrusiveNode {
                 ProgressMessageDialog.field_rb[var8Lifetime1] = ProgressMessageDialog.field_rb[var8Lifetime1] + 50;
               }
               id.field_b.a((byte) 61, ProgressMessageDialog.field_rb);
-              stackIn_79_0 = cb.field_g;
+              stackIn_79_0 = TowerPassageAndCombatState.field_g;
               return stackIn_79_0;
             }
             if (aj.field_c == qc.field_f &&
               NodeHashTableIterator.a((byte) 90)) {
               ob.b(-92);
-              if (7 == cb.field_g &&
+              if (7 == TowerPassageAndCombatState.field_g &&
                 !ck.field_b) {
                 ck.field_b = true;
                 stackIn_92_0 = -1;
                 return stackIn_92_0;
               }
-              if (cb.field_g == 7) {
-                cb.field_g = 3;
+              if (TowerPassageAndCombatState.field_g == 7) {
+                TowerPassageAndCombatState.field_g = 3;
               }
               SecondaryNodeDequeIterator.field_c = id.field_b.readString(false);
               ck.field_b = false;
-              stackIn_90_0 = cb.field_g;
+              stackIn_90_0 = TowerPassageAndCombatState.field_g;
               return stackIn_90_0;
             }
             if (MenuFontResources.field_a == null) {
@@ -821,7 +821,7 @@ class PacketBuffer extends IntrusiveNode {
         }
         var3 = -1 + this.position - var2;
         if (var3 != 0) {
-          return r.decodeCp1252String(var3, var2, this.payload, (byte) 8);
+          return ArchiveLoadProgress.decodeCp1252String(var3, var2, this.payload, (byte) 8);
         }
         return "";
     }

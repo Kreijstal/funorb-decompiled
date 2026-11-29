@@ -1066,9 +1066,9 @@ final class TowerSceneRenderer {
         }
     }
 
-    final static int c(int param0) {
+    final static int getAccountValidationReplyLength(int param0) {
         if (param0 != -2) {
-          TowerSceneRenderer.c(57);
+          TowerSceneRenderer.getAccountValidationReplyLength(57);
           return 1;
         }
         return 1;

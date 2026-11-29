@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cb {
+final class TowerPassageAndCombatState {
     static String field_d;
     static int[][] field_c;
     static int[] field_e;
@@ -10,7 +10,7 @@ final class cb {
     static String field_a;
     static Sprite field_f;
 
-    final static void a(int param0) {
+    final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = te.field_b;
@@ -24,7 +24,7 @@ final class cb {
           ArchiveNetworkClient.field_n = e.field_o;
           ik.field_a = aa.pressX;
           if (param0 != 30210) {
-            cb.a(71, 118, (byte) -25, 29);
+            TowerPassageAndCombatState.updateNearestRocketeerActivity(71, 118, (byte) -25, 29);
           }
           AgeValidator.field_m = FullscreenNoticeType.pressY;
           e.field_o = 0;
@@ -43,7 +43,7 @@ final class cb {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3) {
+    final static void updateNearestRocketeerActivity(int param0, int param1, byte param2, int param3) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         Object var4 = null;

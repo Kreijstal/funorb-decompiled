@@ -37,8 +37,8 @@ final class hh {
           }
           if (null != ea.field_a &&
             ea.field_a.length >= param2) {
-            if (cb.field_e == null) {
-              cb.field_e = new int[param2 * 2];
+            if (TowerPassageAndCombatState.field_e == null) {
+              TowerPassageAndCombatState.field_e = new int[param2 * 2];
               if (ProxyAuthenticationRequiredException.field_b == null ||
                 !(param2 <= ProxyAuthenticationRequiredException.field_b.length)) {
                 ProxyAuthenticationRequiredException.field_b = new int[param2 * 2];
@@ -52,8 +52,8 @@ final class hh {
                 AccountInputValue.field_i = new boolean[param2 * 2];
               }
             } else {
-              if (param2 > cb.field_e.length) {
-                cb.field_e = new int[param2 * 2];
+              if (param2 > TowerPassageAndCombatState.field_e.length) {
+                TowerPassageAndCombatState.field_e = new int[param2 * 2];
                 if (ProxyAuthenticationRequiredException.field_b == null ||
                   !(param2 <= ProxyAuthenticationRequiredException.field_b.length)) {
                   ProxyAuthenticationRequiredException.field_b = new int[param2 * 2];
@@ -104,9 +104,9 @@ final class hh {
             return;
           }
           ea.field_a = new int[param2 * 2];
-          if (cb.field_e == null ||
-            !(param2 <= cb.field_e.length)) {
-            cb.field_e = new int[param2 * 2];
+          if (TowerPassageAndCombatState.field_e == null ||
+            !(param2 <= TowerPassageAndCombatState.field_e.length)) {
+            TowerPassageAndCombatState.field_e = new int[param2 * 2];
           }
           if (ProxyAuthenticationRequiredException.field_b == null ||
             !(param2 <= ProxyAuthenticationRequiredException.field_b.length)) {
@@ -134,8 +134,8 @@ final class hh {
             }
             if (null != ea.field_a &&
               ea.field_a.length >= param2) {
-              if (cb.field_e == null) {
-                cb.field_e = new int[param2 * 2];
+              if (TowerPassageAndCombatState.field_e == null) {
+                TowerPassageAndCombatState.field_e = new int[param2 * 2];
                 if (ProxyAuthenticationRequiredException.field_b == null ||
                   !(param2 <= ProxyAuthenticationRequiredException.field_b.length)) {
                   ProxyAuthenticationRequiredException.field_b = new int[param2 * 2];
@@ -149,8 +149,8 @@ final class hh {
                   AccountInputValue.field_i = new boolean[param2 * 2];
                 }
               } else {
-                if (param2 > cb.field_e.length) {
-                  cb.field_e = new int[param2 * 2];
+                if (param2 > TowerPassageAndCombatState.field_e.length) {
+                  TowerPassageAndCombatState.field_e = new int[param2 * 2];
                   if (ProxyAuthenticationRequiredException.field_b == null ||
                     !(param2 <= ProxyAuthenticationRequiredException.field_b.length)) {
                     ProxyAuthenticationRequiredException.field_b = new int[param2 * 2];
@@ -201,9 +201,9 @@ final class hh {
               return;
             }
             ea.field_a = new int[param2 * 2];
-            if (cb.field_e == null ||
-              !(param2 <= cb.field_e.length)) {
-              cb.field_e = new int[param2 * 2];
+            if (TowerPassageAndCombatState.field_e == null ||
+              !(param2 <= TowerPassageAndCombatState.field_e.length)) {
+              TowerPassageAndCombatState.field_e = new int[param2 * 2];
             }
             if (ProxyAuthenticationRequiredException.field_b == null ||
               !(param2 <= ProxyAuthenticationRequiredException.field_b.length)) {
@@ -227,8 +227,8 @@ final class hh {
             }
             if (null != ea.field_a &&
               ea.field_a.length >= param2) {
-              if (cb.field_e == null) {
-                cb.field_e = new int[param2 * 2];
+              if (TowerPassageAndCombatState.field_e == null) {
+                TowerPassageAndCombatState.field_e = new int[param2 * 2];
                 if (ProxyAuthenticationRequiredException.field_b == null ||
                   !(param2 <= ProxyAuthenticationRequiredException.field_b.length)) {
                   ProxyAuthenticationRequiredException.field_b = new int[param2 * 2];
@@ -257,8 +257,8 @@ final class hh {
                   }
                 }
               } else {
-                if (param2 > cb.field_e.length) {
-                  cb.field_e = new int[param2 * 2];
+                if (param2 > TowerPassageAndCombatState.field_e.length) {
+                  TowerPassageAndCombatState.field_e = new int[param2 * 2];
                   if (ProxyAuthenticationRequiredException.field_b == null ||
                     !(param2 <= ProxyAuthenticationRequiredException.field_b.length)) {
                     ProxyAuthenticationRequiredException.field_b = new int[param2 * 2];
@@ -296,9 +296,9 @@ final class hh {
               return;
             }
             ea.field_a = new int[param2 * 2];
-            if (cb.field_e == null ||
-              !(param2 <= cb.field_e.length)) {
-              cb.field_e = new int[param2 * 2];
+            if (TowerPassageAndCombatState.field_e == null ||
+              !(param2 <= TowerPassageAndCombatState.field_e.length)) {
+              TowerPassageAndCombatState.field_e = new int[param2 * 2];
             }
             if (ProxyAuthenticationRequiredException.field_b == null ||
               !(param2 <= ProxyAuthenticationRequiredException.field_b.length)) {

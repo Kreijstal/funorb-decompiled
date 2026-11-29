@@ -7,7 +7,7 @@ final class wc {
     static String field_f;
     static IntrusiveDeque field_g;
     static int[][][] field_e;
-    static r field_h;
+    static ArchiveLoadProgress field_h;
     static String field_a;
     static int[] field_d;
     static int[][] field_c;

@@ -543,7 +543,7 @@ public final class TorChallenge extends GameClientBase {
                     }
                     oj.a(gi.b(stackIn_235_0), 0, 80, false, EmailFormatValidator.field_p, 255);
                     var10 = qk.a("", "mb_frames", SingleChildWidgetContainer.field_C, param0 ^ 1);
-                    pl.a(13267, MusicPatchNode.field_E, var10);
+                    pl.setMembershipFrameAndCaption(13267, MusicPatchNode.field_E, var10);
                     IntrusiveDequeCursor.setMembershipLogoSprite(qk.a("", "mb_logo", SingleChildWidgetContainer.field_C, 0), 2);
                     pa.a(-99, SpriteLoader.a(-127, "mb_sshots", "", SingleChildWidgetContainer.field_C));
                     var11 = qk.a("", "mb_pricing_bg", SingleChildWidgetContainer.field_C, 0);
@@ -1330,10 +1330,10 @@ public final class TorChallenge extends GameClientBase {
                   mh.a(ProxySocketConnector.a(RegistrationAgreementPane.field_L, cl.field_y, 0, 89, DebouncedFieldValidator.field_e), (byte) -125, 30.0f);
                   return false;
                 }
-                mh.a(DelegatingCanvas.a(256, ie.field_c, "", SpriteLoader.field_f, cb.field_a), (byte) -125, 20.0f);
+                mh.a(DelegatingCanvas.a(256, ie.field_c, "", SpriteLoader.field_f, TowerPassageAndCombatState.field_a), (byte) -125, 20.0f);
                 return false;
               }
-              mh.a(DelegatingCanvas.a(256, ie.field_c, "", DelegatingCanvas.field_d, cb.field_a), (byte) -125, 10.0f);
+              mh.a(DelegatingCanvas.a(256, ie.field_c, "", DelegatingCanvas.field_d, TowerPassageAndCombatState.field_a), (byte) -125, 10.0f);
               return false;
             }
             mh.a(DelegatingCanvas.a(256, TowerSceneRenderer.field_m, "basic", aj.field_f, DraggableWidgetContainer.field_K), (byte) -125, 3.0f);
@@ -1878,7 +1878,7 @@ public final class TorChallenge extends GameClientBase {
           gi.clearStaticReferences(10);
           FrameTimer.clearStaticReferences(118);
           RasterBuffer.clearStaticReferences(-15721);
-          r.clearStaticReferences((byte) 96);
+          ArchiveLoadProgress.clearStaticReferences((byte) 96);
           FullscreenFocusCanvas.clearStaticReferences(0);
           ViewportSizingController.clearStaticReferences((byte) 79);
           SoundCache.clearStaticReferences(-26193);
@@ -1963,7 +1963,7 @@ public final class TorChallenge extends GameClientBase {
           RandomAccessCacheFile.clearStaticReferences(0);
           ai.resetStaticState(2048);
           ArchiveRequest.b(true);
-          cb.clearStaticReferences(-9386);
+          TowerPassageAndCombatState.clearStaticReferences(-9386);
           FullscreenStatusDialog.releaseDeclaredStaticReferences(-25725);
           te.a((byte) -50);
           DefaultTextWidgetRenderer.a((byte) 46);

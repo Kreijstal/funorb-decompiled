@@ -81,7 +81,7 @@ abstract class GameClientBase extends GameApplet {
           ArchiveIndex.field_h.updateViewport(2);
         }
         te.a(-11);
-        cb.a(30210);
+        TowerPassageAndCombatState.snapshotPointerInput(30210);
         if (!hc.c((byte) 99) &&
           11 != WidgetStyleLayer.field_c) {
           SecondaryNodeDeque.a(false);
@@ -265,7 +265,7 @@ abstract class GameClientBase extends GameApplet {
         if (NameSuggestionsPanel.field_K == 13) {
           var3Lifetime2 = 1;
           if (wc.field_h != null) {
-            stackIn_136_0 = (!wc.field_h.a(0)) ? 0 : 1;
+            stackIn_136_0 = (!wc.field_h.pollArchiveRequirements(0)) ? 0 : 1;
             var3Lifetime2 = stackIn_136_0;
             mh.a(wc.field_h.field_c, (byte) -125, wc.field_h.field_d);
           }
@@ -320,7 +320,7 @@ abstract class GameClientBase extends GameApplet {
         bf var3;
         int var4;
         var4 = TorChallenge.field_F ? 1 : 0;
-        var2 = cb.field_g;
+        var2 = TowerPassageAndCombatState.field_g;
         if (param0 != 5000) {
           return;
         }
@@ -598,7 +598,7 @@ abstract class GameClientBase extends GameApplet {
                 if (var11 == null) {
                   ti.a((String) null, param1 - 84);
                 } else {
-                  var7 = r.decodeCp1252String(var11.position, 0, var11.payload, (byte) 8);
+                  var7 = ArchiveLoadProgress.decodeCp1252String(var11.position, 0, var11.payload, (byte) 8);
                   ti.a(var7, -122);
                 }
                 tc.field_o = null;

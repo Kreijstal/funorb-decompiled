@@ -1785,7 +1785,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("waitingfor_soundeffects", false);
                 if (null != var2) {
-                  cb.field_a = StrongCacheEntry.a(18990, var2);
+                  TowerPassageAndCombatState.field_a = StrongCacheEntry.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("waitingfor_music", false);
                 if (var2 != null) {
@@ -2695,7 +2695,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("fs_button_members", false);
                 if (var2 != null) {
-                  cb.field_d = StrongCacheEntry.a(18990, var2);
+                  TowerPassageAndCombatState.field_d = StrongCacheEntry.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("fs_unavailable", false);
                 if (var2 != null) {

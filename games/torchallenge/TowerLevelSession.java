@@ -96,7 +96,7 @@ final class TowerLevelSession {
           if (ol.field_a &&
             BufferedSocket.field_p != null) {
             BufferedSocket.field_p.projectEntityBoundsToScreen(aa.field_g, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, BufferedSocket.field_p.type, 2657, BufferedSocket.field_p.field_u);
-            BufferedSocket.field_p.b(false, false);
+            BufferedSocket.field_p.updatePlayerAnimationFrame(false, false);
             BufferedSocket.field_p.drawLevelEntity((byte) -86, RichTextWidget.field_R, aa.field_g);
           }
           this.drawAchievementNotification((byte) 6);
@@ -446,7 +446,7 @@ final class TowerLevelSession {
           }
         }
         IsaacRandom.a((byte) 89, aa.field_g);
-        BufferedSocket.field_p.b(true, false);
+        BufferedSocket.field_p.updatePlayerAnimationFrame(true, false);
         stackIn_180_0 = -73;
         stackIn_182_1 = (DebouncedFieldValidator.field_b) || (ij.field_z);
         hf.updateTooltipTransitionWithIntGuard(stackIn_180_0, stackIn_182_1, InteractiveWidget.field_I, pi.field_c, rj.field_d, true);

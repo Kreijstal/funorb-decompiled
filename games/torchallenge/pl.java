@@ -81,7 +81,7 @@ final class pl {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean isRegisteredPassageEndpoint(int param0, int param1, int param2) {
         int var7 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -96,10 +96,10 @@ final class pl {
             return false;
           }
           for (var7 = 0; DualLinkNode.field_m > var7; var7++) {
-            var3_int = cb.field_c[var7][0];
-            var4 = cb.field_c[var7][2];
-            var6 = cb.field_c[var7][3];
-            var5 = cb.field_c[var7][1];
+            var3_int = TowerPassageAndCombatState.field_c[var7][0];
+            var4 = TowerPassageAndCombatState.field_c[var7][2];
+            var6 = TowerPassageAndCombatState.field_c[var7][3];
+            var5 = TowerPassageAndCombatState.field_c[var7][1];
             if (param2 == var3_int &&
               var5 == param0) {
               return true;
@@ -129,7 +129,7 @@ final class pl {
         }
     }
 
-    final static void a(int param0, String param1, Sprite param2) {
+    final static void setMembershipFrameAndCaption(int param0, String param1, Sprite param2) {
         try {
           ResourceArchive.field_f = param2;
           if (param0 != 13267) {

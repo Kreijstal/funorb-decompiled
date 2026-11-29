@@ -168,12 +168,12 @@ final class GameScreen {
               if (var9 != 248) {
                 if (var9 != 99) {
                   aj.field_c = ProxySocketConnector.field_q;
-                  cb.field_g = var9;
+                  TowerPassageAndCombatState.field_g = var9;
                   PcmOutputWorker.field_i = -1;
                   decompiledFrameRemainder0 = (var13 != 0);
                 }
                 if (decompiledFrameRemainder0) {
-                  ProgressDialog.a((byte) 99, TowerSceneRenderer.c(-2));
+                  ProgressDialog.a((byte) 99, TowerSceneRenderer.getAccountValidationReplyLength(-2));
                   NanoFrameTimer.field_k = new Boolean(jh.a((byte) 58, id.field_b));
                   id.field_b.position = 0;
                 }
@@ -214,7 +214,7 @@ final class GameScreen {
           }
           if (ProxySocketConnector.field_q == aj.field_c &&
             NodeHashTableIterator.a((byte) 113)) {
-            boolean decompiledSharedTail0 = (255 == cb.field_g);
+            boolean decompiledSharedTail0 = (255 == TowerPassageAndCombatState.field_g);
             if (!decompiledSharedTail0) {
               SecondaryNodeDequeIterator.field_c = id.field_b.readString(false);
               decompiledSharedTail0 = (var13 != 0);
@@ -227,7 +227,7 @@ final class GameScreen {
             }
             ob.b(-86);
             ck.field_b = false;
-            stackIn_85_0 = cb.field_g;
+            stackIn_85_0 = TowerPassageAndCombatState.field_g;
             return stackIn_85_0;
           }
           if (MenuFontResources.field_a == null) {
@@ -4629,8 +4629,8 @@ final class GameScreen {
           boolean decompiledFrameRemainder0 = true;
           if (var9 == 0) {
             vj.field_c = param4;
-            ResourceArchive.field_n[param4].b(false, false);
-            ResourceArchive.field_n[param4].a(jj.field_a[param4], 32, 128, (int[]) null, 0, -20861, 64, 0);
+            ResourceArchive.field_n[param4].updatePlayerAnimationFrame(false, false);
+            ResourceArchive.field_n[param4].drawPlayerAnimationFrame(jj.field_a[param4], 32, 128, (int[]) null, 0, -20861, 64, 0);
             if (NetworkArchiveRequest.field_x[AccountNameAvailabilityValidator.field_r][param4] - 1 <= ResourceArchive.field_n[param4].field_kb) {
               ResourceArchive.field_n[param4].field_kb = NetworkArchiveRequest.field_x[AccountNameAvailabilityValidator.field_r][param4] - 1;
             }
@@ -6471,7 +6471,7 @@ final class GameScreen {
             ResourceArchive.field_n[param7].field_eb = false;
           }
           if (var11 == 0) {
-            ResourceArchive.field_n[param7].b(false, false);
+            ResourceArchive.field_n[param7].updatePlayerAnimationFrame(false, false);
           }
           var13 = -1;
           if (param0 > 0) {
@@ -6492,7 +6492,7 @@ final class GameScreen {
             }
             if (var10 == 0 ||
               var15 != 0) {
-              ResourceArchive.field_n[param7].a(jj.field_a[param7], 32, 128, (int[]) null, 0, -20861, 64, 0);
+              ResourceArchive.field_n[param7].drawPlayerAnimationFrame(jj.field_a[param7], 32, 128, (int[]) null, 0, -20861, 64, 0);
             }
             SectorCacheStore.field_f.bindAsTarget(-74);
             param1 = -32 + param1;
@@ -6503,7 +6503,7 @@ final class GameScreen {
             jj.field_a[param7].drawTransparentWithOpacity(param4, param1, var13);
             if (var15 != 0) {
               if (var10 == 0) {
-                ResourceArchive.field_n[param7].a((Sprite) null, param1, ResourceArchive.field_n[param7].field_I + param4, (int[]) null, 0, -20861, param4, 0);
+                ResourceArchive.field_n[param7].drawPlayerAnimationFrame((Sprite) null, param1, ResourceArchive.field_n[param7].field_I + param4, (int[]) null, 0, -20861, param4, 0);
                 this.drawAnimatedCharacterPreview((byte) 42, ResourceArchive.field_n[param7].field_I, param4, ResourceArchive.field_n[param7].field_w, param7, true, 16 + param1);
               } else {
                 this.drawAnimatedCharacterPreview((byte) 42, ResourceArchive.field_n[param7].field_I, param4, ResourceArchive.field_n[param7].field_w, param7, true, 16 + param1);
@@ -6512,7 +6512,7 @@ final class GameScreen {
           } else {
             boolean decompiledSharedTail0 = (var10 != 0);
             if (!decompiledSharedTail0) {
-              ResourceArchive.field_n[param7].a((Sprite) null, param1, ResourceArchive.field_n[param7].field_I + param4, (int[]) null, 0, -20861, param4, 0);
+              ResourceArchive.field_n[param7].drawPlayerAnimationFrame((Sprite) null, param1, ResourceArchive.field_n[param7].field_I + param4, (int[]) null, 0, -20861, param4, 0);
               decompiledSharedTail0 = (var15 != 0);
             }
             if (decompiledSharedTail0) {

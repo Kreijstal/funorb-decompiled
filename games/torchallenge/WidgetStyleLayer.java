@@ -151,7 +151,7 @@ final class WidgetStyleLayer {
               MatchingFieldValidator.field_s[var5] = wf.field_e[var5];
             }
             MatchingFieldValidator.field_s[-3 + var4] = "";
-            MatchingFieldValidator.field_s[var4 - 2] = cb.field_d;
+            MatchingFieldValidator.field_s[var4 - 2] = TowerPassageAndCombatState.field_d;
             MusicPatchNode.field_s[-2 + var4] = 0;
             ProgressDialog.field_db[0] = 4;
             MatchingFieldValidator.field_s[-1 + var4] = MusicPatchEnvelope.field_n;
@@ -363,7 +363,7 @@ final class WidgetStyleLayer {
             fh.field_c = stackIn_112_0 + stackIn_113_1;
           }
           FrameTimer.field_e = -(fh.field_c >> 1) + ii.field_c;
-          r.field_h = new int[MatchingFieldValidator.field_s.length][];
+          ArchiveLoadProgress.field_h = new int[MatchingFieldValidator.field_s.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = FrameTimer.field_e;
           while (MatchingFieldValidator.field_s.length > var4Lifetime3) {
@@ -374,12 +374,12 @@ final class WidgetStyleLayer {
               var7Lifetime2 = ki.measureSelectedFontTextWidthWithIntGuard(-18, true, MatchingFieldValidator.field_s[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + RadialSelectorWidget.field_Y;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + AccountRegistrationPanel.field_ab;
-              r.field_h[var4Lifetime3] = new int[4];
-              r.field_h[var4Lifetime3][0] = var8Lifetime1 - ni.field_i;
-              r.field_h[var4Lifetime3][1] = var5Lifetime3;
-              r.field_h[var4Lifetime3][2] = (ni.field_i << 1) + var7Lifetime2;
+              ArchiveLoadProgress.field_h[var4Lifetime3] = new int[4];
+              ArchiveLoadProgress.field_h[var4Lifetime3][0] = var8Lifetime1 - ni.field_i;
+              ArchiveLoadProgress.field_h[var4Lifetime3][1] = var5Lifetime3;
+              ArchiveLoadProgress.field_h[var4Lifetime3][2] = (ni.field_i << 1) + var7Lifetime2;
               var5Lifetime3 = var5Lifetime3 + (RadialSelectorWidget.field_Y + (ai.field_a << 1) + IntrusiveDeque.field_f);
-              r.field_h[var4Lifetime3][3] = IntrusiveDeque.field_f + (ai.field_a << 1);
+              ArchiveLoadProgress.field_h[var4Lifetime3][3] = IntrusiveDeque.field_f + (ai.field_a << 1);
             }
             var4Lifetime3++;
           }
