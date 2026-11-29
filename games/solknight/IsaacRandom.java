@@ -15,12 +15,12 @@ final class IsaacRandom {
     static String field_e;
 
     final static AccountServiceResult pollAccountCreationResult(int param0) {
-        if (ma.field_o == MatchingFieldValidator.field_p) {
+        if (ComboAndScoreRowState.field_o == MatchingFieldValidator.field_p) {
           throw new IllegalStateException();
         }
-        if (ma.field_o == Archive.field_d) {
-          ma.field_o = MatchingFieldValidator.field_p;
-          return vb.field_j;
+        if (ComboAndScoreRowState.field_o == Archive.field_d) {
+          ComboAndScoreRowState.field_o = MatchingFieldValidator.field_p;
+          return AlternateUsernameLoginCredentials.field_j;
         }
         if (param0 >= 14) {
           return null;
@@ -97,7 +97,7 @@ final class IsaacRandom {
         if (param1 <= 71) {
           return (Archive) null;
         }
-        return NetworkGameClient.a(2097152, param0, 1, false, true, false);
+        return NetworkGameClient.createResourceArchive(2097152, param0, 1, false, true, false);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -243,9 +243,9 @@ final class IsaacRandom {
 
     final static void a(Archive param0, int param1, int param2, PcmStreamMixer param3) {
         try {
-          TextFieldValidator.field_i = param1 * l.a((byte) 96) / 1000;
-          DiskCacheWorker.a(26197, param0);
-          pb.a(param0, param2 ^ -89);
+          TextFieldValidator.field_i = param1 * SoundLoadingAndRankingState.getConfiguredTickRate((byte) 96) / 1000;
+          DiskCacheWorker.loadStartupLogoJingle(26197, param0);
+          InputFieldPainterAndLoginFactory.loadStartupLogoMeshesAndMaterials(param0, param2 ^ -89);
           InteractiveWidget.a(param2 + 2, param0);
           ProxySocketConnector.e(param2 ^ param2);
           ViewportSizingController.renderClientLogo((byte) 28);

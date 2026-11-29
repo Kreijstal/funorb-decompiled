@@ -6,7 +6,7 @@ import java.io.*;
 final class SectorCacheStore {
     private BufferedCacheFile field_g;
     private int field_j;
-    static qc field_b;
+    static PendingScoreSubmission field_b;
     private int field_c;
     static int field_d;
     static int field_a;
@@ -15,14 +15,14 @@ final class SectorCacheStore {
     static int field_i;
     static int field_h;
 
-    final static void a(byte param0, int param1, int param2, int param3, uh param4, int param5, int param6, int param7) {
+    final static void a(byte param0, int param1, int param2, int param3, StarSpritesAndAccountText param4, int param5, int param6, int param7) {
         int stackIn_17_0 = 0;
         int[] stackIn_19_0 = null;
         int stackIn_20_1 = 0;
         int stackIn_26_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
-        cf stackIn_39_0 = null;
+        BitCountAndViewportState stackIn_39_0 = null;
         int stackIn_45_0 = 0;
         int stackIn_49_0 = 0;
         RuntimeException stackIn_54_0 = null;
@@ -39,7 +39,7 @@ final class SectorCacheStore {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        cf var21 = null;
+        BitCountAndViewportState var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -60,7 +60,7 @@ final class SectorCacheStore {
         int var39 = 0;
         int var40 = 0;
         int[] var41 = null;
-        uh var44 = null;
+        StarSpritesAndAccountText var44 = null;
         int[] var49 = null;
         int[] var54 = null;
         byte[] var60 = null;
@@ -79,21 +79,21 @@ final class SectorCacheStore {
           if (var44.field_k != null &&
             var44.field_j > 1) {
             var60 = var44.field_k;
-            qj.a(0, var60, DiskArchiveRequest.field_t, 0, 0);
+            StartupMessagesAndFaceOrdering.groupMeshFacesByPriority(0, var60, DiskArchiveRequest.field_t, 0, 0);
           } else {
-            ek.b(1);
+            SavedAccountTextState.compactFaceDepthBuckets(1);
           }
           var54 = new int[param4.field_b];
           var49 = var54;
           var41 = var49;
           var8 = var41;
           var64 = new int[param4.field_b];
-          var63 = mh.field_a;
+          var63 = AccountErrorAndProjectionResources.field_a;
           if (param0 < 44) {
             SectorCacheStore.resetStaticState((byte) 81);
           }
-          var62 = fa.field_e;
-          var61 = tk.field_r;
+          var62 = LogoSpriteAndProjectionState.field_e;
+          var61 = StrongCacheEntry.field_r;
           for (var13 = 0; var13 < param4.field_b; var13++) {
             var14 = var61[var13] * param3 + (var62[var13] * param6 + param7 * var63[var13]) >> 8;
             if (var14 < 0) {
@@ -110,7 +110,7 @@ final class SectorCacheStore {
             }
             var14Lifetime2 = stackIn_17_0;
             var15 = var61[var13] * param2 + (param1 * var63[var13] + param5 * var62[var13]) >> 8;
-            stackIn_19_0 = ud.field_i;
+            stackIn_19_0 = FinalScoreAndPlayfieldState.field_i;
             if (var15 >= 0) {
               stackIn_20_1 = var15;
             } else {
@@ -121,35 +121,35 @@ final class SectorCacheStore {
             var54[var13] = var14Lifetime2;
             var64[var13] = var15Lifetime2;
           }
-          for (var13Lifetime1 = 0; var13Lifetime1 < cf.field_c; var13Lifetime1++) {
-            var14Lifetime1 = he.field_a[var13Lifetime1];
+          for (var13Lifetime1 = 0; var13Lifetime1 < BitCountAndViewportState.field_c; var13Lifetime1++) {
+            var14Lifetime1 = LevelResultsAndNameSuggestionResources.field_a[var13Lifetime1];
             var15Lifetime1 = param4.field_K[var14Lifetime1];
             var16 = param4.field_o[var14Lifetime1];
             var17 = param4.field_w[var14Lifetime1];
-            if (param4.field_D[var14Lifetime1] >= mh.field_a.length) {
+            if (param4.field_D[var14Lifetime1] >= AccountErrorAndProjectionResources.field_a.length) {
               stackIn_26_0 = -1;
             } else {
               stackIn_26_0 = param4.field_D[var14Lifetime1];
             }
             var18 = stackIn_26_0;
-            if (param4.field_C[var14Lifetime1] >= mh.field_a.length) {
+            if (param4.field_C[var14Lifetime1] >= AccountErrorAndProjectionResources.field_a.length) {
               stackIn_29_0 = -1;
             } else {
               stackIn_29_0 = param4.field_C[var14Lifetime1];
             }
             var19 = stackIn_29_0;
-            if (param4.field_g[var14Lifetime1] >= mh.field_a.length) {
+            if (param4.field_g[var14Lifetime1] >= AccountErrorAndProjectionResources.field_a.length) {
               stackIn_32_0 = -1;
             } else {
               stackIn_32_0 = param4.field_g[var14Lifetime1];
             }
             var20 = stackIn_32_0;
-            if (vc.field_f != null &&
+            if (MenuTextAndArchiveResponseState.field_f != null &&
               null != param4.field_s &&
               var14Lifetime1 < param4.field_s.length &&
               param4.field_s[var14Lifetime1] != -1 &&
-              param4.field_s[var14Lifetime1] < vc.field_f.length) {
-              stackIn_39_0 = vc.field_f[param4.field_s[var14Lifetime1]];
+              param4.field_s[var14Lifetime1] < MenuTextAndArchiveResponseState.field_f.length) {
+              stackIn_39_0 = MenuTextAndArchiveResponseState.field_f[param4.field_s[var14Lifetime1]];
             } else {
               stackIn_39_0 = null;
             }
@@ -174,7 +174,7 @@ final class SectorCacheStore {
               var32 = var30 & 65280;
               var33 = (16711919 & var32 * var28) >>> 8 | var31 * var28 >>> 8 & 1761542399;
               var33 = var33 + 65793 * var29;
-              uf.a(var27, var26, var33 >> 1 & 8355711, var24, -113, var22, var23, var25);
+              InsetInputFieldRenderer.a(var27, var26, var33 >> 1 & 8355711, var24, -113, var22, var23, var25);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];
@@ -196,7 +196,7 @@ final class SectorCacheStore {
               var37 = var37 + 65793 * var31;
               var39 = var35 * var30 >>> 8 & -1124138753 | (16711776 & var36 * var30) >>> 8;
               var39 = var39 + var33 * 65793;
-              w.a(var23, var26, 255 & var39, (65320 & var37) >> 8, var24, var37 & 255, -22, var37 >> 16, var39 >> 16, var22, 255 & var38, var38 >> 8 & 255, var38 >> 16, var25, 255 & var39 >> 8, var27);
+              AchievementQueueAndMenuFrameResources.a(var23, var26, 255 & var39, (65320 & var37) >> 8, var24, var37 & 255, -22, var37 >> 16, var39 >> 16, var22, 255 & var38, var38 >> 8 & 255, var38 >> 16, var25, 255 & var39 >> 8, var27);
             }
           }
           return;
@@ -289,9 +289,9 @@ final class SectorCacheStore {
                 return null;
               }
               this.field_g.seek((long)(6 * param1), (byte) 45);
-              this.field_g.readFully(aj.field_t, -100, 0, 6);
-              var4_int = ((aj.field_t[0] & 255) << 16) + ((255 & aj.field_t[1]) << 8) + (255 & aj.field_t[2]);
-              var5 = (255 & aj.field_t[5]) + ((255 & aj.field_t[4]) << 8) + ((255 & aj.field_t[3]) << 16);
+              this.field_g.readFully(WidgetThemeDefinition.field_t, -100, 0, 6);
+              var4_int = ((WidgetThemeDefinition.field_t[0] & 255) << 16) + ((255 & WidgetThemeDefinition.field_t[1]) << 8) + (255 & WidgetThemeDefinition.field_t[2]);
+              var5 = (255 & WidgetThemeDefinition.field_t[5]) + ((255 & WidgetThemeDefinition.field_t[4]) << 8) + ((255 & WidgetThemeDefinition.field_t[3]) << 16);
               if (var4_int < 0) {
                 return null;
               }
@@ -328,21 +328,21 @@ final class SectorCacheStore {
                     var9 = 512;
                   }
                   var14 = 8;
-                  this.field_f.readFully(aj.field_t, param0 + 925871438, 0, var9 + var14);
-                  var13 = 255 & aj.field_t[7];
-                  var10 = ((aj.field_t[0] & 255) << 8) + (aj.field_t[1] & 255);
-                  var11 = (aj.field_t[2] << 8 & 65280) + (255 & aj.field_t[3]);
-                  var12 = ((255 & aj.field_t[5]) << 8) + (16711680 & aj.field_t[4] << 16) + (255 & aj.field_t[6]);
+                  this.field_f.readFully(WidgetThemeDefinition.field_t, param0 + 925871438, 0, var9 + var14);
+                  var13 = 255 & WidgetThemeDefinition.field_t[7];
+                  var10 = ((WidgetThemeDefinition.field_t[0] & 255) << 8) + (WidgetThemeDefinition.field_t[1] & 255);
+                  var11 = (WidgetThemeDefinition.field_t[2] << 8 & 65280) + (255 & WidgetThemeDefinition.field_t[3]);
+                  var12 = ((255 & WidgetThemeDefinition.field_t[5]) << 8) + (16711680 & WidgetThemeDefinition.field_t[4] << 16) + (255 & WidgetThemeDefinition.field_t[6]);
                 } else {
                   var14 = 10;
                   if (var9 > 510) {
                     var9 = 510;
                   }
-                  this.field_f.readFully(aj.field_t, -79, 0, var9 + var14);
-                  var13 = aj.field_t[9] & 255;
-                  var12 = ((255 & aj.field_t[7]) << 8) + (16711680 & aj.field_t[6] << 16) + (255 & aj.field_t[8]);
-                  var10 = (255 & aj.field_t[3]) + (aj.field_t[0] << 24 & -16777216) + ((16711680 & aj.field_t[1] << 16) + ((255 & aj.field_t[2]) << 8));
-                  var11 = (255 & aj.field_t[5]) + (65280 & aj.field_t[4] << 8);
+                  this.field_f.readFully(WidgetThemeDefinition.field_t, -79, 0, var9 + var14);
+                  var13 = WidgetThemeDefinition.field_t[9] & 255;
+                  var12 = ((255 & WidgetThemeDefinition.field_t[7]) << 8) + (16711680 & WidgetThemeDefinition.field_t[6] << 16) + (255 & WidgetThemeDefinition.field_t[8]);
+                  var10 = (255 & WidgetThemeDefinition.field_t[3]) + (WidgetThemeDefinition.field_t[0] << 24 & -16777216) + ((16711680 & WidgetThemeDefinition.field_t[1] << 16) + ((255 & WidgetThemeDefinition.field_t[2]) << 8));
+                  var11 = (255 & WidgetThemeDefinition.field_t[5]) + (65280 & WidgetThemeDefinition.field_t[4] << 8);
                 }
                 if (var10 != param1) {
                   return null;
@@ -363,7 +363,7 @@ final class SectorCacheStore {
                 for (var16 = var14; var15 > var16; var16++) {
                   incrementValue$0 = var7;
                   var7++;
-                  var6[incrementValue$0] = aj.field_t[var16];
+                  var6[incrementValue$0] = WidgetThemeDefinition.field_t[var16];
                 }
                 var8++;
                 var5 = var12;
@@ -413,8 +413,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_g.seek((long)(param4 * 6), (byte) 45);
-                  this.field_g.readFully(aj.field_t, param0 ^ 24851, 0, 6);
-                  var7_int = (aj.field_t[5] & 255) + ((aj.field_t[3] << 16 & 16711680) + (aj.field_t[4] << 8 & 65280));
+                  this.field_g.readFully(WidgetThemeDefinition.field_t, param0 ^ 24851, 0, 6);
+                  var7_int = (WidgetThemeDefinition.field_t[5] & 255) + ((WidgetThemeDefinition.field_t[3] << 16 & 16711680) + (WidgetThemeDefinition.field_t[4] << 8 & 65280));
                   if (0 >= var7_int ||
                     !(this.field_f.length(33) / 520L >= (long)var7_int)) {
                     return false;
@@ -425,14 +425,14 @@ final class SectorCacheStore {
                     var7_int = 1;
                   }
                 }
-                aj.field_t[1] = (byte)(param2 >> 8);
-                aj.field_t[2] = (byte)param2;
-                aj.field_t[5] = (byte)var7_int;
-                aj.field_t[0] = (byte)(param2 >> 16);
-                aj.field_t[3] = (byte)(var7_int >> 16);
-                aj.field_t[4] = (byte)(var7_int >> 8);
+                WidgetThemeDefinition.field_t[1] = (byte)(param2 >> 8);
+                WidgetThemeDefinition.field_t[2] = (byte)param2;
+                WidgetThemeDefinition.field_t[5] = (byte)var7_int;
+                WidgetThemeDefinition.field_t[0] = (byte)(param2 >> 16);
+                WidgetThemeDefinition.field_t[3] = (byte)(var7_int >> 16);
+                WidgetThemeDefinition.field_t[4] = (byte)(var7_int >> 8);
                 this.field_g.seek((long)(param4 * 6), (byte) 45);
-                this.field_g.write(aj.field_t, -20291, 6, 0);
+                this.field_g.write(WidgetThemeDefinition.field_t, -20291, 6, 0);
                 if (param0 != -24942) {
                   var17 = (byte[]) null;
                   this.write((byte) -38, -14, (byte[]) null, 28);
@@ -447,7 +447,7 @@ final class SectorCacheStore {
                       this.field_f.seek((long)(520 * var7_int), (byte) 45);
                       if (param4 > 65535) {
                         try {
-                          this.field_f.readFully(aj.field_t, param0 + 24822, 0, 10);
+                          this.field_f.readFully(WidgetThemeDefinition.field_t, param0 + 24822, 0, 10);
                           decompiledRegionSelector1 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -457,13 +457,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1 != 0) {
                           break scanLoop1;
                         }
-                        var10 = (255 & aj.field_t[8]) + (aj.field_t[6] << 16 & 16711680) + (aj.field_t[7] << 8 & 65280);
-                        var11 = (255 & aj.field_t[3]) + (((aj.field_t[2] & 255) << 8) + (aj.field_t[1] << 16 & 16711680) + ((aj.field_t[0] & 255) << 24));
-                        var13 = aj.field_t[9] & 255;
-                        var12 = (255 & aj.field_t[5]) + ((aj.field_t[4] & 255) << 8);
+                        var10 = (255 & WidgetThemeDefinition.field_t[8]) + (WidgetThemeDefinition.field_t[6] << 16 & 16711680) + (WidgetThemeDefinition.field_t[7] << 8 & 65280);
+                        var11 = (255 & WidgetThemeDefinition.field_t[3]) + (((WidgetThemeDefinition.field_t[2] & 255) << 8) + (WidgetThemeDefinition.field_t[1] << 16 & 16711680) + ((WidgetThemeDefinition.field_t[0] & 255) << 24));
+                        var13 = WidgetThemeDefinition.field_t[9] & 255;
+                        var12 = (255 & WidgetThemeDefinition.field_t[5]) + ((WidgetThemeDefinition.field_t[4] & 255) << 8);
                       } else {
                         try {
-                          this.field_f.readFully(aj.field_t, -118, 0, 8);
+                          this.field_f.readFully(WidgetThemeDefinition.field_t, -118, 0, 8);
                           decompiledRegionSelector0 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -473,10 +473,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0 != 0) {
                           break scanLoop1;
                         }
-                        var10 = (16711680 & aj.field_t[4] << 16) - (-(aj.field_t[5] << 8 & 65280) - (aj.field_t[6] & 255));
-                        var12 = ((255 & aj.field_t[2]) << 8) + (aj.field_t[3] & 255);
-                        var13 = 255 & aj.field_t[7];
-                        var11 = (255 & aj.field_t[1]) + (aj.field_t[0] << 8 & 65280);
+                        var10 = (16711680 & WidgetThemeDefinition.field_t[4] << 16) - (-(WidgetThemeDefinition.field_t[5] << 8 & 65280) - (WidgetThemeDefinition.field_t[6] & 255));
+                        var12 = ((255 & WidgetThemeDefinition.field_t[2]) << 8) + (WidgetThemeDefinition.field_t[3] & 255);
+                        var13 = 255 & WidgetThemeDefinition.field_t[7];
+                        var11 = (255 & WidgetThemeDefinition.field_t[1]) + (WidgetThemeDefinition.field_t[0] << 8 & 65280);
                       }
                       if ((var11 == param4 &&
                         var12 == var9 &&
@@ -503,18 +503,18 @@ final class SectorCacheStore {
                       var10 = 0;
                     }
                     if (param4 > 65535) {
-                      aj.field_t[3] = (byte)param4;
-                      aj.field_t[2] = (byte)(param4 >> 8);
-                      aj.field_t[9] = (byte)this.field_j;
-                      aj.field_t[1] = (byte)(param4 >> 16);
-                      aj.field_t[0] = (byte)(param4 >> 24);
-                      aj.field_t[6] = (byte)(var10 >> 16);
-                      aj.field_t[5] = (byte)var9;
-                      aj.field_t[7] = (byte)(var10 >> 8);
-                      aj.field_t[4] = (byte)(var9 >> 8);
-                      aj.field_t[8] = (byte)var10;
+                      WidgetThemeDefinition.field_t[3] = (byte)param4;
+                      WidgetThemeDefinition.field_t[2] = (byte)(param4 >> 8);
+                      WidgetThemeDefinition.field_t[9] = (byte)this.field_j;
+                      WidgetThemeDefinition.field_t[1] = (byte)(param4 >> 16);
+                      WidgetThemeDefinition.field_t[0] = (byte)(param4 >> 24);
+                      WidgetThemeDefinition.field_t[6] = (byte)(var10 >> 16);
+                      WidgetThemeDefinition.field_t[5] = (byte)var9;
+                      WidgetThemeDefinition.field_t[7] = (byte)(var10 >> 8);
+                      WidgetThemeDefinition.field_t[4] = (byte)(var9 >> 8);
+                      WidgetThemeDefinition.field_t[8] = (byte)var10;
                       this.field_f.seek((long)(var7_int * 520), (byte) 45);
-                      this.field_f.write(aj.field_t, -20291, 10, 0);
+                      this.field_f.write(WidgetThemeDefinition.field_t, -20291, 10, 0);
                       var11 = param2 - var8;
                       if (510 < var11) {
                         var11 = 510;
@@ -522,16 +522,16 @@ final class SectorCacheStore {
                       this.field_f.write(param1, -20291, var11, var8);
                       var8 = var8 + var11;
                     } else {
-                      aj.field_t[1] = (byte)param4;
-                      aj.field_t[0] = (byte)(param4 >> 8);
-                      aj.field_t[3] = (byte)var9;
-                      aj.field_t[6] = (byte)var10;
-                      aj.field_t[4] = (byte)(var10 >> 16);
-                      aj.field_t[7] = (byte)this.field_j;
-                      aj.field_t[5] = (byte)(var10 >> 8);
-                      aj.field_t[2] = (byte)(var9 >> 8);
+                      WidgetThemeDefinition.field_t[1] = (byte)param4;
+                      WidgetThemeDefinition.field_t[0] = (byte)(param4 >> 8);
+                      WidgetThemeDefinition.field_t[3] = (byte)var9;
+                      WidgetThemeDefinition.field_t[6] = (byte)var10;
+                      WidgetThemeDefinition.field_t[4] = (byte)(var10 >> 16);
+                      WidgetThemeDefinition.field_t[7] = (byte)this.field_j;
+                      WidgetThemeDefinition.field_t[5] = (byte)(var10 >> 8);
+                      WidgetThemeDefinition.field_t[2] = (byte)(var9 >> 8);
                       this.field_f.seek((long)(var7_int * 520), (byte) 45);
-                      this.field_f.write(aj.field_t, -20291, 8, 0);
+                      this.field_f.write(WidgetThemeDefinition.field_t, -20291, 8, 0);
                       var11 = -var8 + param2;
                       if (var11 > 512) {
                         var11 = 512;

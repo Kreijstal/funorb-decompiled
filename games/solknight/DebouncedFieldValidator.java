@@ -15,13 +15,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     }
 
     public final void recordInputChange(byte param0) {
-        this.field_c = je.correctedCurrentTimeMillis(1);
+        this.field_c = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1);
         if (param0 != -127) {
           field_a = (String) null;
         }
     }
 
-    abstract qf evaluateValidationStatus(byte param0);
+    abstract AccountFeedbackAndFrameHistory evaluateValidationStatus(byte param0);
 
     public final String getValidationMessage(int param0) {
         if (this.hasMissingInput(109)) {
@@ -29,12 +29,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
         if (param0 >= -66) {
           this.field_c = -47L;
-          if (350L + this.field_c <= je.correctedCurrentTimeMillis(1)) {
+          if (350L + this.field_c <= ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1)) {
             return this.evaluateValidationMessage(8192);
           }
           return null;
         }
-        if (350L + this.field_c <= je.correctedCurrentTimeMillis(1)) {
+        if (350L + this.field_c <= ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1)) {
           return this.evaluateValidationMessage(8192);
         }
         return null;
@@ -43,26 +43,26 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     abstract String evaluateValidationMessage(int param0);
 
     final static void d(int param0) {
-        k.field_d = new AccountRegistrationPanel();
+        RegistrationAndAchievementState.field_d = new AccountRegistrationPanel();
         if (param0 == 350) {
-          ContentTransitionDialog.field_cb.replaceContent(-3399, k.field_d);
+          ContentTransitionDialog.field_cb.replaceContent(-3399, RegistrationAndAchievementState.field_d);
           return;
         }
         DebouncedFieldValidator.c((byte) -49);
-        ContentTransitionDialog.field_cb.replaceContent(-3399, k.field_d);
+        ContentTransitionDialog.field_cb.replaceContent(-3399, RegistrationAndAchievementState.field_d);
     }
 
-    public final qf getValidationStatus(int param0) {
+    public final AccountFeedbackAndFrameHistory getValidationStatus(int param0) {
         if (this.hasMissingInput(param0 + 9480)) {
-          return rd.field_b;
+          return RegistrationAndSoundStatusText.field_b;
         }
-        if (je.correctedCurrentTimeMillis(1) < this.field_c + 350L) {
+        if (ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1) < this.field_c + 350L) {
           return MusicPatchNode.field_E;
         }
         if (param0 == -9362) {
           return this.evaluateValidationStatus((byte) -103);
         }
-        return (qf) null;
+        return (AccountFeedbackAndFrameHistory) null;
     }
 
     final static boolean c(byte param0) {
@@ -72,7 +72,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (MouseWheelInput.field_d == null) {
           return false;
         }
-        if (jj.field_Y != AccountRequestState.field_e) {
+        if (InheritableWidgetStyle.field_Y != AccountRequestState.field_e) {
           return false;
         }
         return true;

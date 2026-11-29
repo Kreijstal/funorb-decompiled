@@ -10,15 +10,15 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     private String field_j;
     static String[] field_o;
     static String field_r;
-    static ib field_q;
+    static AppletInputAndLoginRandomState field_q;
 
     final static void a(boolean param0, int param1) {
         if (param1 > -88) {
           ConfirmedEmailAvailabilityValidator.a(true, -68);
-          hl.a(false, 24574, param0);
+          PacketBitMaskTable.a(false, 24574, param0);
           return;
         }
-        hl.a(false, 24574, param0);
+        PacketBitMaskTable.a(false, 24574, param0);
     }
 
     ConfirmedEmailAvailabilityValidator(EditableTextField param0, EditableTextField param1) {
@@ -42,11 +42,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_m.getValidationStatus(param0, (byte) -127) == rg.field_f) {
+          if (this.field_m.getValidationStatus(param0, (byte) -127) == NameValidationAndGameOverResources.field_f) {
             stackIn_3_0 = this.field_m.getValidationMessage(param0, false);
             return stackIn_3_0;
           }
-          if (this.getValidationStatus(param0, (byte) -124) == rg.field_f) {
+          if (this.getValidationStatus(param0, (byte) -124) == NameValidationAndGameOverResources.field_f) {
             stackIn_7_0 = ArchiveSource.field_b;
             return stackIn_7_0;
           }
@@ -80,26 +80,26 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         field_p = null;
     }
 
-    final qf getValidationStatus(String param0, byte param1) {
-        ce var3 = null;
+    final AccountFeedbackAndFrameHistory getValidationStatus(String param0, byte param1) {
+        AccountValidationResult var3 = null;
         RuntimeException var3_ref = null;
-        qf stackIn_3_0 = null;
-        qf stackIn_9_0 = null;
-        qf stackIn_14_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_3_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_9_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_m.getValidationStatus(param0, (byte) -110) == rg.field_f) {
-            stackIn_3_0 = rg.field_f;
+          if (this.field_m.getValidationStatus(param0, (byte) -110) == NameValidationAndGameOverResources.field_f) {
+            stackIn_3_0 = NameValidationAndGameOverResources.field_f;
             return stackIn_3_0;
           }
           if (param1 >= -109) {
             field_k = -73;
           }
           if (!param0.equals(this.field_j)) {
-            var3 = tg.a(param0, -44);
+            var3 = ActionLinkButton.getOrStartEmailValidation(param0, -44);
             if (!var3.a(false)) {
               stackIn_9_0 = SpriteState.field_u;
               return stackIn_9_0;
@@ -108,7 +108,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.field_l = var3.a(-15004);
           }
           if (!this.field_l) {
-            stackIn_14_0 = rg.field_f;
+            stackIn_14_0 = NameValidationAndGameOverResources.field_f;
           } else {
             stackIn_14_0 = IndexedSpriteState.field_g;
           }

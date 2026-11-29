@@ -32,7 +32,7 @@ final class BufferedSocket implements Runnable {
         field_c = null;
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean hasSecondaryContactByName(byte param0, String param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -43,7 +43,7 @@ final class BufferedSocket implements Runnable {
           if (param0 >= -11) {
             field_o = (String) null;
           }
-          stackIn_5_0 = (mc.a(param1, (byte) 105) != null);
+          stackIn_5_0 = (HuffmanDecoder.findContactInSecondaryListByName(param1, (byte) 105) != null);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -137,7 +137,7 @@ final class BufferedSocket implements Runnable {
     final int availableBytes(int param0) throws IOException {
         if (param0 != -30119) {
           String var3 = (String) null;
-          BufferedSocket.a((byte) -118, (String) null);
+          BufferedSocket.hasSecondaryContactByName((byte) -118, (String) null);
           if (this.field_n) {
             return 0;
           }
@@ -235,7 +235,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            hi.a((Throwable) ((Object) var1_ref), (String) null, 1);
+            ThreePieceFrameSprites.reportClientError((Throwable) ((Object) var1_ref), (String) null, 1);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -253,40 +253,40 @@ final class BufferedSocket implements Runnable {
           return -1;
         }
         if (param2 == 0) {
-          if (param1 >= sa.field_m &&
-            sa.field_m + GameApplet.field_j.field_p > param1 &&
+          if (param1 >= NameSuggestionAndMenuLayoutState.field_m &&
+            NameSuggestionAndMenuLayoutState.field_m + GameApplet.field_j.field_p > param1 &&
             param0 >= Archive.field_f &&
             GameApplet.field_j.field_t + Archive.field_f > param0) {
             return 0;
           }
         } else {
           field_b = (BinaryBitmapFont) null;
-          if (param1 < sa.field_m) {
+          if (param1 < NameSuggestionAndMenuLayoutState.field_m) {
             if (LabeledWidgetContainer.field_I > param1) {
               return -1;
             }
             if (LabeledWidgetContainer.field_I + GameApplet.field_j.field_p <= param1) {
               return -1;
             }
-            if (lk.field_c > param0) {
+            if (ResultsAndAccountStatusState.field_c > param0) {
               return -1;
             }
-            if (param0 >= GameApplet.field_j.field_t + lk.field_c) {
+            if (param0 >= GameApplet.field_j.field_t + ResultsAndAccountStatusState.field_c) {
               return -1;
             }
             return 1;
           }
-          if (sa.field_m + GameApplet.field_j.field_p <= param1) {
+          if (NameSuggestionAndMenuLayoutState.field_m + GameApplet.field_j.field_p <= param1) {
             if (LabeledWidgetContainer.field_I > param1) {
               return -1;
             }
             if (LabeledWidgetContainer.field_I + GameApplet.field_j.field_p <= param1) {
               return -1;
             }
-            if (lk.field_c > param0) {
+            if (ResultsAndAccountStatusState.field_c > param0) {
               return -1;
             }
-            if (param0 >= GameApplet.field_j.field_t + lk.field_c) {
+            if (param0 >= GameApplet.field_j.field_t + ResultsAndAccountStatusState.field_c) {
               return -1;
             }
             return 1;
@@ -302,10 +302,10 @@ final class BufferedSocket implements Runnable {
         if (LabeledWidgetContainer.field_I + GameApplet.field_j.field_p <= param1) {
           return -1;
         }
-        if (lk.field_c > param0) {
+        if (ResultsAndAccountStatusState.field_c > param0) {
           return -1;
         }
-        if (param0 < GameApplet.field_j.field_t + lk.field_c) {
+        if (param0 < GameApplet.field_j.field_t + ResultsAndAccountStatusState.field_c) {
           return 1;
         }
         return -1;
@@ -377,7 +377,7 @@ final class BufferedSocket implements Runnable {
         try {
           var2_int = param1.length();
           if (var2_int == 0) {
-            stackIn_4_0 = h.field_a;
+            stackIn_4_0 = PlayfieldAndMenuResources.field_a;
             return stackIn_4_0;
           }
           if (64 < var2_int) {
@@ -464,7 +464,7 @@ final class BufferedSocket implements Runnable {
           if (param0 <= 64) {
             field_b = (BinaryBitmapFont) null;
           }
-          while (DelegatingCanvas.a((byte) -56)) {
+          while (DelegatingCanvas.pollKeyboardEvent((byte) -56)) {
             DraggableWidgetContainer.field_K.a(true);
             if (DraggableWidgetContainer.field_K.d((byte) -38)) {
               var1_int = 1;
@@ -474,7 +474,7 @@ final class BufferedSocket implements Runnable {
             }
             var2 = 1;
           }
-          DraggableWidgetContainer.field_K.a(-121, uc.a(PacketBuffer.field_j, 1691746689, field_m), uc.a(SpriteState.field_o, 1691746689, StandardContentDialog.field_gb));
+          DraggableWidgetContainer.field_K.a(-121, RegistrationTextAndFrameState.a(PacketBuffer.field_j, 1691746689, field_m), RegistrationTextAndFrameState.a(SpriteState.field_o, 1691746689, StandardContentDialog.field_gb));
           if (DraggableWidgetContainer.field_K.d((byte) -36)) {
             var1_int = 1;
           }
@@ -483,22 +483,22 @@ final class BufferedSocket implements Runnable {
             DraggableWidgetContainer.field_K.field_f >= 0) {
             var3 = ByteArrayPoolSupport.field_b[DraggableWidgetContainer.field_K.field_f];
             if (var3 == 2) {
-              kh.a(-78);
+              ReconnectAndVictoryState.a(-78);
             } else if (5 == var3) {
-              kh.a(-78);
+              ReconnectAndVictoryState.a(-78);
             }
           } else {
             if (var2 != 0 &&
               AlphaWidgetContainer.field_M != 2) {
-              kh.a(-89);
+              ReconnectAndVictoryState.a(-89);
             }
           }
           if (0 == var3 &&
             AlphaWidgetContainer.field_M == 2) {
-            var4 = je.correctedCurrentTimeMillis(1) - fg.field_f;
+            var4 = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1) - LoginRetryAndKeyboardState.field_f;
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
-              hc.a(true, true, 5);
+              MenuAndCacheResources.a(true, true, 5);
               var3 = 2;
             }
           }

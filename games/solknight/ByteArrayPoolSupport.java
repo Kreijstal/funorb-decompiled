@@ -128,19 +128,19 @@ final class ByteArrayPoolSupport {
         byte[] var2_ref_byte__Lifetime1;
         byte[] var2_ref_byte__Lifetime2;
         if (param0 == 100 &&
-          kk.field_e > 0) {
-          fieldTemp$0 = kk.field_e - 1;
-          kk.field_e = kk.field_e - 1;
+          AppletSessionAndPoolState.field_e > 0) {
+          fieldTemp$0 = AppletSessionAndPoolState.field_e - 1;
+          AppletSessionAndPoolState.field_e = AppletSessionAndPoolState.field_e - 1;
           var2_ref_byte__ = FullscreenNoticeType.field_g[fieldTemp$0];
-          FullscreenNoticeType.field_g[kk.field_e] = null;
+          FullscreenNoticeType.field_g[AppletSessionAndPoolState.field_e] = null;
           return var2_ref_byte__;
         }
         if (param0 == 5000 &&
           0 < FullscreenStatusDialog.field_V) {
           fieldTemp$1 = FullscreenStatusDialog.field_V - 1;
           FullscreenStatusDialog.field_V = FullscreenStatusDialog.field_V - 1;
-          var2_ref_byte__Lifetime1 = hc.field_e[fieldTemp$1];
-          hc.field_e[FullscreenStatusDialog.field_V] = null;
+          var2_ref_byte__Lifetime1 = MenuAndCacheResources.field_e[fieldTemp$1];
+          MenuAndCacheResources.field_e[FullscreenStatusDialog.field_V] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param1 != -1) {
@@ -148,22 +148,22 @@ final class ByteArrayPoolSupport {
           ByteArrayPoolSupport.a(40, -45, 42, 86, 61, (Sprite) null);
         }
         if (30000 == param0 &&
-          sf.field_c > 0) {
-          fieldTemp$2 = sf.field_c - 1;
-          sf.field_c = sf.field_c - 1;
+          AccountServiceAndBytePoolSupport.field_c > 0) {
+          fieldTemp$2 = AccountServiceAndBytePoolSupport.field_c - 1;
+          AccountServiceAndBytePoolSupport.field_c = AccountServiceAndBytePoolSupport.field_c - 1;
           var2_ref_byte__Lifetime2 = AccountRequestState.field_d[fieldTemp$2];
-          AccountRequestState.field_d[sf.field_c] = null;
+          AccountRequestState.field_d[AccountServiceAndBytePoolSupport.field_c] = null;
           return var2_ref_byte__Lifetime2;
         }
-        if (rg.field_d != null) {
-          for (var2 = 0; var2 < sf.field_i.length; var2++) {
-            if (sf.field_i[var2] == param0 &&
+        if (NameValidationAndGameOverResources.field_d != null) {
+          for (var2 = 0; var2 < AccountServiceAndBytePoolSupport.field_i.length; var2++) {
+            if (AccountServiceAndBytePoolSupport.field_i[var2] == param0 &&
               AgeValidator.field_l[var2] > 0) {
               dupTemp$3 = AgeValidator.field_l[var2] - 1;
-              arrayValue$4 = rg.field_d[var2];
+              arrayValue$4 = NameValidationAndGameOverResources.field_d[var2];
               AgeValidator.field_l[var2] = dupTemp$3;
               var3 = arrayValue$4[dupTemp$3];
-              rg.field_d[var2][AgeValidator.field_l[var2]] = null;
+              NameValidationAndGameOverResources.field_d[var2][AgeValidator.field_l[var2]] = null;
               return var3;
             }
           }
@@ -175,12 +175,12 @@ final class ByteArrayPoolSupport {
         if (param0 != 91) {
           ByteArrayPoolSupport.acquireByteArray(112, -6);
         }
-        al var1 = (al) (uc.field_a.removeFirst((byte) 86));
+        PooledRasterState var1 = (PooledRasterState) (RegistrationTextAndFrameState.field_a.removeFirst((byte) 86));
         if (var1 == null) {
-          var1 = new al();
+          var1 = new PooledRasterState();
         }
-        var1.a(SoftwareRasterizer.field_b, SoftwareRasterizer.field_k, SoftwareRasterizer.field_a, (byte) 86, SoftwareRasterizer.field_f, SoftwareRasterizer.field_e, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d);
-        cj.field_a.addFirst(var1, param0 - 7135);
+        var1.captureRasterState(SoftwareRasterizer.field_b, SoftwareRasterizer.field_k, SoftwareRasterizer.field_a, (byte) 86, SoftwareRasterizer.field_f, SoftwareRasterizer.field_e, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d);
+        AccountTimeoutAndPooledRecords.field_a.addFirst(var1, param0 - 7135);
     }
 
     public static void a(byte param0) {

@@ -439,10 +439,10 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void e(int param0) {
-        al var1 = (al) (cj.field_a.removeFirst((byte) 86));
+    final static void popRasterState(int param0) {
+        PooledRasterState var1 = (PooledRasterState) (AccountTimeoutAndPooledRecords.field_a.removeFirst((byte) 86));
         if (param0 != 4096) {
-          MidiPcmStream.e(105);
+          MidiPcmStream.popRasterState(105);
         }
         if (var1 == null) {
           throw new IllegalStateException();
@@ -450,7 +450,7 @@ final class MidiPcmStream extends PcmStream {
         SoftwareRasterizer.setRasterBuffer(var1.field_h, var1.field_k, var1.field_o);
         SoftwareRasterizer.setClip(var1.field_l, var1.field_j, var1.field_i, var1.field_m);
         var1.field_h = null;
-        uc.field_a.addFirst(var1, -7044);
+        RegistrationTextAndFrameState.field_a.addFirst(var1, -7044);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -476,25 +476,25 @@ final class MidiPcmStream extends PcmStream {
             if (param0 != -11214) {
               return;
             }
-            pf.field_a = SingleChildWidgetContainer.field_B;
+            ArchiveDiskAndBenefitsResources.field_a = SingleChildWidgetContainer.field_B;
             MouseWheelInput.field_c = MouseWheelInput.field_c + 1;
-            if (0 > fg.field_b) {
+            if (0 > LoginRetryAndKeyboardState.field_b) {
               for (var2 = 0; var2 < 112; var2++) {
-                fh.field_d[var2] = false;
+                GameAssetsAndFrameTimerState.field_d[var2] = false;
               }
-              fg.field_b = IntrusiveNodeHashTable.field_d;
+              LoginRetryAndKeyboardState.field_b = IntrusiveNodeHashTable.field_d;
             } else {
-              while (IntrusiveNodeHashTable.field_d != fg.field_b) {
+              while (IntrusiveNodeHashTable.field_d != LoginRetryAndKeyboardState.field_b) {
                 var2 = ProgressMessageDialog.field_qb[IntrusiveNodeHashTable.field_d];
                 IntrusiveNodeHashTable.field_d = 127 & IntrusiveNodeHashTable.field_d + 1;
                 if (var2 < 0) {
-                  fh.field_d[~var2] = false;
+                  GameAssetsAndFrameTimerState.field_d[~var2] = false;
                   continue;
                 }
-                fh.field_d[var2] = true;
+                GameAssetsAndFrameTimerState.field_d[var2] = true;
               }
             }
-            SingleChildWidgetContainer.field_B = rh.field_e;
+            SingleChildWidgetContainer.field_B = MouseAndDialogRasterState.field_e;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -11,7 +11,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
     private InteractiveWidget[] field_E;
     static long field_G;
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readBooleanByte(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -54,7 +54,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param1, param2);
-          var4.field_w = (WidgetRenderer) ((Object) new gh());
+          var4.field_w = (WidgetRenderer) ((Object) new ButtonFrameRenderer());
           var5 = -2 + this.field_x;
           this.setBounds(this.field_x + 34, this.field_t, param0, 0, 0);
           var4.setBounds(30, -14 + this.field_t, 7, 0, var5);
@@ -169,2986 +169,2986 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
                 SoundCache.field_e = param1;
-                var2 = vd.a("loginm3", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loginm3", param0 ^ 26704);
                 if (null != var2) {
-                  il.field_d = Archive.decodeCp1252(true, var2);
+                  UsernameLoginCredentials.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loginm2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loginm2", 4);
                 if (null != var2) {
                   AgeValidator.field_j = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loginm1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loginm1", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("idlemessage20min", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("idlemessage20min", param0 ^ 26704);
                 if (var2 != null) {
                   MatchingFieldValidator.field_k = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("error_js5crc", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("error_js5crc", 4);
                 if (var2 != null) {
-                  bl.field_m = Archive.decodeCp1252(true, var2);
+                  PendingAchievementSubmission.field_m = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("error_js5io", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("error_js5io", param0 - 26704);
                 if (null != var2) {
                   MatchingFieldValidator.field_m = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("error_js5connect_full", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("error_js5connect_full", 4);
                 if (null != var2) {
-                  eb.field_c = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_c = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("error_js5connect", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("error_js5connect", 4);
                 if (null != var2) {
-                  cd.field_c = Archive.decodeCp1252(true, var2);
+                  DisplayNameAndConnectionText.field_c = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_gameupdated", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_gameupdated", 4);
                 if (null != var2) {
                   SecondaryNodeDequeIterator.field_c = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_unable", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_unable", 4);
                 if (var2 != null) {
                   WhirlpoolHasher.field_j = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_ineligible", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_ineligible", param0 - 26704);
                 if (null != var2) {
-                  ce.field_a = Archive.decodeCp1252(true, var2);
+                  AccountValidationResult.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("usernameprompt", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("usernameprompt", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("passwordprompt", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("passwordprompt", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("andagainprompt", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("andagainprompt", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ticketing_read", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ticketing_read", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ticketing_ignore", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ticketing_ignore", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ticketing_oneunread", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ticketing_oneunread", 4);
                 if (null != var2) {
-                  bf.field_m = Archive.decodeCp1252(true, var2);
+                  SpriteBackedWidgetStyle.field_m = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ticketing_xunread", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ticketing_xunread", 4);
                 if (null != var2) {
-                  vc.field_b = Archive.decodeCp1252(true, var2);
+                  MenuTextAndArchiveResponseState.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ticketing_gotowebsite", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ticketing_gotowebsite", param0 ^ 26704);
                 if (null != var2) {
                   RasterBuffer.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ticketing_waitingformessages", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ticketing_waitingformessages", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_on", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_on", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_friends", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_friends", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_off", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_off", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_lobby", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_lobby", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_public", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_public", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_ignore", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_ignore", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_tips", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_tips", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_game", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_game", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_private", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_private", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_entered_game", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_entered_game", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_joined_your_game", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_joined_your_game", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_entered_other_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_entered_other_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_left_lobby", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_left_lobby", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_lost_con", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_lost_con", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_cannot_join_full", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_cannot_join_full", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_cannot_join_inprogress", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_cannot_join_inprogress", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_declined_invite", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_declined_invite", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_withdrew_request", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_withdrew_request", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_removed", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_removed", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_x_dropped_out", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_x_dropped_out", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_entered_other_game", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_entered_other_game", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_game_is_full", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_game_is_full", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_game_has_started", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_game_has_started", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_you_declined_invite", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_you_declined_invite", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_invite_withdrawn", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_invite_withdrawn", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_request_declined", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_request_declined", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_request_withdrawn", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_request_withdrawn", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_all_players_have_left", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_all_players_have_left", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_lobby_name", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_lobby_name", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_lobby_rating", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_lobby_rating", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_lobby_friend_add", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_lobby_friend_add", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_lobby_friend_rm", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_lobby_friend_rm", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_lobby_name_add", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_lobby_name_add", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_lobby_name_rm", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_lobby_name_rm", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_lobby_location", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_lobby_location", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gamelist_all_games", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gamelist_all_games", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gamelist_status", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gamelist_status", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gamelist_owner", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gamelist_owner", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gamelist_players", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gamelist_players", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gamelist_avg_rating", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gamelist_avg_rating", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gamelist_options", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gamelist_options", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gamelist_elapsed_time", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gamelist_elapsed_time", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_play_rated", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_play_rated", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_create_unrated", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_create_unrated", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_options", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_options", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_options_whocanjoin", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_options_whocanjoin", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_options_players", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_options_players", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_options_dontmind", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_options_dontmind", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_options_allow_spectate", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_options_allow_spectate", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_options_ratedgametype", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_options_ratedgametype", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("yes", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("yes", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("no", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("no", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_invite_players", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_invite_players", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("close", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("close", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("add_x_to_friends", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("add_x_to_friends", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("add_x_to_ignore", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("add_x_to_ignore", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rm_x_from_friends", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rm_x_from_friends", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rm_x_from_ignore", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rm_x_from_ignore", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("send_pm_to_x", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("send_pm_to_x", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("send_qc_to_x", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("send_qc_to_x", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("send_pm", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("send_pm", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("invite_accept_xs_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("invite_accept_xs_game", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("invite_decline_xs_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("invite_decline_xs_game", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("join_xs_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("join_xs_game", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("join_request_xs_game", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("join_request_xs_game", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("join_withdraw_request_xs_game", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("join_withdraw_request_xs_game", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gameopt_kick_x_from_this_game", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gameopt_kick_x_from_this_game", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gameopt_withdraw_invite_to_x", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gameopt_withdraw_invite_to_x", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gameopt_accept_x_into_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gameopt_accept_x_into_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gameopt_reject_x_from_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gameopt_reject_x_from_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_gameopt_invite_x_to_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_gameopt_invite_x_to_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("report_x_for_abuse", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("report_x_for_abuse", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unable_to_send_message_password_a", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unable_to_send_message_password_a", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unable_to_send_message_password_b", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unable_to_send_message_password_b", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_lobby_show_all", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_lobby_show_all", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_lobby_friends_only", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_lobby_friends_only", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_lobby_friends", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_lobby_friends", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_lobby_hide", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_lobby_hide", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_game_show_all", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_game_show_all", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_game_friends_only", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_game_friends_only", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_game_friends", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_game_friends", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_game_hide", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_game_hide", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_pm_show_all", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_pm_show_all", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_pm_friends_only", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_pm_friends_only", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_pm_friends", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_pm_friends", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mu_chat_invisible_and_silent_mode", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mu_chat_invisible_and_silent_mode", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("you_have_been_removed_from_xs_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("you_have_been_removed_from_xs_game", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("your_rating_is_x", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("your_rating_is_x", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("you_are_on_x_server", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("you_are_on_x_server", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rated_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rated_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unrated_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unrated_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rated_game_tips", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rated_game_tips", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("searching_for_opponent_singular", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("searching_for_opponent_singular", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("searching_for_opponents_plural", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("searching_for_opponents_plural", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("find_opponent_singular", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("find_opponent_singular", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("find_opponents_plural", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("find_opponents_plural", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rated_game_tips_setup_singular", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rated_game_tips_setup_singular", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rated_game_tips_setup_plural", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rated_game_tips_setup_plural", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waiting_to_start_hint", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waiting_to_start_hint", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("your_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("your_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("game_full", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("game_full", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("join_requests_one", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("join_requests_one", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("join_requests_many", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("join_requests_many", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("xs_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("xs_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waiting_for_x_to_start_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waiting_for_x_to_start_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("game_options_changed", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("game_options_changed", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("players_x_of_y", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("players_x_of_y", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("message_lobby", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("message_lobby", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_lobby", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_lobby", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("message_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("message_game", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("message_team", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("message_team", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("kick", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("kick", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("inviting_x", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("inviting_x", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("x_wants_to_join", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("x_wants_to_join", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("accept", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("accept", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reject", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reject", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("invite", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("invite", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("status_concluded", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("status_concluded", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("status_spectate", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("status_spectate", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("status_playing", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("status_playing", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("status_join", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("status_join", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("status_private", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("status_private", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("status_full", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("status_full", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("players_in_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("players_in_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("you_are_invited_to_xs_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("you_are_invited_to_xs_game", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("asking_to_join_xs_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("asking_to_join_xs_game", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("who_can_join", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("who_can_join", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("you_can_join", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("you_can_join", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("you_can_ask_to_join", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("you_can_ask_to_join", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("you_cannot_join_in_progress", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("you_cannot_join_in_progress", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("you_can_spectate", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("you_can_spectate", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("you_can_not_spectate", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("you_can_not_spectate", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("spectate_xs_game", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("spectate_xs_game", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hide_players_in_xs_game", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hide_players_in_xs_game", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("show_players_in_xs_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("show_players_in_xs_game", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("connecting_to_friend_server_twoline", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("connecting_to_friend_server_twoline", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading", param0 - 26704);
                 if (null != var2) {
                   AlphaWidgetContainer.field_J = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("offline", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("offline", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("multiconst_invite_only", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("multiconst_invite_only", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("multiconst_clan", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("multiconst_clan", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("multiconst_friends", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("multiconst_friends", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("multiconst_similar_rating", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("multiconst_similar_rating", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("multiconst_open", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("multiconst_open", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("no_options_available", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("no_options_available", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reportabuse", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reportabuse", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("presstabtochat", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("presstabtochat", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pressf10toquickchat", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pressf10toquickchat", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("dob_chatdisabled", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("dob_chatdisabled", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("dob_enterforchat", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("dob_enterforchat", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("tab_hidechattemporarily", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("tab_hidechattemporarily", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("esc_cancelprivatemessage", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("esc_cancelprivatemessage", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("esc_cancelthisline", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("esc_cancelthisline", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("privatequickchat_from_x", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("privatequickchat_from_x", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("privatequickchat_to_x", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("privatequickchat_to_x", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("privatechat_blankarea_explanation", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("privatechat_blankarea_explanation", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("publicchat_unavailable_ratedgame", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("publicchat_unavailable_ratedgame", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("privatechat_friend_offline", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("privatechat_friend_offline", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("privatechat_friend_notlisted", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("privatechat_friend_notlisted", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("chatviewscrolledup", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("chatviewscrolledup", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("thisisrunescapeclan", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("thisisrunescapeclan", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("thisisrunescapeclan_notowner", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("thisisrunescapeclan_notowner", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("runescapeclan", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("runescapeclan", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rated_membersonly", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rated_membersonly", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_membersonly", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_membersonly", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_1moreratedgame", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_1moreratedgame", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_moreratedgames", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_moreratedgames", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_needrating", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_needrating", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_unratedonly", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_unratedonly", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_notunlocked", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_notunlocked", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_cannotbecombined1", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_cannotbecombined1", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_cannotbecombined2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_cannotbecombined2", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_playernotmember", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_playernotmember", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_younotmember", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_younotmember", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_playerneedsrating", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_playerneedsrating", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_youneedrating", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_youneedrating", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_playerneedsratedgames", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_playerneedsratedgames", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_youneedratedgames", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_youneedratedgames", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_playerneeds1ratedgame", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_playerneeds1ratedgame", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_youneed1ratedgame", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_youneed1ratedgame", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_playerhasntunlocked", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_playerhasntunlocked", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_youhaventunlocked", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_youhaventunlocked", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_trychanging1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_trychanging1", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_trychanging2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_trychanging2", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_needchanging1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_needchanging1", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_needchanging2", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_needchanging2", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_mightchange", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_mightchange", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_playersdontqualify", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_playersdontqualify", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_playersdontqualify_selectgametab", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_playersdontqualify_selectgametab", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_unselectedoptions", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_unselectedoptions", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_pleaseselectoption1", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_pleaseselectoption1", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_pleaseselectoption2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_pleaseselectoption2", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_badnumplayers", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_badnumplayers", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_inviteplayers_or_trychanging1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_inviteplayers_or_trychanging1", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_inviteplayers_or_trychanging2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_inviteplayers_or_trychanging2", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_novalidcombos", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_novalidcombos", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameopt_pleasetrychanging", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameopt_pleasetrychanging", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ra_title", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ra_title", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ra_mutethisplayer", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ra_mutethisplayer", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ra_suggestmute", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ra_suggestmute", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ra_intro", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ra_intro", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ra_intro_no_name", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ra_intro_no_name", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ra_explanation", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ra_explanation", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_pillar_0", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_pillar_0", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_0_0", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_0_0", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_0_1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_0_1", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_0_2", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_0_2", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_0_3", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_0_3", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_0_4", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_0_4", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_0_5", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_0_5", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_pillar_1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_pillar_1", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_1_0", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_1_0", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_1_1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_1_1", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_1_2", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_1_2", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_1_3", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_1_3", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_1_4", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_1_4", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_pillar_2", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_pillar_2", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_2_0", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_2_0", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_2_1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_2_1", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rule_2_2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rule_2_2", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("createafreeaccount", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("createafreeaccount", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("cancel", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("cancel", param0 - 26704);
                 if (var2 != null) {
                   FullscreenStatusDialog.field_X = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pleaselogintoplay", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pleaselogintoplay", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pleaselogin", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pleaselogin", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pleaselogin_member", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pleaselogin_member", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("invaliduserorpass", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("invaliduserorpass", 4);
                 if (var2 != null) {
-                  ah.field_h = Archive.decodeCp1252(true, var2);
+                  AccountAndGameInputState.field_h = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pleasetryagain", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pleasetryagain", 4);
                 if (null != var2) {
                   ValidationStatusIcon.field_L = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pleasereenterpass", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pleasereenterpass", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("playfreeversion", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("playfreeversion", 4);
                 if (null != var2) {
                   MidiPcmStream.field_l = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reloadgame", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reloadgame", 4);
                 if (var2 != null) {
                   AgeValidator.field_k = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("toserverlist", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("toserverlist", 4);
                 if (null != var2) {
                   IntrusiveNodeHashTable.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("tocustomersupport", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("tocustomersupport", param0 ^ 26704);
                 if (null != var2) {
                   SecondaryNodeDeque.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("changedisplayname", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("changedisplayname", 4);
                 if (var2 != null) {
-                  gh.field_r = Archive.decodeCp1252(true, var2);
+                  ButtonFrameRenderer.field_r = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("returntohomepage", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("returntohomepage", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("justplay", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("justplay", param0 - 26704);
                 if (null != var2) {
-                  pf.field_c = Archive.decodeCp1252(true, var2);
+                  ArchiveDiskAndBenefitsResources.field_c = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("justplay_excl", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("justplay_excl", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login", 4);
                 if (null != var2) {
                   DisplayNameSelectionPanel.field_H = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("goback", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("goback", 4);
                 if (null != var2) {
                   MidiPcmStream.field_F = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("otheroptions", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("otheroptions", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("proceed", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("proceed", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
             }
             void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
-                var2 = vd.a("connectingtoserver", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("connectingtoserver", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pleasewait", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pleasewait", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("logging_in", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("logging_in", 4);
                 if (var2 != null) {
                   NetworkGameClient.field_p = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("backtoerror", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("backtoerror", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pleasecheckinternet", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pleasecheckinternet", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("attemptingtoreconnect", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("attemptingtoreconnect", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("connectionlost_reconnecting", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("connectionlost_reconnecting", 4);
                 if (null != var2) {
-                  kh.field_b = Archive.decodeCp1252(true, var2);
+                  ReconnectAndVictoryState.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("connectionlost_withreason", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("connectionlost_withreason", 4);
                 if (null != var2) {
-                  jc.field_a = Archive.decodeCp1252(true, var2);
+                  ConnectionLostAndAchievementResources.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("passwordverificationrequired", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("passwordverificationrequired", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("invalidpass", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("invalidpass", 4);
                 if (null != var2) {
                   CrossfadingMidiPcmStream.field_x = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("retry", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("retry", 4);
                 if (var2 != null) {
                   IntrusiveNode.field_c = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("back", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("back", 4);
                 if (var2 != null) {
-                  u.field_e = Archive.decodeCp1252(true, var2);
+                  AccountControlsAndOrbCoinResources.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("exitfullscreenmode", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("exitfullscreenmode", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quittowebsite", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quittowebsite", 4);
                 if (null != var2) {
                   IndexedSpriteState.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("connectionrestored", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("connectionrestored", 4);
                 if (var2 != null) {
                   EmailValidationError.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("warning_ifyouquit", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("warning_ifyouquit", 4);
                 if (null != var2) {
                   BufferedCacheFile.field_j = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("warning_ifyouquitorleavepage", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("warning_ifyouquitorleavepage", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("resubscribe_withoutlosing_fs", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("resubscribe_withoutlosing_fs", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("resubscribe_withoutlosing", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("resubscribe_withoutlosing", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("customersupport_withoutlosing_fs", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("customersupport_withoutlosing_fs", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("customersupport_withoutlosing", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("customersupport_withoutlosing", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("js5help_withoutlosing_fs", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("js5help_withoutlosing_fs", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("js5help_withoutlosing", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("js5help_withoutlosing", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("checkinternet_withoutlosing_fs", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("checkinternet_withoutlosing_fs", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("checkinternet_withoutlosing", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("checkinternet_withoutlosing", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_intro", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_intro", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_sameaccounttip_unnamed", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_sameaccounttip_unnamed", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("dateofbirthprompt", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("dateofbirthprompt", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fetchingcountrylist", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fetchingcountrylist", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("countryprompt", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("countryprompt", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("countrylisterror", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("countrylisterror", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("theonlypersonalquestions", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("theonlypersonalquestions", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_submittingdata", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_submittingdata", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("check", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("check", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_pleasechooseausername", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_pleasechooseausername", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_usernameblurb", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_usernameblurb", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("checkingavailability", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("checkingavailability", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("checking", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("checking", 4);
                 if (null != var2) {
                   MusicPatchEnvelope.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_namealreadytaken", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_namealreadytaken", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_sameaccounttip_named", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_sameaccounttip_named", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_nosuggestions", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_nosuggestions", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alternativelygoback", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alternativelygoback", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_available", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_available", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_willnowshowtermsandconditions", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_willnowshowtermsandconditions", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fetchingterms", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fetchingterms", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("termserror", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("termserror", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_iagree", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_iagree", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_idisagree", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_idisagree", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_pleasescrolldowntoaccept", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_pleasescrolldowntoaccept", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_linkaddress", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_linkaddress", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("openinpopupwindow", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("openinpopupwindow", param0 ^ 26704);
                 if (null != var2) {
-                  mj.field_a = Archive.decodeCp1252(true, var2);
+                  FrameTimingAndPopupResources.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create", param0 ^ 26704);
                 if (null != var2) {
                   IntHashTable.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_pleasechooseapassword", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_pleasechooseapassword", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_passwordblurb", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_passwordblurb", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_nevergivepassword", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_nevergivepassword", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("creatingyouraccount", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("creatingyouraccount", 4);
                 if (var2 != null) {
                   UiWidget.field_p = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_youmustaccept", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_youmustaccept", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_passwordsdifferent", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_passwordsdifferent", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_success", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_success", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("day", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("day", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("month", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("month", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("year", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("year", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,0", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,0", 4);
                 if (null != var2) {
-                  og.field_h[0] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[0] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,1", 4);
                 if (null != var2) {
-                  og.field_h[1] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,2", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,2", param0 ^ 26704);
                 if (null != var2) {
-                  og.field_h[2] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,3", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,3", 4);
                 if (var2 != null) {
-                  og.field_h[3] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[3] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,4", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,4", 4);
                 if (var2 != null) {
-                  og.field_h[4] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[4] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,5", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,5", 4);
                 if (null != var2) {
-                  og.field_h[5] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[5] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,6", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,6", 4);
                 if (var2 != null) {
-                  og.field_h[6] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[6] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,7", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,7", 4);
                 if (null != var2) {
-                  og.field_h[7] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[7] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,8", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,8", 4);
                 if (var2 != null) {
-                  og.field_h[8] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[8] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,9", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,9", param0 - 26704);
                 if (null != var2) {
-                  og.field_h[9] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[9] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,10", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,10", param0 ^ 26704);
                 if (null != var2) {
-                  og.field_h[10] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[10] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("monthnames,11", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("monthnames,11", param0 ^ 26704);
                 if (var2 != null) {
-                  og.field_h[11] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_h[11] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_welcome", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_welcome", 4);
                 if (var2 != null) {
                   CrossfadingMidiPcmStream.field_z = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_u13_welcome", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_u13_welcome", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_createanaccount", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_createanaccount", param0 - 26704);
                 if (null != var2) {
                   DelegatingCanvas.field_g = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_username", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_username", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_displayname", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_displayname", param0 ^ 26704);
                 if (null != var2) {
-                  eb.field_a = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_password", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_password", 4);
                 if (var2 != null) {
                   ResizableModalDialog.field_O = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_password_confirm", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_password_confirm", 4);
                 if (null != var2) {
                   ValidationStatusWidget.field_X = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_email", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_email", 4);
                 if (var2 != null) {
                   MatchingFieldValidator.field_j = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_email_confirm", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_email_confirm", param0 ^ 26704);
                 if (var2 != null) {
                   FrameTimer.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_age", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_age", 4);
                 if (var2 != null) {
                   ProxyAuthenticationRequiredException.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_u13_email", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_u13_email", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_u13_email_confirm", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_u13_email_confirm", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_dob", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_dob", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
                 if (param0 != 26708) {
                   finished = true; return;
                 }
-                var2 = vd.a("create_country", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_country", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alternatives_header", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alternatives_header", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alternatives_select", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alternatives_select", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_suggestions", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_suggestions", 4);
                 if (var2 != null) {
-                  nb.field_d = Archive.decodeCp1252(true, var2);
+                  NameSuggestionAndLockedAchievementResources.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_more_suggestions", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_more_suggestions", param0 - 26704);
                 if (var2 != null) {
-                  wc.field_d = Archive.decodeCp1252(true, var2);
+                  DialogLayoutAndTextState.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_select_alternative", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_select_alternative", param0 - 26704);
                 if (null != var2) {
-                  he.field_f = Archive.decodeCp1252(true, var2);
+                  LevelResultsAndNameSuggestionResources.field_f = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_optin_news", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_optin_news", param0 - 26704);
                 if (var2 != null) {
-                  h.field_e = Archive.decodeCp1252(true, var2);
+                  PlayfieldAndMenuResources.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_agreeterms", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_agreeterms", param0 - 26704);
                 if (null != var2) {
                   ByteStorage.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_u13terms", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_u13terms", 4);
                 if (var2 != null) {
                   AccountRegistrationPanel.field_F = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_username_email", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_username_email", 4);
                 if (null != var2) {
-                  hh.field_J = Archive.decodeCp1252(true, var2);
+                  AccountLinkButton.field_J = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_username", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_username", 4);
                 if (null != var2) {
                   ModalDialog.field_H = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_email", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_email", 4);
                 if (var2 != null) {
                   UiWidget.field_y = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_username_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_username_tooltip", 4);
                 if (null != var2) {
-                  oc.field_e = Archive.decodeCp1252(true, var2);
+                  QuickChatPhraseLoader.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_password_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_password_tooltip", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_login_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_login_tooltip", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_create_tooltip", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_create_tooltip", param0 - 26704);
                 if (var2 != null) {
-                  id.field_b = Archive.decodeCp1252(true, var2);
+                  OutgoingPacketAndAccountPromptState.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_justplay_tooltip", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_justplay_tooltip", param0 - 26704);
                 if (var2 != null) {
                   TextFieldValidator.field_g = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_back_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_back_tooltip", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_no_displayname", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_no_displayname", 4);
                 if (null != var2) {
-                  cd.field_a = Archive.decodeCp1252(true, var2);
+                  DisplayNameAndConnectionText.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_username_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_username_tooltip", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_username_hint", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_username_hint", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_displayname_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_displayname_tooltip", 4);
                 if (var2 != null) {
-                  ql.field_u = Archive.decodeCp1252(true, var2);
+                  StatefulWidgetTheme.field_u = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_displayname_hint", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_displayname_hint", 4);
                 if (null != var2) {
-                  uc.field_k = Archive.decodeCp1252(true, var2);
+                  RegistrationTextAndFrameState.field_k = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_password_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_password_tooltip", 4);
                 if (null != var2) {
                   RichTextWidget.field_K = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_password_hint", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_password_hint", 4);
                 if (null != var2) {
-                  uc.field_d = Archive.decodeCp1252(true, var2);
+                  RegistrationTextAndFrameState.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_password_confirm_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_password_confirm_tooltip", 4);
                 if (null != var2) {
-                  wi.field_k = Archive.decodeCp1252(true, var2);
+                  AsteroidSpritesAndRegistrationHints.field_k = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_email_tooltip", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_email_tooltip", param0 ^ 26704);
                 if (var2 != null) {
                   GameKeyHandler.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_email_confirm_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_email_confirm_tooltip", 4);
                 if (var2 != null) {
                   InteractiveWidget.field_G = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_age_tooltip", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_age_tooltip", param0 - 26704);
                 if (null != var2) {
                   ImageProducerRasterBuffer.field_i = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_optin_news_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_optin_news_tooltip", 4);
                 if (null != var2) {
-                  wi.field_h = Archive.decodeCp1252(true, var2);
+                  AsteroidSpritesAndRegistrationHints.field_h = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_u13_email_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_u13_email_tooltip", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_u13_email_confirm_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_u13_email_confirm_tooltip", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_dob_tooltip", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_dob_tooltip", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_country_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_country_tooltip", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_optin_tooltip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_optin_tooltip", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_continue", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_continue", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_username_unavailable", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_username_unavailable", param0 - 26704);
                 if (null != var2) {
                   EmailValidationError.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_username_available", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_username_available", 4);
                 if (var2 != null) {
                   Bzip2State.field_o = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_namelength", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_namelength", 4);
                 if (null != var2) {
                   ByteStorage.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_namechars", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_namechars", 4);
                 if (null != var2) {
-                  ah.field_b = Archive.decodeCp1252(true, var2);
+                  AccountAndGameInputState.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_nameleadingspace", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_nameleadingspace", 4);
                 if (null != var2) {
-                  qf.field_f = Archive.decodeCp1252(true, var2);
+                  AccountFeedbackAndFrameHistory.field_f = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_doublespace", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_doublespace", param0 ^ 26704);
                 if (var2 != null) {
-                  td.field_n = Archive.decodeCp1252(true, var2);
+                  MenuPainterAndWeaponResources.field_n = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_passchars", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_passchars", 4);
                 if (var2 != null) {
-                  kb.field_e = Archive.decodeCp1252(true, var2);
+                  ClientProtocolPhaseAndLevelState.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_passrepeated", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_passrepeated", 4);
                 if (var2 != null) {
-                  uh.field_P = Archive.decodeCp1252(true, var2);
+                  StarSpritesAndAccountText.field_P = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_passlength", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_passlength", 4);
                 if (var2 != null) {
-                  ub.field_a = Archive.decodeCp1252(true, var2);
+                  AudioSetupAndPasswordText.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_passcontainsname", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_passcontainsname", 4);
                 if (var2 != null) {
-                  la.field_m = Archive.decodeCp1252(true, var2);
+                  PendingAchievementNotice.field_m = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_passcontainsemail", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_passcontainsemail", 4);
                 if (var2 != null) {
-                  ji.field_c = Archive.decodeCp1252(true, var2);
+                  SharedWidgetThemeAndValidationText.field_c = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_passcontainsname_partial", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_passcontainsname_partial", 4);
                 if (null != var2) {
                   DebouncedFieldValidator.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_checkname", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_checkname", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_invalidemail", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_invalidemail", param0 - 26704);
                 if (var2 != null) {
-                  fg.field_e = Archive.decodeCp1252(true, var2);
+                  LoginRetryAndKeyboardState.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_email_unavailable", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_email_unavailable", param0 ^ 26704);
                 if (var2 != null) {
                   ArchiveSource.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_invaliddate", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_invaliddate", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_invalidage", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_invalidage", param0 ^ 26704);
                 if (null != var2) {
                   GameKeyHandler.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_yearrange", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_yearrange", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_alert_mismatch", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_alert_mismatch", 4);
                 if (null != var2) {
                   IterableNodeHashTable.field_c = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_passwordvalid", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_passwordvalid", 4);
                 if (var2 != null) {
                   SecondaryNodeDeque.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_emailvalid", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_emailvalid", 4);
                 if (null != var2) {
                   EmailFormatValidator.field_l = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("create_account_success", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("create_account_success", param0 ^ 26704);
                 if (null != var2) {
-                  lk.field_d = Archive.decodeCp1252(true, var2);
+                  ResultsAndAccountStatusState.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("invalid_name", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("invalid_name", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("cannot_add_yourself", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("cannot_add_yourself", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unable_to_add_friend", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("unable_to_add_ignore", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("unable_to_delete_friend", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("unable_to_delete_ignore", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("friendlistfull", param0 - 26704);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("friendlistdupe", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("friendnotfound", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unable_to_add_friend", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ignorelistfull", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("ignorelistdupe", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unable_to_add_ignore", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ignorenotfound", param0 - 26704);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("removeignorefirst", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unable_to_delete_friend", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("removefriendfirst", param0 - 26704);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("enterfriend_add", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unable_to_delete_ignore", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("enterfriend_del", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("enterignore_add", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("enterignore_del", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("friendlistfull", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("text_removed_from_game", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("friendlistdupe", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("friendnotfound", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("text_lobby_pleaselogin_free", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("opengl", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("sse", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ignorelistfull", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("purejava", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ignorelistdupe", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_graphics", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ignorenotfound", param0 - 26704);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("removeignorefirst", param0 ^ 26704);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("removefriendfirst", param0 - 26704);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("enterfriend_add", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("enterfriend_del", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("enterignore_add", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("enterignore_del", param0 - 26704);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("text_removed_from_game", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("text_lobby_pleaselogin_free", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("opengl", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("sse", param0 ^ 26704);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("purejava", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_graphics", 4);
                 if (null != var2) {
                   IsaacRandom.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_models", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_models", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_fonts", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_fonts", 4);
                 if (null != var2) {
-                  ri.field_d = Archive.decodeCp1252(true, var2);
+                  MenuPainterAndFontLoadingState.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_soundeffects", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_soundeffects", param0 - 26704);
                 if (null != var2) {
-                  rd.field_a = Archive.decodeCp1252(true, var2);
+                  RegistrationAndSoundStatusText.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_music", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_music", 4);
                 if (null != var2) {
-                  je.field_b = Archive.decodeCp1252(true, var2);
+                  ClientClockAndMusicLoadingText.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_instruments", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_instruments", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_levels", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_levels", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_extradata", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_extradata", 4);
                 if (null != var2) {
-                  bg.field_t = Archive.decodeCp1252(true, var2);
+                  LoginFieldRenderer.field_t = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_languages", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_languages", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_textures", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_textures", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("waitingfor_animations", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("waitingfor_animations", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_graphics", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_graphics", 4);
                 if (var2 != null) {
-                  vb.field_i = Archive.decodeCp1252(true, var2);
+                  AlternateUsernameLoginCredentials.field_i = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_models", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_models", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_fonts", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_fonts", 4);
                 if (null != var2) {
                   ValidatedTextField.field_bb = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_soundeffects", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_soundeffects", 4);
                 if (null != var2) {
-                  l.field_b = Archive.decodeCp1252(true, var2);
+                  SoundLoadingAndRankingState.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_music", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_music", param0 ^ 26704);
                 if (var2 != null) {
                   DropTargetWidgetContainer.field_L = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_instruments", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_instruments", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_levels", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_levels", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_extradata", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_extradata", 4);
                 if (var2 != null) {
                   TextHotspotBounds.field_j = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_languages", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_languages", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_textures", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_textures", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("loading_animations", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("loading_animations", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unpacking_graphics", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unpacking_graphics", param0 ^ 26704);
                 if (null != var2) {
                   RichTextWidget.field_N = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unpacking_models", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unpacking_models", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unpacking_soundeffects", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unpacking_soundeffects", param0 - 26704);
                 if (var2 != null) {
                   SocketConnector.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unpacking_music", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unpacking_music", 4);
                 if (null != var2) {
                   AccountRegistrationPanel.field_E = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unpacking_levels", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unpacking_levels", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unpacking_languages", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unpacking_languages", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unpacking_animations", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unpacking_animations", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unpacking_toolkit", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unpacking_toolkit", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("instructions", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("instructions", 4);
                 if (var2 != null) {
                   SocketArchiveNetworkClient.field_q = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("tutorial", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("tutorial", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("playtutorial", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("playtutorial", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("sound_colon", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("sound_colon", 4);
                 if (var2 != null) {
-                  vb.field_f = Archive.decodeCp1252(true, var2);
+                  AlternateUsernameLoginCredentials.field_f = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("music_colon", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("music_colon", 4);
                 if (null != var2) {
-                  gd.field_a = Archive.decodeCp1252(true, var2);
+                  WeaponAndMusicMenuLabels.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fullscreen", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fullscreen", 4);
                 if (null != var2) {
-                  og.field_d = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("screensize", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("highscores", 4);
-                if (var2 != null) {
-                  ti.field_d = Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("rankings", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("screensize", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("achievements", 4);
-                if (null != var2) {
-                  k.field_a = Archive.decodeCp1252(true, var2);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("highscores", 4);
+                if (var2 != null) {
+                  HighscoreMenuResources.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("achievementsthisgame", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("achievementsthissession", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("watchintroduction", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rankings", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quit", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("achievements", 4);
                 if (null != var2) {
-                  vh.field_a = Archive.decodeCp1252(true, var2);
+                  RegistrationAndAchievementState.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("login_createaccount", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("achievementsthisgame", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("achievementsthissession", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("watchintroduction", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quit", param0 - 26704);
+                if (null != var2) {
+                  FullscreenTimeoutAndFrameRate.field_a = Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("login_createaccount", 4);
                 if (null != var2) {
                   StripedProgressWidget.field_L = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("tohighscores", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("tohighscores", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("returntomainmenu", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("returntomainmenu", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("returntopausemenu", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("returntopausemenu", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("returntooptionsmenu_notpaused", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("returntooptionsmenu_notpaused", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mainmenu", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mainmenu", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pausemenu", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pausemenu", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("optionsmenu_notpaused", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("optionsmenu_notpaused", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("menu", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("menu", param0 - 26704);
                 if (var2 != null) {
-                  h.field_f = Archive.decodeCp1252(true, var2);
+                  PlayfieldAndMenuResources.field_f = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("selectlevel", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("selectlevel", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("nextlevel", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("nextlevel", param0 ^ 26704);
                 if (var2 != null) {
                   UiWidget.field_s = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("startgame", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("startgame", param0 ^ 26704);
                 if (var2 != null) {
                   FullscreenNoticeType.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("newgame", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("newgame", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("resumegame", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("resumegame", 4);
                 if (null != var2) {
                   ProgressDialog.field_T = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("resumetutorial", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("resumetutorial", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("skip", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("skip", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("skiptutorial", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("skiptutorial", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("skipending", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("skipending", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("restartlevel", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("restartlevel", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("endtest", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("endtest", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("endgame", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("endgame", 4);
                 if (null != var2) {
                   RegistrationAgreementPane.field_F = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("endtutorial", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("endtutorial", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ok", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ok", 4);
                 if (var2 != null) {
                   MidiPcmStream.field_x = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("on", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("on", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("off", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("off", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("previous", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("previous", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("prev", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("prev", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("next", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("next", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_colon", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_colon", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hotseatmultiplayer", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hotseatmultiplayer", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("entermultiplayerlobby", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("entermultiplayerlobby", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("singleplayergame", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("singleplayergame", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("returntogame", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("returntogame", 4);
                 if (null != var2) {
                   ModalDialog.field_F = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("endgameresign", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("endgameresign", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("offerdraw", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("offerdraw", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
             }
             void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
-                var2 = vd.a("canceldraw", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("canceldraw", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("acceptdraw", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("acceptdraw", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("resign", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("resign", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("returntolobby", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("returntolobby", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("cont", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("cont", param0 - 26704);
                 if (null != var2) {
-                  dd.field_a = Archive.decodeCp1252(true, var2);
+                  DialogNoticeAndContinueResources.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("continue_spectating", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("continue_spectating", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("messages", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("graphics_fastest", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("graphics_medium", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("graphics_best", param0 ^ 26704);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("graphics_directx", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("messages", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_opengl", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_fastest", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_java", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_medium", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_quality_high", param0 - 26704);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("graphics_quality_low", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("graphics_mode", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_best", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_quality", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_directx", param0 ^ 26704);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_opengl", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mode", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_java", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quality", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_quality_high", param0 - 26704);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_quality_low", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_mode", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("keys", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_quality", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("objective", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("currentobjective", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mode", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pressescforpausemenu", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("pressescforpausemenuortoskiptutorial", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quality", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pressescforoptionsmenu_doesntpause", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("keys", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pressescforoptionsmenu_doesntpause_short", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("objective", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("currentobjective", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("powerups", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pressescforpausemenu", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("latestlevel_suffix", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pressescforpausemenuortoskiptutorial", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unreachedlevel_name", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("unreachedlevel_cannotplayreason", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("unreachedlevel_cannotplayreason_shorter", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("unreachedworld_cannotplayreason", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("memberslevel_name", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pressescforoptionsmenu_doesntpause", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("memberslevel_cannotplayreason", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("membersworld_cannotplayreason", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pressescforoptionsmenu_doesntpause_short", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unreachedlevel_createtip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("powerups", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("latestlevel_suffix", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unreachedlevel_createtip_line1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unreachedlevel_name", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unreachedlevel_cannotplayreason", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unreachedlevel_cannotplayreason_shorter", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unreachedworld_cannotplayreason", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("memberslevel_name", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unreachedlevel_createtip_line2", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("memberslevel_cannotplayreason", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("unreachedlevel_logintip", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("memberslevel_logintip", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("displayname_none", param0 - 26704);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("levelxofy1", param0 - 26704);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("levelxofy2", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("levelxofy", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("membersworld_cannotplayreason", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ingame_level", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unreachedlevel_createtip", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unreachedlevel_createtip_line1", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unreachedlevel_createtip_line2", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mouseoveranicon", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("unreachedlevel_logintip", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("memberslevel_logintip", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("displayname_none", param0 - 26704);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("levelxofy1", param0 - 26704);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("levelxofy2", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("levelxofy", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ingame_level", param0 ^ 26704);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mouseoveranicon", 4);
                 if (var2 != null) {
                   GzipDecompressor.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("notyetachieved", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("notyetachieved", 4);
                 if (null != var2) {
                   MouseWheelInput.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("achieved", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("achieved", 4);
                 if (var2 != null) {
-                  hc.field_f = Archive.decodeCp1252(true, var2);
+                  MenuAndCacheResources.field_f = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("orbpoints", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("orbpoints", 4);
                 if (var2 != null) {
-                  ff.field_d = Archive.decodeCp1252(true, var2);
+                  FullscreenAndScoreMenuState.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("orbcoins", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("orbcoins", 4);
                 if (null != var2) {
-                  cf.field_b = Archive.decodeCp1252(true, var2);
+                  BitCountAndViewportState.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("orbpoints_colon", 4);
-                if (null != var2) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("orbcoins_colon", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("achieved_colon_description", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("secretachievement", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("no_highscores", param0 ^ 26704);
-                if (var2 != null) {
-                  og.field_k = Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("hs_name", 4);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("hs_level", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("orbpoints_colon", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hs_fromlevel", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("orbcoins_colon", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hs_tolevel", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("achieved_colon_description", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("secretachievement", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("no_highscores", param0 ^ 26704);
+                if (var2 != null) {
+                  FullscreenAndAccountMenuResources.field_k = Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_name", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_level", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hs_score", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_fromlevel", 4);
+                if (var2 != null) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_tolevel", 4);
+                if (null != var2) {
+                  Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_score", 4);
                 if (var2 != null) {
                   MidiPcmStream.field_K = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hs_end", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_end", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("ingame_score", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("ingame_score", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("score_colon", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("score_colon", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_leavegame", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_leavegame", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_offerrematch", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_offerrematch", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_offerrematch_unrated", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_offerrematch_unrated", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_acceptrematch", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_acceptrematch", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_acceptrematch_unrated", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_acceptrematch_unrated", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_cancelrematch", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_cancelrematch", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_cancelrematch_unrated", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_cancelrematch_unrated", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_rematchnewgame", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_rematchnewgame", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_rematchnewgame_unrated", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_rematchnewgame_unrated", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_x_wantstodraw", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_x_wantstodraw", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_x_offersrematch", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_x_offersrematch", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_x_offersrematch_unrated", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_x_offersrematch_unrated", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_youofferrematch", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_youofferrematch", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_youofferrematch_unrated", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_youofferrematch_unrated", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_youofferdraw", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_youofferdraw", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_youresigned", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_youresigned", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_youresigned_rematch", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_youresigned_rematch", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_x_hasresignedandleft", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_x_hasresignedandleft", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_x_hasresigned_rematch", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_x_hasresigned_rematch", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_x_hasresigned", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_x_hasresigned", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_x_hasleft", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_x_hasleft", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_x_haswon", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_x_haswon", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_youhavewon", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_youhavewon", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_gamedrawn", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_gamedrawn", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_timeremaining", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_timeremaining", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_x_turn", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_x_turn", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_yourturn", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_yourturn", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("gameover", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("gameover", 4);
                 if (null != var2) {
-                  rg.field_a = Archive.decodeCp1252(true, var2);
+                  NameValidationAndGameOverResources.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_hidechat", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_hidechat", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_showchat_nounread", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_showchat_nounread", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_showchat_unread1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_showchat_unread1", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mp_showchat_unread2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mp_showchat_unread2", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("click_to_quickchat", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("click_to_quickchat", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("autorespond", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("autorespond", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_help", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_help", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_help_title", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_help_title", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_help,0", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_help,0", 4);
                 if (var2 != null) {
                   ProgressMessageDialog.field_mb[0] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_help,1", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_help,1", param0 - 26704);
                 if (null != var2) {
                   ProgressMessageDialog.field_mb[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_help,2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_help,2", 4);
                 if (null != var2) {
                   ProgressMessageDialog.field_mb[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_help,3", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_help,3", 4);
                 if (var2 != null) {
                   ProgressMessageDialog.field_mb[3] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_help,4", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_help,4", 4);
                 if (var2 != null) {
                   ProgressMessageDialog.field_mb[4] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_help,5", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_help,5", 4);
                 if (null != var2) {
                   ProgressMessageDialog.field_mb[5] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_keys,0", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_keys,0", param0 - 26704);
                 if (var2 != null) {
-                  kb.field_a[0] = Archive.decodeCp1252(true, var2);
+                  ClientProtocolPhaseAndLevelState.field_a[0] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_keys,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_keys,1", 4);
                 if (null != var2) {
-                  kb.field_a[1] = Archive.decodeCp1252(true, var2);
+                  ClientProtocolPhaseAndLevelState.field_a[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_keys,2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_keys,2", 4);
                 if (var2 != null) {
-                  kb.field_a[2] = Archive.decodeCp1252(true, var2);
+                  ClientProtocolPhaseAndLevelState.field_a[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_keys,3", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_keys,3", 4);
                 if (var2 != null) {
-                  kb.field_a[3] = Archive.decodeCp1252(true, var2);
+                  ClientProtocolPhaseAndLevelState.field_a[3] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_keys,4", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_keys,4", 4);
                 if (null != var2) {
-                  kb.field_a[4] = Archive.decodeCp1252(true, var2);
+                  ClientProtocolPhaseAndLevelState.field_a[4] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("quickchat_shortcut_keys,5", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("quickchat_shortcut_keys,5", 4);
                 if (null != var2) {
-                  kb.field_a[5] = Archive.decodeCp1252(true, var2);
+                  ClientProtocolPhaseAndLevelState.field_a[5] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("keychar_the_character_under_questionmark", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("keychar_the_character_under_questionmark", param0 ^ 26704);
                 if (var2 != null) {
                   SpriteState.decodeCp1252Byte(var2[0], false);
                 }
-                var2 = vd.a("rating_noratings", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rating_noratings", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rating_rating", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rating_rating", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rating_played", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rating_played", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rating_won", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rating_won", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rating_lost", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rating_lost", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rating_drawn", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rating_drawn", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("benefits_fullscreen", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("benefits_fullscreen", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("benefits_noadverts", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("benefits_noadverts", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("benefits_price", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("benefits_price", param0 - 26704);
                 if (null != var2) {
-                  tk.field_q = Archive.decodeCp1252(true, var2);
+                  StrongCacheEntry.field_q = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("members_expansion_benefits,0", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("members_expansion_benefits,0", 4);
                 if (null != var2) {
-                  aj.field_s[0] = Archive.decodeCp1252(true, var2);
+                  WidgetThemeDefinition.field_s[0] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("members_expansion_benefits,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("members_expansion_benefits,1", 4);
                 if (null != var2) {
-                  aj.field_s[1] = Archive.decodeCp1252(true, var2);
+                  WidgetThemeDefinition.field_s[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("members_expansion_benefits,2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("members_expansion_benefits,2", 4);
                 if (var2 != null) {
-                  aj.field_s[2] = Archive.decodeCp1252(true, var2);
+                  WidgetThemeDefinition.field_s[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("members_expansion_price_top", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("members_expansion_price_top", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("members_expansion_price_bottom", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("members_expansion_price_bottom", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_lost_seq,0", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_lost_seq,0", param0 - 26704);
                 if (var2 != null) {
                   AccountRegistrationPanel.field_H[0] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_lost_seq,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_lost_seq,1", 4);
                 if (null != var2) {
                   AccountRegistrationPanel.field_H[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_lost_seq,2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_lost_seq,2", 4);
                 if (null != var2) {
                   AccountRegistrationPanel.field_H[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_lost_seq,3", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_lost_seq,3", param0 - 26704);
                 if (var2 != null) {
                   AccountRegistrationPanel.field_H[3] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_lost", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_lost", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_restored", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_restored", param0 - 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_please_check", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_please_check", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_wait", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_wait", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_retry", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_retry", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_resume", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_resume", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_or", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_or", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_exitfs", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_exitfs", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_exitfs_quit", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_exitfs_quit", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_quit", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_quit", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_check_fs", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_check_fs", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("reconnect_check_nonfs", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("reconnect_check_nonfs", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_accept_beforeaccept", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_accept_beforeaccept", 4);
                 if (var2 != null) {
                   SingleChildWidgetContainer.field_D = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_button_accept", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_button_accept", 4);
                 if (var2 != null) {
-                  cj.field_b = Archive.decodeCp1252(true, var2);
+                  AccountTimeoutAndPooledRecords.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_accept_afteraccept", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_accept_afteraccept", param0 ^ 26704);
                 if (null != var2) {
                   ArchiveIndex.field_n = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_button_cancel", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_button_cancel", 4);
                 if (null != var2) {
                   ProxySocketConnector.field_j = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_accept_aftercancel", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_accept_aftercancel", 4);
                 if (null != var2) {
                   CachedArchiveSource.field_r = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_accept_countdown_sing", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_accept_countdown_sing", 4);
                 if (var2 != null) {
                   AccountRequestState.field_f = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_accept_countdown_pl", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_accept_countdown_pl", 4);
                 if (var2 != null) {
-                  ff.field_f = Archive.decodeCp1252(true, var2);
+                  FullscreenAndScoreMenuState.field_f = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_nonmember", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_nonmember", 4);
                 if (var2 != null) {
-                  ff.field_e = Archive.decodeCp1252(true, var2);
+                  FullscreenAndScoreMenuState.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_button_close", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_button_close", 4);
                 if (null != var2) {
                   TextLineMetrics.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_button_members", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_button_members", 4);
                 if (var2 != null) {
                   RadialSelectorWidget.field_J = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_unavailable", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_unavailable", 4);
                 if (null != var2) {
-                  tg.field_K = Archive.decodeCp1252(true, var2);
+                  ActionLinkButton.field_K = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_unavailable_try_signed_applet", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_unavailable_try_signed_applet", 4);
                 if (null != var2) {
                   NetworkArchiveRequest.field_x = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_focus", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_focus", 4);
                 if (var2 != null) {
-                  ak.field_c = Archive.decodeCp1252(true, var2);
+                  FullscreenAndPlanetResources.field_c = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_focus_or_resolution", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_focus_or_resolution", 4);
                 if (null != var2) {
                   IntrusiveDeque.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_timeout", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_timeout", 4);
                 if (var2 != null) {
-                  vh.field_b = Archive.decodeCp1252(true, var2);
+                  FullscreenTimeoutAndFrameRate.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("fs_button_tryagain", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("fs_button_tryagain", 4);
                 if (var2 != null) {
-                  fg.field_c = Archive.decodeCp1252(true, var2);
+                  LoginRetryAndKeyboardState.field_c = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_ui_fs_countdown", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_ui_fs_countdown", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mb_caption_title", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mb_caption_title", 4);
                 if (null != var2) {
                   EmailFormatValidator.field_p = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mb_including_gamename", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mb_including_gamename", 4);
                 if (var2 != null) {
-                  wb.field_d = Archive.decodeCp1252(true, var2);
+                  LoginCredentialType.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mb_full_access_1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mb_full_access_1", 4);
                 if (null != var2) {
-                  og.field_e = Archive.decodeCp1252(true, var2);
+                  FullscreenAndAccountMenuResources.field_e = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mb_full_access_2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mb_full_access_2", 4);
                 if (var2 != null) {
-                  b.field_a = Archive.decodeCp1252(true, var2);
+                  LoginOptionsAndTextSupport.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mb_achievement_count_1", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mb_achievement_count_1", param0 ^ 26704);
                 if (var2 != null) {
-                  l.field_d = Archive.decodeCp1252(true, var2);
+                  SoundLoadingAndRankingState.field_d = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mb_achievement_count_2", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mb_achievement_count_2", param0 ^ 26704);
                 if (var2 != null) {
                   BufferedCacheFile.field_l = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mb_exclusive_1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mb_exclusive_1", 4);
                 if (var2 != null) {
                   TextLineMetrics.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mb_exclusive_2", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mb_exclusive_2", param0 - 26704);
                 if (null != var2) {
                   WidgetContainer.field_A = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("me_extra_benefits", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("me_extra_benefits", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hs_friend_tip", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_friend_tip", 4);
                 if (var2 != null) {
                   BufferedSocket.field_o = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hs_friend_tip_multi", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_friend_tip_multi", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hs_mode_name,0", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_mode_name,0", 4);
                 if (var2 != null) {
                   ContentTransitionDialog.field_X[0] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hs_mode_name,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_mode_name,1", 4);
                 if (null != var2) {
                   ContentTransitionDialog.field_X[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("hs_mode_name,2", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("hs_mode_name,2", param0 ^ 26704);
                 if (null != var2) {
                   ContentTransitionDialog.field_X[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rating_mode_name,0", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rating_mode_name,0", param0 ^ 26704);
                 if (var2 != null) {
-                  ti.field_g[0] = Archive.decodeCp1252(true, var2);
+                  HighscoreMenuResources.field_g[0] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rating_mode_name,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rating_mode_name,1", 4);
                 if (var2 != null) {
-                  ti.field_g[1] = Archive.decodeCp1252(true, var2);
+                  HighscoreMenuResources.field_g[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rating_mode_long_name,0", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rating_mode_long_name,0", 4);
                 if (null != var2) {
-                  ak.field_d[0] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndPlanetResources.field_d[0] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("rating_mode_long_name,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("rating_mode_long_name,1", 4);
                 if (var2 != null) {
-                  ak.field_d[1] = Archive.decodeCp1252(true, var2);
+                  FullscreenAndPlanetResources.field_d[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_config_fixed_size", param0 ^ 26704);
-                if (var2 != null) {
-                  Archive.decodeCp1252(true, var2);
-                }
-                var2 = vd.a("graphics_config_resizable", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_config_fixed_size", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_config_fullscreen", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_config_resizable", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_config_done", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_config_fullscreen", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_config_apply", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_config_done", param0 - 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_config_title", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_config_apply", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_config_instruction", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_config_title", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("graphics_config_need_memory", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_config_instruction", 4);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("pleasewait_dotdotdot", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("graphics_config_need_memory", 4);
                 if (var2 != null) {
-                  qf.field_g = Archive.decodeCp1252(true, var2);
+                  Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("serviceunavailable", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("pleasewait_dotdotdot", 4);
+                if (var2 != null) {
+                  AccountFeedbackAndFrameHistory.field_g = Archive.decodeCp1252(true, var2);
+                }
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("serviceunavailable", 4);
                 if (null != var2) {
-                  lk.field_a = Archive.decodeCp1252(true, var2);
+                  ResultsAndAccountStatusState.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("createtouse", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("createtouse", 4);
                 if (null != var2) {
                   MidiPcmStream.field_n = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("achievementsoffline", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("achievementsoffline", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("warning", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("warning", param0 ^ 26704);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("DEFAULT_PLAYER_NAME", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("DEFAULT_PLAYER_NAME", 4);
                 if (var2 != null) {
-                  je.field_a = Archive.decodeCp1252(true, var2);
+                  ClientClockAndMusicLoadingText.field_a = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin1", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin1", param0 - 26704);
                 if (null != var2) {
-                  ba.field_r = Archive.decodeCp1252(true, var2);
+                  QuickChatPhraseDefinition.field_r = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin2,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin2,1", 4);
                 if (null != var2) {
                   BufferedSocket.field_c[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin2,2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin2,2", 4);
                 if (null != var2) {
                   BufferedSocket.field_c[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin2,3", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin2,3", 4);
                 if (var2 != null) {
                   BufferedSocket.field_c[3] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin2,4", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin2,4", param0 ^ 26704);
                 if (null != var2) {
                   BufferedSocket.field_c[4] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin2,5", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin2,5", 4);
                 if (null != var2) {
                   BufferedSocket.field_c[5] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin2,6", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin2,6", 4);
                 if (null != var2) {
                   BufferedSocket.field_c[6] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin2,7", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin2,7", 4);
                 if (var2 != null) {
                   BufferedSocket.field_c[7] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin3,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin3,1", 4);
                 if (null != var2) {
                   NameSuggestionsPanel.field_M[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin3,2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin3,2", 4);
                 if (null != var2) {
                   NameSuggestionsPanel.field_M[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin3,3", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin3,3", 4);
                 if (null != var2) {
                   NameSuggestionsPanel.field_M[3] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin3,4", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin3,4", 4);
                 if (var2 != null) {
                   NameSuggestionsPanel.field_M[4] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin3,5", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin3,5", 4);
                 if (null != var2) {
                   NameSuggestionsPanel.field_M[5] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin3,6", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin3,6", 4);
                 if (var2 != null) {
                   NameSuggestionsPanel.field_M[6] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin3,7", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin3,7", 4);
                 if (var2 != null) {
                   NameSuggestionsPanel.field_M[7] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("discard", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("discard", 4);
                 if (null != var2) {
-                  ff.field_b = Archive.decodeCp1252(true, var2);
+                  FullscreenAndScoreMenuState.field_b = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin4,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin4,1", 4);
                 if (var2 != null) {
-                  dd.field_d[1] = Archive.decodeCp1252(true, var2);
+                  DialogNoticeAndContinueResources.field_d[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin4,2", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin4,2", param0 ^ 26704);
                 if (var2 != null) {
-                  dd.field_d[2] = Archive.decodeCp1252(true, var2);
+                  DialogNoticeAndContinueResources.field_d[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin4,3", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin4,3", 4);
                 if (var2 != null) {
-                  dd.field_d[3] = Archive.decodeCp1252(true, var2);
+                  DialogNoticeAndContinueResources.field_d[3] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin4,4", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin4,4", 4);
                 if (var2 != null) {
-                  dd.field_d[4] = Archive.decodeCp1252(true, var2);
+                  DialogNoticeAndContinueResources.field_d[4] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin4,5", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin4,5", 4);
                 if (var2 != null) {
-                  dd.field_d[5] = Archive.decodeCp1252(true, var2);
+                  DialogNoticeAndContinueResources.field_d[5] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin4,6", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin4,6", 4);
                 if (null != var2) {
-                  dd.field_d[6] = Archive.decodeCp1252(true, var2);
+                  DialogNoticeAndContinueResources.field_d[6] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin4,7", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin4,7", 4);
                 if (null != var2) {
-                  dd.field_d[7] = Archive.decodeCp1252(true, var2);
+                  DialogNoticeAndContinueResources.field_d[7] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin_notloggedin", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin_notloggedin", 4);
                 if (null != var2) {
                   Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin_alternate,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin_alternate,1", 4);
                 if (var2 != null) {
-                  ta.field_c[1] = Archive.decodeCp1252(true, var2);
+                  KeyQueueAndTickInterval.field_c[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin_alternate,2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin_alternate,2", 4);
                 if (var2 != null) {
-                  ta.field_c[2] = Archive.decodeCp1252(true, var2);
+                  KeyQueueAndTickInterval.field_c[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin_alternate,3", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin_alternate,3", 4);
                 if (null != var2) {
-                  ta.field_c[3] = Archive.decodeCp1252(true, var2);
+                  KeyQueueAndTickInterval.field_c[3] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin_alternate,4", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin_alternate,4", 4);
                 if (var2 != null) {
-                  ta.field_c[4] = Archive.decodeCp1252(true, var2);
+                  KeyQueueAndTickInterval.field_c[4] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin_alternate,5", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin_alternate,5", param0 - 26704);
                 if (var2 != null) {
-                  ta.field_c[5] = Archive.decodeCp1252(true, var2);
+                  KeyQueueAndTickInterval.field_c[5] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin_alternate,6", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin_alternate,6", 4);
                 if (null != var2) {
-                  ta.field_c[6] = Archive.decodeCp1252(true, var2);
+                  KeyQueueAndTickInterval.field_c[6] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("mustlogin_alternate,7", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("mustlogin_alternate,7", 4);
                 if (null != var2) {
-                  ta.field_c[7] = Archive.decodeCp1252(true, var2);
+                  KeyQueueAndTickInterval.field_c[7] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,0", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,0", 4);
                 if (var2 != null) {
-                  eb.field_d[0] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[0] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,1", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,1", 4);
                 if (null != var2) {
-                  eb.field_d[1] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[1] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,2", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,2", 4);
                 if (null != var2) {
-                  eb.field_d[2] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[2] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,3", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,3", 4);
                 if (null != var2) {
-                  eb.field_d[3] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[3] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,4", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,4", 4);
                 if (null != var2) {
-                  eb.field_d[4] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[4] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,5", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,5", 4);
                 if (var2 != null) {
-                  eb.field_d[5] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[5] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,6", param0 - 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,6", param0 - 26704);
                 if (null != var2) {
-                  eb.field_d[6] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[6] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,7", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,7", 4);
                 if (var2 != null) {
-                  eb.field_d[7] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[7] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,8", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,8", 4);
                 if (null != var2) {
-                  eb.field_d[8] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[8] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,9", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,9", param0 ^ 26704);
                 if (var2 != null) {
-                  eb.field_d[9] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[9] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,10", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,10", 4);
                 if (null != var2) {
-                  eb.field_d[10] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[10] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,11", 4);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,11", 4);
                 if (null != var2) {
-                  eb.field_d[11] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[11] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("subscription_cost_monthly,12", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("subscription_cost_monthly,12", param0 ^ 26704);
                 if (null != var2) {
-                  eb.field_d[12] = Archive.decodeCp1252(true, var2);
+                  RegistrationAndArchiveErrorText.field_d[12] = Archive.decodeCp1252(true, var2);
                 }
-                var2 = vd.a("sentence_separator", param0 ^ 26704);
+                var2 = MenuScreensAndTextLoading.readNamedClientTextBytes("sentence_separator", param0 ^ 26704);
                 if (var2 != null) {
                   Archive.decodeCp1252(true, var2);
                 }
@@ -3191,9 +3191,9 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException var1 = null;
         var2 = SolKnight.field_L ? 1 : 0;
         try {
-          if (!DefaultTextWidgetRenderer.b(-3)) {
-            if (null != dj.field_k &&
-              dj.field_k.field_a) {
+          if (!DefaultTextWidgetRenderer.hasVisibleFullscreenDialog(-3)) {
+            if (null != FullscreenCanvasState.field_k &&
+              FullscreenCanvasState.field_k.field_a) {
               ProxySocketConnector.d(14995);
               EditableTextField.field_J.showDialog(new FullscreenStatusDialog(EditableTextField.field_J, ArchiveSourceManager.field_i), 100);
             }
@@ -3204,8 +3204,8 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           }
           EditableTextField.field_J.processPointerInput(-1, MusicPatchEnvelope.field_a, true, NameSuggestionsPanel.field_N);
           EditableTextField.field_J.advanceDialogs(param0);
-          while (DelegatingCanvas.a((byte) -56)) {
-            EditableTextField.field_J.processKeyInput(MatchingFieldValidator.field_n, ta.field_d, (byte) -108);
+          while (DelegatingCanvas.pollKeyboardEvent((byte) -56)) {
+            EditableTextField.field_J.processKeyInput(MatchingFieldValidator.field_n, KeyQueueAndTickInterval.field_d, (byte) -108);
             if (var2 != 0) {
               return;
             }
@@ -3229,7 +3229,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         }
     }
 
-    final static void a(int param0, byte param1, BitmapFont param2, BitmapFont param3) {
+    final static void configureMenuFontMetrics(int param0, byte param1, BitmapFont param2, BitmapFont param3) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -3239,12 +3239,12 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException decompiledCaughtException = null;
         try {
           SingleChildWidgetContainer.field_A = param0;
-          kb.field_f = param3;
+          ClientProtocolPhaseAndLevelState.field_f = param3;
           LabeledWidgetContainer.field_H = param2;
           ProxySocketConnector.a(SoftwareRasterizer.field_a / 2, SoftwareRasterizer.field_d / 2, -120);
           FrameTimer.a(param3.field_s + param3.field_m, param3.field_m, (byte) 81, param2.field_s + param2.field_m, param2.field_m);
           if (param1 < 124) {
-            DialogMessagePane.a(40, (byte) -107, (BitmapFont) null, (BitmapFont) null);
+            DialogMessagePane.configureMenuFontMetrics(40, (byte) -107, (BitmapFont) null, (BitmapFont) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -3291,7 +3291,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                   this.field_H.closeDialog(param4);
                   break scanLoop1;
                 }
-                h.a(this.field_L[var6_int], true);
+                PlayfieldAndMenuResources.a(this.field_L[var6_int], true);
                 break scanLoop1;
               }
               var6_int++;

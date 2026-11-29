@@ -10,11 +10,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     private final void refreshChildLayouts(boolean param0) {
         int var4 = SolKnight.field_L ? 1 : 0;
-        ck var2 = new ck(this.field_B);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_B);
         if (!param0) {
           WidgetContainer.resetStaticState(false);
         }
-        UiWidget var3 = (UiWidget) (var2.a((byte) 114));
+        UiWidget var3 = (UiWidget) (var2.beginBackward((byte) 114));
         while (var3 != null) {
           var3.refreshLayout(1);
           var3 = (UiWidget) (var2.c(124));
@@ -25,8 +25,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var6 = 0;
         int var7 = SolKnight.field_L ? 1 : 0;
         int var2 = 0;
-        ck var3 = new ck(this.field_B);
-        UiWidget var4 = (UiWidget) (var3.a((byte) -59));
+        IntrusiveDequeIterator var3 = new IntrusiveDequeIterator(this.field_B);
+        UiWidget var4 = (UiWidget) (var3.beginBackward((byte) -59));
         int var5 = 21 / ((param0 - 17) / 43);
         while (var4 != null) {
           var6 = var4.getMaximumRenderLayer(74);
@@ -63,7 +63,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           try {
             var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-            param0.getAppletContext().showDocument(kk.a(param1 ^ -89, var2, param0), "_top");
+            param0.getAppletContext().showDocument(AppletSessionAndPoolState.a(param1 ^ -89, var2, param0), "_top");
           } catch (Exception exception) {
             exception.printStackTrace();
           }
@@ -83,14 +83,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!l.a(87, param2, param3, param1)) {
+          if (!SoundLoadingAndRankingState.a(87, param2, param3, param1)) {
             return null;
           }
           if (param0 != 10) {
             var5 = (java.applet.Applet) null;
             WidgetContainer.openSupportPage((java.applet.Applet) null, 57);
           }
-          stackIn_6_0 = bl.b(false);
+          stackIn_6_0 = PendingAchievementSubmission.createDecodedIndexedSprites(false);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -110,7 +110,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         StringBuilder discarded$3 = null;
         int var8 = 0;
         StringBuilder discarded$4 = null;
-        ck var5 = null;
+        IntrusiveDequeIterator var5 = null;
         int var6 = 0;
         UiWidget var7 = null;
         int var9 = 0;
@@ -124,8 +124,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var9 = SolKnight.field_L ? 1 : 0;
         try {
           var6 = 26 / ((param1 - 39) / 59);
-          var5 = new ck(this.field_B);
-          var7 = (UiWidget) (var5.a((byte) -99));
+          var5 = new IntrusiveDequeIterator(this.field_B);
+          var7 = (UiWidget) (var5.beginBackward((byte) -99));
           while (var7 != null) {
             discarded$3 = param2.append('\n');
             for (var8 = 0; var8 <= param0; var8++) {
@@ -164,11 +164,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param3 != 0) {
           return;
         }
-        ck var5 = new ck(this.field_B);
+        IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_B);
         UiWidget var6 = (UiWidget) (var5.a(-25119));
         while (var6 != null) {
           var6.drawWidget(this.field_j + param0, param1, param2 + this.field_m, 0);
-          var6 = (UiWidget) (var5.b(640));
+          var6 = (UiWidget) (var5.nextForward(640));
         }
     }
 
@@ -176,15 +176,15 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException var8 = null;
         UiWidget var9 = null;
         int var10 = 0;
-        ck var11 = null;
+        IntrusiveDequeIterator var11 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         var10 = SolKnight.field_L ? 1 : 0;
         try {
-          var11 = new ck(this.field_B);
-          var9 = (UiWidget) (var11.a((byte) 125));
+          var11 = new IntrusiveDequeIterator(this.field_B);
+          var9 = (UiWidget) (var11.beginBackward((byte) 125));
           while (var9 != null) {
             if (var9.isLinked(false)) {
               if (!var9.pointerPressed(param0, param1 + this.field_m, false, param3, param4, param5 + this.field_j, param6)) {
@@ -231,10 +231,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     final boolean focusNextChild(int param0, UiWidget param1) {
         RuntimeException var3 = null;
         UiWidget var4 = null;
-        ck var5 = null;
+        IntrusiveDequeIterator var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
-        ck var8 = null;
+        IntrusiveDequeIterator var8 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -247,11 +247,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param0 <= 89) {
             this.field_B = (IntrusiveDeque) null;
           }
-          var8 = new ck(this.field_B);
-          var4 = (UiWidget) (var8.a((byte) 112));
+          var8 = new IntrusiveDequeIterator(this.field_B);
+          var4 = (UiWidget) (var8.beginBackward((byte) 112));
           while (var4 != null) {
             if (var4.isFocused(true)) {
-              var5 = new ck(this.field_B);
+              var5 = new IntrusiveDequeIterator(this.field_B);
               var5.a(26229, var4);
               var6 = (UiWidget) (var5.c(121));
               while (var6 != null) {
@@ -284,7 +284,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var6 = 0;
         int var7 = 0;
         UiWidget var8 = null;
-        ck var9 = null;
+        IntrusiveDequeIterator var9 = null;
         boolean stackIn_15_0 = false;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
@@ -292,8 +292,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var7 = SolKnight.field_L ? 1 : 0;
         try {
-          var9 = new ck(this.field_B);
-          var8 = (UiWidget) (var9.a((byte) 77));
+          var9 = new IntrusiveDequeIterator(this.field_B);
+          var8 = (UiWidget) (var9.beginBackward((byte) 77));
           while (var8 != null) {
             if (var8.isLinked(false)) {
               if (var8.isFocused(true) &&
@@ -310,7 +310,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             var6 = 9 / ((param1 - 31) / 56);
             return false;
           }
-          if (fh.field_d[81]) {
+          if (GameAssetsAndFrameTimerState.field_d[81]) {
             stackIn_15_0 = this.focusPreviousChild((byte) -105, param3);
           } else {
             stackIn_15_0 = this.focusNextChild(112, param3);
@@ -373,7 +373,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final void pointerReleased(int param0, int param1, UiWidget param2, int param3, int param4, int param5) {
         RuntimeException runtimeException = null;
-        ck var7 = null;
+        IntrusiveDequeIterator var7 = null;
         UiWidget var8 = null;
         int var9 = 0;
         RuntimeException stackIn_10_0 = null;
@@ -382,11 +382,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var9 = SolKnight.field_L ? 1 : 0;
         try {
-          var7 = new ck(this.field_B);
+          var7 = new IntrusiveDequeIterator(this.field_B);
           if (param1 != 0) {
             field_A = (String) null;
           }
-          var8 = (UiWidget) (var7.a((byte) 93));
+          var8 = (UiWidget) (var7.beginBackward((byte) 93));
           while (var8 != null) {
             if (var8.isLinked(false)) {
               var8.pointerReleased(param0, param1 + 0, param2, this.field_j + param3, param4, this.field_m + param5);
@@ -411,7 +411,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final boolean handleWheel(int param0, UiWidget param1, int param2, int param3, int param4, int param5, byte param6) {
-        ck var8 = null;
+        IntrusiveDequeIterator var8 = null;
         RuntimeException var8_ref = null;
         UiWidget var9 = null;
         int var10 = 0;
@@ -421,8 +421,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var10 = SolKnight.field_L ? 1 : 0;
         try {
-          var8 = new ck(this.field_B);
-          var9 = (UiWidget) (var8.a((byte) 98));
+          var8 = new IntrusiveDequeIterator(this.field_B);
+          var9 = (UiWidget) (var8.beginBackward((byte) 98));
           while (var9 != null) {
             if (var9.isLinked(false)) {
               if (var9.isFocused(true) &&
@@ -453,16 +453,16 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final String getTooltipText(byte param0) {
-        ck var2;
+        IntrusiveDequeIterator var2;
         UiWidget var3;
         String var4;
         int var5;
         var5 = SolKnight.field_L ? 1 : 0;
-        var2 = new ck(this.field_B);
+        var2 = new IntrusiveDequeIterator(this.field_B);
         if (param0 < 14) {
           this.getTooltipText((byte) 48);
         }
-        var3 = (UiWidget) (var2.a((byte) -122));
+        var3 = (UiWidget) (var2.beginBackward((byte) -122));
         while (var3 != null) {
           var4 = var3.getTooltipText((byte) 106);
           if (var4 != null) {
@@ -479,8 +479,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           UiWidget var5 = (UiWidget) null;
           this.focusPreviousChild((byte) 3, (UiWidget) null);
         }
-        ck var2 = new ck(this.field_B);
-        UiWidget var3 = (UiWidget) (var2.a((byte) 81));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_B);
+        UiWidget var3 = (UiWidget) (var2.beginBackward((byte) 81));
         while (var3 != null) {
           var3.blur(0);
           var3 = (UiWidget) (var2.c(115));
@@ -488,7 +488,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final boolean takeFocus(int param0, UiWidget param1) {
-        ck var3 = null;
+        IntrusiveDequeIterator var3 = null;
         RuntimeException var3_ref = null;
         UiWidget var4 = null;
         int var5 = 0;
@@ -498,8 +498,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var5 = SolKnight.field_L ? 1 : 0;
         try {
-          var3 = new ck(this.field_B);
-          var4 = (UiWidget) (var3.a((byte) 92));
+          var3 = new IntrusiveDequeIterator(this.field_B);
+          var4 = (UiWidget) (var3.beginBackward((byte) 92));
           while (true) {
             if (var4 == null) {
               if (param0 == -1463) {
@@ -548,7 +548,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             return stackIn_3_0;
           }
           for (var5 = param3; param2 > var5; var5++) {
-            var4_int = var4_int >>> 8 ^ og.field_g[255 & (param1[var5] ^ var4_int)];
+            var4_int = var4_int >>> 8 ^ FullscreenAndAccountMenuResources.field_g[255 & (param1[var5] ^ var4_int)];
           }
           var4_int = ~var4_int;
           stackIn_8_0 = var4_int;
@@ -578,7 +578,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     void updatePointer(int param0, int param1, int param2, UiWidget param3) {
         RuntimeException runtimeException = null;
-        ck var5 = null;
+        IntrusiveDequeIterator var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -588,8 +588,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var7 = SolKnight.field_L ? 1 : 0;
         try {
           super.updatePointer(param0, param1, param2, param3);
-          var5 = new ck(this.field_B);
-          var6 = (UiWidget) (var5.a((byte) 117));
+          var5 = new IntrusiveDequeIterator(this.field_B);
+          var6 = (UiWidget) (var5.beginBackward((byte) 117));
           while (var6 != null) {
             if (var6.isLinked(false)) {
               var6.updatePointer(param0 + this.field_m, 18874, param2 + this.field_j, param3);
@@ -614,10 +614,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final boolean focusPreviousChild(byte param0, UiWidget param1) {
-        ck var3 = null;
+        IntrusiveDequeIterator var3 = null;
         RuntimeException var3_ref = null;
         UiWidget var4 = null;
-        ck var5 = null;
+        IntrusiveDequeIterator var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
         RuntimeException stackIn_22_0 = null;
@@ -629,24 +629,24 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (this.field_B.isEmpty(-1)) {
             return false;
           }
-          var3 = new ck(this.field_B);
+          var3 = new IntrusiveDequeIterator(this.field_B);
           if (param0 >= -104) {
             return false;
           }
           var4 = (UiWidget) (var3.a(-25119));
           while (var4 != null) {
             if (var4.isFocused(true)) {
-              var5 = new ck(this.field_B);
-              var5.a(var4, 118);
-              var6 = (UiWidget) (var5.b(640));
+              var5 = new IntrusiveDequeIterator(this.field_B);
+              var5.beginForwardAt(var4, 118);
+              var6 = (UiWidget) (var5.nextForward(640));
               while (var6 != null) {
                 if (var6.takeFocus(-1463, param1)) {
                   return true;
                 }
-                var6 = (UiWidget) (var5.b(640));
+                var6 = (UiWidget) (var5.nextForward(640));
               }
             }
-            var4 = (UiWidget) (var3.b(640));
+            var4 = (UiWidget) (var3.nextForward(640));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -669,15 +669,15 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     UiWidget getFocusedChild(byte param0) {
-        ck var2;
+        IntrusiveDequeIterator var2;
         UiWidget var3;
         int var4;
         var4 = SolKnight.field_L ? 1 : 0;
         if (param0 != -48) {
           this.field_B = (IntrusiveDeque) null;
         }
-        var2 = new ck(this.field_B);
-        var3 = (UiWidget) (var2.a((byte) -119));
+        var2 = new IntrusiveDequeIterator(this.field_B);
+        var3 = (UiWidget) (var2.beginBackward((byte) -119));
         while (var3 != null) {
           if (var3.isFocused(true)) {
             return var3;

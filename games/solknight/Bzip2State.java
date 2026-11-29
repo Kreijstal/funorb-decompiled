@@ -50,7 +50,7 @@ final class Bzip2State {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -2) {
-            stackIn_4_0 = ch.field_a.getFileByName(4, "", param1);
+            stackIn_4_0 = TextArchiveAndMouseSupport.field_a.getFileByName(4, "", param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = (byte[]) null;
@@ -87,19 +87,19 @@ final class Bzip2State {
     }
 
     final static DefaultTextWidgetRenderer a(byte param0) {
-        if (null == la.field_i) {
-          la.field_i = new DefaultTextWidgetRenderer(jh.field_g, 20, 0, 0, 0, 11579568, -1, 0, 0, jh.field_g.field_F, -1, 2147483647, true);
+        if (null == PendingAchievementNotice.field_i) {
+          PendingAchievementNotice.field_i = new DefaultTextWidgetRenderer(SecondaryNodeHashTable.field_g, 20, 0, 0, 0, 11579568, -1, 0, 0, SecondaryNodeHashTable.field_g.field_F, -1, 2147483647, true);
           if (param0 >= -58) {
             field_e = (RasterBuffer) null;
-            return la.field_i;
+            return PendingAchievementNotice.field_i;
           }
-          return la.field_i;
+          return PendingAchievementNotice.field_i;
         }
         if (param0 < -58) {
-          return la.field_i;
+          return PendingAchievementNotice.field_i;
         }
         field_e = (RasterBuffer) null;
-        return la.field_i;
+        return PendingAchievementNotice.field_i;
     }
 
     Bzip2State() {

@@ -5,7 +5,7 @@ import java.util.*;
 
 final class GzipDecompressor {
     static BitmapFont field_a;
-    static ff field_f;
+    static FullscreenAndScoreMenuState field_f;
     private java.util.zip.Inflater field_d;
     static String field_b;
     static int field_e;
@@ -15,7 +15,7 @@ final class GzipDecompressor {
         field_b = null;
         field_f = null;
         if (param0) {
-          field_f = (ff) null;
+          field_f = (FullscreenAndScoreMenuState) null;
           field_a = null;
           return;
         }
@@ -70,6 +70,6 @@ final class GzipDecompressor {
     static {
         field_b = "Mouse over an icon for details";
         field_e = 50;
-        field_f = new ff(13, 0, 1, 0);
+        field_f = new FullscreenAndScoreMenuState(13, 0, 1, 0);
     }
 }

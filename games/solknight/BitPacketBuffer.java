@@ -28,7 +28,7 @@ final class BitPacketBuffer extends PacketBuffer {
         }
     }
 
-    final static void bucketModelFacesByDepth(int param0, boolean param1, boolean param2, uh param3, int param4) {
+    final static void bucketModelFacesByDepth(int param0, boolean param1, boolean param2, StarSpritesAndAccountText param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_10_0 = false;
         int stackIn_24_0 = 0;
@@ -66,15 +66,15 @@ final class BitPacketBuffer extends PacketBuffer {
         int var13Lifetime1;
         var19 = SolKnight.field_L ? 1 : 0;
         try {
-          var5_int = wi.bitLength(84, 3 * (param0 - param4));
+          var5_int = AsteroidSpritesAndRegistrationHints.bitLength(84, 3 * (param0 - param4));
           var6 = param4 * 3;
           var7 = -10 + var5_int;
-          we.a(100);
+          AccountMenuPainter.a(100);
           if (0 < param3.field_j &&
             param3.field_k != null) {
-            ja.a(0);
+            MainMenuSpriteAndAccountReset.a(0);
           }
-          cf.field_c = 0;
+          BitCountAndViewportState.field_c = 0;
           var8 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(param3.field_F > var8)))) {
@@ -95,21 +95,21 @@ final class BitPacketBuffer extends PacketBuffer {
               }
               if (!stackIn_10_0 ||
                 -(var15 * var16) + var17 * var14 < 0) {
-                var12Lifetime1 = hl.field_a[var9];
+                var12Lifetime1 = PacketBitMaskTable.field_a[var9];
                 if (var12Lifetime1 != -2147483648) {
-                  var13Lifetime1 = hl.field_a[var10];
+                  var13Lifetime1 = PacketBitMaskTable.field_a[var10];
                   if (-2147483648 != var13Lifetime1) {
-                    var14 = hl.field_a[var11];
+                    var14 = PacketBitMaskTable.field_a[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + (var13Lifetime1 + var12Lifetime1) + var14;
-                      stackIn_24_0 = fb.field_b.length - 1;
+                      stackIn_24_0 = MenuAndAccountFlowState.field_b.length - 1;
                       if (var7 < 0) {
                         stackIn_25_1 = var15 << -var7;
                       } else {
                         stackIn_25_1 = var15 >> var7;
                       }
                       var16 = stackIn_24_0 - stackIn_25_1;
-                      var17 = fb.field_b[var16];
+                      var17 = MenuAndAccountFlowState.field_b[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -119,20 +119,20 @@ final class BitPacketBuffer extends PacketBuffer {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = fb.field_b[var16];
+                          var17 = MenuAndAccountFlowState.field_b[var16];
                           continue;
                         }
                         stackIn_36_0Lifetime1 = var16 << 4;
                         stackIn_36_1Lifetime1 = var17;
                         var18 = stackIn_36_0Lifetime1 + stackIn_36_1Lifetime1;
-                        he.field_a[var18] = var8;
-                        fb.field_b[var16] = 1 + var17;
+                        LevelResultsAndNameSuggestionResources.field_a[var18] = var8;
+                        MenuAndAccountFlowState.field_b[var16] = 1 + var17;
                         if (param3.field_j > 0 &&
                           null != param3.field_k) {
                           dupTemp$0 = param3.field_k[var8];
                           DiskArchiveRequest.field_t[dupTemp$0] = DiskArchiveRequest.field_t[dupTemp$0] + 1;
                         }
-                        cf.field_c = cf.field_c + 1;
+                        BitCountAndViewportState.field_c = BitCountAndViewportState.field_c + 1;
                         break;
                       }
                     }
@@ -201,7 +201,7 @@ final class BitPacketBuffer extends PacketBuffer {
               }
               var7 = param0 + "=" + param4 + "; version=1; path=/; domain=" + var6;
               if (param1 >= 0L) {
-                var7 = var7 + "; Expires=" + hc.formatCookieExpiryDate(1000L * param1 + je.correctedCurrentTimeMillis(1), -31289) + "; Max-Age=" + param1;
+                var7 = var7 + "; Expires=" + MenuAndCacheResources.formatCookieExpiryDate(1000L * param1 + ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1), -31289) + "; Max-Age=" + param1;
               }
               if (param1 < 0L ||
                 SolKnight.field_L) {
@@ -357,7 +357,7 @@ final class BitPacketBuffer extends PacketBuffer {
             if (var4 < param1) {
               incrementValue$1 = var3_int;
               var3_int++;
-              var5 = var5 + ((sd.field_j[var4] & this.payload[incrementValue$1]) << param1 - var4);
+              var5 = var5 + ((LeaderboardTable.field_j[var4] & this.payload[incrementValue$1]) << param1 - var4);
               param1 = param1 - var4;
               var4 = 8;
               if (var6 == 0) {
@@ -365,13 +365,13 @@ final class BitPacketBuffer extends PacketBuffer {
               }
             } else {
               if (var4 == param1) {
-                var5 = var5 + (this.payload[var3_int] & sd.field_j[var4]);
+                var5 = var5 + (this.payload[var3_int] & LeaderboardTable.field_j[var4]);
                 if (var6 == 0) {
                   break scanLoop1;
                 }
               }
             }
-            var5 = var5 + (this.payload[var3_int] >> var4 - param1 & sd.field_j[param1]);
+            var5 = var5 + (this.payload[var3_int] >> var4 - param1 & LeaderboardTable.field_j[param1]);
             break;
           }
           stackIn_14_0 = var5;
@@ -386,11 +386,11 @@ final class BitPacketBuffer extends PacketBuffer {
     final static void showReconnectDialog(int param0) {
         try {
           int var1_int = 32 % ((param0 - 41) / 53);
-          k.a((byte) -35);
-          k.field_b = true;
-          ta.field_b = true;
-          u.field_b.closeAllDialogs(1);
-          FullscreenStatusDialog.a(false, kh.field_b, -96);
+          RegistrationAndAchievementState.a((byte) -35);
+          RegistrationAndAchievementState.field_b = true;
+          KeyQueueAndTickInterval.field_b = true;
+          AccountControlsAndOrbCoinResources.field_b.closeAllDialogs(1);
+          FullscreenStatusDialog.a(false, ReconnectAndVictoryState.field_b, -96);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "jd.E(" + param0 + ')');
         }

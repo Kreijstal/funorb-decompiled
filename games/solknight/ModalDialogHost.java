@@ -10,11 +10,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void advanceDialogs(boolean param0) {
         int var4 = SolKnight.field_L ? 1 : 0;
-        ck var2 = new ck(this.field_L);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_L);
         if (param0) {
           return;
         }
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) 94));
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) 94));
         while (var3 != null) {
           if (var3.advanceDialogAnimation(1784)) {
             var3.unlink(10);
@@ -33,15 +33,15 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final UiWidget getFocusedChild(int param0) {
-        ck var2;
+        IntrusiveDequeIterator var2;
         ModalDialog var3;
         int var4;
         var4 = SolKnight.field_L ? 1 : 0;
         if (param0 != 0) {
           return (UiWidget) null;
         }
-        var2 = new ck(this.field_L);
-        var3 = (ModalDialog) (var2.a((byte) 84));
+        var2 = new IntrusiveDequeIterator(this.field_L);
+        var3 = (ModalDialog) (var2.beginBackward((byte) 84));
         while (var3 != null) {
           if (var3.field_J) {
             return var3.getFocusedChild((byte) -48);
@@ -69,8 +69,8 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void closeAllDialogs(int param0) {
         int var4 = SolKnight.field_L ? 1 : 0;
-        ck var2 = new ck(this.field_L);
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) 109));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_L);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) 109));
         while (var3 != null) {
           var3.field_J = false;
           var3 = (ModalDialog) (var2.c(117));
@@ -89,21 +89,21 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param3 != 0) {
           this.getFocusedChild(-93);
         }
-        ck var5 = new ck(this.field_L);
+        IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_L);
         UiWidget var6 = (UiWidget) (var5.a(param3 ^ -25119));
         while (var6 != null) {
           var6.drawWidget(param0 + this.field_j, param1, this.field_m + param2, param3 ^ 0);
-          var6 = (UiWidget) (var5.b(640));
+          var6 = (UiWidget) (var5.nextForward(640));
         }
     }
 
     final ModalDialog getTopOpenDialog(byte param0) {
-        ck var2;
+        IntrusiveDequeIterator var2;
         ModalDialog var3;
         int var4;
         var4 = SolKnight.field_L ? 1 : 0;
-        var2 = new ck(this.field_L);
-        var3 = (ModalDialog) (var2.a((byte) 92));
+        var2 = new IntrusiveDequeIterator(this.field_L);
+        var3 = (ModalDialog) (var2.beginBackward((byte) 92));
         if (param0 < 81) {
           field_I = (String[]) null;
         }
@@ -118,8 +118,8 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void snapAndPruneDialogs(boolean param0) {
         int var4 = SolKnight.field_L ? 1 : 0;
-        ck var2 = new ck(this.field_L);
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) -66));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_L);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) -66));
         while (var3 != null) {
           if (var3.snapDialogAnimation((byte) 124)) {
             var3.unlink(10);
@@ -132,7 +132,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, og.field_f, wc.field_e, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, FullscreenAndAccountMenuResources.field_f, DialogLayoutAndTextState.field_e, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_L = new IntrusiveDeque();
     }
 
@@ -141,10 +141,10 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           return;
         }
         if (param1 % 10L == 0L) {
-          lc.sleepIgnoringInterrupts(2767, param1 - 1L);
-          lc.sleepIgnoringInterrupts(2767, 1L);
+          ClientRequestAndFrameState.sleepIgnoringInterrupts(2767, param1 - 1L);
+          ClientRequestAndFrameState.sleepIgnoringInterrupts(2767, 1L);
         } else {
-          lc.sleepIgnoringInterrupts(2767, param1);
+          ClientRequestAndFrameState.sleepIgnoringInterrupts(2767, param1);
         }
         if (param0 < 11) {
           field_I = (String[]) null;

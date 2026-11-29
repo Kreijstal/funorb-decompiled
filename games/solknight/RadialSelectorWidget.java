@@ -23,7 +23,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         int var8;
         var8 = SolKnight.field_L ? 1 : 0;
         var1 = -ArchiveSource.field_c + 320;
-        var2 = -SingleChildWidgetContainer.field_E + (-SocketArchiveNetworkClient.field_p[kb.field_b] + 720);
+        var2 = -SingleChildWidgetContainer.field_E + (-SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b] + 720);
         if (ClientException.field_b >= 0) {
           var3 = -var1 - ArchiveSource.field_c + ((ArchiveRequest.field_o >> 4) + 320);
           var4 = -var2 - SingleChildWidgetContainer.field_E + (AccountServiceResult.field_e >> 4);
@@ -34,22 +34,22 @@ final class RadialSelectorWidget extends InteractiveWidget {
         regionExit1: {
           var5 = (int)Math.sqrt((double)(var3 * var3 + var4 * var4));
           if ((!(0 > PacketBuffer.field_j) ||
-            wb.field_c != 0) && (!(wb.field_b > 0) ||
-            !(kb.field_b >= 7))) {
-            if (var5 <= kd.field_b[kb.field_b]) {
-              var4 = SocketArchiveNetworkClient.field_p[kb.field_b] - 720 + ProgressMessageDialog.field_sb;
+            LoginCredentialType.field_c != 0) && (!(LoginCredentialType.field_b > 0) ||
+            !(ClientProtocolPhaseAndLevelState.field_b >= 7))) {
+            if (var5 <= MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b]) {
+              var4 = SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b] - 720 + ProgressMessageDialog.field_sb;
               var3 = FrameTimer.field_b;
               var5 = (int)Math.sqrt((double)(var3 * var3 + var4 * var4));
             }
-            FrameTimer.field_b = (32 + kd.field_b[kb.field_b]) * var3 / var5;
-            ProgressMessageDialog.field_sb = -SocketArchiveNetworkClient.field_p[kb.field_b] + 720 + (32 + kd.field_b[kb.field_b]) * var4 / var5;
-            jj.field_t = (int)(Math.atan2((double)(-var3), (double)(-var4)) * 128.0 / 3.141592653589793);
+            FrameTimer.field_b = (32 + MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b]) * var3 / var5;
+            ProgressMessageDialog.field_sb = -SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b] + 720 + (32 + MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b]) * var4 / var5;
+            InheritableWidgetStyle.field_t = (int)(Math.atan2((double)(-var3), (double)(-var4)) * 128.0 / 3.141592653589793);
             var3 = FrameTimer.field_b;
-            var4 = ProgressMessageDialog.field_sb + (SocketArchiveNetworkClient.field_p[kb.field_b] - 720);
+            var4 = ProgressMessageDialog.field_sb + (SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b] - 720);
             break regionExit1;
           }
           var3 = FrameTimer.field_b;
-          var4 = ProgressMessageDialog.field_sb + SocketArchiveNetworkClient.field_p[kb.field_b] - 720;
+          var4 = ProgressMessageDialog.field_sb + SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b] - 720;
         }
         var5 = (int)Math.sqrt((double)(var3 * var3 + var4 * var4));
         if (ClientException.field_b > 250) {
@@ -59,63 +59,63 @@ final class RadialSelectorWidget extends InteractiveWidget {
           RadialSelectorWidget.a(-111);
         }
         regionExit2: {
-          var6 = kb.field_b;
+          var6 = ClientProtocolPhaseAndLevelState.field_b;
           if (0 == var6) {
-            if (wb.field_b > 0) {
-              if (12 == wb.field_b) {
-                mb.a(true, 2, 256);
+            if (LoginCredentialType.field_b > 0) {
+              if (12 == LoginCredentialType.field_b) {
+                LoginIdentifier.a(true, 2, 256);
               }
-              wb.field_b = wb.field_b - 1;
+              LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
             } else {
-              if (wb.field_c == 1 &&
+              if (LoginCredentialType.field_c == 1 &&
                 FullscreenFocusCanvas.field_b == 0 ||
                 !(0 > ClientException.field_b)) {
                 if (SectorCacheStore.field_h != 1) {
-                  mb.a(!param0, 3, 256);
+                  LoginIdentifier.a(!param0, 3, 256);
                 } else {
-                  mb.a(!param0, 3, 128);
+                  LoginIdentifier.a(!param0, 3, 128);
                 }
-                wb.field_b = 25;
+                LoginCredentialType.field_b = 25;
                 if (SectorCacheStore.field_h > 0) {
-                  wb.field_b = 13;
+                  LoginCredentialType.field_b = 13;
                 }
                 if (2 > SectorCacheStore.field_h) {
-                  m.a(0, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
+                  AchievementSubmissionQueueSupport.a(0, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
                 } else {
                   var6 = var3 * 128 / var5;
                   var7 = 128 * var4 / var5;
-                  m.a(0, (ProgressMessageDialog.field_sb << 4) + var6, -var7 + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
-                  m.a(0, -var6 + (ProgressMessageDialog.field_sb << 4), var7 + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
+                  AchievementSubmissionQueueSupport.a(0, (ProgressMessageDialog.field_sb << 4) + var6, -var7 + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
+                  AchievementSubmissionQueueSupport.a(0, -var6 + (ProgressMessageDialog.field_sb << 4), var7 + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
                 }
               }
             }
           } else {
             if (var6 == 2) {
-              if (wb.field_b > 0) {
-                if (wb.field_b == 12) {
-                  mb.a(true, 2, 256);
+              if (LoginCredentialType.field_b > 0) {
+                if (LoginCredentialType.field_b == 12) {
+                  LoginIdentifier.a(true, 2, 256);
                 }
-                wb.field_b = wb.field_b - 1;
+                LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
               } else {
-                if (((wb.field_c == 1 &&
+                if (((LoginCredentialType.field_c == 1 &&
                   0 == FullscreenFocusCanvas.field_b) ||
                   !(ClientException.field_b < 0))) {
                   if (SectorCacheStore.field_h != 1) {
-                    mb.a(true, 8, 256);
+                    LoginIdentifier.a(true, 8, 256);
                   } else {
-                    mb.a(true, 8, 128);
+                    LoginIdentifier.a(true, 8, 128);
                   }
-                  wb.field_b = 37;
+                  LoginCredentialType.field_b = 37;
                   if (0 < SectorCacheStore.field_h) {
-                    wb.field_b = 18;
+                    LoginCredentialType.field_b = 18;
                   }
                   if (SectorCacheStore.field_h < 2) {
-                    m.a(1, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 32 / var5, 32 * var3 / var5);
+                    AchievementSubmissionQueueSupport.a(1, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 32 / var5, 32 * var3 / var5);
                   } else {
                     var6 = 32 * (var4 + var3) / var5;
                     var7 = (-var3 + var4) * 32 / var5;
-                    m.a(1, (ProgressMessageDialog.field_sb << 4) + var6 * 4, -(var7 * 4) + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
-                    m.a(1, (ProgressMessageDialog.field_sb << 4) + var7 * 4, (FrameTimer.field_b << 4) + 4 * var6, (byte) -6, var6, -var7);
+                    AchievementSubmissionQueueSupport.a(1, (ProgressMessageDialog.field_sb << 4) + var6 * 4, -(var7 * 4) + (FrameTimer.field_b << 4), (byte) -6, var7, var6);
+                    AchievementSubmissionQueueSupport.a(1, (ProgressMessageDialog.field_sb << 4) + var7 * 4, (FrameTimer.field_b << 4) + 4 * var6, (byte) -6, var6, -var7);
                   }
                 }
               }
@@ -123,147 +123,147 @@ final class RadialSelectorWidget extends InteractiveWidget {
             }
             switch (var6) {
               case 1:
-                if (0 < wb.field_b) {
-                  if (wb.field_b == 12) {
-                    mb.a(!param0, 2, 256);
+                if (0 < LoginCredentialType.field_b) {
+                  if (LoginCredentialType.field_b == 12) {
+                    LoginIdentifier.a(!param0, 2, 256);
                   }
-                  wb.field_b = wb.field_b - 1;
+                  LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
                   break;
                 }
-                if ((wb.field_c != 1 ||
+                if ((LoginCredentialType.field_c != 1 ||
                   FullscreenFocusCanvas.field_b != 0) &&
                   0 > ClientException.field_b) {
                   break;
                 }
-                mb.a(true, 15, 256);
-                wb.field_b = 50;
+                LoginIdentifier.a(true, 15, 256);
+                LoginCredentialType.field_b = 50;
                 if (SectorCacheStore.field_h > 0) {
-                  wb.field_b = 25;
+                  LoginCredentialType.field_b = 25;
                 }
-                m.a(2, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 96 / var5, var3 * 96 / var5);
+                AchievementSubmissionQueueSupport.a(2, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 96 / var5, var3 * 96 / var5);
                 break;
               case 3:
-                if (wb.field_b > 0) {
-                  if (12 == wb.field_b) {
-                    mb.a(true, 2, 256);
+                if (LoginCredentialType.field_b > 0) {
+                  if (12 == LoginCredentialType.field_b) {
+                    LoginIdentifier.a(true, 2, 256);
                   }
-                  wb.field_b = wb.field_b - 1;
+                  LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
                   break;
                 }
-                if ((wb.field_c != 1 ||
+                if ((LoginCredentialType.field_c != 1 ||
                   FullscreenFocusCanvas.field_b != 0) &&
                   ClientException.field_b < 0) {
                   break;
                 }
-                mb.a(true, 10, 256);
-                wb.field_b = 75;
+                LoginIdentifier.a(true, 10, 256);
+                LoginCredentialType.field_b = 75;
                 if (SectorCacheStore.field_h > 0) {
-                  wb.field_b = 37;
+                  LoginCredentialType.field_b = 37;
                 }
-                m.a(3, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 96 / var5, var3 * 96 / var5);
+                AchievementSubmissionQueueSupport.a(3, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 96 / var5, var3 * 96 / var5);
                 break;
               case 4:
-                if (wb.field_b > 0) {
-                  wb.field_b = wb.field_b - 1;
+                if (LoginCredentialType.field_b > 0) {
+                  LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
                 } else {
-                  if ((wb.field_c != 1 ||
+                  if ((LoginCredentialType.field_c != 1 ||
                     FullscreenFocusCanvas.field_b != 0) &&
                     ClientException.field_b < 0) {
                     break;
                   }
-                  mb.a(true, 11, 256);
-                  wb.field_b = 8;
+                  LoginIdentifier.a(true, 11, 256);
+                  LoginCredentialType.field_b = 8;
                   if (SectorCacheStore.field_h >= 0) {
-                    m.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 256 / var5, var3 * 256 / var5);
+                    AchievementSubmissionQueueSupport.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 256 / var5, var3 * 256 / var5);
                   }
                   if (SectorCacheStore.field_h >= 1) {
-                    m.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 256 * var4 / var5 - var3 * 32 / var5, 256 * var3 / var5 + var4 * 32 / var5);
-                    m.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 256 * var4 / var5 + 32 * var3 / var5, -(var4 * 32 / var5) + var3 * 256 / var5);
+                    AchievementSubmissionQueueSupport.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 256 * var4 / var5 - var3 * 32 / var5, 256 * var3 / var5 + var4 * 32 / var5);
+                    AchievementSubmissionQueueSupport.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 256 * var4 / var5 + 32 * var3 / var5, -(var4 * 32 / var5) + var3 * 256 / var5);
                   }
                   if (2 <= SectorCacheStore.field_h) {
-                    m.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 192 * var4 / var5 - 48 * var3 / var5, 192 * var3 / var5 + var4 * 48 / var5);
-                    m.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 192 * var4 / var5 + 48 * var3 / var5, -(48 * var4 / var5) + 192 * var3 / var5);
+                    AchievementSubmissionQueueSupport.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 192 * var4 / var5 - 48 * var3 / var5, 192 * var3 / var5 + var4 * 48 / var5);
+                    AchievementSubmissionQueueSupport.a(4, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, 192 * var4 / var5 + 48 * var3 / var5, -(48 * var4 / var5) + 192 * var3 / var5);
                   }
                 }
                 break;
               case 5:
-                if (wb.field_b > 0) {
-                  wb.field_b = wb.field_b - 1;
+                if (LoginCredentialType.field_b > 0) {
+                  LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
                   break;
                 }
-                if ((wb.field_c != 1 ||
+                if ((LoginCredentialType.field_c != 1 ||
                   FullscreenFocusCanvas.field_b != 0) &&
                   ClientException.field_b < 0) {
                   break;
                 }
-                mb.a(true, 5, 256);
-                wb.field_b = 8;
-                m.a(5, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, (128 - SectorCacheStore.field_h * 32) * var4 / var5, (128 - 32 * SectorCacheStore.field_h) * var3 / var5);
+                LoginIdentifier.a(true, 5, 256);
+                LoginCredentialType.field_b = 8;
+                AchievementSubmissionQueueSupport.a(5, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, (128 - SectorCacheStore.field_h * 32) * var4 / var5, (128 - 32 * SectorCacheStore.field_h) * var3 / var5);
                 break;
               default:
                 break;
               case 7:
-                if (wb.field_b <= 0) {
-                  if (wb.field_c == 1 &&
+                if (LoginCredentialType.field_b <= 0) {
+                  if (LoginCredentialType.field_c == 1 &&
                     0 == FullscreenFocusCanvas.field_b ||
                     !(ClientException.field_b < 0)) {
-                    wb.field_b = 175;
-                    mb.a(true, 19, 256);
+                    LoginCredentialType.field_b = 175;
+                    LoginIdentifier.a(true, 19, 256);
                   }
                 } else {
-                  wb.field_b = wb.field_b - 4;
-                  if (wb.field_b > 50) {
-                    wb.field_b = wb.field_b - 4;
+                  LoginCredentialType.field_b = LoginCredentialType.field_b - 4;
+                  if (LoginCredentialType.field_b > 50) {
+                    LoginCredentialType.field_b = LoginCredentialType.field_b - 4;
                   }
                 }
-                if (wb.field_b >= 46 &&
-                  wb.field_b < 54) {
-                  mb.a(!param0, 20, 256);
+                if (LoginCredentialType.field_b >= 46 &&
+                  LoginCredentialType.field_b < 54) {
+                  LoginIdentifier.a(!param0, 20, 256);
                 }
-                if (wb.field_b > 0) {
-                  if (wb.field_b >= 50) {
+                if (LoginCredentialType.field_b > 0) {
+                  if (LoginCredentialType.field_b >= 50) {
                     break;
                   }
-                  m.a(7, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
+                  AchievementSubmissionQueueSupport.a(7, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
                 }
                 break;
               case 6:
-                if (wb.field_b > 0) {
-                  wb.field_b = wb.field_b - 1;
-                  if (0 == wb.field_b ||
-                    wb.field_b == 10 ||
-                    wb.field_b == 20 ||
-                    wb.field_b == 30 ||
-                    wb.field_b == 40) {
-                    mb.a(!param0, 18, 256);
+                if (LoginCredentialType.field_b > 0) {
+                  LoginCredentialType.field_b = LoginCredentialType.field_b - 1;
+                  if (0 == LoginCredentialType.field_b ||
+                    LoginCredentialType.field_b == 10 ||
+                    LoginCredentialType.field_b == 20 ||
+                    LoginCredentialType.field_b == 30 ||
+                    LoginCredentialType.field_b == 40) {
+                    LoginIdentifier.a(!param0, 18, 256);
                   }
                 }
-                if (wb.field_b <= 0 && (wb.field_c == 1 &&
+                if (LoginCredentialType.field_b <= 0 && (LoginCredentialType.field_c == 1 &&
                   0 == FullscreenFocusCanvas.field_b ||
                   !(0 > ClientException.field_b))) {
-                  wb.field_b = 100;
+                  LoginCredentialType.field_b = 100;
                 }
-                if (wb.field_b == 90 ||
-                  wb.field_b == 70 ||
-                  wb.field_b == 50) {
-                  mb.a(true, 17, 256);
-                  m.a(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
+                if (LoginCredentialType.field_b == 90 ||
+                  LoginCredentialType.field_b == 70 ||
+                  LoginCredentialType.field_b == 50) {
+                  LoginIdentifier.a(true, 17, 256);
+                  AchievementSubmissionQueueSupport.a(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5, var3 * 128 / var5);
                 }
-                if (80 == wb.field_b ||
-                  wb.field_b == 60 ||
+                if (80 == LoginCredentialType.field_b ||
+                  LoginCredentialType.field_b == 60 ||
                   !(SectorCacheStore.field_h < 1) &&
-                  (wb.field_b == 55 ||
-                  wb.field_b == 70 ||
-                  85 == wb.field_b)) {
-                  mb.a(true, 17, 256);
-                  m.a(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5 + var3 * 64 / var5, var3 * 128 / var5 - var4 * 64 / var5);
-                  m.a(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5 - var3 * 64 / var5, var4 * 64 / var5 + 128 * var3 / var5);
+                  (LoginCredentialType.field_b == 55 ||
+                  LoginCredentialType.field_b == 70 ||
+                  85 == LoginCredentialType.field_b)) {
+                  LoginIdentifier.a(true, 17, 256);
+                  AchievementSubmissionQueueSupport.a(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5 + var3 * 64 / var5, var3 * 128 / var5 - var4 * 64 / var5);
+                  AchievementSubmissionQueueSupport.a(6, ProgressMessageDialog.field_sb << 4, FrameTimer.field_b << 4, (byte) -6, var4 * 128 / var5 - var3 * 64 / var5, var4 * 64 / var5 + 128 * var3 / var5);
                 }
-                if (wb.field_b == 50) {
+                if (LoginCredentialType.field_b == 50) {
                   if (SectorCacheStore.field_h != 2) {
                     break;
                   }
-                  wb.field_b = 0;
+                  LoginCredentialType.field_b = 0;
                 }
                 break;
             }

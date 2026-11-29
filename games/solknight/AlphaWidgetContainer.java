@@ -39,7 +39,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         Sprite var6 = new Sprite(this.field_G.field_t, this.field_G.field_x);
         AgeValidator.a(-119, var6);
         this.field_G.drawWidget(0, param1, 0, param3);
-        MidiPcmStream.e(4096);
+        MidiPcmStream.popRasterState(4096);
         var6.drawWithOpacity(param2 + this.field_m, this.field_j + param0, this.field_H);
     }
 
@@ -55,9 +55,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     final static String d(byte param0) {
         if (param0 != 18) {
           AlphaWidgetContainer.clearStaticReferences((byte) -93);
-          return vc.field_c;
+          return MenuTextAndArchiveResponseState.field_c;
         }
-        return vc.field_c;
+        return MenuTextAndArchiveResponseState.field_c;
     }
 
     public AlphaWidgetContainer() {

@@ -6,11 +6,11 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     private boolean nameAvailable;
 
     final static void a(int param0, boolean param1) {
-        we.field_h = 0;
+        AccountMenuPainter.field_h = 0;
         NameSuggestionsPanel.field_L = 0;
         ArchiveSource.field_a = 0;
-        ti.field_e = uc.field_e;
-        GameKeyHandler.field_b = new sf(2);
+        HighscoreMenuResources.field_e = RegistrationTextAndFrameState.field_e;
+        GameKeyHandler.field_b = new AccountServiceAndBytePoolSupport(2);
         GameKeyHandler.field_b.a(param1, -1, BufferedSocket.a(BufferedSocket.field_m, PacketBuffer.field_j, param0), param0 + 121);
     }
 
@@ -34,7 +34,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.getValidationMessage((String) null, true);
           }
           var6 = (CharSequence) ((Object) param0);
-          var3 = sj.a(var6, 0);
+          var3 = TextLabelFramePainter.getAccountNameValidationError(var6, 0);
           if (var3 != null) {
             stackIn_5_0 = var3;
             return stackIn_5_0;
@@ -80,21 +80,21 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     }
 
     final static void h(int param0) {
-        kd.field_c = -1;
+        MenuSelectionAndLevelParameters.field_c = -1;
         StandardContentDialog.field_ib = null;
-        bf.field_a = param0;
-        kk.field_d = 0;
+        SpriteBackedWidgetStyle.field_a = param0;
+        AppletSessionAndPoolState.field_d = 0;
         NetworkGameClient.field_u = false;
     }
 
-    final qf getValidationStatus(String param0, byte param1) {
+    final AccountFeedbackAndFrameHistory getValidationStatus(String param0, byte param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
         CharSequence var5 = null;
-        qf stackIn_2_0 = null;
-        qf stackIn_8_0 = null;
-        qf stackIn_15_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_2_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_8_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -102,7 +102,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var5 = (CharSequence) ((Object) param0);
           if (!UiWidget.a(111, var5)) {
-            stackIn_2_0 = rg.field_f;
+            stackIn_2_0 = NameValidationAndGameOverResources.field_f;
             return stackIn_2_0;
           }
           if (!param0.equals(this.checkedName)) {
@@ -121,7 +121,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.getValidationMessage((String) null, true);
           }
           if (!this.nameAvailable) {
-            stackIn_15_0 = rg.field_f;
+            stackIn_15_0 = NameValidationAndGameOverResources.field_f;
           } else {
             stackIn_15_0 = IndexedSpriteState.field_g;
           }

@@ -242,11 +242,11 @@ final class BufferedCacheFile {
         var11 = SolKnight.field_L ? 1 : 0;
         try {
           if (RichTextLayout.field_p >= 10 &&
-            0 == (1 << kb.field_b & fa.field_f)) {
-            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (SectorCacheStore.field_i >>> 11 << kb.field_b);
-            fa.field_f = fa.field_f | 1 << kb.field_b;
-            lc.field_h = lc.field_h | 1 << kb.field_b;
-            var1_int = IterableNodeHashTable.countSetBits(fa.field_f & 255, 126);
+            0 == (1 << ClientProtocolPhaseAndLevelState.field_b & LogoSpriteAndProjectionState.field_f)) {
+            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (SectorCacheStore.field_i >>> 11 << ClientProtocolPhaseAndLevelState.field_b);
+            LogoSpriteAndProjectionState.field_f = LogoSpriteAndProjectionState.field_f | 1 << ClientProtocolPhaseAndLevelState.field_b;
+            ClientRequestAndFrameState.field_h = ClientRequestAndFrameState.field_h | 1 << ClientProtocolPhaseAndLevelState.field_b;
+            var1_int = IterableNodeHashTable.countSetBits(LogoSpriteAndProjectionState.field_f & 255, 126);
             RichTextLayout.a(246, (byte) 89, 9);
             if (var1_int == 4) {
               RichTextLayout.a(245, (byte) 89, 10);
@@ -256,11 +256,11 @@ final class BufferedCacheFile {
             }
           }
           if (25 <= RichTextLayout.field_p &&
-            0 == (1 << 8 + kb.field_b & fa.field_f)) {
-            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (SectorCacheStore.field_i >>> 11 << kb.field_b + 8);
-            fa.field_f = fa.field_f | 1 << kb.field_b + 8;
-            lc.field_h = lc.field_h | 1 << kb.field_b + 8;
-            var1_intLifetime1 = IterableNodeHashTable.countSetBits(fa.field_f & 65280, 127);
+            0 == (1 << 8 + ClientProtocolPhaseAndLevelState.field_b & LogoSpriteAndProjectionState.field_f)) {
+            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (SectorCacheStore.field_i >>> 11 << ClientProtocolPhaseAndLevelState.field_b + 8);
+            LogoSpriteAndProjectionState.field_f = LogoSpriteAndProjectionState.field_f | 1 << ClientProtocolPhaseAndLevelState.field_b + 8;
+            ClientRequestAndFrameState.field_h = ClientRequestAndFrameState.field_h | 1 << ClientProtocolPhaseAndLevelState.field_b + 8;
+            var1_intLifetime1 = IterableNodeHashTable.countSetBits(LogoSpriteAndProjectionState.field_f & 65280, 127);
             RichTextLayout.a(243, (byte) 89, 12);
             if (var1_intLifetime1 == 4) {
               RichTextLayout.a(242, (byte) 89, 13);
@@ -270,9 +270,9 @@ final class BufferedCacheFile {
             }
           }
           if (RichTextLayout.field_p >= 50 &&
-            (fa.field_f & 65536) == 0) {
-            lc.field_h = lc.field_h | 65536;
-            fa.field_f = fa.field_f | 65536;
+            (LogoSpriteAndProjectionState.field_f & 65536) == 0) {
+            ClientRequestAndFrameState.field_h = ClientRequestAndFrameState.field_h | 65536;
+            LogoSpriteAndProjectionState.field_f = LogoSpriteAndProjectionState.field_f | 65536;
             NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (SectorCacheStore.field_i >>> 11 << 16);
             RichTextLayout.a(240, (byte) 89, 15);
           }
@@ -291,27 +291,27 @@ final class BufferedCacheFile {
               }
             }
           }
-          if (!pg.field_e &&
-            lk.field_b >= GameKeyHandler.field_a[kb.field_b] &&
+          if (!FrameHistoryAndPlayfieldResources.field_e &&
+            ResultsAndAccountStatusState.field_b >= GameKeyHandler.field_a[ClientProtocolPhaseAndLevelState.field_b] &&
             var1_intLifetime2 == 0 &&
-            kd.currentScreenIndex == -1 &&
-            uf.field_p >= 0) {
+            MenuSelectionAndLevelParameters.currentScreenIndex == -1 &&
+            InsetInputFieldRenderer.field_p >= 0) {
             FullscreenFocusCanvas.field_b = FullscreenFocusCanvas.field_b + 1;
             if (!(FullscreenFocusCanvas.field_b <= 50) ||
-              kb.field_b == 7) {
+              ClientProtocolPhaseAndLevelState.field_b == 7) {
               boolean decompiledFrameRemainder0 = true;
               FullscreenFocusCanvas.field_b = 0;
-              kh.field_d = 255;
-              if (kb.field_b != 7 && (kb.field_b != 2 ||
-                !(ob.field_l <= 0))) {
+              ReconnectAndVictoryState.field_d = 255;
+              if (ClientProtocolPhaseAndLevelState.field_b != 7 && (ClientProtocolPhaseAndLevelState.field_b != 2 ||
+                !(ComboAndFullscreenStatusState.field_l <= 0))) {
                 PacketBuffer.a(true, 5, -128);
                 decompiledFrameRemainder0 = false;
               }
               else {
-                lk.field_e = lk.field_e + ImageProducerRasterBuffer.field_m * 100;
+                ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + ImageProducerRasterBuffer.field_m * 100;
                 NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - 100 * ImageProducerRasterBuffer.field_m;
-                if (kb.field_b == 7) {
-                  lk.field_e = lk.field_e + 5000;
+                if (ClientProtocolPhaseAndLevelState.field_b == 7) {
+                  ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + 5000;
                   NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - 5000;
                 }
                 SoundCache.a(false);
@@ -329,13 +329,13 @@ final class BufferedCacheFile {
             field_j = (String) null;
           }
           ProxyAuthenticationRequiredException.field_a = 15 * ProxyAuthenticationRequiredException.field_a / 16 - 1;
-          if (0 < ia.field_hb &&
-            kd.currentScreenIndex == -1) {
-            ia.field_hb = ia.field_hb + 1;
-            if (50 < ia.field_hb &&
-              7 > kb.field_b ||
-              !(ia.field_hb <= 100)) {
-              ia.field_hb = 0;
+          if (0 < ContactListEntry.field_hb &&
+            MenuSelectionAndLevelParameters.currentScreenIndex == -1) {
+            ContactListEntry.field_hb = ContactListEntry.field_hb + 1;
+            if (50 < ContactListEntry.field_hb &&
+              7 > ClientProtocolPhaseAndLevelState.field_b ||
+              !(ContactListEntry.field_hb <= 100)) {
+              ContactListEntry.field_hb = 0;
               RichTextLayout.field_p = 0;
             }
           }
@@ -343,29 +343,29 @@ final class BufferedCacheFile {
             ProxyAuthenticationRequiredException.field_a = 0;
           }
           if (0 <= ClientException.field_b) {
-            pl.field_a = 0;
+            AchievementArchiveAndSessionState.field_a = 0;
           }
           if (ProxyAuthenticationRequiredException.field_a < 128 &&
             0 < RichTextLayout.field_p) {
             ProxyAuthenticationRequiredException.field_a = 128;
           }
-          if (pl.field_a > 0) {
+          if (AchievementArchiveAndSessionState.field_a > 0) {
             ProgressMessageDialog.field_ib = 256;
-            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - pl.field_a;
-            lk.field_e = lk.field_e + pl.field_a;
-            pl.field_a = 0;
+            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - AchievementArchiveAndSessionState.field_a;
+            ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + AchievementArchiveAndSessionState.field_a;
+            AchievementArchiveAndSessionState.field_a = 0;
             SoundCache.a(false);
           }
           ProgressMessageDialog.field_ib = 15 * ProgressMessageDialog.field_ib / 16 - 1;
           if (ProgressMessageDialog.field_ib < 0) {
             ProgressMessageDialog.field_ib = 0;
           }
-          if (0 < fg.field_a) {
-            fg.field_a = fg.field_a - 1;
-            if (0 >= fg.field_a) {
+          if (0 < LoginRetryAndKeyboardState.field_a) {
+            LoginRetryAndKeyboardState.field_a = LoginRetryAndKeyboardState.field_a - 1;
+            if (0 >= LoginRetryAndKeyboardState.field_a) {
               SectorCacheStore.field_h = SectorCacheStore.field_h - 1;
               if (SectorCacheStore.field_h > 0) {
-                fg.field_a = 500;
+                LoginRetryAndKeyboardState.field_a = 500;
               }
             }
           }
@@ -374,68 +374,68 @@ final class BufferedCacheFile {
           }
           if (RichTextLayout.field_p >= 25 &&
             SectorCacheStore.field_h < 2) {
-            fg.field_a = 500;
+            LoginRetryAndKeyboardState.field_a = 500;
             SectorCacheStore.field_h = 2;
-            mb.a(param0, 1, 256);
+            LoginIdentifier.a(param0, 1, 256);
           }
           if (RichTextLayout.field_p >= 10) {
-            fg.field_a = 500;
+            LoginRetryAndKeyboardState.field_a = 500;
           }
           if (RichTextLayout.field_p >= 10 &&
             SectorCacheStore.field_h < 1) {
-            fg.field_a = 1500;
+            LoginRetryAndKeyboardState.field_a = 1500;
             SectorCacheStore.field_h = 1;
-            mb.a(param0, 0, 256);
+            LoginIdentifier.a(param0, 0, 256);
           }
-          if (pg.field_e) {
+          if (FrameHistoryAndPlayfieldResources.field_e) {
             RichTextLayout.field_p = 0;
           }
-          if (pg.field_e &&
-            kd.currentScreenIndex != -1 ||
+          if (FrameHistoryAndPlayfieldResources.field_e &&
+            MenuSelectionAndLevelParameters.currentScreenIndex != -1 ||
             !(0 > ClientException.field_b)) {
-            lk.field_b = 0;
+            ResultsAndAccountStatusState.field_b = 0;
           }
-          if (GameKeyHandler.field_a[kb.field_b] > lk.field_b && (kd.currentScreenIndex == -1 ||
-            pg.field_e)) {
+          if (GameKeyHandler.field_a[ClientProtocolPhaseAndLevelState.field_b] > ResultsAndAccountStatusState.field_b && (MenuSelectionAndLevelParameters.currentScreenIndex == -1 ||
+            FrameHistoryAndPlayfieldResources.field_e)) {
             MidiPcmStream.field_A = MidiPcmStream.field_A + 1;
           }
-          if (uf.field_p > 0 &&
-            200 > wc.field_c) {
-            wc.field_c = wc.field_c + 1;
+          if (InsetInputFieldRenderer.field_p > 0 &&
+            200 > DialogLayoutAndTextState.field_c) {
+            DialogLayoutAndTextState.field_c = DialogLayoutAndTextState.field_c + 1;
           }
-          if (pg.field_e &&
-            -1 == kd.currentScreenIndex) {
+          if (FrameHistoryAndPlayfieldResources.field_e &&
+            -1 == MenuSelectionAndLevelParameters.currentScreenIndex) {
             if (ClientException.field_b < 0 &&
               GrowableIntArray.field_g > 50) {
-              k.field_c = k.field_c + 1;
+              RegistrationAndAchievementState.field_c = RegistrationAndAchievementState.field_c + 1;
             }
             GrowableIntArray.field_g = GrowableIntArray.field_g + 1;
             if (GrowableIntArray.field_g <= 50) {
-              m.a(10, -SocketArchiveNetworkClient.field_p[kb.field_b] + (720 + bk.a(128, jb.field_g, (byte) 47)) - 64 << 4, bk.a(128, jb.field_g, (byte) -46) - 64 << 4, (byte) -6, 0, 0);
+              AchievementSubmissionQueueSupport.a(10, -SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b] + (720 + DialogTextMetricsAndLoginReply.nextBoundedRandomInt(128, EmailLoginCredentials.field_g, (byte) 47)) - 64 << 4, DialogTextMetricsAndLoginReply.nextBoundedRandomInt(128, EmailLoginCredentials.field_g, (byte) -46) - 64 << 4, (byte) -6, 0, 0);
             }
             if (50 < GrowableIntArray.field_g && (MusicPatchNode.field_F == 1 ||
-              fh.field_d[84] ||
-              fh.field_d[83])) {
+              GameAssetsAndFrameTimerState.field_d[84] ||
+              GameAssetsAndFrameTimerState.field_d[83])) {
               GrowableIntArray.field_g = 501;
             }
             if (GrowableIntArray.field_g > 500) {
-              uf.field_p = uf.field_p - 1;
-              if (kb.field_b == 7 ||
-                !(0 <= uf.field_p)) {
-                kh.field_d = 255;
-                if (il.b(507)) {
+              InsetInputFieldRenderer.field_p = InsetInputFieldRenderer.field_p - 1;
+              if (ClientProtocolPhaseAndLevelState.field_b == 7 ||
+                !(0 <= InsetInputFieldRenderer.field_p)) {
+                ReconnectAndVictoryState.field_d = 255;
+                if (UsernameLoginCredentials.b(507)) {
                   PacketBuffer.a(true, 8, -128);
                 } else {
-                  ah.b(true);
-                  kh.field_c = null;
+                  AccountAndGameInputState.b(true);
+                  ReconnectAndVictoryState.field_c = null;
                   if (SecondaryNodeDequeIterator.field_d != 0) {
                     PacketBuffer.a(true, 7, -127);
                   } else {
                     PacketBuffer.a(true, 2, -128);
                   }
                 }
-                stackIn_142_0 = (ob.field_l <= 0) ? 9 : 0;
-                fb.field_c = stackIn_142_0;
+                stackIn_142_0 = (ComboAndFullscreenStatusState.field_l <= 0) ? 9 : 0;
+                MenuAndAccountFlowState.field_c = stackIn_142_0;
                 for (var2Lifetime1 = 0; var2Lifetime1 < ModalDialog.field_G.length; var2Lifetime1++) {
                   ModalDialog.field_G[var2Lifetime1] = null;
                 }
@@ -445,94 +445,94 @@ final class BufferedCacheFile {
             }
           }
           if (ClientException.field_b >= 0) {
-            lk.field_b = 0;
+            ResultsAndAccountStatusState.field_b = 0;
           }
-          if (!pg.field_e) {
+          if (!FrameHistoryAndPlayfieldResources.field_e) {
             GrowableIntArray.field_g = 0;
           }
-          if (kd.currentScreenIndex == -1 ||
-            pg.field_e ||
+          if (MenuSelectionAndLevelParameters.currentScreenIndex == -1 ||
+            FrameHistoryAndPlayfieldResources.field_e ||
             !(ClientException.field_b < 0)) {
-            if (100 < MidiPcmStream.field_A && (!pg.field_e ||
-              -1 != kd.currentScreenIndex &&
-              pg.field_e ||
+            if (100 < MidiPcmStream.field_A && (!FrameHistoryAndPlayfieldResources.field_e ||
+              -1 != MenuSelectionAndLevelParameters.currentScreenIndex &&
+              FrameHistoryAndPlayfieldResources.field_e ||
               !(ClientException.field_b < 0))) {
-              var2Lifetime2 = bk.a(5, jb.field_g, (byte) -52);
-              if (kb.field_b == 0 &&
+              var2Lifetime2 = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(5, EmailLoginCredentials.field_g, (byte) -52);
+              if (ClientProtocolPhaseAndLevelState.field_b == 0 &&
                 var2Lifetime2 == 0) {
                 var2Lifetime2 = 1;
               }
-              if (0 == kb.field_b &&
+              if (0 == ClientProtocolPhaseAndLevelState.field_b &&
                 var2Lifetime2 >= 3) {
                 var2Lifetime2 = 1;
               }
-              if (kb.field_b == 1 &&
+              if (ClientProtocolPhaseAndLevelState.field_b == 1 &&
                 var2Lifetime2 >= 4) {
                 var2Lifetime2 = 2;
               }
-              if (ib.field_h < kb.field_b &&
-                bk.a(2, jb.field_g, (byte) 76) == 0 &&
-                GameKeyHandler.field_a[kb.field_b] - 50 < lk.field_b &&
-                0 < kb.field_b) {
+              if (AppletInputAndLoginRandomState.field_h < ClientProtocolPhaseAndLevelState.field_b &&
+                DialogTextMetricsAndLoginReply.nextBoundedRandomInt(2, EmailLoginCredentials.field_g, (byte) 76) == 0 &&
+                GameKeyHandler.field_a[ClientProtocolPhaseAndLevelState.field_b] - 50 < ResultsAndAccountStatusState.field_b &&
+                0 < ClientProtocolPhaseAndLevelState.field_b) {
                 var2Lifetime2 = 5;
               }
-              if (-1 + (GameKeyHandler.field_a[kb.field_b] - lk.field_b) < var2Lifetime2) {
-                var2Lifetime2 = -1 - lk.field_b + GameKeyHandler.field_a[kb.field_b];
+              if (-1 + (GameKeyHandler.field_a[ClientProtocolPhaseAndLevelState.field_b] - ResultsAndAccountStatusState.field_b) < var2Lifetime2) {
+                var2Lifetime2 = -1 - ResultsAndAccountStatusState.field_b + GameKeyHandler.field_a[ClientProtocolPhaseAndLevelState.field_b];
               }
               if (var2Lifetime2 < 0) {
                 var2Lifetime2 = 0;
               }
               var3 = 1;
               if (0 == var2Lifetime2) {
-                if (!pg.field_e) {
-                  lk.field_b = lk.field_b + 1;
+                if (!FrameHistoryAndPlayfieldResources.field_e) {
+                  ResultsAndAccountStatusState.field_b = ResultsAndAccountStatusState.field_b + 1;
                 }
-                MidiPcmStream.field_A = MidiPcmStream.field_A - (25 + kb.field_b);
+                MidiPcmStream.field_A = MidiPcmStream.field_A - (25 + ClientProtocolPhaseAndLevelState.field_b);
                 var3 = 64;
               }
               if (var2Lifetime2 == 1) {
                 var3 = 32;
-                MidiPcmStream.field_A = MidiPcmStream.field_A - (30 + 2 * kb.field_b);
-                if (!pg.field_e) {
-                  lk.field_b = lk.field_b + 2;
+                MidiPcmStream.field_A = MidiPcmStream.field_A - (30 + 2 * ClientProtocolPhaseAndLevelState.field_b);
+                if (!FrameHistoryAndPlayfieldResources.field_e) {
+                  ResultsAndAccountStatusState.field_b = ResultsAndAccountStatusState.field_b + 2;
                 }
               }
               if (var2Lifetime2 == 2) {
                 var3 = 24;
-                MidiPcmStream.field_A = MidiPcmStream.field_A - (kb.field_b * 3 + 35);
-                if (!pg.field_e) {
-                  lk.field_b = lk.field_b + 3;
+                MidiPcmStream.field_A = MidiPcmStream.field_A - (ClientProtocolPhaseAndLevelState.field_b * 3 + 35);
+                if (!FrameHistoryAndPlayfieldResources.field_e) {
+                  ResultsAndAccountStatusState.field_b = ResultsAndAccountStatusState.field_b + 3;
                 }
               }
               if (3 == var2Lifetime2) {
                 var3 = 16;
-                if (!pg.field_e) {
-                  lk.field_b = lk.field_b + 4;
+                if (!FrameHistoryAndPlayfieldResources.field_e) {
+                  ResultsAndAccountStatusState.field_b = ResultsAndAccountStatusState.field_b + 4;
                 }
-                MidiPcmStream.field_A = MidiPcmStream.field_A - (40 + 4 * kb.field_b);
+                MidiPcmStream.field_A = MidiPcmStream.field_A - (40 + 4 * ClientProtocolPhaseAndLevelState.field_b);
               }
               if (4 == var2Lifetime2) {
                 var3 = 8;
-                if (!pg.field_e) {
-                  lk.field_b = lk.field_b + 5;
+                if (!FrameHistoryAndPlayfieldResources.field_e) {
+                  ResultsAndAccountStatusState.field_b = ResultsAndAccountStatusState.field_b + 5;
                 }
-                MidiPcmStream.field_A = MidiPcmStream.field_A - (45 + 5 * kb.field_b);
+                MidiPcmStream.field_A = MidiPcmStream.field_A - (45 + 5 * ClientProtocolPhaseAndLevelState.field_b);
               }
               if (var2Lifetime2 == 5) {
-                ib.field_h = ib.field_h + 1;
-                MidiPcmStream.field_A = MidiPcmStream.field_A - (kb.field_b * 5 + 50);
+                AppletInputAndLoginRandomState.field_h = AppletInputAndLoginRandomState.field_h + 1;
+                MidiPcmStream.field_A = MidiPcmStream.field_A - (ClientProtocolPhaseAndLevelState.field_b * 5 + 50);
                 var3 = 8;
-                if (!pg.field_e) {
-                  lk.field_b = lk.field_b + 6;
+                if (!FrameHistoryAndPlayfieldResources.field_e) {
+                  ResultsAndAccountStatusState.field_b = ResultsAndAccountStatusState.field_b + 6;
                 }
               }
-              if (kb.field_b == 0) {
+              if (ClientProtocolPhaseAndLevelState.field_b == 0) {
                 var3 -= 8;
               }
-              var3 = var3 + kb.field_b;
-              var4 = -640 + bk.a(1280, jb.field_g, (byte) 91) << 4;
+              var3 = var3 + ClientProtocolPhaseAndLevelState.field_b;
+              var4 = -640 + DialogTextMetricsAndLoginReply.nextBoundedRandomInt(1280, EmailLoginCredentials.field_g, (byte) 91) << 4;
               var5 = -2048;
-              var6 = (bk.a(1280, jb.field_g, (byte) 51) - 640 << 4) * (-kb.field_b + 7) / 7;
+              var6 = (DialogTextMetricsAndLoginReply.nextBoundedRandomInt(1280, EmailLoginCredentials.field_g, (byte) 51) - 640 << 4) * (-ClientProtocolPhaseAndLevelState.field_b + 7) / 7;
               if (var2Lifetime2 == 5) {
                 var6 = 0;
               }
@@ -548,30 +548,30 @@ final class BufferedCacheFile {
               var8 = var6 - var4;
               var9 = var7 - var5;
               var10 = (int)Math.sqrt((double)(var8 * var8 + var9 * var9));
-              m.a(var2Lifetime2 + 25, var5, var4, (byte) -6, var9 * var3 / var10, var3 * var8 / var10);
+              AchievementSubmissionQueueSupport.a(var2Lifetime2 + 25, var5, var4, (byte) -6, var9 * var3 / var10, var3 * var8 / var10);
             }
             if (DirectByteStorage.field_d > 0) {
               DirectByteStorage.field_d = DirectByteStorage.field_d - 1;
             }
             RichTextLayout.updateAsteroidsAndDestructionProgress((byte) -126);
-            if (pg.field_e &&
+            if (FrameHistoryAndPlayfieldResources.field_e &&
               DirectByteStorage.field_d > 0) {
-              pg.field_e = false;
+              FrameHistoryAndPlayfieldResources.field_e = false;
             }
-            if (pg.field_e &&
-              0 < uf.field_p) {
+            if (FrameHistoryAndPlayfieldResources.field_e &&
+              0 < InsetInputFieldRenderer.field_p) {
               DirectByteStorage.field_d = 250;
-              uf.field_p = uf.field_p - 1;
-              pg.field_e = false;
+              InsetInputFieldRenderer.field_p = InsetInputFieldRenderer.field_p - 1;
+              FrameHistoryAndPlayfieldResources.field_e = false;
             }
           }
-          if (pg.field_e ||
-            -1 != kd.currentScreenIndex) {
+          if (FrameHistoryAndPlayfieldResources.field_e ||
+            -1 != MenuSelectionAndLevelParameters.currentScreenIndex) {
             SingleChildWidgetContainer.field_E = (SingleChildWidgetContainer.field_E * 9 + 240) / 10;
             ArchiveSource.field_c = 9 * ArchiveSource.field_c / 10;
           }
-          if (!pg.field_e &&
-            kd.currentScreenIndex == -1 ||
+          if (!FrameHistoryAndPlayfieldResources.field_e &&
+            MenuSelectionAndLevelParameters.currentScreenIndex == -1 ||
             !(ClientException.field_b < 0)) {
             var2Lifetime3 = PacketBuffer.field_j;
             if (var2Lifetime3 < 0) {
@@ -587,19 +587,19 @@ final class BufferedCacheFile {
             if (var3Lifetime1 >= 480) {
               var3Lifetime1 = 479;
             }
-            if (kd.currentScreenIndex == -1 && (!(PacketBuffer.field_j <= -1) ||
-              0 != wb.field_c)) {
+            if (MenuSelectionAndLevelParameters.currentScreenIndex == -1 && (!(PacketBuffer.field_j <= -1) ||
+              0 != LoginCredentialType.field_c)) {
               SingleChildWidgetContainer.field_E = (var3Lifetime1 / 2 + 9 * SingleChildWidgetContainer.field_E) / 10;
               ArchiveSource.field_c = (9 * ArchiveSource.field_c + (var2Lifetime3 - 320)) / 10;
             }
             RadialSelectorWidget.c(false);
           }
-          if (kd.currentScreenIndex == -1) {
-            while (DelegatingCanvas.a((byte) -56)) {
+          if (MenuSelectionAndLevelParameters.currentScreenIndex == -1) {
+            while (DelegatingCanvas.pollKeyboardEvent((byte) -56)) {
               if (13 != MatchingFieldValidator.field_n) {
                 continue;
               }
-              if (!pg.field_e) {
+              if (!FrameHistoryAndPlayfieldResources.field_e) {
                 PacketBuffer.a(true, 1, -128);
                 continue;
               }
@@ -607,52 +607,52 @@ final class BufferedCacheFile {
               GrowableIntArray.field_g = 500;
             }
           }
-          if (fh.field_d[82] &&
+          if (GameAssetsAndFrameTimerState.field_d[82] &&
             MatchingFieldValidator.field_n == 80 &&
-            !pg.field_e &&
-            -1 == kd.currentScreenIndex &&
+            !FrameHistoryAndPlayfieldResources.field_e &&
+            -1 == MenuSelectionAndLevelParameters.currentScreenIndex &&
             MusicPatchPcmStream.field_s >= 2) {
-            kh.field_d = 255;
+            ReconnectAndVictoryState.field_d = 255;
             PacketBuffer.a(false, 5, -127);
-            lc.field_p = lc.field_p + 1;
+            ClientRequestAndFrameState.field_p = ClientRequestAndFrameState.field_p + 1;
             NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - 1;
             RichTextLayout.field_p = 0;
             ImageProducerRasterBuffer.field_n = true;
-            if (1 + kb.field_b < 8) {
-              lk.field_b = GameKeyHandler.field_a[kb.field_b];
-              var2Lifetime4 = -ud.field_k + (-100 + GameKeyHandler.field_a[1 + kb.field_b]);
+            if (1 + ClientProtocolPhaseAndLevelState.field_b < 8) {
+              ResultsAndAccountStatusState.field_b = GameKeyHandler.field_a[ClientProtocolPhaseAndLevelState.field_b];
+              var2Lifetime4 = -FinalScoreAndPlayfieldState.field_k + (-100 + GameKeyHandler.field_a[1 + ClientProtocolPhaseAndLevelState.field_b]);
               SectorCacheStore.field_i = SectorCacheStore.field_i + var2Lifetime4;
-              lc.field_p = lc.field_p + var2Lifetime4 * (lc.field_h >>> 17);
-              ud.field_k = GameKeyHandler.field_a[1 + kb.field_b] - 100;
+              ClientRequestAndFrameState.field_p = ClientRequestAndFrameState.field_p + var2Lifetime4 * (ClientRequestAndFrameState.field_h >>> 17);
+              FinalScoreAndPlayfieldState.field_k = GameKeyHandler.field_a[1 + ClientProtocolPhaseAndLevelState.field_b] - 100;
             } else {
-              lk.field_e = lk.field_e + ImageProducerRasterBuffer.field_m * 100;
+              ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + ImageProducerRasterBuffer.field_m * 100;
               NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - (ImageProducerRasterBuffer.field_m * 100 + 5000);
-              lk.field_e = lk.field_e + 5000;
+              ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + 5000;
               SoundCache.a(false);
-              if (!il.b(507)) {
-                ah.b(param0);
-                kh.field_c = null;
+              if (!UsernameLoginCredentials.b(507)) {
+                AccountAndGameInputState.b(param0);
+                ReconnectAndVictoryState.field_c = null;
               }
               PacketBuffer.a(true, 6, -127);
               ValidationStatusWidget.a((byte) -96, 5, false);
             }
-            lk.field_f = 0;
+            ResultsAndAccountStatusState.field_f = 0;
           }
           if (2 <= MusicPatchPcmStream.field_s &&
-            fh.field_d[32]) {
+            GameAssetsAndFrameTimerState.field_d[32]) {
             NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - 1;
-            fg.field_a = 500;
-            lc.field_p = lc.field_p + 1;
+            LoginRetryAndKeyboardState.field_a = 500;
+            ClientRequestAndFrameState.field_p = ClientRequestAndFrameState.field_p + 1;
             ImageProducerRasterBuffer.field_n = true;
             SectorCacheStore.field_h = 1;
           }
           if (MusicPatchPcmStream.field_s >= 2 &&
-            fh.field_d[33]) {
+            GameAssetsAndFrameTimerState.field_d[33]) {
             SectorCacheStore.field_h = 2;
             ImageProducerRasterBuffer.field_n = true;
-            fg.field_a = 500;
+            LoginRetryAndKeyboardState.field_a = 500;
             NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - 1;
-            lc.field_p = lc.field_p + 1;
+            ClientRequestAndFrameState.field_p = ClientRequestAndFrameState.field_p + 1;
             return;
           }
           return;

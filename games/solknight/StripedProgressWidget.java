@@ -68,7 +68,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param1 != 16711935) {
           this.field_O = 56;
         }
-        MidiPcmStream.e(4096);
+        MidiPcmStream.popRasterState(4096);
         return var14;
     }
 
@@ -133,7 +133,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_R < 65536) {
           ModalDialog.a((byte) 97, var5 + (this.field_t * this.field_R >> 16), var6, var5 + this.field_t, this.field_x + var6);
           this.drawStripeTexture(0, var6, this.field_S[1], var5);
-          MidiPcmStream.e(4096);
+          MidiPcmStream.popRasterState(4096);
         }
     }
 
@@ -158,13 +158,13 @@ final class StripedProgressWidget extends UiWidget {
           if (param0 != 0) {
             discarded$0 = this.createCapMask((byte) 120);
           }
-          MidiPcmStream.e(4096);
+          MidiPcmStream.popRasterState(4096);
           if (SoftwareRasterizer.field_b <= this.field_P.field_p + param3) {
             AgeValidator.a(param0 ^ -100, this.field_G);
             param2.draw(-this.field_D, 0);
             param2.draw(-this.field_D + 2 * this.field_N, 0);
             this.field_A.drawMultiply(0, 0);
-            MidiPcmStream.e(param0 ^ 4096);
+            MidiPcmStream.popRasterState(param0 ^ 4096);
             this.field_G.draw(param3, param1);
           }
           if (SoftwareRasterizer.field_k >= -this.field_P.field_p + var5_int) {
@@ -174,7 +174,7 @@ final class StripedProgressWidget extends UiWidget {
             param2.draw(-var7, 0);
             param2.draw(-var7 + 2 * this.field_N, 0);
             this.field_P.drawMultiply(0, 0);
-            MidiPcmStream.e(param0 ^ 4096);
+            MidiPcmStream.popRasterState(param0 ^ 4096);
             this.field_G.draw(-this.field_P.field_p + var5_int, param1);
             return;
           }
@@ -209,7 +209,7 @@ final class StripedProgressWidget extends UiWidget {
         field_L = null;
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAllowedDisplayNameCharacter(int param0, char param1) {
         char[] var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -228,7 +228,7 @@ final class StripedProgressWidget extends UiWidget {
           if (PacketBuffer.isAsciiLetterOrDigit(param1, 126)) {
             return true;
           }
-          var6 = hh.field_N;
+          var6 = AccountLinkButton.field_N;
           var2 = var6;
           for (var3 = param0; var6.length > var3; var3++) {
             var4 = var6[var3];
@@ -283,7 +283,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 8 | var8 | var8 << 16);
           }
         }
-        MidiPcmStream.e(4096);
+        MidiPcmStream.popRasterState(4096);
         return var3;
     }
 

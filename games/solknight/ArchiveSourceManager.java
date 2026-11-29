@@ -3,7 +3,7 @@
  */
 final class ArchiveSourceManager {
     static int field_j;
-    static ff field_f;
+    static FullscreenAndScoreMenuState field_f;
     private ArchiveNetworkClient field_h;
     private DiskCacheWorker field_l;
     private java.math.BigInteger field_e;
@@ -72,7 +72,7 @@ final class ArchiveSourceManager {
           throw new RuntimeException();
         }
         var7 = -39 % ((11 - param0) / 35);
-        var16 = q.whirlpoolDigest(-var14.length + (var11.position - 5), 5, 87, var11.payload);
+        var16 = WhirlpoolAndAccountRequestState.whirlpoolDigest(-var14.length + (var11.position - 5), 5, 87, var11.payload);
         for (var8 = 0; var8 < 64; var8++) {
           if (var16[var8] != var5[var8 + 1]) {
             throw new RuntimeException();
@@ -183,7 +183,7 @@ final class ArchiveSourceManager {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = ji.a(21762, param2);
+          var3 = SharedWidgetThemeAndValidationText.reverseString(21762, param2);
           if (param1) {
             return true;
           }
@@ -236,7 +236,7 @@ final class ArchiveSourceManager {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_3_0 = h.field_a;
+            stackIn_3_0 = PlayfieldAndMenuResources.field_a;
             return stackIn_3_0;
           }
           if (255 < var2_int) {
@@ -244,21 +244,21 @@ final class ArchiveSourceManager {
             return stackIn_7_0;
           }
           var3 = 63 % ((param1 - 4) / 50);
-          var4 = b.splitByDelimiterWithIntDelimiter(param0, 46, true);
+          var4 = LoginOptionsAndTextSupport.splitByDelimiterWithIntDelimiter(param0, 46, true);
           if (var4.length < 2) {
-            stackIn_10_0 = h.field_a;
+            stackIn_10_0 = PlayfieldAndMenuResources.field_a;
             return stackIn_10_0;
           }
           var5 = var4;
           for (var6 = 0; var6 < var5.length; var6++) {
             var7 = var5[var6];
-            var8 = rg.validateEmailDomainLabel((byte) 118, var7);
+            var8 = NameValidationAndGameOverResources.validateEmailDomainLabel((byte) 118, var7);
             if (var8 != null) {
               stackIn_16_0 = var8;
               return stackIn_16_0;
             }
           }
-          stackIn_19_0 = fh.a(var4[var4.length - 1], (byte) 97);
+          stackIn_19_0 = GameAssetsAndFrameTimerState.a(var4[var4.length - 1], (byte) 97);
           return stackIn_19_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -295,7 +295,7 @@ final class ArchiveSourceManager {
     static {
         field_j = 0;
         field_d = false;
-        field_f = new ff(1, 2, 2, 0);
+        field_f = new FullscreenAndScoreMenuState(1, 2, 2, 0);
         field_a = "Destroyed";
         field_i = new FullscreenNoticeType();
     }

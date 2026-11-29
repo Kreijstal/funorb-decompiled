@@ -6,7 +6,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     static int[] field_ab;
     static Archive field_cb;
     private int field_Z;
-    static wb field_L;
+    static LoginCredentialType field_L;
     static String field_X;
     static String[] field_W;
     static String field_bb;
@@ -22,10 +22,10 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static ud a(boolean param0, RawPcmStream param1) {
-        ud var2 = null;
+    final static FinalScoreAndPlayfieldState a(boolean param0, RawPcmStream param1) {
+        FinalScoreAndPlayfieldState var2 = null;
         RuntimeException var2_ref = null;
-        ud stackIn_3_0 = null;
+        FinalScoreAndPlayfieldState stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -34,9 +34,9 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           if (!param0) {
             field_ab = (int[]) null;
           }
-          var2 = new ud(param1, param1);
-          uc.field_j.addFirst(var2, -7044);
-          ti.field_f.addChildStream(param1);
+          var2 = new FinalScoreAndPlayfieldState(param1, param1);
+          RegistrationTextAndFrameState.field_j.addFirst(var2, -7044);
+          HighscoreMenuResources.field_f.addChildStream(param1);
           stackIn_3_0 = var2;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -69,7 +69,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           if (param0 <= 14) {
             this.getFieldValidator(-32);
           }
-          ja.a(BufferedSocket.field_m, PacketBuffer.field_j + this.field_t - this.field_Z, (byte) -41);
+          MainMenuSpriteAndAccountReset.setMenuTextOffsets(BufferedSocket.field_m, PacketBuffer.field_j + this.field_t - this.field_Z, (byte) -41);
           return this.field_z;
         }
         return null;
@@ -121,15 +121,15 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         var19 = SolKnight.field_L ? 1 : 0;
         try {
           if (0 <= param1 &&
-            hk.field_a > param0) {
+            RasterProjectionTables.field_a > param0) {
             if (param5 < 0 &&
               0 > param2 &&
               param4 < 0) {
               return;
             }
-            if (hk.field_i <= param5 &&
-              param2 >= hk.field_i &&
-              hk.field_i <= param4) {
+            if (RasterProjectionTables.field_i <= param5 &&
+              param2 >= RasterProjectionTables.field_i &&
+              RasterProjectionTables.field_i <= param4) {
               return;
             }
             var14 = param1 - param0;
@@ -148,19 +148,19 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
                 var12 = var16;
               }
               if (0 <= param0) {
-                var16Lifetime2 = hk.field_d[param0];
+                var16Lifetime2 = RasterProjectionTables.field_d[param0];
                 while (param8 > param0) {
                   var17 = var9_int >> 16;
-                  if (var17 < hk.field_i) {
+                  if (var17 < RasterProjectionTables.field_i) {
                     var18 = -(var9_int >> 16) + (var10 >> 16);
                     if (0 == var18) {
                       if (var17 >= 0 &&
-                        var17 < hk.field_i) {
+                        var17 < RasterProjectionTables.field_i) {
                         ArchiveSource.a(0, var16Lifetime2 + var17, var18, param3, param7);
                       }
                     } else {
-                      if (var18 + var17 >= hk.field_i) {
-                        var18 = hk.field_i + (-var17 - 1);
+                      if (var18 + var17 >= RasterProjectionTables.field_i) {
+                        var18 = RasterProjectionTables.field_i + (-var17 - 1);
                       }
                       if (var17 >= 0) {
                         ArchiveSource.a(0, var17 + var16Lifetime2, var18, param3, param7);
@@ -170,7 +170,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
                     }
                   }
                   param0++;
-                  if (param0 >= hk.field_a) {
+                  if (param0 >= RasterProjectionTables.field_a) {
                     return;
                   }
                   var9_int = var9_int + var11;
@@ -182,19 +182,19 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
                 var9_int = var9_int + param0 * var11;
                 var10 = var10 + var12 * param0;
                 param0 = 0;
-                var16Lifetime2 = hk.field_d[param0];
+                var16Lifetime2 = RasterProjectionTables.field_d[param0];
                 while (param8 > param0) {
                   var17 = var9_int >> 16;
-                  if (var17 < hk.field_i) {
+                  if (var17 < RasterProjectionTables.field_i) {
                     var18 = -(var9_int >> 16) + (var10 >> 16);
                     if (0 == var18) {
                       if (var17 >= 0 &&
-                        var17 < hk.field_i) {
+                        var17 < RasterProjectionTables.field_i) {
                         ArchiveSource.a(0, var16Lifetime2 + var17, var18, param3, param7);
                       }
                     } else {
-                      if (var18 + var17 >= hk.field_i) {
-                        var18 = hk.field_i + (-var17 - 1);
+                      if (var18 + var17 >= RasterProjectionTables.field_i) {
+                        var18 = RasterProjectionTables.field_i + (-var17 - 1);
                       }
                       if (var17 >= 0) {
                         ArchiveSource.a(0, var17 + var16Lifetime2, var18, param3, param7);
@@ -204,7 +204,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
                     }
                   }
                   param0++;
-                  if (param0 >= hk.field_a) {
+                  if (param0 >= RasterProjectionTables.field_a) {
                     return;
                   }
                   var9_int = var9_int + var11;
@@ -268,14 +268,14 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               var10 = var10 + var12 * param0;
               param0 = 0;
             }
-            var15Lifetime1 = hk.field_d[param0];
+            var15Lifetime1 = RasterProjectionTables.field_d[param0];
             while (param1 > param0) {
               var16Lifetime1 = var9_int >> 16;
-              if (var16Lifetime1 < hk.field_i) {
+              if (var16Lifetime1 < RasterProjectionTables.field_i) {
                 var17Lifetime1 = (var10 >> 16) - (var9_int >> 16);
                 if (var17Lifetime1 != 0) {
-                  if (var17Lifetime1 + var16Lifetime1 >= hk.field_i) {
-                    var17Lifetime1 = -1 + hk.field_i - var16Lifetime1;
+                  if (var17Lifetime1 + var16Lifetime1 >= RasterProjectionTables.field_i) {
+                    var17Lifetime1 = -1 + RasterProjectionTables.field_i - var16Lifetime1;
                   }
                   if (0 <= var16Lifetime1) {
                     ArchiveSource.a(0, var16Lifetime1 + var15Lifetime1, var17Lifetime1, param3, param7);
@@ -284,13 +284,13 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
                   }
                 } else {
                   if (0 <= var16Lifetime1 &&
-                    hk.field_i > var16Lifetime1) {
+                    RasterProjectionTables.field_i > var16Lifetime1) {
                     ArchiveSource.a(0, var16Lifetime1 + var15Lifetime1, var17Lifetime1, param3, param7);
                   }
                 }
               }
               param0++;
-              if (param0 >= hk.field_a) {
+              if (param0 >= RasterProjectionTables.field_a) {
                 return;
               }
               var10 = var10 + var12;
@@ -326,7 +326,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
 
     static {
         field_ab = new int[8192];
-        field_L = new wb(2);
+        field_L = new LoginCredentialType(2);
         field_X = "COMBO<br>BONUS";
         field_bb = "Loading fonts";
         field_W = new String[]{"Loading text", "Lade Text", "Chargement du texte", "Carregando textos", "Tekst laden", "Cargando texto"};

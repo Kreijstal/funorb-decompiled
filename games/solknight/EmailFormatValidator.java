@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class EmailFormatValidator extends TextFieldValidator {
-    static wb field_k;
+    static LoginCredentialType field_k;
     static Sprite field_n;
     static String field_l;
     static String field_m;
@@ -12,11 +12,11 @@ final class EmailFormatValidator extends TextFieldValidator {
     static java.awt.Canvas field_q;
 
     final static void d(byte param0) {
-        if (null != ah.field_e) {
-          ah.field_e.closeDialog(true);
+        if (null != AccountAndGameInputState.field_e) {
+          AccountAndGameInputState.field_e.closeDialog(true);
         }
-        sj.field_d = new DisplayNameSelectionPanel();
-        ContentTransitionDialog.field_cb.replaceContent(-3399, sj.field_d);
+        TextLabelFramePainter.field_d = new DisplayNameSelectionPanel();
+        ContentTransitionDialog.field_cb.replaceContent(-3399, TextLabelFramePainter.field_d);
         if (param0 < 117) {
           field_o = 48;
         }
@@ -31,15 +31,15 @@ final class EmailFormatValidator extends TextFieldValidator {
         field_p = null;
         field_n = null;
         if (param0 < 57) {
-          field_k = (wb) null;
+          field_k = (LoginCredentialType) null;
         }
     }
 
-    final qf getValidationStatus(String param0, byte param1) {
+    final AccountFeedbackAndFrameHistory getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
-        qf stackIn_8_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -53,7 +53,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (var3_int != 0) {
             return IndexedSpriteState.field_g;
           }
-          stackIn_8_0 = rg.field_f;
+          stackIn_8_0 = NameValidationAndGameOverResources.field_f;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -134,8 +134,8 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(dj param0, int param1, byte param2) {
-        BitPacketBuffer var3 = id.field_c;
+    final static void a(FullscreenCanvasState param0, int param1, byte param2) {
+        BitPacketBuffer var3 = OutgoingPacketAndAccountPromptState.field_c;
         if (param2 != 46) {
           return;
         }
@@ -162,11 +162,11 @@ final class EmailFormatValidator extends TextFieldValidator {
             var4 = (PlatformTaskDispatcher) null;
             EmailFormatValidator.enumerateDisplayModes((byte) -32, (PlatformTaskDispatcher) null);
           }
-          if (this.getValidationStatus(param0, (byte) -112) != rg.field_f) {
+          if (this.getValidationStatus(param0, (byte) -112) != NameValidationAndGameOverResources.field_f) {
             stackIn_6_0 = (String) (field_l);
             return stackIn_6_0;
           }
-          stackIn_4_0 = fg.field_e;
+          stackIn_4_0 = LoginRetryAndKeyboardState.field_e;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -183,7 +183,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     static {
-        field_k = new wb(3);
+        field_k = new LoginCredentialType(3);
         field_l = "Email is valid";
         field_m = "CURRENT<br>SCORE";
         field_p = "Members' Benefits";

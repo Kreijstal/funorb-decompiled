@@ -23,22 +23,22 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         String var2 = (String) null;
-        LabeledWidgetContainer.a((byte) 115, (java.applet.Applet) null, (String) null, false);
+        LabeledWidgetContainer.openExternalUrl((byte) 115, (java.applet.Applet) null, (String) null, false);
         field_K = null;
         field_O = null;
         field_H = null;
     }
 
     final static int a(byte param0) {
-        d.field_b.pollArchiveSources(24561);
+        PlayfieldHudAndArchiveSupport.field_b.pollArchiveSources(24561);
         int var1 = 17 / ((40 - param0) / 47);
-        if (!il.field_c.pollNetwork((byte) 0)) {
-          return pg.a((byte) 83);
+        if (!UsernameLoginCredentials.field_c.pollNetwork((byte) 0)) {
+          return FrameHistoryAndPlayfieldResources.a((byte) 83);
         }
         return 0;
     }
 
-    final static void a(byte param0, java.applet.Applet param1, String param2, boolean param3) {
+    final static void openExternalUrl(byte param0, java.applet.Applet param1, String param2, boolean param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;
@@ -50,7 +50,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_t.startsWith("win") &&
-              sj.openHttpUrlOnWindows(97, param2)) {
+              TextLabelFramePainter.openHttpUrlOnWindows(97, param2)) {
               return;
             }
             try {
@@ -63,7 +63,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              hi.a((Throwable) null, "MGR1: " + param2, 1);
+              ThreePieceFrameSprites.reportClientError((Throwable) null, "MGR1: " + param2, 1);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -111,54 +111,54 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         var5 = SolKnight.field_L ? 1 : 0;
         try {
           NameSuggestionsPanel.field_L = NameSuggestionsPanel.field_L + 65536;
-          while (PcmOutputWorker.multiplyFixed16(NameSuggestionsPanel.field_L, uc.field_b, 1513551664) >= 65536) {
+          while (PcmOutputWorker.multiplyFixed16(NameSuggestionsPanel.field_L, RegistrationTextAndFrameState.field_b, 1513551664) >= 65536) {
             ArchiveSource.field_a = ArchiveSource.field_a + 1;
-            NameSuggestionsPanel.field_L = NameSuggestionsPanel.field_L - uc.field_b;
+            NameSuggestionsPanel.field_L = NameSuggestionsPanel.field_L - RegistrationTextAndFrameState.field_b;
           }
           var2_int = -1;
           if (!param1) {
             LabeledWidgetContainer.b(-18, 56, 85);
           }
-          if (null == jb.field_d) {
+          if (null == EmailLoginCredentials.field_d) {
             if (IntrusiveNodeHashTable.field_e != null) {
               var2_int = IntrusiveNodeHashTable.field_e.length;
             }
           } else {
-            var2_int = jb.field_d.length;
+            var2_int = EmailLoginCredentials.field_d.length;
           }
           if (var2_int != -1) {
             boolean decompiledFrameRemainder0 = true;
-            if (ti.field_e < uc.field_c) {
-              ti.field_e = ti.field_e + 1;
-              if (ti.field_e > uc.field_e && (null == jb.field_d ||
-                null == jb.field_d[we.field_h])) {
-                ti.field_e = ti.field_e - 1;
+            if (HighscoreMenuResources.field_e < RegistrationTextAndFrameState.field_c) {
+              HighscoreMenuResources.field_e = HighscoreMenuResources.field_e + 1;
+              if (HighscoreMenuResources.field_e > RegistrationTextAndFrameState.field_e && (null == EmailLoginCredentials.field_d ||
+                null == EmailLoginCredentials.field_d[AccountMenuPainter.field_h])) {
+                HighscoreMenuResources.field_e = HighscoreMenuResources.field_e - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (uc.field_c <= ti.field_e &&
-                  null == jb.field_d[(we.field_h + 1) % var2_int]) {
-                  ti.field_e = ti.field_e - 1;
+                if (RegistrationTextAndFrameState.field_c <= HighscoreMenuResources.field_e &&
+                  null == EmailLoginCredentials.field_d[(AccountMenuPainter.field_h + 1) % var2_int]) {
+                  HighscoreMenuResources.field_e = HighscoreMenuResources.field_e - 1;
                 }
               }
             }
-            if (uc.field_c <= ti.field_e) {
-              vb.field_g = we.field_h;
-              if (!fh.field_g) {
-                we.field_h = we.field_h - 1;
-                if (we.field_h < 0) {
-                  we.field_h = we.field_h + var2_int;
+            if (RegistrationTextAndFrameState.field_c <= HighscoreMenuResources.field_e) {
+              AlternateUsernameLoginCredentials.field_g = AccountMenuPainter.field_h;
+              if (!GameAssetsAndFrameTimerState.field_g) {
+                AccountMenuPainter.field_h = AccountMenuPainter.field_h - 1;
+                if (AccountMenuPainter.field_h < 0) {
+                  AccountMenuPainter.field_h = AccountMenuPainter.field_h + var2_int;
                 }
               } else {
-                we.field_h = we.field_h + 1;
-                if (var2_int <= we.field_h) {
-                  we.field_h = we.field_h - var2_int;
+                AccountMenuPainter.field_h = AccountMenuPainter.field_h + 1;
+                if (var2_int <= AccountMenuPainter.field_h) {
+                  AccountMenuPainter.field_h = AccountMenuPainter.field_h - var2_int;
                 }
               }
-              ti.field_e = ti.field_e - uc.field_c;
+              HighscoreMenuResources.field_e = HighscoreMenuResources.field_e - RegistrationTextAndFrameState.field_c;
             }
-            if (uc.field_e < ti.field_e) {
-              fh.field_g = true;
+            if (RegistrationTextAndFrameState.field_e < HighscoreMenuResources.field_e) {
+              GameAssetsAndFrameTimerState.field_g = true;
             }
           }
           if (RichTextWidget.field_S != null) {
@@ -170,27 +170,27 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               if (SpriteState.field_o > 269 - RichTextWidget.field_S.field_p &&
                 SpriteState.field_o < 269) {
                 var4 = 1;
-                ti.field_e = uc.field_c;
-                fh.field_g = false;
+                HighscoreMenuResources.field_e = RegistrationTextAndFrameState.field_c;
+                GameAssetsAndFrameTimerState.field_g = false;
               }
               if (SpriteState.field_o > 586 &&
                 RichTextWidget.field_S.field_p + 586 > SpriteState.field_o) {
                 var4 = 1;
-                ti.field_e = uc.field_c;
-                fh.field_g = true;
+                HighscoreMenuResources.field_e = RegistrationTextAndFrameState.field_c;
+                GameAssetsAndFrameTimerState.field_g = true;
               }
             }
             if (var4 == 0 &&
-              uc.field_e < ti.field_e &&
+              RegistrationTextAndFrameState.field_e < HighscoreMenuResources.field_e &&
               var3 < BufferedSocket.field_m &&
               BufferedSocket.field_m < var3 + RichTextWidget.field_S.field_t) {
               if (PacketBuffer.field_j > 269 - RichTextWidget.field_S.field_p &&
                 PacketBuffer.field_j < 269) {
-                ti.field_e = uc.field_e;
+                HighscoreMenuResources.field_e = RegistrationTextAndFrameState.field_e;
               }
               if (586 < PacketBuffer.field_j &&
                 RichTextWidget.field_S.field_p + 586 > PacketBuffer.field_j) {
-                ti.field_e = uc.field_e;
+                HighscoreMenuResources.field_e = RegistrationTextAndFrameState.field_e;
               }
             }
           }
@@ -209,7 +209,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
           }
           while (true) {
-            if (!DelegatingCanvas.a((byte) -56)) {
+            if (!DelegatingCanvas.pollKeyboardEvent((byte) -56)) {
               stackIn_81_0 = 0;
               return stackIn_81_0;
             }

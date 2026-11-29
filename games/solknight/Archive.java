@@ -5,13 +5,13 @@ final class Archive {
     private int field_e;
     private ArchiveIndex field_g;
     private Object[] field_c;
-    static ff field_i;
+    static FullscreenAndScoreMenuState field_i;
     private boolean field_h;
     static AccountRequestState field_d;
     static int field_f;
     private ArchiveSource field_j;
     private Object[][] field_b;
-    static fa[] field_a;
+    static LogoSpriteAndProjectionState[] field_a;
 
     final synchronized boolean tryLoadAllGroups(boolean param0) {
         int var3 = 0;
@@ -90,7 +90,7 @@ final class Archive {
           }
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var4_int = this.field_g.field_j[param2].findIndex(0, bk.a(param1 ^ param1, var5));
+          var4_int = this.field_g.field_j[param2].findIndex(0, DialogTextMetricsAndLoginReply.hashCp1252Text(param1 ^ param1, var5));
           if (this.validateFileId(param2, false, var4_int)) {
             return var4_int;
           }
@@ -127,7 +127,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_e.findIndex(0, bk.a(param0 ^ param0, var4));
+          var3_int = this.field_g.field_e.findIndex(0, DialogTextMetricsAndLoginReply.hashCp1252Text(param0 ^ param0, var4));
           stackIn_4_0 = this.getGroupLoadPercent((byte) 100, var3_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -184,12 +184,12 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_g.field_e.findIndex(0, bk.a(0, var6));
+          var4_int = this.field_g.field_e.findIndex(0, DialogTextMetricsAndLoginReply.hashCp1252Text(0, var6));
           if (!this.validateGroupId((byte) 98, var4_int)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_g.field_j[var4_int].findIndex(0, bk.a(0, var7));
+          var5 = this.field_g.field_j[var4_int].findIndex(0, DialogTextMetricsAndLoginReply.hashCp1252Text(0, var7));
           stackIn_11_0 = this.tryLoadFile(100, var4_int, var5);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -216,9 +216,9 @@ final class Archive {
         if (!MusicPatchPcmStream.field_l) {
           throw new IllegalStateException();
         }
-        kk.field_c = param0;
+        AppletSessionAndPoolState.field_c = param0;
         ConfirmedEmailAvailabilityValidator.a(false, -111);
-        fj.field_i = 0;
+        LevelIntroAndArchiveRecord.field_i = 0;
     }
 
     final synchronized int getGroupLoadPercent(byte param0, int param1) {
@@ -274,7 +274,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_e.findIndex(0, bk.a(0, var4));
+          var3_int = this.field_g.field_e.findIndex(0, DialogTextMetricsAndLoginReply.hashCp1252Text(0, var4));
           if (param0 < 69) {
             stackIn_6_0 = ((int[]) (((Object[]) (this.field_c[5]))[1]))[1];
             return stackIn_6_0;
@@ -377,7 +377,7 @@ final class Archive {
             throw new RuntimeException("");
           }
           if (null != this.field_b[param1][param3]) {
-            var7 = tk.extractBytes((byte) -59, false, this.field_b[param1][param3]);
+            var7 = StrongCacheEntry.extractBytes((byte) -59, false, this.field_b[param1][param3]);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");
@@ -438,7 +438,7 @@ final class Archive {
         if (this.field_h) {
           this.field_c[param0] = this.field_j.takeGroupData(param0, 0);
         } else {
-          this.field_c[param0] = w.storeBytes(this.field_j.takeGroupData(param0, 0), (byte) 7, false);
+          this.field_c[param0] = AchievementQueueAndMenuFrameResources.storeBytes(this.field_j.takeGroupData(param0, 0), (byte) 7, false);
         }
     }
 
@@ -468,13 +468,13 @@ final class Archive {
           }
           param2 = param2.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_e.findIndex(0, bk.a(0, var6));
+          var4_int = this.field_g.field_e.findIndex(0, DialogTextMetricsAndLoginReply.hashCp1252Text(0, var6));
           if (!this.validateGroupId((byte) 106, var4_int)) {
             stackIn_7_0 = null;
             return (byte[]) (stackIn_7_0);
           }
           var7 = (CharSequence) ((Object) param2);
-          var5 = this.field_g.field_j[var4_int].findIndex(0, bk.a(0, var7));
+          var5 = this.field_g.field_j[var4_int].findIndex(0, DialogTextMetricsAndLoginReply.hashCp1252Text(0, var7));
           stackIn_9_0 = this.getFile(var4_int, 12257, var5);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -610,7 +610,7 @@ final class Archive {
           var3_int = -60 / ((param0 + 39) / 59);
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4 = this.field_g.field_e.findIndex(0, bk.a(0, var5));
+          var4 = this.field_g.field_e.findIndex(0, DialogTextMetricsAndLoginReply.hashCp1252Text(0, var5));
           if (var4 >= 0) {
             return true;
           }
@@ -731,7 +731,7 @@ final class Archive {
                 param1[3] != 0);
             }
             if (decompiledFrameRemainder0) {
-              var35 = tk.extractBytes((byte) -76, true, this.field_c[param2]);
+              var35 = StrongCacheEntry.extractBytes((byte) -76, true, this.field_c[param2]);
               var25 = var35;
               var9 = var25;
               var26 = new PacketBuffer(var35);
@@ -740,10 +740,10 @@ final class Archive {
             }
           }
           if (decompiledFrameRemainder1) {
-            var9 = tk.extractBytes((byte) -110, false, this.field_c[param2]);
+            var9 = StrongCacheEntry.extractBytes((byte) -110, false, this.field_c[param2]);
           }
           try {
-            var36 = jh.decompressArchiveContainer(var9, 6);
+            var36 = SecondaryNodeHashTable.decompressArchiveContainer(var9, 6);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -856,7 +856,7 @@ final class Archive {
                   var18 = var34[var17];
                 }
                 if (this.field_e == 0) {
-                  var7[var18] = w.storeBytes(var39[var17], (byte) 7, false);
+                  var7[var18] = AchievementQueueAndMenuFrameResources.storeBytes(var39[var17], (byte) 7, false);
                 } else {
                   var7[var18] = var39[var17];
                 }
@@ -869,7 +869,7 @@ final class Archive {
               var11 = var34[0];
             }
             if (this.field_e == 0) {
-              var7[var11] = w.storeBytes(var36, (byte) 7, false);
+              var7[var11] = AchievementQueueAndMenuFrameResources.storeBytes(var36, (byte) 7, false);
               return true;
             }
             var7[var11] = var43;
@@ -899,7 +899,7 @@ final class Archive {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            stackIn_4_0 = vd.decodeCp1252String(param1, 0, param1.length, 160);
+            stackIn_4_0 = MenuScreensAndTextLoading.decodeCp1252String(param1, 0, param1.length, 160);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;
@@ -933,7 +933,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_e.findIndex(param0 ^ param0, bk.a(0, var4));
+          var3_int = this.field_g.field_e.findIndex(param0 ^ param0, DialogTextMetricsAndLoginReply.hashCp1252Text(0, var4));
           stackIn_4_0 = this.tryLoadGroup(var3_int, -1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -967,11 +967,11 @@ final class Archive {
 
     static {
         int var0 = 0;
-        field_i = new ff(6, 0, 4, 2);
+        field_i = new FullscreenAndScoreMenuState(6, 0, 4, 2);
         field_d = new AccountRequestState();
-        field_a = new fa[255];
+        field_a = new LogoSpriteAndProjectionState[255];
         for (var0 = 0; field_a.length > var0; var0++) {
-          field_a[var0] = new fa();
+          field_a[var0] = new LogoSpriteAndProjectionState();
         }
     }
 }

@@ -82,7 +82,7 @@ final class IntrusiveNodeHashTable {
     }
 
     final static void a(byte param0) {
-        h.a(4, true);
+        PlayfieldAndMenuResources.a(4, true);
         if (param0 == -13) {
           return;
         }
@@ -135,14 +135,14 @@ final class IntrusiveNodeHashTable {
 
     final static boolean b(byte param0) {
         if (AlphaWidgetContainer.field_O == -1) {
-          if (!bf.c(79, 1)) {
+          if (!SpriteBackedWidgetStyle.fillIncomingPacketBuffer(79, 1)) {
             return false;
           }
           AlphaWidgetContainer.field_O = AlphaWidgetContainer.field_N.readUnsignedByte(255);
           AlphaWidgetContainer.field_N.position = 0;
         }
         if (AlphaWidgetContainer.field_O == -2) {
-          if (!bf.c(36, 2)) {
+          if (!SpriteBackedWidgetStyle.fillIncomingPacketBuffer(36, 2)) {
             return false;
           }
           AlphaWidgetContainer.field_O = AlphaWidgetContainer.field_N.readUnsignedShort(-22);
@@ -150,9 +150,9 @@ final class IntrusiveNodeHashTable {
         }
         if (param0 <= 124) {
           IntrusiveNodeHashTable.clearStaticReferences(-104);
-          return bf.c(100, AlphaWidgetContainer.field_O);
+          return SpriteBackedWidgetStyle.fillIncomingPacketBuffer(100, AlphaWidgetContainer.field_O);
         }
-        return bf.c(100, AlphaWidgetContainer.field_O);
+        return SpriteBackedWidgetStyle.fillIncomingPacketBuffer(100, AlphaWidgetContainer.field_O);
     }
 
     IntrusiveNodeHashTable(int param0) {

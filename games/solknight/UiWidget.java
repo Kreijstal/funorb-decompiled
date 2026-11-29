@@ -5,7 +5,7 @@ import java.util.*;
 
 class UiWidget extends IntrusiveNode {
     int field_t;
-    static kb field_o;
+    static ClientProtocolPhaseAndLevelState field_o;
     String field_z;
     WidgetEventListener field_n;
     int field_j;
@@ -227,7 +227,7 @@ class UiWidget extends IntrusiveNode {
           if (param0 <= 85) {
             UiWidget.a(-41, (CharSequence) null);
           }
-          stackIn_3_0 = wh.a(false, param1, (byte) -123);
+          stackIn_3_0 = DialogPhaseAndAppletAudioState.hasValidDisplayNameCharacters(false, param1, (byte) -123);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -322,18 +322,18 @@ class UiWidget extends IntrusiveNode {
           var5 = this.isFocused(true) ? 1 : 0;
           if (!param2) {
             if (var5 == 0) {
-              ArchiveSourceManager.field_j = wb.field_c;
+              ArchiveSourceManager.field_j = LoginCredentialType.field_c;
               RasterBuffer.a(125, this.getTooltipText((byte) 78));
               return param2;
             }
             if (0 == MusicPatchNode.field_F) {
-              ArchiveSourceManager.field_j = wb.field_c;
+              ArchiveSourceManager.field_j = LoginCredentialType.field_c;
               RasterBuffer.a(125, this.getTooltipText((byte) 78));
               return param2;
             }
             this.blur(0);
             if (var7 == 0) {
-              ArchiveSourceManager.field_j = wb.field_c;
+              ArchiveSourceManager.field_j = LoginCredentialType.field_c;
               RasterBuffer.a(125, this.getTooltipText((byte) 78));
               return param2;
             }
@@ -351,13 +351,13 @@ class UiWidget extends IntrusiveNode {
                 this.blur(0);
               }
             }
-            if (wb.field_c != 0) {
-              ArchiveSourceManager.field_j = wb.field_c;
+            if (LoginCredentialType.field_c != 0) {
+              ArchiveSourceManager.field_j = LoginCredentialType.field_c;
               RasterBuffer.a(125, this.getTooltipText((byte) 78));
               return param2;
             }
             if (ArchiveSourceManager.field_j == 0) {
-              ArchiveSourceManager.field_j = wb.field_c;
+              ArchiveSourceManager.field_j = LoginCredentialType.field_c;
               RasterBuffer.a(125, this.getTooltipText((byte) 78));
               return param2;
             }
@@ -369,7 +369,7 @@ class UiWidget extends IntrusiveNode {
               }
               TextLayout.field_a = null;
             }
-            ArchiveSourceManager.field_j = wb.field_c;
+            ArchiveSourceManager.field_j = LoginCredentialType.field_c;
             RasterBuffer.a(125, this.getTooltipText((byte) 78));
             return param2;
           }
@@ -384,13 +384,13 @@ class UiWidget extends IntrusiveNode {
               if (var5 != 0) {
                 this.blur(0);
               }
-              if (wb.field_c != 0) {
-                ArchiveSourceManager.field_j = wb.field_c;
+              if (LoginCredentialType.field_c != 0) {
+                ArchiveSourceManager.field_j = LoginCredentialType.field_c;
                 RasterBuffer.a(125, this.getTooltipText((byte) 78));
                 return param2;
               }
               if (ArchiveSourceManager.field_j == 0) {
-                ArchiveSourceManager.field_j = wb.field_c;
+                ArchiveSourceManager.field_j = LoginCredentialType.field_c;
                 RasterBuffer.a(125, this.getTooltipText((byte) 78));
                 return param2;
               }
@@ -404,18 +404,18 @@ class UiWidget extends IntrusiveNode {
                   TextLayout.field_a = null;
                 }
               }
-              ArchiveSourceManager.field_j = wb.field_c;
+              ArchiveSourceManager.field_j = LoginCredentialType.field_c;
               RasterBuffer.a(125, this.getTooltipText((byte) 78));
               return param2;
             }
           }
-          if (wb.field_c != 0) {
-            ArchiveSourceManager.field_j = wb.field_c;
+          if (LoginCredentialType.field_c != 0) {
+            ArchiveSourceManager.field_j = LoginCredentialType.field_c;
             RasterBuffer.a(125, this.getTooltipText((byte) 78));
             return param2;
           }
           if (ArchiveSourceManager.field_j == 0) {
-            ArchiveSourceManager.field_j = wb.field_c;
+            ArchiveSourceManager.field_j = LoginCredentialType.field_c;
             RasterBuffer.a(125, this.getTooltipText((byte) 78));
             return param2;
           }
@@ -427,7 +427,7 @@ class UiWidget extends IntrusiveNode {
             }
             TextLayout.field_a = null;
           }
-          ArchiveSourceManager.field_j = wb.field_c;
+          ArchiveSourceManager.field_j = LoginCredentialType.field_c;
           RasterBuffer.a(125, this.getTooltipText((byte) 78));
           return param2;
         }
@@ -436,18 +436,18 @@ class UiWidget extends IntrusiveNode {
         var5Lifetime1 = this.isFocused(true) ? 1 : 0;
         if (!param2) {
           if (var5Lifetime1 == 0) {
-            ArchiveSourceManager.field_j = wb.field_c;
+            ArchiveSourceManager.field_j = LoginCredentialType.field_c;
             RasterBuffer.a(125, this.getTooltipText((byte) 78));
             return param2;
           }
           if (0 == MusicPatchNode.field_F) {
-            ArchiveSourceManager.field_j = wb.field_c;
+            ArchiveSourceManager.field_j = LoginCredentialType.field_c;
             RasterBuffer.a(125, this.getTooltipText((byte) 78));
             return param2;
           }
           this.blur(0);
           if (var7 == 0) {
-            ArchiveSourceManager.field_j = wb.field_c;
+            ArchiveSourceManager.field_j = LoginCredentialType.field_c;
             RasterBuffer.a(125, this.getTooltipText((byte) 78));
             return param2;
           }
@@ -463,44 +463,44 @@ class UiWidget extends IntrusiveNode {
               }
               if (var5Lifetime1 != 0) {
                 this.blur(0);
-                if (wb.field_c != 0) {
-                  ArchiveSourceManager.field_j = wb.field_c;
+                if (LoginCredentialType.field_c != 0) {
+                  ArchiveSourceManager.field_j = LoginCredentialType.field_c;
                   RasterBuffer.a(125, this.getTooltipText((byte) 78));
                   return param2;
                 }
                 if (ArchiveSourceManager.field_j == 0) {
-                  ArchiveSourceManager.field_j = wb.field_c;
+                  ArchiveSourceManager.field_j = LoginCredentialType.field_c;
                   RasterBuffer.a(125, this.getTooltipText((byte) 78));
                   return param2;
                 }
                 this.pointerReleased(BufferedSocket.field_m, 0, this, param1, PacketBuffer.field_j, param3);
                 var11 = TextLayout.field_a;
                 if (var11 == null) {
-                  ArchiveSourceManager.field_j = wb.field_c;
+                  ArchiveSourceManager.field_j = LoginCredentialType.field_c;
                   RasterBuffer.a(125, this.getTooltipText((byte) 78));
                   return param2;
                 }
                 if (!(var11.field_n instanceof WidgetDropListener)) {
                   TextLayout.field_a = null;
-                  ArchiveSourceManager.field_j = wb.field_c;
+                  ArchiveSourceManager.field_j = LoginCredentialType.field_c;
                   RasterBuffer.a(125, this.getTooltipText((byte) 78));
                   return param2;
                 }
                 ((WidgetDropListener) (var11.field_n)).widgetDropped((DropTargetWidgetContainer) null, -7935, var11);
                 TextLayout.field_a = null;
-                ArchiveSourceManager.field_j = wb.field_c;
+                ArchiveSourceManager.field_j = LoginCredentialType.field_c;
                 RasterBuffer.a(125, this.getTooltipText((byte) 78));
                 return param2;
               }
             }
           }
-          if (wb.field_c != 0) {
-            ArchiveSourceManager.field_j = wb.field_c;
+          if (LoginCredentialType.field_c != 0) {
+            ArchiveSourceManager.field_j = LoginCredentialType.field_c;
             RasterBuffer.a(125, this.getTooltipText((byte) 78));
             return param2;
           }
           if (ArchiveSourceManager.field_j == 0) {
-            ArchiveSourceManager.field_j = wb.field_c;
+            ArchiveSourceManager.field_j = LoginCredentialType.field_c;
             RasterBuffer.a(125, this.getTooltipText((byte) 78));
             return param2;
           }
@@ -512,7 +512,7 @@ class UiWidget extends IntrusiveNode {
             }
             TextLayout.field_a = null;
           }
-          ArchiveSourceManager.field_j = wb.field_c;
+          ArchiveSourceManager.field_j = LoginCredentialType.field_c;
           RasterBuffer.a(125, this.getTooltipText((byte) 78));
           return param2;
         }
@@ -528,13 +528,13 @@ class UiWidget extends IntrusiveNode {
               this.blur(0);
             }
           }
-          if (wb.field_c != 0) {
-            ArchiveSourceManager.field_j = wb.field_c;
+          if (LoginCredentialType.field_c != 0) {
+            ArchiveSourceManager.field_j = LoginCredentialType.field_c;
             RasterBuffer.a(125, this.getTooltipText((byte) 78));
             return param2;
           }
           if (ArchiveSourceManager.field_j == 0) {
-            ArchiveSourceManager.field_j = wb.field_c;
+            ArchiveSourceManager.field_j = LoginCredentialType.field_c;
             RasterBuffer.a(125, this.getTooltipText((byte) 78));
             return param2;
           }
@@ -547,7 +547,7 @@ class UiWidget extends IntrusiveNode {
             }
             TextLayout.field_a = null;
           }
-          ArchiveSourceManager.field_j = wb.field_c;
+          ArchiveSourceManager.field_j = LoginCredentialType.field_c;
           RasterBuffer.a(125, this.getTooltipText((byte) 78));
           return param2;
         }
@@ -557,13 +557,13 @@ class UiWidget extends IntrusiveNode {
           if (var7 == 0) {
           }
         }
-        if (wb.field_c != 0) {
-          ArchiveSourceManager.field_j = wb.field_c;
+        if (LoginCredentialType.field_c != 0) {
+          ArchiveSourceManager.field_j = LoginCredentialType.field_c;
           RasterBuffer.a(125, this.getTooltipText((byte) 78));
           return param2;
         }
         if (ArchiveSourceManager.field_j == 0) {
-          ArchiveSourceManager.field_j = wb.field_c;
+          ArchiveSourceManager.field_j = LoginCredentialType.field_c;
           RasterBuffer.a(125, this.getTooltipText((byte) 78));
           return param2;
         }
@@ -575,7 +575,7 @@ class UiWidget extends IntrusiveNode {
           }
           TextLayout.field_a = null;
         }
-        ArchiveSourceManager.field_j = wb.field_c;
+        ArchiveSourceManager.field_j = LoginCredentialType.field_c;
         RasterBuffer.a(125, this.getTooltipText((byte) 78));
         return param2;
     }
@@ -677,7 +677,7 @@ class UiWidget extends IntrusiveNode {
         }
         var5 = ArchiveNetworkClient.a(true);
         if (var5 != null) {
-          IndexedSpriteState.field_f.a(20, kd.field_c, bf.field_a, var5);
+          IndexedSpriteState.field_f.a(20, MenuSelectionAndLevelParameters.field_c, SpriteBackedWidgetStyle.field_a, var5);
         }
     }
 
@@ -938,7 +938,7 @@ class UiWidget extends IntrusiveNode {
 
     static {
         field_s = "Next Level";
-        field_o = new kb();
+        field_o = new ClientProtocolPhaseAndLevelState();
         field_p = "Creating your account";
         field_y = "Email: ";
     }

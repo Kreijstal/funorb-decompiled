@@ -150,21 +150,21 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     }
 
     final void closeDialog(boolean param0) {
-        aa var3;
+        LoginCredentials var3;
         if (!this.field_J) {
           return;
         }
         this.field_J = false;
         if (this.field_ob) {
-          fj.a((byte) 85);
+          LevelIntroAndArchiveRecord.a((byte) 85);
         } else {
           if (this.field_rb) {
             MenuScreen.b(-102);
           }
         }
         if (!param0) {
-          var3 = (aa) null;
-          ProgressMessageDialog.a(47, true, 62, (aa) null, true);
+          var3 = (LoginCredentials) null;
+          ProgressMessageDialog.a(47, true, 62, (LoginCredentials) null, true);
         }
     }
 
@@ -192,9 +192,9 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException var6 = null;
         try {
           if (!this.field_lb) {
-            RichTextWidget.a(ia.g(97), 108, "tochangedisplayname.ws");
+            RichTextWidget.a(ContactListEntry.getActiveApplet(97), 108, "tochangedisplayname.ws");
           } else {
-            h.a(3, true);
+            PlayfieldAndMenuResources.a(3, true);
             this.closeDialog(true);
           }
           if (!param4) {
@@ -237,7 +237,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int var9Lifetime1;
         var10 = SolKnight.field_L ? 1 : 0;
         try {
-          var7_int = ah.a(param1, (byte) -122);
+          var7_int = AccountAndGameInputState.a(param1, (byte) -122);
           if (null == DirectByteStorage.field_e) {
             DirectByteStorage.field_e = new java.security.SecureRandom();
           }
@@ -247,14 +247,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           for (var9 = 0; 4 > var9; var9++) {
             var8[var9] = DirectByteStorage.field_e.nextInt();
           }
-          if (lc.field_k == null ||
-            !(var7_int <= lc.field_k.payload.length)) {
-            lc.field_k = new PacketBuffer(var7_int);
+          if (ClientRequestAndFrameState.field_k == null ||
+            !(var7_int <= ClientRequestAndFrameState.field_k.payload.length)) {
+            ClientRequestAndFrameState.field_k = new PacketBuffer(var7_int);
           }
-          lc.field_k.position = 0;
-          lc.field_k.writeBytes(param2, param1, param0, param4);
-          lc.field_k.padZerosTo((byte) -65, var7_int);
-          lc.field_k.encryptXtea((byte) 97, var13);
+          ClientRequestAndFrameState.field_k.position = 0;
+          ClientRequestAndFrameState.field_k.writeBytes(param2, param1, param0, param4);
+          ClientRequestAndFrameState.field_k.padZerosTo((byte) -65, var7_int);
+          ClientRequestAndFrameState.field_k.encryptXtea((byte) 97, var13);
           if (null == MidiNoteMask.field_h ||
             !(MidiNoteMask.field_h.payload.length >= 100)) {
             MidiNoteMask.field_h = new PacketBuffer(100);
@@ -270,7 +270,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           MidiNoteMask.field_h.writeShort(true, param1);
           MidiNoteMask.field_h.applyRsa(param5, 59769888, param3);
           param6.writeBytes(8, MidiNoteMask.field_h.position, MidiNoteMask.field_h.payload, 0);
-          param6.writeBytes(param2 ^ 0, lc.field_k.position, lc.field_k.payload, 0);
+          param6.writeBytes(param2 ^ 0, ClientRequestAndFrameState.field_k.position, ClientRequestAndFrameState.field_k.payload, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -343,21 +343,21 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           WhirlpoolHasher.field_a = SecondaryNodeDeque.a(param3, -18362, "frame_top", "commonui");
           ProxySocketConnector.field_l = SecondaryNodeDeque.a(param3, -18362, "frame_bottom", "commonui");
-          fa.field_b = Asteroid.a("jagex_logo_grey", "commonui", param3, (byte) -125);
+          LogoSpriteAndProjectionState.field_b = Asteroid.loadRgbSpriteByName("jagex_logo_grey", "commonui", param3, (byte) -125);
           RichTextLayout.field_i = SecondaryNodeDeque.a(param3, -18362, "button", "commonui");
-          PacketBuffer.field_k = nh.a(param3, "validation", 0, "commonui");
+          PacketBuffer.field_k = MenuInputAndSpriteSupport.loadRgbSpriteFramesByName(param3, "validation", 0, "commonui");
           stackIn_3_0 = (Archive) (param0);
           stackIn_3_1 = "commonui";
           stackIn_4_2 = !(param1);
-          jh.field_g = (BitmapFont) ((Object) SingleChildWidgetContainer.a(stackIn_3_0, stackIn_3_1, stackIn_4_2, "arezzo12", param3));
+          SecondaryNodeHashTable.field_g = (BitmapFont) ((Object) SingleChildWidgetContainer.loadSpriteFontByName(stackIn_3_0, stackIn_3_1, stackIn_4_2, "arezzo12", param3));
           stackIn_6_0 = (Archive) (param0);
           stackIn_6_1 = "commonui";
           stackIn_7_2 = !(param1);
-          NameSuggestionsPanel.field_G = (BitmapFont) ((Object) SingleChildWidgetContainer.a(stackIn_6_0, stackIn_6_1, stackIn_7_2, "arezzo14", param3));
-          uc.field_g = (BitmapFont) ((Object) SingleChildWidgetContainer.a(param0, "commonui", true, "arezzo14bold", param3));
+          NameSuggestionsPanel.field_G = (BitmapFont) ((Object) SingleChildWidgetContainer.loadSpriteFontByName(stackIn_6_0, stackIn_6_1, stackIn_7_2, "arezzo14", param3));
+          RegistrationTextAndFrameState.field_g = (BitmapFont) ((Object) SingleChildWidgetContainer.loadSpriteFontByName(param0, "commonui", true, "arezzo14bold", param3));
           var18 = new Sprite(param2.getFileByName(4, "button.gif", ""), (java.awt.Component) ((Object) EmailFormatValidator.field_q));
-          ClientException.a(param3, -97, "dropdown", "commonui");
-          var5 = dj.a(8108, "screen_options", param3, "commonui");
+          ClientException.loadIndexedSpriteByName(param3, -97, "dropdown", "commonui");
+          var5 = FullscreenCanvasState.loadIndexedSpriteFramesByName(8108, "screen_options", param3, "commonui");
           DiskArchiveRequest.field_s = new IndexedSprite[4];
           IsaacRandom.field_i = new IndexedSprite[4];
           SecondaryNodeDequeIterator.field_g = new IndexedSprite[4];
@@ -377,7 +377,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             var15 = var6[var9];
             var10 = var15;
             for (var11_int = 0; var15.length > var11_int; var11_int++) {
-              var15[var11_int] = bl.a(var5[var9], var20[var11_int], (byte) 100);
+              var15[var11_int] = PendingAchievementSubmission.copyIndexedSpriteWithPalette(var5[var9], var20[var11_int], (byte) 100);
             }
           }
           if (param1) {
@@ -398,7 +398,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var12 = new Sprite(-(var9Lifetime1 * 2) + var18.field_p, var9Lifetime1);
           var12.bindAsRenderTarget();
           var18.drawOpaque(-var9Lifetime1, 0);
-          MidiPcmStream.e(4096);
+          MidiPcmStream.popRasterState(4096);
           RichTextLayout.field_i = new Sprite[]{var16, var12, var11};
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -460,7 +460,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     final static void a(byte param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        ob var4 = null;
+        ComboAndFullscreenStatusState var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = SolKnight.field_L ? 1 : 0;
@@ -468,14 +468,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (param0 >= -26) {
             return;
           }
-          var4 = (ob) (he.field_d.beginBackward((byte) 51));
+          var4 = (ComboAndFullscreenStatusState) (LevelResultsAndNameSuggestionResources.field_d.beginBackward((byte) 51));
           while (var4 != null) {
             EditableTextField.a(param1, var4, 118);
-            var4 = (ob) (he.field_d.nextBackward(-84));
+            var4 = (ComboAndFullscreenStatusState) (LevelResultsAndNameSuggestionResources.field_d.nextBackward(-84));
           }
           var2 = DraggableWidgetContainer.field_J.beginBackward((byte) 51);
           while (var2 != null) {
-            wi.c(1, param1);
+            AsteroidSpritesAndRegistrationHints.c(1, param1);
             var2 = DraggableWidgetContainer.field_J.nextBackward(-104);
           }
           return;
@@ -496,7 +496,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= -61) {
-            stackIn_4_0 = la.joinTextRange(125, 0, param0.length, param0);
+            stackIn_4_0 = PendingAchievementNotice.joinTextRange(125, 0, param0.length, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;
@@ -515,7 +515,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, aa param3, boolean param4) {
+    final static void a(int param0, boolean param1, int param2, LoginCredentials param3, boolean param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -525,56 +525,56 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int var6 = 0;
         String var7 = null;
         try {
-          ed.field_a[0] = ib.field_i.nextInt();
-          ed.field_a[1] = ib.field_i.nextInt();
-          ed.field_a[2] = (int)(ModalDialogHost.field_H >> 32);
+          LoginCipherSeedState.field_a[0] = AppletInputAndLoginRandomState.field_i.nextInt();
+          LoginCipherSeedState.field_a[1] = AppletInputAndLoginRandomState.field_i.nextInt();
+          LoginCipherSeedState.field_a[2] = (int)(ModalDialogHost.field_H >> 32);
           NetworkArchiveRequest.field_z.position = 0;
-          ed.field_a[3] = (int)ModalDialogHost.field_H;
-          NetworkArchiveRequest.field_z.writeInt(ed.field_a[0], false);
-          NetworkArchiveRequest.field_z.writeInt(ed.field_a[1], false);
-          NetworkArchiveRequest.field_z.writeInt(ed.field_a[2], false);
-          NetworkArchiveRequest.field_z.writeInt(ed.field_a[3], false);
-          vh.a(NetworkArchiveRequest.field_z, 107);
+          LoginCipherSeedState.field_a[3] = (int)ModalDialogHost.field_H;
+          NetworkArchiveRequest.field_z.writeInt(LoginCipherSeedState.field_a[0], false);
+          NetworkArchiveRequest.field_z.writeInt(LoginCipherSeedState.field_a[1], false);
+          NetworkArchiveRequest.field_z.writeInt(LoginCipherSeedState.field_a[2], false);
+          NetworkArchiveRequest.field_z.writeInt(LoginCipherSeedState.field_a[3], false);
+          FullscreenTimeoutAndFrameRate.writeClientRandomSeed(NetworkArchiveRequest.field_z, 107);
           NetworkArchiveRequest.field_z.writeShort(true, param2);
-          param3.a(-12518, NetworkArchiveRequest.field_z);
-          id.field_c.position = 0;
+          param3.writeCredentials(-12518, NetworkArchiveRequest.field_z);
+          OutgoingPacketAndAccountPromptState.field_c.position = 0;
           if (param1) {
-            id.field_c.writeByte(param0 ^ -25840, 18);
+            OutgoingPacketAndAccountPromptState.field_c.writeByte(param0 ^ -25840, 18);
           } else {
-            id.field_c.writeByte(param0 ^ 25812, 16);
+            OutgoingPacketAndAccountPromptState.field_c.writeByte(param0 ^ 25812, 16);
           }
-          id.field_c.position = id.field_c.position + 2;
-          var5_int = id.field_c.position;
-          id.field_c.writeInt(al.field_n, false);
-          id.field_c.writeLong(DelegatingCanvas.field_b, (byte) 63);
+          OutgoingPacketAndAccountPromptState.field_c.position = OutgoingPacketAndAccountPromptState.field_c.position + 2;
+          var5_int = OutgoingPacketAndAccountPromptState.field_c.position;
+          OutgoingPacketAndAccountPromptState.field_c.writeInt(PooledRasterState.field_n, false);
+          OutgoingPacketAndAccountPromptState.field_c.writeLong(DelegatingCanvas.field_b, (byte) 63);
           var6 = 0;
           if (AgeValidator.field_m) {
             var6 = var6 | 1;
           }
-          if (b.field_b) {
+          if (LoginOptionsAndTextSupport.field_b) {
             var6 = var6 | 4;
           }
           if (param4) {
             var6 = var6 | 8;
           }
-          if (null != ri.field_a) {
+          if (null != MenuPainterAndFontLoadingState.field_a) {
             var6 = var6 | 16;
           }
           if (param0 != -25776) {
             field_sb = 30;
           }
-          id.field_c.writeByte(-110, var6);
-          var7 = hh.readSavedAppletSettings(false, ia.g(param0 ^ 25799));
+          OutgoingPacketAndAccountPromptState.field_c.writeByte(-110, var6);
+          var7 = AccountLinkButton.readSavedAppletSettings(false, ContactListEntry.getActiveApplet(param0 ^ 25799));
           if (var7 == null) {
             var7 = "";
           }
-          id.field_c.writeString(var7, 0);
-          if (null != ri.field_a) {
-            id.field_c.writePrefixedString(param0 ^ 1955918408, ri.field_a);
+          OutgoingPacketAndAccountPromptState.field_c.writeString(var7, 0);
+          if (null != MenuPainterAndFontLoadingState.field_a) {
+            OutgoingPacketAndAccountPromptState.field_c.writePrefixedString(param0 ^ 1955918408, MenuPainterAndFontLoadingState.field_a);
           }
-          al.a(NetworkArchiveRequest.field_z, id.field_c, (byte) 110, IntrusiveDeque.field_d, ConfirmedEmailAvailabilityValidator.field_p);
-          id.field_c.backpatchShortLength(id.field_c.position - var5_int, true);
-          qf.a(0, -1);
+          PooledRasterState.writeEncryptedCredentialPayload(NetworkArchiveRequest.field_z, OutgoingPacketAndAccountPromptState.field_c, (byte) 110, IntrusiveDeque.field_d, ConfirmedEmailAvailabilityValidator.field_p);
+          OutgoingPacketAndAccountPromptState.field_c.backpatchShortLength(OutgoingPacketAndAccountPromptState.field_c.position - var5_int, true);
+          AccountFeedbackAndFrameHistory.a(0, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -627,7 +627,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               stackIn_13_0 = var6;
               stackIn_13_1 = -1;
               if (!this.field_ob) {
-                stackIn_14_2 = u.field_e;
+                stackIn_14_2 = AccountControlsAndOrbCoinResources.field_e;
               } else {
                 stackIn_14_2 = IntrusiveNode.field_c;
               }
@@ -640,7 +640,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             } else {
               if (param1 != 6) {
                 if (param1 == 9) {
-                  var6.addListenerButton(0, gh.field_r, (WidgetEventListener) (this));
+                  var6.addListenerButton(0, ButtonFrameRenderer.field_r, (WidgetEventListener) (this));
                 }
               } else {
                 var6.addActionButton(9, SecondaryNodeDeque.field_d, 1);

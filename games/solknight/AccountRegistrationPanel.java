@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountRegistrationPanel extends WidgetContainer implements TextHotspotListener, WidgetActivationListener, NameSuggestionListener {
-    private tg field_L;
+    private ActionLinkButton field_L;
     private RichTextWidget field_J;
     static String field_E;
     private ValidatedTextField field_K;
@@ -135,7 +135,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     }
 
     final static void h(int param0) {
-        h.a(17, true);
+        PlayfieldAndMenuResources.a(17, true);
         if (param0 != 15) {
           field_N = (String[]) null;
         }
@@ -152,14 +152,14 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         try {
           if (param1 != 0) {
             if (1 == param1) {
-              ud.a(11692, "privacy.ws");
+              FinalScoreAndPlayfieldState.a(11692, "privacy.ws");
             } else {
               if (param1 == 2) {
-                ud.a(11692, "conduct.ws");
+                FinalScoreAndPlayfieldState.a(11692, "conduct.ws");
               }
             }
           } else {
-            ud.a(11692, "terms.ws");
+            FinalScoreAndPlayfieldState.a(11692, "terms.ws");
           }
           if (param2 == 50) {
             return;
@@ -189,16 +189,16 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_K = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_S = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_L = new tg("", (WidgetEventListener) null, var1 != 0);
+        this.field_L = new ActionLinkButton("", (WidgetEventListener) null, var1 != 0);
         this.field_R = new InteractiveWidget(IntHashTable.field_b, (WidgetEventListener) null);
         this.field_D = new InteractiveWidget(MidiPcmStream.field_F, (WidgetEventListener) null);
-        this.field_P.field_z = ql.field_u;
+        this.field_P.field_z = StatefulWidgetTheme.field_u;
         this.field_I.field_z = GameKeyHandler.field_d;
         this.field_M.field_z = InteractiveWidget.field_G;
         this.field_O.field_z = RichTextWidget.field_K;
-        this.field_K.field_z = wi.field_k;
+        this.field_K.field_z = AsteroidSpritesAndRegistrationHints.field_k;
         this.field_S.field_z = ImageProducerRasterBuffer.field_i;
-        this.field_L.field_z = wi.field_h;
+        this.field_L.field_z = AsteroidSpritesAndRegistrationHints.field_h;
         this.field_P.setFieldValidator(new AccountNameAvailabilityValidator(this.field_P), false);
         this.field_I.setFieldValidator(new EmailFormatValidator(this.field_I), false);
         this.field_M.setFieldValidator(new ConfirmedEmailAvailabilityValidator(this.field_M, this.field_I), false);
@@ -206,15 +206,15 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_K.setFieldValidator(new MatchingFieldValidator(this.field_K, this.field_O), false);
         this.field_S.setFieldValidator(new AgeValidator(this.field_S), false);
         this.field_R.field_B = false;
-        this.field_R.field_w = (WidgetRenderer) ((Object) new gh());
-        this.field_D.field_w = (WidgetRenderer) ((Object) new ri());
-        this.field_P.field_w = (WidgetRenderer) ((Object) new uf(10000536));
-        uf dupTemp$0 = new uf(10000536);
+        this.field_R.field_w = (WidgetRenderer) ((Object) new ButtonFrameRenderer());
+        this.field_D.field_w = (WidgetRenderer) ((Object) new MenuPainterAndFontLoadingState());
+        this.field_P.field_w = (WidgetRenderer) ((Object) new InsetInputFieldRenderer(10000536));
+        InsetInputFieldRenderer dupTemp$0 = new InsetInputFieldRenderer(10000536);
         this.field_M.field_w = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_I.field_w = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_S.field_w = (WidgetRenderer) ((Object) new uf(10000536));
-        this.field_L.field_w = (WidgetRenderer) ((Object) new pb());
-        bg dupTemp$1 = new bg(10000536);
+        this.field_S.field_w = (WidgetRenderer) ((Object) new InsetInputFieldRenderer(10000536));
+        this.field_L.field_w = (WidgetRenderer) ((Object) new InputFieldPainterAndLoginFactory());
+        LoginFieldRenderer dupTemp$1 = new LoginFieldRenderer(10000536);
         this.field_K.field_w = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_O.field_w = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = LoginPanel.substituteIndexedPlaceholders(ByteStorage.field_a, new String[]{this.getLinkOpenMarkup(99), this.getLinkCloseMarkup(false)}, -63);
@@ -222,17 +222,17 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + this.addLabeledField(MatchingFieldValidator.field_j, var3, (byte) 119, this.field_I, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage((byte) 91, var3, 20, 170, "", FrameTimer.field_a, this.field_M));
         var3 = var3 + this.addLabeledField(ResizableModalDialog.field_O, var3, (byte) 44, this.field_O, 170);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, 35, this.field_K, uc.field_d, ValidationStatusWidget.field_X, 170) + 5);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, 35, this.field_P, uc.field_k, eb.field_a, 170) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, 35, this.field_K, RegistrationTextAndFrameState.field_d, ValidationStatusWidget.field_X, 170) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, 35, this.field_P, RegistrationTextAndFrameState.field_k, RegistrationAndArchiveErrorText.field_a, 170) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, this.field_S, 170, ProxyAuthenticationRequiredException.field_b, true);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_t, 25, this.field_L, true, this.field_t - 120, 5, jh.field_g, 11579568, h.field_e);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_t, 25, this.field_L, true, this.field_t - 120, 5, SecondaryNodeHashTable.field_g, 11579568, PlayfieldAndMenuResources.field_e);
         this.addChild(var4, 5411);
         var3 = var3 + var4.field_x;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(NameSuggestionsPanel.field_G, 0, 0, 0, 0, 16777215, -1, 0, 0, NameSuggestionsPanel.field_G.field_F, -1, 2147483647, true);
         this.field_J = new RichTextWidget(var2, var5);
         this.field_J.field_z = "";
-        this.field_J.setHotspotTooltip(0, mj.field_a, 1);
-        this.field_J.setHotspotTooltip(1, mj.field_a, 1);
+        this.field_J.setHotspotTooltip(0, FrameTimingAndPopupResources.field_a, 1);
+        this.field_J.setHotspotTooltip(1, FrameTimingAndPopupResources.field_a, 1);
         this.field_J.field_n = (WidgetEventListener) (this);
         this.field_J.setTextBounds(46, var3, 1, this.field_t - 90);
         var3 = var3 + (15 + this.field_J.field_x);
@@ -286,7 +286,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           var2 = Integer.parseInt(this.field_S.field_i);
         } catch (NumberFormatException numberFormatException) {
         }
-        return FullscreenStatusDialog.a(var2, this.field_L.field_F, this.field_I.field_i, this.field_P.field_i, this, this.field_O.field_i, (byte) 118);
+        return FullscreenStatusDialog.beginAccountCreation(var2, this.field_L.field_F, this.field_I.field_i, this.field_P.field_i, this, this.field_O.field_i, (byte) 118);
     }
 
     private final int addLabeledFieldWithValidationMessage(byte param0, int param1, int param2, int param3, String param4, String param5, UiWidget param6) {
@@ -385,7 +385,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     private final boolean isFieldReadyForRegistration(FieldValidatorProvider param0, byte param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        qf var4 = null;
+        AccountFeedbackAndFrameHistory var4 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -399,13 +399,13 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             field_Q = (String[]) null;
           }
           var4 = var3.getValidationStatus(-9362);
-          if (rg.field_f == var4) {
+          if (NameValidationAndGameOverResources.field_f == var4) {
             return false;
           }
           if (var4 == MusicPatchNode.field_E) {
             return false;
           }
-          if (var4 != rd.field_b) {
+          if (var4 != RegistrationAndSoundStatusText.field_b) {
             return true;
           }
           return false;

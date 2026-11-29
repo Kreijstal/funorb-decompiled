@@ -338,7 +338,7 @@ class InteractiveWidget extends UiWidget {
 
     final static Archive a(int param0, byte param1, int param2, boolean param3, boolean param4) {
         int var5 = 10 / ((-74 - param1) / 37);
-        return NetworkGameClient.a(2097152, param0, param2, false, param4, param3);
+        return NetworkGameClient.createResourceArchive(2097152, param0, param2, false, param4, param3);
     }
 
     final static void a(int param0, Archive param1) {
@@ -353,11 +353,11 @@ class InteractiveWidget extends UiWidget {
           IntrusiveNode.field_e = new Sprite(var3, var4 * param0 / 4);
           IntrusiveNode.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ql.field_p = new Sprite(var3, -IntrusiveNode.field_e.field_t + var4);
-          ql.field_p.bindAsRenderTarget();
+          StatefulWidgetTheme.field_p = new Sprite(var3, -IntrusiveNode.field_e.field_t + var4);
+          StatefulWidgetTheme.field_p.bindAsRenderTarget();
           var2.drawOpaque(0, -IntrusiveNode.field_e.field_t);
-          ql.field_p.field_n = IntrusiveNode.field_e.field_t;
-          MidiPcmStream.e(4096);
+          StatefulWidgetTheme.field_p.field_n = IntrusiveNode.field_e.field_t;
+          MidiPcmStream.popRasterState(4096);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "pj.KA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -367,9 +367,9 @@ class InteractiveWidget extends UiWidget {
         try {
           super.updatePointer(param0, param1, param2, param3);
           if (this.field_u != 0 &&
-            wb.field_c != this.field_u) {
+            LoginCredentialType.field_c != this.field_u) {
             if (this.containsPointer(BufferedSocket.field_m, PacketBuffer.field_j, param0, param2, -107) &&
-              wb.field_c == 0) {
+              LoginCredentialType.field_c == 0) {
               this.activateFromInput(true, PacketBuffer.field_j - param0, this.field_u, -param2 + BufferedSocket.field_m);
             }
             this.pointerReleased(BufferedSocket.field_m, 0, param3, param2, PacketBuffer.field_j, param0);

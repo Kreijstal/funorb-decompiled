@@ -19,14 +19,14 @@ abstract class ArchiveSource {
           if (param0 != 8) {
             return;
           }
-          var1 = id.field_c;
+          var1 = OutgoingPacketAndAccountPromptState.field_c;
           while (DualLinkNode.e(param0 ^ 7697789)) {
             var1.writeCipheredByte(8, -2147483648);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            SpriteState.a(var1, (byte) -115);
-            id.field_c.backpatchByteLength(1, -var2 + var1.position);
+            SpriteState.writeReflectionCheckReplies(var1, (byte) -115);
+            OutgoingPacketAndAccountPromptState.field_c.backpatchByteLength(1, -var2 + var1.position);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -102,7 +102,7 @@ abstract class ArchiveSource {
             var3 = 27 / ((param1 + 77) / 33);
             var2_int = param0.indexOf('@');
             if (var2_int == -1) {
-              stackIn_7_0 = h.field_a;
+              stackIn_7_0 = PlayfieldAndMenuResources.field_a;
               return stackIn_7_0;
             }
             var4 = param0.substring(0, var2_int);

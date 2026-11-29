@@ -4,10 +4,10 @@
 abstract class ArchiveNetworkClient {
     static IntrusiveDeque field_f;
     static Sprite field_g;
-    hl field_m;
-    hl field_i;
-    hl field_d;
-    hl field_k;
+    PacketBitMaskTable field_m;
+    PacketBitMaskTable field_i;
+    PacketBitMaskTable field_d;
+    PacketBitMaskTable field_k;
     long field_b;
     int field_j;
     PacketBuffer field_e;
@@ -34,10 +34,10 @@ abstract class ArchiveNetworkClient {
           if (NetworkGameClient.field_u) {
             return null;
           }
-          if (kk.field_d < GzipDecompressor.field_e) {
+          if (AppletSessionAndPoolState.field_d < GzipDecompressor.field_e) {
             return null;
           }
-          if (kk.field_d < GzipDecompressor.field_e + wi.field_l) {
+          if (AppletSessionAndPoolState.field_d < GzipDecompressor.field_e + AsteroidSpritesAndRegistrationHints.field_l) {
             return StandardContentDialog.field_ib;
           }
           return null;
@@ -45,10 +45,10 @@ abstract class ArchiveNetworkClient {
         if (NetworkGameClient.field_u) {
           return null;
         }
-        if (kk.field_d < GzipDecompressor.field_e) {
+        if (AppletSessionAndPoolState.field_d < GzipDecompressor.field_e) {
           return null;
         }
-        if (kk.field_d < GzipDecompressor.field_e + wi.field_l) {
+        if (AppletSessionAndPoolState.field_d < GzipDecompressor.field_e + AsteroidSpritesAndRegistrationHints.field_l) {
           return StandardContentDialog.field_ib;
         }
         return null;
@@ -75,13 +75,13 @@ abstract class ArchiveNetworkClient {
           if (this.getPrefetchRequestCount(125) >= 20) {
             throw new RuntimeException();
           }
-          this.field_d.a(var8, param3 - 437409504);
+          this.field_d.addFirst(var8, param3 - 437409504);
           return var8;
         }
         if (this.getPriorityRequestCount(false) >= 20) {
           throw new RuntimeException();
         }
-        this.field_m.a(var8, 0);
+        this.field_m.addFirst(var8, 0);
         return var8;
     }
 
@@ -106,7 +106,7 @@ abstract class ArchiveNetworkClient {
         if (param0 == -21) {
           return 20 <= this.getPriorityRequestCount(false) ? true : false;
         }
-        this.field_m = (hl) null;
+        this.field_m = (PacketBitMaskTable) null;
         return 20 <= this.getPriorityRequestCount(false) ? true : false;
     }
 
@@ -119,10 +119,10 @@ abstract class ArchiveNetworkClient {
     }
 
     ArchiveNetworkClient() {
-        this.field_m = new hl();
-        this.field_i = new hl();
-        this.field_d = new hl();
-        this.field_k = new hl();
+        this.field_m = new PacketBitMaskTable();
+        this.field_i = new PacketBitMaskTable();
+        this.field_d = new PacketBitMaskTable();
+        this.field_k = new PacketBitMaskTable();
         this.field_e = new PacketBuffer(6);
         this.field_n = (byte) 0;
         this.field_l = 0;

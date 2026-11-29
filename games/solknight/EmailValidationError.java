@@ -24,14 +24,14 @@ final class EmailValidationError {
     final static void a(int param0) {
         int var1 = 0;
         int var1Lifetime1;
-        if (wc.field_a <= 32) {
-          ah.a((byte) -102, 0);
+        if (DialogLayoutAndTextState.field_a <= 32) {
+          AccountAndGameInputState.a((byte) -102, 0);
         } else {
-          var1 = wc.field_a % 32;
+          var1 = DialogLayoutAndTextState.field_a % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          ah.a((byte) -68, -var1 + wc.field_a);
+          AccountAndGameInputState.a((byte) -68, -var1 + DialogLayoutAndTextState.field_a);
         }
         var1Lifetime1 = 57 % ((param0 + 18) / 58);
     }

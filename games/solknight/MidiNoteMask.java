@@ -18,26 +18,26 @@ final class MidiNoteMask extends IntrusiveNode {
     final static void f(int param0) {
         int var1 = 0;
         int var2 = SolKnight.field_L ? 1 : 0;
-        ce.field_b = false;
-        v.field_a = null;
+        AccountValidationResult.field_b = false;
+        WeightedObjectCache.field_a = null;
         if (param0 != 0) {
           field_i = false;
         }
-        if (k.field_b) {
-          ah.field_e.showConnectionFailure(125);
+        if (RegistrationAndAchievementState.field_b) {
+          AccountAndGameInputState.field_e.showConnectionFailure(125);
         } else {
           var1 = StripedProgressWidget.field_H;
           if (var1 <= 0) {
           } else {
             if (1 != var1) {
-              v.field_a = LoginPanel.substituteIndexedPlaceholders(vc.field_b, new String[]{Integer.toString(var1)}, param0 ^ -63);
+              WeightedObjectCache.field_a = LoginPanel.substituteIndexedPlaceholders(MenuTextAndArchiveResponseState.field_b, new String[]{Integer.toString(var1)}, param0 ^ -63);
             } else {
-              v.field_a = bf.field_m;
+              WeightedObjectCache.field_a = SpriteBackedWidgetStyle.field_m;
             }
-            v.field_a = ProgressMessageDialog.a(new CharSequence[]{(CharSequence) ((Object) v.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) RasterBuffer.field_b)}, (byte) -93);
+            WeightedObjectCache.field_a = ProgressMessageDialog.a(new CharSequence[]{(CharSequence) ((Object) WeightedObjectCache.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) RasterBuffer.field_b)}, (byte) -93);
           }
-          ah.field_e.closeDialog(true);
-          ql.d(18962);
+          AccountAndGameInputState.field_e.closeDialog(true);
+          StatefulWidgetTheme.d(18962);
         }
     }
 
@@ -49,7 +49,7 @@ final class MidiNoteMask extends IntrusiveNode {
         String stackIn_36_0 = null;
         String stackIn_42_0 = null;
         boolean stackIn_43_1 = false;
-        hi stackIn_48_0 = null;
+        ThreePieceFrameSprites stackIn_48_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -60,7 +60,7 @@ final class MidiNoteMask extends IntrusiveNode {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        hi var9 = null;
+        ThreePieceFrameSprites var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -69,7 +69,7 @@ final class MidiNoteMask extends IntrusiveNode {
           var1_int = DropTargetWidgetContainer.field_J;
           var2 = 0;
           if (AlphaWidgetContainer.field_M == 2) {
-            var3_long = -fg.field_f + je.correctedCurrentTimeMillis(1);
+            var3_long = -LoginRetryAndKeyboardState.field_f + ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1);
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -78,36 +78,36 @@ final class MidiNoteMask extends IntrusiveNode {
           if (param0 != -4537) {
             field_l = -128;
           }
-          for (var3 = 0; var3 < vc.field_d.length; var3++) {
+          for (var3 = 0; var3 < MenuTextAndArchiveResponseState.field_d.length; var3++) {
             var4 = ImageProducerRasterBuffer.field_l[var3];
             if (var4 >= 0) {
               if (DraggableWidgetContainer.field_K.field_f != var4) {
                 var5 = FrameTimer.field_c;
               } else {
-                var5 = pb.field_b;
+                var5 = InputFieldPainterAndLoginFactory.field_b;
               }
             } else {
-              var5 = hc.field_d;
+              var5 = MenuAndCacheResources.field_d;
             }
-            var6 = vc.field_d[var3];
+            var6 = MenuTextAndArchiveResponseState.field_d[var3];
             if (2 == AlphaWidgetContainer.field_M &&
               var2 == 1) {
-              if (ak.field_b.length >= ModalDialogHost.field_I.length) {
-                stackIn_21_0 = ak.field_b.length;
+              if (FullscreenAndPlanetResources.field_b.length >= ModalDialogHost.field_I.length) {
+                stackIn_21_0 = FullscreenAndPlanetResources.field_b.length;
               } else {
                 stackIn_21_0 = ModalDialogHost.field_I.length;
               }
               var7 = stackIn_21_0;
-              if (qc.field_h.length < ConfirmedEmailAvailabilityValidator.field_o.length) {
+              if (PendingScoreSubmission.field_h.length < ConfirmedEmailAvailabilityValidator.field_o.length) {
                 stackIn_24_0 = ConfirmedEmailAvailabilityValidator.field_o.length;
               } else {
-                stackIn_24_0 = qc.field_h.length;
+                stackIn_24_0 = PendingScoreSubmission.field_h.length;
               }
               var8 = stackIn_24_0;
               if (var3 >= 6 &&
                 6 + var7 > var3) {
-                if (-var7 + (-6 + var3) + ak.field_b.length >= 0) {
-                  stackIn_29_0 = ak.field_b[var3 - 6 - (-ak.field_b.length + var7)];
+                if (-var7 + (-6 + var3) + FullscreenAndPlanetResources.field_b.length >= 0) {
+                  stackIn_29_0 = FullscreenAndPlanetResources.field_b[var3 - 6 - (-FullscreenAndPlanetResources.field_b.length + var7)];
                 } else {
                   stackIn_29_0 = "";
                 }
@@ -115,8 +115,8 @@ final class MidiNoteMask extends IntrusiveNode {
               }
               if (var7 + 7 <= var3 &&
                 var3 < 7 - (-var7 - var8)) {
-                if (qc.field_h.length > -var7 - 7 + var3) {
-                  stackIn_36_0 = qc.field_h[-var7 + var3 - 7];
+                if (PendingScoreSubmission.field_h.length > -var7 - 7 + var3) {
+                  stackIn_36_0 = PendingScoreSubmission.field_h[-var7 + var3 - 7];
                 } else {
                   stackIn_36_0 = "";
                 }
@@ -128,27 +128,27 @@ final class MidiNoteMask extends IntrusiveNode {
             }
             stackIn_42_0 = var6;
             stackIn_43_1 = !(var4 < 0);
-            var7Lifetime1 = fa.a(stackIn_42_0, stackIn_43_1, (byte) 99);
+            var7Lifetime1 = LogoSpriteAndProjectionState.measureMenuTextWidth(stackIn_42_0, stackIn_43_1, (byte) 99);
             var8Lifetime1 = PcmOutputWorker.field_d - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
               var1_int = var1_int + EditableTextField.field_N;
               if (DraggableWidgetContainer.field_K.field_f != var4) {
-                stackIn_48_0 = kb.field_d;
+                stackIn_48_0 = ClientProtocolPhaseAndLevelState.field_d;
               } else {
-                stackIn_48_0 = ai.field_a;
+                stackIn_48_0 = SaveResultsPromptAndUiResources.field_a;
               }
               var9 = stackIn_48_0;
               if (var9 != null) {
-                var9.a(false, var7Lifetime1 + (bl.field_i << 1), var1_int, we.field_c + (MusicPatchEnvelope.field_l << 1), var8Lifetime1 - bl.field_i);
+                var9.a(false, var7Lifetime1 + (PendingAchievementSubmission.field_i << 1), var1_int, AccountMenuPainter.field_c + (MusicPatchEnvelope.field_l << 1), var8Lifetime1 - PendingAchievementSubmission.field_i);
               }
               var1_int = var1_int + MusicPatchEnvelope.field_l;
             }
             if (var4 < 0) {
               LabeledWidgetContainer.field_H.drawString(var6, var8Lifetime1, var1_int + ArchiveIndex.field_g, var5, -1);
-              var1_int = var1_int + uc.field_i;
+              var1_int = var1_int + RegistrationTextAndFrameState.field_i;
             } else {
-              kb.field_f.drawString(var6, var8Lifetime1, var1_int + IndexedSpriteState.field_k, var5, -1);
-              var1_int = var1_int + (we.field_c + (EditableTextField.field_N + MusicPatchEnvelope.field_l));
+              ClientProtocolPhaseAndLevelState.field_f.drawString(var6, var8Lifetime1, var1_int + IndexedSpriteState.field_k, var5, -1);
+              var1_int = var1_int + (AccountMenuPainter.field_c + (EditableTextField.field_N + MusicPatchEnvelope.field_l));
             }
           }
           return;
@@ -174,7 +174,7 @@ final class MidiNoteMask extends IntrusiveNode {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        uh var4_ref_uh = null;
+        StarSpritesAndAccountText var4_ref_uh = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -188,14 +188,14 @@ final class MidiNoteMask extends IntrusiveNode {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        uh var17 = null;
+        StarSpritesAndAccountText var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        uh var17Lifetime1;
-        uh var17Lifetime2;
+        StarSpritesAndAccountText var17Lifetime1;
+        StarSpritesAndAccountText var17Lifetime2;
         int var3Lifetime1;
         int var5Lifetime1;
         int var6Lifetime1;
@@ -207,7 +207,7 @@ final class MidiNoteMask extends IntrusiveNode {
         int var13Lifetime1;
         var19 = SolKnight.field_L ? 1 : 0;
         try {
-          aj.field_m = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          WidgetThemeDefinition.field_m = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var1_int = DelegatingCanvas.field_d.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -217,28 +217,28 @@ final class MidiNoteMask extends IntrusiveNode {
             var17 = var4_ref_uh;
             var17Lifetime2 = var4_ref_uh;
             var4_ref_uh.b(32767);
-            jh.a((byte) 126, var3);
+            SecondaryNodeHashTable.a((byte) 126, var3);
             var5 = var4_ref_uh.field_E + var4_ref_uh.field_Q >> 1;
             var6 = var4_ref_uh.field_t + var4_ref_uh.field_m >> 1;
             var7 = var4_ref_uh.field_N + var4_ref_uh.field_G >> 1;
-            var8 = aj.field_m[9] >> 2;
-            var9 = aj.field_m[10] >> 2;
-            var10_int = aj.field_m[11] >> 2;
-            var11 = var8 * qf.field_e[3] + var9 * qf.field_e[4] + qf.field_e[5] * var10_int >> 14;
-            var12 = qf.field_e[8] * var10_int + qf.field_e[7] * var9 + var8 * qf.field_e[6] >> 14;
-            var13 = qf.field_e[9] * var8 + var9 * qf.field_e[10] + qf.field_e[11] * var10_int >> 14;
+            var8 = WidgetThemeDefinition.field_m[9] >> 2;
+            var9 = WidgetThemeDefinition.field_m[10] >> 2;
+            var10_int = WidgetThemeDefinition.field_m[11] >> 2;
+            var11 = var8 * AccountFeedbackAndFrameHistory.field_e[3] + var9 * AccountFeedbackAndFrameHistory.field_e[4] + AccountFeedbackAndFrameHistory.field_e[5] * var10_int >> 14;
+            var12 = AccountFeedbackAndFrameHistory.field_e[8] * var10_int + AccountFeedbackAndFrameHistory.field_e[7] * var9 + var8 * AccountFeedbackAndFrameHistory.field_e[6] >> 14;
+            var13 = AccountFeedbackAndFrameHistory.field_e[9] * var8 + var9 * AccountFeedbackAndFrameHistory.field_e[10] + AccountFeedbackAndFrameHistory.field_e[11] * var10_int >> 14;
             var2[var3] = var12 * var6 + var11 * var5 + var13 * var7 >> 16;
           }
           if (param0 < 30) {
             field_j = (MouseInputHandler) null;
           }
-          var3Lifetime1 = aj.field_m[9] >> 8;
-          var4 = aj.field_m[10] >> 8;
-          var5Lifetime1 = aj.field_m[11] >> 8;
+          var3Lifetime1 = WidgetThemeDefinition.field_m[9] >> 8;
+          var4 = WidgetThemeDefinition.field_m[10] >> 8;
+          var5Lifetime1 = WidgetThemeDefinition.field_m[11] >> 8;
           var6Lifetime1 = BufferedSocket.field_h << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = PasswordValidator.sampleFixedPointSine((byte) -64, var6Lifetime1) >> 8;
-          var9Lifetime1 = rd.a((byte) -30, var6Lifetime1) >> 8;
+          var9Lifetime1 = RegistrationAndSoundStatusText.a((byte) -30, var6Lifetime1) >> 8;
           if (PacketBuffer.field_j != -1 &&
             BufferedSocket.field_m != -1) {
             var9Lifetime1 = -128;
@@ -265,11 +265,11 @@ final class MidiNoteMask extends IntrusiveNode {
             }
             var2[var16] = -2147483648;
             var17Lifetime1 = DelegatingCanvas.field_d[var16];
-            jh.a((byte) 126, var16);
+            SecondaryNodeHashTable.a((byte) 126, var16);
             for (var18 = 0; var18 < 3; var18++) {
-              qf.field_e[var18] = qf.field_e[var18] + bg.field_v[var15][var18];
+              AccountFeedbackAndFrameHistory.field_e[var18] = AccountFeedbackAndFrameHistory.field_e[var18] + LoginFieldRenderer.field_v[var15][var18];
             }
-            mb.a(var17Lifetime1, false, aj.field_m, qf.field_e, true, false, 5);
+            LoginIdentifier.a(var17Lifetime1, false, WidgetThemeDefinition.field_m, AccountFeedbackAndFrameHistory.field_e, true, false, 5);
             SectorCacheStore.a((byte) 77, var12Lifetime1, var14, var9Lifetime1, var17Lifetime1, var13Lifetime1, var8Lifetime1, var7Lifetime1);
           }
           return;

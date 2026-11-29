@@ -13,7 +13,7 @@ final class MusicPatchNode extends IntrusiveNode {
     static int field_F;
     int field_r;
     int field_j;
-    static qf field_E;
+    static AccountFeedbackAndFrameHistory field_E;
     int field_n;
     int field_q;
     PcmSample field_u;
@@ -40,7 +40,7 @@ final class MusicPatchNode extends IntrusiveNode {
 
     final static void a(int param0, String param1, String param2) {
         try {
-          hc.a(param2, false, param1, false);
+          MenuAndCacheResources.a(param2, false, param1, false);
           if (param0 != 8192) {
             String var4 = (String) null;
             MusicPatchNode.a(40, (String) null, (String) null);
@@ -65,7 +65,7 @@ final class MusicPatchNode extends IntrusiveNode {
 
     static {
         field_F = 0;
-        field_E = new qf();
+        field_E = new AccountFeedbackAndFrameHistory();
         field_B = new int[8192];
     }
 }

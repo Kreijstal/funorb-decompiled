@@ -3,7 +3,7 @@
  */
 final class DelegatingCanvas extends java.awt.Canvas {
     static String field_a;
-    static uh[] field_d;
+    static StarSpritesAndAccountText[] field_d;
     private java.awt.Component field_f;
     static String field_g;
     static int field_e;
@@ -56,7 +56,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean pollKeyboardEvent(byte param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;
@@ -65,16 +65,16 @@ final class DelegatingCanvas extends java.awt.Canvas {
         Throwable decompiledCaughtException = null;
         var1_ref = ModalDialogHost.field_J;
         synchronized (var1_ref) {
-          if (SingleChildWidgetContainer.field_B == pf.field_a) {
+          if (SingleChildWidgetContainer.field_B == ArchiveDiskAndBenefitsResources.field_a) {
             return false;
           }
-          MatchingFieldValidator.field_n = ProgressDialog.field_V[pf.field_a];
+          MatchingFieldValidator.field_n = ProgressDialog.field_V[ArchiveDiskAndBenefitsResources.field_a];
           if (param0 != -56) {
             var3 = (String[]) null;
             DelegatingCanvas.createAccountSuggestionsResult((byte) -108, (String[]) null);
           }
-          ta.field_d = IsaacRandom.field_g[pf.field_a];
-          pf.field_a = pf.field_a + 1 & 127;
+          KeyQueueAndTickInterval.field_d = IsaacRandom.field_g[ArchiveDiskAndBenefitsResources.field_a];
+          ArchiveDiskAndBenefitsResources.field_a = ArchiveDiskAndBenefitsResources.field_a + 1 & 127;
           stackIn_7_0 = true;
         }
         return stackIn_7_0;

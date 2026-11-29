@@ -4,13 +4,13 @@
 abstract class IndexedSpriteState {
     int field_a;
     static int field_c;
-    static qf field_g;
+    static AccountFeedbackAndFrameHistory field_g;
     int field_b;
     static int[] field_h;
     int field_l;
     int field_d;
     int field_j;
-    static aj field_f;
+    static WidgetThemeDefinition field_f;
     int field_i;
     static String field_e;
     static int field_k;
@@ -37,14 +37,14 @@ abstract class IndexedSpriteState {
     final static void a(int param0, boolean param1) {
         if (param0 != 25899) {
           field_h = (int[]) null;
-          nh.a((byte) -72, true, param1);
+          MenuInputAndSpriteSupport.a((byte) -72, true, param1);
           return;
         }
-        nh.a((byte) -72, true, param1);
+        MenuInputAndSpriteSupport.a((byte) -72, true, param1);
     }
 
     static {
-        field_g = new qf();
+        field_g = new AccountFeedbackAndFrameHistory();
         field_e = "Quit to website";
     }
 }

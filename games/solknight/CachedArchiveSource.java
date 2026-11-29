@@ -110,7 +110,7 @@ final class CachedArchiveSource extends ArchiveSource {
               if (this.field_j.field_q != null &&
                 this.field_j.field_q[param0] != null) {
                 var27 = this.field_j.field_q[param0];
-                var28 = q.whirlpoolDigest(var18.length - 2, 0, -110, var18);
+                var28 = WhirlpoolAndAccountRequestState.whirlpoolDigest(var18.length - 2, 0, -110, var18);
                 for (var9 = 0; var9 < 64; var9++) {
                   if (~var27[var9] != ~var28[var9]) {
                     throw new RuntimeException();
@@ -160,7 +160,7 @@ final class CachedArchiveSource extends ArchiveSource {
             if (null != this.field_j.field_q &&
               null != this.field_j.field_q[param0]) {
               var29 = this.field_j.field_q[param0];
-              var30 = q.whirlpoolDigest(var18.length - 2, 0, 100, var18);
+              var30 = WhirlpoolAndAccountRequestState.whirlpoolDigest(var18.length - 2, 0, 100, var18);
               var11 = 0;
               var9 = var11;
               while (64 > var11) {
@@ -318,7 +318,7 @@ final class CachedArchiveSource extends ArchiveSource {
           }
         }
         if (this.field_i &&
-          je.correctedCurrentTimeMillis(1) >= this.field_g) {
+          ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1) >= this.field_g) {
           var2 = (ArchiveRequest) (this.field_w.first(0));
           while (var2 != null) {
             if (!var2.field_m) {
@@ -333,7 +333,7 @@ final class CachedArchiveSource extends ArchiveSource {
             }
             var2 = (ArchiveRequest) (this.field_w.next((byte) 122));
           }
-          this.field_g = 1000L + je.correctedCurrentTimeMillis(param0 - 18054);
+          this.field_g = 1000L + ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(param0 - 18054);
         }
     }
 

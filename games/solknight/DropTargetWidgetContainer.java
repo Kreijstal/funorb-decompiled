@@ -17,9 +17,9 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         try {
           DirectByteStorage.attachKeyboardListeners(0, (java.awt.Component) ((Object) param1));
-          ch.attachMouseListeners((java.awt.Component) ((Object) param1), 122);
-          if (null != ah.field_d) {
-            ah.field_d.attach((java.awt.Component) ((Object) param1), true);
+          TextArchiveAndMouseSupport.attachMouseListeners((java.awt.Component) ((Object) param1), 122);
+          if (null != AccountAndGameInputState.field_d) {
+            AccountAndGameInputState.field_d.attach((java.awt.Component) ((Object) param1), true);
           }
           if (param0 < -33) {
             return;

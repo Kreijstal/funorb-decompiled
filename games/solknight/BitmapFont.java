@@ -68,7 +68,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = il.a(var13, 6054);
+                                  var10 = UsernameLoginCredentials.parseSignedDecimalInt(var13, 6054);
                                   var11_ref_ph = this.field_v[var10];
                                   if (this.field_r == null) {
                                     stackIn_27_0 = var11_ref_ph.field_b;
@@ -307,7 +307,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = il.a(var10, 6054);
+                                  var9_int = UsernameLoginCredentials.parseSignedDecimalInt(var10, 6054);
                                   var4 = var4 + this.field_v[var9_int].field_l;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -652,7 +652,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 }
                               } else {
                                 var7 = (CharSequence) ((Object) param0.substring(5));
-                                field_w = pb.a(11675, var7, 16);
+                                field_w = InputFieldPainterAndLoginFactory.parseSignedIntInRadix(11675, var7, 16);
                               }
                             } else {
                               field_u = -1;
@@ -662,7 +662,7 @@ abstract class BitmapFont extends DualLinkNode {
                           }
                         } else {
                           var6 = (CharSequence) ((Object) param0.substring(2));
-                          field_u = pb.a(11675, var6, 16);
+                          field_u = InputFieldPainterAndLoginFactory.parseSignedIntInRadix(11675, var6, 16);
                         }
                       } else {
                         field_z = -1;
@@ -672,21 +672,21 @@ abstract class BitmapFont extends DualLinkNode {
                     }
                   } else {
                     var5 = (CharSequence) ((Object) param0.substring(4));
-                    field_z = pb.a(11675, var5, 16);
+                    field_z = InputFieldPainterAndLoginFactory.parseSignedIntInRadix(11675, var5, 16);
                   }
                 } else {
                   field_K = field_q;
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_K = il.a(var4, 6054);
+                field_K = UsernameLoginCredentials.parseSignedDecimalInt(var4, 6054);
               }
             } else {
               field_t = field_J;
             }
           } else {
             var3 = (CharSequence) ((Object) param0.substring(4));
-            field_t = pb.a(11675, var3, 16);
+            field_t = InputFieldPainterAndLoginFactory.parseSignedIntInRadix(11675, var3, 16);
           }
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -727,7 +727,7 @@ abstract class BitmapFont extends DualLinkNode {
         if (param0 == null) {
           return 0;
         }
-        k.resizeBuilderWithPadding(field_G, 0, ' ', 0);
+        RegistrationAndAchievementState.resizeBuilderWithPadding(field_G, 0, ' ', 0);
         var4 = 0;
         var5 = 0;
         var6 = -1;
@@ -759,7 +759,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = il.a(var18, 6054);
+                                    var16_int = UsernameLoginCredentials.parseSignedDecimalInt(var18, 6054);
                                     var4 = var4 + this.field_v[var16_int].field_l;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {

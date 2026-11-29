@@ -3,7 +3,7 @@
  */
 final class LoginPanel extends WidgetContainer implements TextFieldListener, WidgetActivationListener {
     private boolean field_H;
-    static fg field_I;
+    static LoginRetryAndKeyboardState field_I;
     private EditableTextField field_L;
     private EditableTextField field_O;
     private boolean field_E;
@@ -83,13 +83,13 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             var6_int = param0.indexOf("<%", var5);
             if (var6_int >= 0) {
               for (var5 = var6_int + 2; var3_int > var5; var5++) {
-                if (gh.isAsciiDigit(param0.charAt(var5), (byte) -124)) {
+                if (ButtonFrameRenderer.isAsciiDigit(param0.charAt(var5), (byte) -124)) {
                   continue;
                 }
                 break;
               }
               var7_ref_String = param0.substring(var6_int + 2, var5);
-              if (!DualLinkNode.a(30418, (CharSequence) ((Object) var7_ref_String))) {
+              if (!DualLinkNode.isDecimalInteger(30418, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var5 >= var3_int) {
@@ -99,7 +99,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                 continue;
               }
               var5++;
-              var8 = il.a((CharSequence) ((Object) var7_ref_String), param2 ^ -6041);
+              var8 = UsernameLoginCredentials.parseSignedDecimalInt((CharSequence) ((Object) var7_ref_String), param2 ^ -6041);
               var4 = var4 + (-var5 + var6_int + param1[var8].length());
               continue;
             }
@@ -116,13 +116,13 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               return stackIn_28_0;
             }
             for (var5Lifetime1 = var8Lifetime1 + 2; var3_int > var5Lifetime1; var5Lifetime1++) {
-              if (gh.isAsciiDigit(param0.charAt(var5Lifetime1), (byte) -124)) {
+              if (ButtonFrameRenderer.isAsciiDigit(param0.charAt(var5Lifetime1), (byte) -124)) {
                 continue;
               }
               break;
             }
             var9 = param0.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!DualLinkNode.a(30418, (CharSequence) ((Object) var9))) {
+            if (!DualLinkNode.isDecimalInteger(30418, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var5Lifetime1 >= var3_int) {
@@ -132,7 +132,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               continue;
             }
             var5Lifetime1++;
-            var10 = il.a((CharSequence) ((Object) var9), 6054);
+            var10 = UsernameLoginCredentials.parseSignedDecimalInt((CharSequence) ((Object) var9), 6054);
             discarded$0 = var6.append(param0.substring(var7, var8Lifetime1));
             var7 = var5Lifetime1;
             discarded$1 = var6.append(param1[var10]);
@@ -175,11 +175,11 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        gh var6 = null;
+        ButtonFrameRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        fg var9 = null;
+        LoginRetryAndKeyboardState var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -203,11 +203,11 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             if (this.field_H) {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = pf.field_c;
+              stackIn_19_3 = ArchiveDiskAndBenefitsResources.field_c;
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = u.field_e;
+              stackIn_19_3 = AccountControlsAndOrbCoinResources.field_e;
             }
             this.field_D = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_J) {
@@ -218,28 +218,28 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_D = new InteractiveWidget(IndexedSpriteState.field_e, (WidgetEventListener) null);
             this.field_O.field_B = false;
           }
-          this.field_O.field_w = (WidgetRenderer) ((Object) new uf(10000536));
-          this.field_L.field_w = (WidgetRenderer) ((Object) new bg(10000536));
-          var6 = new gh();
+          this.field_O.field_w = (WidgetRenderer) ((Object) new InsetInputFieldRenderer(10000536));
+          this.field_L.field_w = (WidgetRenderer) ((Object) new LoginFieldRenderer(10000536));
+          var6 = new ButtonFrameRenderer();
           this.field_N.field_w = (WidgetRenderer) ((Object) var6);
           if (null != this.field_D) {
             this.field_D.field_w = (WidgetRenderer) ((Object) var6);
           }
-          this.field_O.field_z = oc.field_e;
+          this.field_O.field_z = QuickChatPhraseLoader.field_e;
           if (this.field_M != null) {
             this.field_M.field_w = (WidgetRenderer) ((Object) var6);
           }
           if (this.field_M != null) {
-            this.field_M.field_z = id.field_b;
+            this.field_M.field_z = OutgoingPacketAndAccountPromptState.field_b;
           }
           if (this.field_E) {
             this.field_D.field_z = BufferedCacheFile.field_j;
           } else {
             if (!this.field_H) {
-              this.field_D.field_w = (WidgetRenderer) ((Object) new ri());
+              this.field_D.field_w = (WidgetRenderer) ((Object) new MenuPainterAndFontLoadingState());
             } else {
               this.field_D.field_z = TextFieldValidator.field_g;
-              this.field_D.field_w = (WidgetRenderer) ((Object) new ri());
+              this.field_D.field_w = (WidgetRenderer) ((Object) new MenuPainterAndFontLoadingState());
             }
           }
           this.field_j = 15;
@@ -247,8 +247,8 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (this.field_K != null) {
             this.field_j = this.field_j + (var7.textHeight(this.field_K, -40 + this.field_t, var7.field_F) + 5);
           }
-          var8 = hh.field_J;
-          var9 = MouseWheelInput.readRememberedLoginMethod((byte) 120, ia.g(116));
+          var8 = AccountLinkButton.field_J;
+          var9 = MouseWheelInput.readRememberedLoginMethod((byte) 120, ContactListEntry.getActiveApplet(116));
           if (ArchiveRequest.field_p == var9) {
             var8 = UiWidget.field_y;
           } else {
@@ -322,9 +322,9 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     }
 
     final static void a(byte param0, int param1, int param2) {
-        h.field_g = param1;
+        PlayfieldAndMenuResources.field_g = param1;
         SoundCache.field_b = param2;
-        je.field_d = 1;
+        ClientClockAndMusicLoadingText.field_d = 1;
         if (param0 != -14) {
           LoginPanel.clearStaticReferences((byte) -52);
         }
@@ -468,7 +468,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     }
 
     private final void submitLogin(int param0) {
-        if (ji.a(-19688) ||
+        if (SharedWidgetThemeAndValidationText.a(-19688) ||
           !(0 >= this.field_O.field_i.length()) &&
           !(this.field_L.field_i.length() <= 0)) {
           MusicPatchNode.a(8192, this.field_O.field_i, this.field_L.field_i);
@@ -482,7 +482,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         int var1;
         boolean stackIn_4_0 = false;
         var1 = 34 % ((param0 + 11) / 48);
-        stackIn_4_0 = (10 <= fj.field_i) && (RichTextWidget.field_R >= 13);
+        stackIn_4_0 = (10 <= LevelIntroAndArchiveRecord.field_i) && (RichTextWidget.field_R >= 13);
         return stackIn_4_0;
     }
 
@@ -495,7 +495,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     }
 
     static {
-        field_I = new fg("usename");
+        field_I = new LoginRetryAndKeyboardState("usename");
         field_P = new int[10];
     }
 }

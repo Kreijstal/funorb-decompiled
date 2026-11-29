@@ -18,13 +18,13 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         var6 = SolKnight.field_L ? 1 : 0;
         try {
           if (param1 == 0) {
-            ud.a(11692, "terms.ws");
+            FinalScoreAndPlayfieldState.a(11692, "terms.ws");
           } else {
             if (param1 == 1) {
-              ud.a(11692, "privacy.ws");
+              FinalScoreAndPlayfieldState.a(11692, "privacy.ws");
             } else {
               if (param1 == 2) {
-                ud.a(11692, "conduct.ws");
+                FinalScoreAndPlayfieldState.a(11692, "conduct.ws");
               }
             }
           }
@@ -86,15 +86,15 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         int var6 = 0;
         try {
           this.field_D = param0;
-          this.field_H = new InteractiveWidget(dd.field_a, (WidgetEventListener) null);
-          this.field_H.field_w = (WidgetRenderer) ((Object) new gh());
+          this.field_H = new InteractiveWidget(DialogNoticeAndContinueResources.field_a, (WidgetEventListener) null);
+          this.field_H.field_w = (WidgetRenderer) ((Object) new ButtonFrameRenderer());
           var7 = LoginPanel.substituteIndexedPlaceholders(AccountRegistrationPanel.field_F, new String[]{this.getAgreementLinkOpeningTag(true), this.getAgreementLinkClosingTag(-18655)}, -63);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(NameSuggestionsPanel.field_G, 0, 0, 0, 0, 16777215, -1, 3, 0, NameSuggestionsPanel.field_G.field_F, -1, 2147483647, true);
           this.field_E = new RichTextWidget(var7, var4);
           this.field_E.field_z = "";
-          this.field_E.setHotspotTooltip(0, mj.field_a, 1);
-          this.field_E.setHotspotTooltip(1, mj.field_a, 1);
+          this.field_E.setHotspotTooltip(0, FrameTimingAndPopupResources.field_a, 1);
+          this.field_E.setHotspotTooltip(1, FrameTimingAndPopupResources.field_a, 1);
           this.field_E.field_n = (WidgetEventListener) (this);
           this.field_E.field_t = -40 + this.field_t;
           this.field_E.setTextBounds(26, var3, 1, this.field_t - 40);

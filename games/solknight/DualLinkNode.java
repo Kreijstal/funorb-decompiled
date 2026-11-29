@@ -8,23 +8,23 @@ class DualLinkNode extends IntrusiveNode {
     DualLinkNode secondaryNext;
     DualLinkNode secondaryPrevious;
 
-    final static aj b(boolean param0) {
+    final static WidgetThemeDefinition b(boolean param0) {
         if (param0) {
           field_j = (String) null;
         }
-        if (null == ji.field_b) {
-          ji.field_b = new aj();
-          ji.field_b.a(87, NameSuggestionsPanel.field_G);
-          ji.field_b.field_n = 2763306;
-          ji.field_b.field_f = 14;
-          ji.field_b.field_b = 7697781;
-          ji.field_b.field_d = 5;
-          ji.field_b.field_e = 0;
-          ji.field_b.field_j = 6;
-          ji.field_b.field_q = 4;
-          ji.field_b.field_k = jh.field_g;
+        if (null == SharedWidgetThemeAndValidationText.field_b) {
+          SharedWidgetThemeAndValidationText.field_b = new WidgetThemeDefinition();
+          SharedWidgetThemeAndValidationText.field_b.initializeDefaultWidgetTheme(87, NameSuggestionsPanel.field_G);
+          SharedWidgetThemeAndValidationText.field_b.field_n = 2763306;
+          SharedWidgetThemeAndValidationText.field_b.field_f = 14;
+          SharedWidgetThemeAndValidationText.field_b.field_b = 7697781;
+          SharedWidgetThemeAndValidationText.field_b.field_d = 5;
+          SharedWidgetThemeAndValidationText.field_b.field_e = 0;
+          SharedWidgetThemeAndValidationText.field_b.field_j = 6;
+          SharedWidgetThemeAndValidationText.field_b.field_q = 4;
+          SharedWidgetThemeAndValidationText.field_b.field_k = SecondaryNodeHashTable.field_g;
         }
-        return ji.field_b;
+        return SharedWidgetThemeAndValidationText.field_b;
     }
 
     final void unlinkSecondary(int obfuscationGuard) {
@@ -62,17 +62,17 @@ class DualLinkNode extends IntrusiveNode {
           if (IntHashTable.field_c[param3] < IntHashTable.field_c[param0]) {
             return false;
           }
-          if (l.field_a[param0] < l.field_a[param3]) {
+          if (SoundLoadingAndRankingState.field_a[param0] < SoundLoadingAndRankingState.field_a[param3]) {
             return true;
           }
-          if (l.field_a[param3] < l.field_a[param0]) {
+          if (SoundLoadingAndRankingState.field_a[param3] < SoundLoadingAndRankingState.field_a[param0]) {
             return false;
           }
         } else {
-          if (l.field_a[param0] < l.field_a[param3]) {
+          if (SoundLoadingAndRankingState.field_a[param0] < SoundLoadingAndRankingState.field_a[param3]) {
             return true;
           }
-          if (l.field_a[param0] > l.field_a[param3]) {
+          if (SoundLoadingAndRankingState.field_a[param0] > SoundLoadingAndRankingState.field_a[param3]) {
             return false;
           }
           if (IntHashTable.field_c[param0] < IntHashTable.field_c[param3]) {
@@ -82,8 +82,8 @@ class DualLinkNode extends IntrusiveNode {
             return false;
           }
         }
-        var4 = eh.field_a[param0] + ResizableModalDialog.field_M[param0] + ma.field_n[param0];
-        var5 = eh.field_a[param3] + ResizableModalDialog.field_M[param3] + ma.field_n[param3];
+        var4 = ScoreRowAndAchievementSprites.field_a[param0] + ResizableModalDialog.field_M[param0] + ComboAndScoreRowState.field_n[param0];
+        var5 = ScoreRowAndAchievementSprites.field_a[param3] + ResizableModalDialog.field_M[param3] + ComboAndScoreRowState.field_n[param3];
         if (var4 < var5) {
           return true;
         }
@@ -97,15 +97,15 @@ class DualLinkNode extends IntrusiveNode {
     }
 
     final static boolean e(int param0) {
-        di var1 = null;
+        AccountResponseAndMenuMessages var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var3 = 0;
-        di var4 = null;
+        AccountResponseAndMenuMessages var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = SolKnight.field_L ? 1 : 0;
         try {
-          var4 = (di) (DisplayNameSelectionPanel.field_E.beginBackward((byte) 51));
+          var4 = (AccountResponseAndMenuMessages) (DisplayNameSelectionPanel.field_E.beginBackward((byte) 51));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -133,7 +133,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isDecimalInteger(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -144,7 +144,7 @@ class DualLinkNode extends IntrusiveNode {
           if (param0 != 30418) {
             field_j = (String) null;
           }
-          stackIn_3_0 = wi.canParseIntInRadix(-913, true, param1, 10);
+          stackIn_3_0 = AsteroidSpritesAndRegistrationHints.canParseIntInRadix(-913, true, param1, 10);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -163,7 +163,7 @@ class DualLinkNode extends IntrusiveNode {
     protected DualLinkNode() {
     }
 
-    public static void d(int param0) {
+    public static void clearSharedNodeText(int param0) {
         if (param0 != -1) {
           DualLinkNode.e(-35);
         }

@@ -59,24 +59,24 @@ final class SecondaryNodeDequeIterator implements Iterator {
             if (param2) {
               var4++;
             }
-            return dd.field_d[var4];
+            return DialogNoticeAndContinueResources.field_d[var4];
           }
           if (param2) {
             var4++;
           }
-          return dd.field_d[var4];
+          return DialogNoticeAndContinueResources.field_d[var4];
         }
         if (!param0) {
           if (param2) {
             var4++;
           }
-          return dd.field_d[var4];
+          return DialogNoticeAndContinueResources.field_d[var4];
         }
         var4 += 2;
         if (param2) {
           var4++;
         }
-        return dd.field_d[var4];
+        return DialogNoticeAndContinueResources.field_d[var4];
     }
 
     SecondaryNodeDequeIterator(SecondaryNodeDeque param0) {

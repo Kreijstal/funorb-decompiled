@@ -162,7 +162,7 @@ final class AsyncUrlDownload implements Runnable {
             }
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, "getcookies", (byte) 100));
-              var4 = b.splitByDelimiterWithIntDelimiter(var3, 59, true);
+              var4 = LoginOptionsAndTextSupport.splitByDelimiterWithIntDelimiter(var3, 59, true);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (0 <= var6 &&
@@ -258,7 +258,7 @@ final class AsyncUrlDownload implements Runnable {
               var3 = var4.getOutputStream();
               var3.write(17);
               var5 = (CharSequence) ((Object) ("JAGGRAB " + this.field_e.getFile() + "\n\n"));
-              var3.write(wb.encodeCp1252Bytes(65, var5));
+              var3.write(LoginCredentialType.encodeCp1252Bytes(65, var5));
               this.field_d = new DataInputStream(var4.getInputStream());
             }
             this.field_g.position = 0;

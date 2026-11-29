@@ -7,7 +7,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     static int field_o;
     static BitmapFont field_n;
     volatile boolean field_m;
-    static fg field_p;
+    static LoginRetryAndKeyboardState field_p;
 
     final static BinaryBitmapFont a(byte param0, Archive param1, int param2, int param3, Archive param4) {
         int var5_int = 0;
@@ -20,7 +20,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!l.a(103, param2, param3, param1)) {
+          if (!SoundLoadingAndRankingState.a(103, param2, param3, param1)) {
             return null;
           }
           var5_int = 50 / ((param0 - 21) / 49);
@@ -46,22 +46,22 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, int param5, int param6, int param7, String param8) {
+    final static void initializeArchiveServices(int param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, int param5, int param6, int param7, String param8) {
         try {
-          ue.field_a = param2;
+          LocalizedGameTextLoader.field_a = param2;
           ProxySocketConnector.field_o = param8;
-          vc.field_e = param4;
+          MenuTextAndArchiveResponseState.field_e = param4;
           NodeHashTableIterator.field_a = param3;
           Bzip2State.field_x = param5;
-          sa.field_o = param7;
+          NameSuggestionAndMenuLayoutState.field_o = param7;
           if (param0 != -11400) {
             field_o = 5;
           }
-          q.field_a = param6;
+          WhirlpoolAndAccountRequestState.field_a = param6;
           IntrusiveDeque.field_a = param1;
-          il.field_c = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
-          pf.field_d = new DiskCacheWorker(param3);
-          d.field_b = new ArchiveSourceManager(il.field_c, pf.field_d);
+          UsernameLoginCredentials.field_c = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+          ArchiveDiskAndBenefitsResources.field_d = new DiskCacheWorker(param3);
+          PlayfieldHudAndArchiveSupport.field_b = new ArchiveSourceManager(UsernameLoginCredentials.field_c, ArchiveDiskAndBenefitsResources.field_d);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "sk.F(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }
@@ -95,6 +95,6 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     static {
         field_o = 0;
-        field_p = new fg("email");
+        field_p = new LoginRetryAndKeyboardState("email");
     }
 }

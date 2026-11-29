@@ -3,7 +3,7 @@
  */
 abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_ab;
-    private wh field_U;
+    private DialogPhaseAndAppletAudioState field_U;
     private int field_db;
     private int field_W;
     private UiWidget field_S;
@@ -137,10 +137,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_bb = 0;
             return;
           }
-          if (this.field_U == ah.field_j) {
+          if (this.field_U == AccountAndGameInputState.field_j) {
             return;
           }
-          this.field_U = ah.field_j;
+          this.field_U = AccountAndGameInputState.field_j;
           this.field_bb = 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -158,7 +158,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(int param0) {
-        if (ah.field_j == this.field_U) {
+        if (AccountAndGameInputState.field_j == this.field_U) {
           return;
         }
         if (param0 == 7107) {
@@ -182,7 +182,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (this.field_U == null) {
             return super.advanceDialogAnimation(param0 + 0);
           }
-          if (this.field_U != ah.field_j) {
+          if (this.field_U != AccountAndGameInputState.field_j) {
             if (this.field_U != ImageProducerRasterBuffer.field_j) {
               return super.advanceDialogAnimation(param0 + 0);
             }
@@ -211,7 +211,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (this.field_U == null) {
           return super.advanceDialogAnimation(param0 + 0);
         }
-        if (this.field_U != ah.field_j) {
+        if (this.field_U != AccountAndGameInputState.field_j) {
           if (this.field_U != ImageProducerRasterBuffer.field_j) {
             return super.advanceDialogAnimation(param0 + 0);
           }

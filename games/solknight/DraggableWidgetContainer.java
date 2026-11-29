@@ -11,7 +11,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     static IntrusiveDeque field_J;
     private int field_M;
     private int field_H;
-    static sf field_K;
+    static AccountServiceAndBytePoolSupport field_K;
 
     final boolean pointerPressed(int param0, int param1, boolean param2, int param3, int param4, int param5, UiWidget param6) {
         int var8_int = 0;
@@ -221,6 +221,6 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
 
     static {
         field_J = new IntrusiveDeque();
-        field_K = new sf(1);
+        field_K = new AccountServiceAndBytePoolSupport(1);
     }
 }

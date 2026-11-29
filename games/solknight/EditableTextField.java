@@ -41,16 +41,16 @@ class EditableTextField extends InteractiveWidget {
         if (BufferedSocket.field_h > 200) {
           var5 = (250 - BufferedSocket.field_h << 8) / 50;
         }
-        AgeValidator.a(-118, tg.field_J);
-        hk.a();
+        AgeValidator.a(-118, ActionLinkButton.field_J);
+        RasterProjectionTables.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         MidiNoteMask.g(95);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_a, SoftwareRasterizer.field_d, 0, -var5 + 256);
         }
-        MidiPcmStream.e(4096);
+        MidiPcmStream.popRasterState(4096);
         if (BufferedSocket.field_h < 150) {
-          tg.field_J.drawHalfSize(var3, var4);
+          ActionLinkButton.field_J.drawHalfSize(var3, var4);
         } else {
           IntrusiveNode.field_e.drawWithOpacity(15 + var3, var4 + 10, var5);
         }
@@ -59,13 +59,13 @@ class EditableTextField extends InteractiveWidget {
           var6 < 50) {
           if (var6 < 20) {
             var7 = var6 * 256 / 20;
-            tg.field_I.drawAdditive(var3, var4, var7);
+            ActionLinkButton.field_I.drawAdditive(var3, var4, var7);
           } else {
             if (30 <= var6) {
               var7 = (-(256 * var6) + 12800) / 20;
-              tg.field_I.drawAdditive(var3, var4, var7);
+              ActionLinkButton.field_I.drawAdditive(var3, var4, var7);
             } else {
-              tg.field_I.drawAdditive(var3, var4, 256);
+              ActionLinkButton.field_I.drawAdditive(var3, var4, 256);
             }
           }
         }
@@ -75,7 +75,7 @@ class EditableTextField extends InteractiveWidget {
           if (var6Lifetime1 < 20) {
             var7Lifetime1 = 256 * var6Lifetime1 / 20;
           }
-          ql.field_p.drawWithOpacity(var3 + 15, var4 + 10, var5 * var7Lifetime1 >> 8);
+          StatefulWidgetTheme.field_p.drawWithOpacity(var3 + 15, var4 + 10, var5 * var7Lifetime1 >> 8);
         }
     }
 
@@ -107,7 +107,7 @@ class EditableTextField extends InteractiveWidget {
         }
         var8 = (TextWidgetRenderer) ((Object) this.field_w);
         if (this.field_O == this.field_K) {
-          var6 = je.correctedCurrentTimeMillis(param3 + 1);
+          var6 = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(param3 + 1);
           if (500L > (-this.field_V + var6) % 1000L) {
             var8.paintCaret(this.field_K, param0, 1, (UiWidget) (this), param2);
           }
@@ -118,7 +118,7 @@ class EditableTextField extends InteractiveWidget {
           return;
         }
         var8.paintSelection(this.field_O, (UiWidget) (this), this.field_K, 114, param0, param2);
-        var6Lifetime1 = je.correctedCurrentTimeMillis(param3 + 1);
+        var6Lifetime1 = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(param3 + 1);
         if (500L > (-this.field_V + var6Lifetime1) % 1000L) {
           var8.paintCaret(this.field_K, param0, 1, (UiWidget) (this), param2);
         }
@@ -271,7 +271,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_K = var6;
               }
             }
-            this.field_V = je.correctedCurrentTimeMillis(param1 ^ 18875);
+            this.field_V = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(param1 ^ 18875);
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "vg.JA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -285,7 +285,7 @@ class EditableTextField extends InteractiveWidget {
         if (param0 <= 1) {
           return;
         }
-        hc.a(false, true, 4);
+        MenuAndCacheResources.a(false, true, 4);
     }
 
     private final void scrollCaretIntoView(byte param0) {
@@ -347,7 +347,7 @@ class EditableTextField extends InteractiveWidget {
         int var5_int = 0;
         RuntimeException var5 = null;
         try {
-          this.field_V = je.correctedCurrentTimeMillis(1);
+          this.field_V = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1);
           if (60 == param0) {
             return false;
           }
@@ -383,7 +383,7 @@ class EditableTextField extends InteractiveWidget {
               }
               if (param2 == 96) {
                 if (0 < this.field_K) {
-                  if (!fh.field_d[82]) {
+                  if (!GameAssetsAndFrameTimerState.field_d[82]) {
                     stackIn_61_1 = this.field_K - 1;
                   } else {
                     stackIn_61_1 = this.findPreviousWordBoundary(117);
@@ -405,24 +405,24 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText(true);
                     return true;
                   }
-                  if (fh.field_d[82] &&
+                  if (GameAssetsAndFrameTimerState.field_d[82] &&
                     param2 == 65) {
                     this.cutSelection(108);
                     return true;
                   }
-                  if (fh.field_d[82] &&
+                  if (GameAssetsAndFrameTimerState.field_d[82] &&
                     param2 == 66) {
                     this.copySelection(-1);
                     return true;
                   }
-                  if (fh.field_d[82] &&
+                  if (GameAssetsAndFrameTimerState.field_d[82] &&
                     param2 == 67) {
                     this.pasteClipboardText((byte) -78);
                     return true;
                   }
                 } else {
                   if (this.field_K < this.field_i.length()) {
-                    if (!fh.field_d[82]) {
+                    if (!GameAssetsAndFrameTimerState.field_d[82]) {
                       stackIn_33_1 = 1 + this.field_K;
                     } else {
                       stackIn_33_1 = this.findNextWordBoundary(11365);
@@ -535,8 +535,8 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, ob param1, int param2) {
-        BitPacketBuffer var5 = id.field_c;
+    final static void a(int param0, ComboAndFullscreenStatusState param1, int param2) {
+        BitPacketBuffer var5 = OutgoingPacketAndAccountPromptState.field_c;
         BitPacketBuffer var3 = var5;
         var5.writeCipheredByte(param0, -2147483648);
         var5.position = var5.position + 1;
@@ -571,7 +571,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_w = IndexedSpriteState.field_f.field_h;
           this.setText(-90, true, param0);
           this.field_S = true;
-          this.field_V = je.correctedCurrentTimeMillis(1);
+          this.field_V = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "vg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -601,7 +601,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_7_1 = 0;
           }
           this.moveCaret(stackIn_7_1, -6331);
-          var8_long = je.correctedCurrentTimeMillis(1);
+          var8_long = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1);
           stackIn_10_1 = !(-this.field_T + var8_long >= 250L);
           this.field_U = stackIn_10_1;
           if (this.field_U) {
@@ -637,7 +637,7 @@ class EditableTextField extends InteractiveWidget {
 
     private final void moveCaret(int param0, int param1) {
         this.field_K = param0;
-        if (!fh.field_d[81]) {
+        if (!GameAssetsAndFrameTimerState.field_d[81]) {
           this.field_O = this.field_K;
           if (param1 != -6331) {
             this.submitText(false);

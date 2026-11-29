@@ -30,8 +30,8 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_E = new InteractiveWidget(DelegatingCanvas.field_g, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(MidiPcmStream.field_F, (WidgetEventListener) null);
-        this.field_G = new InteractiveWidget(pf.field_c, (WidgetEventListener) null);
-        gh var1 = new gh();
+        this.field_G = new InteractiveWidget(ArchiveDiskAndBenefitsResources.field_c, (WidgetEventListener) null);
+        ButtonFrameRenderer var1 = new ButtonFrameRenderer();
         this.field_E.field_w = (WidgetRenderer) ((Object) var1);
         this.field_F.field_w = (WidgetRenderer) ((Object) var1);
         this.field_G.field_w = (WidgetRenderer) ((Object) var1);
@@ -43,7 +43,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_E.setBounds(30, var3, -var3 + this.field_t >> 1, 0, -(2 * var2) + (-78 + this.field_x));
         this.field_F.field_n = (WidgetEventListener) (this);
         this.field_E.field_n = (WidgetEventListener) (this);
-        this.field_E.field_z = id.field_b;
+        this.field_E.field_z = OutgoingPacketAndAccountPromptState.field_b;
         this.field_G.field_n = (WidgetEventListener) (this);
         this.field_G.field_z = TextFieldValidator.field_g;
         this.addChild(this.field_F, 5411);
@@ -129,9 +129,9 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     final static int a(int param0, int param1, boolean param2, boolean param3) {
         if (param2) {
           GuestPlayConfirmationForm.h(70);
-          return cj.a(-69);
+          return AccountTimeoutAndPooledRecords.a(-69);
         }
-        return cj.a(-69);
+        return AccountTimeoutAndPooledRecords.a(-69);
     }
 
     public final void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, boolean param4) {
@@ -152,7 +152,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               DebouncedFieldValidator.d(350);
             }
           } else {
-            ok.a((byte) 96);
+            ContactLookupAndLoadingProgress.a((byte) 96);
           }
           if (param4) {
             return;

@@ -7,7 +7,7 @@ final class NanoFrameTimer extends FrameTimer {
     private long[] field_k;
     private int field_e;
     private long field_g;
-    static kb field_h;
+    static ClientProtocolPhaseAndLevelState field_h;
     private long field_f;
     static int field_i;
     private int field_d;
@@ -25,7 +25,7 @@ final class NanoFrameTimer extends FrameTimer {
 
     public static void clearStaticReferences(int param0) {
         if (param0 > -17) {
-          field_h = (kb) null;
+          field_h = (ClientProtocolPhaseAndLevelState) null;
         }
         field_l = null;
         field_h = null;
@@ -102,6 +102,6 @@ final class NanoFrameTimer extends FrameTimer {
     }
 
     static {
-        field_h = new kb();
+        field_h = new ClientProtocolPhaseAndLevelState();
     }
 }

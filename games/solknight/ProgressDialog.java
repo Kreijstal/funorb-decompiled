@@ -23,7 +23,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           this.field_S = param1;
           if (null != this.field_S) {
-            var3_int = uc.field_g.textHeight(this.field_S, 260, uc.field_g.field_F);
+            var3_int = RegistrationTextAndFrameState.field_g.textHeight(this.field_S, 260, RegistrationTextAndFrameState.field_g.field_F);
             this.setCenteredSize(300, -2038584927, 150 + var3_int);
           }
           this.field_Y = new StripedProgressWidget(13, 50, 274, 30, 15, 2113632, 4210752);
@@ -40,9 +40,9 @@ final class ProgressDialog extends ResizableModalDialog {
         if (param0 != -94) {
           field_W = (String) null;
         }
-        rh.field_f = true;
-        RichTextWidget.field_I = je.correctedCurrentTimeMillis(1) + 15000L;
-        return fj.field_i == 11 ? true : false;
+        MouseAndDialogRasterState.field_f = true;
+        RichTextWidget.field_I = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1) + 15000L;
+        return LevelIntroAndArchiveRecord.field_i == 11 ? true : false;
     }
 
     public static void discardDeclaredStaticReferences(int param0) {
@@ -80,7 +80,7 @@ final class ProgressDialog extends ResizableModalDialog {
             try {
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param0, "getcookies", (byte) 94));
-              var4 = b.splitByDelimiterWithIntDelimiter(var3, 59, true);
+              var4 = LoginOptionsAndTextSupport.splitByDelimiterWithIntDelimiter(var3, 59, true);
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (0 <= var6 &&
@@ -149,10 +149,10 @@ final class ProgressDialog extends ResizableModalDialog {
     final void drawDialogBackground(int param0, byte param1, int param2) {
         int var4 = 90 / ((param1 + 55) / 39);
         super.drawDialogBackground(param0, (byte) 52, param2);
-        uc.field_g.drawCentred(this.field_U, (this.field_t >> 1) + param0, param2 + 103, 16777215, -1);
+        RegistrationTextAndFrameState.field_g.drawCentred(this.field_U, (this.field_t >> 1) + param0, param2 + 103, 16777215, -1);
         if (this.field_S != null) {
           SoftwareRasterizer.drawHorizontalLine(param0 + 20, -7 + (120 + param2), 260, 8421504);
-          uc.field_g.drawParagraph(this.field_S, param0 + 20, 120 + (param2 + 8), 260, 100, 16777215, -1, 1, 0, uc.field_g.field_F);
+          RegistrationTextAndFrameState.field_g.drawParagraph(this.field_S, param0 + 20, 120 + (param2 + 8), 260, 100, 16777215, -1, 1, 0, RegistrationTextAndFrameState.field_g.field_F);
         }
     }
 

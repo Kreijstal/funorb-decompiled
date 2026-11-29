@@ -51,12 +51,12 @@ class PacketBuffer extends IntrusiveNode {
             return (AccountServiceResult) (stackIn_4_0);
           }
           if (field_i == Archive.field_d &&
-            param0.equals(uh.field_r)) {
+            param0.equals(StarSpritesAndAccountText.field_r)) {
             field_i = MatchingFieldValidator.field_p;
             stackIn_11_0 = TextFieldValidator.field_h;
             return stackIn_11_0;
           }
-          uh.field_r = param0;
+          StarSpritesAndAccountText.field_r = param0;
           TextFieldValidator.field_h = null;
           field_i = ContentTransitionDialog.field_Z;
           stackIn_9_0 = null;
@@ -370,7 +370,7 @@ class PacketBuffer extends IntrusiveNode {
         if (var4 == 0) {
           return "";
         }
-        return vd.decodeCp1252String(this.payload, var3, var4, 160);
+        return MenuScreensAndTextLoading.decodeCp1252String(this.payload, var3, var4, 160);
     }
 
     final int readVarInt(byte param0) {
@@ -459,12 +459,12 @@ class PacketBuffer extends IntrusiveNode {
 
     final static void a(boolean param0, int param1, int param2) {
         NameSuggestionsPanel.field_H = 0;
-        ri.field_f = param1;
+        MenuPainterAndFontLoadingState.field_f = param1;
         if (param2 >= -126) {
           field_h = (EmailValidationError) null;
         }
-        if (ri.field_f >= 0) {
-          vd.screens[ri.field_f].b(param0, 3367);
+        if (MenuPainterAndFontLoadingState.field_f >= 0) {
+          MenuScreensAndTextLoading.screens[MenuPainterAndFontLoadingState.field_f].b(param0, 3367);
         }
     }
 
@@ -484,7 +484,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
           var4 = (CharSequence) ((Object) param1);
-          this.position = this.position + ue.encodeCp1252(this.position, var4, param1.length(), 352, this.payload, 0);
+          this.position = this.position + LocalizedGameTextLoader.encodeCp1252(this.position, var4, param1.length(), 352, this.payload, 0);
           fieldTemp$1 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$1] = (byte) 0;
@@ -597,7 +597,7 @@ class PacketBuffer extends IntrusiveNode {
         } while (this.payload[fieldTemp$0] != 0);
         var3 = this.position - var2 - 1;
         if (0 != var3) {
-          return vd.decodeCp1252String(this.payload, var2, var3, 160);
+          return MenuScreensAndTextLoading.decodeCp1252String(this.payload, var2, var3, 160);
         }
         return "";
     }
@@ -630,7 +630,7 @@ class PacketBuffer extends IntrusiveNode {
             throw new IllegalArgumentException("");
           }
           var4 = (CharSequence) ((Object) param0);
-          this.position = this.position + ue.encodeCp1252(this.position, var4, param0.length(), 352, this.payload, param1);
+          this.position = this.position + LocalizedGameTextLoader.encodeCp1252(this.position, var4, param0.length(), 352, this.payload, param1);
           fieldTemp$0 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;

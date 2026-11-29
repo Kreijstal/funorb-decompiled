@@ -36,7 +36,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           MouseWheelInput stackIn_3_0 = null;
           Throwable decompiledCaughtException = null;
           if (param0 != 0) {
-            ResizableModalDialog.c(-118, -71, 91);
+            ResizableModalDialog.ensureRankingRowCapacity(-118, -71, 91);
           }
           try {
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());
@@ -155,9 +155,9 @@ abstract class ResizableModalDialog extends ModalDialog {
           var9Lifetime1++;
           var8Lifetime1++;
         }
-        fa.field_b.draw(param0 - (-this.field_t + 90), param2 + 10);
-        je.a(WhirlpoolHasher.field_a, 5 + param0, param2 + 35, this.field_t - 10, (byte) 93);
-        je.a(ProxySocketConnector.field_l, param0, -22 + (this.field_x + param2), this.field_t, (byte) 114);
+        LogoSpriteAndProjectionState.field_b.draw(param0 - (-this.field_t + 90), param2 + 10);
+        ClientClockAndMusicLoadingText.drawThreePieceFrameStrip(WhirlpoolHasher.field_a, 5 + param0, param2 + 35, this.field_t - 10, (byte) 93);
+        ClientClockAndMusicLoadingText.drawThreePieceFrameStrip(ProxySocketConnector.field_l, param0, -22 + (this.field_x + param2), this.field_t, (byte) 114);
         var7Lifetime2 = 127;
         var4Lifetime2 = -79 + this.field_x;
         var5Lifetime2 = 169;
@@ -202,7 +202,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return super.advanceDialogAnimation(param0 + 0);
     }
 
-    final static void c(int param0, int param1, int param2) {
+    final static void ensureRankingRowCapacity(int param0, int param1, int param2) {
         if (null == EditableTextField.field_I ||
           !(param1 <= EditableTextField.field_I.length)) {
           EditableTextField.field_I = new int[2 * param1];
@@ -211,29 +211,29 @@ abstract class ResizableModalDialog extends ModalDialog {
           !(param1 <= IntHashTable.field_c.length)) {
           IntHashTable.field_c = new int[2 * param1];
         }
-        if (null == eh.field_a ||
-          !(param1 <= eh.field_a.length)) {
-          eh.field_a = new int[param1 * 2];
+        if (null == ScoreRowAndAchievementSprites.field_a ||
+          !(param1 <= ScoreRowAndAchievementSprites.field_a.length)) {
+          ScoreRowAndAchievementSprites.field_a = new int[param1 * 2];
         }
         if (field_M == null ||
           !(param1 <= field_M.length)) {
           field_M = new int[param1 * 2];
         }
-        if (null == ma.field_n ||
-          !(ma.field_n.length >= param1)) {
-          ma.field_n = new int[param1 * 2];
+        if (null == ComboAndScoreRowState.field_n ||
+          !(ComboAndScoreRowState.field_n.length >= param1)) {
+          ComboAndScoreRowState.field_n = new int[param1 * 2];
         }
-        if (null == l.field_a ||
-          !(l.field_a.length >= param1)) {
-          l.field_a = new int[param1 * 2];
+        if (null == SoundLoadingAndRankingState.field_a ||
+          !(SoundLoadingAndRankingState.field_a.length >= param1)) {
+          SoundLoadingAndRankingState.field_a = new int[param1 * 2];
         }
         if (null == RasterBuffer.field_e ||
           !(param0 + param1 <= RasterBuffer.field_e.length)) {
           RasterBuffer.field_e = new int[(param0 + param1) * 2];
         }
-        if (null == vc.field_a ||
-          !(param1 <= vc.field_a.length)) {
-          vc.field_a = new boolean[2 * param1];
+        if (null == MenuTextAndArchiveResponseState.field_a ||
+          !(param1 <= MenuTextAndArchiveResponseState.field_a.length)) {
+          MenuTextAndArchiveResponseState.field_a = new boolean[2 * param1];
         }
         LoginPanel.field_G = 2147483647;
         if (param2 != 42) {

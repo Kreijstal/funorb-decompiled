@@ -286,7 +286,7 @@ final class PlatformTaskDispatcher implements Runnable {
                 var2_int = var8.requestType;
                 switch (var2_int) {
                   case 1:
-                    if (field_p > je.correctedCurrentTimeMillis(1)) {
+                    if (field_p > ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1)) {
                       throw new IOException();
                     }
                     var8.result = new java.net.Socket(java.net.InetAddress.getByName((String) (var8.objectArgument)), var8.intArgument);
@@ -392,13 +392,13 @@ final class PlatformTaskDispatcher implements Runnable {
                         }
                         break;
                       case 21:
-                        if (je.correctedCurrentTimeMillis(1) < field_p) {
+                        if (ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1) < field_p) {
                           throw new IOException();
                         }
                         var8.result = java.net.InetAddress.getByName((String) (var8.objectArgument)).getAddress();
                         break;
                       case 3:
-                        if (field_p > je.correctedCurrentTimeMillis(1)) {
+                        if (field_p > ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1)) {
                           throw new IOException();
                         }
                         var13 = (var8.intArgument >> 24 & 255) + "." + ((16723280 & var8.intArgument) >> 16) + "." + ((var8.intArgument & 65382) >> 8) + "." + (var8.intArgument & 255);
@@ -428,7 +428,7 @@ final class PlatformTaskDispatcher implements Runnable {
                     var8.result = ((Class) (var10[0])).getDeclaredMethod((String) (var10[1]), (Class[]) (var10[2]));
                     break;
                   case 4:
-                    if (je.correctedCurrentTimeMillis(1) < field_p) {
+                    if (ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1) < field_p) {
                       throw new IOException();
                     }
                     var8.result = new DataInputStream(((java.net.URL) (var8.objectArgument)).openStream());
@@ -441,12 +441,12 @@ final class PlatformTaskDispatcher implements Runnable {
                     var8.result = var9;
                     break;
                   case 22:
-                    if (je.correctedCurrentTimeMillis(1) < field_p) {
+                    if (ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1) < field_p) {
                       throw new IOException();
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = rg.a((String) (var8.objectArgument), var8.intArgument, 2525).openSocket((byte) -93);
+                      var8.result = NameValidationAndGameOverResources.createProxySocketConnector((String) (var8.objectArgument), var8.intArgument, 2525).openSocket((byte) -93);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter2) {
                       decompiledCaughtException = decompiledCaughtParameter2;
                       var3_ref3 = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;

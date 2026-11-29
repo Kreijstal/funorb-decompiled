@@ -25,16 +25,16 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var3 = NetworkArchiveRequest.field_x;
           } else {
             if (param1 == ArchiveSourceManager.field_i) {
-              var3 = ak.field_c;
+              var3 = FullscreenAndPlanetResources.field_c;
               this.field_x = this.field_x + 10;
-              if (pe.a((byte) -108)) {
+              if (WeightedCacheEntry.a((byte) -108)) {
                 var3 = IntrusiveDeque.field_b;
                 this.field_x = this.field_x + 20;
               }
             } else {
               if (EmailValidationError.field_c == param1) {
                 this.field_x = this.field_x + 30;
-                var3 = vh.field_b;
+                var3 = FullscreenTimeoutAndFrameRate.field_b;
               }
             }
           }
@@ -43,7 +43,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_m = 0;
           var4.field_t = this.field_t;
           var4.field_x = 80;
-          var4.field_w = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(jh.field_g, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var4.field_w = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(SecondaryNodeHashTable.field_g, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, 5411);
           this.field_T = this.createCloseButton(38, (WidgetEventListener) (this), TextLineMetrics.field_a);
           return;
@@ -73,21 +73,21 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           return;
         }
         try {
-          ce.field_b = true;
-          ah.field_e = new ProgressMessageDialog(u.field_b, uc.field_g, param1, k.field_b, DisplayNameSelectionPanel.field_G);
-          u.field_b.showDialog(ah.field_e, -55);
+          AccountValidationResult.field_b = true;
+          AccountAndGameInputState.field_e = new ProgressMessageDialog(AccountControlsAndOrbCoinResources.field_b, RegistrationTextAndFrameState.field_g, param1, RegistrationAndAchievementState.field_b, DisplayNameSelectionPanel.field_G);
+          AccountControlsAndOrbCoinResources.field_b.showDialog(AccountAndGameInputState.field_e, -55);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "nf.PA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    final static void a(Archive param0, int param1, Archive param2) {
+    final static void setBenefitsArchives(Archive param0, int param1, Archive param2) {
         ValidationStatusIcon.field_Q = param2;
         if (param1 >= -57) {
           return;
         }
         try {
-          eb.field_b = param0;
+          RegistrationAndArchiveErrorText.field_b = param0;
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "nf.NA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -111,7 +111,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static boolean a(int param0, boolean param1, String param2, String param3, AccountRegistrationPanel param4, String param5, byte param6) {
+    final static boolean beginAccountCreation(int param0, boolean param1, String param2, String param3, AccountRegistrationPanel param4, String param5, byte param6) {
         AccountCreationResultPanel var7 = null;
         RuntimeException var7_ref = null;
         AccountCreationResultPanel var8 = null;
@@ -126,26 +126,26 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         String stackIn_25_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ma.field_o != MatchingFieldValidator.field_p) {
+          if (ComboAndScoreRowState.field_o != MatchingFieldValidator.field_p) {
             return false;
           }
           if (param6 <= 110) {
             FullscreenStatusDialog.discardDeclaredStaticReferences(118);
           }
-          var8 = new AccountCreationResultPanel(u.field_b, param4);
+          var8 = new AccountCreationResultPanel(AccountControlsAndOrbCoinResources.field_b, param4);
           var7 = var8;
-          u.field_b.showDialog(var8, -113);
+          AccountControlsAndOrbCoinResources.field_b.showDialog(var8, -113);
           if (Asteroid.a(-1)) {
             var8.showAccountCreationConnectionFailure((byte) -63);
             return true;
           }
           MouseWheelInput.field_e = param5;
           SocketConnector.field_d = param2;
-          ma.field_o = ContentTransitionDialog.field_Z;
-          og.field_b = param1;
+          ComboAndScoreRowState.field_o = ContentTransitionDialog.field_Z;
+          FullscreenAndAccountMenuResources.field_b = param1;
           AlphaWidgetContainer.field_K = param3;
-          vb.field_j = null;
-          uh.field_d = param0;
+          AlternateUsernameLoginCredentials.field_j = null;
+          StarSpritesAndAccountText.field_d = param0;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -189,7 +189,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           if (!param4) {
             var7 = (String) null;
-            FullscreenStatusDialog.a(120, false, (String) null, (String) null, (AccountRegistrationPanel) null, (String) null, (byte) -93);
+            FullscreenStatusDialog.beginAccountCreation(120, false, (String) null, (String) null, (AccountRegistrationPanel) null, (String) null, (byte) -93);
           }
           if (param3 != this.field_T) {
             return;
@@ -223,7 +223,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param2, param1);
-          var4.field_w = (WidgetRenderer) ((Object) new gh());
+          var4.field_w = (WidgetRenderer) ((Object) new ButtonFrameRenderer());
           var5 = -6 + this.field_x;
           this.field_x = this.field_x + param0;
           var4.setBounds(30, this.field_t - 14 - 16, 15, 0, var5);

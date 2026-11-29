@@ -10,7 +10,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     static String field_v;
     SectorCacheStore field_x;
 
-    final static boolean a(byte param0, PlatformTaskDispatcher param1) {
+    final static boolean isPlatformFullscreenAvailable(byte param0, PlatformTaskDispatcher param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;

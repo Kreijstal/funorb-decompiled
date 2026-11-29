@@ -108,7 +108,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var12 = this.getTextOriginY(param3, false, param1) + Math.min(this.getTextAreaHeight(param2 ^ 2, param3), Math.min(var8.field_e, var14.field_c.length <= 1 + var7 ? var8.field_e : var13.field_c[var7 + 1].field_g));
             ModalDialog.a((byte) 97, param4 + param3.field_m, param3.field_j + param1, param3.field_t + param3.field_m + param4, param3.field_x + param1 + param3.field_j);
             IndexedSpriteState.field_f.a((byte) -67, var11, var12, var10, this.field_m, var10);
-            MidiPcmStream.e(param2 + 4095);
+            MidiPcmStream.popRasterState(param2 + 4095);
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "af.F(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
@@ -144,7 +144,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasVisibleFullscreenDialog(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != -3) {
           return false;
@@ -213,7 +213,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           } else {
             this.field_l.drawParagraph(this.resolveDisplayText(param6, 0), this.getUnalignedTextOriginX(param6, param0, param3, (byte) 78), this.getUnalignedTextOriginY(param7, -5, param1, param6), var9_int, var10, param4, param5, this.field_g, this.field_b, this.field_f);
           }
-          MidiPcmStream.e(4096);
+          MidiPcmStream.popRasterState(4096);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -285,9 +285,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 stackIn_18_0 = var18.getXForTextOffset(0, var9);
               }
               var15 = stackIn_18_0;
-              IndexedSpriteState.field_f.a(var13.field_g + (this.field_d + param1.field_j + (param4 + param1.field_q)), this.field_e >>> 24, var15 - var14, this.field_e, 1, var13.field_e, this.getUnalignedTextOriginX(param1, param5, var14, (byte) 78));
+              IndexedSpriteState.field_f.fillThemeRectangleAlpha(var13.field_g + (this.field_d + param1.field_j + (param4 + param1.field_q)), this.field_e >>> 24, var15 - var14, this.field_e, 1, var13.field_e, this.getUnalignedTextOriginX(param1, param5, var14, (byte) 78));
             }
-            MidiPcmStream.e(4096);
+            MidiPcmStream.popRasterState(4096);
           }
           var7_int = -39 % ((param3 - 34) / 46);
           return;
@@ -661,7 +661,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(PlatformTaskDispatcher param0, PacketBuffer param1, byte param2, int param3) {
+    final static void readReflectionCheckRequest(PlatformTaskDispatcher param0, PacketBuffer param1, byte param2, int param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -691,14 +691,14 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          di var18 = null;
+          AccountResponseAndMenuMessages var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           byte[][] var21 = null;
           int var13Lifetime1;
           var14 = SolKnight.field_L ? 1 : 0;
           try {
-            var18 = new di();
+            var18 = new AccountResponseAndMenuMessages();
             var18.field_h = param1.readUnsignedByte(255);
             var18.field_o = param1.readInt(true);
             var18.field_k = new PlatformTask[var18.field_h];
@@ -738,10 +738,10 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = k.resolveTypeDescriptor(var10[var17], (byte) -106);
+                      var12[var17] = RegistrationAndAchievementState.resolveTypeDescriptor(var10[var17], (byte) -106);
                       var17++;
                     }
-                    var18.field_s[var5] = param0.requestDeclaredMethod((byte) 113, var8, var12, k.resolveTypeDescriptor(var20, (byte) -101));
+                    var18.field_s[var5] = param0.requestDeclaredMethod((byte) 113, var8, var12, RegistrationAndAchievementState.resolveTypeDescriptor(var20, (byte) -101));
                     var18.field_q[var5] = var21;
                   }
                 } else {
@@ -755,7 +755,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                   }
                   var18.field_r[var5] = var6_int;
                   var18.field_m[var5] = var9;
-                  var18.field_k[var5] = param0.requestDeclaredField(0, k.resolveTypeDescriptor(var15, (byte) -115), var16);
+                  var18.field_k[var5] = param0.requestDeclaredField(0, RegistrationAndAchievementState.resolveTypeDescriptor(var15, (byte) -115), var16);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

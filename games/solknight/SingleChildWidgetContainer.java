@@ -104,7 +104,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (var6 != 80) {
             return false;
           }
-          if (fh.field_d[81]) {
+          if (GameAssetsAndFrameTimerState.field_d[81]) {
             stackIn_11_0 = this.focusPreviousChild(param3, -125);
           } else {
             stackIn_11_0 = this.focusNextChild(32, param3);
@@ -151,7 +151,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     public static void i(int param0) {
         if (param0 < 122) {
           Archive var2 = (Archive) null;
-          SingleChildWidgetContainer.a((Archive) null, (String) null, true, (String) null, (Archive) null);
+          SingleChildWidgetContainer.loadSpriteFontByName((Archive) null, (String) null, true, (String) null, (Archive) null);
         }
         field_F = null;
         field_D = null;
@@ -216,9 +216,9 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static int a(mb param0, mb param1, int param2) {
+    final static int a(LoginIdentifier param0, LoginIdentifier param1, int param2) {
         RuntimeException var3 = null;
-        mb var4 = null;
+        LoginIdentifier var4 = null;
         String var5 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -229,11 +229,11 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 >= -75) {
-            var4 = (mb) null;
-            SingleChildWidgetContainer.a((mb) null, (mb) null, -96);
+            var4 = (LoginIdentifier) null;
+            SingleChildWidgetContainer.a((LoginIdentifier) null, (LoginIdentifier) null, -96);
           }
           var5 = (String) null;
-          stackIn_3_0 = vb.a(0, 0, false, (String) null, param0, param1, -21760);
+          stackIn_3_0 = AlternateUsernameLoginCredentials.a(0, 0, false, (String) null, param0, param1, -21760);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -296,7 +296,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static CoverageBitmapFont a(Archive param0, String param1, boolean param2, String param3, Archive param4) {
+    final static CoverageBitmapFont loadSpriteFontByName(Archive param0, String param1, boolean param2, String param3, Archive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -319,7 +319,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           }
           var5_int = param4.getGroupIdByName(91, param1);
           var6 = param4.getFileIdByName(param3, -1, var5_int);
-          stackIn_4_0 = cd.a(param4, var6, var5_int, true, param0);
+          stackIn_4_0 = DisplayNameAndConnectionText.a(param4, var6, var5_int, true, param0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

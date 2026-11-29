@@ -111,15 +111,15 @@ final class Asteroid {
             return null;
           }
           if (3 >= this.field_j) {
-            this.field_i = bk.a(120, jb.field_g, (byte) 49);
-            this.field_n = bk.a(120, jb.field_g, (byte) 57);
+            this.field_i = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(120, EmailLoginCredentials.field_g, (byte) 49);
+            this.field_n = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(120, EmailLoginCredentials.field_g, (byte) 57);
           }
           regionExit1: {
             var4 = this.field_j;
             if (var4 == 0) {
               this.field_g = 4;
               this.field_e = this.field_e + 1;
-              if (kb.field_b == 0) {
+              if (ClientProtocolPhaseAndLevelState.field_b == 0) {
                 if (this.field_e < 50) {
                   this.field_b = this.field_b - this.field_d * (-this.field_e + 50) / 100;
                   this.field_a = this.field_a - this.field_c * (50 - this.field_e) / 100;
@@ -149,9 +149,9 @@ final class Asteroid {
                   this.field_g = 5;
                   if (this.field_j == 13) {
                     if (SectorCacheStore.field_h >= 2) {
-                      mb.a(true, 7, 256);
+                      LoginIdentifier.a(true, 7, 256);
                     } else {
-                      mb.a(true, 7, 128);
+                      LoginIdentifier.a(true, 7, 128);
                     }
                     this.field_j = 0;
                     var10 = new Asteroid(0, this);
@@ -315,8 +315,8 @@ final class Asteroid {
                                 }
                               } else {
                                 if (var4 == 10) {
-                                  if (!pg.field_e ||
-                                    kd.currentScreenIndex != -1) {
+                                  if (!FrameHistoryAndPlayfieldResources.field_e ||
+                                    MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
                                     this.field_e = this.field_e + 3;
                                   }
                                   this.field_e = this.field_e + 1;
@@ -325,8 +325,8 @@ final class Asteroid {
                                   }
                                 } else {
                                   if (var4 == 11) {
-                                    if (!pg.field_e ||
-                                      kd.currentScreenIndex != -1) {
+                                    if (!FrameHistoryAndPlayfieldResources.field_e ||
+                                      MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
                                       this.field_e = this.field_e + 3;
                                     }
                                     this.field_e = this.field_e + 1;
@@ -366,16 +366,16 @@ final class Asteroid {
                                           if (this.field_m >= 36) {
                                             this.field_m = this.field_m - 36;
                                           }
-                                          if (!pg.field_e ||
-                                            kd.currentScreenIndex != -1) {
+                                          if (!FrameHistoryAndPlayfieldResources.field_e ||
+                                            MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
                                             var4 = this.field_a >> 4;
-                                            var5 = SocketArchiveNetworkClient.field_p[kb.field_b] + ((this.field_b >> 4) - 720);
+                                            var5 = SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b] + ((this.field_b >> 4) - 720);
                                             var6 = (int)Math.sqrt((double)(var5 * var5 + var4 * var4));
-                                            if (var6 < this.field_g + kd.field_b[kb.field_b]) {
-                                              if (!pg.field_e) {
-                                                mb.a(true, 12, 256);
+                                            if (var6 < this.field_g + MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b]) {
+                                              if (!FrameHistoryAndPlayfieldResources.field_e) {
+                                                LoginIdentifier.a(true, 12, 256);
                                               }
-                                              pg.field_e = true;
+                                              FrameHistoryAndPlayfieldResources.field_e = true;
                                               this.field_e = 5;
                                             }
                                             if (this.field_m % 8 == 0 &&
@@ -387,7 +387,7 @@ final class Asteroid {
                                               } else {
                                                 stackIn_229_2 = 256;
                                               }
-                                              mb.a(stackIn_228_0, stackIn_228_1, stackIn_229_2);
+                                              LoginIdentifier.a(stackIn_228_0, stackIn_228_1, stackIn_229_2);
                                             }
                                           }
                                           if (0 < this.field_k) {
@@ -395,13 +395,13 @@ final class Asteroid {
                                           }
                                           if (!(this.field_e <= 4)) {
                                             RichTextLayout.field_p = RichTextLayout.field_p + 1;
-                                            mb.a(true, 30, 256);
-                                            pl.field_a = pl.field_a + RichTextLayout.field_p * 1;
-                                            ud.field_k = ud.field_k + 1;
-                                            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (lc.field_h >>> 17);
+                                            LoginIdentifier.a(true, 30, 256);
+                                            AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + RichTextLayout.field_p * 1;
+                                            FinalScoreAndPlayfieldState.field_k = FinalScoreAndPlayfieldState.field_k + 1;
+                                            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (ClientRequestAndFrameState.field_h >>> 17);
                                             this.field_c = 0;
                                             this.field_j = this.field_j - 5;
-                                            ob.field_j = RichTextLayout.field_p;
+                                            ComboAndFullscreenStatusState.field_j = RichTextLayout.field_p;
                                             SectorCacheStore.field_i = SectorCacheStore.field_i + 1;
                                             ProxyAuthenticationRequiredException.field_a = 256;
                                             this.field_d = 0;
@@ -418,17 +418,17 @@ final class Asteroid {
                                             if (this.field_m >= 36) {
                                               this.field_m = this.field_m - 36;
                                             }
-                                            if (!pg.field_e ||
-                                              kd.currentScreenIndex != -1) {
+                                            if (!FrameHistoryAndPlayfieldResources.field_e ||
+                                              MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
                                               var4 = this.field_a >> 4;
-                                              var5 = -720 + ((this.field_b >> 4) + SocketArchiveNetworkClient.field_p[kb.field_b]);
+                                              var5 = -720 + ((this.field_b >> 4) + SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b]);
                                               var6 = (int)Math.sqrt((double)(var5 * var5 + var4 * var4));
-                                              if (this.field_g + kd.field_b[kb.field_b] > var6) {
-                                                if (!pg.field_e) {
-                                                  mb.a(true, 12, 256);
+                                              if (this.field_g + MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b] > var6) {
+                                                if (!FrameHistoryAndPlayfieldResources.field_e) {
+                                                  LoginIdentifier.a(true, 12, 256);
                                                 }
                                                 this.field_e = 13;
-                                                pg.field_e = true;
+                                                FrameHistoryAndPlayfieldResources.field_e = true;
                                               }
                                               if (this.field_m % 8 == 0 &&
                                                 this.field_l < 80) {
@@ -439,7 +439,7 @@ final class Asteroid {
                                                 } else {
                                                   stackIn_253_2 = 256;
                                                 }
-                                                mb.a(stackIn_252_0, stackIn_252_1, stackIn_253_2);
+                                                LoginIdentifier.a(stackIn_252_0, stackIn_252_1, stackIn_253_2);
                                               }
                                             }
                                             if (this.field_k > 0) {
@@ -451,15 +451,15 @@ final class Asteroid {
                                                 var22 = new Asteroid(31, this);
                                                 ValidationStatusWidget.a((byte) 32, var22);
                                               }
-                                              mb.a(true, 29, 256);
+                                              LoginIdentifier.a(true, 29, 256);
                                               this.field_j = this.field_j - 5;
                                               this.field_c = 0;
-                                              pl.field_a = pl.field_a + RichTextLayout.field_p * 2;
-                                              ob.field_j = RichTextLayout.field_p;
+                                              AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + RichTextLayout.field_p * 2;
+                                              ComboAndFullscreenStatusState.field_j = RichTextLayout.field_p;
                                               ProxyAuthenticationRequiredException.field_a = 256;
-                                              ud.field_k = ud.field_k + 2;
+                                              FinalScoreAndPlayfieldState.field_k = FinalScoreAndPlayfieldState.field_k + 2;
                                               SectorCacheStore.field_i = SectorCacheStore.field_i + 2;
-                                              NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + ((lc.field_h & -125932) >>> 16);
+                                              NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + ((ClientRequestAndFrameState.field_h & -125932) >>> 16);
                                               this.field_e = 0;
                                               this.field_d = 0;
                                             }
@@ -474,17 +474,17 @@ final class Asteroid {
                                               if (36 <= this.field_m) {
                                                 this.field_m = this.field_m - 36;
                                               }
-                                              if (!pg.field_e ||
-                                                kd.currentScreenIndex != -1) {
+                                              if (!FrameHistoryAndPlayfieldResources.field_e ||
+                                                MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
                                                 var4 = this.field_a >> 4;
-                                                var5 = -720 + (this.field_b >> 4) + SocketArchiveNetworkClient.field_p[kb.field_b];
+                                                var5 = -720 + (this.field_b >> 4) + SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b];
                                                 var6 = (int)Math.sqrt((double)(var4 * var4 + var5 * var5));
-                                                if (var6 < kd.field_b[kb.field_b] + this.field_g) {
-                                                  if (!pg.field_e) {
-                                                    mb.a(true, 12, 256);
+                                                if (var6 < MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b] + this.field_g) {
+                                                  if (!FrameHistoryAndPlayfieldResources.field_e) {
+                                                    LoginIdentifier.a(true, 12, 256);
                                                   }
                                                   this.field_e = 37;
-                                                  pg.field_e = true;
+                                                  FrameHistoryAndPlayfieldResources.field_e = true;
                                                 }
                                                 if (this.field_m % 8 == 0 &&
                                                   this.field_l < 60) {
@@ -495,7 +495,7 @@ final class Asteroid {
                                                   } else {
                                                     stackIn_279_2 = 256;
                                                   }
-                                                  mb.a(stackIn_278_0, stackIn_278_1, stackIn_279_2);
+                                                  LoginIdentifier.a(stackIn_278_0, stackIn_278_1, stackIn_279_2);
                                                 }
                                               }
                                               if (this.field_k > 0) {
@@ -507,16 +507,16 @@ final class Asteroid {
                                                   var23 = new Asteroid(31, this);
                                                   ValidationStatusWidget.a((byte) 32, var23);
                                                 }
-                                                mb.a(true, 28, 256);
+                                                LoginIdentifier.a(true, 28, 256);
                                                 this.field_d = 0;
-                                                NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + 3 * (lc.field_h >>> 17);
-                                                ud.field_k = ud.field_k + 3;
-                                                ob.field_j = RichTextLayout.field_p;
+                                                NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + 3 * (ClientRequestAndFrameState.field_h >>> 17);
+                                                FinalScoreAndPlayfieldState.field_k = FinalScoreAndPlayfieldState.field_k + 3;
+                                                ComboAndFullscreenStatusState.field_j = RichTextLayout.field_p;
                                                 SectorCacheStore.field_i = SectorCacheStore.field_i + 3;
                                                 this.field_c = 0;
                                                 this.field_e = 0;
                                                 this.field_j = this.field_j - 5;
-                                                pl.field_a = pl.field_a + 3 * RichTextLayout.field_p;
+                                                AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + 3 * RichTextLayout.field_p;
                                                 ProxyAuthenticationRequiredException.field_a = 256;
                                               }
                                             } else {
@@ -530,16 +530,16 @@ final class Asteroid {
                                                   this.field_m = this.field_m - 36;
                                                 }
                                                 this.field_g = 32;
-                                                if (!pg.field_e ||
-                                                  kd.currentScreenIndex != -1) {
+                                                if (!FrameHistoryAndPlayfieldResources.field_e ||
+                                                  MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
                                                   var4 = this.field_a >> 4;
-                                                  var5 = SocketArchiveNetworkClient.field_p[kb.field_b] + ((this.field_b >> 4) - 720);
+                                                  var5 = SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b] + ((this.field_b >> 4) - 720);
                                                   var6 = (int)Math.sqrt((double)(var4 * var4 + var5 * var5));
-                                                  if (var6 < kd.field_b[kb.field_b] + this.field_g) {
-                                                    if (!pg.field_e) {
-                                                      mb.a(true, 12, 256);
+                                                  if (var6 < MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b] + this.field_g) {
+                                                    if (!FrameHistoryAndPlayfieldResources.field_e) {
+                                                      LoginIdentifier.a(true, 12, 256);
                                                     }
-                                                    pg.field_e = true;
+                                                    FrameHistoryAndPlayfieldResources.field_e = true;
                                                     this.field_e = 73;
                                                   }
                                                   if (0 == this.field_m % 8 &&
@@ -551,7 +551,7 @@ final class Asteroid {
                                                     } else {
                                                       stackIn_306_2 = 256;
                                                     }
-                                                    mb.a(stackIn_305_0, stackIn_305_1, stackIn_306_2);
+                                                    LoginIdentifier.a(stackIn_305_0, stackIn_305_1, stackIn_306_2);
                                                   }
                                                 }
                                                 if (this.field_k > 0) {
@@ -563,14 +563,14 @@ final class Asteroid {
                                                     var24 = new Asteroid(31, this);
                                                     ValidationStatusWidget.a((byte) 32, var24);
                                                   }
-                                                  mb.a(true, 27, 256);
+                                                  LoginIdentifier.a(true, 27, 256);
                                                   this.field_e = 0;
-                                                  ob.field_j = RichTextLayout.field_p;
-                                                  pl.field_a = pl.field_a + RichTextLayout.field_p * 4;
-                                                  ud.field_k = ud.field_k + 4;
+                                                  ComboAndFullscreenStatusState.field_j = RichTextLayout.field_p;
+                                                  AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + RichTextLayout.field_p * 4;
+                                                  FinalScoreAndPlayfieldState.field_k = FinalScoreAndPlayfieldState.field_k + 4;
                                                   ProxyAuthenticationRequiredException.field_a = 256;
                                                   SectorCacheStore.field_i = SectorCacheStore.field_i + 4;
-                                                  NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + ((-111141 & lc.field_h) >>> 15);
+                                                  NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + ((-111141 & ClientRequestAndFrameState.field_h) >>> 15);
                                                   this.field_c = 0;
                                                   this.field_d = 0;
                                                   this.field_j = this.field_j - 5;
@@ -586,17 +586,17 @@ final class Asteroid {
                                                     this.field_m = this.field_m - 36;
                                                   }
                                                   this.field_g = 48;
-                                                  if (!pg.field_e ||
-                                                    -1 != kd.currentScreenIndex) {
+                                                  if (!FrameHistoryAndPlayfieldResources.field_e ||
+                                                    -1 != MenuSelectionAndLevelParameters.currentScreenIndex) {
                                                     var4 = this.field_a >> 4;
-                                                    var5 = (this.field_b >> 4) - 720 + SocketArchiveNetworkClient.field_p[kb.field_b];
+                                                    var5 = (this.field_b >> 4) - 720 + SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b];
                                                     var6 = (int)Math.sqrt((double)(var5 * var5 + var4 * var4));
-                                                    if (kd.field_b[kb.field_b] + this.field_g > var6) {
-                                                      if (!pg.field_e) {
-                                                        mb.a(true, 12, 256);
+                                                    if (MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b] + this.field_g > var6) {
+                                                      if (!FrameHistoryAndPlayfieldResources.field_e) {
+                                                        LoginIdentifier.a(true, 12, 256);
                                                       }
                                                       this.field_e = 129;
-                                                      pg.field_e = true;
+                                                      FrameHistoryAndPlayfieldResources.field_e = true;
                                                     }
                                                     if (this.field_m % 8 == 0 &&
                                                       20 > this.field_l) {
@@ -607,7 +607,7 @@ final class Asteroid {
                                                       } else {
                                                         stackIn_336_2 = 8192 / var6;
                                                       }
-                                                      mb.a(stackIn_335_0, stackIn_335_1, stackIn_336_2);
+                                                      LoginIdentifier.a(stackIn_335_0, stackIn_335_1, stackIn_336_2);
                                                     }
                                                   }
                                                   if (this.field_k > 0) {
@@ -619,17 +619,17 @@ final class Asteroid {
                                                       var25 = new Asteroid(31, this);
                                                       ValidationStatusWidget.a((byte) 32, var25);
                                                     }
-                                                    mb.a(true, 26, 256);
-                                                    pl.field_a = pl.field_a + 5 * RichTextLayout.field_p;
+                                                    LoginIdentifier.a(true, 26, 256);
+                                                    AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + 5 * RichTextLayout.field_p;
                                                     ProxyAuthenticationRequiredException.field_a = 256;
                                                     this.field_c = 0;
                                                     SectorCacheStore.field_i = SectorCacheStore.field_i + 5;
                                                     this.field_j = this.field_j - 5;
-                                                    NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (lc.field_h >>> 17) * 5;
+                                                    NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + (ClientRequestAndFrameState.field_h >>> 17) * 5;
                                                     this.field_e = 0;
-                                                    ob.field_j = RichTextLayout.field_p;
+                                                    ComboAndFullscreenStatusState.field_j = RichTextLayout.field_p;
                                                     this.field_d = 0;
-                                                    ud.field_k = ud.field_k + 5;
+                                                    FinalScoreAndPlayfieldState.field_k = FinalScoreAndPlayfieldState.field_k + 5;
                                                   }
                                                 } else {
                                                   if (30 != var4) {
@@ -664,17 +664,17 @@ final class Asteroid {
                                                     this.field_m = this.field_m - 36;
                                                   }
                                                   this.field_g = 64;
-                                                  if (!pg.field_e ||
-                                                    kd.currentScreenIndex != -1) {
+                                                  if (!FrameHistoryAndPlayfieldResources.field_e ||
+                                                    MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
                                                     var4 = this.field_a >> 4;
-                                                    var5 = (this.field_b >> 4) - (720 - SocketArchiveNetworkClient.field_p[kb.field_b]);
+                                                    var5 = (this.field_b >> 4) - (720 - SocketArchiveNetworkClient.field_p[ClientProtocolPhaseAndLevelState.field_b]);
                                                     var6 = (int)Math.sqrt((double)(var4 * var4 + var5 * var5));
-                                                    if (kd.field_b[kb.field_b] + this.field_g > var6) {
-                                                      if (!pg.field_e) {
-                                                        mb.a(true, 12, 256);
+                                                    if (MenuSelectionAndLevelParameters.field_b[ClientProtocolPhaseAndLevelState.field_b] + this.field_g > var6) {
+                                                      if (!FrameHistoryAndPlayfieldResources.field_e) {
+                                                        LoginIdentifier.a(true, 12, 256);
                                                       }
                                                       this.field_e = 513;
-                                                      pg.field_e = true;
+                                                      FrameHistoryAndPlayfieldResources.field_e = true;
                                                     }
                                                     if (this.field_m % 8 == 0 &&
                                                       this.field_l < 20) {
@@ -685,7 +685,7 @@ final class Asteroid {
                                                       } else {
                                                         stackIn_363_2 = 256;
                                                       }
-                                                      mb.a(stackIn_362_0, stackIn_362_1, stackIn_363_2);
+                                                      LoginIdentifier.a(stackIn_362_0, stackIn_362_1, stackIn_363_2);
                                                     }
                                                   }
                                                   if (0 < this.field_k) {
@@ -697,17 +697,17 @@ final class Asteroid {
                                                       var26 = new Asteroid(31, this);
                                                       ValidationStatusWidget.a((byte) 32, var26);
                                                     }
-                                                    mb.a(true, 26, 256);
-                                                    NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + 6 * (lc.field_h >>> 17);
+                                                    LoginIdentifier.a(true, 26, 256);
+                                                    NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + 6 * (ClientRequestAndFrameState.field_h >>> 17);
                                                     this.field_j = this.field_j - 6;
                                                     this.field_c = 0;
                                                     ProxyAuthenticationRequiredException.field_a = 256;
-                                                    ob.field_j = RichTextLayout.field_p;
-                                                    ud.field_k = ud.field_k + 6;
+                                                    ComboAndFullscreenStatusState.field_j = RichTextLayout.field_p;
+                                                    FinalScoreAndPlayfieldState.field_k = FinalScoreAndPlayfieldState.field_k + 6;
                                                     this.field_e = 0;
                                                     this.field_d = 0;
                                                     SectorCacheStore.field_i = SectorCacheStore.field_i + 6;
-                                                    pl.field_a = pl.field_a + 6 * RichTextLayout.field_p;
+                                                    AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + 6 * RichTextLayout.field_p;
                                                   }
                                                 }
                                               }
@@ -833,7 +833,7 @@ final class Asteroid {
         if (param0 != -1) {
           return false;
         }
-        return ProgressDialog.isAppletStartupMarkerSet(ia.g(-45), 6669);
+        return ProgressDialog.isAppletStartupMarkerSet(ContactListEntry.getActiveApplet(-45), 6669);
     }
 
     private final void a(int param0, int param1, int param2) {
@@ -872,29 +872,29 @@ final class Asteroid {
                 }
                 if (this.field_j != param0) {
                   if (9 == param0) {
-                    mb.a(true, 4, 256);
+                    LoginIdentifier.a(true, 4, 256);
                   }
                   if (param0 == 12) {
-                    mb.a(true, 31, 256);
+                    LoginIdentifier.a(true, 31, 256);
                   }
                   if (17 == param0) {
-                    mb.a(true, 32, 256);
+                    LoginIdentifier.a(true, 32, 256);
                   }
                   if (18 == param0) {
-                    mb.a(true, 33, 256);
+                    LoginIdentifier.a(true, 33, 256);
                   }
                   if (param0 == 13) {
-                    mb.a(true, 16, 256 * (SectorCacheStore.field_h + 1) / 3);
+                    LoginIdentifier.a(true, 16, 256 * (SectorCacheStore.field_h + 1) / 3);
                   }
                   if (param0 == 10 ||
                     param0 == 11) {
                     if (this.field_j != 3) {
-                      mb.a(true, 4, 256);
+                      LoginIdentifier.a(true, 4, 256);
                     } else {
                       if (11 != param0) {
-                        mb.a(true, 9, 256);
+                        LoginIdentifier.a(true, 9, 256);
                       } else {
-                        mb.a(true, 34, 256);
+                        LoginIdentifier.a(true, 34, 256);
                       }
                     }
                   }
@@ -904,32 +904,32 @@ final class Asteroid {
                       for (var9 = 0; var9 < 2; var9++) {
                         var13 = new Asteroid(31, this);
                         ValidationStatusWidget.a((byte) 32, var13);
-                        var13.field_c = bk.a(32, jb.field_g, (byte) 59) - 16;
-                        var13.field_d = -16 + bk.a(32, jb.field_g, (byte) 84);
+                        var13.field_c = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 59) - 16;
+                        var13.field_d = -16 + DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 84);
                       }
                     }
                     if (this.field_j == 12) {
                       for (var9Lifetime1 = 0; var9Lifetime1 < 1; var9Lifetime1++) {
                         var14 = new Asteroid(31, this);
                         ValidationStatusWidget.a((byte) 32, var14);
-                        var14.field_c = -16 + bk.a(32, jb.field_g, (byte) 65);
-                        var14.field_d = bk.a(32, jb.field_g, (byte) 123) - 16;
+                        var14.field_c = -16 + DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 65);
+                        var14.field_d = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 123) - 16;
                       }
                     }
                     if (this.field_j == 17) {
                       for (var9Lifetime2 = 0; var9Lifetime2 < 2; var9Lifetime2++) {
                         var15 = new Asteroid(31, this);
                         ValidationStatusWidget.a((byte) 32, var15);
-                        var15.field_c = bk.a(32, jb.field_g, (byte) 74) - 16;
-                        var15.field_d = bk.a(32, jb.field_g, (byte) 79) - 16;
+                        var15.field_c = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 74) - 16;
+                        var15.field_d = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 79) - 16;
                       }
                     }
                     if (this.field_j == 18) {
                       for (var9Lifetime3 = 0; 4 > var9Lifetime3; var9Lifetime3++) {
                         var16 = new Asteroid(31, this);
                         ValidationStatusWidget.a((byte) 32, var16);
-                        var16.field_c = bk.a(32, jb.field_g, (byte) 111) - 16;
-                        var16.field_d = -16 + bk.a(32, jb.field_g, (byte) -127);
+                        var16.field_c = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 111) - 16;
+                        var16.field_d = -16 + DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) -127);
                       }
                     }
                     this.field_d = 0;
@@ -941,7 +941,7 @@ final class Asteroid {
                   var12.field_k = 50;
                 }
                 var12.field_e = var12.field_e + param2;
-                ia.field_hb = 0;
+                ContactListEntry.field_hb = 0;
                 if (param0 != 10 &&
                   param0 != 11 &&
                   param0 != 18) {
@@ -978,12 +978,12 @@ final class Asteroid {
             var8 = this.field_c * 12 / var10;
             var9 = this.field_d * 12 / var10;
           }
-          if (kb.field_b != 0) {
-            hf.field_c[2].a(64, var5, 110, var6, var4);
+          if (ClientProtocolPhaseAndLevelState.field_b != 0) {
+            AccountReplyAndRasterState.field_c[2].a(64, var5, 110, var6, var4);
             SoftwareRasterizer.fillCircleAlpha(-var8 + var4, -var9 + var5, this.field_i / 40 + 1, 16776960, 128);
             SoftwareRasterizer.fillCircle(-var8 + var4, -var9 + var5, 1 + this.field_n / 60, 16777215);
           } else {
-            hf.field_c[0].a(128, var5, 125, var6, var4);
+            AccountReplyAndRasterState.field_c[0].a(128, var5, 125, var6, var4);
             SoftwareRasterizer.fillCircleAlpha(var4 - var8, -var9 + var5, 1 + this.field_i / 30, 16776960, 128);
             SoftwareRasterizer.fillCircle(var4 - var8, var5 - var9, this.field_n / 40 + 1, 16777215);
           }
@@ -1065,7 +1065,7 @@ final class Asteroid {
                                 SoftwareRasterizer.fillCircle(var4, var5, this.field_g, 16777215);
                                 break;
                               case 25:
-                                wi.field_i[this.field_m].a(21, var5, 110, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(21, var5, 110, 0, var4);
                                 if (this.field_k <= 0) {
                                   if (param1 < -this.field_g + var4) {
                                     break;
@@ -1080,14 +1080,14 @@ final class Asteroid {
                                     break;
                                   }
                                 }
-                                if (kd.currentScreenIndex != -1) {
+                                if (MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
                                   break;
                                 }
                                 SoftwareRasterizer.fillRectangle(var4 - this.field_g / 2, -2 + var5, this.field_g - this.field_e * this.field_g / 4, 4, 16744576);
                                 SoftwareRasterizer.drawRectangleOutline(var4 - this.field_g / 2, -2 + var5, this.field_g, 4, 16711680);
                                 break;
                               case 28:
-                                wi.field_i[this.field_m].a(96, var5, 116, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(96, var5, 116, 0, var4);
                                 if (this.field_k <= 0) {
                                   if (param1 < -this.field_g + var4) {
                                     break;
@@ -1102,14 +1102,14 @@ final class Asteroid {
                                     break;
                                   }
                                 }
-                                if (kd.currentScreenIndex != -1) {
+                                if (MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
                                   break;
                                 }
                                 SoftwareRasterizer.fillRectangle(var4 - this.field_g / 2, var5 - 2, -(this.field_e * this.field_g / 72) + this.field_g, 4, 16744576);
                                 SoftwareRasterizer.drawRectangleOutline(-(this.field_g / 2) + var4, var5 - 2, this.field_g, 4, 16711680);
                                 break;
                               case 29:
-                                wi.field_i[this.field_m].a(128, var5, 92, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(128, var5, 92, 0, var4);
                                 if (0 >= this.field_k) {
                                   if (var4 - this.field_g > param1) {
                                     break;
@@ -1124,13 +1124,13 @@ final class Asteroid {
                                     break;
                                   }
                                 }
-                                if (-1 == kd.currentScreenIndex) {
+                                if (-1 == MenuSelectionAndLevelParameters.currentScreenIndex) {
                                   SoftwareRasterizer.fillRectangle(-(this.field_g / 2) + var4, var5 - 2, this.field_g - this.field_e * this.field_g / 128, 4, 16744576);
                                   SoftwareRasterizer.drawRectangleOutline(var4 - this.field_g / 2, var5 - 2, this.field_g, 4, 16711680);
                                 }
                                 break;
                               case 30:
-                                wi.field_i[this.field_m].a(170, var5, 110, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(170, var5, 110, 0, var4);
                                 if (this.field_k <= 0) {
                                   if (param1 < -this.field_g + var4) {
                                     break;
@@ -1145,7 +1145,7 @@ final class Asteroid {
                                     break;
                                   }
                                 }
-                                if (kd.currentScreenIndex != -1) {
+                                if (MenuSelectionAndLevelParameters.currentScreenIndex != -1) {
                                   break;
                                 }
                                 SoftwareRasterizer.fillRectangle(-(this.field_g / 2) + var4, var5 - 2, this.field_g - this.field_g * this.field_e / 256, 4, 16744576);
@@ -1165,7 +1165,7 @@ final class Asteroid {
                                   if (this.field_e >= 128) {
                                     break;
                                   }
-                                  wi.field_i[this.field_m].a((128 - this.field_e) * 16 / 128, var5, 104, 0, var4);
+                                  AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a((128 - this.field_e) * 16 / 128, var5, 104, 0, var4);
                                   break;
                                 }
                                 if (-this.field_e + this.field_g > 0) {
@@ -1178,7 +1178,7 @@ final class Asteroid {
                                 }
                                 break;
                               case 27:
-                                wi.field_i[this.field_m].a(64, var5, 126, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(64, var5, 126, 0, var4);
                                 if (this.field_k <= 0) {
                                   if (var4 - this.field_g > param1) {
                                     break;
@@ -1193,13 +1193,13 @@ final class Asteroid {
                                     break;
                                   }
                                 }
-                                if (kd.currentScreenIndex == -1) {
+                                if (MenuSelectionAndLevelParameters.currentScreenIndex == -1) {
                                   SoftwareRasterizer.fillRectangle(-(this.field_g / 2) + var4, var5 - 2, this.field_g - this.field_e * this.field_g / 36, 4, 16744576);
                                   SoftwareRasterizer.drawRectangleOutline(-(this.field_g / 2) + var4, -2 + var5, this.field_g, 4, 16711680);
                                 }
                                 break;
                               case 26:
-                                wi.field_i[this.field_m].a(32, var5, 100, 0, var4);
+                                AsteroidSpritesAndRegistrationHints.field_i[this.field_m].a(32, var5, 100, 0, var4);
                                 if (0 >= this.field_k) {
                                   if (var4 - this.field_g > param1) {
                                     break;
@@ -1214,7 +1214,7 @@ final class Asteroid {
                                     break;
                                   }
                                 }
-                                if (kd.currentScreenIndex == -1) {
+                                if (MenuSelectionAndLevelParameters.currentScreenIndex == -1) {
                                   SoftwareRasterizer.fillRectangle(var4 - this.field_g / 2, -2 + var5, -(this.field_g * this.field_e / 12) + this.field_g, 4, 16744576);
                                   SoftwareRasterizer.drawRectangleOutline(var4 - this.field_g / 2, -2 + var5, this.field_g, 4, 16711680);
                                 }
@@ -1253,7 +1253,7 @@ final class Asteroid {
                         } else {
                           var7 = this.field_e * 64 / 256;
                           if (var7 < 16) {
-                            eh.field_b[var7].drawScaledAlpha(-this.field_e + var4, var5 - this.field_e, this.field_e * 2, this.field_e * 2, (256 - this.field_e * 4) / 2);
+                            ScoreRowAndAchievementSprites.field_b[var7].drawScaledAlpha(-this.field_e + var4, var5 - this.field_e, this.field_e * 2, this.field_e * 2, (256 - this.field_e * 4) / 2);
                           }
                         }
                       }
@@ -1270,13 +1270,13 @@ final class Asteroid {
                 }
               } else {
                 var6 = (int)(128.0 * Math.atan2((double)(-this.field_c), (double)(-this.field_d)) / 3.141592653589793);
-                hf.field_c[3].a(128, var5, 89, var6, var4);
+                AccountReplyAndRasterState.field_c[3].a(128, var5, 89, var6, var4);
                 SoftwareRasterizer.fillCircleAlpha(-var8 + var4, -var9 + var5, 1 + this.field_i / 20, 16776960, 128);
                 SoftwareRasterizer.fillCircle(var4 - var8, -var9 + var5, 1 + this.field_n / 24, 16777215);
               }
             } else {
               var6 = (int)(Math.atan2((double)(-this.field_c), (double)(-this.field_d)) * 128.0 / 3.141592653589793);
-              hf.field_c[2].a(128, var5, 121, var6, var4);
+              AccountReplyAndRasterState.field_c[2].a(128, var5, 121, var6, var4);
               if ((this.field_c | this.field_d) != 0) {
                 var10 = (int)Math.sqrt((double)(this.field_c * this.field_c + this.field_d * this.field_d));
                 var9 = this.field_d * 12 / var10;
@@ -1287,7 +1287,7 @@ final class Asteroid {
             }
           } else {
             var6 = (int)(128.0 * Math.atan2((double)(-this.field_c), (double)(-this.field_d)) / 3.141592653589793);
-            hf.field_c[1].a(128, var5, 109, var6, var4);
+            AccountReplyAndRasterState.field_c[1].a(128, var5, 109, var6, var4);
             if (0 != (this.field_d | this.field_c)) {
               var10 = (int)Math.sqrt((double)(this.field_d * this.field_d + this.field_c * this.field_c));
               var9 = 12 * this.field_d / var10;
@@ -1299,7 +1299,7 @@ final class Asteroid {
         }
     }
 
-    final static Sprite a(String param0, String param1, Archive param2, byte param3) {
+    final static Sprite loadRgbSpriteByName(String param0, String param1, Archive param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -1318,7 +1318,7 @@ final class Asteroid {
           if (param3 >= -108) {
             field_f = 75;
           }
-          stackIn_3_0 = mh.a(true, param2, var4_int, var5);
+          stackIn_3_0 = AccountErrorAndProjectionResources.a(true, param2, var4_int, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1350,13 +1350,13 @@ final class Asteroid {
         if (param0 != 62) {
           this.a((byte) 96);
         }
-        if (!pg.field_e && this.field_j >= 25 &&
+        if (!FrameHistoryAndPlayfieldResources.field_e && this.field_j >= 25 &&
           this.field_j <= 30) {
-          lk.field_f = lk.field_f + (1 + this.field_j - 25);
+          ResultsAndAccountStatusState.field_f = ResultsAndAccountStatusState.field_f + (1 + this.field_j - 25);
         }
         if (7 >= this.field_j &&
-          ia.field_hb == 0) {
-          ia.field_hb = ia.field_hb + 1;
+          ContactListEntry.field_hb == 0) {
+          ContactListEntry.field_hb = ContactListEntry.field_hb + 1;
         }
     }
 
@@ -1393,7 +1393,7 @@ final class Asteroid {
             this.field_d = this.field_d + var8;
             this.field_c = this.field_c + var7;
             this.field_b = this.field_b + var8;
-            this.field_m = bk.a(36, jb.field_g, (byte) 106);
+            this.field_m = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(36, EmailLoginCredentials.field_g, (byte) 106);
           }
           this.field_j = param0;
           this.field_h = false;

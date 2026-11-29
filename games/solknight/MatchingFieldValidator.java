@@ -66,11 +66,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final qf getValidationStatus(String param0, byte param1) {
+    final AccountFeedbackAndFrameHistory getValidationStatus(String param0, byte param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        qf stackIn_6_0 = null;
-        qf stackIn_12_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_6_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -80,7 +80,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_l)).getFieldValidator(125);
             if (var3 != null &&
               var3.getValidationStatus(-9362) != IndexedSpriteState.field_g) {
-              stackIn_6_0 = rg.field_f;
+              stackIn_6_0 = NameValidationAndGameOverResources.field_f;
               return stackIn_6_0;
             }
           }
@@ -88,7 +88,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             field_j = (String) null;
           }
           if (!param0.equals(this.field_l.field_i)) {
-            stackIn_12_0 = rg.field_f;
+            stackIn_12_0 = NameValidationAndGameOverResources.field_f;
           } else {
             stackIn_12_0 = IndexedSpriteState.field_g;
           }

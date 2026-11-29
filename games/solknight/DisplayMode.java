@@ -11,15 +11,15 @@ final class DisplayMode {
     final static void a(float param0, String param1, boolean param2, byte param3) {
         try {
           if (EmailValidationError.field_b == null) {
-            EmailValidationError.field_b = new ProgressDialog(u.field_b, v.field_a);
-            u.field_b.showDialog(EmailValidationError.field_b, -49);
+            EmailValidationError.field_b = new ProgressDialog(AccountControlsAndOrbCoinResources.field_b, WeightedObjectCache.field_a);
+            AccountControlsAndOrbCoinResources.field_b.showDialog(EmailValidationError.field_b, -49);
           }
           if (param3 != -77) {
             DisplayMode.clearStaticReferences(-106);
           }
           EmailValidationError.field_b.setProgress(param1, param2, param0, 125);
           SoftwareRasterizer.clearRaster();
-          uf.a(false, true);
+          InsetInputFieldRenderer.a(false, true);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "uj.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

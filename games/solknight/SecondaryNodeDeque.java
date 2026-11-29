@@ -5,7 +5,7 @@ import java.util.*;
 
 final class SecondaryNodeDeque implements Iterable {
     DualLinkNode sentinel;
-    static kb field_e;
+    static ClientProtocolPhaseAndLevelState field_e;
     static String field_d;
     static java.applet.Applet field_c;
     static PlatformTask field_b;
@@ -74,24 +74,24 @@ final class SecondaryNodeDeque implements Iterable {
 
     final static void a(int param0, int param1) {
         int var3 = 0;
-        lc var4 = null;
-        fj var5 = null;
+        ClientRequestAndFrameState var4 = null;
+        LevelIntroAndArchiveRecord var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = SolKnight.field_L ? 1 : 0;
         try {
-          var4 = (lc) (hc.field_a.beginBackward((byte) 51));
+          var4 = (ClientRequestAndFrameState) (MenuAndCacheResources.field_a.beginBackward((byte) 51));
           while (var4 != null) {
-            ud.a((byte) -109, var4, param0);
-            var4 = (lc) (hc.field_a.nextBackward(param1 - 18934));
+            FinalScoreAndPlayfieldState.a((byte) -109, var4, param0);
+            var4 = (ClientRequestAndFrameState) (MenuAndCacheResources.field_a.nextBackward(param1 - 18934));
           }
           if (param1 != 18897) {
             field_c = (java.applet.Applet) null;
           }
-          var5 = (fj) (ti.field_b.beginBackward((byte) 51));
+          var5 = (LevelIntroAndArchiveRecord) (HighscoreMenuResources.field_b.beginBackward((byte) 51));
           while (var5 != null) {
-            h.a(param0, var5, (byte) 78);
-            var5 = (fj) (ti.field_b.nextBackward(param1 ^ -18853));
+            PlayfieldAndMenuResources.a(param0, var5, (byte) 78);
+            var5 = (LevelIntroAndArchiveRecord) (HighscoreMenuResources.field_b.nextBackward(param1 ^ -18853));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -113,7 +113,7 @@ final class SecondaryNodeDeque implements Iterable {
           if (param1 != -24883) {
             SecondaryNodeDeque.clearStaticReferences((byte) -114);
           }
-          if (l.a(param1 ^ -24921, param2, param3, param0)) {
+          if (SoundLoadingAndRankingState.a(param1 ^ -24921, param2, param3, param0)) {
             stackIn_6_0 = WhirlpoolHasher.b(255);
             return stackIn_6_0;
           }
@@ -172,7 +172,7 @@ final class SecondaryNodeDeque implements Iterable {
     }
 
     static {
-        field_e = new kb();
+        field_e = new ClientProtocolPhaseAndLevelState();
         field_d = "To Customer Support";
         field_a = "Password is valid";
     }

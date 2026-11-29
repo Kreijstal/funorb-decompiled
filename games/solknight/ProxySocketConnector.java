@@ -134,17 +134,17 @@ final class ProxySocketConnector extends SocketConnector {
         int var1_intLifetime1;
         var4 = SolKnight.field_L ? 1 : 0;
         try {
-          hk.a();
+          RasterProjectionTables.syncRasterClip();
           InteractiveWidget.field_H = 11;
-          ud.field_i = new int[260];
+          FinalScoreAndPlayfieldState.field_i = new int[260];
           for (var1_int = param0; var1_int < 256; var1_int++) {
             var2 = 15.0;
-            ud.field_i[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
+            FinalScoreAndPlayfieldState.field_i[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (var5 < ud.field_i.length) {
-            ud.field_i[var5] = 255;
+          while (var5 < FinalScoreAndPlayfieldState.field_i.length) {
+            FinalScoreAndPlayfieldState.field_i[var5] = 255;
             var5++;
           }
           return;
@@ -159,12 +159,12 @@ final class ProxySocketConnector extends SocketConnector {
         if (param0 != 14995) {
           return;
         }
-        if (dj.field_k == null) {
+        if (FullscreenCanvasState.field_k == null) {
           return;
         }
-        IntrusiveDeque.a((byte) 86, dj.field_k);
-        dj.field_k.a(-3680, wh.field_c);
-        dj.field_k = null;
+        IntrusiveDeque.a((byte) 86, FullscreenCanvasState.field_k);
+        FullscreenCanvasState.field_k.a(-3680, DialogPhaseAndAppletAudioState.field_c);
+        FullscreenCanvasState.field_k = null;
         if (MusicPatch.field_l != null) {
           MusicPatch.field_l.restoreWindowedSize(false);
         }
@@ -198,12 +198,12 @@ final class ProxySocketConnector extends SocketConnector {
           var4 = FullscreenFocusCanvas.a(param0, -2);
           if (var4 != null &&
             var4.length() >= 1) {
-            if (!ck.a(var4.charAt(0), true) &&
-              !ck.a(var4.charAt(var4.length() - 1), true)) {
+            if (!IntrusiveDequeIterator.isAccountNameSeparator(var4.charAt(0), true) &&
+              !IntrusiveDequeIterator.isAccountNameSeparator(var4.charAt(var4.length() - 1), true)) {
               var5 = 0;
               for (var6 = 0; var6 < param0.length(); var6++) {
                 var7 = param0.charAt(var6);
-                if (!ck.a((char) var7, true)) {
+                if (!IntrusiveDequeIterator.isAccountNameSeparator((char) var7, true)) {
                   var5 = 0;
                 } else {
                   var5++;
@@ -439,8 +439,8 @@ final class ProxySocketConnector extends SocketConnector {
     }
 
     final static void f(int param0) {
-        ql.d(18962);
-        h.a(param0, true);
+        StatefulWidgetTheme.d(18962);
+        PlayfieldAndMenuResources.a(param0, true);
     }
 
     static {

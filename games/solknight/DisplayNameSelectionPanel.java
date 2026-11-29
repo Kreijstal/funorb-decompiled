@@ -34,7 +34,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         if (!this.canSubmitDisplayName((byte) -96)) {
           return;
         }
-        tk.a((byte) -15, this.field_K.field_i);
+        StrongCacheEntry.a((byte) -15, this.field_K.field_i);
         if (param0 <= 54) {
           field_G = true;
         }
@@ -80,23 +80,23 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_K = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(jh.field_g, 0, 0, 0, 0, 16777215, -1, 3, 0, NameSuggestionsPanel.field_G.field_F, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(cd.field_a, var1, (WidgetEventListener) null);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(SecondaryNodeHashTable.field_g, 0, 0, 0, 0, 16777215, -1, 3, 0, NameSuggestionsPanel.field_G.field_F, -1, 2147483647, true);
+        UiWidget var2 = new UiWidget(DisplayNameAndConnectionText.field_a, var1, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(MidiPcmStream.field_x, (WidgetEventListener) null);
         this.field_I = new InteractiveWidget(FullscreenStatusDialog.field_X, (WidgetEventListener) null);
-        this.field_K.field_z = ql.field_u;
+        this.field_K.field_z = StatefulWidgetTheme.field_u;
         this.field_K.setFieldValidator(new AccountNameAvailabilityValidator(this.field_K), false);
         this.field_J.field_B = false;
-        this.field_J.field_w = (WidgetRenderer) ((Object) new gh());
-        this.field_I.field_w = (WidgetRenderer) ((Object) new ri());
-        this.field_K.field_w = (WidgetRenderer) ((Object) new uf(10000536));
+        this.field_J.field_w = (WidgetRenderer) ((Object) new ButtonFrameRenderer());
+        this.field_I.field_w = (WidgetRenderer) ((Object) new MenuPainterAndFontLoadingState());
+        this.field_K.field_w = (WidgetRenderer) ((Object) new InsetInputFieldRenderer(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;
         var2.setBounds(50, 270, 20, 0, var3);
         var3 += 50;
         this.addChild(var2, 5411);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(var3, 15016, eb.field_a, this.field_K, 170, uc.field_k));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(var3, 15016, RegistrationAndArchiveErrorText.field_a, this.field_K, 170, RegistrationTextAndFrameState.field_k));
         this.field_J.setBounds(40, var5, 496 - var5 >> 1, 0, var3);
         this.field_I.setBounds(40, 60, 3 + var4, 0, 15 + var3);
         this.field_I.field_n = (WidgetEventListener) (this);
@@ -170,7 +170,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     private final boolean isFieldValid(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        qf var4 = null;
+        AccountFeedbackAndFrameHistory var4 = null;
         boolean stackIn_9_0 = false;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -212,14 +212,14 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
 
     final static void b(int param0, int param1, boolean param2, int param3) {
         if (!param2) {
-          pb.field_b = param0;
-          hc.field_d = param1;
+          InputFieldPainterAndLoginFactory.field_b = param0;
+          MenuAndCacheResources.field_d = param1;
           FrameTimer.field_c = param3;
           return;
         }
         field_E = (IntrusiveDeque) null;
-        pb.field_b = param0;
-        hc.field_d = param1;
+        InputFieldPainterAndLoginFactory.field_b = param0;
+        MenuAndCacheResources.field_d = param1;
         FrameTimer.field_c = param3;
     }
 
@@ -245,7 +245,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             return;
           }
           if (param3 == this.field_I) {
-            ok.a((byte) 119);
+            ContactLookupAndLoadingProgress.a((byte) 119);
             return;
           }
           if (param3 != this.field_J) {

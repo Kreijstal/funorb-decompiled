@@ -12,7 +12,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     private FieldValidator field_U;
 
     final static void i(int param0) {
-        wb.setAppletStartupMarker(ia.g(-74), (byte) -83);
+        LoginCredentialType.setAppletStartupMarker(ContactListEntry.getActiveApplet(-74), (byte) -83);
         if (param0 != 918092705) {
           ValidationStatusWidget.a(41, false, 105);
         }
@@ -52,10 +52,10 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var9 = 0;
         int var10 = 0;
         int var3 = PasswordValidator.sampleFixedPointSine((byte) -64, param0);
-        int var4 = rd.a((byte) -30, param0);
+        int var4 = RegistrationAndSoundStatusText.a((byte) -30, param0);
         if (!param1) {
           var5 = PasswordValidator.sampleFixedPointSine((byte) -64, param2);
-          var6 = rd.a((byte) -30, param2);
+          var6 = RegistrationAndSoundStatusText.a((byte) -30, param2);
           var7 = (int)((long)var3 * (long)var5 >> 16);
           var8 = (int)((long)var3 * (long)var6 >> 16);
           var9 = (int)((long)var4 * (long)var5 >> 16);
@@ -64,7 +64,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
         field_Y = (Sprite) null;
         var5 = PasswordValidator.sampleFixedPointSine((byte) -64, param2);
-        var6 = rd.a((byte) -30, param2);
+        var6 = RegistrationAndSoundStatusText.a((byte) -30, param2);
         var7 = (int)((long)var3 * (long)var5 >> 16);
         var8 = (int)((long)var3 * (long)var6 >> 16);
         var9 = (int)((long)var4 * (long)var5 >> 16);
@@ -73,7 +73,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
-        qf var6;
+        AccountFeedbackAndFrameHistory var6;
         int var9;
         int var10;
         int var11;
@@ -116,8 +116,8 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var12Lifetime1;
         int var12Lifetime2;
         int var12Lifetime3;
-        qf var6Lifetime1;
-        qf var6Lifetime2;
+        AccountFeedbackAndFrameHistory var6Lifetime1;
+        AccountFeedbackAndFrameHistory var6Lifetime2;
         var18 = null;
         var23 = null;
         var28 = null;
@@ -137,7 +137,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10 = var37.getTextOriginY((UiWidget) (this), false, param0) + (var37.getTextLayout(-21480, (UiWidget) (this)).getLayoutHeight((byte) 126) >> 1);
           if (var6 != MusicPatchNode.field_E &&
             SpriteState.field_u != var6) {
-            if (rg.field_f == var6) {
+            if (NameValidationAndGameOverResources.field_f == var6) {
               var20 = PacketBuffer.field_k[2];
               var20.drawAdditive(var9, -(var20.field_t >> 1) + var10, 256);
               return;
@@ -170,7 +170,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var21.drawRotatedAbout(112, 144, var21.field_q << 4, var21.field_r << 4, -this.field_Z << 10, 4096);
-          MidiPcmStream.e(4096);
+          MidiPcmStream.popRasterState(4096);
           this.field_W.drawAdditive(-(var21.field_q >> 1) + var9, var10 - var21.field_r, 256);
           return;
         }
@@ -187,7 +187,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime1 = var38.getTextOriginY((UiWidget) (this), false, param0) + (var38.getTextLayout(-21480, (UiWidget) (this)).getLayoutHeight((byte) 126) >> 1);
           if (var6 != MusicPatchNode.field_E &&
             SpriteState.field_u != var6) {
-            if (rg.field_f == var6) {
+            if (NameValidationAndGameOverResources.field_f == var6) {
               var25 = PacketBuffer.field_k[2];
               var25.drawAdditive(var9Lifetime1, -(var25.field_t >> 1) + var10Lifetime1, 256);
               return;
@@ -220,7 +220,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var26.drawRotatedAbout(112, 144, var26.field_q << 4, var26.field_r << 4, -this.field_Z << 10, 4096);
-          MidiPcmStream.e(4096);
+          MidiPcmStream.popRasterState(4096);
           this.field_W.drawAdditive(-(var26.field_q >> 1) + var9Lifetime1, var10Lifetime1 - var26.field_r, 256);
           return;
         }
@@ -237,7 +237,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime2 = var39.getTextOriginY((UiWidget) (this), false, param0) + (var39.getTextLayout(-21480, (UiWidget) (this)).getLayoutHeight((byte) 126) >> 1);
           if (var6Lifetime1 != MusicPatchNode.field_E &&
             SpriteState.field_u != var6Lifetime1) {
-            if (rg.field_f == var6Lifetime1) {
+            if (NameValidationAndGameOverResources.field_f == var6Lifetime1) {
               var30 = PacketBuffer.field_k[2];
               var30.drawAdditive(var9Lifetime2, -(var30.field_t >> 1) + var10Lifetime2, 256);
             } else {
@@ -271,7 +271,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var31.drawRotatedAbout(112, 144, var31.field_q << 4, var31.field_r << 4, -this.field_Z << 10, 4096);
-          MidiPcmStream.e(4096);
+          MidiPcmStream.popRasterState(4096);
           this.field_W.drawAdditive(-(var31.field_q >> 1) + var9Lifetime2, var10Lifetime2 - var31.field_r, 256);
           return;
         }
@@ -287,7 +287,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var10Lifetime3 = var40.getTextOriginY((UiWidget) (this), false, param0) + (var40.getTextLayout(-21480, (UiWidget) (this)).getLayoutHeight((byte) 126) >> 1);
         if (var6Lifetime2 != MusicPatchNode.field_E &&
           SpriteState.field_u != var6Lifetime2) {
-          if (rg.field_f == var6Lifetime2) {
+          if (NameValidationAndGameOverResources.field_f == var6Lifetime2) {
             var35 = PacketBuffer.field_k[2];
             var35.drawAdditive(var9Lifetime3, -(var35.field_t >> 1) + var10Lifetime3, 256);
             return;
@@ -320,7 +320,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var36.drawRotatedAbout(112, 144, var36.field_q << 4, var36.field_r << 4, -this.field_Z << 10, 4096);
-        MidiPcmStream.e(4096);
+        MidiPcmStream.popRasterState(4096);
         this.field_W.drawAdditive(-(var36.field_q >> 1) + var9Lifetime3, var10Lifetime3 - var36.field_r, 256);
         return;
     }
@@ -338,8 +338,8 @@ final class ValidationStatusWidget extends RichTextWidget {
         var3 = RichTextWidget.field_P;
         synchronized (var3) {
           FullscreenFocusCanvas.a(StripedProgressWidget.field_M[param1], param0 + 182, param2);
-          RadialSelectorWidget.field_K = qc.field_o[param1];
-          ed.a((byte) -122);
+          RadialSelectorWidget.field_K = PendingScoreSubmission.field_o[param1];
+          LoginCipherSeedState.a((byte) -122);
         }
         if (param0 == -96) {
           return;
@@ -367,13 +367,13 @@ final class ValidationStatusWidget extends RichTextWidget {
         Asteroid[] var4 = null;
         var3 = SolKnight.field_L ? 1 : 0;
         try {
-          if (0 < (param1.field_b << 17) + lc.field_h) {
-            lc.field_h = lc.field_h + (param1.field_b << 17);
-            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + ud.field_k * param1.field_b;
+          if (0 < (param1.field_b << 17) + ClientRequestAndFrameState.field_h) {
+            ClientRequestAndFrameState.field_h = ClientRequestAndFrameState.field_h + (param1.field_b << 17);
+            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + FinalScoreAndPlayfieldState.field_k * param1.field_b;
           } else {
-            if (param1.field_b < lc.field_h >>> 17) {
-              lc.field_h = lc.field_h - (param1.field_b << 17);
-              NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - ud.field_k * param1.field_b;
+            if (param1.field_b < ClientRequestAndFrameState.field_h >>> 17) {
+              ClientRequestAndFrameState.field_h = ClientRequestAndFrameState.field_h - (param1.field_b << 17);
+              NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - FinalScoreAndPlayfieldState.field_k * param1.field_b;
             }
           }
           boolean decompiledFrameCompleted0 = true;
@@ -437,7 +437,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          la.a(param8, param0, param5, param15, param3, new hi(param20), param10, param18, param16, param13, param14, -111, param17, param1, param6, param7, new hi(param12), param4, new hi(param9), param2, param19);
+          PendingAchievementNotice.a(param8, param0, param5, param15, param3, new ThreePieceFrameSprites(param20), param10, param18, param16, param13, param14, -111, param17, param1, param6, param7, new ThreePieceFrameSprites(param12), param4, new ThreePieceFrameSprites(param9), param2, param19);
           if (param11 >= -59) {
             ValidationStatusWidget.i(112);
           }
@@ -483,25 +483,25 @@ final class ValidationStatusWidget extends RichTextWidget {
     final static void c(boolean param0) {
         ProxySocketConnector.d(14995);
         if (null == EmailFormatValidator.field_q) {
-          ProxyAuthenticationRequiredException.a((byte) -15);
-          nh.a(-117);
-          m.b(param0);
-          if (ak.a(60)) {
-            id.field_c.writeCipheredByte(1, -2147483648);
-            qf.a(0, 0);
+          ProxyAuthenticationRequiredException.clearGlobalInputListener((byte) -15);
+          MenuInputAndSpriteSupport.a(-117);
+          AchievementSubmissionQueueSupport.b(param0);
+          if (FullscreenAndPlanetResources.a(60)) {
+            OutgoingPacketAndAccountPromptState.field_c.writeCipheredByte(1, -2147483648);
+            AccountFeedbackAndFrameHistory.a(0, 0);
           }
-          je.a(param0);
+          ClientClockAndMusicLoadingText.a(param0);
           return;
         }
         IntrusiveDeque.a((byte) 86, EmailFormatValidator.field_q);
-        ProxyAuthenticationRequiredException.a((byte) -15);
-        nh.a(-117);
-        m.b(param0);
-        if (ak.a(60)) {
-          id.field_c.writeCipheredByte(1, -2147483648);
-          qf.a(0, 0);
+        ProxyAuthenticationRequiredException.clearGlobalInputListener((byte) -15);
+        MenuInputAndSpriteSupport.a(-117);
+        AchievementSubmissionQueueSupport.b(param0);
+        if (FullscreenAndPlanetResources.a(60)) {
+          OutgoingPacketAndAccountPromptState.field_c.writeCipheredByte(1, -2147483648);
+          AccountFeedbackAndFrameHistory.a(0, 0);
         }
-        je.a(param0);
+        ClientClockAndMusicLoadingText.a(param0);
     }
 
     final void updatePointer(int param0, int param1, int param2, UiWidget param3) {

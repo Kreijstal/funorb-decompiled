@@ -48,37 +48,37 @@ final class MusicPatch extends IntrusiveNode {
           var9 = SolKnight.field_L ? 1 : 0;
           try {
             if (null == MouseWheelInput.field_d &&
-              !ai.a(param2, (byte) -37)) {
+              !SaveResultsPromptAndUiResources.pollAccountSocketConnection(param2, (byte) -37)) {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
-            if (qc.field_i == AccountRequestState.field_e) {
+            if (PendingScoreSubmission.field_i == AccountRequestState.field_e) {
               if (param2) {
                 var11 = (String) null;
-                MouseWheelInput.field_a = pb.a(false, param4, ValidationStatusIcon.field_P, 0, (String) null);
+                MouseWheelInput.field_a = InputFieldPainterAndLoginFactory.createLoginCredentials(false, param4, ValidationStatusIcon.field_P, 0, (String) null);
               } else {
-                MouseWheelInput.field_a = FrameTimer.a(param0, (byte) 102, param4, false);
+                MouseWheelInput.field_a = FrameTimer.createLoginCredentialsFromText(param0, (byte) 102, param4, false);
               }
-              id.field_c.position = 0;
-              id.field_c.writeByte(param5 ^ -121, 14);
-              id.field_c.writeByte(-127, MouseWheelInput.field_a.a(77).field_e);
-              qf.a(param5 + 0, -1);
+              OutgoingPacketAndAccountPromptState.field_c.position = 0;
+              OutgoingPacketAndAccountPromptState.field_c.writeByte(param5 ^ -121, 14);
+              OutgoingPacketAndAccountPromptState.field_c.writeByte(-127, MouseWheelInput.field_a.getCredentialType(77).field_e);
+              AccountFeedbackAndFrameHistory.a(param5 + 0, -1);
               AccountRequestState.field_e = ViewportSizingController.field_s;
             }
             if (AccountRequestState.field_e == ViewportSizingController.field_s &&
-              bf.c(81, 1)) {
+              SpriteBackedWidgetStyle.fillIncomingPacketBuffer(81, 1)) {
               var6_int = AlphaWidgetContainer.field_N.readUnsignedByte(255);
               AlphaWidgetContainer.field_N.position = 0;
               if (0 != var6_int) {
                 AccountRequestState.field_e = SecondaryNodeDeque.field_e;
-                ob.field_h = var6_int;
+                ComboAndFullscreenStatusState.field_h = var6_int;
                 AlphaWidgetContainer.field_O = -1;
               } else {
-                AccountRequestState.field_e = pl.field_b;
+                AccountRequestState.field_e = AchievementArchiveAndSessionState.field_b;
               }
             }
-            if (AccountRequestState.field_e == pl.field_b &&
-              bf.c(54, 8)) {
+            if (AccountRequestState.field_e == AchievementArchiveAndSessionState.field_b &&
+              SpriteBackedWidgetStyle.fillIncomingPacketBuffer(54, 8)) {
               ModalDialogHost.field_H = AlphaWidgetContainer.field_N.readLong(10526);
               AlphaWidgetContainer.field_N.position = 0;
               ProgressMessageDialog.a(-25776, param2, param1, MouseWheelInput.field_a, param3);
@@ -86,11 +86,11 @@ final class MusicPatch extends IntrusiveNode {
             }
             boolean decompiledFrameRemainder0 = true;
             if (AccountRequestState.field_e == UiWidget.field_o &&
-              bf.c(53, 1)) {
+              SpriteBackedWidgetStyle.fillIncomingPacketBuffer(53, 1)) {
               var6_intLifetime1 = AlphaWidgetContainer.field_N.readUnsignedByte(255);
-              ob.field_h = var6_intLifetime1;
+              ComboAndFullscreenStatusState.field_h = var6_intLifetime1;
               AlphaWidgetContainer.field_N.position = 0;
-              ri.field_a = null;
+              MenuPainterAndFontLoadingState.field_a = null;
               if (0 != var6_intLifetime1 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
@@ -99,8 +99,8 @@ final class MusicPatch extends IntrusiveNode {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  je.a(false);
-                  je.field_c = false;
+                  ClientClockAndMusicLoadingText.a(false);
+                  ClientClockAndMusicLoadingText.field_c = false;
                   stackIn_31_0 = var6_intLifetime1;
                   return stackIn_31_0;
                 }
@@ -115,21 +115,21 @@ final class MusicPatch extends IntrusiveNode {
               ValidationStatusIcon.field_P = AlphaWidgetContainer.field_N.readLong(10526);
               MusicPatchPcmStream.field_s = AlphaWidgetContainer.field_N.readUnsignedByte(255);
               AlphaWidgetContainer.field_N.readUnsignedByte(param5 + 255);
-              ob.field_l = AlphaWidgetContainer.field_N.readUnsignedShort(param5 - 103);
+              ComboAndFullscreenStatusState.field_l = AlphaWidgetContainer.field_N.readUnsignedShort(param5 - 103);
               var12 = AlphaWidgetContainer.field_N.readNullableString(87);
               var7 = AlphaWidgetContainer.field_N.readUnsignedByte(255);
               if (0 != (var7 & 1)) {
-                uf.d(31911);
+                InsetInputFieldRenderer.d(31911);
               }
               if (!param2) {
                 stackIn_44_0 = ((4 & var7) != 0);
-                lc.field_u = stackIn_44_0;
+                ClientRequestAndFrameState.field_u = stackIn_44_0;
                 stackIn_47_0 = (0 != (8 & var7));
-                fb.field_a = stackIn_47_0;
-                if (!fb.field_a) {
+                MenuAndAccountFlowState.field_a = stackIn_47_0;
+                if (!MenuAndAccountFlowState.field_a) {
                 }
               }
-              if (b.field_b) {
+              if (LoginOptionsAndTextSupport.field_b) {
                 AlphaWidgetContainer.field_N.readUnsignedByte(255);
                 AlphaWidgetContainer.field_N.readUnsignedByte(255);
                 AlphaWidgetContainer.field_N.readInt(true);
@@ -143,60 +143,60 @@ final class MusicPatch extends IntrusiveNode {
               var13 = (CharSequence) ((Object) ArchiveSourceManager.field_g);
               ModalDialog.field_D = FullscreenFocusCanvas.a(var13, -2);
               StripedProgressWidget.field_H = AlphaWidgetContainer.field_N.readUnsignedByte(255);
-              AccountRequestState.field_e = jj.field_Y;
-              if (MouseWheelInput.field_a.a(123) != EmailFormatValidator.field_k) {
-                if (MouseWheelInput.field_a.a(param5 + 70) == ValidatedTextField.field_L) {
-                  LoginPanel.field_I.rememberLoginMethod((byte) 104, ia.g(-78));
+              AccountRequestState.field_e = InheritableWidgetStyle.field_Y;
+              if (MouseWheelInput.field_a.getCredentialType(123) != EmailFormatValidator.field_k) {
+                if (MouseWheelInput.field_a.getCredentialType(param5 + 70) == ValidatedTextField.field_L) {
+                  LoginPanel.field_I.rememberLoginMethod((byte) 104, ContactListEntry.getActiveApplet(-78));
                 }
               } else {
-                ArchiveRequest.field_p.rememberLoginMethod((byte) 82, ia.g(-55));
+                ArchiveRequest.field_p.rememberLoginMethod((byte) 82, ContactListEntry.getActiveApplet(-55));
               }
-              je.field_c = false;
+              ClientClockAndMusicLoadingText.field_c = false;
               if (var12 != null) {
-                MouseInputHandler.writeAppletSettingsCookie(ia.g(90), var12, 13536);
+                MouseInputHandler.writeAppletSettingsCookie(ContactListEntry.getActiveApplet(90), var12, 13536);
               }
-              if (ob.field_l <= 0 &&
-                !lc.field_u) {
+              if (ComboAndFullscreenStatusState.field_l <= 0 &&
+                !ClientRequestAndFrameState.field_u) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(ia.g(param5 + 110), "unzap", (byte) 101);
+                  JavaScriptBridge.callWithoutArguments(ContactListEntry.getActiveApplet(param5 + 110), "unzap", (byte) 101);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(param5 - 4476, ia.g(-63), "zap", new Object[]{ub.decodeBase37DisplayName(-62, ValidationStatusIcon.field_P)});
+                  JavaScriptBridge.callWithArguments(param5 - 4476, ContactListEntry.getActiveApplet(-63), "zap", new Object[]{AudioSetupAndPasswordText.decodeBase37DisplayName(-62, ValidationStatusIcon.field_P)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (0 < ob.field_l) {
+              if (0 < ComboAndFullscreenStatusState.field_l) {
                 AgeValidator.field_m = true;
               }
-              id.field_c.setCipherSeed(-1, ed.field_a);
+              OutgoingPacketAndAccountPromptState.field_c.setCipherSeed(-1, LoginCipherSeedState.field_a);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
-                ed.field_a[var8Lifetime1] = ed.field_a[var8Lifetime1] + 50;
+                LoginCipherSeedState.field_a[var8Lifetime1] = LoginCipherSeedState.field_a[var8Lifetime1] + 50;
               }
-              AlphaWidgetContainer.field_N.setCipherSeed(-1, ed.field_a);
-              stackIn_74_0 = ob.field_h;
+              AlphaWidgetContainer.field_N.setCipherSeed(-1, LoginCipherSeedState.field_a);
+              stackIn_74_0 = ComboAndFullscreenStatusState.field_h;
               return stackIn_74_0;
             }
             if (SecondaryNodeDeque.field_e == AccountRequestState.field_e &&
               IntrusiveNodeHashTable.b((byte) 125)) {
-              je.a(false);
-              if (ob.field_h == 7 &&
-                !je.field_c) {
-                je.field_c = true;
+              ClientClockAndMusicLoadingText.a(false);
+              if (ComboAndFullscreenStatusState.field_h == 7 &&
+                !ClientClockAndMusicLoadingText.field_c) {
+                ClientClockAndMusicLoadingText.field_c = true;
                 stackIn_87_0 = -1;
                 return stackIn_87_0;
               }
-              if (ob.field_h == 7) {
-                ob.field_h = 3;
+              if (ComboAndFullscreenStatusState.field_h == 7) {
+                ComboAndFullscreenStatusState.field_h = 3;
               }
               DiskArchiveRequest.field_v = AlphaWidgetContainer.field_N.readString(param5 + 121);
-              je.field_c = false;
-              stackIn_85_0 = ob.field_h;
+              ClientClockAndMusicLoadingText.field_c = false;
+              stackIn_85_0 = ComboAndFullscreenStatusState.field_h;
               return stackIn_85_0;
             }
             if (param5 != 0) {
@@ -204,20 +204,20 @@ final class MusicPatch extends IntrusiveNode {
               MusicPatch.wrapClientException((Throwable) null, (String) null);
             }
             if (null == MouseWheelInput.field_d) {
-              if (je.field_c) {
+              if (ClientClockAndMusicLoadingText.field_c) {
                 if (GameApplet.b(-1) > 30000L) {
-                  DiskArchiveRequest.field_v = il.field_d;
+                  DiskArchiveRequest.field_v = UsernameLoginCredentials.field_d;
                 } else {
                   DiskArchiveRequest.field_v = AgeValidator.field_j;
                 }
-                je.field_c = false;
+                ClientClockAndMusicLoadingText.field_c = false;
                 stackIn_98_0 = 3;
                 return stackIn_98_0;
               }
-              var6_intLifetime2 = ia.field_kb;
-              ia.field_kb = WidgetContainer.field_C;
+              var6_intLifetime2 = ContactListEntry.field_kb;
+              ContactListEntry.field_kb = WidgetContainer.field_C;
               WidgetContainer.field_C = var6_intLifetime2;
-              je.field_c = true;
+              ClientClockAndMusicLoadingText.field_c = true;
             }
             stackIn_100_0 = -1;
             return stackIn_100_0;

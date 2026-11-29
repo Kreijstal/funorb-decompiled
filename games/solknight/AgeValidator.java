@@ -9,27 +9,27 @@ final class AgeValidator extends TextFieldValidator {
     static String field_j;
     static String field_k;
 
-    final qf getValidationStatus(String param0, byte param1) {
+    final AccountFeedbackAndFrameHistory getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;
         CharSequence var5 = null;
         CharSequence var6 = null;
-        qf stackIn_3_0 = null;
-        qf stackIn_8_0 = null;
-        qf stackIn_12_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_3_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_8_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param0);
-          if (!DualLinkNode.a(30418, var5)) {
-            stackIn_3_0 = rg.field_f;
+          if (!DualLinkNode.isDecimalInteger(30418, var5)) {
+            stackIn_3_0 = NameValidationAndGameOverResources.field_f;
             return stackIn_3_0;
           }
           var6 = (CharSequence) ((Object) param0);
-          var3_int = il.a(var6, 6054);
+          var3_int = UsernameLoginCredentials.parseSignedDecimalInt(var6, 6054);
           if (0 < var3_int &&
             var3_int <= 130) {
             if (param1 >= -109) {
@@ -39,7 +39,7 @@ final class AgeValidator extends TextFieldValidator {
             stackIn_12_0 = IndexedSpriteState.field_g;
             return stackIn_12_0;
           }
-          stackIn_8_0 = rg.field_f;
+          stackIn_8_0 = NameValidationAndGameOverResources.field_f;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -82,7 +82,7 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(param0, (byte) -116) == rg.field_f) {
+          if (this.getValidationStatus(param0, (byte) -116) == NameValidationAndGameOverResources.field_f) {
             stackIn_3_0 = GameKeyHandler.field_e;
             return stackIn_3_0;
           }
@@ -105,11 +105,11 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static fg[] d(byte param0) {
+    final static LoginRetryAndKeyboardState[] d(byte param0) {
         if (param0 == -30) {
-          return new fg[]{ArchiveRequest.field_p, LoginPanel.field_I, SolKnight.field_D};
+          return new LoginRetryAndKeyboardState[]{ArchiveRequest.field_p, LoginPanel.field_I, SolKnight.field_D};
         }
-        return (fg[]) null;
+        return (LoginRetryAndKeyboardState[]) null;
     }
 
     final static void a(int param0, Sprite param1) {

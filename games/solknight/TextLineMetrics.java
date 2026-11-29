@@ -19,8 +19,8 @@ final class TextLineMetrics {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != ah.field_e) {
-            ah.field_e.closeDialog(true);
+          if (null != AccountAndGameInputState.field_e) {
+            AccountAndGameInputState.field_e.closeDialog(true);
           }
           ClientException.field_a = new LoginPanel(param1, param2, false, true, true);
           ContentTransitionDialog.field_cb.replaceContent(-3399, ClientException.field_a);
@@ -108,9 +108,9 @@ final class TextLineMetrics {
     }
 
     final static void b(int param0) {
-        m var1 = (m) (IntrusiveNode.field_b.beginBackward((byte) 51));
+        AchievementSubmissionQueueSupport var1 = (AchievementSubmissionQueueSupport) (IntrusiveNode.field_b.beginBackward((byte) 51));
         if (var1 == null) {
-          je.a(false);
+          ClientClockAndMusicLoadingText.a(false);
           return;
         }
         BitPacketBuffer var2 = AlphaWidgetContainer.field_N;

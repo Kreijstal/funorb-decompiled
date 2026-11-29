@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event.FocusListener {
-    static sf field_b;
+    static AccountServiceAndBytePoolSupport field_b;
     static int field_c;
     static String field_d;
     static String field_e;
@@ -16,12 +16,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               var2_int != 65535 &&
-              hi.isSupportedCp1252KeyCharacter((char) var2_int, (byte) 70)) {
-              var3 = 127 & rh.field_e + 1;
-              if (var3 != pf.field_a) {
-                ProgressDialog.field_V[rh.field_e] = -1;
-                IsaacRandom.field_g[rh.field_e] = (char)var2_int;
-                rh.field_e = var3;
+              ThreePieceFrameSprites.isSupportedCp1252KeyCharacter((char) var2_int, (byte) 70)) {
+              var3 = 127 & MouseAndDialogRasterState.field_e + 1;
+              if (var3 != ArchiveDiskAndBenefitsResources.field_a) {
+                ProgressDialog.field_V[MouseAndDialogRasterState.field_e] = -1;
+                IsaacRandom.field_g[MouseAndDialogRasterState.field_e] = (char)var2_int;
+                MouseAndDialogRasterState.field_e = var3;
               }
             }
           }
@@ -34,12 +34,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static ff[] a(int param0) {
+    final static FullscreenAndScoreMenuState[] a(int param0) {
         if (param0 <= -63) {
-          return new ff[]{u.field_a, ArchiveSourceManager.field_f, FullscreenNoticeType.field_f, ti.field_c, Archive.field_i, di.field_i, rg.field_b, SoundCache.field_f, RichTextWidget.field_J, mb.field_b, wh.field_a, GzipDecompressor.field_f, AccountRequestState.field_a, la.field_l};
+          return new FullscreenAndScoreMenuState[]{AccountControlsAndOrbCoinResources.field_a, ArchiveSourceManager.field_f, FullscreenNoticeType.field_f, HighscoreMenuResources.field_c, Archive.field_i, AccountResponseAndMenuMessages.field_i, NameValidationAndGameOverResources.field_b, SoundCache.field_f, RichTextWidget.field_J, LoginIdentifier.field_b, DialogPhaseAndAppletAudioState.field_a, GzipDecompressor.field_f, AccountRequestState.field_a, PendingAchievementNotice.field_l};
         }
-        field_b = (sf) null;
-        return new ff[]{u.field_a, ArchiveSourceManager.field_f, FullscreenNoticeType.field_f, ti.field_c, Archive.field_i, di.field_i, rg.field_b, SoundCache.field_f, RichTextWidget.field_J, mb.field_b, wh.field_a, GzipDecompressor.field_f, AccountRequestState.field_a, la.field_l};
+        field_b = (AccountServiceAndBytePoolSupport) null;
+        return new FullscreenAndScoreMenuState[]{AccountControlsAndOrbCoinResources.field_a, ArchiveSourceManager.field_f, FullscreenNoticeType.field_f, HighscoreMenuResources.field_c, Archive.field_i, AccountResponseAndMenuMessages.field_i, NameValidationAndGameOverResources.field_b, SoundCache.field_f, RichTextWidget.field_J, LoginIdentifier.field_b, DialogPhaseAndAppletAudioState.field_a, GzipDecompressor.field_f, AccountRequestState.field_a, PendingAchievementNotice.field_l};
     }
 
     public final synchronized void keyReleased(java.awt.event.KeyEvent param0) {
@@ -59,12 +59,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             } else {
               var2_int = -1;
             }
-            if (fg.field_b >= 0 &&
+            if (LoginRetryAndKeyboardState.field_b >= 0 &&
               var2_int >= 0) {
-              ProgressMessageDialog.field_qb[fg.field_b] = ~var2_int;
-              fg.field_b = 127 & fg.field_b + 1;
-              if (fg.field_b == IntrusiveNodeHashTable.field_d) {
-                fg.field_b = -1;
+              ProgressMessageDialog.field_qb[LoginRetryAndKeyboardState.field_b] = ~var2_int;
+              LoginRetryAndKeyboardState.field_b = 127 & LoginRetryAndKeyboardState.field_b + 1;
+              if (LoginRetryAndKeyboardState.field_b == IntrusiveNodeHashTable.field_d) {
+                LoginRetryAndKeyboardState.field_b = -1;
               }
             }
           }
@@ -106,20 +106,20 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             } else {
               var2_int = -1;
             }
-            if (fg.field_b >= 0 &&
+            if (LoginRetryAndKeyboardState.field_b >= 0 &&
               var2_int >= 0) {
-              ProgressMessageDialog.field_qb[fg.field_b] = var2_int;
-              fg.field_b = fg.field_b + 1 & 127;
-              if (IntrusiveNodeHashTable.field_d == fg.field_b) {
-                fg.field_b = -1;
+              ProgressMessageDialog.field_qb[LoginRetryAndKeyboardState.field_b] = var2_int;
+              LoginRetryAndKeyboardState.field_b = LoginRetryAndKeyboardState.field_b + 1 & 127;
+              if (IntrusiveNodeHashTable.field_d == LoginRetryAndKeyboardState.field_b) {
+                LoginRetryAndKeyboardState.field_b = -1;
               }
             }
             if (var2_int >= 0) {
-              var3 = 127 & 1 + rh.field_e;
-              if (var3 != pf.field_a) {
-                ProgressDialog.field_V[rh.field_e] = var2_int;
-                IsaacRandom.field_g[rh.field_e] = (char)0;
-                rh.field_e = var3;
+              var3 = 127 & 1 + MouseAndDialogRasterState.field_e;
+              if (var3 != ArchiveDiskAndBenefitsResources.field_a) {
+                ProgressDialog.field_V[MouseAndDialogRasterState.field_e] = var2_int;
+                IsaacRandom.field_g[MouseAndDialogRasterState.field_e] = (char)0;
+                MouseAndDialogRasterState.field_e = var3;
               }
             }
             var3Lifetime1 = param0.getModifiers();
@@ -152,14 +152,14 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     }
 
     final static java.awt.Container a(byte param0) {
-        if (null != oc.field_a) {
-          return (java.awt.Container) ((Object) oc.field_a);
+        if (null != QuickChatPhraseLoader.field_a) {
+          return (java.awt.Container) ((Object) QuickChatPhraseLoader.field_a);
         }
         if (param0 == 60) {
-          return (java.awt.Container) ((Object) ia.g(param0 ^ 99));
+          return (java.awt.Container) ((Object) ContactListEntry.getActiveApplet(param0 ^ 99));
         }
         field_e = (String) null;
-        return (java.awt.Container) ((Object) ia.g(param0 ^ 99));
+        return (java.awt.Container) ((Object) ContactListEntry.getActiveApplet(param0 ^ 99));
     }
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
@@ -172,7 +172,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           if (null == ModalDialogHost.field_J) {
             return;
           }
-          fg.field_b = -1;
+          LoginRetryAndKeyboardState.field_b = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

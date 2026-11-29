@@ -32,14 +32,14 @@ final class PcmOutputWorker implements Runnable {
               }
               ModalDialogHost.sleepMillis((byte) 18, 10L);
               var5 = (Object) null;
-              pb.postAwtWakeupEvent(this.field_b, (Object) null, (byte) 106);
+              InputFieldPainterAndLoginFactory.postAwtWakeupEvent(this.field_b, (Object) null, (byte) 106);
             }
             decompiledRegionSelector0 = 0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (Exception) (Object) decompiledCaughtException;
             var6 = (String) null;
-            hi.a((Throwable) ((Object) var1), (String) null, 1);
+            ThreePieceFrameSprites.reportClientError((Throwable) ((Object) var1), (String) null, 1);
             decompiledRegionSelector0 = 1;
           }
           if (decompiledRegionSelector0 == 0) {
@@ -86,8 +86,8 @@ final class PcmOutputWorker implements Runnable {
           if (param1 != 32223) {
             field_d = 21;
           }
-          var2 = new BinaryBitmapFont(param0, IndexedSpriteState.field_h, qf.field_d, sa.field_l, DisplayMode.field_b, jc.field_c);
-          og.a((byte) -97);
+          var2 = new BinaryBitmapFont(param0, IndexedSpriteState.field_h, AccountFeedbackAndFrameHistory.field_d, NameSuggestionAndMenuLayoutState.field_l, DisplayMode.field_b, ConnectionLostAndAchievementResources.field_c);
+          FullscreenAndAccountMenuResources.a((byte) -97);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

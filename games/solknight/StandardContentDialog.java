@@ -42,7 +42,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           var1 = RegistrationAgreementPane.a((byte) 127);
         }
         if (var1.length() == 0) {
-          var1 = je.field_a;
+          var1 = ClientClockAndMusicLoadingText.field_a;
         }
         return var1;
     }
@@ -53,16 +53,16 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
         if (param0 != 0) {
           StandardContentDialog.o(-8);
-          if (null != ql.field_r) {
-            ql.field_r.dispose();
+          if (null != StatefulWidgetTheme.field_r) {
+            StatefulWidgetTheme.field_r.dispose();
             return;
           }
           return;
         }
-        if (null == ql.field_r) {
+        if (null == StatefulWidgetTheme.field_r) {
           return;
         }
-        ql.field_r.dispose();
+        StatefulWidgetTheme.field_r.dispose();
     }
 
     static {

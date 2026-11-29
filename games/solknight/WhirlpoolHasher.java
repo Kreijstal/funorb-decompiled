@@ -14,13 +14,13 @@ final class WhirlpoolHasher {
     private int field_f;
     private int field_c;
 
-    final static void a(sd param0, int param1, int param2) {
+    final static void a(LeaderboardTable param0, int param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param2 != -24045) {
             WhirlpoolHasher.b(101);
           }
-          var3 = id.field_c;
+          var3 = OutgoingPacketAndAccountPromptState.field_c;
           var3.writeCipheredByte(param1, param2 - 2147459603);
           var3.writeByte(1, 5);
           var3.writeByte(-113, 0);
@@ -33,7 +33,7 @@ final class WhirlpoolHasher {
     }
 
     final static void a(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
-        DisplayMode.a(param4, param5, param2, h.field_d, param6, 2);
+        DisplayMode.a(param4, param5, param2, PlayfieldAndMenuResources.field_d, param6, 2);
         DisplayMode.a(param3, param0, (param4 - param3 >> 1) + param2, GrowableIntArray.field_b, param6 - (param0 - 18 >> 1), 2);
         DropTargetWidgetContainer.field_H.draw((param4 - param3 >> 1) + param2 - 20, -10 + param6);
         PasswordValidator.field_k.draw(-18 + param3 + ((-param3 + param4 >> 1) + param2), param6 - 10);
@@ -68,7 +68,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_k[var2] = LabeledWidgetContainer.bitwiseXor(tk.bitwiseAnd((long)this.field_g[var3 + 7], 255L), LabeledWidgetContainer.bitwiseXor(tk.bitwiseAnd((long)this.field_g[6 + var3] << 8, 65280L), LabeledWidgetContainer.bitwiseXor(tk.bitwiseAnd((long)this.field_g[5 + var3], 255L) << 16, LabeledWidgetContainer.bitwiseXor(LabeledWidgetContainer.bitwiseXor(tk.bitwiseAnd(255L, (long)this.field_g[3 + var3]) << 32, LabeledWidgetContainer.bitwiseXor(LabeledWidgetContainer.bitwiseXor((long)this.field_g[var3] << 56, tk.bitwiseAnd((long)this.field_g[1 + var3], 255L) << 48), tk.bitwiseAnd((long)this.field_g[var3 + 2] << 40, 280375465082880L))), tk.bitwiseAnd(255L, (long)this.field_g[4 + var3]) << 24))));
+          this.field_k[var2] = LabeledWidgetContainer.bitwiseXor(StrongCacheEntry.bitwiseAnd((long)this.field_g[var3 + 7], 255L), LabeledWidgetContainer.bitwiseXor(StrongCacheEntry.bitwiseAnd((long)this.field_g[6 + var3] << 8, 65280L), LabeledWidgetContainer.bitwiseXor(StrongCacheEntry.bitwiseAnd((long)this.field_g[5 + var3], 255L) << 16, LabeledWidgetContainer.bitwiseXor(LabeledWidgetContainer.bitwiseXor(StrongCacheEntry.bitwiseAnd(255L, (long)this.field_g[3 + var3]) << 32, LabeledWidgetContainer.bitwiseXor(LabeledWidgetContainer.bitwiseXor((long)this.field_g[var3] << 56, StrongCacheEntry.bitwiseAnd((long)this.field_g[1 + var3], 255L) << 48), StrongCacheEntry.bitwiseAnd((long)this.field_g[var3 + 2] << 40, 280375465082880L))), StrongCacheEntry.bitwiseAnd(255L, (long)this.field_g[4 + var3]) << 24))));
           var3 += 8;
           var2++;
         }
@@ -128,7 +128,7 @@ final class WhirlpoolHasher {
         if (param0 != 84) {
           return (String) null;
         }
-        if (ContentTransitionDialog.field_Z == ma.field_o) {
+        if (ContentTransitionDialog.field_Z == ComboAndScoreRowState.field_o) {
           return MouseWheelInput.field_e;
         }
         return DualLinkNode.field_j;
@@ -247,17 +247,17 @@ final class WhirlpoolHasher {
         if (param0 != 255) {
           return (Sprite[]) null;
         }
-        Sprite[] var1 = new Sprite[nb.field_c];
-        for (var2 = 0; nb.field_c > var2; var2++) {
-          var3 = DisplayMode.field_b[var2] * sa.field_l[var2];
-          var4 = jc.field_c[var2];
+        Sprite[] var1 = new Sprite[NameSuggestionAndLockedAchievementResources.field_c];
+        for (var2 = 0; NameSuggestionAndLockedAchievementResources.field_c > var2; var2++) {
+          var3 = DisplayMode.field_b[var2] * NameSuggestionAndMenuLayoutState.field_l[var2];
+          var4 = ConnectionLostAndAchievementResources.field_c[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = GuestPlayConfirmationForm.field_H[WhirlpoolHasher.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[var2], qf.field_d[var2], sa.field_l[var2], DisplayMode.field_b[var2], var5);
+          var1[var2] = new Sprite(MouseInputHandler.field_a, AccountMenuPainter.field_e, IndexedSpriteState.field_h[var2], AccountFeedbackAndFrameHistory.field_d[var2], NameSuggestionAndMenuLayoutState.field_l[var2], DisplayMode.field_b[var2], var5);
         }
-        og.a((byte) -97);
+        FullscreenAndAccountMenuResources.a((byte) -97);
         return var1;
     }
 

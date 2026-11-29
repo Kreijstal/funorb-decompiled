@@ -4,7 +4,7 @@
 abstract class MouseWheelInput {
     static String field_e;
     static volatile int field_c;
-    static aa field_a;
+    static LoginCredentials field_a;
     static BufferedSocket field_d;
     static char[] field_f;
     static String field_b;
@@ -21,22 +21,22 @@ abstract class MouseWheelInput {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        sa var4_ref_sa = null;
+        NameSuggestionAndMenuLayoutState var4_ref_sa = null;
         int var4 = 0;
-        sa var5 = null;
+        NameSuggestionAndMenuLayoutState var5 = null;
         int var7 = 0;
         var7 = SolKnight.field_L ? 1 : 0;
         try {
-          if (jj.field_Y != AccountRequestState.field_e) {
+          if (InheritableWidgetStyle.field_Y != AccountRequestState.field_e) {
             return false;
           }
           if (param1 != 122) {
             return false;
           }
-          var2_long = je.correctedCurrentTimeMillis(1);
-          if (0 != rh.field_i &&
+          var2_long = ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1);
+          if (0 != MouseAndDialogRasterState.field_i &&
             IntHashTable.field_a < 0) {
-            var4_ref_sa = (sa) (SecondaryNodeDequeIterator.field_h.beginBackward((byte) 51));
+            var4_ref_sa = (NameSuggestionAndMenuLayoutState) (SecondaryNodeDequeIterator.field_h.beginBackward((byte) 51));
             if (var4_ref_sa != null &&
               var2_long > var4_ref_sa.field_h) {
               var4_ref_sa.unlink(10);
@@ -47,8 +47,8 @@ abstract class MouseWheelInput {
               }
               FullscreenStatusDialog.field_U = MouseInputHandler.field_b;
               MouseInputHandler.field_b = FullscreenFocusCanvas.field_e;
-              FullscreenFocusCanvas.field_e = ob.field_h;
-              ob.field_h = var4_ref_sa.field_j;
+              FullscreenFocusCanvas.field_e = ComboAndFullscreenStatusState.field_h;
+              ComboAndFullscreenStatusState.field_h = var4_ref_sa.field_j;
               return true;
             }
           }
@@ -69,7 +69,7 @@ abstract class MouseWheelInput {
           while (true) {
             if (stackIn_21_0 < 0) {
               AlphaWidgetContainer.field_N.position = 0;
-              if (!bf.c(114, 1)) {
+              if (!SpriteBackedWidgetStyle.fillIncomingPacketBuffer(114, 1)) {
                 return false;
               }
               IntHashTable.field_a = AlphaWidgetContainer.field_N.readCipheredByte(27310);
@@ -79,22 +79,22 @@ abstract class MouseWheelInput {
             if (!IntrusiveNodeHashTable.b((byte) 127)) {
               return false;
             }
-            if (rh.field_i == 0) {
+            if (MouseAndDialogRasterState.field_i == 0) {
               FullscreenStatusDialog.field_U = MouseInputHandler.field_b;
               MouseInputHandler.field_b = FullscreenFocusCanvas.field_e;
-              FullscreenFocusCanvas.field_e = ob.field_h;
-              ob.field_h = IntHashTable.field_a;
+              FullscreenFocusCanvas.field_e = ComboAndFullscreenStatusState.field_h;
+              ComboAndFullscreenStatusState.field_h = IntHashTable.field_a;
               IntHashTable.field_a = -1;
               return true;
             }
-            var4 = rh.field_i;
+            var4 = MouseAndDialogRasterState.field_i;
             if (BufferedCacheFile.field_n != 0.0) {
-              var4 = (int)((double)var4 + ib.field_i.nextGaussian() * BufferedCacheFile.field_n);
+              var4 = (int)((double)var4 + AppletInputAndLoginRandomState.field_i.nextGaussian() * BufferedCacheFile.field_n);
               if (0 > var4) {
                 var4 = 0;
               }
             }
-            var5 = new sa(var2_long + (long)var4, IntHashTable.field_a, new byte[AlphaWidgetContainer.field_O]);
+            var5 = new NameSuggestionAndMenuLayoutState(var2_long + (long)var4, IntHashTable.field_a, new byte[AlphaWidgetContainer.field_O]);
             for (var6 = 0; var6 < AlphaWidgetContainer.field_O; var6++) {
               var5.field_k[var6] = AlphaWidgetContainer.field_N.payload[var6];
             }
@@ -132,17 +132,17 @@ abstract class MouseWheelInput {
 
     abstract void attach(java.awt.Component param0, boolean param1);
 
-    final static fg readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
+    final static LoginRetryAndKeyboardState readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
-        fg[] var4 = null;
+        LoginRetryAndKeyboardState[] var4 = null;
         int var5 = 0;
-        fg var6 = null;
+        LoginRetryAndKeyboardState var6 = null;
         int var7 = 0;
-        fg stackIn_4_0 = null;
-        fg stackIn_9_0 = null;
-        fg stackIn_12_0 = null;
+        LoginRetryAndKeyboardState stackIn_4_0 = null;
+        LoginRetryAndKeyboardState stackIn_9_0 = null;
+        LoginRetryAndKeyboardState stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -163,7 +163,7 @@ abstract class MouseWheelInput {
               return stackIn_12_0;
             }
             var6 = var4[var5];
-            if (!var6.a(-126, var3)) {
+            if (!var6.matchesLoginMethod(-126, var3)) {
               var5++;
               continue;
             }

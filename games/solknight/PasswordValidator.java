@@ -33,12 +33,12 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_2_0);
           }
           var5 = var4;
-          if (b.a(var5, (byte) 117)) {
-            stackIn_6_0 = ub.field_a;
+          if (LoginOptionsAndTextSupport.hasInvalidAccountTextLength(var5, (byte) 117)) {
+            stackIn_6_0 = AudioSetupAndPasswordText.field_a;
             return stackIn_6_0;
           }
-          if (lc.a(0, var5)) {
-            stackIn_9_0 = kb.field_e;
+          if (ClientRequestAndFrameState.containsNonAsciiAlphanumeric(0, var5)) {
+            stackIn_9_0 = ClientProtocolPhaseAndLevelState.field_e;
             return stackIn_9_0;
           }
           if (param1) {
@@ -46,11 +46,11 @@ final class PasswordValidator extends TextFieldValidator {
             this.getValidationMessage((String) null, false);
           }
           if (MusicPatchPcmStream.a(var5, (byte) -112)) {
-            stackIn_15_0 = uh.field_P;
+            stackIn_15_0 = StarSpritesAndAccountText.field_P;
             return stackIn_15_0;
           }
           if (this.containsEmailComponent((byte) 85, param0)) {
-            stackIn_18_0 = ji.field_c;
+            stackIn_18_0 = SharedWidgetThemeAndValidationText.field_c;
             return stackIn_18_0;
           }
           if (var7.length() <= 0) {
@@ -58,17 +58,17 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_33_0;
           }
           if (ArchiveSourceManager.a(var5, false, var7)) {
-            stackIn_23_0 = la.field_m;
+            stackIn_23_0 = PendingAchievementNotice.field_m;
             return stackIn_23_0;
           }
           if (ViewportSizingController.containsNameOrVariant(var5, 124, var7)) {
             stackIn_27_0 = DebouncedFieldValidator.field_a;
             return stackIn_27_0;
           }
-          if (!l.a(var7, var5, 0)) {
-            return ub.field_a;
+          if (!SoundLoadingAndRankingState.a(var7, var5, 0)) {
+            return AudioSetupAndPasswordText.field_a;
           }
-          stackIn_31_0 = la.field_m;
+          stackIn_31_0 = PendingAchievementNotice.field_m;
           return stackIn_31_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -84,14 +84,14 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final qf getValidationStatus(String param0, byte param1) {
+    final AccountFeedbackAndFrameHistory getValidationStatus(String param0, byte param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        qf stackIn_3_0 = null;
-        qf stackIn_6_0 = null;
-        qf stackIn_11_0 = null;
-        qf stackIn_13_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_3_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_6_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_11_0 = null;
+        AccountFeedbackAndFrameHistory stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -100,11 +100,11 @@ final class PasswordValidator extends TextFieldValidator {
           var3 = this.field_j.field_i.toLowerCase();
           var4 = param0.toLowerCase();
           if (var4.length() == 0) {
-            stackIn_3_0 = rg.field_f;
+            stackIn_3_0 = NameValidationAndGameOverResources.field_f;
             return stackIn_3_0;
           }
-          if (!bg.a(var3, 74, var4)) {
-            stackIn_6_0 = rg.field_f;
+          if (!LoginFieldRenderer.a(var3, 74, var4)) {
+            stackIn_6_0 = NameValidationAndGameOverResources.field_f;
             return stackIn_6_0;
           }
           if (param1 >= -109) {
@@ -114,7 +114,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_13_0 = IndexedSpriteState.field_g;
             return stackIn_13_0;
           }
-          stackIn_11_0 = rg.field_f;
+          stackIn_11_0 = NameValidationAndGameOverResources.field_f;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -7,7 +7,7 @@ final class ClientException extends RuntimeException {
     static int field_b;
     Throwable field_c;
 
-    final static IndexedSprite a(Archive param0, int param1, String param2, String param3) {
+    final static IndexedSprite loadIndexedSpriteByName(Archive param0, int param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

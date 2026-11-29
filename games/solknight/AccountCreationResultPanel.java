@@ -8,7 +8,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     static Archive field_ub;
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, uc.field_g, UiWidget.field_p, false, false);
+        super(param0, RegistrationTextAndFrameState.field_g, UiWidget.field_p, false, false);
         try {
           this.field_vb = param1;
         } catch (RuntimeException runtimeException) {
@@ -25,7 +25,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, boolean param4) {
         if (this.field_wb) {
-          hl.a(true, 24574, false);
+          PacketBitMaskTable.a(true, 24574, false);
           return;
         }
         try {
@@ -49,7 +49,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_tb = true;
           if (param2.success) {
-            var4 = lk.field_d;
+            var4 = ResultsAndAccountStatusState.field_d;
           } else {
             if (null == param2.suggestions) {
               var4 = param2.message;
@@ -58,7 +58,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   ValidationStatusWidget.i(918092705);
                 }
                 this.field_wb = true;
-                var4 = ce.field_a;
+                var4 = AccountValidationResult.field_a;
               }
             } else {
               var4 = EmailValidationError.field_d;
@@ -67,16 +67,16 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), uc.field_g, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), RegistrationTextAndFrameState.field_g, var4);
           if (!param2.success) {
             if (this.field_wb) {
-              var5.addListenerButton(0, dd.field_a, (WidgetEventListener) (this));
+              var5.addListenerButton(0, DialogNoticeAndContinueResources.field_a, (WidgetEventListener) (this));
             } else {
               if (param2.statusCode == 5) {
                 var5.addActionButton(11, AgeValidator.field_k, 1);
                 var5.addActionButton(17, IndexedSpriteState.field_e, 1);
               } else {
-                var5.addActionButton(-1, u.field_e, 1);
+                var5.addActionButton(-1, AccountControlsAndOrbCoinResources.field_e, 1);
               }
             }
             if (3 != param2.statusCode) {
@@ -91,7 +91,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(-3399, new RegistrationAgreementPane(this));
               return;
             }
-            var5.addListenerButton(0, dd.field_a, (WidgetEventListener) (this));
+            var5.addListenerButton(0, DialogNoticeAndContinueResources.field_a, (WidgetEventListener) (this));
           }
           this.replaceContent(-3399, var5);
           if (param1 > 19) {
@@ -114,7 +114,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(byte param0) {
-        this.showAccountCreationResult(true, (byte) 58, mh.createAccountErrorResult(248, true, ce.field_a));
+        this.showAccountCreationResult(true, (byte) 58, AccountErrorAndProjectionResources.createAccountErrorResult(248, true, AccountValidationResult.field_a));
         if (param0 != -63) {
           this.field_wb = false;
         }
@@ -155,9 +155,9 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     final static int i(byte param0) {
         if (param0 < 112) {
           field_ub = (Archive) null;
-          return ak.field_a;
+          return FullscreenAndPlanetResources.field_a;
         }
-        return ak.field_a;
+        return FullscreenAndPlanetResources.field_a;
     }
 
     static {

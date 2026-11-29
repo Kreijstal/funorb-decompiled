@@ -3,7 +3,7 @@
  */
 final class DiskCacheWorker implements Runnable {
     static java.awt.Color field_e;
-    private hl field_d;
+    private PacketBitMaskTable field_d;
     private Thread field_c;
     int field_a;
     private boolean field_b;
@@ -81,7 +81,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_w = 1;
           var5_ref = this.field_d;
           synchronized (var5_ref) {
-            var6 = (DiskArchiveRequest) (this.field_d.d(125));
+            var6 = (DiskArchiveRequest) (this.field_d.nextBackward(125));
             if (param2 > -100) {
               stackIn_4_0 = (DiskArchiveRequest) null;
               return stackIn_4_0;
@@ -150,7 +150,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var3 = this.field_d;
           synchronized (var3) {
-            this.field_d.a(param1, 0);
+            this.field_d.addFirst(param1, 0);
             if (param0 >= -79) {
               return;
             }
@@ -253,7 +253,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              hi.a((Throwable) ((Object) var2_ref), (String) null, 1);
+              ThreePieceFrameSprites.reportClientError((Throwable) ((Object) var2_ref), (String) null, 1);
               var7.field_m = false;
             }
           }
@@ -264,7 +264,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(int param0, Archive param1) {
+    final static void loadStartupLogoJingle(int param0, Archive param1) {
         VorbisSample var2 = null;
         try {
           if (param0 != 26197) {
@@ -280,7 +280,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_d = new hl();
+        this.field_d = new PacketBitMaskTable();
         this.field_b = false;
         this.field_a = 0;
         try {

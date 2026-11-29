@@ -16,34 +16,34 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
 
     final static int a(int param0, byte param1) {
         int var3 = SolKnight.field_L ? 1 : 0;
-        qf.field_a = null;
+        AccountFeedbackAndFrameHistory.field_a = null;
         SocketConnector.field_f = 0;
         if (param1 != -86) {
           field_L = -67;
         }
         SecondaryNodeDeque.field_b = null;
-        int var2 = ue.field_a;
-        ue.field_a = vc.field_e;
+        int var2 = LocalizedGameTextLoader.field_a;
+        LocalizedGameTextLoader.field_a = MenuTextAndArchiveResponseState.field_e;
         if (param0 == 51) {
-          il.field_c.field_c = 2;
+          UsernameLoginCredentials.field_c.field_c = 2;
         } else {
           if (param0 != 50) {
-            il.field_c.field_c = 1;
+            UsernameLoginCredentials.field_c.field_c = 1;
           } else {
-            il.field_c.field_c = 5;
+            UsernameLoginCredentials.field_c.field_c = 5;
           }
         }
-        vc.field_e = var2;
-        il.field_c.field_l = il.field_c.field_l + 1;
-        if (2 <= il.field_c.field_l &&
+        MenuTextAndArchiveResponseState.field_e = var2;
+        UsernameLoginCredentials.field_c.field_l = UsernameLoginCredentials.field_c.field_l + 1;
+        if (2 <= UsernameLoginCredentials.field_c.field_l &&
           param0 == 51) {
           return 2;
         }
-        if (il.field_c.field_l >= 2 &&
+        if (UsernameLoginCredentials.field_c.field_l >= 2 &&
           param0 == 50) {
           return 5;
         }
-        if (il.field_c.field_l >= 4) {
+        if (UsernameLoginCredentials.field_c.field_l >= 4) {
           return 1;
         }
         return -1;
@@ -99,7 +99,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         if (param0 > -92) {
           NameSuggestionsPanel.a((byte) 57);
         }
-        hc.a(MouseWheelInput.field_e, false, SocketConnector.field_d, true);
+        MenuAndCacheResources.a(MouseWheelInput.field_e, false, SocketConnector.field_d, true);
         DisplayNameSelectionPanel.field_G = true;
     }
 
@@ -110,11 +110,11 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
         BitmapFont var5 = field_G;
         if (this.field_D != null) {
-          var5.drawParagraph(nb.field_d, param2 + this.field_m, this.field_j + param0, this.field_t, 20, 16777215, -1, 0, 0, var5.field_s + var5.field_F);
+          var5.drawParagraph(NameSuggestionAndLockedAchievementResources.field_d, param2 + this.field_m, this.field_j + param0, this.field_t, 20, 16777215, -1, 0, 0, var5.field_s + var5.field_F);
         }
     }
 
-    final static void a(int param0, byte[] param1) {
+    final static void decodeIndexedSpriteSheet(int param0, byte[] param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_29_0 = 0;
@@ -155,31 +155,31 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           var16 = new PacketBuffer(param1);
           var17 = var16;
           var17.position = -2 + param1.length;
-          nb.field_c = var17.readUnsignedShort(39);
-          qf.field_d = new int[nb.field_c];
-          rg.field_e = new boolean[nb.field_c];
-          IndexedSpriteState.field_h = new int[nb.field_c];
-          DisplayMode.field_b = new int[nb.field_c];
-          sa.field_l = new int[nb.field_c];
-          jc.field_c = new byte[nb.field_c][];
-          uf.field_s = new byte[nb.field_c][];
-          var17.position = -(nb.field_c * 8) + param1.length - 7;
+          NameSuggestionAndLockedAchievementResources.field_c = var17.readUnsignedShort(39);
+          AccountFeedbackAndFrameHistory.field_d = new int[NameSuggestionAndLockedAchievementResources.field_c];
+          NameValidationAndGameOverResources.field_e = new boolean[NameSuggestionAndLockedAchievementResources.field_c];
+          IndexedSpriteState.field_h = new int[NameSuggestionAndLockedAchievementResources.field_c];
+          DisplayMode.field_b = new int[NameSuggestionAndLockedAchievementResources.field_c];
+          NameSuggestionAndMenuLayoutState.field_l = new int[NameSuggestionAndLockedAchievementResources.field_c];
+          ConnectionLostAndAchievementResources.field_c = new byte[NameSuggestionAndLockedAchievementResources.field_c][];
+          InsetInputFieldRenderer.field_s = new byte[NameSuggestionAndLockedAchievementResources.field_c][];
+          var17.position = -(NameSuggestionAndLockedAchievementResources.field_c * 8) + param1.length - 7;
           MouseInputHandler.field_a = var17.readUnsignedShort(param0 ^ -8);
-          we.field_e = var17.readUnsignedShort(28);
+          AccountMenuPainter.field_e = var17.readUnsignedShort(28);
           var3 = 1 + (255 & var17.readUnsignedByte(255));
-          for (var4 = 0; nb.field_c > var4; var4++) {
+          for (var4 = 0; NameSuggestionAndLockedAchievementResources.field_c > var4; var4++) {
             IndexedSpriteState.field_h[var4] = var16.readUnsignedShort(-116);
           }
-          for (var4Lifetime1 = 0; var4Lifetime1 < nb.field_c; var4Lifetime1++) {
-            qf.field_d[var4Lifetime1] = var17.readUnsignedShort(-110);
+          for (var4Lifetime1 = 0; var4Lifetime1 < NameSuggestionAndLockedAchievementResources.field_c; var4Lifetime1++) {
+            AccountFeedbackAndFrameHistory.field_d[var4Lifetime1] = var17.readUnsignedShort(-110);
           }
-          for (var4Lifetime2 = 0; var4Lifetime2 < nb.field_c; var4Lifetime2++) {
-            sa.field_l[var4Lifetime2] = var17.readUnsignedShort(11);
+          for (var4Lifetime2 = 0; var4Lifetime2 < NameSuggestionAndLockedAchievementResources.field_c; var4Lifetime2++) {
+            NameSuggestionAndMenuLayoutState.field_l[var4Lifetime2] = var17.readUnsignedShort(11);
           }
-          for (var4Lifetime3 = 0; nb.field_c > var4Lifetime3; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; NameSuggestionAndLockedAchievementResources.field_c > var4Lifetime3; var4Lifetime3++) {
             DisplayMode.field_b[var4Lifetime3] = var17.readUnsignedShort(param0 + 40);
           }
-          var17.position = param1.length + (-7 - 8 * nb.field_c + 3 - 3 * var3);
+          var17.position = param1.length + (-7 - 8 * NameSuggestionAndLockedAchievementResources.field_c + 3 - 3 * var3);
           GuestPlayConfirmationForm.field_H = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
             GuestPlayConfirmationForm.field_H[var4Lifetime4] = var17.readUnsignedMedium(false);
@@ -188,18 +188,18 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             }
           }
           var17.position = 0;
-          for (var4Lifetime5 = param0; var4Lifetime5 < nb.field_c; var4Lifetime5++) {
-            var5 = sa.field_l[var4Lifetime5];
+          for (var4Lifetime5 = param0; var4Lifetime5 < NameSuggestionAndLockedAchievementResources.field_c; var4Lifetime5++) {
+            var5 = NameSuggestionAndMenuLayoutState.field_l[var4Lifetime5];
             var6 = DisplayMode.field_b[var4Lifetime5];
             var7 = var5 * var6;
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            jc.field_c[var4Lifetime5] = var20;
+            ConnectionLostAndAchievementResources.field_c[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
-            uf.field_s[var4Lifetime5] = var21;
+            InsetInputFieldRenderer.field_s[var4Lifetime5] = var21;
             var10 = 0;
             var11 = var17.readUnsignedByte(255);
             if (0 == (var11 & 1)) {
@@ -243,7 +243,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
                 }
               }
             }
-            rg.field_e[var4Lifetime5] = var10 != 0;
+            NameValidationAndGameOverResources.field_e[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -260,7 +260,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
     }
 
-    final static CoverageBitmapFont a(boolean param0, byte[] param1) {
+    final static CoverageBitmapFont createDecodedSpriteFont(boolean param0, byte[] param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         CoverageBitmapFont stackIn_6_0 = null;
@@ -275,8 +275,8 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           if (!param0) {
             field_H = -117;
           }
-          var2 = new CoverageBitmapFont(param1, IndexedSpriteState.field_h, qf.field_d, sa.field_l, DisplayMode.field_b, GuestPlayConfirmationForm.field_H, jc.field_c);
-          og.a((byte) -97);
+          var2 = new CoverageBitmapFont(param1, IndexedSpriteState.field_h, AccountFeedbackAndFrameHistory.field_d, NameSuggestionAndMenuLayoutState.field_l, DisplayMode.field_b, GuestPlayConfirmationForm.field_H, ConnectionLostAndAchievementResources.field_c);
+          FullscreenAndAccountMenuResources.a((byte) -97);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -329,11 +329,11 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
     }
 
-    final static mb h(int param0) {
+    final static LoginIdentifier h(int param0) {
         if (param0 != 0) {
           field_F = (Sprite[]) null;
         }
-        return new mb(RandomAccessCacheFile.b(-1), he.a(71));
+        return new LoginIdentifier(RandomAccessCacheFile.b(-1), LevelResultsAndNameSuggestionResources.a(71));
     }
 
     NameSuggestionsPanel(NameSuggestionListener param0) {
@@ -354,7 +354,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        ri var4 = null;
+        MenuPainterAndFontLoadingState var4 = null;
         int var6 = 0;
         var6 = SolKnight.field_L ? 1 : 0;
         try {
@@ -364,9 +364,9 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             var3_int = param1.length;
             this.field_D = new String[var3_int];
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
-              this.field_D[var4_int] = gh.a(-31433, (CharSequence) ((Object) param1[var4_int])).replace(' ', ' ');
+              this.field_D[var4_int] = ButtonFrameRenderer.canonicalizeDisplayName(-31433, (CharSequence) ((Object) param1[var4_int])).replace(' ', ' ');
             }
-            var4 = new ri(field_G, 0, 1);
+            var4 = new MenuPainterAndFontLoadingState(field_G, 0, 1);
             this.field_J = new InteractiveWidget[var3_int + 1];
             if (param0 != 20870) {
               field_L = -28;
@@ -374,11 +374,11 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_J[var5] = new InteractiveWidget(this.field_D[var5], (WidgetEventListener) (this));
               this.field_J[var5].field_w = (WidgetRenderer) ((Object) var4);
-              this.field_J[var5].field_z = he.field_f;
+              this.field_J[var5].field_z = LevelResultsAndNameSuggestionResources.field_f;
               this.field_J[var5].setBounds(15, 80, 0, 0, 20 + 16 * var5);
               this.addChild(this.field_J[var5], 5411);
             }
-            this.field_J[var3_int] = new InteractiveWidget(wc.field_d, (WidgetEventListener) (this));
+            this.field_J[var3_int] = new InteractiveWidget(DialogLayoutAndTextState.field_d, (WidgetEventListener) (this));
             this.field_J[var3_int].field_w = (WidgetRenderer) ((Object) var4);
             this.field_J[var3_int].setBounds(15, 100, 0, 0, 20 + (1 + var3_int) * 16);
             this.addChild(this.field_J[var3_int], 5411);

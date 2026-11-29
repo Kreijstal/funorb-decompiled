@@ -45,13 +45,13 @@ abstract class RasterBuffer {
         String var4 = null;
         var3 = SolKnight.field_L ? 1 : 0;
         try {
-          if (ch.field_b == -1 &&
-            ql.field_v == -1) {
-            ql.field_v = BufferedSocket.field_m;
-            ch.field_b = PacketBuffer.field_j;
+          if (TextArchiveAndMouseSupport.field_b == -1 &&
+            StatefulWidgetTheme.field_v == -1) {
+            StatefulWidgetTheme.field_v = BufferedSocket.field_m;
+            TextArchiveAndMouseSupport.field_b = PacketBuffer.field_j;
           }
           boolean decompiledFrameRemainder0 = true;
-          kk.field_d = kk.field_d + 1;
+          AppletSessionAndPoolState.field_d = AppletSessionAndPoolState.field_d + 1;
           if (param1 == null) {
             decompiledFrameRemainder0 = (StandardContentDialog.field_ib == null);
           } else {
@@ -59,8 +59,8 @@ abstract class RasterBuffer {
           }
           if (decompiledFrameRemainder0) {
             if (!NetworkGameClient.field_u) {
-              if (GzipDecompressor.field_e <= kk.field_d) {
-                stackIn_17_0 = (GzipDecompressor.field_e + wi.field_l > kk.field_d) ? 1 : 0;
+              if (GzipDecompressor.field_e <= AppletSessionAndPoolState.field_d) {
+                stackIn_17_0 = (GzipDecompressor.field_e + AsteroidSpritesAndRegistrationHints.field_l > AppletSessionAndPoolState.field_d) ? 1 : 0;
               } else {
                 stackIn_17_0 = 0;
               }
@@ -69,19 +69,19 @@ abstract class RasterBuffer {
             }
             var2_int = stackIn_17_0;
             if (param1 == null) {
-              kk.field_d = 0;
+              AppletSessionAndPoolState.field_d = 0;
             } else {
               if (NetworkGameClient.field_u) {
-                kk.field_d = GzipDecompressor.field_e;
+                AppletSessionAndPoolState.field_d = GzipDecompressor.field_e;
               } else {
                 if (var2_int == 0) {
-                  kk.field_d = 0;
+                  AppletSessionAndPoolState.field_d = 0;
                 } else {
-                  kk.field_d = GzipDecompressor.field_e;
+                  AppletSessionAndPoolState.field_d = GzipDecompressor.field_e;
                 }
               }
             }
-            bf.field_a = ch.field_b;
+            SpriteBackedWidgetStyle.field_a = TextArchiveAndMouseSupport.field_b;
             if (param1 == null) {
               if (var2_int != 0) {
                 NetworkGameClient.field_u = true;
@@ -89,14 +89,14 @@ abstract class RasterBuffer {
             } else {
               NetworkGameClient.field_u = false;
             }
-            kd.field_c = ql.field_v;
+            MenuSelectionAndLevelParameters.field_c = StatefulWidgetTheme.field_v;
           }
           if (!NetworkGameClient.field_u &&
-            GzipDecompressor.field_e > kk.field_d &&
+            GzipDecompressor.field_e > AppletSessionAndPoolState.field_d &&
             ArchiveSourceManager.field_d) {
-            kd.field_c = ql.field_v;
-            bf.field_a = ch.field_b;
-            kk.field_d = 0;
+            MenuSelectionAndLevelParameters.field_c = StatefulWidgetTheme.field_v;
+            SpriteBackedWidgetStyle.field_a = TextArchiveAndMouseSupport.field_b;
+            AppletSessionAndPoolState.field_d = 0;
           }
           if (param0 < 122) {
             var4 = (String) null;
@@ -104,12 +104,12 @@ abstract class RasterBuffer {
           }
           StandardContentDialog.field_ib = param1;
           if (NetworkGameClient.field_u &&
-            kk.field_d == InteractiveWidget.field_A) {
-            kk.field_d = 0;
+            AppletSessionAndPoolState.field_d == InteractiveWidget.field_A) {
+            AppletSessionAndPoolState.field_d = 0;
             NetworkGameClient.field_u = false;
           }
-          ch.field_b = -1;
-          ql.field_v = -1;
+          TextArchiveAndMouseSupport.field_b = -1;
+          StatefulWidgetTheme.field_v = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

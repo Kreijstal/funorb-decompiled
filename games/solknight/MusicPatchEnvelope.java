@@ -84,7 +84,7 @@ final class MusicPatchEnvelope {
           Throwable var3_ref = null;
           RuntimeException var3_ref2 = null;
           try {
-            bf.field_i = param1;
+            SpriteBackedWidgetStyle.field_i = param1;
             try {
               var3 = param0.getParameter("cookieprefix");
               if (param2 != -3603) {
@@ -100,7 +100,7 @@ final class MusicPatchEnvelope {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = decompiledCaughtException;
             }
-            la.a(param0, true);
+            PendingAchievementNotice.a(param0, true);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

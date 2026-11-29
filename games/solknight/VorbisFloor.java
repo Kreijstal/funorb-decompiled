@@ -200,7 +200,7 @@ final class VorbisFloor {
         var2 = this.field_i.length;
         System.arraycopy(this.field_i, 0, field_a, 0, var2);
         var3 = field_h[this.field_b - 1];
-        var4 = wi.bitLength(113, var3 - 1);
+        var4 = AsteroidSpritesAndRegistrationHints.bitLength(113, var3 - 1);
         field_k[0] = VorbisSample.readBits(var4);
         field_k[1] = VorbisSample.readBits(var4);
         var5 = 2;

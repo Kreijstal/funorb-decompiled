@@ -69,7 +69,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = SolKnight.field_L ? 1 : 0;
         try {
-          var17 = new PacketBuffer(jh.decompressArchiveContainer(param1, 6));
+          var17 = new PacketBuffer(SecondaryNodeHashTable.decompressArchiveContainer(param1, 6));
           var4 = var17.readUnsignedByte(255);
           if (5 <= var4 &&
             var4 <= 7) {
@@ -267,7 +267,7 @@ final class ArchiveIndex {
         int var3 = 115 / ((param1 - 7) / 63);
         Sprite[] var4 = new Sprite[9];
         Sprite[] var2 = var4;
-        var4[4] = ib.a(64, true, param0);
+        var4[4] = AppletInputAndLoginRandomState.a(64, true, param0);
         return var2;
     }
 
@@ -282,7 +282,7 @@ final class ArchiveIndex {
             if (64 != param2.length) {
               throw new RuntimeException();
             }
-            this.field_c = q.whirlpoolDigest(param0.length, 0, 89, param0);
+            this.field_c = WhirlpoolAndAccountRequestState.whirlpoolDigest(param0.length, 0, 89, param0);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (this.field_c[var4_int] != param2[var4_int]) {
                 throw new RuntimeException();

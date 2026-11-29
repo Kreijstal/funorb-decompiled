@@ -21,7 +21,7 @@ final class ViewportSizingController {
     private int field_q;
     private boolean field_m;
     private int field_n;
-    static kb field_s;
+    static ClientProtocolPhaseAndLevelState field_s;
     private int field_t;
     private int field_r;
 
@@ -66,22 +66,22 @@ final class ViewportSizingController {
           if (var2 != DualLinkNode.field_h) {
             this.field_i.resizeViewport(false, var2, var3);
           } else {
-            if (cf.field_d != var3) {
+            if (BitCountAndViewportState.field_d != var3) {
               this.field_i.resizeViewport(false, var2, var3);
             }
           }
           if (this.field_h > 0) {
-            ib.field_j = (this.field_h - DualLinkNode.field_h) / 2;
+            AppletInputAndLoginRandomState.field_j = (this.field_h - DualLinkNode.field_h) / 2;
           }
         }
     }
 
     final void updateViewport(int param0) {
         int fieldTemp$0 = 0;
-        if (dj.field_k != null) {
+        if (FullscreenCanvasState.field_k != null) {
           return;
         }
-        if (param0 >= ob.field_l) {
+        if (param0 >= ComboAndFullscreenStatusState.field_l) {
           this.field_m = false;
         }
         if (this.field_m) {
@@ -99,14 +99,14 @@ final class ViewportSizingController {
           return;
         }
         if (DualLinkNode.field_h < this.field_h) {
-          ib.field_j = (this.field_h - DualLinkNode.field_h) / 2;
+          AppletInputAndLoginRandomState.field_j = (this.field_h - DualLinkNode.field_h) / 2;
         } else {
           if (this.field_h > 0) {
-            ib.field_j = 0;
+            AppletInputAndLoginRandomState.field_j = 0;
           }
         }
         if (this.field_c == DualLinkNode.field_h &&
-          cf.field_d == this.field_k) {
+          BitCountAndViewportState.field_d == this.field_k) {
           return;
         }
         this.field_i.resizeViewport(false, this.field_c, this.field_k);
@@ -123,11 +123,11 @@ final class ViewportSizingController {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param2 = ml.replaceCharacter("", -30614, '_', param2);
+          param2 = SimpleModeAndTextSupport.replaceCharacter("", -30614, '_', param2);
           if (param1 <= 60) {
             return true;
           }
-          var3 = ji.a(21762, param0);
+          var3 = SharedWidgetThemeAndValidationText.reverseString(21762, param0);
           stackIn_8_0 = (param2.indexOf(param0) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -151,9 +151,9 @@ final class ViewportSizingController {
     }
 
     final static int pollAccountCreation(String param0, int param1, String param2, int param3, int param4, String param5, boolean param6) {
-        mb var7 = null;
+        LoginIdentifier var7 = null;
         RuntimeException var7_ref = null;
-        mb var8 = null;
+        LoginIdentifier var8 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
         RuntimeException stackIn_7_0 = null;
@@ -169,9 +169,9 @@ final class ViewportSizingController {
             stackIn_2_0 = 122;
             return stackIn_2_0;
           }
-          var7 = new mb(param2);
-          var8 = new mb(param5);
-          stackIn_4_0 = vb.a(param3, param4, param6, param0, var8, var7, -21760);
+          var7 = new LoginIdentifier(param2);
+          var8 = new LoginIdentifier(param5);
+          stackIn_4_0 = AlternateUsernameLoginCredentials.a(param3, param4, param6, param0, var8, var7, -21760);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -204,11 +204,11 @@ final class ViewportSizingController {
     }
 
     final FullscreenFocusCanvas enterFullscreen(boolean param0) {
-        this.field_t = cf.field_d;
+        this.field_t = BitCountAndViewportState.field_d;
         this.field_p = DualLinkNode.field_h;
         this.field_i.resizeViewport(param0, this.field_n, this.field_d);
         BitPacketBuffer.field_p = false;
-        FullscreenFocusCanvas var2 = MusicPatchEnvelope.a(this.field_d, 0, wh.field_c, this.field_n, (byte) -81, 0);
+        FullscreenFocusCanvas var2 = MusicPatchEnvelope.a(this.field_d, 0, DialogPhaseAndAppletAudioState.field_c, this.field_n, (byte) -81, 0);
         if (var2 == null) {
           this.restoreWindowedSize(false);
         }
@@ -223,7 +223,7 @@ final class ViewportSizingController {
         try {
           var1 = new Sprite(540, 140);
           AgeValidator.a(-104, var1);
-          hk.a();
+          RasterProjectionTables.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           BufferedSocket.field_h = 0;
           MidiNoteMask.g(101);
@@ -238,9 +238,9 @@ final class ViewportSizingController {
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
             var3++;
           }
-          tg.field_I.bindAsRenderTarget();
+          ActionLinkButton.field_I.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          MidiPcmStream.e(4096);
+          MidiPcmStream.popRasterState(4096);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "gl.H(" + param0 + ')');
         }
@@ -259,7 +259,7 @@ final class ViewportSizingController {
         if (param0 != -91) {
           this.field_n = -40;
         }
-        stackIn_6_0 = (SectorCacheStore.field_a >= this.field_j) && (ob.field_l > 0);
+        stackIn_6_0 = (SectorCacheStore.field_a >= this.field_j) && (ComboAndFullscreenStatusState.field_l > 0);
         return stackIn_6_0;
     }
 
@@ -304,6 +304,6 @@ final class ViewportSizingController {
 
     static {
         field_g = new java.util.zip.CRC32();
-        field_s = new kb();
+        field_s = new ClientProtocolPhaseAndLevelState();
     }
 }

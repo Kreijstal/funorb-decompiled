@@ -38,7 +38,7 @@ final class RichTextLayout extends TextLayout {
           var7 = this.initializeSingleLineMetrics(param0, param4, param3, (byte) 125);
           var7.field_c[0] = param2;
           var7.field_c[param4.length()] = param0.stringWidth(param4) + param2;
-          lc.a(123, 0, param4, var7, param0);
+          ClientRequestAndFrameState.a(123, 0, param4, var7, param0);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "vk.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -63,7 +63,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param3.stringWidth(param4);
           var8.field_c[0] = -(var7 >> 1) + param0;
           var8.field_c[param4.length()] = (var7 >> 1) + param0;
-          lc.a(125, param1, param4, var8, param3);
+          ClientRequestAndFrameState.a(125, param1, param4, var8, param3);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "vk.O(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -95,7 +95,7 @@ final class RichTextLayout extends TextLayout {
             this.field_d = -67;
           }
           var9.field_c[param3.length()] = param4;
-          lc.a(113, 0, param3, var9, param1);
+          ClientRequestAndFrameState.a(113, 0, param3, var9, param1);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "vk.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -161,7 +161,7 @@ final class RichTextLayout extends TextLayout {
           }
           var1_int = -16000;
           var2 = -7680;
-          var3 = ud.field_k;
+          var3 = FinalScoreAndPlayfieldState.field_k;
           if (ModalDialog.field_G != null) {
             for (var5 = ModalDialog.field_G.length - 1; var5 > 0; var5--) {
               if (null != ModalDialog.field_G[var5] &&
@@ -191,32 +191,32 @@ final class RichTextLayout extends TextLayout {
             var1_int = 0;
           }
           if (0 <= ClientException.field_b) {
-            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - (lc.field_h >>> 17) * ud.field_k;
-            SectorCacheStore.field_i = SectorCacheStore.field_i - ud.field_k;
-            ud.field_k = 0;
+            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - (ClientRequestAndFrameState.field_h >>> 17) * FinalScoreAndPlayfieldState.field_k;
+            SectorCacheStore.field_i = SectorCacheStore.field_i - FinalScoreAndPlayfieldState.field_k;
+            FinalScoreAndPlayfieldState.field_k = 0;
           }
-          if (ud.field_k > GameKeyHandler.field_a[7]) {
-            var4 = ud.field_k - GameKeyHandler.field_a[7];
-            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - (lc.field_h >>> 17) * var4;
+          if (FinalScoreAndPlayfieldState.field_k > GameKeyHandler.field_a[7]) {
+            var4 = FinalScoreAndPlayfieldState.field_k - GameKeyHandler.field_a[7];
+            NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - (ClientRequestAndFrameState.field_h >>> 17) * var4;
             SectorCacheStore.field_i = SectorCacheStore.field_i - var4;
-            ud.field_k = GameKeyHandler.field_a[7];
+            FinalScoreAndPlayfieldState.field_k = GameKeyHandler.field_a[7];
           }
           AccountServiceResult.field_e = (AccountServiceResult.field_e * 9 + var2) / 10;
           ArchiveRequest.field_o = (ArchiveRequest.field_o * 9 + var1_int) / 10;
           if (1 * GameKeyHandler.field_a[7] / 10 > var3 &&
-            ud.field_k >= GameKeyHandler.field_a[7] * 1 / 10) {
+            FinalScoreAndPlayfieldState.field_k >= GameKeyHandler.field_a[7] * 1 / 10) {
             RichTextLayout.a(250, (byte) 89, 5);
           }
           if (var3 < GameKeyHandler.field_a[7] * 3 / 10 &&
-            ud.field_k >= GameKeyHandler.field_a[7] * 3 / 10) {
+            FinalScoreAndPlayfieldState.field_k >= GameKeyHandler.field_a[7] * 3 / 10) {
             RichTextLayout.a(249, (byte) 89, 6);
           }
           if (6 * GameKeyHandler.field_a[7] / 10 > var3 &&
-            GameKeyHandler.field_a[7] * 6 / 10 <= ud.field_k) {
+            GameKeyHandler.field_a[7] * 6 / 10 <= FinalScoreAndPlayfieldState.field_k) {
             RichTextLayout.a(248, (byte) 89, 7);
           }
           if (var3 < GameKeyHandler.field_a[7]) {
-            if (ud.field_k < GameKeyHandler.field_a[7]) {
+            if (FinalScoreAndPlayfieldState.field_k < GameKeyHandler.field_a[7]) {
               return;
             }
             RichTextLayout.a(247, (byte) 89, 8);
@@ -242,14 +242,14 @@ final class RichTextLayout extends TextLayout {
 
     final static void a(int param0, byte param1, int param2) {
         int var3 = 1 << param2;
-        if ((ah.field_f & var3) != 0) {
+        if ((AccountAndGameInputState.field_f & var3) != 0) {
           return;
         }
-        ah.field_f = ah.field_f | var3;
+        AccountAndGameInputState.field_f = AccountAndGameInputState.field_f | var3;
         SecondaryNodeDequeIterator.field_d = SecondaryNodeDequeIterator.field_d | var3;
-        lc.field_t.addFirst(new la(param2), -7044);
+        ClientRequestAndFrameState.field_t.addFirst(new PendingAchievementNotice(param2), -7044);
         if (!ImageProducerRasterBuffer.field_n) {
-          w.field_a.addFirst(new bl(param2, param0, SectorCacheStore.field_i, NetworkArchiveRequest.field_t, lc.field_h, lk.field_e), -7044);
+          AchievementQueueAndMenuFrameResources.field_a.addFirst(new PendingAchievementSubmission(param2, param0, SectorCacheStore.field_i, NetworkArchiveRequest.field_t, ClientRequestAndFrameState.field_h, ResultsAndAccountStatusState.field_e), -7044);
           if (param1 != 89) {
             RichTextLayout.updateAsteroidsAndDestructionProgress((byte) 46);
             return;
@@ -370,7 +370,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_43_1 = this.computeJustificationStep(param4.stringWidth(var13), param5, 21107, var13);
               }
-              lc.a(stackIn_42_0, stackIn_43_1, var13, var14, param4);
+              ClientRequestAndFrameState.a(stackIn_42_0, stackIn_43_1, var13, var14, param4);
             }
             var11 = var11 + param1;
             this.field_c[var12Lifetime1] = var14;

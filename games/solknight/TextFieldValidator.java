@@ -25,14 +25,14 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           return;
         }
         try {
-          pe.field_m = param1;
+          WeightedCacheEntry.field_m = param1;
           SecondaryNodeDequeIterator.field_e = param2;
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "a.O(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    abstract qf getValidationStatus(String param0, byte param1);
+    abstract AccountFeedbackAndFrameHistory getValidationStatus(String param0, byte param1);
 
     final String evaluateValidationMessage(int param0) {
         if (param0 != 8192) {
@@ -60,7 +60,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return true;
     }
 
-    final qf evaluateValidationStatus(byte param0) {
+    final AccountFeedbackAndFrameHistory evaluateValidationStatus(byte param0) {
         int var2 = -63 / ((39 - param0) / 61);
         return this.getValidationStatus(this.field_f.field_i, (byte) -112);
     }
@@ -105,8 +105,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               var3_int = param1;
             }
             var4 = new byte[var3_int];
-            param0.position = param0.position + v.field_g.a(0, param0.position, 4, var4, var3_int, param0.payload);
-            var5 = vd.decodeCp1252String(var4, 0, var3_int, 160);
+            param0.position = param0.position + WeightedObjectCache.field_g.a(0, param0.position, 4, var4, var3_int, param0.payload);
+            var5 = MenuScreensAndTextLoading.decodeCp1252String(var4, 0, var3_int, 160);
             stackIn_3_0 = var5;
             return stackIn_3_0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {

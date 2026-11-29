@@ -36,7 +36,7 @@ final class IntHashTable {
         }
     }
 
-    final static void a(hf param0, byte param1) {
+    final static void a(AccountReplyAndRasterState param0, byte param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -58,7 +58,7 @@ final class IntHashTable {
           for (var2_int = 0; var2_int < 3; var2_int++) {
             SolKnight.field_K[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; var2_intLifetime1 < al.field_p; var2_intLifetime1++) {
+          for (var2_intLifetime1 = 0; var2_intLifetime1 < PooledRasterState.field_p; var2_intLifetime1++) {
             if (ValidationStatusIcon.field_K[var2_intLifetime1].field_i == param0.field_i) {
               dupTemp$3 = ValidationStatusIcon.field_K[var2_intLifetime1].a(1910696752);
               SolKnight.field_K[dupTemp$3] = SolKnight.field_K[dupTemp$3] + 1;
@@ -67,7 +67,7 @@ final class IntHashTable {
           dupTemp$0 = param0.a(1910696752);
           SolKnight.field_K[dupTemp$0] = SolKnight.field_K[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
-          for (var3 = 0; var3 < al.field_p; var3++) {
+          for (var3 = 0; var3 < PooledRasterState.field_p; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (ValidationStatusIcon.field_K[var3].field_i == param0.field_i) {
               var4 = ValidationStatusIcon.field_K[var3].a(1910696752);
@@ -83,9 +83,9 @@ final class IntHashTable {
             }
           }
           var4Lifetime1 = -52 / ((param1 + 2) / 59);
-          al.field_p = var2_intLifetime2;
-          fieldTemp$1 = al.field_p;
-          al.field_p = al.field_p + 1;
+          PooledRasterState.field_p = var2_intLifetime2;
+          fieldTemp$1 = PooledRasterState.field_p;
+          PooledRasterState.field_p = PooledRasterState.field_p + 1;
           ValidationStatusIcon.field_K[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

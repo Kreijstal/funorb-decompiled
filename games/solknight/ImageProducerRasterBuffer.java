@@ -6,7 +6,7 @@ import java.util.*;
 final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.image.ImageProducer, java.awt.image.ImageObserver {
     private java.awt.image.ColorModel field_o;
     static String field_i;
-    static wh field_j;
+    static DialogPhaseAndAppletAudioState field_j;
     static boolean field_n;
     private java.awt.image.ImageConsumer field_k;
     static int field_m;
@@ -33,8 +33,8 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        fj var4_ref_fj = null;
-        lc var5 = null;
+        LevelIntroAndArchiveRecord var4_ref_fj = null;
+        ClientRequestAndFrameState var5 = null;
         int var5_int = 0;
         int[] var6 = null;
         int var8 = 0;
@@ -50,9 +50,9 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           var2 = var9.readUnsignedByte(255);
           var3 = var9.readUnsignedByte(255);
           if (var2 == 0) {
-            var4_ref_fj = (fj) (ti.field_b.beginBackward((byte) 51));
+            var4_ref_fj = (LevelIntroAndArchiveRecord) (HighscoreMenuResources.field_b.beginBackward((byte) 51));
             if (var4_ref_fj == null) {
-              je.a(false);
+              ClientClockAndMusicLoadingText.a(false);
               return;
             }
             var5_int = AlphaWidgetContainer.field_O - var9.position;
@@ -70,24 +70,24 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           }
           if (var2 == 1) {
             var4 = var9.readSignedSmart(-116);
-            var5 = (lc) (hc.field_a.beginBackward((byte) 51));
+            var5 = (ClientRequestAndFrameState) (MenuAndCacheResources.field_a.beginBackward((byte) 51));
             while (var5 != null) {
               if (var5.field_n != var3 ||
                 var4 != var5.field_o) {
-                var5 = (lc) (hc.field_a.nextBackward(-66));
+                var5 = (ClientRequestAndFrameState) (MenuAndCacheResources.field_a.nextBackward(-66));
                 continue;
               }
               break;
             }
             if (var5 == null) {
-              je.a(false);
+              ClientClockAndMusicLoadingText.a(false);
               return;
             }
             var5.unlink(10);
             return;
           }
-          hi.a((Throwable) null, "LR1: " + oc.a(false), 1);
-          je.a(false);
+          ThreePieceFrameSprites.reportClientError((Throwable) null, "LR1: " + QuickChatPhraseLoader.a(false), 1);
+          ClientClockAndMusicLoadingText.a(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -239,7 +239,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
 
     static {
         field_i = "Type your age in years";
-        field_j = new wh();
+        field_j = new DialogPhaseAndAppletAudioState();
         field_n = false;
     }
 }

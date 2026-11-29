@@ -43,19 +43,19 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (MidiNoteMask.field_j != null) {
-            cf.field_e = 0;
+            BitCountAndViewportState.field_e = 0;
             SocketConnector.field_a = param0.getX();
             ArchiveSource.field_d = param0.getY();
-            je.correctedCurrentTimeMillis(1);
+            ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               SolKnight.field_G = 1;
-              u.field_d = 1;
+              AccountControlsAndOrbCoinResources.field_d = 1;
             } else {
               SolKnight.field_G = 2;
-              u.field_d = 2;
+              AccountControlsAndOrbCoinResources.field_d = 2;
             }
             var2_int = param0.getModifiers();
-            pe.field_n = true;
+            WeightedCacheEntry.field_n = true;
             if (0 == (var2_int & 16)) {
             }
             if ((var2_int & 8) != 0) {
@@ -104,7 +104,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            td.field_i = param1;
+            MenuPainterAndWeaponResources.field_i = param1;
             try {
               var7 = param0.getParameter("cookieprefix");
               var5 = var7;
@@ -122,14 +122,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               if (0 == param1.length()) {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var5Lifetime6 = var8 + "; Expires=" + hc.formatCookieExpiryDate(je.correctedCurrentTimeMillis(1) + 94608000000L, param2 - 44825) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + MenuAndCacheResources.formatCookieExpiryDate(ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(1) + 94608000000L, param2 - 44825) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate(32, param0, "document.cookie=\"" + var5Lifetime6 + "\"");
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
             }
-            la.a(param0, true);
+            PendingAchievementNotice.a(param0, true);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -159,10 +159,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (MidiNoteMask.field_j != null) {
-            cf.field_e = 0;
+            BitCountAndViewportState.field_e = 0;
             TextLineMetrics.field_f = -1;
             StripedProgressWidget.field_J = -1;
-            pe.field_n = true;
+            WeightedCacheEntry.field_n = true;
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "kl.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -172,10 +172,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
           if (MidiNoteMask.field_j != null) {
-            cf.field_e = 0;
+            BitCountAndViewportState.field_e = 0;
             TextLineMetrics.field_f = param0.getX();
             StripedProgressWidget.field_J = param0.getY();
-            pe.field_n = true;
+            WeightedCacheEntry.field_n = true;
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "kl.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');
@@ -185,10 +185,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (null != MidiNoteMask.field_j) {
-            cf.field_e = 0;
+            BitCountAndViewportState.field_e = 0;
             TextLineMetrics.field_f = param0.getX();
             StripedProgressWidget.field_J = param0.getY();
-            pe.field_n = true;
+            WeightedCacheEntry.field_n = true;
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "kl.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
@@ -198,10 +198,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
           if (null != MidiNoteMask.field_j) {
-            cf.field_e = 0;
+            BitCountAndViewportState.field_e = 0;
             TextLineMetrics.field_f = param0.getX();
             StripedProgressWidget.field_J = param0.getY();
-            pe.field_n = true;
+            WeightedCacheEntry.field_n = true;
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "kl.mouseMoved(" + (param0 != null ? "{...}" : "null") + ')');
@@ -217,9 +217,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (MidiNoteMask.field_j != null) {
-            cf.field_e = 0;
-            u.field_d = 0;
-            pe.field_n = true;
+            BitCountAndViewportState.field_e = 0;
+            AccountControlsAndOrbCoinResources.field_d = 0;
+            WeightedCacheEntry.field_n = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 8) != 0) {
             }
@@ -250,7 +250,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (MidiNoteMask.field_j != null) {
-            u.field_d = 0;
+            AccountControlsAndOrbCoinResources.field_d = 0;
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "kl.focusLost(" + (param0 != null ? "{...}" : "null") + ')');

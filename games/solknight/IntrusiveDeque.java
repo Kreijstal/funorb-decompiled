@@ -134,16 +134,16 @@ final class IntrusiveDeque {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ob.detachKeyboardListeners(-1, (java.awt.Component) ((Object) param1));
+          ComboAndFullscreenStatusState.detachKeyboardListeners(-1, (java.awt.Component) ((Object) param1));
           if (param0 != 86) {
             var3 = (java.awt.Canvas) null;
             IntrusiveDeque.a((java.awt.Canvas) null, 35, true);
           }
-          sj.detachMouseListeners((java.awt.Component) ((Object) param1), -122);
-          if (ah.field_d == null) {
+          TextLabelFramePainter.detachMouseListeners((java.awt.Component) ((Object) param1), -122);
+          if (AccountAndGameInputState.field_d == null) {
             return;
           }
-          ah.field_d.detach((java.awt.Component) ((Object) param1), -127);
+          AccountAndGameInputState.field_d.detach((java.awt.Component) ((Object) param1), -127);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -263,25 +263,25 @@ final class IntrusiveDeque {
           }
           if (RichTextWidget.field_R < 10) {
             var3_int = 0;
-            if (wa.field_b) {
-              wa.field_b = false;
+            if (AppletFocusAndLocalizedStatus.field_b) {
+              AppletFocusAndLocalizedStatus.field_b = false;
               var3_int = 1;
             }
-            la.drawStartupProgressBar(ak.a(true), DiskCacheWorker.field_e, 82, var3_int != 0, mc.a(-100));
+            PendingAchievementNotice.drawStartupProgressBar(FullscreenAndPlanetResources.getCommonUiLoadPercent(true), DiskCacheWorker.field_e, 82, var3_int != 0, HuffmanDecoder.getStartupLoadingStatusText(-100));
             return;
           }
           if (!PasswordValidator.h(250)) {
             SoftwareRasterizer.clearRaster();
             EditableTextField.b(240, 320, 18);
-            uf.drawRasterToCanvas((byte) 99, 0, 0, param0);
+            InsetInputFieldRenderer.drawRasterToCanvas((byte) 99, 0, 0, param0);
             return;
           }
-          if (fj.field_i != 0) {
-            ih.a(20753, param0);
+          if (LevelIntroAndArchiveRecord.field_i != 0) {
+            CanvasRenderAndLoginPrefill.a(20753, param0);
             return;
           }
-          nh.a((byte) -101, false, param2);
-          uf.drawRasterToCanvas((byte) 99, 0, 0, param0);
+          MenuInputAndSpriteSupport.a((byte) -101, false, param2);
+          InsetInputFieldRenderer.drawRasterToCanvas((byte) 99, 0, 0, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

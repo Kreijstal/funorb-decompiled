@@ -5,7 +5,7 @@ import java.io.*;
 
 class RichTextWidget extends InteractiveWidget {
     static PcmPlayerService field_P;
-    static ff field_J;
+    static FullscreenAndScoreMenuState field_J;
     static long field_I;
     private IntrusiveDeque field_L;
     private TextHotspotBounds field_Q;
@@ -40,8 +40,8 @@ class RichTextWidget extends InteractiveWidget {
                 var4 = (String) null;
                 RichTextWidget.a((String) null, (byte) -16);
               }
-              var3 = kk.a(98, var3, param0);
-              LabeledWidgetContainer.a((byte) -98, param0, var3.toString(), true);
+              var3 = AppletSessionAndPoolState.a(98, var3, param0);
+              LabeledWidgetContainer.openExternalUrl((byte) -98, param0, var3.toString(), true);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = (Exception) (Object) decompiledCaughtException;
@@ -473,6 +473,6 @@ class RichTextWidget extends InteractiveWidget {
     static {
         field_K = "Enter a password for this account. Try to pick a strong password that can't easily be guessed.";
         field_N = "Unpacking graphics";
-        field_J = new ff(10, 2, 2, 0);
+        field_J = new FullscreenAndScoreMenuState(10, 2, 2, 0);
     }
 }

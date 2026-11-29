@@ -11,7 +11,7 @@ abstract class ModalDialog extends WidgetContainer {
     static String field_H;
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + og.field_f >> 1, -param2 + wc.field_e >> 1, param1, param2, (WidgetRenderer) null);
+        super(-param1 + FullscreenAndAccountMenuResources.field_f >> 1, -param2 + DialogLayoutAndTextState.field_e >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_J = false;
           this.field_I = 0;
@@ -54,7 +54,7 @@ abstract class ModalDialog extends WidgetContainer {
     }
 
     final void setCenteredSize(int param0, int param1, int param2) {
-        this.setBounds(param2, param0, og.field_f - param0 >> 1, 0, -param2 + wc.field_e >> 1);
+        this.setBounds(param2, param0, FullscreenAndAccountMenuResources.field_f - param0 >> 1, 0, -param2 + DialogLayoutAndTextState.field_e >> 1);
         if (param1 != -2038584927) {
           String[] var5 = (String[]) null;
           ModalDialog.a(-72, (String[]) null);
@@ -123,13 +123,13 @@ abstract class ModalDialog extends WidgetContainer {
           if (param0 != 1) {
             return;
           }
-          if (k.field_d != null) {
-            k.field_d.field_G.setNameSuggestions(20870, param1);
+          if (RegistrationAndAchievementState.field_d != null) {
+            RegistrationAndAchievementState.field_d.field_G.setNameSuggestions(20870, param1);
           }
-          if (null == sj.field_d) {
+          if (null == TextLabelFramePainter.field_d) {
             return;
           }
-          sj.field_d.field_F.setNameSuggestions(20870, param1);
+          TextLabelFramePainter.field_d.field_F.setNameSuggestions(20870, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -170,42 +170,42 @@ abstract class ModalDialog extends WidgetContainer {
           }
           return;
         }
-        if (jj.field_x == null) {
-          jj.field_x = new Sprite(this.field_t, this.field_x);
-          AgeValidator.a(-100, jj.field_x);
+        if (InheritableWidgetStyle.field_x == null) {
+          InheritableWidgetStyle.field_x = new Sprite(this.field_t, this.field_x);
+          AgeValidator.a(-100, InheritableWidgetStyle.field_x);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(param3, (byte) 94, 0);
           super.drawWidget(-this.field_j - param0, param1, -this.field_m - param2, 0);
-          MidiPcmStream.e(4096);
-          jj.field_x.drawWithOpacity(this.field_m + param2, this.field_j + param0, this.field_I);
+          MidiPcmStream.popRasterState(4096);
+          InheritableWidgetStyle.field_x.drawWithOpacity(this.field_m + param2, this.field_j + param0, this.field_I);
           return;
         }
-        if (jj.field_x.field_p < this.field_t) {
-          jj.field_x = new Sprite(this.field_t, this.field_x);
-          AgeValidator.a(-100, jj.field_x);
+        if (InheritableWidgetStyle.field_x.field_p < this.field_t) {
+          InheritableWidgetStyle.field_x = new Sprite(this.field_t, this.field_x);
+          AgeValidator.a(-100, InheritableWidgetStyle.field_x);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(param3, (byte) 94, 0);
           super.drawWidget(-this.field_j - param0, param1, -this.field_m - param2, 0);
-          MidiPcmStream.e(4096);
-          jj.field_x.drawWithOpacity(this.field_m + param2, this.field_j + param0, this.field_I);
+          MidiPcmStream.popRasterState(4096);
+          InheritableWidgetStyle.field_x.drawWithOpacity(this.field_m + param2, this.field_j + param0, this.field_I);
           return;
         }
-        if (jj.field_x.field_t < this.field_x) {
-          jj.field_x = new Sprite(this.field_t, this.field_x);
-          AgeValidator.a(-100, jj.field_x);
+        if (InheritableWidgetStyle.field_x.field_t < this.field_x) {
+          InheritableWidgetStyle.field_x = new Sprite(this.field_t, this.field_x);
+          AgeValidator.a(-100, InheritableWidgetStyle.field_x);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(param3, (byte) 94, 0);
           super.drawWidget(-this.field_j - param0, param1, -this.field_m - param2, 0);
-          MidiPcmStream.e(4096);
-          jj.field_x.drawWithOpacity(this.field_m + param2, this.field_j + param0, this.field_I);
+          MidiPcmStream.popRasterState(4096);
+          InheritableWidgetStyle.field_x.drawWithOpacity(this.field_m + param2, this.field_j + param0, this.field_I);
           return;
         }
-        AgeValidator.a(-100, jj.field_x);
+        AgeValidator.a(-100, InheritableWidgetStyle.field_x);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(param3, (byte) 94, 0);
         super.drawWidget(-this.field_j - param0, param1, -this.field_m - param2, 0);
-        MidiPcmStream.e(4096);
-        jj.field_x.drawWithOpacity(this.field_m + param2, this.field_j + param0, this.field_I);
+        MidiPcmStream.popRasterState(4096);
+        InheritableWidgetStyle.field_x.drawWithOpacity(this.field_m + param2, this.field_j + param0, this.field_I);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

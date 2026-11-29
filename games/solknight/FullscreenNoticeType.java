@@ -4,11 +4,11 @@
 final class FullscreenNoticeType {
     static int field_c;
     static String field_e;
-    static ff field_f;
+    static FullscreenAndScoreMenuState field_f;
     static byte[][] field_g;
     static int[] field_b;
     static int field_d;
-    static ml field_a;
+    static SimpleModeAndTextSupport field_a;
 
     public static void clearStaticReferences(int param0) {
         field_a = null;
@@ -30,6 +30,6 @@ final class FullscreenNoticeType {
         field_e = "Start Game";
         field_b = new int[8192];
         field_d = 2;
-        field_f = new ff(2, 4, 4, 0);
+        field_f = new FullscreenAndScoreMenuState(2, 4, 4, 0);
     }
 }

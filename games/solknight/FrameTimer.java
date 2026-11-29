@@ -26,12 +26,12 @@ abstract class FrameTimer {
 
     abstract void resetTiming(int param0);
 
-    final static aa a(String param0, byte param1, String param2, boolean param3) {
+    final static LoginCredentials createLoginCredentialsFromText(String param0, byte param1, String param2, boolean param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        aa stackIn_6_0 = null;
+        LoginCredentials stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -46,11 +46,11 @@ abstract class FrameTimer {
           }
           if (param0.indexOf('@') == -1) {
             var7 = (CharSequence) ((Object) param0);
-            var4_long = ti.encodeBase37AccountName(var7, (byte) 44);
+            var4_long = HighscoreMenuResources.encodeBase37AccountName(var7, (byte) 44);
           } else {
             var6 = param0;
           }
-          stackIn_6_0 = pb.a(param3, param2, var4_long, 0, (String) (var6));
+          stackIn_6_0 = InputFieldPainterAndLoginFactory.createLoginCredentials(param3, param2, var4_long, 0, (String) (var6));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -75,11 +75,11 @@ abstract class FrameTimer {
     final static void a(int param0, int param1, byte param2, int param3, int param4) {
         ArchiveIndex.field_g = param4;
         IndexedSpriteState.field_k = param1;
-        uc.field_i = param3;
+        RegistrationTextAndFrameState.field_i = param3;
         if (param2 <= 76) {
           return;
         }
-        we.field_c = param0;
+        AccountMenuPainter.field_c = param0;
     }
 
     abstract int advanceTicks(long param0, boolean param1);
