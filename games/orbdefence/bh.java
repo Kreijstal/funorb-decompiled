@@ -11,7 +11,7 @@ final class bh {
     static ResourceArchive field_d;
     static int field_c;
 
-    final static void a(int param0, int param1) {
+    final static void flushOutgoingGamePackets(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
@@ -42,7 +42,7 @@ final class bh {
         }
     }
 
-    final static int a(byte param0) {
+    final static int pollArchiveNetwork(byte param0) {
         TextLineMetrics.field_b.pollArchiveSources(0);
         int var1 = -118 / ((param0 - 30) / 59);
         if (!kg.field_h.pollNetwork(255)) {

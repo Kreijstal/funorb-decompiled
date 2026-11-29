@@ -35,13 +35,13 @@ final class lf {
             return (AccountServiceResult) (stackIn_5_0);
           }
           if (kf.field_d == tg.field_c &&
-            param0.equals(pg.field_a)) {
+            param0.equals(CredentialPacketBuffer.field_a)) {
             tg.field_c = tl.field_h;
             stackIn_9_0 = DiskArchiveRequest.field_q;
             return stackIn_9_0;
           }
           DiskArchiveRequest.field_q = null;
-          pg.field_a = param0;
+          CredentialPacketBuffer.field_a = param0;
           tg.field_c = PacketBuffer.field_m;
           stackIn_11_0 = null;
           return (AccountServiceResult) (stackIn_11_0);

@@ -63,13 +63,13 @@ final class am {
           return bh.field_e;
         }
         if (tg.field_c == PacketBuffer.field_m) {
-          return pg.field_a;
+          return CredentialPacketBuffer.field_a;
         }
-        if (RichTextLayout.field_u.a(false)) {
+        if (RichTextLayout.field_u.hasValidationResponse(false)) {
           int var1 = 8 % ((55 - param0) / 40);
           return vh.field_k;
         }
-        return pg.field_a;
+        return CredentialPacketBuffer.field_a;
     }
 
     final static void resendPendingAchievementRequests(int param0, int param1) {

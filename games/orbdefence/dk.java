@@ -12,9 +12,9 @@ final class dk {
         if (param2) {
           field_c = (int[]) null;
         }
-        int var3 = lm.sampleFixedPointSine(param0, (byte) -125);
+        int var3 = SharedInterfaceResources.sampleFixedPointSine(param0, (byte) -125);
         int var4 = mf.a(param0, -128);
-        int var5 = lm.sampleFixedPointSine(param1, (byte) -118);
+        int var5 = SharedInterfaceResources.sampleFixedPointSine(param1, (byte) -118);
         int var6 = mf.a(param1, -19);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var6 * (long)var3 >> 16);
@@ -24,7 +24,7 @@ final class dk {
     }
 
     final static void a(byte param0) {
-        il.a(4, 0);
+        SecondaryNodeDeque.queueAccountDialogAction(4, 0);
         int var1 = 68 / ((-63 - param0) / 54);
     }
 

@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ih {
+final class LoadingDialogSupport {
     static String field_b;
     static int field_a;
 
-    final static void a(String param0, int param1, float param2, boolean param3) {
+    final static void showLoadingProgressDialog(String param0, int param1, float param2, boolean param3) {
         try {
           if (na.field_c == null) {
             na.field_c = new ProgressDialog(bm.field_d, bm.field_a);
@@ -21,7 +21,7 @@ final class ih {
 
     public static void clearStaticReferences(int param0) {
         if (param0 > -121) {
-          ih.clearStaticReferences(5);
+          LoadingDialogSupport.clearStaticReferences(5);
           field_b = null;
           return;
         }

@@ -81,7 +81,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             var4 = RichTextLayout.field_m;
           } else {
             if (param2.suggestions != null) {
-              var4 = j.field_c;
+              var4 = TilePathCandidate.field_c;
               if (null != this.field_jb) {
                 this.field_jb.onNameSuggestionsRefreshRequested((byte) -8);
               }

@@ -68,35 +68,35 @@ final class wd {
             return stackIn_3_0;
           }
           SpriteGeometry.field_n = SpriteGeometry.field_n + 65536;
-          while (tb.a(og.field_a, 723204176, SpriteGeometry.field_n) >= 65536) {
+          while (tb.multiplyFixedPoint16(ChatMessage.field_a, 723204176, SpriteGeometry.field_n) >= 65536) {
             GzipDecompressor.field_c = GzipDecompressor.field_c + 1;
-            SpriteGeometry.field_n = SpriteGeometry.field_n - og.field_a;
+            SpriteGeometry.field_n = SpriteGeometry.field_n - ChatMessage.field_a;
           }
           var2_int = -1;
           if (null == TextLayout.field_b) {
-            if (null != il.field_e) {
-              var2_int = il.field_e.length;
+            if (null != SecondaryNodeDeque.field_e) {
+              var2_int = SecondaryNodeDeque.field_e.length;
             }
           } else {
             var2_int = TextLayout.field_b.length;
           }
           if (var2_int != -1) {
             boolean decompiledFrameRemainder0 = true;
-            if (LabeledWidgetContainer.field_A < og.field_o) {
+            if (LabeledWidgetContainer.field_A < ChatMessage.field_o) {
               LabeledWidgetContainer.field_A = LabeledWidgetContainer.field_A + 1;
-              if (LabeledWidgetContainer.field_A > og.field_b && (null == TextLayout.field_b ||
+              if (LabeledWidgetContainer.field_A > ChatMessage.field_b && (null == TextLayout.field_b ||
                 TextLayout.field_b[Turret.field_m] == null)) {
                 LabeledWidgetContainer.field_A = LabeledWidgetContainer.field_A - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (og.field_o <= LabeledWidgetContainer.field_A &&
+                if (ChatMessage.field_o <= LabeledWidgetContainer.field_A &&
                   null == TextLayout.field_b[(1 + Turret.field_m) % var2_int]) {
                   LabeledWidgetContainer.field_A = LabeledWidgetContainer.field_A - 1;
                 }
               }
             }
-            if (LabeledWidgetContainer.field_A >= og.field_o) {
+            if (LabeledWidgetContainer.field_A >= ChatMessage.field_o) {
               MidiPcmStream.field_u = Turret.field_m;
               if (!bh.field_b) {
                 Turret.field_m = Turret.field_m - 1;
@@ -109,9 +109,9 @@ final class wd {
                   Turret.field_m = Turret.field_m - var2_int;
                 }
               }
-              LabeledWidgetContainer.field_A = LabeledWidgetContainer.field_A - og.field_o;
+              LabeledWidgetContainer.field_A = LabeledWidgetContainer.field_A - ChatMessage.field_o;
             }
-            if (og.field_b < LabeledWidgetContainer.field_A) {
+            if (ChatMessage.field_b < LabeledWidgetContainer.field_A) {
               bh.field_b = true;
             }
           }
@@ -123,28 +123,28 @@ final class wd {
               bg.field_c < MembershipBenefitsScreen.field_b.field_k + var3) {
               if (269 - MembershipBenefitsScreen.field_b.field_o < AccountCreationResultPanel.field_fb &&
                 AccountCreationResultPanel.field_fb < 269) {
-                LabeledWidgetContainer.field_A = og.field_o;
+                LabeledWidgetContainer.field_A = ChatMessage.field_o;
                 bh.field_b = false;
                 var4 = 1;
               }
               if (AccountCreationResultPanel.field_fb > 586 &&
                 MembershipBenefitsScreen.field_b.field_o + 586 > AccountCreationResultPanel.field_fb) {
-                LabeledWidgetContainer.field_A = og.field_o;
+                LabeledWidgetContainer.field_A = ChatMessage.field_o;
                 bh.field_b = true;
                 var4 = 1;
               }
             }
             if (var4 == 0 &&
-              LabeledWidgetContainer.field_A > og.field_b &&
+              LabeledWidgetContainer.field_A > ChatMessage.field_b &&
               DiskCacheWorker.field_d > var3 &&
               MembershipBenefitsScreen.field_b.field_k + var3 > DiskCacheWorker.field_d) {
               if (ua.field_a > 269 - MembershipBenefitsScreen.field_b.field_o &&
                 ua.field_a < 269) {
-                LabeledWidgetContainer.field_A = og.field_b;
+                LabeledWidgetContainer.field_A = ChatMessage.field_b;
               }
               if (ua.field_a > 586 &&
                 MembershipBenefitsScreen.field_b.field_o + 586 > ua.field_a) {
-                LabeledWidgetContainer.field_A = og.field_b;
+                LabeledWidgetContainer.field_A = ChatMessage.field_b;
               }
             }
           }

@@ -68,13 +68,13 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         int var1 = 0;
         int var1Lifetime1;
         if (ImageProducerRasterBuffer.field_g <= 32) {
-          IndexedSpriteState.b(0, -23235);
+          IndexedSpriteState.setMusicVolume(0, -23235);
         } else {
           var1 = ImageProducerRasterBuffer.field_g % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          IndexedSpriteState.b(ImageProducerRasterBuffer.field_g - var1, -23235);
+          IndexedSpriteState.setMusicVolume(ImageProducerRasterBuffer.field_g - var1, -23235);
         }
         var1Lifetime1 = 2 / ((param0 - 56) / 41);
     }
@@ -141,7 +141,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
 
     final static void j(int param0) {
         DualLinkNode.d(-1);
-        il.a(param0, 0);
+        SecondaryNodeDeque.queueAccountDialogAction(param0, 0);
     }
 
     void pointerReleased(int param0, int param1, byte param2, UiWidget param3, int param4, int param5) {
@@ -407,7 +407,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     final static void a(RgbSprite param0, int param1, byte param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         try {
           pa.field_d = param8;
-          ok.field_f = param4;
+          PendingTurretShot.field_f = param4;
           qb.field_c = param3;
           ld.field_a = param5;
           ba.field_c = param7;

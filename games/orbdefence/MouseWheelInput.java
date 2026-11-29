@@ -54,14 +54,14 @@ abstract class MouseWheelInput {
             var8 = hg.replaceTextOccurrences(var7, "%40", "@", (byte) -67);
             var9 = hg.replaceTextOccurrences(var8, "%26", "&", (byte) -61);
             var10 = hg.replaceTextOccurrences(var9, "%23", "#", (byte) -34);
-            if (null == cg.field_f) {
+            if (null == TilePathMinHeap.field_f) {
               return;
             }
             stackIn_17_0 = df.field_e;
             stackIn_17_1 = null;
             stackIn_17_2 = null;
-            stackIn_17_3 = cg.field_f.getCodeBase();
-            stackIn_17_4 = new StringBuilder().append("clienterror.ws?c=").append(lm.field_d).append("&u=");
+            stackIn_17_3 = TilePathMinHeap.field_f.getCodeBase();
+            stackIn_17_4 = new StringBuilder().append("clienterror.ws?c=").append(SharedInterfaceResources.field_d).append("&u=");
             if (null != th.field_b) {
               stackIn_18_1 = null;
               stackIn_18_2 = null;

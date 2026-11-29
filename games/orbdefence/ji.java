@@ -3,7 +3,7 @@
  */
 final class ji {
     static int[] field_a;
-    static li field_d;
+    static ClientNoticeText field_d;
     static int field_b;
     static volatile int field_c;
 
@@ -43,7 +43,7 @@ final class ji {
 
     static {
         field_a = new int[128];
-        field_d = new li();
+        field_d = new ClientNoticeText();
         field_c = 0;
     }
 }

@@ -15,7 +15,7 @@ final class na {
         field_c = null;
     }
 
-    final static int a(byte param0) {
+    final static int getAccountCreationAge(byte param0) {
         int var1 = 97 / ((29 - param0) / 62);
         return ae.field_a;
     }

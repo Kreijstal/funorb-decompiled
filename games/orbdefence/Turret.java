@@ -14,7 +14,7 @@ final class Turret extends IntrusiveNode {
     int field_l;
     private int field_B;
     private double field_u;
-    private ok[] field_r;
+    private PendingTurretShot[] field_r;
     static int field_m;
     int field_g;
     private int field_n;
@@ -182,10 +182,10 @@ final class Turret extends IntrusiveNode {
             this.field_y = 0;
             this.field_k = 0;
             this.field_B = 0;
-            this.field_r = new ok[(1 + this.field_F) * 25 + 1];
+            this.field_r = new PendingTurretShot[(1 + this.field_F) * 25 + 1];
             var7 = 0;
             while (var7 < this.field_r.length) {
-              this.field_r[var7] = new ok();
+              this.field_r[var7] = new PendingTurretShot();
               var7++;
               if (var9 != 0) {
                 return;
@@ -1934,7 +1934,7 @@ final class Turret extends IntrusiveNode {
         var5 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param0 != 1) {
-            this.field_r = (ok[]) null;
+            this.field_r = (PendingTurretShot[]) null;
           }
           if (null != this.field_s) {
             boolean decompiledFrameRemainder0 = true;

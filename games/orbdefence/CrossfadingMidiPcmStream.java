@@ -88,7 +88,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
                 break;
               }
               var7_ref_String = param2.substring(var6_int + 2, var5);
-              if (!SpriteGeometry.a(10, (CharSequence) ((Object) var7_ref_String))) {
+              if (!SpriteGeometry.isDecimalInteger(10, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var3_int <= var5) {
@@ -125,7 +125,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               break;
             }
             var9 = param2.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!SpriteGeometry.a(10, (CharSequence) ((Object) var9))) {
+            if (!SpriteGeometry.isDecimalInteger(10, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var5Lifetime1 >= var3_int) {

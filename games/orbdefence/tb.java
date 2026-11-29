@@ -6,7 +6,7 @@ final class tb {
     static String[] field_b;
     static String[] field_c;
 
-    final static java.awt.Canvas a(byte param0) {
+    final static java.awt.Canvas getActiveCanvas(byte param0) {
         if (param0 > 107) {
           return null != PacketBuffer.field_k ? (java.awt.Canvas) ((Object) PacketBuffer.field_k) : GameAppletShell.field_f;
         }
@@ -14,7 +14,7 @@ final class tb {
         return null != PacketBuffer.field_k ? (java.awt.Canvas) ((Object) PacketBuffer.field_k) : GameAppletShell.field_f;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int multiplyFixedPoint16(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -28,7 +28,7 @@ final class tb {
           var6 = 65535 & param0;
           return param0 * var3 + (var5 * var4 + (var4 * var6 >> 16));
         }
-        tb.a((byte) -5);
+        tb.getActiveCanvas((byte) -5);
         var4Lifetime1 = 65535 & param2;
         var5Lifetime1 = param0 >> 16;
         var6Lifetime1 = 65535 & param0;

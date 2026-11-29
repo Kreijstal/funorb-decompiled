@@ -62,7 +62,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!SpriteGeometry.a(param1 + 109, var4)) {
+          if (!SpriteGeometry.isDecimalInteger(param1 + 109, var4)) {
             stackIn_2_0 = vh.field_h;
             return stackIn_2_0;
           }
@@ -74,7 +74,7 @@ final class AgeValidator extends TextFieldValidator {
           var3_int = th.a(103, var5);
           if (var3_int > 0 &&
             var3_int <= 130) {
-            stackIn_12_0 = nc.field_bb;
+            stackIn_12_0 = GameMenuState.field_bb;
             return stackIn_12_0;
           }
           stackIn_10_0 = vh.field_h;

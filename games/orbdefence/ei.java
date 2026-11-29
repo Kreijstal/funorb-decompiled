@@ -82,10 +82,10 @@ final class ei {
               MusicPatchEnvelope.field_a.drawParagraph(cj.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           }
-          if (og.field_b > LabeledWidgetContainer.field_A) {
+          if (ChatMessage.field_b > LabeledWidgetContainer.field_A) {
             var8 = TextLayout.field_b[MidiPcmStream.field_u];
             if (var8 != null) {
-              var2_int = LabeledWidgetContainer.field_A * (var8.field_s + 60) / og.field_b;
+              var2_int = LabeledWidgetContainer.field_A * (var8.field_s + 60) / ChatMessage.field_b;
               var3 = -30 + var2_int;
               if (bh.field_b) {
                 ValidationStatusIcon.a((byte) -20, var3 * -256 / 30, var8, 256 * (var8.field_s - var3) / 30, 199, 245);

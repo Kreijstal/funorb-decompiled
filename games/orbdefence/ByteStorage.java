@@ -96,7 +96,7 @@ abstract class ByteStorage {
           if (param1 != -153798488) {
             field_b = (char[]) null;
           }
-          stackIn_5_0 = (gi.a(param0, param1 ^ 153798427) != null);
+          stackIn_5_0 = (gi.findIgnoredPlayer(param0, param1 ^ 153798427) != null);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

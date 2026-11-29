@@ -20,12 +20,12 @@ final class mj extends IntrusiveNode {
           field_m = null;
           return;
         }
-        mj.c(-85);
+        mj.advanceMenuOrbIfPresent(-85);
         field_j = null;
         field_m = null;
     }
 
-    final static void c(int param0) {
+    final static void advanceMenuOrbIfPresent(int param0) {
         if (!vj.a(39)) {
           TextHotspotBounds.field_f.advanceOrbAnimation(56);
         }

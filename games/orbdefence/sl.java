@@ -5,7 +5,7 @@ final class sl extends sf {
     static int field_ab;
     static String field_Z;
 
-    final static void a(int param0, RgbSprite param1) {
+    final static void alignSpriteCanvasToFourPixels(int param0, RgbSprite param1) {
         int var7 = 0;
         int var8 = 0;
         int incrementValue$0 = 0;
@@ -44,7 +44,7 @@ final class sl extends sf {
             var6 = var6 + (var2_int - param1.field_o);
           }
           if (param0 != 2408) {
-            sl.d((byte) -106);
+            sl.buildDecodedAlphaBitmapSprites((byte) -106);
           }
           param1.field_u = param1.field_u & -4;
           param1.field_p = param1.field_p & -4;
@@ -70,11 +70,11 @@ final class sl extends sf {
         field_Z = null;
         if (param0 < 118) {
           RgbSprite var2 = (RgbSprite) null;
-          sl.a(16, (RgbSprite) null);
+          sl.alignSpriteCanvasToFourPixels(16, (RgbSprite) null);
         }
     }
 
-    final static RgbSprite[] d(byte param0) {
+    final static RgbSprite[] buildDecodedAlphaBitmapSprites(byte param0) {
         int var6 = 0;
         int var7 = 0;
         RgbSprite[] var1;
@@ -97,7 +97,7 @@ final class sl extends sf {
         var2 = 0;
         if (param0 >= -82) {
           var9 = (RgbSprite) null;
-          sl.a(16, (RgbSprite) null);
+          sl.alignSpriteCanvasToFourPixels(16, (RgbSprite) null);
         }
         while (var2 < DialogMessagePane.field_K) {
           var3 = wh.field_b[var2] * m.field_a[var2];

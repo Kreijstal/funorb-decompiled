@@ -14,13 +14,13 @@ final class DefenceTileMap {
     int field_n;
     static boolean field_d;
     int[] field_l;
-    private cg field_p;
+    private TilePathMinHeap field_p;
     int field_c;
     int[] field_o;
     static ResourceArchive field_q;
     private int[] field_u;
     static String field_f;
-    cg field_r;
+    TilePathMinHeap field_r;
     boolean[] field_e;
     int field_i;
     int[] field_v;
@@ -224,7 +224,7 @@ final class DefenceTileMap {
     final void recomputeTilePathCosts(byte param0) {
         int var2;
         int var3_int;
-        j var3;
+        TilePathCandidate var3;
         int var4;
         int var5;
         int var6;
@@ -233,7 +233,7 @@ final class DefenceTileMap {
         if (param0 != 100) {
           return;
         }
-        if (this.field_r.b(param0 ^ 100)) {
+        if (this.field_r.isEmpty(param0 ^ 100)) {
           this.field_k = 0;
           for (var3_int = 0; this.field_i > var3_int; var3_int++) {
             this.field_l[var3_int] = this.field_u[var3_int];
@@ -245,7 +245,7 @@ final class DefenceTileMap {
               this.field_g[var3_int] = this.field_g[var3_int] - 1;
             }
             if (this.field_o[var3_int] == 6) {
-              this.field_r.a(new j(var3_int, 0, this.field_u), (byte) -83);
+              this.field_r.addPathCandidate(new TilePathCandidate(var3_int, 0, this.field_u), (byte) -83);
               this.field_k = this.field_k + 1;
             }
           }
@@ -259,10 +259,10 @@ final class DefenceTileMap {
           }
           var6++;
         }
-        while (!this.field_r.b(param0 ^ 100)) {
+        while (!this.field_r.isEmpty(param0 ^ 100)) {
           var2++;
           if (750 >= var2) {
-            var3 = this.field_r.a(-2);
+            var3 = this.field_r.removeLowestCost(-2);
             var4 = var3.field_a;
             if (this.field_o[var4] == 3) {
               continue;
@@ -272,15 +272,15 @@ final class DefenceTileMap {
             }
             if (var4 > this.field_c &&
               this.field_u[var4 - this.field_c] > var3.field_d + this.getTileTraversalCost(var4 - this.field_c, (byte) 69)) {
-              this.field_p.a(new j(var4 - this.field_c, var3.field_d + this.getTileTraversalCost(-this.field_c + var4, (byte) 86), this.field_u), (byte) -83);
+              this.field_p.addPathCandidate(new TilePathCandidate(var4 - this.field_c, var3.field_d + this.getTileTraversalCost(-this.field_c + var4, (byte) 86), this.field_u), (byte) -83);
             }
             if (var4 < -this.field_c + (this.field_i - 1) &&
               this.field_u[this.field_c + var4] > var3.field_d + this.getTileTraversalCost(var4 + this.field_c, (byte) 57)) {
-              this.field_p.a(new j(var4 + this.field_c, var3.field_d + this.getTileTraversalCost(var4 + this.field_c, (byte) 66), this.field_u), (byte) -83);
+              this.field_p.addPathCandidate(new TilePathCandidate(var4 + this.field_c, var3.field_d + this.getTileTraversalCost(var4 + this.field_c, (byte) 66), this.field_u), (byte) -83);
             }
             if (1 < var4 &&
               this.field_u[var4 - 1] > var3.field_d + this.getTileTraversalCost(-1 + var4, (byte) 48)) {
-              this.field_p.a(new j(var4 - 1, var3.field_d + this.getTileTraversalCost(-1 + var4, (byte) 48), this.field_u), (byte) -83);
+              this.field_p.addPathCandidate(new TilePathCandidate(var4 - 1, var3.field_d + this.getTileTraversalCost(-1 + var4, (byte) 48), this.field_u), (byte) -83);
             }
             if (-2 + this.field_i <= var4) {
               continue;
@@ -288,16 +288,16 @@ final class DefenceTileMap {
             if (this.field_u[1 + var4] <= var3.field_d + this.getTileTraversalCost(var4 + 1, (byte) 72)) {
               continue;
             }
-            this.field_p.a(new j(var4 + 1, var3.field_d + this.getTileTraversalCost(var4 + 1, (byte) 72), this.field_u), (byte) -83);
+            this.field_p.addPathCandidate(new TilePathCandidate(var4 + 1, var3.field_d + this.getTileTraversalCost(var4 + 1, (byte) 72), this.field_u), (byte) -83);
             continue;
           }
           break;
         }
         if (var2 < 750) {
         }
-        if (this.field_r.b(param0 - 100)) {
+        if (this.field_r.isEmpty(param0 - 100)) {
           this.field_r = this.field_p;
-          this.field_p = new cg(this.field_r.field_a);
+          this.field_p = new TilePathMinHeap(this.field_r.field_a);
         }
         return;
     }
@@ -380,8 +380,8 @@ final class DefenceTileMap {
           this.field_m = new boolean[this.field_i];
           this.field_v = new int[this.field_i];
           this.field_l = new int[this.field_i];
-          this.field_r = new cg(16);
-          this.field_p = new cg(16);
+          this.field_r = new TilePathMinHeap(16);
+          this.field_p = new TilePathMinHeap(16);
           this.field_s = new int[]{};
           var2_int = this.field_o.length;
           for (var3 = 0; var3 < var2_int; var3++) {
@@ -527,7 +527,7 @@ final class DefenceTileMap {
             }
           }
           this.recomputeTilePathCosts((byte) 100);
-          while (!this.field_r.b(0)) {
+          while (!this.field_r.isEmpty(0)) {
             this.recomputeTilePathCosts((byte) 100);
           }
           return;

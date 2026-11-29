@@ -329,7 +329,7 @@ final class GameMenuPage {
         int var2;
         int var3;
         var3 = OrbDefence.field_D ? 1 : 0;
-        mj.c(-21108);
+        mj.advanceMenuOrbIfPresent(-21108);
         if (param0) {
           field_e = false;
         }
@@ -673,7 +673,7 @@ final class GameMenuPage {
             MouseInputListener.a(IntrusiveNodeHashTable.field_a[44], (byte) -11);
             SingleChildWidgetContainer.field_x = null;
             DropTargetWidgetContainer.field_A = null;
-            il.field_f = new DefenceGameView(-19 + var4);
+            SecondaryNodeDeque.field_f = new DefenceGameView(-19 + var4);
             rh.a((byte) -79, -1, param2);
             stackIn_76_0 = (0 < tc.field_b) ? 0 : 7;
             ProxyAuthenticationRequiredException.field_e = stackIn_76_0;
@@ -706,7 +706,7 @@ final class GameMenuPage {
             MouseInputListener.a(IntrusiveNodeHashTable.field_a[44], (byte) -11);
             SingleChildWidgetContainer.field_x = null;
             DropTargetWidgetContainer.field_A = null;
-            il.field_f = new DefenceGameView(0);
+            SecondaryNodeDeque.field_f = new DefenceGameView(0);
             rh.a((byte) 117, -1, param2);
             stackIn_81_0 = (tc.field_b > 0) ? 0 : 7;
             ProxyAuthenticationRequiredException.field_e = stackIn_81_0;
@@ -985,10 +985,10 @@ final class GameMenuPage {
             (decompiledFrameRemainder15) &&
             (decompiledFrameRemainder3)) {
             if (this.field_f.isHomePressed(-121)) {
-              IndexedSpriteState.b(0, -23235);
+              IndexedSpriteState.setMusicVolume(0, -23235);
             }
             if (this.field_f.isEndPressed(param1)) {
-              IndexedSpriteState.b(256, -23235);
+              IndexedSpriteState.setMusicVolume(256, -23235);
             }
             if (this.field_f.isLeftPressed(100)) {
               SingleChildWidgetContainer.i(117);
@@ -1004,19 +1004,19 @@ final class GameMenuPage {
             var8Lifetime1 = ua.field_a - var7Lifetime1 << 1;
             if (var8Lifetime1 > 0) {
               if (var8Lifetime1 < 256) {
-                IndexedSpriteState.b(var8Lifetime1, -23235);
+                IndexedSpriteState.setMusicVolume(var8Lifetime1, -23235);
                 if (var9 != 0) {
-                  IndexedSpriteState.b(256, -23235);
-                  IndexedSpriteState.b(0, -23235);
+                  IndexedSpriteState.setMusicVolume(256, -23235);
+                  IndexedSpriteState.setMusicVolume(0, -23235);
                 }
               } else {
-                IndexedSpriteState.b(256, -23235);
+                IndexedSpriteState.setMusicVolume(256, -23235);
                 if (var9 != 0) {
-                  IndexedSpriteState.b(0, -23235);
+                  IndexedSpriteState.setMusicVolume(0, -23235);
                 }
               }
             } else {
-              IndexedSpriteState.b(0, -23235);
+              IndexedSpriteState.setMusicVolume(0, -23235);
             }
             if (var9 == 0) {
               break regionExit1;
@@ -1062,7 +1062,7 @@ final class GameMenuPage {
             boolean decompiledFrameRemainder0 = true;
             MouseInputListener.a(IntrusiveNodeHashTable.field_a[45], (byte) -11);
             if (!n.b((byte) 73)) {
-              il.field_f.queueRunHighscore(-1);
+              SecondaryNodeDeque.field_f.queueRunHighscore(-1);
               SingleChildWidgetContainer.field_x = null;
               if (TextLayout.field_f == 0) {
                 rh.a((byte) -7, 2, param2);
@@ -1391,7 +1391,7 @@ final class GameMenuPage {
         }
         if ((decompiledFrameRemainder2) &&
           (decompiledFrameRemainder1)) {
-          SingleChildWidgetContainer.field_x = RasterBuffer.a(stackIn_51_0, stackIn_51_1, n.field_a, 10, (byte) -38);
+          SingleChildWidgetContainer.field_x = RasterBuffer.requestHighscoreTable(stackIn_51_0, stackIn_51_1, n.field_a, 10, (byte) -38);
         }
         if (decompiledFrameRemainder2) {
           boolean decompiledFrameRemainder0 = true;
@@ -1403,7 +1403,7 @@ final class GameMenuPage {
           }
           if (decompiledFrameRemainder0) {
             if (null == var11.field_i) {
-              var9 = pg.field_b;
+              var9 = CredentialPacketBuffer.field_b;
               decompiledFrameRemainder0 = (var28 != 0);
             }
             if (decompiledFrameRemainder0) {
@@ -1501,9 +1501,9 @@ final class GameMenuPage {
                 var2++;
               }
               if ((decompiledFrameCompleted0) &&
-                (il.field_f != null &&
+                (SecondaryNodeDeque.field_f != null &&
                 var14 == -1 &&
-                ~n.field_a == ~il.field_f.field_b)) {
+                ~n.field_a == ~SecondaryNodeDeque.field_f.field_b)) {
                 SoftwareRasterizer.fillRoundedRectangleAlpha(148, var15 - 12, 344, 16, 6, 16759807, 64);
                 jd.field_c.drawString(WeightedLruCache.field_h, 168, var15, 16759807, -1);
                 jd.field_c.drawCentred(this.formatScoreResultLabel(ActiveDefenceRunState.field_c.field_x, -88), 348, var15, 16759807, -1);
@@ -2513,24 +2513,24 @@ final class GameMenuPage {
                   if (decompiledFrameRemainder0) {
                     discarded$0 = this.drawMenuBackdrop((byte) -12);
                     wd.field_o[this.field_a] = 230;
-                    il.field_f.field_i = ActiveDefenceRunState.field_c.field_e[0].field_d;
+                    SecondaryNodeDeque.field_f.field_i = ActiveDefenceRunState.field_c.field_e[0].field_d;
                     var2Lifetime1 = RegistrationAgreementPane.field_I.field_H + 160;
                     var3Lifetime1 = RegistrationAgreementPane.field_I.field_B + (RegistrationAgreementPane.field_I.field_E + 4);
                     RegistrationAgreementPane.field_I.drawCentred(RasterBuffer.field_b, 320, var2Lifetime1, 16777215, -1);
                     stackIn_36_0 = RegistrationAgreementPane.field_I;
                     stackIn_36_1 = -113;
                     stackIn_36_2 = false;
-                    stackIn_37_3 = (0 != il.field_f.field_i);
+                    stackIn_37_3 = (0 != SecondaryNodeDeque.field_f.field_i);
                     stackIn_40_4 = (TextLayout.field_f != 0);
                     ((BinaryBitmapFont) (Object) stackIn_36_0).drawCentred(WidgetStyleLayer.getSaveResultsLoginPromptWithIntGuard(stackIn_36_1, stackIn_36_2, stackIn_37_3, stackIn_40_4), 320, var3Lifetime1 + var2Lifetime1, 16777215, -1);
                     stackIn_42_0 = RegistrationAgreementPane.field_I;
                     stackIn_42_1 = false;
                     stackIn_43_2 = (TextLayout.field_f != 0);
-                    stackIn_46_3 = (0 != il.field_f.field_i);
+                    stackIn_46_3 = (0 != SecondaryNodeDeque.field_f.field_i);
                     ((BinaryBitmapFont) (Object) stackIn_42_0).drawCentred(AccountInterfaceSupport.a(stackIn_42_1, stackIn_43_2, stackIn_46_3, 30775), 320, var2Lifetime1 + 5 * var3Lifetime1 + 30, 16777215, -1);
                     stackIn_48_0 = RegistrationAgreementPane.field_I;
                     stackIn_48_1 = -14189;
-                    stackIn_49_2 = (il.field_f.field_i != 0);
+                    stackIn_49_2 = (SecondaryNodeDeque.field_f.field_i != 0);
                     stackIn_52_3 = (TextLayout.field_f != 0);
                     ((BinaryBitmapFont) (Object) stackIn_48_0).drawCentred(GrowableIntArray.a(stackIn_48_1, stackIn_49_2, stackIn_52_3, false), 320, 60 + 8 * var3Lifetime1 + var2Lifetime1, 16777215, -1);
                     if (var10 != 0) {
@@ -2654,7 +2654,7 @@ final class GameMenuPage {
         }
         var16 = stackIn_8_0;
         var17 = -1;
-        var18 = ok.a(0, false) ? 1 : 0;
+        var18 = PendingTurretShot.a(0, false) ? 1 : 0;
         var19 = 0;
         if (param0 < 115) {
           field_e = true;

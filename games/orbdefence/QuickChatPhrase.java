@@ -143,7 +143,7 @@ final class QuickChatPhrase extends DualLinkNode {
         return var2.toString();
     }
 
-    final static og readIncomingChatMessage(boolean param0, byte param1) {
+    final static ChatMessage readIncomingChatMessage(boolean param0, byte param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_24_0 = null;
@@ -181,7 +181,7 @@ final class QuickChatPhrase extends DualLinkNode {
           ThreeSliceButtonPainter.field_v = StagedArchiveLoader.field_f;
         }
         if (param1 > -52) {
-          return (og) null;
+          return (ChatMessage) null;
         }
         if (DebouncedFieldValidator.field_d == 1 ||
           4 == DebouncedFieldValidator.field_d) {
@@ -210,7 +210,7 @@ final class QuickChatPhrase extends DualLinkNode {
           vj.field_a = TextFieldValidator.readHuffmanCompressedText(80, -111, var8);
           n.field_c = null;
         }
-        return new og(param0);
+        return new ChatMessage(param0);
     }
 
     QuickChatPhrase() {

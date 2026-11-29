@@ -35,7 +35,7 @@ final class MidiNoteMask extends IntrusiveNode {
           var5 = 0;
           while (var5 < var3) {
             boolean decompiledFrameRemainder0 = true;
-            if (!eg.readBitFlag(param1, 26678)) {
+            if (!PasswordTextPainter.readBitFlag(param1, 26678)) {
               var6_int = param1.readBits(ArchiveNetworkClient.a(false, var5 - 1), 8);
               var4[var5] = var4[var6_int];
               decompiledFrameRemainder0 = (var7 != 0);

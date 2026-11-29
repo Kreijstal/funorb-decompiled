@@ -11,19 +11,19 @@ final class GrowableIntArray {
 
     final static String a(int param0) {
         if (!(vh.field_n >= 2)) {
-          return nc.field_Z;
+          return GameMenuState.field_Z;
         }
         if (null != lf.field_a) {
           if (!lf.field_a.ensureIndexLoaded(-1)) {
             return CanvasRenderingSupport.field_b;
           }
-          return mi.field_e;
+          return AccountNameValidationResult.field_e;
         }
-        if (!og.field_g.ensureIndexLoaded(-1)) {
+        if (!ChatMessage.field_g.ensureIndexLoaded(-1)) {
           return AlphaWidgetContainer.field_B;
         }
-        if (!og.field_g.tryLoadGroupByName((byte) 91, "commonui")) {
-          return SingleChildWidgetContainer.field_z + " - " + og.field_g.getGroupLoadPercentByName((byte) -41, "commonui") + "%";
+        if (!ChatMessage.field_g.tryLoadGroupByName((byte) 91, "commonui")) {
+          return SingleChildWidgetContainer.field_z + " - " + ChatMessage.field_g.getGroupLoadPercentByName((byte) -41, "commonui") + "%";
         }
         if (!am.field_b.ensureIndexLoaded(-1)) {
           return ProxyAuthenticationRequiredException.field_a;

@@ -18,10 +18,10 @@ final class pa {
     final static void a(boolean param0) {
         if (!param0) {
           field_a = (String[]) null;
-          il.a(17, 0);
+          SecondaryNodeDeque.queueAccountDialogAction(17, 0);
           return;
         }
-        il.a(17, 0);
+        SecondaryNodeDeque.queueAccountDialogAction(17, 0);
     }
 
     static {

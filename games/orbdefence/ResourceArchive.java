@@ -578,7 +578,7 @@ final class ResourceArchive {
             stackIn_38_0 = var11_ref_RuntimeException;
             stackIn_38_1 = new StringBuilder();
             stackIn_39_2 = (param0 != null);
-            throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(eg.computeCrc32Prefix(var9, 0, var9.length)).append(" ").append(eg.computeCrc32Prefix(var9, 0, var9.length - 2)).append(" ").append(this.field_i.field_r[param2]).append(" ").append(this.field_i.field_p).toString());
+            throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(PasswordTextPainter.computeCrc32Prefix(var9, 0, var9.length)).append(" ").append(PasswordTextPainter.computeCrc32Prefix(var9, 0, var9.length - 2)).append(" ").append(this.field_i.field_r[param2]).append(" ").append(this.field_i.field_p).toString());
           }
           if (this.field_g) {
             this.field_a[param2] = null;

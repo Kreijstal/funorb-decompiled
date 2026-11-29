@@ -91,7 +91,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_G.field_j = (WidgetRenderer) ((Object) new ThreeSliceButtonPainter());
           var7 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{this.getAgreementLinkOpeningTag(67), this.getAgreementLinkClosingTag(-804)}, DefencePlayerState.field_a);
           var3 = 20;
-          var4 = new DefaultTextWidgetRenderer(lm.field_f, 0, 0, 0, 0, 16777215, -1, 3, 0, lm.field_f.field_H, -1, 2147483647, true);
+          var4 = new DefaultTextWidgetRenderer(SharedInterfaceResources.field_f, 0, 0, 0, 0, 16777215, -1, 3, 0, SharedInterfaceResources.field_f.field_H, -1, 2147483647, true);
           this.field_A = new RichTextWidget(var7, var4);
           this.field_A.field_i = "";
           this.field_A.setHotspotTooltip(0, ConfirmedEmailAvailabilityValidator.field_p, 2);

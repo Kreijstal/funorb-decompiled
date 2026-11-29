@@ -146,7 +146,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (vh.field_h == var6Lifetime1) {
             var14 = wd.field_C[2];
             var14.drawAdditive(var9, var10 - (var14.field_k >> 1), 256);
-          } else if (var6Lifetime1 == nc.field_bb) {
+          } else if (var6Lifetime1 == GameMenuState.field_bb) {
             var15 = wd.field_C[1];
             var15.drawAdditive(var9, -(var15.field_k >> 1) + var10, 256);
           }
@@ -252,7 +252,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (WorldParticle.hasUniformCharacters(param1, (byte) -44)) {
             return false;
           }
-          if (DropTargetWidgetContainer.a(param1, (byte) 51)) {
+          if (DropTargetWidgetContainer.hasInvalidPasswordLength(param1, (byte) 51)) {
             return false;
           }
           if (param2 == ~param0.length()) {

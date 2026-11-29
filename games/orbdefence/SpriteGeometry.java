@@ -112,7 +112,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         this.drawRotatedAboutNearest(var6, var7, param1, param2, param3, param4);
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isDecimalInteger(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;

@@ -30,9 +30,9 @@ public final class OrbDefence extends NetworkGameClient {
           this.openStartupResourceArchives((byte) -123);
           gi.field_b = false;
         }
-        if (eg.shouldShowStartupOrLogin((byte) -126)) {
+        if (PasswordTextPainter.shouldShowStartupOrLogin((byte) -126)) {
           this.advanceAccountAndLoadingFlow(false);
-          if (eg.shouldShowStartupOrLogin((byte) -126)) {
+          if (PasswordTextPainter.shouldShowStartupOrLogin((byte) -126)) {
             if (!GameReadinessSupport.isGameViewReady((byte) -117)) {
               return;
             }
@@ -94,7 +94,7 @@ public final class OrbDefence extends NetworkGameClient {
                   }
                 }
                 if (!rl.a((byte) 114)) {
-                  nc.field_cb[kf.field_c].restoreDefaultOptionSelection(true, (byte) 93);
+                  GameMenuState.field_cb[kf.field_c].restoreDefaultOptionSelection(true, (byte) 93);
                 }
               }
             }
@@ -113,7 +113,7 @@ public final class OrbDefence extends NetworkGameClient {
         while (AsyncUrlDownload.a(tg.field_b, -16)) {
           this.dispatchCommonPacket((byte) -115);
         }
-        bh.a(0, -1);
+        bh.flushOutgoingGamePackets(0, -1);
         if (ModalDialog.c(true)) {
           var3 = this.reconnectAndResendRequests(7);
           if (2 == var3) {
@@ -157,9 +157,9 @@ public final class OrbDefence extends NetworkGameClient {
     }
 
     private final void openStartupResourceArchives(byte param0) {
-        if (eg.field_x != null) {
-          AccountRequestState.loadLocalizedGameText(eg.field_x, (byte) 63);
-          eg.field_x = null;
+        if (PasswordTextPainter.field_x != null) {
+          AccountRequestState.loadLocalizedGameText(PasswordTextPainter.field_x, (byte) 63);
+          PasswordTextPainter.field_x = null;
           SoundCache.resetFrameTiming(113);
         }
         bh.field_d = qk.openGameResourceArchive(4, -32585);
@@ -168,8 +168,8 @@ public final class OrbDefence extends NetworkGameClient {
         AccountCreationResultPanel.field_hb = qk.openGameResourceArchive(7, -32585);
         int var2 = 13 / ((-73 - param0) / 49);
         ContentTransitionDialog.field_N = qk.openGameResourceArchive(8, -32585);
-        lg.field_c = qk.openGameResourceArchive(9, -32585);
-        MidiNoteMask.a(j.field_b, -29608, GameAppletShell.field_d);
+        LoginPacketSupport.field_c = qk.openGameResourceArchive(9, -32585);
+        MidiNoteMask.a(TilePathCandidate.field_b, -29608, GameAppletShell.field_d);
     }
 
     final static void decodeIndexedSpriteSheet(byte[] param0, byte param1) {
@@ -398,7 +398,7 @@ public final class OrbDefence extends NetworkGameClient {
         MembershipBenefitsScreen.clearStaticReferences((byte) -64);
         vj.clearStaticReferences((byte) 24);
         lf.clearStaticReferences(117);
-        og.clearStaticReferences((byte) -123);
+        ChatMessage.clearStaticReferences((byte) -123);
         wh.clearStaticReferences(-122);
         na.resetStaticState(-20008);
         FrameTimer.clearStaticReferences((byte) -14);
@@ -426,7 +426,7 @@ public final class OrbDefence extends NetworkGameClient {
         am.clearClientResourceReferences((byte) 29);
         MenuSelectionInput.clearStaticReferences(true);
         pf.clearStaticReferences(param0);
-        lm.clearGameResourceReferences(5);
+        SharedInterfaceResources.clearGameResourceReferences(5);
         aj.clearStaticReferences((byte) -94);
         fd.resetStaticState(-32311);
         id.clearStaticReferences((byte) -115);
@@ -474,7 +474,7 @@ public final class OrbDefence extends NetworkGameClient {
         nd.clearStaticReferences(-16996);
         PcmOutputWorker.clearStaticReferences((byte) 90);
         SocketArchiveNetworkClient.clearStaticReferences((byte) 29);
-        il.resetStaticState(0);
+        SecondaryNodeDeque.resetStaticState(0);
         NetworkArchiveRequest.clearStaticReferences((byte) 61);
         DiskArchiveRequest.clearStaticReferences((byte) -99);
         CachedArchiveSource.c((byte) -102);
@@ -489,7 +489,7 @@ public final class OrbDefence extends NetworkGameClient {
         fa.clearStaticReferences(false);
         wd.clearStaticReferences(100);
         m.clearStaticReferences((byte) 98);
-        lg.clearStaticReferences(104);
+        LoginPacketSupport.clearStaticReferences(104);
         oh.clearStaticReferences(-17303);
         tg.resetStaticState(2);
         pa.clearStaticReferences(17);
@@ -525,15 +525,15 @@ public final class OrbDefence extends NetworkGameClient {
         dk.resetStaticState(0);
         HuffmanDecoder.clearStaticReferences(0);
         WidgetThemeState.clearStaticReferences(114);
-        pg.clearStaticReferences(-12150);
+        CredentialPacketBuffer.clearStaticReferences(-12150);
         ProxyAuthenticationRequiredException.clearStaticReferences(48);
         NanoFrameTimer.clearDeclaredStaticReferences((byte) -22);
         ImageProducerRasterBuffer.b((byte) 68);
         DisplayMode.clearStaticReferences(-101);
         MidiNoteMask.c(12);
         MenuOrbAnimation.clearMenuAnimationReferences((byte) -87);
-        ok.clearStaticReferences((byte) 104);
-        cg.clearStaticReferences(0);
+        PendingTurretShot.clearStaticReferences((byte) 104);
+        TilePathMinHeap.clearStaticReferences(0);
         uh.resetStaticState(-5);
         sl.c((byte) 126);
         WorldParticle.clearDeclaredStaticReferences(5);
@@ -553,9 +553,9 @@ public final class OrbDefence extends NetworkGameClient {
         RegistrationAgreementPane.resetStaticState((byte) -19);
         TickSliderWidget.clearStaticReferences((byte) -13);
         SoundFilter.clearStaticReferences();
-        j.clearStaticReferences(-99);
-        gi.a(param0);
-        nc.e(8864);
+        TilePathCandidate.clearStaticReferences(-99);
+        gi.clearChatSupportReferences(param0);
+        GameMenuState.clearMenuAndArchiveReferences(8864);
         ei.b(139);
         hg.c(false);
         vf.clearStaticReferences(1);
@@ -569,7 +569,7 @@ public final class OrbDefence extends NetworkGameClient {
         WeightedCacheEntry.clearDeclaredStaticReferences(127);
         StrongCacheEntry.releaseDeclaredStaticReferences(96);
         ProxySocketConnector.clearStaticReferences(-77);
-        ih.clearStaticReferences(-127);
+        LoadingDialogSupport.clearStaticReferences(-127);
         NodeHashTableIterator.clearStaticReferences(-1);
         DualLinkDequeIterator.resetStaticState(false);
         HighscoreTable.clearHighscoreTableResources(false);
@@ -579,7 +579,7 @@ public final class OrbDefence extends NetworkGameClient {
         mj.a((byte) 86);
         ThreeSliceButtonPainter.clearStaticReferences((byte) -108);
         ParagraphTextPainter.a(4784);
-        eg.clearStaticReferences(-123);
+        PasswordTextPainter.clearStaticReferences(-123);
         FocusedCheckboxPainter.clearStaticReferences(-8601);
         AlphaWidgetContainer.releaseDeclaredStaticReferences(37);
         ti.e(67);
@@ -589,7 +589,7 @@ public final class OrbDefence extends NetworkGameClient {
         AchievementSubmission.clearStaticReferences((byte) 99);
         AccountRequestState.releaseStatics(8);
         AccountServiceResult.clearStaticReferences(-28342);
-        mi.clearStaticReferences((byte) -67);
+        AccountNameValidationResult.clearStaticReferences((byte) -67);
         tl.clearStaticReferences(-127);
         hc.c(31);
         DialogMessagePane.a((byte) 122);
@@ -610,7 +610,7 @@ public final class OrbDefence extends NetworkGameClient {
         ConfirmedEmailAvailabilityValidator.clearNameValidationReferences(-1);
         AgeValidator.clearDeclaredStaticReferences(-1);
         MatchingFieldValidator.clearStaticReferences((byte) -41);
-        li.clearStaticReferences(false);
+        ClientNoticeText.clearStaticReferences(false);
         TextHotspotBounds.clearStaticReferences((byte) 83);
         qd.clearStaticReferences(-96);
         DebouncedFieldValidator.clearStaticReferences(7312);
@@ -628,8 +628,8 @@ public final class OrbDefence extends NetworkGameClient {
         int var6;
         java.awt.Canvas var7;
         var6 = field_D ? 1 : 0;
-        var7 = tb.a((byte) 114);
-        if (eg.shouldShowStartupOrLogin((byte) -126)) {
+        var7 = tb.getActiveCanvas((byte) 114);
+        if (PasswordTextPainter.shouldShowStartupOrLogin((byte) -126)) {
           nd.a((byte) -54, var7, IntrusiveDequeCursor.isFullscreenOrFixedDisplay(false));
           return;
         }
@@ -638,7 +638,7 @@ public final class OrbDefence extends NetworkGameClient {
           return;
         }
         if (!ArchiveLoadStage.isSavedAchievementStateReady((byte) -72)) {
-          j.setStartupProgressText(100.0f, ArchiveNetworkClient.field_i, (byte) 113);
+          TilePathCandidate.setStartupProgressText(100.0f, ArchiveNetworkClient.field_i, (byte) 113);
           PasswordValidator.a(0, var7);
           return;
         }
@@ -647,35 +647,35 @@ public final class OrbDefence extends NetworkGameClient {
           if (5 <= RichTextWidget.field_O) {
             if (ValidationStatusWidget.field_S != -1) {
               if (ValidationStatusWidget.field_S == 1 &&
-                il.field_f != null) {
-                il.field_f.drawDefenceGame(2, false);
+                SecondaryNodeDeque.field_f != null) {
+                SecondaryNodeDeque.field_f.drawDefenceGame(2, false);
               }
-              nc.field_cb[ValidationStatusWidget.field_S].drawMenuPage((byte) -119);
+              GameMenuState.field_cb[ValidationStatusWidget.field_S].drawMenuPage((byte) -119);
             } else {
-              il.field_f.drawDefenceGame(2, false);
+              SecondaryNodeDeque.field_f.drawDefenceGame(2, false);
             }
             ub.a(10 - RichTextWidget.field_O, 0, ub.field_a);
           } else {
             if (kf.field_c != -1) {
               if (kf.field_c == 1 &&
-                null != il.field_f) {
-                il.field_f.drawDefenceGame(2, false);
+                null != SecondaryNodeDeque.field_f) {
+                SecondaryNodeDeque.field_f.drawDefenceGame(2, false);
               }
-              nc.field_cb[kf.field_c].drawMenuPage((byte) -120);
+              GameMenuState.field_cb[kf.field_c].drawMenuPage((byte) -120);
             } else {
-              il.field_f.drawDefenceGame(2, false);
+              SecondaryNodeDeque.field_f.drawDefenceGame(2, false);
             }
             ub.a(RichTextWidget.field_O, 0, ub.field_a);
           }
         } else {
           if (-1 != kf.field_c) {
             if (kf.field_c == 1 &&
-              il.field_f != null) {
-              il.field_f.drawDefenceGame(2, false);
+              SecondaryNodeDeque.field_f != null) {
+              SecondaryNodeDeque.field_f.drawDefenceGame(2, false);
             }
-            nc.field_cb[kf.field_c].drawMenuPage((byte) 6);
+            GameMenuState.field_cb[kf.field_c].drawMenuPage((byte) 6);
           } else {
-            il.field_f.drawDefenceGame(2, true);
+            SecondaryNodeDeque.field_f.drawDefenceGame(2, true);
           }
         }
         if (rl.a((byte) 124)) {
@@ -764,16 +764,16 @@ public final class OrbDefence extends NetworkGameClient {
         var9 = field_D ? 1 : 0;
         WidgetTheme.initializeMenuOptionLabels(param1 ^ 20);
         if (null != DefenceTileMap.field_q) {
-          if (j.field_b.ensureIndexLoaded(-1) &&
-            j.field_b.tryLoadGroupByName((byte) 102, "basic")) {
-            if (!j.field_b.tryLoadGroupByName((byte) 99, "arialbold14")) {
-              j.setStartupProgressText(4.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, j.field_b, -14416, ProxyAuthenticationRequiredException.field_a, "arialbold14"), (byte) 118);
+          if (TilePathCandidate.field_b.ensureIndexLoaded(-1) &&
+            TilePathCandidate.field_b.tryLoadGroupByName((byte) 102, "basic")) {
+            if (!TilePathCandidate.field_b.tryLoadGroupByName((byte) 99, "arialbold14")) {
+              TilePathCandidate.setStartupProgressText(4.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, TilePathCandidate.field_b, -14416, ProxyAuthenticationRequiredException.field_a, "arialbold14"), (byte) 118);
               return false;
             }
             if (GameAppletShell.field_d.ensureIndexLoaded(-1) &&
               GameAppletShell.field_d.tryLoadGroupByName((byte) 121, "arialbold14")) {
-              if (!j.field_b.tryLoadGroupByName((byte) 81, "arial13")) {
-                j.setStartupProgressText(4.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, j.field_b, param1 - 14513, ProxyAuthenticationRequiredException.field_a, "arial13"), (byte) 112);
+              if (!TilePathCandidate.field_b.tryLoadGroupByName((byte) 81, "arial13")) {
+                TilePathCandidate.setStartupProgressText(4.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, TilePathCandidate.field_b, param1 - 14513, ProxyAuthenticationRequiredException.field_a, "arial13"), (byte) 112);
                 return false;
               }
               if (GameAppletShell.field_d.ensureIndexLoaded(param1 - 98) &&
@@ -784,13 +784,13 @@ public final class OrbDefence extends NetworkGameClient {
                     AccountCreationResultPanel.field_hb.tryLoadAllGroups(7715)) {
                     if (ContentTransitionDialog.field_N.ensureIndexLoaded(-1) &&
                       ContentTransitionDialog.field_N.tryLoadAllGroups(param1 + 7618)) {
-                      if (lg.field_c.ensureIndexLoaded(-1) &&
-                        lg.field_c.tryLoadAllGroups(param1 + 7618)) {
+                      if (LoginPacketSupport.field_c.ensureIndexLoaded(-1) &&
+                        LoginPacketSupport.field_c.tryLoadAllGroups(param1 + 7618)) {
                         if (bh.field_d.ensureIndexLoaded(-1) &&
                           bh.field_d.tryLoadAllGroups(7715)) {
                           if (EnemyOrb.field_r.ensureIndexLoaded(param1 ^ -98) &&
                             EnemyOrb.field_r.tryLoadAllGroups(param1 + 7618)) {
-                            j.setStartupProgressText(65.0f, WorldParticle.field_i, (byte) 122);
+                            TilePathCandidate.setStartupProgressText(65.0f, WorldParticle.field_i, (byte) 122);
                             this.renderClientFrame((byte) -80);
                             if (!param0) {
                               return false;
@@ -845,35 +845,35 @@ public final class OrbDefence extends NetworkGameClient {
                             SoundCache.resetFrameTiming(39);
                             return false;
                           }
-                          j.setStartupProgressText(55.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, EnemyOrb.field_r, param1 ^ -14383, ProxyAuthenticationRequiredException.field_a, ""), (byte) 105);
+                          TilePathCandidate.setStartupProgressText(55.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, EnemyOrb.field_r, param1 ^ -14383, ProxyAuthenticationRequiredException.field_a, ""), (byte) 105);
                           return false;
                         }
-                        j.setStartupProgressText(45.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(SingleChildWidgetContainer.field_z, bh.field_d, param1 - 14513, AlphaWidgetContainer.field_B, ""), (byte) 120);
+                        TilePathCandidate.setStartupProgressText(45.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(SingleChildWidgetContainer.field_z, bh.field_d, param1 - 14513, AlphaWidgetContainer.field_B, ""), (byte) 120);
                         return false;
                       }
-                      j.setStartupProgressText(40.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(AchievementSubmission.field_l, lg.field_c, -14416, qd.field_a, ""), (byte) 112);
+                      TilePathCandidate.setStartupProgressText(40.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(AchievementSubmission.field_l, LoginPacketSupport.field_c, -14416, qd.field_a, ""), (byte) 112);
                       return false;
                     }
-                    j.setStartupProgressText(30.0f, MidiNoteMask.a(ContentTransitionDialog.field_N, UsernameLoginCredentials.field_d, ld.field_c, 0, -93), (byte) 113);
+                    TilePathCandidate.setStartupProgressText(30.0f, MidiNoteMask.a(ContentTransitionDialog.field_N, UsernameLoginCredentials.field_d, ld.field_c, 0, -93), (byte) 113);
                     return false;
                   }
-                  j.setStartupProgressText(20.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(hb.field_b, AccountCreationResultPanel.field_hb, -14416, HighscoreSubmission.field_u, ""), (byte) 111);
+                  TilePathCandidate.setStartupProgressText(20.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(hb.field_b, AccountCreationResultPanel.field_hb, -14416, HighscoreSubmission.field_u, ""), (byte) 111);
                   return false;
                 }
-                j.setStartupProgressText(10.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(hb.field_b, DefenceTileMap.field_q, -14416, HighscoreSubmission.field_u, ""), (byte) 114);
+                TilePathCandidate.setStartupProgressText(10.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(hb.field_b, DefenceTileMap.field_q, -14416, HighscoreSubmission.field_u, ""), (byte) 114);
                 return false;
               }
-              j.setStartupProgressText(5.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, GameAppletShell.field_d, -14416, ProxyAuthenticationRequiredException.field_a, "arial13"), (byte) 122);
+              TilePathCandidate.setStartupProgressText(5.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, GameAppletShell.field_d, -14416, ProxyAuthenticationRequiredException.field_a, "arial13"), (byte) 122);
               return false;
             }
-            j.setStartupProgressText(5.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, GameAppletShell.field_d, -14416, ProxyAuthenticationRequiredException.field_a, "arialbold14"), (byte) 113);
+            TilePathCandidate.setStartupProgressText(5.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, GameAppletShell.field_d, -14416, ProxyAuthenticationRequiredException.field_a, "arialbold14"), (byte) 113);
             return false;
           }
-          j.setStartupProgressText(3.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(SingleChildWidgetContainer.field_z, j.field_b, param1 - 14513, AlphaWidgetContainer.field_B, "basic"), (byte) 120);
+          TilePathCandidate.setStartupProgressText(3.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(SingleChildWidgetContainer.field_z, TilePathCandidate.field_b, param1 - 14513, AlphaWidgetContainer.field_B, "basic"), (byte) 120);
           return false;
         }
         if (null != AccountCreationResultPanel.field_hb) {
-          j.setStartupProgressText(70.0f, WorldParticle.field_i, (byte) 120);
+          TilePathCandidate.setStartupProgressText(70.0f, WorldParticle.field_i, (byte) 120);
           this.renderClientFrame((byte) -82);
           IntrusiveNodeHashTable.field_a[31] = VorbisSample.loadByName(AccountCreationResultPanel.field_hb, "", "orb_defence_normo_boss_arrive").decodeAllToPcm();
           IntrusiveNodeHashTable.field_a[32] = VorbisSample.loadByName(AccountCreationResultPanel.field_hb, "", "orb_defence_swarmo_boss_arrive").decodeAllToPcm();
@@ -892,25 +892,25 @@ public final class OrbDefence extends NetworkGameClient {
           SoundCache.resetFrameTiming(param1 - 8);
           return false;
         }
-        if (lg.field_c != null) {
+        if (LoginPacketSupport.field_c != null) {
           AccountLookupText.field_b = new MusicTrack[15];
-          j.setStartupProgressText(75.0f, m.field_e, (byte) 125);
+          TilePathCandidate.setStartupProgressText(75.0f, m.field_e, (byte) 125);
           this.renderClientFrame((byte) -116);
-          AccountLookupText.field_b[0] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_1_construction");
-          AccountLookupText.field_b[1] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_1_waves");
-          AccountLookupText.field_b[2] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_1_boss");
-          AccountLookupText.field_b[3] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_2_construction");
-          AccountLookupText.field_b[4] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_2_waves");
-          AccountLookupText.field_b[5] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_2_boss");
-          AccountLookupText.field_b[6] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_3_construction");
-          AccountLookupText.field_b[7] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_3_waves");
-          AccountLookupText.field_b[8] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_3_boss");
-          AccountLookupText.field_b[9] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_4_construction");
-          AccountLookupText.field_b[10] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_4_waves");
-          AccountLookupText.field_b[11] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_4_boss");
-          AccountLookupText.field_b[12] = MusicTrack.load(lg.field_c, "", "Orb_defence_titlescreen_1");
-          AccountLookupText.field_b[14] = MusicTrack.load(lg.field_c, "", "Orb_defence_gameover");
-          lg.field_c = null;
+          AccountLookupText.field_b[0] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_1_construction");
+          AccountLookupText.field_b[1] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_1_waves");
+          AccountLookupText.field_b[2] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_1_boss");
+          AccountLookupText.field_b[3] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_2_construction");
+          AccountLookupText.field_b[4] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_2_waves");
+          AccountLookupText.field_b[5] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_2_boss");
+          AccountLookupText.field_b[6] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_3_construction");
+          AccountLookupText.field_b[7] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_3_waves");
+          AccountLookupText.field_b[8] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_3_boss");
+          AccountLookupText.field_b[9] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_4_construction");
+          AccountLookupText.field_b[10] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_4_waves");
+          AccountLookupText.field_b[11] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_level_4_boss");
+          AccountLookupText.field_b[12] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_titlescreen_1");
+          AccountLookupText.field_b[14] = MusicTrack.load(LoginPacketSupport.field_c, "", "Orb_defence_gameover");
+          LoginPacketSupport.field_c = null;
           SoundCache.resetFrameTiming(param1 - 71);
           return false;
         }
@@ -928,26 +928,26 @@ public final class OrbDefence extends NetworkGameClient {
           SoundCache.resetFrameTiming(64);
           return false;
         }
-        if (null != j.field_b) {
-          j.setStartupProgressText(90.0f, IterableNodeHashTable.field_c, (byte) 119);
+        if (null != TilePathCandidate.field_b) {
+          TilePathCandidate.setStartupProgressText(90.0f, IterableNodeHashTable.field_c, (byte) 119);
           this.renderClientFrame((byte) -113);
-          DelegatingCanvas.field_d = LoginCredentialKind.loadFirstBitmapSpriteByName(j.field_b, "unachieved", 45, "basic");
-          WorldParticle.field_n = LoginCredentialKind.loadFirstBitmapSpriteByName(j.field_b, "locked", -90, "basic");
-          jm.field_b = LoginCredentialKind.loadFirstBitmapSpriteByName(j.field_b, "orbcoin", 105, "basic");
-          sl.a(2408, DelegatingCanvas.field_d);
-          sl.a(param1 ^ 2313, WorldParticle.field_n);
-          sl.a(param1 ^ 2313, jm.field_b);
-          RegistrationAgreementPane.field_I = ConfirmedEmailAvailabilityValidator.loadBinaryBitmapFontByName("", "arialbold14", param1 - 202, GameAppletShell.field_d, j.field_b);
-          jd.field_c = ConfirmedEmailAvailabilityValidator.loadBinaryBitmapFontByName("", "arial13", 90, GameAppletShell.field_d, j.field_b);
+          DelegatingCanvas.field_d = LoginCredentialKind.loadFirstBitmapSpriteByName(TilePathCandidate.field_b, "unachieved", 45, "basic");
+          WorldParticle.field_n = LoginCredentialKind.loadFirstBitmapSpriteByName(TilePathCandidate.field_b, "locked", -90, "basic");
+          jm.field_b = LoginCredentialKind.loadFirstBitmapSpriteByName(TilePathCandidate.field_b, "orbcoin", 105, "basic");
+          sl.alignSpriteCanvasToFourPixels(2408, DelegatingCanvas.field_d);
+          sl.alignSpriteCanvasToFourPixels(param1 ^ 2313, WorldParticle.field_n);
+          sl.alignSpriteCanvasToFourPixels(param1 ^ 2313, jm.field_b);
+          RegistrationAgreementPane.field_I = ConfirmedEmailAvailabilityValidator.loadBinaryBitmapFontByName("", "arialbold14", param1 - 202, GameAppletShell.field_d, TilePathCandidate.field_b);
+          jd.field_c = ConfirmedEmailAvailabilityValidator.loadBinaryBitmapFontByName("", "arial13", 90, GameAppletShell.field_d, TilePathCandidate.field_b);
           GameAppletShell.field_d = null;
-          j.field_b = null;
+          TilePathCandidate.field_b = null;
           SoundCache.resetFrameTiming(param1 ^ 59);
           return false;
         }
         if (null == bh.field_d) {
           if (BoundedRandomAccessFile.b(10489)) {
             for (var3Lifetime1 = 0; var3Lifetime1 < 9; var3Lifetime1++) {
-              nc.field_cb[var3Lifetime1] = new GameMenuPage(var3Lifetime1);
+              GameMenuState.field_cb[var3Lifetime1] = new GameMenuPage(var3Lifetime1);
             }
             kf.field_c = 0;
             TextHotspotBounds.setTargetFrameRate(false, 50);
@@ -1049,7 +1049,7 @@ public final class OrbDefence extends NetworkGameClient {
         var6_ref_hj__ = RichTextLayout.field_o;
         for (var7_int = 0; var7_int < var6_ref_hj__.length; var7_int++) {
           var12 = var6_ref_hj__[var7_int];
-          sl.a(2408, var12);
+          sl.alignSpriteCanvasToFourPixels(2408, var12);
         }
         var6Lifetime2 = RegistrationAgreementPane.field_I.field_H + RegistrationAgreementPane.field_I.field_B;
         ba.field_e = new RgbSprite(var6Lifetime2, var6Lifetime2);
@@ -1061,7 +1061,7 @@ public final class OrbDefence extends NetworkGameClient {
         var7 = LoginCredentialKind.loadFirstBitmapSpriteByName(bh.field_d, "mb_frames", param1 ^ 38, "");
         ImageProducerRasterBuffer.a(-63, ui.field_e, var7);
         UiWidget.a(param1 - 97, LoginCredentialKind.loadFirstBitmapSpriteByName(bh.field_d, "mb_logo", 40, ""));
-        ProxyAuthenticationRequiredException.a(90, GameSocketState.loadBitmapSpriteFramesByName(13863, "", bh.field_d, "mb_sshots"));
+        ProxyAuthenticationRequiredException.setMembershipSlideshowSprites(90, GameSocketState.loadBitmapSpriteFramesByName(13863, "", bh.field_d, "mb_sshots"));
         var13 = LoginCredentialKind.loadFirstBitmapSpriteByName(bh.field_d, "mb_pricing_bg", 60, "");
         SingleChildWidgetContainer.a(var13, 80, (byte) 45, 10, 10, 10, 140, 1500, 10);
         bh.field_d = null;
@@ -1108,9 +1108,9 @@ public final class OrbDefence extends NetworkGameClient {
               }
             } else {
               if (!n.b((byte) 102)) {
-                oh.field_c = lg.a(4, param0);
-                if (null != il.field_f) {
-                  il.field_f.queueRunHighscore(-1);
+                oh.field_c = LoginPacketSupport.requestSavedAchievements(4, param0);
+                if (null != SecondaryNodeDeque.field_f) {
+                  SecondaryNodeDeque.field_f.queueRunHighscore(-1);
                 }
                 kf.field_c = Bzip2State.field_B;
                 if (kf.field_c == -2) {
@@ -1138,9 +1138,9 @@ public final class OrbDefence extends NetworkGameClient {
         } else {
           if (~kf.field_c == ~ValidationStatusWidget.field_S) {
             if (kf.field_c != -1) {
-              nc.field_cb[kf.field_c].updateMenuPage(param0);
+              GameMenuState.field_cb[kf.field_c].updateMenuPage(param0);
             } else {
-              il.field_f.tickDefenceGameView(28803, true);
+              SecondaryNodeDeque.field_f.tickDefenceGameView(28803, true);
             }
           } else {
             RichTextWidget.field_O = RichTextWidget.field_O + 1;

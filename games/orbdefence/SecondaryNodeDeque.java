@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class il {
+final class SecondaryNodeDeque {
     static DefenceGameView field_f;
     private DualLinkNode field_b;
     static String field_d;
@@ -9,7 +9,7 @@ final class il {
     static RgbSprite[] field_e;
     private DualLinkNode field_c;
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode nextForward(int param0) {
         DualLinkNode var2 = this.field_c;
         if (var2 == this.field_b) {
           this.field_c = null;
@@ -22,7 +22,7 @@ final class il {
         return (DualLinkNode) null;
     }
 
-    final int a(byte param0) {
+    final int size(byte param0) {
         int var2 = 0;
         DualLinkNode var3 = null;
         int var4 = OrbDefence.field_D ? 1 : 0;
@@ -38,7 +38,7 @@ final class il {
         return -79;
     }
 
-    final void a(int param0, DualLinkNode param1) {
+    final void addLast(int param0, DualLinkNode param1) {
         RuntimeException var3 = null;
         DualLinkNode var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -57,7 +57,7 @@ final class il {
             return;
           }
           var4 = (DualLinkNode) null;
-          this.a(-33, (DualLinkNode) null);
+          this.addLast(-33, (DualLinkNode) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -73,7 +73,7 @@ final class il {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void queueAccountDialogAction(int param0, int param1) {
         if (param1 != 0) {
           return;
         }
@@ -89,11 +89,11 @@ final class il {
         }
     }
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 != 30664) {
-          this.b(40);
+          this.nextForward(40);
           var2 = this.field_b.field_f;
           if (this.field_b != var2) {
             var2.unlinkSecondary(param0 ^ -30665);
@@ -109,18 +109,18 @@ final class il {
         return null;
     }
 
-    public il() {
+    public SecondaryNodeDeque() {
         this.field_b = new DualLinkNode();
         this.field_b.field_g = this.field_b;
         this.field_b.field_f = this.field_b;
     }
 
-    final DualLinkNode b(byte param0) {
+    final DualLinkNode beginForward(byte param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 != 46) {
           DualLinkNode var3 = (DualLinkNode) null;
-          this.a(49, (DualLinkNode) null);
+          this.addLast(49, (DualLinkNode) null);
           var2 = this.field_b.field_f;
           if (var2 != this.field_b) {
             this.field_c = var2.field_f;

@@ -31,7 +31,7 @@ abstract class TextLayout {
         if (param0 != 1) {
           TextLayout.a(-96, -106, true, 45, 11, -128, -46);
         }
-        lm.field_a = param2;
+        SharedInterfaceResources.field_a = param2;
         kf.field_e = param1;
     }
 

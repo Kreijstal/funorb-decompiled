@@ -85,10 +85,10 @@ class IntrusiveNode {
           field_b = false;
         }
         if (ArchiveRequest.field_m == 0) {
-          if (!og.field_g.ensureIndexLoaded(-1)) {
+          if (!ChatMessage.field_g.ensureIndexLoaded(-1)) {
             return 20;
           }
-          if (!og.field_g.tryLoadGroupByName((byte) 112, "commonui")) {
+          if (!ChatMessage.field_g.tryLoadGroupByName((byte) 112, "commonui")) {
             return 40;
           }
           if (!am.field_b.ensureIndexLoaded(-1)) {
@@ -115,10 +115,10 @@ class IntrusiveNode {
               return 29;
             }
           }
-          if (!og.field_g.ensureIndexLoaded(-1)) {
+          if (!ChatMessage.field_g.ensureIndexLoaded(-1)) {
             return 43;
           }
-          if (!og.field_g.tryLoadGroupByName((byte) 58, "commonui")) {
+          if (!ChatMessage.field_g.tryLoadGroupByName((byte) 58, "commonui")) {
             return 57;
           }
           if (!am.field_b.ensureIndexLoaded(-1)) {

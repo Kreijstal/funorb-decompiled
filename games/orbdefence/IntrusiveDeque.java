@@ -78,7 +78,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static String a(char param0, int param1, int param2) {
+    final static String repeatCharacter(char param0, int param1, int param2) {
         int var4 = 0;
         int var5 = OrbDefence.field_D ? 1 : 0;
         char[] var6 = new char[param1];
@@ -107,7 +107,7 @@ final class IntrusiveDeque {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 9) {
-          IntrusiveDeque.a('O', 32, 30);
+          IntrusiveDeque.repeatCharacter('O', 32, 30);
         }
         field_b = null;
         field_a = null;

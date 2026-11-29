@@ -117,7 +117,7 @@ final class nd {
         var0 = var15;
         while (var15 <= 10) {
             var1 = (var15 - 1) * 8;
-            field_d[var15] = j.bitwiseXor(j.bitwiseXor(bm.bitwiseAnd(field_c[6][6 + var1], 65280L), j.bitwiseXor(bm.bitwiseAnd(field_c[5][var1 + 5], 16711680L), j.bitwiseXor(bm.bitwiseAnd(field_c[4][4 + var1], 4278190080L), j.bitwiseXor(bm.bitwiseAnd(1095216660480L, field_c[3][var1 + 3]), j.bitwiseXor(bm.bitwiseAnd(field_c[2][var1 + 2], 280375465082880L), j.bitwiseXor(bm.bitwiseAnd(field_c[0][var1], -72057594037927936L), bm.bitwiseAnd(field_c[1][1 + var1], 71776119061217280L))))))), bm.bitwiseAnd(field_c[7][var1 + 7], 255L));
+            field_d[var15] = TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(bm.bitwiseAnd(field_c[6][6 + var1], 65280L), TilePathCandidate.bitwiseXor(bm.bitwiseAnd(field_c[5][var1 + 5], 16711680L), TilePathCandidate.bitwiseXor(bm.bitwiseAnd(field_c[4][4 + var1], 4278190080L), TilePathCandidate.bitwiseXor(bm.bitwiseAnd(1095216660480L, field_c[3][var1 + 3]), TilePathCandidate.bitwiseXor(bm.bitwiseAnd(field_c[2][var1 + 2], 280375465082880L), TilePathCandidate.bitwiseXor(bm.bitwiseAnd(field_c[0][var1], -72057594037927936L), bm.bitwiseAnd(field_c[1][1 + var1], 71776119061217280L))))))), bm.bitwiseAnd(field_c[7][var1 + 7], 255L));
             var15++;
         }
         field_f = "TURBO BLAST";

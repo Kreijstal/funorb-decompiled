@@ -63,9 +63,9 @@ final class ArchiveLoadStage {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               AsyncUrlDownload.a((byte) -85, var15);
               if (var6_intLifetime1 != 0) {
-                SocketArchiveNetworkClient.a(var6_intLifetime1, TextHotspotBounds.field_l, 9664, LabeledWidgetContainer.field_E, oh.field_b, fd.field_f);
+                SocketArchiveNetworkClient.appendRankingRow(var6_intLifetime1, TextHotspotBounds.field_l, 9664, LabeledWidgetContainer.field_E, oh.field_b, fd.field_f);
               } else {
-                SocketArchiveNetworkClient.a(var6_intLifetime1, TextHotspotBounds.field_l, 9664, LabeledWidgetContainer.field_E, oh.field_b, fd.field_f);
+                SocketArchiveNetworkClient.appendRankingRow(var6_intLifetime1, TextHotspotBounds.field_l, 9664, LabeledWidgetContainer.field_E, oh.field_b, fd.field_f);
               }
             }
             GameReadinessSupport.a(var5, true);

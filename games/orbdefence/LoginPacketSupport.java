@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lg {
+final class LoginPacketSupport {
     static int field_a;
     static ResourceArchive field_c;
     static String field_b;
 
-    final static void a(int param0, int param1, LoginCredentials param2, boolean param3, boolean param4) {
+    final static void writeGameLoginPacket(int param0, int param1, LoginCredentials param2, boolean param3, boolean param4) {
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -16,18 +16,18 @@ final class lg {
         int var6 = 0;
         String var7 = null;
         try {
-          og.field_n[0] = tl.field_f.nextInt();
-          og.field_n[1] = tl.field_f.nextInt();
-          og.field_n[param0] = (int)tg.field_a;
-          og.field_n[2] = (int)(tg.field_a >> 32);
-          pg.field_c.position = 0;
-          pg.field_c.writeInt(og.field_n[0], -1);
-          pg.field_c.writeInt(og.field_n[1], -1);
-          pg.field_c.writeInt(og.field_n[2], -1);
-          pg.field_c.writeInt(og.field_n[3], -1);
-          Turret.writeClientRandomSeed(pg.field_c, false);
-          pg.field_c.writeShort((byte) -60, param1);
-          param2.writeCredentialPayload(pg.field_c, 27557);
+          ChatMessage.field_n[0] = tl.field_f.nextInt();
+          ChatMessage.field_n[1] = tl.field_f.nextInt();
+          ChatMessage.field_n[param0] = (int)tg.field_a;
+          ChatMessage.field_n[2] = (int)(tg.field_a >> 32);
+          CredentialPacketBuffer.field_c.position = 0;
+          CredentialPacketBuffer.field_c.writeInt(ChatMessage.field_n[0], -1);
+          CredentialPacketBuffer.field_c.writeInt(ChatMessage.field_n[1], -1);
+          CredentialPacketBuffer.field_c.writeInt(ChatMessage.field_n[2], -1);
+          CredentialPacketBuffer.field_c.writeInt(ChatMessage.field_n[3], -1);
+          Turret.writeClientRandomSeed(CredentialPacketBuffer.field_c, false);
+          CredentialPacketBuffer.field_c.writeShort((byte) -60, param1);
+          param2.writeCredentialPayload(CredentialPacketBuffer.field_c, 27557);
           GameOutputPacketState.field_b.position = 0;
           if (param3) {
             GameOutputPacketState.field_b.writeByte(18, -55);
@@ -36,7 +36,7 @@ final class lg {
           }
           GameOutputPacketState.field_b.position = GameOutputPacketState.field_b.position + 2;
           var5_int = GameOutputPacketState.field_b.position;
-          GameOutputPacketState.field_b.writeInt(j.field_e, -1);
+          GameOutputPacketState.field_b.writeInt(TilePathCandidate.field_e, -1);
           GameOutputPacketState.field_b.writeLong(DisplayNameSelectionPanel.field_G, -16943);
           var6 = 0;
           if (DefaultTextWidgetRenderer.field_b) {
@@ -60,9 +60,9 @@ final class lg {
           if (null != MatchingFieldValidator.field_r) {
             GameOutputPacketState.field_b.writePrefixedString(false, MatchingFieldValidator.field_r);
           }
-          cg.a(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, nc.field_ab, pg.field_c);
+          TilePathMinHeap.writeEncryptedCredentialPayload(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, GameMenuState.field_ab, CredentialPacketBuffer.field_c);
           GameOutputPacketState.field_b.backpatchShortLength(GameOutputPacketState.field_b.position - var5_int, -2);
-          bh.a(-1, param0 - 4);
+          bh.flushOutgoingGamePackets(-1, param0 - 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -78,7 +78,7 @@ final class lg {
         }
     }
 
-    final static SavedAchievementRequest a(int param0, boolean param1) {
+    final static SavedAchievementRequest requestSavedAchievements(int param0, boolean param1) {
         SavedAchievementRequest var2 = new SavedAchievementRequest();
         mj.field_m.addLast(-125, var2);
         if (param1) {
@@ -94,7 +94,7 @@ final class lg {
         field_b = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeAwardStatusQuery(int param0, int param1) {
         BitPacketBuffer var2 = GameOutputPacketState.field_b;
         var2.writeCipheredByte(param0, -114);
         var2.writeByte(1, -55);
@@ -102,7 +102,7 @@ final class lg {
         int var3 = 56 % ((-11 - param1) / 56);
     }
 
-    final static boolean a(byte param0) {
+    final static boolean tryLoadArchiveMasterIndex(byte param0) {
         if (param0 != -2) {
           return false;
         }

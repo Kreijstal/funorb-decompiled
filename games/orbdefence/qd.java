@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class qd {
-    static li field_b;
+    static ClientNoticeText field_b;
     static String field_a;
     static String[] field_c;
     static int[][] field_d;
@@ -37,7 +37,7 @@ final class qd {
 
     static {
         field_a = "Waiting for music";
-        field_b = new li();
+        field_b = new ClientNoticeText();
         field_c = new String[255];
     }
 }

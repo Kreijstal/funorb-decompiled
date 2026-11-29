@@ -111,7 +111,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             if (param3 == this.field_B[var6_int]) {
               var7 = this.field_C[var6_int];
               if (-1 != var7) {
-                il.a(this.field_C[var6_int], 0);
+                SecondaryNodeDeque.queueAccountDialogAction(this.field_C[var6_int], 0);
                 break;
               }
               this.field_G.closeDialog(4210752);
@@ -169,8 +169,8 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             NetworkArchiveRequest.field_t = new BitPacketBuffer(param1);
             GameOutputPacketState.field_b = new BitPacketBuffer(param7);
             gi.field_a = param12;
-            j.field_e = param3;
-            eg.field_v = param6;
+            TilePathCandidate.field_e = param3;
+            PasswordTextPainter.field_v = param6;
             ArchiveProvider.field_e = param0;
             dk.field_a = param10;
             DisplayNameSelectionPanel.field_G = param9;
@@ -270,7 +270,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     final static boolean k(int param0) {
         if (param0 == 783) {
           StandardContentDialog.field_Y = true;
-          lm.field_c = ji.correctedCurrentTimeMillis(114) + 15000L;
+          SharedInterfaceResources.field_c = ji.correctedCurrentTimeMillis(114) + 15000L;
           return TextFieldValidator.field_k == 11 ? true : false;
         }
         return false;

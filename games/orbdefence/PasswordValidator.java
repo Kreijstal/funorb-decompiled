@@ -28,16 +28,16 @@ final class PasswordValidator extends TextFieldValidator {
           if ((var4 & 128) == 128) {
             var5 = var5 | 127 & var4;
           }
-          cg.field_d.field_v[var3] = var5 << 1;
+          TilePathMinHeap.field_d.field_v[var3] = var5 << 1;
         }
-        li.field_a.bindAsRenderTarget();
+        ClientNoticeText.field_a.bindAsRenderTarget();
         if (param0 != 67) {
           return;
         }
         try {
-          GuestPlayConfirmationForm.a(cg.field_d.field_v, 3, param0 - 67, 3);
+          GuestPlayConfirmationForm.a(TilePathMinHeap.field_d.field_v, 3, param0 - 67, 3);
           BufferedSocket.field_a.setAsRasterTarget(param0 ^ -101);
-          li.field_a.drawScaledAdditive(0, 0, 640, 480, ef.field_k);
+          ClientNoticeText.field_a.drawScaledAdditive(0, 0, 640, 480, ef.field_k);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "em.V(" + param0 + ')');
         }
@@ -51,7 +51,7 @@ final class PasswordValidator extends TextFieldValidator {
           return;
         }
         if (null == oh.field_c) {
-          oh.field_c = lg.a(4, false);
+          oh.field_c = LoginPacketSupport.requestSavedAchievements(4, false);
         }
         if (oh.field_c.field_g) {
           DefencePlayerState.field_g = DefencePlayerState.field_g | oh.field_c.field_i;
@@ -90,7 +90,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_10_0;
           }
           if (!this.containsEmailComponent(param0, (byte) -36)) {
-            return nc.field_bb;
+            return GameMenuState.field_bb;
           }
           stackIn_14_0 = vh.field_h;
           return stackIn_14_0;
@@ -120,7 +120,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (TextFieldValidator.field_k == 11) {
             ProxySocketConnector.c(32);
           }
-          ih.a(tl.field_e, 0, ByteArrayPoolSupport.field_b, mf.field_d);
+          LoadingDialogSupport.showLoadingProgressDialog(tl.field_e, 0, ByteArrayPoolSupport.field_b, mf.field_d);
           kg.drawRasterToCanvas(0, (byte) -83, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "em.U(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -215,7 +215,7 @@ final class PasswordValidator extends TextFieldValidator {
             this.field_p = (EditableTextField) null;
           }
           var5 = var4;
-          if (DropTargetWidgetContainer.a(var5, (byte) 51)) {
+          if (DropTargetWidgetContainer.hasInvalidPasswordLength(var5, (byte) 51)) {
             stackIn_8_0 = ModalDialog.field_F;
             return stackIn_8_0;
           }

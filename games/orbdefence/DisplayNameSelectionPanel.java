@@ -49,7 +49,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             stackIn_2_0 = 63;
             return stackIn_2_0;
           }
-          var10 = new LabeledWidgetContainer(20, param4, param3 + 120, 25, param1, false, 120, 3, lm.field_f, 16777215, param2);
+          var10 = new LabeledWidgetContainer(20, param4, param3 + 120, 25, param1, false, 120, 3, SharedInterfaceResources.field_f, 16777215, param2);
           this.addChild(var10, (byte) 74);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param1)).getFieldValidator((byte) -118), param5, 126, var10.field_r + param4, 25 + param3, param6);
           var9.field_h = (WidgetEventListener) (this);
@@ -170,7 +170,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_C = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(StandardContentDialog.field_bb, 0, 0, 0, 0, 16777215, -1, 3, 0, lm.field_f.field_H, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(StandardContentDialog.field_bb, 0, 0, 0, 0, 16777215, -1, 3, 0, SharedInterfaceResources.field_f.field_H, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(AccountRegistrationPanel.field_A, var1, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(qk.field_b, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(RegistrationAgreementPane.field_D, (WidgetEventListener) null);
@@ -290,7 +290,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             return false;
           }
           var4 = var3.getValidationStatus(-7847);
-          stackIn_10_0 = (var4 == nc.field_bb);
+          stackIn_10_0 = (var4 == GameMenuState.field_bb);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

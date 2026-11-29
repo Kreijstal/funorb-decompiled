@@ -9,7 +9,7 @@ final class gi {
     static int field_e;
     static String field_d;
 
-    final static ti a(String param0, int param1) {
+    final static ti findIgnoredPlayer(String param0, int param1) {
         int var2_int = 0;
         String var3 = null;
         ti var4 = null;
@@ -71,7 +71,7 @@ final class gi {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearChatSupportReferences(boolean param0) {
         if (param0) {
           field_f = null;
           field_d = null;
@@ -79,13 +79,13 @@ final class gi {
           return;
         }
         String var2 = (String) null;
-        gi.a((String) null, -123);
+        gi.findIgnoredPlayer((String) null, -123);
         field_f = null;
         field_d = null;
         field_c = null;
     }
 
-    final static void a(String[] args, byte param1) {
+    final static void publishAccountNameSuggestions(String[] args, byte param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;

@@ -97,9 +97,9 @@ final class MembershipBenefitsScreen {
             nl.field_e.bindAsRenderTarget();
             var12.draw(18 - nl.field_e.field_p, -nl.field_e.field_u + 241);
             for (var7 = 0; tb.field_c.length > var7; var7++) {
-              il.field_e[var7].bindAsRenderTarget();
-              MusicPatchEnvelope.field_a.drawParagraph(tb.field_c[var7], 3, 3, il.field_e[var7].field_o - 6, il.field_e[var7].field_k - 6, NodeHashTableIterator.field_d, -1, 1, 1, MusicPatchEnvelope.field_a.field_B + MusicPatchEnvelope.field_a.field_H);
-              ProgressDialog.a(3, il.field_e[var7].field_k, il.field_e[var7], il.field_e[var7].field_o, 1, 0, (byte) 61, 0);
+              SecondaryNodeDeque.field_e[var7].bindAsRenderTarget();
+              MusicPatchEnvelope.field_a.drawParagraph(tb.field_c[var7], 3, 3, SecondaryNodeDeque.field_e[var7].field_o - 6, SecondaryNodeDeque.field_e[var7].field_k - 6, NodeHashTableIterator.field_d, -1, 1, 1, MusicPatchEnvelope.field_a.field_B + MusicPatchEnvelope.field_a.field_H);
+              ProgressDialog.a(3, SecondaryNodeDeque.field_e[var7].field_k, SecondaryNodeDeque.field_e[var7], SecondaryNodeDeque.field_e[var7].field_o, 1, 0, (byte) 61, 0);
             }
             tb.field_c = null;
             AppletBrowserSupport.field_c = rh.field_b.copy();
@@ -122,10 +122,10 @@ final class MembershipBenefitsScreen {
             var2Lifetime1 = SoftwareRasterizer.field_f;
             var3Lifetime1 = SoftwareRasterizer.field_l;
             SoftwareRasterizer.saveClip(rh.field_e);
-            var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{li.field_b[MenuSelectionInput.field_j]}, BitPacketBuffer.field_n);
+            var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{ClientNoticeText.field_b[MenuSelectionInput.field_j]}, BitPacketBuffer.field_n);
             var5 = MidiPcmStream.field_m.maxLineWidth(var14, HighscoreSubmission.field_l);
             var6Lifetime1 = MidiPcmStream.field_m.textHeight(var14, HighscoreSubmission.field_l, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
-            var7Lifetime1 = (HighscoreSubmission.field_l - var5) / 2 + ok.field_f;
+            var7Lifetime1 = (HighscoreSubmission.field_l - var5) / 2 + PendingTurretShot.field_f;
             var5 += 6;
             var7Lifetime1 -= 3;
             var8 = (PendingLookupUpdate.field_m - var6Lifetime1) / 2 + pa.field_d;
@@ -136,7 +136,7 @@ final class MembershipBenefitsScreen {
               var7Lifetime1 = var7Lifetime1 + var9_int;
               qb.field_c = qb.field_c - var9_int;
               var5 = var5 + var9_int * 2;
-              ok.field_f = ok.field_f + var9_int;
+              PendingTurretShot.field_f = PendingTurretShot.field_f + var9_int;
               pf.field_b.field_s = pf.field_b.field_s + var9_int * 2;
             }
             var8 -= 3;
@@ -147,7 +147,7 @@ final class MembershipBenefitsScreen {
               qb.field_c = qb.field_c - var9_intLifetime1;
               pf.field_b.field_p = pf.field_b.field_p + var9_intLifetime1;
               pf.field_b.field_s = pf.field_b.field_s + 2 * var9_intLifetime1;
-              ok.field_f = ok.field_f + var9_intLifetime1;
+              PendingTurretShot.field_f = PendingTurretShot.field_f + var9_intLifetime1;
             }
             if (var8 < 0) {
               var9_intLifetime2 = -var8;
@@ -170,7 +170,7 @@ final class MembershipBenefitsScreen {
             pf.field_b.normalizeCanvas();
             var9 = new RgbSprite(pf.field_b.field_s, pf.field_b.field_t);
             var9.bindAsRenderTarget();
-            MidiPcmStream.field_m.drawParagraph(var14, ok.field_f, pa.field_d, HighscoreSubmission.field_l, PendingLookupUpdate.field_m, 16777215, -1, 1, 1, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
+            MidiPcmStream.field_m.drawParagraph(var14, PendingTurretShot.field_f, pa.field_d, HighscoreSubmission.field_l, PendingLookupUpdate.field_m, 16777215, -1, 1, 1, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
             ProgressDialog.a(3, var9.field_t, var9, var9.field_s, 1, 0, (byte) 88, 0);
             pf.field_b.bindAsRenderTarget();
             var9.draw(0, 0);
@@ -295,7 +295,7 @@ final class MembershipBenefitsScreen {
                   if (ua.field_a > 586) {
                     if (ua.field_a >= field_b.field_o + 586) {
                       ei.a(-463);
-                      il.field_e[Turret.field_m].draw(269, 340);
+                      SecondaryNodeDeque.field_e[Turret.field_m].draw(269, 340);
                       return;
                     }
                     oh.field_a.drawAdditive(585, var1_int - 1, var2Lifetime5);
@@ -308,7 +308,7 @@ final class MembershipBenefitsScreen {
             }
           }
           ei.a(-463);
-          il.field_e[Turret.field_m].draw(269, 340);
+          SecondaryNodeDeque.field_e[Turret.field_m].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -362,10 +362,10 @@ final class MembershipBenefitsScreen {
         }
     }
 
-    final static void appendUniqueChatMessage(og param0, byte param1) {
+    final static void appendUniqueChatMessage(ChatMessage param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
-        og var4 = null;
+        ChatMessage var4 = null;
         int var5 = 0;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;

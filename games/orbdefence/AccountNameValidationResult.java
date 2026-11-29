@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mi {
+final class AccountNameValidationResult {
     private boolean field_a;
     private String field_c;
     private boolean field_b;
     static String field_d;
     static String field_e;
 
-    final void a(boolean param0, byte param1) {
+    final void completeValidation(boolean param0, byte param1) {
         this.field_a = param0 ? true : false;
         int var3 = 15 % ((param1 + 23) / 61);
         this.field_b = true;
     }
 
-    final boolean b(byte param0) {
+    final boolean isNameAvailable(byte param0) {
         if (param0 != 67) {
           this.field_a = true;
           return this.field_a;
@@ -30,22 +30,22 @@ final class mi {
         }
     }
 
-    final String a(int param0) {
+    final String getCheckedName(int param0) {
         if (param0 >= -51) {
-          this.b((byte) -51);
+          this.isNameAvailable((byte) -51);
           return this.field_c;
         }
         return this.field_c;
     }
 
-    final boolean a(boolean param0) {
+    final boolean hasValidationResponse(boolean param0) {
         if (param0) {
           return true;
         }
         return this.field_b;
     }
 
-    mi(String param0) {
+    AccountNameValidationResult(String param0) {
         this.field_a = false;
         this.field_b = false;
         try {

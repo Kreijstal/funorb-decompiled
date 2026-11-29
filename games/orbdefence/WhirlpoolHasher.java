@@ -221,9 +221,9 @@ final class WhirlpoolHasher {
           }
           var5_ref_StringLifetime1 = var1.readString(2);
           var6_ref = var1.readString(2);
-          var7_ref = gi.a(var5_ref_StringLifetime1, -52);
+          var7_ref = gi.findIgnoredPlayer(var5_ref_StringLifetime1, -52);
           if (null == var7_ref) {
-            var7_ref = gi.a(var6_ref, -71);
+            var7_ref = gi.findIgnoredPlayer(var6_ref, -71);
             if (null != var7_ref) {
               ArchiveNetworkClient.field_c.a(-1, var7_ref, (long)ua.a(-92, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode());
             }
@@ -361,7 +361,7 @@ final class WhirlpoolHasher {
               }
               break;
             }
-            this.field_m[var2_int] = j.bitwiseXor(j.bitwiseXor(j.bitwiseXor(bm.bitwiseAnd((long)this.field_h[var3 + 5], 255L) << 16, j.bitwiseXor(j.bitwiseXor(bm.bitwiseAnd(255L, (long)this.field_h[3 + var3]) << 32, j.bitwiseXor(j.bitwiseXor(bm.bitwiseAnd((long)this.field_h[1 + var3] << 48, 71776119061217280L), (long)this.field_h[var3] << 56), bm.bitwiseAnd(280375465082880L, (long)this.field_h[var3 + 2] << 40))), bm.bitwiseAnd((long)this.field_h[var3 + 4], 255L) << 24)), bm.bitwiseAnd((long)this.field_h[6 + var3], 255L) << 8), bm.bitwiseAnd((long)this.field_h[7 + var3], 255L));
+            this.field_m[var2_int] = TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(bm.bitwiseAnd((long)this.field_h[var3 + 5], 255L) << 16, TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(bm.bitwiseAnd(255L, (long)this.field_h[3 + var3]) << 32, TilePathCandidate.bitwiseXor(TilePathCandidate.bitwiseXor(bm.bitwiseAnd((long)this.field_h[1 + var3] << 48, 71776119061217280L), (long)this.field_h[var3] << 56), bm.bitwiseAnd(280375465082880L, (long)this.field_h[var3 + 2] << 40))), bm.bitwiseAnd((long)this.field_h[var3 + 4], 255L) << 24)), bm.bitwiseAnd((long)this.field_h[6 + var3], 255L) << 8), bm.bitwiseAnd((long)this.field_h[7 + var3], 255L));
             var3 += 8;
             var2_int++;
           } while (var6 == 0);
@@ -374,7 +374,7 @@ final class WhirlpoolHasher {
             dupTemp$0 = this.field_k[var2_int];
             arrayValue$1 = this.field_m[var2_int];
             this.field_o[var2_int] = dupTemp$0;
-            this.field_c[var2_int] = j.bitwiseXor(arrayValue$1, dupTemp$0);
+            this.field_c[var2_int] = TilePathCandidate.bitwiseXor(arrayValue$1, dupTemp$0);
             var2_int++;
           } while (var6 == 0);
           scanLoop1: while (true) {
@@ -390,7 +390,7 @@ final class WhirlpoolHasher {
                 stackIn_33_0 = 56;
                 var5 = stackIn_33_0;
                 while (var4 < 8) {
-                  this.field_f[var3] = j.bitwiseXor(this.field_f[var3], nd.field_c[var4][EditableTextField.bitwiseAnd((int)(this.field_o[EditableTextField.bitwiseAnd(-var4 + var3, 7)] >>> var5), 255)]);
+                  this.field_f[var3] = TilePathCandidate.bitwiseXor(this.field_f[var3], nd.field_c[var4][EditableTextField.bitwiseAnd((int)(this.field_o[EditableTextField.bitwiseAnd(-var4 + var3, 7)] >>> var5), 255)]);
                   var4++;
                   var5 -= 8;
                 }
@@ -402,7 +402,7 @@ final class WhirlpoolHasher {
                 this.field_o[var3] = this.field_f[var3];
                 var3++;
               }
-              this.field_o[0] = j.bitwiseXor(this.field_o[0], nd.field_d[var2_int]);
+              this.field_o[0] = TilePathCandidate.bitwiseXor(this.field_o[0], nd.field_d[var2_int]);
               var3 = 0;
               while (var3 < 8) {
                 this.field_f[var3] = this.field_o[var3];
@@ -410,7 +410,7 @@ final class WhirlpoolHasher {
                 stackIn_52_0 = 56;
                 var5Lifetime1 = stackIn_52_0;
                 while (var4Lifetime1 < 8) {
-                  this.field_f[var3] = j.bitwiseXor(this.field_f[var3], nd.field_c[var4Lifetime1][EditableTextField.bitwiseAnd((int)(this.field_c[EditableTextField.bitwiseAnd(var3 - var4Lifetime1, 7)] >>> var5Lifetime1), 255)]);
+                  this.field_f[var3] = TilePathCandidate.bitwiseXor(this.field_f[var3], nd.field_c[var4Lifetime1][EditableTextField.bitwiseAnd((int)(this.field_c[EditableTextField.bitwiseAnd(var3 - var4Lifetime1, 7)] >>> var5Lifetime1), 255)]);
                   var5Lifetime1 -= 8;
                   var4Lifetime1++;
                 }
@@ -430,7 +430,7 @@ final class WhirlpoolHasher {
           }
           var2_int = stackIn_61_0;
           while (8 > var2_int) {
-            this.field_k[var2_int] = j.bitwiseXor(this.field_k[var2_int], j.bitwiseXor(this.field_c[var2_int], this.field_m[var2_int]));
+            this.field_k[var2_int] = TilePathCandidate.bitwiseXor(this.field_k[var2_int], TilePathCandidate.bitwiseXor(this.field_c[var2_int], this.field_m[var2_int]));
             var2_int++;
             if (var6 != 0) {
               return;
@@ -493,7 +493,7 @@ final class WhirlpoolHasher {
               GameOutputPacketState.field_b.position = 0;
               GameOutputPacketState.field_b.writeByte(14, -111);
               GameOutputPacketState.field_b.writeByte(InteractiveWidget.field_A.getCredentialKind(10277).field_c, -53);
-              bh.a(-1, -1);
+              bh.flushOutgoingGamePackets(-1, -1);
               ProgressMessageDialog.field_bb = QuickChatPhraseLoader.field_c;
             }
             if (QuickChatPhraseLoader.field_c == ProgressMessageDialog.field_bb &&
@@ -514,7 +514,7 @@ final class WhirlpoolHasher {
               AccountRequestState.tryReadIncomingBytes(true, 8)) {
               tg.field_a = NetworkArchiveRequest.field_t.readLong((byte) -89);
               NetworkArchiveRequest.field_t.position = 0;
-              lg.a(3, param1, InteractiveWidget.field_A, param4, param0);
+              LoginPacketSupport.writeGameLoginPacket(3, param1, InteractiveWidget.field_A, param4, param0);
               ProgressMessageDialog.field_bb = Bzip2State.field_m;
             }
             if (Bzip2State.field_m == ProgressMessageDialog.field_bb &&
@@ -525,7 +525,7 @@ final class WhirlpoolHasher {
               CircularSliderPainter.field_l = var6_intLifetime2;
               if (var6_intLifetime2 == 0 ||
                 var6_intLifetime2 == 1) {
-                ProgressMessageDialog.field_bb = lm.field_e;
+                ProgressMessageDialog.field_bb = SharedInterfaceResources.field_e;
                 GameAppletShell.field_c = -1;
               }
               if (var6_intLifetime2 != 0 &&
@@ -545,7 +545,7 @@ final class WhirlpoolHasher {
               stackIn_58_0 = 87;
               return stackIn_58_0;
             }
-            if (ProgressMessageDialog.field_bb == lm.field_e &&
+            if (ProgressMessageDialog.field_bb == SharedInterfaceResources.field_e &&
               ce.hasCompleteIncomingPacket(-60)) {
               GameSocketState.field_c = NetworkArchiveRequest.field_t.readLong((byte) -89);
               AccountRequestState.field_d = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
@@ -630,14 +630,14 @@ final class WhirlpoolHasher {
               if (tc.field_b > 0) {
                 DefaultTextWidgetRenderer.field_b = true;
               }
-              GameOutputPacketState.field_b.setCipherSeed(og.field_n, 3777);
+              GameOutputPacketState.field_b.setCipherSeed(ChatMessage.field_n, 3777);
               var8 = 0;
               do {
                 if (4 <= var8) {
-                  NetworkArchiveRequest.field_t.setCipherSeed(og.field_n, 3777);
+                  NetworkArchiveRequest.field_t.setCipherSeed(ChatMessage.field_n, 3777);
                   break;
                 }
-                og.field_n[var8] = og.field_n[var8] + 50;
+                ChatMessage.field_n[var8] = ChatMessage.field_n[var8] + 50;
                 var8++;
               } while (var9 == 0);
               stackIn_124_0 = CircularSliderPainter.field_l;
@@ -674,8 +674,8 @@ final class WhirlpoolHasher {
                 stackIn_156_0 = 3;
                 return stackIn_156_0;
               }
-              var6_intLifetime3 = eg.field_v;
-              eg.field_v = StatefulWidgetPainter.field_x;
+              var6_intLifetime3 = PasswordTextPainter.field_v;
+              PasswordTextPainter.field_v = StatefulWidgetPainter.field_x;
               StatefulWidgetPainter.field_x = var6_intLifetime3;
               FullscreenFocusCanvas.field_a = true;
             }

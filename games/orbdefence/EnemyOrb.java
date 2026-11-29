@@ -9,7 +9,7 @@ final class EnemyOrb extends IntrusiveNode {
     int field_f;
     int field_h;
     double field_v;
-    static li field_w;
+    static ClientNoticeText field_w;
     private int field_j;
     private int field_x;
     int field_l;
@@ -485,6 +485,6 @@ final class EnemyOrb extends IntrusiveNode {
 
     static {
         field_C = 0;
-        field_w = new li();
+        field_w = new ClientNoticeText();
     }
 }

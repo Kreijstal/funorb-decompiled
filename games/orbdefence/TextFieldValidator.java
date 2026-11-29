@@ -276,11 +276,11 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     final static boolean h(int param0) {
         if (param0 == 2) {
-          return !RichTextLayout.field_u.a(false) ? true : false;
+          return !RichTextLayout.field_u.hasValidationResponse(false) ? true : false;
         }
         String[] var2 = (String[]) null;
         TextFieldValidator.createAccountSuggestionsResult(-29, (String[]) null);
-        return !RichTextLayout.field_u.a(false) ? true : false;
+        return !RichTextLayout.field_u.hasValidationResponse(false) ? true : false;
     }
 
     public final void onTextChanged(EditableTextField param0, int param1) {

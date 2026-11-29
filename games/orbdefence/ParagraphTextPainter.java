@@ -118,7 +118,7 @@ final class ParagraphTextPainter implements WidgetRenderer {
 
     public ParagraphTextPainter() {
         this.field_e = 1;
-        this.field_d = lm.field_f;
+        this.field_d = SharedInterfaceResources.field_f;
         this.field_a = 1;
     }
 

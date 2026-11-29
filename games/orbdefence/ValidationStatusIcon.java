@@ -38,7 +38,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (vh.field_h == var8) {
             var13 = wd.field_C[2];
             var13.drawAdditive(-(var13.field_o >> 1) + var5, var6 - (var13.field_k >> 1), 256);
-          } else if (nc.field_bb == var8) {
+          } else if (GameMenuState.field_bb == var8) {
             var14 = wd.field_C[1];
             var14.drawAdditive(-(var14.field_o >> 1) + var5, -(var14.field_k >> 1) + var6, 256);
           }

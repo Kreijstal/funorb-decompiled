@@ -42,7 +42,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.invalidateCheckedName((byte) -37);
           }
           if (this.nameAvailable) {
-            stackIn_16_0 = nc.field_bb;
+            stackIn_16_0 = GameMenuState.field_bb;
           } else {
             stackIn_16_0 = vh.field_h;
           }
@@ -96,7 +96,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             return kf.field_b;
           }
-          stackIn_15_0 = j.field_c;
+          stackIn_15_0 = TilePathCandidate.field_c;
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

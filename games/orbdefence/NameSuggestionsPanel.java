@@ -93,7 +93,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         if (param1 != 0) {
           return;
         }
-        BitmapFont var5 = lm.field_f;
+        BitmapFont var5 = SharedInterfaceResources.field_f;
         if (null != this.field_D) {
           var5.drawParagraph(MouseWheelInput.field_c, this.field_s + param3, this.field_n + param0, this.field_m, 20, 16777215, -1, 0, 0, var5.field_B + var5.field_H);
         }
@@ -120,7 +120,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_D[var4_int] = NanoFrameTimer.a((CharSequence) ((Object) param0[var4_int]), (byte) -119).replace(' ', ' ');
             }
-            var4 = new ParagraphTextPainter(lm.field_f, 0, 1);
+            var4 = new ParagraphTextPainter(SharedInterfaceResources.field_f, 0, 1);
             this.field_C = new InteractiveWidget[1 + var3_int];
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_C[var5] = new InteractiveWidget(this.field_D[var5], (WidgetEventListener) (this));

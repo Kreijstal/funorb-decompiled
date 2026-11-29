@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class j {
+final class TilePathCandidate {
     static ResourceArchive field_b;
     int field_a;
     int field_d;
@@ -139,14 +139,14 @@ final class j {
           ByteArrayPoolSupport.field_b = param0;
           tl.field_e = param1;
           if (param2 < 104) {
-            j.drawNoticeTextRows((byte) 124);
+            TilePathCandidate.drawNoticeTextRows((byte) 124);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "j.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    j(int param0, int param1, int[] param2) {
+    TilePathCandidate(int param0, int param1, int[] param2) {
         try {
           this.field_a = param0;
           this.field_d = param1;

@@ -109,7 +109,7 @@ final class ua {
             return stackIn_2_0;
           }
           if (LoginPanel.decodeSpriteSheetFromArchive(-52, param1, param0, param3)) {
-            stackIn_7_0 = sl.d((byte) -85);
+            stackIn_7_0 = sl.buildDecodedAlphaBitmapSprites((byte) -85);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;

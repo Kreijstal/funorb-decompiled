@@ -163,7 +163,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (SpriteGeometry.a(10, (CharSequence) ((Object) var4)) &&
+                      if (SpriteGeometry.isDecimalInteger(10, (CharSequence) ((Object) var4)) &&
                         !(th.a(115, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(7, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -222,7 +222,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 MenuSelectionInput.detectMaximumHeapMiB(117);
                 this.e(53);
-                BufferedSocket.field_a = ProxyAuthenticationRequiredException.a(RichTextLayout.field_k, (java.awt.Component) ((Object) field_f), th.field_e, false);
+                BufferedSocket.field_a = ProxyAuthenticationRequiredException.createComponentRasterBuffer(RichTextLayout.field_k, (java.awt.Component) ((Object) field_f), th.field_e, false);
                 this.initializeClient((byte) -69);
                 ArchiveNetworkClient.field_g = ql.createFrameClock(65280);
                 do {
@@ -575,18 +575,18 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                 return;
               }
-              ih.field_a = 0;
+              LoadingDialogSupport.field_a = 0;
               RichTextLayout.field_k = param3;
               ProxySocketConnector.field_j = param3;
               aj.field_b = this;
               if (param0 != -10291) {
                 return;
               }
-              lm.field_d = param1;
+              SharedInterfaceResources.field_d = param1;
               PasswordValidator.field_r = 0;
               th.field_e = param4;
               NetworkGameClient.field_u = param4;
-              cg.field_f = AsyncUrlDownload.b((byte) -120);
+              TilePathMinHeap.field_f = AsyncUrlDownload.b((byte) -120);
               dupTemp$0 = new PlatformTaskDispatcher(param6, param5, param2, true);
               wc.field_c = dupTemp$0;
               df.field_e = dupTemp$0;
@@ -672,12 +672,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             boolean decompiledSharedTail0 = (null != LabeledWidgetContainer.field_J &&
               IntrusiveNodeHashTable.field_b == null);
             if (!decompiledSharedTail0) {
-              field_f.setLocation(PasswordValidator.field_r, ih.field_a);
+              field_f.setLocation(PasswordValidator.field_r, LoadingDialogSupport.field_a);
               decompiledSharedTail0 = (OrbDefence.field_D);
             }
             if (decompiledSharedTail0) {
               var6 = LabeledWidgetContainer.field_J.getInsets();
-              field_f.setLocation(PasswordValidator.field_r + var6.left, var6.top + ih.field_a);
+              field_f.setLocation(PasswordValidator.field_r + var6.left, var6.top + LoadingDialogSupport.field_a);
             }
           }
           this.renderClientFrame((byte) -114);
@@ -826,12 +826,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           field_f.setVisible(true);
           if (var2 == LabeledWidgetContainer.field_J) {
             var3 = LabeledWidgetContainer.field_J.getInsets();
-            field_f.setLocation(PasswordValidator.field_r + var3.left, ih.field_a + var3.top);
+            field_f.setLocation(PasswordValidator.field_r + var3.left, LoadingDialogSupport.field_a + var3.top);
             if (var4 != 0) {
-              field_f.setLocation(PasswordValidator.field_r, ih.field_a);
+              field_f.setLocation(PasswordValidator.field_r, LoadingDialogSupport.field_a);
             }
           } else {
-            field_f.setLocation(PasswordValidator.field_r, ih.field_a);
+            field_f.setLocation(PasswordValidator.field_r, LoadingDialogSupport.field_a);
           }
           field_f.addFocusListener((java.awt.event.FocusListener) (this));
           field_f.requestFocus();

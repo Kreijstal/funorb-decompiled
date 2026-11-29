@@ -4,7 +4,7 @@
 abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_S;
     private int field_T;
-    private li field_R;
+    private ClientNoticeText field_R;
     static ResourceArchive field_N;
     private int field_P;
     private UiWidget field_V;
@@ -18,7 +18,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_Q.unlink(57);
           }
           if (param0 != -6142) {
-            this.field_R = (li) null;
+            this.field_R = (ClientNoticeText) null;
           }
           if (param1 == null) {
             this.field_Q = new AlphaWidgetContainer();

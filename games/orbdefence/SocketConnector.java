@@ -16,7 +16,7 @@ abstract class SocketConnector {
         return new java.net.Socket(this.field_a, this.field_b);
     }
 
-    final static String a(boolean param0, CharSequence param1, int param2) {
+    final static String getDisplayNameFormatError(boolean param0, CharSequence param1, int param2) {
         int var6 = 0;
         String stackIn_4_0 = null;
         String stackIn_9_0 = null;

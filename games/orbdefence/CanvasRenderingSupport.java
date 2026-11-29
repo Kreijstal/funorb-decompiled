@@ -21,7 +21,7 @@ final class CanvasRenderingSupport {
             CanvasRenderingSupport.createMouseWheelInput((byte) -108);
           }
           if (LoginPanel.decodeSpriteSheetFromArchive(107, param1, param0, param3)) {
-            stackIn_6_0 = ok.a(-3362, param4.getFile(param1, false, param3));
+            stackIn_6_0 = PendingTurretShot.buildDecodedBitmapFont(-3362, param4.getFile(param1, false, param3));
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
@@ -48,7 +48,7 @@ final class CanvasRenderingSupport {
 
     final static void bindSpriteRasterBuffer(int param0, RgbSprite param1) {
         try {
-          LabeledWidgetContainer.k(125);
+          LabeledWidgetContainer.pushRasterState(125);
           SoftwareRasterizer.setRasterBuffer(param1.field_v, param1.field_s, param1.field_t);
           if (param0 >= -120) {
             CanvasRenderingSupport.clearStaticReferences(-128);

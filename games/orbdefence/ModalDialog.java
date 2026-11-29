@@ -149,7 +149,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
               return stackIn_21_0;
             }
             var6 = var4[var5];
-            var7 = eg.validateEmailDomainLabel(0, var6);
+            var7 = PasswordTextPainter.validateEmailDomainLabel(0, var6);
             if (var7 == null) {
               var5++;
               continue;

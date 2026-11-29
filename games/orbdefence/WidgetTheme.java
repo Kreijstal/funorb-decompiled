@@ -310,7 +310,7 @@ final class WidgetTheme {
         MusicPatchPcmStream.field_n[1] = HighscoreSubmission.field_s;
         MusicPatchPcmStream.field_n[13] = BoundedRandomAccessFile.field_a;
         MusicPatchPcmStream.field_n[24] = WeightedLruCache.field_g[5];
-        MusicPatchPcmStream.field_n[9] = eg.field_w[1];
+        MusicPatchPcmStream.field_n[9] = PasswordTextPainter.field_w[1];
         if (param0 < 14) {
           WidgetTheme.clearStaticReferences(-55);
         }
@@ -318,11 +318,11 @@ final class WidgetTheme {
         MusicPatchPcmStream.field_n[23] = WeightedLruCache.field_g[4];
         MusicPatchPcmStream.field_n[18] = AccountServiceResult.field_g;
         MusicPatchPcmStream.field_n[21] = WeightedLruCache.field_g[2];
-        MusicPatchPcmStream.field_n[10] = eg.field_w[2];
-        MusicPatchPcmStream.field_n[8] = eg.field_w[0];
+        MusicPatchPcmStream.field_n[10] = PasswordTextPainter.field_w[2];
+        MusicPatchPcmStream.field_n[8] = PasswordTextPainter.field_w[0];
         MusicPatchPcmStream.field_n[19] = WeightedLruCache.field_g[0];
         MusicPatchPcmStream.field_n[26] = wh.field_d;
-        MusicPatchPcmStream.field_n[17] = mi.field_d;
+        MusicPatchPcmStream.field_n[17] = AccountNameValidationResult.field_d;
         MusicPatchPcmStream.field_n[22] = WeightedLruCache.field_g[3];
         MusicPatchPcmStream.field_n[25] = TextHotspotBounds.field_m;
     }

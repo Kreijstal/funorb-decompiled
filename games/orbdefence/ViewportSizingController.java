@@ -12,7 +12,7 @@ final class ViewportSizingController {
     private int field_u;
     private int field_a;
     private int field_h;
-    static og[] field_d;
+    static ChatMessage[] field_d;
     static int[] field_j;
     private int field_g;
     private int field_n;
@@ -212,7 +212,7 @@ final class ViewportSizingController {
           var11_ref_String = var14;
           var11_ref_StringLifetime1 = var14;
           if (param6 != -23739) {
-            field_d = (og[]) null;
+            field_d = (ChatMessage[]) null;
           }
           var8 = param2.getLookupText(true);
           var11_ref_StringLifetime2 = var8;
@@ -226,10 +226,10 @@ final class ViewportSizingController {
             GameOutputPacketState.field_b.position = 0;
             CrossCheckboxPainter.field_h = null;
             if (param3 == null) {
-              pg.field_c.position = 0;
-              pg.field_c.writeInt(tl.field_f.nextInt(), -1);
-              pg.field_c.writeInt(tl.field_f.nextInt(), -1);
-              stackIn_20_0 = pg.field_c;
+              CredentialPacketBuffer.field_c.position = 0;
+              CredentialPacketBuffer.field_c.writeInt(tl.field_f.nextInt(), -1);
+              CredentialPacketBuffer.field_c.writeInt(tl.field_f.nextInt(), -1);
+              stackIn_20_0 = CredentialPacketBuffer.field_c;
               stackIn_20_1 = false;
               if (!param4.shouldIncludeText(-125)) {
                 stackIn_21_2 = "";
@@ -237,7 +237,7 @@ final class ViewportSizingController {
                 stackIn_21_2 = var14;
               }
               ((PacketBuffer) (Object) stackIn_20_0).writePrefixedString(stackIn_20_1, stackIn_21_2);
-              stackIn_23_0 = pg.field_c;
+              stackIn_23_0 = CredentialPacketBuffer.field_c;
               stackIn_23_1 = false;
               if (!param2.shouldIncludeText(-111)) {
                 stackIn_24_2 = "";
@@ -248,23 +248,23 @@ final class ViewportSizingController {
               GameOutputPacketState.field_b.writeByte(16, -15);
               GameOutputPacketState.field_b.position = GameOutputPacketState.field_b.position + 1;
               var9 = GameOutputPacketState.field_b.position;
-              cg.a(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, nc.field_ab, pg.field_c);
+              TilePathMinHeap.writeEncryptedCredentialPayload(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, GameMenuState.field_ab, CredentialPacketBuffer.field_c);
               GameOutputPacketState.field_b.backpatchByteLength((byte) 123, GameOutputPacketState.field_b.position - var9);
             } else {
               var9 = 0;
               if (param5) {
                 var9 = var9 | 1;
               }
-              pg.field_c.position = 0;
-              pg.field_c.writeInt(tl.field_f.nextInt(), param6 ^ 23738);
-              pg.field_c.writeInt(tl.field_f.nextInt(), -1);
-              pg.field_c.writePrefixedString(false, var14);
-              pg.field_c.writePrefixedString(false, var8);
+              CredentialPacketBuffer.field_c.position = 0;
+              CredentialPacketBuffer.field_c.writeInt(tl.field_f.nextInt(), param6 ^ 23738);
+              CredentialPacketBuffer.field_c.writeInt(tl.field_f.nextInt(), -1);
+              CredentialPacketBuffer.field_c.writePrefixedString(false, var14);
+              CredentialPacketBuffer.field_c.writePrefixedString(false, var8);
               var15 = (CharSequence) ((Object) param3);
-              pg.field_c.writePrefixedString(false, DebouncedFieldValidator.normalizeAsciiAccountIdentifier(var15, 122));
-              pg.field_c.writeShort((byte) -60, param1);
-              pg.field_c.writeByte(param0, -60);
-              pg.field_c.writeByte(var9, param6 ^ 23799);
+              CredentialPacketBuffer.field_c.writePrefixedString(false, DebouncedFieldValidator.normalizeAsciiAccountIdentifier(var15, 122));
+              CredentialPacketBuffer.field_c.writeShort((byte) -60, param1);
+              CredentialPacketBuffer.field_c.writeByte(param0, -60);
+              CredentialPacketBuffer.field_c.writeByte(var9, param6 ^ 23799);
               GameOutputPacketState.field_b.writeByte(18, -126);
               GameOutputPacketState.field_b.position = GameOutputPacketState.field_b.position + 2;
               var10 = GameOutputPacketState.field_b.position;
@@ -273,10 +273,10 @@ final class ViewportSizingController {
                 var11_ref_StringLifetime4 = "";
               }
               GameOutputPacketState.field_b.writeString(var11_ref_StringLifetime4, -6528);
-              cg.a(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, nc.field_ab, pg.field_c);
+              TilePathMinHeap.writeEncryptedCredentialPayload(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, GameMenuState.field_ab, CredentialPacketBuffer.field_c);
               GameOutputPacketState.field_b.backpatchShortLength(-var10 + GameOutputPacketState.field_b.position, -2);
             }
-            bh.a(-1, -1);
+            bh.flushOutgoingGamePackets(-1, -1);
             ProgressMessageDialog.field_bb = FullscreenFocusCanvas.field_f;
           }
           if (ProgressMessageDialog.field_bb == FullscreenFocusCanvas.field_f &&
@@ -350,8 +350,8 @@ final class ViewportSizingController {
               stackIn_62_0 = 249;
               return stackIn_62_0;
             }
-            var9Lifetime3 = eg.field_v;
-            eg.field_v = StatefulWidgetPainter.field_x;
+            var9Lifetime3 = PasswordTextPainter.field_v;
+            PasswordTextPainter.field_v = StatefulWidgetPainter.field_x;
             StatefulWidgetPainter.field_x = var9Lifetime3;
             FullscreenFocusCanvas.field_a = true;
           }

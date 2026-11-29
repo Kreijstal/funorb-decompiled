@@ -77,10 +77,10 @@ final class IntrusiveDequeCursor {
     }
 
     final static void setSlideshowTiming(byte param0, int param1) {
-        og.field_b = 100 * param1 / 150;
-        og.field_o = 400 * param1 / 150;
+        ChatMessage.field_b = 100 * param1 / 150;
+        ChatMessage.field_o = 400 * param1 / 150;
         if (param0 <= -18) {
-          og.field_a = (param1 << 16) / 150;
+          ChatMessage.field_a = (param1 << 16) / 150;
           return;
         }
     }

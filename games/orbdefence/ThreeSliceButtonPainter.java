@@ -13,7 +13,7 @@ final class ThreeSliceButtonPainter extends DefaultTextWidgetRenderer {
     final static void a(int param0, boolean param1) {
         Turret.field_m = 0;
         SpriteGeometry.field_n = 0;
-        LabeledWidgetContainer.field_A = og.field_b;
+        LabeledWidgetContainer.field_A = ChatMessage.field_b;
         GzipDecompressor.field_c = param0;
         ArchiveRequest.field_k = new MenuSelectionInput(2);
         ArchiveRequest.field_k.initializeSelection(-1, ka.a(24316, ua.field_a, DiskCacheWorker.field_d), 0, param1);

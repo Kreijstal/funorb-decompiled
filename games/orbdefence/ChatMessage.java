@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class og {
+final class ChatMessage {
     private boolean field_l;
     int field_f;
     int field_c;
@@ -22,7 +22,7 @@ final class og {
         field_n = null;
         field_j = null;
         if (param0 > -9) {
-          og.clearStaticReferences((byte) -121);
+          ChatMessage.clearStaticReferences((byte) -121);
           field_g = null;
           return;
         }
@@ -64,7 +64,7 @@ final class og {
         return 1;
     }
 
-    og(boolean param0) {
+    ChatMessage(boolean param0) {
         this.field_l = GameMenuPage.field_e;
         this.field_k = vj.field_a;
         this.field_e = bh.field_c;

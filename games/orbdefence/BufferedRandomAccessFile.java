@@ -108,7 +108,7 @@ final class BufferedRandomAccessFile {
           FullscreenFocusCanvas.field_b = GameSocketState.loadBitmapSpriteFramesByName(13863, "commonui", param2, "button");
           wd.field_C = CrossfadingMidiPcmStream.a("commonui", param2, "validation", -69);
           StandardContentDialog.field_bb = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo12", (byte) -124, "commonui", param2, param3));
-          lm.field_f = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo14", (byte) -111, "commonui", param2, param3));
+          SharedInterfaceResources.field_f = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo14", (byte) -111, "commonui", param2, param3));
           if (param1 <= 91) {
             ResourceArchive var14 = (ResourceArchive) null;
             BufferedRandomAccessFile.a((ResourceArchive) null, (byte) 9, (ResourceArchive) null, (ResourceArchive) null);
@@ -136,11 +136,11 @@ final class BufferedRandomAccessFile {
             var15 = var6[var9];
             IndexedSprite[] var10 = var15;
             for (var11_int = 0; var15.length > var11_int; var11_int++) {
-              var15[var11_int] = LabeledWidgetContainer.a(var5[var9], (byte) 37, var20[var11_int]);
+              var15[var11_int] = LabeledWidgetContainer.copySpriteWithPalette(var5[var9], (byte) 37, var20[var11_int]);
             }
           }
           var9Lifetime1 = var18.field_k;
-          LabeledWidgetContainer.k(126);
+          LabeledWidgetContainer.pushRasterState(126);
           var18.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l);
           var16 = new RgbSprite(var9Lifetime1, var9Lifetime1);

@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cg {
-    j[] field_g;
+final class TilePathMinHeap {
+    TilePathCandidate[] field_g;
     static RgbSprite field_d;
     int field_e;
     static fa[] field_c;
@@ -17,16 +17,16 @@ final class cg {
         field_c = null;
         field_d = null;
         if (param0 != 0) {
-          cg.clearStaticReferences(51);
+          TilePathMinHeap.clearStaticReferences(51);
         }
         field_h = null;
     }
 
-    final j a(int param0) {
+    final TilePathCandidate removeLowestCost(int param0) {
         int fieldTemp$2 = 0;
-        j dupTemp$3 = null;
-        j var2;
-        j var3;
+        TilePathCandidate dupTemp$3 = null;
+        TilePathCandidate var2;
+        TilePathCandidate var3;
         int var4;
         int var5;
         int var6;
@@ -73,13 +73,13 @@ final class cg {
         return var2;
     }
 
-    final void a(j param0, byte param1) {
+    final void addPathCandidate(TilePathCandidate param0, byte param1) {
         int fieldTemp$3 = 0;
-        j dupTemp$4 = null;
+        TilePathCandidate dupTemp$4 = null;
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
-        j var6 = null;
+        TilePathCandidate var6 = null;
         int var7 = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -89,7 +89,7 @@ final class cg {
         var7 = OrbDefence.field_D ? 1 : 0;
         try {
           if (this.field_e >= this.field_a) {
-            this.c(-1);
+            this.growHeapStorage(-1);
           }
           fieldTemp$3 = this.field_e;
           this.field_e = this.field_e + 1;
@@ -125,14 +125,14 @@ final class cg {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean isEmpty(int param0) {
         if (param0 != 0) {
           return true;
         }
         return this.field_e == 0 ? true : false;
     }
 
-    final static void a(PacketBuffer param0, java.math.BigInteger param1, int param2, java.math.BigInteger param3, PacketBuffer param4) {
+    final static void writeEncryptedCredentialPayload(PacketBuffer param0, java.math.BigInteger param1, int param2, java.math.BigInteger param3, PacketBuffer param4) {
         try {
           DefaultTextWidgetRenderer.a(param0, 53, param2, param4.payload, param4.position, param1, param3);
         } catch (RuntimeException runtimeException) {
@@ -140,12 +140,12 @@ final class cg {
         }
     }
 
-    private final void c(int param0) {
+    private final void growHeapStorage(int param0) {
         int var3 = 0;
         int var4 = OrbDefence.field_D ? 1 : 0;
         this.field_a = this.field_a << 1;
-        j[] var5 = new j[this.field_a];
-        j[] var2 = var5;
+        TilePathCandidate[] var5 = new TilePathCandidate[this.field_a];
+        TilePathCandidate[] var2 = var5;
         for (var3 = 0; var3 < this.field_e; var3++) {
           var5[var3] = this.field_g[var3];
         }
@@ -155,12 +155,12 @@ final class cg {
         }
     }
 
-    cg(int param0) {
+    TilePathMinHeap(int param0) {
         if (param0 <= 0) {
           param0 = 16;
         }
         this.field_a = param0;
-        this.field_g = new j[this.field_a];
+        this.field_g = new TilePathCandidate[this.field_a];
     }
 
     static {

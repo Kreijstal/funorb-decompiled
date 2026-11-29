@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eg extends FramedTextPainter {
+final class PasswordTextPainter extends FramedTextPainter {
     static String[] field_w;
     static ResourceArchive field_x;
     static int field_v;
@@ -71,7 +71,7 @@ final class eg extends FramedTextPainter {
         field_w = null;
     }
 
-    private eg(BitmapFont param0, int param1) {
+    private PasswordTextPainter(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 
@@ -141,9 +141,9 @@ final class eg extends FramedTextPainter {
         try {
           if (param0 != -95) {
             var4 = (BitPacketBuffer) null;
-            eg.readBitFlag((BitPacketBuffer) null, -102);
+            PasswordTextPainter.readBitFlag((BitPacketBuffer) null, -102);
           }
-          stackIn_3_0 = IntrusiveDeque.a('*', param1.field_l.length(), 77);
+          stackIn_3_0 = IntrusiveDeque.repeatCharacter('*', param1.field_l.length(), 77);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -188,8 +188,8 @@ final class eg extends FramedTextPainter {
         }
     }
 
-    eg(int param0) {
-        this(lm.field_f, param0);
+    PasswordTextPainter(int param0) {
+        this(SharedInterfaceResources.field_f, param0);
     }
 
     static {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pg {
+final class CredentialPacketBuffer {
     static String field_b;
     static PacketBuffer field_c;
     static String field_a;

@@ -257,7 +257,7 @@ class PacketBuffer extends IntrusiveNode {
           AccountCreationResultPanel.field_fb = HighscoreSubmission.field_p;
           bg.field_c = id.field_b;
           SectorCacheStore.field_c = 0;
-          lg.field_a = AccountInterfaceSupport.field_c;
+          LoginPacketSupport.field_a = AccountInterfaceSupport.field_c;
         }
     }
 
@@ -290,7 +290,7 @@ class PacketBuffer extends IntrusiveNode {
           var2 = 10;
         } else {
           if (param0 == 7 &&
-            ok.a(0, false)) {
+            PendingTurretShot.a(0, false)) {
             var2 = 11;
           }
         }

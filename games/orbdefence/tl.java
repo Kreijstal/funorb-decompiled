@@ -107,7 +107,7 @@ final class tl {
         if (param0 != 74) {
           this.a((byte) -102);
         }
-        stackIn_8_0 = (this == Bzip2State.field_m) || (this == lm.field_e) || (Bzip2State.field_r == this);
+        stackIn_8_0 = (this == Bzip2State.field_m) || (this == SharedInterfaceResources.field_e) || (Bzip2State.field_r == this);
         return stackIn_8_0;
     }
 

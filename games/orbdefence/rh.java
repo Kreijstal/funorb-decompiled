@@ -15,7 +15,7 @@ final class rh {
         if (ValidationStatusWidget.field_S < 0) {
           return;
         }
-        nc.field_cb[ValidationStatusWidget.field_S].restoreDefaultOptionSelection(param2, (byte) 53);
+        GameMenuState.field_cb[ValidationStatusWidget.field_S].restoreDefaultOptionSelection(param2, (byte) 53);
     }
 
     public static void clearStaticReferences(byte param0) {

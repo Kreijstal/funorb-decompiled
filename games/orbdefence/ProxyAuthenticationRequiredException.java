@@ -11,7 +11,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static String field_c;
     static String[] field_f;
 
-    final static void a(int param0, RgbSprite[] param1) {
+    final static void setMembershipSlideshowSprites(int param0, RgbSprite[] param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -45,7 +45,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    final static RasterBuffer a(int param0, java.awt.Component param1, int param2, boolean param3) {
+    final static RasterBuffer createComponentRasterBuffer(int param0, java.awt.Component param1, int param2, boolean param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -95,7 +95,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static void a(boolean param0, int param1, HighscoreSubmission param2) {
+    final static void writeHighscoreSubmission(boolean param0, int param1, HighscoreSubmission param2) {
         int var5 = 0;
         int var6 = OrbDefence.field_D ? 1 : 0;
         BitPacketBuffer var7 = GameOutputPacketState.field_b;
@@ -165,7 +165,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
           if (param0 < 121) {
             var8 = (byte[]) null;
-            ProxyAuthenticationRequiredException.a((byte[]) null, 109);
+            ProxyAuthenticationRequiredException.decodeCp1252Bytes((byte[]) null, 109);
           }
           while (0L == var2_long % 37L) {
             if (0L != var2_long) {
@@ -201,7 +201,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static String a(byte[] param0, int param1) {
+    final static String decodeCp1252Bytes(byte[] param0, int param1) {
         RuntimeException var2 = null;
         HighscoreSubmission var3 = null;
         String stackIn_3_0 = null;
@@ -212,7 +212,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         try {
           if (param1 != -12465) {
             var3 = (HighscoreSubmission) null;
-            ProxyAuthenticationRequiredException.a(true, 92, (HighscoreSubmission) null);
+            ProxyAuthenticationRequiredException.writeHighscoreSubmission(true, 92, (HighscoreSubmission) null);
           }
           stackIn_3_0 = GrowableIntArray.decodeCp1252String(param0.length, 0, 0, param0);
           return stackIn_3_0;

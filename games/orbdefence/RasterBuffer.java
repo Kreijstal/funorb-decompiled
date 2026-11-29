@@ -18,7 +18,7 @@ abstract class RasterBuffer {
         SoftwareRasterizer.setRasterBuffer(this.field_d, this.field_e, this.field_f);
     }
 
-    final static HighscoreTable a(int param0, int param1, int param2, int param3, byte param4) {
+    final static HighscoreTable requestHighscoreTable(int param0, int param1, int param2, int param3, byte param4) {
         HighscoreTable var5;
         int var6;
         int var7;
@@ -43,7 +43,7 @@ abstract class RasterBuffer {
         return var5Lifetime1;
     }
 
-    final static void a(int param0, int param1) {
+    final static void notifyAppletResize(int param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
@@ -72,7 +72,7 @@ abstract class RasterBuffer {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadStartupLogoMeshesAndMaterials(ResourceArchive param0, int param1) {
         int var3 = 0;
         int var4 = 0;
         wd var5 = null;
@@ -93,7 +93,7 @@ abstract class RasterBuffer {
           var10 = var8;
           var3 = var10.readUnsignedByte((byte) 90);
           var10.beginBitAccess(9471);
-          cg.field_c = MidiNoteMask.a(12, var10);
+          TilePathMinHeap.field_c = MidiNoteMask.a(12, var10);
           if (param1 != -237) {
             RasterBuffer.resetStaticState((byte) -39);
           }
@@ -136,7 +136,7 @@ abstract class RasterBuffer {
         WidgetTheme.field_n.draw(param3, param1);
         if (param0 != 8) {
           ResourceArchive var5 = (ResourceArchive) null;
-          RasterBuffer.a((ResourceArchive) null, 88);
+          RasterBuffer.loadStartupLogoMeshesAndMaterials((ResourceArchive) null, 88);
         }
         if (param2) {
           var4 = 2 * (GzipDecompressor.field_c % WidgetTheme.field_n.field_o);
@@ -158,7 +158,7 @@ abstract class RasterBuffer {
         }
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, int param1, byte param2, int param3) {
+    final static RgbSprite[] loadBitmapSpriteFramesById(ResourceArchive param0, int param1, byte param2, int param3) {
         RuntimeException var4 = null;
         ResourceArchive var5 = null;
         Object stackIn_4_0 = null;
@@ -170,10 +170,10 @@ abstract class RasterBuffer {
         try {
           if (param2 > -74) {
             var5 = (ResourceArchive) null;
-            RasterBuffer.a((ResourceArchive) null, -76, (byte) -18, -119);
+            RasterBuffer.loadBitmapSpriteFramesById((ResourceArchive) null, -76, (byte) -18, -119);
           }
           if (LoginPanel.decodeSpriteSheetFromArchive(-128, param3, param0, param1)) {
-            stackIn_6_0 = lm.buildDecodedBitmapSprites(-127);
+            stackIn_6_0 = SharedInterfaceResources.buildDecodedBitmapSprites(-127);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
@@ -203,7 +203,7 @@ abstract class RasterBuffer {
         WidgetTheme.field_n.draw(param3, param1);
         if (param0 != 8) {
           ResourceArchive var5 = (ResourceArchive) null;
-          RasterBuffer.a((ResourceArchive) null, 88);
+          RasterBuffer.loadStartupLogoMeshesAndMaterials((ResourceArchive) null, 88);
         }
         if (param2) {
           var4 = 2 * (GzipDecompressor.field_c % WidgetTheme.field_n.field_o);

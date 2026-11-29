@@ -30,7 +30,7 @@ abstract class IndexedSpriteState {
         field_e = null;
     }
 
-    final static void b(int param0, int param1) {
+    final static void setMusicVolume(int param0, int param1) {
         ImageProducerRasterBuffer.field_g = param0;
         if (MenuSelectionInput.field_c != null) {
           MenuSelectionInput.field_c.b(param0, 111);
@@ -74,7 +74,7 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static void appendBoundedChatHistory(og param0, boolean param1) {
+    final static void appendBoundedChatHistory(ChatMessage param0, boolean param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;

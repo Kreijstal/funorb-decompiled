@@ -72,7 +72,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.field_ab.setColours(16711422, 2121792, 4210752);
         int var2 = 96 % ((param0 - 8) / 44);
         DialogMessagePane var3 = new DialogMessagePane(this, this.field_db, PcmOutputWorker.field_e);
-        var3.addActionButton(il.field_d, 15, -15858);
+        var3.addActionButton(SecondaryNodeDeque.field_d, 15, -15858);
         this.replaceContent(false, var3);
     }
 
@@ -239,7 +239,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!this.field_eb) {
             AlphaWidgetContainer.openAppletRelativePage("tochangedisplayname.ws", (byte) -93, AsyncUrlDownload.b((byte) -120));
           } else {
-            il.a(3, 0);
+            SecondaryNodeDeque.queueAccountDialogAction(3, 0);
             this.closeDialog(4210752);
           }
           int var6_int = -39 % ((-3 - param0) / 62);

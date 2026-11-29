@@ -28,7 +28,7 @@ final class FullscreenNoticeType {
             stackIn_7_0 = !(13 <= ae.field_a);
             DiskArchiveRequest.field_q = LoginCredentialKind.createAccountSuccessResult(stackIn_7_0, (byte) -68);
             var7 = (String[]) null;
-            gi.a((String[]) null, (byte) -73);
+            gi.publishAccountNameSuggestions((String[]) null, (byte) -73);
             return;
           }
           if (100 > param3) {
@@ -40,7 +40,7 @@ final class FullscreenNoticeType {
             return;
           }
           var8 = param2;
-          gi.a(var8, (byte) -66);
+          gi.publishAccountNameSuggestions(var8, (byte) -66);
           DiskArchiveRequest.field_q = TextFieldValidator.createAccountSuggestionsResult(2, param2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

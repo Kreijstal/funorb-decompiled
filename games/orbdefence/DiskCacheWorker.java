@@ -5,7 +5,7 @@ final class DiskCacheWorker implements Runnable {
     static int[] field_g;
     static int field_d;
     static int field_f;
-    private il field_e;
+    private SecondaryNodeDeque field_e;
     int field_b;
     private Thread field_c;
     private boolean field_a;
@@ -31,7 +31,7 @@ final class DiskCacheWorker implements Runnable {
           }
           var5 = this.field_e;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_e.b((byte) 46));
+            var6 = (DiskArchiveRequest) (this.field_e.beginForward((byte) 46));
             while (var6 != null) {
               if ((long)param1 == var6.field_h &&
                 var6.field_s == param0 &&
@@ -41,7 +41,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_11_0 = var4;
                 return stackIn_11_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_e.b(0));
+              var6 = (DiskArchiveRequest) (this.field_e.nextForward(0));
             }
           }
           var4.field_u = param0.read(520, param1);
@@ -203,7 +203,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var3 = this.field_e;
           synchronized (var3) {
-            this.field_e.a(-74, param1);
+            this.field_e.addLast(-74, param1);
             this.field_b = this.field_b + 1;
             if (param0 != 68) {
               DiskCacheWorker.b(58);
@@ -268,7 +268,7 @@ final class DiskCacheWorker implements Runnable {
     final static void a(int param0, int param1, HighscoreSubmission param2) {
         try {
           ValidationStatusWidget.field_X.addLast(-123, param2);
-          ProxyAuthenticationRequiredException.a(true, param0, param2);
+          ProxyAuthenticationRequiredException.writeHighscoreSubmission(true, param0, param2);
           if (param1 != 10) {
             HighscoreSubmission var4 = (HighscoreSubmission) null;
             DiskCacheWorker.a(-76, -35, (HighscoreSubmission) null);
@@ -293,7 +293,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_a) {
             var2 = this.field_e;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_e.c(30664));
+              var7 = (DiskArchiveRequest) (this.field_e.removeFirst(30664));
               if (var7 != null) {
                 this.field_b = this.field_b - 1;
                 decompiledRegionSelector0 = 1;
@@ -349,7 +349,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_e = new il();
+        this.field_e = new SecondaryNodeDeque();
         this.field_a = false;
         this.field_b = 0;
         try {

@@ -159,7 +159,7 @@ final class WeightedLruCache {
           stackIn_4_0 = param0;
           StandardContentDialog.field_db = stackIn_4_0;
           if (kg.field_m == 0) {
-            var3_int = th.a(jd.field_a, DequeWidgetContainer.field_y, li.field_c, EditableTextField.field_I, -60);
+            var3_int = th.a(jd.field_a, DequeWidgetContainer.field_y, ClientNoticeText.field_c, EditableTextField.field_I, -60);
             var4 = var3_int + 3;
             FullscreenFocusCanvas.field_d = new String[var4];
             DraggableWidgetContainer.field_B = new int[var4];
@@ -168,7 +168,7 @@ final class WeightedLruCache {
             }
             FullscreenStatusDialog.field_O = new int[2];
             for (var5 = 0; var5 < var3_int; var5++) {
-              FullscreenFocusCanvas.field_d[var5] = li.field_c[var5];
+              FullscreenFocusCanvas.field_d[var5] = ClientNoticeText.field_c[var5];
             }
             FullscreenFocusCanvas.field_d[-3 + var4] = "";
             FullscreenFocusCanvas.field_d[-2 + var4] = GameSocketState.field_f;
@@ -178,7 +178,7 @@ final class WeightedLruCache {
             DraggableWidgetContainer.field_B[var4 - 1] = 1;
             FullscreenStatusDialog.field_O[1] = 5;
           } else if (kg.field_m == 1) {
-            var3_int = th.a(jd.field_a, DequeWidgetContainer.field_y, li.field_c, EditableTextField.field_I, -77);
+            var3_int = th.a(jd.field_a, DequeWidgetContainer.field_y, ClientNoticeText.field_c, EditableTextField.field_I, -77);
             var4 = var3_int + 2;
             FullscreenFocusCanvas.field_d = new String[var4];
             DraggableWidgetContainer.field_B = new int[var4];
@@ -187,7 +187,7 @@ final class WeightedLruCache {
             }
             FullscreenStatusDialog.field_O = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              FullscreenFocusCanvas.field_d[var5] = li.field_c[var5];
+              FullscreenFocusCanvas.field_d[var5] = ClientNoticeText.field_c[var5];
             }
             FullscreenFocusCanvas.field_d[-2 + var4] = "";
             FullscreenFocusCanvas.field_d[var4 - 1] = th.field_d;
@@ -196,9 +196,9 @@ final class WeightedLruCache {
           } else if (kg.field_m != 2) {
             if (3 == kg.field_m) {
               if (wc.field_c.privilegedTasksEnabled) {
-                var3_int = th.a(jd.field_a, am.field_c, li.field_c, EditableTextField.field_I, -62);
+                var3_int = th.a(jd.field_a, am.field_c, ClientNoticeText.field_c, EditableTextField.field_I, -62);
               } else {
-                var3_int = th.a(jd.field_a, StripedProgressWidget.field_C, li.field_c, EditableTextField.field_I, -98);
+                var3_int = th.a(jd.field_a, StripedProgressWidget.field_C, ClientNoticeText.field_c, EditableTextField.field_I, -98);
               }
               var4 = 2 + var3_int;
               FullscreenFocusCanvas.field_d = new String[var4];
@@ -208,14 +208,14 @@ final class WeightedLruCache {
               }
               FullscreenStatusDialog.field_O = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                FullscreenFocusCanvas.field_d[var5] = li.field_c[var5];
+                FullscreenFocusCanvas.field_d[var5] = ClientNoticeText.field_c[var5];
               }
               FullscreenFocusCanvas.field_d[var4 - 2] = "";
               FullscreenFocusCanvas.field_d[var4 - 1] = th.field_d;
               DraggableWidgetContainer.field_B[-1 + var4] = 0;
               FullscreenStatusDialog.field_O[0] = 5;
             } else if (4 == kg.field_m) {
-              var3_int = th.a(jd.field_a, FocusedCheckboxPainter.field_a, li.field_c, EditableTextField.field_I, -89);
+              var3_int = th.a(jd.field_a, FocusedCheckboxPainter.field_a, ClientNoticeText.field_c, EditableTextField.field_I, -89);
               var4 = var3_int + 2;
               FullscreenFocusCanvas.field_d = new String[var4];
               DraggableWidgetContainer.field_B = new int[var4];
@@ -224,7 +224,7 @@ final class WeightedLruCache {
               }
               FullscreenStatusDialog.field_O = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                FullscreenFocusCanvas.field_d[var5] = li.field_c[var5];
+                FullscreenFocusCanvas.field_d[var5] = ClientNoticeText.field_c[var5];
               }
               FullscreenFocusCanvas.field_d[-2 + var4] = "";
               FullscreenFocusCanvas.field_d[-1 + var4] = th.field_d;
@@ -234,7 +234,7 @@ final class WeightedLruCache {
               if (kg.field_m != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = th.a(jd.field_a, lh.field_a, li.field_c, EditableTextField.field_I, -52);
+              var3_int = th.a(jd.field_a, lh.field_a, ClientNoticeText.field_c, EditableTextField.field_I, -52);
               var4 = var3_int + 3;
               DraggableWidgetContainer.field_B = new int[var4];
               FullscreenFocusCanvas.field_d = new String[var4];
@@ -243,7 +243,7 @@ final class WeightedLruCache {
               }
               FullscreenStatusDialog.field_O = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
-                FullscreenFocusCanvas.field_d[var5] = li.field_c[var5];
+                FullscreenFocusCanvas.field_d[var5] = ClientNoticeText.field_c[var5];
               }
               FullscreenFocusCanvas.field_d[var4 - 3] = "";
               FullscreenFocusCanvas.field_d[var4 - 2] = ArchiveNetworkClient.field_o;
@@ -254,10 +254,10 @@ final class WeightedLruCache {
               FullscreenStatusDialog.field_O[1] = 5;
             }
           } else {
-            var3_int = th.a(jd.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, MidiNoteMask.field_f), li.field_c, EditableTextField.field_I, -105);
+            var3_int = th.a(jd.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, MidiNoteMask.field_f), ClientNoticeText.field_c, EditableTextField.field_I, -105);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
-              if (!"<%0>".equals(li.field_c[var5])) {
+              if (!"<%0>".equals(ClientNoticeText.field_c[var5])) {
                 continue;
               }
               var4 = var5;
@@ -267,13 +267,13 @@ final class WeightedLruCache {
               throw new IllegalStateException();
             }
             UiWidget.field_o = new String[var4];
-            ArrayBlockSupport.copyObjectRange(li.field_c, 0, UiWidget.field_o, 0, var4);
+            ArrayBlockSupport.copyObjectRange(ClientNoticeText.field_c, 0, UiWidget.field_o, 0, var4);
             AccountNameAvailabilityValidator.field_t = new String[var3_int - var4 - 1];
-            ArrayBlockSupport.copyObjectRange(li.field_c, 1 + var4, AccountNameAvailabilityValidator.field_t, 0, var3_int + (-var4 - 1));
+            ArrayBlockSupport.copyObjectRange(ClientNoticeText.field_c, 1 + var4, AccountNameAvailabilityValidator.field_t, 0, var3_int + (-var4 - 1));
             var4 = -1;
-            var3_int = th.a(jd.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, qk.field_c), li.field_c, EditableTextField.field_I, -108);
+            var3_int = th.a(jd.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, qk.field_c), ClientNoticeText.field_c, EditableTextField.field_I, -108);
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(li.field_c[var5])) {
+              if (!"<%0>".equals(ClientNoticeText.field_c[var5])) {
                 continue;
               }
               var4 = var5;
@@ -283,9 +283,9 @@ final class WeightedLruCache {
               throw new IllegalStateException();
             }
             fd.field_e = new String[var4];
-            ArrayBlockSupport.copyObjectRange(li.field_c, 0, fd.field_e, 0, var4);
+            ArrayBlockSupport.copyObjectRange(ClientNoticeText.field_c, 0, fd.field_e, 0, var4);
             StatefulWidgetPainter.field_u = new String[-1 + var3_int - var4];
-            ArrayBlockSupport.copyObjectRange(li.field_c, var4 + 1, StatefulWidgetPainter.field_u, 0, -1 + (-var4 + var3_int));
+            ArrayBlockSupport.copyObjectRange(ClientNoticeText.field_c, var4 + 1, StatefulWidgetPainter.field_u, 0, -1 + (-var4 + var3_int));
             if (fd.field_e.length <= UiWidget.field_o.length) {
               stackIn_33_0 = UiWidget.field_o.length;
             } else {

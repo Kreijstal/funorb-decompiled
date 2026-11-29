@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nc extends sf {
+final class GameMenuState extends sf {
     static String field_Z;
     static java.math.BigInteger field_ab;
     static qd field_bb;
     static GameMenuPage[] field_cb;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void setNoticeTextMetrics(int param0, int param1, int param2, int param3, int param4) {
         DiskCacheWorker.field_f = param1;
         GameReadinessSupport.field_c = param3;
         int var5 = 79 % ((52 - param0) / 57);
@@ -15,7 +15,7 @@ final class nc extends sf {
         PendingRankingRequest.field_j = param2;
     }
 
-    final static void a(int param0, int param1, int param2, String param3, byte param4, int param5, int param6, PlatformTaskDispatcher param7, int param8) {
+    final static void initializeArchiveServices(int param0, int param1, int param2, String param3, byte param4, int param5, int param6, PlatformTaskDispatcher param7, int param8) {
         try {
           SpriteGeometry.field_m = param2;
           DequeWidgetContainer.field_z = param5;
@@ -26,7 +26,7 @@ final class nc extends sf {
           MembershipBenefitsScreen.field_c = param3;
           if (param4 <= 87) {
             PlatformTaskDispatcher var10 = (PlatformTaskDispatcher) null;
-            nc.a(13, 122, -103, (String) null, (byte) 38, 59, -112, (PlatformTaskDispatcher) null, -9);
+            GameMenuState.initializeArchiveServices(13, 122, -103, (String) null, (byte) 38, 59, -112, (PlatformTaskDispatcher) null, -9);
           }
           TrackedSoundEffect.field_k = param8;
           kg.field_h = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
@@ -37,12 +37,12 @@ final class nc extends sf {
         }
     }
 
-    private nc() throws Throwable {
+    private GameMenuState() throws Throwable {
         super(0L, (sf) null);
         throw new Error();
     }
 
-    public static void e(int param0) {
+    public static void clearMenuAndArchiveReferences(int param0) {
         field_ab = null;
         field_Z = null;
         field_cb = null;
@@ -50,7 +50,7 @@ final class nc extends sf {
           field_bb = null;
           return;
         }
-        nc.a(109, 73, 59, 19, -97);
+        GameMenuState.setNoticeTextMetrics(109, 73, 59, 19, -97);
         field_bb = null;
     }
 

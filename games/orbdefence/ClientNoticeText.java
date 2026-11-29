@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class li {
+final class ClientNoticeText {
     static String[] field_b;
     static String[] field_c;
     static RgbSprite field_a;
 
-    final static void a(int param0, String param1) {
+    final static void discardCountryListResponse(int param0, String param1) {
         try {
           if (param0 != -1) {
             String var3 = (String) null;
-            li.getCookieValue((java.applet.Applet) null, (String) null, false);
+            ClientNoticeText.getCookieValue((java.applet.Applet) null, (String) null, false);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "li.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -40,7 +40,7 @@ final class li {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(-31183, "getcookies", param0));
               var4 = NanoFrameTimer.a(-79, ';', var3);
               if (!param2) {
-                li.clearStaticReferences(true);
+                ClientNoticeText.clearStaticReferences(true);
               }
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
@@ -86,7 +86,7 @@ final class li {
         field_a = null;
         field_c = null;
         if (param0) {
-          li.clearStaticReferences(true);
+          ClientNoticeText.clearStaticReferences(true);
         }
     }
 
@@ -94,7 +94,7 @@ final class li {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, byte[] param4) {
+    final static void groupMeshFacesByPriority(int param0, int param1, int[] param2, int param3, byte[] param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;

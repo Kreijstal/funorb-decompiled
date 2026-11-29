@@ -10,7 +10,7 @@ final class RichTextLayout extends TextLayout {
     private int field_r;
     static int field_p;
     private int field_n;
-    static mi field_u;
+    static AccountNameValidationResult field_u;
     private String field_t;
     private int field_l;
     private BitmapFont field_h;

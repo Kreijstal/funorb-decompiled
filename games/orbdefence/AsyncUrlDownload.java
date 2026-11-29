@@ -65,7 +65,7 @@ final class AsyncUrlDownload implements Runnable {
         IntHashTable.a(109);
         if (AsyncUrlDownload.a((byte) -36)) {
           GameOutputPacketState.field_b.writeCipheredByte(1, -53);
-          bh.a(0, -1);
+          bh.flushOutgoingGamePackets(0, -1);
         }
         th.a(106);
         if (param0 != 63) {

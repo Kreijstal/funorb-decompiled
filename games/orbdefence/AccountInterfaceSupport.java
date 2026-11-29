@@ -85,7 +85,7 @@ final class AccountInterfaceSupport {
     }
 
     final static void completeAccountNameCheck(boolean param0, int param1) {
-        RichTextLayout.field_u.a(param0, (byte) -89);
+        RichTextLayout.field_u.completeValidation(param0, (byte) -89);
         if (param1 <= 15) {
           AccountInterfaceSupport.resetStaticState((byte) 74);
         }

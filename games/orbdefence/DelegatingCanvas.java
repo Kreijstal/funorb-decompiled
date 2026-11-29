@@ -246,14 +246,14 @@ final class DelegatingCanvas extends java.awt.Canvas {
               var6 = new SectorCacheStore(255, HighscoreSubmission.field_q, new BufferedRandomAccessFile(lh.field_b.field_g, 12000, 0), 2097152);
             }
             if (null != HighscoreSubmission.field_q) {
-              if (null == ok.field_a) {
-                ok.field_a = new BufferedRandomAccessFile[lh.field_b.field_p.length];
+              if (null == PendingTurretShot.field_a) {
+                PendingTurretShot.field_a = new BufferedRandomAccessFile[lh.field_b.field_p.length];
               }
-              if (null == ok.field_a[param2]) {
-                ok.field_a[param2] = new BufferedRandomAccessFile(lh.field_b.field_p[param2], 12000, 0);
+              if (null == PendingTurretShot.field_a[param2]) {
+                PendingTurretShot.field_a[param2] = new BufferedRandomAccessFile(lh.field_b.field_p[param2], 12000, 0);
                 lh.field_b.field_p[param2] = null;
               }
-              var7 = new SectorCacheStore(param2, HighscoreSubmission.field_q, ok.field_a[param2], 2097152);
+              var7 = new SectorCacheStore(param2, HighscoreSubmission.field_q, PendingTurretShot.field_a[param2], 2097152);
             }
             var8 = TextLineMetrics.field_b.getOrCreateArchiveSource(param5, param2, false, (SectorCacheStore) (var6), (SectorCacheStore) (var7));
             if (param4) {

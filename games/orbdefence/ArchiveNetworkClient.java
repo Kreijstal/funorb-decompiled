@@ -5,11 +5,11 @@ abstract class ArchiveNetworkClient {
     static String field_i;
     static FrameTimer field_g;
     static k field_c;
-    il field_d;
+    SecondaryNodeDeque field_d;
     static String field_o;
-    il field_p;
-    il field_k;
-    il field_f;
+    SecondaryNodeDeque field_p;
+    SecondaryNodeDeque field_k;
+    SecondaryNodeDeque field_f;
     int field_e;
     PacketBuffer field_l;
     long field_j;
@@ -39,7 +39,7 @@ abstract class ArchiveNetworkClient {
         if (param0 > -112) {
           return 126;
         }
-        return this.field_d.a((byte) -4) + this.field_p.a((byte) -4);
+        return this.field_d.size((byte) -4) + this.field_p.size((byte) -4);
     }
 
     abstract boolean pollNetwork(int param0);
@@ -130,12 +130,12 @@ abstract class ArchiveNetworkClient {
           if (20 <= this.getPriorityRequestCount(-119)) {
             throw new RuntimeException();
           }
-          this.field_d.a(-62, var8);
+          this.field_d.addLast(-62, var8);
         } else {
           if (!(this.getPrefetchRequestCount(109) < 20)) {
             throw new RuntimeException();
           }
-          this.field_k.a(-50, var8);
+          this.field_k.addLast(-50, var8);
         }
         return var8;
     }
@@ -146,14 +146,14 @@ abstract class ArchiveNetworkClient {
         if (param0 < 43) {
           return 118;
         }
-        return this.field_k.a((byte) -4) + this.field_f.a((byte) -4);
+        return this.field_k.size((byte) -4) + this.field_f.size((byte) -4);
     }
 
     ArchiveNetworkClient() {
-        this.field_d = new il();
-        this.field_p = new il();
-        this.field_k = new il();
-        this.field_f = new il();
+        this.field_d = new SecondaryNodeDeque();
+        this.field_p = new SecondaryNodeDeque();
+        this.field_k = new SecondaryNodeDeque();
+        this.field_f = new SecondaryNodeDeque();
         this.field_l = new PacketBuffer(6);
         this.field_b = 0;
         this.field_h = (byte) 0;

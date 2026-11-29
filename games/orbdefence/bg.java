@@ -41,7 +41,7 @@ final class bg {
         try {
           QuickChatPhrase.field_p = param0;
           vh.field_j = false;
-          il.a(-1, 0);
+          SecondaryNodeDeque.queueAccountDialogAction(-1, 0);
           ParagraphTextPainter.field_g = tl.field_h;
           tg.field_c = tl.field_h;
         } catch (RuntimeException runtimeException) {

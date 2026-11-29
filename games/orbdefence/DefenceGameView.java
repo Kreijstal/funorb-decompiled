@@ -426,7 +426,7 @@ final class DefenceGameView {
         stackIn_140_0 = array$0;
         stackIn_140_1 = array$0;
         stackIn_140_2 = 7;
-        if (!ok.a(0, false)) {
+        if (!PendingTurretShot.a(0, false)) {
           stackIn_141_3 = uh.field_c;
         } else {
           stackIn_141_3 = ArchiveProvider.field_f;
@@ -2021,7 +2021,7 @@ final class DefenceGameView {
           if (n.b((byte) 93)) {
             rh.a((byte) -91, 6, true);
             if (var19 != 0) {
-              il.field_f.queueRunHighscore(-1);
+              SecondaryNodeDeque.field_f.queueRunHighscore(-1);
               SingleChildWidgetContainer.field_x = null;
               if (TextLayout.field_f != 0) {
                 rh.a((byte) 113, 5, true);
@@ -2031,7 +2031,7 @@ final class DefenceGameView {
               }
             }
           } else {
-            il.field_f.queueRunHighscore(-1);
+            SecondaryNodeDeque.field_f.queueRunHighscore(-1);
             SingleChildWidgetContainer.field_x = null;
             if (TextLayout.field_f != 0) {
               rh.a((byte) 113, 5, true);
@@ -2421,7 +2421,7 @@ final class DefenceGameView {
               this.field_h = this.field_h + 16;
               this.cancelCameraPanAndSnap(83);
             }
-            if ((lg.field_a & 4) != 0) {
+            if ((LoginPacketSupport.field_a & 4) != 0) {
               var4Lifetime3 = (-ua.field_a + this.field_e) / 4;
               var5Lifetime1 = (-DiskCacheWorker.field_d + this.field_p) / 4;
               var6 = var4Lifetime3 * 4;
@@ -2526,7 +2526,7 @@ final class DefenceGameView {
                             (decompiledFrameRemainder0 = (gi.field_e == 1))) {
                             ProxySocketConnector.field_f = DiskCacheWorker.field_d;
                             wl.field_a = ua.field_a;
-                            ArchiveIndex.field_j = ih.field_b;
+                            ArchiveIndex.field_j = LoadingDialogSupport.field_b;
                             if (wl.field_a < 128) {
                               wl.field_a = 128;
                             }
@@ -3106,7 +3106,7 @@ final class DefenceGameView {
             if (!WeightedCacheEntry.pollKeyboardEvent(32722)) {
               if (MidiNoteMask.field_g != -1) {
                 var1_int = MidiNoteMask.field_g;
-                il.a(-1, 0);
+                SecondaryNodeDeque.queueAccountDialogAction(-1, 0);
                 stackIn_8_0 = var1_int;
                 return stackIn_8_0;
               }
@@ -3125,7 +3125,7 @@ final class DefenceGameView {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }
-          if (!RichTextLayout.field_u.a(false)) {
+          if (!RichTextLayout.field_u.hasValidationResponse(false)) {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }

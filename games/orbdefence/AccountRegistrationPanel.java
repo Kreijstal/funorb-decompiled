@@ -40,7 +40,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var10 = new LabeledWidgetContainer(20, param1, 120 + param3, 25, param6, false, 120, 3, lm.field_f, 16777215, param4);
+          var10 = new LabeledWidgetContainer(20, param1, 120 + param3, 25, param6, false, 120, 3, SharedInterfaceResources.field_f, 16777215, param4);
           if (param5 != -81) {
             stackIn_2_0 = 5;
             return stackIn_2_0;
@@ -111,7 +111,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_O.field_j = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_E.field_j = (WidgetRenderer) ((Object) new FramedTextPainter(10000536));
         this.field_P.field_j = (WidgetRenderer) ((Object) new FocusedCheckboxPainter());
-        eg dupTemp$1 = new eg(10000536);
+        PasswordTextPainter dupTemp$1 = new PasswordTextPainter(10000536);
         this.field_J.field_j = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_D.field_j = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{this.getLinkOpenMarkup((byte) 105), this.getLinkCloseMarkup((byte) -128)}, AgeValidator.field_n);
@@ -119,13 +119,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(var3, this.field_O, 170, (byte) -82, ef.field_h);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(20, var3, "", 170, SocketArchiveNetworkClient.field_u, (byte) -81, this.field_G) + 5);
         var3 = var3 + this.addLabeledField(var3, this.field_D, 170, (byte) -82, TextFieldValidator.field_h);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, pf.field_c, lm.field_b, this.field_J, false) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, pf.field_c, SharedInterfaceResources.field_b, this.field_J, false) + 5);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, bh.field_a, GameMenuPage.field_b, this.field_B, false) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, 170, ArchiveSourceManager.field_c, this.field_E, 25);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_m, 25, this.field_P, true, this.field_m - 120, 5, StandardContentDialog.field_bb, 11579568, rh.field_d);
         this.addChild(var4, (byte) 74);
         var3 = var3 + var4.field_r;
-        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(lm.field_f, 0, 0, 0, 0, 16777215, -1, 0, 0, lm.field_f.field_H, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(SharedInterfaceResources.field_f, 0, 0, 0, 0, 16777215, -1, 0, 0, SharedInterfaceResources.field_f.field_H, -1, 2147483647, true);
         this.field_L = new RichTextWidget(var2, var5);
         this.field_L.field_i = "";
         this.field_L.setHotspotTooltip(0, ConfirmedEmailAvailabilityValidator.field_p, 2);
@@ -238,7 +238,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = new LabeledWidgetContainer(20, param0, param1 + 120, param4, param3, false, 120, 3, lm.field_f, 16777215, param2);
+          var8 = new LabeledWidgetContainer(20, param0, param1 + 120, param4, param3, false, 120, 3, SharedInterfaceResources.field_f, 16777215, param2);
           this.addChild(var8, (byte) 74);
           var7 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) param3)).getFieldValidator((byte) -113));
           this.addChild(var7, (byte) 74);
@@ -481,7 +481,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var6 = new LabeledWidgetContainer(20, param0, param2 + 120, 25, param1, false, 120, 3, lm.field_f, 16777215, param4);
+          var6 = new LabeledWidgetContainer(20, param0, param2 + 120, 25, param1, false, 120, 3, SharedInterfaceResources.field_f, 16777215, param4);
           this.addChild(var6, (byte) 74);
           if (param3 != -82) {
             var7 = (RichTextWidget) null;

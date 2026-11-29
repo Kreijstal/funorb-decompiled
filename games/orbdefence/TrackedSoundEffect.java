@@ -23,7 +23,7 @@ final class TrackedSoundEffect extends IntrusiveNode {
     final static void configureNoticeThemeAndDisplay(BitmapFont param0, int param1, int param2, int param3, int param4, boolean param5, int param6, RgbSprite[] param7, BitmapFont param8, int param9, int param10, int param11, int param12, RgbSprite[] param13, int param14) {
         try {
           RgbSprite[] var17 = (RgbSprite[]) null;
-          ok.a(param2, param9, param4, param13, param11, param6, param3, -1, 0, lf.field_e, MusicPatchNode.field_C, param7, param14, mf.field_c, 480, (RgbSprite[]) null, param12, 0, param1, param0, param8);
+          PendingTurretShot.configureNoticeThemeFromSprites(param2, param9, param4, param13, param11, param6, param3, -1, 0, lf.field_e, MusicPatchNode.field_C, param7, param14, mf.field_c, 480, (RgbSprite[]) null, param12, 0, param1, param0, param8);
           hb.enterFullscreenForNotice(param5, (byte) -128);
           if (param10 < 5) {
             ResourceArchive var16 = (ResourceArchive) null;
@@ -36,9 +36,9 @@ final class TrackedSoundEffect extends IntrusiveNode {
 
     final static void initializeStartupLogoAssets(PcmStreamMixer param0, ResourceArchive param1, int param2, int param3) {
         try {
-          DualLinkDequeIterator.field_h = ok.a((byte) 84) * param2 / param3;
+          DualLinkDequeIterator.field_h = PendingTurretShot.getTargetFrameRate((byte) 84) * param2 / param3;
           PendingIntegerLookup.loadStartupLogoJingle(-2, param1);
-          RasterBuffer.a(param1, -237);
+          RasterBuffer.loadStartupLogoMeshesAndMaterials(param1, -237);
           DefenceRun.loadFinalFrameArtwork(param1, -17763);
           OrbDefence.initializeLogoRasterization(false);
           DequeWidgetContainer.j(0);

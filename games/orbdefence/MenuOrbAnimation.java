@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MenuOrbAnimation {
-    static nc field_f;
+    static GameMenuState field_f;
     private IsaacRandom field_l;
     private int[] field_i;
     private int[] field_c;

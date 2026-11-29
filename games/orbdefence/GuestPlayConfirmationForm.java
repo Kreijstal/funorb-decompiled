@@ -26,7 +26,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_D.field_h = (WidgetEventListener) (this);
         this.field_D.field_i = DialogMessagePane.field_J;
         this.field_E.field_h = (WidgetEventListener) (this);
-        this.field_E.field_i = og.field_j;
+        this.field_E.field_i = ChatMessage.field_j;
         this.addChild(this.field_B, (byte) 74);
         this.addChild(this.field_D, (byte) 74);
         this.addChild(this.field_E, (byte) 74);
@@ -35,7 +35,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final void drawWidget(int param0, int param1, int param2, int param3) {
         int var5 = this.field_s + param3;
         int var6 = this.field_n + param0;
-        lm.field_f.drawParagraph(bm.field_b, var5 + 20, 20 + var6, this.field_m - 40, this.field_r - 50, 16777215, -1, 1, 0, lm.field_f.field_H);
+        SharedInterfaceResources.field_f.drawParagraph(bm.field_b, var5 + 20, 20 + var6, this.field_m - 40, this.field_r - 50, 16777215, -1, 1, 0, SharedInterfaceResources.field_f.field_H);
         super.drawWidget(param0, param1, param2, param3);
     }
 

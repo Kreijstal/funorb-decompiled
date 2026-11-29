@@ -6,21 +6,21 @@ final class cj {
     static String field_c;
     static SoundCache field_b;
 
-    final static mi a(byte param0, String param1) {
+    final static AccountNameValidationResult a(byte param0, String param1) {
         RuntimeException var2 = null;
-        mi stackIn_2_0 = null;
-        mi stackIn_7_0 = null;
+        AccountNameValidationResult stackIn_2_0 = null;
+        AccountNameValidationResult stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -75) {
-            stackIn_2_0 = (mi) null;
+            stackIn_2_0 = (AccountNameValidationResult) null;
             return stackIn_2_0;
           }
-          if (RichTextLayout.field_u.a(false) &&
-            !param1.equals(RichTextLayout.field_u.a(-80))) {
+          if (RichTextLayout.field_u.hasValidationResponse(false) &&
+            !param1.equals(RichTextLayout.field_u.getCheckedName(-80))) {
             RichTextLayout.field_u = hg.createAccountNameValidationResult(param1, (byte) 113);
           }
           stackIn_7_0 = RichTextLayout.field_u;

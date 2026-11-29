@@ -55,7 +55,7 @@ class DualLinkNode extends IntrusiveNode {
         if (ValidationStatusWidget.field_S == 7) {
           var4 = -1;
         }
-        nc.field_cb[ValidationStatusWidget.field_S].initializeMenuSelection((byte) -108, var4, param2);
+        GameMenuState.field_cb[ValidationStatusWidget.field_S].initializeMenuSelection((byte) -108, var4, param2);
         if (ValidationStatusWidget.field_S != 7) {
           if (param1 != 2) {
             field_j = -61;
@@ -96,7 +96,7 @@ class DualLinkNode extends IntrusiveNode {
           if (var6 == null) {
             MenuSelectionInput.field_j = 2;
           } else {
-            if (!SpriteGeometry.a(10, (CharSequence) ((Object) var6))) {
+            if (!SpriteGeometry.isDecimalInteger(10, (CharSequence) ((Object) var6))) {
               MenuSelectionInput.field_j = 2;
             } else {
               MenuSelectionInput.field_j = th.a(103, (CharSequence) ((Object) var6));
@@ -106,9 +106,9 @@ class DualLinkNode extends IntrusiveNode {
           var7 = -51 / ((param1 - 18) / 56);
           NodeHashTableIterator.field_d = param5;
           uh.field_a = param4;
-          il.field_e = new RgbSprite[param3.length];
+          SecondaryNodeDeque.field_e = new RgbSprite[param3.length];
           for (var8 = 0; param3.length > var8; var8++) {
-            il.field_e[var8] = new RgbSprite(317, 34);
+            SecondaryNodeDeque.field_e[var8] = new RgbSprite(317, 34);
           }
           tb.field_c = param3;
           return;

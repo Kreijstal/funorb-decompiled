@@ -26,7 +26,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
           BitPacketBuffer var4 = null;
           BitPacketBuffer var5 = null;
           if (null == IndexedSpriteState.field_f) {
-            IndexedSpriteState.field_f = ef.field_i.requestDirectSocket(eg.field_v, 0, ArchiveProvider.field_e);
+            IndexedSpriteState.field_f = ef.field_i.requestDirectSocket(PasswordTextPainter.field_v, 0, ArchiveProvider.field_e);
           }
           if (IndexedSpriteState.field_f.status == 0) {
             return false;
@@ -49,7 +49,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
               ProgressMessageDialog.field_bb = ModalDialogHost.field_E;
               var5.position = 0;
               nl.a(20994, gi.field_a, ti.field_eb, GameOutputPacketState.field_b, dk.field_a);
-              bh.a(-1, -1);
+              bh.flushOutgoingGamePackets(-1, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
@@ -119,9 +119,9 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
         try {
           AccountInterfaceSupport.field_g = AccountInterfaceSupport.field_g + 1;
           if (kf.field_e == -1 &&
-            lm.field_a == -1) {
+            SharedInterfaceResources.field_a == -1) {
             kf.field_e = ua.field_a;
-            lm.field_a = DiskCacheWorker.field_d;
+            SharedInterfaceResources.field_a = DiskCacheWorker.field_d;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {
@@ -161,17 +161,17 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
             } else {
               bm.field_e = false;
             }
-            sl.field_ab = lm.field_a;
+            sl.field_ab = SharedInterfaceResources.field_a;
           }
           if (!bm.field_e &&
             MouseInputListener.field_b > AccountInterfaceSupport.field_g &&
             DefenceTileMap.field_d) {
             AccountInterfaceSupport.field_g = 0;
-            sl.field_ab = lm.field_a;
+            sl.field_ab = SharedInterfaceResources.field_a;
             GameOutputPacketState.field_c = kf.field_e;
           }
           ce.field_c = param1;
-          lm.field_a = -1;
+          SharedInterfaceResources.field_a = -1;
           kf.field_e = -1;
           if (bm.field_e &&
             ValidationStatusIcon.field_H == AccountInterfaceSupport.field_g) {
@@ -231,7 +231,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
     }
 
     FramedTextPainter(int param0) {
-        this(lm.field_f, param0);
+        this(SharedInterfaceResources.field_f, param0);
     }
 
     FramedTextPainter(BitmapFont param0, int param1) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ok {
+final class PendingTurretShot {
     int field_b;
     int field_g;
     float field_d;
@@ -15,16 +15,16 @@ final class ok {
         field_a = null;
     }
 
-    final static int a(byte param0) {
+    final static int getTargetFrameRate(byte param0) {
         if (param0 == 84) {
           return (int)(1000000000L / WhirlpoolHasher.field_j);
         }
         byte[] var2 = (byte[]) null;
-        ok.a(-48, (byte[]) null);
+        PendingTurretShot.buildDecodedBitmapFont(-48, (byte[]) null);
         return (int)(1000000000L / WhirlpoolHasher.field_j);
     }
 
-    final static void a(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, RgbSprite[] param11, int param12, int param13, int param14, RgbSprite[] param15, int param16, int param17, int param18, BitmapFont param19, BitmapFont param20) {
+    final static void configureNoticeThemeFromSprites(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, RgbSprite[] param11, int param12, int param13, int param14, RgbSprite[] param15, int param16, int param17, int param18, BitmapFont param19, BitmapFont param20) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -92,7 +92,7 @@ final class ok {
         return true;
     }
 
-    final static CoverageBitmapFont a(int param0, byte[] param1) {
+    final static CoverageBitmapFont buildDecodedBitmapFont(int param0, byte[] param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         BitmapFont var3 = null;
@@ -108,7 +108,7 @@ final class ok {
           var2 = new CoverageBitmapFont(param1, jd.field_g, wc.field_a, wh.field_b, m.field_a, WhirlpoolHasher.field_g, fl.field_a);
           if (param0 != -3362) {
             var3 = (BitmapFont) null;
-            ok.a(-59, 87, -24, (RgbSprite[]) null, 6, 29, -83, 20, 104, 36, 30, (RgbSprite[]) null, 1, -123, 74, (RgbSprite[]) null, 86, 93, -3, (BitmapFont) null, (BitmapFont) null);
+            PendingTurretShot.configureNoticeThemeFromSprites(-59, 87, -24, (RgbSprite[]) null, 6, 29, -83, 20, 104, 36, 30, (RgbSprite[]) null, 1, -123, 74, (RgbSprite[]) null, 86, 93, -3, (BitmapFont) null, (BitmapFont) null);
           }
           ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-127);
           stackIn_6_0 = var2;

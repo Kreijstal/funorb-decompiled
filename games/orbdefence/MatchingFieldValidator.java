@@ -49,7 +49,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_n instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_n)).getFieldValidator((byte) -115);
             if (var3 != null) {
-              if (var3.getValidationStatus(param0 + 3453) == nc.field_bb &&
+              if (var3.getValidationStatus(param0 + 3453) == GameMenuState.field_bb &&
                 !param1.equals(this.field_n.field_l)) {
                 stackIn_7_0 = TextHotspotBounds.field_i;
                 return stackIn_7_0;
@@ -130,7 +130,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_n instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_n)).getFieldValidator((byte) 22);
             if (var3 != null &&
-              var3.getValidationStatus(-7847) != nc.field_bb) {
+              var3.getValidationStatus(-7847) != GameMenuState.field_bb) {
               stackIn_6_0 = vh.field_h;
               return stackIn_6_0;
             }
@@ -142,7 +142,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!param0.equals(this.field_n.field_l)) {
             stackIn_13_0 = vh.field_h;
           } else {
-            stackIn_13_0 = nc.field_bb;
+            stackIn_13_0 = GameMenuState.field_bb;
           }
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

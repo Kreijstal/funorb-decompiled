@@ -60,7 +60,7 @@ final class DualLinkDequeIterator implements Iterator {
     final static void queueAccountPageAction(String param0, int param1) {
         try {
           GrowableIntArray.field_a = param0;
-          il.a(12, param1 ^ param1);
+          SecondaryNodeDeque.queueAccountDialogAction(12, param1 ^ param1);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ol.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

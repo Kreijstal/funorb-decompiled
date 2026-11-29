@@ -47,20 +47,20 @@ final class hg extends sf {
         }
     }
 
-    final static mi createAccountNameValidationResult(String param0, byte param1) {
+    final static AccountNameValidationResult createAccountNameValidationResult(String param0, byte param1) {
         RuntimeException var2 = null;
-        mi stackIn_2_0 = null;
-        mi stackIn_4_0 = null;
+        AccountNameValidationResult stackIn_2_0 = null;
+        AccountNameValidationResult stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 113) {
-            stackIn_4_0 = new mi(param0);
+            stackIn_4_0 = new AccountNameValidationResult(param0);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (mi) null;
+          stackIn_2_0 = (AccountNameValidationResult) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -251,7 +251,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_p = eg.computeCrc32Prefix(param0, 0, param0.length);
+          this.field_p = PasswordTextPainter.computeCrc32Prefix(param0, 0, param0.length);
           if (param1 != this.field_p) {
             throw new RuntimeException();
           }

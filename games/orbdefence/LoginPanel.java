@@ -69,7 +69,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
         if (null != this.field_L) {
-          lm.field_f.drawParagraph(this.field_L, 20 + this.field_s + param3, this.field_n + (param0 + 15), this.field_m - 40, this.field_r, 16777215, -1, 1, 0, lm.field_f.field_H);
+          SharedInterfaceResources.field_f.drawParagraph(this.field_L, 20 + this.field_s + param3, this.field_n + (param0 + 15), this.field_m - 40, this.field_r, 16777215, -1, 1, 0, SharedInterfaceResources.field_f.field_H);
         }
         if (this.field_K != null) {
           SoftwareRasterizer.drawHorizontalLine(param3 + 10, param0 + 134, -20 + this.field_m, 4210752);
@@ -288,7 +288,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           this.field_N.field_j = (WidgetRenderer) ((Object) new FramedTextPainter(10000536));
-          this.field_C.field_j = (WidgetRenderer) ((Object) new eg(10000536));
+          this.field_C.field_j = (WidgetRenderer) ((Object) new PasswordTextPainter(10000536));
           var6 = new ThreeSliceButtonPainter();
           this.field_I.field_j = (WidgetRenderer) ((Object) var6);
           if (this.field_A != null) {
@@ -303,7 +303,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!this.field_M) {
             if (this.field_D) {
-              this.field_A.field_i = og.field_j;
+              this.field_A.field_i = ChatMessage.field_j;
               this.field_A.field_j = (WidgetRenderer) ((Object) new ParagraphTextPainter());
             } else {
               this.field_A.field_j = (WidgetRenderer) ((Object) new ParagraphTextPainter());
@@ -312,7 +312,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_A.field_i = ql.field_d;
           }
           this.field_n = 15;
-          var7 = lm.field_f;
+          var7 = SharedInterfaceResources.field_f;
           if (null != this.field_L) {
             this.field_n = this.field_n + (var7.textHeight(this.field_L, -40 + this.field_m, var7.field_H) + 5);
           }

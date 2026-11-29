@@ -215,7 +215,7 @@ final class DefenceRun {
           boolean decompiledFrameRemainder0 = true;
           boolean decompiledFrameCompleted1 = true;
           this.field_f.recomputeTilePathCosts((byte) 100);
-          if (!this.field_f.field_r.b(0)) {
+          if (!this.field_f.field_r.isEmpty(0)) {
             var2_int = 0;
             while (!(this.field_f.field_r.field_e <= var2_int)) {
               var3 = this.field_f.field_r.field_g[var2_int].field_a;
@@ -309,7 +309,7 @@ final class DefenceRun {
                   DefenceRun.unlockAchievement(14, 241, (byte) -25);
                 }
               }
-              if (ok.a(0, false) &&
+              if (PendingTurretShot.a(0, false) &&
                 this.field_e[0].field_f > 0 &&
                 DefaultTextWidgetRenderer.field_f[this.field_m][-1 + this.field_x] == 7) {
                 DefenceRun.unlockAchievement(23, 232, (byte) -25);
@@ -953,7 +953,7 @@ final class DefenceRun {
           }
           var3 = var2.field_o;
           var4 = var2.field_k;
-          LabeledWidgetContainer.k(122);
+          LabeledWidgetContainer.pushRasterState(122);
           CrossfadingMidiPcmStream.field_j = new RgbSprite(var3, var4 * 3 / 4);
           CrossfadingMidiPcmStream.field_j.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
@@ -999,8 +999,8 @@ final class DefenceRun {
           if (0 < var2_int) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = eg.readBitFlag(param0, 26678) ? 1 : 0;
-          var4 = eg.readBitFlag(param0, param1 + 26662) ? 1 : 0;
+          var3 = PasswordTextPainter.readBitFlag(param0, 26678) ? 1 : 0;
+          var4 = PasswordTextPainter.readBitFlag(param0, param1 + 26662) ? 1 : 0;
           var5 = new wd();
           var5.field_c = (short)param0.readBits(16, param1 ^ 24);
           var5.field_R = IntrusiveNode.a(var5.field_R, 16, false, param0);
@@ -1027,10 +1027,10 @@ final class DefenceRun {
             var5.field_s = IntrusiveNode.a(var5.field_s, 16, false, param0);
             var5.field_a = IntrusiveNode.a(var5.field_a, 16, false, param0);
           }
-          if (eg.readBitFlag(param0, 26678)) {
+          if (PasswordTextPainter.readBitFlag(param0, 26678)) {
             var5.field_N = IntrusiveNode.a(var5.field_N, 16, false, param0);
           }
-          if (eg.readBitFlag(param0, param1 ^ 26662)) {
+          if (PasswordTextPainter.readBitFlag(param0, param1 ^ 26662)) {
             var5.field_t = FrameTimer.readPackedByteArray(param0, var5.field_t, 16, 20783);
             var6 = 0;
             var7 = 0;

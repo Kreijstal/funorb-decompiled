@@ -14,7 +14,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     static int field_A;
     static String field_L;
 
-    final static void k(int param0) {
+    final static void pushRasterState(int param0) {
         vh var1 = (vh) (MenuSelectionInput.field_f.removeLast((byte) 42));
         if (var1 == null) {
           var1 = new vh();
@@ -109,7 +109,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_J = null;
     }
 
-    final static IndexedSprite a(IndexedSprite param0, byte param1, int[] param2) {
+    final static IndexedSprite copySpriteWithPalette(IndexedSprite param0, byte param1, int[] param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_2_0 = null;

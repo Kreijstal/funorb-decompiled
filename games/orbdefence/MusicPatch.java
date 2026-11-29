@@ -108,7 +108,7 @@ final class MusicPatch extends IntrusiveNode {
           }
           var2 = e.field_b.beginForward((byte) -101);
           while (var2 != null) {
-            lg.a(param1, 78);
+            LoginPacketSupport.writeAwardStatusQuery(param1, 78);
             var2 = e.field_b.nextForward(853);
           }
           return;

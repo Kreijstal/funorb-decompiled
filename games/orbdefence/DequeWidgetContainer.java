@@ -65,7 +65,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           return;
         }
         try {
-          nc.a(param0 + 125, param2.field_E, param1.field_E + param1.field_B, param1.field_E, param2.field_E + param2.field_B);
+          GameMenuState.setNoticeTextMetrics(param0 + 125, param2.field_E, param1.field_E + param1.field_B, param1.field_E, param2.field_E + param2.field_B);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ta.AA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -470,7 +470,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var44.field_t != null &&
             var44.field_m > 1) {
             var60 = var44.field_t;
-            li.a(0, 0, ji.field_a, -86, var60);
+            ClientNoticeText.groupMeshFacesByPriority(0, 0, ji.field_a, -86, var60);
           } else {
             FramedTextPainter.compactFaceDepthBuckets((byte) 88);
           }
@@ -535,12 +535,12 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               stackIn_33_0 = -1;
             }
             var20 = stackIn_33_0;
-            if (null != cg.field_c &&
+            if (null != TilePathMinHeap.field_c &&
               param1.field_N != null &&
               var14Lifetime1 < param1.field_N.length &&
               param1.field_N[var14Lifetime1] != -1 &&
-              param1.field_N[var14Lifetime1] < cg.field_c.length) {
-              stackIn_40_0 = cg.field_c[param1.field_N[var14Lifetime1]];
+              param1.field_N[var14Lifetime1] < TilePathMinHeap.field_c.length) {
+              stackIn_40_0 = TilePathMinHeap.field_c[param1.field_N[var14Lifetime1]];
             } else {
               stackIn_40_0 = null;
             }

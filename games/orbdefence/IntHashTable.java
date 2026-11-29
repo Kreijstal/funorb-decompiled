@@ -23,11 +23,11 @@ final class IntHashTable {
               } catch (IOException iOException) {
               }
             }
-            if (ok.field_a != null) {
-              for (var1_int = 0; ok.field_a.length > var1_int; var1_int++) {
-                if (ok.field_a[var1_int] != null) {
+            if (PendingTurretShot.field_a != null) {
+              for (var1_int = 0; PendingTurretShot.field_a.length > var1_int; var1_int++) {
+                if (PendingTurretShot.field_a[var1_int] != null) {
                   try {
-                    ok.field_a[var1_int].close((byte) 63);
+                    PendingTurretShot.field_a[var1_int].close((byte) 63);
                   } catch (IOException var2_ref) {
                   }
                 }

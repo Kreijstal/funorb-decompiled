@@ -12,15 +12,15 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     final static void selectLocalizedStartupMessages(int param0, byte param1) {
-        nc.field_Z = tb.field_b[param0];
+        GameMenuState.field_Z = tb.field_b[param0];
         if (param1 <= -100) {
           CanvasRenderingSupport.field_b = ViewportSizingController.field_r[param0];
-          mi.field_e = TextHotspotBounds.field_h[param0];
+          AccountNameValidationResult.field_e = TextHotspotBounds.field_h[param0];
           return;
         }
         field_p = 109;
         CanvasRenderingSupport.field_b = ViewportSizingController.field_r[param0];
-        mi.field_e = TextHotspotBounds.field_h[param0];
+        AccountNameValidationResult.field_e = TextHotspotBounds.field_h[param0];
     }
 
     final String getValidationMessage(int param0, String param1) {
@@ -75,7 +75,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param1 != -99) {
             field_p = 62;
           }
-          stackIn_9_0 = nc.field_bb;
+          stackIn_9_0 = GameMenuState.field_bb;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

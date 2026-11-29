@@ -135,7 +135,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final qd getValidationStatus(String param0, byte param1) {
-        mi var3 = null;
+        AccountNameValidationResult var3 = null;
         RuntimeException var3_ref = null;
         qd stackIn_2_0 = null;
         qd stackIn_7_0 = null;
@@ -151,15 +151,15 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param0.equals(this.field_s)) {
             var3 = cj.a((byte) -114, param0);
-            if (!var3.a(false)) {
+            if (!var3.hasValidationResponse(false)) {
               stackIn_7_0 = AsyncUrlDownload.field_b;
               return stackIn_7_0;
             }
             this.field_s = param0;
-            this.field_r = var3.b((byte) 67);
+            this.field_r = var3.isNameAvailable((byte) 67);
           }
           if (this.field_r) {
-            stackIn_12_0 = nc.field_bb;
+            stackIn_12_0 = GameMenuState.field_bb;
           } else {
             stackIn_12_0 = vh.field_h;
           }
