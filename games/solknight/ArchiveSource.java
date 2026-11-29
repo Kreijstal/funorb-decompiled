@@ -7,7 +7,7 @@ abstract class ArchiveSource {
     static volatile int field_d;
     static int field_c;
 
-    final static void b(int param0) {
+    final static void sendReadyReflectionCheckReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
@@ -40,7 +40,7 @@ abstract class ArchiveSource {
 
     abstract byte[] takeGroupData(int param0, int param1);
 
-    final static void a(int param0, int param1, int param2, int param3, int[] param4) {
+    final static void blendHalfRgbSpan(int param0, int param1, int param2, int param3, int[] param4) {
         int[] var5 = null;
         int var6 = 0;
         int var7 = 0;

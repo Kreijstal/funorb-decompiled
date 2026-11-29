@@ -27,7 +27,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static void b(int param0) {
+    final static void clearSharedDialogReferences(int param0) {
         AccountValidationResult.field_f = null;
         if (param0 != 32) {
           return;
@@ -45,14 +45,14 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var1 = DialogLayoutAndTextState.field_a % 32;
           AccountAndGameInputState.setSoundVolume((byte) -69, 32 + (DialogLayoutAndTextState.field_a - var1));
           if (param0 != -39) {
-            ProxyAuthenticationRequiredException.b(-18);
+            ProxyAuthenticationRequiredException.clearSharedDialogReferences(-18);
             return;
           }
           return;
         }
         AccountAndGameInputState.setSoundVolume((byte) -103, 256);
         if (param0 != -39) {
-          ProxyAuthenticationRequiredException.b(-18);
+          ProxyAuthenticationRequiredException.clearSharedDialogReferences(-18);
           return;
         }
     }

@@ -95,7 +95,7 @@ final class AsteroidSpritesAndRegistrationHints extends IntrusiveNode {
         }
     }
 
-    final static void c(int param0, int param1) {
+    final static void writeEmptyGameDataRequest(int param0, int param1) {
         BitPacketBuffer var2 = OutgoingPacketAndAccountPromptState.field_c;
         var2.writeCipheredByte(param1, -2147483648);
         var2.writeByte(114, param0);

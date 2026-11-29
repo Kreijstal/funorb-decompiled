@@ -253,7 +253,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
         var1.resetStyleValues(36);
     }
 
-    final static void d(int param0) {
+    final static void showAccountProgressDialog(int param0) {
         AccountControlsAndOrbCoinResources.field_b.closeAllDialogs(1);
         if (EmailValidationError.field_b == null) {
           EmailValidationError.field_b = new ProgressDialog(AccountControlsAndOrbCoinResources.field_b, WeightedObjectCache.field_a);

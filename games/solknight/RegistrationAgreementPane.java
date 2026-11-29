@@ -18,13 +18,13 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         var6 = SolKnight.field_L ? 1 : 0;
         try {
           if (param1 == 0) {
-            FinalScoreAndPlayfieldState.a(11692, "terms.ws");
+            FinalScoreAndPlayfieldState.requestPolicyPage(11692, "terms.ws");
           } else {
             if (param1 == 1) {
-              FinalScoreAndPlayfieldState.a(11692, "privacy.ws");
+              FinalScoreAndPlayfieldState.requestPolicyPage(11692, "privacy.ws");
             } else {
               if (param1 == 2) {
-                FinalScoreAndPlayfieldState.a(11692, "conduct.ws");
+                FinalScoreAndPlayfieldState.requestPolicyPage(11692, "conduct.ws");
               }
             }
           }
@@ -55,7 +55,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 == this.field_H) {
-            NameSuggestionsPanel.a((byte) -118);
+            NameSuggestionsPanel.retryLoginWithStoredCredentials((byte) -118);
             this.field_D.closeDialog(param4);
           }
           if (param4) {

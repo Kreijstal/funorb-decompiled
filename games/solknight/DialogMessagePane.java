@@ -3241,8 +3241,8 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           SingleChildWidgetContainer.field_A = param0;
           ClientProtocolPhaseAndLevelState.field_f = param3;
           LabeledWidgetContainer.field_H = param2;
-          ProxySocketConnector.a(SoftwareRasterizer.field_a / 2, SoftwareRasterizer.field_d / 2, -120);
-          FrameTimer.a(param3.field_s + param3.field_m, param3.field_m, (byte) 81, param2.field_s + param2.field_m, param2.field_m);
+          ProxySocketConnector.setOverlayCenter(SoftwareRasterizer.field_a / 2, SoftwareRasterizer.field_d / 2, -120);
+          FrameTimer.configureOverlayFontMetrics(param3.field_s + param3.field_m, param3.field_m, (byte) 81, param2.field_s + param2.field_m, param2.field_m);
           if (param1 < 124) {
             DialogMessagePane.configureMenuFontMetrics(40, (byte) -107, (BitmapFont) null, (BitmapFont) null);
           }

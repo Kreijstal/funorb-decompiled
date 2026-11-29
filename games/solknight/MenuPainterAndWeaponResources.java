@@ -20,7 +20,7 @@ final class MenuPainterAndWeaponResources implements WidgetRenderer {
     static Sprite[] field_e;
     private int field_b;
 
-    final static void a(int param0) {
+    final static void handleLeaderboardRankingPacket(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -71,12 +71,12 @@ final class MenuPainterAndWeaponResources implements WidgetRenderer {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               ScoreRowAndAchievementSprites.readPackedScoreRow((byte) 68, var16);
               if (var6_intLifetime1 != 0) {
-                AccountServiceAndBytePoolSupport.a(GameAssetsAndFrameTimerState.field_a, false, var6_intLifetime1, EditableTextField.field_P, FullscreenStatusDialog.field_S, NanoFrameTimer.field_i);
+                AccountServiceAndBytePoolSupport.appendRankingRowForSorting(GameAssetsAndFrameTimerState.field_a, false, var6_intLifetime1, EditableTextField.field_P, FullscreenStatusDialog.field_S, NanoFrameTimer.field_i);
               } else {
-                AccountServiceAndBytePoolSupport.a(GameAssetsAndFrameTimerState.field_a, false, var6_intLifetime1, EditableTextField.field_P, FullscreenStatusDialog.field_S, NanoFrameTimer.field_i);
+                AccountServiceAndBytePoolSupport.appendRankingRowForSorting(GameAssetsAndFrameTimerState.field_a, false, var6_intLifetime1, EditableTextField.field_P, FullscreenStatusDialog.field_S, NanoFrameTimer.field_i);
               }
             }
-            KeyQueueAndTickInterval.b((byte) 105, var5);
+            KeyQueueAndTickInterval.sortAndLimitRankingRows((byte) 105, var5);
             var6 = new String[2][var5];
             var20 = new int[2][var5 * 4];
             var8 = GzipDecompressor.field_c;
@@ -201,7 +201,7 @@ final class MenuPainterAndWeaponResources implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -3) {
-            MenuPainterAndWeaponResources.a(-37);
+            MenuPainterAndWeaponResources.handleLeaderboardRankingPacket(-37);
           }
           stackIn_3_0 = param1.tryLoadAllGroups(true);
           return stackIn_3_0;

@@ -35,14 +35,14 @@ final class PendingScoreSubmission extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean shouldPollDisconnectedDialog(int param0) {
         if (param0 != 34) {
           PendingScoreSubmission.recordAccountValidationReply(true, 85);
           if (10 > LevelIntroAndArchiveRecord.field_i) {
             return false;
           }
           if (!MusicPatchPcmStream.field_l) {
-            return !DebouncedFieldValidator.c((byte) -79) ? true : false;
+            return !DebouncedFieldValidator.isGameSessionConnected((byte) -79) ? true : false;
           }
           return false;
         }
@@ -50,7 +50,7 @@ final class PendingScoreSubmission extends IntrusiveNode {
           return false;
         }
         if (!MusicPatchPcmStream.field_l) {
-          return !DebouncedFieldValidator.c((byte) -79) ? true : false;
+          return !DebouncedFieldValidator.isGameSessionConnected((byte) -79) ? true : false;
         }
         return false;
     }

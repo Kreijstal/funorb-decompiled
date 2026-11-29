@@ -28,7 +28,7 @@ final class RegistrationTextAndFrameState {
         return new String(var6);
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int hitTestOverlayChoices(int param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

@@ -74,7 +74,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         var11 = SolKnight.field_L ? 1 : 0;
         try {
           if (param2 != -63) {
-            LoginPanel.h(86);
+            LoginPanel.isLoadingViewReady(86);
           }
           var3_int = param0.length();
           var4 = var3_int;
@@ -321,7 +321,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void startMenuTransition(byte param0, int param1, int param2) {
         PlayfieldAndMenuResources.field_g = param1;
         SoundCache.field_b = param2;
         ClientClockAndMusicLoadingText.field_d = 1;
@@ -354,7 +354,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                     IntrusiveNodeHashTable.switchToAccountMenu((byte) -13);
                   }
                 } else {
-                  AccountRegistrationPanel.h(15);
+                  AccountRegistrationPanel.setRegistrationContinueResult(15);
                 }
               }
             } else {
@@ -478,7 +478,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static boolean h(int param0) {
+    final static boolean isLoadingViewReady(int param0) {
         int var1;
         boolean stackIn_4_0 = false;
         var1 = 34 % ((param0 + 11) / 48);

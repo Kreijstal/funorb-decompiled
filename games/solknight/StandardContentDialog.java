@@ -32,7 +32,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         field_jb = null;
     }
 
-    final static String o(int param0) {
+    final static String getLoginPrefillIdentifier(int param0) {
         String var1 = "";
         if (ClientException.field_a != null) {
           var1 = ClientException.field_a.getAccountIdentifier(-19569);
@@ -47,12 +47,12 @@ final class StandardContentDialog extends ContentTransitionDialog {
         return var1;
     }
 
-    final static void n(int param0) {
+    final static void disposeAudioChannels(int param0) {
         if (null != RichTextWidget.field_P) {
           RichTextWidget.field_P.dispose();
         }
         if (param0 != 0) {
-          StandardContentDialog.o(-8);
+          StandardContentDialog.getLoginPrefillIdentifier(-8);
           if (null != StatefulWidgetTheme.field_r) {
             StatefulWidgetTheme.field_r.dispose();
             return;

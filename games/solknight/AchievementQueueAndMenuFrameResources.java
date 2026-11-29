@@ -64,27 +64,27 @@ final class AchievementQueueAndMenuFrameResources {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawGouraudBlendedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17;
         var17 = SolKnight.field_L ? 1 : 0;
         if (param0 < param13) {
           if (param13 < param15) {
-            AccountReplyAndRasterState.a(param9, param5, param7, param8, param0, param12, 1517200784, param11, param15, param4, param1, param2, SoftwareRasterizer.field_f, param10, param3, param14, param13);
+            AccountReplyAndRasterState.rasterizeGouraudTriangleWithHalfBlend(param9, param5, param7, param8, param0, param12, 1517200784, param11, param15, param4, param1, param2, SoftwareRasterizer.field_f, param10, param3, param14, param13);
           } else {
             if (param0 >= param15) {
-              AccountReplyAndRasterState.a(param1, param2, param8, param12, param15, param7, 1517200784, param3, param13, param9, param4, param10, SoftwareRasterizer.field_f, param5, param14, param11, param0);
+              AccountReplyAndRasterState.rasterizeGouraudTriangleWithHalfBlend(param1, param2, param8, param12, param15, param7, 1517200784, param3, param13, param9, param4, param10, SoftwareRasterizer.field_f, param5, param14, param11, param0);
             } else {
-              AccountReplyAndRasterState.a(param9, param5, param7, param12, param0, param8, 1517200784, param14, param13, param1, param4, param10, SoftwareRasterizer.field_f, param2, param3, param11, param15);
+              AccountReplyAndRasterState.rasterizeGouraudTriangleWithHalfBlend(param9, param5, param7, param12, param0, param8, 1517200784, param14, param13, param1, param4, param10, SoftwareRasterizer.field_f, param2, param3, param11, param15);
             }
           }
         } else {
           if (param15 > param0) {
-            AccountReplyAndRasterState.a(param4, param10, param12, param8, param13, param7, 1517200784, param3, param15, param9, param1, param2, SoftwareRasterizer.field_f, param5, param11, param14, param0);
+            AccountReplyAndRasterState.rasterizeGouraudTriangleWithHalfBlend(param4, param10, param12, param8, param13, param7, 1517200784, param3, param15, param9, param1, param2, SoftwareRasterizer.field_f, param5, param11, param14, param0);
           } else {
             if (param13 < param15) {
-              AccountReplyAndRasterState.a(param4, param10, param12, param7, param13, param8, 1517200784, param14, param0, param1, param9, param5, SoftwareRasterizer.field_f, param2, param11, param3, param15);
+              AccountReplyAndRasterState.rasterizeGouraudTriangleWithHalfBlend(param4, param10, param12, param7, param13, param8, 1517200784, param14, param0, param1, param9, param5, SoftwareRasterizer.field_f, param2, param11, param3, param15);
             } else {
-              AccountReplyAndRasterState.a(param1, param2, param8, param7, param15, param12, 1517200784, param11, param0, param4, param9, param5, SoftwareRasterizer.field_f, param10, param14, param3, param13);
+              AccountReplyAndRasterState.rasterizeGouraudTriangleWithHalfBlend(param1, param2, param8, param7, param15, param12, 1517200784, param11, param0, param4, param9, param5, SoftwareRasterizer.field_f, param10, param14, param3, param13);
             }
           }
         }

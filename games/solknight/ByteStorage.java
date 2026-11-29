@@ -6,7 +6,7 @@ abstract class ByteStorage {
     static int field_c;
     static String field_b;
 
-    final static int a(boolean param0, byte param1, NetworkGameClient param2) {
+    final static int pollAccountMenuActions(boolean param0, byte param1, NetworkGameClient param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

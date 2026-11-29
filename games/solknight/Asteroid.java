@@ -19,7 +19,7 @@ final class Asteroid {
     private int field_e;
     private int field_l;
 
-    final Asteroid b(int param0) {
+    final Asteroid advancePlayfieldObject(int param0) {
         boolean stackIn_228_0 = false;
         int stackIn_228_1 = 0;
         int stackIn_229_2 = 0;
@@ -90,23 +90,23 @@ final class Asteroid {
             var2 = 70;
           }
           if (this.field_a < -(640 + var2 << 4)) {
-            this.a((byte) 62);
+            this.recordObjectDestruction((byte) 62);
             this.field_h = true;
             return null;
           }
           if (var2 + 640 << 4 < this.field_a) {
-            this.a((byte) 62);
+            this.recordObjectDestruction((byte) 62);
             this.field_h = true;
             return null;
           }
           if (this.field_b > var2 + 720 << 4) {
-            this.a((byte) 62);
+            this.recordObjectDestruction((byte) 62);
             this.field_h = true;
             return null;
           }
           if (-(var2 << 4) > this.field_b &&
             this.field_d < 0) {
-            this.a((byte) 62);
+            this.recordObjectDestruction((byte) 62);
             this.field_h = true;
             return null;
           }
@@ -124,14 +124,14 @@ final class Asteroid {
                   this.field_b = this.field_b - this.field_d * (-this.field_e + 50) / 100;
                   this.field_a = this.field_a - this.field_c * (50 - this.field_e) / 100;
                   if (this.field_e % 2 != 0) {
-                    this.a(9, -19, 16);
+                    this.applyAsteroidCollisionEffects(9, -19, 16);
                     break regionExit1;
                   }
-                  ValidationStatusWidget.a((byte) 32, new Asteroid(12, this));
+                  ValidationStatusWidget.registerPlayfieldObject((byte) 32, new Asteroid(12, this));
                 }
-                this.a(9, -19, 16);
+                this.applyAsteroidCollisionEffects(9, -19, 16);
               } else {
-                this.a(9, -19, 8);
+                this.applyAsteroidCollisionEffects(9, -19, 8);
               }
             } else {
               if (var4 != 1) {
@@ -139,13 +139,13 @@ final class Asteroid {
                   this.field_g = 5;
                   this.field_e = this.field_e + 1;
                   if (0 == this.field_e % 10) {
-                    ValidationStatusWidget.a((byte) 32, new Asteroid(8, this));
+                    ValidationStatusWidget.registerPlayfieldObject((byte) 32, new Asteroid(8, this));
                     if (this.field_e % 2 == 0) {
-                      ValidationStatusWidget.a((byte) 32, new Asteroid(12, this));
+                      ValidationStatusWidget.registerPlayfieldObject((byte) 32, new Asteroid(12, this));
                     }
                   }
                   this.field_g = 32;
-                  this.a(13, -19, 0);
+                  this.applyAsteroidCollisionEffects(13, -19, 0);
                   this.field_g = 5;
                   if (this.field_j == 13) {
                     if (SectorCacheStore.field_h >= 2) {
@@ -157,40 +157,40 @@ final class Asteroid {
                     var10 = new Asteroid(0, this);
                     var10.field_c = this.field_c / 3 + this.field_d / 4;
                     var10.field_d = -(this.field_c / 4) + this.field_d / 3;
-                    ValidationStatusWidget.a((byte) 32, var10);
+                    ValidationStatusWidget.registerPlayfieldObject((byte) 32, var10);
                     var11 = new Asteroid(0, this);
                     var11.field_c = this.field_d / 5 + this.field_c / 2;
                     var11.field_d = -(this.field_c / 5) + this.field_d / 2;
-                    ValidationStatusWidget.a((byte) 32, var11);
+                    ValidationStatusWidget.registerPlayfieldObject((byte) 32, var11);
                     var12 = new Asteroid(0, this);
                     var12.field_c = this.field_c / 3 - this.field_d / 4;
                     var12.field_d = this.field_d / 3 + this.field_c / 4;
-                    ValidationStatusWidget.a((byte) 32, var12);
+                    ValidationStatusWidget.registerPlayfieldObject((byte) 32, var12);
                     var13 = new Asteroid(0, this);
                     var13.field_c = -(this.field_d / 5) + this.field_c / 2;
                     var13.field_d = this.field_c / 5 + this.field_d / 2;
-                    ValidationStatusWidget.a((byte) 32, var13);
+                    ValidationStatusWidget.registerPlayfieldObject((byte) 32, var13);
                     if (SectorCacheStore.field_h == 2) {
                       var14 = new Asteroid(0, this);
                       var14.field_d = this.field_d / 3;
                       var14.field_c = this.field_c / 3;
-                      ValidationStatusWidget.a((byte) 32, var14);
+                      ValidationStatusWidget.registerPlayfieldObject((byte) 32, var14);
                       var15 = new Asteroid(0, this);
                       var15.field_c = this.field_c / 5 + this.field_d / 2;
                       var15.field_d = -(this.field_c / 2) + this.field_d / 5;
-                      ValidationStatusWidget.a((byte) 32, var15);
+                      ValidationStatusWidget.registerPlayfieldObject((byte) 32, var15);
                       var16 = new Asteroid(0, this);
                       var16.field_c = this.field_d / 4 + this.field_c / 4;
                       var16.field_d = this.field_d / 4 - this.field_c / 4;
-                      ValidationStatusWidget.a((byte) 32, var16);
+                      ValidationStatusWidget.registerPlayfieldObject((byte) 32, var16);
                       var17 = new Asteroid(0, this);
                       var17.field_c = -(this.field_d / 2) + this.field_c / 5;
                       var17.field_d = this.field_c / 2 + this.field_d / 5;
-                      ValidationStatusWidget.a((byte) 32, var17);
+                      ValidationStatusWidget.registerPlayfieldObject((byte) 32, var17);
                       var18 = new Asteroid(0, this);
                       var18.field_c = this.field_c / 4 - this.field_d / 4;
                       var18.field_d = this.field_d / 4 + this.field_c / 4;
-                      ValidationStatusWidget.a((byte) 32, var18);
+                      ValidationStatusWidget.registerPlayfieldObject((byte) 32, var18);
                     }
                     this.field_c = 2 * this.field_c / 3;
                     this.field_d = 2 * this.field_d / 3;
@@ -200,7 +200,7 @@ final class Asteroid {
                     this.field_e = this.field_e + 1;
                     this.field_g = 6;
                     if (0 == this.field_e % 4) {
-                      ValidationStatusWidget.a((byte) 32, new Asteroid(8, this));
+                      ValidationStatusWidget.registerPlayfieldObject((byte) 32, new Asteroid(8, this));
                     }
                     if (this.field_e % 2 == 0) {
                       var4 = 15 & this.field_e >> 1;
@@ -211,26 +211,26 @@ final class Asteroid {
                       var4 -= 4;
                       var19.field_a = var19.field_a - this.field_d * var4 / 4;
                       var19.field_b = var19.field_b + var4 * this.field_c / 4;
-                      ValidationStatusWidget.a((byte) 32, var19);
+                      ValidationStatusWidget.registerPlayfieldObject((byte) 32, var19);
                     }
                     if (SectorCacheStore.field_h < 2) {
-                      this.a(10, -19, 16);
+                      this.applyAsteroidCollisionEffects(10, -19, 16);
                     }
                     if (SectorCacheStore.field_h == 2) {
-                      this.a(11, -19, 16);
+                      this.applyAsteroidCollisionEffects(11, -19, 16);
                     }
                     if (10 == this.field_j) {
                       this.field_g = 128;
-                      this.a(10, -19, 50);
+                      this.applyAsteroidCollisionEffects(10, -19, 50);
                     }
                     if (this.field_j == 11) {
                       this.field_g = 192;
-                      this.a(11, -19, 75);
+                      this.applyAsteroidCollisionEffects(11, -19, 75);
                     }
                   } else {
                     if (var4 == 4) {
                       this.field_g = 4;
-                      this.a(12, -19, 8);
+                      this.applyAsteroidCollisionEffects(12, -19, 8);
                     } else {
                       if (5 == var4) {
                         this.field_g = 4;
@@ -252,21 +252,21 @@ final class Asteroid {
                         }
                         ((Asteroid) (var3)).field_d = this.field_d;
                         ((Asteroid) (var3)).field_c = this.field_c;
-                        ValidationStatusWidget.a((byte) 32, (Asteroid) (var3));
+                        ValidationStatusWidget.registerPlayfieldObject((byte) 32, (Asteroid) (var3));
                         if (SectorCacheStore.field_h == 0) {
-                          this.a(13, -19, 1);
+                          this.applyAsteroidCollisionEffects(13, -19, 1);
                         }
                         if (1 == SectorCacheStore.field_h) {
-                          this.a(13, -19, 1);
+                          this.applyAsteroidCollisionEffects(13, -19, 1);
                         }
                         if (SectorCacheStore.field_h == 2) {
-                          this.a(13, -19, 1);
+                          this.applyAsteroidCollisionEffects(13, -19, 1);
                         }
                         if (this.field_j == 13 &&
                           this.field_e < 10 + 10 * SectorCacheStore.field_h) {
                           this.field_e = this.field_e + 1;
                           var20 = new Asteroid(13, this);
-                          ValidationStatusWidget.a((byte) 32, var20);
+                          ValidationStatusWidget.registerPlayfieldObject((byte) 32, var20);
                           this.field_j = 5;
                         }
                       } else {
@@ -292,12 +292,12 @@ final class Asteroid {
                             }
                           }
                           if (SectorCacheStore.field_h < 2) {
-                            this.a(17, -19, 15);
+                            this.applyAsteroidCollisionEffects(17, -19, 15);
                           } else {
-                            this.a(17, -19, 0);
+                            this.applyAsteroidCollisionEffects(17, -19, 0);
                             if (this.field_j == 17) {
                               this.field_g = 64;
-                              this.a(18, -19, 30);
+                              this.applyAsteroidCollisionEffects(18, -19, 30);
                             }
                           }
                         } else {
@@ -449,7 +449,7 @@ final class Asteroid {
                                               RichTextLayout.field_p = RichTextLayout.field_p + 1;
                                               for (var4 = 0; var4 < 8; var4++) {
                                                 var22 = new Asteroid(31, this);
-                                                ValidationStatusWidget.a((byte) 32, var22);
+                                                ValidationStatusWidget.registerPlayfieldObject((byte) 32, var22);
                                               }
                                               LoginIdentifier.playScaledSoundEffect(true, 29, 256);
                                               this.field_j = this.field_j - 5;
@@ -505,7 +505,7 @@ final class Asteroid {
                                                 RichTextLayout.field_p = RichTextLayout.field_p + 1;
                                                 for (var4 = 0; var4 < 12; var4++) {
                                                   var23 = new Asteroid(31, this);
-                                                  ValidationStatusWidget.a((byte) 32, var23);
+                                                  ValidationStatusWidget.registerPlayfieldObject((byte) 32, var23);
                                                 }
                                                 LoginIdentifier.playScaledSoundEffect(true, 28, 256);
                                                 this.field_d = 0;
@@ -561,7 +561,7 @@ final class Asteroid {
                                                   RichTextLayout.field_p = RichTextLayout.field_p + 1;
                                                   for (var4 = 0; 16 > var4; var4++) {
                                                     var24 = new Asteroid(31, this);
-                                                    ValidationStatusWidget.a((byte) 32, var24);
+                                                    ValidationStatusWidget.registerPlayfieldObject((byte) 32, var24);
                                                   }
                                                   LoginIdentifier.playScaledSoundEffect(true, 27, 256);
                                                   this.field_e = 0;
@@ -617,7 +617,7 @@ final class Asteroid {
                                                     RichTextLayout.field_p = RichTextLayout.field_p + 1;
                                                     for (var4 = 0; 32 > var4; var4++) {
                                                       var25 = new Asteroid(31, this);
-                                                      ValidationStatusWidget.a((byte) 32, var25);
+                                                      ValidationStatusWidget.registerPlayfieldObject((byte) 32, var25);
                                                     }
                                                     LoginIdentifier.playScaledSoundEffect(true, 26, 256);
                                                     AchievementArchiveAndSessionState.field_a = AchievementArchiveAndSessionState.field_a + 5 * RichTextLayout.field_p;
@@ -695,7 +695,7 @@ final class Asteroid {
                                                     RichTextLayout.field_p = RichTextLayout.field_p + 1;
                                                     for (var4 = 0; var4 < 32; var4++) {
                                                       var26 = new Asteroid(31, this);
-                                                      ValidationStatusWidget.a((byte) 32, var26);
+                                                      ValidationStatusWidget.registerPlayfieldObject((byte) 32, var26);
                                                     }
                                                     LoginIdentifier.playScaledSoundEffect(true, 26, 256);
                                                     NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t + 6 * (ClientRequestAndFrameState.field_h >>> 17);
@@ -744,15 +744,15 @@ final class Asteroid {
                             var21.field_d = this.field_d;
                             var21.field_g = this.field_g;
                             var21.field_c = this.field_c;
-                            ValidationStatusWidget.a((byte) 32, var21);
-                            this.a(10, -19, 0);
+                            ValidationStatusWidget.registerPlayfieldObject((byte) 32, var21);
+                            this.applyAsteroidCollisionEffects(10, -19, 0);
                             if (this.field_j == 10) {
                               var4 = this.field_g;
                               if (SectorCacheStore.field_h == 0) {
                                 var4 = 5;
                               }
                               this.field_g = 64;
-                              this.a(10, -19, var4);
+                              this.applyAsteroidCollisionEffects(10, -19, var4);
                             }
                           }
                         }
@@ -774,10 +774,10 @@ final class Asteroid {
                   SectorCacheStore.field_h == 2 &&
                   this.field_e % 5 == 0) {
                   if (this.field_e < 100) {
-                    ValidationStatusWidget.a((byte) 32, new Asteroid(8, this));
+                    ValidationStatusWidget.registerPlayfieldObject((byte) 32, new Asteroid(8, this));
                   }
                   if (this.field_e < 100) {
-                    ValidationStatusWidget.a((byte) 32, new Asteroid(12, this));
+                    ValidationStatusWidget.registerPlayfieldObject((byte) 32, new Asteroid(12, this));
                   }
                 }
                 if (this.field_e < 100) {
@@ -795,15 +795,15 @@ final class Asteroid {
                     this.field_d = this.field_d + 8 * var7 / var8;
                     var8 = (int)Math.sqrt((double)(this.field_c * this.field_c + this.field_d * this.field_d));
                     if (var8 <= 128) {
-                      this.a(9, -19, 42);
+                      this.applyAsteroidCollisionEffects(9, -19, 42);
                       break regionExit1;
                     }
                     this.field_d = 128 * this.field_d / var8;
                     this.field_c = this.field_c * 128 / var8;
                   }
-                  this.a(9, -19, 42);
+                  this.applyAsteroidCollisionEffects(9, -19, 42);
                 } else {
-                  this.a(9, -19, 42);
+                  this.applyAsteroidCollisionEffects(9, -19, 42);
                 }
               }
             }
@@ -819,24 +819,24 @@ final class Asteroid {
         return this;
     }
 
-    final static void c(int param0) {
+    final static void advanceStartupLogoTick(int param0) {
         if (BufferedSocket.field_h != -TextFieldValidator.field_i + 0 &&
           BufferedSocket.field_h != 250 - TextFieldValidator.field_i) {
         }
         BufferedSocket.field_h = BufferedSocket.field_h + 1;
         if (param0 != -27347) {
-          Asteroid.a(78);
+          Asteroid.hasAppletStartupMarker(78);
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasAppletStartupMarker(int param0) {
         if (param0 != -1) {
           return false;
         }
         return ProgressDialog.isAppletStartupMarkerSet(ContactListEntry.getActiveApplet(-45), 6669);
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void applyAsteroidCollisionEffects(int param0, int param1, int param2) {
         int var8 = 0;
         int var5;
         int var6;
@@ -903,7 +903,7 @@ final class Asteroid {
                     if (9 == this.field_j) {
                       for (var9 = 0; var9 < 2; var9++) {
                         var13 = new Asteroid(31, this);
-                        ValidationStatusWidget.a((byte) 32, var13);
+                        ValidationStatusWidget.registerPlayfieldObject((byte) 32, var13);
                         var13.field_c = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 59) - 16;
                         var13.field_d = -16 + DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 84);
                       }
@@ -911,7 +911,7 @@ final class Asteroid {
                     if (this.field_j == 12) {
                       for (var9Lifetime1 = 0; var9Lifetime1 < 1; var9Lifetime1++) {
                         var14 = new Asteroid(31, this);
-                        ValidationStatusWidget.a((byte) 32, var14);
+                        ValidationStatusWidget.registerPlayfieldObject((byte) 32, var14);
                         var14.field_c = -16 + DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 65);
                         var14.field_d = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 123) - 16;
                       }
@@ -919,7 +919,7 @@ final class Asteroid {
                     if (this.field_j == 17) {
                       for (var9Lifetime2 = 0; var9Lifetime2 < 2; var9Lifetime2++) {
                         var15 = new Asteroid(31, this);
-                        ValidationStatusWidget.a((byte) 32, var15);
+                        ValidationStatusWidget.registerPlayfieldObject((byte) 32, var15);
                         var15.field_c = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 74) - 16;
                         var15.field_d = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 79) - 16;
                       }
@@ -927,7 +927,7 @@ final class Asteroid {
                     if (this.field_j == 18) {
                       for (var9Lifetime3 = 0; 4 > var9Lifetime3; var9Lifetime3++) {
                         var16 = new Asteroid(31, this);
-                        ValidationStatusWidget.a((byte) 32, var16);
+                        ValidationStatusWidget.registerPlayfieldObject((byte) 32, var16);
                         var16.field_c = DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) 111) - 16;
                         var16.field_d = -16 + DialogTextMetricsAndLoginReply.nextBoundedRandomInt(32, EmailLoginCredentials.field_g, (byte) -127);
                       }
@@ -953,7 +953,7 @@ final class Asteroid {
         }
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void drawPlayfieldObject(byte param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -966,7 +966,7 @@ final class Asteroid {
         var4 = (this.field_a >> 4) + (-ArchiveSource.field_c + 320);
         var5 = -SingleChildWidgetContainer.field_E + (this.field_b >> 4);
         if (param0 <= 69) {
-          this.a((byte) 84);
+          this.recordObjectDestruction((byte) 84);
         }
         var8 = 0;
         var9 = 0;
@@ -1346,9 +1346,9 @@ final class Asteroid {
         }
     }
 
-    private final void a(byte param0) {
+    private final void recordObjectDestruction(byte param0) {
         if (param0 != 62) {
-          this.a((byte) 96);
+          this.recordObjectDestruction((byte) 96);
         }
         if (!FrameHistoryAndPlayfieldResources.field_e && this.field_j >= 25 &&
           this.field_j <= 30) {

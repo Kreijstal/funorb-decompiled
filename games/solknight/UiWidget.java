@@ -104,7 +104,7 @@ class UiWidget extends IntrusiveNode {
           field_o = null;
           return;
         }
-        UiWidget.a(32, 42, -124, -105, (Sprite) null, -64, 78, (byte) 43);
+        UiWidget.outlineSpriteRegion(32, 42, -124, -105, (Sprite) null, -64, 78, (byte) 43);
         field_p = null;
         field_s = null;
         field_o = null;
@@ -216,7 +216,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isValidDisplayNameCandidate(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -225,7 +225,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 85) {
-            UiWidget.a(-41, (CharSequence) null);
+            UiWidget.isValidDisplayNameCandidate(-41, (CharSequence) null);
           }
           stackIn_3_0 = DialogPhaseAndAppletAudioState.hasValidDisplayNameCharacters(false, param1, (byte) -123);
           return stackIn_3_0;
@@ -675,7 +675,7 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var5 = ArchiveNetworkClient.a(true);
+        var5 = ArchiveNetworkClient.getVisibleTooltip(true);
         if (var5 != null) {
           IndexedSpriteState.field_f.drawTooltip(20, MenuSelectionAndLevelParameters.field_c, SpriteBackedWidgetStyle.field_a, var5);
         }
@@ -738,7 +738,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite param4, int param5, int param6, byte param7) {
+    final static void outlineSpriteRegion(int param0, int param1, int param2, int param3, Sprite param4, int param5, int param6, byte param7) {
         int stackIn_38_0 = 0;
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;

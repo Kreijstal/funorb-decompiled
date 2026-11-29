@@ -5,7 +5,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     private String checkedName;
     private boolean nameAvailable;
 
-    final static void a(int param0, boolean param1) {
+    final static void initializeAccountChoiceSelection(int param0, boolean param1) {
         AccountMenuPainter.field_h = 0;
         NameSuggestionsPanel.field_L = 0;
         ArchiveSource.field_a = 0;
@@ -101,7 +101,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param0);
-          if (!UiWidget.a(111, var5)) {
+          if (!UiWidget.isValidDisplayNameCandidate(111, var5)) {
             stackIn_2_0 = NameValidationAndGameOverResources.field_f;
             return stackIn_2_0;
           }

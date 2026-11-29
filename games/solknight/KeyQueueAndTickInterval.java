@@ -8,19 +8,19 @@ final class KeyQueueAndTickInterval {
     static ClientProtocolPhaseAndLevelState field_e;
     static String[] field_c;
 
-    final static int a(byte param0) {
+    final static int getAccountRequestAge(byte param0) {
         int var1 = 124 / ((43 - param0) / 37);
         return StarSpritesAndAccountText.field_d;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void pumpAccountDialogInput(byte param0, int param1) {
         if (param0 < 9) {
           return;
         }
         AccountTimeoutAndPooledRecords.pollAccountDialogResult(-104);
     }
 
-    final static void b(byte param0, int param1) {
+    final static void sortAndLimitRankingRows(byte param0, int param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -46,7 +46,7 @@ final class KeyQueueAndTickInterval {
         }
     }
 
-    final static void a(boolean param0, int param1, Sprite[] param2, int param3, int param4, BitmapFont param5, int param6, int param7, int param8, Sprite[] param9, int param10, int param11, BitmapFont param12, int param13, boolean param14) {
+    final static void initializeMenuThemeAndFullscreen(boolean param0, int param1, Sprite[] param2, int param3, int param4, BitmapFont param5, int param6, int param7, int param8, Sprite[] param9, int param10, int param11, BitmapFont param12, int param13, boolean param14) {
         try {
           Sprite[] var16 = (Sprite[]) null;
           ValidationStatusWidget.configureMenuThemeFromSprites(param1, 0, param4, param12, param7, FrameTimer.field_c, 480, InputFieldPainterAndLoginFactory.field_b, param13, param9, param3, (byte) -111, (Sprite[]) null, MenuAndCacheResources.field_d, param8, param11, param6, param5, 0, param10, param2);
@@ -61,7 +61,7 @@ final class KeyQueueAndTickInterval {
 
     public static void clearFrameAndMenuState(byte param0) {
         if (param0 != 14) {
-          KeyQueueAndTickInterval.a((byte) -21);
+          KeyQueueAndTickInterval.getAccountRequestAge((byte) -21);
           field_e = null;
           field_c = null;
           return;

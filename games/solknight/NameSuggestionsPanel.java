@@ -14,7 +14,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
     static int field_H;
     private String[] field_D;
 
-    final static int a(int param0, byte param1) {
+    final static int handleArchiveConnectionError(int param0, byte param1) {
         int var3 = SolKnight.field_L ? 1 : 0;
         AccountFeedbackAndFrameHistory.field_a = null;
         SocketConnector.field_f = 0;
@@ -95,9 +95,9 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         field_G = null;
     }
 
-    final static void a(byte param0) {
+    final static void retryLoginWithStoredCredentials(byte param0) {
         if (param0 > -92) {
-          NameSuggestionsPanel.a((byte) 57);
+          NameSuggestionsPanel.retryLoginWithStoredCredentials((byte) 57);
         }
         MenuAndCacheResources.startLoginWithCredentials(MouseWheelInput.field_e, false, SocketConnector.field_d, true);
         DisplayNameSelectionPanel.field_G = true;
@@ -333,7 +333,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         if (param0 != 0) {
           field_F = (Sprite[]) null;
         }
-        return new LoginIdentifier(RandomAccessCacheFile.getLoginIdentifierForCurrentFlow(-1), LevelResultsAndNameSuggestionResources.a(71));
+        return new LoginIdentifier(RandomAccessCacheFile.getLoginIdentifierForCurrentFlow(-1), LevelResultsAndNameSuggestionResources.isValidationResponsePending(71));
     }
 
     NameSuggestionsPanel(NameSuggestionListener param0) {

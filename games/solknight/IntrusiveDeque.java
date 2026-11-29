@@ -272,7 +272,7 @@ final class IntrusiveDeque {
           }
           if (!PasswordValidator.isStartupLogoAnimationFinished(250)) {
             SoftwareRasterizer.clearRaster();
-            EditableTextField.b(240, 320, 18);
+            EditableTextField.drawStartupLogoAnimation(240, 320, 18);
             InsetInputFieldRenderer.drawRasterToCanvas((byte) 99, 0, 0, param0);
             return;
           }
@@ -280,7 +280,7 @@ final class IntrusiveDeque {
             CanvasRenderAndLoginPrefill.presentGameFrame(20753, param0);
             return;
           }
-          MenuInputAndSpriteSupport.a((byte) -101, false, param2);
+          MenuInputAndSpriteSupport.drawAccountDialogBackground((byte) -101, false, param2);
           InsetInputFieldRenderer.drawRasterToCanvas((byte) 99, 0, 0, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

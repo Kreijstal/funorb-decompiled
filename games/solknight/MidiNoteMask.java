@@ -37,11 +37,11 @@ final class MidiNoteMask extends IntrusiveNode {
             WeightedObjectCache.field_a = ProgressMessageDialog.joinTextParts(new CharSequence[]{(CharSequence) ((Object) WeightedObjectCache.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) RasterBuffer.field_b)}, (byte) -93);
           }
           AccountAndGameInputState.field_e.closeDialog(true);
-          StatefulWidgetTheme.d(18962);
+          StatefulWidgetTheme.showAccountProgressDialog(18962);
         }
     }
 
-    final static void d(int param0) {
+    final static void drawOverlayOptionsAndCountdown(int param0) {
         int var3 = 0;
         int stackIn_21_0 = 0;
         int stackIn_24_0 = 0;
@@ -139,7 +139,7 @@ final class MidiNoteMask extends IntrusiveNode {
               }
               var9 = stackIn_48_0;
               if (var9 != null) {
-                var9.a(false, var7Lifetime1 + (PendingAchievementSubmission.field_i << 1), var1_int, AccountMenuPainter.field_c + (MusicPatchEnvelope.field_l << 1), var8Lifetime1 - PendingAchievementSubmission.field_i);
+                var9.drawSpriteFrame(false, var7Lifetime1 + (PendingAchievementSubmission.field_i << 1), var1_int, AccountMenuPainter.field_c + (MusicPatchEnvelope.field_l << 1), var8Lifetime1 - PendingAchievementSubmission.field_i);
               }
               var1_int = var1_int + MusicPatchEnvelope.field_l;
             }
@@ -217,7 +217,7 @@ final class MidiNoteMask extends IntrusiveNode {
             var17 = var4_ref_uh;
             var17Lifetime2 = var4_ref_uh;
             var4_ref_uh.computeMeshBoundsIfNeeded(32767);
-            SecondaryNodeHashTable.a((byte) 126, var3);
+            SecondaryNodeHashTable.updateLogoMeshOrientation((byte) 126, var3);
             var5 = var4_ref_uh.field_E + var4_ref_uh.field_Q >> 1;
             var6 = var4_ref_uh.field_t + var4_ref_uh.field_m >> 1;
             var7 = var4_ref_uh.field_N + var4_ref_uh.field_G >> 1;
@@ -238,7 +238,7 @@ final class MidiNoteMask extends IntrusiveNode {
           var6Lifetime1 = BufferedSocket.field_h << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = PasswordValidator.sampleFixedPointSine((byte) -64, var6Lifetime1) >> 8;
-          var9Lifetime1 = RegistrationAndSoundStatusText.a((byte) -30, var6Lifetime1) >> 8;
+          var9Lifetime1 = RegistrationAndSoundStatusText.sampleFixedPointCosine((byte) -30, var6Lifetime1) >> 8;
           if (PacketBuffer.field_j != -1 &&
             BufferedSocket.field_m != -1) {
             var9Lifetime1 = -128;
@@ -265,7 +265,7 @@ final class MidiNoteMask extends IntrusiveNode {
             }
             var2[var16] = -2147483648;
             var17Lifetime1 = DelegatingCanvas.field_d[var16];
-            SecondaryNodeHashTable.a((byte) 126, var16);
+            SecondaryNodeHashTable.updateLogoMeshOrientation((byte) 126, var16);
             for (var18 = 0; var18 < 3; var18++) {
               AccountFeedbackAndFrameHistory.field_e[var18] = AccountFeedbackAndFrameHistory.field_e[var18] + LoginFieldRenderer.field_v[var15][var18];
             }

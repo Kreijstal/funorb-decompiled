@@ -25,7 +25,7 @@ final class LevelResultsAndNameSuggestionResources {
         field_c = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isValidationResponsePending(int param0) {
         int var1 = -4 % ((param0 - 8) / 48);
         return !MenuPainterAndWeaponResources.field_h.hasValidationResponse(false) ? true : false;
     }

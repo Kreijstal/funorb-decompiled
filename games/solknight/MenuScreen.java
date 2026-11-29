@@ -196,7 +196,7 @@ final class MenuScreen {
                               LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             } else {
                               var5 = param0 ? 1 : 0;
-                              KeyQueueAndTickInterval.a(false, 320, AchievementQueueAndMenuFrameResources.field_b, 2, SocketConnector.field_g.field_F + SocketConnector.field_g.field_s, SocketConnector.field_g, 8, BufferedSocket.field_b.field_F + BufferedSocket.field_b.field_s, BufferedSocket.field_b.field_F, AchievementQueueAndMenuFrameResources.field_b, 8, 240, BufferedSocket.field_b, SocketConnector.field_g.field_F, var5 != 0);
+                              KeyQueueAndTickInterval.initializeMenuThemeAndFullscreen(false, 320, AchievementQueueAndMenuFrameResources.field_b, 2, SocketConnector.field_g.field_F + SocketConnector.field_g.field_s, SocketConnector.field_g, 8, BufferedSocket.field_b.field_F + BufferedSocket.field_b.field_s, BufferedSocket.field_b.field_F, AchievementQueueAndMenuFrameResources.field_b, 8, 240, BufferedSocket.field_b, SocketConnector.field_g.field_F, var5 != 0);
                               LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             }
                           }
@@ -252,11 +252,11 @@ final class MenuScreen {
                                 LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                                 break;
                               }
-                              LoginPanel.a((byte) -14, 7, 8);
+                              LoginPanel.startMenuTransition((byte) -14, 7, 8);
                               LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                               break;
                             }
-                            LoginPanel.a((byte) -14, this.field_d, this.field_d);
+                            LoginPanel.startMenuTransition((byte) -14, this.field_d, this.field_d);
                             LoginIdentifier.playScaledSoundEffect(true, 14, 256);
                             break;
                           default:
@@ -507,7 +507,7 @@ final class MenuScreen {
           var8 = 16776960;
         }
         if (!IntrusiveNode.field_f[this.field_d]) {
-          DisplayMode.a(var10, var11, var5, AchievementQueueAndMenuFrameResources.field_b, var4, 2);
+          DisplayMode.drawNineSliceFrame(var10, var11, var5, AchievementQueueAndMenuFrameResources.field_b, var4, 2);
         }
         var12 = BufferedSocket.field_b;
         var13 = -AchievementQueueAndMenuFrameResources.field_b[0].field_r + var11 + (-AchievementQueueAndMenuFrameResources.field_b[6].field_r + (-var12.field_F - var12.field_s));
@@ -703,7 +703,7 @@ final class MenuScreen {
           AccountAndGameInputState.field_i[this.field_d] = AccountAndGameInputState.field_i[this.field_d] + DialogNoticeAndContinueResources.field_b;
         }
         if (this.field_d == 9) {
-          AccountNameAvailabilityValidator.a(0, true);
+          AccountNameAvailabilityValidator.initializeAccountChoiceSelection(0, true);
         }
         var3Lifetime1 = 0;
         if (9 == this.field_d) {
@@ -775,7 +775,7 @@ final class MenuScreen {
         int var9Lifetime1Lifetime2;
         var16 = SolKnight.field_L ? 1 : 0;
         if (9 == this.field_d) {
-          AccountMenuPainter.a(true);
+          AccountMenuPainter.drawMembershipBenefitsScreen(true);
           return;
         }
         if (this.field_d == 0 ||
@@ -839,7 +839,7 @@ final class MenuScreen {
           var3Lifetime2 = LoginPanel.field_P[this.field_d];
           var2Lifetime2 = EmailLoginCredentials.field_a[this.field_d];
           var6Lifetime1 = -var2Lifetime2 + var3Lifetime2 >> 1;
-          DisplayMode.a((var6Lifetime1 << 1) + 40, var7 + 50, -20 + var2Lifetime2, PlayfieldAndMenuResources.field_d, var4 - 20, 2);
+          DisplayMode.drawNineSliceFrame((var6Lifetime1 << 1) + 40, var7 + 50, -20 + var2Lifetime2, PlayfieldAndMenuResources.field_d, var4 - 20, 2);
         }
         if (this.field_d == 0) {
           SocketConnector.field_g.drawCentred(RegistrationTextAndFrameState.field_h[ClientProtocolPhaseAndLevelState.field_b], 480, 95, 16776960, 1);
@@ -867,7 +867,7 @@ final class MenuScreen {
                         var9Lifetime1 = 118;
                         var10Lifetime1 = var9Lifetime1 - 10 >> 1;
                         var11Lifetime1 = -37 + (-var8 + 480) + var10Lifetime1 >> 1;
-                        WhirlpoolHasher.a(var9Lifetime1, true, 1, 230, 638, var8, var11Lifetime1);
+                        WhirlpoolHasher.drawInsetResultsPanelFrame(var9Lifetime1, true, 1, 230, 638, var8, var11Lifetime1);
                         BufferedSocket.field_b.drawCentred(Integer.toString(100 * ImageProducerRasterBuffer.field_m), 112, -103 + (var11Lifetime1 + 155), 16777215, -1);
                         SocketConnector.field_g.drawParagraph(ValidatedTextField.field_X, 112, 57 + var11Lifetime1, 0, 0, 16777215, -1, 1, 0, SocketConnector.field_g.field_F + SocketConnector.field_g.field_s);
                         if (ComboAndFullscreenStatusState.field_l > 0) {
@@ -901,7 +901,7 @@ final class MenuScreen {
                       var11Lifetime1Lifetime1 = 118;
                       var12 = -10 + var11Lifetime1Lifetime1 >> 1;
                       var13 = -37 + (480 + (-var10Lifetime1Lifetime1 + var12)) >> 1;
-                      WhirlpoolHasher.a(var11Lifetime1Lifetime1, true, 1, 230, 638, var10Lifetime1Lifetime1, var13);
+                      WhirlpoolHasher.drawInsetResultsPanelFrame(var11Lifetime1Lifetime1, true, 1, 230, 638, var10Lifetime1Lifetime1, var13);
                       BufferedSocket.field_b.drawParagraph(LoginPanel.substituteIndexedPlaceholders(LevelResultsAndNameSuggestionResources.field_e, new String[]{Integer.toString(1 + var8)}, -63), 222, -32 + var13, 194, 82, 16776960, 16777215, 1, 1, BufferedSocket.field_b.field_F + BufferedSocket.field_b.field_s);
                       BufferedSocket.field_b.drawCentred(Integer.toString(ImageProducerRasterBuffer.field_m * 100), 112, var13 + 52, 16777215, -1);
                       SocketConnector.field_g.drawParagraph(ValidatedTextField.field_X, 112, var13 + 57, 0, 0, 16777215, -1, 1, 0, SocketConnector.field_g.field_s + SocketConnector.field_g.field_F);
@@ -951,7 +951,7 @@ final class MenuScreen {
                 }
                 break regionExit1;
               }
-              WhirlpoolHasher.a(118, true, 1, 398, 638, 277, 129);
+              WhirlpoolHasher.drawInsetResultsPanelFrame(118, true, 1, 398, 638, 277, 129);
               stackIn_37_1 = (7 == this.field_d);
               this.drawAchievementGrid(stackIn_37_1, param0 - 590);
             } else {
@@ -978,7 +978,7 @@ final class MenuScreen {
         int var4 = (4 + var3) * var2 + 60;
         int var5 = -var4 + 574 >> 1;
         AccountAndGameInputState.field_i[this.field_d] = -30 + var5 + var4;
-        DisplayMode.a(638, var4, 1, PlayfieldAndMenuResources.field_d, var5 - 30, 2);
+        DisplayMode.drawNineSliceFrame(638, var4, 1, PlayfieldAndMenuResources.field_d, var5 - 30, 2);
         if (param0 <= 39) {
           field_c = (long[][]) null;
         }
@@ -1014,7 +1014,7 @@ final class MenuScreen {
         }
         regionExit1: {
           var3 = SocketConnector.field_g;
-          DisplayMode.a(638, 313, 1, PlayfieldAndMenuResources.field_d, 86, 2);
+          DisplayMode.drawNineSliceFrame(638, 313, 1, PlayfieldAndMenuResources.field_d, 86, 2);
           if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
             if (ReconnectAndVictoryState.field_c == null) {
               ReconnectAndVictoryState.field_c = LoginIdentifier.findOrRequestHighscoreTable(15, 1, (byte) 123, 10, 3);

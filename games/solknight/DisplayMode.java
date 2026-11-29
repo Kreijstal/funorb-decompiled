@@ -8,7 +8,7 @@ final class DisplayMode {
     int field_d;
     int field_e;
 
-    final static void a(float param0, String param1, boolean param2, byte param3) {
+    final static void drawLoadingDialog(float param0, String param1, boolean param2, byte param3) {
         try {
           if (EmailValidationError.field_b == null) {
             EmailValidationError.field_b = new ProgressDialog(AccountControlsAndOrbCoinResources.field_b, WeightedObjectCache.field_a);
@@ -19,13 +19,13 @@ final class DisplayMode {
           }
           EmailValidationError.field_b.setProgress(param1, param2, param0, 125);
           SoftwareRasterizer.clearRaster();
-          InsetInputFieldRenderer.a(false, true);
+          InsetInputFieldRenderer.drawAccountDialogLayers(false, true);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "uj.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    final static void a(int param0, int param1, int param2, Sprite[] param3, int param4, int param5) {
+    final static void drawNineSliceFrame(int param0, int param1, int param2, Sprite[] param3, int param4, int param5) {
         int var21 = 0;
         int stackIn_11_0 = 0;
         int stackIn_14_0 = 0;

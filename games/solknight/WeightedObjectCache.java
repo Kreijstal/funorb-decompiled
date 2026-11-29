@@ -174,7 +174,7 @@ final class WeightedObjectCache {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeAchievementStatusRequest(int param0, int param1) {
         BitPacketBuffer var2 = OutgoingPacketAndAccountPromptState.field_c;
         var2.writeCipheredByte(param1, -2147483648);
         var2.writeByte(8, 1);

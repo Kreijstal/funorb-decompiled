@@ -12,7 +12,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
 
     public static void clearNameSelectionSupportReferences(int param0) {
         if (param0 != 60) {
-          DisplayNameSelectionPanel.b(-12, -36, false, 71);
+          DisplayNameSelectionPanel.setOverlayControlColors(-12, -36, false, 71);
           field_E = null;
           field_H = null;
           return;
@@ -34,7 +34,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         if (!this.canSubmitDisplayName((byte) -96)) {
           return;
         }
-        StrongCacheEntry.a((byte) -15, this.field_K.field_i);
+        StrongCacheEntry.beginLoginWithSelectedName((byte) -15, this.field_K.field_i);
         if (param0 <= 54) {
           field_G = true;
         }
@@ -210,7 +210,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         }
     }
 
-    final static void b(int param0, int param1, boolean param2, int param3) {
+    final static void setOverlayControlColors(int param0, int param1, boolean param2, int param3) {
         if (!param2) {
           InputFieldPainterAndLoginFactory.field_b = param0;
           MenuAndCacheResources.field_d = param1;
@@ -284,7 +284,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           var10 = new LabeledWidgetContainer(20, param5, 120 + param3, 25, param4, false, 120, 3, NameSuggestionsPanel.field_G, 16777215, param6);
           this.addChild(var10, 5411);
           if (param0 != -121) {
-            DisplayNameSelectionPanel.b(-99, 56, false, 23);
+            DisplayNameSelectionPanel.setOverlayControlColors(-99, 56, false, 23);
           }
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param4)).getFieldValidator(99), param2, 126, param5 + var10.field_x, param3 + 25, param1);
           var9.field_n = (WidgetEventListener) (this);

@@ -12,13 +12,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static String field_r;
     static AppletInputAndLoginRandomState field_q;
 
-    final static void a(boolean param0, int param1) {
+    final static void showLoginDialogWithMode(boolean param0, int param1) {
         if (param1 > -88) {
-          ConfirmedEmailAvailabilityValidator.a(true, -68);
-          PacketBitMaskTable.a(false, 24574, param0);
+          ConfirmedEmailAvailabilityValidator.showLoginDialogWithMode(true, -68);
+          PacketBitMaskTable.openLoginDialogWithFlags(false, 24574, param0);
           return;
         }
-        PacketBitMaskTable.a(false, 24574, param0);
+        PacketBitMaskTable.openLoginDialogWithFlags(false, 24574, param0);
     }
 
     ConfirmedEmailAvailabilityValidator(EditableTextField param0, EditableTextField param1) {

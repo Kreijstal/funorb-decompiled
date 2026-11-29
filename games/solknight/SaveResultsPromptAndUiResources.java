@@ -61,7 +61,7 @@ final class SaveResultsPromptAndUiResources {
               FullscreenFocusCanvas.field_e = stackIn_11_0;
               var5.position = 0;
               AccountRequestState.field_e = PendingScoreSubmission.field_i;
-              SingleChildWidgetContainer.a(InheritableWidgetStyle.field_s, (byte) 22, SecondaryNodeHashTable.field_f, ProgressMessageDialog.field_jb, OutgoingPacketAndAccountPromptState.field_c);
+              SingleChildWidgetContainer.writeConnectionGreeting(InheritableWidgetStyle.field_s, (byte) 22, SecondaryNodeHashTable.field_f, ProgressMessageDialog.field_jb, OutgoingPacketAndAccountPromptState.field_c);
               AccountFeedbackAndFrameHistory.flushOutgoingPackets(param1 + 37, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

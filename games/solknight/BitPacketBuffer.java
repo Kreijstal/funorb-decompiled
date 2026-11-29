@@ -69,7 +69,7 @@ final class BitPacketBuffer extends PacketBuffer {
           var5_int = AsteroidSpritesAndRegistrationHints.bitLength(84, 3 * (param0 - param4));
           var6 = param4 * 3;
           var7 = -10 + var5_int;
-          AccountMenuPainter.a(100);
+          AccountMenuPainter.clearMeshPriorityCounts(100);
           if (0 < param3.field_j &&
             param3.field_k != null) {
             MainMenuSpriteAndAccountReset.clearMeshFaceDepthBuckets(0);

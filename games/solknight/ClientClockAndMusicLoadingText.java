@@ -155,7 +155,7 @@ final class ClientClockAndMusicLoadingText {
           }
           for (var3_int = 0; ModalDialog.field_G.length > var3_int; var3_int++) {
             if (null != ModalDialog.field_G[var3_int]) {
-              ModalDialog.field_G[var3_int].a((byte) 117, param2, param1);
+              ModalDialog.field_G[var3_int].drawPlayfieldObject((byte) 117, param2, param1);
             }
           }
           return;

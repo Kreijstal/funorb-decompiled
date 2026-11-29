@@ -169,7 +169,7 @@ final class SpriteBackedWidgetStyle {
         return this;
     }
 
-    final static int b(byte param0) {
+    final static int getOverlayContentWidth(byte param0) {
         if (param0 > -34) {
           return -84;
         }
@@ -211,7 +211,7 @@ final class SpriteBackedWidgetStyle {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          DisplayMode.a(param4.field_t, param4.field_x, param2 + param4.field_m, this.field_j, param1 + param4.field_j, 2);
+          DisplayMode.drawNineSliceFrame(param4.field_t, param4.field_x, param2 + param4.field_m, this.field_j, param1 + param4.field_j, 2);
           if (null != this.field_k) {
             var6_int = param2 + (param4.field_m + this.field_l);
             if (1 == param3.field_g) {

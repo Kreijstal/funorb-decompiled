@@ -21,13 +21,13 @@ final class PlayfieldAndMenuResources {
           return;
         }
         LevelIntroAndArchiveRecord var2 = (LevelIntroAndArchiveRecord) null;
-        PlayfieldAndMenuResources.a(118, (LevelIntroAndArchiveRecord) null, (byte) 50);
+        PlayfieldAndMenuResources.writeProgressDataRequest(118, (LevelIntroAndArchiveRecord) null, (byte) 50);
         field_a = null;
         field_f = null;
         field_d = null;
     }
 
-    final static void a(int param0, LevelIntroAndArchiveRecord param1, byte param2) {
+    final static void writeProgressDataRequest(int param0, LevelIntroAndArchiveRecord param1, byte param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = OutgoingPacketAndAccountPromptState.field_c;

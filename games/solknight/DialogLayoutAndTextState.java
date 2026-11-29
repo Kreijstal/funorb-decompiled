@@ -18,7 +18,7 @@ final class DialogLayoutAndTextState {
         }
     }
 
-    final static Sprite a(Sprite param0, int param1) {
+    final static Sprite rotateSpriteQuarterTurn(Sprite param0, int param1) {
         int var3 = 0;
         int var4 = 0;
         RuntimeException var2 = null;

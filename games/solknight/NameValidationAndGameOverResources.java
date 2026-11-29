@@ -84,7 +84,7 @@ final class NameValidationAndGameOverResources {
           var3 = new ProxySocketConnector();
           ((SocketConnector) ((Object) var3)).field_b = param1;
           if (param2 != 2525) {
-            NameValidationAndGameOverResources.a(-91);
+            NameValidationAndGameOverResources.getCurrentAccountOrSessionValue(-91);
           }
           ((SocketConnector) ((Object) var3)).field_c = param0;
           stackIn_3_0 = var3;
@@ -103,7 +103,7 @@ final class NameValidationAndGameOverResources {
         }
     }
 
-    final static void a(Sprite[] param0, int param1) {
+    final static void setMenuBackgroundScreenshots(Sprite[] param0, int param1) {
         try {
           int var2_int = 39 / ((param1 - 51) / 37);
           EmailLoginCredentials.field_d = param0;
@@ -127,7 +127,7 @@ final class NameValidationAndGameOverResources {
         field_f = null;
     }
 
-    final static String a(int param0) {
+    final static String getCurrentAccountOrSessionValue(int param0) {
         if (param0 != 0) {
           field_c = 11;
         }

@@ -19,7 +19,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     private ValidatedTextField field_M;
     static String field_F;
 
-    final static int b(int param0, int param1, boolean param2, int param3) {
+    final static int expandPackedSpriteChannel(int param0, int param1, boolean param2, int param3) {
         if (param1 == 16711935 &&
           param2) {
           return param1;
@@ -134,7 +134,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         }
     }
 
-    final static void h(int param0) {
+    final static void setRegistrationContinueResult(int param0) {
         PlayfieldAndMenuResources.setAccountDialogResult(17, true);
         if (param0 != 15) {
           field_N = (String[]) null;
@@ -152,14 +152,14 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         try {
           if (param1 != 0) {
             if (1 == param1) {
-              FinalScoreAndPlayfieldState.a(11692, "privacy.ws");
+              FinalScoreAndPlayfieldState.requestPolicyPage(11692, "privacy.ws");
             } else {
               if (param1 == 2) {
-                FinalScoreAndPlayfieldState.a(11692, "conduct.ws");
+                FinalScoreAndPlayfieldState.requestPolicyPage(11692, "conduct.ws");
               }
             }
           } else {
-            FinalScoreAndPlayfieldState.a(11692, "terms.ws");
+            FinalScoreAndPlayfieldState.requestPolicyPage(11692, "terms.ws");
           }
           if (param2 == 50) {
             return;

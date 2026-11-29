@@ -93,7 +93,7 @@ final class LevelIntroAndArchiveRecord extends IntrusiveNode {
         if (null != AccountAndGameInputState.field_e) {
           AccountAndGameInputState.field_e.closeDialog(true);
         }
-        String var1 = StandardContentDialog.o(-74);
+        String var1 = StandardContentDialog.getLoginPrefillIdentifier(-74);
         if (param0 >= 26) {
           ClientException.field_a = new LoginPanel(var1, (String) null, true, false, false);
           AccountControlsAndOrbCoinResources.field_b.showDialog(ContentTransitionDialog.field_cb, 125);

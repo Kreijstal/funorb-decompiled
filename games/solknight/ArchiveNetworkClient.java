@@ -28,7 +28,7 @@ abstract class ArchiveNetworkClient {
         return this.field_d.size(-29749) + this.field_k.size(-29749);
     }
 
-    final static String a(boolean param0) {
+    final static String getVisibleTooltip(boolean param0) {
         if (!param0) {
           field_g = (Sprite) null;
           if (NetworkGameClient.field_u) {

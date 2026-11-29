@@ -211,7 +211,7 @@ final class FrameHistoryAndPlayfieldResources {
             }
             if (SocketConnector.field_f == 1) {
               if (2 == SecondaryNodeDeque.field_b.status) {
-                stackIn_14_0 = NameSuggestionsPanel.a(-1, (byte) -86);
+                stackIn_14_0 = NameSuggestionsPanel.handleArchiveConnectionError(-1, (byte) -86);
                 return stackIn_14_0;
               }
               if (SecondaryNodeDeque.field_b.status == 1) {
@@ -221,7 +221,7 @@ final class FrameHistoryAndPlayfieldResources {
             if (SocketConnector.field_f == 2) {
               AccountFeedbackAndFrameHistory.field_a = new BufferedSocket((java.net.Socket) (SecondaryNodeDeque.field_b.result), NodeHashTableIterator.field_a);
               var2 = new PacketBuffer(13);
-              SingleChildWidgetContainer.a(Bzip2State.field_x, (byte) 22, NameSuggestionAndMenuLayoutState.field_o, WhirlpoolAndAccountRequestState.field_a, var2);
+              SingleChildWidgetContainer.writeConnectionGreeting(Bzip2State.field_x, (byte) 22, NameSuggestionAndMenuLayoutState.field_o, WhirlpoolAndAccountRequestState.field_a, var2);
               var2.writeByte(param0 + 35, 15);
               var2.writeInt(IntrusiveDeque.field_a, false);
               AccountFeedbackAndFrameHistory.field_a.enqueueWrite(-28748, 0, 13, var2.payload);
@@ -231,13 +231,13 @@ final class FrameHistoryAndPlayfieldResources {
             if (SocketConnector.field_f == 3) {
               if (AccountFeedbackAndFrameHistory.field_a.availableBytes(-30119) <= 0) {
                 if (AccountTimeoutAndPooledRecords.field_c < ClientClockAndMusicLoadingText.correctedCurrentTimeMillis(param0 ^ 82)) {
-                  stackIn_29_0 = NameSuggestionsPanel.a(-2, (byte) -86);
+                  stackIn_29_0 = NameSuggestionsPanel.handleArchiveConnectionError(-2, (byte) -86);
                   return stackIn_29_0;
                 }
               } else {
                 var1_int = AccountFeedbackAndFrameHistory.field_a.readByteOrEof(-116);
                 if (0 != var1_int) {
-                  stackIn_25_0 = NameSuggestionsPanel.a(var1_int, (byte) -86);
+                  stackIn_25_0 = NameSuggestionsPanel.handleArchiveConnectionError(var1_int, (byte) -86);
                   return stackIn_25_0;
                 }
                 SocketConnector.field_f = SocketConnector.field_f + 1;
@@ -259,7 +259,7 @@ final class FrameHistoryAndPlayfieldResources {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return NameSuggestionsPanel.a(-3, (byte) -86);
+            return NameSuggestionsPanel.handleArchiveConnectionError(-3, (byte) -86);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

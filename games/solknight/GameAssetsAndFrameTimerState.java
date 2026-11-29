@@ -57,12 +57,12 @@ final class GameAssetsAndFrameTimerState {
         field_f = null;
         if (param0 != 58) {
           String var2 = (String) null;
-          GameAssetsAndFrameTimerState.a((String) null, (byte) 19);
+          GameAssetsAndFrameTimerState.rejectNumericEmailDomainLabel((String) null, (byte) 19);
         }
         field_d = null;
     }
 
-    final static EmailValidationError a(String param0, byte param1) {
+    final static EmailValidationError rejectNumericEmailDomainLabel(String param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -88,7 +88,7 @@ final class GameAssetsAndFrameTimerState {
           }
           if (param1 < 65) {
             var6 = (String) null;
-            GameAssetsAndFrameTimerState.a((String) null, (byte) -122);
+            GameAssetsAndFrameTimerState.rejectNumericEmailDomainLabel((String) null, (byte) -122);
           }
           stackIn_13_0 = SingleChildWidgetContainer.field_C;
           return stackIn_13_0;

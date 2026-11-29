@@ -6,7 +6,7 @@ final class PacketBitMaskTable {
     private DualLinkNode field_b;
     private DualLinkNode field_c;
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void openLoginDialogWithFlags(boolean param0, int param1, boolean param2) {
         if (param1 != 24574) {
           field_a = (int[]) null;
           AccountReplyAndRasterState.showInitialLoginDialog(param2, 17072, param0, (String) null);
@@ -78,7 +78,7 @@ final class PacketBitMaskTable {
 
     public static void clearPacketBitMasks(byte param0) {
         if (param0 != -113) {
-          PacketBitMaskTable.a(true, -54, false);
+          PacketBitMaskTable.openLoginDialogWithFlags(true, -54, false);
           field_a = null;
           return;
         }

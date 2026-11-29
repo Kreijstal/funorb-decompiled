@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MenuInputAndSpriteSupport {
-    final static void a(byte param0, boolean param1, boolean param2) {
+    final static void drawAccountDialogBackground(byte param0, boolean param1, boolean param2) {
         String var4 = null;
         String var4Lifetime1;
         if (!param1) {
@@ -10,20 +10,20 @@ final class MenuInputAndSpriteSupport {
           if (param0 >= -28) {
             var4 = (String) null;
             MenuInputAndSpriteSupport.loadRgbSpriteFramesByName((Archive) null, (String) null, 2, (String) null);
-            InsetInputFieldRenderer.a(false, param1);
+            InsetInputFieldRenderer.drawAccountDialogLayers(false, param1);
             return;
           }
-          InsetInputFieldRenderer.a(false, param1);
+          InsetInputFieldRenderer.drawAccountDialogLayers(false, param1);
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_a, SoftwareRasterizer.field_d, 0, 192);
         if (param0 >= -28) {
           var4Lifetime1 = (String) null;
           MenuInputAndSpriteSupport.loadRgbSpriteFramesByName((Archive) null, (String) null, 2, (String) null);
-          InsetInputFieldRenderer.a(false, param1);
+          InsetInputFieldRenderer.drawAccountDialogLayers(false, param1);
           return;
         }
-        InsetInputFieldRenderer.a(false, param1);
+        InsetInputFieldRenderer.drawAccountDialogLayers(false, param1);
     }
 
     final static Sprite[] loadRgbSpriteFramesByName(Archive param0, String param1, int param2, String param3) {
@@ -42,7 +42,7 @@ final class MenuInputAndSpriteSupport {
         try {
           var4_int = param0.getGroupIdByName(param2 ^ 75, param3);
           if (param2 != 0) {
-            MenuInputAndSpriteSupport.a((byte) 67);
+            MenuInputAndSpriteSupport.returnToAccountLoginView((byte) 67);
           }
           var5 = param0.getFileIdByName(param1, param2 - 1, var4_int);
           stackIn_3_0 = FullscreenAndAppletSupport.loadRgbOrArgbSpriteFramesById(var4_int, var5, -17042, param0);
@@ -73,19 +73,19 @@ final class MenuInputAndSpriteSupport {
         }
     }
 
-    final static void a(byte param0) {
+    final static void returnToAccountLoginView(byte param0) {
         if (!MusicPatchPcmStream.field_l) {
           throw new IllegalStateException();
         }
         if (param0 == 3) {
           AppletSessionAndPoolState.field_c = true;
-          ConfirmedEmailAvailabilityValidator.a(true, -98);
+          ConfirmedEmailAvailabilityValidator.showLoginDialogWithMode(true, -98);
           LevelIntroAndArchiveRecord.field_i = 0;
           return;
         }
-        MenuInputAndSpriteSupport.a((byte) 37, false, true);
+        MenuInputAndSpriteSupport.drawAccountDialogBackground((byte) 37, false, true);
         AppletSessionAndPoolState.field_c = true;
-        ConfirmedEmailAvailabilityValidator.a(true, -98);
+        ConfirmedEmailAvailabilityValidator.showLoginDialogWithMode(true, -98);
         LevelIntroAndArchiveRecord.field_i = 0;
     }
 

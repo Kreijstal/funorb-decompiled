@@ -18,7 +18,7 @@ class InsetInputFieldRenderer extends DefaultTextWidgetRenderer {
             this.paintWidget((byte) 62, -71, true, -109, (UiWidget) null);
           }
           if (param2) {
-            AchievementArchiveAndSessionState.a(true, param4.field_x, param4.field_t, param4.field_j + param1, param3 + param4.field_m);
+            AchievementArchiveAndSessionState.drawInsetGradientBorder(true, param4.field_x, param4.field_t, param4.field_j + param1, param3 + param4.field_m);
           }
           super.paintWidget((byte) 117, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
@@ -30,27 +30,27 @@ class InsetInputFieldRenderer extends DefaultTextWidgetRenderer {
         this(NameSuggestionsPanel.field_G, param0);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9;
         var9 = SolKnight.field_L ? 1 : 0;
         if (param6 >= param7) {
           if (param0 > param6) {
-            ValidatedTextField.a(param7, param0, param5, param2, param1, param3, 48, SoftwareRasterizer.field_f, param6);
+            ValidatedTextField.fillHalfBlendedTriangleRows(param7, param0, param5, param2, param1, param3, 48, SoftwareRasterizer.field_f, param6);
           } else {
             if (param7 >= param0) {
-              ValidatedTextField.a(param0, param6, param3, param2, param5, param1, 95, SoftwareRasterizer.field_f, param7);
+              ValidatedTextField.fillHalfBlendedTriangleRows(param0, param6, param3, param2, param5, param1, 95, SoftwareRasterizer.field_f, param7);
             } else {
-              ValidatedTextField.a(param7, param6, param1, param2, param5, param3, 75, SoftwareRasterizer.field_f, param0);
+              ValidatedTextField.fillHalfBlendedTriangleRows(param7, param6, param1, param2, param5, param3, 75, SoftwareRasterizer.field_f, param0);
             }
           }
         } else {
           if (param0 > param7) {
-            ValidatedTextField.a(param6, param0, param3, param2, param1, param5, 98, SoftwareRasterizer.field_f, param7);
+            ValidatedTextField.fillHalfBlendedTriangleRows(param6, param0, param3, param2, param1, param5, 98, SoftwareRasterizer.field_f, param7);
           } else {
             if (param0 > param6) {
-              ValidatedTextField.a(param6, param7, param1, param2, param3, param5, 38, SoftwareRasterizer.field_f, param0);
+              ValidatedTextField.fillHalfBlendedTriangleRows(param6, param7, param1, param2, param3, param5, 38, SoftwareRasterizer.field_f, param0);
             } else {
-              ValidatedTextField.a(param0, param7, param5, param2, param3, param1, 73, SoftwareRasterizer.field_f, param6);
+              ValidatedTextField.fillHalfBlendedTriangleRows(param0, param7, param5, param2, param3, param1, 73, SoftwareRasterizer.field_f, param6);
             }
           }
         }
@@ -86,7 +86,7 @@ class InsetInputFieldRenderer extends DefaultTextWidgetRenderer {
         return null;
     }
 
-    final static void a(boolean param0, int param1, int param2, MusicTrack param3) {
+    final static void changeMusicTrack(boolean param0, int param1, int param2, MusicTrack param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Object var5 = null;
@@ -209,7 +209,7 @@ class InsetInputFieldRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void drawAccountDialogLayers(boolean param0, boolean param1) {
         if (param0) {
           return;
         }

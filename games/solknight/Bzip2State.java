@@ -69,7 +69,7 @@ final class Bzip2State {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isUsernameLookupPending(boolean param0) {
         if (!param0) {
           return false;
         }

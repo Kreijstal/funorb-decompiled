@@ -107,7 +107,7 @@ final class TextLineMetrics {
         field_d = null;
     }
 
-    final static void b(int param0) {
+    final static void acknowledgeQueuedClientRecord(int param0) {
         AchievementSubmissionQueueSupport var1 = (AchievementSubmissionQueueSupport) (IntrusiveNode.field_b.beginBackward((byte) 51));
         if (var1 == null) {
           ClientClockAndMusicLoadingText.closeActiveGameConnection(false);

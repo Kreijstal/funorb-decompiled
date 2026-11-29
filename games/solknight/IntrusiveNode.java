@@ -13,7 +13,7 @@ class IntrusiveNode {
     final static void setMusicVolume(int param0, int param1) {
         MenuPainterAndWeaponResources.field_l = param0;
         if (param1 != 10) {
-          IntrusiveNode.b((byte) -29);
+          IntrusiveNode.updateProgressViewActivity((byte) -29);
           LoginCipherSeedState.applyScaledAudioVolume((byte) -120);
           return;
         }
@@ -59,7 +59,7 @@ class IntrusiveNode {
         return true;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean updateProgressViewActivity(byte param0) {
         if (param0 != 89) {
           field_f = (boolean[]) null;
           return ProgressDialog.refreshProgressDialogTimeout((byte) -94);

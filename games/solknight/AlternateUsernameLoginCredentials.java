@@ -15,7 +15,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         return FullscreenAndAccountMenuResources.field_a;
     }
 
-    final static int a(int param0, int param1, boolean param2, String param3, LoginIdentifier param4, LoginIdentifier param5, int param6) {
+    final static int advanceAccountChangeHandshake(int param0, int param1, boolean param2, String param3, LoginIdentifier param4, LoginIdentifier param5, int param6) {
         int var12 = 0;
         int stackIn_6_0 = 0;
         PacketBuffer stackIn_11_0 = null;
@@ -57,7 +57,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         try {
           var14 = param5.getIdentifierText(91);
           if (param6 != -21760) {
-            AlternateUsernameLoginCredentials.d(122);
+            AlternateUsernameLoginCredentials.clearAlternateLoginReferences(122);
           }
           var8 = param4.getIdentifierText(param6 + 21819);
           var11_ref_String = var8;
@@ -81,7 +81,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
               NetworkArchiveRequest.field_z.writePrefixedString(-1955895016, var14);
               NetworkArchiveRequest.field_z.writePrefixedString(param6 - 1955873256, var8);
               var15 = (CharSequence) ((Object) param3);
-              NetworkArchiveRequest.field_z.writePrefixedString(-1955895016, NameSuggestionAndMenuLayoutState.a(var15, true));
+              NetworkArchiveRequest.field_z.writePrefixedString(-1955895016, NameSuggestionAndMenuLayoutState.normalizePasswordText(var15, true));
               NetworkArchiveRequest.field_z.writeShort(true, param1);
               NetworkArchiveRequest.field_z.writeByte(-112, param0);
               NetworkArchiveRequest.field_z.writeByte(105, var9);
@@ -146,7 +146,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
                 ComboAndFullscreenStatusState.field_h = var9Lifetime1;
                 AccountRequestState.field_e = AccountRequestPhaseState.field_a;
               } else {
-                SpriteBackedWidgetStyle.fillIncomingPacketBuffer(54, ArchiveRequest.g(-9917));
+                SpriteBackedWidgetStyle.fillIncomingPacketBuffer(54, ArchiveRequest.getAccountReplyFlagLength(-9917));
                 NodeHashTableIterator.field_b = new Boolean(DialogMessagePane.readBooleanByte(AlphaWidgetContainer.field_N, -2));
                 AlphaWidgetContainer.field_N.position = 0;
               }
@@ -228,11 +228,11 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearAlternateLoginReferences(int param0) {
         field_i = null;
         if (param0 != 20364) {
           LoginIdentifier var2 = (LoginIdentifier) null;
-          AlternateUsernameLoginCredentials.a(-57, -128, false, (String) null, (LoginIdentifier) null, (LoginIdentifier) null, 106);
+          AlternateUsernameLoginCredentials.advanceAccountChangeHandshake(-57, -128, false, (String) null, (LoginIdentifier) null, (LoginIdentifier) null, 106);
         }
         field_h = null;
         field_j = null;
@@ -248,7 +248,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         super(param0, param1);
     }
 
-    final static Sprite[] e(int param0) {
+    final static Sprite[] createDecodedRgbOrArgbSprites(int param0) {
         int var2 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -268,7 +268,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         var8 = SolKnight.field_L ? 1 : 0;
         var1 = new Sprite[NameSuggestionAndLockedAchievementResources.field_c];
         if (param0 != 255) {
-          AlternateUsernameLoginCredentials.e(64);
+          AlternateUsernameLoginCredentials.createDecodedRgbOrArgbSprites(64);
         }
         for (var2 = 0; var2 < NameSuggestionAndLockedAchievementResources.field_c; var2++) {
           var3 = DisplayMode.field_b[var2] * NameSuggestionAndMenuLayoutState.field_l[var2];

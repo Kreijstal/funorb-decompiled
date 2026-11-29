@@ -27,20 +27,20 @@ abstract class IndexedSpriteState {
           field_f = null;
           return;
         }
-        IndexedSpriteState.a(94, true);
+        IndexedSpriteState.drawDimmedAccountDialog(94, true);
         field_e = null;
         field_g = null;
         field_h = null;
         field_f = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawDimmedAccountDialog(int param0, boolean param1) {
         if (param0 != 25899) {
           field_h = (int[]) null;
-          MenuInputAndSpriteSupport.a((byte) -72, true, param1);
+          MenuInputAndSpriteSupport.drawAccountDialogBackground((byte) -72, true, param1);
           return;
         }
-        MenuInputAndSpriteSupport.a((byte) -72, true, param1);
+        MenuInputAndSpriteSupport.drawAccountDialogBackground((byte) -72, true, param1);
     }
 
     static {

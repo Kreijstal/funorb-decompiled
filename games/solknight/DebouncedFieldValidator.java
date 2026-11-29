@@ -48,7 +48,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           ContentTransitionDialog.field_cb.replaceContent(-3399, RegistrationAndAchievementState.field_d);
           return;
         }
-        DebouncedFieldValidator.c((byte) -49);
+        DebouncedFieldValidator.isGameSessionConnected((byte) -49);
         ContentTransitionDialog.field_cb.replaceContent(-3399, RegistrationAndAchievementState.field_d);
     }
 
@@ -65,7 +65,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return (AccountFeedbackAndFrameHistory) null;
     }
 
-    final static boolean c(byte param0) {
+    final static boolean isGameSessionConnected(byte param0) {
         if (param0 >= -41) {
           return false;
         }

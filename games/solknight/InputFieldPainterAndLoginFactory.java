@@ -28,7 +28,7 @@ final class InputFieldPainterAndLoginFactory implements WidgetRenderer {
           var10 = var8;
           var3 = var10.readUnsignedByte(255);
           var10.beginBitAccess((byte) -83);
-          MenuTextAndArchiveResponseState.field_f = SimpleModeAndTextSupport.a(22795, var10);
+          MenuTextAndArchiveResponseState.field_f = SimpleModeAndTextSupport.decodePackedMeshMaterials(22795, var10);
           DelegatingCanvas.field_d = new StarSpritesAndAccountText[var3];
           LoginFieldRenderer.field_v = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
@@ -77,7 +77,7 @@ final class InputFieldPainterAndLoginFactory implements WidgetRenderer {
             InputFieldPainterAndLoginFactory.clearStaticReferences(88);
           }
           var7 = param4.field_j + param1;
-          AchievementArchiveAndSessionState.a(true, param4.field_x, param4.field_t, var7, var6_int);
+          AchievementArchiveAndSessionState.drawInsetGradientBorder(true, param4.field_x, param4.field_t, var7, var6_int);
           var8 = PacketBuffer.field_k[1];
           if (param4 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param4)).field_F) {

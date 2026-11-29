@@ -142,10 +142,10 @@ final class PendingAchievementNotice extends IntrusiveNode {
     }
 
     final static void drawOverlayFrameAndLabels(int param0) {
-        int var1 = SpriteBackedWidgetStyle.b((byte) -37);
+        int var1 = SpriteBackedWidgetStyle.getOverlayContentWidth((byte) -37);
         int var2 = AlternateUsernameLoginCredentials.getPopupMenuHeight((byte) -76);
-        LevelResultsAndNameSuggestionResources.field_c.a(false, var1 + (FrameHistoryAndPlayfieldResources.field_b << 1), -GameAssetsAndFrameTimerState.field_b + DropTargetWidgetContainer.field_J, (GameAssetsAndFrameTimerState.field_b << 1) + var2, ValidationStatusWidget.field_ab - FrameHistoryAndPlayfieldResources.field_b);
-        MidiNoteMask.d(-4537);
+        LevelResultsAndNameSuggestionResources.field_c.drawSpriteFrame(false, var1 + (FrameHistoryAndPlayfieldResources.field_b << 1), -GameAssetsAndFrameTimerState.field_b + DropTargetWidgetContainer.field_J, (GameAssetsAndFrameTimerState.field_b << 1) + var2, ValidationStatusWidget.field_ab - FrameHistoryAndPlayfieldResources.field_b);
+        MidiNoteMask.drawOverlayOptionsAndCountdown(-4537);
         if (param0 >= 14) {
           return;
         }
@@ -304,14 +304,14 @@ final class PendingAchievementNotice extends IntrusiveNode {
         RuntimeException var21 = null;
         try {
           DialogMessagePane.configureMenuFontMetrics(param14, (byte) 127, param12, param4);
-          FrameTimer.a(param17, param10, (byte) 106, param19, param0);
-          ProxySocketConnector.a(param1, param3, -102);
-          SocketConnector.a(param18, param8, param20, param6, (byte) 117, param5);
+          FrameTimer.configureOverlayFontMetrics(param17, param10, (byte) 106, param19, param0);
+          ProxySocketConnector.setOverlayCenter(param1, param3, -102);
+          SocketConnector.configureOverlayFrames(param18, param8, param20, param6, (byte) 117, param5);
           if (param11 > -89) {
             return;
           }
           ClientRequestAndFrameState.configureMenuFrameLayout(5292, param13, param7, param16);
-          DisplayNameSelectionPanel.b(param15, param9, false, param2);
+          DisplayNameSelectionPanel.setOverlayControlColors(param15, param9, false, param2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

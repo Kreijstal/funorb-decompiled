@@ -72,7 +72,7 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedProgressRequests(int param0, int param1) {
         int var3 = 0;
         ClientRequestAndFrameState var4 = null;
         LevelIntroAndArchiveRecord var5 = null;
@@ -82,7 +82,7 @@ final class SecondaryNodeDeque implements Iterable {
         try {
           var4 = (ClientRequestAndFrameState) (MenuAndCacheResources.field_a.beginBackward((byte) 51));
           while (var4 != null) {
-            FinalScoreAndPlayfieldState.a((byte) -109, var4, param0);
+            FinalScoreAndPlayfieldState.writeProgressSubmission((byte) -109, var4, param0);
             var4 = (ClientRequestAndFrameState) (MenuAndCacheResources.field_a.nextBackward(param1 - 18934));
           }
           if (param1 != 18897) {
@@ -90,7 +90,7 @@ final class SecondaryNodeDeque implements Iterable {
           }
           var5 = (LevelIntroAndArchiveRecord) (HighscoreMenuResources.field_b.beginBackward((byte) 51));
           while (var5 != null) {
-            PlayfieldAndMenuResources.a(param0, var5, (byte) 78);
+            PlayfieldAndMenuResources.writeProgressDataRequest(param0, var5, (byte) 78);
             var5 = (LevelIntroAndArchiveRecord) (HighscoreMenuResources.field_b.nextBackward(param1 ^ -18853));
           }
           return;

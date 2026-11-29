@@ -592,7 +592,7 @@ final class BufferedCacheFile {
               SingleChildWidgetContainer.field_E = (var3Lifetime1 / 2 + 9 * SingleChildWidgetContainer.field_E) / 10;
               ArchiveSource.field_c = (9 * ArchiveSource.field_c + (var2Lifetime3 - 320)) / 10;
             }
-            RadialSelectorWidget.c(false);
+            RadialSelectorWidget.updateWeaponFire(false);
           }
           if (MenuSelectionAndLevelParameters.currentScreenIndex == -1) {
             while (DelegatingCanvas.pollKeyboardEvent((byte) -56)) {

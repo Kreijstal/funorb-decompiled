@@ -14,7 +14,7 @@ final class FullscreenAndScoreMenuState {
     final static void initializeAccountDialogManager(int param0) {
         IndexedSpriteState.field_f = DualLinkNode.getSharedWidgetTheme(false);
         AccountControlsAndOrbCoinResources.field_b = new ModalDialogHost();
-        PacketBitMaskTable.a(true, 24574, true);
+        PacketBitMaskTable.openLoginDialogWithFlags(true, 24574, true);
         if (param0 != -13408) {
           String var2 = (String) null;
           FullscreenAndScoreMenuState.handleAccountLookupResponse(113, 57, (String[]) null, (String) null);

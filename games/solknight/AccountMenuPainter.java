@@ -149,7 +149,7 @@ final class AccountMenuPainter implements WidgetRenderer {
         return param1;
     }
 
-    final static void a(boolean param0) {
+    final static void drawMembershipBenefitsScreen(boolean param0) {
         int stackIn_50_0 = 0;
         int stackIn_50_1 = 0;
         int stackIn_51_2 = 0;
@@ -226,7 +226,7 @@ final class AccountMenuPainter implements WidgetRenderer {
             var11 = new Sprite(RichTextWidget.field_S.field_p + 4, 4 + RichTextWidget.field_S.field_t);
             var11.bindAsRenderTarget();
             RichTextWidget.field_S.drawGrayModulated(2, 2, SocketArchiveNetworkClient.field_o);
-            UiWidget.a(var11.field_p, 0, var11.field_t, 2, var11, 0, 1, (byte) 21);
+            UiWidget.outlineSpriteRegion(var11.field_p, 0, var11.field_t, 2, var11, 0, 1, (byte) 21);
             RichTextWidget.field_S = var11;
             GameAssetsAndFrameTimerState.field_f = RichTextWidget.field_S.copyMirroredHorizontally();
             var12 = new Sprite(195, 221);
@@ -238,18 +238,18 @@ final class AccountMenuPainter implements WidgetRenderer {
             ArchiveRequest.field_n.drawCentred(LoginPanel.substituteIndexedPlaceholders(BufferedCacheFile.field_l, new String[]{AccountServiceAndBytePoolSupport.field_b}, -63), var6, 130, 16777215, -1);
             GzipDecompressor.field_a.drawCentred(TextLineMetrics.field_b, var6, 180, 16777215, -1);
             ArchiveRequest.field_n.drawCentred(WidgetContainer.field_A, var6, 200, 16777215, -1);
-            UiWidget.a(var12.field_p, 0, var12.field_t, 3, var12, 0, 1, (byte) 21);
+            UiWidget.outlineSpriteRegion(var12.field_p, 0, var12.field_t, 3, var12, 0, 1, (byte) 21);
             ArchiveDiskAndBenefitsResources.field_b.bindAsRenderTarget();
             var12.draw(18 - ArchiveDiskAndBenefitsResources.field_b.field_s, 241 - ArchiveDiskAndBenefitsResources.field_b.field_n);
             for (var7 = 0; QuickChatPhraseDefinition.field_s.length > var7; var7++) {
               IntrusiveNodeHashTable.field_e[var7].bindAsRenderTarget();
               ArchiveRequest.field_n.drawParagraph(QuickChatPhraseDefinition.field_s[var7], 3, 3, IntrusiveNodeHashTable.field_e[var7].field_p - 6, -6 + IntrusiveNodeHashTable.field_e[var7].field_t, SocketArchiveNetworkClient.field_o, -1, 1, 1, ArchiveRequest.field_n.field_F + ArchiveRequest.field_n.field_s);
-              UiWidget.a(IntrusiveNodeHashTable.field_e[var7].field_p, 0, IntrusiveNodeHashTable.field_e[var7].field_t, 3, IntrusiveNodeHashTable.field_e[var7], 0, 1, (byte) 21);
+              UiWidget.outlineSpriteRegion(IntrusiveNodeHashTable.field_e[var7].field_p, 0, IntrusiveNodeHashTable.field_e[var7].field_t, 3, IntrusiveNodeHashTable.field_e[var7], 0, 1, (byte) 21);
             }
             QuickChatPhraseDefinition.field_s = null;
             LabeledWidgetContainer.field_K = TextFieldValidator.field_e.copy();
             LabeledWidgetContainer.field_K.bindAsRenderTarget();
-            IterableNodeHashTable.a(SoftwareRasterizer.field_d * 2 / 3, 0, 0, 64, SoftwareRasterizer.field_a, true);
+            IterableNodeHashTable.tintGreenRasterPixels(SoftwareRasterizer.field_d * 2 / 3, 0, 0, 64, SoftwareRasterizer.field_a, true);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(DialogMessagePane.field_D);
             NameSuggestionAndMenuLayoutState.field_m = 231 + (-GameApplet.field_j.field_p + IsaacRandom.field_d.field_p) / 2;
@@ -319,7 +319,7 @@ final class AccountMenuPainter implements WidgetRenderer {
             var9 = new Sprite(MainMenuSpriteAndAccountReset.field_a.field_q, MainMenuSpriteAndAccountReset.field_a.field_r);
             var9.bindAsRenderTarget();
             GzipDecompressor.field_a.drawParagraph(var14, SharedWidgetThemeAndValidationText.field_a, AgeValidator.field_o, InheritableWidgetStyle.field_db, IterableNodeHashTable.field_h, 16777215, -1, 1, 1, GzipDecompressor.field_a.field_F + GzipDecompressor.field_a.field_s);
-            UiWidget.a(var9.field_q, 0, var9.field_r, 3, var9, 0, 1, (byte) 21);
+            UiWidget.outlineSpriteRegion(var9.field_q, 0, var9.field_r, 3, var9, 0, 1, (byte) 21);
             MainMenuSpriteAndAccountReset.field_a.bindAsRenderTarget();
             var9.draw(0, 0);
             MouseAndDialogRasterState.field_g = new Sprite(640, 480);
@@ -341,7 +341,7 @@ final class AccountMenuPainter implements WidgetRenderer {
             ProxySocketConnector.field_n = null;
             var16.bindAsRenderTarget();
             ArchiveRequest.field_n.drawParagraph(var17, 3, 3, var16.field_p - 6, -6 + var16.field_t, 16777215, -1, 0, 1, ArchiveRequest.field_n.field_F + ArchiveRequest.field_n.field_s);
-            UiWidget.a(var16.field_p, 0, var16.field_t, 3, var16, 0, 1, (byte) 21);
+            UiWidget.outlineSpriteRegion(var16.field_p, 0, var16.field_t, 3, var16, 0, 1, (byte) 21);
             ArchiveNetworkClient.field_g.bindAsRenderTarget();
             var16.draw(199 - ArchiveNetworkClient.field_g.field_s, -ArchiveNetworkClient.field_g.field_n + 83);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime2, var3Lifetime2);
@@ -359,7 +359,7 @@ final class AccountMenuPainter implements WidgetRenderer {
             var7Lifetime2 = 20 + (EmailFormatValidator.field_j.field_q + var6Lifetime2);
             ArchiveNetworkClient.field_g.bindAsRenderTarget();
             ArchiveRequest.field_n.drawString(EmailFormatValidator.field_p, -ArchiveNetworkClient.field_g.field_s + var7Lifetime2, ArchiveRequest.field_n.field_s + (ArchiveRequest.field_n.field_F + (-ArchiveNetworkClient.field_g.field_n + 155)), 16777215, -1);
-            UiWidget.a(var4, var7Lifetime2 - ArchiveNetworkClient.field_g.field_s - 4, 50, 3, ArchiveNetworkClient.field_g, 155 - ArchiveNetworkClient.field_g.field_n, 1, (byte) 21);
+            UiWidget.outlineSpriteRegion(var4, var7Lifetime2 - ArchiveNetworkClient.field_g.field_s - 4, 50, 3, ArchiveNetworkClient.field_g, 155 - ArchiveNetworkClient.field_g.field_n, 1, (byte) 21);
             var8Lifetime1 = -ArchiveNetworkClient.field_g.field_n + 155 - (-ArchiveRequest.field_n.field_F - 3 + EmailFormatValidator.field_j.field_r - ArchiveRequest.field_n.field_s) / 2;
             EmailFormatValidator.field_j.draw(var6Lifetime2 - ArchiveNetworkClient.field_g.field_s, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var31, var2Lifetime3, var3Lifetime3);
@@ -415,7 +415,7 @@ final class AccountMenuPainter implements WidgetRenderer {
             IsaacRandom.field_d.draw(434, 390);
             SecondaryNodeHashTable.field_b.draw(0, 0);
             if (GameKeyHandler.field_b.field_f == 1) {
-              IterableNodeHashTable.a(7 * IsaacRandom.field_d.field_t / 12, 436, 392, 64, IsaacRandom.field_d.field_p - 4, true);
+              IterableNodeHashTable.tintGreenRasterPixels(7 * IsaacRandom.field_d.field_t / 12, 436, 392, 64, IsaacRandom.field_d.field_p - 4, true);
             }
             stackIn_64_0 = -36;
             stackIn_64_1 = LabeledWidgetContainer.field_I;
@@ -464,7 +464,7 @@ final class AccountMenuPainter implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearMeshPriorityCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -501,7 +501,7 @@ final class AccountMenuPainter implements WidgetRenderer {
 
     final static void printClientError(String param0, int param1) {
         if (param1 != -1) {
-          AccountMenuPainter.a(-78);
+          AccountMenuPainter.clearMeshPriorityCounts(-78);
         }
         System.out.println("Error: " + PacketBitMaskTable.replaceAllTextOccurrences(param0, "\n", "%0a", true));
     }

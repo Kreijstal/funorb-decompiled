@@ -470,12 +470,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           var4 = (ComboAndFullscreenStatusState) (LevelResultsAndNameSuggestionResources.field_d.beginBackward((byte) 51));
           while (var4 != null) {
-            EditableTextField.a(param1, var4, 118);
+            EditableTextField.writeGameDataRequest(param1, var4, 118);
             var4 = (ComboAndFullscreenStatusState) (LevelResultsAndNameSuggestionResources.field_d.nextBackward(-84));
           }
           var2 = DraggableWidgetContainer.field_J.beginBackward((byte) 51);
           while (var2 != null) {
-            AsteroidSpritesAndRegistrationHints.c(1, param1);
+            AsteroidSpritesAndRegistrationHints.writeEmptyGameDataRequest(1, param1);
             var2 = DraggableWidgetContainer.field_J.nextBackward(-104);
           }
           return;

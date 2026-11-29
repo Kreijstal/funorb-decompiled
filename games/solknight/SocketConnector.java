@@ -46,7 +46,7 @@ abstract class SocketConnector {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] createSolidNineSliceSprites(int param0, int param1, int param2, int param3, int param4) {
         Sprite[] var6 = new Sprite[9];
         Sprite[] var5 = var6;
         Sprite dupTemp$0 = AppletInputAndLoginRandomState.createSolidSquareSprite(param2, true, param4);
@@ -69,7 +69,7 @@ abstract class SocketConnector {
         return var5;
     }
 
-    public static void b(int param0) {
+    public static void clearSocketAndMenuSupportReferences(int param0) {
         field_d = null;
         field_e = null;
         if (param0 == 100) {
@@ -77,13 +77,13 @@ abstract class SocketConnector {
           return;
         }
         ThreePieceFrameSprites var2 = (ThreePieceFrameSprites) null;
-        SocketConnector.a((ThreePieceFrameSprites) null, 114, 25, 55, (byte) -101, (ThreePieceFrameSprites) null);
+        SocketConnector.configureOverlayFrames((ThreePieceFrameSprites) null, 114, 25, 55, (byte) -101, (ThreePieceFrameSprites) null);
         field_g = null;
     }
 
     abstract java.net.Socket openSocket(byte param0) throws IOException;
 
-    final static void a(ThreePieceFrameSprites param0, int param1, int param2, int param3, byte param4, ThreePieceFrameSprites param5) {
+    final static void configureOverlayFrames(ThreePieceFrameSprites param0, int param1, int param2, int param3, byte param4, ThreePieceFrameSprites param5) {
         try {
           SaveResultsPromptAndUiResources.field_a = param5;
           ClientProtocolPhaseAndLevelState.field_d = param0;

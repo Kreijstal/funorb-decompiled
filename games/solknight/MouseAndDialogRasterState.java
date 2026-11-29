@@ -19,7 +19,7 @@ final class MouseAndDialogRasterState {
         }
     }
 
-    final static PcmStreamMixer a(int param0) {
+    final static PcmStreamMixer getGameAudioMixer(int param0) {
         if (param0 != 0) {
           return (PcmStreamMixer) null;
         }

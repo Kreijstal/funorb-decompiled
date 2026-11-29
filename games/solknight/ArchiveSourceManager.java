@@ -258,7 +258,7 @@ final class ArchiveSourceManager {
               return stackIn_16_0;
             }
           }
-          stackIn_19_0 = GameAssetsAndFrameTimerState.a(var4[var4.length - 1], (byte) 97);
+          stackIn_19_0 = GameAssetsAndFrameTimerState.rejectNumericEmailDomainLabel(var4[var4.length - 1], (byte) 97);
           return stackIn_19_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

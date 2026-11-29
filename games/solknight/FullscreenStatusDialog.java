@@ -135,7 +135,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var8 = new AccountCreationResultPanel(AccountControlsAndOrbCoinResources.field_b, param4);
           var7 = var8;
           AccountControlsAndOrbCoinResources.field_b.showDialog(var8, -113);
-          if (Asteroid.a(-1)) {
+          if (Asteroid.hasAppletStartupMarker(-1)) {
             var8.showAccountCreationConnectionFailure((byte) -63);
             return true;
           }

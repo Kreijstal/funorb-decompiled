@@ -155,7 +155,7 @@ final class SimpleModeAndTextSupport {
         }
     }
 
-    final static BitCountAndViewportState[] a(int param0, BitPacketBuffer param1) {
+    final static BitCountAndViewportState[] decodePackedMeshMaterials(int param0, BitPacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         int var3 = 0;

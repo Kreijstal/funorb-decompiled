@@ -112,7 +112,7 @@ final class FullscreenAndAppletSupport {
           if (param2 != -17042) {
             FullscreenAndAppletSupport.getMouseIdleTicks(9);
           }
-          stackIn_6_0 = AlternateUsernameLoginCredentials.e(param2 ^ -17007);
+          stackIn_6_0 = AlternateUsernameLoginCredentials.createDecodedRgbOrArgbSprites(param2 ^ -17007);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

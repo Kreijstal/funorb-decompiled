@@ -36,7 +36,7 @@ final class IntHashTable {
         }
     }
 
-    final static void a(AccountReplyAndRasterState param0, byte param1) {
+    final static void appendBoundedChatHistory(AccountReplyAndRasterState param0, byte param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -60,17 +60,17 @@ final class IntHashTable {
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < PooledRasterState.field_p; var2_intLifetime1++) {
             if (ValidationStatusIcon.field_K[var2_intLifetime1].field_i == param0.field_i) {
-              dupTemp$3 = ValidationStatusIcon.field_K[var2_intLifetime1].a(1910696752);
+              dupTemp$3 = ValidationStatusIcon.field_K[var2_intLifetime1].getChatRetentionGroup(1910696752);
               SolKnight.field_K[dupTemp$3] = SolKnight.field_K[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.a(1910696752);
+          dupTemp$0 = param0.getChatRetentionGroup(1910696752);
           SolKnight.field_K[dupTemp$0] = SolKnight.field_K[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; var3 < PooledRasterState.field_p; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (ValidationStatusIcon.field_K[var3].field_i == param0.field_i) {
-              var4 = ValidationStatusIcon.field_K[var3].a(1910696752);
+              var4 = ValidationStatusIcon.field_K[var3].getChatRetentionGroup(1910696752);
               if (ModalDialogHost.field_K < SolKnight.field_K[var4]) {
                 SolKnight.field_K[var4] = SolKnight.field_K[var4] - 1;
                 decompiledFrameRemainder0 = false;

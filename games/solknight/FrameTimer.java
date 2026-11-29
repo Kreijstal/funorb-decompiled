@@ -72,7 +72,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4) {
+    final static void configureOverlayFontMetrics(int param0, int param1, byte param2, int param3, int param4) {
         ArchiveIndex.field_g = param4;
         IndexedSpriteState.field_k = param1;
         RegistrationTextAndFrameState.field_i = param3;

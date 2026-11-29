@@ -12,7 +12,7 @@ final class PooledRasterState extends IntrusiveNode {
     int field_k;
     int field_j;
 
-    final static void a(byte param0, AccountReplyAndRasterState param1) {
+    final static void appendChatRecordUnlessDuplicate(byte param0, AccountReplyAndRasterState param1) {
         int var2_int = 0;
         AccountReplyAndRasterState var3 = null;
         int var4 = 0;
@@ -44,7 +44,7 @@ final class PooledRasterState extends IntrusiveNode {
           }
           if (null == param1.field_g) {
           }
-          IntHashTable.a(param1, (byte) -92);
+          IntHashTable.appendBoundedChatHistory(param1, (byte) -92);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

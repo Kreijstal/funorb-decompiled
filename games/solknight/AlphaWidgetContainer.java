@@ -52,7 +52,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         return -126;
     }
 
-    final static String d(byte param0) {
+    final static String getRequestedPolicyPage(byte param0) {
         if (param0 != 18) {
           AlphaWidgetContainer.clearStaticReferences((byte) -93);
           return MenuTextAndArchiveResponseState.field_c;

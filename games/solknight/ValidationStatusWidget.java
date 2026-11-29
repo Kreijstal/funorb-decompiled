@@ -14,7 +14,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     final static void markAppletStartup(int param0) {
         LoginCredentialType.setAppletStartupMarker(ContactListEntry.getActiveApplet(-74), (byte) -83);
         if (param0 != 918092705) {
-          ValidationStatusWidget.a(41, false, 105);
+          ValidationStatusWidget.buildFixedPointRotationMatrix(41, false, 105);
         }
     }
 
@@ -44,7 +44,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static int[] a(int param0, boolean param1, int param2) {
+    final static int[] buildFixedPointRotationMatrix(int param0, boolean param1, int param2) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -52,10 +52,10 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var9 = 0;
         int var10 = 0;
         int var3 = PasswordValidator.sampleFixedPointSine((byte) -64, param0);
-        int var4 = RegistrationAndSoundStatusText.a((byte) -30, param0);
+        int var4 = RegistrationAndSoundStatusText.sampleFixedPointCosine((byte) -30, param0);
         if (!param1) {
           var5 = PasswordValidator.sampleFixedPointSine((byte) -64, param2);
-          var6 = RegistrationAndSoundStatusText.a((byte) -30, param2);
+          var6 = RegistrationAndSoundStatusText.sampleFixedPointCosine((byte) -30, param2);
           var7 = (int)((long)var3 * (long)var5 >> 16);
           var8 = (int)((long)var3 * (long)var6 >> 16);
           var9 = (int)((long)var4 * (long)var5 >> 16);
@@ -64,7 +64,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
         field_Y = (Sprite) null;
         var5 = PasswordValidator.sampleFixedPointSine((byte) -64, param2);
-        var6 = RegistrationAndSoundStatusText.a((byte) -30, param2);
+        var6 = RegistrationAndSoundStatusText.sampleFixedPointCosine((byte) -30, param2);
         var7 = (int)((long)var3 * (long)var5 >> 16);
         var8 = (int)((long)var3 * (long)var6 >> 16);
         var9 = (int)((long)var4 * (long)var5 >> 16);
@@ -344,7 +344,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (param0 == -96) {
           return;
         }
-        ValidationStatusWidget.a(-56, true, 93);
+        ValidationStatusWidget.buildFixedPointRotationMatrix(-56, true, 93);
     }
 
     final String getTooltipText(byte param0) {
@@ -355,7 +355,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         return null;
     }
 
-    final static void a(byte param0, Asteroid param1) {
+    final static void registerPlayfieldObject(byte param0, Asteroid param1) {
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -542,13 +542,13 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
             return;
           }
-          ValidationStatusWidget.d(true);
+          ValidationStatusWidget.maybeMarkAppletStartup(true);
         } else {
           if (2 < MusicPatchPcmStream.field_q) {
             MusicPatchPcmStream.field_q = 2;
           }
           if (param0 != -48) {
-            ValidationStatusWidget.d(true);
+            ValidationStatusWidget.maybeMarkAppletStartup(true);
           }
         }
         SectorCacheStore.field_d = 3 & param1;
@@ -558,7 +558,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         SectorCacheStore.field_d = 2;
     }
 
-    final static void d(boolean param0) {
+    final static void maybeMarkAppletStartup(boolean param0) {
         if (!param0) {
           ValidationStatusWidget.markAppletStartup(16);
         }

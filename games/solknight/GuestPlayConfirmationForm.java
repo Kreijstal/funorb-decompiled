@@ -15,7 +15,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         super.drawWidget(param0, param1, param2, 0);
     }
 
-    public static void e(byte param0) {
+    public static void clearGuestDialogReferences(byte param0) {
         field_H = null;
         if (param0 < -85) {
           field_D = null;
@@ -88,9 +88,9 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         }
     }
 
-    final static void h(int param0) {
+    final static void notifyGuestConfirmationHandled(int param0) {
         if (param0 > -102) {
-          GuestPlayConfirmationForm.h(102);
+          GuestPlayConfirmationForm.notifyGuestConfirmationHandled(102);
         }
     }
 
@@ -128,7 +128,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
 
     final static int pollGuestAccountDialog(int param0, int param1, boolean param2, boolean param3) {
         if (param2) {
-          GuestPlayConfirmationForm.h(70);
+          GuestPlayConfirmationForm.notifyGuestConfirmationHandled(70);
           return AccountTimeoutAndPooledRecords.pollAccountDialogResult(-69);
         }
         return AccountTimeoutAndPooledRecords.pollAccountDialogResult(-69);
@@ -146,7 +146,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           if (param3 != this.field_F) {
             if (param3 != this.field_E) {
               if (this.field_G == param3) {
-                ProxySocketConnector.f(4);
+                ProxySocketConnector.showProgressDialogAndRecordResult(4);
               }
             } else {
               DebouncedFieldValidator.openAccountRegistrationPanel(350);
@@ -157,7 +157,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           if (param4) {
             return;
           }
-          GuestPlayConfirmationForm.e((byte) 30);
+          GuestPlayConfirmationForm.clearGuestDialogReferences((byte) 30);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

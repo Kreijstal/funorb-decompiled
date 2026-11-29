@@ -101,7 +101,7 @@ final class HighscoreMenuResources {
         try {
           var2_long = 0L;
           if (param1 != 44) {
-            HighscoreMenuResources.a((byte) 25);
+            HighscoreMenuResources.resetArchiveConnectionErrors((byte) 25);
           }
           var4 = param0.length();
           for (var5 = 0; var4 > var5; var5++) {
@@ -147,7 +147,7 @@ final class HighscoreMenuResources {
         }
     }
 
-    final static void a(byte param0) {
+    final static void resetArchiveConnectionErrors(byte param0) {
         UsernameLoginCredentials.field_c.field_l = 0;
         int var1 = -8 / ((param0 + 58) / 63);
         UsernameLoginCredentials.field_c.field_c = 0;

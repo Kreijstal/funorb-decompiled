@@ -73,13 +73,13 @@ final class PendingAchievementSubmission extends IntrusiveNode {
           if (RichTextWidget.field_R < 20) {
             return true;
           }
-          if (!LoginPanel.h(param0 - 44)) {
+          if (!LoginPanel.isLoadingViewReady(param0 - 44)) {
             return true;
           }
           if (StripedProgressWidget.field_H <= 0) {
             return false;
           }
-          if (!RegistrationAndSoundStatusText.b(6144)) {
+          if (!RegistrationAndSoundStatusText.canEnterReconnectFlow(6144)) {
             return true;
           }
           return false;
@@ -87,13 +87,13 @@ final class PendingAchievementSubmission extends IntrusiveNode {
         if (RichTextWidget.field_R < 20) {
           return true;
         }
-        if (!LoginPanel.h(param0 - 44)) {
+        if (!LoginPanel.isLoadingViewReady(param0 - 44)) {
           return true;
         }
         if (StripedProgressWidget.field_H <= 0) {
           return false;
         }
-        if (!RegistrationAndSoundStatusText.b(6144)) {
+        if (!RegistrationAndSoundStatusText.canEnterReconnectFlow(6144)) {
           return true;
         }
         return false;

@@ -171,7 +171,7 @@ final class ViewportSizingController {
           }
           var7 = new LoginIdentifier(param2);
           var8 = new LoginIdentifier(param5);
-          stackIn_4_0 = AlternateUsernameLoginCredentials.a(param3, param4, param6, param0, var8, var7, -21760);
+          stackIn_4_0 = AlternateUsernameLoginCredentials.advanceAccountChangeHandshake(param3, param4, param6, param0, var8, var7, -21760);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -25,11 +25,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, boolean param4) {
         if (this.field_wb) {
-          PacketBitMaskTable.a(true, 24574, false);
+          PacketBitMaskTable.openLoginDialogWithFlags(true, 24574, false);
           return;
         }
         try {
-          NameSuggestionsPanel.a((byte) -110);
+          NameSuggestionsPanel.retryLoginWithStoredCredentials((byte) -110);
           this.closeDialog(param4);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "jk.I(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');

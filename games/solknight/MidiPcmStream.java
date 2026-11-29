@@ -589,7 +589,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void b(int param0, byte param1) {
+    final synchronized void setMidiTimingScale(int param0, byte param1) {
         this.field_M = param0;
         int var3 = 40 % ((-48 - param1) / 40);
     }

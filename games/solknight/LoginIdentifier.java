@@ -44,7 +44,7 @@ final class LoginIdentifier {
             field_b = (FullscreenAndScoreMenuState) null;
           }
           IsaacRandom.field_b.addFirst(var5, -7044);
-          WhirlpoolHasher.a(var5, param4, -24045);
+          WhirlpoolHasher.writeHighscoreTableRequest(var5, param4, -24045);
           stackIn_16_0 = var5;
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -309,7 +309,7 @@ final class LoginIdentifier {
           if (param2 < 4) {
             LoginIdentifier.clearLoginIdentifierSupportReference(-114);
           }
-          stackIn_4_0 = SocketConnector.a(param0, -8591, 1, param3, param1);
+          stackIn_4_0 = SocketConnector.createSolidNineSliceSprites(param0, -8591, 1, param3, param1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

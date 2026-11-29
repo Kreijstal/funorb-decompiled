@@ -118,7 +118,7 @@ final class ProxySocketConnector extends SocketConnector {
         return this.openDirectSocket(param0 ^ -48);
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setOverlayCenter(int param0, int param1, int param2) {
         PcmOutputWorker.field_d = param0;
         int var3 = 89 / ((-62 - param2) / 40);
         RichTextLayout.field_m = param1;
@@ -379,7 +379,7 @@ final class ProxySocketConnector extends SocketConnector {
           }
           var3 = param0.address();
           if (param1 <= 73) {
-            ProxySocketConnector.a(25, -30, 54);
+            ProxySocketConnector.setOverlayCenter(25, -30, 54);
           }
           if (!((Object) var3 instanceof java.net.InetSocketAddress)) {
             return null;
@@ -438,8 +438,8 @@ final class ProxySocketConnector extends SocketConnector {
         this.field_i = java.net.ProxySelector.getDefault();
     }
 
-    final static void f(int param0) {
-        StatefulWidgetTheme.d(18962);
+    final static void showProgressDialogAndRecordResult(int param0) {
+        StatefulWidgetTheme.showAccountProgressDialog(18962);
         PlayfieldAndMenuResources.setAccountDialogResult(param0, true);
     }
 

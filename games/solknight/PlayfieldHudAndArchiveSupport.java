@@ -75,7 +75,7 @@ final class PlayfieldHudAndArchiveSupport {
           if (var3Lifetime1 > var2_int) {
             var2_int = var3Lifetime1;
           }
-          DisplayMode.a(var2_int + 15, 47, 0, GameApplet.field_f, 433, 2);
+          DisplayMode.drawNineSliceFrame(var2_int + 15, 47, 0, GameApplet.field_f, 433, 2);
           SocketConnector.field_g.drawString(LoginPanel.substituteIndexedPlaceholders(DelegatingCanvas.field_a, new String[]{Integer.toString(FinalScoreAndPlayfieldState.field_k * 100 / GameKeyHandler.field_a[7])}, -63), 30, 467, 16777215, -1);
           if (-FinalScoreAndPlayfieldState.field_k + (GameKeyHandler.field_a[ClientProtocolPhaseAndLevelState.field_b] - ResultsAndAccountStatusState.field_f) > 0) {
             SocketConnector.field_g.drawString(LoginPanel.substituteIndexedPlaceholders(NameSuggestionAndLockedAchievementResources.field_b, new String[]{Integer.toString(-FinalScoreAndPlayfieldState.field_k + (GameKeyHandler.field_a[ClientProtocolPhaseAndLevelState.field_b] - ResultsAndAccountStatusState.field_f))}, -63), 30, 455, 16777215, -1);
@@ -96,7 +96,7 @@ final class PlayfieldHudAndArchiveSupport {
             var8 = (Archive) null;
             PlayfieldHudAndArchiveSupport.initializeAccountUi((Archive) null, true, (byte) -71, (Archive) null, (Archive) null);
           }
-          DisplayMode.a(var2_intLifetime1 + 15, 47, -15 + (640 - var2_intLifetime1), TextLineMetrics.field_d, 433, 2);
+          DisplayMode.drawNineSliceFrame(var2_intLifetime1 + 15, 47, -15 + (640 - var2_intLifetime1), TextLineMetrics.field_d, 433, 2);
           if (0 < InsetInputFieldRenderer.field_p) {
             if (ResultsAndAccountStatusState.field_b < 50 &&
               ResultsAndAccountStatusState.field_e == 0) {

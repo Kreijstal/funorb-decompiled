@@ -14,9 +14,9 @@ final class OutgoingPacketAndAccountPromptState {
         }
     }
 
-    final static void a(int param0) {
+    final static void runOutgoingPacketCleanupHook(int param0) {
         if (param0 >= -81) {
-          OutgoingPacketAndAccountPromptState.a(-62);
+          OutgoingPacketAndAccountPromptState.runOutgoingPacketCleanupHook(-62);
         }
     }
 

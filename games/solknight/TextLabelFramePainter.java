@@ -87,7 +87,7 @@ final class TextLabelFramePainter implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, PendingAchievementSubmission param1, int param2) {
+    final static void sendQueuedAchievementSubmission(int param0, PendingAchievementSubmission param1, int param2) {
         if (param2 != -7471) {
           return;
         }

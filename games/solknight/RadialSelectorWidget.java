@@ -12,7 +12,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     int field_N;
     int field_O;
 
-    final static void c(boolean param0) {
+    final static void updateWeaponFire(boolean param0) {
         int var1;
         int var2;
         int var3;

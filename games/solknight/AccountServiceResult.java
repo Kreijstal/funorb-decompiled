@@ -10,7 +10,7 @@ final class AccountServiceResult {
     int statusCode;
     static int field_e;
 
-    final static void a(byte param0) {
+    final static void runProgressFrameCleanupHook(byte param0) {
         if (param0 != -128) {
           AccountServiceResult.clearAccountServiceMessage(false);
         }

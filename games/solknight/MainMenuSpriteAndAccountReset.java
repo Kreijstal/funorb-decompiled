@@ -4,7 +4,7 @@
 final class MainMenuSpriteAndAccountReset {
     static Sprite field_a;
 
-    final static void b(int param0) {
+    final static void serviceAudioAndPruneSoundStreams(int param0) {
         FinalScoreAndPlayfieldState var1 = null;
         int var2 = 0;
         boolean stackIn_20_0 = false;
@@ -64,7 +64,7 @@ final class MainMenuSpriteAndAccountReset {
     public static void clearSharedMenuSprite(byte param0) {
         field_a = null;
         if (param0 != -43) {
-          MainMenuSpriteAndAccountReset.b(70);
+          MainMenuSpriteAndAccountReset.serviceAudioAndPruneSoundStreams(70);
         }
     }
 

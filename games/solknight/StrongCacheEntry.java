@@ -7,12 +7,12 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     static BufferedCacheFile[] field_p;
     static int[] field_r;
 
-    final static void a(byte param0, String param1) {
+    final static void beginLoginWithSelectedName(byte param0, String param1) {
         try {
           LoginNameTextState.setPendingLoginNameText(param1, param0 ^ -35);
           FullscreenStatusDialog.showAccountProgressDialog(false, NetworkGameClient.field_p, -104);
           if (param0 != -15) {
-            StrongCacheEntry.c(false);
+            StrongCacheEntry.isMasterArchiveIndexReady(false);
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "tk.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -68,7 +68,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         }
     }
 
-    final static boolean c(boolean param0) {
+    final static boolean isMasterArchiveIndexReady(boolean param0) {
         if (param0) {
           return false;
         }
@@ -125,7 +125,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         field_p = null;
         field_r = null;
         if (param0 <= 107) {
-          StrongCacheEntry.c(true);
+          StrongCacheEntry.isMasterArchiveIndexReady(true);
           field_q = null;
           return;
         }

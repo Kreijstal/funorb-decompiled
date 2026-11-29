@@ -16,7 +16,7 @@ class EditableTextField extends InteractiveWidget {
     static int field_P;
     private long field_V;
 
-    final static void b(int param0, int param1, int param2) {
+    final static void drawStartupLogoAnimation(int param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -32,7 +32,7 @@ class EditableTextField extends InteractiveWidget {
         var3 = -135 + param1;
         var4 = param0 - 35;
         if (param2 < 15) {
-          EditableTextField.a((byte) -22);
+          EditableTextField.showActiveAccountOverlay((byte) -22);
         }
         var5 = 256;
         if (75 > BufferedSocket.field_h) {
@@ -278,7 +278,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static void a(byte param0) {
+    final static void showActiveAccountOverlay(byte param0) {
         if (!RandomAccessCacheFile.isAccountFlowActive((byte) -107)) {
           return;
         }
@@ -535,7 +535,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, ComboAndFullscreenStatusState param1, int param2) {
+    final static void writeGameDataRequest(int param0, ComboAndFullscreenStatusState param1, int param2) {
         BitPacketBuffer var5 = OutgoingPacketAndAccountPromptState.field_c;
         BitPacketBuffer var3 = var5;
         var5.writeCipheredByte(param0, -2147483648);

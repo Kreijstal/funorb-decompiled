@@ -14,7 +14,7 @@ final class AccountReplyAndRasterState {
     static Sprite[] field_c;
     int field_a;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int[] param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeGouraudTriangleWithHalfBlend(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int[] param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -356,7 +356,7 @@ final class AccountReplyAndRasterState {
         field_c = null;
     }
 
-    final int a(int param0) {
+    final int getChatRetentionGroup(int param0) {
         if (!this.field_k && (this.field_i != 2 ||
           this.field_d <= 0)) {
           if (~this.field_f == ~IntrusiveDeque.field_f) {
@@ -369,7 +369,7 @@ final class AccountReplyAndRasterState {
           if (param0 == 1910696752) {
             return 0;
           }
-          this.a(13);
+          this.getChatRetentionGroup(13);
           return 0;
         }
         return 2;

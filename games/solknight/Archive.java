@@ -217,7 +217,7 @@ final class Archive {
           throw new IllegalStateException();
         }
         AppletSessionAndPoolState.field_c = param0;
-        ConfirmedEmailAvailabilityValidator.a(false, -111);
+        ConfirmedEmailAvailabilityValidator.showLoginDialogWithMode(false, -111);
         LevelIntroAndArchiveRecord.field_i = 0;
     }
 

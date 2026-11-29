@@ -5,7 +5,7 @@ final class ByteArrayPoolSupport {
     private static int[] field_a;
     static int[] field_b;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, Sprite param5) {
+    final static void drawSpriteWithHorizontalAlphaGradient(int param0, int param1, int param2, int param3, int param4, Sprite param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
@@ -145,7 +145,7 @@ final class ByteArrayPoolSupport {
         }
         if (param1 != -1) {
           var4 = (Sprite) null;
-          ByteArrayPoolSupport.a(40, -45, 42, 86, 61, (Sprite) null);
+          ByteArrayPoolSupport.drawSpriteWithHorizontalAlphaGradient(40, -45, 42, 86, 61, (Sprite) null);
         }
         if (30000 == param0 &&
           AccountServiceAndBytePoolSupport.field_c > 0) {
@@ -186,7 +186,7 @@ final class ByteArrayPoolSupport {
     public static void clearBytePoolReferences(byte param0) {
         if (param0 != -108) {
           Sprite var2 = (Sprite) null;
-          ByteArrayPoolSupport.a(88, 111, 27, -112, 11, (Sprite) null);
+          ByteArrayPoolSupport.drawSpriteWithHorizontalAlphaGradient(88, 111, 27, -112, 11, (Sprite) null);
         }
         field_a = null;
         field_b = null;

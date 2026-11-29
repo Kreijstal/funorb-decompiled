@@ -10,7 +10,7 @@ final class SecondaryNodeHashTable {
     static Sprite field_b;
     static int field_f;
 
-    final static void a(int param0) {
+    final static void initializeMainMenuChoices(int param0) {
         int var1_int = 0;
         int var2_int = 0;
         boolean[] var2 = null;
@@ -282,7 +282,7 @@ final class SecondaryNodeHashTable {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void updateLogoMeshOrientation(byte param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -342,7 +342,7 @@ final class SecondaryNodeHashTable {
             var4 = 1;
             var5 = 1;
           }
-          AccountFeedbackAndFrameHistory.field_e = ValidationStatusWidget.a(var2 * var4, false, var5 * var2);
+          AccountFeedbackAndFrameHistory.field_e = ValidationStatusWidget.buildFixedPointRotationMatrix(var2 * var4, false, var5 * var2);
           return;
         }
         if (var3 < 105) {
@@ -426,7 +426,7 @@ final class SecondaryNodeHashTable {
           var4Lifetime1 = 1;
           var5Lifetime1 = 1;
         }
-        AccountFeedbackAndFrameHistory.field_e = ValidationStatusWidget.a(var2 * var4Lifetime1, false, var5Lifetime1 * var2);
+        AccountFeedbackAndFrameHistory.field_e = ValidationStatusWidget.buildFixedPointRotationMatrix(var2 * var4Lifetime1, false, var5Lifetime1 * var2);
     }
 
     static {

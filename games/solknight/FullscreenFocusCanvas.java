@@ -19,7 +19,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendQueuedHighscoreRequests(int param0, byte param1) {
         int var3 = 0;
         PendingScoreSubmission var4 = null;
         LeaderboardTable var5 = null;
@@ -37,7 +37,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var5 = (LeaderboardTable) (IsaacRandom.field_b.beginBackward((byte) 51));
           while (var5 != null) {
-            WhirlpoolHasher.a(var5, param0, -24045);
+            WhirlpoolHasher.writeHighscoreTableRequest(var5, param0, -24045);
             var5 = (LeaderboardTable) (IsaacRandom.field_b.nextBackward(-119));
           }
           return;
@@ -62,7 +62,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     final static void playMusicTrack(MusicTrack param0, int param1, boolean param2) {
         try {
           int var3_int = -44 / ((param1 - 35) / 40);
-          InsetInputFieldRenderer.a(param2, 123, 256, param0);
+          InsetInputFieldRenderer.changeMusicTrack(param2, 123, 256, param0);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "jg.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

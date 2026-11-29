@@ -18,11 +18,11 @@ final class AccountControlsAndOrbCoinResources {
         field_e = null;
     }
 
-    final static void a(int param0) {
+    final static void handleAccountFlagResetPacket(int param0) {
         MenuAndAccountFlowState.field_a = false;
         AlphaWidgetContainer.field_N.readUnsignedByte(255);
         if (param0 != 2) {
-          AccountControlsAndOrbCoinResources.a(-98);
+          AccountControlsAndOrbCoinResources.handleAccountFlagResetPacket(-98);
         }
     }
 

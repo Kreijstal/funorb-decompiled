@@ -14,7 +14,7 @@ final class WhirlpoolHasher {
     private int field_f;
     private int field_c;
 
-    final static void a(LeaderboardTable param0, int param1, int param2) {
+    final static void writeHighscoreTableRequest(LeaderboardTable param0, int param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param2 != -24045) {
@@ -32,9 +32,9 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
-        DisplayMode.a(param4, param5, param2, PlayfieldAndMenuResources.field_d, param6, 2);
-        DisplayMode.a(param3, param0, (param4 - param3 >> 1) + param2, GrowableIntArray.field_b, param6 - (param0 - 18 >> 1), 2);
+    final static void drawInsetResultsPanelFrame(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
+        DisplayMode.drawNineSliceFrame(param4, param5, param2, PlayfieldAndMenuResources.field_d, param6, 2);
+        DisplayMode.drawNineSliceFrame(param3, param0, (param4 - param3 >> 1) + param2, GrowableIntArray.field_b, param6 - (param0 - 18 >> 1), 2);
         DropTargetWidgetContainer.field_H.draw((param4 - param3 >> 1) + param2 - 20, -10 + param6);
         PasswordValidator.field_k.draw(-18 + param3 + ((-param3 + param4 >> 1) + param2), param6 - 10);
         if (!param1) {

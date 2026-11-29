@@ -174,7 +174,7 @@ final class SectorCacheStore {
               var32 = var30 & 65280;
               var33 = (16711919 & var32 * var28) >>> 8 | var31 * var28 >>> 8 & 1761542399;
               var33 = var33 + 65793 * var29;
-              InsetInputFieldRenderer.a(var27, var26, var33 >> 1 & 8355711, var24, -113, var22, var23, var25);
+              InsetInputFieldRenderer.drawHalfBlendedTriangle(var27, var26, var33 >> 1 & 8355711, var24, -113, var22, var23, var25);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];
@@ -196,7 +196,7 @@ final class SectorCacheStore {
               var37 = var37 + 65793 * var31;
               var39 = var35 * var30 >>> 8 & -1124138753 | (16711776 & var36 * var30) >>> 8;
               var39 = var39 + var33 * 65793;
-              AchievementQueueAndMenuFrameResources.a(var23, var26, 255 & var39, (65320 & var37) >> 8, var24, var37 & 255, -22, var37 >> 16, var39 >> 16, var22, 255 & var38, var38 >> 8 & 255, var38 >> 16, var25, 255 & var39 >> 8, var27);
+              AchievementQueueAndMenuFrameResources.drawGouraudBlendedTriangle(var23, var26, 255 & var39, (65320 & var37) >> 8, var24, var37 & 255, -22, var37 >> 16, var39 >> 16, var22, 255 & var38, var38 >> 8 & 255, var38 >> 16, var25, 255 & var39 >> 8, var27);
             }
           }
           return;

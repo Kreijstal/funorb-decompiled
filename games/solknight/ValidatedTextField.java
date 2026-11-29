@@ -95,7 +95,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         return this.field_Y;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8) {
+    final static void fillHalfBlendedTriangleRows(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8) {
         RuntimeException stackIn_94_0 = null;
         StringBuilder stackIn_94_1 = null;
         String stackIn_95_2 = null;
@@ -156,16 +156,16 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
                     if (0 == var18) {
                       if (var17 >= 0 &&
                         var17 < RasterProjectionTables.field_i) {
-                        ArchiveSource.a(0, var16Lifetime2 + var17, var18, param3, param7);
+                        ArchiveSource.blendHalfRgbSpan(0, var16Lifetime2 + var17, var18, param3, param7);
                       }
                     } else {
                       if (var18 + var17 >= RasterProjectionTables.field_i) {
                         var18 = RasterProjectionTables.field_i + (-var17 - 1);
                       }
                       if (var17 >= 0) {
-                        ArchiveSource.a(0, var17 + var16Lifetime2, var18, param3, param7);
+                        ArchiveSource.blendHalfRgbSpan(0, var17 + var16Lifetime2, var18, param3, param7);
                       } else {
-                        ArchiveSource.a(0, var16Lifetime2, var17 + var18, param3, param7);
+                        ArchiveSource.blendHalfRgbSpan(0, var16Lifetime2, var17 + var18, param3, param7);
                       }
                     }
                   }
@@ -190,16 +190,16 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
                     if (0 == var18) {
                       if (var17 >= 0 &&
                         var17 < RasterProjectionTables.field_i) {
-                        ArchiveSource.a(0, var16Lifetime2 + var17, var18, param3, param7);
+                        ArchiveSource.blendHalfRgbSpan(0, var16Lifetime2 + var17, var18, param3, param7);
                       }
                     } else {
                       if (var18 + var17 >= RasterProjectionTables.field_i) {
                         var18 = RasterProjectionTables.field_i + (-var17 - 1);
                       }
                       if (var17 >= 0) {
-                        ArchiveSource.a(0, var17 + var16Lifetime2, var18, param3, param7);
+                        ArchiveSource.blendHalfRgbSpan(0, var17 + var16Lifetime2, var18, param3, param7);
                       } else {
-                        ArchiveSource.a(0, var16Lifetime2, var17 + var18, param3, param7);
+                        ArchiveSource.blendHalfRgbSpan(0, var16Lifetime2, var17 + var18, param3, param7);
                       }
                     }
                   }
@@ -278,14 +278,14 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
                     var17Lifetime1 = -1 + RasterProjectionTables.field_i - var16Lifetime1;
                   }
                   if (0 <= var16Lifetime1) {
-                    ArchiveSource.a(0, var16Lifetime1 + var15Lifetime1, var17Lifetime1, param3, param7);
+                    ArchiveSource.blendHalfRgbSpan(0, var16Lifetime1 + var15Lifetime1, var17Lifetime1, param3, param7);
                   } else {
-                    ArchiveSource.a(0, var15Lifetime1, var17Lifetime1 + var16Lifetime1, param3, param7);
+                    ArchiveSource.blendHalfRgbSpan(0, var15Lifetime1, var17Lifetime1 + var16Lifetime1, param3, param7);
                   }
                 } else {
                   if (0 <= var16Lifetime1 &&
                     RasterProjectionTables.field_i > var16Lifetime1) {
-                    ArchiveSource.a(0, var16Lifetime1 + var15Lifetime1, var17Lifetime1, param3, param7);
+                    ArchiveSource.blendHalfRgbSpan(0, var16Lifetime1 + var15Lifetime1, var17Lifetime1, param3, param7);
                   }
                 }
               }

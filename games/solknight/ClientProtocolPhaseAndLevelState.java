@@ -13,11 +13,11 @@ final class ClientProtocolPhaseAndLevelState {
         AppletInputAndLoginRandomState var2 = new AppletInputAndLoginRandomState();
         ReconnectAndVictoryState.field_a.addFirst(var2, -7044);
         if (param1 >= 66) {
-          WeightedObjectCache.a(2, param0);
+          WeightedObjectCache.writeAchievementStatusRequest(2, param0);
           return var2;
         }
         ClientProtocolPhaseAndLevelState.clearStaticReferences((byte) 96);
-        WeightedObjectCache.a(2, param0);
+        WeightedObjectCache.writeAchievementStatusRequest(2, param0);
         return var2;
     }
 
@@ -41,7 +41,7 @@ final class ClientProtocolPhaseAndLevelState {
             var4 = GameApplet.field_j.field_p - 40;
           }
         }
-        WeaponAndMusicMenuLabels.a(param1, GameApplet.field_j, 30, (byte) 118, 0, param3, var4, 0, 80);
+        WeaponAndMusicMenuLabels.drawClippedSpriteGlow(param1, GameApplet.field_j, 30, (byte) 118, 0, param3, var4, 0, 80);
     }
 
     public static void clearStaticReferences(byte param0) {

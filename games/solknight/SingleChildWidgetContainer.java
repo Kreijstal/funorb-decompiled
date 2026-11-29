@@ -148,7 +148,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    public static void i(int param0) {
+    public static void clearChildContainerSupportReferences(int param0) {
         if (param0 < 122) {
           Archive var2 = (Archive) null;
           SingleChildWidgetContainer.loadSpriteFontByName((Archive) null, (String) null, true, (String) null, (Archive) null);
@@ -233,7 +233,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             SingleChildWidgetContainer.advanceAccountNameLookup((LoginIdentifier) null, (LoginIdentifier) null, -96);
           }
           var5 = (String) null;
-          stackIn_3_0 = AlternateUsernameLoginCredentials.a(0, 0, false, (String) null, param0, param1, -21760);
+          stackIn_3_0 = AlternateUsernameLoginCredentials.advanceAccountChangeHandshake(0, 0, false, (String) null, param0, param1, -21760);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -353,7 +353,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, PacketBuffer param4) {
+    final static void writeConnectionGreeting(int param0, byte param1, int param2, int param3, PacketBuffer param4) {
         try {
           param4.writeByte(-115, 12);
           param4.writeShort(true, 17);

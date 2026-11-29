@@ -93,7 +93,7 @@ final class IsaacRandom {
         }
     }
 
-    final static Archive a(int param0, int param1) {
+    final static Archive createStartupResourceArchive(int param0, int param1) {
         if (param1 <= 71) {
           return (Archive) null;
         }
@@ -241,7 +241,7 @@ final class IsaacRandom {
         this.field_k = 256;
     }
 
-    final static void a(Archive param0, int param1, int param2, PcmStreamMixer param3) {
+    final static void initializeStartupLogoAnimation(Archive param0, int param1, int param2, PcmStreamMixer param3) {
         try {
           TextFieldValidator.field_i = param1 * SoundLoadingAndRankingState.getConfiguredTickRate((byte) 96) / 1000;
           DiskCacheWorker.loadStartupLogoJingle(26197, param0);

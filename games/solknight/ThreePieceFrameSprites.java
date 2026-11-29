@@ -139,7 +139,7 @@ final class ThreePieceFrameSprites {
           }
           var2 = ReconnectAndVictoryState.field_a.beginBackward((byte) 51);
           while (var2 != null) {
-            WeightedObjectCache.a(param1 ^ -5885, param0);
+            WeightedObjectCache.writeAchievementStatusRequest(param1 ^ -5885, param0);
             var2 = ReconnectAndVictoryState.field_a.nextBackward(-57);
           }
           return;
@@ -150,11 +150,11 @@ final class ThreePieceFrameSprites {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4) {
+    final void drawSpriteFrame(boolean param0, int param1, int param2, int param3, int param4) {
         if (param0) {
           return;
         }
-        DisplayMode.a(param1, param3, param4, this.field_a, param2, 2);
+        DisplayMode.drawNineSliceFrame(param1, param3, param4, this.field_a, param2, 2);
     }
 
     ThreePieceFrameSprites(Sprite[] param0) {

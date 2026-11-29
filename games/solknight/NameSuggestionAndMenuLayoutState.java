@@ -17,7 +17,7 @@ final class NameSuggestionAndMenuLayoutState extends IntrusiveNode {
         field_l = null;
     }
 
-    final static String a(CharSequence param0, boolean param1) {
+    final static String normalizePasswordText(CharSequence param0, boolean param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;

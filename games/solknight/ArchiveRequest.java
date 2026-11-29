@@ -67,7 +67,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    final static int g(int param0) {
+    final static int getAccountReplyFlagLength(int param0) {
         if (param0 != -9917) {
           field_o = 29;
           return 1;

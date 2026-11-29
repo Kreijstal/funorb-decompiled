@@ -61,7 +61,7 @@ final class IterableNodeHashTable implements Iterable {
         return 255 & param0;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, boolean param5) {
+    final static void tintGreenRasterPixels(int param0, int param1, int param2, int param3, int param4, boolean param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;

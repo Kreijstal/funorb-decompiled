@@ -20,7 +20,7 @@ final class FinalScoreAndPlayfieldState extends IntrusiveNode {
         field_i = null;
     }
 
-    final static void a(byte param0, ClientRequestAndFrameState param1, int param2) {
+    final static void writeProgressSubmission(byte param0, ClientRequestAndFrameState param1, int param2) {
         RuntimeException var3 = null;
         int var4 = 0;
         BitPacketBuffer var5 = null;
@@ -61,13 +61,13 @@ final class FinalScoreAndPlayfieldState extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void requestPolicyPage(int param0, String param1) {
         try {
           MenuTextAndArchiveResponseState.field_c = param1;
           PlayfieldAndMenuResources.setAccountDialogResult(12, true);
           if (param0 != 11692) {
             ClientRequestAndFrameState var3 = (ClientRequestAndFrameState) null;
-            FinalScoreAndPlayfieldState.a((byte) 27, (ClientRequestAndFrameState) null, -57);
+            FinalScoreAndPlayfieldState.writeProgressSubmission((byte) 27, (ClientRequestAndFrameState) null, -57);
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "ud.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

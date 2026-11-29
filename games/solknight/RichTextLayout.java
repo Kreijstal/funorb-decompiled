@@ -183,7 +183,7 @@ final class RichTextLayout extends TextLayout {
             }
             for (var5Lifetime1 = 0; ModalDialog.field_G.length > var5Lifetime1; var5Lifetime1++) {
               if (ModalDialog.field_G[var5Lifetime1] != null) {
-                ModalDialog.field_G[var5Lifetime1] = ModalDialog.field_G[var5Lifetime1].b(15);
+                ModalDialog.field_G[var5Lifetime1] = ModalDialog.field_G[var5Lifetime1].advancePlayfieldObject(15);
               }
             }
           }

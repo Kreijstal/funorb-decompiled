@@ -95,9 +95,9 @@ final class AccountServiceAndBytePoolSupport {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void enterReconnectProgressState(boolean param0) {
         if (10 == LevelIntroAndArchiveRecord.field_i ||
-          !RegistrationAndSoundStatusText.b(6144)) {
+          !RegistrationAndSoundStatusText.canEnterReconnectFlow(6144)) {
           BitPacketBuffer.showReconnectDialog(-110);
           LevelIntroAndArchiveRecord.field_i = 11;
         }
@@ -239,7 +239,7 @@ final class AccountServiceAndBytePoolSupport {
         return 103 == this.field_a ? true : false;
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3, int param4, int param5) {
+    final static void appendRankingRowForSorting(int param0, boolean param1, int param2, int param3, int param4, int param5) {
         EditableTextField.field_I[GzipDecompressor.field_c] = param2;
         if (param1) {
           AccountServiceAndBytePoolSupport.createFirstDecodedRgbSprite(32);

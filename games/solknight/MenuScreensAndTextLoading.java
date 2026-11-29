@@ -37,7 +37,7 @@ final class MenuScreensAndTextLoading {
         }
     }
 
-    final static AccountReplyAndRasterState a(int param0, boolean param1) {
+    final static AccountReplyAndRasterState readIncomingChatRecord(int param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_22_0 = null;
