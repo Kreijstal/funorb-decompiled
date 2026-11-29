@@ -633,7 +633,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             return stackIntegerLocal2;
           }
           if (booleanArgument3) {
-            stackIntegerLocal4 = NetworkSupport001.bitmapFontState0003.stringWidth(stringArgument2);
+            stackIntegerLocal4 = AppletPageNavigation.bitmapFontState0003.stringWidth(stringArgument2);
             return stackIntegerLocal4;
           }
           stackIntegerLocal3 = SoftwareFramebuffer.bitmapFontState0021.stringWidth(stringArgument2);
@@ -658,13 +658,13 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           if (byteArgument2 != 85) {
             stringState0438 = (String) null;
           }
-          LoginCredentialPayload.performAction0541((byte) -113, integerArgument1, mixedSupport072Argument3);
+          LoginCredentialPayload.writeHighscoreSubmission((byte) -113, integerArgument1, mixedSupport072Argument3);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "qb.B(" + integerArgument1 + ',' + byteArgument2 + ',' + (mixedSupport072Argument3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void performAction1289(Throwable throwableArgument1, int integerArgument2, String stringArgument3) {
+    final static void reportClientError(Throwable throwableArgument1, int integerArgument2, String stringArgument3) {
         try {
           PlatformService stackPlatformServiceLocal1;
           java.net.URL stackURLLocal2;
@@ -715,7 +715,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               stackURLLocal7 = null;
               stackStringLocal8 = "" + StrongObjectCacheEntry.longState0049;
             }
-            asyncTaskLocal12 = ((PlatformService) (Object) stackPlatformServiceLocal1).computeAsyncTask0517(new java.net.URL(stackURLLocal4, ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal8).append("&v1=").append(PlatformService.stringState0168).append("&v2=").append(PlatformService.stringState0170).append("&e=").append(stringLocal15).toString()), (byte) 42);
+            asyncTaskLocal12 = ((PlatformService) (Object) stackPlatformServiceLocal1).requestUrlStream(new java.net.URL(stackURLLocal4, ((StringBuilder) (Object) stackStringBuilderLocal5).append(stackStringLocal8).append("&v1=").append(PlatformService.stringState0168).append("&v2=").append(PlatformService.stringState0170).append("&e=").append(stringLocal15).toString()), (byte) 42);
             while (asyncTaskLocal12.integerState0510 == 0) {
               StrongObjectCacheEntry.sleepMillis(1L, -128);
             }

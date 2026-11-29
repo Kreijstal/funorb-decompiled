@@ -31,7 +31,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           booleanState0198 = true;
         }
         String stringLocal1 = (String) null;
-        BirthDateValidator.performAction1352("", -99, (String) null);
+        BirthDateValidator.replaceAccountContentWithLoginForm("", -99, (String) null);
     }
 
     public final FieldValidator getFieldValidator(int integerArgument1) {

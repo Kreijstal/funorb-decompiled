@@ -53,7 +53,7 @@ final class PlayerNamePrompt extends SceneWidget {
             integerState0267 = 87;
             return this.integerState0268;
           }
-          if (85 == MixedSupport146.integerState0931 &&
+          if (85 == KeyboardEventState.integerState0931 &&
             this.stringBuilderState0002.length() > 0) {
             MixedSupport137.resizeBuilderWithPadding(this.stringBuilderState0002, -23510, -1 + this.stringBuilderState0002.length(), ' ');
           }
@@ -74,8 +74,8 @@ final class PlayerNamePrompt extends SceneWidget {
               }
             }
           }
-          if (MixedSupport146.integerState0931 != 84) {
-            if (MixedSupport146.integerState0931 != 13) {
+          if (KeyboardEventState.integerState0931 != 84) {
+            if (KeyboardEventState.integerState0931 != 13) {
               continue;
             }
             return 1;
@@ -104,7 +104,7 @@ final class PlayerNamePrompt extends SceneWidget {
         if (this.integerState0268 != 0) {
           return false;
         }
-        if (MixedSupport146.integerState0931 != 85) {
+        if (KeyboardEventState.integerState0931 != 85) {
           if (this.stringBuilderState0002.length() < 12) {
             integerLocal10 = Character.toLowerCase(ArchiveRequestManager.characterState0002);
             if (integerLocal10 == 32) {
@@ -119,7 +119,7 @@ final class PlayerNamePrompt extends SceneWidget {
             } else {
               if (MixedSupport042.isAsciiDigit((char) integerLocal10, (byte) 23)) {
                 discarded$8 = this.stringBuilderState0002.append((char) integerLocal10);
-                if (MixedSupport146.integerState0931 == 84) {
+                if (KeyboardEventState.integerState0931 == 84) {
                   if (this.stringBuilderState0002.length() > 0) {
                     this.stringState0598 = this.stringBuilderState0002.toString();
                     this.integerState0268 = 2;
@@ -127,7 +127,7 @@ final class PlayerNamePrompt extends SceneWidget {
                     this.integerState0268 = 1;
                   }
                 }
-                if (MixedSupport146.integerState0931 == 13) {
+                if (KeyboardEventState.integerState0931 == 13) {
                   this.integerState0268 = 1;
                 }
                 if (integerArgument1 == 261) {
@@ -138,7 +138,7 @@ final class PlayerNamePrompt extends SceneWidget {
               }
             }
           }
-          if (MixedSupport146.integerState0931 == 84) {
+          if (KeyboardEventState.integerState0931 == 84) {
             if (this.stringBuilderState0002.length() <= 0) {
               this.integerState0268 = 1;
             } else {
@@ -146,7 +146,7 @@ final class PlayerNamePrompt extends SceneWidget {
               this.integerState0268 = 2;
             }
           }
-          if (MixedSupport146.integerState0931 == 13) {
+          if (KeyboardEventState.integerState0931 == 13) {
             this.integerState0268 = 1;
           }
           if (integerArgument1 != 261) {
@@ -169,7 +169,7 @@ final class PlayerNamePrompt extends SceneWidget {
             } else {
               if (MixedSupport042.isAsciiDigit((char) integerLocal11, (byte) 23)) {
                 discarded$5 = this.stringBuilderState0002.append((char) integerLocal11);
-                if (MixedSupport146.integerState0931 == 84) {
+                if (KeyboardEventState.integerState0931 == 84) {
                   if (this.stringBuilderState0002.length() > 0) {
                     this.stringState0598 = this.stringBuilderState0002.toString();
                     this.integerState0268 = 2;
@@ -177,7 +177,7 @@ final class PlayerNamePrompt extends SceneWidget {
                     this.integerState0268 = 1;
                   }
                 }
-                if (MixedSupport146.integerState0931 == 13) {
+                if (KeyboardEventState.integerState0931 == 13) {
                   this.integerState0268 = 1;
                 }
                 if (integerArgument1 != 261) {
@@ -187,8 +187,8 @@ final class PlayerNamePrompt extends SceneWidget {
               }
             }
           }
-          if (MixedSupport146.integerState0931 != 84) {
-            if (MixedSupport146.integerState0931 == 13) {
+          if (KeyboardEventState.integerState0931 != 84) {
+            if (KeyboardEventState.integerState0931 == 13) {
               this.integerState0268 = 1;
             }
             if (integerArgument1 != 261) {
@@ -198,7 +198,7 @@ final class PlayerNamePrompt extends SceneWidget {
           }
           if (this.stringBuilderState0002.length() <= 0) {
             this.integerState0268 = 1;
-            if (MixedSupport146.integerState0931 == 13) {
+            if (KeyboardEventState.integerState0931 == 13) {
               this.integerState0268 = 1;
             }
             if (integerArgument1 != 261) {
@@ -208,7 +208,7 @@ final class PlayerNamePrompt extends SceneWidget {
           }
           this.stringState0598 = this.stringBuilderState0002.toString();
           this.integerState0268 = 2;
-          if (MixedSupport146.integerState0931 != 13) {
+          if (KeyboardEventState.integerState0931 != 13) {
             if (integerArgument1 != 261) {
               this.updatePromptAndReadResult((byte) 13, false);
             }
@@ -231,7 +231,7 @@ final class PlayerNamePrompt extends SceneWidget {
             } else {
               if (MixedSupport042.isAsciiDigit((char) integerLocal11, (byte) 23)) {
                 discarded$2 = this.stringBuilderState0002.append((char) integerLocal11);
-                if (MixedSupport146.integerState0931 == 84) {
+                if (KeyboardEventState.integerState0931 == 84) {
                   if (this.stringBuilderState0002.length() > 0) {
                     this.stringState0598 = this.stringBuilderState0002.toString();
                     this.integerState0268 = 2;
@@ -239,7 +239,7 @@ final class PlayerNamePrompt extends SceneWidget {
                     this.integerState0268 = 1;
                   }
                 }
-                if (MixedSupport146.integerState0931 == 13) {
+                if (KeyboardEventState.integerState0931 == 13) {
                   this.integerState0268 = 1;
                 }
                 if (integerArgument1 != 261) {
@@ -249,8 +249,8 @@ final class PlayerNamePrompt extends SceneWidget {
               }
             }
           }
-          if (MixedSupport146.integerState0931 != 84) {
-            if (MixedSupport146.integerState0931 == 13) {
+          if (KeyboardEventState.integerState0931 != 84) {
+            if (KeyboardEventState.integerState0931 == 13) {
               this.integerState0268 = 1;
               if (integerArgument1 != 261) {
                 this.updatePromptAndReadResult((byte) 13, false);
@@ -264,7 +264,7 @@ final class PlayerNamePrompt extends SceneWidget {
               this.stringState0598 = this.stringBuilderState0002.toString();
               this.integerState0268 = 2;
             }
-            if (MixedSupport146.integerState0931 == 13) {
+            if (KeyboardEventState.integerState0931 == 13) {
               this.integerState0268 = 1;
             }
           }

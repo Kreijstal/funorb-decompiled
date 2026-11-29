@@ -161,7 +161,7 @@ final class SecondaryNodeHashTable {
           ReturnedShape.integerState0693 = -1;
           LabeledWidgetContainer.integerState0137 = -1;
           MixedSupport019.integerState0113 = 0;
-          MixedSupport119.integerState0772 = 0;
+          AccountValidationRequest.integerState0772 = 0;
           if (null == sceneWidgetArgument1.nodeDequeState0034) {
             sceneWidgetArgument1.nodeDequeState0034 = new NodeDeque();
           }
@@ -174,7 +174,7 @@ final class SecondaryNodeHashTable {
           IntHashTable.nodeDequeState0021 = sceneWidgetArgument6.nodeDequeState0034;
           IntHashTable.nodeDequeState0021.clear(121);
           GameApplet.secondaryNodeHashTableState0002 = new SecondaryNodeHashTable(integerArgument9);
-          MixedSupport089.integerState0547 = integerArgument8;
+          AppletSessionCookie.integerState0547 = integerArgument8;
           SceneWidgetNode.longState0023 = 0L;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal15) {

@@ -54,7 +54,7 @@ final class MixedSupport131 {
           integerLocal7 = cipherPacketBufferLocal18.readUnsignedByte((byte) -125);
           if (integerLocal7 != 0) {
             integerLocal8 = mixedSupport020Local6.integerState0116;
-            ResizableModalDialog.stringArrayState0046[0] = MixedSupport089.stringState0372;
+            ResizableModalDialog.stringArrayState0046[0] = AppletSessionCookie.stringState0372;
             for (integerLocal9 = 1; integerLocal7 > integerLocal9; integerLocal9++) {
               ResizableModalDialog.stringArrayState0046[integerLocal9] = cipherPacketBufferLocal18.readNullTerminatedString((byte) -38);
             }
@@ -85,11 +85,11 @@ final class MixedSupport131 {
               integerLocal15 = MixedSupport017.integerArrayState0022[integerLocal13];
               stringArrayArrayLocal10[0][integerLocal14] = ResizableModalDialog.stringArrayState0046[integerLocal15];
               integerArrayArrayLocal11[0][integerLocal14 * 4] = ArchiveIndex.integerArrayState0012[integerLocal15];
-              integerArrayArrayLocal11[0][1 + integerLocal14 * 4] = MixedSupport089.integerArrayState0173[integerLocal15];
+              integerArrayArrayLocal11[0][1 + integerLocal14 * 4] = AppletSessionCookie.integerArrayState0173[integerLocal15];
               integerArrayArrayLocal11[0][2 + 4 * integerLocal14] = FullscreenNoticeType.integerArrayState0150[integerLocal15];
               integerArrayArrayLocal11[0][3 + integerLocal14 * 4] = ByteStorage.integerArrayState0157[integerLocal15];
               if (MixedSupport066.computeBoolean0829(ResizableModalDialog.stringArrayState0046[integerLocal15], true) &&
-                MixedSupport089.integerArrayState0173[integerLocal15] + (FullscreenNoticeType.integerArrayState0150[integerLocal15] + ByteStorage.integerArrayState0157[integerLocal15]) == 0) {
+                AppletSessionCookie.integerArrayState0173[integerLocal15] + (FullscreenNoticeType.integerArrayState0150[integerLocal15] + ByteStorage.integerArrayState0157[integerLocal15]) == 0) {
                 stringArrayArrayLocal10[0][integerLocal14] = null;
                 integerLocal14--;
               }
@@ -103,11 +103,11 @@ final class MixedSupport131 {
               integerLocal22 = MixedSupport017.integerArrayState0022[integerLocal20 + integerLocal8];
               stringArrayArrayLocal10[1][integerLocal17] = ResizableModalDialog.stringArrayState0046[integerLocal22];
               integerArrayArrayLocal11[1][integerLocal17 * 4] = ArchiveIndex.integerArrayState0012[integerLocal22];
-              integerArrayArrayLocal11[1][1 + 4 * integerLocal17] = MixedSupport089.integerArrayState0173[integerLocal22];
+              integerArrayArrayLocal11[1][1 + 4 * integerLocal17] = AppletSessionCookie.integerArrayState0173[integerLocal22];
               integerArrayArrayLocal11[1][4 * integerLocal17 + 2] = FullscreenNoticeType.integerArrayState0150[integerLocal22];
               integerArrayArrayLocal11[1][4 * integerLocal17 + 3] = ByteStorage.integerArrayState0157[integerLocal22];
               if (MixedSupport066.computeBoolean0829(ResizableModalDialog.stringArrayState0046[integerLocal22], true) &&
-                FullscreenNoticeType.integerArrayState0150[integerLocal22] + MixedSupport089.integerArrayState0173[integerLocal22] + ByteStorage.integerArrayState0157[integerLocal22] == 0) {
+                FullscreenNoticeType.integerArrayState0150[integerLocal22] + AppletSessionCookie.integerArrayState0173[integerLocal22] + ByteStorage.integerArrayState0157[integerLocal22] == 0) {
                 stringArrayArrayLocal10[1][integerLocal17] = null;
                 integerLocal17--;
               }

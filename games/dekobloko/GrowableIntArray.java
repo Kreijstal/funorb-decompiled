@@ -21,7 +21,7 @@ final class GrowableIntArray {
           int stackIntegerLocal5 = 0;
           Throwable caughtExceptionLocal6 = null;
           if (MixedSupport066.asyncTaskState0004 == null) {
-            MixedSupport066.asyncTaskState0004 = GzipDecompressor.platformServiceState0002.computeAsyncTask0514(114, MixedSupport081.stringState0340, MixedSupport052.integerState0270);
+            MixedSupport066.asyncTaskState0004 = GzipDecompressor.platformServiceState0002.requestSocketConnection(114, MixedSupport081.stringState0340, MixedSupport052.integerState0270);
           }
           if (MixedSupport066.asyncTaskState0004.integerState0510 == 0) {
             return false;

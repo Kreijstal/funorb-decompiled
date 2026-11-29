@@ -155,7 +155,7 @@ final class ReturnedShape {
           integerLocal1 = BufferedSocket.integerState0667;
         }
         if (integerArgument2 == 1) {
-          integerLocal1 = MixedSupport146.integerState0932;
+          integerLocal1 = KeyboardEventState.integerState0932;
         }
         if (integerArgument2 == 2) {
           integerLocal1 = PacketBuffer.integerState0936;

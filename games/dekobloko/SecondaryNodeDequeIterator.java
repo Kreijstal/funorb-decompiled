@@ -78,7 +78,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         try {
           mixedSupport072Local2 = (HighscoreSubmission) (StartupArchiveLoadStep.nodeDequeState0023.beginBackward((byte) -80));
           while (mixedSupport072Local2 != null) {
-            LoginCredentialPayload.performAction0541((byte) -125, integerArgument2, mixedSupport072Local2);
+            LoginCredentialPayload.writeHighscoreSubmission((byte) -125, integerArgument2, mixedSupport072Local2);
             mixedSupport072Local2 = (HighscoreSubmission) (StartupArchiveLoadStep.nodeDequeState0023.nextBackward(true));
           }
           if (integerArgument1 > -47) {

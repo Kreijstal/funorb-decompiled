@@ -165,8 +165,8 @@ final class WidgetStateStyle {
     }
 
     final static void performAction1551(byte byteArgument1) {
-        MixedSupport119.networkSupport003State0003.integerState0132 = 0;
-        MixedSupport119.networkSupport003State0003.integerState0131 = 0;
+        AccountValidationRequest.networkSupport003State0003.integerState0132 = 0;
+        AccountValidationRequest.networkSupport003State0003.integerState0131 = 0;
         int integerLocal1 = -59 % ((-49 - byteArgument1) / 38);
     }
 
@@ -327,8 +327,8 @@ final class WidgetStateStyle {
                   DialWidget.byteArrayState0002[integerLocal23] = LabeledWidgetContainer.cipherPacketBufferState0001.readByte((byte) -99);
                 }
               }
-              MixedSupport089.stringState0372 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);
-              charSequenceLocal27 = (CharSequence) ((Object) MixedSupport089.stringState0372);
+              AppletSessionCookie.stringState0372 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);
+              charSequenceLocal27 = (CharSequence) ((Object) AppletSessionCookie.stringState0372);
               MixedSupport051.stringState0212 = ComponentContainer.computeString0894(charSequenceLocal27, (byte) 2);
               GameDomainSupport001.integerState0052 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -49);
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0012;

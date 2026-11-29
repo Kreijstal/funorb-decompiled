@@ -55,7 +55,7 @@ final class BirthDateTextFields extends BirthDateInput {
           if (0 != MenuSelectionInput.sceneWidgetState0111.integerState0891 &&
             !RasterStateSnapshot.booleanState0221) {
             if (PacketBuffer.booleanState0228) {
-              NetworkSupport001.performAction0061(-1045);
+              AppletPageNavigation.performAction0061(-1045);
             } else {
               LoginCredentials.booleanState0085 = true;
             }

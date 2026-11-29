@@ -6,7 +6,7 @@ import java.util.*;
 final class ThemeTips {
     static String[] themeTips;
     static String[] stringArrayState0018;
-    static MixedSupport119 mixedSupport119State0001;
+    static AccountValidationRequest mixedSupport119State0001;
     static ResourceArchive resourceArchiveState0009;
     static IndexedSprite[] indexedSpriteArrayState0004;
     static int integerState0351;
@@ -29,7 +29,7 @@ final class ThemeTips {
           themeTips = null;
           return;
         }
-        mixedSupport119State0001 = (MixedSupport119) null;
+        mixedSupport119State0001 = (AccountValidationRequest) null;
         mixedSupport119State0001 = null;
         stringArrayState0018 = null;
         themeTips = null;

@@ -122,15 +122,15 @@ final class MixedSupport039 {
             if (MultiplayerRankingTable.fullscreenCanvasState0001 != null &&
               MultiplayerRankingTable.fullscreenCanvasState0001.booleanState0156) {
               WidgetStateStyle.performAction1548(false);
-              MixedSupport124.uiComponentPart016State0003.showDialog((byte) -105, new FullscreenStatusDialog(MixedSupport124.uiComponentPart016State0003, ReflectionCheckRequest.mixedSupport080State0002));
+              SessionAndPrivateChatState.uiComponentPart016State0003.showDialog((byte) -105, new FullscreenStatusDialog(SessionAndPrivateChatState.uiComponentPart016State0003, ReflectionCheckRequest.mixedSupport080State0002));
             }
             return;
           }
           integerLocal1 = -26 % ((integerArgument1 - 37) / 58);
-          MixedSupport124.uiComponentPart016State0003.processPointerInput(VerticalScrollbar.integerState0343, true, DualNodeDeque.integerState0016, 29166);
-          MixedSupport124.uiComponentPart016State0003.advanceDialogs(0);
+          SessionAndPrivateChatState.uiComponentPart016State0003.processPointerInput(VerticalScrollbar.integerState0343, true, DualNodeDeque.integerState0016, 29166);
+          SessionAndPrivateChatState.uiComponentPart016State0003.advanceDialogs(0);
           while (DualNodeDeque.computeBoolean0027(50)) {
-            MixedSupport124.uiComponentPart016State0003.processKeyInput(MixedSupport146.integerState0931, ArchiveRequestManager.characterState0002, (byte) 121);
+            SessionAndPrivateChatState.uiComponentPart016State0003.processKeyInput(KeyboardEventState.integerState0931, ArchiveRequestManager.characterState0002, (byte) 121);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal5) {

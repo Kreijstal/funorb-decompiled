@@ -18,22 +18,22 @@ final class TextHotspotBounds extends HashNode {
         rawSoundState0017 = null;
     }
 
-    final static boolean computeBoolean1256(int integerArgument1) {
+    final static boolean refreshReconnectDeadlineAndCheckLoginStage(int integerArgument1) {
         GzipDecompressor.booleanState0102 = true;
         if (integerArgument1 >= 55) {
           PlayerBoardUpdateQueue.longState0026 = 15000L + MixedSupport062.correctedCurrentTimeMillis(4);
           return MixedSupport052.integerState0269 == 11 ? true : false;
         }
-        TextHotspotBounds.performAction1254(false, true);
+        TextHotspotBounds.recordAccountValidationResponse(false, true);
         PlayerBoardUpdateQueue.longState0026 = 15000L + MixedSupport062.correctedCurrentTimeMillis(4);
         return MixedSupport052.integerState0269 == 11 ? true : false;
     }
 
-    final static void performAction1254(boolean booleanArgument1, boolean booleanArgument2) {
+    final static void recordAccountValidationResponse(boolean booleanArgument1, boolean booleanArgument2) {
         if (booleanArgument2) {
           return;
         }
-        ThemeTips.mixedSupport119State0001.performAction1562(-21, booleanArgument1);
+        ThemeTips.mixedSupport119State0001.completeValidation(-21, booleanArgument1);
     }
 
     final static void openQuitPage(byte byteArgument1, java.applet.Applet appletArgument2) {
@@ -49,9 +49,9 @@ final class TextHotspotBounds extends HashNode {
             try {
               uRLLocal1 = new java.net.URL(appletArgument2.getCodeBase(), "quit.ws");
               if (byteArgument1 != -17) {
-                TextHotspotBounds.computePcmStreamMixer1253(-74);
+                TextHotspotBounds.getSharedPcmMixer(-74);
               }
-              appletArgument2.getAppletContext().showDocument(NetworkSupport004.computeURL0599(uRLLocal1, -1, appletArgument2), "_top");
+              appletArgument2.getAppletContext().showDocument(AppletNavigationContext.applySessionOverridesToUrl(uRLLocal1, -1, appletArgument2), "_top");
               return;
             } catch (java.lang.Exception caughtParameterLocal8) {
               caughtExceptionLocal7 = caughtParameterLocal8;
@@ -78,7 +78,7 @@ final class TextHotspotBounds extends HashNode {
         }
     }
 
-    final static PcmStreamMixer computePcmStreamMixer1253(int integerArgument1) {
+    final static PcmStreamMixer getSharedPcmMixer(int integerArgument1) {
         if (integerArgument1 != 15000) {
           return (PcmStreamMixer) null;
         }

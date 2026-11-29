@@ -11,7 +11,7 @@ final class MixedSupport123 {
     static String stringState0541;
     static int integerState0788;
 
-    final static int computeInteger1615(byte byteArgument1) {
+    final static int pollClientNoticeAction(byte byteArgument1) {
         int stackIntegerLocal1 = 0;
         RuntimeException caughtExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -30,7 +30,7 @@ final class MixedSupport123 {
             if (MixedSupport066.mixedSupport116State0001.isActivationRequested((byte) 114)) {
               integerLocal3 = 1;
             }
-            if (MixedSupport146.integerState0931 != 13) {
+            if (KeyboardEventState.integerState0931 != 13) {
               continue;
             }
             integerLocal5 = 1;
@@ -45,16 +45,16 @@ final class MixedSupport123 {
             integerLocal6 = BirthDateValidator.integerArrayState0192[MixedSupport066.mixedSupport116State0001.integerState0754];
             if (2 == integerLocal6 ||
               integerLocal6 == 5) {
-              DelayedInboundPacket.performAction0137(false);
+              DelayedInboundPacket.resetClientNotice(false);
             }
           } else {
             if (integerLocal5 != 0 &&
               StatefulWidgetPainter.integerState0054 != 2) {
-              DelayedInboundPacket.performAction0137(false);
+              DelayedInboundPacket.resetClientNotice(false);
             }
           }
           if (byteArgument1 > -88) {
-            MixedSupport123.computeInteger1615((byte) 116);
+            MixedSupport123.pollClientNoticeAction((byte) 116);
           }
           if (integerLocal6 == 0 &&
             2 == StatefulWidgetPainter.integerState0054) {
@@ -62,7 +62,7 @@ final class MixedSupport123 {
             integerLocal8 = (int)((10999L - longLocal7) / 1000L);
             if (0 >= integerLocal8) {
               integerLocal6 = 2;
-              ModalDialog.performAction0163(-79, 5, true);
+              ModalDialog.showClientNotice(-79, 5, true);
             }
           }
           stackIntegerLocal1 = integerLocal6;
@@ -92,13 +92,13 @@ final class MixedSupport123 {
         RegistrationAgreementPane.stringArrayState0021[4] = NanoFrameTimer.stringState0128;
         RegistrationAgreementPane.stringArrayState0021[7] = AccountFieldStatusIndicator.stringState0401;
         RegistrationAgreementPane.stringArrayState0021[1] = ResizableModalDialog.stringState0520;
-        RegistrationAgreementPane.stringArrayState0021[2] = MixedSupport124.stringState0545;
+        RegistrationAgreementPane.stringArrayState0021[2] = SessionAndPrivateChatState.stringState0545;
         RegistrationAgreementPane.stringArrayState0021[3] = ReflectionCheckRequest.stringState0317;
         RegistrationAgreementPane.stringArrayState0021[6] = MixedSupport073.stringState0321;
         if (byteArgument1 <= -30) {
           RegistrationAgreementPane.stringArrayState0021[5] = RichTextLayout.stringState0135;
           RegistrationAgreementPane.stringArrayState0021[0] = MixedSupport137.stringState0588;
-          QuickChatCategory.stringArrayState0001[QuickChatCategory.stringArrayState0001.length - 2] = MixedSupport119.stringState0522;
+          QuickChatCategory.stringArrayState0001[QuickChatCategory.stringArrayState0001.length - 2] = AccountValidationRequest.stringState0522;
           QuickChatCategory.stringArrayState0001[-1 + QuickChatCategory.stringArrayState0001.length] = StandardContentDialog.stringState0426;
           return;
         }

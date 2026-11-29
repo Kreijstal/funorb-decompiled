@@ -118,7 +118,7 @@ final class MixedSupport006 {
             stackMixedSupport023ArrayLocal2 = new DisplayMode[]{};
             return stackMixedSupport023ArrayLocal2;
           }
-          asyncTaskLocal14 = platformServiceArgument2.computeAsyncTask0509((byte) 123);
+          asyncTaskLocal14 = platformServiceArgument2.requestDisplayModes((byte) 123);
           while (asyncTaskLocal14.integerState0510 == 0) {
             StrongObjectCacheEntry.sleepMillis(10L, -128);
           }

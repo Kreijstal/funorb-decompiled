@@ -23,8 +23,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     }
 
     final static void performAction1828(int integerArgument1) {
-        MixedSupport089.stringState0372 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);
-        CharSequence charSequenceLocal1 = (CharSequence) ((Object) MixedSupport089.stringState0372);
+        AppletSessionCookie.stringState0372 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);
+        CharSequence charSequenceLocal1 = (CharSequence) ((Object) AppletSessionCookie.stringState0372);
         MixedSupport051.stringState0212 = ComponentContainer.computeString0894(charSequenceLocal1, (byte) 2);
         if (integerArgument1 != 140) {
           TextFieldValidator.computeContainer1829((byte) 98);

@@ -67,7 +67,7 @@ class DualNode extends HashNode {
           return;
         }
         try {
-          MixedSupport089.writeAppletSessionCookie(appletArgument1, -1, "");
+          AppletSessionCookie.writeAppletSessionCookie(appletArgument1, -1, "");
           SceneWidgetPart014.reloadAppletPage(appletArgument1, 30307);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "be.V(" + (appletArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');

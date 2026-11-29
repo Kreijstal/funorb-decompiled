@@ -234,7 +234,7 @@ final class ProgressDialog extends ResizableModalDialog {
                       classArrayLocal23[integerLocal28] = RenderingSupport002.resolveTypeDescriptor(stringArrayLocal21[integerLocal28], (byte) -122);
                       integerLocal28++;
                     }
-                    mixedSupport071Local29.asyncTaskArrayState0001[integerLocal1] = platformServiceArgument2.computeAsyncTask0515(-10962, stringLocal19, RenderingSupport002.resolveTypeDescriptor(stringLocal31, (byte) -108), classArrayLocal23);
+                    mixedSupport071Local29.asyncTaskArrayState0001[integerLocal1] = platformServiceArgument2.requestDeclaredMethod(-10962, stringLocal19, RenderingSupport002.resolveTypeDescriptor(stringLocal31, (byte) -108), classArrayLocal23);
                     mixedSupport071Local29.byteArrayArrayArrayState0002[integerLocal1] = byteArrayArrayLocal32;
                   }
                 } else {
@@ -248,7 +248,7 @@ final class ProgressDialog extends ResizableModalDialog {
                   }
                   mixedSupport071Local29.integerArrayState0138[integerLocal1] = integerLocal13;
                   mixedSupport071Local29.integerArrayState0136[integerLocal1] = integerLocal20;
-                  mixedSupport071Local29.asyncTaskArrayState0002[integerLocal1] = platformServiceArgument2.computeAsyncTask0518(false, stringLocal26, RenderingSupport002.resolveTypeDescriptor(stringLocal27, (byte) 9));
+                  mixedSupport071Local29.asyncTaskArrayState0002[integerLocal1] = platformServiceArgument2.requestDeclaredField(false, stringLocal26, RenderingSupport002.resolveTypeDescriptor(stringLocal27, (byte) 9));
                 }
               } catch (java.lang.ClassNotFoundException caughtParameterLocal34) {
                 caughtExceptionLocal11 = caughtParameterLocal34;

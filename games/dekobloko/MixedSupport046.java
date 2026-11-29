@@ -17,7 +17,7 @@ final class MixedSupport046 {
         return ReturnedShapeUpdate.computeBoolean1756(-89, integerArgument3, integerArgument2, integerArgument1);
     }
 
-    final static String computeString0567(boolean booleanArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static String formatLocalizedOrdinal(boolean booleanArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;
@@ -27,7 +27,7 @@ final class MixedSupport046 {
           throw new IllegalArgumentException("Can only get ordinal for positive numbers");
         }
         if (booleanArgument1) {
-          MixedSupport046.computeString0567(false, 12, -120, -73);
+          MixedSupport046.formatLocalizedOrdinal(false, 12, -120, -73);
           if (integerArgument2 == 0) {
             integerLocal1 = integerArgument4 % 100;
             if (integerLocal1 >= 11 &&
@@ -123,7 +123,7 @@ final class MixedSupport046 {
         return integerArgument4 + "th";
     }
 
-    public static void performAction0565(byte byteArgument1) {
+    public static void clearStaticReferences(byte byteArgument1) {
         mixedSupport080State0001 = null;
         if (byteArgument1 == -118) {
           stringState0197 = null;

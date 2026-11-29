@@ -191,8 +191,8 @@ final class MixedSupport036 {
           RuntimeException runtimeExceptionLocal7 = null;
           integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
           try {
-            if (MixedSupport119.networkSupport003State0003 != null) {
-              MixedSupport119.networkSupport003State0003.close((byte) 117);
+            if (AccountValidationRequest.networkSupport003State0003 != null) {
+              AccountValidationRequest.networkSupport003State0003.close((byte) 117);
             }
             if (NetworkArchiveRequestManager.cacheWorkQueueState0003 != null) {
               NetworkArchiveRequestManager.cacheWorkQueueState0003.shutdown((byte) -98);

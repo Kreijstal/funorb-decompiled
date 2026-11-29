@@ -24,7 +24,7 @@ abstract class LoginCredentialPayload {
         }
     }
 
-    final static void performAction0541(byte byteArgument1, int integerArgument2, HighscoreSubmission mixedSupport072Argument3) {
+    final static void writeHighscoreSubmission(byte byteArgument1, int integerArgument2, HighscoreSubmission mixedSupport072Argument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -81,7 +81,7 @@ abstract class LoginCredentialPayload {
         stringState0185 = null;
         if (!booleanArgument1) {
           HighscoreSubmission mixedSupport072Local1 = (HighscoreSubmission) null;
-          LoginCredentialPayload.performAction0541((byte) 8, -15, (HighscoreSubmission) null);
+          LoginCredentialPayload.writeHighscoreSubmission((byte) 8, -15, (HighscoreSubmission) null);
         }
     }
 

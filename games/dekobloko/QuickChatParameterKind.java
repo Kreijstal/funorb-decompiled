@@ -148,7 +148,7 @@ final class QuickChatParameterKind {
           MixedSupport005.uiComponentPart016State0001.processPointerInput(ArchiveProvider.integerState0554, true, ComponentContainer.integerState0379, 29166);
           MixedSupport005.uiComponentPart016State0001.advanceDialogs(0);
           while (DualNodeDeque.computeBoolean0027(-128)) {
-            MixedSupport005.uiComponentPart016State0001.processKeyInput(MixedSupport146.integerState0931, ArchiveRequestManager.characterState0002, (byte) 123);
+            MixedSupport005.uiComponentPart016State0001.processKeyInput(KeyboardEventState.integerState0931, ArchiveRequestManager.characterState0002, (byte) 123);
           }
           if (DialWidget.integerState0034 != -1) {
             integerLocal1 = DialWidget.integerState0034;
@@ -164,7 +164,7 @@ final class QuickChatParameterKind {
             stackIntegerLocal6 = 1;
             return stackIntegerLocal6;
           }
-          if (!ThemeTips.mixedSupport119State0001.computeBoolean1561(102)) {
+          if (!ThemeTips.mixedSupport119State0001.hasValidationResponse(102)) {
             stackIntegerLocal7 = 1;
             return stackIntegerLocal7;
           }

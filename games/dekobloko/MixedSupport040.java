@@ -14,9 +14,9 @@ final class MixedSupport040 {
     static String stringState0181;
     static boolean booleanState0047;
 
-    final static void performAction0530(int integerArgument1, byte byteArgument2, RawSound rawSoundArgument3) {
+    final static void playCenteredSoundEffect(int integerArgument1, byte byteArgument2, RawSound rawSoundArgument3) {
         try {
-          DialWidget.performAction0057(103, 0, rawSoundArgument3, 128, integerArgument1);
+          DialWidget.playPitchedSoundEffect(103, 0, rawSoundArgument3, 128, integerArgument1);
           if (byteArgument2 != -89) {
             booleanState0046 = true;
           }
@@ -48,7 +48,7 @@ final class MixedSupport040 {
         sceneWidgetState0031 = null;
     }
 
-    final static void performAction0531(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static void drawMenuBackgroundFrame(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         DelegatingCanvas.rgbSpriteState0013.drawWithIntensity(integerArgument1, integerArgument4, integerArgument2);
         GameDomainSupport004.rgbSpriteState0024.drawWithIntensity(integerArgument1 + 35, integerArgument4, integerArgument2);
         MenuSelectionInput.rgbSpriteState0056.drawWithIntensity(integerArgument1 + 605, integerArgument4, integerArgument2);

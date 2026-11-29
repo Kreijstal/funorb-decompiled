@@ -95,7 +95,7 @@ class HashNode {
                 HashNode.openSupportPage(-55, (java.applet.Applet) null);
               }
               uRLLocal1 = new java.net.URL(appletArgument2.getCodeBase(), "tosupport.ws");
-              appletArgument2.getAppletContext().showDocument(NetworkSupport004.computeURL0599(uRLLocal1, -1, appletArgument2), "_top");
+              appletArgument2.getAppletContext().showDocument(AppletNavigationContext.applySessionOverridesToUrl(uRLLocal1, -1, appletArgument2), "_top");
               return;
             } catch (java.lang.Exception caughtParameterLocal9) {
               caughtExceptionLocal8 = caughtParameterLocal9;

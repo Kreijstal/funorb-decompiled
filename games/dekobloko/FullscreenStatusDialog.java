@@ -326,7 +326,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
         integerLocal9 += 43;
         if (LoginPanel.booleanState0066) {
-          gameDomainSupport002Local5 = new GameMenuOption(3, MixedSupport089.stringState0373, DefaultTextWidgetRenderer.renderingSupport009State0001);
+          gameDomainSupport002Local5 = new GameMenuOption(3, AppletSessionCookie.stringState0373, DefaultTextWidgetRenderer.renderingSupport009State0001);
           gameDomainSupport002Local5.integerState0178 = integerLocal9;
           gameDomainSupport002Local5.integerState0174 = -(gameDomainSupport002Local5.integerState0176 / 2) + 320;
           integerLocal9 += 28;
@@ -363,7 +363,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (integerArgument1 <= 65) {
           rawSoundState0010 = (RawSound) null;
         }
-        if (MixedSupport119.networkSupport003State0003.pollNetwork((byte) -56)) {
+        if (AccountValidationRequest.networkSupport003State0003.pollNetwork((byte) -56)) {
           return 0;
         }
         return NetworkSupport009.computeInteger1184(0);

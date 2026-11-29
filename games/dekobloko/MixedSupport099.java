@@ -242,10 +242,10 @@ final class MixedSupport099 {
             if (!sceneWidgetPart013Local3.booleanState0206 &&
               sceneWidgetPart013Local3.booleanState0201) {
               if (!sceneWidgetPart013Local3.booleanState0204) {
-                this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(114, MixedSupport124.stringState0544, new String[]{stringLocal1}), 2, -93);
+                this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(114, SessionAndPrivateChatState.stringState0544, new String[]{stringLocal1}), 2, -93);
               } else {
                 if (sceneWidgetPart013Local3.booleanState0205) {
-                  this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(114, MixedSupport124.stringState0544, new String[]{stringLocal1}), 2, -93);
+                  this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(114, SessionAndPrivateChatState.stringState0544, new String[]{stringLocal1}), 2, -93);
                 }
               }
             }
@@ -268,7 +268,7 @@ final class MixedSupport099 {
           this.sceneWidgetPart002State0002 = (PopupActionMenu) null;
         }
         if (integerArgument1 == 8) {
-          MixedSupport124.performAction1617((byte) 115, this.stringState0418, this.longState0041);
+          SessionAndPrivateChatState.beginPrivateChatWithPlayer((byte) 115, this.stringState0418, this.longState0041);
           return true;
         }
         if (integerArgument1 == 18) {
@@ -292,7 +292,7 @@ final class MixedSupport099 {
           return true;
         }
         if (integerArgument1 == 20) {
-          NetworkSupport001.performAction0061(-1045);
+          AppletPageNavigation.performAction0061(-1045);
           return true;
         }
         if (integerArgument1 != 19) {
@@ -435,7 +435,7 @@ final class MixedSupport099 {
             this.sceneWidgetPart002State0002.addTextAction(MixedSupport047.stringState0201, 13, -65);
           }
           if (1 == mixedSupport056Argument2.integerState0290) {
-            if (MixedSupport146.integerState0932 == 0) {
+            if (KeyboardEventState.integerState0932 == 0) {
               this.sceneWidgetPart002State0002.addTextAction(DialWidget.stringState0023, 12, byteArgument1 + 126);
             }
             this.sceneWidgetPart002State0002.addTextAction(DelegatingCanvas.stringState0125, 13, byteArgument1 + 153);
@@ -501,7 +501,7 @@ final class MixedSupport099 {
                 integerArgument1 != 2 &&
                 !RasterStateSnapshot.booleanState0221) {
                 this.integerArrayState0181 = integerArrayArgument3;
-                this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(94, MixedSupport119.stringState0523, new String[]{stringLocal10}), 19, byteArgument2 - 85);
+                this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(94, AccountValidationRequest.stringState0523, new String[]{stringLocal10}), 19, byteArgument2 - 85);
               }
             }
             if (sceneWidgetPart014Local7 != null) {
@@ -513,7 +513,7 @@ final class MixedSupport099 {
                 this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(124, MixedSupport143.stringState0601, new String[]{stringLocal10}), 18, 80);
                 if (integerArrayArgument3 != null) {
                   this.integerArrayState0181 = integerArrayArgument3;
-                  this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(99, MixedSupport119.stringState0523, new String[]{stringLocal10}), 19, byteArgument2 + 140);
+                  this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(99, AccountValidationRequest.stringState0523, new String[]{stringLocal10}), 19, byteArgument2 + 140);
                 }
               }
               this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(118, DisplayNameSelectionPanel.stringState0100, new String[]{stringLocal10}), 5, byteArgument2 ^ 102);

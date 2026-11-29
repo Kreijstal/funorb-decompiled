@@ -72,7 +72,7 @@ final class AchievementSubmission extends HashNode {
         try {
           networkSupport007Local11 = AccountCreationResultPanel.networkSupport012State0001.getQuickChatPhrase(127, integerLocal7);
           FullscreenStatusDialog.stringState0248 = networkSupport007Local11.getPhrasePreviewText((byte) -61);
-          if (ScorePopup.stringState0489.equals(MixedSupport089.stringState0372)) {
+          if (ScorePopup.stringState0489.equals(AppletSessionCookie.stringState0372)) {
             stackIntegerArrayLocal3 = null;
           } else {
             stackIntegerArrayLocal3 = networkSupport007Local11.integerArrayState0154;
@@ -81,7 +81,7 @@ final class AchievementSubmission extends HashNode {
         } catch (java.lang.Exception caughtParameterLocal12) {
           caughtExceptionLocal4 = caughtParameterLocal12;
           exceptionLocal8 = (Exception) (Object) caughtExceptionLocal4;
-          NetworkArchiveRequestManager.performAction1289((Throwable) ((Object) exceptionLocal8), 16408, "CC1");
+          NetworkArchiveRequestManager.reportClientError((Throwable) ((Object) exceptionLocal8), 16408, "CC1");
           FullscreenStatusDialog.stringState0248 = null;
           MixedSupport034.integerArrayState0043 = null;
           return new ChatMessage(booleanArgument2);
@@ -104,7 +104,7 @@ final class AchievementSubmission extends HashNode {
               if (byteArgument1 != 96) {
                 AchievementSubmission.performAction0908((byte) 42);
               }
-              appletArgument2.getAppletContext().showDocument(NetworkSupport004.computeURL0599(uRLLocal1, byteArgument1 ^ -97, appletArgument2), "_top");
+              appletArgument2.getAppletContext().showDocument(AppletNavigationContext.applySessionOverridesToUrl(uRLLocal1, byteArgument1 ^ -97, appletArgument2), "_top");
               return;
             } catch (java.lang.Exception caughtParameterLocal8) {
               caughtExceptionLocal7 = caughtParameterLocal8;

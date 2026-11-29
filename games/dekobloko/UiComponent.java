@@ -307,9 +307,9 @@ class UiComponent extends HashNode {
         }
         try {
           ReturnedShapeUpdate.integerState0880 = integerArgument2;
-          MixedSupport119.networkSupport003State0003 = (ArchiveNetworkClient) ((Object) new NetworkArchiveRequestManager());
+          AccountValidationRequest.networkSupport003State0003 = (ArchiveNetworkClient) ((Object) new NetworkArchiveRequestManager());
           NetworkArchiveRequestManager.cacheWorkQueueState0003 = new CacheWorkQueue(platformServiceArgument7);
-          ProxySocketFactory.js5ArchiveManagerState0001 = new Js5ArchiveManager(MixedSupport119.networkSupport003State0003, NetworkArchiveRequestManager.cacheWorkQueueState0003);
+          ProxySocketFactory.js5ArchiveManagerState0001 = new Js5ArchiveManager(AccountValidationRequest.networkSupport003State0003, NetworkArchiveRequestManager.cacheWorkQueueState0003);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ce.SB(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + (stringArgument6 != null ? "{...}" : "null") + ',' + (platformServiceArgument7 != null ? "{...}" : "null") + ',' + integerArgument8 + ',' + integerArgument9 + ')');
         }

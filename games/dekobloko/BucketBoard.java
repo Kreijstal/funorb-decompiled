@@ -1314,7 +1314,7 @@ final class BucketBoard {
                 if (integerLocal17 == 3) {
                   integerLocal18++;
                 }
-                DialWidget.performAction0057(62, integerLocal18, PlayerNameAvailabilityValidator.rawSoundArrayState0002[integerLocal17], this.integerState0458, this.integerState0446);
+                DialWidget.playPitchedSoundEffect(62, integerLocal18, PlayerNameAvailabilityValidator.rawSoundArrayState0002[integerLocal17], this.integerState0458, this.integerState0446);
               }
               if (null != this.nodeDequeState0018) {
                 integerLocal17 = MixedSupport062.computeInteger0733((byte) 126, integerLocal16);

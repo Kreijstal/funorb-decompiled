@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport146 {
+final class KeyboardEventState {
     static int integerState0930;
     static String stringState0620;
     static RgbSprite rgbSpriteState0074;
@@ -14,7 +14,7 @@ final class MixedSupport146 {
         rgbSpriteState0074 = null;
         stringState0620 = null;
         if (!booleanArgument1) {
-          MixedSupport146.clearStaticReferences(true);
+          KeyboardEventState.clearStaticReferences(true);
         }
     }
 

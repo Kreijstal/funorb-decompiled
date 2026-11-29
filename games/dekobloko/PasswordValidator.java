@@ -43,7 +43,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackStringLocal7 = MixedSupport098.stringState0415;
             return stackStringLocal7;
           }
-          if (BirthDateValidator.computeBoolean1351(stringLocal3, 0)) {
+          if (BirthDateValidator.containsNonAsciiAlphanumeric(stringLocal3, 0)) {
             stackStringLocal8 = AnimatedTileRegion.stringState0566;
             return stackStringLocal8;
           }

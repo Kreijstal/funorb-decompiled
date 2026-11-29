@@ -29,7 +29,7 @@ final class QuickChatCategoryArchive {
         RuntimeException caughtExceptionLocal3 = null;
         try {
           if (byteArgument1 < -107) {
-            stackBooleanLocal2 = !(ThemeTips.mixedSupport119State0001.computeBoolean1561(80));
+            stackBooleanLocal2 = !(ThemeTips.mixedSupport119State0001.hasValidationResponse(80));
             return stackBooleanLocal2;
           }
           return true;
@@ -145,7 +145,7 @@ final class QuickChatCategoryArchive {
             null != mixedSupport138Argument1.byteArrayState0033) {
             MixedSupport018.performAction0251((byte) 127);
           }
-          MixedSupport119.integerState0771 = 0;
+          AccountValidationRequest.integerState0771 = 0;
           integerLocal16 = 0;
           boolean naturalLoopExitLocal35 = false;
           while (!(naturalLoopExitLocal35 = (!(mixedSupport138Argument1.shortState0001 > integerLocal16)))) {
@@ -202,7 +202,7 @@ final class QuickChatCategoryArchive {
                           cachedByteLocal1 = mixedSupport138Argument1.byteArrayState0033[integerLocal16];
                           VerticalScrollPane.integerArrayState0170[cachedByteLocal1] = VerticalScrollPane.integerArrayState0170[cachedByteLocal1] + 1;
                         }
-                        MixedSupport119.integerState0771 = MixedSupport119.integerState0771 + 1;
+                        AccountValidationRequest.integerState0771 = AccountValidationRequest.integerState0771 + 1;
                         break;
                       }
                     }

@@ -59,7 +59,7 @@ final class ResourceArchive {
           }
           stringArgument2 = stringArgument2.toLowerCase();
           charSequenceLocal3 = (CharSequence) ((Object) stringArgument2);
-          integerLocal1 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, MixedSupport119.computeInteger1563(charSequenceLocal3, 90));
+          integerLocal1 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, AccountValidationRequest.hashCp1252Text(charSequenceLocal3, 90));
           if (this.validateGroupId(integerLocal1, (byte) -83)) {
             return integerLocal1;
           }
@@ -102,12 +102,12 @@ final class ResourceArchive {
           stringArgument3 = stringArgument3.toLowerCase();
           stringArgument1 = stringArgument1.toLowerCase();
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
-          integerLocal1 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, MixedSupport119.computeInteger1563(charSequenceLocal4, -10));
+          integerLocal1 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, AccountValidationRequest.hashCp1252Text(charSequenceLocal4, -10));
           if (!this.validateGroupId(integerLocal1, (byte) -83)) {
             return false;
           }
           charSequenceLocal5 = (CharSequence) ((Object) stringArgument1);
-          integerLocal3 = this.resourceSupport001State0001.mixedSupport091ArrayState0001[integerLocal1].findIndex((byte) -68, MixedSupport119.computeInteger1563(charSequenceLocal5, 11));
+          integerLocal3 = this.resourceSupport001State0001.mixedSupport091ArrayState0001[integerLocal1].findIndex((byte) -68, AccountValidationRequest.hashCp1252Text(charSequenceLocal5, 11));
           stackBooleanLocal6 = this.tryLoadFile((byte) -84, integerLocal3, integerLocal1);
           return stackBooleanLocal6;
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
@@ -165,7 +165,7 @@ final class ResourceArchive {
           stringArgument1 = stringArgument1.toLowerCase();
           integerLocal1 = -49 / ((byteArgument2 - 13) / 42);
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument1);
-          integerLocal3 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, MixedSupport119.computeInteger1563(charSequenceLocal4, -112));
+          integerLocal3 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, AccountValidationRequest.hashCp1252Text(charSequenceLocal4, -112));
           stackBooleanLocal5 = this.tryLoadGroup(integerLocal3, (byte) -106);
           return stackBooleanLocal5;
         } catch (java.lang.RuntimeException caughtParameterLocal10) {
@@ -196,7 +196,7 @@ final class ResourceArchive {
           }
           stringArgument1 = stringArgument1.toLowerCase();
           charSequenceLocal3 = (CharSequence) ((Object) stringArgument1);
-          integerLocal1 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, MixedSupport119.computeInteger1563(charSequenceLocal3, 86));
+          integerLocal1 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, AccountValidationRequest.hashCp1252Text(charSequenceLocal3, 86));
           if (integerLocal1 >= integerArgument2) {
             return true;
           }
@@ -538,7 +538,7 @@ final class ResourceArchive {
           stringArgument3 = stringArgument3.toLowerCase();
           stringArgument2 = stringArgument2.toLowerCase();
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
-          integerLocal1 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, MixedSupport119.computeInteger1563(charSequenceLocal4, 79));
+          integerLocal1 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, AccountValidationRequest.hashCp1252Text(charSequenceLocal4, 79));
           if (!this.validateGroupId(integerLocal1, (byte) -83)) {
             return null;
           }
@@ -547,7 +547,7 @@ final class ResourceArchive {
             return stackByteArrayLocal7;
           }
           charSequenceLocal5 = (CharSequence) ((Object) stringArgument2);
-          integerLocal3 = this.resourceSupport001State0001.mixedSupport091ArrayState0001[integerLocal1].findIndex((byte) -68, MixedSupport119.computeInteger1563(charSequenceLocal5, -112));
+          integerLocal3 = this.resourceSupport001State0001.mixedSupport091ArrayState0001[integerLocal1].findIndex((byte) -68, AccountValidationRequest.hashCp1252Text(charSequenceLocal5, -112));
           stackByteArrayLocal8 = this.getFile(integerLocal3, 32, integerLocal1);
           return stackByteArrayLocal8;
         } catch (java.lang.RuntimeException caughtParameterLocal15) {
@@ -705,7 +705,7 @@ final class ResourceArchive {
           }
           stringArgument3 = stringArgument3.toLowerCase();
           charSequenceLocal3 = (CharSequence) ((Object) stringArgument3);
-          integerLocal1 = this.resourceSupport001State0001.mixedSupport091ArrayState0001[integerArgument1].findIndex((byte) -68, MixedSupport119.computeInteger1563(charSequenceLocal3, -127));
+          integerLocal1 = this.resourceSupport001State0001.mixedSupport091ArrayState0001[integerArgument1].findIndex((byte) -68, AccountValidationRequest.hashCp1252Text(charSequenceLocal3, -127));
           if (this.validateFileId(integerArgument1, integerLocal1, (byte) -33)) {
             stackIntegerLocal6 = integerLocal1;
             return stackIntegerLocal6;
@@ -764,7 +764,7 @@ final class ResourceArchive {
           }
           stringArgument2 = stringArgument2.toLowerCase();
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument2);
-          integerLocal1 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, MixedSupport119.computeInteger1563(charSequenceLocal4, -128));
+          integerLocal1 = this.resourceSupport001State0001.mixedSupport091State0001.findIndex((byte) -68, AccountValidationRequest.hashCp1252Text(charSequenceLocal4, -128));
           integerLocal3 = 39 / ((integerArgument1 + 55) / 53);
           stackIntegerLocal6 = this.getGroupLoadPercent((byte) 34, integerLocal1);
           return stackIntegerLocal6;

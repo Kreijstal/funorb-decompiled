@@ -120,7 +120,7 @@ final class GameDomainSupport004 {
           FrameTimer.sceneWidgetState0055 = new SceneWidget(0L, (SceneWidget) null);
           if (resourceArchiveArgument3 == null) {
             throwableLocal14 = (Throwable) null;
-            NetworkArchiveRequestManager.performAction1289((Throwable) null, 16408, "QC1");
+            NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "QC1");
             return;
           }
           resourceArchiveArgument3.booleanState0088 = false;
@@ -130,7 +130,7 @@ final class GameDomainSupport004 {
           mixedSupport003Local10 = NanoFrameTimer.computeMixedSupport0030383((byte) 124);
           if (mixedSupport003Local10 == null) {
             throwableLocal15 = (Throwable) null;
-            NetworkArchiveRequestManager.performAction1289((Throwable) null, 16408, "QC2");
+            NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "QC2");
             return;
           }
           EmailValidationError.performAction0769(mixedSupport003Local10, -1);

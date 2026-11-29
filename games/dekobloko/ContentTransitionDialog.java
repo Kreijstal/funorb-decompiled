@@ -316,7 +316,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (naturalLoopExitLocal16) {
           stackIntegerLocal2 = 126;
         }
-        MixedSupport089.performAction1138(stackIntegerLocal2);
+        AppletSessionCookie.clearSpriteDecodeBuffers(stackIntegerLocal2);
         return rgbSpriteArrayLocal4;
     }
 

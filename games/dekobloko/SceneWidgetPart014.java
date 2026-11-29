@@ -62,7 +62,7 @@ final class SceneWidgetPart014 extends SceneWidget {
                 stringLocal12 = stringLocal12 + stringLocal1.substring(integerLocal4);
               }
               uRLLocal6 = new java.net.URL(appletArgument1.getCodeBase(), stringLocal12);
-              appletArgument1.getAppletContext().showDocument(NetworkSupport004.computeURL0599(uRLLocal6, -1, appletArgument1), "_self");
+              appletArgument1.getAppletContext().showDocument(AppletNavigationContext.applySessionOverridesToUrl(uRLLocal6, -1, appletArgument1), "_self");
               return;
             } catch (java.lang.Exception caughtParameterLocal13) {
               caughtExceptionLocal10 = caughtParameterLocal13;

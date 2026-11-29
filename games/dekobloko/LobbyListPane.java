@@ -226,7 +226,7 @@ final class LobbyListPane extends SceneWidget {
           LoginCredentialKind.mixedSupport072State0001 = null;
           RenderingSupport003.booleanState0056 = false;
           LoginPanel.booleanState0066 = false;
-          NetworkSupport004.booleanState0065 = false;
+          AppletNavigationContext.booleanState0065 = false;
           NodeHashTable.nodeDequeState0031 = new NodeDeque();
           if (!booleanArgument1) {
             CharSequence charSequenceLocal9 = (CharSequence) null;

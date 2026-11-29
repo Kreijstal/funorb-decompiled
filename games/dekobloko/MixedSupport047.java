@@ -25,7 +25,7 @@ final class MixedSupport047 {
           if (integerArgument1 > -94) {
             MixedSupport047.performAction0575(-99);
           }
-          if (BirthDateValidator.computeBoolean1351(stringArgument3, 0)) {
+          if (BirthDateValidator.containsNonAsciiAlphanumeric(stringArgument3, 0)) {
             return false;
           }
           if (MixedSupport081.computeBoolean1029(stringArgument3, (byte) -111)) {

@@ -301,9 +301,9 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           !(ArchiveIndex.integerArrayState0012.length >= integerArgument2)) {
           ArchiveIndex.integerArrayState0012 = new int[integerArgument2 * 2];
         }
-        if (MixedSupport089.integerArrayState0173 == null ||
-          !(MixedSupport089.integerArrayState0173.length >= integerArgument2)) {
-          MixedSupport089.integerArrayState0173 = new int[2 * integerArgument2];
+        if (AppletSessionCookie.integerArrayState0173 == null ||
+          !(AppletSessionCookie.integerArrayState0173.length >= integerArgument2)) {
+          AppletSessionCookie.integerArrayState0173 = new int[2 * integerArgument2];
         }
         if (FullscreenNoticeType.integerArrayState0150 == null ||
           !(integerArgument2 <= FullscreenNoticeType.integerArrayState0150.length)) {

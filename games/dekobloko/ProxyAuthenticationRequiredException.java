@@ -51,13 +51,13 @@ final class ProxyAuthenticationRequiredException extends IOException {
     }
 
     final static String computeString0337(byte byteArgument1) {
-        if (MixedSupport089.stringState0372 == null) {
+        if (AppletSessionCookie.stringState0372 == null) {
           return "";
         }
         if (byteArgument1 < 59) {
           return (String) null;
         }
-        return MixedSupport089.stringState0372;
+        return AppletSessionCookie.stringState0372;
     }
 
     final static void performAction0335(boolean booleanArgument1) {

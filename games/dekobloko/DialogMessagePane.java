@@ -140,7 +140,7 @@ final class DialogMessagePane extends ComponentContainer implements WidgetActiva
 
     final static void performAction0372(RawSound rawSoundArgument1, int integerArgument2) {
         try {
-          DialWidget.performAction0057(98, 0, rawSoundArgument1, 128, 128);
+          DialWidget.playPitchedSoundEffect(98, 0, rawSoundArgument1, 128, 128);
           if (integerArgument2 != 22) {
             RawSound rawSoundLocal1 = (RawSound) null;
             DialogMessagePane.performAction0372((RawSound) null, 24);

@@ -178,7 +178,7 @@ final class QuickChatPhrase extends DualNode {
           try {
             try {
               uRLLocal9 = appletArgument2.getCodeBase();
-              stringLocal7 = NetworkSupport004.computeURL0599(uRLLocal9, -1, appletArgument2).getFile();
+              stringLocal7 = AppletNavigationContext.applySessionOverridesToUrl(uRLLocal9, -1, appletArgument2).getFile();
               JavaScriptBridge.callWithArguments("updatelinks", -14541, appletArgument2, new Object[]{"home", stringLocal7 + "home.ws"});
               integerLocal8 = -128 / ((byteArgument1 - 10) / 61);
               JavaScriptBridge.callWithArguments("updatelinks", -14541, appletArgument2, new Object[]{"gamelist", stringLocal7 + "togamelist.ws"});

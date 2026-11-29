@@ -382,13 +382,13 @@ final class BufferedFile {
     final static void performAction1112(byte byteArgument1, int integerArgument2) {
         if (byteArgument1 == 12) {
           BufferedSocket.integerState0667 = 3 & integerArgument2 >> 4;
-          MixedSupport146.integerState0932 = (13 & integerArgument2) >> 2;
+          KeyboardEventState.integerState0932 = (13 & integerArgument2) >> 2;
           if (2 < BufferedSocket.integerState0667) {
             BufferedSocket.integerState0667 = 2;
           }
           PacketBuffer.integerState0936 = 3 & integerArgument2;
-          if (MixedSupport146.integerState0932 > 2) {
-            MixedSupport146.integerState0932 = 2;
+          if (KeyboardEventState.integerState0932 > 2) {
+            KeyboardEventState.integerState0932 = 2;
           }
           if (PacketBuffer.integerState0936 > 2) {
             PacketBuffer.integerState0936 = 2;

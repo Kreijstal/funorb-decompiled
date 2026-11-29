@@ -19,7 +19,7 @@ final class DisplayMode {
           stringState0104 = (String) null;
         }
         int integerLocal1 = ValidationStatusIcon.sceneWidgetPart013State0002 != null ? 1 : 0;
-        if (MixedSupport146.integerState0931 == 9 &&
+        if (KeyboardEventState.integerState0931 == 9 &&
           MixedSupport096.computeBoolean1213(IterableNodeCollection.integerState0802, integerArgument3 - 6772, IntrusiveNodeHashTable.longState0032, LoginPanel.stringState0226, SoftwareFramebuffer.integerArrayState0259)) {
           if (2 != IterableNodeCollection.integerState0802 &&
             integerLocal1 != 0) {
@@ -27,14 +27,14 @@ final class DisplayMode {
           }
           return ReturnedShapeUpdate.computeBoolean1759(SoftwareFramebuffer.integerArrayState0259, IntrusiveNodeHashTable.longState0032, LoginPanel.stringState0226, -12, IterableNodeCollection.integerState0802);
         }
-        if (MixedSupport146.integerState0931 == 10) {
+        if (KeyboardEventState.integerState0931 == 10) {
           if (integerLocal1 != 0) {
             return false;
           }
-          NetworkSupport001.performAction0061(-1045);
+          AppletPageNavigation.performAction0061(-1045);
           return true;
         }
-        if (11 == MixedSupport146.integerState0931) {
+        if (11 == KeyboardEventState.integerState0931) {
           if (!MixedSupport017.booleanState0020) {
             return false;
           }
@@ -78,9 +78,9 @@ final class DisplayMode {
           RenderingSupport003.booleanState0056 = false;
           LoginCredentialPayload.booleanState0048 = true;
         }
-        if (NetworkSupport004.booleanState0065) {
+        if (AppletNavigationContext.booleanState0065) {
           SceneWidgetPart007.booleanState0114 = true;
-          NetworkSupport004.booleanState0065 = false;
+          AppletNavigationContext.booleanState0065 = false;
         }
         if (integerArgument2 <= 75) {
           stringState0106 = (String) null;

@@ -11,7 +11,7 @@ final class VerticalScrollPane extends SceneWidget {
 
     final static void performAction1129(int integerArgument1) {
         int integerLocal1 = -114 % ((integerArgument1 - 79) / 35);
-        MixedSupport040.performAction0530(48, (byte) -89, MouseWheelInput.rawSoundState0009);
+        MixedSupport040.playCenteredSoundEffect(48, (byte) -89, MouseWheelInput.rawSoundState0009);
     }
 
     public static void discardDeclaredStaticReferences(int integerArgument1) {
@@ -137,7 +137,7 @@ final class VerticalScrollPane extends SceneWidget {
         }
         integerLocal6 = -8 % ((byteArgument1 + 40) / 42);
         RgbSprite rgbSpriteLocal7 = new RgbSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MixedSupport039.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], integerArrayLocal5);
-        MixedSupport089.performAction1138(127);
+        AppletSessionCookie.clearSpriteDecodeBuffers(127);
         return rgbSpriteLocal7;
     }
 
@@ -190,7 +190,7 @@ final class VerticalScrollPane extends SceneWidget {
           !ChatMessage.computeBoolean0666((byte) -53)) {
           integerLocal2 = 0;
         }
-        if (MixedSupport146.integerState0931 == 84) {
+        if (KeyboardEventState.integerState0931 == 84) {
           if (integerLocal2 == 0) {
             if (0 != TextHotspotBounds.integerState0585) {
               BufferedSocket.performAction1371((byte) 94);
@@ -226,7 +226,7 @@ final class VerticalScrollPane extends SceneWidget {
           }
           return true;
         }
-        if (MixedSupport146.integerState0931 == 85) {
+        if (KeyboardEventState.integerState0931 == 85) {
           if (integerLocal2 != 0 &&
             0 < DialogMessagePane.stringBuilderState0001.length()) {
             MixedSupport137.resizeBuilderWithPadding(DialogMessagePane.stringBuilderState0001, -23510, DialogMessagePane.stringBuilderState0001.length() - 1, ' ');
@@ -242,7 +242,7 @@ final class VerticalScrollPane extends SceneWidget {
           80 > DialogMessagePane.stringBuilderState0001.length()) {
           discarded$0 = DialogMessagePane.stringBuilderState0001.append((char) integerLocal3);
           integerLocal22 = 485;
-          stringLocal16 = MixedSupport089.stringState0372;
+          stringLocal16 = AppletSessionCookie.stringState0372;
           stringLocal23 = stringLocal16;
           stringLocal25 = stringLocal16;
           stringLocal15 = MarkerSliderWidget.computeString0079(integerArgument2 + 82, stringLocal16);
@@ -270,7 +270,7 @@ final class VerticalScrollPane extends SceneWidget {
                 stringLocal30 = "[" + MixedSupport127.stringState0554 + "] ";
               }
               if (null != AccountValidationResult.sceneWidgetPart013State0001) {
-                if (MixedSupport146.booleanState0224 &&
+                if (KeyboardEventState.booleanState0224 &&
                   null != MixedSupport033.stringState0158) {
                   stringLocal30 = "[" + MixedSupport033.stringState0158 + "] ";
                 } else {
@@ -323,10 +323,10 @@ final class VerticalScrollPane extends SceneWidget {
     }
 
     final static void performAction1128(int integerArgument1) {
-        if (!DialWidget.computeBoolean0059((byte) -126)) {
+        if (!DialWidget.isClientNoticeVisible((byte) -126)) {
           return;
         }
-        ModalDialog.performAction0163(-11, 4, false);
+        ModalDialog.showClientNotice(-11, 4, false);
         int integerLocal1 = -75 / ((-27 - integerArgument1) / 47);
     }
 

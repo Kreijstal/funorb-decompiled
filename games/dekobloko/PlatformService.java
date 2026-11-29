@@ -36,16 +36,16 @@ final class PlatformService implements Runnable {
         return this.enqueueTask(integerArgument5 + (integerArgument3 << 16), 1, (Object) null, 6, (integerArgument4 << 16) + integerArgument2);
     }
 
-    final AsyncTask computeAsyncTask0514(int integerArgument1, String stringArgument2, int integerArgument3) {
+    final AsyncTask requestSocketConnection(int integerArgument1, String stringArgument2, int integerArgument3) {
         AsyncTask discarded$0 = null;
         if (integerArgument1 <= 98) {
           String stringLocal2 = (String) null;
-          discarded$0 = this.computeAsyncTask0516(12, true, -60, (String) null);
+          discarded$0 = this.requestDirectOrProxiedSocket(12, true, -60, (String) null);
         }
-        return this.computeAsyncTask0516(integerArgument3, false, -10742, stringArgument2);
+        return this.requestDirectOrProxiedSocket(integerArgument3, false, -10742, stringArgument2);
     }
 
-    final void performAction0512(int integerArgument1) {
+    final void shutdown(int integerArgument1) {
         try {
           int integerLocal1 = 0;
           Throwable caughtExceptionLocal2 = null;
@@ -61,7 +61,7 @@ final class PlatformService implements Runnable {
           try {
             this.threadState0001.join();
             if (integerArgument1 != 0) {
-              this.performAction0512(-106);
+              this.shutdown(-106);
             }
           } catch (java.lang.InterruptedException caughtParameterLocal7) {
             caughtExceptionLocal2 = caughtParameterLocal7;
@@ -110,14 +110,14 @@ final class PlatformService implements Runnable {
         }
     }
 
-    final AsyncTask computeAsyncTask0518(boolean booleanArgument1, String stringArgument2, Class classArgument3) {
+    final AsyncTask requestDeclaredField(boolean booleanArgument1, String stringArgument2, Class classArgument3) {
         if (booleanArgument1) {
           return (AsyncTask) null;
         }
         return this.enqueueTask(0, 1, new Object[]{classArgument3, stringArgument2}, 9, 0);
     }
 
-    private final AsyncTask computeAsyncTask0516(int integerArgument1, boolean booleanArgument2, int integerArgument3, String stringArgument4) {
+    private final AsyncTask requestDirectOrProxiedSocket(int integerArgument1, boolean booleanArgument2, int integerArgument3, String stringArgument4) {
         if (integerArgument3 != -10742) {
           this.asyncTaskState0002 = (AsyncTask) null;
         }
@@ -137,7 +137,7 @@ final class PlatformService implements Runnable {
         return this.objectState0001 != null ? true : false;
     }
 
-    final AsyncTask computeAsyncTask0515(int integerArgument1, String stringArgument2, Class classArgument3, Class[] classArrayArgument4) {
+    final AsyncTask requestDeclaredMethod(int integerArgument1, String stringArgument2, Class classArgument3, Class[] classArrayArgument4) {
         if (integerArgument1 != -10962) {
           methodState0001 = (java.lang.reflect.Method) null;
         }
@@ -450,12 +450,12 @@ final class PlatformService implements Runnable {
         }
     }
 
-    final AsyncTask computeAsyncTask0517(java.net.URL uRLArgument1, byte byteArgument2) {
+    final AsyncTask requestUrlStream(java.net.URL uRLArgument1, byte byteArgument2) {
         int integerLocal1 = -74 % ((-9 - byteArgument2) / 45);
         return this.enqueueTask(0, 1, uRLArgument1, 4, 0);
     }
 
-    final AsyncTask computeAsyncTask0509(byte byteArgument1) {
+    final AsyncTask requestDisplayModes(byte byteArgument1) {
         if (byteArgument1 <= 121) {
           return (AsyncTask) null;
         }

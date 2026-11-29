@@ -108,7 +108,7 @@ final class ModalDialogHost extends ComponentDecorator {
         boolean stackBooleanLocal16;
         LevelProgressStateRequest.performAction1473((byte) 123);
         if (GameDomainSupport003.rgbSpriteState0020 == TabbedPane.rgbSpriteState0058) {
-          NetworkSupport004.performAction0600(integerArgument2 - 26499);
+          AppletNavigationContext.advanceMenuScrollAndTransition(integerArgument2 - 26499);
         } else {
           if (AccountValidationResult.sceneWidgetPart013State0001 != null) {
             stackIntegerLocal3 = (SceneWidgetNode.computeBoolean0916(AccountValidationResult.sceneWidgetPart013State0001.integerState0843, -8222)) ? 1 : 0;

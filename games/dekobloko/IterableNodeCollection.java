@@ -45,7 +45,7 @@ final class IterableNodeCollection implements Iterable {
             renderingSupport007Local8.addMenuOption(gameDomainSupport002Local10, 100);
           }
           if (LoginPanel.booleanState0066) {
-            gameDomainSupport002Local11 = new GameMenuOption(3, MixedSupport089.stringState0373, DefaultTextWidgetRenderer.renderingSupport009State0001);
+            gameDomainSupport002Local11 = new GameMenuOption(3, AppletSessionCookie.stringState0373, DefaultTextWidgetRenderer.renderingSupport009State0001);
             gameDomainSupport002Local11.integerState0174 = -(gameDomainSupport002Local11.integerState0176 / 2) + 320;
             gameDomainSupport002Local11.integerState0178 = 387;
             renderingSupport007Local8.addMenuOption(gameDomainSupport002Local11, 123);
@@ -184,7 +184,7 @@ final class IterableNodeCollection implements Iterable {
               integerLocal9 = integerLocal9 + CachedArchiveSource.integerState0433;
             }
             if (integerLocal10 >= 0) {
-              NetworkSupport001.bitmapFontState0003.drawString(stringLocal12, integerLocal14, AccountFieldStatusIndicator.integerState0576 + integerLocal9, integerLocal11, -1);
+              AppletPageNavigation.bitmapFontState0003.drawString(stringLocal12, integerLocal14, AccountFieldStatusIndicator.integerState0576 + integerLocal9, integerLocal11, -1);
               integerLocal9 = integerLocal9 + (CachedArchiveSource.integerState0433 + PcmResampler.integerState0344 + BirthDateInput.integerState0835);
             } else {
               SoftwareFramebuffer.bitmapFontState0021.drawString(stringLocal12, integerLocal14, PlayerNamePrompt.integerState0267 + integerLocal9, integerLocal11, -1);

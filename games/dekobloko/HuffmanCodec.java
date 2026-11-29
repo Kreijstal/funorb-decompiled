@@ -35,7 +35,7 @@ final class HuffmanCodec {
         }
         if (MixedSupport077.displayModeControllerState0001 == null &&
           RememberedLoginMethod.booleanState0078) {
-          ModalDialog.performAction0163(integerArgument1 - 73, integerLocal1, booleanArgument2);
+          ModalDialog.showClientNotice(integerArgument1 - 73, integerLocal1, booleanArgument2);
         }
     }
 

@@ -304,7 +304,7 @@ final class WhirlpoolHasher {
           stringLocal1 = ProxyAuthenticationRequiredException.computeString0337((byte) 122);
         }
         if (stringLocal1.length() == 0) {
-          stringLocal1 = MixedSupport146.stringState0620;
+          stringLocal1 = KeyboardEventState.stringState0620;
         }
         return stringLocal1;
     }

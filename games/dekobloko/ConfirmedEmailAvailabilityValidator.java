@@ -13,11 +13,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     private MatchingFieldValidator matchingFieldValidatorState0001;
 
     final static boolean computeBoolean1614(int integerArgument1, int integerArgument2, int integerArgument3) {
-        if (13 == MixedSupport146.integerState0931) {
+        if (13 == KeyboardEventState.integerState0931) {
           ProgressDialog.performAction1393(integerArgument2 - 89);
           return true;
         }
-        if (MixedSupport146.integerState0931 == integerArgument2) {
+        if (KeyboardEventState.integerState0931 == integerArgument2) {
           SceneWidgetPart007.sceneWidgetPart005State0002.closeQuickChatSubmenus(0);
           return true;
         }
@@ -31,7 +31,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final ValidationStatus getValidationStatus(String stringArgument1, byte byteArgument2) {
-        MixedSupport119 mixedSupport119Local1 = null;
+        AccountValidationRequest mixedSupport119Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         ValidationStatus stackValidationStatusLocal3 = null;
         ValidationStatus stackValidationStatusLocal4 = null;
@@ -47,12 +47,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!stringArgument1.equals(this.stringState0538)) {
             mixedSupport119Local1 = MixedSupport062.getEmailAvailabilityRequest(103, stringArgument1);
-            if (!mixedSupport119Local1.computeBoolean1561(103)) {
+            if (!mixedSupport119Local1.hasValidationResponse(103)) {
               stackValidationStatusLocal4 = ContextualClientException.validationStatusState0002;
               return stackValidationStatusLocal4;
             }
             this.stringState0538 = stringArgument1;
-            this.booleanState0190 = mixedSupport119Local1.computeBoolean1567(-3348);
+            this.booleanState0190 = mixedSupport119Local1.isValidationAccepted(-3348);
           }
           if (this.booleanState0190) {
             stackValidationStatusLocal5 = DisplayMode.validationStatusState0001;

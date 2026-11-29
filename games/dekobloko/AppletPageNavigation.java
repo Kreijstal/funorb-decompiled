@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class NetworkSupport001 {
+final class AppletPageNavigation {
     static SceneWidget sceneWidgetState0003;
     static String stringState0026;
     static RgbSprite rgbSpriteState0005;
@@ -19,7 +19,7 @@ final class NetworkSupport001 {
         rgbSpriteState0005 = null;
     }
 
-    final static void performAction0062(String stringArgument1, int integerArgument2, java.applet.Applet appletArgument3) {
+    final static void openAppletRelativePage(String stringArgument1, int integerArgument2, java.applet.Applet appletArgument3) {
         try {
           java.net.URL uRLLocal1 = null;
           int integerLocal2 = 0;
@@ -34,8 +34,8 @@ final class NetworkSupport001 {
           try {
             try {
               uRLLocal1 = new java.net.URL(appletArgument3.getCodeBase(), stringArgument1);
-              uRLLocal1 = NetworkSupport004.computeURL0599(uRLLocal1, -1, appletArgument3);
-              NetworkSupport002.performAction0175((byte) 92, uRLLocal1.toString(), true, appletArgument3);
+              uRLLocal1 = AppletNavigationContext.applySessionOverridesToUrl(uRLLocal1, -1, appletArgument3);
+              NetworkSupport002.openExternalUrl((byte) 92, uRLLocal1.toString(), true, appletArgument3);
             } catch (java.lang.Exception caughtParameterLocal11) {
               caughtExceptionLocal8 = caughtParameterLocal11;
               exceptionLocal9 = (Exception) (Object) caughtExceptionLocal8;

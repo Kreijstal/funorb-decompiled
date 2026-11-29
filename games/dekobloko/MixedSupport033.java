@@ -90,9 +90,9 @@ final class MixedSupport033 extends HashNode {
         if (booleanArgument8) {
           renderingSupport007Local19.addMenuOption(new GameMenuOption(13, MixedSupport083.stringState0355, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 ^ 32284);
         } else {
-          renderingSupport007Local19.addMenuOption(new GameMenuOption(1, NetworkSupport004.stringState0209, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 - 32232);
+          renderingSupport007Local19.addMenuOption(new GameMenuOption(1, AppletNavigationContext.stringState0209, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 - 32232);
           renderingSupport007Local19.addMenuOption(new GameMenuOption(2, MarkerSliderWidget.stringState0037, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 ^ 32281);
-          renderingSupport007Local19.addMenuOption(new GameMenuOption(3, MixedSupport089.stringState0373, DefaultTextWidgetRenderer.renderingSupport009State0001), 117);
+          renderingSupport007Local19.addMenuOption(new GameMenuOption(3, AppletSessionCookie.stringState0373, DefaultTextWidgetRenderer.renderingSupport009State0001), 117);
         }
         renderingSupport007Local19.addMenuOption(new GameMenuOption(4, LabeledWidgetContainer.stringState0109, DefaultTextWidgetRenderer.renderingSupport009State0001), 117);
         if (booleanArgument4) {
@@ -188,7 +188,7 @@ final class MixedSupport033 extends HashNode {
         } else {
           renderingSupport007Local19.addMenuOption(new GameMenuOption(19, MixedSupport006.stringState0028, DefaultTextWidgetRenderer.renderingSupport009State0001), 108);
           renderingSupport007Local19.addMenuOption(new GameMenuOption(10, MixedSupport131.stringState0567, DefaultTextWidgetRenderer.renderingSupport009State0001), 126);
-          renderingSupport007Local19.addMenuOption(new GameMenuOption(9, MixedSupport124.stringState0542, DefaultTextWidgetRenderer.renderingSupport009State0001), 118);
+          renderingSupport007Local19.addMenuOption(new GameMenuOption(9, SessionAndPrivateChatState.stringState0542, DefaultTextWidgetRenderer.renderingSupport009State0001), 118);
           renderingSupport007Local19.addMenuOption(new GameMenuOption(11, BirthDateChatEnableForm.stringState0350, DefaultTextWidgetRenderer.renderingSupport009State0001), 108);
           renderingSupport007Local19.addMenuOption(new GameMenuOption(12, TextLayout.stringState0084, DefaultTextWidgetRenderer.renderingSupport009State0001), 112);
         }
@@ -338,11 +338,11 @@ final class MixedSupport033 extends HashNode {
         if (AccountFieldStatusIndicator.mixedSupport004State0003 == GameAssets.mixedSupport004State0004) {
           return PasswordValidator.stringState0527;
         }
-        if (!ThemeTips.mixedSupport119State0001.computeBoolean1561(85)) {
-          return ThemeTips.mixedSupport119State0001.computeString1566((byte) 62);
+        if (!ThemeTips.mixedSupport119State0001.hasValidationResponse(85)) {
+          return ThemeTips.mixedSupport119State0001.getValidationInput((byte) 62);
         }
         if (ModalDialogHost.mixedSupport004State0001 == AccountFieldStatusIndicator.mixedSupport004State0003) {
-          return ThemeTips.mixedSupport119State0001.computeString1566((byte) 123);
+          return ThemeTips.mixedSupport119State0001.getValidationInput((byte) 123);
         }
         if (integerArgument1 == 116) {
           return PlayerNamePrompt.stringState0217;

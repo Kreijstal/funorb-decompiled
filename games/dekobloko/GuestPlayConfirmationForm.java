@@ -81,28 +81,28 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
             if (QuickChatCategory.integerState0019 < DelegatingCanvas.integerState0146) {
               QuickChatCategory.integerState0019 = QuickChatCategory.integerState0019 + 1;
               if (DelegatingCanvas.integerState0147 < QuickChatCategory.integerState0019 && (null == MixedSupport021.rgbSpriteArrayState0008 ||
-                MixedSupport021.rgbSpriteArrayState0008[MixedSupport146.integerState0930] == null)) {
+                MixedSupport021.rgbSpriteArrayState0008[KeyboardEventState.integerState0930] == null)) {
                 QuickChatCategory.integerState0019 = QuickChatCategory.integerState0019 - 1;
                 frameRemainderLocal15 = false;
               }
               else {
                 if (QuickChatCategory.integerState0019 >= DelegatingCanvas.integerState0146 &&
-                  MixedSupport021.rgbSpriteArrayState0008[(1 + MixedSupport146.integerState0930) % integerLocal10] == null) {
+                  MixedSupport021.rgbSpriteArrayState0008[(1 + KeyboardEventState.integerState0930) % integerLocal10] == null) {
                   QuickChatCategory.integerState0019 = QuickChatCategory.integerState0019 - 1;
                 }
               }
             }
             if (DelegatingCanvas.integerState0146 <= QuickChatCategory.integerState0019) {
-              HashNode.integerState0068 = MixedSupport146.integerState0930;
+              HashNode.integerState0068 = KeyboardEventState.integerState0930;
               if (PlayerBoardUpdateQueue.booleanState0098) {
-                MixedSupport146.integerState0930 = MixedSupport146.integerState0930 + 1;
-                if (MixedSupport146.integerState0930 >= integerLocal10) {
-                  MixedSupport146.integerState0930 = MixedSupport146.integerState0930 - integerLocal10;
+                KeyboardEventState.integerState0930 = KeyboardEventState.integerState0930 + 1;
+                if (KeyboardEventState.integerState0930 >= integerLocal10) {
+                  KeyboardEventState.integerState0930 = KeyboardEventState.integerState0930 - integerLocal10;
                 }
               } else {
-                MixedSupport146.integerState0930 = MixedSupport146.integerState0930 - 1;
-                if (MixedSupport146.integerState0930 < 0) {
-                  MixedSupport146.integerState0930 = MixedSupport146.integerState0930 + integerLocal10;
+                KeyboardEventState.integerState0930 = KeyboardEventState.integerState0930 - 1;
+                if (KeyboardEventState.integerState0930 < 0) {
+                  KeyboardEventState.integerState0930 = KeyboardEventState.integerState0930 + integerLocal10;
                 }
               }
               QuickChatCategory.integerState0019 = QuickChatCategory.integerState0019 - DelegatingCanvas.integerState0146;
@@ -173,7 +173,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
                   return stackIntegerLocal6;
                 }
               }
-              if (MixedSupport146.integerState0931 != 13) {
+              if (KeyboardEventState.integerState0931 != 13) {
                 stackIntegerLocal4 = -125;
                 continue;
               }

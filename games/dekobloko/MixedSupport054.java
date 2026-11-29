@@ -110,33 +110,33 @@ final class MixedSupport054 {
           if (integerArgument1 < 59) {
             MixedSupport054.performAction0636(true, -112);
           }
-          if (null == NetworkSupport004.integerArrayState0052 ||
-            !(NetworkSupport004.integerArrayState0052.length > PasswordValidator.integerState0774)) {
+          if (null == AppletNavigationContext.integerArrayState0052 ||
+            !(AppletNavigationContext.integerArrayState0052.length > PasswordValidator.integerState0774)) {
             integerLocal8 = PasswordValidator.integerState0774 * 2;
             if (integerLocal8 == 0) {
               integerLocal8 = 80;
             }
             integerArrayLocal10 = new int[integerLocal8];
             for (integerLocal1 = 0; PasswordValidator.integerState0774 > integerLocal1; integerLocal1++) {
-              integerArrayLocal10[integerLocal1] = NetworkSupport004.integerArrayState0052[integerLocal1];
+              integerArrayLocal10[integerLocal1] = AppletNavigationContext.integerArrayState0052[integerLocal1];
             }
-            NetworkSupport004.integerArrayState0052 = integerArrayLocal10;
+            AppletNavigationContext.integerArrayState0052 = integerArrayLocal10;
           }
           integerLocal2 = PasswordValidator.integerState0774;
           PasswordValidator.integerState0774 = PasswordValidator.integerState0774 + 1;
-          NetworkSupport004.integerArrayState0052[integerLocal2] = integerArgument3;
+          AppletNavigationContext.integerArrayState0052[integerLocal2] = integerArgument3;
           integerLocal3 = PasswordValidator.integerState0774;
           PasswordValidator.integerState0774 = PasswordValidator.integerState0774 + 1;
-          NetworkSupport004.integerArrayState0052[integerLocal3] = integerArgument2;
+          AppletNavigationContext.integerArrayState0052[integerLocal3] = integerArgument2;
           integerLocal4 = PasswordValidator.integerState0774;
           PasswordValidator.integerState0774 = PasswordValidator.integerState0774 + 1;
-          NetworkSupport004.integerArrayState0052[integerLocal4] = integerArgument6;
+          AppletNavigationContext.integerArrayState0052[integerLocal4] = integerArgument6;
           integerLocal5 = PasswordValidator.integerState0774;
           PasswordValidator.integerState0774 = PasswordValidator.integerState0774 + 1;
-          NetworkSupport004.integerArrayState0052[integerLocal5] = integerArgument5;
+          AppletNavigationContext.integerArrayState0052[integerLocal5] = integerArgument5;
           integerLocal6 = PasswordValidator.integerState0774;
           PasswordValidator.integerState0774 = PasswordValidator.integerState0774 + 1;
-          NetworkSupport004.integerArrayState0052[integerLocal6] = integerArgument4;
+          AppletNavigationContext.integerArrayState0052[integerLocal6] = integerArgument4;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal7 = caughtParameterLocal12;

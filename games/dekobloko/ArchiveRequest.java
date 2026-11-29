@@ -59,7 +59,7 @@ abstract class ArchiveRequest extends DualNode {
           if (null != objectLocal5) {
             MultiplayerRankingTable.performAction0298((String) null, 0, RememberedLoginMethod.integerState0332, (String) (objectLocal5), -24503);
           } else {
-            stringLocal6 = MixedSupport089.stringState0372;
+            stringLocal6 = AppletSessionCookie.stringState0372;
             stringLocal6 = MarkerSliderWidget.computeString0079(107, stringLocal6);
             stringLocal8 = "";
             stringLocal9 = "|";
@@ -81,7 +81,7 @@ abstract class ArchiveRequest extends DualNode {
                   stringLocal8 = "[" + MixedSupport127.stringState0554 + "] ";
                 }
                 if (null != AccountValidationResult.sceneWidgetPart013State0001) {
-                  boolean sharedTailLocal16 = (!(MixedSupport146.booleanState0224) ||
+                  boolean sharedTailLocal16 = (!(KeyboardEventState.booleanState0224) ||
                     null == MixedSupport033.stringState0158);
                   if (!sharedTailLocal16) {
                     stringLocal8 = "[" + MixedSupport033.stringState0158 + "] ";
@@ -126,7 +126,7 @@ abstract class ArchiveRequest extends DualNode {
                 if (AccountCreationResultPanel.sceneWidgetState0150.integerState0891 != 0 &&
                   integerLocal13 > AccountCreationResultPanel.sceneWidgetState0150.integerState0897 &&
                   !RasterStateSnapshot.booleanState0221) {
-                  NetworkSupport001.performAction0061(-1045);
+                  AppletPageNavigation.performAction0061(-1045);
                 }
               }
             }

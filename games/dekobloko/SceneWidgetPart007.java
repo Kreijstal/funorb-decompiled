@@ -145,7 +145,7 @@ final class SceneWidgetPart007 extends SceneWidget {
         if (this.integerState0507 != -2) {
           return false;
         }
-        if (MixedSupport146.integerState0931 == 13) {
+        if (KeyboardEventState.integerState0931 == 13) {
           this.integerState0507 = -1;
           return true;
         }

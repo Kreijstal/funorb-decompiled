@@ -205,7 +205,7 @@ final class DelayedInboundPacket extends HashNode {
         cipherPacketBufferLocal1.writeByte(true, 0);
     }
 
-    final static void performAction0137(boolean booleanArgument1) {
+    final static void resetClientNotice(boolean booleanArgument1) {
         ClientException.stringArrayState0006 = null;
         MixedSupport040.booleanState0046 = booleanArgument1 ? true : false;
         BirthDateInput.stringArrayState0051 = null;

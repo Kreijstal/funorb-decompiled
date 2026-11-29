@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport089 {
+final class AppletSessionCookie {
     static String stringState0372;
     static int[] integerArrayState0173;
     static String stringState0373;
@@ -9,7 +9,7 @@ final class MixedSupport089 {
     static String stringState0374;
     static RgbSprite[] rgbSpriteArrayState0019;
 
-    final static void performAction1138(int integerArgument1) {
+    final static void clearSpriteDecodeBuffers(int integerArgument1) {
         if (integerArgument1 <= 125) {
           return;
         }
@@ -27,7 +27,7 @@ final class MixedSupport089 {
           String stringLocal2 = null;
           String stringLocal3 = null;
           try {
-            MixedSupport124.stringState0543 = stringArgument3;
+            SessionAndPrivateChatState.stringState0543 = stringArgument3;
             try {
               stringLocal1 = appletArgument1.getParameter("cookieprefix");
               stringLocal2 = appletArgument1.getParameter("cookiehost");

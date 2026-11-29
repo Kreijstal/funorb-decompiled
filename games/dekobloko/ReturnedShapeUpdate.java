@@ -81,10 +81,10 @@ final class ReturnedShapeUpdate extends HashNode {
         if (MixedSupport067.sceneWidgetPart001State0001 == null) {
           if (!LoginCredentials.booleanState0085) {
             if (!GameDomainSupport004.booleanState0087 &&
-              MixedSupport146.integerState0931 != 9 &&
-              MixedSupport146.integerState0931 != 10 &&
-              MixedSupport146.integerState0931 != 11) {
-              if (MixedSupport146.integerState0931 == 80 &&
+              KeyboardEventState.integerState0931 != 9 &&
+              KeyboardEventState.integerState0931 != 10 &&
+              KeyboardEventState.integerState0931 != 11) {
+              if (KeyboardEventState.integerState0931 == 80 &&
                 FullscreenCanvas.computeBoolean1380(2)) {
                 LoginCredentials.booleanState0085 = true;
                 return true;
@@ -98,13 +98,13 @@ final class ReturnedShapeUpdate extends HashNode {
           }
           stackIntegerLocal4 = (!VerticalScrollPane.computeBoolean1121(integerArgument3, 1, integerArgument4)) ? 0 : 1;
           integerLocal2 = stackIntegerLocal4;
-          if (MixedSupport146.integerState0931 == 80 ||
-            MixedSupport146.integerState0931 == 84) {
+          if (KeyboardEventState.integerState0931 == 80 ||
+            KeyboardEventState.integerState0931 == 84) {
             LoginCredentials.booleanState0085 = false;
             integerLocal2 = 1;
           }
         } else {
-          if (13 == MixedSupport146.integerState0931) {
+          if (13 == KeyboardEventState.integerState0931) {
             MixedSupport067.sceneWidgetPart001State0001 = null;
             return true;
           }
@@ -112,12 +112,12 @@ final class ReturnedShapeUpdate extends HashNode {
             if (GameDomainSupport004.booleanState0087) {
               return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument2, 102, integerArgument4);
             }
-            if (MixedSupport146.integerState0931 == 9) {
+            if (KeyboardEventState.integerState0931 == 9) {
               return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument2, 102, integerArgument4);
             }
-            if (MixedSupport146.integerState0931 != 10 &&
-              MixedSupport146.integerState0931 != 11) {
-              if (MixedSupport146.integerState0931 == 80 &&
+            if (KeyboardEventState.integerState0931 != 10 &&
+              KeyboardEventState.integerState0931 != 11) {
+              if (KeyboardEventState.integerState0931 == 80 &&
                 FullscreenCanvas.computeBoolean1380(2)) {
                 LoginCredentials.booleanState0085 = true;
                 return true;
@@ -131,17 +131,17 @@ final class ReturnedShapeUpdate extends HashNode {
           }
           stackIntegerLocal3 = (!VerticalScrollPane.computeBoolean1121(integerArgument3, 1, integerArgument4)) ? 0 : 1;
           integerLocal2 = stackIntegerLocal3;
-          if (MixedSupport146.integerState0931 == 80) {
+          if (KeyboardEventState.integerState0931 == 80) {
             LoginCredentials.booleanState0085 = false;
             integerLocal2 = 1;
           } else {
-            if (MixedSupport146.integerState0931 == 84) {
+            if (KeyboardEventState.integerState0931 == 84) {
               LoginCredentials.booleanState0085 = false;
               integerLocal2 = 1;
             }
           }
         }
-        if (13 == MixedSupport146.integerState0931) {
+        if (13 == KeyboardEventState.integerState0931) {
           BufferedSocket.performAction1371((byte) 94);
           LoginCredentials.booleanState0085 = false;
           integerLocal2 = 1;

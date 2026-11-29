@@ -73,7 +73,7 @@ final class QuickChatMenu extends SceneWidget {
         int integerLocal4;
         int stackIntegerLocal5 = 0;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        stackIntegerLocal5 = (MixedSupport146.integerState0931 != 85) ? 0 : 1;
+        stackIntegerLocal5 = (KeyboardEventState.integerState0931 != 85) ? 0 : 1;
         integerLocal2 = stackIntegerLocal5;
         if (null != this.sceneWidgetPart005State0001) {
           if (integerLocal2 != 0 &&

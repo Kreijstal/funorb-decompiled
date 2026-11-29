@@ -25,7 +25,7 @@ final class CheckboxWidget extends InteractiveComponent {
         }
     }
 
-    final static void performAction0375(byte byteArgument1, boolean booleanArgument2, RgbSprite rgbSpriteArgument3, int integerArgument4, int integerArgument5) {
+    final static void drawMenuBackgroundLayer(byte byteArgument1, boolean booleanArgument2, RgbSprite rgbSpriteArgument3, int integerArgument4, int integerArgument5) {
         RuntimeException runtimeExceptionLocal1 = null;
         int integerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -44,7 +44,7 @@ final class CheckboxWidget extends InteractiveComponent {
             MixedSupport078.performAction0960(integerArgument5, integerArgument4, 0, true);
           }
           if (booleanArgument2) {
-            MixedSupport040.performAction0531(0, integerArgument5, -26, integerArgument4);
+            MixedSupport040.drawMenuBackgroundFrame(0, integerArgument5, -26, integerArgument4);
           }
           if (byteArgument1 >= 40) {
             return;
@@ -73,7 +73,7 @@ final class CheckboxWidget extends InteractiveComponent {
         stringState0126 = null;
     }
 
-    final static void performAction0377(int integerArgument1, int integerArgument2) {
+    final static void resendPendingRankingRequests(int integerArgument1, int integerArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         int integerLocal2 = 0;
         RgbSprite rgbSpriteLocal3 = null;
@@ -90,7 +90,7 @@ final class CheckboxWidget extends InteractiveComponent {
             return;
           }
           rgbSpriteLocal3 = (RgbSprite) null;
-          CheckboxWidget.performAction0375((byte) 62, true, (RgbSprite) null, -96, 15);
+          CheckboxWidget.drawMenuBackgroundLayer((byte) 62, true, (RgbSprite) null, -96, 15);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;
@@ -113,7 +113,7 @@ final class CheckboxWidget extends InteractiveComponent {
         super.activateFromInput(integerArgument1, integerArgument2, integerArgument3, integerArgument4);
     }
 
-    final static boolean computeBoolean0376(int integerArgument1) {
+    final static boolean hasStartupLogoIntroElapsed(int integerArgument1) {
         if (integerArgument1 != 480) {
           return true;
         }

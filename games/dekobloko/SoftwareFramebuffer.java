@@ -18,7 +18,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
 
     final static void performAction1797(int integerArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
         TextFieldValidator.integerState0937 = integerArgument2;
-        NetworkSupport004.integerState0266 = integerArgument1;
+        AppletNavigationContext.integerState0266 = integerArgument1;
         MixedSupport143.integerState0918 = integerArgument3;
         if (!booleanArgument4) {
           SoftwareFramebuffer.clearDeclaredStaticReferences(-31);

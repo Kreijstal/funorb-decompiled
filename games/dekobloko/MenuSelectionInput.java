@@ -76,10 +76,10 @@ final class MenuSelectionInput {
         this.integerState0749 = 0;
         this.booleanState0177 = false;
         if (0 == this.integerState0755) {
-          this.integerState0752 = MixedSupport146.integerState0931;
+          this.integerState0752 = KeyboardEventState.integerState0931;
         }
         if (0 == this.integerState0755 &&
-          MixedSupport146.integerState0931 == 96) {
+          KeyboardEventState.integerState0931 == 96) {
           if (this.integerState0754 <= 0) {
             this.integerState0754 = this.integerState0756;
           }
@@ -88,7 +88,7 @@ final class MenuSelectionInput {
           this.booleanState0177 = true;
         }
         if (this.integerState0755 == 0 &&
-          MixedSupport146.integerState0931 == 97) {
+          KeyboardEventState.integerState0931 == 97) {
           this.integerState0754 = this.integerState0754 + 1;
           this.booleanState0178 = false;
           this.booleanState0177 = true;
@@ -96,8 +96,8 @@ final class MenuSelectionInput {
             this.integerState0754 = 0;
           }
         }
-        if (this.integerState0755 == 0 && (98 == MixedSupport146.integerState0931 ||
-          MixedSupport146.integerState0931 == 99)) {
+        if (this.integerState0755 == 0 && (98 == KeyboardEventState.integerState0931 ||
+          KeyboardEventState.integerState0931 == 99)) {
           if (this.integerState0754 < 0) {
             this.integerState0754 = integerArgument2;
           }
@@ -129,7 +129,7 @@ final class MenuSelectionInput {
         }
         this.integerState0752 = 0;
         if (0 == this.integerState0755 &&
-          MixedSupport146.integerState0931 == 98) {
+          KeyboardEventState.integerState0931 == 98) {
           if (this.integerState0754 <= 0) {
             this.integerState0754 = this.integerState0756;
           }
@@ -138,10 +138,10 @@ final class MenuSelectionInput {
           this.booleanState0177 = true;
         }
         if (this.integerState0755 == 0) {
-          this.integerState0752 = MixedSupport146.integerState0931;
+          this.integerState0752 = KeyboardEventState.integerState0931;
         }
         if (0 == this.integerState0755 &&
-          MixedSupport146.integerState0931 == 99) {
+          KeyboardEventState.integerState0931 == 99) {
           this.integerState0754 = this.integerState0754 + 1;
           this.booleanState0178 = false;
           if (this.integerState0754 >= this.integerState0756) {
@@ -247,7 +247,7 @@ final class MenuSelectionInput {
         this.integerState0749 = integerArgument1;
         this.booleanState0177 = false;
         if (this.integerState0755 == 0) {
-          this.integerState0752 = MixedSupport146.integerState0931;
+          this.integerState0752 = KeyboardEventState.integerState0931;
         }
     }
 

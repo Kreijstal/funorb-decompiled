@@ -35,7 +35,7 @@ final class NetworkSupport002 {
         int integerLocal1 = -40 / ((byteArgument1 + 68) / 42);
     }
 
-    final static void performAction0175(byte byteArgument1, String stringArgument2, boolean booleanArgument3, java.applet.Applet appletArgument4) {
+    final static void openExternalUrl(byte byteArgument1, String stringArgument2, boolean booleanArgument3, java.applet.Applet appletArgument4) {
         try {
           java.net.MalformedURLException malformedURLExceptionLocal1 = null;
           RuntimeException runtimeExceptionLocal2 = null;
@@ -60,7 +60,7 @@ final class NetworkSupport002 {
             } catch (java.net.MalformedURLException caughtParameterLocal9) {
               caughtExceptionLocal8 = caughtParameterLocal9;
               malformedURLExceptionLocal1 = (java.net.MalformedURLException) (Object) caughtExceptionLocal8;
-              NetworkArchiveRequestManager.performAction1289((Throwable) null, 16408, "MGR1: " + stringArgument2);
+              NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "MGR1: " + stringArgument2);
               return;
             }
           } catch (java.lang.RuntimeException caughtParameterLocal10) {
@@ -139,7 +139,7 @@ final class NetworkSupport002 {
           }
           rgbSpriteArrayLocal3[4] = (RgbSprite) ((Object) renderingSupport008Local5);
           mixedSupport009Local2.createStateStyle(4, 25).setPaintBeforeApplying(integerArgument1 - 13438370, true).setFrameSprites(113, rgbSpriteArrayLocal3);
-          mixedSupport009Local2.createStateStyle(5, 44).setFrameSprites(integerArgument1 ^ 13421739, MixedSupport119.computeRgbSpriteArray1565(false, 0, 65793, 0, 0)).setPaintBeforeApplying(integerArgument1 - 13438370, true).setTextColor(-1, (byte) 106);
+          mixedSupport009Local2.createStateStyle(5, 44).setFrameSprites(integerArgument1 ^ 13421739, AccountValidationRequest.computeRgbSpriteArray1565(false, 0, 65793, 0, 0)).setPaintBeforeApplying(integerArgument1 - 13438370, true).setTextColor(-1, (byte) 106);
           this.callbackContract004State0001 = (WidgetRenderer) ((Object) mixedSupport009Local2);
           mixedSupport009Local7 = new StatefulWidgetPainter(mixedSupport009Local2, true);
           mixedSupport009Local7.integerState0009 = 0;

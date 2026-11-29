@@ -28,7 +28,7 @@ final class ClientException {
           if (booleanArgument14) {
             ClientException.performAction0366((BitmapFont) null, 99, -109, (NineSliceSprite) null, (NineSliceSprite) null, (NineSliceSprite) null, 54, -67, (BitmapFont) null, 70, -37, -96, -83, true, 8, 108, -4, 38, -94, -69);
           }
-          NetworkSupport001.bitmapFontState0003 = bitmapFontArgument9;
+          AppletPageNavigation.bitmapFontState0003 = bitmapFontArgument9;
           MixedSupport042.performAction0539(integerArgument15, integerArgument18, integerArgument20, 0, integerArgument11);
           ReturnedShapeUpdate.performAction1758(mixedSupport015Argument5, integerArgument12, integerArgument2, -11);
           ByteStorage.performAction1061(integerArgument10, integerArgument16, (byte) -118, mixedSupport015Argument6, integerArgument3, mixedSupport015Argument4);

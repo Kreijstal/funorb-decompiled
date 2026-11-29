@@ -16,7 +16,7 @@ final class MixedSupport063 {
         }
     }
 
-    final static void performAction0754(int integerArgument1, int integerArgument2, PlatformService platformServiceArgument3, int integerArgument4, int integerArgument5, long longArgument6, int integerArgument7, boolean booleanArgument8, int integerArgument9, int integerArgument10, boolean booleanArgument11, boolean booleanArgument12, int integerArgument13, String stringArgument14) {
+    final static void initializeGameConnectionState(int integerArgument1, int integerArgument2, PlatformService platformServiceArgument3, int integerArgument4, int integerArgument5, long longArgument6, int integerArgument7, boolean booleanArgument8, int integerArgument9, int integerArgument10, boolean booleanArgument11, boolean booleanArgument12, int integerArgument13, String stringArgument14) {
         try {
           RuntimeException stackRuntimeExceptionLocal1 = null;
           StringBuilder stackStringBuilderLocal2 = null;

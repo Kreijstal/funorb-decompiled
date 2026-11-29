@@ -243,7 +243,7 @@ final class BufferedSocket implements Runnable {
             caughtExceptionLocal2 = caughtParameterLocal17;
             exceptionLocal5 = (Exception) (Object) caughtExceptionLocal2;
             stringLocal11 = (String) null;
-            NetworkArchiveRequestManager.performAction1289((Throwable) ((Object) exceptionLocal5), 16408, (String) null);
+            NetworkArchiveRequestManager.reportClientError((Throwable) ((Object) exceptionLocal5), 16408, (String) null);
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal18) {
           throw uncheckedExceptionLocal18;

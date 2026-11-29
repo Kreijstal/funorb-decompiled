@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport119 {
+final class AccountValidationRequest {
     static QuickChatParameterKind mixedSupport106State0011;
     static boolean booleanState0182;
     private String stringState0521;
@@ -24,7 +24,7 @@ final class MixedSupport119 {
         stringState0522 = null;
     }
 
-    final static int computeInteger1563(CharSequence charSequenceArgument1, int integerArgument2) {
+    final static int hashCp1252Text(CharSequence charSequenceArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException runtimeExceptionLocal3 = null;
@@ -60,10 +60,10 @@ final class MixedSupport119 {
         }
     }
 
-    final static boolean computeBoolean1560(byte byteArgument1) {
+    final static boolean shouldDrawStartupSequence(byte byteArgument1) {
         boolean stackBooleanLocal1 = false;
         if (byteArgument1 > -22) {
-          MixedSupport119.clearStaticReferences(false);
+          AccountValidationRequest.clearStaticReferences(false);
         }
         boolean frameRemainderLocal2 = true;
         if (ContentTransitionDialog.integerState0091 >= 20 &&
@@ -135,34 +135,34 @@ final class MixedSupport119 {
 
     final static RgbSprite[] computeRgbSpriteArray1565(boolean booleanArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         if (booleanArgument1) {
-          MixedSupport119.computeRgbSpriteArray1565(false, 17, -88, -29, -62);
+          AccountValidationRequest.computeRgbSpriteArray1565(false, 17, -88, -29, -62);
         }
         return ContentTransitionDialog.computeRgbSpriteArray0181(integerArgument4, 1, integerArgument5, 1, 1, false, integerArgument3, integerArgument2, 3);
     }
 
-    final void performAction1562(int integerArgument1, boolean booleanArgument2) {
+    final void completeValidation(int integerArgument1, boolean booleanArgument2) {
         this.booleanState0183 = true;
         this.booleanState0184 = booleanArgument2 ? true : false;
         if (integerArgument1 != -21) {
-          MixedSupport119.clearStaticReferences(false);
+          AccountValidationRequest.clearStaticReferences(false);
         }
     }
 
-    final boolean computeBoolean1567(int integerArgument1) {
+    final boolean isValidationAccepted(int integerArgument1) {
         if (integerArgument1 != -3348) {
           return false;
         }
         return this.booleanState0184;
     }
 
-    final boolean computeBoolean1561(int integerArgument1) {
+    final boolean hasValidationResponse(int integerArgument1) {
         if (integerArgument1 < 49) {
           return false;
         }
         return this.booleanState0183;
     }
 
-    MixedSupport119(String stringArgument1) {
+    AccountValidationRequest(String stringArgument1) {
         this.booleanState0183 = false;
         this.booleanState0184 = false;
         try {
@@ -172,7 +172,7 @@ final class MixedSupport119 {
         }
     }
 
-    final String computeString1566(byte byteArgument1) {
+    final String getValidationInput(byte byteArgument1) {
         if (byteArgument1 < 59) {
           this.booleanState0183 = true;
         }

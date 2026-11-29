@@ -291,7 +291,7 @@ final class MultiplayerRankingTable extends HashNode {
             objectLocal54 = stringLocal38;
             if (stringLocal38 != null) {
               integerLocal60 = sceneWidgetPart012Local26.sceneWidgetState0123.bitmapFontState0020.lineCount(stringLocal38, -SecondaryNodeHashTable.integerState0540 + sceneWidgetPart012Local26.integerState0896 - SecondaryNodeHashTable.integerState0540);
-              sceneWidgetPart012Local26.sceneWidgetState0123.integerState0917 = 256 * sceneWidgetPart012Local26.integerState0785 / MixedSupport089.integerState0547;
+              sceneWidgetPart012Local26.sceneWidgetState0123.integerState0917 = 256 * sceneWidgetPart012Local26.integerState0785 / AppletSessionCookie.integerState0547;
               sceneWidgetPart012Local26.sceneWidgetState0123.stringState0598 = stringLocal38;
               sceneWidgetPart012Local26.sceneWidgetState0123.performAction1764(sceneWidgetPart012Local26.integerState0896 - SecondaryNodeHashTable.integerState0540 * 2, 0, integerLocal33, ComponentContainer.integerState0377 * integerLocal60, SecondaryNodeHashTable.integerState0540);
               integerLocal33 = integerLocal33 + integerLocal60 * ComponentContainer.integerState0377;
@@ -341,7 +341,7 @@ final class MultiplayerRankingTable extends HashNode {
                   } else {
                     integerLocal41 = -sceneWidgetPart012Local26.integerState0784 + integerLocal19;
                     if (integerLocal41 == 1) {
-                      objectLocal55 = MixedSupport089.stringState0374;
+                      objectLocal55 = AppletSessionCookie.stringState0374;
                     }
                     objectLocal55 = NodeHashTableIterator.substituteIndexedPlaceholders(118, PlayerBoardUpdateQueue.stringState0323, new String[]{null, Integer.toString(integerLocal41)});
                   }
@@ -507,7 +507,7 @@ final class MultiplayerRankingTable extends HashNode {
         stringState0094 = null;
     }
 
-    final static void performAction0299(boolean booleanArgument1) {
+    final static void drawClientNotice(boolean booleanArgument1) {
         int stackIntegerLocal1 = 0;
         String stackStringLocal2 = null;
         int stackIntegerLocal3 = 0;
@@ -554,7 +554,7 @@ final class MultiplayerRankingTable extends HashNode {
               if (integerLocal15 != MixedSupport066.mixedSupport116State0001.integerState0754) {
                 integerLocal16 = MixedSupport143.integerState0918;
               } else {
-                integerLocal16 = NetworkSupport004.integerState0266;
+                integerLocal16 = AppletNavigationContext.integerState0266;
               }
             }
             stringLocal17 = EditableTextField.stringArrayState0039[integerLocal14];

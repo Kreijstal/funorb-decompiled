@@ -182,7 +182,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_x_left_lobby", -15192);
                 if (null != byteArrayState0015) {
-                  NetworkSupport001.stringState0026 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  AppletPageNavigation.stringState0026 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mu_x_lost_con", -15192);
                 if (byteArrayState0015 != null) {
@@ -390,7 +390,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("join_request_xs_game", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport124.stringState0544 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  SessionAndPrivateChatState.stringState0544 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("join_withdraw_request_xs_game", -15192);
                 if (byteArrayState0015 != null) {
@@ -850,7 +850,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("gameopt_youneed1ratedgame", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport089.stringState0374 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  AppletSessionCookie.stringState0374 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("gameopt_playerhasntunlocked", -15192);
                 if (null != byteArrayState0015) {
@@ -2073,7 +2073,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("entermultiplayerlobby", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport089.stringState0373 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  AppletSessionCookie.stringState0373 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("singleplayergame", -15192);
                 if (null != byteArrayState0015) {
@@ -2477,7 +2477,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("autorespond", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport119.stringState0523 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  AccountValidationRequest.stringState0523 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("quickchat_help", -15192);
                 if (null != byteArrayState0015) {
@@ -2565,7 +2565,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("benefits_fullscreen", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport119.stringState0522 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  AccountValidationRequest.stringState0522 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("benefits_noadverts", -15192);
                 if (byteArrayState0015 != null) {
@@ -2853,7 +2853,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("DEFAULT_PLAYER_NAME", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport146.stringState0620 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
+                  KeyboardEventState.stringState0620 = MarkerSliderPainter.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.computeByteArray1172("mustlogin1", -15192);
                 if (null != byteArrayState0015) {

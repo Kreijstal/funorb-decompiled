@@ -34,7 +34,7 @@ final class MixedSupport052 {
             }
             return;
           }
-          rgbSpriteLocal9 = MixedSupport021.rgbSpriteArrayState0008[MixedSupport146.integerState0930];
+          rgbSpriteLocal9 = MixedSupport021.rgbSpriteArrayState0008[KeyboardEventState.integerState0930];
           rgbSpriteLocal10 = rgbSpriteLocal9;
           rgbSpriteLocal12 = rgbSpriteLocal9;
           if (rgbSpriteLocal9 != null) {

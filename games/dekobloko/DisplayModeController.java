@@ -373,7 +373,7 @@ final class DisplayModeController {
           BirthDateChatEnableForm.integerState0504 = integerArgument4;
         }
         if (integerArgument4 <= MixedSupport010.integerState0066) {
-          MixedSupport089.integerArrayState0173[ValidatedTextField.integerState0556] = integerArgument2;
+          AppletSessionCookie.integerArrayState0173[ValidatedTextField.integerState0556] = integerArgument2;
           FullscreenNoticeType.integerArrayState0150[ValidatedTextField.integerState0556] = integerArgument5;
           ByteStorage.integerArrayState0157[ValidatedTextField.integerState0556] = integerArgument6;
           integerLocal3 = integerArgument6 + (integerArgument5 + integerArgument2);
@@ -395,7 +395,7 @@ final class DisplayModeController {
           return;
         }
         ReturnedShape.integerState0695 = integerArgument4;
-        MixedSupport089.integerArrayState0173[ValidatedTextField.integerState0556] = integerArgument2;
+        AppletSessionCookie.integerArrayState0173[ValidatedTextField.integerState0556] = integerArgument2;
         FullscreenNoticeType.integerArrayState0150[ValidatedTextField.integerState0556] = integerArgument5;
         ByteStorage.integerArrayState0157[ValidatedTextField.integerState0556] = integerArgument6;
         integerLocal5 = integerArgument6 + (integerArgument5 + integerArgument2);

@@ -73,7 +73,7 @@ abstract class ModalDialog extends ComponentContainer {
         return (UiComponent) (this);
     }
 
-    final static void performAction0163(int integerArgument1, int integerArgument2, boolean booleanArgument3) {
+    final static void showClientNotice(int integerArgument1, int integerArgument2, boolean booleanArgument3) {
         int stackIntegerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         String[] stackStringArrayLocal3 = null;
@@ -396,7 +396,7 @@ abstract class ModalDialog extends ComponentContainer {
         MixedSupport121.computeRgbSprite1601(true, 0).drawScaled(320 + integerArgument1, integerLocal1, 18, 18);
         integerLocal1 = integerLocal1 + (16 * MixedSupport045.computeInteger0552(212, 0, integerLocal1, DelegatingCanvas.stringState0123, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) + 16);
         if (integerArgument2 != 12618) {
-          ModalDialog.performAction0163(105, 85, false);
+          ModalDialog.showClientNotice(105, 85, false);
         }
         MixedSupport042.performAction0537(integerLocal1 + 14, 256, 16694016, HighscoreTableRequest.stringState0303, integerArgument1 + 320, SceneWidget.renderingSupport009State0007);
         integerLocal1 += 29;

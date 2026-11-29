@@ -44,9 +44,9 @@ final class MusicTrack {
     private SoundCache networkSupport011State0002;
     static String stringState0561;
 
-    final static MixedSupport119 computeMixedSupport1191663(int integerArgument1, String stringArgument2) {
+    final static AccountValidationRequest createAccountValidationRequest(int integerArgument1, String stringArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
-        MixedSupport119 stackMixedSupport119Local2 = null;
+        AccountValidationRequest stackMixedSupport119Local2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
         StringBuilder stackStringBuilderLocal4 = null;
         String stackStringLocal5 = null;
@@ -55,7 +55,7 @@ final class MusicTrack {
           if (integerArgument1 != 0) {
             sceneWidgetArrayState0007 = (SceneWidget[]) null;
           }
-          stackMixedSupport119Local2 = new MixedSupport119(stringArgument2);
+          stackMixedSupport119Local2 = new AccountValidationRequest(stringArgument2);
           return stackMixedSupport119Local2;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal6 = caughtParameterLocal7;

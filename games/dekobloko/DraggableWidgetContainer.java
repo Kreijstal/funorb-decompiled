@@ -76,12 +76,12 @@ final class DraggableWidgetContainer extends ComponentDecorator {
           if (MixedSupport067.appletState0001 != null) {
             return MixedSupport067.appletState0001;
           }
-          return (java.applet.Applet) ((Object) MixedSupport119.gameAppletState0001);
+          return (java.applet.Applet) ((Object) AccountValidationRequest.gameAppletState0001);
         }
         if (MixedSupport067.appletState0001 != null) {
           return MixedSupport067.appletState0001;
         }
-        return (java.applet.Applet) ((Object) MixedSupport119.gameAppletState0001);
+        return (java.applet.Applet) ((Object) AccountValidationRequest.gameAppletState0001);
     }
 
     final static boolean computeBoolean1486(int integerArgument1) {
@@ -187,8 +187,8 @@ final class DraggableWidgetContainer extends ComponentDecorator {
 
     final static void performAction1483(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, byte byteArgument3, boolean booleanArgument4, ResourceArchive resourceArchiveArgument5) {
         try {
-          ThemeTips.mixedSupport119State0001 = MusicTrack.computeMixedSupport1191663(0, "");
-          ThemeTips.mixedSupport119State0001.performAction1562(-21, false);
+          ThemeTips.mixedSupport119State0001 = MusicTrack.createAccountValidationRequest(0, "");
+          ThemeTips.mixedSupport119State0001.completeValidation(-21, false);
           DirectByteStorage.performAction0548(resourceArchiveArgument1, resourceArchiveArgument2, resourceArchiveArgument5, 0);
           ModalDialog.performAction0168((byte) -121);
           GameAssets.mixedSupport004State0004 = MixedSupport127.mixedSupport004State0005;

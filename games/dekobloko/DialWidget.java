@@ -65,7 +65,7 @@ final class DialWidget extends InteractiveComponent {
         }
     }
 
-    public static void performAction0054(int integerArgument1) {
+    public static void clearStaticReferences(int integerArgument1) {
         if (integerArgument1 <= -7) {
           stringState0024 = null;
           byteArrayState0002 = null;
@@ -74,7 +74,7 @@ final class DialWidget extends InteractiveComponent {
           stringState0025 = null;
           return;
         }
-        DialWidget.performAction0058((byte) -48);
+        DialWidget.drawMenuBackgroundTransition((byte) -48);
         stringState0024 = null;
         byteArrayState0002 = null;
         stringState0023 = null;
@@ -82,7 +82,7 @@ final class DialWidget extends InteractiveComponent {
         stringState0025 = null;
     }
 
-    final static void performAction0057(int integerArgument1, int integerArgument2, RawSound rawSoundArgument3, int integerArgument4, int integerArgument5) {
+    final static void playPitchedSoundEffect(int integerArgument1, int integerArgument2, RawSound rawSoundArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         try {
           if (integerArgument1 <= 56) {
@@ -95,7 +95,7 @@ final class DialWidget extends InteractiveComponent {
         }
     }
 
-    final static void performAction0058(byte byteArgument1) {
+    final static void drawMenuBackgroundTransition(byte byteArgument1) {
         int stackIntegerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -130,22 +130,22 @@ final class DialWidget extends InteractiveComponent {
         }
         SoftwareRaster.setClip(0, 0, 640, 160 - integerLocal9);
         integerLocal10 = 128 * integerLocal9 / 320 + 128;
-        CheckboxWidget.performAction0375((byte) 93, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
+        CheckboxWidget.drawMenuBackgroundLayer((byte) 93, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
         SoftwareRaster.setClip(0, 160 - integerLocal9, 213, 320 - integerLocal9);
-        CheckboxWidget.performAction0375((byte) 123, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
+        CheckboxWidget.drawMenuBackgroundLayer((byte) 123, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
         SoftwareRaster.setClip(427, 160 - integerLocal9, 640, 320 - integerLocal9);
-        CheckboxWidget.performAction0375((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
+        CheckboxWidget.drawMenuBackgroundLayer((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
         SoftwareRaster.setClip(0, -integerLocal9 + 320, 213, 320 + integerLocal9);
-        CheckboxWidget.performAction0375((byte) 92, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
+        CheckboxWidget.drawMenuBackgroundLayer((byte) 92, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
         SoftwareRaster.setClip(213, 160 - integerLocal9, 427, integerLocal9 + 160);
-        CheckboxWidget.performAction0375((byte) 91, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
+        CheckboxWidget.drawMenuBackgroundLayer((byte) 91, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
         SoftwareRaster.setClip(427, 320 - integerLocal9, 640, 320 + integerLocal9);
-        CheckboxWidget.performAction0375((byte) 91, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
+        CheckboxWidget.drawMenuBackgroundLayer((byte) 91, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
         if (byteArgument1 == 84) {
           SoftwareRaster.setClip(213, 160 + integerLocal9, 427, 320 + integerLocal9);
-          CheckboxWidget.performAction0375((byte) 43, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
+          CheckboxWidget.drawMenuBackgroundLayer((byte) 43, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
           SoftwareRaster.setClip(0, integerLocal9 + 320, 640, 480);
-          CheckboxWidget.performAction0375((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
+          CheckboxWidget.drawMenuBackgroundLayer((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
           SoftwareRaster.resetClip();
           if (!IconLabelWidget.booleanState0151) {
             return;
@@ -156,14 +156,14 @@ final class DialWidget extends InteractiveComponent {
           if (MixedSupport049.booleanState0058) {
             return;
           }
-          MixedSupport040.performAction0531(0, 256, -71, 0);
+          MixedSupport040.drawMenuBackgroundFrame(0, 256, -71, 0);
           return;
         }
         stringState0025 = (String) null;
         SoftwareRaster.setClip(213, 160 + integerLocal9, 427, 320 + integerLocal9);
-        CheckboxWidget.performAction0375((byte) 43, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
+        CheckboxWidget.drawMenuBackgroundLayer((byte) 43, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
         SoftwareRaster.setClip(0, integerLocal9 + 320, 640, 480);
-        CheckboxWidget.performAction0375((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
+        CheckboxWidget.drawMenuBackgroundLayer((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
         SoftwareRaster.resetClip();
         if (!IconLabelWidget.booleanState0151) {
           return;
@@ -172,21 +172,21 @@ final class DialWidget extends InteractiveComponent {
           return;
         }
         if (!MixedSupport049.booleanState0058) {
-          MixedSupport040.performAction0531(0, 256, -71, 0);
+          MixedSupport040.drawMenuBackgroundFrame(0, 256, -71, 0);
         }
     }
 
-    final static boolean computeBoolean0059(byte byteArgument1) {
+    final static boolean isClientNoticeVisible(byte byteArgument1) {
         int integerLocal1 = -28 % ((byteArgument1 + 57) / 39);
         return MixedSupport040.booleanState0046;
     }
 
-    final static void performAction0060(int integerArgument1) {
+    final static void showLoginFormForCurrentAccount(int integerArgument1) {
         String stringLocal1 = (String) null;
-        BirthDateValidator.performAction1352(PasswordValidator.stringState0527, -128, (String) null);
+        BirthDateValidator.replaceAccountContentWithLoginForm(PasswordValidator.stringState0527, -128, (String) null);
         if (integerArgument1 >= -6) {
           RawSound rawSoundLocal2 = (RawSound) null;
-          DialWidget.performAction0057(-10, 44, (RawSound) null, 29, -93);
+          DialWidget.playPitchedSoundEffect(-10, 44, (RawSound) null, 29, -93);
           return;
         }
     }

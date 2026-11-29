@@ -113,13 +113,13 @@ final class VertexMesh {
         if (integerArgument1 != -20974) {
           return;
         }
-        if (MixedSupport119.integerState0772 != integerArgument3) {
-          sceneWidgetPart013Local1 = (LobbyRoomRow) (MixedSupport121.secondaryNodeHashTableState0005.get(24710, (long)MixedSupport119.integerState0772));
+        if (AccountValidationRequest.integerState0772 != integerArgument3) {
+          sceneWidgetPart013Local1 = (LobbyRoomRow) (MixedSupport121.secondaryNodeHashTableState0005.get(24710, (long)AccountValidationRequest.integerState0772));
           sceneWidgetPart013Local2 = sceneWidgetPart013Local1;
           if (sceneWidgetPart013Local2 != null) {
             sceneWidgetPart013Local2.stringArrayState0052 = null;
           }
-          MixedSupport119.integerState0772 = integerArgument3;
+          AccountValidationRequest.integerState0772 = integerArgument3;
           cipherPacketBufferLocal3 = SocketFactory.cipherPacketBufferState0002;
           cipherPacketBufferLocal3.writeCipheredByte(integerArgument2, -4);
           cipherPacketBufferLocal3.writeByte(true, 3);

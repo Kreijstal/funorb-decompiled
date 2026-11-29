@@ -89,7 +89,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
                 mixedSupport033Local14.booleanState0041 = true;
                 mixedSupport033Local14.unlink((byte) 119);
               } else {
-                NetworkArchiveRequestManager.performAction1289((Throwable) null, 16408, "A1: " + BufferedSocket.computeString1379((byte) 89));
+                NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "A1: " + BufferedSocket.computeString1379((byte) 89));
                 NodeHashTable.performAction1498(90);
               }
             }

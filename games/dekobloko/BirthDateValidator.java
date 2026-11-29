@@ -114,7 +114,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         }
     }
 
-    final static void performAction1352(String stringArgument1, int integerArgument2, String stringArgument3) {
+    final static void replaceAccountContentWithLoginForm(String stringArgument1, int integerArgument2, String stringArgument3) {
         try {
           if (MultiplayerRankingTable.uiComponentPart012State0001 != null) {
             MultiplayerRankingTable.uiComponentPart012State0001.closeDialog(-120);
@@ -173,7 +173,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         AsyncUrlDownload.sceneWidgetState0093.performAction1764(438, 0, 0, SoftwareRaster.integerState0284 - 124, integerLocal3 + 202 + integerLocal5 * 438 / integerLocal4);
     }
 
-    final static boolean computeBoolean1351(String stringArgument1, int integerArgument2) {
+    final static boolean containsNonAsciiAlphanumeric(String stringArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -206,7 +206,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         }
     }
 
-    final static void performAction1355(boolean booleanArgument1) {
+    final static void returnFromAccountCreationToLogin(boolean booleanArgument1) {
         String stringLocal1 = null;
         if (BirthDateInput.booleanState0198) {
           if (MultiplayerRankingTable.uiComponentPart012State0001 != null) {
@@ -256,7 +256,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         try {
           ModalDialogHost.mixedSupport004State0001 = ReflectionCheckRequest.mixedSupport004State0002;
           if (integerArgument4 != -677) {
-            BirthDateValidator.performAction1355(false);
+            BirthDateValidator.returnFromAccountCreationToLogin(false);
           }
           if (integerArgument3 != 255) {
             if (integerArgument3 >= 100 &&

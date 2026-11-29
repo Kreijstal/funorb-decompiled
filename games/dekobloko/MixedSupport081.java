@@ -486,9 +486,9 @@ final class MixedSupport081 {
               }
               if (integerLocal67 >= 0 &&
                 sceneWidgetPart009Local75.booleanState0211) {
-                if (NetworkSupport004.stringArrayArrayState0002 != null) {
-                  if (NetworkSupport004.stringArrayArrayState0002[integerLocal63] != null) {
-                    objectLocal77 = NetworkSupport004.stringArrayArrayState0002[integerLocal63][integerLocal67];
+                if (AppletNavigationContext.stringArrayArrayState0002 != null) {
+                  if (AppletNavigationContext.stringArrayArrayState0002[integerLocal63] != null) {
+                    objectLocal77 = AppletNavigationContext.stringArrayArrayState0002[integerLocal63][integerLocal67];
                   } else {
                     objectLocal77 = null;
                   }

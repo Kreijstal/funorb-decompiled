@@ -118,7 +118,7 @@ final class StartupArchiveLoadStep {
             GzipDecompressor.rgbSpriteState0031 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "menu_text", "benefits", 8192);
             NetworkSupport002.rgbSpriteState0008 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "button_frame", "benefits", integerArgument1 ^ 8582);
             RenderingSupport003.rgbSpriteState0017 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "arrow", "benefits", 8192);
-            NetworkSupport001.bitmapFontState0002 = (BitmapFont) ((Object) AccountValidationResult.loadBitmapFontByName("large_font", GameBoardSet.resourceArchiveState0004, CachedArchiveSource.resourceArchiveState0011, (byte) 114, "benefits"));
+            AppletPageNavigation.bitmapFontState0002 = (BitmapFont) ((Object) AccountValidationResult.loadBitmapFontByName("large_font", GameBoardSet.resourceArchiveState0004, CachedArchiveSource.resourceArchiveState0011, (byte) 114, "benefits"));
             MixedSupport013.bitmapFontState0007 = (BitmapFont) ((Object) AccountValidationResult.loadBitmapFontByName("small_font", GameBoardSet.resourceArchiveState0004, CachedArchiveSource.resourceArchiveState0011, (byte) 112, "benefits"));
             integerArrayLocal28 = SoftwareRaster.integerArrayState0063;
             integerLocal13 = SoftwareRaster.integerState0285;
@@ -133,11 +133,11 @@ final class StartupArchiveLoadStep {
             rgbSpriteLocal24 = new RgbSprite(195, 221);
             integerLocal17 = rgbSpriteLocal24.integerState0258 / 2;
             rgbSpriteLocal24.bindAsRenderTarget();
-            NetworkSupport001.bitmapFontState0002.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(84, MixedSupport004.stringState0015, new String[]{SoftwareFramebuffer.stringState0617}), integerLocal17, 40, 16777215, -1);
+            AppletPageNavigation.bitmapFontState0002.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(84, MixedSupport004.stringState0015, new String[]{SoftwareFramebuffer.stringState0617}), integerLocal17, 40, 16777215, -1);
             MixedSupport013.bitmapFontState0007.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(90, RichTextWidget.stringState0450, new String[]{SoftwareFramebuffer.stringState0617}), integerLocal17, 60, 16777215, -1);
-            NetworkSupport001.bitmapFontState0002.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(126, ScorePopup.stringState0486, new String[]{PlayerNameAvailabilityValidator.stringState0291}), integerLocal17, 110, 16777215, -1);
+            AppletPageNavigation.bitmapFontState0002.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(126, ScorePopup.stringState0486, new String[]{PlayerNameAvailabilityValidator.stringState0291}), integerLocal17, 110, 16777215, -1);
             MixedSupport013.bitmapFontState0007.drawCentred(NodeHashTableIterator.substituteIndexedPlaceholders(94, SocketFactory.stringState0611, new String[]{PlayerNameAvailabilityValidator.stringState0291}), integerLocal17, 130, 16777215, -1);
-            NetworkSupport001.bitmapFontState0002.drawCentred(SocketFactory.stringState0615, integerLocal17, 180, 16777215, -1);
+            AppletPageNavigation.bitmapFontState0002.drawCentred(SocketFactory.stringState0615, integerLocal17, 180, 16777215, -1);
             MixedSupport013.bitmapFontState0007.drawCentred(ScorePopup.stringState0487, integerLocal17, 200, 16777215, -1);
             MatchingFieldValidator.performAction1425(3, 1, 0, integerArgument1 ^ 388, rgbSpriteLocal24, 0, rgbSpriteLocal24.integerState0258, rgbSpriteLocal24.integerState0255);
             MixedSupport054.rgbSpriteState0019.bindAsRenderTarget();
@@ -163,14 +163,14 @@ final class StartupArchiveLoadStep {
             return;
           }
           if (MouseInput.rgbSpriteState0073 != null &&
-            null != NetworkSupport001.bitmapFontState0002) {
+            null != AppletPageNavigation.bitmapFontState0002) {
             integerArrayLocal29 = SoftwareRaster.integerArrayState0063;
             integerLocal32 = SoftwareRaster.integerState0285;
             integerLocal37 = SoftwareRaster.integerState0284;
             SoftwareRaster.saveClip(LoginPanel.integerArrayState0055);
             stringLocal25 = NodeHashTableIterator.substituteIndexedPlaceholders(120, MixedSupport097.stringState0413, new String[]{ComponentDecorator.stringArrayState0020[MixedSupport107.integerState0683]});
-            integerLocal16 = NetworkSupport001.bitmapFontState0002.maxLineWidth(stringLocal25, UiComponent.integerState0106);
-            integerLocal41 = NetworkSupport001.bitmapFontState0002.textHeight(stringLocal25, UiComponent.integerState0106, NetworkSupport001.bitmapFontState0002.integerState0518 + NetworkSupport001.bitmapFontState0002.integerState0523);
+            integerLocal16 = AppletPageNavigation.bitmapFontState0002.maxLineWidth(stringLocal25, UiComponent.integerState0106);
+            integerLocal41 = AppletPageNavigation.bitmapFontState0002.textHeight(stringLocal25, UiComponent.integerState0106, AppletPageNavigation.bitmapFontState0002.integerState0518 + AppletPageNavigation.bitmapFontState0002.integerState0523);
             integerLocal43 = MixedSupport101.integerState0591 + (-integerLocal16 + UiComponent.integerState0106) / 2;
             integerLocal16 += 6;
             integerLocal19 = BufferedSocket.integerState0668 + (SecondaryNodeHashTable.integerState0543 - integerLocal41) / 2;
@@ -216,7 +216,7 @@ final class StartupArchiveLoadStep {
             MouseInput.rgbSpriteState0073.normalizeCanvas();
             rgbSpriteLocal21 = new RgbSprite(MouseInput.rgbSpriteState0073.integerState0254, MouseInput.rgbSpriteState0073.integerState0260);
             rgbSpriteLocal21.bindAsRenderTarget();
-            NetworkSupport001.bitmapFontState0002.drawParagraph(stringLocal25, MixedSupport101.integerState0591, BufferedSocket.integerState0668, UiComponent.integerState0106, SecondaryNodeHashTable.integerState0543, 16777215, -1, 1, 1, NetworkSupport001.bitmapFontState0002.integerState0518 + NetworkSupport001.bitmapFontState0002.integerState0523);
+            AppletPageNavigation.bitmapFontState0002.drawParagraph(stringLocal25, MixedSupport101.integerState0591, BufferedSocket.integerState0668, UiComponent.integerState0106, SecondaryNodeHashTable.integerState0543, 16777215, -1, 1, 1, AppletPageNavigation.bitmapFontState0002.integerState0518 + AppletPageNavigation.bitmapFontState0002.integerState0523);
             MatchingFieldValidator.performAction1425(3, 1, 0, 2, rgbSpriteLocal21, 0, rgbSpriteLocal21.integerState0254, rgbSpriteLocal21.integerState0260);
             MouseInput.rgbSpriteState0073.bindAsRenderTarget();
             rgbSpriteLocal21.draw(0, 0);
@@ -340,7 +340,7 @@ final class StartupArchiveLoadStep {
                   if (586 < HashNode.integerState0069) {
                     if (586 + RenderingSupport003.rgbSpriteState0017.integerState0258 <= HashNode.integerState0069) {
                       MixedSupport052.performAction0619(73);
-                      ObjectCacheEntry.rgbSpriteArrayState0031[MixedSupport146.integerState0930].draw(269, 340);
+                      ObjectCacheEntry.rgbSpriteArrayState0031[KeyboardEventState.integerState0930].draw(269, 340);
                       return;
                     }
                     MixedSupport073.rgbSpriteState0028.drawAdditive(585, -1 + integerLocal11, integerLocal36);
@@ -353,7 +353,7 @@ final class StartupArchiveLoadStep {
             }
           }
           MixedSupport052.performAction0619(73);
-          ObjectCacheEntry.rgbSpriteArrayState0031[MixedSupport146.integerState0930].draw(269, 340);
+          ObjectCacheEntry.rgbSpriteArrayState0031[KeyboardEventState.integerState0930].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal49) {
           caughtExceptionLocal9 = caughtParameterLocal49;

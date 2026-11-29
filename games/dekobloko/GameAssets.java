@@ -497,7 +497,7 @@ final class GameAssets {
           }
           byteArrayLocal20 = MixedSupport067.computeByteArray0840(-97, "staminamode");
           if (null != byteArrayLocal20) {
-            NetworkSupport004.stringState0209 = MarkerSliderPainter.computeString1370(byteArrayLocal20, 2);
+            AppletNavigationContext.stringState0209 = MarkerSliderPainter.computeString1370(byteArrayLocal20, 2);
           }
           byteArrayLocal21 = MixedSupport067.computeByteArray0840(-63, "masterchallenge");
           if (byteArrayLocal21 != null) {
@@ -513,7 +513,7 @@ final class GameAssets {
           }
           byteArrayLocal24 = MixedSupport067.computeByteArray0840(-125, "multiplayer_rankings");
           if (null != byteArrayLocal24) {
-            MixedSupport124.stringState0542 = MarkerSliderPainter.computeString1370(byteArrayLocal24, 2);
+            SessionAndPrivateChatState.stringState0542 = MarkerSliderPainter.computeString1370(byteArrayLocal24, 2);
           }
           byteArrayLocal25 = MixedSupport067.computeByteArray0840(-113, "player");
           if (null != byteArrayLocal25) {
@@ -644,7 +644,7 @@ final class GameAssets {
           }
           byteArrayLocal56 = MixedSupport067.computeByteArray0840(-80, "breakfast");
           if (null != byteArrayLocal56) {
-            MixedSupport124.stringState0545 = MarkerSliderPainter.computeString1370(byteArrayLocal56, 2);
+            SessionAndPrivateChatState.stringState0545 = MarkerSliderPainter.computeString1370(byteArrayLocal56, 2);
           }
           byteArrayLocal57 = MixedSupport067.computeByteArray0840(-111, "bugs");
           if (byteArrayLocal57 != null) {

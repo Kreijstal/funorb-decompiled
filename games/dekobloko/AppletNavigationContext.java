@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class NetworkSupport004 {
+final class AppletNavigationContext {
     static String stringState0209;
     static int integerState0266;
     static boolean booleanState0065;
@@ -18,7 +18,7 @@ final class NetworkSupport004 {
         stringState0209 = null;
     }
 
-    final static java.net.URL computeURL0599(java.net.URL uRLArgument1, int integerArgument2, java.applet.Applet appletArgument3) {
+    final static java.net.URL applySessionOverridesToUrl(java.net.URL uRLArgument1, int integerArgument2, java.applet.Applet appletArgument3) {
         Object objectLocal1 = null;
         Object objectLocal2 = null;
         java.net.URL stackURLLocal3 = null;
@@ -44,9 +44,9 @@ final class NetworkSupport004 {
             objectLocal12 = objectLocal1;
           }
           objectLocal11 = null;
-          if (MixedSupport124.stringState0543 != null &&
-            !MixedSupport124.stringState0543.equals(appletArgument3.getParameter("session"))) {
-            objectLocal11 = MixedSupport124.stringState0543;
+          if (SessionAndPrivateChatState.stringState0543 != null &&
+            !SessionAndPrivateChatState.stringState0543.equals(appletArgument3.getParameter("session"))) {
+            objectLocal11 = SessionAndPrivateChatState.stringState0543;
           }
           stackURLLocal4 = SoundCache.rewriteClientUrlParameters((String) (objectLocal11), (String) (objectLocal1), false, uRLArgument1, -1);
           return stackURLLocal4;
@@ -70,7 +70,7 @@ final class NetworkSupport004 {
         }
     }
 
-    final static void performAction0600(int integerArgument1) {
+    final static void advanceMenuScrollAndTransition(int integerArgument1) {
         if (integerArgument1 != -29550) {
           return;
         }

@@ -91,24 +91,24 @@ final class MixedSupport062 {
         }
     }
 
-    final static MixedSupport119 getEmailAvailabilityRequest(int integerArgument1, String stringArgument2) {
+    final static AccountValidationRequest getEmailAvailabilityRequest(int integerArgument1, String stringArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
-        MixedSupport119 stackMixedSupport119Local2 = null;
-        MixedSupport119 stackMixedSupport119Local3 = null;
+        AccountValidationRequest stackMixedSupport119Local2 = null;
+        AccountValidationRequest stackMixedSupport119Local3 = null;
         RuntimeException stackRuntimeExceptionLocal4 = null;
         StringBuilder stackStringBuilderLocal5 = null;
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
         try {
-          if (ThemeTips.mixedSupport119State0001.computeBoolean1561(91) &&
-            !stringArgument2.equals(ThemeTips.mixedSupport119State0001.computeString1566((byte) 86))) {
-            ThemeTips.mixedSupport119State0001 = MusicTrack.computeMixedSupport1191663(0, stringArgument2);
+          if (ThemeTips.mixedSupport119State0001.hasValidationResponse(91) &&
+            !stringArgument2.equals(ThemeTips.mixedSupport119State0001.getValidationInput((byte) 86))) {
+            ThemeTips.mixedSupport119State0001 = MusicTrack.createAccountValidationRequest(0, stringArgument2);
           }
           if (integerArgument1 > 96) {
             stackMixedSupport119Local3 = ThemeTips.mixedSupport119State0001;
             return stackMixedSupport119Local3;
           }
-          stackMixedSupport119Local2 = (MixedSupport119) null;
+          stackMixedSupport119Local2 = (AccountValidationRequest) null;
           return stackMixedSupport119Local2;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

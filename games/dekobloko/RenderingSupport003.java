@@ -243,7 +243,7 @@ final class RenderingSupport003 {
 
     final static void performAction0571(int integerArgument1, int integerArgument2, byte byteArgument3, RawSound rawSoundArgument4) {
         try {
-          DialWidget.performAction0057(80, 0, rawSoundArgument4, integerArgument1, integerArgument2);
+          DialWidget.playPitchedSoundEffect(80, 0, rawSoundArgument4, integerArgument1, integerArgument2);
           if (byteArgument3 != 127) {
             RenderingSupport003.performAction0568((byte) 73);
           }

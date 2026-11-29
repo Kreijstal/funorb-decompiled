@@ -79,9 +79,9 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         AccountCreationResultPanel.integerState0934 = SoftwareRaster.integerState0285;
         AccountFieldStatusIndicator.performAction1206((byte) 115);
         DisplayMode.mixedSupport006State0001.performAction0066(ValidationStatusIcon.sceneWidgetState0035.integerState0915 - 42, ValidationStatusIcon.sceneWidgetState0035.integerState0896, 0, 107, 0);
-        DirectByteStorage.sceneWidgetState0034.performAction1764(NetworkSupport001.sceneWidgetState0003.integerState0896, 0, 0, ComponentContainer.integerState0377, 0);
+        DirectByteStorage.sceneWidgetState0034.performAction1764(AppletPageNavigation.sceneWidgetState0003.integerState0896, 0, 0, ComponentContainer.integerState0377, 0);
         int integerLocal1 = ComponentContainer.integerState0377 + 2;
-        AbstractSprite.sceneWidgetState0039.performAction1764(NetworkSupport001.sceneWidgetState0003.integerState0896, integerArgument1 ^ 5, !MixedSupport097.booleanState0133 ? 0 : integerLocal1, -(!MixedSupport097.booleanState0133 ? 0 : integerLocal1) + NetworkSupport001.sceneWidgetState0003.integerState0915, 0);
+        AbstractSprite.sceneWidgetState0039.performAction1764(AppletPageNavigation.sceneWidgetState0003.integerState0896, integerArgument1 ^ 5, !MixedSupport097.booleanState0133 ? 0 : integerLocal1, -(!MixedSupport097.booleanState0133 ? 0 : integerLocal1) + AppletPageNavigation.sceneWidgetState0003.integerState0915, 0);
         DelayedInboundPacket.performAction0139((byte) -103);
         IterableNodeCollection.sceneWidgetState0126.performAction1764(ValidationStatusIcon.sceneWidgetState0035.integerState0896, 0, -40 + ValidationStatusIcon.sceneWidgetState0035.integerState0915, 40, 0);
         MixedSupport095.sceneWidgetState0095.performAction1764(TextFieldValidator.sceneWidgetState0151.integerState0896, 0, 0, 30, 0);
@@ -158,7 +158,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         try {
           AccountFieldStatusIndicator.stringArrayState0026 = stringArrayArgument11;
           ThemeTips.stringArrayState0018 = stringArrayArgument2;
-          NetworkSupport004.stringArrayArrayState0002 = stringArrayArrayArgument6;
+          AppletNavigationContext.stringArrayArrayState0002 = stringArrayArrayArgument6;
           PlayerNamePrompt.stringArrayArrayState0003 = stringArrayArrayArgument9;
           MixedSupport099.stringArrayState0029 = stringArrayArgument10;
           MixedSupport053.integerState0272 = integerArgument1;
@@ -309,11 +309,11 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
                   objectLocal41 = null;
                 }
               }
-              if (null != NetworkSupport004.stringArrayArrayState0002) {
-                if (null == NetworkSupport004.stringArrayArrayState0002[integerLocal50]) {
+              if (null != AppletNavigationContext.stringArrayArrayState0002) {
+                if (null == AppletNavigationContext.stringArrayArrayState0002[integerLocal50]) {
                   objectLocal42 = null;
                 } else {
-                  objectLocal42 = NetworkSupport004.stringArrayArrayState0002[integerLocal50][integerLocal40];
+                  objectLocal42 = AppletNavigationContext.stringArrayArrayState0002[integerLocal50][integerLocal40];
                 }
               } else {
                 objectLocal42 = null;

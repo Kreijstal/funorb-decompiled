@@ -339,7 +339,7 @@ final class AnimatedTileRegion extends HashNode {
         if (integerArgument1 != -22802) {
           stringState0566 = (String) null;
         }
-        stackBooleanLocal1 = (MixedSupport124.uiComponentPart016State0003 != null) && (MixedSupport124.uiComponentPart016State0003.getTopOpenDialog((byte) -104) != null);
+        stackBooleanLocal1 = (SessionAndPrivateChatState.uiComponentPart016State0003 != null) && (SessionAndPrivateChatState.uiComponentPart016State0003.getTopOpenDialog((byte) -104) != null);
         return stackBooleanLocal1;
     }
 

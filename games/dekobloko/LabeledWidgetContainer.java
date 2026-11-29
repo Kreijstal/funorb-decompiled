@@ -249,7 +249,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
           }
           rgbSpriteArrayLocal7[integerLocal1] = new RgbSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], integerArrayLocal4);
         }
-        MixedSupport089.performAction1138(126);
+        AppletSessionCookie.clearSpriteDecodeBuffers(126);
         if (booleanArgument1) {
           uiComponentPart023State0001 = (StandardContentDialog) null;
         }

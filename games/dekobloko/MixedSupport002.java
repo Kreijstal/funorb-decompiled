@@ -33,7 +33,7 @@ final class MixedSupport002 {
           if (ModalDialogHost.mixedSupport004State0001 == AccountFieldStatusIndicator.mixedSupport004State0003) {
             return BirthDateTextFields.stringState0435;
           }
-          if (!ThemeTips.mixedSupport119State0001.computeBoolean1561(92)) {
+          if (!ThemeTips.mixedSupport119State0001.hasValidationResponse(92)) {
             return BirthDateTextFields.stringState0435;
           }
           return PlayerNamePrompt.stringState0217;
@@ -41,7 +41,7 @@ final class MixedSupport002 {
         if (ModalDialogHost.mixedSupport004State0001 == AccountFieldStatusIndicator.mixedSupport004State0003) {
           return BirthDateTextFields.stringState0435;
         }
-        if (!ThemeTips.mixedSupport119State0001.computeBoolean1561(92)) {
+        if (!ThemeTips.mixedSupport119State0001.hasValidationResponse(92)) {
           return BirthDateTextFields.stringState0435;
         }
         return PlayerNamePrompt.stringState0217;

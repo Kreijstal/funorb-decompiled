@@ -43,7 +43,7 @@ final class AsyncUrlDownload implements Runnable {
         boolean frameRemainderLocal6 = true;
         if (this.integerState0559 == 0) {
           if (null == this.asyncTaskState0008) {
-            this.asyncTaskState0008 = this.platformServiceState0005.computeAsyncTask0517(this.uRLState0001, (byte) 66);
+            this.asyncTaskState0008 = this.platformServiceState0005.requestUrlStream(this.uRLState0001, (byte) 66);
           }
           if (this.asyncTaskState0008.integerState0510 == 0) {
             return false;
@@ -56,7 +56,7 @@ final class AsyncUrlDownload implements Runnable {
         if (frameRemainderLocal6) {
           if (this.integerState0559 == 1) {
             if (this.asyncTaskState0006 == null) {
-              this.asyncTaskState0006 = this.platformServiceState0005.computeAsyncTask0514(100, this.uRLState0001.getHost(), 443);
+              this.asyncTaskState0006 = this.platformServiceState0005.requestSocketConnection(100, this.uRLState0001.getHost(), 443);
             }
             if (this.asyncTaskState0006.integerState0510 == 0) {
               return false;

@@ -59,10 +59,10 @@ final class MixedSupport007 {
 
     final static int computeInteger0071(int integerArgument1) {
         if (integerArgument1 > 69) {
-          return PacketBuffer.integerState0936 + (MixedSupport146.integerState0932 << 2) + (BufferedSocket.integerState0667 << 4);
+          return PacketBuffer.integerState0936 + (KeyboardEventState.integerState0932 << 2) + (BufferedSocket.integerState0667 << 4);
         }
         MixedSupport007.computeInteger0071(-17);
-        return PacketBuffer.integerState0936 + (MixedSupport146.integerState0932 << 2) + (BufferedSocket.integerState0667 << 4);
+        return PacketBuffer.integerState0936 + (KeyboardEventState.integerState0932 << 2) + (BufferedSocket.integerState0667 << 4);
     }
 
     public static void clearStaticReferences(int integerArgument1) {

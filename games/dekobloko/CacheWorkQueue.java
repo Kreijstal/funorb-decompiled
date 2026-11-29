@@ -101,7 +101,7 @@ final class CacheWorkQueue implements Runnable {
               caughtExceptionLocal5 = caughtParameterLocal10;
               exceptionLocal7 = (Exception) (Object) caughtExceptionLocal5;
               stringLocal8 = (String) null;
-              NetworkArchiveRequestManager.performAction1289((Throwable) ((Object) exceptionLocal7), 16408, (String) null);
+              NetworkArchiveRequestManager.reportClientError((Throwable) ((Object) exceptionLocal7), 16408, (String) null);
               archiveRequestManagerLocal3.booleanState0173 = false;
             }
           }

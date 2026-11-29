@@ -101,7 +101,7 @@ final class NodeHashTableIterator implements Iterator {
             mixedSupport038Local8.unlink((byte) 124);
             return;
           }
-          NetworkArchiveRequestManager.performAction1289((Throwable) null, 16408, "LR1: " + BufferedSocket.computeString1379((byte) 74));
+          NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "LR1: " + BufferedSocket.computeString1379((byte) 74));
           NodeHashTable.performAction1498(100);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal15) {

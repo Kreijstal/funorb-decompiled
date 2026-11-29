@@ -98,32 +98,32 @@ final class RasterStateSnapshot extends HashNode {
             return;
           }
           integerLocal2 = integerArgument2;
-          integerLocal3 = NetworkSupport004.integerArrayState0052[integerLocal2];
-          integerLocal4 = NetworkSupport004.integerArrayState0052[integerLocal2 + 1];
-          integerLocal5 = NetworkSupport004.integerArrayState0052[2 + integerLocal2];
-          integerLocal6 = NetworkSupport004.integerArrayState0052[integerLocal2 + 3];
-          integerLocal7 = NetworkSupport004.integerArrayState0052[4 + integerLocal2];
+          integerLocal3 = AppletNavigationContext.integerArrayState0052[integerLocal2];
+          integerLocal4 = AppletNavigationContext.integerArrayState0052[integerLocal2 + 1];
+          integerLocal5 = AppletNavigationContext.integerArrayState0052[2 + integerLocal2];
+          integerLocal6 = AppletNavigationContext.integerArrayState0052[integerLocal2 + 3];
+          integerLocal7 = AppletNavigationContext.integerArrayState0052[4 + integerLocal2];
           for (integerLocal1 = integerArgument2 + 5; integerLocal1 < integerArgument1; integerLocal1 += 5) {
-            integerLocal8 = NetworkSupport004.integerArrayState0052[3 + integerLocal1];
+            integerLocal8 = AppletNavigationContext.integerArrayState0052[3 + integerLocal1];
             if (integerLocal6 < integerLocal8) {
-              NetworkSupport004.integerArrayState0052[integerLocal2] = NetworkSupport004.integerArrayState0052[integerLocal1];
-              NetworkSupport004.integerArrayState0052[integerLocal2 + 1] = NetworkSupport004.integerArrayState0052[integerLocal1 + 1];
-              NetworkSupport004.integerArrayState0052[2 + integerLocal2] = NetworkSupport004.integerArrayState0052[2 + integerLocal1];
-              NetworkSupport004.integerArrayState0052[3 + integerLocal2] = integerLocal8;
-              NetworkSupport004.integerArrayState0052[4 + integerLocal2] = NetworkSupport004.integerArrayState0052[integerLocal1 + 4];
+              AppletNavigationContext.integerArrayState0052[integerLocal2] = AppletNavigationContext.integerArrayState0052[integerLocal1];
+              AppletNavigationContext.integerArrayState0052[integerLocal2 + 1] = AppletNavigationContext.integerArrayState0052[integerLocal1 + 1];
+              AppletNavigationContext.integerArrayState0052[2 + integerLocal2] = AppletNavigationContext.integerArrayState0052[2 + integerLocal1];
+              AppletNavigationContext.integerArrayState0052[3 + integerLocal2] = integerLocal8;
+              AppletNavigationContext.integerArrayState0052[4 + integerLocal2] = AppletNavigationContext.integerArrayState0052[integerLocal1 + 4];
               integerLocal2 += 5;
-              NetworkSupport004.integerArrayState0052[integerLocal1] = NetworkSupport004.integerArrayState0052[integerLocal2];
-              NetworkSupport004.integerArrayState0052[1 + integerLocal1] = NetworkSupport004.integerArrayState0052[integerLocal2 + 1];
-              NetworkSupport004.integerArrayState0052[integerLocal1 + 2] = NetworkSupport004.integerArrayState0052[integerLocal2 + 2];
-              NetworkSupport004.integerArrayState0052[integerLocal1 + 3] = NetworkSupport004.integerArrayState0052[3 + integerLocal2];
-              NetworkSupport004.integerArrayState0052[4 + integerLocal1] = NetworkSupport004.integerArrayState0052[4 + integerLocal2];
+              AppletNavigationContext.integerArrayState0052[integerLocal1] = AppletNavigationContext.integerArrayState0052[integerLocal2];
+              AppletNavigationContext.integerArrayState0052[1 + integerLocal1] = AppletNavigationContext.integerArrayState0052[integerLocal2 + 1];
+              AppletNavigationContext.integerArrayState0052[integerLocal1 + 2] = AppletNavigationContext.integerArrayState0052[integerLocal2 + 2];
+              AppletNavigationContext.integerArrayState0052[integerLocal1 + 3] = AppletNavigationContext.integerArrayState0052[3 + integerLocal2];
+              AppletNavigationContext.integerArrayState0052[4 + integerLocal1] = AppletNavigationContext.integerArrayState0052[4 + integerLocal2];
             }
           }
-          NetworkSupport004.integerArrayState0052[integerLocal2] = integerLocal3;
-          NetworkSupport004.integerArrayState0052[integerLocal2 + 1] = integerLocal4;
-          NetworkSupport004.integerArrayState0052[integerLocal2 + 2] = integerLocal5;
-          NetworkSupport004.integerArrayState0052[integerLocal2 + 3] = integerLocal6;
-          NetworkSupport004.integerArrayState0052[4 + integerLocal2] = integerLocal7;
+          AppletNavigationContext.integerArrayState0052[integerLocal2] = integerLocal3;
+          AppletNavigationContext.integerArrayState0052[integerLocal2 + 1] = integerLocal4;
+          AppletNavigationContext.integerArrayState0052[integerLocal2 + 2] = integerLocal5;
+          AppletNavigationContext.integerArrayState0052[integerLocal2 + 3] = integerLocal6;
+          AppletNavigationContext.integerArrayState0052[4 + integerLocal2] = integerLocal7;
           RasterStateSnapshot.performAction1788(integerLocal2, integerArgument2, integerArgument3);
           RasterStateSnapshot.performAction1788(integerArgument1, 5 + integerLocal2, integerArgument3 + 0);
           return;

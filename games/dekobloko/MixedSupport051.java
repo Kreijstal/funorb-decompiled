@@ -59,7 +59,7 @@ final class MixedSupport051 {
         SoftwareRaster.drawVerticalLine(integerArgument1 + 310, 117, 242, 6316128);
         MixedSupport042.performAction0537(130, 256, 16694016, HighscoreTableRequest.stringState0303, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
         MixedSupport045.computeInteger0552(120, 0, 145, MixedSupport024.stringState0116, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 320);
-        NetworkSupport001.rgbSpriteState0005.draw(455 + integerArgument1, 123);
+        AppletPageNavigation.rgbSpriteState0005.draw(455 + integerArgument1, 123);
         if (!booleanArgument2) {
           MixedSupport042.performAction0537(240, 256, 16694016, LoginCredentialPayload.stringState0185, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
           MixedSupport045.computeInteger0552(120, 0, 255, MixedSupport005.stringState0019, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 320 + integerArgument1);

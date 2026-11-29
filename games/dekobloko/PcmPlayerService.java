@@ -95,7 +95,7 @@ final class PcmPlayerService implements Runnable {
           }
         } catch (Exception exception) {
           String stringLocal5 = (String) null;
-          NetworkArchiveRequestManager.performAction1289((Throwable) ((Object) exception), 16408, (String) null);
+          NetworkArchiveRequestManager.reportClientError((Throwable) ((Object) exception), 16408, (String) null);
         } finally {
           this.booleanState0160 = false;
         }

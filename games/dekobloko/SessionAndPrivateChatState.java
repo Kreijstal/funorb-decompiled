@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport124 {
+final class SessionAndPrivateChatState {
     static ModalDialogHost uiComponentPart016State0003;
     static RgbSprite rgbSpriteState0059;
     static int integerState0789;
@@ -28,7 +28,7 @@ final class MixedSupport124 {
         stringState0545 = null;
     }
 
-    final static void performAction1617(byte byteArgument1, String stringArgument2, long longArgument3) {
+    final static void beginPrivateChatWithPlayer(byte byteArgument1, String stringArgument2, long longArgument3) {
         CharSequence charSequenceLocal1 = null;
         try {
           MixedSupport029.stringState0149 = stringArgument2;

@@ -22,11 +22,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.booleanState0011 = false;
         int integerLocal1 = 6 % ((-68 - integerArgument1) / 51);
         if (this.booleanState0061) {
-          BirthDateValidator.performAction1355(true);
+          BirthDateValidator.returnFromAccountCreationToLogin(true);
           return;
         }
         if (this.booleanState0062) {
-          DialWidget.performAction0060(-73);
+          DialWidget.showLoginFormForCurrentAccount(-73);
           return;
         }
     }
@@ -211,7 +211,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.booleanState0062 = true;
           }
           if (!this.booleanState0063) {
-            NetworkSupport001.performAction0062("tochangedisplayname.ws", byteArgument1 ^ -79, DraggableWidgetContainer.computeApplet1485(byteArgument1 ^ 25211));
+            AppletPageNavigation.openAppletRelativePage("tochangedisplayname.ws", byteArgument1 ^ -79, DraggableWidgetContainer.computeApplet1485(byteArgument1 ^ 25211));
             return;
           }
           MouseWheelInput.performAction0670(3, (byte) -124);
