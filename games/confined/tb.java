@@ -99,7 +99,7 @@ final class tb {
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var2 = (IOException) (Object) decompiledCaughtException;
-                  dc.d(118);
+                  ProjectedBeam.closeAccountConnection(118);
                 }
                 CursorNodeHashTable.field_a.position = 0;
               }

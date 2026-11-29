@@ -58,7 +58,7 @@ final class GameMenuDialog {
           }
           return;
         }
-        this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
+        this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, ChargeCannonProjectile.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
         var2 = this.handleAchievementsMenuInput(param0 ^ -22, true) ? 1 : 0;
         if (param0 != 118) {
           discarded$2 = this.handleLoginRequiredDialogInput(-22, true);
@@ -108,7 +108,7 @@ final class GameMenuDialog {
         if (param0 != 68) {
           this.field_q = -126;
         }
-        this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
+        this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, ChargeCannonProjectile.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
         if (!this.handleLoginRequiredDialogInput(param0 - 150, true)) {
         }
     }
@@ -366,7 +366,7 @@ final class GameMenuDialog {
             if (param0 != -1) {
               discarded$2 = this.drawOrSelectAchievementIcons(true, (byte) -54);
             }
-            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
+            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, ChargeCannonProjectile.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
             discarded$3 = this.handleMainMenuInput(0, true);
             return;
           }
@@ -409,7 +409,7 @@ final class GameMenuDialog {
         ClientException.a(this, 0);
         do {
           if (!nm.e((byte) -96)) {
-            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
+            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, ChargeCannonProjectile.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
             discarded$0 = this.handleHighscoresMenuInput(param0 - 3795, true);
             return;
           }
@@ -769,8 +769,8 @@ final class GameMenuDialog {
                   }
                 }
               } else {
-                if (wm.field_hb >= var5 &&
-                  32 + var5 > wm.field_hb &&
+                if (ChargeCannonProjectile.field_hb >= var5 &&
+                  32 + var5 > ChargeCannonProjectile.field_hb &&
                   var6 <= SoundCache.field_a &&
                   var6 + 32 > SoundCache.field_a) {
                   if (var10 != this.field_j) {
@@ -1029,7 +1029,7 @@ final class GameMenuDialog {
         ClientException.a(this, param0);
         do {
           if (!nm.e((byte) -96)) {
-            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
+            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, ChargeCannonProjectile.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
             discarded$1 = this.handleHelpMenuInput(true, 34);
             return;
           }

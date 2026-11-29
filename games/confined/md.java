@@ -75,7 +75,7 @@ final class md {
               break;
             }
             if (var4 == null) {
-              dc.d(117);
+              ProjectedBeam.closeAccountConnection(117);
               return;
             }
             var5 = var28.readUnsignedByte(32);
@@ -174,7 +174,7 @@ final class md {
               break;
             }
             if (var6_ref_bj == null) {
-              dc.d(108);
+              ProjectedBeam.closeAccountConnection(108);
               return;
             }
             var6_ref_bj.field_v = var4_long;
@@ -182,7 +182,7 @@ final class md {
             return;
           }
           ShockwaveBlast.a("HS1: " + ui.a(param0 ^ -10970), true, (Throwable) null);
-          dc.d(102);
+          ProjectedBeam.closeAccountConnection(102);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -459,7 +459,7 @@ final class md {
             }
             var16_ref = (ProgressMarkerRequest) (DebouncedFieldValidator.field_d.beginForward(-120));
             if (var16_ref == null) {
-              dc.d(105);
+              ProjectedBeam.closeAccountConnection(105);
               return;
             }
             var16_ref.field_p = var3;
@@ -471,18 +471,18 @@ final class md {
           if (1 == var2) {
             var12 = (sf) (DiskArchiveRequest.field_y.beginForward(-125));
             if (var12 == null) {
-              dc.d(118);
+              ProjectedBeam.closeAccountConnection(118);
               return;
             }
             var12.unlink(true);
           } else {
             if (var2 != 2) {
               ShockwaveBlast.a("A1: " + ui.a(10), true, (Throwable) null);
-              dc.d(122);
+              ProjectedBeam.closeAccountConnection(122);
             } else {
               var14 = (ProgressMarkerRequest) (DebouncedFieldValidator.field_d.beginForward(121));
               if (var14 == null) {
-                dc.d(126);
+                ProjectedBeam.closeAccountConnection(126);
                 return;
               }
               var14.field_p = ek.c(16317);

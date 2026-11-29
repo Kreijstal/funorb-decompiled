@@ -101,7 +101,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void a(int param0, HighscoresRequest param1, int param2) {
+    final static void writeHighscoreQueryRequest(int param0, HighscoresRequest param1, int param2) {
         CipherPacketBuffer var3 = CursorNodeHashTable.field_a;
         var3.writeCipheredByte(true, param0);
         var3.writeByte(118, 5);
@@ -258,7 +258,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     public static void c(boolean param0) {
         if (param0) {
           HighscoresRequest var2 = (HighscoresRequest) null;
-          ProgressMessageDialog.a(-49, (HighscoresRequest) null, 59);
+          ProgressMessageDialog.writeHighscoreQueryRequest(-49, (HighscoresRequest) null, 59);
           field_vb = null;
           return;
         }

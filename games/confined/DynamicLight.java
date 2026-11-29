@@ -83,7 +83,7 @@ final class DynamicLight extends IntrusiveNode {
               ProgressDialog.a(8, (byte) -120)) {
               uh.field_b = e.field_c.readLong((byte) -68);
               e.field_c.position = 0;
-              wb.a(param3, PacketBuffer.field_o, param0, 25444, param1);
+              wb.writeLoginPacket(param3, PacketBuffer.field_o, param0, 25444, param1);
               lk.field_d = ValidationStatusWidget.field_ab;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -101,7 +101,7 @@ final class DynamicLight extends IntrusiveNode {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  dc.d(109);
+                  ProjectedBeam.closeAccountConnection(109);
                   sg.field_y = false;
                   stackIn_34_0 = var6_intLifetime1;
                   return stackIn_34_0;
@@ -143,7 +143,7 @@ final class DynamicLight extends IntrusiveNode {
               }
               ConfirmedEmailAvailabilityValidator.field_m = e.field_c.readString(true);
               var11 = (CharSequence) ((Object) ConfirmedEmailAvailabilityValidator.field_m);
-              dc.field_J = hh.a(0, var11);
+              ProjectedBeam.field_J = hh.a(0, var11);
               field_q = e.field_c.readUnsignedByte(32);
               lk.field_d = wd.field_f;
               if (PacketBuffer.field_o.getLoginMethod((byte) -113) != IntrusiveNodeHashTable.field_a) {
@@ -186,7 +186,7 @@ final class DynamicLight extends IntrusiveNode {
             }
             if (DequeWidgetContainer.field_J == lk.field_d &&
               jc.a(-93)) {
-              dc.d(113);
+              ProjectedBeam.closeAccountConnection(113);
               if (Confined.field_F == 7 &&
                 !sg.field_y) {
                 sg.field_y = true;

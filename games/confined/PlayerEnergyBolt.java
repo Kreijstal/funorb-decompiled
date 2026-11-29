@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cf extends HomingProjectile {
+final class PlayerEnergyBolt extends HomingProjectile {
     private DynamicLight field_eb;
     static String field_db;
     private int field_hb;
@@ -15,7 +15,7 @@ final class cf extends HomingProjectile {
     public static void releaseDeclaredStaticReferences(int param0) {
         field_db = null;
         if (param0 < 111) {
-          cf.releaseDeclaredStaticReferences(-57);
+          PlayerEnergyBolt.releaseDeclaredStaticReferences(-57);
           field_cb = null;
           return;
         }
@@ -60,7 +60,7 @@ final class cf extends HomingProjectile {
         this.field_s = 2;
     }
 
-    cf(GameSession param0, MovingTunnelEntity param1, double[] param2, double[] param3, double param4, double param5, boolean param6, boolean param7, boolean param8) {
+    PlayerEnergyBolt(GameSession param0, MovingTunnelEntity param1, double[] param2, double[] param3, double param4, double param5, boolean param6, boolean param7, boolean param8) {
         super(param0, param1.field_E, param1.field_t, param1.field_D, 0.9, 0.003, param1, 0.75, 0.01);
         double dupTemp$0 = 0.0;
         double dupTemp$1 = 0.0;
@@ -110,7 +110,7 @@ final class cf extends HomingProjectile {
         }
     }
 
-    final void b(MovingTunnelEntity param0, int param1) {
+    final void resolveEnergyProjectileImpact(MovingTunnelEntity param0, int param1) {
         double var3_double = 0.0;
         RuntimeException var3 = null;
         double var5 = 0.0;
@@ -151,7 +151,7 @@ final class cf extends HomingProjectile {
           if (!(var17 * var17 > var7 * var7 + (var5 * var5 + var3_double * var3_double))) {
             return;
           }
-          super.b(param0, -126);
+          super.resolveEnergyProjectileImpact(param0, -126);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -175,7 +175,7 @@ final class cf extends HomingProjectile {
         double var16Lifetime1;
         double var18Lifetime1;
         if (param0 != 256) {
-          cf.releaseDeclaredStaticReferences(-92);
+          PlayerEnergyBolt.releaseDeclaredStaticReferences(-92);
           var14 = param3 - this.field_E;
           var16 = param1 - this.field_t;
           var18 = param5 - this.field_D;

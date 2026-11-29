@@ -46,7 +46,7 @@ final class CachedTextureProvider implements TextureProvider {
     final static void a(int param0) {
         g var1 = (g) (IsaacRandom.field_a.beginForward(-115));
         if (var1 == null) {
-          dc.d(120);
+          ProjectedBeam.closeAccountConnection(120);
           return;
         }
         CipherPacketBuffer var2 = e.field_c;

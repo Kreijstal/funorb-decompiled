@@ -33,7 +33,7 @@ final class rc implements WidgetRenderer {
             rc.a(-14);
           }
           ConfirmedEmailAvailabilityValidator.field_m = e.field_c.readString(true);
-          dc.field_J = hh.a(0, (CharSequence) ((Object) ConfirmedEmailAvailabilityValidator.field_m));
+          ProjectedBeam.field_J = hh.a(0, (CharSequence) ((Object) ConfirmedEmailAvailabilityValidator.field_m));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

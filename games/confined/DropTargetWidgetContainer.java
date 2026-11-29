@@ -61,7 +61,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           if (param0 == var2) {
             var3_ref_pe = (pe) (IntrusiveNodeHashTable.field_e.beginForward(param0 + 38));
             if (var3_ref_pe == null) {
-              dc.d(111);
+              ProjectedBeam.closeAccountConnection(111);
               return;
             }
             var4_int = var9.readUnsignedByte(32);
@@ -76,12 +76,12 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var3_ref_pe.unlink(true);
               return;
             }
-            dc.d(119);
+            ProjectedBeam.closeAccountConnection(119);
             return;
           }
           if (1 != var2) {
             ShockwaveBlast.a("A1: " + ui.a(10), true, (Throwable) null);
-            dc.d(116);
+            ProjectedBeam.closeAccountConnection(116);
             return;
           }
           var3 = var9.readInt((byte) 36);
@@ -97,7 +97,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var4.unlink(true);
             return;
           }
-          dc.d(116);
+          ProjectedBeam.closeAccountConnection(116);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

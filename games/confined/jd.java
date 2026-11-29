@@ -26,18 +26,18 @@ final class jd {
     final static RgbSprite[] a(int param0, int param1, int param2, int param3, boolean param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
-        RgbSprite dupTemp$0 = wm.a(param3, true, param2);
+        RgbSprite dupTemp$0 = ChargeCannonProjectile.createSolidSquareSprite(param3, true, param2);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        RgbSprite dupTemp$1 = wm.a(param3, param4, param0);
+        RgbSprite dupTemp$1 = ChargeCannonProjectile.createSolidSquareSprite(param3, param4, param0);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param1 != 0) {
-          var6[4] = wm.a(64, true, param1);
+          var6[4] = ChargeCannonProjectile.createSolidSquareSprite(64, true, param1);
         }
         return var5;
     }

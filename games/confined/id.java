@@ -634,8 +634,8 @@ abstract class id extends MovingTunnelEntity {
         }
         if (this.field_vb) {
           this.field_Q = this.field_Q * 0.92;
-          this.field_mb.a(16736448, param0 ^ 11878, 50.0, 0.5);
-          if (this.field_mb.a((LightningArc[]) null, false, this.field_lb)) {
+          this.field_mb.configureLightningArc(16736448, param0 ^ 11878, 50.0, 0.5);
+          if (this.field_mb.selectLightningTarget((LightningArc[]) null, false, this.field_lb)) {
             this.field_nb.b(param0 - 11760);
             this.field_A.field_F.addLast((IntrusiveNode) (this.field_mb), (byte) -84);
             this.field_Q = this.field_Q + 4.0;
@@ -689,7 +689,7 @@ abstract class id extends MovingTunnelEntity {
           }
           var2 = (HighscoresRequest) (RichTextWidget.field_T.beginForward(59));
           while (var2 != null) {
-            ProgressMessageDialog.a(param1, var2, param0 ^ -21822);
+            ProgressMessageDialog.writeHighscoreQueryRequest(param1, var2, param0 ^ -21822);
             var2 = (HighscoresRequest) (RichTextWidget.field_T.nextForward(2123));
           }
           return;

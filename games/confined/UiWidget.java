@@ -158,7 +158,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(116, 118, ui.field_a, 124, ic.field_d);
             ta.a(120, 142, ui.field_a, 124, DropTargetWidgetContainer.field_L);
             ta.a(108, 166, ui.field_a, 124, HighscoresRequest.field_x);
-            ta.a(96, 190, ui.field_a, 124, cf.field_db);
+            ta.a(96, 190, ui.field_a, 124, PlayerEnergyBolt.field_db);
             ta.a(99, 130, ui.field_a, 148, ek.field_k);
             ta.a(100, 154, ui.field_a, 148, kc.field_r);
             ta.a(116, 178, ui.field_a, 148, r.field_b);
@@ -204,7 +204,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(103, 246, ui.field_a, 174, ic.field_d);
             ta.a(120, 270, ui.field_a, 174, DropTargetWidgetContainer.field_L);
             ta.a(120, 294, ui.field_a, 174, HighscoresRequest.field_x);
-            ta.a(102, 318, ui.field_a, 174, cf.field_db);
+            ta.a(102, 318, ui.field_a, 174, PlayerEnergyBolt.field_db);
             ta.a(106, 258, ui.field_a, 198, ek.field_k);
             ta.a(98, 282, ui.field_a, 198, kc.field_r);
             ta.a(117, 306, ui.field_a, 198, r.field_b);
@@ -285,7 +285,7 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 129, 1, 96);
             kc.a(false, 194, 14, 76);
             kc.a(false, 259, 10, 96);
-            pn.field_a.drawParagraph(wm.field_fb, 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(ChargeCannonProjectile.field_fb, 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(a.field_a, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(ShockwaveBlast.field_H, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{ic.field_d}, uh.field_d, 1177), 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
@@ -301,7 +301,7 @@ class UiWidget extends IntrusiveNode {
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{ek.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, MovingTunnelEntity.field_J, 1177), 132, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(WeightedCacheEntry.field_u, 152, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{cf.field_db}, kn.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{PlayerEnergyBolt.field_db}, kn.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           if (param1 > -120) {
             return;
@@ -570,7 +570,7 @@ class UiWidget extends IntrusiveNode {
             this.handleWheel(IndexedSpriteState.field_l, param3, (byte) 36, this, param2, ExpandingPulseProjectile.field_cb, RadialSelectorWidget.field_R);
           }
           if (ValidationStatusWidget.field_X != 0) {
-            if (!this.pointerPressed(param3, wm.field_hb, (byte) 91, param2, this, SoundCache.field_a, ValidationStatusWidget.field_X)) {
+            if (!this.pointerPressed(param3, ChargeCannonProjectile.field_hb, (byte) 91, param2, this, SoundCache.field_a, ValidationStatusWidget.field_X)) {
               if (var5 != 0) {
                 this.blur(84);
                 if (var7 != 0) {

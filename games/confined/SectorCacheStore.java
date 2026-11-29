@@ -86,8 +86,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_d.seek((byte) 123, (long)(6 * param2));
-                  this.field_d.readFully(0, gi.field_db, (byte) 122, 6);
-                  var7_int = (gi.field_db[5] & 255) + (gi.field_db[3] << 16 & 16711680) + (65280 & gi.field_db[4] << 8);
+                  this.field_d.readFully(0, NuclearMissile.field_db, (byte) 122, 6);
+                  var7_int = (NuclearMissile.field_db[5] & 255) + (NuclearMissile.field_db[3] << 16 & 16711680) + (65280 & NuclearMissile.field_db[4] << 8);
                   if (var7_int <= 0 ||
                     !((this.field_h.length((byte) 111) / 520L) >= (long)var7_int)) {
                     return false;
@@ -98,14 +98,14 @@ final class SectorCacheStore {
                     var7_int = 1;
                   }
                 }
-                gi.field_db[2] = (byte)param3;
-                gi.field_db[0] = (byte)(param3 >> 16);
-                gi.field_db[4] = (byte)(var7_int >> 8);
-                gi.field_db[1] = (byte)(param3 >> 8);
-                gi.field_db[5] = (byte)var7_int;
-                gi.field_db[3] = (byte)(var7_int >> 16);
+                NuclearMissile.field_db[2] = (byte)param3;
+                NuclearMissile.field_db[0] = (byte)(param3 >> 16);
+                NuclearMissile.field_db[4] = (byte)(var7_int >> 8);
+                NuclearMissile.field_db[1] = (byte)(param3 >> 8);
+                NuclearMissile.field_db[5] = (byte)var7_int;
+                NuclearMissile.field_db[3] = (byte)(var7_int >> 16);
                 this.field_d.seek((byte) 123, (long)(6 * param2));
-                this.field_d.write(6, (byte) 9, 0, gi.field_db);
+                this.field_d.write(6, (byte) 9, 0, NuclearMissile.field_db);
                 var8 = 0;
                 var9 = 0;
                 scanLoop1: while (true) {
@@ -116,7 +116,7 @@ final class SectorCacheStore {
                       this.field_h.seek((byte) 123, (long)(var7_int * 520));
                       if (65535 < param2) {
                         try {
-                          this.field_h.readFully(0, gi.field_db, (byte) 107, 10);
+                          this.field_h.readFully(0, NuclearMissile.field_db, (byte) 107, 10);
                           decompiledRegionSelector0 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -126,13 +126,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0 != 0) {
                           break scanLoop1;
                         }
-                        var13 = gi.field_db[9] & 255;
-                        var10 = (65280 & gi.field_db[7] << 8) + (((255 & gi.field_db[6]) << 16) + (gi.field_db[8] & 255));
-                        var12 = (gi.field_db[5] & 255) + (65280 & gi.field_db[4] << 8);
-                        var11 = (16711680 & gi.field_db[1] << 16) + (((gi.field_db[0] & 255) << 24) + (gi.field_db[2] << 8 & 65280)) + (255 & gi.field_db[3]);
+                        var13 = NuclearMissile.field_db[9] & 255;
+                        var10 = (65280 & NuclearMissile.field_db[7] << 8) + (((255 & NuclearMissile.field_db[6]) << 16) + (NuclearMissile.field_db[8] & 255));
+                        var12 = (NuclearMissile.field_db[5] & 255) + (65280 & NuclearMissile.field_db[4] << 8);
+                        var11 = (16711680 & NuclearMissile.field_db[1] << 16) + (((NuclearMissile.field_db[0] & 255) << 24) + (NuclearMissile.field_db[2] << 8 & 65280)) + (255 & NuclearMissile.field_db[3]);
                       } else {
                         try {
-                          this.field_h.readFully(0, gi.field_db, (byte) 89, 8);
+                          this.field_h.readFully(0, NuclearMissile.field_db, (byte) 89, 8);
                           decompiledRegionSelector1 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -142,10 +142,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1 != 0) {
                           break scanLoop1;
                         }
-                        var13 = gi.field_db[7] & 255;
-                        var10 = (gi.field_db[6] & 255) + ((16711680 & gi.field_db[4] << 16) + ((255 & gi.field_db[5]) << 8));
-                        var12 = (65280 & gi.field_db[2] << 8) + (255 & gi.field_db[3]);
-                        var11 = ((255 & gi.field_db[0]) << 8) + (255 & gi.field_db[1]);
+                        var13 = NuclearMissile.field_db[7] & 255;
+                        var10 = (NuclearMissile.field_db[6] & 255) + ((16711680 & NuclearMissile.field_db[4] << 16) + ((255 & NuclearMissile.field_db[5]) << 8));
+                        var12 = (65280 & NuclearMissile.field_db[2] << 8) + (255 & NuclearMissile.field_db[3]);
+                        var11 = ((255 & NuclearMissile.field_db[0]) << 8) + (255 & NuclearMissile.field_db[1]);
                       }
                       if ((var11 == param2 &&
                         var12 == var9 &&
@@ -172,18 +172,18 @@ final class SectorCacheStore {
                       var10 = 0;
                     }
                     if (param2 > 65535) {
-                      gi.field_db[7] = (byte)(var10 >> 8);
-                      gi.field_db[1] = (byte)(param2 >> 16);
-                      gi.field_db[4] = (byte)(var9 >> 8);
-                      gi.field_db[3] = (byte)param2;
-                      gi.field_db[0] = (byte)(param2 >> 24);
-                      gi.field_db[5] = (byte)var9;
-                      gi.field_db[6] = (byte)(var10 >> 16);
-                      gi.field_db[8] = (byte)var10;
-                      gi.field_db[9] = (byte)this.field_a;
-                      gi.field_db[2] = (byte)(param2 >> 8);
+                      NuclearMissile.field_db[7] = (byte)(var10 >> 8);
+                      NuclearMissile.field_db[1] = (byte)(param2 >> 16);
+                      NuclearMissile.field_db[4] = (byte)(var9 >> 8);
+                      NuclearMissile.field_db[3] = (byte)param2;
+                      NuclearMissile.field_db[0] = (byte)(param2 >> 24);
+                      NuclearMissile.field_db[5] = (byte)var9;
+                      NuclearMissile.field_db[6] = (byte)(var10 >> 16);
+                      NuclearMissile.field_db[8] = (byte)var10;
+                      NuclearMissile.field_db[9] = (byte)this.field_a;
+                      NuclearMissile.field_db[2] = (byte)(param2 >> 8);
                       this.field_h.seek((byte) 123, (long)(520 * var7_int));
-                      this.field_h.write(10, (byte) 9, 0, gi.field_db);
+                      this.field_h.write(10, (byte) 9, 0, NuclearMissile.field_db);
                       var11 = -var8 + param3;
                       if (510 < var11) {
                         var11 = 510;
@@ -191,16 +191,16 @@ final class SectorCacheStore {
                       this.field_h.write(var11, (byte) 9, var8, param0);
                       var8 = var8 + var11;
                     } else {
-                      gi.field_db[2] = (byte)(var9 >> 8);
-                      gi.field_db[4] = (byte)(var10 >> 16);
-                      gi.field_db[7] = (byte)this.field_a;
-                      gi.field_db[6] = (byte)var10;
-                      gi.field_db[3] = (byte)var9;
-                      gi.field_db[5] = (byte)(var10 >> 8);
-                      gi.field_db[1] = (byte)param2;
-                      gi.field_db[0] = (byte)(param2 >> 8);
+                      NuclearMissile.field_db[2] = (byte)(var9 >> 8);
+                      NuclearMissile.field_db[4] = (byte)(var10 >> 16);
+                      NuclearMissile.field_db[7] = (byte)this.field_a;
+                      NuclearMissile.field_db[6] = (byte)var10;
+                      NuclearMissile.field_db[3] = (byte)var9;
+                      NuclearMissile.field_db[5] = (byte)(var10 >> 8);
+                      NuclearMissile.field_db[1] = (byte)param2;
+                      NuclearMissile.field_db[0] = (byte)(param2 >> 8);
                       this.field_h.seek((byte) 123, (long)(520 * var7_int));
-                      this.field_h.write(8, (byte) 9, 0, gi.field_db);
+                      this.field_h.write(8, (byte) 9, 0, NuclearMissile.field_db);
                       var11 = -var8 + param3;
                       if (512 < var11) {
                         var11 = 512;
@@ -280,9 +280,9 @@ final class SectorCacheStore {
                 return (byte[]) (stackIn_3_0);
               }
               this.field_d.seek((byte) 123, (long)(6 * param1));
-              this.field_d.readFully(0, gi.field_db, (byte) 95, 6);
-              var4_int = (gi.field_db[2] & 255) + ((16711680 & gi.field_db[0] << 16) + ((255 & gi.field_db[1]) << 8));
-              var5 = ((255 & gi.field_db[3]) << 16) + ((65280 & gi.field_db[param0] << 8) + (gi.field_db[5] & 255));
+              this.field_d.readFully(0, NuclearMissile.field_db, (byte) 95, 6);
+              var4_int = (NuclearMissile.field_db[2] & 255) + ((16711680 & NuclearMissile.field_db[0] << 16) + ((255 & NuclearMissile.field_db[1]) << 8));
+              var5 = ((255 & NuclearMissile.field_db[3]) << 16) + ((65280 & NuclearMissile.field_db[param0] << 8) + (NuclearMissile.field_db[5] & 255));
               if (var4_int < 0) {
                 return null;
               }
@@ -311,21 +311,21 @@ final class SectorCacheStore {
                   if (512 < var9) {
                     var9 = 512;
                   }
-                  this.field_h.readFully(0, gi.field_db, (byte) 96, var9 + var14);
-                  var11 = (gi.field_db[3] & 255) + (65280 & gi.field_db[2] << 8);
-                  var10 = (255 & gi.field_db[1]) + ((gi.field_db[0] & 255) << 8);
-                  var12 = (255 & gi.field_db[6]) + (gi.field_db[5] << 8 & 65280) + (16711680 & gi.field_db[4] << 16);
-                  var13 = 255 & gi.field_db[7];
+                  this.field_h.readFully(0, NuclearMissile.field_db, (byte) 96, var9 + var14);
+                  var11 = (NuclearMissile.field_db[3] & 255) + (65280 & NuclearMissile.field_db[2] << 8);
+                  var10 = (255 & NuclearMissile.field_db[1]) + ((NuclearMissile.field_db[0] & 255) << 8);
+                  var12 = (255 & NuclearMissile.field_db[6]) + (NuclearMissile.field_db[5] << 8 & 65280) + (16711680 & NuclearMissile.field_db[4] << 16);
+                  var13 = 255 & NuclearMissile.field_db[7];
                 } else {
                   var14 = 10;
                   if (var9 > 510) {
                     var9 = 510;
                   }
-                  this.field_h.readFully(0, gi.field_db, (byte) 119, var14 + var9);
-                  var11 = (255 & gi.field_db[5]) + (65280 & gi.field_db[4] << 8);
-                  var12 = (gi.field_db[8] & 255) + (gi.field_db[7] << 8 & 65280) + (gi.field_db[6] << 16 & 16711680);
-                  var13 = 255 & gi.field_db[9];
-                  var10 = (gi.field_db[3] & 255) + (((255 & gi.field_db[1]) << 16) + ((255 & gi.field_db[0]) << 24) + (65280 & gi.field_db[2] << 8));
+                  this.field_h.readFully(0, NuclearMissile.field_db, (byte) 119, var14 + var9);
+                  var11 = (255 & NuclearMissile.field_db[5]) + (65280 & NuclearMissile.field_db[4] << 8);
+                  var12 = (NuclearMissile.field_db[8] & 255) + (NuclearMissile.field_db[7] << 8 & 65280) + (NuclearMissile.field_db[6] << 16 & 16711680);
+                  var13 = 255 & NuclearMissile.field_db[9];
+                  var10 = (NuclearMissile.field_db[3] & 255) + (((255 & NuclearMissile.field_db[1]) << 16) + ((255 & NuclearMissile.field_db[0]) << 24) + (65280 & NuclearMissile.field_db[2] << 8));
                 }
                 if (var10 != param1) {
                   return null;
@@ -347,7 +347,7 @@ final class SectorCacheStore {
                 for (var16 = var14; var15 > var16; var16++) {
                   incrementValue$2 = var7;
                   var7++;
-                  var6[incrementValue$2] = gi.field_db[var16];
+                  var6[incrementValue$2] = NuclearMissile.field_db[var16];
                 }
                 var8++;
                 var5 = var12;

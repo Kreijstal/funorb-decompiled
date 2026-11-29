@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gi extends AcceleratingProjectile {
+final class NuclearMissile extends AcceleratingProjectile {
     private DynamicLight field_cb;
     static fi field_bb;
     static String field_fb;
@@ -10,7 +10,7 @@ final class gi extends AcceleratingProjectile {
     static byte[] field_db;
     static PcmSample field_eb;
 
-    final static vk a(SoundCache param0, byte param1, ResourceArchive param2, String param3, String param4) {
+    final static vk loadMusicTrackByName(SoundCache param0, byte param1, ResourceArchive param2, String param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -67,7 +67,7 @@ final class gi extends AcceleratingProjectile {
         }
     }
 
-    gi(GameSession param0, PlayerShip param1) {
+    NuclearMissile(GameSession param0, PlayerShip param1) {
         super(param0, param1, 0.5, 0.02, 64.0, TunnelEntity.field_x);
         this.field_cb = new DynamicLight((TunnelEntity) (this));
         try {
@@ -188,7 +188,7 @@ final class gi extends AcceleratingProjectile {
         field_eb = null;
         if (param0 != -11008) {
           String var2 = (String) null;
-          gi.a((SoundCache) null, (byte) 3, (ResourceArchive) null, (String) null, (String) null);
+          NuclearMissile.loadMusicTrackByName((SoundCache) null, (byte) 3, (ResourceArchive) null, (String) null, (String) null);
         }
     }
 
@@ -293,7 +293,7 @@ final class gi extends AcceleratingProjectile {
         di.a(-30867, 240, 15);
     }
 
-    final void b(boolean param0, MovingTunnelEntity param1) {
+    final void resolveMissileImpact(boolean param0, MovingTunnelEntity param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;

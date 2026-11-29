@@ -260,7 +260,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = 0;
         try {
           this.field_O = param0;
-          this.field_Q = new InteractiveWidget(gi.field_fb, (WidgetEventListener) null);
+          this.field_Q = new InteractiveWidget(NuclearMissile.field_fb, (WidgetEventListener) null);
           this.field_Q.field_n = (WidgetRenderer) ((Object) new je());
           var7 = b.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(-99), this.getAgreementLinkClosingTag(99)}, ArchiveSourceManager.field_g, 1177);
           var3 = 20;

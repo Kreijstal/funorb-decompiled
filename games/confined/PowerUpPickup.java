@@ -406,7 +406,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                 } else {
                                   param1.field_ub = 4;
                                   kc.a(b.substituteIndexedPlaceholders(new String[]{"4"}, AcceleratingProjectile.field_R, 1177), (TunnelEntity) (this), 120, true);
-                                  AsyncUrlDownload.a((byte) 68, b.substituteIndexedPlaceholders(new String[]{ic.field_d}, dc.field_M, 1177));
+                                  AsyncUrlDownload.a((byte) 68, b.substituteIndexedPlaceholders(new String[]{ic.field_d}, ProjectedBeam.field_M, 1177));
                                 }
                                 this.d(10797);
                               }
@@ -518,7 +518,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                     }
                                   } else {
                                     if (param1.field_ab >= 4) {
-                                      this.a(gi.field_hb, -82);
+                                      this.a(NuclearMissile.field_hb, -82);
                                     } else {
                                       if (param1.field_ab >= 0) {
                                         param1.field_ab = param1.field_ab + 1;
@@ -526,7 +526,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                       } else {
                                         param1.field_ab = 1;
                                         kc.a(AcceleratingProjectile.field_W, (TunnelEntity) (this), 121, true);
-                                        AsyncUrlDownload.a((byte) 126, b.substituteIndexedPlaceholders(new String[]{cf.field_db}, SectorCacheStore.field_b, 1177));
+                                        AsyncUrlDownload.a((byte) 126, b.substituteIndexedPlaceholders(new String[]{PlayerEnergyBolt.field_db}, SectorCacheStore.field_b, 1177));
                                       }
                                       this.d(10797);
                                     }

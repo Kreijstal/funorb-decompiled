@@ -161,7 +161,7 @@ class PacketBuffer extends IntrusiveNode {
             if (param0 != -52) {
               return;
             }
-            dc.d(111);
+            ProjectedBeam.closeAccountConnection(111);
             return;
           }
           if (AccountCreationResultPanel.field_Db == null) {

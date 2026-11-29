@@ -11,25 +11,25 @@ final class e {
     final static void a(PrimaryNodeDeque param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
-        dc var3 = null;
-        dc var4 = null;
+        ProjectedBeam var3 = null;
+        ProjectedBeam var4 = null;
         int var5 = 0;
         int var6 = 0;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
         RuntimeException decompiledCaughtException = null;
-        dc var3Lifetime1;
-        dc var4Lifetime1;
+        ProjectedBeam var3Lifetime1;
+        ProjectedBeam var4Lifetime1;
         var6 = Confined.field_J ? 1 : 0;
         try {
           var2_int = 34 / ((-84 - param1) / 37);
           do {
-            var3 = (dc) (param0.beginBackward(false));
+            var3 = (ProjectedBeam) (param0.beginBackward(false));
             if (var3 == null) {
               return;
             }
-            var4 = (dc) (param0.nextBackward((byte) 82));
+            var4 = (ProjectedBeam) (param0.nextBackward((byte) 82));
             var5 = 1;
             while (var4 != null) {
               if (var4.field_I > var3.field_I) {
@@ -38,14 +38,14 @@ final class e {
               } else {
                 var3 = var4;
               }
-              var4 = (dc) (param0.nextBackward((byte) -52));
+              var4 = (ProjectedBeam) (param0.nextBackward((byte) -52));
             }
             if (var5 != 0) {
               return;
             }
-            var4Lifetime1 = (dc) (param0.beginForward(60));
+            var4Lifetime1 = (ProjectedBeam) (param0.beginForward(60));
             var5 = 1;
-            var3Lifetime1 = (dc) (param0.nextForward(2123));
+            var3Lifetime1 = (ProjectedBeam) (param0.nextForward(2123));
             while (var3Lifetime1 != null) {
               if (var4Lifetime1.field_I > var3Lifetime1.field_I) {
                 ri.a(var4Lifetime1, 0, var3Lifetime1);
@@ -53,7 +53,7 @@ final class e {
               } else {
                 var4Lifetime1 = var3Lifetime1;
               }
-              var3Lifetime1 = (dc) (param0.nextForward(2123));
+              var3Lifetime1 = (ProjectedBeam) (param0.nextForward(2123));
             }
           } while (var5 == 0);
           return;

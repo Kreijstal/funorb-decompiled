@@ -209,7 +209,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           fb.field_b = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) fb.field_b));
-          fb.field_b.setSize(wm.field_ab, im.field_b);
+          fb.field_b.setSize(ChargeCannonProjectile.field_ab, im.field_b);
           fb.field_b.setVisible(true);
           if (var2 == ValidatedTextField.field_cb) {
             var3 = ValidatedTextField.field_cb.getInsets();
@@ -520,7 +520,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 g.recordMaximumHeapMegabytes(-1);
                 this.g(125);
-                RegistrationAgreementPane.field_S = on.a((java.awt.Component) ((Object) fb.field_b), im.field_b, wm.field_ab, 1359);
+                RegistrationAgreementPane.field_S = on.a((java.awt.Component) ((Object) fb.field_b), im.field_b, ChargeCannonProjectile.field_ab, 1359);
                 this.initializeClient(-3998);
                 ProjectileRay.field_gb = ProxySocketConnector.e(1);
                 do {
@@ -721,7 +721,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 return;
               }
               uh.field_f = param1;
-              wm.field_ab = param2;
+              ChargeCannonProjectile.field_ab = param2;
               kn.field_c = param2;
               rj.field_e = this;
               FullscreenStatusDialog.field_kb = 0;
@@ -794,8 +794,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.awt.Insets var6 = null;
         try {
           var2_long = ri.correctedCurrentTimeMillis(-3);
-          var4 = wg.field_d[jc.field_e];
-          wg.field_d[jc.field_e] = var2_long;
+          var4 = CanvasHostSupport.field_d[jc.field_e];
+          CanvasHostSupport.field_d[jc.field_e] = var2_long;
           jc.field_e = 1 + jc.field_e & 31;
           if (var4 != 0L &&
             var2_long <= var4) {
@@ -805,7 +805,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (fieldTemp$1 > 50) {
             AccountRequestState.field_f = true;
             md.field_a = md.field_a - 50;
-            fb.field_b.setSize(wm.field_ab, im.field_b);
+            fb.field_b.setSize(ChargeCannonProjectile.field_ab, im.field_b);
             fb.field_b.setVisible(true);
             boolean decompiledSharedTail0 = (ValidatedTextField.field_cb != null &&
               null == sf.field_o);

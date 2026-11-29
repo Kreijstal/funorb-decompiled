@@ -192,7 +192,7 @@ final class TunnelCamera extends TunnelEntity {
             }
             if (param1) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, wm.field_ab, im.field_b);
+              var9.fillRect(0, 0, ChargeCannonProjectile.field_ab, im.field_b);
             }
             if (param3 == null) {
               param3 = new java.awt.Color(140, 17, 17);
@@ -214,11 +214,11 @@ final class TunnelCamera extends TunnelEntity {
               var10.setFont(IntrusiveNodeHashTable.field_f);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (-(param0.length() * 6) + 304) / 2, 22);
-              var9.drawImage(qm.field_z, wm.field_ab / 2 - 152, -18 + im.field_b / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(qm.field_z, ChargeCannonProjectile.field_ab / 2 - 152, -18 + im.field_b / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
-              var7 = -152 + wm.field_ab / 2;
+              var7 = -152 + ChargeCannonProjectile.field_ab / 2;
               var8 = im.field_b / 2 - 18;
               var9.setColor(param3);
               var9.drawRect(var7, var8, 303, 33);
@@ -233,7 +233,7 @@ final class TunnelCamera extends TunnelEntity {
             if (Bzip2State.field_b != null) {
               var9.setFont(IntrusiveNodeHashTable.field_f);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(Bzip2State.field_b, wm.field_ab / 2 - Bzip2State.field_b.length() * 6 / 2, -26 + im.field_b / 2);
+              var9.drawString(Bzip2State.field_b, ChargeCannonProjectile.field_ab / 2 - Bzip2State.field_b.length() * 6 / 2, -26 + im.field_b / 2);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

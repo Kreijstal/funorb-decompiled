@@ -14,7 +14,7 @@ final class ne {
         field_d = null;
     }
 
-    final static void a(int param0) {
+    final static void drawHudMessages(int param0) {
         int var1_int = 0;
         int var3 = 0;
         BinaryBitmapFont stackIn_10_0 = null;

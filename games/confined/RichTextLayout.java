@@ -45,7 +45,7 @@ final class RichTextLayout extends TextLayout {
           var6.field_e[0] = param0 - (var7 >> 1);
           var6.field_e[param3.length()] = (var7 >> 1) + param0;
           var8 = -98 % ((param1 - 34) / 43);
-          pe.a(param4, var6, param3, 0, 3694);
+          pe.computeJustifiedCaretPositions(param4, var6, param3, 0, 3694);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -98,7 +98,7 @@ final class RichTextLayout extends TextLayout {
           }
           var6.field_e[0] = param1;
           var6.field_e[param4.length()] = param1 + param3.stringWidth(param4);
-          pe.a(param3, var6, param4, 0, 3694);
+          pe.computeJustifiedCaretPositions(param3, var6, param4, 0, 3694);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -292,7 +292,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_74_3 = 0;
               }
-              pe.a(stackIn_73_0, stackIn_73_1, stackIn_73_2, stackIn_74_3, 3694);
+              pe.computeJustifiedCaretPositions(stackIn_73_0, stackIn_73_1, stackIn_73_2, stackIn_74_3, 3694);
             }
             var11 = var11 + param5;
             this.field_c[var12Lifetime1] = var14;
@@ -392,7 +392,7 @@ final class RichTextLayout extends TextLayout {
             this.field_q = true;
           }
           var6.field_e[param1.length()] = param3;
-          pe.a(param0, var6, param1, 0, 3694);
+          pe.computeJustifiedCaretPositions(param0, var6, param1, 0, 3694);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -620,798 +620,798 @@ final class RichTextLayout extends TextLayout {
         byte[] var2Lifetime197;
         try {
           PrimaryNodeDeque.field_e = param1;
-          var2 = wm.a("keycode_energyweapon1", (byte) 101);
+          var2 = ChargeCannonProjectile.a("keycode_energyweapon1", (byte) 101);
           if (null != var2) {
             StageDirector.field_u = 255 & var2[0];
           }
-          var2Lifetime1 = wm.a("keycode_energyweapon2", (byte) 87);
+          var2Lifetime1 = ChargeCannonProjectile.a("keycode_energyweapon2", (byte) 87);
           if (var2Lifetime1 != null) {
             nl.field_b = var2Lifetime1[0] & 255;
           }
-          var2Lifetime2 = wm.a("keycode_energyweapon3", (byte) 85);
+          var2Lifetime2 = ChargeCannonProjectile.a("keycode_energyweapon3", (byte) 85);
           if (var2Lifetime2 != null) {
             GzipDecompressor.field_b = var2Lifetime2[0] & 255;
           }
-          var2Lifetime3 = wm.a("keycode_energyweapon4", (byte) 84);
+          var2Lifetime3 = ChargeCannonProjectile.a("keycode_energyweapon4", (byte) 84);
           if (null != var2Lifetime3) {
             oc.field_e = 255 & var2Lifetime3[0];
           }
-          var2Lifetime4 = wm.a("keycode_missile1", (byte) 123);
+          var2Lifetime4 = ChargeCannonProjectile.a("keycode_missile1", (byte) 123);
           if (null != var2Lifetime4) {
             ArchiveSourceManager.field_d = var2Lifetime4[0] & 255;
           }
-          var2Lifetime5 = wm.a("keycode_missile2", (byte) 55);
+          var2Lifetime5 = ChargeCannonProjectile.a("keycode_missile2", (byte) 55);
           if (null != var2Lifetime5) {
             StripedProgressWidget.field_W = 255 & var2Lifetime5[0];
           }
-          var2Lifetime6 = wm.a("keycode_missile3", (byte) 62);
+          var2Lifetime6 = ChargeCannonProjectile.a("keycode_missile3", (byte) 62);
           if (null != var2Lifetime6) {
             DefaultTextWidgetRenderer.field_l = 255 & var2Lifetime6[0];
           }
-          var2Lifetime7 = wm.a("keycode_missile4", (byte) 103);
+          var2Lifetime7 = ChargeCannonProjectile.a("keycode_missile4", (byte) 103);
           if (null != var2Lifetime7) {
             PcmOutputWorker.field_f = var2Lifetime7[0] & 255;
           }
-          var2Lifetime8 = wm.a("keyname_energyweapon1", (byte) 52);
+          var2Lifetime8 = ChargeCannonProjectile.a("keyname_energyweapon1", (byte) 52);
           if (var2Lifetime8 != null) {
             ek.field_k = EmailValidationError.a(0, var2Lifetime8);
           }
-          var2Lifetime9 = wm.a("keyname_energyweapon2", (byte) 38);
+          var2Lifetime9 = ChargeCannonProjectile.a("keyname_energyweapon2", (byte) 38);
           if (var2Lifetime9 != null) {
             kc.field_r = EmailValidationError.a(0, var2Lifetime9);
           }
-          var2Lifetime10 = wm.a("keyname_energyweapon3", (byte) 101);
+          var2Lifetime10 = ChargeCannonProjectile.a("keyname_energyweapon3", (byte) 101);
           if (null != var2Lifetime10) {
             r.field_b = EmailValidationError.a(0, var2Lifetime10);
           }
-          var2Lifetime11 = wm.a("keyname_energyweapon4", (byte) 55);
+          var2Lifetime11 = ChargeCannonProjectile.a("keyname_energyweapon4", (byte) 55);
           if (var2Lifetime11 != null) {
             AwtRasterBuffer.field_g = EmailValidationError.a(0, var2Lifetime11);
           }
-          var2Lifetime12 = wm.a("keyname_missile1", (byte) 62);
+          var2Lifetime12 = ChargeCannonProjectile.a("keyname_missile1", (byte) 62);
           if (var2Lifetime12 != null) {
             ic.field_d = EmailValidationError.a(0, var2Lifetime12);
           }
-          var2Lifetime13 = wm.a("keyname_missile2", (byte) 35);
+          var2Lifetime13 = ChargeCannonProjectile.a("keyname_missile2", (byte) 35);
           if (null != var2Lifetime13) {
             DropTargetWidgetContainer.field_L = EmailValidationError.a(0, var2Lifetime13);
           }
-          var2Lifetime14 = wm.a("keyname_missile3", (byte) 50);
+          var2Lifetime14 = ChargeCannonProjectile.a("keyname_missile3", (byte) 50);
           if (null != var2Lifetime14) {
             HighscoresRequest.field_x = EmailValidationError.a(0, var2Lifetime14);
           }
-          var2Lifetime15 = wm.a("keyname_missile4", (byte) 72);
+          var2Lifetime15 = ChargeCannonProjectile.a("keyname_missile4", (byte) 72);
           if (var2Lifetime15 != null) {
-            cf.field_db = EmailValidationError.a(0, var2Lifetime15);
+            PlayerEnergyBolt.field_db = EmailValidationError.a(0, var2Lifetime15);
           }
-          var2Lifetime16 = wm.a("achievement_names,0", (byte) 127);
+          var2Lifetime16 = ChargeCannonProjectile.a("achievement_names,0", (byte) 127);
           if (var2Lifetime16 != null) {
             he.field_b[0] = EmailValidationError.a(0, var2Lifetime16);
           }
-          var2Lifetime17 = wm.a("achievement_names,1", (byte) 62);
+          var2Lifetime17 = ChargeCannonProjectile.a("achievement_names,1", (byte) 62);
           if (null != var2Lifetime17) {
             he.field_b[1] = EmailValidationError.a(0, var2Lifetime17);
           }
-          var2Lifetime18 = wm.a("achievement_names,2", (byte) 106);
+          var2Lifetime18 = ChargeCannonProjectile.a("achievement_names,2", (byte) 106);
           if (var2Lifetime18 != null) {
             he.field_b[2] = EmailValidationError.a(0, var2Lifetime18);
           }
-          var2Lifetime19 = wm.a("achievement_names,3", (byte) 64);
+          var2Lifetime19 = ChargeCannonProjectile.a("achievement_names,3", (byte) 64);
           if (null != var2Lifetime19) {
             he.field_b[3] = EmailValidationError.a(0, var2Lifetime19);
           }
-          var2Lifetime20 = wm.a("achievement_names,4", (byte) 30);
+          var2Lifetime20 = ChargeCannonProjectile.a("achievement_names,4", (byte) 30);
           if (null != var2Lifetime20) {
             he.field_b[4] = EmailValidationError.a(0, var2Lifetime20);
           }
-          var2Lifetime21 = wm.a("achievement_names,5", (byte) 120);
+          var2Lifetime21 = ChargeCannonProjectile.a("achievement_names,5", (byte) 120);
           if (null != var2Lifetime21) {
             he.field_b[5] = EmailValidationError.a(0, var2Lifetime21);
           }
-          var2Lifetime22 = wm.a("achievement_names,6", (byte) 94);
+          var2Lifetime22 = ChargeCannonProjectile.a("achievement_names,6", (byte) 94);
           if (var2Lifetime22 != null) {
             he.field_b[6] = EmailValidationError.a(0, var2Lifetime22);
           }
-          var2Lifetime23 = wm.a("achievement_names,7", (byte) 87);
+          var2Lifetime23 = ChargeCannonProjectile.a("achievement_names,7", (byte) 87);
           if (null != var2Lifetime23) {
             he.field_b[7] = EmailValidationError.a(0, var2Lifetime23);
           }
-          var2Lifetime24 = wm.a("achievement_names,8", (byte) 110);
+          var2Lifetime24 = ChargeCannonProjectile.a("achievement_names,8", (byte) 110);
           if (null != var2Lifetime24) {
             he.field_b[8] = EmailValidationError.a(0, var2Lifetime24);
           }
-          var2Lifetime25 = wm.a("achievement_names,9", (byte) 28);
+          var2Lifetime25 = ChargeCannonProjectile.a("achievement_names,9", (byte) 28);
           if (null != var2Lifetime25) {
             he.field_b[9] = EmailValidationError.a(0, var2Lifetime25);
           }
-          var2Lifetime26 = wm.a("achievement_names,10", (byte) 93);
+          var2Lifetime26 = ChargeCannonProjectile.a("achievement_names,10", (byte) 93);
           if (var2Lifetime26 != null) {
             he.field_b[10] = EmailValidationError.a(0, var2Lifetime26);
           }
-          var2Lifetime27 = wm.a("achievement_names,11", (byte) 65);
+          var2Lifetime27 = ChargeCannonProjectile.a("achievement_names,11", (byte) 65);
           if (null != var2Lifetime27) {
             he.field_b[11] = EmailValidationError.a(0, var2Lifetime27);
           }
-          var2Lifetime28 = wm.a("achievement_names,12", (byte) 61);
+          var2Lifetime28 = ChargeCannonProjectile.a("achievement_names,12", (byte) 61);
           if (var2Lifetime28 != null) {
             he.field_b[12] = EmailValidationError.a(0, var2Lifetime28);
           }
-          var2Lifetime29 = wm.a("achievement_names,13", (byte) 84);
+          var2Lifetime29 = ChargeCannonProjectile.a("achievement_names,13", (byte) 84);
           if (var2Lifetime29 != null) {
             he.field_b[13] = EmailValidationError.a(0, var2Lifetime29);
           }
           if (!param0) {
             return;
           }
-          var2Lifetime30 = wm.a("achievement_names,14", (byte) 122);
+          var2Lifetime30 = ChargeCannonProjectile.a("achievement_names,14", (byte) 122);
           if (null != var2Lifetime30) {
             he.field_b[14] = EmailValidationError.a(0, var2Lifetime30);
           }
-          var2Lifetime31 = wm.a("achievement_names,15", (byte) 52);
+          var2Lifetime31 = ChargeCannonProjectile.a("achievement_names,15", (byte) 52);
           if (null != var2Lifetime31) {
             he.field_b[15] = EmailValidationError.a(0, var2Lifetime31);
           }
-          var2Lifetime32 = wm.a("achievement_names,16", (byte) 94);
+          var2Lifetime32 = ChargeCannonProjectile.a("achievement_names,16", (byte) 94);
           if (var2Lifetime32 != null) {
             he.field_b[16] = EmailValidationError.a(0, var2Lifetime32);
           }
-          var2Lifetime33 = wm.a("achievement_names,17", (byte) 91);
+          var2Lifetime33 = ChargeCannonProjectile.a("achievement_names,17", (byte) 91);
           if (null != var2Lifetime33) {
             he.field_b[17] = EmailValidationError.a(0, var2Lifetime33);
           }
-          var2Lifetime34 = wm.a("achievement_names,18", (byte) 44);
+          var2Lifetime34 = ChargeCannonProjectile.a("achievement_names,18", (byte) 44);
           if (null != var2Lifetime34) {
             he.field_b[18] = EmailValidationError.a(0, var2Lifetime34);
           }
-          var2Lifetime35 = wm.a("achievement_names,19", (byte) 47);
+          var2Lifetime35 = ChargeCannonProjectile.a("achievement_names,19", (byte) 47);
           if (var2Lifetime35 != null) {
             he.field_b[19] = EmailValidationError.a(0, var2Lifetime35);
           }
-          var2Lifetime36 = wm.a("achievement_criteria,0", (byte) 70);
+          var2Lifetime36 = ChargeCannonProjectile.a("achievement_criteria,0", (byte) 70);
           if (var2Lifetime36 != null) {
             ArchiveNetworkClient.field_c[0] = EmailValidationError.a(0, var2Lifetime36);
           }
-          var2Lifetime37 = wm.a("achievement_criteria,1", (byte) 85);
+          var2Lifetime37 = ChargeCannonProjectile.a("achievement_criteria,1", (byte) 85);
           if (var2Lifetime37 != null) {
             ArchiveNetworkClient.field_c[1] = EmailValidationError.a(0, var2Lifetime37);
           }
-          var2Lifetime38 = wm.a("achievement_criteria,2", (byte) 110);
+          var2Lifetime38 = ChargeCannonProjectile.a("achievement_criteria,2", (byte) 110);
           if (null != var2Lifetime38) {
             ArchiveNetworkClient.field_c[2] = EmailValidationError.a(0, var2Lifetime38);
           }
-          var2Lifetime39 = wm.a("achievement_criteria,3", (byte) 34);
+          var2Lifetime39 = ChargeCannonProjectile.a("achievement_criteria,3", (byte) 34);
           if (var2Lifetime39 != null) {
             ArchiveNetworkClient.field_c[3] = EmailValidationError.a(0, var2Lifetime39);
           }
-          var2Lifetime40 = wm.a("achievement_criteria,4", (byte) 72);
+          var2Lifetime40 = ChargeCannonProjectile.a("achievement_criteria,4", (byte) 72);
           if (null != var2Lifetime40) {
             ArchiveNetworkClient.field_c[4] = EmailValidationError.a(0, var2Lifetime40);
           }
-          var2Lifetime41 = wm.a("achievement_criteria,5", (byte) 77);
+          var2Lifetime41 = ChargeCannonProjectile.a("achievement_criteria,5", (byte) 77);
           if (null != var2Lifetime41) {
             ArchiveNetworkClient.field_c[5] = EmailValidationError.a(0, var2Lifetime41);
           }
-          var2Lifetime42 = wm.a("achievement_criteria,6", (byte) 42);
+          var2Lifetime42 = ChargeCannonProjectile.a("achievement_criteria,6", (byte) 42);
           if (var2Lifetime42 != null) {
             ArchiveNetworkClient.field_c[6] = EmailValidationError.a(0, var2Lifetime42);
           }
-          var2Lifetime43 = wm.a("achievement_criteria,7", (byte) 36);
+          var2Lifetime43 = ChargeCannonProjectile.a("achievement_criteria,7", (byte) 36);
           if (var2Lifetime43 != null) {
             ArchiveNetworkClient.field_c[7] = EmailValidationError.a(0, var2Lifetime43);
           }
-          var2Lifetime44 = wm.a("achievement_criteria,8", (byte) 76);
+          var2Lifetime44 = ChargeCannonProjectile.a("achievement_criteria,8", (byte) 76);
           if (null != var2Lifetime44) {
             ArchiveNetworkClient.field_c[8] = EmailValidationError.a(0, var2Lifetime44);
           }
-          var2Lifetime45 = wm.a("achievement_criteria,9", (byte) 108);
+          var2Lifetime45 = ChargeCannonProjectile.a("achievement_criteria,9", (byte) 108);
           if (null != var2Lifetime45) {
             ArchiveNetworkClient.field_c[9] = EmailValidationError.a(0, var2Lifetime45);
           }
-          var2Lifetime46 = wm.a("achievement_criteria,10", (byte) 106);
+          var2Lifetime46 = ChargeCannonProjectile.a("achievement_criteria,10", (byte) 106);
           if (var2Lifetime46 != null) {
             ArchiveNetworkClient.field_c[10] = EmailValidationError.a(0, var2Lifetime46);
           }
-          var2Lifetime47 = wm.a("achievement_criteria,11", (byte) 114);
+          var2Lifetime47 = ChargeCannonProjectile.a("achievement_criteria,11", (byte) 114);
           if (null != var2Lifetime47) {
             ArchiveNetworkClient.field_c[11] = EmailValidationError.a(0, var2Lifetime47);
           }
-          var2Lifetime48 = wm.a("achievement_criteria,12", (byte) 62);
+          var2Lifetime48 = ChargeCannonProjectile.a("achievement_criteria,12", (byte) 62);
           if (null != var2Lifetime48) {
             ArchiveNetworkClient.field_c[12] = EmailValidationError.a(0, var2Lifetime48);
           }
-          var2Lifetime49 = wm.a("achievement_criteria,13", (byte) 59);
+          var2Lifetime49 = ChargeCannonProjectile.a("achievement_criteria,13", (byte) 59);
           if (null != var2Lifetime49) {
             ArchiveNetworkClient.field_c[13] = EmailValidationError.a(0, var2Lifetime49);
           }
-          var2Lifetime50 = wm.a("achievement_criteria,14", (byte) 53);
+          var2Lifetime50 = ChargeCannonProjectile.a("achievement_criteria,14", (byte) 53);
           if (var2Lifetime50 != null) {
             ArchiveNetworkClient.field_c[14] = EmailValidationError.a(0, var2Lifetime50);
           }
-          var2Lifetime51 = wm.a("achievement_criteria,15", (byte) 33);
+          var2Lifetime51 = ChargeCannonProjectile.a("achievement_criteria,15", (byte) 33);
           if (null != var2Lifetime51) {
             ArchiveNetworkClient.field_c[15] = EmailValidationError.a(0, var2Lifetime51);
           }
-          var2Lifetime52 = wm.a("achievement_criteria,16", (byte) 123);
+          var2Lifetime52 = ChargeCannonProjectile.a("achievement_criteria,16", (byte) 123);
           if (var2Lifetime52 != null) {
             ArchiveNetworkClient.field_c[16] = EmailValidationError.a(0, var2Lifetime52);
           }
-          var2Lifetime53 = wm.a("achievement_criteria,17", (byte) 57);
+          var2Lifetime53 = ChargeCannonProjectile.a("achievement_criteria,17", (byte) 57);
           if (null != var2Lifetime53) {
             ArchiveNetworkClient.field_c[17] = EmailValidationError.a(0, var2Lifetime53);
           }
-          var2Lifetime54 = wm.a("achievement_criteria,18", (byte) 111);
+          var2Lifetime54 = ChargeCannonProjectile.a("achievement_criteria,18", (byte) 111);
           if (null != var2Lifetime54) {
             ArchiveNetworkClient.field_c[18] = EmailValidationError.a(0, var2Lifetime54);
           }
-          var2Lifetime55 = wm.a("achievement_criteria,19", (byte) 47);
+          var2Lifetime55 = ChargeCannonProjectile.a("achievement_criteria,19", (byte) 47);
           if (var2Lifetime55 != null) {
             ArchiveNetworkClient.field_c[19] = EmailValidationError.a(0, var2Lifetime55);
           }
-          var2Lifetime56 = wm.a("clickToSkip", (byte) 83);
+          var2Lifetime56 = ChargeCannonProjectile.a("clickToSkip", (byte) 83);
           if (var2Lifetime56 != null) {
             PrimaryNodeDeque.field_c = EmailValidationError.a(0, var2Lifetime56);
           }
-          var2Lifetime57 = wm.a("oneMetreToLevelN", (byte) 88);
+          var2Lifetime57 = ChargeCannonProjectile.a("oneMetreToLevelN", (byte) 88);
           if (var2Lifetime57 != null) {
             MovingTunnelEntity.field_P = EmailValidationError.a(0, var2Lifetime57);
           }
-          var2Lifetime58 = wm.a("nMetresToLevelN", (byte) 39);
+          var2Lifetime58 = ChargeCannonProjectile.a("nMetresToLevelN", (byte) 39);
           if (null != var2Lifetime58) {
             AccountRequestState.field_d = EmailValidationError.a(0, var2Lifetime58);
           }
-          var2Lifetime59 = wm.a("homingAlienShots", (byte) 101);
+          var2Lifetime59 = ChargeCannonProjectile.a("homingAlienShots", (byte) 101);
           if (null != var2Lifetime59) {
             ng.field_a = EmailValidationError.a(0, var2Lifetime59);
           }
-          var2Lifetime60 = wm.a("gameOver", (byte) 100);
+          var2Lifetime60 = ChargeCannonProjectile.a("gameOver", (byte) 100);
           if (null != var2Lifetime60) {
             qk.field_b = EmailValidationError.a(0, var2Lifetime60);
           }
-          var2Lifetime61 = wm.a("shieldLost", (byte) 97);
+          var2Lifetime61 = ChargeCannonProjectile.a("shieldLost", (byte) 97);
           if (null != var2Lifetime61) {
             fg.field_nb = EmailValidationError.a(0, var2Lifetime61);
           }
-          var2Lifetime62 = wm.a("confined", (byte) 83);
+          var2Lifetime62 = ChargeCannonProjectile.a("confined", (byte) 83);
           if (var2Lifetime62 != null) {
             IntArrayReadRequest.field_q = EmailValidationError.a(0, var2Lifetime62);
           }
-          var2Lifetime63 = wm.a("level", (byte) 120);
+          var2Lifetime63 = ChargeCannonProjectile.a("level", (byte) 120);
           if (var2Lifetime63 != null) {
             ll.field_c = EmailValidationError.a(0, var2Lifetime63);
           }
-          var2Lifetime64 = wm.a("distance", (byte) 51);
+          var2Lifetime64 = ChargeCannonProjectile.a("distance", (byte) 51);
           if (var2Lifetime64 != null) {
             DialogMessagePane.field_O = EmailValidationError.a(0, var2Lifetime64);
           }
-          var2Lifetime65 = wm.a("score", (byte) 74);
+          var2Lifetime65 = ChargeCannonProjectile.a("score", (byte) 74);
           if (var2Lifetime65 != null) {
             CipherPacketBuffer.field_s = EmailValidationError.a(0, var2Lifetime65);
           }
-          var2Lifetime66 = wm.a("pressEscForOptions", (byte) 82);
+          var2Lifetime66 = ChargeCannonProjectile.a("pressEscForOptions", (byte) 82);
           if (null != var2Lifetime66) {
             hk.field_f = EmailValidationError.a(0, var2Lifetime66);
           }
-          var2Lifetime67 = wm.a("devQuoteIanT", (byte) 53);
+          var2Lifetime67 = ChargeCannonProjectile.a("devQuoteIanT", (byte) 53);
           if (null != var2Lifetime67) {
             AccountRequestState.field_e = EmailValidationError.a(0, var2Lifetime67);
           }
-          var2Lifetime68 = wm.a("collisionCourse", (byte) 74);
+          var2Lifetime68 = ChargeCannonProjectile.a("collisionCourse", (byte) 74);
           if (null != var2Lifetime68) {
             di.field_f = EmailValidationError.a(0, var2Lifetime68);
           }
-          var2Lifetime69 = wm.a("intro1_GoodMorning", (byte) 52);
+          var2Lifetime69 = ChargeCannonProjectile.a("intro1_GoodMorning", (byte) 52);
           if (null != var2Lifetime69) {
             PcmOutputWorker.field_e = EmailValidationError.a(0, var2Lifetime69);
           }
-          var2Lifetime70 = wm.a("intro2_TheJourneyWentSmoothly", (byte) 114);
+          var2Lifetime70 = ChargeCannonProjectile.a("intro2_TheJourneyWentSmoothly", (byte) 114);
           if (null != var2Lifetime70) {
             ImageProducerRasterBuffer.field_k = EmailValidationError.a(0, var2Lifetime70);
           }
-          var2Lifetime71 = wm.a("intro3_TheAliensHaveAdvancedTechnology", (byte) 109);
+          var2Lifetime71 = ChargeCannonProjectile.a("intro3_TheAliensHaveAdvancedTechnology", (byte) 109);
           if (var2Lifetime71 != null) {
             Bzip2State.field_j = EmailValidationError.a(0, var2Lifetime71);
           }
-          var2Lifetime72 = wm.a("intro4_IfWeCouldGetWeCouldBecome", (byte) 121);
+          var2Lifetime72 = ChargeCannonProjectile.a("intro4_IfWeCouldGetWeCouldBecome", (byte) 121);
           if (var2Lifetime72 != null) {
             SoundCache.field_h = EmailValidationError.a(0, var2Lifetime72);
           }
-          var2Lifetime73 = wm.a("intro5_OthersHaveTriedAndFailed", (byte) 69);
+          var2Lifetime73 = ChargeCannonProjectile.a("intro5_OthersHaveTriedAndFailed", (byte) 69);
           if (null != var2Lifetime73) {
             DampedProjectile.field_W = EmailValidationError.a(0, var2Lifetime73);
           }
-          var2Lifetime74 = wm.a("intro6_FlyYourShipInConfined", (byte) 32);
+          var2Lifetime74 = ChargeCannonProjectile.a("intro6_FlyYourShipInConfined", (byte) 32);
           if (var2Lifetime74 != null) {
             AccountRegistrationPanel.field_L = EmailValidationError.a(0, var2Lifetime74);
           }
-          var2Lifetime75 = wm.a("intro7_ShieldDescription1", (byte) 66);
+          var2Lifetime75 = ChargeCannonProjectile.a("intro7_ShieldDescription1", (byte) 66);
           if (null != var2Lifetime75) {
             DefaultTextWidgetRenderer.field_t = EmailValidationError.a(0, var2Lifetime75);
           }
-          var2Lifetime76 = wm.a("intro7_ShieldDescription2", (byte) 108);
+          var2Lifetime76 = ChargeCannonProjectile.a("intro7_ShieldDescription2", (byte) 108);
           if (null != var2Lifetime76) {
             uh.field_a = EmailValidationError.a(0, var2Lifetime76);
           }
-          var2Lifetime77 = wm.a("intro8_ShieldMeters", (byte) 51);
+          var2Lifetime77 = ChargeCannonProjectile.a("intro8_ShieldMeters", (byte) 51);
           if (var2Lifetime77 != null) {
             qa.field_b = EmailValidationError.a(0, var2Lifetime77);
           }
-          var2Lifetime78 = wm.a("intro9_RapidFireDescription", (byte) 40);
+          var2Lifetime78 = ChargeCannonProjectile.a("intro9_RapidFireDescription", (byte) 40);
           if (var2Lifetime78 != null) {
             oh.field_e = EmailValidationError.a(0, var2Lifetime78);
           }
-          var2Lifetime79 = wm.a("intro10_SpreadFireDescription", (byte) 127);
+          var2Lifetime79 = ChargeCannonProjectile.a("intro10_SpreadFireDescription", (byte) 127);
           if (null != var2Lifetime79) {
             mg.field_h = EmailValidationError.a(0, var2Lifetime79);
           }
-          var2Lifetime80 = wm.a("intro11_ReadyEnergyMeter", (byte) 104);
+          var2Lifetime80 = ChargeCannonProjectile.a("intro11_ReadyEnergyMeter", (byte) 104);
           if (var2Lifetime80 != null) {
             li.field_e = EmailValidationError.a(0, var2Lifetime80);
           }
-          var2Lifetime81 = wm.a("intro12_MissileDescription", (byte) 97);
+          var2Lifetime81 = ChargeCannonProjectile.a("intro12_MissileDescription", (byte) 97);
           if (var2Lifetime81 != null) {
             al.field_b = EmailValidationError.a(0, var2Lifetime81);
           }
-          var2Lifetime82 = wm.a("missile", (byte) 39);
+          var2Lifetime82 = ChargeCannonProjectile.a("missile", (byte) 39);
           if (null != var2Lifetime82) {
             mh.field_a = EmailValidationError.a(0, var2Lifetime82);
           }
-          var2Lifetime83 = wm.a("intro13_ChargeCannon1", (byte) 78);
+          var2Lifetime83 = ChargeCannonProjectile.a("intro13_ChargeCannon1", (byte) 78);
           if (var2Lifetime83 != null) {
             TextLayout.field_e = EmailValidationError.a(0, var2Lifetime83);
           }
-          var2Lifetime84 = wm.a("intro13_ChargeCannon2", (byte) 88);
+          var2Lifetime84 = ChargeCannonProjectile.a("intro13_ChargeCannon2", (byte) 88);
           if (null != var2Lifetime84) {
             CachedArchiveSource.field_E = EmailValidationError.a(0, var2Lifetime84);
           }
-          var2Lifetime85 = wm.a("intro14_ThisIsTheExtentOfOurKnowledge", (byte) 127);
+          var2Lifetime85 = ChargeCannonProjectile.a("intro14_ThisIsTheExtentOfOurKnowledge", (byte) 127);
           if (var2Lifetime85 != null) {
             cg.field_b = EmailValidationError.a(0, var2Lifetime85);
           }
-          var2Lifetime86 = wm.a("intro15_GoodLuck", (byte) 87);
+          var2Lifetime86 = ChargeCannonProjectile.a("intro15_GoodLuck", (byte) 87);
           if (null != var2Lifetime86) {
             AwtRasterBuffer.field_i = EmailValidationError.a(0, var2Lifetime86);
           }
-          var2Lifetime87 = wm.a("ending1_SettingCourseForEarth", (byte) 51);
+          var2Lifetime87 = ChargeCannonProjectile.a("ending1_SettingCourseForEarth", (byte) 51);
           if (var2Lifetime87 != null) {
             IntrusiveNode.field_b = EmailValidationError.a(0, var2Lifetime87);
           }
-          var2Lifetime88 = wm.a("ending2_Congratulations", (byte) 39);
+          var2Lifetime88 = ChargeCannonProjectile.a("ending2_Congratulations", (byte) 39);
           if (var2Lifetime88 != null) {
             qh.field_z = EmailValidationError.a(0, var2Lifetime88);
           }
-          var2Lifetime89 = wm.a("ending3_OwingToYourHeroism", (byte) 93);
+          var2Lifetime89 = ChargeCannonProjectile.a("ending3_OwingToYourHeroism", (byte) 93);
           if (null != var2Lifetime89) {
             ModalDialog.field_S = EmailValidationError.a(0, var2Lifetime89);
           }
-          var2Lifetime90 = wm.a("ending4_ThankYouForPlaying", (byte) 54);
+          var2Lifetime90 = ChargeCannonProjectile.a("ending4_ThankYouForPlaying", (byte) 54);
           if (var2Lifetime90 != null) {
             li.field_f = EmailValidationError.a(0, var2Lifetime90);
           }
-          var2Lifetime91 = wm.a("tryTheArrowKeys", (byte) 107);
+          var2Lifetime91 = ChargeCannonProjectile.a("tryTheArrowKeys", (byte) 107);
           if (var2Lifetime91 != null) {
             BufferedSocket.field_l = EmailValidationError.a(0, var2Lifetime91);
           }
-          var2Lifetime92 = wm.a("ctrl", (byte) 63);
+          var2Lifetime92 = ChargeCannonProjectile.a("ctrl", (byte) 63);
           if (var2Lifetime92 != null) {
             si.field_a = EmailValidationError.a(0, var2Lifetime92);
           }
-          var2Lifetime93 = wm.a("startingControls", (byte) 119);
+          var2Lifetime93 = ChargeCannonProjectile.a("startingControls", (byte) 119);
           if (null != var2Lifetime93) {
             HuffmanDecoder.field_e = EmailValidationError.a(0, var2Lifetime93);
           }
-          var2Lifetime94 = wm.a("upgradeControls", (byte) 43);
+          var2Lifetime94 = ChargeCannonProjectile.a("upgradeControls", (byte) 43);
           if (null != var2Lifetime94) {
             da.field_a = EmailValidationError.a(0, var2Lifetime94);
           }
-          var2Lifetime95 = wm.a("missiles", (byte) 83);
+          var2Lifetime95 = ChargeCannonProjectile.a("missiles", (byte) 83);
           if (var2Lifetime95 != null) {
             FullscreenNoticeType.field_d = EmailValidationError.a(0, var2Lifetime95);
           }
-          var2Lifetime96 = wm.a("specialEnergyWeapons", (byte) 33);
+          var2Lifetime96 = ChargeCannonProjectile.a("specialEnergyWeapons", (byte) 33);
           if (null != var2Lifetime96) {
             MatchingFieldValidator.field_h = EmailValidationError.a(0, var2Lifetime96);
           }
-          var2Lifetime97 = wm.a("basicEnergyWeapon", (byte) 71);
+          var2Lifetime97 = ChargeCannonProjectile.a("basicEnergyWeapon", (byte) 71);
           if (null != var2Lifetime97) {
             pn.field_b = EmailValidationError.a(0, var2Lifetime97);
           }
-          var2Lifetime98 = wm.a("holdCtrlToFire", (byte) 82);
+          var2Lifetime98 = ChargeCannonProjectile.a("holdCtrlToFire", (byte) 82);
           if (null != var2Lifetime98) {
             BufferedRandomAccessFile.field_i = EmailValidationError.a(0, var2Lifetime98);
           }
-          var2Lifetime99 = wm.a("arrowKeys1", (byte) 86);
+          var2Lifetime99 = ChargeCannonProjectile.a("arrowKeys1", (byte) 86);
           if (var2Lifetime99 != null) {
             ValidationStatusIcon.field_T = EmailValidationError.a(0, var2Lifetime99);
           }
-          var2Lifetime100 = wm.a("arrowKeys2", (byte) 127);
+          var2Lifetime100 = ChargeCannonProjectile.a("arrowKeys2", (byte) 127);
           if (var2Lifetime100 != null) {
             ue.field_s = EmailValidationError.a(0, var2Lifetime100);
           }
-          var2Lifetime101 = wm.a("arrowKeys3", (byte) 63);
+          var2Lifetime101 = ChargeCannonProjectile.a("arrowKeys3", (byte) 63);
           if (null != var2Lifetime101) {
             NanoFrameTimer.field_k = EmailValidationError.a(0, var2Lifetime101);
           }
-          var2Lifetime102 = wm.a("useKeyboardForUpgrades", (byte) 113);
+          var2Lifetime102 = ChargeCannonProjectile.a("useKeyboardForUpgrades", (byte) 113);
           if (null != var2Lifetime102) {
             ol.field_b = EmailValidationError.a(0, var2Lifetime102);
           }
-          var2Lifetime103 = wm.a("mouseSteering", (byte) 45);
+          var2Lifetime103 = ChargeCannonProjectile.a("mouseSteering", (byte) 45);
           if (var2Lifetime103 != null) {
             eg.field_m = EmailValidationError.a(0, var2Lifetime103);
           }
-          var2Lifetime104 = wm.a("clickAndHoldToFire", (byte) 97);
+          var2Lifetime104 = ChargeCannonProjectile.a("clickAndHoldToFire", (byte) 97);
           if (var2Lifetime104 != null) {
             qj.field_a = EmailValidationError.a(0, var2Lifetime104);
           }
-          var2Lifetime105 = wm.a("ctrlAlsoStillWorks", (byte) 41);
+          var2Lifetime105 = ChargeCannonProjectile.a("ctrlAlsoStillWorks", (byte) 41);
           if (null != var2Lifetime105) {
             u.field_U = EmailValidationError.a(0, var2Lifetime105);
           }
-          var2Lifetime106 = wm.a("pressArrowsToReturnToKeyboardControl", (byte) 66);
+          var2Lifetime106 = ChargeCannonProjectile.a("pressArrowsToReturnToKeyboardControl", (byte) 66);
           if (null != var2Lifetime106) {
             sg.field_u = EmailValidationError.a(0, var2Lifetime106);
           }
-          var2Lifetime107 = wm.a("instructions_ShieldMeter", (byte) 45);
+          var2Lifetime107 = ChargeCannonProjectile.a("instructions_ShieldMeter", (byte) 45);
           if (var2Lifetime107 != null) {
             LightningArc.field_ib = EmailValidationError.a(0, var2Lifetime107);
           }
-          var2Lifetime108 = wm.a("instructions_BossMeter", (byte) 28);
+          var2Lifetime108 = ChargeCannonProjectile.a("instructions_BossMeter", (byte) 28);
           if (var2Lifetime108 != null) {
             StrongCacheEntry.field_z = EmailValidationError.a(0, var2Lifetime108);
           }
-          var2Lifetime109 = wm.a("instructions_ReadyEnergyMeter", (byte) 88);
+          var2Lifetime109 = ChargeCannonProjectile.a("instructions_ReadyEnergyMeter", (byte) 88);
           if (var2Lifetime109 != null) {
             rj.field_d = EmailValidationError.a(0, var2Lifetime109);
           }
-          var2Lifetime110 = wm.a("instructions_LivesIndicator", (byte) 31);
+          var2Lifetime110 = ChargeCannonProjectile.a("instructions_LivesIndicator", (byte) 31);
           if (var2Lifetime110 != null) {
             ResizableModalDialog.field_Z = EmailValidationError.a(0, var2Lifetime110);
           }
-          var2Lifetime111 = wm.a("lookOutForExtraLives", (byte) 73);
+          var2Lifetime111 = ChargeCannonProjectile.a("lookOutForExtraLives", (byte) 73);
           if (var2Lifetime111 != null) {
             b.field_j = EmailValidationError.a(0, var2Lifetime111);
           }
-          var2Lifetime112 = wm.a("instructions_RapidFire", (byte) 43);
+          var2Lifetime112 = ChargeCannonProjectile.a("instructions_RapidFire", (byte) 43);
           if (var2Lifetime112 != null) {
-            wm.field_fb = EmailValidationError.a(0, var2Lifetime112);
+            ChargeCannonProjectile.field_fb = EmailValidationError.a(0, var2Lifetime112);
           }
-          var2Lifetime113 = wm.a("instructions_SpreadFire", (byte) 35);
+          var2Lifetime113 = ChargeCannonProjectile.a("instructions_SpreadFire", (byte) 35);
           if (null != var2Lifetime113) {
             a.field_a = EmailValidationError.a(0, var2Lifetime113);
           }
-          var2Lifetime114 = wm.a("instructions_ShieldPowerUp", (byte) 116);
+          var2Lifetime114 = ChargeCannonProjectile.a("instructions_ShieldPowerUp", (byte) 116);
           if (var2Lifetime114 != null) {
             ShockwaveBlast.field_H = EmailValidationError.a(0, var2Lifetime114);
           }
-          var2Lifetime115 = wm.a("instructions_ConcussionMissiles", (byte) 66);
+          var2Lifetime115 = ChargeCannonProjectile.a("instructions_ConcussionMissiles", (byte) 66);
           if (var2Lifetime115 != null) {
             uh.field_d = EmailValidationError.a(0, var2Lifetime115);
           }
-          var2Lifetime116 = wm.a("instructions_ChargeCannon", (byte) 123);
+          var2Lifetime116 = ChargeCannonProjectile.a("instructions_ChargeCannon", (byte) 123);
           if (var2Lifetime116 != null) {
             rf.field_b = EmailValidationError.a(0, var2Lifetime116);
           }
-          var2Lifetime117 = wm.a("instructions_HomingMissiles", (byte) 76);
+          var2Lifetime117 = ChargeCannonProjectile.a("instructions_HomingMissiles", (byte) 76);
           if (var2Lifetime117 != null) {
             MovingTunnelEntity.field_J = EmailValidationError.a(0, var2Lifetime117);
           }
-          var2Lifetime118 = wm.a("instructions_WingPods", (byte) 123);
+          var2Lifetime118 = ChargeCannonProjectile.a("instructions_WingPods", (byte) 123);
           if (var2Lifetime118 != null) {
             WeightedCacheEntry.field_u = EmailValidationError.a(0, var2Lifetime118);
           }
-          var2Lifetime119 = wm.a("instructions_NuclearMissiles", (byte) 60);
+          var2Lifetime119 = ChargeCannonProjectile.a("instructions_NuclearMissiles", (byte) 60);
           if (null != var2Lifetime119) {
             kn.field_a = EmailValidationError.a(0, var2Lifetime119);
           }
-          var2Lifetime120 = wm.a("instructions_ClusterMissiles", (byte) 69);
+          var2Lifetime120 = ChargeCannonProjectile.a("instructions_ClusterMissiles", (byte) 69);
           if (var2Lifetime120 != null) {
             mm.field_fb = EmailValidationError.a(0, var2Lifetime120);
           }
-          var2Lifetime121 = wm.a("instructions_DisruptionCannon", (byte) 98);
+          var2Lifetime121 = ChargeCannonProjectile.a("instructions_DisruptionCannon", (byte) 98);
           if (var2Lifetime121 != null) {
             AsyncUrlDownload.field_f = EmailValidationError.a(0, var2Lifetime121);
           }
-          var2Lifetime122 = wm.a("instructions_ExtraLife", (byte) 85);
+          var2Lifetime122 = ChargeCannonProjectile.a("instructions_ExtraLife", (byte) 85);
           if (var2Lifetime122 != null) {
             rd.field_Ib = EmailValidationError.a(0, var2Lifetime122);
           }
-          var2Lifetime123 = wm.a("instructions_Mine", (byte) 118);
+          var2Lifetime123 = ChargeCannonProjectile.a("instructions_Mine", (byte) 118);
           if (var2Lifetime123 != null) {
             di.field_b = EmailValidationError.a(0, var2Lifetime123);
           }
-          var2Lifetime124 = wm.a("instructions_Lasers", (byte) 65);
+          var2Lifetime124 = ChargeCannonProjectile.a("instructions_Lasers", (byte) 65);
           if (var2Lifetime124 != null) {
             qm.field_A = EmailValidationError.a(0, var2Lifetime124);
           }
-          var2Lifetime125 = wm.a("instructions_PowerShots", (byte) 40);
+          var2Lifetime125 = ChargeCannonProjectile.a("instructions_PowerShots", (byte) 40);
           if (var2Lifetime125 != null) {
             SocketArchiveNetworkClient.field_q = EmailValidationError.a(0, var2Lifetime125);
           }
-          var2Lifetime126 = wm.a("instructions_Cloak", (byte) 104);
+          var2Lifetime126 = ChargeCannonProjectile.a("instructions_Cloak", (byte) 104);
           if (var2Lifetime126 != null) {
             DisplayNameSelectionPanel.field_S = EmailValidationError.a(0, var2Lifetime126);
           }
-          var2Lifetime127 = wm.a("instructions_ClusterMine", (byte) 124);
+          var2Lifetime127 = ChargeCannonProjectile.a("instructions_ClusterMine", (byte) 124);
           if (var2Lifetime127 != null) {
             GameAppletShell.field_g = EmailValidationError.a(0, var2Lifetime127);
           }
-          var2Lifetime128 = wm.a("instructions_LightningCannon", (byte) 94);
+          var2Lifetime128 = ChargeCannonProjectile.a("instructions_LightningCannon", (byte) 94);
           if (var2Lifetime128 != null) {
             on.field_b = EmailValidationError.a(0, var2Lifetime128);
           }
-          var2Lifetime129 = wm.a("instructions_PowerUpAttractor", (byte) 115);
+          var2Lifetime129 = ChargeCannonProjectile.a("instructions_PowerUpAttractor", (byte) 115);
           if (var2Lifetime129 != null) {
             di.field_e = EmailValidationError.a(0, var2Lifetime129);
           }
-          var2Lifetime130 = wm.a("instructions_Invincibility", (byte) 45);
+          var2Lifetime130 = ChargeCannonProjectile.a("instructions_Invincibility", (byte) 45);
           if (null != var2Lifetime130) {
             UiWidget.field_D = EmailValidationError.a(0, var2Lifetime130);
           }
-          var2Lifetime131 = wm.a("instructions_HomingEnergyWeapons", (byte) 51);
+          var2Lifetime131 = ChargeCannonProjectile.a("instructions_HomingEnergyWeapons", (byte) 51);
           if (var2Lifetime131 != null) {
             vj.field_b = EmailValidationError.a(0, var2Lifetime131);
           }
-          var2Lifetime132 = wm.a("powerUpsAwardedForScore", (byte) 105);
+          var2Lifetime132 = ChargeCannonProjectile.a("powerUpsAwardedForScore", (byte) 105);
           if (null != var2Lifetime132) {
             AccountRequestState.field_c = EmailValidationError.a(0, var2Lifetime132);
           }
-          var2Lifetime133 = wm.a("extraLives", (byte) 81);
+          var2Lifetime133 = ChargeCannonProjectile.a("extraLives", (byte) 81);
           if (null != var2Lifetime133) {
             CachedArchiveSource.field_F = EmailValidationError.a(0, var2Lifetime133);
           }
-          var2Lifetime134 = wm.a("dataSheet_PowerUpAttractor", (byte) 75);
+          var2Lifetime134 = ChargeCannonProjectile.a("dataSheet_PowerUpAttractor", (byte) 75);
           if (null != var2Lifetime134) {
             aj.field_b = EmailValidationError.a(0, var2Lifetime134);
           }
-          var2Lifetime135 = wm.a("dataSheet_NuclearMissiles", (byte) 77);
+          var2Lifetime135 = ChargeCannonProjectile.a("dataSheet_NuclearMissiles", (byte) 77);
           if (null != var2Lifetime135) {
             af.field_bb = EmailValidationError.a(0, var2Lifetime135);
           }
-          var2Lifetime136 = wm.a("dataSheet_OtherMissiles", (byte) 71);
+          var2Lifetime136 = ChargeCannonProjectile.a("dataSheet_OtherMissiles", (byte) 71);
           if (null != var2Lifetime136) {
             EmailFormatValidator.field_i = EmailValidationError.a(0, var2Lifetime136);
           }
-          var2Lifetime137 = wm.a("dataSheet_Shield", (byte) 94);
+          var2Lifetime137 = ChargeCannonProjectile.a("dataSheet_Shield", (byte) 94);
           if (null != var2Lifetime137) {
             SectorCacheStore.field_c = EmailValidationError.a(0, var2Lifetime137);
           }
-          var2Lifetime138 = wm.a("dataSheet_EnergyWeapons", (byte) 112);
+          var2Lifetime138 = ChargeCannonProjectile.a("dataSheet_EnergyWeapons", (byte) 112);
           if (var2Lifetime138 != null) {
             MenuSelectionInput.field_d = EmailValidationError.a(0, var2Lifetime138);
           }
-          var2Lifetime139 = wm.a("dataSheet_WingPods", (byte) 82);
+          var2Lifetime139 = ChargeCannonProjectile.a("dataSheet_WingPods", (byte) 82);
           if (null != var2Lifetime139) {
             LightningArc.field_rb = EmailValidationError.a(0, var2Lifetime139);
           }
-          var2Lifetime140 = wm.a("youDropPowerUpsIfYouDie", (byte) 118);
+          var2Lifetime140 = ChargeCannonProjectile.a("youDropPowerUpsIfYouDie", (byte) 118);
           if (var2Lifetime140 != null) {
             lk.field_c = EmailValidationError.a(0, var2Lifetime140);
           }
-          var2Lifetime141 = wm.a("thisPageWillBeUnlockedOnAchievement", (byte) 82);
+          var2Lifetime141 = ChargeCannonProjectile.a("thisPageWillBeUnlockedOnAchievement", (byte) 82);
           if (null != var2Lifetime141) {
             CachedTextureProvider.field_b = EmailValidationError.a(0, var2Lifetime141);
           }
-          var2Lifetime142 = wm.a("difficultyNormal", (byte) 56);
+          var2Lifetime142 = ChargeCannonProjectile.a("difficultyNormal", (byte) 56);
           if (var2Lifetime142 != null) {
             uc.field_Z = EmailValidationError.a(0, var2Lifetime142);
           }
-          var2Lifetime143 = wm.a("difficultyHard", (byte) 107);
+          var2Lifetime143 = ChargeCannonProjectile.a("difficultyHard", (byte) 107);
           if (var2Lifetime143 != null) {
             ContentTransitionDialog.field_pb = EmailValidationError.a(0, var2Lifetime143);
           }
-          var2Lifetime144 = wm.a("viewInternal", (byte) 105);
+          var2Lifetime144 = ChargeCannonProjectile.a("viewInternal", (byte) 105);
           if (null != var2Lifetime144) {
             DiskCacheWorker.field_k = EmailValidationError.a(0, var2Lifetime144);
           }
-          var2Lifetime145 = wm.a("viewExternal", (byte) 92);
+          var2Lifetime145 = ChargeCannonProjectile.a("viewExternal", (byte) 92);
           if (null != var2Lifetime145) {
             DelegatingCanvas.field_c = EmailValidationError.a(0, var2Lifetime145);
           }
-          var2Lifetime146 = wm.a("brightnessColon", (byte) 115);
+          var2Lifetime146 = ChargeCannonProjectile.a("brightnessColon", (byte) 115);
           if (null != var2Lifetime146) {
             TunnelEntity.field_u = EmailValidationError.a(0, var2Lifetime146);
           }
-          var2Lifetime147 = wm.a("difficultyColon", (byte) 65);
+          var2Lifetime147 = ChargeCannonProjectile.a("difficultyColon", (byte) 65);
           if (null != var2Lifetime147) {
             StandardContentDialog.field_ub = EmailValidationError.a(0, var2Lifetime147);
           }
-          var2Lifetime148 = wm.a("viewModeColon", (byte) 70);
+          var2Lifetime148 = ChargeCannonProjectile.a("viewModeColon", (byte) 70);
           if (null != var2Lifetime148) {
             qa.field_e = EmailValidationError.a(0, var2Lifetime148);
           }
-          var2Lifetime149 = wm.a("swapUpDownColon", (byte) 94);
+          var2Lifetime149 = ChargeCannonProjectile.a("swapUpDownColon", (byte) 94);
           if (null != var2Lifetime149) {
             MatchStatisticsRequest.field_p = EmailValidationError.a(0, var2Lifetime149);
           }
-          var2Lifetime150 = wm.a("devQuoteMiniboss", (byte) 119);
+          var2Lifetime150 = ChargeCannonProjectile.a("devQuoteMiniboss", (byte) 119);
           if (var2Lifetime150 != null) {
             lk.field_a = EmailValidationError.a(0, var2Lifetime150);
           }
-          var2Lifetime151 = wm.a("normalDifficulty", (byte) 113);
+          var2Lifetime151 = ChargeCannonProjectile.a("normalDifficulty", (byte) 113);
           if (null != var2Lifetime151) {
             IntArrayReadRequest.field_s = EmailValidationError.a(0, var2Lifetime151);
           }
-          var2Lifetime152 = wm.a("hardDifficulty", (byte) 124);
+          var2Lifetime152 = ChargeCannonProjectile.a("hardDifficulty", (byte) 124);
           if (var2Lifetime152 != null) {
             ProxyAuthenticationRequiredException.field_a = EmailValidationError.a(0, var2Lifetime152);
           }
-          var2Lifetime153 = wm.a("rapidFire", (byte) 29);
+          var2Lifetime153 = ChargeCannonProjectile.a("rapidFire", (byte) 29);
           if (null != var2Lifetime153) {
             SocketArchiveNetworkClient.field_s = EmailValidationError.a(0, var2Lifetime153);
           }
-          var2Lifetime154 = wm.a("youAlreadyHaveRapidFire", (byte) 93);
+          var2Lifetime154 = ChargeCannonProjectile.a("youAlreadyHaveRapidFire", (byte) 93);
           if (null != var2Lifetime154) {
             AgeValidator.field_i = EmailValidationError.a(0, var2Lifetime154);
           }
-          var2Lifetime155 = wm.a("spreadFire", (byte) 58);
+          var2Lifetime155 = ChargeCannonProjectile.a("spreadFire", (byte) 58);
           if (null != var2Lifetime155) {
             EmailLoginCredentials.field_i = EmailValidationError.a(0, var2Lifetime155);
           }
-          var2Lifetime156 = wm.a("youAlreadyHaveSpreadFire", (byte) 31);
+          var2Lifetime156 = ChargeCannonProjectile.a("youAlreadyHaveSpreadFire", (byte) 31);
           if (null != var2Lifetime156) {
             SectorCacheStore.field_e = EmailValidationError.a(0, var2Lifetime156);
           }
-          var2Lifetime157 = wm.a("lasers", (byte) 95);
+          var2Lifetime157 = ChargeCannonProjectile.a("lasers", (byte) 95);
           if (null != var2Lifetime157) {
             mg.field_c = EmailValidationError.a(0, var2Lifetime157);
           }
-          var2Lifetime158 = wm.a("howToFireLasers", (byte) 66);
+          var2Lifetime158 = ChargeCannonProjectile.a("howToFireLasers", (byte) 66);
           if (null != var2Lifetime158) {
             NetworkArchiveRequest.field_D = EmailValidationError.a(0, var2Lifetime158);
           }
-          var2Lifetime159 = wm.a("youAlreadyHaveLasers", (byte) 75);
+          var2Lifetime159 = ChargeCannonProjectile.a("youAlreadyHaveLasers", (byte) 75);
           if (null != var2Lifetime159) {
             ValidationStatusWidget.field_db = EmailValidationError.a(0, var2Lifetime159);
           }
-          var2Lifetime160 = wm.a("chargeCannon", (byte) 104);
+          var2Lifetime160 = ChargeCannonProjectile.a("chargeCannon", (byte) 104);
           if (var2Lifetime160 != null) {
             AcceleratingProjectile.field_Z = EmailValidationError.a(0, var2Lifetime160);
           }
-          var2Lifetime161 = wm.a("howToFireChargeCannon", (byte) 30);
+          var2Lifetime161 = ChargeCannonProjectile.a("howToFireChargeCannon", (byte) 30);
           if (var2Lifetime161 != null) {
             MouseWheelInput.field_b = EmailValidationError.a(0, var2Lifetime161);
           }
-          var2Lifetime162 = wm.a("youAlreadyHaveChargeCannon", (byte) 50);
+          var2Lifetime162 = ChargeCannonProjectile.a("youAlreadyHaveChargeCannon", (byte) 50);
           if (null != var2Lifetime162) {
             ByteStorage.field_b = EmailValidationError.a(0, var2Lifetime162);
           }
-          var2Lifetime163 = wm.a("disruptionCannon", (byte) 86);
+          var2Lifetime163 = ChargeCannonProjectile.a("disruptionCannon", (byte) 86);
           if (var2Lifetime163 != null) {
             fa.field_T = EmailValidationError.a(0, var2Lifetime163);
           }
-          var2Lifetime164 = wm.a("howToFireDisruptionCannon", (byte) 48);
+          var2Lifetime164 = ChargeCannonProjectile.a("howToFireDisruptionCannon", (byte) 48);
           if (var2Lifetime164 != null) {
             IndexedSpriteState.field_b = EmailValidationError.a(0, var2Lifetime164);
           }
-          var2Lifetime165 = wm.a("youAlreadyHaveDisruptionCannon", (byte) 99);
+          var2Lifetime165 = ChargeCannonProjectile.a("youAlreadyHaveDisruptionCannon", (byte) 99);
           if (var2Lifetime165 != null) {
             TunnelCamera.field_Q = EmailValidationError.a(0, var2Lifetime165);
           }
-          var2Lifetime166 = wm.a("lightningCannon", (byte) 126);
+          var2Lifetime166 = ChargeCannonProjectile.a("lightningCannon", (byte) 126);
           if (var2Lifetime166 != null) {
             ViewportSizingController.field_b = EmailValidationError.a(0, var2Lifetime166);
           }
-          var2Lifetime167 = wm.a("howToFireLightningCannon", (byte) 49);
+          var2Lifetime167 = ChargeCannonProjectile.a("howToFireLightningCannon", (byte) 49);
           if (null != var2Lifetime167) {
             TunnelCamera.field_K = EmailValidationError.a(0, var2Lifetime167);
           }
-          var2Lifetime168 = wm.a("youAlreadyHaveLightningCannon", (byte) 103);
+          var2Lifetime168 = ChargeCannonProjectile.a("youAlreadyHaveLightningCannon", (byte) 103);
           if (null != var2Lifetime168) {
             f.field_b = EmailValidationError.a(0, var2Lifetime168);
           }
-          var2Lifetime169 = wm.a("wingPod", (byte) 124);
+          var2Lifetime169 = ChargeCannonProjectile.a("wingPod", (byte) 124);
           if (null != var2Lifetime169) {
             gb.field_b = EmailValidationError.a(0, var2Lifetime169);
           }
-          var2Lifetime170 = wm.a("youAlreadyHaveFiveWingPods", (byte) 36);
+          var2Lifetime170 = ChargeCannonProjectile.a("youAlreadyHaveFiveWingPods", (byte) 36);
           if (var2Lifetime170 != null) {
             dn.field_a = EmailValidationError.a(0, var2Lifetime170);
           }
-          var2Lifetime171 = wm.a("powerShots", (byte) 76);
+          var2Lifetime171 = ChargeCannonProjectile.a("powerShots", (byte) 76);
           if (var2Lifetime171 != null) {
             wd.field_e = EmailValidationError.a(0, var2Lifetime171);
           }
-          var2Lifetime172 = wm.a("homingEnergyWeapons", (byte) 92);
+          var2Lifetime172 = ChargeCannonProjectile.a("homingEnergyWeapons", (byte) 92);
           if (var2Lifetime172 != null) {
             ne.field_a = EmailValidationError.a(0, var2Lifetime172);
           }
-          var2Lifetime173 = wm.a("nConcussionMissiles", (byte) 102);
+          var2Lifetime173 = ChargeCannonProjectile.a("nConcussionMissiles", (byte) 102);
           if (null != var2Lifetime173) {
             AcceleratingProjectile.field_R = EmailValidationError.a(0, var2Lifetime173);
           }
-          var2Lifetime174 = wm.a("howToFireConcussionMissiles", (byte) 114);
+          var2Lifetime174 = ChargeCannonProjectile.a("howToFireConcussionMissiles", (byte) 114);
           if (null != var2Lifetime174) {
-            dc.field_M = EmailValidationError.a(0, var2Lifetime174);
+            ProjectedBeam.field_M = EmailValidationError.a(0, var2Lifetime174);
           }
-          var2Lifetime175 = wm.a("oneConcussionMissile", (byte) 126);
+          var2Lifetime175 = ChargeCannonProjectile.a("oneConcussionMissile", (byte) 126);
           if (var2Lifetime175 != null) {
             ek.field_e = EmailValidationError.a(0, var2Lifetime175);
           }
-          var2Lifetime176 = wm.a("youAlreadyHave20ConcussionMissiles", (byte) 40);
+          var2Lifetime176 = ChargeCannonProjectile.a("youAlreadyHave20ConcussionMissiles", (byte) 40);
           if (null != var2Lifetime176) {
             rn.field_b = EmailValidationError.a(0, var2Lifetime176);
           }
-          var2Lifetime177 = wm.a("nHomingMissiles", (byte) 39);
+          var2Lifetime177 = ChargeCannonProjectile.a("nHomingMissiles", (byte) 39);
           if (null != var2Lifetime177) {
             HomingProjectile.field_X = EmailValidationError.a(0, var2Lifetime177);
           }
-          var2Lifetime178 = wm.a("howToFireHomingMissiles", (byte) 28);
+          var2Lifetime178 = ChargeCannonProjectile.a("howToFireHomingMissiles", (byte) 28);
           if (var2Lifetime178 != null) {
             SecondaryNodeDequeIterator.field_e = EmailValidationError.a(0, var2Lifetime178);
           }
-          var2Lifetime179 = wm.a("oneHomingMissile", (byte) 52);
+          var2Lifetime179 = ChargeCannonProjectile.a("oneHomingMissile", (byte) 52);
           if (null != var2Lifetime179) {
             md.field_b = EmailValidationError.a(0, var2Lifetime179);
           }
-          var2Lifetime180 = wm.a("youAlreadyHave20HomingMissiles", (byte) 55);
+          var2Lifetime180 = ChargeCannonProjectile.a("youAlreadyHave20HomingMissiles", (byte) 55);
           if (var2Lifetime180 != null) {
             TextLayout.field_j = EmailValidationError.a(0, var2Lifetime180);
           }
-          var2Lifetime181 = wm.a("nClusterMissiles", (byte) 127);
+          var2Lifetime181 = ChargeCannonProjectile.a("nClusterMissiles", (byte) 127);
           if (var2Lifetime181 != null) {
             kn.field_b = EmailValidationError.a(0, var2Lifetime181);
           }
-          var2Lifetime182 = wm.a("howToFireClusterMissiles", (byte) 61);
+          var2Lifetime182 = ChargeCannonProjectile.a("howToFireClusterMissiles", (byte) 61);
           if (null != var2Lifetime182) {
             RadialSelectorWidget.field_U = EmailValidationError.a(0, var2Lifetime182);
           }
-          var2Lifetime183 = wm.a("oneClusterMissile", (byte) 62);
+          var2Lifetime183 = ChargeCannonProjectile.a("oneClusterMissile", (byte) 62);
           if (var2Lifetime183 != null) {
             ValidatedTextField.field_ab = EmailValidationError.a(0, var2Lifetime183);
           }
-          var2Lifetime184 = wm.a("youAlreadyHave10ClusterMissiles", (byte) 126);
+          var2Lifetime184 = ChargeCannonProjectile.a("youAlreadyHave10ClusterMissiles", (byte) 126);
           if (var2Lifetime184 != null) {
             AccountRegistrationPanel.field_ab = EmailValidationError.a(0, var2Lifetime184);
           }
-          var2Lifetime185 = wm.a("oneNuclearMissile", (byte) 76);
+          var2Lifetime185 = ChargeCannonProjectile.a("oneNuclearMissile", (byte) 76);
           if (null != var2Lifetime185) {
             AcceleratingProjectile.field_W = EmailValidationError.a(0, var2Lifetime185);
           }
-          var2Lifetime186 = wm.a("howToFireNuclearMissiles", (byte) 37);
+          var2Lifetime186 = ChargeCannonProjectile.a("howToFireNuclearMissiles", (byte) 37);
           if (null != var2Lifetime186) {
             SectorCacheStore.field_b = EmailValidationError.a(0, var2Lifetime186);
           }
-          var2Lifetime187 = wm.a("youAlreadyHave4NuclearMissiles", (byte) 56);
+          var2Lifetime187 = ChargeCannonProjectile.a("youAlreadyHave4NuclearMissiles", (byte) 56);
           if (null != var2Lifetime187) {
-            gi.field_hb = EmailValidationError.a(0, var2Lifetime187);
+            NuclearMissile.field_hb = EmailValidationError.a(0, var2Lifetime187);
           }
-          var2Lifetime188 = wm.a("shield", (byte) 115);
+          var2Lifetime188 = ChargeCannonProjectile.a("shield", (byte) 115);
           if (null != var2Lifetime188) {
             PlayerShip.field_Ib = EmailValidationError.a(0, var2Lifetime188);
           }
-          var2Lifetime189 = wm.a("shieldUpgrade", (byte) 103);
+          var2Lifetime189 = ChargeCannonProjectile.a("shieldUpgrade", (byte) 103);
           if (var2Lifetime189 != null) {
             vm.field_ab = EmailValidationError.a(0, var2Lifetime189);
           }
-          var2Lifetime190 = wm.a("shieldRestored", (byte) 79);
+          var2Lifetime190 = ChargeCannonProjectile.a("shieldRestored", (byte) 79);
           if (null != var2Lifetime190) {
             RegistrationAgreementPane.field_P = EmailValidationError.a(0, var2Lifetime190);
           }
-          var2Lifetime191 = wm.a("invincibility", (byte) 53);
+          var2Lifetime191 = ChargeCannonProjectile.a("invincibility", (byte) 53);
           if (null != var2Lifetime191) {
             km.field_a = EmailValidationError.a(0, var2Lifetime191);
           }
-          var2Lifetime192 = wm.a("cloak", (byte) 102);
+          var2Lifetime192 = ChargeCannonProjectile.a("cloak", (byte) 102);
           if (null != var2Lifetime192) {
             RichTextWidget.field_Q = EmailValidationError.a(0, var2Lifetime192);
           }
-          var2Lifetime193 = wm.a("powerUpAttractor", (byte) 104);
+          var2Lifetime193 = ChargeCannonProjectile.a("powerUpAttractor", (byte) 104);
           if (null != var2Lifetime193) {
             PlayerShip.field_W = EmailValidationError.a(0, var2Lifetime193);
           }
-          var2Lifetime194 = wm.a("nextPowerUpAttractor_LevelN", (byte) 98);
+          var2Lifetime194 = ChargeCannonProjectile.a("nextPowerUpAttractor_LevelN", (byte) 98);
           if (null != var2Lifetime194) {
             ModalDialog.field_X = EmailValidationError.a(0, var2Lifetime194);
           }
-          var2Lifetime195 = wm.a("extraLife", (byte) 98);
+          var2Lifetime195 = ChargeCannonProjectile.a("extraLife", (byte) 98);
           if (null != var2Lifetime195) {
             NanoFrameTimer.field_n = EmailValidationError.a(0, var2Lifetime195);
           }
-          var2Lifetime196 = wm.a("wingPodLost", (byte) 84);
+          var2Lifetime196 = ChargeCannonProjectile.a("wingPodLost", (byte) 84);
           if (null != var2Lifetime196) {
             db.field_u = EmailValidationError.a(0, var2Lifetime196);
           }
-          var2Lifetime197 = wm.a("logInAsMemberToPlay", (byte) 125);
+          var2Lifetime197 = ChargeCannonProjectile.a("logInAsMemberToPlay", (byte) 125);
           if (null != var2Lifetime197) {
             EmailValidationError.a(0, var2Lifetime197);
           }

@@ -39,7 +39,7 @@ final class DisplayMode {
             InteractiveWidget.field_M = param12;
             OverlayStateSupport.field_b = param11;
             mc.field_a = param9;
-            wm.field_db = param0;
+            ChargeCannonProjectile.field_db = param0;
             af.field_ab = param1;
             WeightedCacheEntry.field_s = param10;
             qa.field_c = param3;

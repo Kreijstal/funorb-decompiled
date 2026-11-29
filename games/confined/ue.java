@@ -22,7 +22,7 @@ class ue extends DualLinkNode {
           return;
         }
         ProgressMessageDialog.field_Ab = param3;
-        wm.field_bb = param0;
+        ChargeCannonProjectile.field_bb = param0;
     }
 
     static {

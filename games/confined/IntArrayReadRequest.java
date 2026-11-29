@@ -37,7 +37,7 @@ final class IntArrayReadRequest extends IntrusiveNode {
     }
 
     final static void a(int param0, int param1) {
-        oc.b(1);
+        oc.pollAccountUiAction(1);
         if (param1 != -1856653215) {
           IntArrayReadRequest.a(19, -59);
         }

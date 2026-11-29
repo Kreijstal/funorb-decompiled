@@ -167,9 +167,9 @@ final class kn {
                 var64.field_bb = var44 - var29;
                 var64.field_Y = var29 + var44;
                 var64.field_A = var48 + var33;
-                decompiledFrameRemainder0 = !(!var64.g(-10603));
+                decompiledFrameRemainder0 = !(!var64.clipBeamToViewBounds(-10603));
                 if (decompiledFrameRemainder0) {
-                  var64.c(param5 + 1212124912);
+                  var64.projectBeamEndpoints(param5 + 1212124912);
                   if (var64.field_V) {
                     var52 = (double)(var64.field_t - var64.field_G);
                     var54 = (double)(-var64.field_z + var64.field_w);
@@ -180,25 +180,25 @@ final class kn {
                     var58 = 255 - (int)(255.0 * (1.0 - var56_double) * (1.0 - var56_double) * (-var56_double + 1.0));
                     var59 = (int)(var56_double * 255.0);
                     var64.field_H = var59 | (var59 << 8 | var58 << 16);
-                    var64.a(param0, -72);
-                    var60 = var64.a(13107, (byte) -63);
-                    var64.a(param0, 0, -14936, var60);
+                    var64.drawBeamStartCap(param0, -72);
+                    var60 = var64.toProjectedBeamFraction(13107, (byte) -63);
+                    var64.drawBeamSpan(param0, 0, -14936, var60);
                     var64.field_H = var58 << 16 | var58 << 8 | var59;
                     var61 = var60;
-                    var60Lifetime1 = var64.a(26214, (byte) -63);
-                    var64.a(param0, var61, -14936, var60Lifetime1);
+                    var60Lifetime1 = var64.toProjectedBeamFraction(26214, (byte) -63);
+                    var64.drawBeamSpan(param0, var61, -14936, var60Lifetime1);
                     var64.field_H = var58 << 8 | var59 << 16 | var59;
                     var61Lifetime1 = var60Lifetime1;
-                    var60Lifetime2 = var64.a(39321, (byte) -63);
-                    var64.a(param0, var61Lifetime1, -14936, var60Lifetime2);
+                    var60Lifetime2 = var64.toProjectedBeamFraction(39321, (byte) -63);
+                    var64.drawBeamSpan(param0, var61Lifetime1, -14936, var60Lifetime2);
                     var64.field_H = var58 | (var58 << 8 | var59 << 16);
                     var61Lifetime2 = var60Lifetime2;
-                    var60Lifetime3 = var64.a(52428, (byte) -63);
-                    var64.a(param0, var61Lifetime2, -14936, var60Lifetime3);
+                    var60Lifetime3 = var64.toProjectedBeamFraction(52428, (byte) -63);
+                    var64.drawBeamSpan(param0, var61Lifetime2, -14936, var60Lifetime3);
                     var61Lifetime3 = var60Lifetime3;
                     var64.field_H = var58 | (var59 << 16 | var59 << 8);
-                    var64.a(param0, var61Lifetime3, -14936, 65536);
-                    var64.b(param0, (byte) 27);
+                    var64.drawBeamSpan(param0, var61Lifetime3, -14936, 65536);
+                    var64.drawBeamEndCap(param0, (byte) 27);
                     decompiledFrameRemainder0 = false;
                   }
                 }

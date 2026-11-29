@@ -23,7 +23,7 @@ final class ab {
           while (var3_int < ByteArrayPoolSupport.field_c.length) {
             var5 = LabeledWidgetContainer.field_T[var3_int];
             if (var5 < 0) {
-              var4 = var4 + wm.field_bb;
+              var4 = var4 + ChargeCannonProjectile.field_bb;
             } else {
               var6 = PowerUpPickup.a(param0 ^ -3, ByteArrayPoolSupport.field_c[var3_int], true);
               var4 = var4 + kb.field_b;

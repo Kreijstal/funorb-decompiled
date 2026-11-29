@@ -55,7 +55,7 @@ abstract class ArchiveNetworkClient {
         var8.field_r = var6;
         var8.field_z = param4;
         if (param2 != -1911606496) {
-          ArchiveNetworkClient.a(-99, (byte) -57);
+          ArchiveNetworkClient.createCenterOnlyNineSlice(-99, (byte) -57);
         }
         if (!param1) {
           if (this.getPrefetchRequestCount((byte) -5) >= 20) {
@@ -89,13 +89,13 @@ abstract class ArchiveNetworkClient {
         }
     }
 
-    final static e a(byte param0, int param1) {
+    final static e findQuickChatParameterType(byte param0, int param1) {
         int var3 = 0;
         e[] var2;
         int var4;
         e[] var5;
         var4 = Confined.field_J ? 1 : 0;
-        var5 = AcceleratingProjectile.l(20253);
+        var5 = AcceleratingProjectile.getQuickChatParameterTypes(20253);
         var2 = var5;
         if (param0 <= 123) {
           return (e) null;
@@ -336,11 +336,11 @@ abstract class ArchiveNetworkClient {
         }
     }
 
-    final static RgbSprite[] a(int param0, byte param1) {
+    final static RgbSprite[] createCenterOnlyNineSlice(int param0, byte param1) {
         RgbSprite[] var3 = new RgbSprite[9];
         RgbSprite[] var2 = var3;
         if (param1 >= 2) {
-          var3[4] = wm.a(64, true, param0);
+          var3[4] = ChargeCannonProjectile.createSolidSquareSprite(64, true, param0);
           return var2;
         }
         return (RgbSprite[]) null;

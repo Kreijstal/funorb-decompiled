@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class dc extends DualLinkNode {
+abstract class ProjectedBeam extends DualLinkNode {
     double field_y;
     private int field_db;
     private int field_E;
@@ -41,21 +41,21 @@ abstract class dc extends DualLinkNode {
     int field_z;
     double field_Y;
 
-    double a(double param0, byte param1) {
+    double getClipInterpolationOffset(double param0, byte param1) {
         if (param1 >= -2) {
-          dc.d(-51);
+          ProjectedBeam.closeAccountConnection(-51);
         }
         return 0.0;
     }
 
-    final void a(int param0, int param1) {
+    final void drawBeamStartCap(int param0, int param1) {
         if (param1 > -39) {
           this.field_S = (TunnelEntity) null;
         }
-        this.a(true, 0, param0);
+        this.drawBeamCapBeforeFraction(true, 0, param0);
     }
 
-    void a(int param0, int param1, int param2, int param3) {
+    void drawBeamSpan(int param0, int param1, int param2, int param3) {
         int localTemp$2 = 0;
         int localTemp$0 = 0;
         int localTemp$1 = 0;
@@ -401,7 +401,7 @@ abstract class dc extends DualLinkNode {
         }
     }
 
-    final boolean a(TunnelCamera param0, int param1) {
+    final boolean transformAndClipBeam(TunnelCamera param0, int param1) {
         double var3_double = 0.0;
         RuntimeException var3 = null;
         double var5 = 0.0;
@@ -463,7 +463,7 @@ abstract class dc extends DualLinkNode {
           this.field_I = var17;
           this.field_F = var15;
           this.field_A = var29;
-          stackIn_9_0 = (this.c(false)) && (this.g(-10603));
+          stackIn_9_0 = (this.clipBeamToNearPlane(false)) && (this.clipBeamToViewBounds(-10603));
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -488,7 +488,7 @@ abstract class dc extends DualLinkNode {
         return stackIn_6_0;
     }
 
-    void c(int param0) {
+    void projectBeamEndpoints(int param0) {
         double var2 = 320.0 + this.field_Y / this.field_A * 640.0;
         double var4 = 640.0 * (this.field_D / this.field_A) + 188.0;
         double var6 = 12.8 / this.field_A;
@@ -538,7 +538,7 @@ abstract class dc extends DualLinkNode {
         field_J = null;
     }
 
-    final void a(boolean param0, int param1, int param2) {
+    final void drawBeamCapBeforeFraction(boolean param0, int param1, int param2) {
         int var14 = 0;
         int var15 = 0;
         int var4;
@@ -616,14 +616,14 @@ abstract class dc extends DualLinkNode {
         return;
     }
 
-    final void b(int param0, byte param1) {
-        this.a(-9867, param0, 65536);
+    final void drawBeamEndCap(int param0, byte param1) {
+        this.drawBeamCapAfterFraction(-9867, param0, 65536);
         if (param1 != 27) {
-          dc.clearStaticReferences(-108);
+          ProjectedBeam.clearStaticReferences(-108);
         }
     }
 
-    final void a(PrimaryNodeDeque param0, int param1) {
+    final void addBeamLightSamples(PrimaryNodeDeque param0, int param1) {
         int var22_int = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
@@ -779,7 +779,7 @@ abstract class dc extends DualLinkNode {
         }
     }
 
-    private final boolean c(boolean param0) {
+    private final boolean clipBeamToNearPlane(boolean param0) {
         double var2;
         double var4;
         double var6;
@@ -802,20 +802,20 @@ abstract class dc extends DualLinkNode {
             return false;
           }
           var18 = (-var6 + 0.01) / (-var6 + var12);
-          var2 = var2 + (this.a(var18, (byte) -114) + (var8 - var2) * var18);
+          var2 = var2 + (this.getClipInterpolationOffset(var18, (byte) -114) + (var8 - var2) * var18);
           var14 = var14 + (var16 - var14) * var18;
           var6 = 0.01;
-          var4 = var4 + (var18 * (var10 - var4) + this.a(var18, (byte) -20));
+          var4 = var4 + (var18 * (var10 - var4) + this.getClipInterpolationOffset(var18, (byte) -20));
         } else {
           if (0.01 > var12) {
             if (var6 < 0.02) {
               return false;
             }
             var18 = (0.01 - var12) / (-var12 + var6);
-            var8 = var8 + ((-var8 + var2) * var18 + this.a(var18, (byte) -128));
+            var8 = var8 + ((-var8 + var2) * var18 + this.getClipInterpolationOffset(var18, (byte) -128));
             var16 = var16 + var18 * (var14 - var16);
             var12 = 0.01;
-            var10 = var10 + (var18 * (-var10 + var4) + this.a(var18, (byte) -101));
+            var10 = var10 + (var18 * (-var10 + var4) + this.getClipInterpolationOffset(var18, (byte) -101));
           }
         }
         this.field_Y = var8;
@@ -832,7 +832,7 @@ abstract class dc extends DualLinkNode {
         return true;
     }
 
-    final boolean g(int param0) {
+    final boolean clipBeamToViewBounds(int param0) {
         double var18 = 0.0;
         int var20 = Confined.field_J ? 1 : 0;
         double var2 = this.field_bb;
@@ -847,15 +847,15 @@ abstract class dc extends DualLinkNode {
         double var18Lifetime2;
         double var18Lifetime3;
         if (param0 != -10603) {
-          dc.clearStaticReferences(-43);
+          ProjectedBeam.clearStaticReferences(-43);
         }
         if (1.2 * var6 < -var2) {
           if (var12 * 1.1 < -var8) {
             return false;
           }
           var18 = (1.2 * var6 + var2) / ((var6 - var12) * 1.2 + (var2 - var8));
-          var2 = var2 + (var18 * (-var2 + var8) + this.a(var18, (byte) -84));
-          var4 = var4 + ((-var4 + var10) * var18 + this.a(var18, (byte) -80));
+          var2 = var2 + (var18 * (-var2 + var8) + this.getClipInterpolationOffset(var18, (byte) -84));
+          var4 = var4 + ((-var4 + var10) * var18 + this.getClipInterpolationOffset(var18, (byte) -80));
           var14 = var14 + var18 * (var16 - var14);
           var6 = var6 + var18 * (var12 - var6);
           this.field_y = this.field_y * (1.0 - var18);
@@ -865,8 +865,8 @@ abstract class dc extends DualLinkNode {
               return false;
             }
             var18 = (var8 + var12 * 1.2) / (1.2 * (var12 - var6) + (-var2 + var8));
-            var8 = var8 + ((-var8 + var2) * var18 + this.a(var18, (byte) -120));
-            var10 = var10 + ((var4 - var10) * var18 + this.a(var18, (byte) -12));
+            var8 = var8 + ((-var8 + var2) * var18 + this.getClipInterpolationOffset(var18, (byte) -120));
+            var10 = var10 + ((var4 - var10) * var18 + this.getClipInterpolationOffset(var18, (byte) -12));
             var16 = var16 + var18 * (-var16 + var14);
             var12 = var12 + var18 * (var6 - var12);
             this.field_y = this.field_y * (-var18 + 1.0);
@@ -877,8 +877,8 @@ abstract class dc extends DualLinkNode {
             return false;
           }
           var18Lifetime1 = (var2 - 1.2 * var6) / (-var8 + var2 + (var12 - var6) * 1.2);
-          var2 = var2 + (var18Lifetime1 * (var8 - var2) + this.a(var18Lifetime1, (byte) -29));
-          var4 = var4 + (this.a(var18Lifetime1, (byte) -4) + var18Lifetime1 * (var10 - var4));
+          var2 = var2 + (var18Lifetime1 * (var8 - var2) + this.getClipInterpolationOffset(var18Lifetime1, (byte) -29));
+          var4 = var4 + (this.getClipInterpolationOffset(var18Lifetime1, (byte) -4) + var18Lifetime1 * (var10 - var4));
           var14 = var14 + (var16 - var14) * var18Lifetime1;
           var6 = var6 + (-var6 + var12) * var18Lifetime1;
           this.field_y = this.field_y * (1.0 - var18Lifetime1);
@@ -888,9 +888,9 @@ abstract class dc extends DualLinkNode {
               return false;
             }
             var18Lifetime1 = (-(var12 * 1.2) + var8) / (var8 - var2 + (var6 - var12) * 1.2);
-            var8 = var8 + (this.a(var18Lifetime1, (byte) -58) + (var2 - var8) * var18Lifetime1);
+            var8 = var8 + (this.getClipInterpolationOffset(var18Lifetime1, (byte) -58) + (var2 - var8) * var18Lifetime1);
             var12 = var12 + var18Lifetime1 * (-var12 + var6);
-            var10 = var10 + (var18Lifetime1 * (-var10 + var4) + this.a(var18Lifetime1, (byte) -3));
+            var10 = var10 + (var18Lifetime1 * (-var10 + var4) + this.getClipInterpolationOffset(var18Lifetime1, (byte) -3));
             var16 = var16 + var18Lifetime1 * (var14 - var16);
             this.field_y = this.field_y * (1.0 - var18Lifetime1);
           }
@@ -900,10 +900,10 @@ abstract class dc extends DualLinkNode {
             return false;
           }
           var18Lifetime2 = (var6 * 1.2 + var4) / (1.2 * (-var12 + var6) + (-var10 + var4));
-          var2 = var2 + (var18Lifetime2 * (-var2 + var8) + this.a(var18Lifetime2, (byte) -9));
+          var2 = var2 + (var18Lifetime2 * (-var2 + var8) + this.getClipInterpolationOffset(var18Lifetime2, (byte) -9));
           var14 = var14 + (-var14 + var16) * var18Lifetime2;
           var6 = var6 + var18Lifetime2 * (-var6 + var12);
-          var4 = var4 + (this.a(var18Lifetime2, (byte) -63) + var18Lifetime2 * (var10 - var4));
+          var4 = var4 + (this.getClipInterpolationOffset(var18Lifetime2, (byte) -63) + var18Lifetime2 * (var10 - var4));
           this.field_y = this.field_y * (-var18Lifetime2 + 1.0);
         } else {
           if (1.2 * var12 < -var10) {
@@ -911,9 +911,9 @@ abstract class dc extends DualLinkNode {
               return false;
             }
             var18Lifetime2 = (var12 * 1.2 + var10) / ((var12 - var6) * 1.2 + (-var4 + var10));
-            var8 = var8 + (this.a(var18Lifetime2, (byte) -101) + var18Lifetime2 * (-var8 + var2));
+            var8 = var8 + (this.getClipInterpolationOffset(var18Lifetime2, (byte) -101) + var18Lifetime2 * (-var8 + var2));
             var16 = var16 + (var14 - var16) * var18Lifetime2;
-            var10 = var10 + (var18Lifetime2 * (-var10 + var4) + this.a(var18Lifetime2, (byte) -124));
+            var10 = var10 + (var18Lifetime2 * (-var10 + var4) + this.getClipInterpolationOffset(var18Lifetime2, (byte) -124));
             var12 = var12 + (var6 - var12) * var18Lifetime2;
             this.field_y = this.field_y * (-var18Lifetime2 + 1.0);
           }
@@ -934,18 +934,18 @@ abstract class dc extends DualLinkNode {
             return false;
           }
           var18Lifetime3 = (-(var12 * 1.2) + var10) / (1.2 * (var6 - var12) - (var4 - var10));
-          var8 = var8 + ((-var8 + var2) * var18Lifetime3 + this.a(var18Lifetime3, (byte) -64));
+          var8 = var8 + ((-var8 + var2) * var18Lifetime3 + this.getClipInterpolationOffset(var18Lifetime3, (byte) -64));
           var16 = var16 + (-var16 + var14) * var18Lifetime3;
-          var10 = var10 + ((-var10 + var4) * var18Lifetime3 + this.a(var18Lifetime3, (byte) -58));
+          var10 = var10 + ((-var10 + var4) * var18Lifetime3 + this.getClipInterpolationOffset(var18Lifetime3, (byte) -58));
           var12 = var12 + var18Lifetime3 * (var6 - var12);
           this.field_y = this.field_y * (1.0 - var18Lifetime3);
         } else {
           if (!(var10 > 1.1 * var12)) {
             var18Lifetime3 = (var4 - var6 * 1.2) / ((var12 - var6) * 1.2 - (var10 - var4));
-            var2 = var2 + (this.a(var18Lifetime3, (byte) -56) + var18Lifetime3 * (var8 - var2));
+            var2 = var2 + (this.getClipInterpolationOffset(var18Lifetime3, (byte) -56) + var18Lifetime3 * (var8 - var2));
             var14 = var14 + (-var14 + var16) * var18Lifetime3;
             var6 = var6 + var18Lifetime3 * (-var6 + var12);
-            var4 = var4 + (this.a(var18Lifetime3, (byte) -75) + var18Lifetime3 * (var10 - var4));
+            var4 = var4 + (this.getClipInterpolationOffset(var18Lifetime3, (byte) -75) + var18Lifetime3 * (var10 - var4));
             this.field_y = this.field_y * (-var18Lifetime3 + 1.0);
             this.field_I = var16;
             this.field_C = var6;
@@ -970,7 +970,7 @@ abstract class dc extends DualLinkNode {
         return true;
     }
 
-    final void a(byte param0, double param1, double param2, double param3) {
+    final void shiftBeamEndpoints(byte param0, double param1, double param2, double param3) {
         this.field_R = this.field_R - param1;
         this.field_eb = this.field_eb - param2;
         this.field_s = this.field_s - param3;
@@ -982,16 +982,16 @@ abstract class dc extends DualLinkNode {
 
     final static void e(byte param0) {
         if (param0 >= -45) {
-          dc.d(-76);
+          ProjectedBeam.closeAccountConnection(-76);
         }
     }
 
-    int a(int param0, byte param1) {
+    int toProjectedBeamFraction(int param0, byte param1) {
         if (this.field_E == this.field_v) {
           return param0;
         }
         if (param1 != -63) {
-          this.c(127);
+          this.projectBeamEndpoints(127);
         }
         double var3 = 65536.0 / ((double)(65536 - param0) / (double)this.field_v + (double)param0 / (double)this.field_E);
         int var5 = (int)(65536.0 * (((double)(-this.field_v) + var3) / (double)(-this.field_v + this.field_E)));
@@ -1004,7 +1004,7 @@ abstract class dc extends DualLinkNode {
         return var5;
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void drawBeamCapAfterFraction(int param0, int param1, int param2) {
         int var14 = 0;
         int var15 = 0;
         int var4;
@@ -1079,9 +1079,9 @@ abstract class dc extends DualLinkNode {
         }
     }
 
-    final static void d(int param0) {
+    final static void closeAccountConnection(int param0) {
         if (param0 < 99) {
-          dc.f(-117);
+          ProjectedBeam.f(-117);
         }
         if (null != kl.field_G) {
           kl.field_G.close(1);
@@ -1089,7 +1089,7 @@ abstract class dc extends DualLinkNode {
         }
     }
 
-    dc(TunnelEntity param0, PcmSample param1, int param2) {
+    ProjectedBeam(TunnelEntity param0, PcmSample param1, int param2) {
         try {
           this.field_T = param0;
           if (param1 != null) {

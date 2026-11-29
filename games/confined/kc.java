@@ -163,14 +163,14 @@ final class kc {
           }
           var5[4] = (RgbSprite) ((Object) var18);
           var4.b(4, -90).a(true, 0).a(-1, var5);
-          var4.b(5, -97).a(-1, LoginCredentials.a(0, 0, 65793, (byte) 2, 0)).a(true, 0).a(1918, -1);
+          var4.b(5, -97).a(-1, LoginCredentials.createThinBorderNineSlice(0, 0, 65793, (byte) 2, 0)).a(true, 0).a(1918, -1);
           this.field_h = (WidgetRenderer) ((Object) var4);
           var6 = new qh(var4, true);
           var6.field_p = 0;
           var7 = new qh(var4, true);
           var7.field_p = 0;
-          var7.a((byte) -86, ArchiveNetworkClient.a(8947848, (byte) 99));
-          var7.b(1, -93).a(-1, ArchiveNetworkClient.a(11184810, (byte) 86)).a(1918, 2236962);
+          var7.a((byte) -86, ArchiveNetworkClient.createCenterOnlyNineSlice(8947848, (byte) 99));
+          var7.b(1, -93).a(-1, ArchiveNetworkClient.createCenterOnlyNineSlice(11184810, (byte) 86)).a(1918, 2236962);
           this.field_j = (WidgetRenderer) ((Object) new b(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new li(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new rc(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);

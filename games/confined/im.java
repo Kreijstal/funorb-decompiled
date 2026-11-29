@@ -37,7 +37,7 @@ final class im {
         try {
           var2_int = 100 / ((param1 + 63) / 45);
           var3 = (CharSequence) ((Object) param0);
-          stackIn_1_0 = dc.field_J.equals(hh.a(0, var3));
+          stackIn_1_0 = ProjectedBeam.field_J.equals(hh.a(0, var3));
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

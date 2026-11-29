@@ -8,7 +8,7 @@ final class nm extends gk {
     private double field_G;
     private double field_E;
     static String field_D;
-    private dc field_H;
+    private ProjectedBeam field_H;
     static PcmSample field_F;
     static int field_I;
     private boolean field_B;
@@ -60,7 +60,7 @@ final class nm extends gk {
         }
     }
 
-    nm(TunnelEntity param0, PcmSample param1, dc param2, int param3) {
+    nm(TunnelEntity param0, PcmSample param1, ProjectedBeam param2, int param3) {
         super(param0, param1);
         try {
           this.field_n.setSamplePosition(param1.field_o.length * param3 >> 8);

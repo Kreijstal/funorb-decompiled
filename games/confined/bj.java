@@ -122,8 +122,8 @@ final class bj extends IntrusiveNode {
     bj(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
-          fieldTemp$0 = wg.field_c;
-          wg.field_c = wg.field_c + 1;
+          fieldTemp$0 = CanvasHostSupport.field_c;
+          CanvasHostSupport.field_c = CanvasHostSupport.field_c + 1;
           this.field_p = fieldTemp$0 & 65535;
           this.field_s = param6;
           this.field_t = param5;

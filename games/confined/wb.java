@@ -36,7 +36,7 @@ final class wb {
         }
     }
 
-    final static void a(int param0, LoginCredentials param1, boolean param2, int param3, boolean param4) {
+    final static void writeLoginPacket(int param0, LoginCredentials param1, boolean param2, int param3, boolean param4) {
         RuntimeException stackIn_35_0 = null;
         StringBuilder stackIn_35_1 = null;
         String stackIn_36_2 = null;
@@ -68,7 +68,7 @@ final class wb {
           }
           CursorNodeHashTable.field_a.position = CursorNodeHashTable.field_a.position + 2;
           var5_int = CursorNodeHashTable.field_a.position;
-          CursorNodeHashTable.field_a.writeInt(param3 - 25571, wm.field_db);
+          CursorNodeHashTable.field_a.writeInt(param3 - 25571, ChargeCannonProjectile.field_db);
           CursorNodeHashTable.field_a.writeLong(mc.field_a, (byte) 104);
           var6 = 0;
           if (d.field_d) {
@@ -2202,7 +2202,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("cont", (byte) 22);
                 if (var2 != null) {
-                  gi.field_fb = EmailValidationError.a(param0 ^ 6, var2);
+                  NuclearMissile.field_fb = EmailValidationError.a(param0 ^ 6, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("continue_spectating", (byte) 113);
                 if (null != var2) {
@@ -3177,7 +3177,7 @@ final class wb {
         RuntimeException var2 = null;
         try {
           if (IntrusiveNode.field_e == 11) {
-            dc.e((byte) -61);
+            ProjectedBeam.e((byte) -61);
           }
           AlternateNameLoginCredentials.showLoadingProgressDialog(ui.field_b, AlternateNameLoginCredentials.field_o, ProxySocketConnector.field_h, -117);
           ll.drawRasterToCanvas(0, param1, param0, -51);

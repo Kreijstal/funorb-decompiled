@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wg {
+final class CanvasHostSupport {
     static boolean field_b;
     static int field_c;
     static int field_e;
     static long[] field_d;
     static int field_a;
 
-    final static java.awt.Container b(byte param0) {
+    final static java.awt.Container getActiveCanvasHost(byte param0) {
         if (null != ValidatedTextField.field_cb) {
           return (java.awt.Container) ((Object) ValidatedTextField.field_cb);
         }

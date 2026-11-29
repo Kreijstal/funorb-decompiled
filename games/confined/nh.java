@@ -17,7 +17,7 @@ final class nh {
           GameSession.field_D = th.field_cb;
           th.field_cb = param0;
           ValidationStatusWidget.field_X = ModalDialogHost.field_K;
-          wm.field_hb = EmailValidationError.field_a;
+          ChargeCannonProjectile.field_hb = EmailValidationError.field_a;
           SoundCache.field_a = ByteStorage.field_f;
           ModalDialogHost.field_K = 0;
           b.field_f = mg.field_e;

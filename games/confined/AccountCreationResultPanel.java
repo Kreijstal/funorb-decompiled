@@ -52,7 +52,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(param0 + 96, al.field_c, 17);
               }
             } else {
-              var5.addListenerButton(gi.field_fb, (WidgetEventListener) (this), false);
+              var5.addListenerButton(NuclearMissile.field_fb, (WidgetEventListener) (this), false);
             }
             if (param2.statusCode == 3) {
               var5.addActionButton(0, ui.field_d, 7);
@@ -66,7 +66,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent((UiWidget) (new RegistrationAgreementPane(this)), (byte) -72);
               return;
             }
-            var5.addListenerButton(gi.field_fb, (WidgetEventListener) (this), false);
+            var5.addListenerButton(NuclearMissile.field_fb, (WidgetEventListener) (this), false);
           }
           this.replaceContent((UiWidget) (var5), (byte) -72);
           if (param0 == -96) {

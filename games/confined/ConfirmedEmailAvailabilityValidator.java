@@ -161,7 +161,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            wm.field_jb = param0;
+            ChargeCannonProjectile.field_jb = param0;
             try {
               var6 = param1.getParameter("cookieprefix");
               var5 = var6;

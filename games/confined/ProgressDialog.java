@@ -117,13 +117,13 @@ final class ProgressDialog extends ResizableModalDialog {
             var3_int = kl.field_G.availableBytes((byte) -79);
             if (0 >= var3_int) {
               if (0 > var3_int) {
-                dc.d(125);
+                ProjectedBeam.closeAccountConnection(125);
                 return false;
               }
               if (LabeledWidgetContainer.h(118) <= 30000L) {
                 return false;
               }
-              dc.d(125);
+              ProjectedBeam.closeAccountConnection(125);
               return false;
             }
             if (-e.field_c.position + param0 < var3_int) {
@@ -140,7 +140,7 @@ final class ProgressDialog extends ResizableModalDialog {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var3 = (IOException) (Object) decompiledCaughtException;
-            dc.d(111);
+            ProjectedBeam.closeAccountConnection(111);
             return false;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {

@@ -227,7 +227,7 @@ abstract class TunnelEntity extends DualLinkNode {
         var19 = WhirlpoolHasher.field_e.field_z;
         var17 = var19;
         var2 = var17;
-        var22 = wm.field_gb;
+        var22 = ChargeCannonProjectile.field_gb;
         var4 = SoftwareModelMesh.field_u - 1;
         var5 = SoftwareModelMesh.field_j - 1;
         var6 = SoftwareModelMesh.field_h + 1;
@@ -539,8 +539,8 @@ abstract class TunnelEntity extends DualLinkNode {
           while (var11 < var4) {
             if (WhirlpoolHasher.field_e.field_z[param0] == 0) {
               var12 = wb.field_b - (int)(Math.sqrt((double)((var11 - param1) * (var11 - param1) + (var10 - param2) * (var10 - param2))) * var8);
-              if (var12 > (wm.field_gb[param0] & 255)) {
-                wm.field_gb[param0] = (byte)var12;
+              if (var12 > (ChargeCannonProjectile.field_gb[param0] & 255)) {
+                ChargeCannonProjectile.field_gb[param0] = (byte)var12;
               }
             }
             var11++;

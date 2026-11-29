@@ -39,7 +39,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param0 != 15102) {
             return;
           }
-          if (!LightningArc.f((byte) 6)) {
+          if (!LightningArc.hasVisibleSystemDialog((byte) 6)) {
             if (null != dn.field_d &&
               dn.field_d.field_f) {
               qh.c(4);

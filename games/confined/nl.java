@@ -125,7 +125,7 @@ final class nl {
     final static void a(BitmapFont param0, int param1, BitmapFont param2, int param3) {
         try {
           dn.field_f = param2;
-          wg.field_a = param1;
+          CanvasHostSupport.field_a = param1;
           rn.field_e = param0;
           ud.a(SoftwareRasterizer.field_g / 2, (byte) -12, SoftwareRasterizer.field_l / param3);
           ue.a(param0.field_D + param0.field_y, param2.field_y + param2.field_D, param2.field_y, param0.field_y, 243);

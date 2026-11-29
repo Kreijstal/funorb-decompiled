@@ -28,20 +28,20 @@ final class ByteArrayPoolSupport {
           if (!param1) {
             var4 = (java.awt.Component) null;
             ByteArrayPoolSupport.detachKeyboardListeners((java.awt.Component) null, (byte) 72);
-            ProjectileRay.a((byte) 35, param2);
+            ProjectileRay.drawAccountDialogLayers((byte) 35, param2);
             return;
           }
-          ProjectileRay.a((byte) 35, param2);
+          ProjectileRay.drawAccountDialogLayers((byte) 35, param2);
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_g, SoftwareRasterizer.field_l, 0, 192);
         if (!param1) {
           var4Lifetime1 = (java.awt.Component) null;
           ByteArrayPoolSupport.detachKeyboardListeners((java.awt.Component) null, (byte) 72);
-          ProjectileRay.a((byte) 35, param2);
+          ProjectileRay.drawAccountDialogLayers((byte) 35, param2);
           return;
         }
-        ProjectileRay.a((byte) 35, param2);
+        ProjectileRay.drawAccountDialogLayers((byte) 35, param2);
     }
 
     final synchronized static byte[] acquireByteArray(int param0, int param1) {

@@ -249,16 +249,16 @@ final class PlayerShip extends MovingTunnelEntity {
         Object stackIn_148_5;
         Object stackIn_150_0;
         int stackIn_150_1;
-        cf stackIn_150_2;
-        cf stackIn_150_3;
+        PlayerEnergyBolt stackIn_150_2;
+        PlayerEnergyBolt stackIn_150_3;
         GameSession stackIn_150_4;
         Object stackIn_150_5;
         double[] stackIn_150_6;
         double[] stackIn_150_7;
         double stackIn_150_8;
         double stackIn_150_9;
-        cf stackIn_151_2 = null;
-        cf stackIn_151_3 = null;
+        PlayerEnergyBolt stackIn_151_2 = null;
+        PlayerEnergyBolt stackIn_151_3 = null;
         boolean stackIn_151_10 = false;
         Object stackIn_153_0;
         Object stackIn_153_5;
@@ -267,16 +267,16 @@ final class PlayerShip extends MovingTunnelEntity {
         int stackIn_157_1 = 0;
         Object stackIn_163_0;
         int stackIn_163_1;
-        cf stackIn_163_2;
-        cf stackIn_163_3;
+        PlayerEnergyBolt stackIn_163_2;
+        PlayerEnergyBolt stackIn_163_3;
         GameSession stackIn_163_4;
         Object stackIn_163_5;
         double[] stackIn_163_6;
         double[] stackIn_163_7;
         double stackIn_163_8;
         double stackIn_163_9;
-        cf stackIn_164_2 = null;
-        cf stackIn_164_3 = null;
+        PlayerEnergyBolt stackIn_164_2 = null;
+        PlayerEnergyBolt stackIn_164_3 = null;
         boolean stackIn_164_10 = false;
         Object stackIn_166_0;
         Object stackIn_166_5;
@@ -284,16 +284,16 @@ final class PlayerShip extends MovingTunnelEntity {
         boolean stackIn_167_12 = false;
         Object stackIn_169_0;
         int stackIn_169_1;
-        cf stackIn_169_2;
-        cf stackIn_169_3;
+        PlayerEnergyBolt stackIn_169_2;
+        PlayerEnergyBolt stackIn_169_3;
         GameSession stackIn_169_4;
         Object stackIn_169_5;
         double[] stackIn_169_6;
         double[] stackIn_169_7;
         double stackIn_169_8;
         double stackIn_169_9;
-        cf stackIn_170_2 = null;
-        cf stackIn_170_3 = null;
+        PlayerEnergyBolt stackIn_170_2 = null;
+        PlayerEnergyBolt stackIn_170_3 = null;
         boolean stackIn_170_10 = false;
         Object stackIn_172_0;
         Object stackIn_172_5;
@@ -301,16 +301,16 @@ final class PlayerShip extends MovingTunnelEntity {
         boolean stackIn_173_12 = false;
         Object stackIn_175_0;
         int stackIn_175_1;
-        cf stackIn_175_2;
-        cf stackIn_175_3;
+        PlayerEnergyBolt stackIn_175_2;
+        PlayerEnergyBolt stackIn_175_3;
         GameSession stackIn_175_4;
         Object stackIn_175_5;
         double[] stackIn_175_6;
         double[] stackIn_175_7;
         double stackIn_175_8;
         double stackIn_175_9;
-        cf stackIn_176_2 = null;
-        cf stackIn_176_3 = null;
+        PlayerEnergyBolt stackIn_176_2 = null;
+        PlayerEnergyBolt stackIn_176_3 = null;
         boolean stackIn_176_10 = false;
         Object stackIn_178_0;
         Object stackIn_178_5;
@@ -318,16 +318,16 @@ final class PlayerShip extends MovingTunnelEntity {
         boolean stackIn_179_12 = false;
         Object stackIn_181_0;
         int stackIn_181_1;
-        cf stackIn_181_2;
-        cf stackIn_181_3;
+        PlayerEnergyBolt stackIn_181_2;
+        PlayerEnergyBolt stackIn_181_3;
         GameSession stackIn_181_4;
         Object stackIn_181_5;
         double[] stackIn_181_6;
         double[] stackIn_181_7;
         double stackIn_181_8;
         double stackIn_181_9;
-        cf stackIn_182_2 = null;
-        cf stackIn_182_3 = null;
+        PlayerEnergyBolt stackIn_182_2 = null;
+        PlayerEnergyBolt stackIn_182_3 = null;
         boolean stackIn_182_10 = false;
         Object stackIn_184_0;
         Object stackIn_184_5;
@@ -338,16 +338,16 @@ final class PlayerShip extends MovingTunnelEntity {
         WingPod stackIn_189_0 = null;
         Object stackIn_196_0;
         int stackIn_196_1;
-        cf stackIn_196_2;
-        cf stackIn_196_3;
+        PlayerEnergyBolt stackIn_196_2;
+        PlayerEnergyBolt stackIn_196_3;
         GameSession stackIn_196_4;
         WingPod stackIn_196_5;
         double[] stackIn_196_6;
         double[] stackIn_196_7;
         double stackIn_196_8;
         double stackIn_196_9;
-        cf stackIn_197_2 = null;
-        cf stackIn_197_3 = null;
+        PlayerEnergyBolt stackIn_197_2 = null;
+        PlayerEnergyBolt stackIn_197_3 = null;
         boolean stackIn_197_10 = false;
         Object stackIn_199_0;
         boolean stackIn_199_11;
@@ -361,14 +361,14 @@ final class PlayerShip extends MovingTunnelEntity {
         Object stackIn_239_5;
         Object stackIn_241_0;
         int stackIn_241_1;
-        wm stackIn_241_2;
-        wm stackIn_241_3;
+        ChargeCannonProjectile stackIn_241_2;
+        ChargeCannonProjectile stackIn_241_3;
         GameSession stackIn_241_4;
         Object stackIn_241_5;
         double[] stackIn_241_6;
         double stackIn_241_7;
-        wm stackIn_242_2 = null;
-        wm stackIn_242_3 = null;
+        ChargeCannonProjectile stackIn_242_2 = null;
+        ChargeCannonProjectile stackIn_242_3 = null;
         boolean stackIn_242_8 = false;
         int stackIn_273_0 = 0;
         Object stackIn_296_0;
@@ -420,18 +420,18 @@ final class PlayerShip extends MovingTunnelEntity {
         double var26 = 0.0;
         double var28 = 0.0;
         int var32 = 0;
-        cf stackIn_151_2Lifetime1;
-        cf stackIn_151_3Lifetime1;
-        cf stackIn_164_2Lifetime1;
-        cf stackIn_164_3Lifetime1;
-        cf stackIn_170_2Lifetime1;
-        cf stackIn_170_3Lifetime1;
-        cf stackIn_176_2Lifetime1;
-        cf stackIn_176_3Lifetime1;
-        cf stackIn_182_2Lifetime1;
-        cf stackIn_182_3Lifetime1;
-        cf stackIn_197_2Lifetime1;
-        cf stackIn_197_3Lifetime1;
+        PlayerEnergyBolt stackIn_151_2Lifetime1;
+        PlayerEnergyBolt stackIn_151_3Lifetime1;
+        PlayerEnergyBolt stackIn_164_2Lifetime1;
+        PlayerEnergyBolt stackIn_164_3Lifetime1;
+        PlayerEnergyBolt stackIn_170_2Lifetime1;
+        PlayerEnergyBolt stackIn_170_3Lifetime1;
+        PlayerEnergyBolt stackIn_176_2Lifetime1;
+        PlayerEnergyBolt stackIn_176_3Lifetime1;
+        PlayerEnergyBolt stackIn_182_2Lifetime1;
+        PlayerEnergyBolt stackIn_182_3Lifetime1;
+        PlayerEnergyBolt stackIn_197_2Lifetime1;
+        PlayerEnergyBolt stackIn_197_3Lifetime1;
         double var10_doubleLifetime1;
         double var10_doubleLifetime2;
         double var18_doubleLifetime1;
@@ -663,7 +663,7 @@ final class PlayerShip extends MovingTunnelEntity {
                   stackIn_151_3Lifetime1 = null;
                   stackIn_154_12 = true;
                 }
-                ri.a((IntrusiveNode) (this), stackIn_150_1, new cf(stackIn_150_4, (MovingTunnelEntity) (this), stackIn_150_6, stackIn_150_7, stackIn_150_8, stackIn_150_9, stackIn_151_10, stackIn_153_11, stackIn_154_12));
+                ri.a((IntrusiveNode) (this), stackIn_150_1, new PlayerEnergyBolt(stackIn_150_4, (MovingTunnelEntity) (this), stackIn_150_6, stackIn_150_7, stackIn_150_8, stackIn_150_9, stackIn_151_10, stackIn_153_11, stackIn_154_12));
                 if (this.field_mb) {
                   stackIn_157_1 = 3;
                 } else {
@@ -706,7 +706,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     stackIn_164_3Lifetime1 = null;
                     stackIn_167_12 = true;
                   }
-                  ri.a((IntrusiveNode) (this), stackIn_163_1, new cf(stackIn_163_4, (MovingTunnelEntity) (this), stackIn_163_6, stackIn_163_7, stackIn_163_8, stackIn_163_9, stackIn_164_10, stackIn_166_11, stackIn_167_12));
+                  ri.a((IntrusiveNode) (this), stackIn_163_1, new PlayerEnergyBolt(stackIn_163_4, (MovingTunnelEntity) (this), stackIn_163_6, stackIn_163_7, stackIn_163_8, stackIn_163_9, stackIn_164_10, stackIn_166_11, stackIn_167_12));
                   stackIn_169_0 = this;
                   stackIn_169_1 = 0;
                   stackIn_169_2 = null;
@@ -738,7 +738,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     stackIn_170_3Lifetime1 = null;
                     stackIn_173_12 = true;
                   }
-                  ri.a((IntrusiveNode) (this), stackIn_169_1, new cf(stackIn_169_4, (MovingTunnelEntity) (this), stackIn_169_6, stackIn_169_7, stackIn_169_8, stackIn_169_9, stackIn_170_10, stackIn_172_11, stackIn_173_12));
+                  ri.a((IntrusiveNode) (this), stackIn_169_1, new PlayerEnergyBolt(stackIn_169_4, (MovingTunnelEntity) (this), stackIn_169_6, stackIn_169_7, stackIn_169_8, stackIn_169_9, stackIn_170_10, stackIn_172_11, stackIn_173_12));
                   stackIn_175_0 = this;
                   stackIn_175_1 = 0;
                   stackIn_175_2 = null;
@@ -770,7 +770,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     stackIn_176_3Lifetime1 = null;
                     stackIn_179_12 = true;
                   }
-                  ri.a((IntrusiveNode) (this), stackIn_175_1, new cf(stackIn_175_4, (MovingTunnelEntity) (this), stackIn_175_6, stackIn_175_7, stackIn_175_8, stackIn_175_9, stackIn_176_10, stackIn_178_11, stackIn_179_12));
+                  ri.a((IntrusiveNode) (this), stackIn_175_1, new PlayerEnergyBolt(stackIn_175_4, (MovingTunnelEntity) (this), stackIn_175_6, stackIn_175_7, stackIn_175_8, stackIn_175_9, stackIn_176_10, stackIn_178_11, stackIn_179_12));
                   stackIn_181_0 = this;
                   stackIn_181_1 = 0;
                   stackIn_181_2 = null;
@@ -806,7 +806,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     stackIn_185_5 = this;
                     stackIn_185_12 = true;
                   }
-                  ri.a((IntrusiveNode) (this), stackIn_181_1, new cf(stackIn_181_4, (MovingTunnelEntity) (this), stackIn_181_6, stackIn_181_7, stackIn_181_8, stackIn_181_9, stackIn_182_10, stackIn_184_11, stackIn_185_12));
+                  ri.a((IntrusiveNode) (this), stackIn_181_1, new PlayerEnergyBolt(stackIn_181_4, (MovingTunnelEntity) (this), stackIn_181_6, stackIn_181_7, stackIn_181_8, stackIn_181_9, stackIn_182_10, stackIn_184_11, stackIn_185_12));
                   this.field_Z = 63 & this.field_Z + this.field_kb;
                   var12 += 4;
                 }
@@ -854,7 +854,7 @@ final class PlayerShip extends MovingTunnelEntity {
                       stackIn_197_3Lifetime1 = null;
                       stackIn_200_12 = true;
                     }
-                    ri.a((IntrusiveNode) (this), stackIn_196_1, new cf(stackIn_196_4, stackIn_196_5, stackIn_196_6, stackIn_196_7, stackIn_196_8, stackIn_196_9, stackIn_197_10, stackIn_199_11, stackIn_200_12));
+                    ri.a((IntrusiveNode) (this), stackIn_196_1, new PlayerEnergyBolt(stackIn_196_4, stackIn_196_5, stackIn_196_6, stackIn_196_7, stackIn_196_8, stackIn_196_9, stackIn_197_10, stackIn_199_11, stackIn_200_12));
                   }
                   var13_int++;
                 }
@@ -912,7 +912,7 @@ final class PlayerShip extends MovingTunnelEntity {
                   stackIn_242_3 = null;
                   stackIn_242_8 = true;
                 }
-                ri.a((IntrusiveNode) (this), stackIn_241_1, new wm(stackIn_241_4, this, stackIn_241_6, stackIn_241_7, stackIn_242_8));
+                ri.a((IntrusiveNode) (this), stackIn_241_1, new ChargeCannonProjectile(stackIn_241_4, this, stackIn_241_6, stackIn_241_7, stackIn_242_8));
                 this.field_fb = 0;
                 if (var32 != 0 &&
                   0 < this.field_fb) {
@@ -1126,7 +1126,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     break;
                   }
                   this.a(false, var3, var18 * 3, OverlayStateSupport.field_c);
-                  this.field_Ab[var18].a(ud.field_o, var11, this.field_bb[2 + var18 * 3], var14, var16, ProgressMessageDialog.field_sb, rn.field_c, this.field_bb[var18 * 3], false, this.field_bb[1 + 3 * var18]);
+                  this.field_Ab[var18].configureStraightBeam(ud.field_o, var11, this.field_bb[2 + var18 * 3], var14, var16, ProgressMessageDialog.field_sb, rn.field_c, this.field_bb[var18 * 3], false, this.field_bb[1 + 3 * var18]);
                   this.field_Ab[var18].field_Q.field_m = this.field_Q * 96 >> 3;
                   this.field_A.field_b.addLast((IntrusiveNode) (this.field_Ab[var18]), (byte) -64);
                   var18++;
@@ -1141,7 +1141,7 @@ final class PlayerShip extends MovingTunnelEntity {
                   if (stackIn_527_0 != null) {
                     var19.field_Z.b(param0 ^ 11792);
                     var19.a(false, var3, 0, ProxySocketConnector.field_g);
-                    var19.field_Q.a(ud.field_o, var11, var19.field_T[2], var14, var12_double, ProgressMessageDialog.field_sb, rn.field_c, var19.field_T[0], false, var19.field_T[1]);
+                    var19.field_Q.configureStraightBeam(ud.field_o, var11, var19.field_T[2], var14, var12_double, ProgressMessageDialog.field_sb, rn.field_c, var19.field_T[0], false, var19.field_T[1]);
                     if (null != var19.field_Q.field_Q) {
                       var19.field_Q.field_Q.field_m = this.field_Q * 96 >> 3;
                     }
@@ -1170,8 +1170,8 @@ final class PlayerShip extends MovingTunnelEntity {
                 if (decompiledFrameRemainder1) {
                   this.field_db.field_m = 48;
                   var11 = 0;
-                  this.field_S.a(12607743, 0, 50.0, 8.0);
-                  if (this.field_S.a((LightningArc[]) null, false, 10.0)) {
+                  this.field_S.configureLightningArc(12607743, 0, 50.0, 8.0);
+                  if (this.field_S.selectLightningTarget((LightningArc[]) null, false, 10.0)) {
                     this.field_A.field_t = true;
                     var11 += 4;
                     this.field_Lb.b(118);
@@ -1187,8 +1187,8 @@ final class PlayerShip extends MovingTunnelEntity {
                       break;
                     }
                     if (stackIn_527_0 != null) {
-                      var13.field_X.a(12607743, param0 ^ 11878, 50.0, 8.0);
-                      if (var13.field_X.a((LightningArc[]) null, false, 3.0)) {
+                      var13.field_X.configureLightningArc(12607743, param0 ^ 11878, 50.0, 8.0);
+                      if (var13.field_X.selectLightningTarget((LightningArc[]) null, false, 3.0)) {
                         var13.field_X.field_Q.field_m = 32;
                         this.field_A.field_t = true;
                         this.field_A.field_F.addLast((IntrusiveNode) (var13.field_X), (byte) -95);
@@ -1222,7 +1222,7 @@ final class PlayerShip extends MovingTunnelEntity {
                         (decompiledFrameRemainder0 = !(this.field_A.field_P)) &&
                         (decompiledFrameRemainder0 = (0 == this.field_A.field_L))) {
                         this.field_Lb.b(118);
-                        ri.a((IntrusiveNode) (this), 0, new gi(this.field_A, this));
+                        ri.a((IntrusiveNode) (this), 0, new NuclearMissile(this.field_A, this));
                         this.field_ob = 16;
                         this.field_A.field_P = true;
                         this.field_ab = this.field_ab - 1;

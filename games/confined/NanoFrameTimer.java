@@ -125,7 +125,7 @@ final class NanoFrameTimer extends FrameTimer {
           ea.field_a = param0;
           AccountServiceResult.field_h = true;
           if (ea.field_a == 0) {
-            var3_int = ri.a(cf.field_cb, 69, hd.field_c, rn.field_e, wg.field_a);
+            var3_int = ri.a(PlayerEnergyBolt.field_cb, 69, hd.field_c, rn.field_e, CanvasHostSupport.field_a);
             var4 = 3 + var3_int;
             ByteArrayPoolSupport.field_c = new String[var4];
             LabeledWidgetContainer.field_T = new int[var4];
@@ -134,7 +134,7 @@ final class NanoFrameTimer extends FrameTimer {
             }
             uc.field_ab = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
-              ByteArrayPoolSupport.field_c[var5] = cf.field_cb[var5];
+              ByteArrayPoolSupport.field_c[var5] = PlayerEnergyBolt.field_cb[var5];
             }
             ByteArrayPoolSupport.field_c[var4 - 3] = "";
             ByteArrayPoolSupport.field_c[-2 + var4] = nl.field_e;
@@ -144,7 +144,7 @@ final class NanoFrameTimer extends FrameTimer {
             LabeledWidgetContainer.field_T[var4 - 1] = 1;
             uc.field_ab[1] = 5;
           } else if (ea.field_a == 1) {
-            var3_int = ri.a(cf.field_cb, 21, hd.field_c, rn.field_e, wg.field_a);
+            var3_int = ri.a(PlayerEnergyBolt.field_cb, 21, hd.field_c, rn.field_e, CanvasHostSupport.field_a);
             var4 = var3_int + 2;
             LabeledWidgetContainer.field_T = new int[var4];
             ByteArrayPoolSupport.field_c = new String[var4];
@@ -153,7 +153,7 @@ final class NanoFrameTimer extends FrameTimer {
             }
             uc.field_ab = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              ByteArrayPoolSupport.field_c[var5] = cf.field_cb[var5];
+              ByteArrayPoolSupport.field_c[var5] = PlayerEnergyBolt.field_cb[var5];
             }
             ByteArrayPoolSupport.field_c[-2 + var4] = "";
             ByteArrayPoolSupport.field_c[var4 - 1] = DropTargetWidgetContainer.field_J;
@@ -162,9 +162,9 @@ final class NanoFrameTimer extends FrameTimer {
           } else if (ea.field_a != 2) {
             if (3 == ea.field_a) {
               if (ki.field_d.privilegedTasksEnabled) {
-                var3_int = ri.a(cf.field_cb, 106, ImageProducerRasterBuffer.field_n, rn.field_e, wg.field_a);
+                var3_int = ri.a(PlayerEnergyBolt.field_cb, 106, ImageProducerRasterBuffer.field_n, rn.field_e, CanvasHostSupport.field_a);
               } else {
-                var3_int = ri.a(cf.field_cb, -113, IntrusiveNodeHashTable.field_d, rn.field_e, wg.field_a);
+                var3_int = ri.a(PlayerEnergyBolt.field_cb, -113, IntrusiveNodeHashTable.field_d, rn.field_e, CanvasHostSupport.field_a);
               }
               var4 = 2 + var3_int;
               LabeledWidgetContainer.field_T = new int[var4];
@@ -174,14 +174,14 @@ final class NanoFrameTimer extends FrameTimer {
               }
               uc.field_ab = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                ByteArrayPoolSupport.field_c[var5] = cf.field_cb[var5];
+                ByteArrayPoolSupport.field_c[var5] = PlayerEnergyBolt.field_cb[var5];
               }
               ByteArrayPoolSupport.field_c[var4 - 2] = "";
               ByteArrayPoolSupport.field_c[var4 - 1] = DropTargetWidgetContainer.field_J;
               LabeledWidgetContainer.field_T[var4 - 1] = 0;
               uc.field_ab[0] = 5;
             } else if (ea.field_a == 4) {
-              var3_int = ri.a(cf.field_cb, 118, sf.field_s, rn.field_e, wg.field_a);
+              var3_int = ri.a(PlayerEnergyBolt.field_cb, 118, sf.field_s, rn.field_e, CanvasHostSupport.field_a);
               var4 = 2 + var3_int;
               LabeledWidgetContainer.field_T = new int[var4];
               ByteArrayPoolSupport.field_c = new String[var4];
@@ -190,7 +190,7 @@ final class NanoFrameTimer extends FrameTimer {
               }
               uc.field_ab = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                ByteArrayPoolSupport.field_c[var5] = cf.field_cb[var5];
+                ByteArrayPoolSupport.field_c[var5] = PlayerEnergyBolt.field_cb[var5];
               }
               ByteArrayPoolSupport.field_c[-2 + var4] = "";
               ByteArrayPoolSupport.field_c[-1 + var4] = DropTargetWidgetContainer.field_J;
@@ -200,7 +200,7 @@ final class NanoFrameTimer extends FrameTimer {
               if (ea.field_a != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = ri.a(cf.field_cb, -120, StageDirector.field_A, rn.field_e, wg.field_a);
+              var3_int = ri.a(PlayerEnergyBolt.field_cb, -120, StageDirector.field_A, rn.field_e, CanvasHostSupport.field_a);
               var4 = 3 + var3_int;
               LabeledWidgetContainer.field_T = new int[var4];
               ByteArrayPoolSupport.field_c = new String[var4];
@@ -209,7 +209,7 @@ final class NanoFrameTimer extends FrameTimer {
               }
               uc.field_ab = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
-                ByteArrayPoolSupport.field_c[var5] = cf.field_cb[var5];
+                ByteArrayPoolSupport.field_c[var5] = PlayerEnergyBolt.field_cb[var5];
               }
               ByteArrayPoolSupport.field_c[var4 - 3] = "";
               ByteArrayPoolSupport.field_c[-2 + var4] = SecondaryNodeDequeIterator.field_a;
@@ -220,10 +220,10 @@ final class NanoFrameTimer extends FrameTimer {
               uc.field_ab[1] = 5;
             }
           } else {
-            var3_int = ri.a(cf.field_cb, 58, b.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, IndexedSpriteState.field_j, 1177), rn.field_e, wg.field_a);
+            var3_int = ri.a(PlayerEnergyBolt.field_cb, 58, b.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, IndexedSpriteState.field_j, 1177), rn.field_e, CanvasHostSupport.field_a);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
-              if (!"<%0>".equals(cf.field_cb[var5])) {
+              if (!"<%0>".equals(PlayerEnergyBolt.field_cb[var5])) {
                 continue;
               }
               var4 = var5;
@@ -233,13 +233,13 @@ final class NanoFrameTimer extends FrameTimer {
               throw new IllegalStateException();
             }
             jc.field_d = new String[var4];
-            ArrayBlockSupport.copyObjectRange(cf.field_cb, 0, jc.field_d, 0, var4);
+            ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, 0, jc.field_d, 0, var4);
             tf.field_d = new String[-var4 + var3_int - 1];
-            ArrayBlockSupport.copyObjectRange(cf.field_cb, 1 + var4, tf.field_d, 0, -1 - var4 + var3_int);
-            var3_int = ri.a(cf.field_cb, 112, b.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, kj.field_d, 1177), rn.field_e, wg.field_a);
+            ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, 1 + var4, tf.field_d, 0, -1 - var4 + var3_int);
+            var3_int = ri.a(PlayerEnergyBolt.field_cb, 112, b.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, kj.field_d, 1177), rn.field_e, CanvasHostSupport.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(cf.field_cb[var5])) {
+              if (!"<%0>".equals(PlayerEnergyBolt.field_cb[var5])) {
                 continue;
               }
               var4 = var5;
@@ -249,9 +249,9 @@ final class NanoFrameTimer extends FrameTimer {
               throw new IllegalStateException();
             }
             UiWidget.field_s = new String[var4];
-            ArrayBlockSupport.copyObjectRange(cf.field_cb, 0, UiWidget.field_s, 0, var4);
+            ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, 0, UiWidget.field_s, 0, var4);
             ArchiveProvider.field_e = new String[-var4 + (var3_int - 1)];
-            ArrayBlockSupport.copyObjectRange(cf.field_cb, var4 + 1, ArchiveProvider.field_e, 0, -var4 + var3_int - 1);
+            ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, var4 + 1, ArchiveProvider.field_e, 0, -var4 + var3_int - 1);
             if (UiWidget.field_s.length > jc.field_d.length) {
               stackIn_58_0 = UiWidget.field_s.length;
             } else {
@@ -344,7 +344,7 @@ final class NanoFrameTimer extends FrameTimer {
           for (var4Lifetime2 = 0; var4Lifetime2 < ByteArrayPoolSupport.field_c.length; var4Lifetime2++) {
             stackIn_113_0 = nh.field_b;
             if (LabeledWidgetContainer.field_T[var4Lifetime2] < 0) {
-              stackIn_114_1 = wm.field_bb;
+              stackIn_114_1 = ChargeCannonProjectile.field_bb;
             } else {
               stackIn_114_1 = af.field_Z;
             }
@@ -357,7 +357,7 @@ final class NanoFrameTimer extends FrameTimer {
           while (var4Lifetime3 < ByteArrayPoolSupport.field_c.length) {
             var6Lifetime1 = LabeledWidgetContainer.field_T[var4Lifetime3];
             if (var6Lifetime1 < 0) {
-              var5Lifetime3 = var5Lifetime3 + wm.field_bb;
+              var5Lifetime3 = var5Lifetime3 + ChargeCannonProjectile.field_bb;
             } else {
               var7Lifetime2 = PowerUpPickup.a(-3, ByteArrayPoolSupport.field_c[var4Lifetime3], true);
               var5Lifetime3 = var5Lifetime3 + kb.field_b;

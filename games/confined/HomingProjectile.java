@@ -146,7 +146,7 @@ abstract class HomingProjectile extends MovingTunnelEntity {
 
     void onMovingEntityContact(boolean param0, MovingTunnelEntity param1) {
         try {
-          this.b(param1, -126);
+          this.resolveEnergyProjectileImpact(param1, -126);
           if (!param0) {
             field_X = (String) null;
           }
@@ -290,7 +290,7 @@ abstract class HomingProjectile extends MovingTunnelEntity {
         field_T = null;
     }
 
-    void b(MovingTunnelEntity param0, int param1) {
+    void resolveEnergyProjectileImpact(MovingTunnelEntity param0, int param1) {
         if (param0 == this.field_R &&
           this.field_Q > 0) {
           this.field_Q = this.field_Q + 1;

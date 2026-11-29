@@ -350,7 +350,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             SingleChildWidgetContainer.a(-36, (CharSequence) null);
           }
           for (var1_int = 0; var1_int < 32; var1_int++) {
-            wg.field_d[var1_int] = 0L;
+            CanvasHostSupport.field_d[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             of.field_c[var1_intLifetime1] = 0L;

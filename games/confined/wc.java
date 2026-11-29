@@ -581,7 +581,7 @@ final class wc extends id {
               this.field_ib.field_o = ud.field_o;
               this.field_ib.field_p = ProgressMessageDialog.field_sb;
               var13 = this.field_ic[var12 / 3];
-              var13.a(ud.field_o, 16744512, this.field_bc[2 + var12], 0.5, 1.0, ProgressMessageDialog.field_sb, rn.field_c, this.field_bc[var12], false, this.field_bc[1 + var12]);
+              var13.configureStraightBeam(ud.field_o, 16744512, this.field_bc[2 + var12], 0.5, 1.0, ProgressMessageDialog.field_sb, rn.field_c, this.field_bc[var12], false, this.field_bc[1 + var12]);
               this.field_A.field_b.addLast((IntrusiveNode) (var13), (byte) 123);
             }
           }

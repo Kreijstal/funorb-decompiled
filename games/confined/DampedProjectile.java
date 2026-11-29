@@ -77,7 +77,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
             ShockwaveBlast var4 = (ShockwaveBlast) null;
             this.onShockwaveContact(-51, (ShockwaveBlast) null);
           }
-          param1.b((MovingTunnelEntity) (this), -127);
+          param1.resolveEnergyProjectileImpact((MovingTunnelEntity) (this), -127);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -245,7 +245,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
 
     final void onAcceleratingProjectileContact(int param0, AcceleratingProjectile param1) {
         try {
-          param1.b(false, (MovingTunnelEntity) (this));
+          param1.resolveMissileImpact(false, (MovingTunnelEntity) (this));
           int var3_int = -102 / ((param0 - 14) / 53);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

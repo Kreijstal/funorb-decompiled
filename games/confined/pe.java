@@ -8,7 +8,7 @@ final class pe extends IntrusiveNode {
     static int field_q;
     static int field_m;
 
-    final static void a(BitmapFont param0, TextLineMetrics param1, String param2, int param3, int param4) {
+    final static void computeJustifiedCaretPositions(BitmapFont param0, TextLineMetrics param1, String param2, int param3, int param4) {
         int var7 = 0;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;

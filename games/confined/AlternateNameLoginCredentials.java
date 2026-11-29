@@ -23,7 +23,7 @@ final class AlternateNameLoginCredentials extends EncodedNameLoginCredentials {
           if (param3 > -34) {
             AlternateNameLoginCredentials.pushRasterState(41);
           }
-          ProjectileRay.a((byte) 35, true);
+          ProjectileRay.drawAccountDialogLayers((byte) 35, true);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "mk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

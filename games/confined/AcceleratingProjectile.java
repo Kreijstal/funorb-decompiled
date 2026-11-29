@@ -122,7 +122,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           if (param0) {
             return false;
           }
-          AcceleratingProjectile.l(-64);
+          AcceleratingProjectile.getQuickChatParameterTypes(-64);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -138,7 +138,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         }
     }
 
-    void b(boolean param0, MovingTunnelEntity param1) {
+    void resolveMissileImpact(boolean param0, MovingTunnelEntity param1) {
         if (param1 == this.field_Y &&
           (param1.field_z || this.field_S > 0)) {
           this.field_S = this.field_S + 1;
@@ -162,7 +162,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         RuntimeException var3 = null;
         try {
           stackIn_3_1 = !(param0);
-          this.b(stackIn_3_1, param1);
+          this.resolveMissileImpact(stackIn_3_1, param1);
           if (!param0) {
             this.field_X = -0.41923518349279615;
           }
@@ -362,7 +362,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         }
     }
 
-    final static e[] l(int param0) {
+    final static e[] getQuickChatParameterTypes(int param0) {
         if (param0 != 20253) {
           return (e[]) null;
         }
@@ -405,7 +405,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         try {
           if (!this.isAlliedWithPlayer(-96) &&
             param1.isAlliedWithPlayer(-110)) {
-            param1.b((MovingTunnelEntity) (this), -125);
+            param1.resolveEnergyProjectileImpact((MovingTunnelEntity) (this), -125);
           }
           if (param0 > -29) {
             field_R = (String) null;
@@ -438,7 +438,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
             param1.field_S = param1.field_S + 1;
             return;
           }
-          this.b(false, param1);
+          this.resolveMissileImpact(false, param1);
           param1.d(10797);
           var3_int = -57 % ((14 - param0) / 53);
           return;

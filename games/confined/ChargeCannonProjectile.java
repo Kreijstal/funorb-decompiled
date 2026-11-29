@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wm extends HomingProjectile {
+final class ChargeCannonProjectile extends HomingProjectile {
     static int field_db;
     static int field_bb;
     static byte[] field_gb;
@@ -43,8 +43,8 @@ final class wm extends HomingProjectile {
           while (this.field_cb.length > var3_int) {
             var4 = this.field_cb[var3_int];
             if (!var4.isLinked((byte) 125)) {
-              var4.a(8401151, 0, 50.0, 1.0);
-              if (var4.a(this.field_cb, false, 15.0)) {
+              var4.configureLightningArc(8401151, 0, 50.0, 1.0);
+              if (var4.selectLightningTarget(this.field_cb, false, 15.0)) {
                 this.field_A.field_B.field_Db = this.field_A.field_B.field_Db + 2.0;
                 var4.field_Q.field_m = 96;
                 this.field_A.field_F.addLast((IntrusiveNode) (var4), (byte) 72);
@@ -67,7 +67,7 @@ final class wm extends HomingProjectile {
         }
     }
 
-    wm(GameSession param0, PlayerShip param1, double[] param2, double param3, boolean param4) {
+    ChargeCannonProjectile(GameSession param0, PlayerShip param1, double[] param2, double param3, boolean param4) {
         super(param0, param1.field_E + param2[9] * param1.field_C, param1.field_t + param2[10] * param1.field_C, param1.field_D + param1.field_C * param2[11], 0.4 * param3, 0.2 * param3, param1, param3 * 128.0, 0.01);
         double var7_double = 0.0;
         this.field_eb = 0;
@@ -124,11 +124,11 @@ final class wm extends HomingProjectile {
         field_jb = null;
         field_gb = null;
         if (param0 != -30002) {
-          wm.releaseDeclaredStaticReferences(103);
+          ChargeCannonProjectile.releaseDeclaredStaticReferences(103);
         }
     }
 
-    final void b(MovingTunnelEntity param0, int param1) {
+    final void resolveEnergyProjectileImpact(MovingTunnelEntity param0, int param1) {
         LightningArc var4 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -185,11 +185,11 @@ final class wm extends HomingProjectile {
         }
     }
 
-    final static RgbSprite a(int param0, boolean param1, int param2) {
+    final static RgbSprite createSolidSquareSprite(int param0, boolean param1, int param2) {
         int var4 = 0;
         int var5 = Confined.field_J ? 1 : 0;
         if (!param1) {
-          wm.a(-107, false, -49);
+          ChargeCannonProjectile.createSolidSquareSprite(-107, false, -49);
         }
         RgbSprite var6 = new RgbSprite(param0, param0);
         RgbSprite var3 = var6;

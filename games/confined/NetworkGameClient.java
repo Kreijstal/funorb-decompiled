@@ -85,7 +85,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var2Lifetime1;
         boolean decompiledFrameRemainder0 = true;
         var3 = Confined.field_J ? 1 : 0;
-        if (!dc.f(-14)) {
+        if (!ProjectedBeam.f(-14)) {
           if (ArchiveIndex.field_c < 10) {
             var2 = -4 % ((-48 - param0) / 60);
             decompiledFrameRemainder0 = false;
@@ -128,7 +128,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         var5 = Confined.field_J ? 1 : 0;
         if (null != gg.field_m) {
           if (null == dn.field_d) {
-            var6 = wg.b((byte) -62);
+            var6 = CanvasHostSupport.getActiveCanvasHost((byte) -62);
             var4 = var6.getSize();
             gg.field_m.setRequestedSize(var4.width, (byte) 73, var4.height);
           }
@@ -152,7 +152,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(var3 >= eh.e(0)) &&
             !(qk.a((byte) -58) <= var3)) {
             this.field_m = false;
-            dc.d(param0 ^ 6);
+            ProjectedBeam.closeAccountConnection(param0 ^ 6);
             CursorNodeHashTable.b(-4749);
             HuffmanDecoder.handleGameLoginResult(2, (byte) -1, EmailLoginCredentials.field_g);
             TextLineMetrics.clearStaticReferences((byte) -4);
@@ -243,9 +243,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (0 != DelayedServerPacket.field_m) {
             IntrusiveNodeHashTableIterator.field_f = MatchStatisticsRequest.openCachedArchiveById(si.field_h, -14245);
           }
-          wc.field_Wb = gi.a(ProgressMarkerRequest.field_n, false, true, 1, true);
-          field_r = gi.a(wg.field_e, false, true, 1, true);
-          tf.field_k = gi.a(TunnelMesh.field_z, false, true, 1, true);
+          wc.field_Wb = NuclearMissile.a(ProgressMarkerRequest.field_n, false, true, 1, true);
+          field_r = NuclearMissile.a(CanvasHostSupport.field_e, false, true, 1, true);
+          tf.field_k = NuclearMissile.a(TunnelMesh.field_z, false, true, 1, true);
           ArchiveIndex.field_c = 2;
           pb.field_e = wc.field_Wb;
         }
@@ -299,7 +299,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (ArchiveIndex.field_c == 10) {
           if (DelayedServerPacket.field_m != 0) {
-            UiWidget.field_u = MatchStatisticsRequest.openCachedArchiveById(cf.field_ib, param0 ^ -14283);
+            UiWidget.field_u = MatchStatisticsRequest.openCachedArchiveById(PlayerEnergyBolt.field_ib, param0 ^ -14283);
           }
           ArchiveIndex.field_c = 11;
         }
@@ -332,7 +332,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param1 &&
           OverlayStateSupport.field_a) {
-          fa.a(fb.field_b, 100);
+          fa.detachCanvasInputListeners(fb.field_b, 100);
           this.g(122);
           OverlayStateSupport.attachCanvasInputListeners(fb.field_b, (byte) -102);
         }
@@ -397,7 +397,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                       break regionExit1;
                     default:
                       ShockwaveBlast.a("MGS1: " + ui.a(10), true, (Throwable) null);
-                      dc.d(124);
+                      ProjectedBeam.closeAccountConnection(124);
                       break regionExit1;
                   }
                 }
@@ -423,7 +423,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           return;
         }
         ShockwaveBlast.a("MGS2: " + ui.a(10), true, (Throwable) null);
-        dc.d(118);
+        ProjectedBeam.closeAccountConnection(118);
     }
 
     private final void initializePacketLengths(int param0) {
@@ -564,8 +564,8 @@ abstract class NetworkGameClient extends GameAppletShell {
         TunnelMesh.field_z = param7;
         ProgressMarkerRequest.field_n = param6;
         si.field_h = param5;
-        wg.field_e = param3;
-        cf.field_ib = param2;
+        CanvasHostSupport.field_e = param3;
+        PlayerEnergyBolt.field_ib = param2;
         this.initializePacketLengths(-1);
         eh.d(-117);
     }

@@ -77,7 +77,7 @@ final class uc extends DampedProjectile {
     uc(GameSession param0, MovingTunnelEntity param1, da param2) {
         super(param0, param1, param2, 0.2, 0.03, 16.0);
         try {
-          kj.a(gi.field_eb, 96, param1);
+          kj.a(NuclearMissile.field_eb, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "uc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

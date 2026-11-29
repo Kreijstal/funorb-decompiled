@@ -18,7 +18,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final fi getValidationStatus(int param0) {
         if (this.hasMissingInput(true)) {
-          return gi.field_bb;
+          return NuclearMissile.field_bb;
         }
         if (!((this.field_a + 350L) <= ri.correctedCurrentTimeMillis(-3))) {
           return ab.field_b;

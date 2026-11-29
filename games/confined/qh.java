@@ -261,7 +261,7 @@ final class qh extends DefaultTextWidgetRenderer {
         if (param0 != 4) {
           qh.clearStaticReferences(89);
         }
-        fa.a(dn.field_d, param0 + 65);
+        fa.detachCanvasInputListeners(dn.field_d, param0 + 65);
         dn.field_d.a(-94, ki.field_d);
         dn.field_d = null;
         if (null != gg.field_m) {

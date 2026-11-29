@@ -23,7 +23,7 @@ final class fa extends InteractiveWidget {
         field_T = null;
         field_Q = null;
         if (param0 < 7) {
-          fa.a(-85, -40, -71, -35, 20, -50, -67, 114, (byte) -55);
+          fa.createBeveledNineSlice(-85, -40, -71, -35, 20, -50, -67, 114, (byte) -55);
         }
     }
 
@@ -43,7 +43,7 @@ final class fa extends InteractiveWidget {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
+    final static RgbSprite[] createBeveledNineSlice(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
         int var14 = 0;
         int var9;
         RgbSprite[] var10;
@@ -118,7 +118,7 @@ final class fa extends InteractiveWidget {
         }
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, int param1) {
         int var2_int = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;

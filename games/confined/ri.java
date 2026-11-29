@@ -45,7 +45,7 @@ final class ri {
     final static void b(int param0) {
         qh.c(4);
         if (fb.field_b != null) {
-          fa.a(fb.field_b, -122);
+          fa.detachCanvasInputListeners(fb.field_b, -122);
         }
         CachedTextureProvider.clearSharedMouseHandler((byte) -58);
         BufferedSocket.b((byte) 18);
@@ -57,7 +57,7 @@ final class ri {
           CursorNodeHashTable.field_a.writeCipheredByte(true, 1);
           tb.a(0, 125);
         }
-        dc.d(115);
+        ProjectedBeam.closeAccountConnection(115);
     }
 
     final static int a(String[] args, int param1, String param2, BitmapFont param3, int param4) {

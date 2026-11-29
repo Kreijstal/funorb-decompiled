@@ -51,7 +51,7 @@ final class oc {
         return 0;
     }
 
-    final static int b(int param0) {
+    final static int pollAccountUiAction(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;

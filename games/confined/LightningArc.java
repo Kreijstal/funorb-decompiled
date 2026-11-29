@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LightningArc extends dc {
+final class LightningArc extends ProjectedBeam {
     static String field_mb;
     private double field_lb;
     private int field_fb;
@@ -20,23 +20,23 @@ final class LightningArc extends dc {
     private double field_sb;
     private int field_tb;
 
-    private final void a(int param0, int param1, int param2, double param3) {
+    private final void subdivideLightningOffsets(int param0, int param1, int param2, double param3) {
         int var6 = 0;
         if (param1 >= 2 + param2) {
           var6 = param2 + param1 >> 1;
           this.field_jb[var6] = 0.5 * (this.field_jb[param2] + this.field_jb[param1]) + (-0.5 + Math.random()) * param3;
           this.field_ob[var6] = 0.5 * (this.field_ob[param2] + this.field_ob[param1]) + (Math.random() - 0.5) * param3;
           param3 = param3 * 0.5;
-          this.a(param0 + 0, var6, param2, param3);
-          this.a(1440745296, param1, var6, param3);
+          this.subdivideLightningOffsets(param0 + 0, var6, param2, param3);
+          this.subdivideLightningOffsets(1440745296, param1, var6, param3);
         }
         if (param0 != 1440745296) {
-          this.a((LightningArc[]) null, false, -0.7761785437438811);
+          this.selectLightningTarget((LightningArc[]) null, false, -0.7761785437438811);
           return;
         }
     }
 
-    final void c(int param0) {
+    final void projectBeamEndpoints(int param0) {
         double[] var9 = null;
         double[] var10 = null;
         double[] var11 = null;
@@ -69,14 +69,14 @@ final class LightningArc extends dc {
           var11[var12] = 0.0;
           var10[0] = 0.0;
           var9[0] = 0.0;
-          this.a(param0 + 1440747000, var8, 0, 0.1 * this.field_ub);
+          this.subdivideLightningOffsets(param0 + 1440747000, var8, 0, 0.1 * this.field_ub);
           this.field_kb = this.field_Y;
           this.field_hb = this.field_D;
           this.field_lb = this.field_ab;
           this.field_sb = this.field_bb;
           this.field_ab = this.field_lb + this.field_ob[1] * (double)var8;
           this.field_bb = this.field_jb[1] * (double)var8 + this.field_sb;
-          super.c(param0);
+          super.projectBeamEndpoints(param0);
           this.field_fb = 0;
           return;
         }
@@ -89,14 +89,14 @@ final class LightningArc extends dc {
           var11Lifetime1[var12Lifetime1] = 0.0;
           var10Lifetime1[0] = 0.0;
           var9Lifetime1[0] = 0.0;
-          this.a(param0 + 1440747000, var8, 0, 0.1 * this.field_ub);
+          this.subdivideLightningOffsets(param0 + 1440747000, var8, 0, 0.1 * this.field_ub);
           this.field_kb = this.field_Y;
           this.field_hb = this.field_D;
           this.field_lb = this.field_ab;
           this.field_sb = this.field_bb;
           this.field_ab = this.field_lb + this.field_ob[1] * (double)var8;
           this.field_bb = this.field_jb[1] * (double)var8 + this.field_sb;
-          super.c(param0);
+          super.projectBeamEndpoints(param0);
           this.field_fb = 0;
           return;
         }
@@ -110,18 +110,18 @@ final class LightningArc extends dc {
         var11Lifetime2[var12Lifetime2] = 0.0;
         var10Lifetime2[0] = 0.0;
         var9Lifetime2[0] = 0.0;
-        this.a(param0 + 1440747000, var8, 0, 0.1 * this.field_ub);
+        this.subdivideLightningOffsets(param0 + 1440747000, var8, 0, 0.1 * this.field_ub);
         this.field_kb = this.field_Y;
         this.field_hb = this.field_D;
         this.field_lb = this.field_ab;
         this.field_sb = this.field_bb;
         this.field_ab = this.field_lb + this.field_ob[1] * (double)var8;
         this.field_bb = this.field_jb[1] * (double)var8 + this.field_sb;
-        super.c(param0);
+        super.projectBeamEndpoints(param0);
         this.field_fb = 0;
     }
 
-    private final double a(TunnelEntity param0, double param1, LightningArc[] param2, byte param3) {
+    private final double considerLightningTarget(TunnelEntity param0, double param1, LightningArc[] param2, byte param3) {
         int var14 = 0;
         double stackIn_4_0 = 0.0;
         double stackIn_14_0 = 0.0;
@@ -185,7 +185,7 @@ final class LightningArc extends dc {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void drawBeamSpan(int param0, int param1, int param2, int param3) {
         int var8 = 0;
         double var9 = 0.0;
         double var11 = 0.0;
@@ -201,8 +201,8 @@ final class LightningArc extends dc {
         while (var6 > var5) {
           var5++;
           var7 = (var5 << 16) / this.field_tb;
-          var8 = super.a(var7, (byte) -63);
-          super.a(param0, this.field_fb, -14936, var8);
+          var8 = super.toProjectedBeamFraction(var7, (byte) -63);
+          super.drawBeamSpan(param0, this.field_fb, -14936, var8);
           var9 = -this.field_jb[var5] + this.field_jb[1 + var5];
           var11 = -this.field_ob[var5] + this.field_ob[var5 + 1];
           this.field_Y = -((double)var5 * var9) + (this.field_jb[var5] + this.field_kb);
@@ -210,15 +210,15 @@ final class LightningArc extends dc {
           this.field_D = -(var11 * (double)var5) + (this.field_hb + this.field_ob[var5]);
           this.field_bb = this.field_jb[var5] + this.field_sb + (double)var13 * var9;
           this.field_ab = this.field_ob[var5] + this.field_lb + (double)var13 * var11;
-          super.c(-1704);
-          this.field_fb = super.a(var7, (byte) -63);
+          super.projectBeamEndpoints(-1704);
+          this.field_fb = super.toProjectedBeamFraction(var7, (byte) -63);
         }
-        var7Lifetime1 = super.a(param3, (byte) -63);
-        super.a(param0, this.field_fb, param2, var7Lifetime1);
+        var7Lifetime1 = super.toProjectedBeamFraction(param3, (byte) -63);
+        super.drawBeamSpan(param0, this.field_fb, param2, var7Lifetime1);
         this.field_fb = var7Lifetime1;
     }
 
-    final boolean a(LightningArc[] param0, boolean param1, double param2) {
+    final boolean selectLightningTarget(LightningArc[] param0, boolean param1, double param2) {
         TunnelEntity stackIn_27_0 = null;
         boolean stackIn_28_2 = false;
         RuntimeException stackIn_36_0 = null;
@@ -268,7 +268,7 @@ final class LightningArc extends dc {
             if (var6 == null &&
               var7 == null) {
               if (param1) {
-                this.a(-101, -5, -107, -126);
+                this.drawBeamSpan(-101, -5, -107, -126);
               }
               if (this.field_S == null) {
                 return false;
@@ -300,7 +300,7 @@ final class LightningArc extends dc {
             }
             if (var6 != null && (var7 == null ||
               -this.field_T.field_D + (-((TunnelEntity) (var7)).field_C + ((TunnelEntity) (var7)).field_D) > -((TunnelEntity) (var6)).field_C + (this.field_T.field_D - ((TunnelEntity) (var6)).field_D))) {
-              param2 = this.a((TunnelEntity) (var6), param2, param0, (byte) 119);
+              param2 = this.considerLightningTarget((TunnelEntity) (var6), param2, param0, (byte) 119);
               var17.startForwardAt((IntrusiveNode) (var6), 0);
               var20_ref = (TunnelEntity) (var17.nextNode(0));
               if (var20_ref == null) {
@@ -312,7 +312,7 @@ final class LightningArc extends dc {
               var6 = null;
               continue;
             }
-            param2 = this.a((TunnelEntity) (var7), param2, param0, (byte) 119);
+            param2 = this.considerLightningTarget((TunnelEntity) (var7), param2, param0, (byte) 119);
             var17.startBackwardAt((IntrusiveNode) (var7), 6);
             var21_ref = (TunnelEntity) (var17.previousNode(-125));
             if (var21_ref == null) {
@@ -337,9 +337,9 @@ final class LightningArc extends dc {
         }
     }
 
-    final int a(int param0, byte param1) {
+    final int toProjectedBeamFraction(int param0, byte param1) {
         if (param1 != -63) {
-          this.a(2.0157586964429397, (byte) -23);
+          this.getClipInterpolationOffset(2.0157586964429397, (byte) -23);
           return param0;
         }
         return param0;
@@ -358,7 +358,7 @@ final class LightningArc extends dc {
         }
     }
 
-    final double a(double param0, byte param1) {
+    final double getClipInterpolationOffset(double param0, byte param1) {
         double var4 = (-param0 + 1.0) * (0.4 * this.field_ub * param0);
         if (param1 < -2) {
           return var4 * (-0.5 + Math.random());
@@ -367,7 +367,7 @@ final class LightningArc extends dc {
         return var4 * (-0.5 + Math.random());
     }
 
-    final void a(int param0, int param1, double param2, double param3) {
+    final void configureLightningArc(int param0, int param1, double param2, double param3) {
         this.field_u = param3;
         this.field_H = param0;
         this.field_B = param2;
@@ -377,7 +377,7 @@ final class LightningArc extends dc {
         this.field_ob = (double[]) null;
     }
 
-    final static boolean f(byte param0) {
+    final static boolean hasVisibleSystemDialog(byte param0) {
         if (param0 < 3) {
           field_qb = -48;
           if (null == DelegatingCanvas.field_b) {

@@ -330,9 +330,9 @@ final class pn {
         try {
           var3 = null;
           var4 = null;
-          if (wm.field_jb != null &&
-            !wm.field_jb.equals(param2.getParameter("settings"))) {
-            var3 = wm.field_jb;
+          if (ChargeCannonProjectile.field_jb != null &&
+            !ChargeCannonProjectile.field_jb.equals(param2.getParameter("settings"))) {
+            var3 = ChargeCannonProjectile.field_jb;
             var4 = var3;
             var4 = var3;
           }

@@ -152,7 +152,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
               if (248 == var9Lifetime1) {
                 gb.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
                 PasswordValidator.field_k = StrongCacheEntry.field_y;
-                dc.d(115);
+                ProjectedBeam.closeAccountConnection(115);
                 sg.field_y = false;
                 stackIn_29_0 = var9Lifetime1;
                 return stackIn_29_0;
@@ -178,7 +178,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
                 for (var12 = 0; var11 > var12; var12++) {
                   TextLayout.field_g[var12] = e.field_c.readPrefixedString((byte) 31);
                 }
-                dc.d(103);
+                ProjectedBeam.closeAccountConnection(103);
                 sg.field_y = false;
                 stackIn_42_0 = var11 + 100;
                 return stackIn_42_0;
@@ -195,7 +195,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
             } else {
               PasswordValidator.field_k = e.field_c.readString(true);
             }
-            dc.d(106);
+            ProjectedBeam.closeAccountConnection(106);
             sg.field_y = false;
             stackIn_52_0 = Confined.field_F;
             return stackIn_52_0;

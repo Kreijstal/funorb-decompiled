@@ -195,7 +195,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == ab.field_b) {
             return false;
           }
-          if (gi.field_bb != var4) {
+          if (NuclearMissile.field_bb != var4) {
             return true;
           }
           return false;

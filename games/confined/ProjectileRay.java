@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ProjectileRay extends dc {
+final class ProjectileRay extends ProjectedBeam {
     static PcmSample field_fb;
     static FrameTimer field_gb;
     static String field_W;
 
-    final boolean a(int param0, boolean param1, TunnelEntity param2) {
+    final boolean intersectBeamWithEntity(int param0, boolean param1, TunnelEntity param2) {
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -70,7 +70,7 @@ final class ProjectileRay extends dc {
         }
     }
 
-    final void i(int param0) {
+    final void endBeamAtFarTunnelSection(int param0) {
         TunnelMesh var3 = this.field_T.field_A.field_x;
         TunnelMesh var2 = var3;
         this.field_S = null;
@@ -80,7 +80,7 @@ final class ProjectileRay extends dc {
         this.field_s = this.field_P * this.field_y + this.field_L;
     }
 
-    private final boolean a(int param0, boolean param1, boolean param2) {
+    private final boolean intersectBeamWithTunnelWalls(int param0, boolean param1, boolean param2) {
         int var6 = 0;
         int var5;
         double[] var7;
@@ -116,17 +116,17 @@ final class ProjectileRay extends dc {
           var20 = var7[0] - var7[1];
           var22 = var8[0] - var8[1];
           if (0.0 <= (-(var10 * (var22 + var16)) + (var14 + var20) * var12) * var18) {
-            if (this.a(var9[2], (byte) -32, param1, var9[0], var7[1], var7[2], var8[1], var8[2], var9[1], var8[0], var7[0])) {
+            if (this.intersectBeamWithWallPlane(var9[2], (byte) -32, param1, var9[0], var7[1], var7[2], var8[1], var8[2], var9[1], var8[0], var7[0])) {
               param1 = true;
             }
-            if (this.a(var9[0], (byte) -32, param1, var9[2], var7[3], var7[0], var8[3], var8[0], var9[3], var8[2], var7[2])) {
+            if (this.intersectBeamWithWallPlane(var9[0], (byte) -32, param1, var9[2], var7[3], var7[0], var8[3], var8[0], var9[3], var8[2], var7[2])) {
               param1 = true;
             }
           } else {
-            if (this.a(var9[1], (byte) -32, param1, var9[3], var7[0], var7[1], var8[0], var8[1], var9[0], var8[3], var7[3])) {
+            if (this.intersectBeamWithWallPlane(var9[1], (byte) -32, param1, var9[3], var7[0], var7[1], var8[0], var8[1], var9[0], var8[3], var7[3])) {
               param1 = true;
             }
-            if (this.a(var9[3], (byte) -32, param1, var9[1], var7[2], var7[3], var8[2], var8[3], var9[2], var8[1], var7[1])) {
+            if (this.intersectBeamWithWallPlane(var9[3], (byte) -32, param1, var9[1], var7[2], var7[3], var8[2], var8[3], var9[2], var8[1], var7[1])) {
               param1 = true;
               var5 = var6;
               decompiledFrameRemainder0 = false;
@@ -139,7 +139,7 @@ final class ProjectileRay extends dc {
         return param1;
     }
 
-    final void f(byte param0) {
+    final void endBeamAtFirstTunnelSection(byte param0) {
         TunnelMesh var3 = this.field_T.field_A.field_x;
         TunnelMesh var2 = var3;
         if (param0 >= -117) {
@@ -173,21 +173,21 @@ final class ProjectileRay extends dc {
           return true;
         }
         if (0.001 * (var5 - this.field_X) > this.field_K) {
-          return this.a(param2 - 1, param0, true);
+          return this.intersectBeamWithTunnelWalls(param2 - 1, param0, true);
         }
         double var7 = (-this.field_X + var5) / this.field_K;
         double var9 = this.field_x * var7 + this.field_cb;
         double var11 = var7 * this.field_P + this.field_L;
         if (var14.isPointOutsideTunnelSection(var11, var9, (byte) 29, param2)) {
-          return this.a(-1 + param2, param0, true);
+          return this.intersectBeamWithTunnelWalls(-1 + param2, param0, true);
         }
         return false;
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawAccountDialogLayers(byte param0, boolean param1) {
         TunnelCamera.field_Z.drawAllLayers((byte) -47, 0, 0);
         if (param0 != 35) {
-          ProjectileRay.a((byte) -77, false);
+          ProjectileRay.drawAccountDialogLayers((byte) -77, false);
         }
     }
 
@@ -207,7 +207,7 @@ final class ProjectileRay extends dc {
         CachedArchiveSource.field_z[47] = 73;
     }
 
-    private final boolean a(double param0, byte param1, boolean param2, double param3, double param4, double param5, double param6, double param7, double param8, double param9, double param10) {
+    private final boolean intersectBeamWithWallPlane(double param0, byte param1, boolean param2, double param3, double param4, double param5, double param6, double param7, double param8, double param9, double param10) {
         if (param1 != -32) {
           field_fb = (PcmSample) null;
         }
@@ -252,7 +252,7 @@ final class ProjectileRay extends dc {
         return false;
     }
 
-    final void a(double param0, int param1, double param2, double param3, double param4, double param5, double param6, double param7, boolean param8, double param9) {
+    final void configureStraightBeam(double param0, int param1, double param2, double param3, double param4, double param5, double param6, double param7, boolean param8, double param9) {
         this.field_x = param7;
         this.field_L = param0;
         this.field_K = param2;
@@ -273,7 +273,7 @@ final class ProjectileRay extends dc {
         TunnelMesh var15 = var14;
         double var6 = var14.field_r[param0];
         if (this.field_K > 0.001 * (-this.field_X + var6)) {
-          return this.a(param0, param2, true);
+          return this.intersectBeamWithTunnelWalls(param0, param2, true);
         }
         double var8 = (-this.field_X + var6) / this.field_K;
         double var10 = this.field_cb + var8 * this.field_x;
@@ -281,7 +281,7 @@ final class ProjectileRay extends dc {
         if (!var15.isPointOutsideTunnelSection(var12, var10, (byte) 55, param0)) {
           return false;
         }
-        return this.a(param0, param2, true);
+        return this.intersectBeamWithTunnelWalls(param0, param2, true);
     }
 
     final static String decodeCp1252String(byte[] param0, int param1, int param2, int param3) {

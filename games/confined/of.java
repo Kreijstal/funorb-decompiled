@@ -38,7 +38,7 @@ final class of {
             }
             var2 = 1;
           }
-          ij.field_q.updatePointerSelection(true, ab.a(0, wm.field_hb, SoundCache.field_a), ab.a(param0 ^ param0, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
+          ij.field_q.updatePointerSelection(true, ab.a(0, ChargeCannonProjectile.field_hb, SoundCache.field_a), ab.a(param0 ^ param0, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
           if (ij.field_q.isActivationRequested((byte) 55)) {
             var1_int = 1;
           }

@@ -102,14 +102,14 @@ final class ViewportSizingController {
           }
           return;
         }
-        if (this.field_h <= wm.field_ab) {
+        if (this.field_h <= ChargeCannonProjectile.field_ab) {
           if (this.field_h > 0) {
             FullscreenStatusDialog.field_kb = 0;
           }
         } else {
-          FullscreenStatusDialog.field_kb = (-wm.field_ab + this.field_h) / 2;
+          FullscreenStatusDialog.field_kb = (-ChargeCannonProjectile.field_ab + this.field_h) / 2;
         }
-        if (wm.field_ab == this.field_t &&
+        if (ChargeCannonProjectile.field_ab == this.field_t &&
           im.field_b == this.field_r) {
           return;
         }
@@ -161,7 +161,7 @@ final class ViewportSizingController {
     }
 
     final GameCanvas enterFullscreen(int param0) {
-        this.field_o = wm.field_ab;
+        this.field_o = ChargeCannonProjectile.field_ab;
         this.field_p = im.field_b;
         this.field_e.resizeViewport(this.field_a, this.field_k, param0 ^ 21837);
         OverlayStateSupport.field_a = false;
@@ -220,7 +220,7 @@ final class ViewportSizingController {
               }
             }
           }
-          if (var2 != wm.field_ab) {
+          if (var2 != ChargeCannonProjectile.field_ab) {
             this.field_e.resizeViewport(var2, var3, 1099);
           } else {
             if (im.field_b != var3) {
@@ -228,7 +228,7 @@ final class ViewportSizingController {
             }
           }
           if (this.field_h > 0) {
-            FullscreenStatusDialog.field_kb = (-wm.field_ab + this.field_h) / 2;
+            FullscreenStatusDialog.field_kb = (-ChargeCannonProjectile.field_ab + this.field_h) / 2;
           }
         }
     }

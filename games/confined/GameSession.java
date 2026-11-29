@@ -92,7 +92,7 @@ final class GameSession {
                   var8 != var6) {
                   if (var7 == 0 ||
                     var6.field_D - var6.field_C < var4.field_eb) {
-                    if (var4.a(0, var7 != 0, var6)) {
+                    if (var4.intersectBeamWithEntity(0, var7 != 0, var6)) {
                       var7 = 1;
                     }
                     var6 = (TunnelEntity) (this.field_N.previousNode(-109));
@@ -111,7 +111,7 @@ final class GameSession {
             while (var6 != null) {
               if (var7 == 0 ||
                 var6.field_D - var6.field_C < var4.field_eb) {
-                if (var4.a(0, var7 != 0, var6)) {
+                if (var4.intersectBeamWithEntity(0, var7 != 0, var6)) {
                   var7 = 1;
                 }
                 var6 = (TunnelEntity) (this.field_N.previousNode(105));
@@ -120,7 +120,7 @@ final class GameSession {
               break;
             }
             if (var7 == 0) {
-              var4.i(1);
+              var4.endBeamAtFarTunnelSection(1);
             }
             if (null != var4.field_S) {
               var4.field_S.onProjectileHit(var4, 124);
@@ -131,53 +131,53 @@ final class GameSession {
     }
 
     private final void prepareEffectDrawQueue(int param0) {
-        dc var2;
-        dc var3;
+        ProjectedBeam var2;
+        ProjectedBeam var3;
         int var4;
         ProjectileRay var5;
         LightningArc var6;
         var4 = Confined.field_J ? 1 : 0;
         var5 = (ProjectileRay) (this.field_b.beginForward(param0 ^ 22168));
         while (var5 != null) {
-          if (!var5.a(this.field_m, -1073453180)) {
+          if (!var5.transformAndClipBeam(this.field_m, -1073453180)) {
             var5.unlink(true);
           }
           var5 = (ProjectileRay) (this.field_b.nextForward(2123));
         }
         var6 = (LightningArc) (this.field_F.beginForward(50));
         while (var6 != null) {
-          if (!var6.a(this.field_m, -1073453180)) {
+          if (!var6.transformAndClipBeam(this.field_m, -1073453180)) {
             var6.unlink(true);
           }
           var6 = (LightningArc) (this.field_F.nextForward(2123));
         }
         e.a(this.field_b, (byte) -121);
         e.a(this.field_F, (byte) 123);
-        var2 = (dc) (this.field_b.beginForward(param0 - 22095));
-        var3 = (dc) (this.field_F.beginForward(116));
+        var2 = (ProjectedBeam) (this.field_b.beginForward(param0 - 22095));
+        var3 = (ProjectedBeam) (this.field_F.beginForward(116));
         while (var2 != null) {
           if (null != var3) {
             if (!(var2.field_I < var3.field_I)) {
               this.field_k.a(var3, (byte) 126);
-              var3 = (dc) (this.field_F.nextForward(2123));
+              var3 = (ProjectedBeam) (this.field_F.nextForward(2123));
               continue;
             }
             this.field_k.a(var2, (byte) 115);
-            var2 = (dc) (this.field_b.nextForward(2123));
+            var2 = (ProjectedBeam) (this.field_b.nextForward(2123));
             continue;
           }
           break;
         }
         while (null != var2) {
           this.field_k.a(var2, (byte) 116);
-          var2 = (dc) (this.field_b.nextForward(2123));
+          var2 = (ProjectedBeam) (this.field_b.nextForward(2123));
         }
         if (param0 != 22189) {
           return;
         }
         while (var3 != null) {
           this.field_k.a(var3, (byte) 114);
-          var3 = (dc) (this.field_F.nextForward(param0 ^ 24294));
+          var3 = (ProjectedBeam) (this.field_F.nextForward(param0 ^ 24294));
         }
         this.field_q = 1.7976931348623157e+308;
     }
@@ -604,12 +604,12 @@ final class GameSession {
         WhirlpoolHasher.c((byte) 35);
         ProjectileRay var6 = (ProjectileRay) (this.field_b.beginBackward(false));
         while (var6 != null) {
-          var6.a(var8, 4);
+          var6.addBeamLightSamples(var8, 4);
           var6 = (ProjectileRay) (this.field_b.nextBackward((byte) 71));
         }
         LightningArc var7 = (LightningArc) (this.field_F.beginBackward(false));
         while (var7 != null) {
-          var7.a(var8, 4);
+          var7.addBeamLightSamples(var8, 4);
           var7 = (LightningArc) (this.field_F.nextBackward((byte) -107));
         }
         if (!param0) {
@@ -843,11 +843,11 @@ final class GameSession {
 
     private final void drawEffectsThroughDepth(boolean param0, boolean param1, double param2, boolean param3) {
         int var6;
-        dc var7;
+        ProjectedBeam var7;
         int var8;
         int var9;
         int var10;
-        dc var7Lifetime1;
+        ProjectedBeam var7Lifetime1;
         var10 = Confined.field_J ? 1 : 0;
         if (this.field_q <= param2) {
           return;
@@ -859,41 +859,41 @@ final class GameSession {
         if (param1) {
           var6 = (int)(this.attenuateBrightnessWithinShockwave(256.0, 109) + 0.5);
         }
-        var7 = (dc) (this.field_k.c(-106));
+        var7 = (ProjectedBeam) (this.field_k.c(-106));
         while (var7 != null) {
           if (var7.field_I > param2) {
-            var7.c(-1704);
-            var7.a(var6, -111);
+            var7.projectBeamEndpoints(-1704);
+            var7.drawBeamStartCap(var6, -111);
             var7.field_N = 0;
             this.field_O.a(var7, (byte) 126);
-            var7 = (dc) (this.field_k.a(0));
+            var7 = (ProjectedBeam) (this.field_k.a(0));
             continue;
           }
           break;
         }
-        var7Lifetime1 = (dc) (this.field_O.d(-100));
+        var7Lifetime1 = (ProjectedBeam) (this.field_O.d(-100));
         while (var7Lifetime1 != null) {
           var8 = var7Lifetime1.field_N;
           if (param2 < var7Lifetime1.field_F) {
             var9 = 65536;
             var7Lifetime1.unlinkSecondary(true);
           } else {
-            var9 = var7Lifetime1.a((int)((param2 - var7Lifetime1.field_I) / (-var7Lifetime1.field_I + var7Lifetime1.field_F) * 65536.0), (byte) -63);
+            var9 = var7Lifetime1.toProjectedBeamFraction((int)((param2 - var7Lifetime1.field_I) / (-var7Lifetime1.field_I + var7Lifetime1.field_F) * 65536.0), (byte) -63);
             if (var7Lifetime1.field_N > var9) {
               var9 = var7Lifetime1.field_N;
             } else {
               var7Lifetime1.field_N = var9;
             }
           }
-          var7Lifetime1.a(var6, var8, -14936, var9);
+          var7Lifetime1.drawBeamSpan(var6, var8, -14936, var9);
           if (!(param2 < var7Lifetime1.field_F)) {
             if (param3) {
-              var7Lifetime1.a(true, var9, 256 - var6);
+              var7Lifetime1.drawBeamCapBeforeFraction(true, var9, 256 - var6);
             }
           } else {
-            var7Lifetime1.b(var6, (byte) 27);
+            var7Lifetime1.drawBeamEndCap(var6, (byte) 27);
           }
-          var7Lifetime1 = (dc) (this.field_O.a((byte) -115));
+          var7Lifetime1 = (ProjectedBeam) (this.field_O.a((byte) -115));
         }
         this.field_q = param2;
         return;
@@ -1286,12 +1286,12 @@ final class GameSession {
           }
           var31 = (ProjectileRay) (this.field_b.beginForward(param0 + 93));
           while (var31 != null) {
-            var31.a((byte) 83, var2Lifetime2, var6, var4);
+            var31.shiftBeamEndpoints((byte) 83, var2Lifetime2, var6, var4);
             var31 = (ProjectileRay) (this.field_b.nextForward(param0 + 2123));
           }
           var32 = (LightningArc) (this.field_F.beginForward(74));
           while (var32 != null) {
-            var32.a((byte) 112, var2Lifetime2, var6, var4);
+            var32.shiftBeamEndpoints((byte) 112, var2Lifetime2, var6, var4);
             var32 = (LightningArc) (this.field_F.nextForward(2123));
           }
           var8 = (TunnelEntity) (this.field_g.beginForward(84));
@@ -1321,12 +1321,12 @@ final class GameSession {
             }
             var28 = (ProjectileRay) (this.field_b.beginForward(33));
             while (var28 != null) {
-              var28.a((byte) -107, var2Lifetime2, var6, var4);
+              var28.shiftBeamEndpoints((byte) -107, var2Lifetime2, var6, var4);
               var28 = (ProjectileRay) (this.field_b.nextForward(param0 ^ 2123));
             }
             var29 = (LightningArc) (this.field_F.beginForward(-128));
             while (var29 != null) {
-              var29.a((byte) 78, var2Lifetime2, var6, var4);
+              var29.shiftBeamEndpoints((byte) 78, var2Lifetime2, var6, var4);
               var29 = (LightningArc) (this.field_F.nextForward(param0 + 2123));
             }
             this.field_E = this.field_E - var6;
@@ -1463,7 +1463,7 @@ final class GameSession {
                   var7 <= var5.field_C + var5.field_D) {
                   if (var6 == 0 ||
                     var3.field_eb < var5.field_D + var5.field_C) {
-                    if (var3.a(0, var6 != 0, var5)) {
+                    if (var3.intersectBeamWithEntity(0, var6 != 0, var5)) {
                       var6 = 1;
                     }
                     var5 = (TunnelEntity) (this.field_g.nextBackward((byte) 84));
@@ -1482,7 +1482,7 @@ final class GameSession {
             while (var5 != null) {
               if (var6 == 0 ||
                 var3.field_eb < var5.field_C + var5.field_D) {
-                if (var3.a(0, var6 != 0, var5)) {
+                if (var3.intersectBeamWithEntity(0, var6 != 0, var5)) {
                   var6 = 1;
                 }
                 var5 = (TunnelEntity) (this.field_g.nextBackward((byte) 67));
@@ -1491,7 +1491,7 @@ final class GameSession {
               break;
             }
             if (var6 == 0) {
-              var3.f((byte) -125);
+              var3.endBeamAtFirstTunnelSection((byte) -125);
             }
             if (null != var3.field_S) {
               var3.field_S.onProjectileHit(var3, param0 + 123);

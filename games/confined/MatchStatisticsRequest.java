@@ -43,7 +43,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
             break;
           }
           if (var3 == null) {
-            dc.d(122);
+            ProjectedBeam.closeAccountConnection(122);
             return;
           }
           var4 = var15.readUnsignedByte(32);
@@ -131,7 +131,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
         if (param1 >= -109) {
           field_p = (String) null;
         }
-        return oc.b(1);
+        return oc.pollAccountUiAction(1);
     }
 
     public static void clearMatchStatisticsStatics(boolean param0) {

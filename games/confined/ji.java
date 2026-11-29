@@ -48,7 +48,7 @@ final class ji {
           if (var2 == 0) {
             var4_ref_ca = (IntArrayReadRequest) (ByteArrayPoolSupport.field_b.beginForward(-117));
             if (var4_ref_ca == null) {
-              dc.d(107);
+              ProjectedBeam.closeAccountConnection(107);
               return;
             }
             var5 = EncodedNameLoginCredentials.field_i - var10.position;
@@ -79,13 +79,13 @@ final class ji {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                dc.d(101);
+                ProjectedBeam.closeAccountConnection(101);
                 return;
               }
             }
             if (decompiledFrameRemainder0) {
               ShockwaveBlast.a("LR1: " + ui.a(10), true, (Throwable) null);
-              dc.d(121);
+              ProjectedBeam.closeAccountConnection(121);
             }
           }
           var4Lifetime1 = 68 % ((-55 - param0) / 52);

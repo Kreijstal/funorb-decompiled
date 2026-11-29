@@ -146,10 +146,10 @@ final class pa {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = decompiledCaughtException;
             }
-            if (null == wm.field_jb) {
+            if (null == ChargeCannonProjectile.field_jb) {
               return param0.getParameter("settings");
             }
-            stackIn_13_0 = wm.field_jb;
+            stackIn_13_0 = ChargeCannonProjectile.field_jb;
             return stackIn_13_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
