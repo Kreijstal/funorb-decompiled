@@ -92,11 +92,11 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         BitPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
-        rj var3 = null;
+        PendingAchievementStatusRequest var3 = null;
         hb var3_ref = null;
         int[] var3_array = null;
         int[] var4 = null;
-        rj var4_ref = null;
+        PendingAchievementStatusRequest var4_ref = null;
         BitPacketBuffer var5 = null;
         int var6 = 0;
         int var7 = 0;
@@ -115,7 +115,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 decompiledFrameRemainder0 = (var8 != 0);
               }
               if (decompiledFrameRemainder0) {
-                var3 = (rj) (ClientExceptionSupport.field_d.beginForward(-3905));
+                var3 = (PendingAchievementStatusRequest) (ClientExceptionSupport.field_d.beginForward(-3905));
                 if (var3 == null) {
                   SignupAndLowGraphicsResources.a((byte) 27);
                   return;
@@ -153,7 +153,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               }
             }
             if (decompiledFrameCompleted0) {
-              var4_ref = (rj) (ClientExceptionSupport.field_d.beginForward(-3905));
+              var4_ref = (PendingAchievementStatusRequest) (ClientExceptionSupport.field_d.beginForward(-3905));
               if (var4_ref == null) {
                 SignupAndLowGraphicsResources.a((byte) 27);
                 return;

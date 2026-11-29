@@ -35,7 +35,7 @@ final class KeyboardAndBackdropState {
                 GameTitleAndFullscreenText.field_c[var2] = true;
               }
             }
-            ClientErrorReportingAndSignupText.field_b = pd.field_b;
+            ClientErrorReportingAndSignupText.field_b = AccountFeedbackMessages.field_b;
           }
           var1_int = -111 % ((param0 - 35) / 57);
           return;

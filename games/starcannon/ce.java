@@ -2,13 +2,13 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ce {
-    static o field_a;
+    static PowerupType field_a;
     static int field_b;
 
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 30518) {
-          field_a = (o) null;
+          field_a = (PowerupType) null;
         }
     }
 
@@ -21,18 +21,18 @@ final class ce {
           if (!ProxySocketConnector.d(897584976)) {
             if (MenuSelectionInput.field_a != null &&
               MenuSelectionInput.field_a.focusLost) {
-              re.a(0);
+              PendingHighscoreSubmission.a(0);
               DelayedPcmStream.field_q.showDialog((byte) 85, (UiWidget) (new FullscreenStatusDialog(DelayedPcmStream.field_q, BoundedRandomAccessFile.field_d)));
             }
             return;
           }
           if (param0 >= -92) {
-            field_a = (o) null;
+            field_a = (PowerupType) null;
           }
           DelayedPcmStream.field_q.processPointerInput((byte) -127, true, KeyboardInput.field_e, AlphaWidgetContainer.field_z);
           DelayedPcmStream.field_q.advanceDialogs(-10597);
           while (LabeledWidgetContainer.e((byte) -123)) {
-            DelayedPcmStream.field_q.processKeyInput(lb.field_B, -125, StarCannon.field_E);
+            DelayedPcmStream.field_q.processKeyInput(MeshVertexData.field_B, -125, StarCannon.field_E);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -44,7 +44,7 @@ final class ce {
 
     final static void a(int param0, int param1) {
         int var3 = 0;
-        re var4 = null;
+        PendingHighscoreSubmission var4 = null;
         vc var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -53,10 +53,10 @@ final class ce {
           if (param1 >= -46) {
             ce.clearStaticReferences(55);
           }
-          var4 = (re) (LoginCredentialType.field_e.beginForward(-3905));
+          var4 = (PendingHighscoreSubmission) (LoginCredentialType.field_e.beginForward(-3905));
           while (var4 != null) {
             SocketArchiveNetworkClient.a(param0, var4, 0);
-            var4 = (re) (LoginCredentialType.field_e.nextForward(-16913));
+            var4 = (PendingHighscoreSubmission) (LoginCredentialType.field_e.nextForward(-16913));
           }
           var5 = (vc) (IndexedSpriteState.field_c.beginForward(-3905));
           while (var5 != null) {
@@ -72,6 +72,6 @@ final class ce {
     }
 
     static {
-        field_a = new o(8, 0, 4, 1);
+        field_a = new PowerupType(8, 0, 4, 1);
     }
 }

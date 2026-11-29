@@ -73,7 +73,7 @@ abstract class TextLayout {
             if (SoundCache.field_c.isClickOrConfirmRequested(param0 - 31380)) {
               var1_int = 1;
             }
-            if (13 != lb.field_B) {
+            if (13 != MeshVertexData.field_B) {
               continue;
             }
             var2 = 1;

@@ -23,8 +23,8 @@ final class FullscreenAndMenuSpriteState {
         throw new IllegalStateException();
     }
 
-    final static rj a(int param0, byte param1) {
-        rj var2 = new rj();
+    final static PendingAchievementStatusRequest a(int param0, byte param1) {
+        PendingAchievementStatusRequest var2 = new PendingAchievementStatusRequest();
         ClientExceptionSupport.field_d.addLast(124, var2);
         if (param1 == 113) {
           u.a(param0, 1);

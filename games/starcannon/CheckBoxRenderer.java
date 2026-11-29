@@ -29,14 +29,14 @@ final class CheckBoxRenderer implements WidgetRenderer {
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
-        gh var12 = null;
+        CheckBoxWidget var12 = null;
         try {
-          if (param4 instanceof gh) {
+          if (param4 instanceof CheckBoxWidget) {
             stackIn_3_0 = (UiWidget) (param4);
           } else {
             stackIn_3_0 = null;
           }
-          var12 = (gh) (stackIn_3_0);
+          var12 = (CheckBoxWidget) (stackIn_3_0);
           if (var12 != null) {
             param1 = param1 & var12.field_u;
           }

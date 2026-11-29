@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ua {
-    static o field_d;
+    static PowerupType field_d;
     static int field_c;
     static AccountCreationPhaseAndText field_b;
     static int field_a;
@@ -34,7 +34,7 @@ final class ua {
             return true;
           }
           if (0 != param0) {
-            var6 = ee.field_c;
+            var6 = CharacterEncodingAndFrameState.field_c;
             var2 = var6;
             var3 = 0;
             while (var6.length > var3) {
@@ -55,7 +55,7 @@ final class ua {
     }
 
     static {
-        field_d = new o(9, 0, 4, 1);
+        field_d = new PowerupType(9, 0, 4, 1);
         field_b = new AccountCreationPhaseAndText();
         field_a = -1;
     }

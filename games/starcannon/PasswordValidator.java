@@ -44,7 +44,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_8_0;
           }
           if (!this.containsEmailComponent(5, param0)) {
-            return bf.field_x;
+            return PlayfieldEntity.field_x;
           }
           stackIn_12_0 = BufferedSocket.field_n;
           return stackIn_12_0;

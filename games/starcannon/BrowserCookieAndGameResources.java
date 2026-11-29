@@ -5,7 +5,7 @@ final class BrowserCookieAndGameResources {
     static int field_e;
     static int field_c;
     static String field_a;
-    static o field_d;
+    static PowerupType field_d;
     static int field_b;
 
     public static void clearStaticReferences(byte param0) {
@@ -148,6 +148,6 @@ final class BrowserCookieAndGameResources {
 
     static {
         field_b = 0;
-        field_d = new o(11, 0, 1, 2);
+        field_d = new PowerupType(11, 0, 1, 2);
     }
 }

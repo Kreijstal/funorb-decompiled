@@ -87,7 +87,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
-        o var8 = null;
+        PowerupType var8 = null;
         int var10 = 0;
         var10 = StarCannon.field_A;
         try {

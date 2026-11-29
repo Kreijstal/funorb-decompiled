@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class li {
+final class SpriteAlignmentAndEntityQueue {
     static byte[][] field_a;
     static ResourceArchive field_b;
 
@@ -74,14 +74,14 @@ final class li {
         field_b = null;
     }
 
-    final static void a(int param0, bf param1) {
+    final static void a(int param0, PlayfieldEntity param1) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
         RuntimeException decompiledCaughtException = null;
-        bf var2 = null;
+        PlayfieldEntity var2 = null;
         RuntimeException var2_ref = null;
-        bf var3 = null;
+        PlayfieldEntity var3 = null;
         int var4 = 0;
         var4 = StarCannon.field_A;
         try {
@@ -99,8 +99,8 @@ final class li {
             }
             var2 = FrameTimer.field_e;
             while (true) {
-              if (var2.next instanceof bf) {
-                var3 = (bf) (var2.next);
+              if (var2.next instanceof PlayfieldEntity) {
+                var3 = (PlayfieldEntity) (var2.next);
                 if (var3.field_q == 6 ||
                   var3.field_q == 7 ||
                   var3.field_q == 14 ||

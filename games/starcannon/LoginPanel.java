@@ -28,7 +28,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         Sprite[] var1 = new Sprite[AccountTextComparisonAndLayout.field_b];
         int var2Lifetime1;
         for (var2 = 0; AccountTextComparisonAndLayout.field_b > var2; var2++) {
-          var3 = gh.field_C[var2] * AsyncUrlDownload.field_d[var2];
+          var3 = CheckBoxWidget.field_C[var2] * AsyncUrlDownload.field_d[var2];
           var10 = FullscreenAndMenuSpriteState.field_c[var2];
           var11 = new int[var3];
           var9 = var11;
@@ -36,7 +36,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = ArchiveDataAndUnreadMessageState.field_g[StatefulWidgetTheme.bitwiseAnd(255, (int) var10[var6])];
           }
-          var1[var2] = new Sprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var11);
+          var1[var2] = new Sprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], CheckBoxWidget.field_C[var2], var11);
         }
         var2Lifetime1 = 57 / ((47 - param0) / 46);
         UsernameAndConfirmationResources.b((byte) -82);
@@ -55,7 +55,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         if (this.field_J != null) {
-          nb.field_c.drawParagraph(this.field_J, 20 + param1 + this.field_s, 15 + (param3 + this.field_j), this.field_i - 40, this.field_f, 16777215, -1, 1, 0, nb.field_c.field_p);
+          LogoMeshAndSoftwareDrawing.field_c.drawParagraph(this.field_J, 20 + param1 + this.field_s, 15 + (param3 + this.field_j), this.field_i - 40, this.field_f, 16777215, -1, 1, 0, LogoMeshAndSoftwareDrawing.field_c.field_p);
         }
         if (this.field_y != null) {
           SoftwareRasterizer.drawHorizontalLine(10 + param1, param3 + 134, -20 + this.field_i, 4210752);
@@ -168,7 +168,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           this.field_j = 15;
-          var7 = nb.field_c;
+          var7 = LogoMeshAndSoftwareDrawing.field_c;
           if (null != this.field_J) {
             this.field_j = this.field_j + (var7.textHeight(this.field_J, -40 + this.field_i, var7.field_p) + 5);
           }
@@ -392,7 +392,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 }
               }
             } else {
-              pb.b(106);
+              IncomingChatAndAccountDialog.b(106);
             }
           } else {
             this.submitLogin(-100);
@@ -438,7 +438,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            stackIn_4_0 = bf.joinTextRange(param1.length, 0, 4, param1);
+            stackIn_4_0 = PlayfieldEntity.joinTextRange(param1.length, 0, 4, param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

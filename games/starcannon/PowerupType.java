@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class o {
+final class PowerupType {
     int field_a;
     int field_d;
     static String field_b;
@@ -74,12 +74,12 @@ final class o {
         }
     }
 
-    o(int param0, int param1, int param2, int param3) {
+    PowerupType(int param0, int param1, int param2, int param3) {
         this.field_d = param0;
         this.field_a = param3;
     }
 
-    final static void a(boolean param0) {
+    final static void initializeMenuLabels(boolean param0) {
         LoginMethodCookie.field_c = new String[22];
         LoginMethodCookie.field_c[12] = vc.field_f;
         LoginMethodCookie.field_c[6] = StarCannon.field_C;

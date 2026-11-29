@@ -14,7 +14,7 @@ final class va extends IntrusiveNode {
     static IntrusiveDeque field_h;
     static long field_j;
     static int field_f;
-    static o field_m;
+    static PowerupType field_m;
     static int field_s;
     static String[] field_t;
     static String field_o;
@@ -49,7 +49,7 @@ final class va extends IntrusiveNode {
             if (0 != var7) {
               if (128 <= var7 &&
                 var7 < 160) {
-                var8 = ee.field_c[-128 + var7];
+                var8 = CharacterEncodingAndFrameState.field_c[-128 + var7];
                 if (0 == var8) {
                   var8 = 63;
                 }
@@ -91,7 +91,7 @@ final class va extends IntrusiveNode {
     static {
         field_u = "Friends can be added in multiplayer<nbsp>games";
         field_h = new IntrusiveDeque();
-        field_m = new o(0, 2, 2, 1);
+        field_m = new PowerupType(0, 2, 2, 1);
         field_o = "Error connecting to server. Please try using a different server.";
     }
 }

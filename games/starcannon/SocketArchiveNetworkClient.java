@@ -9,10 +9,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     static int field_q;
     private BufferedSocket field_r;
 
-    final static lb a(BitPacketBuffer param0, int param1) {
+    final static MeshVertexData a(BitPacketBuffer param0, int param1) {
         int stackIn_31_0 = 0;
         int stackIn_31_1 = 0;
-        lb stackIn_38_0 = null;
+        MeshVertexData stackIn_38_0 = null;
         RuntimeException stackIn_42_0 = null;
         StringBuilder stackIn_42_1 = null;
         String stackIn_43_2 = null;
@@ -21,7 +21,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        lb var5 = null;
+        MeshVertexData var5 = null;
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
@@ -36,7 +36,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           var3 = UsernameLoginCredentials.a(-2, param0) ? 1 : 0;
           var4 = UsernameLoginCredentials.a(-2, param0) ? 1 : 0;
-          var5 = new lb();
+          var5 = new MeshVertexData();
           var5.field_R = (short)param0.readBits(8, 16);
           var5.field_J = GraphicsAndResumeMenuLabels.a(16, var5.field_J, -39, param0);
           var5.field_x = GraphicsAndResumeMenuLabels.a(16, var5.field_x, -118, param0);
@@ -66,7 +66,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var5.field_K = GraphicsAndResumeMenuLabels.a(16, var5.field_K, -82, param0);
           }
           if (UsernameLoginCredentials.a(-2, param0)) {
-            var5.field_u = fb.a(16, var5.field_u, param0, true);
+            var5.field_u = ChatRecordAndNameSuggestionText.a(16, var5.field_u, param0, true);
             var6 = 0;
             var7 = 0;
             while (true) {
@@ -124,7 +124,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             }
             try {
               if (param0 != -100) {
-                SocketArchiveNetworkClient.a(0, false, (lb) null, -73, 33);
+                SocketArchiveNetworkClient.a(0, false, (MeshVertexData) null, -73, 33);
               }
               this.field_g.position = 0;
               stackIn_9_0 = this.field_g;
@@ -162,7 +162,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void a(int param0, re param1, int param2) {
+    final static void a(int param0, PendingHighscoreSubmission param1, int param2) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -174,7 +174,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         int var6 = 0;
         var6 = StarCannon.field_A;
         try {
-          var3 = d.field_b;
+          var3 = PlayfieldEffect.field_b;
           var3.writeCipheredByte((byte) 81, param0);
           var3.position = var3.position + 1;
           var4 = var3.position;
@@ -349,7 +349,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void a(int param0, boolean param1, lb param2, int param3, int param4) {
+    final static void a(int param0, boolean param1, MeshVertexData param2, int param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_14_0 = false;
         int stackIn_30_0 = 0;
@@ -682,7 +682,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                       if (0 != this.field_b) {
                         var6 = 0;
                         while (var6 < var5) {
-                          this.field_f.payload[var6 + this.field_f.position] = (byte)dg.bitwiseXor((int) this.field_f.payload[var6 + this.field_f.position], (int) this.field_b);
+                          this.field_f.payload[var6 + this.field_f.position] = (byte)FullscreenCountdownAndTooltipState.bitwiseXor((int) this.field_f.payload[var6 + this.field_f.position], (int) this.field_b);
                           var6++;
                           if (var16 != 0) {
                             decompiledFrameCompleted4 = false;
@@ -803,7 +803,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                       if (0 != this.field_b) {
                         var7Lifetime1 = 0;
                         while (var6Lifetime1 > var7Lifetime1) {
-                          this.field_a.field_u.payload[var7Lifetime1 + this.field_a.field_u.position] = (byte)dg.bitwiseXor((int) this.field_a.field_u.payload[var7Lifetime1 + this.field_a.field_u.position], (int) this.field_b);
+                          this.field_a.field_u.payload[var7Lifetime1 + this.field_a.field_u.position] = (byte)FullscreenCountdownAndTooltipState.bitwiseXor((int) this.field_a.field_u.payload[var7Lifetime1 + this.field_a.field_u.position], (int) this.field_b);
                           var7Lifetime1++;
                           if (var16 != 0) {
                             decompiledFrameCompleted0 = false;

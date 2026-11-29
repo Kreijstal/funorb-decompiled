@@ -468,7 +468,7 @@ final class NodeHashTableWithCursor {
             }
           }
         }
-        lh.field_s = -2147483648;
+        MusicTrackData.field_s = -2147483648;
         CachedArchiveSource.field_u = 2147483647;
         DelayedPcmStream.field_p = 0;
         FullscreenAndMenuSpriteState.field_b = 2147483647;

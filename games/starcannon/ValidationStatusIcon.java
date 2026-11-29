@@ -87,7 +87,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var14.drawAdditive(var5 - (var14.field_u >> 1), var6 - (var14.field_v >> 1), 256);
             return;
           }
-          if (var8 != bf.field_x) {
+          if (var8 != PlayfieldEntity.field_x) {
             return;
           }
           var13 = FrameTimer.field_g[1];

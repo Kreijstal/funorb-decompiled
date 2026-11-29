@@ -37,25 +37,25 @@ final class WhirlpoolHasher {
             WhirlpoolHasher.a(true, (String) null, (String) null, 96, (String) null, 67, (AccountRegistrationPanel) null);
           }
           if (null != m.field_b && (0 > param0 ||
-            pb.field_a == BossMusicAndConnectionState.field_c)) {
-            if (d.field_b.position == 0 &&
+            IncomingChatAndAccountDialog.field_a == BossMusicAndConnectionState.field_c)) {
+            if (PlayfieldEffect.field_b.position == 0 &&
               InheritableWidgetStyle.field_Y + 10000L < ClientClockAndFramePresentation.correctedCurrentTimeMillis(57)) {
-              d.field_b.writeCipheredByte((byte) 88, param0);
+              PlayfieldEffect.field_b.writeCipheredByte((byte) 88, param0);
             }
-            if (d.field_b.position > 0) {
+            if (PlayfieldEffect.field_b.position > 0) {
               try {
-                m.field_b.enqueueWrite(0, d.field_b.payload, (byte) 87, d.field_b.position);
+                m.field_b.enqueueWrite(0, PlayfieldEffect.field_b.payload, (byte) 87, PlayfieldEffect.field_b.position);
                 InheritableWidgetStyle.field_Y = ClientClockAndFramePresentation.correctedCurrentTimeMillis(84);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
                 SignupAndLowGraphicsResources.a((byte) 27);
               }
-              d.field_b.position = 0;
+              PlayfieldEffect.field_b.position = 0;
             }
             return;
           }
-          d.field_b.position = 0;
+          PlayfieldEffect.field_b.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {
@@ -243,7 +243,7 @@ final class WhirlpoolHasher {
           jl.field_c = param2;
           LoginAccountCreationResources.field_c = param4;
           MouseWheelSource.field_a = null;
-          lh.field_D = param1;
+          MusicTrackData.field_D = param1;
           PasswordRuleResultAndLinePainter.field_b = param0;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

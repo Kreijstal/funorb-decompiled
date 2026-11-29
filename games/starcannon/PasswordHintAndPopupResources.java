@@ -23,7 +23,7 @@ final class PasswordHintAndPopupResources {
           LabeledWidgetContainer.a(7, new int[]{21, 5}, true);
           var2 = PowerupDescriptionsAndTypes.field_b.field_q + PowerupDescriptionsAndTypes.field_b.field_r + 4;
           if (param0 == -5695) {
-            qi.field_a[6] = PowerupDescriptionsAndTypes.field_b.field_q + (PowerupDescriptionsAndTypes.field_b.field_p + 200) + var2;
+            TooltipAndIndexedSpriteSupport.field_a[6] = PowerupDescriptionsAndTypes.field_b.field_q + (PowerupDescriptionsAndTypes.field_b.field_p + 200) + var2;
             HuffmanDecoder.field_c[6] = var2 * 2 + 24;
             return;
           }
@@ -39,7 +39,7 @@ final class PasswordHintAndPopupResources {
         LabeledWidgetContainer.a(7, new int[]{21, 5}, true);
         var2Lifetime1 = PowerupDescriptionsAndTypes.field_b.field_q + PowerupDescriptionsAndTypes.field_b.field_r + 4;
         if (param0 == -5695) {
-          qi.field_a[6] = PowerupDescriptionsAndTypes.field_b.field_q + (PowerupDescriptionsAndTypes.field_b.field_p + 200) + var2Lifetime1;
+          TooltipAndIndexedSpriteSupport.field_a[6] = PowerupDescriptionsAndTypes.field_b.field_q + (PowerupDescriptionsAndTypes.field_b.field_p + 200) + var2Lifetime1;
           HuffmanDecoder.field_c[6] = var2Lifetime1 * 2 + 24;
           return;
         }

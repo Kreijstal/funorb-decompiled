@@ -57,7 +57,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (this.nameAvailable) {
-            stackIn_16_0 = bf.field_x;
+            stackIn_16_0 = PlayfieldEntity.field_x;
           } else {
             stackIn_16_0 = BufferedSocket.field_n;
           }

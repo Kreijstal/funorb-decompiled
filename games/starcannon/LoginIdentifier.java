@@ -19,7 +19,7 @@ final class LoginIdentifier {
         va var3 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = (va) (ee.field_a.beginForward(-3905));
+          var3 = (va) (CharacterEncodingAndFrameState.field_a.beginForward(-3905));
           var1 = var3;
           if (var1 == null) {
             return false;
@@ -183,8 +183,8 @@ final class LoginIdentifier {
           return;
         }
         try {
-          o.field_b = param0;
-          nb.field_a = param2;
+          PowerupType.field_b = param0;
+          LogoMeshAndSoftwareDrawing.field_a = param2;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ma.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

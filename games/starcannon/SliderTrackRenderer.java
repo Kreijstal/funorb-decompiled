@@ -3,7 +3,7 @@
  */
 final class SliderTrackRenderer implements WidgetRenderer {
     private BitmapFont field_h;
-    static lb[] field_g;
+    static MeshVertexData[] field_g;
     private int field_e;
     private int field_c;
     private int field_f;
@@ -31,7 +31,7 @@ final class SliderTrackRenderer implements WidgetRenderer {
         int var9 = 0;
         int var10 = 0;
         int var12 = 0;
-        CollisionAndStartupResources var13 = null;
+        SliderWidget var13 = null;
         UiWidget stackIn_4_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -39,12 +39,12 @@ final class SliderTrackRenderer implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         var12 = StarCannon.field_A;
         try {
-          if (!(param4 instanceof CollisionAndStartupResources)) {
+          if (!(param4 instanceof SliderWidget)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param4);
           }
-          var13 = (CollisionAndStartupResources) (stackIn_4_0);
+          var13 = (SliderWidget) (stackIn_4_0);
           SoftwareRasterizer.fillRectangle(param4.field_s + param0, param4.field_j + param3, param4.field_i, param4.field_f, this.field_a);
           var7 = 14 / ((2 - param2) / 54);
           if (var13 == null) {
@@ -53,8 +53,8 @@ final class SliderTrackRenderer implements WidgetRenderer {
           var9 = param4.field_s + (param0 + var13.field_G);
           var10 = param3 - (-param4.field_j - var13.field_A);
           SoftwareRasterizer.drawLine(var9, var10, var8 + var9, var10, this.field_f);
-          for (var11 = -1 + var13.e((byte) 114); var11 >= 0; var11--) {
-            SoftwareRasterizer.fillCircle(var13.a(2, var11) * var8 / var13.e(-32242) + var9, var10, this.field_i, this.field_c);
+          for (var11 = -1 + var13.getSliderTickCount((byte) 114); var11 >= 0; var11--) {
+            SoftwareRasterizer.fillCircle(var13.getSliderTickPosition(2, var11) * var8 / var13.getSliderRange(-32242) + var9, var10, this.field_i, this.field_c);
           }
           if (null == this.field_h) {
             return;

@@ -35,7 +35,7 @@ final class TrackerMusicPlayer extends PcmMixerListener {
     private boolean field_W;
     private int[] field_bb;
     private int[] field_x;
-    private lh field_t;
+    private MusicTrackData field_t;
     private int[] field_kb;
     private int[] field_N;
     private int field_cb;
@@ -47,7 +47,7 @@ final class TrackerMusicPlayer extends PcmMixerListener {
     private int field_k;
     private int field_i;
     private int field_K;
-    private lh field_ab;
+    private MusicTrackData field_ab;
     private int field_S;
     private int[] field_X;
     private int[] field_hb;
@@ -1086,7 +1086,7 @@ final class TrackerMusicPlayer extends PcmMixerListener {
         this.field_cb = param0;
     }
 
-    TrackerMusicPlayer(lh param0) {
+    TrackerMusicPlayer(MusicTrackData param0) {
         this.field_v = 0;
         this.field_y = 0;
         this.field_cb = 64;

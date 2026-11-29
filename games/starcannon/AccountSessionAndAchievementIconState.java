@@ -69,7 +69,7 @@ final class AccountSessionAndAchievementIconState {
     }
 
     final static void a(int param0, int param1) {
-        BitPacketBuffer var2 = d.field_b;
+        BitPacketBuffer var2 = PlayfieldEffect.field_b;
         var2.writeCipheredByte((byte) 28, param1);
         var2.writeByte(1, -63);
         if (param0 != 32395) {
@@ -81,7 +81,7 @@ final class AccountSessionAndAchievementIconState {
     final static void a(int param0, int[] param1, int param2, int param3) {
         try {
           AccountRegistrationPanel.a(param1, 120, 0, SoftwareRasterizer.field_a, 0, 0, 0, param0, 160, 1920, -93, 0);
-          nb.a(0, 0, 0, SoftwareRasterizer.field_a, 0, 16384, 0, param2, 120, 160);
+          LogoMeshAndSoftwareDrawing.a(0, 0, 0, SoftwareRasterizer.field_a, 0, 16384, 0, param2, 120, 160);
           if (param3 != 30603) {
             String var5 = (String) null;
             AccountSessionAndAchievementIconState.a(true, (byte) -89, (String) null);

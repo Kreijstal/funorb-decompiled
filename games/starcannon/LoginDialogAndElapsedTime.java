@@ -44,7 +44,7 @@ final class LoginDialogAndElapsedTime {
         try {
           EmailFormatValidator.field_k = GameTitleAndFullscreenText.getConfiguredTickRate(-43) * param2 / 1000;
           ArchiveConnectionAndLogoAudioSupport.a((byte) 115, param3);
-          nb.a(param3, (byte) 124);
+          LogoMeshAndSoftwareDrawing.loadStartupLogoMeshes(param3, (byte) 124);
           StandardContentDialog.a(false, param3);
           WeaponInstructionsAndLoginMethod.a((byte) -68);
           FrameTimer.c((byte) -96);

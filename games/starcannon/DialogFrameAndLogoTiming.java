@@ -4,14 +4,14 @@
 final class DialogFrameAndLogoTiming {
     static double field_b;
     static int[] field_d;
-    static o field_a;
+    static PowerupType field_a;
     static int field_c;
     static int field_e;
 
     final static void a(int param0, byte param1, int param2) {
         GameApplet.field_c = param2;
         int var3 = -34 % ((-3 - param1) / 60);
-        ee.field_b = param0;
+        CharacterEncodingAndFrameState.field_b = param0;
     }
 
     final static boolean a(byte param0) {
@@ -21,7 +21,7 @@ final class DialogFrameAndLogoTiming {
           var2 = (ResourceArchive) null;
           DialogFrameAndLogoTiming.a((ResourceArchive) null, (ResourceArchive) null, (byte) 66, (ResourceArchive) null);
         }
-        stackIn_6_0 = (null != m.field_b) && (BossMusicAndConnectionState.field_c == pb.field_a);
+        stackIn_6_0 = (null != m.field_b) && (BossMusicAndConnectionState.field_c == IncomingChatAndAccountDialog.field_a);
         return stackIn_6_0;
     }
 
@@ -57,16 +57,16 @@ final class DialogFrameAndLogoTiming {
           DisplayMode.field_g = DequeWidgetContainer.a("commonui", 63, "jagex_logo_grey", param3);
           CachedArchiveSource.field_r = SecondaryNodeDequeIterator.a("button", 94, "commonui", param3);
           FrameTimer.field_g = hb.a(-990, "commonui", param3, "validation");
-          nb.field_b = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo12", param1));
-          nb.field_c = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo14", param1));
+          LogoMeshAndSoftwareDrawing.field_b = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo12", param1));
+          LogoMeshAndSoftwareDrawing.field_c = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo14", param1));
           AwtRasterBuffer.field_a = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo14bold", param1));
           var18 = new Sprite(param0.getFileByName("button.gif", (byte) -95, ""), (java.awt.Component) ((Object) DialogMessagePane.field_E));
-          o.a(param3, "commonui", "dropdown", false);
+          PowerupType.a(param3, "commonui", "dropdown", false);
           var5 = IndexedSpriteLoadingAndMenuGraphics.loadIndexedSpriteFramesByName(param3, "screen_options", "commonui", false);
           SpriteBackedWidgetStyle.field_e = new IndexedSprite[4];
           StatefulWidgetTheme.field_u = new IndexedSprite[4];
-          rj.field_i = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{SpriteBackedWidgetStyle.field_e, rj.field_i, StatefulWidgetTheme.field_u};
+          PendingAchievementStatusRequest.field_i = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{SpriteBackedWidgetStyle.field_e, PendingAchievementStatusRequest.field_i, StatefulWidgetTheme.field_u};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;
@@ -117,7 +117,7 @@ final class DialogFrameAndLogoTiming {
 
     static {
         field_b = 0.0;
-        field_a = new o(13, 0, 1, 0);
+        field_a = new PowerupType(13, 0, 1, 0);
         field_e = -2115970;
     }
 }

@@ -24,30 +24,30 @@ final class LoadingTextAndAchievementArtwork {
         }
         if (null != LastLoginAndArchiveState.field_b) {
           if (!LastLoginAndArchiveState.field_b.ensureIndexLoaded((byte) 125)) {
-            return lb.field_L;
+            return MeshVertexData.field_L;
           }
           return HuffmanDecoder.field_e;
         }
-        if (!bf.field_y.ensureIndexLoaded((byte) 110)) {
+        if (!PlayfieldEntity.field_y.ensureIndexLoaded((byte) 110)) {
           return MenuSelectionInput.field_f;
         }
-        if (!bf.field_y.tryLoadGroupByName("commonui", -9883)) {
-          return FullscreenNoticeType.field_a + " - " + bf.field_y.getGroupLoadPercentByName("commonui", (byte) 98) + "%";
+        if (!PlayfieldEntity.field_y.tryLoadGroupByName("commonui", -9883)) {
+          return FullscreenNoticeType.field_a + " - " + PlayfieldEntity.field_y.getGroupLoadPercentByName("commonui", (byte) 98) + "%";
         }
         if (!Bzip2State.field_k.ensureIndexLoaded((byte) 106)) {
           return LoginCredentialType.field_g;
         }
         if (!Bzip2State.field_k.tryLoadGroupByName("commonui", -9883)) {
-          return CollisionAndStartupResources.field_D + " - " + Bzip2State.field_k.getGroupLoadPercentByName("commonui", (byte) 116) + "%";
+          return SliderWidget.field_D + " - " + Bzip2State.field_k.getGroupLoadPercentByName("commonui", (byte) 116) + "%";
         }
-        if (!li.field_b.ensureIndexLoaded((byte) 105)) {
+        if (!SpriteAlignmentAndEntityQueue.field_b.ensureIndexLoaded((byte) 105)) {
           return DelayedIncomingPacket.field_i;
         }
         if (param0 > -125) {
           LoadingTextAndAchievementArtwork.formatAssetLoadingStatus(69);
         }
-        if (!li.field_b.tryLoadAllGroups(29741)) {
-          return MouseWheelSource.field_b + " - " + li.field_b.getArchiveLoadPercent((byte) 116) + "%";
+        if (!SpriteAlignmentAndEntityQueue.field_b.tryLoadAllGroups(29741)) {
+          return MouseWheelSource.field_b + " - " + SpriteAlignmentAndEntityQueue.field_b.getArchiveLoadPercent((byte) 116) + "%";
         }
         return IntrusiveDequeIterator.field_a;
     }

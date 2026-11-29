@@ -8,7 +8,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private ValidatedTextField field_G;
     private ValidatedTextField field_E;
     private InteractiveWidget field_I;
-    private gh field_D;
+    private CheckBoxWidget field_D;
     private InteractiveWidget field_M;
     NameSuggestionsPanel field_H;
     static IntrusiveDeque field_y;
@@ -63,14 +63,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_G = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_K = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_D = new gh("", (WidgetEventListener) null, var1 != 0);
+        this.field_D = new CheckBoxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_M = new InteractiveWidget(MouseInput.field_a, (WidgetEventListener) null);
         this.field_I = new InteractiveWidget(Bzip2State.field_v, (WidgetEventListener) null);
         this.field_J.field_p = ContactListEntry.field_jb;
         this.field_z.field_p = DelayedIncomingPacket.field_h;
         this.field_E.field_p = InheritableWidgetStyle.field_M;
         this.field_L.field_p = mf.field_e;
-        this.field_G.field_p = lh.field_n;
+        this.field_G.field_p = MusicTrackData.field_n;
         this.field_K.field_p = SecondaryNodeDequeIterator.field_a;
         this.field_D.field_p = StrongCacheEntry.field_q;
         this.field_J.setFieldValidator(new AccountNameAvailabilityValidator(this.field_J), 0);
@@ -91,18 +91,18 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         FullscreenNoticeResources dupTemp$1 = new FullscreenNoticeResources(10000536);
         this.field_G.field_o = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_L.field_o = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = fb.substituteIndexedPlaceholders(AccountNameAvailabilityValidator.field_l, -111, new String[]{this.getLinkOpenMarkup((byte) -73), this.getLinkCloseMarkup(0)});
+        String var2 = ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(AccountNameAvailabilityValidator.field_l, -111, new String[]{this.getLinkOpenMarkup((byte) -73), this.getLinkCloseMarkup(0)});
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, QuickChatPhraseDefinition.field_q, false, var3, this.field_z);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage((byte) 33, var3, ProgressMessageDialog.field_mb, "", 20, 170, this.field_E) + 5);
         var3 = var3 + this.addLabeledField(170, DraggableWidgetContainer.field_y, false, var3, this.field_L);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_G, 170, PasswordRuleResultAndLinePainter.field_a, 37, ByteArrayPoolSupport.field_d, var3));
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_J, 170, DiskArchiveRequest.field_w, 119, d.field_c, var3) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_J, 170, DiskArchiveRequest.field_w, 119, PlayfieldEffect.field_c, var3) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, this.field_K, RegistrationAndArchiveErrorText.field_f, -113, 170);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_i - 90, 25, this.field_D, true, -120 + this.field_i, 5, nb.field_b, 11579568, ClientErrorReportingAndSignupText.field_d);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_i - 90, 25, this.field_D, true, -120 + this.field_i, 5, LogoMeshAndSoftwareDrawing.field_b, 11579568, ClientErrorReportingAndSignupText.field_d);
         this.addChild(true, var4);
         var3 = var3 + var4.field_f;
-        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(nb.field_c, 0, 0, 0, 0, 16777215, -1, 0, 0, nb.field_c.field_p, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(LogoMeshAndSoftwareDrawing.field_c, 0, 0, 0, 0, 16777215, -1, 0, 0, LogoMeshAndSoftwareDrawing.field_c.field_p, -1, 2147483647, true);
         this.field_B = new RichTextWidget(var2, var5);
         this.field_B.field_p = "";
         this.field_B.setHotspotTooltip(PasswordHintAndPopupResources.field_b, 113, 0);
@@ -136,7 +136,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var6 = new LabeledWidgetContainer(20, param3, param0 + 120, 25, param4, param2, 120, 3, nb.field_c, 16777215, param1);
+          var6 = new LabeledWidgetContainer(20, param3, param0 + 120, 25, param4, param2, 120, 3, LogoMeshAndSoftwareDrawing.field_c, 16777215, param1);
           this.addChild(true, var6);
           stackIn_1_0 = var6.field_f;
           return stackIn_1_0;
@@ -278,7 +278,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new LabeledWidgetContainer(20, param0, param4 + 120, 25, param1, false, 120, 3, nb.field_c, 16777215, param2);
+          var9 = new LabeledWidgetContainer(20, param0, param4 + 120, 25, param1, false, 120, 3, LogoMeshAndSoftwareDrawing.field_c, 16777215, param2);
           this.addChild(true, var9);
           var8 = 107 % ((31 - param3) / 59);
           var7 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) param1)).getFieldValidator(false));
@@ -321,7 +321,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var10 = new LabeledWidgetContainer(20, param1, param5 + 120, 25, param6, false, 120, 3, nb.field_c, 16777215, param2);
+          var10 = new LabeledWidgetContainer(20, param1, param5 + 120, 25, param6, false, 120, 3, LogoMeshAndSoftwareDrawing.field_c, 16777215, param2);
           this.addChild(true, var10);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param6)).getFieldValidator(false), param3, 126, var10.field_f + param1, 50 + param5, param4);
           var9.field_g = (WidgetEventListener) (this);

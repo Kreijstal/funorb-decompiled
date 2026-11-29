@@ -65,8 +65,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           try {
             try {
               if (null != AppletWindowAndBenefitsState.field_b) {
-                pd.field_c = pd.field_c + 1;
-                if (pd.field_c < 3) {
+                AccountFeedbackMessages.field_c = AccountFeedbackMessages.field_c + 1;
+                if (AccountFeedbackMessages.field_c < 3) {
                   this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                   return;
                 }
@@ -86,9 +86,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.paint((java.awt.Graphics) null);
               }
               dupTemp$0 = new PlatformTaskDispatcher(param3, param1, param6, true);
-              nb.field_e = dupTemp$0;
+              LogoMeshAndSoftwareDrawing.field_e = dupTemp$0;
               LoginDialogAndElapsedTime.field_d = dupTemp$0;
-              var8 = nb.field_e.requestThreadStart(1, 105, (Runnable) (this));
+              var8 = LogoMeshAndSoftwareDrawing.field_e.requestThreadStart(1, 105, (Runnable) (this));
               while (true) {
                 if (var8.status == 0) {
                   DebouncedFieldValidator.sleepMillis(-125, 10L);
@@ -266,7 +266,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (IntrusiveDequeIterator.a(6, (CharSequence) ((Object) var4)) &&
-                        !(pd.a((CharSequence) ((Object) var4), 10) >= 10)) {
+                        !(AccountFeedbackMessages.a((CharSequence) ((Object) var4), 10) >= 10)) {
                         this.showErrorPage("wrongjava", false);
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -345,7 +345,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(WidgetThemeAndAccountAlphabet.field_k > var3)) {
                       this.renderAppletFrame((byte) -99);
-                      ea.postAwtWakeupEvent(DialogMessagePane.field_E, -90, nb.field_e);
+                      ea.postAwtWakeupEvent(DialogMessagePane.field_E, -90, LogoMeshAndSoftwareDrawing.field_e);
                       break;
                     }
                     this.processClientTick((byte) 85);
@@ -452,9 +452,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               exception = (Exception) (Object) decompiledCaughtException;
             }
           }
-          if (nb.field_e != null) {
+          if (LogoMeshAndSoftwareDrawing.field_e != null) {
             try {
-              nb.field_e.shutdown(0);
+              LogoMeshAndSoftwareDrawing.field_e.shutdown(0);
             } catch (java.lang.Exception decompiledCaughtParameter2) {
               decompiledCaughtException = decompiledCaughtParameter2;
               exception = (Exception) (Object) decompiledCaughtException;

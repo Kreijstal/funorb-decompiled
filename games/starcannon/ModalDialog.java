@@ -6,7 +6,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     static int[] field_H;
     boolean field_G;
     static String field_y;
-    static o field_D;
+    static PowerupType field_D;
     static String field_C;
     private int field_A;
     private ModalDialogHost field_F;
@@ -243,13 +243,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return stackIn_45_0;
     }
 
-    final static lh a(int param0, int param1, SoundCache param2, byte param3, ResourceArchive param4) {
+    final static MusicTrackData a(int param0, int param1, SoundCache param2, byte param3, ResourceArchive param4) {
         byte[] var5 = null;
         RuntimeException var5_ref = null;
         byte[] var6 = null;
-        lh stackIn_2_0 = null;
+        MusicTrackData stackIn_2_0 = null;
         Object stackIn_5_0 = null;
-        lh stackIn_7_0 = null;
+        MusicTrackData stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -258,17 +258,17 @@ abstract class ModalDialog extends DequeWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 <= 71) {
-            stackIn_2_0 = (lh) null;
+            stackIn_2_0 = (MusicTrackData) null;
             return stackIn_2_0;
           }
           var6 = param4.getFile(param0, true, param1);
           var5 = var6;
           if (var6 != null) {
-            stackIn_7_0 = new lh(new PacketBuffer(var6), param2);
+            stackIn_7_0 = new MusicTrackData(new PacketBuffer(var6), param2);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;
-          return (lh) (stackIn_5_0);
+          return (MusicTrackData) (stackIn_5_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5_ref = decompiledCaughtException;
@@ -303,7 +303,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             return null;
           }
           var2_int = -11 % ((29 - param1) / 41);
-          var3 = new BinaryBitmapFont(param0, DialogFrameAndLogoTiming.field_d, field_H, AsyncUrlDownload.field_d, gh.field_C, FullscreenAndMenuSpriteState.field_c);
+          var3 = new BinaryBitmapFont(param0, DialogFrameAndLogoTiming.field_d, field_H, AsyncUrlDownload.field_d, CheckBoxWidget.field_C, FullscreenAndMenuSpriteState.field_c);
           UsernameAndConfirmationResources.b((byte) -49);
           stackIn_4_0 = var3;
           return stackIn_4_0;
@@ -325,7 +325,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         field_E = new int[6];
         field_y = "Your shield will automatically deflect any single contact with an enemy or bullet, after which, it needs time to recharge.";
         field_C = "Account created successfully!";
-        field_D = new o(2, 4, 4, 0);
+        field_D = new PowerupType(2, 4, 4, 0);
         field_z = Math.atan2(1.0, 0.0);
         field_B = "Warning: if you quit, you will lose any game you are in the middle of!";
     }

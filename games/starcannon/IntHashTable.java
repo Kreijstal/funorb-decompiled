@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class IntHashTable {
-    static o field_b;
+    static PowerupType field_b;
     private int[] field_e;
     static Sprite[] field_c;
     static int field_a;
@@ -45,12 +45,12 @@ final class IntHashTable {
         return DefaultTextWidgetRenderer.field_g[var4];
     }
 
-    final static lh a(SoundCache param0, byte param1, String param2, String param3, ResourceArchive param4) {
+    final static MusicTrackData a(SoundCache param0, byte param1, String param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
         int var7 = 0;
-        lh stackIn_1_0 = null;
+        MusicTrackData stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -113,7 +113,7 @@ final class IntHashTable {
         if (!param1) {
           return (String) null;
         }
-        return lb.field_d[var4];
+        return MeshVertexData.field_d[var4];
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -198,6 +198,6 @@ final class IntHashTable {
     }
 
     static {
-        field_b = new o(7, 0, 1, 1);
+        field_b = new PowerupType(7, 0, 1, 1);
     }
 }

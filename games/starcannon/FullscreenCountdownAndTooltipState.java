@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dg extends IntrusiveNode {
+final class FullscreenCountdownAndTooltipState extends IntrusiveNode {
     int field_m;
     int field_h;
     static int field_n;
@@ -14,13 +14,13 @@ final class dg extends IntrusiveNode {
 
     final static int b(byte param0) {
         if (param0 != -18) {
-          dg.a(-106);
+          FullscreenCountdownAndTooltipState.resetTooltipState(-106);
           return qb.field_a;
         }
         return qb.field_a;
     }
 
-    final static void a(int param0) {
+    final static void resetTooltipState(int param0) {
         ArchiveProvider.field_c = -1;
         if (param0 != 11199) {
           return;
@@ -36,7 +36,7 @@ final class dg extends IntrusiveNode {
         field_j = null;
     }
 
-    private dg() throws Throwable {
+    private FullscreenCountdownAndTooltipState() throws Throwable {
         throw new Error();
     }
 

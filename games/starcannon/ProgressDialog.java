@@ -11,7 +11,7 @@ final class ProgressDialog extends ResizableModalDialog {
     private boolean field_Y;
     private StripedProgressWidget field_W;
     static String[] field_gb;
-    static fb[] field_bb;
+    static ChatRecordAndNameSuggestionText[] field_bb;
     static int field_Z;
     static Sprite field_V;
 

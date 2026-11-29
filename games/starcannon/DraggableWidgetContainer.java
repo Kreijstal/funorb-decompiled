@@ -76,7 +76,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(int param0, int param1, re param2, vc param3) {
+    final static int a(int param0, int param1, PendingHighscoreSubmission param2, vc param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -146,11 +146,11 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(byte param0, dg param1, int param2) {
+    final static void a(byte param0, FullscreenCountdownAndTooltipState param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = d.field_b;
+          var5 = PlayfieldEffect.field_b;
           var5.writeCipheredByte((byte) 100, param2);
           var5.position = var5.position + 1;
           var4 = var5.position;
@@ -254,7 +254,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         IndexedSprite[] var1 = new IndexedSprite[AccountTextComparisonAndLayout.field_b];
         int var2Lifetime1;
         for (var2 = 0; var2 < AccountTextComparisonAndLayout.field_b; var2++) {
-          var1[var2] = new IndexedSprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], FullscreenAndMenuSpriteState.field_c[var2], ArchiveDataAndUnreadMessageState.field_g);
+          var1[var2] = new IndexedSprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], CheckBoxWidget.field_C[var2], FullscreenAndMenuSpriteState.field_c[var2], ArchiveDataAndUnreadMessageState.field_g);
         }
         var2Lifetime1 = -67 / ((-49 - param0) / 58);
         UsernameAndConfirmationResources.b((byte) 123);

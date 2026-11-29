@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AgeAndAchievementMenuResources {
-    static o field_a;
+    static PowerupType field_a;
     static String field_f;
     static int field_d;
     static int field_c;
@@ -23,7 +23,7 @@ final class AgeAndAchievementMenuResources {
     static {
         field_z = "pe.A(";
         field_f = "Please enter your age in years";
-        field_a = new o(15, 0, 1, 0);
+        field_a = new PowerupType(15, 0, 1, 0);
         field_d = 0;
         field_b = "Achievements";
         field_e = new int[128];

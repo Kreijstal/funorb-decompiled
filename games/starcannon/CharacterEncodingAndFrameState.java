@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ee {
+final class CharacterEncodingAndFrameState {
     static IntrusiveDeque field_a;
     static int field_b;
     static char[] field_c;
@@ -14,7 +14,7 @@ final class ee {
         field_a = null;
     }
 
-    final static void a(int param0, java.awt.Canvas param1, boolean param2) {
+    final static void drawStartupOrMenuFrame(int param0, java.awt.Canvas param1, boolean param2) {
         int var4 = 0;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -30,7 +30,7 @@ final class ee {
               BossSpritesAndAccountHints.field_b = false;
               var3_int = 1;
             }
-            SliderTrackRenderer.drawStartupProgressBar(SignupAndLowGraphicsResources.getCommonUiLoadProgress((byte) -128), nb.field_d, LoadingTextAndAchievementArtwork.formatAssetLoadingStatus(-127), var3_int != 0, param0 - 28066);
+            SliderTrackRenderer.drawStartupProgressBar(SignupAndLowGraphicsResources.getCommonUiLoadProgress((byte) -128), LogoMeshAndSoftwareDrawing.field_d, LoadingTextAndAchievementArtwork.formatAssetLoadingStatus(-127), var3_int != 0, param0 - 28066);
           } else {
             if (m.a(param0 - 436)) {
               if (LoginScreenState.field_a != 0) {
@@ -41,14 +41,14 @@ final class ee {
               }
             } else {
               SoftwareRasterizer.clearRaster();
-              lh.a(240, (byte) -95, 320);
+              MusicTrackData.a(240, (byte) -95, 320);
               ClientClockAndFramePresentation.drawRasterToCanvas(param1, 0, 0, param0 - 23786);
             }
           }
           if (param0 == 320) {
             return;
           }
-          ee.clearStaticReferences((byte) 1);
+          CharacterEncodingAndFrameState.clearStaticReferences((byte) 1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

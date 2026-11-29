@@ -8,7 +8,7 @@ final class AsyncUrlDownload implements Runnable {
     private PlatformTask field_k;
     private PlatformTask field_h;
     private PlatformTaskDispatcher field_l;
-    static o field_i;
+    static PowerupType field_i;
     private PacketBuffer field_b;
     static Sprite[] field_f;
     static java.math.BigInteger field_e;
@@ -212,7 +212,7 @@ final class AsyncUrlDownload implements Runnable {
     }
 
     static {
-        field_i = new o(14, 0, 4, 1);
+        field_i = new PowerupType(14, 0, 4, 1);
         field_e = new java.math.BigInteger("6757747274818513864204534133465045479284128469717186816691454417744823753827902036844748836683348383638677747113757906301249837209713747402067689777172847");
     }
 

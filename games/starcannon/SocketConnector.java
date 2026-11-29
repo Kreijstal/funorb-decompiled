@@ -177,7 +177,7 @@ abstract class SocketConnector {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param1, DialogFrameAndLogoTiming.field_d, ModalDialog.field_H, AsyncUrlDownload.field_d, gh.field_C, ArchiveDataAndUnreadMessageState.field_g, FullscreenAndMenuSpriteState.field_c);
+          var2 = new CoverageBitmapFont(param1, DialogFrameAndLogoTiming.field_d, ModalDialog.field_H, AsyncUrlDownload.field_d, CheckBoxWidget.field_C, ArchiveDataAndUnreadMessageState.field_g, FullscreenAndMenuSpriteState.field_c);
           if (param0 != 5) {
             stackIn_5_0 = (CoverageBitmapFont) null;
             return stackIn_5_0;
@@ -202,11 +202,11 @@ abstract class SocketConnector {
     final static WidgetThemeAndAccountAlphabet c(int param0) {
         if (LoginCredentialType.field_i == null) {
           LoginCredentialType.field_i = new WidgetThemeAndAccountAlphabet();
-          LoginCredentialType.field_i.a((byte) 123, nb.field_c);
+          LoginCredentialType.field_i.a((byte) 123, LogoMeshAndSoftwareDrawing.field_c);
           LoginCredentialType.field_i.field_u = 0;
           LoginCredentialType.field_i.field_m = 4;
           LoginCredentialType.field_i.field_h = 7697781;
-          LoginCredentialType.field_i.field_l = nb.field_b;
+          LoginCredentialType.field_i.field_l = LogoMeshAndSoftwareDrawing.field_b;
           LoginCredentialType.field_i.field_g = 5;
           LoginCredentialType.field_i.field_s = 2763306;
           LoginCredentialType.field_i.field_r = 6;

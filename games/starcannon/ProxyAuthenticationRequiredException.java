@@ -35,14 +35,14 @@ final class ProxyAuthenticationRequiredException extends IOException {
               field_d = (boolean[]) null;
             }
             RichTextLayout.field_p = new BitPacketBuffer(param11);
-            d.field_b = new BitPacketBuffer(param2);
-            CollisionAndStartupResources.field_I = param9;
+            PlayfieldEffect.field_b = new BitPacketBuffer(param2);
+            SliderWidget.field_I = param9;
             LoadingTextAndDialogState.field_e = param4;
             BossMusicAndConnectionState.field_d = param10;
             ce.field_b = param8;
             FullscreenAndMenuSpriteState.field_a = param3;
-            gh.field_B = param6;
-            bf.field_s = param12;
+            CheckBoxWidget.field_B = param6;
+            PlayfieldEntity.field_s = param12;
             LastLoginAndArchiveState.field_a = param0;
             QuickChatHelpAndProjection.field_i = param7;
             ValidationStatusIcon.field_A = param1;
@@ -84,7 +84,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     }
 
     final static void b(int param0) {
-        if (!gh.f(-23093)) {
+        if (!CheckBoxWidget.f(-23093)) {
           return;
         }
         AccountServiceResult.a((byte) 94, 4, false);

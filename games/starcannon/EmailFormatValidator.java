@@ -58,7 +58,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_5_0 = (null != ValidatedTextField.validateEmailAddress((byte) 124, param0)) ? 0 : 1;
           var3_int = stackIn_5_0;
           if (var3_int != 0) {
-            stackIn_9_0 = bf.field_x;
+            stackIn_9_0 = PlayfieldEntity.field_x;
             return stackIn_9_0;
           }
           stackIn_7_0 = BufferedSocket.field_n;

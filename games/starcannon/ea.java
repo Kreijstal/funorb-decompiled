@@ -26,7 +26,7 @@ final class ea {
         ArchiveDataAndUnreadMessageState var4_ref_of = null;
         Object var5 = null;
         int var6 = 0;
-        pg var8 = null;
+        ScoreMilestoneState var8 = null;
         BitPacketBuffer var9 = null;
         byte[] var13 = null;
         var6 = StarCannon.field_A;
@@ -37,7 +37,7 @@ final class ea {
           var9 = RichTextLayout.field_p;
           var2 = var9.readUnsignedByte(7909);
           if (var2 == 0) {
-            var8 = (pg) (RichTextWidget.field_H.beginForward(-3905));
+            var8 = (ScoreMilestoneState) (RichTextWidget.field_H.beginForward(-3905));
             if (var8 == null) {
               SignupAndLowGraphicsResources.a((byte) 27);
               return;
@@ -101,7 +101,7 @@ final class ea {
           if (param0 < 39) {
             field_b = (Sprite[]) null;
           }
-          var3 = d.field_b;
+          var3 = PlayfieldEffect.field_b;
           var3.writeCipheredByte((byte) 74, param2);
           var3.writeByte(5, -70);
           var3.writeByte(0, -120);

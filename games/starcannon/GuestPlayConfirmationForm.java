@@ -25,7 +25,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             return;
           }
           if (param0 == this.field_y) {
-            pb.b(73);
+            IncomingChatAndAccountDialog.b(73);
             return;
           }
           if (this.field_z != param0) {
@@ -110,7 +110,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         int var5 = param1 + this.field_s;
         int var6 = this.field_j + param3;
-        nb.field_c.drawParagraph(SignupAndLowGraphicsResources.field_c, 20 + var5, var6 + 20, -40 + this.field_i, this.field_f - 50, 16777215, -1, 1, 0, nb.field_c.field_p);
+        LogoMeshAndSoftwareDrawing.field_c.drawParagraph(SignupAndLowGraphicsResources.field_c, 20 + var5, var6 + 20, -40 + this.field_i, this.field_f - 50, 16777215, -1, 1, 0, LogoMeshAndSoftwareDrawing.field_c.field_p);
         super.drawWidget(param0, param1, param2, param3);
     }
 

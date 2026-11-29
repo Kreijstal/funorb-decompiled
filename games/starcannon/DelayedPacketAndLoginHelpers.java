@@ -19,7 +19,7 @@ final class DelayedPacketAndLoginHelpers {
         int var7 = 0;
         var7 = StarCannon.field_A;
         try {
-          if (pb.field_a != BossMusicAndConnectionState.field_c) {
+          if (IncomingChatAndAccountDialog.field_a != BossMusicAndConnectionState.field_c) {
             return false;
           }
           var2_long = ClientClockAndFramePresentation.correctedCurrentTimeMillis(param1 + 198);

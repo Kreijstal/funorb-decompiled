@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class re extends IntrusiveNode {
+final class PendingHighscoreSubmission extends IntrusiveNode {
     int field_p;
     static Sprite field_f;
     int[] field_o;
@@ -75,7 +75,7 @@ final class re extends IntrusiveNode {
         if (param0 != 0) {
           return;
         }
-        MenuSelectionInput.field_a.exitFullscreen(nb.field_e, (byte) -63);
+        MenuSelectionInput.field_a.exitFullscreen(LogoMeshAndSoftwareDrawing.field_e, (byte) -63);
         MenuSelectionInput.field_a = null;
         if (NameSuggestionsPanel.field_B == null) {
           DialogMessagePane.field_E.requestFocus();
@@ -85,7 +85,7 @@ final class re extends IntrusiveNode {
         DialogMessagePane.field_E.requestFocus();
     }
 
-    re(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    PendingHighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_m = param3;

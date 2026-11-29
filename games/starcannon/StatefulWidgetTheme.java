@@ -203,7 +203,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
             if (var1 == 1) {
               WidgetThemeAndAccountAlphabet.field_n = ArchiveDataAndUnreadMessageState.field_j;
             } else {
-              WidgetThemeAndAccountAlphabet.field_n = fb.substituteIndexedPlaceholders(InteractiveWidget.field_x, 127, new String[]{Integer.toString(var1)});
+              WidgetThemeAndAccountAlphabet.field_n = ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(InteractiveWidget.field_x, 127, new String[]{Integer.toString(var1)});
             }
             WidgetThemeAndAccountAlphabet.field_n = LoginPanel.a(true, new CharSequence[]{(CharSequence) ((Object) WidgetThemeAndAccountAlphabet.field_n), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BufferedSocket.field_f)});
           }

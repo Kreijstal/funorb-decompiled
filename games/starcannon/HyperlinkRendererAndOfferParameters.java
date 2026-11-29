@@ -110,7 +110,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
             DialogFrameAndLogoTiming.field_c = 2;
           } else {
             if (IntrusiveDequeIterator.a(6, (CharSequence) ((Object) var7))) {
-              DialogFrameAndLogoTiming.field_c = pd.a((CharSequence) ((Object) var7), 10);
+              DialogFrameAndLogoTiming.field_c = AccountFeedbackMessages.a((CharSequence) ((Object) var7), 10);
             } else {
               DialogFrameAndLogoTiming.field_c = 2;
             }
@@ -152,7 +152,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
         int var3 = 0;
         int var4 = 0;
         we var4_ref_we = null;
-        dg var5 = null;
+        FullscreenCountdownAndTooltipState var5 = null;
         int var5_int = 0;
         int[] var6 = null;
         int var8 = 0;
@@ -185,11 +185,11 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
           } else {
             if (var2 == 1) {
               var4 = var9.readSignedSmart((byte) 43);
-              var5 = (dg) (MatchingFieldValidator.field_k.beginForward(param0 ^ 3876));
+              var5 = (FullscreenCountdownAndTooltipState) (MatchingFieldValidator.field_k.beginForward(param0 ^ 3876));
               while (var5 != null) {
                 if (var5.field_k != var3 ||
                   var5.field_f != var4) {
-                  var5 = (dg) (MatchingFieldValidator.field_k.nextForward(-16913));
+                  var5 = (FullscreenCountdownAndTooltipState) (MatchingFieldValidator.field_k.nextForward(-16913));
                   continue;
                 }
                 break;
@@ -221,7 +221,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
     public HyperlinkRendererAndOfferParameters() {
         this.field_c = 1;
         this.field_d = 1;
-        this.field_b = nb.field_c;
+        this.field_b = LogoMeshAndSoftwareDrawing.field_c;
     }
 
     HyperlinkRendererAndOfferParameters(BitmapFont param0, int param1, int param2) {

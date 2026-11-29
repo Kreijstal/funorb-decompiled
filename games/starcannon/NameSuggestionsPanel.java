@@ -29,7 +29,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_z[var4_int] = NanoFrameTimer.a((CharSequence) ((Object) param1[var4_int]), false).replace(' ', ' ');
             }
-            var4 = new HyperlinkRendererAndOfferParameters(nb.field_c, 0, 1);
+            var4 = new HyperlinkRendererAndOfferParameters(LogoMeshAndSoftwareDrawing.field_c, 0, 1);
             this.field_y = new InteractiveWidget[1 + var3_int];
             if (param0 != 1891) {
               field_C = -29;
@@ -37,7 +37,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_y[var5] = new InteractiveWidget(this.field_z[var5], (WidgetEventListener) (this));
               this.field_y[var5].field_o = (WidgetRenderer) ((Object) var4);
-              this.field_y[var5].field_p = fb.field_d;
+              this.field_y[var5].field_p = ChatRecordAndNameSuggestionText.field_d;
               this.field_y[var5].setBounds(0, 80, (byte) 119, 15, 20 + var5 * 16);
               this.addChild(true, this.field_y[var5]);
             }
@@ -158,7 +158,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         if (param0 != 0) {
           return;
         }
-        BitmapFont var5 = nb.field_c;
+        BitmapFont var5 = LogoMeshAndSoftwareDrawing.field_c;
         if (null != this.field_z) {
           var5.drawParagraph(InheritableWidgetStyle.field_X, this.field_s + param1, param3 + this.field_j, this.field_i, 20, 16777215, -1, 0, 0, var5.field_q + var5.field_p);
         }

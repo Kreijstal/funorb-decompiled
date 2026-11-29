@@ -262,7 +262,7 @@ final class ArchiveIndex {
         long var5_long = 0L;
         int var6 = 0;
         int var7 = 0;
-        re var7_ref_re = null;
+        PendingHighscoreSubmission var7_ref_re = null;
         int var8 = 0;
         String[][] var9 = null;
         String[][] var10 = null;
@@ -390,10 +390,10 @@ final class ArchiveIndex {
           if (var3 == 1) {
             var4Lifetime1 = var2.readUnsignedShort(-1174051992);
             var5_long = var2.readLong((byte) 5);
-            var7_ref_re = (re) (LoginCredentialType.field_e.beginForward(-3905));
+            var7_ref_re = (PendingHighscoreSubmission) (LoginCredentialType.field_e.beginForward(-3905));
             while (var7_ref_re != null) {
               if (var7_ref_re.field_g != var4Lifetime1) {
-                var7_ref_re = (re) (LoginCredentialType.field_e.nextForward(-16913));
+                var7_ref_re = (PendingHighscoreSubmission) (LoginCredentialType.field_e.nextForward(-16913));
                 continue;
               }
               break;

@@ -17,7 +17,7 @@ final class GzipDecompressor {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        lb var4_ref_lb = null;
+        MeshVertexData var4_ref_lb = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -31,7 +31,7 @@ final class GzipDecompressor {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        lb var17 = null;
+        MeshVertexData var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
@@ -48,7 +48,7 @@ final class GzipDecompressor {
         int var13Lifetime1;
         var19 = StarCannon.field_A;
         try {
-          fb.field_l = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          ChatRecordAndNameSuggestionText.field_l = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           if (param0 != -1196777214) {
             return;
           }
@@ -63,17 +63,17 @@ final class GzipDecompressor {
             var5 = var4_ref_lb.field_p + var4_ref_lb.field_M >> 1;
             var6 = var4_ref_lb.field_w + var4_ref_lb.field_F >> 1;
             var7 = var4_ref_lb.field_k + var4_ref_lb.field_v >> 1;
-            var8 = fb.field_l[9] >> 2;
-            var9 = fb.field_l[10] >> 2;
-            var10_int = fb.field_l[11] >> 2;
+            var8 = ChatRecordAndNameSuggestionText.field_l[9] >> 2;
+            var9 = ChatRecordAndNameSuggestionText.field_l[10] >> 2;
+            var10_int = ChatRecordAndNameSuggestionText.field_l[11] >> 2;
             var11 = var10_int * la.field_d[5] + (var9 * la.field_d[4] + var8 * la.field_d[3]) >> 14;
             var12 = var10_int * la.field_d[8] + (la.field_d[7] * var9 + var8 * la.field_d[6]) >> 14;
             var13 = la.field_d[11] * var10_int + (var8 * la.field_d[9] + var9 * la.field_d[10]) >> 14;
             var2[var3] = var5 * var11 + var6 * var12 + var7 * var13 >> 16;
           }
-          var3Lifetime1 = fb.field_l[9] >> 8;
-          var4 = fb.field_l[10] >> 8;
-          var5Lifetime1 = fb.field_l[11] >> 8;
+          var3Lifetime1 = ChatRecordAndNameSuggestionText.field_l[9] >> 8;
+          var4 = ChatRecordAndNameSuggestionText.field_l[10] >> 8;
+          var5Lifetime1 = ChatRecordAndNameSuggestionText.field_l[11] >> 8;
           var6Lifetime1 = qb.field_h << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = TextFieldValidator.sampleFixedPointSine(var6Lifetime1, (byte) -112) >> 8;
@@ -108,7 +108,7 @@ final class GzipDecompressor {
             for (var18 = 0; var18 < 3; var18++) {
               la.field_d[var18] = la.field_d[var18] + PcmOutputWorker.field_h[var15][var18];
             }
-            FullscreenNoticeResources.a(false, false, 88, la.field_d, var17, fb.field_l, true);
+            FullscreenNoticeResources.a(false, false, 88, la.field_d, var17, ChatRecordAndNameSuggestionText.field_l, true);
             kb.a(var9Lifetime1, param0 ^ -1196711933, var12Lifetime1, var17, var14, var8Lifetime1, var7Lifetime1, var13Lifetime1);
           }
           return;
@@ -345,7 +345,7 @@ final class GzipDecompressor {
                   return stackIn_77_0;
                 }
               }
-              if (lb.field_B != 13) {
+              if (MeshVertexData.field_B != 13) {
                 continue;
               }
               stackIn_81_0 = 1;

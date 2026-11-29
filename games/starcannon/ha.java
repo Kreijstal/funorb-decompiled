@@ -95,7 +95,7 @@ final class ha {
           return;
         }
         try {
-          var3 = d.field_b;
+          var3 = PlayfieldEffect.field_b;
           var3.writeCipheredByte((byte) 38, param0);
           var3.writeByte(param2.field_k, -110);
           var3.writeShort(param2.field_l, -306);

@@ -100,7 +100,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return false;
           }
           var2 = -107 % ((11 - param0) / 48);
-          lb.field_B = AgeAndAchievementMenuResources.field_e[BrowserCookieAndGameResources.field_b];
+          MeshVertexData.field_B = AgeAndAchievementMenuResources.field_e[BrowserCookieAndGameResources.field_b];
           StarCannon.field_E = ArchiveRequest.field_s[BrowserCookieAndGameResources.field_b];
           BrowserCookieAndGameResources.field_b = 127 & BrowserCookieAndGameResources.field_b + 1;
           stackIn_6_0 = true;
@@ -188,7 +188,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 if (var3_int < var9) {
                   var3_int = var9;
                 }
-                var9 = var4.stringWidth(gh.field_A);
+                var9 = var4.stringWidth(CheckBoxWidget.field_A);
                 if (var3_int < var9) {
                   var3_int = var9;
                 }
@@ -211,29 +211,29 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           var5 = var3_int + 20 >> 1;
           AccountTextComparisonAndLayout.field_c[param0] = -var5 + 320;
           KeyboardAndBackdropState.field_c[param0] = 320 + var5;
-          qi.field_a[param0] = -(param1.length * 15) + 272;
+          TooltipAndIndexedSpriteSupport.field_a[param0] = -(param1.length * 15) + 272;
           HuffmanDecoder.field_c[param0] = 30;
           if (4 == param0 ||
             param0 == 5) {
-            qi.field_a[param0] = 400;
+            TooltipAndIndexedSpriteSupport.field_a[param0] = 400;
             AccountTextComparisonAndLayout.field_c[param0] = 100;
           }
           if (!param2) {
             field_y = 17;
           }
           if (param0 == 3) {
-            qi.field_a[param0] = 400;
+            TooltipAndIndexedSpriteSupport.field_a[param0] = 400;
           }
           if (param0 == 2) {
             if (MouseInput.a(54)) {
-              qi.field_a[param0] = 360 + HuffmanDecoder.field_c[param0];
+              TooltipAndIndexedSpriteSupport.field_a[param0] = 360 + HuffmanDecoder.field_c[param0];
               AccountTextComparisonAndLayout.field_c[param0] = 120;
               return;
             }
             var6Lifetime1 = AccountTextComparisonAndLayout.field_c[param0];
             AccountTextComparisonAndLayout.field_c[param0] = 120;
             KeyboardAndBackdropState.field_c[param0] = KeyboardAndBackdropState.field_c[param0] + (AccountTextComparisonAndLayout.field_c[param0] - var6Lifetime1);
-            qi.field_a[param0] = 350;
+            TooltipAndIndexedSpriteSupport.field_a[param0] = 350;
             HuffmanDecoder.field_c[param0] = HuffmanDecoder.field_c[param0] + 10;
           }
           return;

@@ -7,7 +7,7 @@ final class m {
     static int field_e;
     static NodeHashTableWithCursor field_d;
     static Sprite field_a;
-    static re field_f;
+    static PendingHighscoreSubmission field_f;
 
     public static void b(int param0) {
         field_d = null;

@@ -121,7 +121,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         if (param0 != -80) {
           return;
         }
-        IndexedSpriteState.a(true, lh.field_D, LoginAccountCreationResources.field_c, param0 + 230);
+        IndexedSpriteState.a(true, MusicTrackData.field_D, LoginAccountCreationResources.field_c, param0 + 230);
         FullscreenStatusDialog.field_V = true;
     }
 

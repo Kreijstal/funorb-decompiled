@@ -427,7 +427,7 @@ final class ResourceArchive {
 
     private final synchronized void loadPackedGroup(int param0, int param1) {
         if (!this.field_d) {
-          this.field_h[param0] = d.storeBytes(false, (byte) 119, this.field_a.takeGroupData(param0, false));
+          this.field_h[param0] = PlayfieldEffect.storeBytes(false, (byte) 119, this.field_a.takeGroupData(param0, false));
         } else {
           this.field_h[param0] = this.field_a.takeGroupData(param0, false);
         }
@@ -678,7 +678,7 @@ final class ResourceArchive {
                 var18Lifetime2 = var17Lifetime3;
               }
               if (this.field_i == 0) {
-                var7[var18Lifetime2] = d.storeBytes(false, (byte) -21, var40[var17Lifetime3]);
+                var7[var18Lifetime2] = PlayfieldEffect.storeBytes(false, (byte) -21, var40[var17Lifetime3]);
               } else {
                 var7[var18Lifetime2] = var40[var17Lifetime3];
               }
@@ -690,7 +690,7 @@ final class ResourceArchive {
               var11 = 0;
             }
             if (this.field_i == 0) {
-              var7[var11] = d.storeBytes(false, (byte) 123, var43);
+              var7[var11] = PlayfieldEffect.storeBytes(false, (byte) 123, var43);
             } else {
               var7[var11] = var36;
             }

@@ -22,7 +22,7 @@ final class WeaponInstructionsAndLoginMethod {
         try {
           RasterProjectionTables.syncRasterClip();
           ClientExceptionSupport.field_e = new int[260];
-          fb.field_r = 11;
+          ChatRecordAndNameSuggestionText.field_r = 11;
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;
             ClientExceptionSupport.field_e[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));

@@ -28,7 +28,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_n instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_n)).getFieldValidator(false);
             if (var3 != null) {
-              if (var3.getValidationStatus((byte) 12) == bf.field_x &&
+              if (var3.getValidationStatus((byte) 12) == PlayfieldEntity.field_x &&
                 !param0.equals(this.field_n.field_k)) {
                 stackIn_14_0 = qb.field_d;
                 return stackIn_14_0;
@@ -212,7 +212,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime2 = BoundedRandomAccessFile.a("achievement_names,1", (byte) -124);
           if (var2Lifetime2 != null) {
-            AgeValidator.field_j[1] = DualLinkNode.a(dg.bitwiseXor(param1, 30856), var2Lifetime2);
+            AgeValidator.field_j[1] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor(param1, 30856), var2Lifetime2);
           }
           var2Lifetime3 = BoundedRandomAccessFile.a("achievement_names,2", (byte) -124);
           if (null != var2Lifetime3) {
@@ -220,7 +220,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime4 = BoundedRandomAccessFile.a("achievement_names,3", (byte) -124);
           if (var2Lifetime4 != null) {
-            AgeValidator.field_j[3] = DualLinkNode.a(dg.bitwiseXor(param1, 30858), var2Lifetime4);
+            AgeValidator.field_j[3] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor(param1, 30858), var2Lifetime4);
           }
           var2Lifetime5 = BoundedRandomAccessFile.a("achievement_names,4", (byte) -124);
           if (var2Lifetime5 != null) {
@@ -272,7 +272,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime17 = BoundedRandomAccessFile.a("achievement_criteria,1", (byte) -124);
           if (null != var2Lifetime17) {
-            EmailLoginCredentials.field_h[1] = DualLinkNode.a(dg.bitwiseXor(param1, 30850), var2Lifetime17);
+            EmailLoginCredentials.field_h[1] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor(param1, 30850), var2Lifetime17);
           }
           var2Lifetime18 = BoundedRandomAccessFile.a("achievement_criteria,2", (byte) -124);
           if (null != var2Lifetime18) {
@@ -280,7 +280,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime19 = BoundedRandomAccessFile.a("achievement_criteria,3", (byte) -124);
           if (var2Lifetime19 != null) {
-            EmailLoginCredentials.field_h[3] = DualLinkNode.a(dg.bitwiseXor(param1, 30850), var2Lifetime19);
+            EmailLoginCredentials.field_h[3] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor(param1, 30850), var2Lifetime19);
           }
           var2Lifetime20 = BoundedRandomAccessFile.a("achievement_criteria,4", (byte) -124);
           if (var2Lifetime20 != null) {
@@ -348,7 +348,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime36 = BoundedRandomAccessFile.a("lev6a", (byte) -124);
           if (var2Lifetime36 != null) {
-            d.field_n = DualLinkNode.a(126, var2Lifetime36);
+            PlayfieldEffect.field_n = DualLinkNode.a(126, var2Lifetime36);
           }
           var2Lifetime37 = BoundedRandomAccessFile.a("lev5b", (byte) -124);
           if (var2Lifetime37 != null) {
@@ -432,7 +432,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime57 = BoundedRandomAccessFile.a("gfxhigh", (byte) -124);
           if (null != var2Lifetime57) {
-            gh.field_A = DualLinkNode.a(120, var2Lifetime57);
+            CheckBoxWidget.field_A = DualLinkNode.a(120, var2Lifetime57);
           }
           var2Lifetime58 = BoundedRandomAccessFile.a("gfxmed", (byte) -124);
           if (var2Lifetime58 != null) {
@@ -560,7 +560,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime89 = BoundedRandomAccessFile.a("mediumcaps", (byte) -124);
           if (var2Lifetime89 != null) {
-            lb.field_l = DualLinkNode.a(116, var2Lifetime89);
+            MeshVertexData.field_l = DualLinkNode.a(116, var2Lifetime89);
           }
           var2Lifetime90 = BoundedRandomAccessFile.a("easycaps", (byte) -124);
           if (null != var2Lifetime90) {
@@ -607,15 +607,15 @@ final class MatchingFieldValidator extends TextFieldValidator {
             field_j = (String) null;
           }
           if (null != var2Lifetime100) {
-            rj.field_l[0] = DualLinkNode.a(114, var2Lifetime100);
+            PendingAchievementStatusRequest.field_l[0] = DualLinkNode.a(114, var2Lifetime100);
           }
           var2Lifetime101 = BoundedRandomAccessFile.a("benefits,1", (byte) -124);
           if (null != var2Lifetime101) {
-            rj.field_l[1] = DualLinkNode.a(121, var2Lifetime101);
+            PendingAchievementStatusRequest.field_l[1] = DualLinkNode.a(121, var2Lifetime101);
           }
           var2Lifetime102 = BoundedRandomAccessFile.a("benefits,2", (byte) -124);
           if (null != var2Lifetime102) {
-            rj.field_l[2] = DualLinkNode.a(125, var2Lifetime102);
+            PendingAchievementStatusRequest.field_l[2] = DualLinkNode.a(125, var2Lifetime102);
           }
           ArchiveFactoryAndPlayerNameState.field_c = null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -667,7 +667,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_n instanceof FieldValidatorProvider) {
             var3_ref = ((FieldValidatorProvider) ((Object) this.field_n)).getFieldValidator(false);
             if (var3_ref != null &&
-              var3_ref.getValidationStatus((byte) -8) != bf.field_x) {
+              var3_ref.getValidationStatus((byte) -8) != PlayfieldEntity.field_x) {
               stackIn_8_0 = BufferedSocket.field_n;
               return stackIn_8_0;
             }
@@ -678,7 +678,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!param0.equals(this.field_n.field_k)) {
             stackIn_16_0 = BufferedSocket.field_n;
           } else {
-            stackIn_16_0 = bf.field_x;
+            stackIn_16_0 = PlayfieldEntity.field_x;
           }
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

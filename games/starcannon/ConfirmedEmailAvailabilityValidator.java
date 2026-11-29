@@ -80,7 +80,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.field_l = var3.b((byte) -72);
           }
           if (this.field_l) {
-            stackIn_14_0 = bf.field_x;
+            stackIn_14_0 = PlayfieldEntity.field_x;
           } else {
             stackIn_14_0 = BufferedSocket.field_n;
           }
@@ -116,7 +116,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
             return;
           }
-          if (!ha.a(100, nb.field_e)) {
+          if (!ha.a(100, LogoMeshAndSoftwareDrawing.field_e)) {
             if (u.field_d <= 0) {
               return;
             }
@@ -141,7 +141,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         LabeledWidgetContainer.a(2, new int[]{8, 9, 10, 6}, true);
         IndexedSpriteLoadingAndMenuGraphics.field_a[2] = new jl(2);
         if (0 < u.field_d &&
-          ha.a(100, nb.field_e)) {
+          ha.a(100, LogoMeshAndSoftwareDrawing.field_e)) {
           LabeledWidgetContainer.a(1, new int[]{1, 12, 13, 20, 4, 3, 7}, true);
           IndexedSpriteLoadingAndMenuGraphics.field_a[1] = new jl(1);
           if (u.field_d <= 0) {

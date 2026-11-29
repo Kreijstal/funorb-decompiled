@@ -24,10 +24,10 @@ final class LoadingTextAndDialogState {
             MouseWheelSource.field_a = ConfirmedEmailAvailabilityValidator.createAccountSuccessResult(stackIn_9_0, false);
           } else {
             if (param0 < 100) {
-              MouseWheelSource.field_a = fb.createAccountErrorResult(param2, param0, 0);
+              MouseWheelSource.field_a = ChatRecordAndNameSuggestionText.createAccountErrorResult(param2, param0, 0);
             } else {
               if (105 < param0) {
-                MouseWheelSource.field_a = fb.createAccountErrorResult(param2, param0, 0);
+                MouseWheelSource.field_a = ChatRecordAndNameSuggestionText.createAccountErrorResult(param2, param0, 0);
               } else {
                 MouseWheelSource.field_a = ClientErrorReportingAndSignupText.createAccountSuggestionsResult(param1, 0);
               }

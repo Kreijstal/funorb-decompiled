@@ -381,10 +381,10 @@ final class MenuSelectionInput {
           this.field_h = 0;
           this.field_c = 0;
           if (this.field_e == 0) {
-            this.field_j = lb.field_B;
+            this.field_j = MeshVertexData.field_B;
           }
           if (0 == this.field_e &&
-            96 == lb.field_B) {
+            96 == MeshVertexData.field_B) {
             if (0 >= this.field_k) {
               this.field_k = this.field_b;
             }
@@ -392,7 +392,7 @@ final class MenuSelectionInput {
             this.field_i = false;
           }
           if (this.field_e == 0 &&
-            lb.field_B == 97) {
+            MeshVertexData.field_B == 97) {
             this.field_k = this.field_k + 1;
             this.field_i = false;
             if (this.field_k >= this.field_b) {
@@ -405,16 +405,16 @@ final class MenuSelectionInput {
         this.field_h = 0;
         this.field_c = 0;
         if (this.field_e == 0) {
-          this.field_j = lb.field_B;
+          this.field_j = MeshVertexData.field_B;
           if (0 == this.field_e &&
-            96 == lb.field_B) {
+            96 == MeshVertexData.field_B) {
             if (0 >= this.field_k) {
               this.field_k = this.field_b;
             }
             this.field_k = this.field_k - 1;
             this.field_i = false;
             if (this.field_e == 0 &&
-              lb.field_B == 97) {
+              MeshVertexData.field_B == 97) {
               this.field_k = this.field_k + 1;
               this.field_i = false;
               if (this.field_k >= this.field_b) {
@@ -425,7 +425,7 @@ final class MenuSelectionInput {
           }
         } else {
           if (0 == this.field_e &&
-            96 == lb.field_B) {
+            96 == MeshVertexData.field_B) {
             if (0 >= this.field_k) {
               this.field_k = this.field_b;
             }
@@ -436,7 +436,7 @@ final class MenuSelectionInput {
         if (this.field_e != 0) {
           return;
         }
-        if (lb.field_B != 97) {
+        if (MeshVertexData.field_B != 97) {
           return;
         }
         this.field_k = this.field_k + 1;
@@ -453,14 +453,14 @@ final class MenuSelectionInput {
         if (param0 >= 23) {
           this.field_j = 0;
           if (this.field_e == 0) {
-            this.field_j = lb.field_B;
+            this.field_j = MeshVertexData.field_B;
           }
           return;
         }
         field_a = (FullscreenFocusCanvas) null;
         this.field_j = 0;
         if (this.field_e == 0) {
-          this.field_j = lb.field_B;
+          this.field_j = MeshVertexData.field_B;
         }
     }
 
@@ -487,7 +487,7 @@ final class MenuSelectionInput {
         this.field_h = 0;
         this.field_j = 0;
         if (this.field_e == 0 &&
-          lb.field_B == 96) {
+          MeshVertexData.field_B == 96) {
           if (this.field_k <= 0) {
             this.field_k = this.field_b;
           }
@@ -498,10 +498,10 @@ final class MenuSelectionInput {
           this.captureCurrentKey((byte) -59);
         }
         if (this.field_e == 0) {
-          this.field_j = lb.field_B;
+          this.field_j = MeshVertexData.field_B;
         }
         if (this.field_e == 0 &&
-          lb.field_B == 97) {
+          MeshVertexData.field_B == 97) {
           this.field_k = this.field_k + 1;
           if (this.field_b <= this.field_k) {
             this.field_k = 0;
@@ -511,8 +511,8 @@ final class MenuSelectionInput {
         if (this.field_e != 0) {
           return;
         }
-        if (lb.field_B != 98 &&
-          lb.field_B != 99) {
+        if (MeshVertexData.field_B != 98 &&
+          MeshVertexData.field_B != 99) {
           return;
         }
         if (this.field_k < 0) {
@@ -617,9 +617,9 @@ final class MenuSelectionInput {
         this.field_c = 0;
         this.field_h = 0;
         if (param0 == this.field_e) {
-          this.field_j = lb.field_B;
+          this.field_j = MeshVertexData.field_B;
           if (this.field_e == 0 &&
-            lb.field_B == 98) {
+            MeshVertexData.field_B == 98) {
             if (this.field_k <= 0) {
               this.field_k = this.field_b;
             }
@@ -627,7 +627,7 @@ final class MenuSelectionInput {
             this.field_i = false;
           }
           if (this.field_e == 0 &&
-            lb.field_B == 99) {
+            MeshVertexData.field_B == 99) {
             this.field_k = this.field_k + 1;
             this.field_i = false;
             if (this.field_k >= this.field_b) {
@@ -637,7 +637,7 @@ final class MenuSelectionInput {
           return;
         }
         if (this.field_e == 0 &&
-          lb.field_B == 98) {
+          MeshVertexData.field_B == 98) {
           if (this.field_k <= 0) {
             this.field_k = this.field_b;
           }
@@ -647,7 +647,7 @@ final class MenuSelectionInput {
         if (this.field_e != 0) {
           return;
         }
-        if (lb.field_B != 99) {
+        if (MeshVertexData.field_B != 99) {
           return;
         }
         this.field_k = this.field_k + 1;

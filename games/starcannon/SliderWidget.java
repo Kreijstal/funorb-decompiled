@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class CollisionAndStartupResources extends InteractiveWidget {
+final class SliderWidget extends InteractiveWidget {
     static byte[][] field_B;
     int field_A;
     static String field_C;
@@ -20,14 +20,14 @@ final class CollisionAndStartupResources extends InteractiveWidget {
         field_C = null;
     }
 
-    final int e(int param0) {
+    final int getSliderRange(int param0) {
         if (param0 != -32242) {
           return 43;
         }
         return this.field_H;
     }
 
-    final int a(int param0, int param1) {
+    final int getSliderTickPosition(int param0, int param1) {
         if (param0 != 2) {
           return -69;
         }
@@ -92,7 +92,7 @@ final class CollisionAndStartupResources extends InteractiveWidget {
         }
     }
 
-    final int e(byte param0) {
+    final int getSliderTickCount(byte param0) {
         if (param0 <= 103) {
           return 82;
         }
@@ -161,7 +161,7 @@ final class CollisionAndStartupResources extends InteractiveWidget {
         }
     }
 
-    private CollisionAndStartupResources() throws Throwable {
+    private SliderWidget() throws Throwable {
         throw new Error();
     }
 

@@ -44,7 +44,7 @@ final class vc extends IntrusiveNode {
         if (param2 != 1) {
           return;
         }
-        dg.field_n = param0;
+        FullscreenCountdownAndTooltipState.field_n = param0;
     }
 
     vc() {

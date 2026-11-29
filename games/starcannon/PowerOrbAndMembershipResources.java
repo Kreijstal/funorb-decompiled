@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class PowerOrbAndMembershipResources {
-    static o field_a;
+    static PowerupType field_a;
     static int field_f;
     static byte[][] field_d;
     static String field_c;
@@ -24,7 +24,7 @@ final class PowerOrbAndMembershipResources {
 
     static {
         field_z = "ac.A(";
-        field_a = new o(6, 0, 4, 2);
+        field_a = new PowerupType(6, 0, 4, 2);
         field_c = "Shooting a power orb will change its type, allowing you to customise your ship.";
         field_g = "Accept";
         field_b = new String[]{"All other member expansions", "Loads more Achievements", "Full community features"};

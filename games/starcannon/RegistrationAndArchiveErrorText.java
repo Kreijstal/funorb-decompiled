@@ -34,7 +34,7 @@ final class RegistrationAndArchiveErrorText {
           String var6Lifetime5;
           String var6Lifetime6;
           try {
-            qi.field_b = param0;
+            TooltipAndIndexedSpriteSupport.field_b = param0;
             var3_int = 32 / ((param1 - 70) / 41);
             try {
               var7 = param2.getParameter("cookieprefix");

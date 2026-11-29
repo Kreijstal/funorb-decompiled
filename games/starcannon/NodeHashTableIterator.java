@@ -82,9 +82,9 @@ final class NodeHashTableIterator implements Iterator {
           }
           var3 = null;
           var4 = null;
-          if (null != qi.field_b &&
-            !qi.field_b.equals(param2.getParameter("settings"))) {
-            var3 = qi.field_b;
+          if (null != TooltipAndIndexedSpriteSupport.field_b &&
+            !TooltipAndIndexedSpriteSupport.field_b.equals(param2.getParameter("settings"))) {
+            var3 = TooltipAndIndexedSpriteSupport.field_b;
             var4 = var3;
             var4 = var3;
           }

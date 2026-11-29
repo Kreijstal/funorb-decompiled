@@ -4,7 +4,7 @@
 abstract class FrameTimer {
     static String field_a;
     static int field_d;
-    static bf field_e;
+    static PlayfieldEntity field_e;
     static boolean field_b;
     static IntrusiveDeque field_c;
     static Sprite[] field_g;
@@ -59,7 +59,7 @@ abstract class FrameTimer {
           var7 = new LoginIdentifier(param2);
           var8 = new LoginIdentifier(param5);
           if (param6 == -3) {
-            stackIn_4_0 = bf.a(param4, param0, param3, (byte) 6, var8, var7, param1);
+            stackIn_4_0 = PlayfieldEntity.a(param4, param0, param3, (byte) 6, var8, var7, param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = 63;

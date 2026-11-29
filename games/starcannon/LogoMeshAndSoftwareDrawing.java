@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb {
+final class LogoMeshAndSoftwareDrawing {
     static java.awt.Color field_d;
     static BitmapFont field_c;
     static float field_a;
@@ -10,10 +10,10 @@ final class nb {
     static int field_g;
     static PlatformTaskDispatcher field_e;
 
-    final static void a(ResourceArchive param0, byte param1) {
+    final static void loadStartupLogoMeshes(ResourceArchive param0, byte param1) {
         int var3 = 0;
         int var4 = 0;
-        lb var5 = null;
+        MeshVertexData var5 = null;
         int[] var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
@@ -32,14 +32,14 @@ final class nb {
           var3 = var10.readUnsignedByte(7909);
           var10.beginBitAccess(true);
           DebouncedFieldValidator.field_d = BufferedSocket.a(var10, (byte) 107);
-          SliderTrackRenderer.field_g = new lb[var3];
+          SliderTrackRenderer.field_g = new MeshVertexData[var3];
           PcmOutputWorker.field_h = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
             SliderTrackRenderer.field_g[var4] = SocketArchiveNetworkClient.a(var8, 102);
           }
           var10.endBitAccess(118);
           if (param1 <= 87) {
-            nb.clearStaticReferences(-75);
+            LogoMeshAndSoftwareDrawing.clearStaticReferences(-75);
           }
           var9 = 0;
           var4Lifetime1 = var9;
@@ -49,7 +49,7 @@ final class nb {
             var5.c((byte) -3);
             var6 = new int[]{var5.field_p + var5.field_M >> 1, var5.field_w + var5.field_F >> 1, var5.field_k + var5.field_v >> 1};
             PcmOutputWorker.field_h[var9] = var6;
-            var5.a(-var6[0], -var6[2], (byte) -30, -var6[1]);
+            var5.translateMeshVertices(-var6[0], -var6[2], (byte) -30, -var6[1]);
             var9++;
           }
           return;
@@ -371,7 +371,7 @@ final class nb {
         }
         if (param0 <= 5) {
           var18 = (Sprite[]) null;
-          nb.a(91, (byte) 22, 82, (Sprite[]) null, 63, -26, -49);
+          LogoMeshAndSoftwareDrawing.a(91, (byte) 22, 82, (Sprite[]) null, 63, -26, -49);
         }
     }
 

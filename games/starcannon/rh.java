@@ -156,7 +156,7 @@ final class rh extends IntrusiveNode {
           var23 = null;
           var12 = StarCannon.field_A;
           try {
-            var13 = (va) (ee.field_a.beginForward(-3905));
+            var13 = (va) (CharacterEncodingAndFrameState.field_a.beginForward(-3905));
             var17 = var13;
             if (var17 == null) {
               return;

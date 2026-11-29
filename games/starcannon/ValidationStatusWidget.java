@@ -11,7 +11,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     static Sprite[] field_I;
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, lb.b((byte) -127));
+        super(param1, MeshVertexData.b((byte) -127));
         try {
           this.field_M = param1;
           this.field_O = param0;
@@ -307,7 +307,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 var20.drawAdditive(var9, var10 - (var20.field_v >> 1), 256);
                 return;
               }
-              if (bf.field_x != var6) {
+              if (PlayfieldEntity.field_x != var6) {
                 return;
               }
               var19 = FrameTimer.field_g[1];
@@ -343,7 +343,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var24.drawAdditive(var9Lifetime3, var10Lifetime3 - (var24.field_v >> 1), 256);
               return;
             }
-            if (bf.field_x != var6) {
+            if (PlayfieldEntity.field_x != var6) {
               return;
             }
             var23 = FrameTimer.field_g[1];
@@ -396,7 +396,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var33.drawAdditive(var9Lifetime1, var10Lifetime1 - (var33.field_v >> 1), 256);
               return;
             }
-            if (bf.field_x != var6Lifetime1) {
+            if (PlayfieldEntity.field_x != var6Lifetime1) {
               return;
             }
             var32 = FrameTimer.field_g[1];
@@ -459,7 +459,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var29.drawAdditive(var9Lifetime2, var10Lifetime2 - (var29.field_v >> 1), 256);
             return;
           }
-          if (bf.field_x != var6Lifetime2) {
+          if (PlayfieldEntity.field_x != var6Lifetime2) {
             return;
           }
           var28 = FrameTimer.field_g[1];

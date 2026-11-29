@@ -27,7 +27,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException var2 = null;
         try {
           if (UsernameAndConfirmationResources.field_d != null) {
-            pg.field_g = 0;
+            ScoreMilestoneState.field_g = 0;
             LeaderboardFilterAndInputState.field_d = param0.getX();
             LoginAccountCreationResources.field_a = param0.getY();
             FullscreenStatusDialog.field_Y = true;
@@ -56,8 +56,8 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException var2 = null;
         try {
           if (UsernameAndConfirmationResources.field_d != null) {
-            pg.field_g = 0;
-            fb.field_j = param0.getX();
+            ScoreMilestoneState.field_g = 0;
+            ChatRecordAndNameSuggestionText.field_j = param0.getX();
             TextHotspotBounds.field_f = param0.getY();
             ClientClockAndFramePresentation.correctedCurrentTimeMillis(68);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
@@ -111,7 +111,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException var2 = null;
         try {
           if (null != UsernameAndConfirmationResources.field_d) {
-            pg.field_g = 0;
+            ScoreMilestoneState.field_g = 0;
             DualLinkNode.field_i = 0;
             FullscreenStatusDialog.field_Y = true;
             var2_int = param0.getModifiers();
@@ -258,7 +258,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
                 var18.field_g[var5] = -5;
               }
             }
-            ee.field_a.addLast(84, var18);
+            CharacterEncodingAndFrameState.field_a.addLast(84, var18);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter5) {
             decompiledCaughtException = decompiledCaughtParameter5;
@@ -288,7 +288,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
           if (null != UsernameAndConfirmationResources.field_d) {
-            pg.field_g = 0;
+            ScoreMilestoneState.field_g = 0;
             LeaderboardFilterAndInputState.field_d = param0.getX();
             LoginAccountCreationResources.field_a = param0.getY();
             FullscreenStatusDialog.field_Y = true;
@@ -377,7 +377,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (null != UsernameAndConfirmationResources.field_d) {
-            pg.field_g = 0;
+            ScoreMilestoneState.field_g = 0;
             LeaderboardFilterAndInputState.field_d = -1;
             LoginAccountCreationResources.field_a = -1;
             FullscreenStatusDialog.field_Y = true;
@@ -395,7 +395,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException var2 = null;
         try {
           if (null != UsernameAndConfirmationResources.field_d) {
-            pg.field_g = 0;
+            ScoreMilestoneState.field_g = 0;
             LeaderboardFilterAndInputState.field_d = param0.getX();
             LoginAccountCreationResources.field_a = param0.getY();
             FullscreenStatusDialog.field_Y = true;

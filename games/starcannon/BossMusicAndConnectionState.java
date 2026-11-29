@@ -4,7 +4,7 @@
 final class BossMusicAndConnectionState {
     static AccountCreationPhaseAndText field_c;
     static int field_d;
-    static lh field_b;
+    static MusicTrackData field_b;
     static int field_a;
 
     public static void resetStaticState(int param0) {

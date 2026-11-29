@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bf extends IntrusiveNode {
+final class PlayfieldEntity extends IntrusiveNode {
     int field_j;
-    bf field_h;
+    PlayfieldEntity field_h;
     int field_k;
     int field_o;
     int field_l;
@@ -24,7 +24,7 @@ final class bf extends IntrusiveNode {
     static ResourceArchive field_y;
     int field_f;
 
-    private final boolean a(int param0, byte param1, int param2, int param3, int param4, int param5, d[] param6) {
+    private final boolean a(int param0, byte param1, int param2, int param3, int param4, int param5, PlayfieldEffect[] param6) {
         int var11 = 0;
         int fieldTemp$0 = 0;
         int stackIn_55_0 = 0;
@@ -35,7 +35,7 @@ final class bf extends IntrusiveNode {
         int var8_int = 0;
         RuntimeException var8 = null;
         int var9 = 0;
-        d var10 = null;
+        PlayfieldEffect var10 = null;
         int var12 = 0;
         var12 = StarCannon.field_A;
         try {
@@ -54,7 +54,7 @@ final class bf extends IntrusiveNode {
                 param2 > Math.abs(-var10.field_q + this.field_u))) {
                 if (var10.field_i == 3) {
                   for (var11 = 0; var11 < 20; var11++) {
-                    BossSpritesAndAccountHints.a(new d(var10.field_d, var10.field_q, sa.field_a[var11], sa.field_a[(var11 + 5) % 20], 65535, 1), -4001);
+                    BossSpritesAndAccountHints.a(new PlayfieldEffect(var10.field_d, var10.field_q, HighscoreAndAccountCharacterSupport.field_a[var11], HighscoreAndAccountCharacterSupport.field_a[(var11 + 5) % 20], 65535, 1), -4001);
                   }
                 }
                 if (var10.field_h == 1 &&
@@ -100,7 +100,7 @@ final class bf extends IntrusiveNode {
             if (param5 > fieldTemp$0 &&
               this.field_r % (-FullscreenFocusCanvas.field_d + 3) == 0) {
               for (var9 = 0; param0 > var9; var9++) {
-                BossSpritesAndAccountHints.a(new d(-16 + this.field_f + FullscreenNoticeResources.b(-126, 32), this.field_u + FullscreenNoticeResources.b(64, 32) - 16, FullscreenNoticeResources.b(-126, 64) + 64, 6), -4001);
+                BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.b(-126, 32), this.field_u + FullscreenNoticeResources.b(64, 32) - 16, FullscreenNoticeResources.b(-126, 64) + 64, 6), -4001);
               }
             }
           }
@@ -232,7 +232,7 @@ final class bf extends IntrusiveNode {
         return 0;
     }
 
-    private final void a(PcmStreamMixer param0, d[] param1, boolean param2, StarCannon param3) {
+    private final void a(PcmStreamMixer param0, PlayfieldEffect[] param1, boolean param2, StarCannon param3) {
         int stackIn_28_0 = 0;
         int stackIn_30_1 = 0;
         RuntimeException stackIn_63_0 = null;
@@ -246,7 +246,7 @@ final class bf extends IntrusiveNode {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
-        d var7 = null;
+        PlayfieldEffect var7 = null;
         int var8 = 0;
         int var6Lifetime1;
         var8 = StarCannon.field_A;
@@ -312,12 +312,12 @@ final class bf extends IntrusiveNode {
             }
             this.field_r = this.field_r + 1;
             if (this.field_r < 128) {
-              BossSpritesAndAccountHints.a(new d(-16 + this.field_f + FullscreenNoticeResources.b(65, 32), -16 + this.field_u + FullscreenNoticeResources.b(50, 32), FullscreenNoticeResources.b(-127, 64) + 64), -4001);
-              BossSpritesAndAccountHints.a(new d(-24 + this.field_f + FullscreenNoticeResources.b(-126, 48), this.field_u + FullscreenNoticeResources.b(29, 48) - 24, FullscreenNoticeResources.b(47, 64) + 64), -4001);
-              BossSpritesAndAccountHints.a(new d(this.field_f + FullscreenNoticeResources.b(117, 64) - 32, this.field_u + FullscreenNoticeResources.b(29, 64) - 32, FullscreenNoticeResources.b(-30, 64) + 64), -4001);
-              BossSpritesAndAccountHints.a(new d(-16 + this.field_f + FullscreenNoticeResources.b(91, 32), 16 + this.field_u + FullscreenNoticeResources.b(17, 32), 64 + FullscreenNoticeResources.b(25, 64)), -4001);
-              BossSpritesAndAccountHints.a(new d(-24 + (this.field_f + FullscreenNoticeResources.b(-128, 48)), -40 + this.field_u + FullscreenNoticeResources.b(-127, 48), 64 + FullscreenNoticeResources.b(96, 64)), -4001);
-              BossSpritesAndAccountHints.a(new d(-16 + (this.field_f + FullscreenNoticeResources.b(119, 32)), this.field_u + FullscreenNoticeResources.b(-126, 32) + 32, FullscreenNoticeResources.b(19, 64) + 64), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.b(65, 32), -16 + this.field_u + FullscreenNoticeResources.b(50, 32), FullscreenNoticeResources.b(-127, 64) + 64), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(-24 + this.field_f + FullscreenNoticeResources.b(-126, 48), this.field_u + FullscreenNoticeResources.b(29, 48) - 24, FullscreenNoticeResources.b(47, 64) + 64), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(this.field_f + FullscreenNoticeResources.b(117, 64) - 32, this.field_u + FullscreenNoticeResources.b(29, 64) - 32, FullscreenNoticeResources.b(-30, 64) + 64), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.b(91, 32), 16 + this.field_u + FullscreenNoticeResources.b(17, 32), 64 + FullscreenNoticeResources.b(25, 64)), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(-24 + (this.field_f + FullscreenNoticeResources.b(-128, 48)), -40 + this.field_u + FullscreenNoticeResources.b(-127, 48), 64 + FullscreenNoticeResources.b(96, 64)), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + (this.field_f + FullscreenNoticeResources.b(119, 32)), this.field_u + FullscreenNoticeResources.b(-126, 32) + 32, FullscreenNoticeResources.b(19, 64) + 64), -4001);
             }
             if (this.field_r > 192) {
               this.field_u = 480;
@@ -326,7 +326,7 @@ final class bf extends IntrusiveNode {
                 MouseWheelSource.field_c = MouseWheelSource.field_c - 1;
                 if (MouseWheelSource.field_c < 0) {
                   LoginCredentials.field_c = 0;
-                  dg.field_l = 0;
+                  FullscreenCountdownAndTooltipState.field_l = 0;
                   field_w = 0;
                   ha.field_c = 0;
                   LoginMethodCookie.a(255, 12, 0, 32, 100);
@@ -334,8 +334,8 @@ final class bf extends IntrusiveNode {
                   MatchingFieldValidator.field_m = 2;
                   this.field_r = 256;
                   if (!MouseInput.a(119)) {
-                    pg.a(true, (byte) -98);
-                    sa.a(WhirlpoolHasher.field_l + 3 * na.field_a, 23820);
+                    ScoreMilestoneState.unlockScoreMilestoneAchievements(true, (byte) -98);
+                    HighscoreAndAccountCharacterSupport.a(WhirlpoolHasher.field_l + 3 * na.field_a, 23820);
                     DialogFrameAndLogoTiming.field_e = DialogFrameAndLogoTiming.field_e - (BitPacketBuffer.field_k << 1);
                     BitPacketBuffer.field_k = 0;
                   } else {
@@ -349,7 +349,7 @@ final class bf extends IntrusiveNode {
                     UsernameLoginCredentials.a(stackIn_28_0, stackIn_30_1, false);
                   }
                 } else {
-                  dg.field_l = 0;
+                  FullscreenCountdownAndTooltipState.field_l = 0;
                   LoginMethodCookie.a(96, 12, 0, 22, 100);
                   LoginMethodCookie.a(255, 12, 0, 44, 100);
                   this.field_f = 320;
@@ -400,7 +400,7 @@ final class bf extends IntrusiveNode {
         }
     }
 
-    final boolean a(d[] param0, StarCannon param1, int param2) {
+    final boolean a(PlayfieldEffect[] param0, StarCannon param1, int param2) {
         int stackIn_13_0 = 0;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -441,7 +441,7 @@ final class bf extends IntrusiveNode {
                     } catch (Throwable stateCaught_1) {
                         statePc = ((Object) stateCaught_1 instanceof RuntimeException ? 14 : -1);
                         if (statePc == -1) {
-                            throw bf.<RuntimeException>throwUnchecked(stateCaught_1);
+                            throw PlayfieldEntity.<RuntimeException>throwUnchecked(stateCaught_1);
                         }
                         caughtException = stateCaught_1;
                         continue scanLoop1;
@@ -455,7 +455,7 @@ final class bf extends IntrusiveNode {
                     } catch (Throwable stateCaught_2) {
                         statePc = ((Object) stateCaught_2 instanceof RuntimeException ? 14 : -1);
                         if (statePc == -1) {
-                            throw bf.<RuntimeException>throwUnchecked(stateCaught_2);
+                            throw PlayfieldEntity.<RuntimeException>throwUnchecked(stateCaught_2);
                         }
                         caughtException = stateCaught_2;
                         continue scanLoop1;
@@ -473,7 +473,7 @@ final class bf extends IntrusiveNode {
                     } catch (Throwable stateCaught_3) {
                         statePc = ((Object) stateCaught_3 instanceof RuntimeException ? 14 : -1);
                         if (statePc == -1) {
-                            throw bf.<RuntimeException>throwUnchecked(stateCaught_3);
+                            throw PlayfieldEntity.<RuntimeException>throwUnchecked(stateCaught_3);
                         }
                         caughtException = stateCaught_3;
                         continue scanLoop1;
@@ -485,7 +485,7 @@ final class bf extends IntrusiveNode {
                     } catch (Throwable stateCaught_4) {
                         statePc = ((Object) stateCaught_4 instanceof RuntimeException ? 14 : -1);
                         if (statePc == -1) {
-                            throw bf.<RuntimeException>throwUnchecked(stateCaught_4);
+                            throw PlayfieldEntity.<RuntimeException>throwUnchecked(stateCaught_4);
                         }
                         caughtException = stateCaught_4;
                         continue scanLoop1;
@@ -553,7 +553,7 @@ final class bf extends IntrusiveNode {
                     } catch (Throwable stateCaught_5) {
                         statePc = ((Object) stateCaught_5 instanceof RuntimeException ? 14 : -1);
                         if (statePc == -1) {
-                            throw bf.<RuntimeException>throwUnchecked(stateCaught_5);
+                            throw PlayfieldEntity.<RuntimeException>throwUnchecked(stateCaught_5);
                         }
                         caughtException = stateCaught_5;
                         continue scanLoop1;
@@ -567,7 +567,7 @@ final class bf extends IntrusiveNode {
                     } catch (Throwable stateCaught_12) {
                         statePc = ((Object) stateCaught_12 instanceof RuntimeException ? 14 : -1);
                         if (statePc == -1) {
-                            throw bf.<RuntimeException>throwUnchecked(stateCaught_12);
+                            throw PlayfieldEntity.<RuntimeException>throwUnchecked(stateCaught_12);
                         }
                         caughtException = stateCaught_12;
                         continue scanLoop1;
@@ -636,7 +636,7 @@ final class bf extends IntrusiveNode {
         }
     }
 
-    private final void a(StarCannon param0, int param1, d[] param2, byte param3, PcmStreamMixer param4) {
+    private final void a(StarCannon param0, int param1, PlayfieldEffect[] param2, byte param3, PcmStreamMixer param4) {
         RuntimeException stackIn_108_0 = null;
         StringBuilder stackIn_108_1 = null;
         String stackIn_109_2 = null;
@@ -662,7 +662,7 @@ final class bf extends IntrusiveNode {
                       this.a(65535, -13, -256, 8 - param1, 48, 1, param2, -120);
                       this.a(65535, -18, -256, param1 - 11, 8, 1, param2, -59);
                       this.a(65535, -18, -256, -param1 + 3, -8, 1, param2, param3 - 15);
-                      LoginMethodCookie.a(dg.field_l * 3 / 5, 12, 0, 12, 67);
+                      LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 5, 12, 0, 12, 67);
                       this.field_j = 0;
                     }
                   } else {
@@ -672,7 +672,7 @@ final class bf extends IntrusiveNode {
                         this.a(-26, 65535, param2, -107, 8, -384, 2, 1, -12 + param1);
                         this.a(-26, 65535, param2, -119, -8, -384, 2, 1, 3 - param1);
                         this.a(65535, -7, -256, -param1 + 8, 48, 1, param2, param3 - 38);
-                        LoginMethodCookie.a(7 * dg.field_l / 10, param3 ^ -64, 0, 11, 67);
+                        LoginMethodCookie.a(7 * FullscreenCountdownAndTooltipState.field_l / 10, param3 ^ -64, 0, 11, 67);
                         this.field_j = 0;
                       }
                     } else {
@@ -684,7 +684,7 @@ final class bf extends IntrusiveNode {
                           this.a(65535, -22, -256, -2, 24, 1, param2, -118);
                           this.a(-26, 65535, param2, param3 ^ 74, -8, -384, 2, 1, -param1 + 3);
                           this.a(65535, -7, -256, -param1 + 12, 48, 1, param2, param3 - 30);
-                          LoginMethodCookie.a(7 * dg.field_l / 10, 12, 0, 12, 67);
+                          LoginMethodCookie.a(7 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 12, 67);
                           this.field_j = 0;
                         }
                       } else {
@@ -709,7 +709,7 @@ final class bf extends IntrusiveNode {
                                         this.a(-18, 65535, param2, -112, -8, -384, 2, 1, 3 - param1);
                                         this.a(-7, 65535, param2, -124, 64, -384, 2, 1, 12 - param1);
                                         this.a(-6, 65535, param2, -113, 80, -384, 2, 1, -param1 + 14);
-                                        LoginMethodCookie.a(dg.field_l, 12, 0, 11, 50);
+                                        LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
                                       }
                                     } else {
                                       if (var6_int != 14) {
@@ -720,7 +720,7 @@ final class bf extends IntrusiveNode {
                                               this.a(-22, 16776960, param2, -126, -16, -384, 4, 1, -7);
                                               this.a(-22, 16776960, param2, -122, 16, -384, 4, 1, -2);
                                               this.a(-18, 16776960, param2, -122, -4, -384, 1, 1, -param1 + 3);
-                                              LoginMethodCookie.a(dg.field_l >> 1, param3 + 64, 0, 12, 50);
+                                              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, param3 + 64, 0, 12, 50);
                                             }
                                             if (this.field_j >= 5) {
                                               this.field_j = 0;
@@ -732,14 +732,14 @@ final class bf extends IntrusiveNode {
                                               this.a(-18, 16776960, param2, param3 ^ 64, -8, -384, 4, 1, 3 - param1);
                                               this.a(-7, 16776960, param2, -116, 64, -384, 4, 1, 12 - param1);
                                               this.a(-6, 65535, param2, -126, 80, -384, 2, 1, 14 - param1);
-                                              LoginMethodCookie.a(dg.field_l, 12, 0, 11, 50);
+                                              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
                                             }
                                           } else {
                                             if (var6_int == 17) {
                                               if (this.field_j == 3) {
                                                 this.a(-22, 16777215, param2, -121, -16, -384, 8, 1, -7);
                                                 this.a(-22, 16777215, param2, -110, 16, -384, 8, 1, -2);
-                                                LoginMethodCookie.a(dg.field_l >> 1, param3 ^ -64, 0, 12, 50);
+                                                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, param3 ^ -64, 0, 12, 50);
                                               }
                                               if (this.field_j >= 5) {
                                                 this.field_j = 0;
@@ -751,7 +751,7 @@ final class bf extends IntrusiveNode {
                                                 this.a(-18, 16777215, param2, -113, -8, -384, 8, 1, 3 - param1);
                                                 this.a(-7, 16776960, param2, -120, 64, -384, 4, 1, 12 - param1);
                                                 this.a(-6, 65535, param2, -104, 80, -384, 2, 1, 14 - param1);
-                                                LoginMethodCookie.a(dg.field_l, 12, 0, 11, 50);
+                                                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
                                               }
                                             }
                                           }
@@ -759,7 +759,7 @@ final class bf extends IntrusiveNode {
                                           if (3 == this.field_j) {
                                             this.a(-22, 65535, param2, -114, -16, -384, 2, 1, -7);
                                             this.a(-22, 65535, param2, -122, 16, -384, 2, 1, -2);
-                                            LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 11, 50);
+                                            LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 11, 50);
                                           }
                                           if (this.field_j >= 5) {
                                             this.field_j = 0;
@@ -771,14 +771,14 @@ final class bf extends IntrusiveNode {
                                             this.a(-18, 16776960, param2, -121, -8, -384, 4, 1, 3 - param1);
                                             this.a(-7, 16776960, param2, param3 ^ 88, 64, -384, 4, 1, -param1 + 12);
                                             this.a(-6, 65535, param2, -105, 80, -384, 1, 1, -param1 + 14);
-                                            LoginMethodCookie.a(dg.field_l * 4 / 5, 12, 0, 12, 50);
+                                            LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 5, 12, 0, 12, 50);
                                           }
                                         }
                                       } else {
                                         if (this.field_j == 3) {
                                           this.a(-22, 65535, param2, -122, -16, -384, 2, 1, -7);
                                           this.a(-22, 65535, param2, -107, 16, -384, 2, 1, -2);
-                                          LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 12, 50);
+                                          LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 50);
                                         }
                                         if (this.field_j >= 5) {
                                           this.field_j = 0;
@@ -790,7 +790,7 @@ final class bf extends IntrusiveNode {
                                           this.a(-18, 16776960, param2, param3 - 55, -8, -384, 4, 1, 3 - param1);
                                           this.a(-7, 65535, param2, -109, 64, -384, 2, 1, -param1 + 12);
                                           this.a(-6, 65535, param2, -119, 80, -384, 1, 1, 14 - param1);
-                                          LoginMethodCookie.a(4 * dg.field_l / 5, param3 + 64, 0, 11, 50);
+                                          LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 5, param3 + 64, 0, 11, 50);
                                         }
                                       }
                                     }
@@ -808,7 +808,7 @@ final class bf extends IntrusiveNode {
                                       this.a(-18, 65535, param2, -121, -8, -384, 2, 1, 3 - param1);
                                       this.a(-7, 65535, param2, -126, 64, -384, 2, 1, -param1 + 12);
                                       this.a(-6, 65535, param2, param3 ^ 67, 80, -384, 2, 1, -param1 + 14);
-                                      LoginMethodCookie.a(9 * dg.field_l / 10, param3 ^ -64, 0, 12, 50);
+                                      LoginMethodCookie.a(9 * FullscreenCountdownAndTooltipState.field_l / 10, param3 ^ -64, 0, 12, 50);
                                       this.field_j = 0;
                                     }
                                   }
@@ -822,7 +822,7 @@ final class bf extends IntrusiveNode {
                                     this.a(-18, 65535, param2, -123, -8, -384, 2, 1, -param1 + 3);
                                     this.a(-7, 65535, param2, -124, 64, -384, 2, 1, -param1 + 12);
                                     this.a(-6, 65535, param2, param3 - 56, 80, -384, 2, 1, -param1 + 14);
-                                    LoginMethodCookie.a(9 * dg.field_l / 10, 12, 0, 11, 50);
+                                    LoginMethodCookie.a(9 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 11, 50);
                                     this.field_j = 0;
                                   }
                                 }
@@ -836,7 +836,7 @@ final class bf extends IntrusiveNode {
                                   this.a(-18, 65535, param2, -104, -8, -384, 2, 1, 3 - param1);
                                   this.a(-7, 65535, param2, -119, 64, -384, 2, 1, -param1 + 12);
                                   this.a(-6, 65535, param2, -106, 80, -384, 1, 1, 14 - param1);
-                                  LoginMethodCookie.a(4 * dg.field_l / 5, 12, 0, 12, 50);
+                                  LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 50);
                                   this.field_j = 0;
                                 }
                               }
@@ -850,7 +850,7 @@ final class bf extends IntrusiveNode {
                                 this.a(-18, 65535, param2, -124, -8, -384, 2, 1, 3 - param1);
                                 this.a(-7, 65535, param2, -128, 64, -384, 1, 1, -param1 + 12);
                                 this.a(-6, 65535, param2, param3 - 54, 80, -384, 1, 1, -param1 + 14);
-                                LoginMethodCookie.a(4 * dg.field_l / 5, 12, 0, 11, 50);
+                                LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 11, 50);
                                 this.field_j = 0;
                               }
                             }
@@ -862,7 +862,7 @@ final class bf extends IntrusiveNode {
                               this.a(-22, 65535, param2, -121, 32, -384, 2, 1, -2);
                               this.a(-18, 65535, param2, -127, -8, -384, 2, 1, -param1 + 3);
                               this.a(-7, 65535, param2, -110, 64, -384, 2, 1, 12 - param1);
-                              LoginMethodCookie.a(7 * dg.field_l / 10, 12, 0, 12, 50);
+                              LoginMethodCookie.a(7 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 12, 50);
                               this.field_j = 0;
                             }
                           }
@@ -874,7 +874,7 @@ final class bf extends IntrusiveNode {
                             this.a(-22, 65535, param2, -114, 32, -384, 2, 1, -2);
                             this.a(-18, 65535, param2, -125, -8, -384, 2, 1, -param1 + 3);
                             this.a(65535, -7, -256, 12 - param1, 64, 1, param2, -66);
-                            LoginMethodCookie.a(dg.field_l * 7 / 10, param3 ^ -64, 0, 11, 50);
+                            LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 7 / 10, param3 ^ -64, 0, 11, 50);
                             this.field_j = 0;
                           }
                         }
@@ -886,7 +886,7 @@ final class bf extends IntrusiveNode {
                     this.a(65535, -13, -256, -16 + param1, -32, 1, param2, -66);
                     this.a(65535, -13, -256, -param1 + 8, 32, 1, param2, -113);
                     this.a(65535, -22, -256, -4, 0, 1, param2, param3 - 22);
-                    LoginMethodCookie.a(dg.field_l * 3 / 5, 12, 0, 11, 67);
+                    LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 5, 12, 0, 11, 67);
                     this.field_j = 0;
                   }
                 }
@@ -894,7 +894,7 @@ final class bf extends IntrusiveNode {
                 if (5 <= this.field_j) {
                   this.a(65535, -13, -256, param1 - 16, -16, 1, param2, -84);
                   this.a(65535, -13, -256, -param1 + 8, 16, 1, param2, -109);
-                  LoginMethodCookie.a(3 * dg.field_l / 5, 12, 0, 12, 75);
+                  LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 75);
                   this.field_j = 0;
                 }
               }
@@ -907,7 +907,7 @@ final class bf extends IntrusiveNode {
                 this.a(65535, -22, -256, -4, 0, 1, param2, -106);
               }
               if (this.field_j % 5 == 0) {
-                LoginMethodCookie.a(3 * dg.field_l / 5, param3 + 64, 0, 11, 75);
+                LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 5, param3 + 64, 0, 11, 75);
               }
               if (this.field_j >= 10) {
                 this.field_j = 0;
@@ -921,7 +921,7 @@ final class bf extends IntrusiveNode {
               this.a(65535, -13, -256, -param1 + 8, 16, 1, param2, -118);
             }
             if ((3 & this.field_j) == 0) {
-              LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 12, 75);
+              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 12, 75);
             }
             if (8 <= this.field_j) {
               this.field_j = 0;
@@ -929,7 +929,7 @@ final class bf extends IntrusiveNode {
           }
           if (param3 != -52) {
             var8 = (PcmStreamMixer) null;
-            this.a((d[]) null, -4, (StarCannon) null, -30, (PcmStreamMixer) null);
+            this.a((PlayfieldEffect[]) null, -4, (StarCannon) null, -30, (PcmStreamMixer) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -958,8 +958,8 @@ final class bf extends IntrusiveNode {
         }
     }
 
-    private final void a(int param0, int param1, d[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
-        d var10 = null;
+    private final void a(int param0, int param1, PlayfieldEffect[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+        PlayfieldEffect var10 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -969,7 +969,7 @@ final class bf extends IntrusiveNode {
           if (param3 > -103) {
             this.field_g = -91;
           }
-          var10 = new d(this.field_f + param8, param0 + this.field_u, param4, param5, param1, param7, param6, 0);
+          var10 = new PlayfieldEffect(this.field_f + param8, param0 + this.field_u, param4, param5, param1, param7, param6, 0);
           if (BossSpritesAndAccountHints.a(var10, -4001)) {
             var10.field_a = this.field_f;
           }
@@ -998,22 +998,22 @@ final class bf extends IntrusiveNode {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, d[] param5, int param6, int param7, int param8, int param9) {
-        d[] var12 = null;
-        d var13 = null;
+    private final void a(int param0, int param1, int param2, int param3, int param4, PlayfieldEffect[] param5, int param6, int param7, int param8, int param9) {
+        PlayfieldEffect[] var12 = null;
+        PlayfieldEffect var13 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var11 = null;
         try {
-          var13 = new d(param9 + param4, param1 + this.field_u, param3, param0, param6, param2, param8, 0);
+          var13 = new PlayfieldEffect(param9 + param4, param1 + this.field_u, param3, param0, param6, param2, param8, 0);
           if (BossSpritesAndAccountHints.a(var13, -4001)) {
             var13.field_a = param9;
           }
           if (param7 != -11) {
-            var12 = (d[]) null;
-            this.a(-54, 82, -43, 39, 0, -17, (d[]) null, 10);
+            var12 = (PlayfieldEffect[]) null;
+            this.a(-54, 82, -43, 39, 0, -17, (PlayfieldEffect[]) null, 10);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1030,7 +1030,7 @@ final class bf extends IntrusiveNode {
         }
     }
 
-    private final void a(int param0, d[] param1, PcmStreamMixer param2, StarCannon param3) {
+    private final void a(int param0, PlayfieldEffect[] param1, PcmStreamMixer param2, StarCannon param3) {
         RuntimeException stackIn_176_0 = null;
         StringBuilder stackIn_176_1 = null;
         String stackIn_177_2 = null;
@@ -1058,7 +1058,7 @@ final class bf extends IntrusiveNode {
                   this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 0);
                 }
                 if (this.field_j == 4) {
-                  LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 18, 80);
+                  LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 80);
                 }
                 if (this.field_j >= 8) {
                   this.field_j = 0;
@@ -1073,7 +1073,7 @@ final class bf extends IntrusiveNode {
                         this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
                       }
                       if (3 == this.field_j) {
-                        LoginMethodCookie.a(4 * dg.field_l / 7, 12, 0, 18, 80);
+                        LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 18, 80);
                       }
                       if (this.field_j >= 6) {
                         this.field_j = 0;
@@ -1086,7 +1086,7 @@ final class bf extends IntrusiveNode {
                               this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -4);
                               this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                               this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 4);
-                              LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 18, 50);
+                              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 50);
                             }
                             if (5 == this.field_j) {
                               this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1099,7 +1099,7 @@ final class bf extends IntrusiveNode {
                             if (var6 == 9) {
                               if (2 == this.field_j) {
                                 this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 0);
-                                LoginMethodCookie.a(4 * dg.field_l / 7, 12, 0, 16, 50);
+                                LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
                               }
                               if (this.field_j == 4) {
                                 this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1115,7 +1115,7 @@ final class bf extends IntrusiveNode {
                                     this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -8);
                                     this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                     this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 8);
-                                    LoginMethodCookie.a(dg.field_l, 12, 0, 18, 100);
+                                    LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 18, 100);
                                   }
                                   if (this.field_j == 4) {
                                     this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1130,7 +1130,7 @@ final class bf extends IntrusiveNode {
                                       this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -8);
                                       this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                       this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 8);
-                                      LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 16, 50);
+                                      LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 50);
                                     }
                                     if (4 == this.field_j) {
                                       this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1145,7 +1145,7 @@ final class bf extends IntrusiveNode {
                                         this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
                                         this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                         this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
-                                        LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 17, 50);
+                                        LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 50);
                                       }
                                       if (4 == this.field_j) {
                                         this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1164,7 +1164,7 @@ final class bf extends IntrusiveNode {
                                               this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                               this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                               this.a(-512, -22, 12, 0, 0, param1, 65535, -11, 2, 12);
-                                              LoginMethodCookie.a(4 * dg.field_l / 7, 12, 0, 17, 50);
+                                              LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 17, 50);
                                             }
                                             if (this.field_j == 4) {
                                               this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -12);
@@ -1183,7 +1183,7 @@ final class bf extends IntrusiveNode {
                                                 this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                                 this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                                 this.a(-512, -22, 12, 0, 0, param1, 65535, -11, 2, 12);
-                                                LoginMethodCookie.a(dg.field_l * 3 / 7, 12, 0, 16, 100);
+                                                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 7, 12, 0, 16, 100);
                                               }
                                               if (this.field_j == 4) {
                                                 this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -12);
@@ -1196,7 +1196,7 @@ final class bf extends IntrusiveNode {
                                                 this.a(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 6);
                                                 this.a(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 10);
                                                 this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 12);
-                                                LoginMethodCookie.a(3 * dg.field_l / 7, 12, 0, 16, 50);
+                                                LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
                                               }
                                               if (this.field_j >= 4) {
                                                 this.field_j = 0;
@@ -1210,7 +1210,7 @@ final class bf extends IntrusiveNode {
                                             this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                             this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                             this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 12);
-                                            LoginMethodCookie.a(4 * dg.field_l / 7, 12, 0, 16, 50);
+                                            LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
                                           }
                                           if (this.field_j == 4) {
                                             this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -12);
@@ -1229,7 +1229,7 @@ final class bf extends IntrusiveNode {
                                           this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                           this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                           this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 12);
-                                          LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 18, 50);
+                                          LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 50);
                                         }
                                         if (4 == this.field_j) {
                                           this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -12);
@@ -1247,7 +1247,7 @@ final class bf extends IntrusiveNode {
                               } else {
                                 if (this.field_j == 2) {
                                   this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                                  LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 17, 50);
+                                  LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 50);
                                 }
                                 if (4 == this.field_j) {
                                   this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1263,7 +1263,7 @@ final class bf extends IntrusiveNode {
                           if (2 == this.field_j) {
                             this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
                             this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
-                            LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 17, 80);
+                            LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 80);
                           }
                           if (this.field_j == 4) {
                             this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1277,7 +1277,7 @@ final class bf extends IntrusiveNode {
                         if (this.field_j == 2) {
                           this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
                           this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
-                          LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 16, 75);
+                          LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 75);
                         }
                         if (this.field_j == 5) {
                           this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1291,7 +1291,7 @@ final class bf extends IntrusiveNode {
                   } else {
                     if (this.field_j == 2) {
                       this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
-                      LoginMethodCookie.a(dg.field_l * 3 / 7, 12, 0, 17, 80);
+                      LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 7, 12, 0, 17, 80);
                     }
                     if (4 == this.field_j) {
                       this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1302,7 +1302,7 @@ final class bf extends IntrusiveNode {
                   }
                 } else {
                   if (2 == this.field_j) {
-                    LoginMethodCookie.a(4 * dg.field_l / 7, 12, 0, 16, 80);
+                    LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 80);
                   }
                   if (3 == this.field_j ||
                     this.field_j == 6) {
@@ -1320,7 +1320,7 @@ final class bf extends IntrusiveNode {
                 this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 0);
               }
               if (this.field_j == 3) {
-                LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 17, 80);
+                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 80);
               }
               if (this.field_j >= 6) {
                 this.field_j = 0;
@@ -1332,7 +1332,7 @@ final class bf extends IntrusiveNode {
               this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 0);
             }
             if (this.field_j == 4) {
-              LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 16, 50);
+              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 50);
             }
             if (this.field_j >= 8) {
               this.field_j = 0;
@@ -1366,7 +1366,7 @@ final class bf extends IntrusiveNode {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, d[] param6, int param7) {
+    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, PlayfieldEffect[] param6, int param7) {
         try {
           this.a(param1, param0, param6, -108, param4, param2, 1, param5, param3);
           if (param7 > -54) {
@@ -1421,7 +1421,7 @@ final class bf extends IntrusiveNode {
             return stackIn_4_0;
           }
           if (BossMusicAndConnectionState.field_c == ua.field_b) {
-            d.field_b.position = 0;
+            PlayfieldEffect.field_b.position = 0;
             SolidSpriteFactoryAndAppletState.field_g = null;
             if (param2 != null) {
               var9 = 0;
@@ -1438,16 +1438,16 @@ final class bf extends IntrusiveNode {
               PcmOutputWorker.field_g.writeShort(param6, -306);
               PcmOutputWorker.field_g.writeByte(param0, param3 - 133);
               PcmOutputWorker.field_g.writeByte(var9, -107);
-              d.field_b.writeByte(18, -116);
-              d.field_b.position = d.field_b.position + 2;
-              var10 = d.field_b.position;
+              PlayfieldEffect.field_b.writeByte(18, -116);
+              PlayfieldEffect.field_b.position = PlayfieldEffect.field_b.position + 2;
+              var10 = PlayfieldEffect.field_b.position;
               var11_ref_String = UiWidget.readSavedAppletSettings(DelayedPacketAndLoginHelpers.getActiveApplet(112), 61);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
-              d.field_b.writeString(false, var11_ref_String);
-              DialogFrameAndLogoTiming.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
-              d.field_b.backpatchShortLength((byte) 88, -var10 + d.field_b.position);
+              PlayfieldEffect.field_b.writeString(false, var11_ref_String);
+              DialogFrameAndLogoTiming.a(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
+              PlayfieldEffect.field_b.backpatchShortLength((byte) 88, -var10 + PlayfieldEffect.field_b.position);
             } else {
               PcmOutputWorker.field_g.position = 0;
               PcmOutputWorker.field_g.writeInt((byte) -86, AgeValidator.field_l.nextInt());
@@ -1468,11 +1468,11 @@ final class bf extends IntrusiveNode {
                 stackIn_13_2 = "";
               }
               ((PacketBuffer) (Object) stackIn_12_0).writePrefixedString(stackIn_12_1, stackIn_13_2);
-              d.field_b.writeByte(16, param3 ^ -64);
-              d.field_b.position = d.field_b.position + 1;
-              var9 = d.field_b.position;
-              DialogFrameAndLogoTiming.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
-              d.field_b.backpatchByteLength(d.field_b.position - var9, 31700);
+              PlayfieldEffect.field_b.writeByte(16, param3 ^ -64);
+              PlayfieldEffect.field_b.position = PlayfieldEffect.field_b.position + 1;
+              var9 = PlayfieldEffect.field_b.position;
+              DialogFrameAndLogoTiming.a(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
+              PlayfieldEffect.field_b.backpatchByteLength(PlayfieldEffect.field_b.position - var9, 31700);
             }
             WhirlpoolHasher.a(-1, (byte) 95);
             BossMusicAndConnectionState.field_c = BenefitsScreenResources.field_a;
@@ -1523,7 +1523,7 @@ final class bf extends IntrusiveNode {
             }
           }
           if (param3 != 6) {
-            bf.resetStaticState(-76);
+            PlayfieldEntity.resetStaticState(-76);
           }
           if (BossMusicAndConnectionState.field_c == RichTextWidget.field_F &&
             Bzip2State.a(false)) {
@@ -1551,8 +1551,8 @@ final class bf extends IntrusiveNode {
               stackIn_61_0 = 249;
               return stackIn_61_0;
             }
-            var9Lifetime3 = CollisionAndStartupResources.field_I;
-            CollisionAndStartupResources.field_I = AgeAndAchievementMenuResources.field_c;
+            var9Lifetime3 = SliderWidget.field_I;
+            SliderWidget.field_I = AgeAndAchievementMenuResources.field_c;
             BenefitsScreenResources.field_f = true;
             AgeAndAchievementMenuResources.field_c = var9Lifetime3;
           }
@@ -1631,7 +1631,7 @@ final class bf extends IntrusiveNode {
           }
           if (param2 != 4) {
             var9 = (LoginIdentifier) null;
-            bf.a(62, false, (String) null, (byte) 43, (LoginIdentifier) null, (LoginIdentifier) null, -127);
+            PlayfieldEntity.a(62, false, (String) null, (byte) 43, (LoginIdentifier) null, (LoginIdentifier) null, -127);
           }
           var4_int = param1 + param0;
           var5 = 0;
@@ -1668,7 +1668,7 @@ final class bf extends IntrusiveNode {
         }
     }
 
-    private final void a(d[] param0, int param1, StarCannon param2, int param3, PcmStreamMixer param4) {
+    private final void a(PlayfieldEffect[] param0, int param1, StarCannon param2, int param3, PcmStreamMixer param4) {
         RuntimeException stackIn_374_0 = null;
         StringBuilder stackIn_374_1 = null;
         String stackIn_375_2 = null;
@@ -1694,7 +1694,7 @@ final class bf extends IntrusiveNode {
                 }
                 if (this.field_j == 4 ||
                   6 == this.field_j) {
-                  LoginMethodCookie.a(dg.field_l * 3 / 10, 12, 0, 13, 40);
+                  LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 10, 12, 0, 13, 40);
                 }
                 if (this.field_j >= 10) {
                   this.field_j = 0;
@@ -1721,7 +1721,7 @@ final class bf extends IntrusiveNode {
                   }
                   if (0 == (3 & this.field_j) &&
                     this.field_j > 4) {
-                    LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 14, 50);
+                    LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 14, 50);
                   }
                   if (this.field_j >= 20) {
                     this.field_j = 0;
@@ -1749,7 +1749,7 @@ final class bf extends IntrusiveNode {
                       }
                       if (this.field_j == 5 ||
                         10 == this.field_j) {
-                        LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 13, 40);
+                        LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 13, 40);
                       }
                       if (this.field_j >= 10) {
                         this.field_j = 0;
@@ -1777,7 +1777,7 @@ final class bf extends IntrusiveNode {
                           }
                           if (this.field_j == 5 ||
                             this.field_j == 10) {
-                            LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 15, 60);
+                            LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 15, 60);
                           }
                           if (this.field_j >= 10) {
                             this.field_j = 0;
@@ -1807,7 +1807,7 @@ final class bf extends IntrusiveNode {
                                   }
                                   if (this.field_j == 5 ||
                                     this.field_j == 10) {
-                                    LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 13, 30);
+                                    LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
                                   }
                                   if (this.field_j >= 10) {
                                     this.field_j = 0;
@@ -1840,7 +1840,7 @@ final class bf extends IntrusiveNode {
                                             this.a(-11, 65280, param0, -112, 64, -48, 1, 11, 5 - param3);
                                           }
                                           if (this.field_j == 5) {
-                                            LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 14, 40);
+                                            LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 14, 40);
                                           }
                                           if (5 <= this.field_j) {
                                             this.field_j = 0;
@@ -1870,7 +1870,7 @@ final class bf extends IntrusiveNode {
                                               this.a(-11, 65280, param0, -105, 64, -48, 1, 11, 5 - param3);
                                             }
                                             if (5 == this.field_j) {
-                                              LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 15, 60);
+                                              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 15, 60);
                                             }
                                             if (this.field_j >= 5) {
                                               this.field_j = 0;
@@ -1914,7 +1914,7 @@ final class bf extends IntrusiveNode {
                                                 this.a(-9, 65280, param0, -121, 256, 0, 2, 11, 8 - param3);
                                               }
                                               if (5 == this.field_j) {
-                                                LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 13, 30);
+                                                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
                                               }
                                               if (this.field_j >= 5) {
                                                 this.field_j = 0;
@@ -1946,7 +1946,7 @@ final class bf extends IntrusiveNode {
                                           this.a(-11, 65280, param0, -106, 64, -48, 1, 11, 5 - param3);
                                         }
                                         if (this.field_j == 5) {
-                                          LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 13, 30);
+                                          LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
                                         }
                                         if (this.field_j >= 5) {
                                           this.field_j = 0;
@@ -1983,7 +1983,7 @@ final class bf extends IntrusiveNode {
                                       }
                                       if (this.field_j == 5 ||
                                         this.field_j == 10) {
-                                        LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 15, 60);
+                                        LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 15, 60);
                                       }
                                       if (this.field_j >= 10) {
                                         this.field_j = 0;
@@ -2020,7 +2020,7 @@ final class bf extends IntrusiveNode {
                                     }
                                     if (this.field_j == 5 ||
                                       this.field_j == 10) {
-                                      LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 14, 40);
+                                      LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 14, 40);
                                     }
                                     if (this.field_j >= 10) {
                                       this.field_j = 0;
@@ -2046,7 +2046,7 @@ final class bf extends IntrusiveNode {
                                 }
                                 if (this.field_j == 5 ||
                                   this.field_j == 10) {
-                                  LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 15, 60);
+                                  LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 15, 60);
                                 }
                                 if (10 <= this.field_j) {
                                   this.field_j = 0;
@@ -2071,7 +2071,7 @@ final class bf extends IntrusiveNode {
                               }
                               if (this.field_j == 5 ||
                                 this.field_j == 10) {
-                                LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 14, 40);
+                                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 14, 40);
                               }
                               if (this.field_j >= 10) {
                                 this.field_j = 0;
@@ -2093,7 +2093,7 @@ final class bf extends IntrusiveNode {
                               this.a(-10, 65280, param0, -111, 96, -32, 2, 11, -param3 + 6);
                             }
                             if (5 == this.field_j) {
-                              LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 13, 30);
+                              LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 13, 30);
                             }
                             if (this.field_j >= 5) {
                               this.field_j = 0;
@@ -2121,7 +2121,7 @@ final class bf extends IntrusiveNode {
                         }
                         if (5 == this.field_j ||
                           this.field_j == 10) {
-                          LoginMethodCookie.a(dg.field_l * 2 / 5, 12, 0, 14, 40);
+                          LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 2 / 5, 12, 0, 14, 40);
                         }
                         if (this.field_j >= 10) {
                           this.field_j = 0;
@@ -2143,7 +2143,7 @@ final class bf extends IntrusiveNode {
                     }
                     if (this.field_j == 5 ||
                       this.field_j == 10) {
-                      LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 15, 75);
+                      LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 15, 75);
                     }
                     if (10 <= this.field_j) {
                       this.field_j = 0;
@@ -2165,7 +2165,7 @@ final class bf extends IntrusiveNode {
                 this.a(-13, 16776960, param0, -109, 64, -64, 4, 11, -param3 + 8);
               }
               if (this.field_j % 6 == 0) {
-                LoginMethodCookie.a(3 * dg.field_l / 10, 12, 0, 15, 75);
+                LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 15, 75);
               }
               if (this.field_j >= 40) {
                 this.field_j = 0;
@@ -2180,7 +2180,7 @@ final class bf extends IntrusiveNode {
             }
             if (this.field_j == 4 ||
               this.field_j == 12) {
-              LoginMethodCookie.a(dg.field_l * 3 / 10, 12, 0, 14, 50);
+              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 10, 12, 0, 14, 50);
             }
             if (this.field_j >= 16) {
               this.field_j = 0;
@@ -2239,7 +2239,7 @@ final class bf extends IntrusiveNode {
             var9 = this.field_q;
             if (0 != var9) {
               if (1 == var9) {
-                if (rj.field_h == 1) {
+                if (PendingAchievementStatusRequest.field_h == 1) {
                   AsyncUrlDownload.field_f[5 + this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, 256);
                 } else {
                   AsyncUrlDownload.field_f[this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, var3);
@@ -2288,7 +2288,7 @@ final class bf extends IntrusiveNode {
                               }
                               switch (var9) {
                                 case 11:
-                                  CollisionAndStartupResources.field_E[this.field_v].drawWithIntensity(-64 + var4, this.field_u - 64, 256);
+                                  SliderWidget.field_E[this.field_v].drawWithIntensity(-64 + var4, this.field_u - 64, 256);
                                   break regionExit1;
                                 case 12:
                                   AccountNameAvailabilityValidator.field_j[this.field_v].drawWithIntensity(var4 - 16, -16 + (this.field_u - 32), var3);
@@ -2359,7 +2359,7 @@ final class bf extends IntrusiveNode {
                     PulseLaserAndInputState.field_a[this.field_v].drawWithIntensity(var4 - 32, this.field_u - 16, var3);
                   }
                 } else {
-                  if (1 != rj.field_h) {
+                  if (1 != PendingAchievementStatusRequest.field_h) {
                     AsyncUrlDownload.field_f[10 + this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, var3);
                   } else {
                     AsyncUrlDownload.field_f[this.field_v + 15].drawWithIntensity(var4 - 16, this.field_u - 16, 256);
@@ -2439,7 +2439,7 @@ final class bf extends IntrusiveNode {
         }
     }
 
-    bf(int param0, int param1, int param2, int param3) {
+    PlayfieldEntity(int param0, int param1, int param2, int param3) {
         int stackIn_3_1 = 0;
         if (param3 != 0) {
           stackIn_3_1 = 2;
@@ -2484,19 +2484,19 @@ final class bf extends IntrusiveNode {
         if (this.field_q == 10) {
           if (FullscreenNoticeResources.b(-2, 2) == 0) {
             this.field_l = FullscreenNoticeResources.b(-128, 3);
-            if (0 == rj.field_h &&
+            if (0 == PendingAchievementStatusRequest.field_h &&
               ClientExceptionSupport.field_c >= 6) {
               this.field_l = FullscreenNoticeResources.b(-127, 7);
             }
-            if (rj.field_h == 1 &&
+            if (PendingAchievementStatusRequest.field_h == 1 &&
               10 <= ClientExceptionSupport.field_c) {
               this.field_l = FullscreenNoticeResources.b(53, 7);
             }
-            if (rj.field_h == 2 &&
+            if (PendingAchievementStatusRequest.field_h == 2 &&
               ClientExceptionSupport.field_c >= 16) {
               this.field_l = FullscreenNoticeResources.b(7, 7);
             }
-            if (rj.field_h == 3 &&
+            if (PendingAchievementStatusRequest.field_h == 3 &&
               ClientExceptionSupport.field_c >= 17) {
               this.field_l = FullscreenNoticeResources.b(99, 7);
             }
@@ -2515,7 +2515,7 @@ final class bf extends IntrusiveNode {
         }
         if (11 == this.field_q) {
           this.field_k = 50 * AccountRequestState.field_d + 200 << 2;
-          if (rj.field_h == 3) {
+          if (PendingAchievementStatusRequest.field_h == 3) {
             this.field_k = this.field_k >> 2;
           }
         }
@@ -2524,13 +2524,13 @@ final class bf extends IntrusiveNode {
           if (WhirlpoolHasher.field_l == 2) {
             this.field_k = AccountRequestState.field_d * 50 + 750 << 2;
           }
-          if (rj.field_h == 3) {
+          if (PendingAchievementStatusRequest.field_h == 3) {
             this.field_k = this.field_k >> 2;
           }
         }
         if (this.field_q == 16) {
           this.field_k = 50 * AccountRequestState.field_d + 2000 << 2;
-          if (rj.field_h == 3) {
+          if (PendingAchievementStatusRequest.field_h == 3) {
             this.field_k = this.field_k >> 2;
           }
         }

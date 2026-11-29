@@ -82,7 +82,7 @@ final class AccountCreationPhaseAndText {
             return true;
           }
           if (ClientClockAndFramePresentation.field_b != this) {
-            return this == pb.field_a ? true : false;
+            return this == IncomingChatAndAccountDialog.field_a ? true : false;
           }
           return true;
         }
@@ -92,7 +92,7 @@ final class AccountCreationPhaseAndText {
         if (ClientClockAndFramePresentation.field_b == this) {
           return true;
         }
-        if (this != pb.field_a) {
+        if (this != IncomingChatAndAccountDialog.field_a) {
           return false;
         }
         return true;

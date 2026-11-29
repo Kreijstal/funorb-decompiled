@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lb {
+final class MeshVertexData {
     short[] field_a;
     short field_s;
     short[] field_q;
@@ -95,7 +95,7 @@ final class lb {
         }
     }
 
-    final static int a(int param0, String[] param1, String param2, BitmapFont param3, int param4) {
+    final static int wrapBalancedText(int param0, String[] param1, String param2, BitmapFont param3, int param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -314,12 +314,12 @@ final class lb {
 
     final static DefaultTextWidgetRenderer b(byte param0) {
         if (param0 != -127) {
-          lb.a(-62);
+          MeshVertexData.a(-62);
         }
-        if (null == d.field_l) {
-          d.field_l = new DefaultTextWidgetRenderer(nb.field_b, 20, 0, 0, 0, 11579568, -1, 0, 0, nb.field_b.field_p, -1, 2147483647, true);
+        if (null == PlayfieldEffect.field_l) {
+          PlayfieldEffect.field_l = new DefaultTextWidgetRenderer(LogoMeshAndSoftwareDrawing.field_b, 20, 0, 0, 0, 11579568, -1, 0, 0, LogoMeshAndSoftwareDrawing.field_b.field_p, -1, 2147483647, true);
         }
-        return d.field_l;
+        return PlayfieldEffect.field_l;
     }
 
     final void a(int param0, int param1, int param2, int param3, byte param4) {
@@ -331,7 +331,7 @@ final class lb {
           this.field_q[var6] = (short)(this.field_q[var6] * param3 / param0);
         }
         if (param4 != -72) {
-          this.a(-86, 117, (byte) 99, 54);
+          this.translateMeshVertices(-86, 117, (byte) 99, 54);
         }
         this.b(param4 + 153);
     }
@@ -346,7 +346,7 @@ final class lb {
     public static void a(byte param0) {
         if (param0 != -49) {
           String var2 = (String) null;
-          lb.a((TextLineMetrics) null, (BitmapFont) null, -33, (String) null, -39);
+          MeshVertexData.a((TextLineMetrics) null, (BitmapFont) null, -33, (String) null, -39);
         }
         field_d = null;
         field_l = null;
@@ -354,7 +354,7 @@ final class lb {
         field_t = null;
     }
 
-    final void a(int param0, int param1, byte param2, int param3) {
+    final void translateMeshVertices(int param0, int param1, byte param2, int param3) {
         int var5 = 0;
         int var6 = StarCannon.field_A;
         if (param2 != -30) {
@@ -377,7 +377,7 @@ final class lb {
         return null;
     }
 
-    lb() {
+    MeshVertexData() {
         this.field_O = (byte) 0;
         this.field_H = false;
     }

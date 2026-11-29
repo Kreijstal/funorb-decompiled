@@ -13,27 +13,27 @@ final class CalendarAndArchiveResources {
             if (null != GrowableIntArray.field_f) {
               GrowableIntArray.field_f.freezeNormalProgressAnimation(260);
             }
-            dg.a(11199);
+            FullscreenCountdownAndTooltipState.resetTooltipState(11199);
             return;
           }
           if (null != GrowableIntArray.field_f) {
             GrowableIntArray.field_f.freezeNormalProgressAnimation(260);
           }
-          dg.a(11199);
+          FullscreenCountdownAndTooltipState.resetTooltipState(11199);
           return;
         }
         if (param0 == 21975) {
           if (null != GrowableIntArray.field_f) {
             GrowableIntArray.field_f.freezeNormalProgressAnimation(260);
           }
-          dg.a(11199);
+          FullscreenCountdownAndTooltipState.resetTooltipState(11199);
           return;
         }
         CalendarAndArchiveResources.a(99);
         if (null != GrowableIntArray.field_f) {
           GrowableIntArray.field_f.freezeNormalProgressAnimation(260);
         }
-        dg.a(11199);
+        FullscreenCountdownAndTooltipState.resetTooltipState(11199);
     }
 
     public static void clearStaticReferences(int param0) {

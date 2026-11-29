@@ -30,7 +30,7 @@ final class LoginMethodCookie {
             return stackIn_6_0;
           }
           for (var4 = 0; var4 < param2.length(); var4++) {
-            if (!sa.a((byte) -121, param2.charAt(var4))) {
+            if (!HighscoreAndAccountCharacterSupport.isAccountNameCharacter((byte) -121, param2.charAt(var4))) {
               stackIn_13_0 = AccountCreationResultPanel.field_qb;
               return stackIn_13_0;
             }
@@ -166,7 +166,7 @@ final class LoginMethodCookie {
           param3 = 8;
           param0 = param0 >> 2;
         }
-        int var5 = nb.field_g * param0 / 100;
+        int var5 = LogoMeshAndSoftwareDrawing.field_g * param0 / 100;
         if (var5 > 0) {
           if (param2 == 0) {
             DisplayMode.field_k.playSample(PulseLaserAndInputState.field_c[param3], param4, var5);

@@ -24,7 +24,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void a(byte param0, fb param1) {
+    final static void a(byte param0, ChatRecordAndNameSuggestionText param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -38,7 +38,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
-        fb var6 = null;
+        ChatRecordAndNameSuggestionText var6 = null;
         int var2_intLifetime1;
         int var2_intLifetime2;
         var5 = StarCannon.field_A;
@@ -47,22 +47,22 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             ByteStorage.field_b[var2_int] = 0;
           }
           if (param0 < 34) {
-            var6 = (fb) null;
-            ImageProducerRasterBuffer.a((byte) 71, (fb) null);
+            var6 = (ChatRecordAndNameSuggestionText) null;
+            ImageProducerRasterBuffer.a((byte) 71, (ChatRecordAndNameSuggestionText) null);
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < EmailValidationAndDialogState.field_b; var2_intLifetime1++) {
             if (param1.field_q == ProgressDialog.field_bb[var2_intLifetime1].field_q) {
-              dupTemp$3 = ProgressDialog.field_bb[var2_intLifetime1].b(-128);
+              dupTemp$3 = ProgressDialog.field_bb[var2_intLifetime1].getChatRetentionGroup(-128);
               ByteStorage.field_b[dupTemp$3] = ByteStorage.field_b[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param1.b(-126);
+          dupTemp$0 = param1.getChatRetentionGroup(-126);
           ByteStorage.field_b[dupTemp$0] = ByteStorage.field_b[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; var3 < EmailValidationAndDialogState.field_b; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param1.field_q == ProgressDialog.field_bb[var3].field_q) {
-              var4 = ProgressDialog.field_bb[var3].b(-126);
+              var4 = ProgressDialog.field_bb[var3].getChatRetentionGroup(-126);
               if (SocketArchiveNetworkClient.field_q < ByteStorage.field_b[var4]) {
                 ByteStorage.field_b[var4] = ByteStorage.field_b[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -149,7 +149,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           if (!param0) {
             field_k = (String) null;
           }
-          var3 = d.field_b;
+          var3 = PlayfieldEffect.field_b;
           var3.writeCipheredByte((byte) 25, param2);
           var3.writeByte(param1.field_i, -50);
           var3.writeByte(param1.field_h, -123);
@@ -176,7 +176,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 <= -64) {
-            stackIn_4_0 = rj.computeCrc32(0, param0, (byte) 93, param1);
+            stackIn_4_0 = PendingAchievementStatusRequest.computeCrc32(0, param0, (byte) 93, param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = -2;
@@ -211,7 +211,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           ArchiveProvider.field_b.processPointerInput((byte) -117, true, SecondaryNodeDequeIterator.field_h, AlternateUsernameLoginCredentials.field_j);
           ArchiveProvider.field_b.advanceDialogs(-10597);
           while (LabeledWidgetContainer.e((byte) 107)) {
-            ArchiveProvider.field_b.processKeyInput(lb.field_B, -119, StarCannon.field_E);
+            ArchiveProvider.field_b.processKeyInput(MeshVertexData.field_B, -119, StarCannon.field_E);
           }
           if (md.field_a != -1) {
             var1_int = md.field_a;

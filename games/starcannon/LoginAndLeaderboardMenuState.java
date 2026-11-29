@@ -32,7 +32,7 @@ final class LoginAndLeaderboardMenuState {
 
     final static void a(int param0, boolean param1) {
         AccountRequestState.field_c = ProxyAuthenticationRequiredException.field_b[param0];
-        lb.field_L = StripedProgressWidget.field_A[param0];
+        MeshVertexData.field_L = StripedProgressWidget.field_A[param0];
         if (!param1) {
           return;
         }
@@ -65,7 +65,7 @@ final class LoginAndLeaderboardMenuState {
           int stackIn_11_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == QuickChatHelpAndProjection.field_e) {
-            QuickChatHelpAndProjection.field_e = FullscreenAndMenuSpriteState.field_a.requestDirectSocket(CollisionAndStartupResources.field_I, -115, LastLoginAndArchiveState.field_a);
+            QuickChatHelpAndProjection.field_e = FullscreenAndMenuSpriteState.field_a.requestDirectSocket(SliderWidget.field_I, -115, LastLoginAndArchiveState.field_a);
           }
           if (0 == QuickChatHelpAndProjection.field_e.status) {
             return false;
@@ -81,7 +81,7 @@ final class LoginAndLeaderboardMenuState {
           } else {
             try {
               m.field_b = new BufferedSocket((java.net.Socket) (QuickChatHelpAndProjection.field_e.result), FullscreenAndMenuSpriteState.field_a);
-              d.field_b.position = 0;
+              PlayfieldEffect.field_b.position = 0;
               var4 = RichTextLayout.field_p;
               var5 = var4;
               stackIn_11_0 = (!param1) ? -1 : -2;
@@ -90,7 +90,7 @@ final class LoginAndLeaderboardMenuState {
               SecondaryNodeDeque.field_d = stackIn_11_0;
               var5.position = 0;
               BossMusicAndConnectionState.field_c = ua.field_b;
-              SocketConnector.a(BossMusicAndConnectionState.field_d, 32, d.field_b, bf.field_s, ValidationStatusIcon.field_A);
+              SocketConnector.a(BossMusicAndConnectionState.field_d, 32, PlayfieldEffect.field_b, PlayfieldEntity.field_s, ValidationStatusIcon.field_A);
               WhirlpoolHasher.a(-1, (byte) 95);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

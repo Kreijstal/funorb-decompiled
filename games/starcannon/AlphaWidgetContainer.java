@@ -91,7 +91,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             mf.field_a = ClientErrorReportingAndSignupText.createAccountSuggestionsResult(param2, 0);
             return;
           }
-          mf.field_a = fb.createAccountErrorResult(param1, param3, 0);
+          mf.field_a = ChatRecordAndNameSuggestionText.createAccountErrorResult(param1, param3, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

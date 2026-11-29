@@ -9,11 +9,11 @@ final class PowerupDescriptionsAndTypes {
     static int field_d;
     static String field_c;
 
-    final static o[] listPowerupTypes(int param0) {
+    final static PowerupType[] listPowerupTypes(int param0) {
         if (param0 == -23508) {
-          return new o[]{va.field_m, NetworkGameClient.field_m, ModalDialog.field_D, IntrusiveNode.field_e, PowerOrbAndMembershipResources.field_a, IntHashTable.field_b, ce.field_a, ua.field_d, KeyboardInput.field_f, BrowserCookieAndGameResources.field_d, ViewportSizingController.field_j, DialogFrameAndLogoTiming.field_a, AsyncUrlDownload.field_i, AgeAndAchievementMenuResources.field_a};
+          return new PowerupType[]{va.field_m, NetworkGameClient.field_m, ModalDialog.field_D, IntrusiveNode.field_e, PowerOrbAndMembershipResources.field_a, IntHashTable.field_b, ce.field_a, ua.field_d, KeyboardInput.field_f, BrowserCookieAndGameResources.field_d, ViewportSizingController.field_j, DialogFrameAndLogoTiming.field_a, AsyncUrlDownload.field_i, AgeAndAchievementMenuResources.field_a};
         }
-        return (o[]) null;
+        return (PowerupType[]) null;
     }
 
     public static void clearPowerupSupportReferences(int param0) {

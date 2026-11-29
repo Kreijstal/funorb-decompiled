@@ -5,7 +5,7 @@ class IntrusiveNode {
     IntrusiveNode previous;
     long key;
     IntrusiveNode next;
-    static o field_e;
+    static PowerupType field_e;
     static int field_c;
 
     final static String c(int param0) {
@@ -51,6 +51,6 @@ class IntrusiveNode {
     }
 
     static {
-        field_e = new o(4, 1, 1, 1);
+        field_e = new PowerupType(4, 1, 1, 1);
     }
 }

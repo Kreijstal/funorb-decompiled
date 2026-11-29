@@ -17,7 +17,7 @@ final class UsernameAndConfirmationResources {
 
     final static void b(byte param0) {
         DialogFrameAndLogoTiming.field_d = null;
-        gh.field_C = null;
+        CheckBoxWidget.field_C = null;
         FullscreenAndMenuSpriteState.field_c = (byte[][]) null;
         int var1 = 4 % ((param0 - 27) / 33);
         ModalDialog.field_H = null;

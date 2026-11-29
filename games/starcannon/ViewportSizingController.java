@@ -8,7 +8,7 @@ final class ViewportSizingController {
     private int field_m;
     private ViewportResizeListener field_s;
     private float field_d;
-    static o field_j;
+    static PowerupType field_j;
     private int field_e;
     private int field_g;
     private int field_p;
@@ -65,7 +65,7 @@ final class ViewportSizingController {
                   }
                 }
               } else {
-                field_j = (o) null;
+                field_j = (PowerupType) null;
                 if (var2 != ArchiveNetworkClient.field_n) {
                   this.field_s.resizeViewport((byte) 61, var2, var3);
                 } else {
@@ -77,7 +77,7 @@ final class ViewportSizingController {
             } else {
               var2 = var4;
               if (param0 != 2) {
-                field_j = (o) null;
+                field_j = (PowerupType) null;
               }
               if (var2 != ArchiveNetworkClient.field_n) {
                 this.field_s.resizeViewport((byte) 61, var2, var3);
@@ -96,7 +96,7 @@ final class ViewportSizingController {
           var3 = (int)((float)var2 / this.field_d);
         }
         if (param0 != 2) {
-          field_j = (o) null;
+          field_j = (PowerupType) null;
         }
         if (var2 != ArchiveNetworkClient.field_n) {
           this.field_s.resizeViewport((byte) 61, var2, var3);
@@ -172,7 +172,7 @@ final class ViewportSizingController {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 2) {
-          field_j = (o) null;
+          field_j = (PowerupType) null;
           field_j = null;
           return;
         }
@@ -181,7 +181,7 @@ final class ViewportSizingController {
 
     final static void writeServiceRequestPacket(int param0, int param1, ArchiveDataAndUnreadMessageState param2) {
         int var4 = 0;
-        BitPacketBuffer var5 = d.field_b;
+        BitPacketBuffer var5 = PlayfieldEffect.field_b;
         var5.writeCipheredByte((byte) 67, param1);
         if (param0 != 2) {
           return;
@@ -231,7 +231,7 @@ final class ViewportSizingController {
         this.field_o = DiskCacheWorker.field_d;
         this.field_s.resizeViewport((byte) 61, this.field_p, this.field_f);
         RegistrationAgreementPane.field_E = false;
-        FullscreenFocusCanvas var2 = re.createFullscreenCanvas(0, nb.field_e, 0, true, this.field_p, this.field_f);
+        FullscreenFocusCanvas var2 = PendingHighscoreSubmission.createFullscreenCanvas(0, LogoMeshAndSoftwareDrawing.field_e, 0, true, this.field_p, this.field_f);
         if (var2 != null) {
           return var2;
         }
@@ -244,6 +244,6 @@ final class ViewportSizingController {
     }
 
     static {
-        field_j = new o(12, 0, 1, 0);
+        field_j = new PowerupType(12, 0, 1, 0);
     }
 }

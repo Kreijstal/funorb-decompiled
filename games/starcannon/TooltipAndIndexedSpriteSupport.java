@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qi {
+final class TooltipAndIndexedSpriteSupport {
     static int[] field_a;
     static int field_c;
     static String field_b;
 
-    final static void a(byte param0, String param1) {
+    final static void updateTooltipState(byte param0, String param1) {
         int stackIn_19_0 = 0;
         RuntimeException stackIn_41_0 = null;
         StringBuilder stackIn_41_1 = null;
@@ -19,9 +19,9 @@ final class qi {
             field_c = 3;
           }
           if (PowerupDescriptionsAndTypes.field_e == -1 &&
-            dg.field_n == -1) {
+            FullscreenCountdownAndTooltipState.field_n == -1) {
             PowerupDescriptionsAndTypes.field_e = AgeAndAchievementMenuResources.field_d;
-            dg.field_n = la.field_c;
+            FullscreenCountdownAndTooltipState.field_n = la.field_c;
           }
           boolean decompiledFrameRemainder0 = true;
           AgeValidator.field_m = AgeValidator.field_m + 1;
@@ -58,7 +58,7 @@ final class qi {
               AgeValidator.field_m = 0;
             }
             ArchiveProvider.field_c = PowerupDescriptionsAndTypes.field_e;
-            ua.field_a = dg.field_n;
+            ua.field_a = FullscreenCountdownAndTooltipState.field_n;
             if (param1 == null) {
               if (var2_int != 0) {
                 RotarySelectorRenderer.field_h = true;
@@ -71,7 +71,7 @@ final class qi {
           if (!RotarySelectorRenderer.field_h &&
             ProxyAuthenticationRequiredException.field_a > AgeValidator.field_m &&
             SectorCacheStore.field_d) {
-            ua.field_a = dg.field_n;
+            ua.field_a = FullscreenCountdownAndTooltipState.field_n;
             ArchiveProvider.field_c = PowerupDescriptionsAndTypes.field_e;
             AgeValidator.field_m = 0;
           }
@@ -81,7 +81,7 @@ final class qi {
             RotarySelectorRenderer.field_h = false;
             AgeValidator.field_m = 0;
           }
-          dg.field_n = -1;
+          FullscreenCountdownAndTooltipState.field_n = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -98,7 +98,7 @@ final class qi {
     }
 
     final static IndexedSprite a(int param0) {
-        IndexedSprite var1 = new IndexedSprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], gh.field_C[0], FullscreenAndMenuSpriteState.field_c[0], ArchiveDataAndUnreadMessageState.field_g);
+        IndexedSprite var1 = new IndexedSprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], CheckBoxWidget.field_C[0], FullscreenAndMenuSpriteState.field_c[0], ArchiveDataAndUnreadMessageState.field_g);
         UsernameAndConfirmationResources.b((byte) 64);
         if (param0 == 14609) {
           return var1;

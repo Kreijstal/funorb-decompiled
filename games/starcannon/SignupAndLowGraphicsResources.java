@@ -22,10 +22,10 @@ final class SignupAndLowGraphicsResources {
           return 0;
         }
         if (InstructionsAndAchievementResources.field_b == 0) {
-          if (!bf.field_y.ensureIndexLoaded((byte) 99)) {
+          if (!PlayfieldEntity.field_y.ensureIndexLoaded((byte) 99)) {
             return 20;
           }
-          if (!bf.field_y.tryLoadGroupByName("commonui", -9883)) {
+          if (!PlayfieldEntity.field_y.tryLoadGroupByName("commonui", -9883)) {
             return 40;
           }
           if (!Bzip2State.field_k.ensureIndexLoaded((byte) 89)) {
@@ -34,10 +34,10 @@ final class SignupAndLowGraphicsResources {
           if (!Bzip2State.field_k.tryLoadGroupByName("commonui", -9883)) {
             return 60;
           }
-          if (!li.field_b.ensureIndexLoaded((byte) 101)) {
+          if (!SpriteAlignmentAndEntityQueue.field_b.ensureIndexLoaded((byte) 101)) {
             return 70;
           }
-          if (!li.field_b.tryLoadAllGroups(29741)) {
+          if (!SpriteAlignmentAndEntityQueue.field_b.tryLoadAllGroups(29741)) {
             return 80;
           }
           return 100;
@@ -53,10 +53,10 @@ final class SignupAndLowGraphicsResources {
             return 29;
           }
         }
-        if (!bf.field_y.ensureIndexLoaded((byte) 125)) {
+        if (!PlayfieldEntity.field_y.ensureIndexLoaded((byte) 125)) {
           return 43;
         }
-        if (!bf.field_y.tryLoadGroupByName("commonui", -9883)) {
+        if (!PlayfieldEntity.field_y.tryLoadGroupByName("commonui", -9883)) {
           return 57;
         }
         if (!Bzip2State.field_k.ensureIndexLoaded((byte) 89)) {
@@ -65,10 +65,10 @@ final class SignupAndLowGraphicsResources {
         if (!Bzip2State.field_k.tryLoadGroupByName("commonui", -9883)) {
           return 80;
         }
-        if (!li.field_b.ensureIndexLoaded((byte) 115)) {
+        if (!SpriteAlignmentAndEntityQueue.field_b.ensureIndexLoaded((byte) 115)) {
           return 82;
         }
-        if (!li.field_b.tryLoadAllGroups(29741)) {
+        if (!SpriteAlignmentAndEntityQueue.field_b.tryLoadAllGroups(29741)) {
           return 86;
         }
         return 100;

@@ -34,9 +34,9 @@ final class SoundCache {
             if (0 > var5) {
               var4 = var4 + WidgetThemeAndAccountAlphabet.field_e;
             } else {
-              var6 = fb.measureSelectedFontTextWidthWithIntGuard(DualLinkNode.field_h[var3_int], 26, true);
+              var6 = ChatRecordAndNameSuggestionText.measureSelectedFontTextWidthWithIntGuard(DualLinkNode.field_h[var3_int], 26, true);
               var4 = var4 + ByteArrayPoolSupport.field_h;
-              var7 = ee.field_b - (var6 >> 1);
+              var7 = CharacterEncodingAndFrameState.field_b - (var6 >> 1);
               if (rh.a(PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S << 1), param1, (rh.field_i << 1) + var6, -rh.field_i + var7, var4, param0, -89)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;

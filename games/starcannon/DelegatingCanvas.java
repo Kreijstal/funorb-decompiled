@@ -60,7 +60,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           var17.position = -2 + param0.length;
           AccountTextComparisonAndLayout.field_b = var17.readUnsignedShort(-1174051992);
           ClientErrorReportingAndSignupText.field_a = new boolean[AccountTextComparisonAndLayout.field_b];
-          gh.field_C = new int[AccountTextComparisonAndLayout.field_b];
+          CheckBoxWidget.field_C = new int[AccountTextComparisonAndLayout.field_b];
           AsyncUrlDownload.field_d = new int[AccountTextComparisonAndLayout.field_b];
           PowerOrbAndMembershipResources.field_d = new byte[AccountTextComparisonAndLayout.field_b][];
           FullscreenAndMenuSpriteState.field_c = new byte[AccountTextComparisonAndLayout.field_b][];
@@ -80,7 +80,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             AsyncUrlDownload.field_d[var4Lifetime2] = var17.readUnsignedShort(-1174051992);
           }
           for (var4Lifetime3 = 0; AccountTextComparisonAndLayout.field_b > var4Lifetime3; var4Lifetime3++) {
-            gh.field_C[var4Lifetime3] = var17.readUnsignedShort(-1174051992);
+            CheckBoxWidget.field_C[var4Lifetime3] = var17.readUnsignedShort(-1174051992);
           }
           var17.position = -((-1 + var3) * 3) + (-7 + param0.length) - 8 * AccountTextComparisonAndLayout.field_b;
           ArchiveDataAndUnreadMessageState.field_g = new int[var3];
@@ -93,7 +93,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           var17.position = 0;
           for (var4Lifetime5 = param1; var4Lifetime5 < AccountTextComparisonAndLayout.field_b; var4Lifetime5++) {
             var5 = AsyncUrlDownload.field_d[var4Lifetime5];
-            var6 = gh.field_C[var4Lifetime5];
+            var6 = CheckBoxWidget.field_C[var4Lifetime5];
             var7 = var5 * var6;
             var20 = new byte[var7];
             var18 = var20;

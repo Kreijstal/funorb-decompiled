@@ -25,7 +25,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             field_tb = (DelayedPcmStream) null;
           }
           var4 = (String) null;
-          stackIn_3_0 = bf.a(0, false, (String) null, (byte) 6, param1, param2, 0);
+          stackIn_3_0 = PlayfieldEntity.a(0, false, (String) null, (byte) 6, param1, param2, 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -179,7 +179,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (param0 != 10341) {
           field_tb = (DelayedPcmStream) null;
         }
-        this.showAccountCreationResult(true, fb.createAccountErrorResult(KeyboardInput.field_d, 248, 0), 10476);
+        this.showAccountCreationResult(true, ChatRecordAndNameSuggestionText.createAccountErrorResult(KeyboardInput.field_d, 248, 0), 10476);
     }
 
     final boolean advanceDialogAnimation(byte param0) {

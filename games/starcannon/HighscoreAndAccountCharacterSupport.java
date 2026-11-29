@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sa {
+final class HighscoreAndAccountCharacterSupport {
     static int[] field_a;
 
     final static void a(int param0, int param1) {
@@ -24,7 +24,7 @@ final class sa {
         NameSuggestionsPanel.field_C = 0;
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAccountNameCharacter(byte param0, char param1) {
         if (Character.isISOControl(param1)) {
           return false;
         }

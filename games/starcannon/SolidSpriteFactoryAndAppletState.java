@@ -12,9 +12,9 @@ final class SolidSpriteFactoryAndAppletState extends IntrusiveNode {
     final static int a(int param0) {
         if (param0 > -15) {
           field_k = (String) null;
-          return pg.field_g;
+          return ScoreMilestoneState.field_g;
         }
-        return pg.field_g;
+        return ScoreMilestoneState.field_g;
     }
 
     final static Sprite createSolidSquareSprite(int param0, int param1, int param2) {

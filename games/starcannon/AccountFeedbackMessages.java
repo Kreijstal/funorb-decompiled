@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pd {
+final class AccountFeedbackMessages {
     static int field_c;
     static int field_a;
     static int[] field_d;
     static int field_b;
 
-    final static void a(String param0, int param1, byte param2) {
+    final static void showAccountOutcome(String param0, int param1, byte param2) {
         int var3_int = 0;
         LoginCredentialType.field_c = false;
         AppletWindowAndBenefitsState.field_a = false;
@@ -35,7 +35,7 @@ final class pd {
             }
             if (var3_int != 0) {
               if (AppletWindowAndBenefitsState.field_a) {
-                param0 = fb.substituteIndexedPlaceholders(RankedRowsAndReconnectState.field_b, param2 ^ -50, new String[]{param0});
+                param0 = ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(RankedRowsAndReconnectState.field_b, param2 ^ -50, new String[]{param0});
               }
               if (FullscreenStatusDialog.field_V) {
                 param0 = jl.field_k;
@@ -75,7 +75,7 @@ final class pd {
         try {
           if (param1 != 10) {
             var3 = (String) null;
-            pd.a((String) null, 75, (byte) -104);
+            AccountFeedbackMessages.showAccountOutcome((String) null, 75, (byte) -104);
           }
           stackIn_3_0 = PasswordValidator.parseIntInRadix(param0, 10, true, param1 ^ -60);
           return stackIn_3_0;

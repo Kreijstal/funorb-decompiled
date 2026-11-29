@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class lh {
+final class MusicTrackData {
     static int field_I;
     int[] field_q;
     int[] field_v;
@@ -54,7 +54,7 @@ final class lh {
         field_D = null;
         if (param0 >= -80) {
           CharSequence var2 = (CharSequence) null;
-          lh.countCharacterOccurrences(-54, (CharSequence) null, '\t');
+          MusicTrackData.countCharacterOccurrences(-54, (CharSequence) null, '\t');
         }
     }
 
@@ -117,7 +117,7 @@ final class lh {
           NodeHashTableWithCursor.field_g.drawWithOpacity(var3 + 15, 10 + var4, var5 * var7Lifetime1 >> 8);
         }
         if (param1 > -43) {
-          lh.a((byte) 88);
+          MusicTrackData.a((byte) 88);
         }
         return;
     }
@@ -193,7 +193,7 @@ final class lh {
         }
     }
 
-    lh(PacketBuffer param0, SoundCache param1) {
+    MusicTrackData(PacketBuffer param0, SoundCache param1) {
         int var3_int = 0;
         int var4 = 0;
         int dupTemp$0 = 0;

@@ -278,7 +278,7 @@ class PacketBuffer extends IntrusiveNode {
         if (param0 > -46) {
           return -57;
         }
-        int var3 = rj.computeCrc32(param1, this.position, (byte) 123, this.payload);
+        int var3 = PendingAchievementStatusRequest.computeCrc32(param1, this.position, (byte) 123, this.payload);
         this.writeInt((byte) -89, var3);
         return var3;
     }
@@ -386,7 +386,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final boolean verifyCrc32(int param0) {
         this.position = this.position - 4;
-        int var2 = rj.computeCrc32(param0, this.position, (byte) 94, this.payload);
+        int var2 = PendingAchievementStatusRequest.computeCrc32(param0, this.position, (byte) 94, this.payload);
         int var3 = this.readInt((byte) -89);
         if (var2 == var3) {
           return true;
@@ -520,7 +520,7 @@ class PacketBuffer extends IntrusiveNode {
             throw new IllegalArgumentException("");
           }
           var4 = (CharSequence) ((Object) param1);
-          this.position = this.position + o.encodeCp1252Subsequence(this.position, param1.length(), var4, 0, (byte) -80, this.payload);
+          this.position = this.position + PowerupType.encodeCp1252Subsequence(this.position, param1.length(), var4, 0, (byte) -80, this.payload);
           fieldTemp$0 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
@@ -639,7 +639,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
           var4 = (CharSequence) ((Object) param1);
-          this.position = this.position + o.encodeCp1252Subsequence(this.position, param1.length(), var4, 0, (byte) -84, this.payload);
+          this.position = this.position + PowerupType.encodeCp1252Subsequence(this.position, param1.length(), var4, 0, (byte) -84, this.payload);
           fieldTemp$1 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$1] = (byte) 0;

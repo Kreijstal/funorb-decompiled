@@ -3,7 +3,7 @@
  */
 final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.FocusListener {
     static int field_e;
-    static o field_f;
+    static PowerupType field_f;
     static String field_b;
     static int field_a;
     static String field_d;
@@ -18,11 +18,11 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             if (var2_int != 0 &&
               65535 != var2_int &&
               ua.isSupportedCp1252KeyCharacter((char) var2_int, 0)) {
-              var3 = 127 & pd.field_b + 1;
+              var3 = 127 & AccountFeedbackMessages.field_b + 1;
               if (BrowserCookieAndGameResources.field_b != var3) {
-                AgeAndAchievementMenuResources.field_e[pd.field_b] = -1;
-                ArchiveRequest.field_s[pd.field_b] = (char)var2_int;
-                pd.field_b = var3;
+                AgeAndAchievementMenuResources.field_e[AccountFeedbackMessages.field_b] = -1;
+                ArchiveRequest.field_s[AccountFeedbackMessages.field_b] = (char)var2_int;
+                AccountFeedbackMessages.field_b = var3;
               }
             }
           }
@@ -113,11 +113,11 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               }
             }
             if (var2_int >= 0) {
-              var3 = 127 & pd.field_b + 1;
+              var3 = 127 & AccountFeedbackMessages.field_b + 1;
               if (BrowserCookieAndGameResources.field_b != var3) {
-                AgeAndAchievementMenuResources.field_e[pd.field_b] = var2_int;
-                ArchiveRequest.field_s[pd.field_b] = (char)0;
-                pd.field_b = var3;
+                AgeAndAchievementMenuResources.field_e[AccountFeedbackMessages.field_b] = var2_int;
+                ArchiveRequest.field_s[AccountFeedbackMessages.field_b] = (char)0;
+                AccountFeedbackMessages.field_b = var3;
               }
             }
             var3Lifetime1 = param0.getModifiers();
@@ -226,18 +226,18 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
                 }
                 var6 = stackIn_25_0;
               }
-              if (fb.field_c.length >= rd.field_q.length) {
-                stackIn_29_0 = fb.field_c.length;
+              if (ChatRecordAndNameSuggestionText.field_c.length >= rd.field_q.length) {
+                stackIn_29_0 = ChatRecordAndNameSuggestionText.field_c.length;
               } else {
                 stackIn_29_0 = rd.field_q.length;
               }
               var8 = stackIn_29_0;
               if (var3 >= 7 + var7 &&
                 var3 < 7 + (var7 + var8)) {
-                if (-var7 + (-7 + var3) >= fb.field_c.length) {
+                if (-var7 + (-7 + var3) >= ChatRecordAndNameSuggestionText.field_c.length) {
                   stackIn_35_0 = "";
                 } else {
-                  stackIn_35_0 = fb.field_c[-7 + (var3 - var7)];
+                  stackIn_35_0 = ChatRecordAndNameSuggestionText.field_c[-7 + (var3 - var7)];
                 }
                 var6 = stackIn_35_0;
               }
@@ -248,8 +248,8 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             stackIn_40_0 = var6;
             stackIn_40_1 = 26;
             stackIn_41_2 = !(var4 < 0);
-            var7Lifetime1 = fb.measureSelectedFontTextWidthWithIntGuard(stackIn_40_0, stackIn_40_1, stackIn_41_2);
-            var8Lifetime1 = -(var7Lifetime1 >> 1) + ee.field_b;
+            var7Lifetime1 = ChatRecordAndNameSuggestionText.measureSelectedFontTextWidthWithIntGuard(stackIn_40_0, stackIn_40_1, stackIn_41_2);
+            var8Lifetime1 = -(var7Lifetime1 >> 1) + CharacterEncodingAndFrameState.field_b;
             if (var4 >= 0) {
               if (var4 == SoundCache.field_c.field_k) {
                 stackIn_45_0 = AlphaWidgetContainer.field_y;
@@ -283,7 +283,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
     }
 
     static {
-        field_f = new o(10, 2, 2, 0);
+        field_f = new PowerupType(10, 2, 2, 0);
         field_b = "Quit to website";
         field_d = "Unfortunately you are not eligible to create an account.";
     }

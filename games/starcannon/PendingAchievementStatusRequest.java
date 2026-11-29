@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rj extends IntrusiveNode {
+final class PendingAchievementStatusRequest extends IntrusiveNode {
     int[] field_g;
     boolean field_n;
     static IndexedSprite[] field_i;
@@ -27,7 +27,7 @@ final class rj extends IntrusiveNode {
           }
           var4_int = -1;
           for (var5 = param0; var5 < param1; var5++) {
-            var4_int = var4_int >>> 8 ^ fb.field_n[(param3[var5] ^ var4_int) & 255];
+            var4_int = var4_int >>> 8 ^ ChatRecordAndNameSuggestionText.field_n[(param3[var5] ^ var4_int) & 255];
           }
           var4_int = ~var4_int;
           stackIn_6_0 = var4_int;
@@ -49,14 +49,14 @@ final class rj extends IntrusiveNode {
     public static void clearStaticReferences(int param0) {
         field_f = null;
         if (param0 != -1) {
-          rj.clearStaticReferences(118);
+          PendingAchievementStatusRequest.clearStaticReferences(118);
         }
         field_l = null;
         field_m = null;
         field_i = null;
     }
 
-    rj() {
+    PendingAchievementStatusRequest() {
         this.field_n = false;
     }
 

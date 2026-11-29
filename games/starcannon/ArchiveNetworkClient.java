@@ -166,7 +166,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("error_js5io", -78);
                 if (null != var2) {
-                  d.field_m = DualLinkNode.a(param0 ^ 71, var2);
+                  PlayfieldEffect.field_m = DualLinkNode.a(param0 ^ 71, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("error_js5connect_full", 97);
                 if (var2 != null) {
@@ -1468,11 +1468,11 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("monthnames,7", -125);
                 if (null != var2) {
-                  CalendarAndArchiveResources.field_b[7] = DualLinkNode.a(dg.bitwiseXor((int) param0, 74), var2);
+                  CalendarAndArchiveResources.field_b[7] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 74), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("monthnames,8", 98);
                 if (var2 != null) {
-                  CalendarAndArchiveResources.field_b[8] = DualLinkNode.a(dg.bitwiseXor((int) param0, 64), var2);
+                  CalendarAndArchiveResources.field_b[8] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 64), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("monthnames,9", param0 - 130);
                 if (var2 != null) {
@@ -1484,7 +1484,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("monthnames,11", 77);
                 if (null != var2) {
-                  CalendarAndArchiveResources.field_b[11] = DualLinkNode.a(dg.bitwiseXor((int) param0, 69), var2);
+                  CalendarAndArchiveResources.field_b[11] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 69), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("create_welcome", -102);
                 if (null != var2) {
@@ -1504,7 +1504,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("create_displayname", param0 + 0);
                 if (var2 != null) {
-                  d.field_c = DualLinkNode.a(115, var2);
+                  PlayfieldEffect.field_c = DualLinkNode.a(115, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("create_password", -105);
                 if (var2 != null) {
@@ -1560,7 +1560,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("create_select_alternative", -64);
                 if (null != var2) {
-                  fb.field_d = DualLinkNode.a(122, var2);
+                  ChatRecordAndNameSuggestionText.field_d = DualLinkNode.a(122, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("create_optin_news", -40);
                 if (var2 != null) {
@@ -1640,7 +1640,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("create_password_confirm_tooltip", param0 ^ -84);
                 if (var2 != null) {
-                  lh.field_n = DualLinkNode.a(116, var2);
+                  MusicTrackData.field_n = DualLinkNode.a(116, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("create_email_tooltip", -109);
                 if (var2 != null) {
@@ -1916,7 +1916,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("loading_fonts", -127);
                 if (var2 != null) {
-                  CollisionAndStartupResources.field_D = DualLinkNode.a(114, var2);
+                  SliderWidget.field_D = DualLinkNode.a(114, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("loading_soundeffects", param0 - 6);
                 if (var2 != null) {
@@ -1952,7 +1952,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("unpacking_graphics", param0 - 172);
                 if (null != var2) {
-                  CollisionAndStartupResources.field_C = DualLinkNode.a(121, var2);
+                  SliderWidget.field_C = DualLinkNode.a(121, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("unpacking_models", -106);
                 if (var2 != null) {
@@ -2370,7 +2370,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("achieved", 78);
                 if (null != var2) {
-                  rj.field_f = DualLinkNode.a(114, var2);
+                  PendingAchievementStatusRequest.field_f = DualLinkNode.a(114, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("orbpoints", 74);
                 if (var2 != null) {
@@ -2602,7 +2602,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("quickchat_shortcut_keys,0", 117);
                 if (null != var2) {
-                  we.field_f[0] = DualLinkNode.a(dg.bitwiseXor((int) param0, 67), var2);
+                  we.field_f[0] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 67), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("quickchat_shortcut_keys,1", 69);
                 if (var2 != null) {
@@ -2622,7 +2622,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("quickchat_shortcut_keys,5", param0 - 3);
                 if (null != var2) {
-                  we.field_f[5] = DualLinkNode.a(dg.bitwiseXor((int) param0, 70), var2);
+                  we.field_f[5] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 70), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("keychar_the_character_under_questionmark", param0 - 137);
                 if (var2 != null) {
@@ -2690,7 +2690,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("reconnect_lost_seq,1", param0 ^ -109);
                 if (var2 != null) {
-                  ProgressDialog.field_gb[1] = DualLinkNode.a(dg.bitwiseXor((int) param0, 77), var2);
+                  ProgressDialog.field_gb[1] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 77), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("reconnect_lost_seq,2", 99);
                 if (var2 != null) {
@@ -2750,7 +2750,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("fs_accept_beforeaccept", -128);
                 if (var2 != null) {
-                  fb.field_f = DualLinkNode.a(118, var2);
+                  ChatRecordAndNameSuggestionText.field_f = DualLinkNode.a(118, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("fs_button_accept", 61);
                 if (null != var2) {
@@ -2762,7 +2762,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("fs_button_cancel", param0 ^ -124);
                 if (var2 != null) {
-                  rj.field_m = DualLinkNode.a(121, var2);
+                  PendingAchievementStatusRequest.field_m = DualLinkNode.a(121, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("fs_accept_aftercancel", 74);
                 if (null != var2) {
@@ -2774,7 +2774,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("fs_accept_countdown_pl", -76);
                 if (var2 != null) {
-                  dg.field_j = DualLinkNode.a(127, var2);
+                  FullscreenCountdownAndTooltipState.field_j = DualLinkNode.a(127, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("fs_nonmember", param0 + 49);
                 if (null != var2) {
@@ -2810,7 +2810,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("fs_button_tryagain", -128);
                 if (null != var2) {
-                  o.field_c = DualLinkNode.a(127, var2);
+                  PowerupType.field_c = DualLinkNode.a(127, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("graphics_ui_fs_countdown", param0 + 64);
                 if (var2 != null) {
@@ -2978,31 +2978,31 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("mustlogin3,1", -40);
                 if (var2 != null) {
-                  lb.field_d[1] = DualLinkNode.a(dg.bitwiseXor((int) param0, 68), var2);
+                  MeshVertexData.field_d[1] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 68), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("mustlogin3,2", param0 - 180);
                 if (var2 != null) {
-                  lb.field_d[2] = DualLinkNode.a(120, var2);
+                  MeshVertexData.field_d[2] = DualLinkNode.a(120, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("mustlogin3,3", 81);
                 if (null != var2) {
-                  lb.field_d[3] = DualLinkNode.a(dg.bitwiseXor((int) param0, 69), var2);
+                  MeshVertexData.field_d[3] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 69), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("mustlogin3,4", -74);
                 if (var2 != null) {
-                  lb.field_d[4] = DualLinkNode.a(127, var2);
+                  MeshVertexData.field_d[4] = DualLinkNode.a(127, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("mustlogin3,5", -50);
                 if (null != var2) {
-                  lb.field_d[5] = DualLinkNode.a(param0 + 59, var2);
+                  MeshVertexData.field_d[5] = DualLinkNode.a(param0 + 59, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("mustlogin3,6", param0 - 111);
                 if (var2 != null) {
-                  lb.field_d[6] = DualLinkNode.a(123, var2);
+                  MeshVertexData.field_d[6] = DualLinkNode.a(123, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("mustlogin3,7", -73);
                 if (null != var2) {
-                  lb.field_d[7] = DualLinkNode.a(117, var2);
+                  MeshVertexData.field_d[7] = DualLinkNode.a(117, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("discard", -91);
                 if (var2 != null) {
@@ -3058,7 +3058,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("mustlogin_alternate,5", 60);
                 if (null != var2) {
-                  BufferedRandomAccessFile.field_f[5] = DualLinkNode.a(dg.bitwiseXor((int) param0, 75), var2);
+                  BufferedRandomAccessFile.field_f[5] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 75), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("mustlogin_alternate,6", -58);
                 if (null != var2) {
@@ -3082,11 +3082,11 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("subscription_cost_monthly,3", 97);
                 if (var2 != null) {
-                  ResizableModalDialog.field_N[3] = DualLinkNode.a(dg.bitwiseXor((int) param0, 64), var2);
+                  ResizableModalDialog.field_N[3] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 64), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("subscription_cost_monthly,4", 115);
                 if (null != var2) {
-                  ResizableModalDialog.field_N[4] = DualLinkNode.a(dg.bitwiseXor((int) param0, 76), var2);
+                  ResizableModalDialog.field_N[4] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 76), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("subscription_cost_monthly,5", param0 ^ 99);
                 if (null != var2) {
@@ -3104,7 +3104,7 @@ abstract class ArchiveNetworkClient {
             }
             void loadSubscriptionText() throws java.lang.RuntimeException {
                 if (null != var2) {
-                  ResizableModalDialog.field_N[8] = DualLinkNode.a(dg.bitwiseXor((int) param0, 64), var2);
+                  ResizableModalDialog.field_N[8] = DualLinkNode.a(FullscreenCountdownAndTooltipState.bitwiseXor((int) param0, 64), var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("subscription_cost_monthly,9", -91);
                 if (var2 != null) {

@@ -24,7 +24,7 @@ final class StripedProgressWidget extends UiWidget {
         RankedRowsAndReconnectState.field_c[DelayedPcmStream.field_p] = param1;
         DisplayMode.field_c[DelayedPcmStream.field_p] = DelayedPcmStream.field_p;
         AwtRasterBuffer.field_f[DelayedPcmStream.field_p] = param2;
-        if (param2 > lh.field_s) {
+        if (param2 > MusicTrackData.field_s) {
           EmailFormatValidator.field_j = param2;
         }
         if (param2 < FullscreenAndMenuSpriteState.field_b) {

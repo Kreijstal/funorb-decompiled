@@ -24,7 +24,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (!this.canSubmitDisplayName((byte) -126)) {
           return;
         }
-        bf.a((byte) 79, this.field_A.field_k);
+        PlayfieldEntity.a((byte) 79, this.field_A.field_k);
     }
 
     final void updatePointer(int param0, int param1, UiWidget param2, int param3) {
@@ -58,7 +58,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param0 != 0) {
             discarded$1 = this.canSubmitDisplayName((byte) -31);
           }
-          var10 = new LabeledWidgetContainer(20, param1, param2 + 120, 25, param4, false, 120, 3, nb.field_c, 16777215, param6);
+          var10 = new LabeledWidgetContainer(20, param1, param2 + 120, 25, param4, false, 120, 3, LogoMeshAndSoftwareDrawing.field_c, 16777215, param6);
           this.addChild(true, var10);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param4)).getFieldValidator(false), param5, 126, var10.field_f + param1, param2 + 25, param3);
           var9.field_g = (WidgetEventListener) (this);
@@ -189,7 +189,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             this.onNameSuggestionsRefreshRequested(12);
           }
           var4 = var3.getValidationStatus((byte) -123);
-          stackIn_9_0 = (var4 == bf.field_x);
+          stackIn_9_0 = (var4 == PlayfieldEntity.field_x);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -237,7 +237,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_A = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(nb.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, nb.field_c.field_p, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(LogoMeshAndSoftwareDrawing.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, LogoMeshAndSoftwareDrawing.field_c.field_p, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(IntrusiveNodeHashTable.field_f, var1, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(UsernameAndConfirmationResources.field_b, (WidgetEventListener) null);
         this.field_C = new InteractiveWidget(QuickChatDefinitionCache.field_d, (WidgetEventListener) null);
@@ -253,7 +253,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var2.setBounds(20, 270, (byte) 121, 50, var3);
         this.addChild(true, var2);
         var3 += 50;
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(var3, (byte) 27, this.field_A, d.field_c, 170, DiskArchiveRequest.field_w));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(var3, (byte) 27, this.field_A, PlayfieldEffect.field_c, 170, DiskArchiveRequest.field_w));
         this.field_E.setBounds(496 - var5 >> 1, var5, (byte) 127, 40, var3);
         this.field_C.setBounds(var4 + 3, 60, (byte) 119, 40, var3 + 15);
         this.field_C.field_g = (WidgetEventListener) (this);

@@ -3,7 +3,7 @@
  */
 final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.event.FocusListener {
     static Sprite[] field_e;
-    static d[] field_c;
+    static PlayfieldEffect[] field_c;
     static String field_a;
     java.awt.Frame fullscreenFrame;
     volatile boolean focusLost;
@@ -21,11 +21,11 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static void a(fb param0, byte param1) {
+    final static void a(ChatRecordAndNameSuggestionText param0, byte param1) {
         int var2_int = 0;
-        fb var3 = null;
+        ChatRecordAndNameSuggestionText var3 = null;
         int var4 = 0;
-        fb var5 = null;
+        ChatRecordAndNameSuggestionText var5 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -48,8 +48,8 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             }
           }
           if (param1 >= -36) {
-            var5 = (fb) null;
-            FullscreenFocusCanvas.a((fb) null, (byte) -81);
+            var5 = (ChatRecordAndNameSuggestionText) null;
+            FullscreenFocusCanvas.a((ChatRecordAndNameSuggestionText) null, (byte) -81);
           }
           if (null == param0.field_a) {
           }
@@ -162,9 +162,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
                 var10 = (String) null;
                 LoginAndLeaderboardMenuState.field_h = ArchiveRequest.createLoginCredentials(param0, -66, BoundedRandomAccessFile.field_a, (String) null, false);
               }
-              d.field_b.position = 0;
-              d.field_b.writeByte(14, -51);
-              d.field_b.writeByte(LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1).field_j, -92);
+              PlayfieldEffect.field_b.position = 0;
+              PlayfieldEffect.field_b.writeByte(14, -51);
+              PlayfieldEffect.field_b.writeByte(LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1).field_j, -92);
               WhirlpoolHasher.a(-1, (byte) 95);
               BossMusicAndConnectionState.field_c = GameTitleAndFullscreenText.field_d;
             }
@@ -250,7 +250,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               var11 = (CharSequence) ((Object) we.field_i);
               IntrusiveDequeIterator.field_e = CheckBoxRenderer.a(param4 ^ -117, var11);
               RegistrationAgreementPane.field_F = RichTextLayout.field_p.readUnsignedByte(7909);
-              BossMusicAndConnectionState.field_c = pb.field_a;
+              BossMusicAndConnectionState.field_c = IncomingChatAndAccountDialog.field_a;
               if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) != LoadingTextAndAchievementArtwork.field_d) {
                 if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) == na.field_b) {
                   SecondaryNodeDeque.field_b.rememberLoginMethod(DelayedPacketAndLoginHelpers.getActiveApplet(119), true);
@@ -281,7 +281,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               if (u.field_d > 0) {
                 QuickChatHelpAndProjection.field_i = true;
               }
-              d.field_b.setCipherSeed(jl.field_b, (byte) 122);
+              PlayfieldEffect.field_b.setCipherSeed(jl.field_b, (byte) 122);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 jl.field_b[var8Lifetime1] = jl.field_b[var8Lifetime1] + 50;
               }
@@ -317,8 +317,8 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
                 stackIn_92_0 = 3;
                 return stackIn_92_0;
               }
-              var6_intLifetime2 = CollisionAndStartupResources.field_I;
-              CollisionAndStartupResources.field_I = AgeAndAchievementMenuResources.field_c;
+              var6_intLifetime2 = SliderWidget.field_I;
+              SliderWidget.field_I = AgeAndAchievementMenuResources.field_c;
               AgeAndAchievementMenuResources.field_c = var6_intLifetime2;
               BenefitsScreenResources.field_f = true;
             }
@@ -353,14 +353,14 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         field_a = null;
         field_c = null;
         if (param0 != -1) {
-          fb var2 = (fb) null;
-          FullscreenFocusCanvas.a((fb) null, (byte) -51);
+          ChatRecordAndNameSuggestionText var2 = (ChatRecordAndNameSuggestionText) null;
+          FullscreenFocusCanvas.a((ChatRecordAndNameSuggestionText) null, (byte) -51);
         }
         field_e = null;
     }
 
     static {
         field_a = "Proxima liberated<br><br>Level 3<br>Destroy the Paragulan homeworld fleet";
-        field_c = new d[4000];
+        field_c = new PlayfieldEffect[4000];
     }
 }

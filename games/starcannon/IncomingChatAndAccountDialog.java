@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pb {
+final class IncomingChatAndAccountDialog {
     static AccountCreationPhaseAndText field_a;
 
     final static void b(int param0) {
@@ -10,7 +10,7 @@ final class pb {
         CachedArchiveSource.field_h.replaceContent(20317, BufferedSocket.field_g);
     }
 
-    final static fb a(int param0, boolean param1) {
+    final static ChatRecordAndNameSuggestionText readIncomingChatRecord(int param0, boolean param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -28,7 +28,7 @@ final class pb {
         var2 = var8;
         var3 = var8.readUnsignedByte(7909);
         if (param0 != 13607) {
-          return (fb) null;
+          return (ChatRecordAndNameSuggestionText) null;
         }
         AccountRequestState.field_e = var3 & 127;
         stackIn_5_0 = ((var3 & 128) != 0);
@@ -44,11 +44,11 @@ final class pb {
         }
         stackIn_11_0 = (1 != var8.readUnsignedByte(7909)) ? 0 : 1;
         var4 = stackIn_11_0;
-        ee.field_d = var8.readString(-117);
+        CharacterEncodingAndFrameState.field_d = var8.readString(-117);
         if (var4 != 0) {
-          fb.field_e = var8.readString(-72);
+          ChatRecordAndNameSuggestionText.field_e = var8.readString(-72);
         } else {
-          fb.field_e = ee.field_d;
+          ChatRecordAndNameSuggestionText.field_e = CharacterEncodingAndFrameState.field_d;
         }
         if (1 == AccountRequestState.field_e) {
           var8.readUnsignedShort(-1174051992);
@@ -62,13 +62,13 @@ final class pb {
         if (!param1) {
           EmailLoginCredentials.field_e = ha.readHuffmanCompressedText(var8, 80, 0);
           RichTextLayout.field_o = null;
-          return new fb(param1);
+          return new ChatRecordAndNameSuggestionText(param1);
         }
         var5 = var8.readUnsignedShort(param0 - 1174065599);
         try {
           var9 = LabeledWidgetContainer.field_C.loadQuickChatPhrase(var5, -32769);
           EmailLoginCredentials.field_e = var9.e(-95);
-          if (fb.field_e.equals(we.field_i)) {
+          if (ChatRecordAndNameSuggestionText.field_e.equals(we.field_i)) {
             stackIn_24_0 = null;
           } else {
             stackIn_24_0 = var9.field_s;
@@ -80,9 +80,9 @@ final class pb {
           ClientErrorReportingAndSignupText.a((Throwable) ((Object) var6), "CC1", (byte) 81);
           RichTextLayout.field_o = null;
           EmailLoginCredentials.field_e = null;
-          return new fb(param1);
+          return new ChatRecordAndNameSuggestionText(param1);
         }
-        return new fb(param1);
+        return new ChatRecordAndNameSuggestionText(param1);
     }
 
     public static void clearStaticReferences(int param0) {

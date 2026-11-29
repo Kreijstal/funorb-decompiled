@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pg extends IntrusiveNode {
+final class ScoreMilestoneState extends IntrusiveNode {
     static volatile int field_g;
     static int field_f;
 
-    private pg() throws Throwable {
+    private ScoreMilestoneState() throws Throwable {
         throw new Error();
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void unlockScoreMilestoneAchievements(boolean param0, byte param1) {
         na.field_a = BitPacketBuffer.field_k * 10;
         if (WhirlpoolHasher.field_l != 0) {
           if (param1 > -39) {
-            pg.a(true, (byte) -105);
+            ScoreMilestoneState.unlockScoreMilestoneAchievements(true, (byte) -105);
           }
         } else {
           na.field_a = na.field_a >> 2;
           if (param1 > -39) {
-            pg.a(true, (byte) -105);
+            ScoreMilestoneState.unlockScoreMilestoneAchievements(true, (byte) -105);
             if (2 == WhirlpoolHasher.field_l) {
               na.field_a = na.field_a << 1;
             }

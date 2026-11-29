@@ -8,7 +8,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
     static boolean field_t;
 
     FullscreenNoticeResources(int param0) {
-        this(nb.field_c, param0);
+        this(LogoMeshAndSoftwareDrawing.field_c, param0);
     }
 
     private FullscreenNoticeResources(BitmapFont param0, int param1) {
@@ -31,7 +31,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
         }
     }
 
-    final static void a(boolean param0, boolean param1, int param2, int[] param3, lb param4, int[] param5, boolean param6) {
+    final static void a(boolean param0, boolean param1, int param2, int[] param3, MeshVertexData param4, int[] param5, boolean param6) {
         int stackIn_60_0 = 0;
         int stackIn_60_1 = 0;
         int stackIn_69_0 = 0;
@@ -113,9 +113,9 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
           var21Lifetime1 = param3[0] - param5[0];
           var22Lifetime1 = param3[1] - param5[1];
           var23Lifetime1 = param3[2] - param5[2];
-          var9 = var21Lifetime1 * param5[3] + (param5[4] * var22Lifetime1 + var23Lifetime1 * param5[5]) >> 16 - fb.field_r;
+          var9 = var21Lifetime1 * param5[3] + (param5[4] * var22Lifetime1 + var23Lifetime1 * param5[5]) >> 16 - ChatRecordAndNameSuggestionText.field_r;
           var11 = var23Lifetime1 * param5[11] + var22Lifetime1 * param5[10] + var21Lifetime1 * param5[9] >> 16;
-          var10 = var23Lifetime1 * param5[8] + param5[6] * var21Lifetime1 + param5[7] * var22Lifetime1 >> -fb.field_r + 16;
+          var10 = var23Lifetime1 * param5[8] + param5[6] * var21Lifetime1 + param5[7] * var22Lifetime1 >> -ChatRecordAndNameSuggestionText.field_r + 16;
           var21Lifetime2 = RasterProjectionTables.field_e;
           var22Lifetime2 = RasterProjectionTables.field_i;
           var23Lifetime2 = 0;
@@ -125,8 +125,8 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
               var24Lifetime1 = param4.field_J[var23Lifetime2];
               var25Lifetime1 = param4.field_x[var23Lifetime2];
               var26Lifetime1 = param4.field_q[var23Lifetime2];
-              var27Lifetime1 = var9 + (var26Lifetime1 * var18 + var24Lifetime1 * var12 + var15 * var25Lifetime1 >> 16 - fb.field_r);
-              var28Lifetime1 = (var26Lifetime1 * var19 + var24Lifetime1 * var13 + var16 * var25Lifetime1 >> 16 - fb.field_r) + var10;
+              var27Lifetime1 = var9 + (var26Lifetime1 * var18 + var24Lifetime1 * var12 + var15 * var25Lifetime1 >> 16 - ChatRecordAndNameSuggestionText.field_r);
+              var28Lifetime1 = (var26Lifetime1 * var19 + var24Lifetime1 * var13 + var16 * var25Lifetime1 >> 16 - ChatRecordAndNameSuggestionText.field_r) + var10;
               var29Lifetime1 = (var17 * var25Lifetime1 + (var24Lifetime1 * var14 + var20 * var26Lifetime1) >> 16) + var11;
               stackIn_60_0 = var29Lifetime1;
               stackIn_60_1 = 50;
@@ -153,8 +153,8 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
                   AccountSessionAndAchievementIconState.field_d[var23Lifetime2] = -2147483648;
                 }
                 if (param0) {
-                  AccountTextComparisonAndLayout.field_a[var23Lifetime2] = var27Lifetime1 >> fb.field_r;
-                  RegistrationAndArchiveErrorText.field_g[var23Lifetime2] = var28Lifetime1 >> fb.field_r;
+                  AccountTextComparisonAndLayout.field_a[var23Lifetime2] = var27Lifetime1 >> ChatRecordAndNameSuggestionText.field_r;
+                  RegistrationAndArchiveErrorText.field_g[var23Lifetime2] = var28Lifetime1 >> ChatRecordAndNameSuggestionText.field_r;
                   StrongCacheEntry.field_s[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -189,7 +189,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
                   var24Lifetime1Lifetime1 = param4.field_n[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param4.field_g[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param4.field_r[var23Lifetime2];
-                  pd.field_d[var23Lifetime2] = (var18 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var15 + var12 * var24Lifetime1Lifetime1 >> 16) + var9;
+                  AccountFeedbackMessages.field_d[var23Lifetime2] = (var18 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var15 + var12 * var24Lifetime1Lifetime1 >> 16) + var9;
                   SecondaryNodeDequeIterator.field_c[var23Lifetime2] = var10 + (var25Lifetime1Lifetime1 * var16 + (var13 * var24Lifetime1Lifetime1 + var19 * var26Lifetime1Lifetime1) >> 16);
                   IntrusiveNodeHashTable.field_g[var23Lifetime2] = var11 + (var26Lifetime1Lifetime1 * var20 + (var14 * var24Lifetime1Lifetime1 + var17 * var25Lifetime1Lifetime1) >> 16);
                   var23Lifetime2++;
@@ -231,7 +231,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
                   var20 = param4.field_a[var18];
                   var21Lifetime2 = param4.field_o[var18];
                   UsernameAndConfirmationResources.field_a[var18] = var21Lifetime2 * var15 + var20 * var12 + var9 * var19 >> 16;
-                  fb.field_m[var18] = var20 * var13 + (var10 * var19 + var21Lifetime2 * var16) >> 16;
+                  ChatRecordAndNameSuggestionText.field_m[var18] = var20 * var13 + (var10 * var19 + var21Lifetime2 * var16) >> 16;
                   WeaponInstructionsAndLoginMethod.field_f[var18] = var17 * var21Lifetime2 + var19 * var11 + var20 * var14 >> 16;
                   var18++;
                 }

@@ -3,18 +3,18 @@
  */
 abstract class TextFieldValidator extends DebouncedFieldValidator implements TextFieldListener {
     static int field_e;
-    static lh field_i;
+    static MusicTrackData field_i;
     static int field_h;
     static int field_g;
     private EditableTextField field_f;
 
     abstract String getValidationMessage(String param0, boolean param1);
 
-    final static o a(int param0, int param1) {
+    final static PowerupType a(int param0, int param1) {
         int var3 = 0;
-        o[] var2;
+        PowerupType[] var2;
         int var4;
-        o[] var5;
+        PowerupType[] var5;
         var4 = StarCannon.field_A;
         var5 = PowerupDescriptionsAndTypes.listPowerupTypes(-23508);
         var2 = var5;
@@ -30,7 +30,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           this.recordInputChange((byte) 106);
           if (param0 != -4312) {
-            field_i = (lh) null;
+            field_i = (MusicTrackData) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "qf.V(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

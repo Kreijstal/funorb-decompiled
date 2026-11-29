@@ -52,8 +52,8 @@ final class ClientErrorReportingAndSignupText {
           var9 = new PacketBuffer(param1);
           var3 = var9.readUnsignedByte(7909);
           var4 = var9.readInt((byte) -97);
-          if (var4 >= 0 && (qi.field_c == 0 ||
-            !(qi.field_c < var4))) {
+          if (var4 >= 0 && (TooltipAndIndexedSpriteSupport.field_c == 0 ||
+            !(TooltipAndIndexedSpriteSupport.field_c < var4))) {
             if (var3 == 0) {
               var13 = new byte[var4];
               var11 = var13;
@@ -63,8 +63,8 @@ final class ClientErrorReportingAndSignupText {
               return stackIn_24_0;
             }
             var5_int = var9.readInt((byte) -104);
-            if (var5_int >= 0 && (qi.field_c == 0 ||
-              !(qi.field_c < var5_int))) {
+            if (var5_int >= 0 && (TooltipAndIndexedSpriteSupport.field_c == 0 ||
+              !(TooltipAndIndexedSpriteSupport.field_c < var5_int))) {
               var12 = new byte[var5_int];
               var10 = var12;
               var6 = var10;
@@ -144,14 +144,14 @@ final class ClientErrorReportingAndSignupText {
             stackIn_14_3 = null;
             stackIn_14_4 = IterableNodeHashTable.field_b.getCodeBase();
             stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(PowerOrbAndMembershipResources.field_f).append("&u=");
-            if (null == re.field_q) {
+            if (null == PendingHighscoreSubmission.field_q) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
               stackIn_15_6 = "" + IndexedSpriteState.field_j;
             } else {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
-              stackIn_15_6 = re.field_q;
+              stackIn_15_6 = PendingHighscoreSubmission.field_q;
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_14_0).requestUrlStream((byte) stackIn_14_1, new java.net.URL(stackIn_14_4, ((StringBuilder) (Object) stackIn_14_5).append(stackIn_15_6).append("&v1=").append(PlatformTaskDispatcher.field_l).append("&v2=").append(PlatformTaskDispatcher.field_o).append("&e=").append(var9).toString()));
             while (var4.status == 0) {
@@ -268,7 +268,7 @@ final class ClientErrorReportingAndSignupText {
 
     final static String a(byte param0) {
         if (DualLinkNode.field_k == jl.field_a) {
-          return lh.field_D;
+          return MusicTrackData.field_D;
         }
         if (param0 < 93) {
           return (String) null;

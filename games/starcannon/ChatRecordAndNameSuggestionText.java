@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb {
+final class ChatRecordAndNameSuggestionText {
     static String[] field_c;
-    static lh field_t;
+    static MusicTrackData field_t;
     static volatile int field_j;
     private String field_p;
     int field_i;
@@ -94,7 +94,7 @@ final class fb {
         int var3 = 0;
         var3 = StarCannon.field_A;
         try {
-          var1 = d.field_b;
+          var1 = PlayfieldEffect.field_b;
           if (param0 != 10) {
             return;
           }
@@ -104,7 +104,7 @@ final class fb {
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
             rh.a(var1, (byte) -68);
-            d.field_b.backpatchByteLength(var1.position - var2, 31700);
+            PlayfieldEffect.field_b.backpatchByteLength(var1.position - var2, 31700);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -152,7 +152,7 @@ final class fb {
         field_c = null;
         field_l = null;
         if (param0 > -8) {
-          fb.clearStaticReferences(122);
+          ChatRecordAndNameSuggestionText.clearStaticReferences(122);
         }
         field_f = null;
         field_t = null;
@@ -244,7 +244,7 @@ final class fb {
                 continue;
               }
               var6++;
-              var9 = pd.a((CharSequence) ((Object) var8_ref_String), 10);
+              var9 = AccountFeedbackMessages.a((CharSequence) ((Object) var8_ref_String), 10);
               var4 = var4 + (-var6 + var7_int + param2[var9].length());
               continue;
             }
@@ -277,7 +277,7 @@ final class fb {
               continue;
             }
             var6Lifetime1++;
-            var11 = pd.a((CharSequence) ((Object) var10), 10);
+            var11 = AccountFeedbackMessages.a((CharSequence) ((Object) var10), 10);
             discarded$1 = var7.append(param0.substring(var8, var9Lifetime1));
             var8 = var6Lifetime1;
             discarded$2 = var7.append(param2[var11]);
@@ -302,7 +302,7 @@ final class fb {
         }
     }
 
-    final int b(int param0) {
+    final int getChatRetentionGroup(int param0) {
         if (!this.field_k && (this.field_q != 2 ||
           this.field_o <= 0)) {
           if (param0 >= -124) {
@@ -322,7 +322,7 @@ final class fb {
         return 2;
     }
 
-    fb(boolean param0) {
+    ChatRecordAndNameSuggestionText(boolean param0) {
         this.field_o = RegistrationAndArchiveErrorText.field_i;
         this.field_k = ConfirmedEmailAvailabilityValidator.field_r;
         this.field_p = field_e;

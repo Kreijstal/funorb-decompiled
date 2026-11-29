@@ -103,7 +103,7 @@ final class md {
             field_b = (String) null;
           }
           if (param1 != null &&
-            param1.length() >= rj.field_j &&
+            param1.length() >= PendingAchievementStatusRequest.field_j &&
             param1.length() <= GameTitleAndFullscreenText.field_a) {
             return false;
           }

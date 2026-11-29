@@ -182,7 +182,7 @@ class UsernameLoginCredentials extends LoginCredentials {
     }
 
     final static void c(byte param0) {
-        fb.field_c = null;
+        ChatRecordAndNameSuggestionText.field_c = null;
         RichTextLayout.field_n = null;
         rd.field_q = null;
         m.field_c = false;

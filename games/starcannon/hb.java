@@ -14,7 +14,7 @@ final class hb extends IntrusiveNode {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
-          var6 = d.field_b;
+          var6 = PlayfieldEffect.field_b;
           var6.writeCipheredByte((byte) 52, param1);
           var6.position = var6.position + 1;
           var4 = var6.position;

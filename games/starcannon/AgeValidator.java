@@ -96,10 +96,10 @@ final class AgeValidator extends TextFieldValidator {
             field_j = (String[]) null;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = pd.a(var5, 10);
+          var3_int = AccountFeedbackMessages.a(var5, 10);
           if (0 < var3_int &&
             var3_int <= 130) {
-            return bf.field_x;
+            return PlayfieldEntity.field_x;
           }
           stackIn_10_0 = BufferedSocket.field_n;
           return stackIn_10_0;

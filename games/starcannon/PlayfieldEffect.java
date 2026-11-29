@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d {
+final class PlayfieldEffect {
     int field_a;
     int field_q;
     static String field_c;
@@ -20,19 +20,19 @@ final class d {
     static String field_n;
     int field_d;
 
-    final void b(int param0, int param1) {
+    final void drawMovingParticleMarker(int param0, int param1) {
         int var3 = this.field_d + param0 / 16;
         SoftwareRasterizer.fillCircleAlpha(var3, this.field_q, 5, 0, param1);
         SoftwareRasterizer.fillCircleAlpha(var3, this.field_q, 4, 0, 128);
         SoftwareRasterizer.fillCircleAlpha(var3, this.field_q, 3, 0, 128);
     }
 
-    d(int param0, int param1, int param2, int param3) {
+    PlayfieldEffect(int param0, int param1, int param2, int param3) {
         this(param0 - 3, param1 - 3, 0, 0, 0, param3, param2, 0);
         this.field_j = 0;
     }
 
-    final d a(byte param0) {
+    final PlayfieldEffect a(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -129,7 +129,7 @@ final class d {
               }
               if (var6 == 11) {
                 var8 = this;
-                BossSpritesAndAccountHints.a(new d((d) (var8), 13), -4001);
+                BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var8), 13), -4001);
                 var4 = -16;
                 var3 = -this.field_d + this.field_a;
                 var5 = (int)Math.sqrt((double)(var3 * var3 + var4 * var4));
@@ -206,17 +206,17 @@ final class d {
                   this.field_d = this.field_d - 1;
                   this.field_a = this.field_a - 1;
                   var9 = this;
-                  BossSpritesAndAccountHints.a(new d((d) (var9), 14), -4001);
+                  BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var9), 14), -4001);
                   this.field_d = this.field_d + 1;
                   this.field_a = this.field_a + 1;
                 }
                 var10 = this;
-                BossSpritesAndAccountHints.a(new d((d) (var10), 14), -4001);
+                BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var10), 14), -4001);
                 this.field_d = this.field_d + 1;
                 this.field_a = this.field_a + 1;
               }
               var11 = this;
-              BossSpritesAndAccountHints.a(new d((d) (var11), 14), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var11), 14), -4001);
               if (this.field_i > 1) {
                 this.field_a = this.field_a + 1;
                 this.field_d = this.field_d + 1;
@@ -224,12 +224,12 @@ final class d {
                   this.field_a = this.field_a + 1;
                   this.field_d = this.field_d + 1;
                   var12 = this;
-                  BossSpritesAndAccountHints.a(new d((d) (var12), 14), -4001);
+                  BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var12), 14), -4001);
                   this.field_a = this.field_a - 1;
                   this.field_d = this.field_d - 1;
                 }
                 var13 = this;
-                BossSpritesAndAccountHints.a(new d((d) (var13), 14), -4001);
+                BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var13), 14), -4001);
                 this.field_d = this.field_d - 1;
                 this.field_a = this.field_a - 1;
               }
@@ -304,7 +304,7 @@ final class d {
         return this;
     }
 
-    d(int param0, int param1, int param2, int param3, int param4, int param5) {
+    PlayfieldEffect(int param0, int param1, int param2, int param3, int param4, int param5) {
         this(param0, param1, param2, param3, param4, param5, 1, param5 == 0 ? 256 : 0);
         Object stackIn_2_0;
         int stackIn_2_1;
@@ -330,7 +330,7 @@ final class d {
         }
     }
 
-    d(int param0, int param1, int param2) {
+    PlayfieldEffect(int param0, int param1, int param2) {
         this(param0 - 3, param1 - 3, 0, 0, 0, 5, param2, 0);
     }
 
@@ -554,7 +554,7 @@ final class d {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearEffectSupportReferences(int param0) {
         field_b = null;
         field_n = null;
         field_m = null;
@@ -562,11 +562,11 @@ final class d {
         field_l = null;
         if (param0 != 32) {
           byte[] var2 = (byte[]) null;
-          d.storeBytes(false, (byte) -38, (byte[]) null);
+          PlayfieldEffect.storeBytes(false, (byte) -38, (byte[]) null);
         }
     }
 
-    private d(d param0, int param1) {
+    private PlayfieldEffect(PlayfieldEffect param0, int param1) {
         try {
           this.field_i = param0.field_i;
           this.field_a = param0.field_a;
@@ -584,7 +584,7 @@ final class d {
         }
     }
 
-    d(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    PlayfieldEffect(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         this.field_o = param4;
         this.field_j = param2;
         this.field_h = param5;

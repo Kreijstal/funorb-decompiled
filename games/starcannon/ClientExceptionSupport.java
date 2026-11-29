@@ -32,7 +32,7 @@ final class ClientExceptionSupport {
     }
 
     final static void a(byte param0) {
-        ee.field_a = new IntrusiveDeque();
+        CharacterEncodingAndFrameState.field_a = new IntrusiveDeque();
         if (param0 != 38) {
           String var2 = (String) null;
           ClientExceptionSupport.wrapClientException((Throwable) null, (String) null);

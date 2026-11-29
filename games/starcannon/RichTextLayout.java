@@ -94,16 +94,16 @@ final class RichTextLayout extends TextLayout {
           GraphicsAndResumeMenuLabels.a(PcmOutputWorker.field_g, (byte) -111);
           PcmOutputWorker.field_g.writeShort(param3, param2 - 306);
           param1.writeCredentials((byte) 69, PcmOutputWorker.field_g);
-          d.field_b.position = 0;
+          PlayfieldEffect.field_b.position = 0;
           if (!param0) {
-            d.field_b.writeByte(16, -110);
+            PlayfieldEffect.field_b.writeByte(16, -110);
           } else {
-            d.field_b.writeByte(18, -108);
+            PlayfieldEffect.field_b.writeByte(18, -108);
           }
-          d.field_b.position = d.field_b.position + 2;
-          var5_int = d.field_b.position;
-          d.field_b.writeInt((byte) -123, ce.field_b);
-          d.field_b.writeLong(true, gh.field_B);
+          PlayfieldEffect.field_b.position = PlayfieldEffect.field_b.position + 2;
+          var5_int = PlayfieldEffect.field_b.position;
+          PlayfieldEffect.field_b.writeInt((byte) -123, ce.field_b);
+          PlayfieldEffect.field_b.writeLong(true, CheckBoxWidget.field_B);
           var6 = 0;
           if (QuickChatHelpAndProjection.field_i) {
             var6 = var6 | 1;
@@ -117,17 +117,17 @@ final class RichTextLayout extends TextLayout {
           if (RegistrationAndArchiveErrorText.field_c != null) {
             var6 = var6 | 16;
           }
-          d.field_b.writeByte(var6, param2 - 93);
+          PlayfieldEffect.field_b.writeByte(var6, param2 - 93);
           var7 = UiWidget.readSavedAppletSettings(DelayedPacketAndLoginHelpers.getActiveApplet(125), 61);
           if (var7 == null) {
             var7 = "";
           }
-          d.field_b.writeString(false, var7);
+          PlayfieldEffect.field_b.writeString(false, var7);
           if (null != RegistrationAndArchiveErrorText.field_c) {
-            d.field_b.writePrefixedString(false, RegistrationAndArchiveErrorText.field_c);
+            PlayfieldEffect.field_b.writePrefixedString(false, RegistrationAndArchiveErrorText.field_c);
           }
-          DialogFrameAndLogoTiming.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
-          d.field_b.backpatchShortLength((byte) 88, -var5_int + d.field_b.position);
+          DialogFrameAndLogoTiming.a(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
+          PlayfieldEffect.field_b.backpatchShortLength((byte) 88, -var5_int + PlayfieldEffect.field_b.position);
           WhirlpoolHasher.a(-1, (byte) 95);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -280,7 +280,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_43_4 = 0;
               }
-              lb.a(stackIn_42_0, stackIn_42_1, stackIn_42_2, stackIn_42_3, stackIn_43_4);
+              MeshVertexData.a(stackIn_42_0, stackIn_42_1, stackIn_42_2, stackIn_42_3, stackIn_43_4);
             }
             this.field_d[var12Lifetime1] = var14;
             var11 = var11 + param6;
@@ -337,7 +337,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_d[0] = param1 - param4.stringWidth(param0);
           var9.field_d[param0.length()] = param1;
-          lb.a(var9, param4, 3853, param0, 0);
+          MeshVertexData.a(var9, param4, 3853, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.R(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -368,7 +368,7 @@ final class RichTextLayout extends TextLayout {
           if (param2 != 466572161) {
             field_u = 97;
           }
-          lb.a(var8, param0, 3853, param1, 0);
+          MeshVertexData.a(var8, param0, 3853, param1, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.P(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
@@ -400,7 +400,7 @@ final class RichTextLayout extends TextLayout {
           var8 = var7;
           var7.field_d[0] = param1;
           var8.field_d[param3.length()] = param4.stringWidth(param3) + param1;
-          lb.a(var8, param4, 3853, param3, 0);
+          MeshVertexData.a(var8, param4, 3853, param3, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.S(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -435,7 +435,7 @@ final class RichTextLayout extends TextLayout {
           return;
         }
         if (null == NameSuggestionsPanel.field_B) {
-          MenuSelectionInput.field_a = re.createFullscreenCanvas(0, nb.field_e, 0, true, 640, 480);
+          MenuSelectionInput.field_a = PendingHighscoreSubmission.createFullscreenCanvas(0, LogoMeshAndSoftwareDrawing.field_e, 0, true, 640, 480);
         } else {
           MenuSelectionInput.field_a = NameSuggestionsPanel.field_B.enterFullscreen(2);
           FullscreenNoticeType.a(2, (byte) 31);

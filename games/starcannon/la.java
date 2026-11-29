@@ -53,15 +53,15 @@ final class la {
     }
 
     final static void a(int param0) {
-        re.a(param0 ^ param0);
+        PendingHighscoreSubmission.a(param0 ^ param0);
         if (DialogMessagePane.field_E != null) {
           wf.a(DialogMessagePane.field_E, false);
         }
         NameValidationAndMenuSelection.a((byte) 98);
-        li.a(1392);
+        SpriteAlignmentAndEntityQueue.a(1392);
         LevelFourAndEmailValidation.a(79);
         if (IsaacRandom.b(param0 - 127)) {
-          d.field_b.writeCipheredByte((byte) 76, 1);
+          PlayfieldEffect.field_b.writeCipheredByte((byte) 76, 1);
           WhirlpoolHasher.a(0, (byte) 95);
         }
         SignupAndLowGraphicsResources.a((byte) 27);
@@ -76,7 +76,7 @@ final class la {
     final static void a(int param0, we param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
-          var3 = d.field_b;
+          var3 = PlayfieldEffect.field_b;
           var3.writeCipheredByte((byte) 73, param2);
           var3.writeByte(2, -111);
           var3.writeByte(param0, -73);

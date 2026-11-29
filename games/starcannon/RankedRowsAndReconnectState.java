@@ -5,7 +5,7 @@ final class RankedRowsAndReconnectState {
     static int[][] field_e;
     static int[] field_c;
     static Sprite[] field_d;
-    static rj field_a;
+    static PendingAchievementStatusRequest field_a;
     static String field_b;
 
     final static int a(int param0, CharSequence param1, int param2) {

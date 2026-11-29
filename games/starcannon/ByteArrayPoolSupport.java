@@ -70,8 +70,8 @@ final class ByteArrayPoolSupport {
           CheckBoxRenderer.field_k > 0) {
           fieldTemp$3 = CheckBoxRenderer.field_k - 1;
           CheckBoxRenderer.field_k = CheckBoxRenderer.field_k - 1;
-          var2_ref_byte__ = li.field_a[fieldTemp$3];
-          li.field_a[CheckBoxRenderer.field_k] = null;
+          var2_ref_byte__ = SpriteAlignmentAndEntityQueue.field_a[fieldTemp$3];
+          SpriteAlignmentAndEntityQueue.field_a[CheckBoxRenderer.field_k] = null;
           return var2_ref_byte__;
         }
         if (param0 != 65536) {
@@ -86,11 +86,11 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__Lifetime1;
         }
         if (param1 == 30000 &&
-          pg.field_f > 0) {
-          fieldTemp$5 = pg.field_f - 1;
-          pg.field_f = pg.field_f - 1;
-          var2_ref_byte__Lifetime2 = CollisionAndStartupResources.field_B[fieldTemp$5];
-          CollisionAndStartupResources.field_B[pg.field_f] = null;
+          ScoreMilestoneState.field_f > 0) {
+          fieldTemp$5 = ScoreMilestoneState.field_f - 1;
+          ScoreMilestoneState.field_f = ScoreMilestoneState.field_f - 1;
+          var2_ref_byte__Lifetime2 = SliderWidget.field_B[fieldTemp$5];
+          SliderWidget.field_B[ScoreMilestoneState.field_f] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (null != ResizableModalDialog.field_O) {

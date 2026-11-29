@@ -298,7 +298,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           var9 = (CharSequence) ((Object) param2);
-          var3_int = lh.countCharacterOccurrences(-15790, var9, param1);
+          var3_int = MusicTrackData.countCharacterOccurrences(-15790, var9, param1);
           var4 = new String[var3_int + 1];
           var5 = 0;
           var6 = 0;
@@ -432,10 +432,10 @@ class UiWidget extends IntrusiveNode {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = decompiledCaughtException;
             }
-            if (null == qi.field_b) {
+            if (null == TooltipAndIndexedSpriteSupport.field_b) {
               return param0.getParameter("settings");
             }
-            stackIn_15_0 = qi.field_b;
+            stackIn_15_0 = TooltipAndIndexedSpriteSupport.field_b;
             return stackIn_15_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -469,9 +469,9 @@ class UiWidget extends IntrusiveNode {
         this.updatePointer(83, param2, this, param3);
         var5 = this.isFocused(true) ? 1 : 0;
         if (param1) {
-          if (lh.field_I != 0 &&
+          if (MusicTrackData.field_I != 0 &&
             var5 != 0) {
-            this.handleWheel(param3, param2, lh.field_I, la.field_c, this, AgeAndAchievementMenuResources.field_d, -81);
+            this.handleWheel(param3, param2, MusicTrackData.field_I, la.field_c, this, AgeAndAchievementMenuResources.field_d, -81);
           }
           if (LoginDialogAndElapsedTime.field_a != 0) {
             if (!this.pointerPressed(this, ResizableModalDialog.field_Q, param2, param3, (byte) -11, LoginPanel.field_B, LoginDialogAndElapsedTime.field_a)) {
@@ -500,7 +500,7 @@ class UiWidget extends IntrusiveNode {
           }
         }
         ArchiveDataAndUnreadMessageState.field_f = NameValidationAndMenuSelection.field_b;
-        qi.a((byte) -111, this.getTooltipText(12606));
+        TooltipAndIndexedSpriteSupport.updateTooltipState((byte) -111, this.getTooltipText(12606));
         if (param0 > -96) {
           this.toString();
         }
@@ -550,7 +550,7 @@ class UiWidget extends IntrusiveNode {
           this.drawWidget(var5_int, param0, (byte) 49, param2);
           var5_int++;
         }
-        String var5 = lb.a(-110);
+        String var5 = MeshVertexData.a(-110);
         if (var5 != null) {
           ArchiveNetworkClient.field_j.b(ua.field_a, -128, var5, ArchiveProvider.field_c);
         }

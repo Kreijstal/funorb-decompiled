@@ -66,7 +66,7 @@ final class kb {
         }
         if (var2 >= 128 &&
           160 > var2) {
-          var3 = ee.field_c[var2 - 128];
+          var3 = CharacterEncodingAndFrameState.field_c[var2 - 128];
           if (var3 == 0) {
             var3 = 63;
           }
@@ -78,7 +78,7 @@ final class kb {
         return (char)var2;
     }
 
-    final static void a(int param0, int param1, int param2, lb param3, int param4, int param5, int param6, int param7) {
+    final static void a(int param0, int param1, int param2, MeshVertexData param3, int param4, int param5, int param6, int param7) {
         int stackIn_15_0 = 0;
         int[] stackIn_17_0 = null;
         int stackIn_18_1 = 0;
@@ -124,7 +124,7 @@ final class kb {
         int var40 = 0;
         int[] var41 = null;
         int var44 = 0;
-        lb var45 = null;
+        MeshVertexData var45 = null;
         int[] var50 = null;
         int[] var55 = null;
         byte[] var61 = null;
@@ -153,7 +153,7 @@ final class kb {
           var8 = var41;
           var65 = new int[param3.field_s];
           var64 = UsernameAndConfirmationResources.field_a;
-          var63 = fb.field_m;
+          var63 = ChatRecordAndNameSuggestionText.field_m;
           var62 = WeaponInstructionsAndLoginMethod.field_f;
           for (var13 = 0; var13 < param3.field_s; var13++) {
             var14 = var62[var13] * param0 + (var63[var13] * param5 + param6 * var64[var13]) >> 8;
@@ -262,7 +262,7 @@ final class kb {
               var37 = var37 + 65793 * var31;
               var39 = 1778450176 & var36 * var30 >>> 8 | var35 * var30 >>> 8 & 1258225919;
               var39 = var39 + var33 * 65793;
-              nb.a((byte) 24, var37 >> 16, var38 & 255, var24, var23, var27, 255 & var38 >> 8, (65348 & var39) >> 8, var37 >> 8 & 255, var22, var26, var25, var39 >> 16, 255 & var39, var38 >> 16, 255 & var37);
+              LogoMeshAndSoftwareDrawing.a((byte) 24, var37 >> 16, var38 & 255, var24, var23, var27, 255 & var38 >> 8, (65348 & var39) >> 8, var37 >> 8 & 255, var22, var26, var25, var39 >> 16, 255 & var39, var38 >> 16, 255 & var37);
             }
             var44++;
           }

@@ -76,19 +76,19 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
         int var3 = 0;
         java.applet.Applet var4 = null;
         we var5 = null;
-        dg var6 = null;
+        FullscreenCountdownAndTooltipState var6 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = StarCannon.field_A;
         try {
-          var6 = (dg) (MatchingFieldValidator.field_k.beginForward(-3905));
+          var6 = (FullscreenCountdownAndTooltipState) (MatchingFieldValidator.field_k.beginForward(-3905));
           if (param1 != 8100) {
             var4 = (java.applet.Applet) null;
             LoginFieldRenderer.getCookieValue((String) null, (java.applet.Applet) null, (byte) -52);
           }
           while (var6 != null) {
             DraggableWidgetContainer.a((byte) 69, var6, param0);
-            var6 = (dg) (MatchingFieldValidator.field_k.nextForward(param1 - 25013));
+            var6 = (FullscreenCountdownAndTooltipState) (MatchingFieldValidator.field_k.nextForward(param1 - 25013));
           }
           var5 = (we) (LoginIdentifier.field_h.beginForward(-3905));
           while (var5 != null) {
@@ -122,7 +122,7 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
     }
 
     LoginFieldRenderer(int param0) {
-        this(nb.field_c, param0);
+        this(LogoMeshAndSoftwareDrawing.field_c, param0);
     }
 
     static {

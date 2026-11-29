@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gh extends InteractiveWidget {
+final class CheckBoxWidget extends InteractiveWidget {
     static int[] field_C;
     static String field_A;
     static long field_B;
 
-    private gh(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckBoxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_o = ArchiveNetworkClient.field_j.field_p;
@@ -44,7 +44,7 @@ final class gh extends InteractiveWidget {
         }
     }
 
-    gh(String param0, WidgetEventListener param1, boolean param2) {
+    CheckBoxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_z = param2 ? true : false;
@@ -53,7 +53,7 @@ final class gh extends InteractiveWidget {
         }
     }
 
-    private gh(String param0, WidgetEventListener param1) {
+    private CheckBoxWidget(String param0, WidgetEventListener param1) {
         this(param0, ArchiveNetworkClient.field_j.field_d, param1);
         try {
           this.field_o = ArchiveNetworkClient.field_j.field_p;
@@ -75,7 +75,7 @@ final class gh extends InteractiveWidget {
 
     final static boolean f(int param0) {
         if (param0 != -23093) {
-          gh.f(-117);
+          CheckBoxWidget.f(-117);
           return m.field_c;
         }
         return m.field_c;
@@ -85,7 +85,7 @@ final class gh extends InteractiveWidget {
         this.field_z = !this.field_z ? true : false;
         super.activateFromInput(param0, 93, param2, param3);
         if (param1 <= 59) {
-          gh.resetStaticState(116);
+          CheckBoxWidget.resetStaticState(116);
           return;
         }
     }
