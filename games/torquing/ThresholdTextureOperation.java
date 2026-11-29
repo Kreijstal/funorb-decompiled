@@ -101,7 +101,7 @@ final class ThresholdTextureOperation extends TextureOperation {
         field_u = null;
     }
 
-    final static String a(boolean param0) {
+    final static String getLoggedInDisplayName(boolean param0) {
         if (!param0) {
           return (String) null;
         }
@@ -153,7 +153,7 @@ final class ThresholdTextureOperation extends TextureOperation {
         this.field_x = 4096;
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
+    final static void sortRankingRowRange(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_26_0 = 0;
@@ -209,15 +209,15 @@ final class ThresholdTextureOperation extends TextureOperation {
                 }
               }
             }
-            ThresholdTextureOperation.a(param0, -101, param2, param3, param4, var9, var8);
-            ThresholdTextureOperation.a(param0, -29, param2, var10, var8, param5, param6);
+            ThresholdTextureOperation.sortRankingRowRange(param0, -101, param2, param3, param4, var9, var8);
+            ThresholdTextureOperation.sortRankingRowRange(param0, -29, param2, var10, var8, param5, param6);
             return;
           }
           for (var7_intLifetime1 = -1 + param6; var7_intLifetime1 > param4; var7_intLifetime1--) {
             for (var8Lifetime1 = param4; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
               var9Lifetime1 = AppletHostSupport.field_g[var8Lifetime1];
               var10Lifetime1 = AppletHostSupport.field_g[1 + var8Lifetime1];
-              if (MouseWheelInput.a(param2, var10Lifetime1, 0, var9Lifetime1)) {
+              if (MouseWheelInput.rankingRowPrecedes(param2, var10Lifetime1, 0, var9Lifetime1)) {
                 AppletHostSupport.field_g[var8Lifetime1] = var10Lifetime1;
                 AppletHostSupport.field_g[var8Lifetime1 + 1] = var9Lifetime1;
               }

@@ -104,7 +104,7 @@ final class ViewportSizingController {
     }
 
     final static void showAccountRetryMessage(int param0) {
-        GuestPlayConfirmationForm.a(true, -78, MenuBackdropState.field_d, ContactCandidateSupport.field_a);
+        GuestPlayConfirmationForm.beginLogin(true, -78, MenuBackdropState.field_d, ContactCandidateSupport.field_a);
         if (param0 >= -51) {
           return;
         }
@@ -154,7 +154,7 @@ final class ViewportSizingController {
             if (!AppletContextSupport.isDecimalInteger((byte) -42, (CharSequence) ((Object) var6))) {
               ProxySocketConnector.field_j = 2;
             } else {
-              ProxySocketConnector.field_j = ToneCurveTextureOperation.a((byte) -84, (CharSequence) ((Object) var6));
+              ProxySocketConnector.field_j = ToneCurveTextureOperation.parseDecimalInt((byte) -84, (CharSequence) ((Object) var6));
             }
           }
           AchievementUnlockState.field_c = param0;

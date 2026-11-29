@@ -31,7 +31,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             var3_int = param0.length;
             this.field_J = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_J[var4_int] = AgeValidator.a((byte) -114, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
+              this.field_J[var4_int] = AgeValidator.canonicalizeDisplayName((byte) -114, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
             var4 = new UnderlinedTextRenderer(TranslucentSpriteLayer.field_e, 0, 1);
             this.field_H = new InteractiveWidget[1 + var3_int];
@@ -136,7 +136,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void notifyBrowserResize(int param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;

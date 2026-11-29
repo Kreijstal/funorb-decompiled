@@ -37,7 +37,7 @@ final class ProxySocketConnector extends SocketConnector {
         var12 = Torquing.field_u;
         try {
           if (param1 != 0) {
-            ProxySocketConnector.c(-33);
+            ProxySocketConnector.snapshotPointerInput(-33);
           }
           var13 = new java.net.Socket(param3, param2);
           var13.setSoTimeout(10000);
@@ -114,7 +114,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void c(int param0) {
+    final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = Cp1252ExtensionTable.field_b;

@@ -97,7 +97,7 @@ final class IntrusiveDequeCursor {
           }
           if (param1 != 0) {
             var5 = (ResourceArchive) null;
-            IntrusiveDequeCursor.a((ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
+            IntrusiveDequeCursor.loadSharedDialogArtwork((ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -107,7 +107,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final static void a(ResourceArchive param0, boolean param1, ResourceArchive param2, ResourceArchive param3) {
+    final static void loadSharedDialogArtwork(ResourceArchive param0, boolean param1, ResourceArchive param2, ResourceArchive param3) {
         int var11_int = 0;
         String stackIn_3_0 = null;
         ResourceArchive stackIn_3_1 = null;
@@ -145,10 +145,10 @@ final class IntrusiveDequeCursor {
         int var9Lifetime1;
         var13 = Torquing.field_u;
         try {
-          FullscreenNoticeType.field_b = SectorCacheStore.a("frame_top", -1, "commonui", param3);
-          ArchiveLoadProgress.field_i = SectorCacheStore.a("frame_bottom", -1, "commonui", param3);
-          ArchiveLoadStage.field_h = ProgressMessageDialog.a(param3, "commonui", "jagex_logo_grey", 114);
-          TranslucentSpriteLayer.field_g = SectorCacheStore.a("button", -1, "commonui", param3);
+          FullscreenNoticeType.field_b = SectorCacheStore.loadRgbSpriteFramesByName("frame_top", -1, "commonui", param3);
+          ArchiveLoadProgress.field_i = SectorCacheStore.loadRgbSpriteFramesByName("frame_bottom", -1, "commonui", param3);
+          ArchiveLoadStage.field_h = ProgressMessageDialog.loadRgbSpriteByName(param3, "commonui", "jagex_logo_grey", 114);
+          TranslucentSpriteLayer.field_g = SectorCacheStore.loadRgbSpriteFramesByName("button", -1, "commonui", param3);
           AlternateUsernameLoginCredentials.field_h = ContactImpulseSolver.loadRgbOrArgbSpriteFramesByName(0, param3, "validation", "commonui");
           stackIn_3_0 = "commonui";
           stackIn_3_1 = (ResourceArchive) (param3);
@@ -165,7 +165,7 @@ final class IntrusiveDequeCursor {
             field_c = 47;
           }
           var17 = new Sprite(param2.getFileByName(-126, "", "button.gif"), (java.awt.Component) ((Object) QuickChatParameterKind.field_d));
-          DelegatingCanvas.a("dropdown", 31094, param3, "commonui");
+          DelegatingCanvas.loadIndexedSpriteByName("dropdown", 31094, param3, "commonui");
           var5 = AppletContextSupport.loadIndexedSpritesByName(param3, -126, "commonui", "screen_options");
           MenuAndRankingLayout.field_c = new IndexedSprite[4];
           ShapeRasterTextureOperation.field_s = new IndexedSprite[4];

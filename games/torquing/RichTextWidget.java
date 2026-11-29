@@ -79,7 +79,7 @@ class RichTextWidget extends InteractiveWidget {
               var9 = param1.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments(param1, (byte) -85, "getcookies"));
-              var5 = ToneCurveTextureOperation.a(';', var4, 0);
+              var5 = ToneCurveTextureOperation.splitStringOnCharacter(';', var4, 0);
               if (param0 > -102) {
                 stackIn_3_0 = (String) null;
                 return stackIn_3_0;

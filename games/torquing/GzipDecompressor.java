@@ -25,7 +25,7 @@ final class GzipDecompressor {
           var3 = MenuSelectionInput.reverseString(param2, 31108);
           if (!param0) {
             var4 = (Sprite) null;
-            GzipDecompressor.a((byte) 108, (Sprite) null);
+            GzipDecompressor.pushSpriteRasterTarget((byte) 108, (Sprite) null);
           }
           if (param1.indexOf(param2) != -1) {
             return true;
@@ -55,7 +55,7 @@ final class GzipDecompressor {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int[] param3, int param4) {
+    final static void fillHalfAlphaSpan(int param0, int param1, int param2, int[] param3, int param4) {
         int[] var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;
@@ -98,7 +98,7 @@ final class GzipDecompressor {
         }
     }
 
-    final static void a(byte param0, Sprite param1) {
+    final static void pushSpriteRasterTarget(byte param0, Sprite param1) {
         try {
           EmailValidationError.pushRasterState((byte) -78);
           SoftwareRasterizer.setRasterBuffer(param1.field_y, param1.field_w, param1.field_u);

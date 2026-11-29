@@ -16,7 +16,7 @@ final class FullscreenExitSupport {
         if (TranslucentSpriteLayer.field_i == null) {
           return;
         }
-        SpriteSheetDecoder.a(-120, TranslucentSpriteLayer.field_i);
+        SpriteSheetDecoder.detachCanvasInputHandlers(-120, TranslucentSpriteLayer.field_i);
         TranslucentSpriteLayer.field_i.exitFullscreen(ArchiveRequest.field_u, 159);
         TranslucentSpriteLayer.field_i = null;
         if (AccountRegistrationPanel.field_D != null) {

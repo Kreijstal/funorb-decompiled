@@ -541,2486 +541,2486 @@ final class SocketJs5Transport extends Js5Transport {
                 GuestPlayConfirmationForm.field_F = param1;
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loginm3");
                 if (var2 != null) {
-                  IntrusiveNodeHashTable.field_h = SecondaryNodeDeque.a(var2, false);
+                  IntrusiveNodeHashTable.field_h = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loginm2");
                 if (var2 != null) {
-                  GrowableIntArray.field_e = SecondaryNodeDeque.a(var2, false);
+                  GrowableIntArray.field_e = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loginm1");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "idlemessage20min");
                 if (null != var2) {
-                  QuickChatPhraseCache.field_b = SecondaryNodeDeque.a(var2, false);
+                  QuickChatPhraseCache.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "error_js5crc");
                 if (var2 != null) {
-                  HighscoreTableRequest.field_r = SecondaryNodeDeque.a(var2, false);
+                  HighscoreTableRequest.field_r = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "error_js5io");
                 if (null != var2) {
-                  AccountDialogResources.field_a = SecondaryNodeDeque.a(var2, false);
+                  AccountDialogResources.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "error_js5connect_full");
                 if (var2 != null) {
-                  AccountNameCharacterRules.field_b = SecondaryNodeDeque.a(var2, false);
+                  AccountNameCharacterRules.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "error_js5connect");
                 if (var2 != null) {
-                  MenuTransitionSupport.field_b = SecondaryNodeDeque.a(var2, false);
+                  MenuTransitionSupport.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_gameupdated");
                 if (var2 != null) {
-                  UsernameLoginCredentials.field_d = SecondaryNodeDeque.a(var2, false);
+                  UsernameLoginCredentials.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_unable");
                 if (var2 != null) {
-                  TextureSampleOperation.field_u = SecondaryNodeDeque.a(var2, false);
+                  TextureSampleOperation.field_u = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_ineligible");
                 if (var2 != null) {
-                  ClippedEllipseRasterizer.field_a = SecondaryNodeDeque.a(var2, false);
+                  ClippedEllipseRasterizer.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "usernameprompt");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "passwordprompt");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "andagainprompt");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ticketing_read");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ticketing_ignore");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ticketing_oneunread");
                 if (var2 != null) {
-                  ArchiveRequest.field_q = SecondaryNodeDeque.a(var2, false);
+                  ArchiveRequest.field_q = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ticketing_xunread");
                 if (var2 != null) {
-                  EmailAvailabilityRequest.field_h = SecondaryNodeDeque.a(var2, false);
+                  EmailAvailabilityRequest.field_h = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ticketing_gotowebsite");
                 if (var2 != null) {
-                  SpriteSheetDecoder.field_b = SecondaryNodeDeque.a(var2, false);
+                  SpriteSheetDecoder.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ticketing_waitingformessages");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_on");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_friends");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_off");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_lobby");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_public");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_ignore");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_tips");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_private");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_entered_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_joined_your_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_entered_other_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_left_lobby");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_lost_con");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_cannot_join_full");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_cannot_join_inprogress");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_declined_invite");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_withdrew_request");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_removed");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_x_dropped_out");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_entered_other_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_game_is_full");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_game_has_started");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_you_declined_invite");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_invite_withdrawn");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_request_declined");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_request_withdrawn");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_all_players_have_left");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_lobby_name");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_lobby_rating");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_lobby_friend_add");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_lobby_friend_rm");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_lobby_name_add");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_lobby_name_rm");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_lobby_location");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gamelist_all_games");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gamelist_status");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gamelist_owner");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gamelist_players");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gamelist_avg_rating");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gamelist_options");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gamelist_elapsed_time");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_play_rated");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_create_unrated");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_options");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_options_whocanjoin");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_options_players");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_options_dontmind");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_options_allow_spectate");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_options_ratedgametype");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "yes");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "no");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_invite_players");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "close");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "add_x_to_friends");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "add_x_to_ignore");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rm_x_from_friends");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rm_x_from_ignore");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "send_pm_to_x");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "send_qc_to_x");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "send_pm");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "invite_accept_xs_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "invite_decline_xs_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "join_xs_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "join_request_xs_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "join_withdraw_request_xs_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gameopt_kick_x_from_this_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gameopt_withdraw_invite_to_x");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gameopt_accept_x_into_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gameopt_reject_x_from_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_gameopt_invite_x_to_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "report_x_for_abuse");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unable_to_send_message_password_a");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unable_to_send_message_password_b");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_lobby_show_all");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_lobby_friends_only");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_lobby_friends");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_lobby_hide");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_game_show_all");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_game_friends_only");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_game_friends");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_game_hide");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_pm_show_all");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_pm_friends_only");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_pm_friends");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mu_chat_invisible_and_silent_mode");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "you_have_been_removed_from_xs_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "your_rating_is_x");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "you_are_on_x_server");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rated_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unrated_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rated_game_tips");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "searching_for_opponent_singular");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "searching_for_opponents_plural");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "find_opponent_singular");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "find_opponents_plural");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rated_game_tips_setup_singular");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rated_game_tips_setup_plural");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waiting_to_start_hint");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "your_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "game_full");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "join_requests_one");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "join_requests_many");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "xs_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waiting_for_x_to_start_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "game_options_changed");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "players_x_of_y");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "message_lobby");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_lobby");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "message_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "message_team");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "kick");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "inviting_x");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "x_wants_to_join");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "accept");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reject");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "invite");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "status_concluded");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "status_spectate");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "status_playing");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "status_join");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "status_private");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "status_full");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "players_in_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "you_are_invited_to_xs_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "asking_to_join_xs_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "who_can_join");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "you_can_join");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "you_can_ask_to_join");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "you_cannot_join_in_progress");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "you_can_spectate");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "you_can_not_spectate");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "spectate_xs_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hide_players_in_xs_game");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "show_players_in_xs_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "connecting_to_friend_server_twoline");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading");
                 if (null != var2) {
-                  MenuScreenState.field_e = SecondaryNodeDeque.a(var2, false);
+                  MenuScreenState.field_e = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "offline");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "multiconst_invite_only");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "multiconst_clan");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "multiconst_friends");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "multiconst_similar_rating");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "multiconst_open");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "no_options_available");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reportabuse");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "presstabtochat");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pressf10toquickchat");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "dob_chatdisabled");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "dob_enterforchat");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "tab_hidechattemporarily");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "esc_cancelprivatemessage");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "esc_cancelthisline");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "privatequickchat_from_x");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "privatequickchat_to_x");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "privatechat_blankarea_explanation");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "publicchat_unavailable_ratedgame");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "privatechat_friend_offline");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "privatechat_friend_notlisted");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "chatviewscrolledup");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "thisisrunescapeclan");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "thisisrunescapeclan_notowner");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "runescapeclan");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rated_membersonly");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_membersonly");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_1moreratedgame");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_moreratedgames");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_needrating");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_unratedonly");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_notunlocked");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_cannotbecombined1");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_cannotbecombined2");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_playernotmember");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_younotmember");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_playerneedsrating");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_youneedrating");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_playerneedsratedgames");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_youneedratedgames");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_playerneeds1ratedgame");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_youneed1ratedgame");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_playerhasntunlocked");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_youhaventunlocked");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_trychanging1");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_trychanging2");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_needchanging1");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_needchanging2");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_mightchange");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_playersdontqualify");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_playersdontqualify_selectgametab");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_unselectedoptions");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_pleaseselectoption1");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_pleaseselectoption2");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_badnumplayers");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_inviteplayers_or_trychanging1");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_inviteplayers_or_trychanging2");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_novalidcombos");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameopt_pleasetrychanging");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ra_title");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ra_mutethisplayer");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ra_suggestmute");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ra_intro");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ra_intro_no_name");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ra_explanation");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_pillar_0");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_0_0");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_0_1");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_0_2");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_0_3");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_0_4");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_0_5");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_pillar_1");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_1_0");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_1_1");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_1_2");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_1_3");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_1_4");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_pillar_2");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_2_0");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_2_1");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rule_2_2");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "createafreeaccount");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "cancel");
                 if (null != var2) {
-                  TranslucentSpriteLayer.field_j = SecondaryNodeDeque.a(var2, false);
+                  TranslucentSpriteLayer.field_j = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleaselogintoplay");
             }
             void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleaselogin");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleaselogin_member");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "invaliduserorpass");
                 if (null != var2) {
-                  LogoIntroResources.field_c = SecondaryNodeDeque.a(var2, false);
+                  LogoIntroResources.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleasetryagain");
                 if (var2 != null) {
-                  SpriteAlphaBuffers.field_a = SecondaryNodeDeque.a(var2, false);
+                  SpriteAlphaBuffers.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleasereenterpass");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "playfreeversion");
                 if (var2 != null) {
-                  MeshVertexCapacitySupport.field_a = SecondaryNodeDeque.a(var2, false);
+                  MeshVertexCapacitySupport.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reloadgame");
                 if (var2 != null) {
-                  DelayedPcmStream.field_n = SecondaryNodeDeque.a(var2, false);
+                  DelayedPcmStream.field_n = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "toserverlist");
                 if (null != var2) {
-                  DialogHostState.field_b = SecondaryNodeDeque.a(var2, false);
+                  DialogHostState.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "tocustomersupport");
                 if (null != var2) {
-                  PolygonShadowCaster.field_u = SecondaryNodeDeque.a(var2, false);
+                  PolygonShadowCaster.field_u = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "changedisplayname");
                 if (null != var2) {
-                  GameKeyHandler.field_c = SecondaryNodeDeque.a(var2, false);
+                  GameKeyHandler.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "returntohomepage");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "justplay");
                 if (null != var2) {
-                  FrameTimer.field_c = SecondaryNodeDeque.a(var2, false);
+                  FrameTimer.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "justplay_excl");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login");
                 if (var2 != null) {
-                  AchievementProgressUpdate.field_r = SecondaryNodeDeque.a(var2, false);
+                  AchievementProgressUpdate.field_r = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "goback");
                 if (null != var2) {
-                  RichTextLayout.field_k = SecondaryNodeDeque.a(var2, false);
+                  RichTextLayout.field_k = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "otheroptions");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "proceed");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "connectingtoserver");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleasewait");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "logging_in");
                 if (var2 != null) {
-                  LongArrayPoolEntry.field_m = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_m = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "backtoerror");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleasecheckinternet");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "attemptingtoreconnect");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "connectionlost_reconnecting");
                 if (var2 != null) {
-                  MenuLayer.field_a = SecondaryNodeDeque.a(var2, false);
+                  MenuLayer.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "connectionlost_withreason");
                 if (null != var2) {
-                  ThresholdTextureOperation.field_w = SecondaryNodeDeque.a(var2, false);
+                  ThresholdTextureOperation.field_w = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "passwordverificationrequired");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "invalidpass");
                 if (var2 != null) {
-                  TextureMetadata.field_a = SecondaryNodeDeque.a(var2, false);
+                  TextureMetadata.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "retry");
                 if (var2 != null) {
-                  ContactLookupSupport.field_b = SecondaryNodeDeque.a(var2, false);
+                  ContactLookupSupport.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "back");
                 if (var2 != null) {
-                  CubicCurveRasterizer.field_a = SecondaryNodeDeque.a(var2, false);
+                  CubicCurveRasterizer.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "exitfullscreenmode");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quittowebsite");
                 if (param0 != 7) {
-                  SocketJs5Transport.a(0.4304375648498535f, (byte) 60, true, (String) null);
+                  SocketJs5Transport.updateLoadingProgressDialog(0.4304375648498535f, (byte) 60, true, (String) null);
                 }
                 if (null != var2) {
-                  PolygonShadowCaster.field_q = SecondaryNodeDeque.a(var2, false);
+                  PolygonShadowCaster.field_q = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "connectionrestored");
                 if (null != var2) {
-                  Model.field_j = SecondaryNodeDeque.a(var2, false);
+                  Model.field_j = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "warning_ifyouquit");
                 if (null != var2) {
-                  VoronoiTextureOperation.field_v = SecondaryNodeDeque.a(var2, false);
+                  VoronoiTextureOperation.field_v = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "warning_ifyouquitorleavepage");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "resubscribe_withoutlosing_fs");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "resubscribe_withoutlosing");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "customersupport_withoutlosing_fs");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "customersupport_withoutlosing");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "js5help_withoutlosing_fs");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "js5help_withoutlosing");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "checkinternet_withoutlosing_fs");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "checkinternet_withoutlosing");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_intro");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_sameaccounttip_unnamed");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "dateofbirthprompt");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fetchingcountrylist");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "countryprompt");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "countrylisterror");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "theonlypersonalquestions");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_submittingdata");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "check");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_pleasechooseausername");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_usernameblurb");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "checkingavailability");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "checking");
                 if (null != var2) {
-                  RandomBlockTextureOperation.field_C = SecondaryNodeDeque.a(var2, false);
+                  RandomBlockTextureOperation.field_C = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_namealreadytaken");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_sameaccounttip_named");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_nosuggestions");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alternativelygoback");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_available");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_willnowshowtermsandconditions");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fetchingterms");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "termserror");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_iagree");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_idisagree");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_pleasescrolldowntoaccept");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_linkaddress");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "openinpopupwindow");
                 if (var2 != null) {
-                  Js5Transport.field_e = SecondaryNodeDeque.a(var2, false);
+                  Js5Transport.field_e = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create");
                 if (var2 != null) {
-                  AccountAndAchievementLabels.field_a = SecondaryNodeDeque.a(var2, false);
+                  AccountAndAchievementLabels.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_pleasechooseapassword");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_passwordblurb");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_nevergivepassword");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "creatingyouraccount");
                 if (null != var2) {
-                  ConstantColorTextureOperation.field_y = SecondaryNodeDeque.a(var2, false);
+                  ConstantColorTextureOperation.field_y = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_youmustaccept");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_passwordsdifferent");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_success");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "day");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "month");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "year");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,0");
                 if (var2 != null) {
-                  LongArrayPoolEntry.field_j[0] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[0] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,1");
                 if (var2 != null) {
-                  LongArrayPoolEntry.field_j[1] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,2");
                 if (null != var2) {
-                  LongArrayPoolEntry.field_j[2] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,3");
                 if (var2 != null) {
-                  LongArrayPoolEntry.field_j[3] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[3] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,4");
                 if (var2 != null) {
-                  LongArrayPoolEntry.field_j[4] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[4] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,5");
                 if (null != var2) {
-                  LongArrayPoolEntry.field_j[5] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[5] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,6");
                 if (null != var2) {
-                  LongArrayPoolEntry.field_j[6] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[6] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,7");
                 if (null != var2) {
-                  LongArrayPoolEntry.field_j[7] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[7] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,8");
                 if (null != var2) {
-                  LongArrayPoolEntry.field_j[8] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[8] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,9");
                 if (null != var2) {
-                  LongArrayPoolEntry.field_j[9] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[9] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,10");
                 if (null != var2) {
-                  LongArrayPoolEntry.field_j[10] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[10] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,11");
                 if (null != var2) {
-                  LongArrayPoolEntry.field_j[11] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[11] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_welcome");
                 if (var2 != null) {
-                  FootballSkinMesh.field_U = SecondaryNodeDeque.a(var2, false);
+                  FootballSkinMesh.field_U = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_u13_welcome");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_createanaccount");
                 if (var2 != null) {
-                  CubicCurveRasterizer.field_e = SecondaryNodeDeque.a(var2, false);
+                  CubicCurveRasterizer.field_e = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_username");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_displayname");
                 if (var2 != null) {
-                  ConfirmedEmailAvailabilityValidator.field_l = SecondaryNodeDeque.a(var2, false);
+                  ConfirmedEmailAvailabilityValidator.field_l = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_password");
                 if (var2 != null) {
-                  ColorGradientTextureOperation.field_v = SecondaryNodeDeque.a(var2, false);
+                  ColorGradientTextureOperation.field_v = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_password_confirm");
                 if (null != var2) {
-                  ValidationStatusWidget.field_K = SecondaryNodeDeque.a(var2, false);
+                  ValidationStatusWidget.field_K = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_email");
                 if (var2 != null) {
-                  ClippedEllipseRasterizer.field_b = SecondaryNodeDeque.a(var2, false);
+                  ClippedEllipseRasterizer.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_email_confirm");
                 if (null != var2) {
-                  BrickPatternTextureOperation.field_E = SecondaryNodeDeque.a(var2, false);
+                  BrickPatternTextureOperation.field_E = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_age");
                 if (null != var2) {
-                  DualLinkNode.field_m = SecondaryNodeDeque.a(var2, false);
+                  DualLinkNode.field_m = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_u13_email");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_u13_email_confirm");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_dob");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_country");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alternatives_header");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alternatives_select");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_suggestions");
                 if (var2 != null) {
-                  LevelRun.field_I = SecondaryNodeDeque.a(var2, false);
+                  LevelRun.field_I = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_more_suggestions");
                 if (null != var2) {
-                  StartupLogoRenderer.field_b = SecondaryNodeDeque.a(var2, false);
+                  StartupLogoRenderer.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_select_alternative");
                 if (var2 != null) {
-                  DelayedIncomingPacket.field_l = SecondaryNodeDeque.a(var2, false);
+                  DelayedIncomingPacket.field_l = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_optin_news");
                 if (var2 != null) {
-                  AccountConnectionPhase.field_a = SecondaryNodeDeque.a(var2, false);
+                  AccountConnectionPhase.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_agreeterms");
                 if (null != var2) {
-                  ClientClock.field_a = SecondaryNodeDeque.a(var2, false);
+                  ClientClock.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_u13terms");
                 if (var2 != null) {
-                  DelegatingCanvas.field_d = SecondaryNodeDeque.a(var2, false);
+                  DelegatingCanvas.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_username_email");
                 if (var2 != null) {
-                  GrowableIntArray.field_c = SecondaryNodeDeque.a(var2, false);
+                  GrowableIntArray.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_username");
                 if (var2 != null) {
-                  ProxySocketConnector.field_g = SecondaryNodeDeque.a(var2, false);
+                  ProxySocketConnector.field_g = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_email");
                 if (var2 != null) {
-                  TileTextureOperation.field_v = SecondaryNodeDeque.a(var2, false);
+                  TileTextureOperation.field_v = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_username_tooltip");
                 if (null != var2) {
-                  MembershipTextResources.field_e = SecondaryNodeDeque.a(var2, false);
+                  MembershipTextResources.field_e = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_password_tooltip");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_login_tooltip");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_create_tooltip");
                 if (null != var2) {
-                  MatchingFieldValidator.field_q = SecondaryNodeDeque.a(var2, false);
+                  MatchingFieldValidator.field_q = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_justplay_tooltip");
                 if (null != var2) {
-                  ScaledRectangle.field_m = SecondaryNodeDeque.a(var2, false);
+                  ScaledRectangle.field_m = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_back_tooltip");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_no_displayname");
                 if (var2 != null) {
-                  AudioService.field_a = SecondaryNodeDeque.a(var2, false);
+                  AudioService.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_username_tooltip");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_username_hint");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_displayname_tooltip");
                 if (null != var2) {
-                  HighscoreRetrySupport.field_d = SecondaryNodeDeque.a(var2, false);
+                  HighscoreRetrySupport.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_displayname_hint");
                 if (var2 != null) {
-                  IntroAndMenuResources.field_b = SecondaryNodeDeque.a(var2, false);
+                  IntroAndMenuResources.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_password_tooltip");
                 if (var2 != null) {
-                  IndexedSpriteFactory.field_a = SecondaryNodeDeque.a(var2, false);
+                  IndexedSpriteFactory.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_password_hint");
                 if (null != var2) {
-                  FullscreenExitSupport.field_a = SecondaryNodeDeque.a(var2, false);
+                  FullscreenExitSupport.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_password_confirm_tooltip");
                 if (var2 != null) {
-                  ShadowMaskContribution.field_j = SecondaryNodeDeque.a(var2, false);
+                  ShadowMaskContribution.field_j = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_email_tooltip");
                 if (null != var2) {
-                  BufferedRandomAccessFile.field_c = SecondaryNodeDeque.a(var2, false);
+                  BufferedRandomAccessFile.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_email_confirm_tooltip");
                 if (var2 != null) {
-                  PolygonShadowCaster.field_j = SecondaryNodeDeque.a(var2, false);
+                  PolygonShadowCaster.field_j = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_age_tooltip");
                 if (var2 != null) {
-                  IsaacPacketBuffer.field_p = SecondaryNodeDeque.a(var2, false);
+                  IsaacPacketBuffer.field_p = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_optin_news_tooltip");
                 if (var2 != null) {
-                  ArchiveContainerSupport.field_b = SecondaryNodeDeque.a(var2, false);
+                  ArchiveContainerSupport.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_u13_email_tooltip");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_u13_email_confirm_tooltip");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_dob_tooltip");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_country_tooltip");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_optin_tooltip");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_continue");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_username_unavailable");
                 if (var2 != null) {
-                  ShapeRasterTextureOperation.field_u = SecondaryNodeDeque.a(var2, false);
+                  ShapeRasterTextureOperation.field_u = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_username_available");
                 if (var2 != null) {
-                  EmailLoginCredentials.field_d = SecondaryNodeDeque.a(var2, false);
+                  EmailLoginCredentials.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_namelength");
                 if (null != var2) {
-                  GameKeyHandler.field_b = SecondaryNodeDeque.a(var2, false);
+                  GameKeyHandler.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_namechars");
                 if (var2 != null) {
-                  HighscoreSubmission.field_s = SecondaryNodeDeque.a(var2, false);
+                  HighscoreSubmission.field_s = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_nameleadingspace");
                 if (var2 != null) {
-                  LevelFileLoadState.field_b = SecondaryNodeDeque.a(var2, false);
+                  LevelFileLoadState.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_doublespace");
                 if (var2 != null) {
-                  TextureOperation.field_q = SecondaryNodeDeque.a(var2, false);
+                  TextureOperation.field_q = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passchars");
                 if (var2 != null) {
-                  AchievementStateRequest.field_q = SecondaryNodeDeque.a(var2, false);
+                  AchievementStateRequest.field_q = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passrepeated");
                 if (var2 != null) {
-                  ThresholdTextureOperation.field_u = SecondaryNodeDeque.a(var2, false);
+                  ThresholdTextureOperation.field_u = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passlength");
                 if (var2 != null) {
-                  MeshTextureMappingSupport.field_b = SecondaryNodeDeque.a(var2, false);
+                  MeshTextureMappingSupport.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passcontainsname");
                 if (null != var2) {
-                  MenuAndRankingLayout.field_a = SecondaryNodeDeque.a(var2, false);
+                  MenuAndRankingLayout.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passcontainsemail");
                 if (var2 != null) {
-                  SoundCache.field_f = SecondaryNodeDeque.a(var2, false);
+                  SoundCache.field_f = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passcontainsname_partial");
                 if (var2 != null) {
-                  AchievementStateRequest.field_o = SecondaryNodeDeque.a(var2, false);
+                  AchievementStateRequest.field_o = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_checkname");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_invalidemail");
                 if (null != var2) {
-                  ColorToGrayscaleTextureOperation.field_t = SecondaryNodeDeque.a(var2, false);
+                  ColorToGrayscaleTextureOperation.field_t = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_email_unavailable");
                 if (null != var2) {
-                  MouseInputHandler.field_c = SecondaryNodeDeque.a(var2, false);
+                  MouseInputHandler.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_invaliddate");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_invalidage");
                 if (var2 != null) {
-                  CheckboxRenderer.field_a = SecondaryNodeDeque.a(var2, false);
+                  CheckboxRenderer.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_yearrange");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_mismatch");
                 if (null != var2) {
-                  ColorGradientTextureOperation.field_u = SecondaryNodeDeque.a(var2, false);
+                  ColorGradientTextureOperation.field_u = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_passwordvalid");
                 if (var2 != null) {
-                  AccountValidationSupport.field_b = SecondaryNodeDeque.a(var2, false);
+                  AccountValidationSupport.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_emailvalid");
                 if (null != var2) {
-                  ScaledCubicCurve.field_h = SecondaryNodeDeque.a(var2, false);
+                  ScaledCubicCurve.field_h = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_account_success");
                 if (null != var2) {
-                  CacheEntry.field_q = SecondaryNodeDeque.a(var2, false);
+                  CacheEntry.field_q = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "invalid_name");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "cannot_add_yourself");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unable_to_add_friend");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unable_to_add_ignore");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unable_to_delete_friend");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unable_to_delete_ignore");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "friendlistfull");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "friendlistdupe");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "friendnotfound");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ignorelistfull");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ignorelistdupe");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ignorenotfound");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "removeignorefirst");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "removefriendfirst");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "enterfriend_add");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "enterfriend_del");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "enterignore_add");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "enterignore_del");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "text_removed_from_game");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "text_lobby_pleaselogin_free");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "opengl");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "sse");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "purejava");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_graphics");
                 if (var2 != null) {
-                  ArchiveSourceManager.field_i = SecondaryNodeDeque.a(var2, false);
+                  ArchiveSourceManager.field_i = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_models");
                 if (var2 != null) {
-                  ArchiveLoadProgress.field_g = SecondaryNodeDeque.a(var2, false);
+                  ArchiveLoadProgress.field_g = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_fonts");
                 if (null != var2) {
-                  ContactCandidateSupport.field_e = SecondaryNodeDeque.a(var2, false);
+                  ContactCandidateSupport.field_e = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_soundeffects");
                 if (var2 != null) {
-                  NineSliceSprite.field_a = SecondaryNodeDeque.a(var2, false);
+                  NineSliceSprite.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_music");
                 if (var2 != null) {
-                  SpriteSheetDecoder.field_a = SecondaryNodeDeque.a(var2, false);
+                  SpriteSheetDecoder.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_instruments");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_levels");
                 if (var2 != null) {
-                  MeshDataBase.field_a = SecondaryNodeDeque.a(var2, false);
+                  MeshDataBase.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_extradata");
                 if (null != var2) {
-                  AccountValidationSupport.field_d = SecondaryNodeDeque.a(var2, false);
+                  AccountValidationSupport.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_languages");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_textures");
                 if (null != var2) {
-                  ArchiveConnectionSupport.field_a = SecondaryNodeDeque.a(var2, false);
+                  ArchiveConnectionSupport.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_animations");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_graphics");
                 if (null != var2) {
-                  MenuSelectionInput.field_d = SecondaryNodeDeque.a(var2, false);
+                  MenuSelectionInput.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_models");
                 if (null != var2) {
-                  DottedFocusRenderer.field_c = SecondaryNodeDeque.a(var2, false);
+                  DottedFocusRenderer.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_fonts");
                 if (null != var2) {
-                  ArchiveContainerSupport.field_c = SecondaryNodeDeque.a(var2, false);
+                  ArchiveContainerSupport.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_soundeffects");
                 if (var2 != null) {
-                  WidgetContainer.field_A = SecondaryNodeDeque.a(var2, false);
+                  WidgetContainer.field_A = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_music");
                 if (var2 != null) {
-                  NetworkArchiveRequest.field_A = SecondaryNodeDeque.a(var2, false);
+                  NetworkArchiveRequest.field_A = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_instruments");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_levels");
                 if (var2 != null) {
-                  ArchiveConnectionProgress.field_a = SecondaryNodeDeque.a(var2, false);
+                  ArchiveConnectionProgress.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_extradata");
                 if (var2 != null) {
-                  ResourceArchive.field_b = SecondaryNodeDeque.a(var2, false);
+                  ResourceArchive.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_languages");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_textures");
                 if (null != var2) {
-                  ByteArrayPoolStorage.field_c = SecondaryNodeDeque.a(var2, false);
+                  ByteArrayPoolStorage.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_animations");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_graphics");
                 if (var2 != null) {
-                  QuickChatParameterKind.field_h = SecondaryNodeDeque.a(var2, false);
+                  QuickChatParameterKind.field_h = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_models");
                 if (var2 != null) {
-                  MenuAndRankingLayout.field_d = SecondaryNodeDeque.a(var2, false);
+                  MenuAndRankingLayout.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_soundeffects");
                 if (null != var2) {
-                  RankingRequestWriter.field_a = SecondaryNodeDeque.a(var2, false);
+                  RankingRequestWriter.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_music");
                 if (null != var2) {
-                  SectorCacheStore.field_c = SecondaryNodeDeque.a(var2, false);
+                  SectorCacheStore.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_levels");
                 if (null != var2) {
-                  StripedProgressWidget.field_D = SecondaryNodeDeque.a(var2, false);
+                  StripedProgressWidget.field_D = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_languages");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_animations");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_toolkit");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "instructions");
                 if (var2 != null) {
-                  MonochromeRowCache.field_n = SecondaryNodeDeque.a(var2, false);
+                  MonochromeRowCache.field_n = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "tutorial");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "playtutorial");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "sound_colon");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "music_colon");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fullscreen");
                 if (var2 != null) {
-                  MeshVertexCapacitySupport.field_b = SecondaryNodeDeque.a(var2, false);
+                  MeshVertexCapacitySupport.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "screensize");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "highscores");
                 if (var2 != null) {
-                  DelayedPcmStream.field_u = SecondaryNodeDeque.a(var2, false);
+                  DelayedPcmStream.field_u = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rankings");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "achievements");
                 if (null != var2) {
-                  CrossGradientTextureOperation.field_y = SecondaryNodeDeque.a(var2, false);
+                  CrossGradientTextureOperation.field_y = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "achievementsthisgame");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "achievementsthissession");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "watchintroduction");
             }
             void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quit");
                 if (null != var2) {
-                  EmailLoginCredentials.field_e = SecondaryNodeDeque.a(var2, false);
+                  EmailLoginCredentials.field_e = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_createaccount");
                 if (null != var2) {
-                  RasterStateSupport.field_a = SecondaryNodeDeque.a(var2, false);
+                  RasterStateSupport.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "tohighscores");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "returntomainmenu");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "returntopausemenu");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "returntooptionsmenu_notpaused");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mainmenu");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pausemenu");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "optionsmenu_notpaused");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "menu");
                 if (null != var2) {
-                  RasterBuffer.field_b = SecondaryNodeDeque.a(var2, false);
+                  RasterBuffer.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "selectlevel");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "nextlevel");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "startgame");
                 if (var2 != null) {
-                  HighscoreTableRequest.field_l = SecondaryNodeDeque.a(var2, false);
+                  HighscoreTableRequest.field_l = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "newgame");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "resumegame");
                 if (null != var2) {
-                  RichTextLayout.field_j = SecondaryNodeDeque.a(var2, false);
+                  RichTextLayout.field_j = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "resumetutorial");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "skip");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "skiptutorial");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "skipending");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "restartlevel");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "endtest");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "endgame");
                 if (null != var2) {
-                  PolarDisplacementTextureOperation.field_v = SecondaryNodeDeque.a(var2, false);
+                  PolarDisplacementTextureOperation.field_v = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "endtutorial");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ok");
                 if (var2 != null) {
-                  NodeHashTableIterator.field_d = SecondaryNodeDeque.a(var2, false);
+                  NodeHashTableIterator.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "on");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "off");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "previous");
                 if (var2 != null) {
-                  BoxBlurTextureOperation.field_t = SecondaryNodeDeque.a(var2, false);
+                  BoxBlurTextureOperation.field_t = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "prev");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "next");
                 if (var2 != null) {
-                  ValidatedTextField.field_M = SecondaryNodeDeque.a(var2, false);
+                  ValidatedTextField.field_M = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_colon");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hotseatmultiplayer");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "entermultiplayerlobby");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "singleplayergame");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "returntogame");
                 if (var2 != null) {
-                  SpriteAlphaBuffers.field_c = SecondaryNodeDeque.a(var2, false);
+                  SpriteAlphaBuffers.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "endgameresign");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "offerdraw");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "canceldraw");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "acceptdraw");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "resign");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "returntolobby");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "cont");
                 if (var2 != null) {
-                  ClientMusicState.field_d = SecondaryNodeDeque.a(var2, false);
+                  ClientMusicState.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "continue_spectating");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "messages");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_fastest");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_medium");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_best");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_directx");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_opengl");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_java");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_quality_high");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_quality_low");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_mode");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_quality");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mode");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quality");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "keys");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "objective");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "currentobjective");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pressescforpausemenu");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pressescforpausemenuortoskiptutorial");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pressescforoptionsmenu_doesntpause");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pressescforoptionsmenu_doesntpause_short");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "powerups");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "latestlevel_suffix");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_name");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_cannotplayreason");
                 if (null != var2) {
-                  MeshVertexNormal.field_b = SecondaryNodeDeque.a(var2, false);
+                  MeshVertexNormal.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_cannotplayreason_shorter");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedworld_cannotplayreason");
                 if (var2 != null) {
-                  MeshFaceNormal.field_g = SecondaryNodeDeque.a(var2, false);
+                  MeshFaceNormal.field_g = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "memberslevel_name");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "memberslevel_cannotplayreason");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "membersworld_cannotplayreason");
                 if (null != var2) {
-                  ContactCandidateSupport.field_d = SecondaryNodeDeque.a(var2, false);
+                  ContactCandidateSupport.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_createtip");
                 if (null != var2) {
-                  TriangleShadowMask.field_f = SecondaryNodeDeque.a(var2, false);
+                  TriangleShadowMask.field_f = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_createtip_line1");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_createtip_line2");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_logintip");
                 if (null != var2) {
-                  ByteArrayPoolStorage.field_a = SecondaryNodeDeque.a(var2, false);
+                  ByteArrayPoolStorage.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "memberslevel_logintip");
                 if (var2 != null) {
-                  IsaacCipher.field_i = SecondaryNodeDeque.a(var2, false);
+                  IsaacCipher.field_i = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "displayname_none");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "levelxofy1");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "levelxofy2");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "levelxofy");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ingame_level");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mouseoveranicon");
                 if (var2 != null) {
-                  AchievementStateRequest.field_p = SecondaryNodeDeque.a(var2, false);
+                  AchievementStateRequest.field_p = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "notyetachieved");
                 if (var2 != null) {
-                  TooltipPanel.field_t = SecondaryNodeDeque.a(var2, false);
+                  TooltipPanel.field_t = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "achieved");
                 if (null != var2) {
-                  CubicCurveRasterizer.field_d = SecondaryNodeDeque.a(var2, false);
+                  CubicCurveRasterizer.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "orbpoints");
                 if (var2 != null) {
-                  LevelObject.field_s = SecondaryNodeDeque.a(var2, false);
+                  LevelObject.field_s = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "orbcoins");
                 if (var2 != null) {
-                  TextureOperation.field_j = SecondaryNodeDeque.a(var2, false);
+                  TextureOperation.field_j = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "orbpoints_colon");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "orbcoins_colon");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "achieved_colon_description");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "secretachievement");
                 if (var2 != null) {
-                  WeightedLruCache.field_f = SecondaryNodeDeque.a(var2, false);
+                  WeightedLruCache.field_f = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "no_highscores");
                 if (var2 != null) {
-                  RandomLineTextureOperation.field_v = SecondaryNodeDeque.a(var2, false);
+                  RandomLineTextureOperation.field_v = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_name");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_level");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_fromlevel");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_tolevel");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_score");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_end");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ingame_score");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "score_colon");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_leavegame");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_offerrematch");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_offerrematch_unrated");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_acceptrematch");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_acceptrematch_unrated");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_cancelrematch");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_cancelrematch_unrated");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_rematchnewgame");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_rematchnewgame_unrated");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_x_wantstodraw");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_x_offersrematch");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_x_offersrematch_unrated");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_youofferrematch");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_youofferrematch_unrated");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_youofferdraw");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_youresigned");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_youresigned_rematch");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_x_hasresignedandleft");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_x_hasresigned_rematch");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_x_hasresigned");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_x_hasleft");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_x_haswon");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_youhavewon");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_gamedrawn");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_timeremaining");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_x_turn");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_yourturn");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "gameover");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_hidechat");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_showchat_nounread");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_showchat_unread1");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mp_showchat_unread2");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "click_to_quickchat");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "autorespond");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_help");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_help_title");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_help,0");
                 if (null != var2) {
-                  LevelCompletionUpdate.field_l[0] = SecondaryNodeDeque.a(var2, false);
+                  LevelCompletionUpdate.field_l[0] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_help,1");
                 if (var2 != null) {
-                  LevelCompletionUpdate.field_l[1] = SecondaryNodeDeque.a(var2, false);
+                  LevelCompletionUpdate.field_l[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_help,2");
                 if (null != var2) {
-                  LevelCompletionUpdate.field_l[2] = SecondaryNodeDeque.a(var2, false);
+                  LevelCompletionUpdate.field_l[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_help,3");
                 if (var2 != null) {
-                  LevelCompletionUpdate.field_l[3] = SecondaryNodeDeque.a(var2, false);
+                  LevelCompletionUpdate.field_l[3] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_help,4");
                 if (var2 != null) {
-                  LevelCompletionUpdate.field_l[4] = SecondaryNodeDeque.a(var2, false);
+                  LevelCompletionUpdate.field_l[4] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_help,5");
                 if (null != var2) {
-                  LevelCompletionUpdate.field_l[5] = SecondaryNodeDeque.a(var2, false);
+                  LevelCompletionUpdate.field_l[5] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_keys,0");
                 if (null != var2) {
-                  ProxyAuthenticationRequiredException.field_a[0] = SecondaryNodeDeque.a(var2, false);
+                  ProxyAuthenticationRequiredException.field_a[0] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_keys,1");
                 if (null != var2) {
-                  ProxyAuthenticationRequiredException.field_a[1] = SecondaryNodeDeque.a(var2, false);
+                  ProxyAuthenticationRequiredException.field_a[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_keys,2");
                 if (null != var2) {
-                  ProxyAuthenticationRequiredException.field_a[2] = SecondaryNodeDeque.a(var2, false);
+                  ProxyAuthenticationRequiredException.field_a[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_keys,3");
                 if (null != var2) {
-                  ProxyAuthenticationRequiredException.field_a[3] = SecondaryNodeDeque.a(var2, false);
+                  ProxyAuthenticationRequiredException.field_a[3] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_keys,4");
                 if (null != var2) {
-                  ProxyAuthenticationRequiredException.field_a[4] = SecondaryNodeDeque.a(var2, false);
+                  ProxyAuthenticationRequiredException.field_a[4] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "quickchat_shortcut_keys,5");
                 if (var2 != null) {
-                  ProxyAuthenticationRequiredException.field_a[5] = SecondaryNodeDeque.a(var2, false);
+                  ProxyAuthenticationRequiredException.field_a[5] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "keychar_the_character_under_questionmark");
                 if (null != var2) {
@@ -3028,501 +3028,501 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rating_noratings");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rating_rating");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rating_played");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rating_won");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rating_lost");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rating_drawn");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "benefits_fullscreen");
                 if (null != var2) {
-                  AccountIdentifierState.field_e = SecondaryNodeDeque.a(var2, false);
+                  AccountIdentifierState.field_e = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "benefits_noadverts");
                 if (var2 != null) {
-                  HighscorePlayerNameEntry.field_a = SecondaryNodeDeque.a(var2, false);
+                  HighscorePlayerNameEntry.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "benefits_price");
                 if (var2 != null) {
-                  HighscoreSubmission.field_t = SecondaryNodeDeque.a(var2, false);
+                  HighscoreSubmission.field_t = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "members_expansion_benefits,0");
                 if (var2 != null) {
-                  InvertTextureOperation.field_s[0] = SecondaryNodeDeque.a(var2, false);
+                  InvertTextureOperation.field_s[0] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "members_expansion_benefits,1");
                 if (var2 != null) {
-                  InvertTextureOperation.field_s[1] = SecondaryNodeDeque.a(var2, false);
+                  InvertTextureOperation.field_s[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "members_expansion_benefits,2");
                 if (null != var2) {
-                  InvertTextureOperation.field_s[2] = SecondaryNodeDeque.a(var2, false);
+                  InvertTextureOperation.field_s[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "members_expansion_price_top");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "members_expansion_price_bottom");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_lost_seq,0");
                 if (var2 != null) {
-                  FullscreenFocusCanvas.field_e[0] = SecondaryNodeDeque.a(var2, false);
+                  FullscreenFocusCanvas.field_e[0] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_lost_seq,1");
                 if (var2 != null) {
-                  FullscreenFocusCanvas.field_e[1] = SecondaryNodeDeque.a(var2, false);
+                  FullscreenFocusCanvas.field_e[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_lost_seq,2");
                 if (null != var2) {
-                  FullscreenFocusCanvas.field_e[2] = SecondaryNodeDeque.a(var2, false);
+                  FullscreenFocusCanvas.field_e[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_lost_seq,3");
                 if (var2 != null) {
-                  FullscreenFocusCanvas.field_e[3] = SecondaryNodeDeque.a(var2, false);
+                  FullscreenFocusCanvas.field_e[3] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_lost");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_restored");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_please_check");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_wait");
                 if (null != var2) {
-                  ShapeLineRasterizer.field_a = SecondaryNodeDeque.a(var2, false);
+                  ShapeLineRasterizer.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_retry");
                 if (var2 != null) {
-                  AppletContextSupport.field_d = SecondaryNodeDeque.a(var2, false);
+                  AppletContextSupport.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_resume");
                 if (var2 != null) {
-                  MenuAndRankingLayout.field_b = SecondaryNodeDeque.a(var2, false);
+                  MenuAndRankingLayout.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_or");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_exitfs");
                 if (null != var2) {
-                  ValidatedTextField.field_P = SecondaryNodeDeque.a(var2, false);
+                  ValidatedTextField.field_P = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_exitfs_quit");
                 if (var2 != null) {
-                  WeightedLruCache.field_c = SecondaryNodeDeque.a(var2, false);
+                  WeightedLruCache.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_quit");
                 if (var2 != null) {
-                  ScaledVectorShape.field_f = SecondaryNodeDeque.a(var2, false);
+                  ScaledVectorShape.field_f = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_check_fs");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_check_nonfs");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_accept_beforeaccept");
                 if (var2 != null) {
-                  IntHashTable.field_b = SecondaryNodeDeque.a(var2, false);
+                  IntHashTable.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_button_accept");
                 if (null != var2) {
-                  EmailFormatValidator.field_m = SecondaryNodeDeque.a(var2, false);
+                  EmailFormatValidator.field_m = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_accept_afteraccept");
                 if (var2 != null) {
-                  IsaacCipher.field_f = SecondaryNodeDeque.a(var2, false);
+                  IsaacCipher.field_f = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_button_cancel");
                 if (var2 != null) {
-                  DialogMessagePane.field_E = SecondaryNodeDeque.a(var2, false);
+                  DialogMessagePane.field_E = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_accept_aftercancel");
                 if (null != var2) {
-                  ValidatedTextField.field_Q = SecondaryNodeDeque.a(var2, false);
+                  ValidatedTextField.field_Q = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_accept_countdown_sing");
                 if (null != var2) {
-                  SoundCache.field_c = SecondaryNodeDeque.a(var2, false);
+                  SoundCache.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_accept_countdown_pl");
                 if (var2 != null) {
-                  QuickChatParameterKind.field_f = SecondaryNodeDeque.a(var2, false);
+                  QuickChatParameterKind.field_f = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_nonmember");
                 if (var2 != null) {
-                  DefaultTextWidgetRenderer.field_i = SecondaryNodeDeque.a(var2, false);
+                  DefaultTextWidgetRenderer.field_i = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_button_close");
                 if (null != var2) {
-                  ShapeRasterState.field_i = SecondaryNodeDeque.a(var2, false);
+                  ShapeRasterState.field_i = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_button_members");
                 if (null != var2) {
-                  ContactCandidateSupport.field_b = SecondaryNodeDeque.a(var2, false);
+                  ContactCandidateSupport.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_unavailable");
                 if (null != var2) {
-                  IntroAnimationState.field_a = SecondaryNodeDeque.a(var2, false);
+                  IntroAnimationState.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_unavailable_try_signed_applet");
                 if (var2 != null) {
-                  ScaledLine.field_h = SecondaryNodeDeque.a(var2, false);
+                  ScaledLine.field_h = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_focus");
                 if (null != var2) {
-                  AlternateUsernameLoginCredentials.field_j = SecondaryNodeDeque.a(var2, false);
+                  AlternateUsernameLoginCredentials.field_j = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_focus_or_resolution");
                 if (null != var2) {
-                  ThresholdTextureOperation.field_v = SecondaryNodeDeque.a(var2, false);
+                  ThresholdTextureOperation.field_v = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_timeout");
                 if (null != var2) {
-                  AccountServiceResult.field_c = SecondaryNodeDeque.a(var2, false);
+                  AccountServiceResult.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_button_tryagain");
                 if (null != var2) {
-                  ShadowMaskContribution.field_l = SecondaryNodeDeque.a(var2, false);
+                  ShadowMaskContribution.field_l = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_ui_fs_countdown");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_caption_title");
                 if (null != var2) {
-                  LevelEntity.field_e = SecondaryNodeDeque.a(var2, false);
+                  LevelEntity.field_e = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_including_gamename");
                 if (null != var2) {
-                  DiskCacheWorker.field_d = SecondaryNodeDeque.a(var2, false);
+                  DiskCacheWorker.field_d = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_full_access_1");
                 if (var2 != null) {
-                  MembershipTextResources.field_c = SecondaryNodeDeque.a(var2, false);
+                  MembershipTextResources.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_full_access_2");
                 if (var2 != null) {
-                  ProceduralTextureGraph.field_r = SecondaryNodeDeque.a(var2, false);
+                  ProceduralTextureGraph.field_r = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_achievement_count_1");
                 if (null != var2) {
-                  IndexedSpriteLayer.field_c = SecondaryNodeDeque.a(var2, false);
+                  IndexedSpriteLayer.field_c = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_achievement_count_2");
                 if (null != var2) {
-                  TiledSpriteTextureOperation.field_B = SecondaryNodeDeque.a(var2, false);
+                  TiledSpriteTextureOperation.field_B = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_exclusive_1");
                 if (null != var2) {
-                  SliderScaleRenderer.field_a = SecondaryNodeDeque.a(var2, false);
+                  SliderScaleRenderer.field_a = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_exclusive_2");
                 if (null != var2) {
-                  LongArrayPoolEntry.field_o = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_o = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "me_extra_benefits");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_friend_tip");
                 if (var2 != null) {
-                  NoisePermutationEntry.field_r = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_r = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_friend_tip_multi");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_mode_name,0");
                 if (var2 != null) {
-                  NameSuggestionsPanel.field_C[0] = SecondaryNodeDeque.a(var2, false);
+                  NameSuggestionsPanel.field_C[0] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_mode_name,1");
                 if (var2 != null) {
-                  NameSuggestionsPanel.field_C[1] = SecondaryNodeDeque.a(var2, false);
+                  NameSuggestionsPanel.field_C[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_mode_name,2");
                 if (var2 != null) {
-                  NameSuggestionsPanel.field_C[2] = SecondaryNodeDeque.a(var2, false);
+                  NameSuggestionsPanel.field_C[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rating_mode_name,0");
                 if (var2 != null) {
-                  LabeledWidgetContainer.field_I[0] = SecondaryNodeDeque.a(var2, false);
+                  LabeledWidgetContainer.field_I[0] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rating_mode_name,1");
                 if (var2 != null) {
-                  LabeledWidgetContainer.field_I[1] = SecondaryNodeDeque.a(var2, false);
+                  LabeledWidgetContainer.field_I[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rating_mode_long_name,0");
                 if (null != var2) {
-                  HashNoiseTextureOperation.field_s[0] = SecondaryNodeDeque.a(var2, false);
+                  HashNoiseTextureOperation.field_s[0] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "rating_mode_long_name,1");
                 if (var2 != null) {
-                  HashNoiseTextureOperation.field_s[1] = SecondaryNodeDeque.a(var2, false);
+                  HashNoiseTextureOperation.field_s[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_config_fixed_size");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_config_resizable");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_config_fullscreen");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_config_done");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_config_apply");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_config_title");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_config_instruction");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "graphics_config_need_memory");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleasewait_dotdotdot");
                 if (var2 != null) {
-                  ReflectionCheckRequest.field_p = SecondaryNodeDeque.a(var2, false);
+                  ReflectionCheckRequest.field_p = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "serviceunavailable");
                 if (var2 != null) {
-                  AchievementProgressUpdate.field_o = SecondaryNodeDeque.a(var2, false);
+                  AchievementProgressUpdate.field_o = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "createtouse");
                 if (null != var2) {
-                  TriangleShadowMask.field_m = SecondaryNodeDeque.a(var2, false);
+                  TriangleShadowMask.field_m = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "achievementsoffline");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "warning");
                 if (var2 != null) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "DEFAULT_PLAYER_NAME");
                 if (var2 != null) {
-                  StripedProgressWidget.field_B = SecondaryNodeDeque.a(var2, false);
+                  StripedProgressWidget.field_B = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin1");
                 if (null != var2) {
-                  RangeRemapTextureOperation.field_s = SecondaryNodeDeque.a(var2, false);
+                  RangeRemapTextureOperation.field_s = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,1");
                 if (null != var2) {
-                  NoisePermutationEntry.field_s[1] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,2");
                 if (null != var2) {
-                  NoisePermutationEntry.field_s[2] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,3");
                 if (null != var2) {
-                  NoisePermutationEntry.field_s[3] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[3] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,4");
                 if (null != var2) {
-                  NoisePermutationEntry.field_s[4] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[4] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,5");
                 if (null != var2) {
-                  NoisePermutationEntry.field_s[5] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[5] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,6");
                 if (null != var2) {
-                  NoisePermutationEntry.field_s[6] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[6] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
             }
             void loadLoginPromptsAndSubscriptionText() throws java.lang.RuntimeException {
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,7");
                 if (null != var2) {
-                  NoisePermutationEntry.field_s[7] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[7] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin3,1");
                 if (var2 != null) {
-                  TriangleContactSupport.field_m[1] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin3,2");
                 if (null != var2) {
-                  TriangleContactSupport.field_m[2] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin3,3");
                 if (null != var2) {
-                  TriangleContactSupport.field_m[3] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[3] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin3,4");
                 if (null != var2) {
-                  TriangleContactSupport.field_m[4] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[4] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin3,5");
                 if (null != var2) {
-                  TriangleContactSupport.field_m[5] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[5] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin3,6");
                 if (var2 != null) {
-                  TriangleContactSupport.field_m[6] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[6] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin3,7");
                 if (null != var2) {
-                  TriangleContactSupport.field_m[7] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[7] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "discard");
                 if (var2 != null) {
-                  LoginPanel.field_M = SecondaryNodeDeque.a(var2, false);
+                  LoginPanel.field_M = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin4,1");
                 if (var2 != null) {
-                  AccountServiceResult.field_f[1] = SecondaryNodeDeque.a(var2, false);
+                  AccountServiceResult.field_f[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin4,2");
                 if (var2 != null) {
-                  AccountServiceResult.field_f[2] = SecondaryNodeDeque.a(var2, false);
+                  AccountServiceResult.field_f[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin4,3");
                 if (null != var2) {
-                  AccountServiceResult.field_f[3] = SecondaryNodeDeque.a(var2, false);
+                  AccountServiceResult.field_f[3] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin4,4");
                 if (var2 != null) {
-                  AccountServiceResult.field_f[4] = SecondaryNodeDeque.a(var2, false);
+                  AccountServiceResult.field_f[4] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin4,5");
                 if (null != var2) {
-                  AccountServiceResult.field_f[5] = SecondaryNodeDeque.a(var2, false);
+                  AccountServiceResult.field_f[5] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin4,6");
                 if (null != var2) {
-                  AccountServiceResult.field_f[6] = SecondaryNodeDeque.a(var2, false);
+                  AccountServiceResult.field_f[6] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin4,7");
                 if (var2 != null) {
-                  AccountServiceResult.field_f[7] = SecondaryNodeDeque.a(var2, false);
+                  AccountServiceResult.field_f[7] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin_notloggedin");
                 if (null != var2) {
-                  SecondaryNodeDeque.a(var2, false);
+                  SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin_alternate,1");
                 if (null != var2) {
-                  MenuScreen.field_f[1] = SecondaryNodeDeque.a(var2, false);
+                  MenuScreen.field_f[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin_alternate,2");
                 if (null != var2) {
-                  MenuScreen.field_f[2] = SecondaryNodeDeque.a(var2, false);
+                  MenuScreen.field_f[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin_alternate,3");
                 if (var2 != null) {
-                  MenuScreen.field_f[3] = SecondaryNodeDeque.a(var2, false);
+                  MenuScreen.field_f[3] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin_alternate,4");
                 if (var2 != null) {
-                  MenuScreen.field_f[4] = SecondaryNodeDeque.a(var2, false);
+                  MenuScreen.field_f[4] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin_alternate,5");
                 if (null != var2) {
-                  MenuScreen.field_f[5] = SecondaryNodeDeque.a(var2, false);
+                  MenuScreen.field_f[5] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin_alternate,6");
                 if (var2 != null) {
-                  MenuScreen.field_f[6] = SecondaryNodeDeque.a(var2, false);
+                  MenuScreen.field_f[6] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin_alternate,7");
                 if (null != var2) {
-                  MenuScreen.field_f[7] = SecondaryNodeDeque.a(var2, false);
+                  MenuScreen.field_f[7] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,0");
                 if (null != var2) {
-                  MembershipPriceTable.field_b[0] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[0] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,1");
                 if (var2 != null) {
-                  MembershipPriceTable.field_b[1] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[1] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,2");
                 if (var2 != null) {
-                  MembershipPriceTable.field_b[2] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[2] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,3");
                 if (null != var2) {
-                  MembershipPriceTable.field_b[3] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[3] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,4");
                 if (null != var2) {
-                  MembershipPriceTable.field_b[4] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[4] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,5");
                 if (var2 != null) {
-                  MembershipPriceTable.field_b[5] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[5] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,6");
                 if (var2 != null) {
-                  MembershipPriceTable.field_b[6] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[6] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,7");
                 if (var2 != null) {
-                  MembershipPriceTable.field_b[7] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[7] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,8");
                 if (var2 != null) {
-                  MembershipPriceTable.field_b[8] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[8] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,9");
                 if (null != var2) {
-                  MembershipPriceTable.field_b[9] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[9] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,10");
                 if (var2 != null) {
-                  MembershipPriceTable.field_b[10] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[10] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,11");
                 if (null != var2) {
-                  MembershipPriceTable.field_b[11] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[11] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,12");
                 if (var2 != null) {
-                  MembershipPriceTable.field_b[12] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[12] = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "sentence_separator");
                 if (null != var2) {
-                  LogoIntroResources.field_b = SecondaryNodeDeque.a(var2, false);
+                  LogoIntroResources.field_b = SecondaryNodeDeque.decodeCp1252(var2, false);
                 }
                 GuestPlayConfirmationForm.field_F = null;
             }
@@ -3775,7 +3775,7 @@ final class SocketJs5Transport extends Js5Transport {
         }
     }
 
-    final static void a(float param0, byte param1, boolean param2, String param3) {
+    final static void updateLoadingProgressDialog(float param0, byte param1, boolean param2, String param3) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;

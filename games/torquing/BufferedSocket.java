@@ -241,7 +241,7 @@ final class BufferedSocket implements Runnable {
         FullscreenFocusCanvas.field_a = ArchiveClientState.field_e / 30;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean pollPacketBytes(int param0, int param1) {
         try {
           int var2_int = 0;
           Throwable decompiledCaughtException = null;

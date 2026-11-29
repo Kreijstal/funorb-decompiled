@@ -84,7 +84,7 @@ final class MeshVertexCapacitySupport {
           if (GameApplet.a(true, param0)) {
             return false;
           }
-          if (GuestPlayConfirmationForm.a((byte) -111, param0)) {
+          if (GuestPlayConfirmationForm.isRepeatedCharacterString((byte) -111, param0)) {
             return false;
           }
           if (RadialSelectorWidget.b(param0, 25326)) {

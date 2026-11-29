@@ -12,8 +12,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
     final static void a(byte param0, int param1, int[] param2) {
         int var3_int = 0;
         try {
-          var3_int = DialogMessagePane.a(param2[param1], (byte) -18, param2[param1 + 1]);
-          var3_int = DialogMessagePane.a(param2[param1 + 2], (byte) -128, var3_int);
+          var3_int = DialogMessagePane.greatestCommonDivisor(param2[param1], (byte) -18, param2[param1 + 1]);
+          var3_int = DialogMessagePane.greatestCommonDivisor(param2[param1 + 2], (byte) -128, var3_int);
           param2[param1] = param2[param1] / var3_int;
           param2[1 + param1] = param2[1 + param1] / var3_int;
           if (param0 != 49) {
@@ -78,7 +78,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         if (null != IsaacCipher.field_m) {
           IsaacCipher.field_m.closeDialog(true);
         }
-        String var1 = StripedProgressWidget.a(17241);
+        String var1 = StripedProgressWidget.getCurrentAccountIdentifier(17241);
         TextureMetadata.field_k = new LoginPanel(var1, (String) null, true, false, false);
         DialogHostState.field_a.showDialog(MandelbrotTextureOperation.field_x, (byte) 82);
         MandelbrotTextureOperation.field_x.replaceContent(TextureMetadata.field_k, 33);

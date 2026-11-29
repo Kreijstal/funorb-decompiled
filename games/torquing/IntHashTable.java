@@ -9,7 +9,7 @@ final class IntHashTable {
     static String field_e;
     static String field_b;
 
-    final static int a(String param0, String param1, byte param2, boolean param3, boolean param4, int param5) {
+    final static int pollGameLogin(String param0, String param1, byte param2, boolean param3, boolean param4, int param5) {
         try {
           int stackIn_9_0 = 0;
           int stackIn_51_0 = 0;
@@ -64,7 +64,7 @@ final class IntHashTable {
               Cp1252ExtensionTable.field_a = StrongCacheEntry.field_v;
             }
             if (StrongCacheEntry.field_v == Cp1252ExtensionTable.field_a &&
-              BufferedSocket.a(1, 0)) {
+              BufferedSocket.pollPacketBytes(1, 0)) {
               var6_intLifetime1 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               if (0 != var6_intLifetime1) {
                 PacketReceiveState.field_a = -1;
@@ -78,14 +78,14 @@ final class IntHashTable {
               ScaledVectorShape.field_d.position = 0;
             }
             if (ContentTransitionDialog.field_U == Cp1252ExtensionTable.field_a &&
-              BufferedSocket.a(8, 0)) {
+              BufferedSocket.pollPacketBytes(8, 0)) {
               PasswordValidator.field_l = ScaledVectorShape.field_d.readLong(48);
               ScaledVectorShape.field_d.position = 0;
               LoginRequestBuilder.buildLoginRequest(LevelEntity.field_i, param5, param3, 19, param4);
               Cp1252ExtensionTable.field_a = PointerAndAccountState.field_a;
             }
             if (Cp1252ExtensionTable.field_a == PointerAndAccountState.field_a &&
-              BufferedSocket.a(1, 0)) {
+              BufferedSocket.pollPacketBytes(1, 0)) {
               var6_intLifetime2 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               AchievementUnlockState.field_e = var6_intLifetime2;
               ScaledVectorShape.field_d.position = 0;
@@ -757,7 +757,7 @@ final class IntHashTable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != 32) {
-            IntHashTable.a((String) null, (String) null, (byte) -26, false, true, 109);
+            IntHashTable.pollGameLogin((String) null, (String) null, (byte) -26, false, true, 109);
           }
           stackIn_4_0 = AccountDialogInput.pollAccountDialogResult(0);
           return stackIn_4_0;

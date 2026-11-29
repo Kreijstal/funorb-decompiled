@@ -124,7 +124,7 @@ abstract class ModalDialog extends WidgetContainer {
         if (null == RandomAccessCacheFile.field_b) {
           RandomAccessCacheFile.field_b = new Sprite(this.width, this.height);
           if (param1 <= -7) {
-            GzipDecompressor.a((byte) -109, RandomAccessCacheFile.field_b);
+            GzipDecompressor.pushSpriteRasterTarget((byte) -109, RandomAccessCacheFile.field_b);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) -127);
             super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
@@ -133,7 +133,7 @@ abstract class ModalDialog extends WidgetContainer {
             return;
           }
           this.snapDialogAnimation((byte) -26);
-          GzipDecompressor.a((byte) -109, RandomAccessCacheFile.field_b);
+          GzipDecompressor.pushSpriteRasterTarget((byte) -109, RandomAccessCacheFile.field_b);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) -127);
           super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
@@ -144,7 +144,7 @@ abstract class ModalDialog extends WidgetContainer {
         if (this.width > RandomAccessCacheFile.field_b.field_s) {
           RandomAccessCacheFile.field_b = new Sprite(this.width, this.height);
           if (param1 <= -7) {
-            GzipDecompressor.a((byte) -109, RandomAccessCacheFile.field_b);
+            GzipDecompressor.pushSpriteRasterTarget((byte) -109, RandomAccessCacheFile.field_b);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) -127);
             super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
@@ -153,7 +153,7 @@ abstract class ModalDialog extends WidgetContainer {
             return;
           }
           this.snapDialogAnimation((byte) -26);
-          GzipDecompressor.a((byte) -109, RandomAccessCacheFile.field_b);
+          GzipDecompressor.pushSpriteRasterTarget((byte) -109, RandomAccessCacheFile.field_b);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) -127);
           super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
@@ -164,7 +164,7 @@ abstract class ModalDialog extends WidgetContainer {
         if (this.height > RandomAccessCacheFile.field_b.field_t) {
           RandomAccessCacheFile.field_b = new Sprite(this.width, this.height);
           if (param1 <= -7) {
-            GzipDecompressor.a((byte) -109, RandomAccessCacheFile.field_b);
+            GzipDecompressor.pushSpriteRasterTarget((byte) -109, RandomAccessCacheFile.field_b);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) -127);
             super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
@@ -173,7 +173,7 @@ abstract class ModalDialog extends WidgetContainer {
             return;
           }
           this.snapDialogAnimation((byte) -26);
-          GzipDecompressor.a((byte) -109, RandomAccessCacheFile.field_b);
+          GzipDecompressor.pushSpriteRasterTarget((byte) -109, RandomAccessCacheFile.field_b);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) -127);
           super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
@@ -182,7 +182,7 @@ abstract class ModalDialog extends WidgetContainer {
           return;
         }
         if (param1 <= -7) {
-          GzipDecompressor.a((byte) -109, RandomAccessCacheFile.field_b);
+          GzipDecompressor.pushSpriteRasterTarget((byte) -109, RandomAccessCacheFile.field_b);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) -127);
           super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
@@ -191,7 +191,7 @@ abstract class ModalDialog extends WidgetContainer {
           return;
         }
         this.snapDialogAnimation((byte) -26);
-        GzipDecompressor.a((byte) -109, RandomAccessCacheFile.field_b);
+        GzipDecompressor.pushSpriteRasterTarget((byte) -109, RandomAccessCacheFile.field_b);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, (byte) -127);
         super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);

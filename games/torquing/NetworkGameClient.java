@@ -25,10 +25,10 @@ abstract class NetworkGameClient extends GameApplet {
         ImageProducerRasterBuffer.field_i = this.field_k;
         AccountNameAvailabilityValidator.setStartupLocaleText((byte) 52, ImageProducerRasterBuffer.field_i);
         GameConnectionSetup.initializeGameConnectionState(this.field_l, this.field_o, this.field_i, param0, ImageProducerRasterBuffer.field_i, 5000, this.field_r, ArchiveRequest.field_u, param2, this.field_p, 0, this.field_s, 5000, this.field_m);
-        ByteArrayPoolSupport.a(-1, ImageProducerRasterBuffer.field_i, this.field_r, this.field_m, ArchiveRequest.field_u, this.field_l, this.field_i, this.field_p, param0);
+        ByteArrayPoolSupport.initializeArchiveNetwork(-1, ImageProducerRasterBuffer.field_i, this.field_r, this.field_m, ArchiveRequest.field_u, this.field_l, this.field_i, this.field_p, param0);
         VoronoiTextureOperation.initializePunctuationKeyMappings(-125);
         SlopeMagnitudeTextureOperation.field_u = ResourceArchive.createMouseWheelInput(26);
-        Bzip2State.a(QuickChatParameterKind.field_d, (byte) -125);
+        Bzip2State.detachCanvasInputListeners(QuickChatParameterKind.field_d, (byte) -125);
         HashNoiseTextureOperation.field_w = param6;
         TooltipPanel.field_p = param1;
         TextFieldValidator.field_k = param5;
@@ -38,7 +38,7 @@ abstract class NetworkGameClient extends GameApplet {
         SliderScaleRenderer.a(-117);
     }
 
-    private final static void m(int param0) {
+    private final static void consumeKeyboardQueue(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -69,7 +69,7 @@ abstract class NetworkGameClient extends GameApplet {
             WhirlpoolHasher.field_d = IsaacCipher.field_d;
           }
           if (param0 > -26) {
-            NetworkGameClient.m(67);
+            NetworkGameClient.consumeKeyboardQueue(67);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -100,8 +100,8 @@ abstract class NetworkGameClient extends GameApplet {
           }
           AccountRegistrationPanel.field_D.updateViewport((byte) -110);
         }
-        NetworkGameClient.m(param0 ^ -104);
-        ProxySocketConnector.c(24417);
+        NetworkGameClient.consumeKeyboardQueue(param0 ^ -104);
+        ProxySocketConnector.snapshotPointerInput(24417);
         if (!DisplayMode.a(param0 ^ -24) &&
           11 != CachedTextureProvider.field_i) {
           AccountNameCharacterRules.pollLoadingDialogInput((byte) 75);
@@ -127,7 +127,7 @@ abstract class NetworkGameClient extends GameApplet {
           DraggableWidgetContainer.field_J == 0) {
           stackIn_22_0 = (DraggableWidgetContainer.field_J != -1) ? 0 : 1;
           var3Lifetime1 = stackIn_22_0;
-          DraggableWidgetContainer.field_J = TextureMetadata.a(0);
+          DraggableWidgetContainer.field_J = TextureMetadata.pollArchiveServices(0);
           if (var3Lifetime1 != 0 &&
             0 == DraggableWidgetContainer.field_J &&
             CachedTextureProvider.field_i == 11 &&
@@ -237,7 +237,7 @@ abstract class NetworkGameClient extends GameApplet {
           ClientRasterState.buildDisconnectedGameHelpText(true);
           OutlinedBitmapFontFactory.field_b = MenuScreenState.field_e;
           RasterStateSupport.field_c = false;
-          ArchiveIndex.a(SocketConnector.field_b, AppletHostSupport.field_a, 0, DottedFocusRenderer.field_a, CrossGradientTextureOperation.field_v);
+          ArchiveIndex.initializeAccountInterface(SocketConnector.field_b, AppletHostSupport.field_a, 0, DottedFocusRenderer.field_a, CrossGradientTextureOperation.field_v);
           if (AccountNameCharacterRules.field_a ||
             null != MenuScreenState.field_c) {
             stackIn_100_0 = !(AccountNameCharacterRules.field_a);
@@ -295,9 +295,9 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (!param1 &&
           HashNoiseTextureOperation.field_v) {
-          SpriteSheetDecoder.a(-101, QuickChatParameterKind.field_d);
+          SpriteSheetDecoder.detachCanvasInputHandlers(-101, QuickChatParameterKind.field_d);
           this.a(false);
-          Bzip2State.a(QuickChatParameterKind.field_d, (byte) -118);
+          Bzip2State.detachCanvasInputListeners(QuickChatParameterKind.field_d, (byte) -118);
         }
         if (FullscreenNoticeType.field_d[8]) {
           ScaledVectorShape.queueReflectionCheckReplies(8);
@@ -455,7 +455,7 @@ abstract class NetworkGameClient extends GameApplet {
             HighscoreRetrySupport.resendHighscoreRequests((byte) -45, 3);
           }
           if (FullscreenNoticeType.field_d[3]) {
-            DirectByteStorage.a(4, 0);
+            DirectByteStorage.resendPendingAchievementRequests(4, 0);
           }
           if (FullscreenNoticeType.field_d[4]) {
             ClientClock.resendLevelProgressRequests((byte) -128, 5);
@@ -479,7 +479,7 @@ abstract class NetworkGameClient extends GameApplet {
         int var4 = -1 + PacketReceiveState.field_a;
         byte[] var5 = new byte[var4];
         ScaledVectorShape.field_d.readCipheredBytes(0, param0 + 7, var5, var4);
-        ClippedEllipseRasterizer.a(var3 != 0, SecondaryNodeDeque.a(var5, false), AppletContextSupport.getCurrentApplet(9), 3);
+        ClippedEllipseRasterizer.a(var3 != 0, SecondaryNodeDeque.decodeCp1252(var5, false), AppletContextSupport.getCurrentApplet(9), 3);
     }
 
     private final void enablePacketFive(byte param0) {
@@ -518,7 +518,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (RgbSpriteFrameLoader.field_a) {
           return -1;
         }
-        int var2 = IntHashTable.a(DialogMessagePane.i(17543), AccountRegistrationPanel.i(20), (byte) 27, true, this.field_j, this.field_q);
+        int var2 = IntHashTable.pollGameLogin(DialogMessagePane.getAccountPassword(17543), AccountRegistrationPanel.getLoginIdentifierText(20), (byte) 27, true, this.field_j, this.field_q);
         if (var2 == -1) {
           return -1;
         }
@@ -680,19 +680,19 @@ abstract class NetworkGameClient extends GameApplet {
             stackIn_6_0 = !param2;
             var5_int = TextLayout.a(MandelbrotTextureOperation.getRegistrationLoginIdentifier(stackIn_6_0), (byte) 75, StripePatternTextureOperation.getRegistrationEmailIdentifier(-118));
             if (-1 != var5_int) {
-              SlopeMagnitudeTextureOperation.a(var5_int, Model.field_n, (byte) -94, ColorToGrayscaleTextureOperation.field_u);
+              SlopeMagnitudeTextureOperation.handleNameAvailabilityResult(var5_int, Model.field_n, (byte) -94, ColorToGrayscaleTextureOperation.field_u);
               Model.field_n = null;
               ColorToGrayscaleTextureOperation.field_u = null;
             }
-            var11 = ShapeRasterState.a(-112);
+            var11 = ShapeRasterState.takeAccountResponseFlag(-112);
             if (var11 != null) {
               DirectionalLightingTextureOperation.a(-2, var11.booleanValue());
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = TextureSampleOperation.pollNewAccountRegistration(ProceduralTextureGraph.a(-19), -124, DialogMessagePane.i(17543), VertexMesh.d((byte) -87), this.field_q, ChatFilterCounts.a(false), AccountRegistrationPanel.i(20));
+            var5_intLifetime1 = TextureSampleOperation.pollNewAccountRegistration(ProceduralTextureGraph.a(-19), -124, DialogMessagePane.getAccountPassword(17543), VertexMesh.d((byte) -87), this.field_q, ChatFilterCounts.a(false), AccountRegistrationPanel.getLoginIdentifierText(20));
             if (var5_intLifetime1 != -1) {
-              RgbSpriteFrameLoader.a(-5006, ColorToGrayscaleTextureOperation.field_u, Model.field_n, var5_intLifetime1);
+              RgbSpriteFrameLoader.setAccountCreationResponse(-5006, ColorToGrayscaleTextureOperation.field_u, Model.field_n, var5_intLifetime1);
               ColorToGrayscaleTextureOperation.field_u = null;
               Model.field_n = null;
             }
@@ -704,7 +704,7 @@ abstract class NetworkGameClient extends GameApplet {
               FootballSkinMesh.resetArchiveConnectionErrors((byte) 106);
             }
             if (!param1) {
-              var5_intLifetime2 = IntHashTable.a(DialogMessagePane.i(17543), AccountRegistrationPanel.i(20), (byte) 27, false, this.field_j, this.field_q);
+              var5_intLifetime2 = IntHashTable.pollGameLogin(DialogMessagePane.getAccountPassword(17543), AccountRegistrationPanel.getLoginIdentifierText(20), (byte) 27, false, this.field_j, this.field_q);
               if (-1 != var5_intLifetime2) {
                 if (var5_intLifetime2 != 0) {
                   DialogHostState.showAccountDialogResult(var5_intLifetime2, ColorToGrayscaleTextureOperation.field_u, 2);

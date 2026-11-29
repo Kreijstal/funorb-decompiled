@@ -58,7 +58,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
     public static void h(int param0) {
         field_E = null;
         if (param0 != -2) {
-          DialogMessagePane.i(-42);
+          DialogMessagePane.getAccountPassword(-42);
         }
     }
 
@@ -81,7 +81,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         this.field_J = param0;
     }
 
-    final static String i(int param0) {
+    final static String getAccountPassword(int param0) {
         if (RankingRequestQueue.field_a == ByteArrayPoolSupport.field_b) {
           return MenuBackdropState.field_d;
         }
@@ -91,23 +91,23 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         return MenuScreenState.field_g;
     }
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int greatestCommonDivisor(int param0, byte param1, int param2) {
         if (param0 < 0) {
-          return DialogMessagePane.a(-param0, (byte) -74, param2);
+          return DialogMessagePane.greatestCommonDivisor(-param0, (byte) -74, param2);
         }
         if (0 > param2) {
-          return DialogMessagePane.a(param0, (byte) -93, -param2);
+          return DialogMessagePane.greatestCommonDivisor(param0, (byte) -93, -param2);
         }
         if (param0 < param2) {
-          return DialogMessagePane.a(param2, (byte) -46, param0);
+          return DialogMessagePane.greatestCommonDivisor(param2, (byte) -46, param0);
         }
         if (param2 == 0) {
           return param0;
         }
         if (param1 > -15) {
-          DialogMessagePane.a(104, (byte) -106, -117);
+          DialogMessagePane.greatestCommonDivisor(104, (byte) -106, -117);
         }
-        return DialogMessagePane.a(param2, (byte) -71, param0 % param2);
+        return DialogMessagePane.greatestCommonDivisor(param2, (byte) -71, param0 % param2);
     }
 
     final void drawWidget(int param0, byte param1, int param2, int param3) {

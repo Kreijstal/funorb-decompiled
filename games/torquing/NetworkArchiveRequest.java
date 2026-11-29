@@ -14,7 +14,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static String a(int param0, CharSequence[] param1) {
+    final static String joinText(int param0, CharSequence[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

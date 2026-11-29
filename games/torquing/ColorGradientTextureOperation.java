@@ -439,7 +439,7 @@ final class ColorGradientTextureOperation extends TextureOperation {
         this.field_x = new int[257];
     }
 
-    final static int a(boolean param0, CharSequence param1, int param2) {
+    final static int parseIntWithRadix(boolean param0, CharSequence param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_7_0 = 0;

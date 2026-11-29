@@ -6,7 +6,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
     static MouseWheelInput field_u;
     static String field_t;
 
-    final static void a(int param0, String[] param1, byte param2, String param3) {
+    final static void handleNameAvailabilityResult(int param0, String[] param1, byte param2, String param3) {
         RuntimeException runtimeException = null;
         String[] var4 = null;
         int var4_int = 0;
@@ -92,12 +92,12 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
     public static void g(byte param0) {
         field_t = null;
         if (param0 != 109) {
-          SlopeMagnitudeTextureOperation.b(21);
+          SlopeMagnitudeTextureOperation.loadBenefitsScreenAssets(21);
         }
         field_u = null;
     }
 
-    final static void b(int param0) {
+    final static void loadBenefitsScreenAssets(int param0) {
         Sprite var1 = null;
         int var1_int = 0;
         int var2 = 0;
@@ -157,13 +157,13 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             ContactRosterEntry.field_mb != null &&
             ContactRosterEntry.field_mb.ensureIndexLoaded(-12749) &&
             ContactRosterEntry.field_mb.tryLoadGroupByName(true, "benefits")) {
-            RasterBuffer.field_f = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "headline", 86);
-            ClientRasterState.field_a = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "blurbpane", param0 ^ -88);
-            CrossedWaveMaskTextureOperation.field_s = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "button", 89);
-            UnderlinedTextRenderer.field_e = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "signup_text", 113);
-            AccountRegistrationPanel.field_H = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "menu_text", 111);
-            ThresholdTextureOperation.field_t = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "button_frame", 112);
-            StandardContentDialog.field_db = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "arrow", 110);
+            RasterBuffer.field_f = ProgressMessageDialog.loadRgbSpriteByName(ContactLookupSupport.field_a, "benefits", "headline", 86);
+            ClientRasterState.field_a = ProgressMessageDialog.loadRgbSpriteByName(ContactLookupSupport.field_a, "benefits", "blurbpane", param0 ^ -88);
+            CrossedWaveMaskTextureOperation.field_s = ProgressMessageDialog.loadRgbSpriteByName(ContactLookupSupport.field_a, "benefits", "button", 89);
+            UnderlinedTextRenderer.field_e = ProgressMessageDialog.loadRgbSpriteByName(ContactLookupSupport.field_a, "benefits", "signup_text", 113);
+            AccountRegistrationPanel.field_H = ProgressMessageDialog.loadRgbSpriteByName(ContactLookupSupport.field_a, "benefits", "menu_text", 111);
+            ThresholdTextureOperation.field_t = ProgressMessageDialog.loadRgbSpriteByName(ContactLookupSupport.field_a, "benefits", "button_frame", 112);
+            StandardContentDialog.field_db = ProgressMessageDialog.loadRgbSpriteByName(ContactLookupSupport.field_a, "benefits", "arrow", 110);
             TrackerModule.field_O = (BitmapFont) ((Object) VoronoiTextureOperation.a(ContactRosterEntry.field_mb, ContactLookupSupport.field_a, "benefits", "large_font", 255));
             DelayedPcmStream.field_o = (BitmapFont) ((Object) VoronoiTextureOperation.a(ContactRosterEntry.field_mb, ContactLookupSupport.field_a, "benefits", "small_font", param0 + 256));
             var27 = SoftwareRasterizer.field_e;
@@ -396,10 +396,10 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
                 }
               }
             }
-            TiledSpriteTextureOperation.g(param0 + 102);
+            TiledSpriteTextureOperation.drawBenefitsScreenshotPreview(param0 + 102);
             ModalDialogHost.field_H[AccountIdentifierState.field_a].draw(269, 340);
           } else {
-            TiledSpriteTextureOperation.g(param0 + 102);
+            TiledSpriteTextureOperation.drawBenefitsScreenshotPreview(param0 + 102);
             ModalDialogHost.field_H[AccountIdentifierState.field_a].draw(269, 340);
           }
           return;

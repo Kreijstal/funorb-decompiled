@@ -71,10 +71,10 @@ public final class Torquing extends NetworkGameClient {
               TranslucentSpriteLayer.field_i = UnderlinedTextRenderer.createFullscreenCanvas(640, 480, ArchiveRequest.field_u, 0, 0, -62);
             } else {
               TranslucentSpriteLayer.field_i = AccountRegistrationPanel.field_D.enterFullscreen((byte) -73);
-              NameSuggestionsPanel.b(2, -111);
+              NameSuggestionsPanel.notifyBrowserResize(2, -111);
             }
             if (TranslucentSpriteLayer.field_i != null) {
-              Bzip2State.a(TranslucentSpriteLayer.field_i, (byte) 63);
+              Bzip2State.detachCanvasInputListeners(TranslucentSpriteLayer.field_i, (byte) 63);
               var2_int = 2;
             } else {
               var2_int = 3;
@@ -823,17 +823,17 @@ public final class Torquing extends NetworkGameClient {
           if (ArchiveLoadStage.field_d != null) {
             IsaacPacketBuffer.setStartupProgress(32.0f, -66, QuickChatParameterKind.field_h);
             this.renderFrame((byte) 73);
-            VolumeScaledPcmStream.field_o = ProgressMessageDialog.a(ArchiveLoadStage.field_d, "basic", "unachieved", 112);
-            LoginPanel.field_J = ProgressMessageDialog.a(ArchiveLoadStage.field_d, "basic", "locked", param1 + 207);
-            HslAdjustTextureOperation.a(VolumeScaledPcmStream.field_o, 4);
-            MeshVertexNormal.field_i = ProgressMessageDialog.a(ArchiveLoadStage.field_d, "basic", "orbcoin", 124);
+            VolumeScaledPcmStream.field_o = ProgressMessageDialog.loadRgbSpriteByName(ArchiveLoadStage.field_d, "basic", "unachieved", 112);
+            LoginPanel.field_J = ProgressMessageDialog.loadRgbSpriteByName(ArchiveLoadStage.field_d, "basic", "locked", param1 + 207);
+            HslAdjustTextureOperation.alignSpriteCanvasToFourPixels(VolumeScaledPcmStream.field_o, 4);
+            MeshVertexNormal.field_i = ProgressMessageDialog.loadRgbSpriteByName(ArchiveLoadStage.field_d, "basic", "orbcoin", 124);
             this.loadInterfaceFonts(8);
             if (0 >= StripePatternTextureOperation.field_w) {
               ViewportSizingController.initializeMembershipOffer(16750848, (java.applet.Applet) (this), 0, NodeHashTableIterator.field_a, 0, 16777215);
               var33 = new Sprite(640, 480);
               PerlinNoiseTextureOperation.a(-65, ScaledCubicCurve.field_i, var33);
-              MouseWheelInput.a(ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "mb_logo", 96), false);
-              var34 = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "mb_price_bg", 97);
+              MouseWheelInput.setMembershipLogoSprite(ProgressMessageDialog.loadRgbSpriteByName(RandomBlockTextureOperation.field_v, "", "mb_logo", 96), false);
+              var34 = ProgressMessageDialog.loadRgbSpriteByName(RandomBlockTextureOperation.field_v, "", "mb_price_bg", 97);
               TextLineMetrics.a(var34, 10, 24, 96, 118, 37, 6, false, -2000);
               ClientRasterState.field_b.setAsRasterTarget(-101);
             }
@@ -848,8 +848,8 @@ public final class Torquing extends NetworkGameClient {
             MeshVertexNormal.field_i.drawScaledAveraged(0, 0, var3_int, var3_int);
             MeshVertexNormal.field_i = null;
             ClientRasterState.field_b.setAsRasterTarget(param1 + 4);
-            ShapeRasterTextureOperation.field_t = SectorCacheStore.a("frame", -1, "", RandomBlockTextureOperation.field_v);
-            DiskArchiveRequest.a(16777215, SectorCacheStore.a("frame2col", -1, "", RandomBlockTextureOperation.field_v), SectorCacheStore.a("frame2alpha", -1, "", RandomBlockTextureOperation.field_v), param1 ^ -98);
+            ShapeRasterTextureOperation.field_t = SectorCacheStore.loadRgbSpriteFramesByName("frame", -1, "", RandomBlockTextureOperation.field_v);
+            DiskArchiveRequest.a(16777215, SectorCacheStore.loadRgbSpriteFramesByName("frame2col", -1, "", RandomBlockTextureOperation.field_v), SectorCacheStore.loadRgbSpriteFramesByName("frame2alpha", -1, "", RandomBlockTextureOperation.field_v), param1 ^ -98);
             var35 = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -123, "", "intro_components");
             var42 = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -109, "", "intro_components_shadows");
             var43 = var35[1];
@@ -899,9 +899,9 @@ public final class Torquing extends NetworkGameClient {
             ClientRasterState.field_b.setAsRasterTarget(param1 ^ 11);
             ReflectionCheckRequest.field_m = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -114, "", "world_title");
             NormalMapTextureOperation.field_t = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, param1 ^ 23, "", "world_title_shadows");
-            AlternateUsernameLoginCredentials.field_k = DelegatingCanvas.a("getready", 31094, RandomBlockTextureOperation.field_v, "");
-            SceneMeshBatch.field_e = SectorCacheStore.a("sprite_textures", param1 ^ 101, "", RandomBlockTextureOperation.field_v);
-            SceneMeshBatch.field_a = SectorCacheStore.a("auras", -1, "", RandomBlockTextureOperation.field_v);
+            AlternateUsernameLoginCredentials.field_k = DelegatingCanvas.loadIndexedSpriteByName("getready", 31094, RandomBlockTextureOperation.field_v, "");
+            SceneMeshBatch.field_e = SectorCacheStore.loadRgbSpriteFramesByName("sprite_textures", param1 ^ 101, "", RandomBlockTextureOperation.field_v);
+            SceneMeshBatch.field_a = SectorCacheStore.loadRgbSpriteFramesByName("auras", -1, "", RandomBlockTextureOperation.field_v);
             var40 = SceneMeshBatch.field_a;
             for (var11_int = 0; var40.length > var11_int; var11_int++) {
               var41 = var40[var11_int];
@@ -915,19 +915,19 @@ public final class Torquing extends NetworkGameClient {
             SingleChildWidgetContainer.field_B = new TranslucentSpriteLayer(var42[0], 0, 0, 76);
             ContactImpulseSolver.field_b = var8_ref_ia;
             AchievementStateRequest.field_l = var7_ref_sm;
-            DiagonalTileMaskTextureOperation.field_w = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "dashboard", 106);
-            VolumeScaledPcmStream.field_n = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "shieldIcon", 105);
-            FramedPanelLayer.field_f = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "gyroIcon", 104);
-            GrowableIntArray.field_h = SectorCacheStore.a("countdown", -1, "", RandomBlockTextureOperation.field_v);
+            DiagonalTileMaskTextureOperation.field_w = ProgressMessageDialog.loadRgbSpriteByName(RandomBlockTextureOperation.field_v, "", "dashboard", 106);
+            VolumeScaledPcmStream.field_n = ProgressMessageDialog.loadRgbSpriteByName(RandomBlockTextureOperation.field_v, "", "shieldIcon", 105);
+            FramedPanelLayer.field_f = ProgressMessageDialog.loadRgbSpriteByName(RandomBlockTextureOperation.field_v, "", "gyroIcon", 104);
+            GrowableIntArray.field_h = SectorCacheStore.loadRgbSpriteFramesByName("countdown", -1, "", RandomBlockTextureOperation.field_v);
             ChatMessage.field_h = new IndexedSprite[8];
             UiWidget.field_r = new IndexedSprite[8];
             for (var10Lifetime2 = 0; 8 > var10Lifetime2; var10Lifetime2++) {
-              UiWidget.field_r[var10Lifetime2] = DelegatingCanvas.a("mg" + var10Lifetime2, 31094, RandomBlockTextureOperation.field_v, "");
+              UiWidget.field_r[var10Lifetime2] = DelegatingCanvas.loadIndexedSpriteByName("mg" + var10Lifetime2, 31094, RandomBlockTextureOperation.field_v, "");
               if (var10Lifetime2 == 1) {
-                ChatMessage.field_h[var10Lifetime2] = DelegatingCanvas.a("mg" + var10Lifetime2 + "b", 31094, RandomBlockTextureOperation.field_v, "");
+                ChatMessage.field_h[var10Lifetime2] = DelegatingCanvas.loadIndexedSpriteByName("mg" + var10Lifetime2 + "b", 31094, RandomBlockTextureOperation.field_v, "");
               }
             }
-            RandomAccessCacheFile.field_c = SectorCacheStore.a("skins", param1 + 101, "", RandomBlockTextureOperation.field_v);
+            RandomAccessCacheFile.field_c = SectorCacheStore.loadRgbSpriteFramesByName("skins", param1 + 101, "", RandomBlockTextureOperation.field_v);
             MeshFaceNormal.field_d = 7;
             ClampTextureOperation.field_t = 2;
             for (var10Lifetime3 = 0; var10Lifetime3 < 8; var10Lifetime3++) {
@@ -939,11 +939,11 @@ public final class Torquing extends NetworkGameClient {
             var44 = PlayerBall.compositeIndexedSprites(new IndexedSprite[]{var7_ref_sm, var35[2], var35[4]}, 122);
             var13 = LevelRun.createIndexedSpriteLayer(var44, param1 - 7);
             ArchiveClientState.field_a[0] = new MenuLayer[]{(MenuLayer) (var10_ref), (MenuLayer) ((Object) var8_ref_ia), (MenuLayer) ((Object) var11), var13, (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], -115)};
-            var45 = DelegatingCanvas.a("pause_title", param1 ^ -30996, RandomBlockTextureOperation.field_v, "");
+            var45 = DelegatingCanvas.loadIndexedSpriteByName("pause_title", param1 ^ -30996, RandomBlockTextureOperation.field_v, "");
             ArchiveClientState.field_a[1] = new MenuLayer[]{(MenuLayer) (var10_ref), (MenuLayer) ((Object) var8_ref_ia), (MenuLayer) ((Object) var11), var13, (MenuLayer) ((Object) new TranslucentSpriteLayer(var45, 5, 5, 76)), LevelRun.createIndexedSpriteLayer(var45, FullscreenStatusDialog.bitwiseXor((int) param1, 55))};
             ArchiveClientState.field_a[3] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(102, 14, 436, 452)), ByteStorage.a("continue", "", RandomBlockTextureOperation.field_v, (byte) 4)};
             ArchiveClientState.field_a[4] = new MenuLayer[]{(MenuLayer) (var10_ref), ByteStorage.a("help_bg_delta", "", RandomBlockTextureOperation.field_v, (byte) 4), (MenuLayer) ((Object) new FramedPanelLayer(27, 98, 574, 365))};
-            var15_ref_sm = DelegatingCanvas.a("highscore_top", 31094, RandomBlockTextureOperation.field_v, "");
+            var15_ref_sm = DelegatingCanvas.loadIndexedSpriteByName("highscore_top", 31094, RandomBlockTextureOperation.field_v, "");
             ArchiveClientState.field_a[2] = new MenuLayer[]{(MenuLayer) (var10_ref), (MenuLayer) ((Object) new FramedPanelLayer(102, 108, 436, 362)), ByteStorage.a("highscore_bottom", "", RandomBlockTextureOperation.field_v, (byte) 4), (MenuLayer) ((Object) new TranslucentSpriteLayer(var15_ref_sm, 4, 4, 76)), LevelRun.createIndexedSpriteLayer(var15_ref_sm, 103)};
             ArchiveClientState.field_a[5] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(72, 82, 496, 366))};
             ArchiveClientState.field_a[9] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(27, 51, 574, 430)), ByteStorage.a("levelsel", "", RandomBlockTextureOperation.field_v, (byte) 4)};
@@ -953,17 +953,17 @@ public final class Torquing extends NetworkGameClient {
             ArchiveClientState.field_a[7] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(35, 144, 573, 223)), (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], 115)};
             ArchiveClientState.field_a[10] = new MenuLayer[]{(MenuLayer) ((Object) StandardContentDialog.field_cb), (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], param1 + 41), (MenuLayer) ((Object) new TranslucentSpriteLayer(MenuScreen.field_d[1], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(GameKeyHandler.field_a[1], 108)};
             ArchiveClientState.field_a[11] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(11, 11, 618, 122)), (MenuLayer) ((Object) new FramedPanelLayer(11, 139, 209, 330)), (MenuLayer) ((Object) new FramedPanelLayer(226, 139, 403, 242))};
-            MeshTextureMappingSupport.field_a = SectorCacheStore.a("menu_items_recol", -1, "", RandomBlockTextureOperation.field_v);
+            MeshTextureMappingSupport.field_a = SectorCacheStore.loadRgbSpriteFramesByName("menu_items_recol", -1, "", RandomBlockTextureOperation.field_v);
             ValidationStatusWidget.field_L = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, param1 ^ 31, "", "death_text");
             ShapeRasterState.field_c = new IndexedSprite[3];
-            ShapeRasterState.field_c[1] = DelegatingCanvas.a("death_time", 31094, RandomBlockTextureOperation.field_v, "");
+            ShapeRasterState.field_c[1] = DelegatingCanvas.loadIndexedSpriteByName("death_time", 31094, RandomBlockTextureOperation.field_v, "");
             ShapeRasterState.field_c[0] = MenuScreenState.copyIndexedSpriteWithOffset(-173, FullscreenStatusDialog.bitwiseXor((int) param1, 101), GameKeyHandler.field_a[2], 43);
             ShapeRasterState.field_c[2] = MenuScreenState.copyIndexedSpriteWithOffset(-194, -1, GameKeyHandler.field_a[6], -34);
-            DelayedPcmStream.field_p = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "scrolled_instructions_keys", param1 + 186);
+            DelayedPcmStream.field_p = ProgressMessageDialog.loadRgbSpriteByName(RandomBlockTextureOperation.field_v, "", "scrolled_instructions_keys", param1 + 186);
             AccountRequestState.field_a = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -116, "", "mb_screenshots");
             TriangleRasterizer.setTextureProvider(new CachedTextureProvider(NameSuggestionsPanel.field_D, NoisePermutationEntry.field_q, RandomBlockTextureOperation.field_v, 6, false));
-            AchievementUnlockEvent.field_n = SectorCacheStore.a("achievements_lrg", param1 + 101, "", RandomBlockTextureOperation.field_v);
-            var46 = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "glass", 89);
+            AchievementUnlockEvent.field_n = SectorCacheStore.loadRgbSpriteFramesByName("achievements_lrg", param1 + 101, "", RandomBlockTextureOperation.field_v);
+            var46 = ProgressMessageDialog.loadRgbSpriteByName(RandomBlockTextureOperation.field_v, "", "glass", 89);
             var46.normalizeCanvas();
             var68 = var46.field_y;
             AchievementUnlockEvent.field_n[11].normalizeCanvas();
@@ -986,7 +986,7 @@ public final class Torquing extends NetworkGameClient {
             var48 = AchievementUnlockEvent.field_n;
             for (var18 = 0; var18 < var48.length; var18++) {
               var49 = var48[var18];
-              HslAdjustTextureOperation.a(var49, 4);
+              HslAdjustTextureOperation.alignSpriteCanvasToFourPixels(var49, 4);
             }
             RandomBlockTextureOperation.field_v = null;
             NameSuggestionsPanel.field_D = null;
@@ -1320,7 +1320,7 @@ public final class Torquing extends NetworkGameClient {
             if (var11 == 2) {
               if (1 == PacketReceiveState.field_b) {
                 if (GzipDecompressor.field_c == 11) {
-                  ColorToGrayscaleTextureOperation.a((byte) -120, true);
+                  ColorToGrayscaleTextureOperation.resetMembershipScreen((byte) -120, true);
                 }
                 if (2 == GzipDecompressor.field_c) {
                   IterableNodeHashTable.field_c = null;
@@ -1454,7 +1454,7 @@ public final class Torquing extends NetworkGameClient {
                             } else {
                               if (PacketReceiveState.field_b == 1) {
                                 if (GzipDecompressor.field_c == 11) {
-                                  ColorToGrayscaleTextureOperation.a((byte) -97, true);
+                                  ColorToGrayscaleTextureOperation.resetMembershipScreen((byte) -97, true);
                                 }
                                 if (2 == GzipDecompressor.field_c) {
                                   IterableNodeHashTable.field_c = null;
@@ -1534,7 +1534,7 @@ public final class Torquing extends NetworkGameClient {
               } else {
                 if (PacketReceiveState.field_b == 1) {
                   if (GzipDecompressor.field_c == 11) {
-                    ColorToGrayscaleTextureOperation.a((byte) -128, true);
+                    ColorToGrayscaleTextureOperation.resetMembershipScreen((byte) -128, true);
                   }
                   if (2 == GzipDecompressor.field_c) {
                     IterableNodeHashTable.field_c = null;
@@ -2178,10 +2178,10 @@ public final class Torquing extends NetworkGameClient {
         String var6 = null;
         var8 = field_u;
         try {
-          var9 = ToneCurveTextureOperation.a('~', param1.description, param0);
+          var9 = ToneCurveTextureOperation.splitStringOnCharacter('~', param1.description, param0);
           var10 = var9;
           if (1 == var9.length) {
-            var5_ref_String__ = ToneCurveTextureOperation.a('/', var9[0], 0);
+            var5_ref_String__ = ToneCurveTextureOperation.splitStringOnCharacter('/', var9[0], 0);
             for (var6_int = 0; var6_int < var5_ref_String__.length; var6_int++) {
               var7 = var5_ref_String__[var6_int];
               param2.appendCenteredText(false, var7);
@@ -2330,7 +2330,7 @@ public final class Torquing extends NetworkGameClient {
           LoginMethod.field_b = PlayerBall.openIndexedResourceArchive(-27646, 12);
           CrossGradientTextureOperation.field_t = PlayerBall.openIndexedResourceArchive(-27646, 13);
           NoisePermutationEntry.field_q = PlayerBall.openIndexedResourceArchive(-27646, 14);
-          ToneCurveTextureOperation.a(1, ArchiveLoadStage.field_d, UsernameLoginCredentials.field_b);
+          ToneCurveTextureOperation.setMembershipInterfaceArchives(1, ArchiveLoadStage.field_d, UsernameLoginCredentials.field_b);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "Torquing.NA(" + param0 + ')');
         }

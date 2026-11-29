@@ -14,7 +14,7 @@ final class TextureMetadata {
     static java.awt.Frame field_b;
     short field_d;
 
-    final static int a(int param0) {
+    final static int pollArchiveServices(int param0) {
         BufferedSocket.field_n.pollArchiveSources(false);
         if (param0 != 0) {
           return -2;

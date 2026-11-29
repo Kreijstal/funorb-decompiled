@@ -19,11 +19,11 @@ abstract class LevelEntity {
     final static void closeValidationAndSetDialogMode(byte param0) {
         if (param0 != 90) {
           field_b = (IntrusiveDeque) null;
-          ValidatedTextField.j((byte) -34);
+          ValidatedTextField.showLoadingProgressDialog((byte) -34);
           TextureSampleOperation.b(128, 4);
           return;
         }
-        ValidatedTextField.j((byte) -34);
+        ValidatedTextField.showLoadingProgressDialog((byte) -34);
         TextureSampleOperation.b(128, 4);
     }
 

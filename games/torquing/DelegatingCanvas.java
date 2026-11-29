@@ -35,7 +35,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static IndexedSprite a(String param0, int param1, ResourceArchive param2, String param3) {
+    final static IndexedSprite loadIndexedSpriteByName(String param0, int param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

@@ -45,7 +45,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String canonicalizeDisplayName(byte param0, CharSequence param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_6_0 = null;
@@ -105,7 +105,7 @@ final class AgeValidator extends TextFieldValidator {
             this.getValidationStatus(85, (String) null);
           }
           var6 = (CharSequence) ((Object) param1);
-          var3_int = ToneCurveTextureOperation.a((byte) 121, var6);
+          var3_int = ToneCurveTextureOperation.parseDecimalInt((byte) 121, var6);
           if (var3_int > 0 &&
             130 >= var3_int) {
             stackIn_12_0 = VerticalCoordinateTextureOperation.field_s;

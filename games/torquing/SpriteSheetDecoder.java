@@ -155,7 +155,7 @@ final class SpriteSheetDecoder {
         }
     }
 
-    final static String a(boolean param0, int param1, boolean param2, boolean param3) {
+    final static String getSaveResultsRequirementLine(boolean param0, int param1, boolean param2, boolean param3) {
         int var4 = param1;
         if (param3) {
           var4 += 4;
@@ -169,7 +169,7 @@ final class SpriteSheetDecoder {
         return NoisePermutationEntry.field_s[var4];
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void detachCanvasInputHandlers(int param0, java.awt.Canvas param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -204,7 +204,7 @@ final class SpriteSheetDecoder {
         field_a = null;
         if (param0 <= 52) {
           java.awt.Canvas var2 = (java.awt.Canvas) null;
-          SpriteSheetDecoder.a(37, (java.awt.Canvas) null);
+          SpriteSheetDecoder.detachCanvasInputHandlers(37, (java.awt.Canvas) null);
         }
     }
 

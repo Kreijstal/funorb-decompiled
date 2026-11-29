@@ -184,7 +184,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             LabeledWidgetContainer.pollAccountCreationOrValidation((AccountIdentifierState) null, (String) null, 121, (AccountIdentifierState) null, -99, true, 19);
           }
           if (IntrusiveNode.field_c == Cp1252ExtensionTable.field_a &&
-            BufferedSocket.a(1, param2 + 25978)) {
+            BufferedSocket.pollPacketBytes(1, param2 + 25978)) {
             var9Lifetime1 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
             ScaledVectorShape.field_d.position = 0;
             if (100 <= var9Lifetime1 &&
@@ -201,7 +201,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 return stackIn_36_0;
               }
               if (var9Lifetime1 == 99) {
-                BufferedSocket.a(ContactCandidateSupport.b(-92), param2 ^ -25978);
+                BufferedSocket.pollPacketBytes(ContactCandidateSupport.b(-92), param2 ^ -25978);
                 FootballSkinMesh.field_T = new Boolean(NetworkArchiveRequest.readBooleanByte(ScaledVectorShape.field_d, 28066));
                 ScaledVectorShape.field_d.position = 0;
               } else {
@@ -213,10 +213,10 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           }
           if (ColorToGrayscaleTextureOperation.field_s == Cp1252ExtensionTable.field_a) {
             var9Lifetime2 = 2;
-            if (BufferedSocket.a(var9Lifetime2, 0)) {
+            if (BufferedSocket.pollPacketBytes(var9Lifetime2, 0)) {
               var10Lifetime1 = ScaledVectorShape.field_d.readUnsignedShort(7088);
               ScaledVectorShape.field_d.position = 0;
-              if (BufferedSocket.a(var10Lifetime1, 0)) {
+              if (BufferedSocket.pollPacketBytes(var10Lifetime1, 0)) {
                 var11 = Model.field_n.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   Model.field_n[var12] = ScaledVectorShape.field_d.readPrefixedString(-7519);

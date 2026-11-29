@@ -20,7 +20,7 @@ final class StripedProgressWidget extends UiWidget {
 
     public static void a(boolean param0) {
         if (param0) {
-          StripedProgressWidget.a(-16);
+          StripedProgressWidget.getCurrentAccountIdentifier(-16);
         }
         field_B = null;
         field_D = null;
@@ -30,7 +30,7 @@ final class StripedProgressWidget extends UiWidget {
         this.field_C = new Sprite[]{this.createStripeTexture(this.field_J, this.field_I, (byte) 49), this.createStripeTexture(this.field_y, this.field_z, (byte) 49)};
         this.field_E = this.createCapMask(false);
         if (param0 != -917474783) {
-          StripedProgressWidget.a(84);
+          StripedProgressWidget.getCurrentAccountIdentifier(84);
         }
         this.field_H = this.field_E.copyMirroredHorizontally();
         this.field_G = new Sprite(this.height >> 1, this.height);
@@ -127,7 +127,7 @@ final class StripedProgressWidget extends UiWidget {
         int var12Lifetime1;
         var13 = Torquing.field_u;
         var14 = new Sprite(this.field_A * 2, this.height);
-        GzipDecompressor.a((byte) -116, var14);
+        GzipDecompressor.pushSpriteRasterTarget((byte) -116, var14);
         var5 = this.height >> 1;
         for (var6 = 0; this.height > var6; var6++) {
           var7 = (var6 >> 1) * (2 * this.field_A - 1) % (2 * this.field_A);
@@ -204,7 +204,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9 = Torquing.field_u;
         int var2 = this.height >> 1;
         Sprite var3 = new Sprite(var2, this.height);
-        GzipDecompressor.a((byte) 81, var3);
+        GzipDecompressor.pushSpriteRasterTarget((byte) 81, var3);
         for (var4 = 0; var4 < this.height; var4++) {
           for (var5 = 0; var2 > var5; var5++) {
             var6 = (double)var5 * (double)var5 / (double)(var4 * (this.height - var4));
@@ -223,7 +223,7 @@ final class StripedProgressWidget extends UiWidget {
         return var3;
     }
 
-    final static String a(int param0) {
+    final static String getCurrentAccountIdentifier(int param0) {
         String var1 = "";
         if (param0 != 17241) {
           field_D = (String) null;
@@ -232,7 +232,7 @@ final class StripedProgressWidget extends UiWidget {
           var1 = TextureMetadata.field_k.getAccountIdentifier(-116);
         }
         if (0 == var1.length()) {
-          var1 = ThresholdTextureOperation.a(true);
+          var1 = ThresholdTextureOperation.getLoggedInDisplayName(true);
         }
         if (var1.length() == 0) {
           var1 = field_B;
@@ -264,7 +264,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           RasterStateSupport.popRasterState(124);
           if (param0 + this.field_E.field_s >= SoftwareRasterizer.field_k) {
-            GzipDecompressor.a((byte) -119, this.field_G);
+            GzipDecompressor.pushSpriteRasterTarget((byte) -119, this.field_G);
             param1.draw(-this.field_x, 0);
             param1.draw(-this.field_x + 2 * this.field_A, 0);
             this.field_H.drawMultiply(0, 0);
@@ -272,7 +272,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_G.draw(param0, param3);
           }
           if (var5_int - this.field_E.field_s <= SoftwareRasterizer.field_a) {
-            GzipDecompressor.a((byte) 119, this.field_G);
+            GzipDecompressor.pushSpriteRasterTarget((byte) 119, this.field_G);
             for (var7 = -this.field_E.field_s + this.width + this.field_x; var7 > 2 * this.field_A; var7 = var7 - 2 * this.field_A) {
             }
             param1.draw(-var7, 0);
@@ -308,9 +308,9 @@ final class StripedProgressWidget extends UiWidget {
         this.refreshTextures(-917474783);
     }
 
-    final static void a(byte param0) {
+    final static void showLoginWithRememberedAddress(byte param0) {
         String var2 = (String) null;
-        TextLayout.a((String) null, -32082, ContactCandidateSupport.field_a);
+        TextLayout.replaceLoginPanel((String) null, -32082, ContactCandidateSupport.field_a);
         if (param0 >= -45) {
           field_D = (String) null;
         }

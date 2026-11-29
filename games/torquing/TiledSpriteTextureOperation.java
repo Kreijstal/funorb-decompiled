@@ -124,7 +124,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
         return var3;
     }
 
-    final static void g(int param0) {
+    final static void drawBenefitsScreenshotPreview(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2_int = 0;
@@ -155,7 +155,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
             var6.draw(245, 199);
           }
           if (param0 < 68) {
-            TiledSpriteTextureOperation.g(6);
+            TiledSpriteTextureOperation.drawBenefitsScreenshotPreview(6);
           }
           if (CachedTextureProvider.field_j > RangeRemapTextureOperation.field_t) {
             var7 = ScrollingCircleRenderer.field_d[TextFieldValidator.field_h];

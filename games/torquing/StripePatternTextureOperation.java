@@ -58,7 +58,7 @@ final class StripePatternTextureOperation extends TextureOperation {
         return new AccountIdentifierState(VertexMesh.d((byte) -77), WavePatternTextureOperation.b(2));
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, Sprite[] param5) {
+    final static void drawTintedHorizontalThreeSlice(int param0, int param1, int param2, boolean param3, int param4, Sprite[] param5) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;

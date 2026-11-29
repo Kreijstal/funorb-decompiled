@@ -228,7 +228,7 @@ final class ClientPresentationSupport {
           if (11 == CachedTextureProvider.field_i) {
             ChatFilterCounts.a((byte) 105);
           }
-          SocketJs5Transport.a(DraggableWidgetContainer.field_E, (byte) -98, MenuScreen.field_g, OutlinedBitmapFontFactory.field_b);
+          SocketJs5Transport.updateLoadingProgressDialog(DraggableWidgetContainer.field_E, (byte) -98, MenuScreen.field_g, OutlinedBitmapFontFactory.field_b);
           ChecksummedPayloadRequest.drawRasterToCanvas(param1, 0, 0, 122);
           if (param0 != -99) {
             field_a = (int[]) null;

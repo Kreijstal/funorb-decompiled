@@ -11,7 +11,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     private boolean field_fb;
     private StripedProgressWidget field_db;
 
-    final static Sprite a(ResourceArchive param0, String param1, String param2, int param3) {
+    final static Sprite loadRgbSpriteByName(ResourceArchive param0, String param1, String param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -263,7 +263,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (this.field_ab) {
-            StripedProgressWidget.a((byte) -100);
+            StripedProgressWidget.showLoginWithRememberedAddress((byte) -100);
             return;
           }
           return;
@@ -279,7 +279,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (!this.field_ab) {
           return;
         }
-        StripedProgressWidget.a((byte) -100);
+        StripedProgressWidget.showLoginWithRememberedAddress((byte) -100);
     }
 
     final void showConnectionFailure(int param0) {

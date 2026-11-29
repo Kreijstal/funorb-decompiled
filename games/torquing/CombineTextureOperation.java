@@ -263,7 +263,7 @@ final class CombineTextureOperation extends TextureOperation {
         }
         if (!param0) {
           var3 = (byte[]) null;
-          CombineTextureOperation.a((byte[]) null, 74);
+          CombineTextureOperation.buildDecodedCoverageFont((byte[]) null, 74);
         }
     }
 
@@ -774,7 +774,7 @@ final class CombineTextureOperation extends TextureOperation {
         return var3;
     }
 
-    final static CoverageBitmapFont a(byte[] param0, int param1) {
+    final static CoverageBitmapFont buildDecodedCoverageFont(byte[] param0, int param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         CoverageBitmapFont stackIn_6_0 = null;

@@ -73,7 +73,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void a(boolean param0, ResourceArchive param1, int param2, ResourceArchive param3, ResourceArchive param4) {
+    final static void initializeAccountInterface(boolean param0, ResourceArchive param1, int param2, ResourceArchive param3, ResourceArchive param4) {
         try {
           if (param2 != 0) {
             CharSequence var6 = (CharSequence) null;
@@ -81,7 +81,7 @@ final class ArchiveIndex {
           }
           LevelCompletionUpdate.field_q = AccountValidationSupport.createEmailAvailabilityRequest(-121, "");
           LevelCompletionUpdate.field_q.complete(84, false);
-          IntrusiveDequeCursor.a(param4, true, param3, param1);
+          IntrusiveDequeCursor.loadSharedDialogArtwork(param4, true, param3, param1);
           QuickChatPhraseCache.initializeDialogHost(1);
           RankingRequestQueue.field_a = MonochromeRowCache.field_h;
           Model.field_o = MonochromeRowCache.field_h;

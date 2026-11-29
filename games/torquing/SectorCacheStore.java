@@ -377,7 +377,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static Sprite[] a(String param0, int param1, String param2, ResourceArchive param3) {
+    final static Sprite[] loadRgbSpriteFramesByName(String param0, int param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -393,7 +393,7 @@ final class SectorCacheStore {
         try {
           var4_int = param3.getGroupIdByName(param1, param2);
           var5 = param3.getFileIdByName(param0, param1 - 103, var4_int);
-          stackIn_1_0 = PolarDisplacementTextureOperation.a(var4_int, param3, var5, 482809644);
+          stackIn_1_0 = PolarDisplacementTextureOperation.loadRgbSpriteFramesById(var4_int, param3, var5, 482809644);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

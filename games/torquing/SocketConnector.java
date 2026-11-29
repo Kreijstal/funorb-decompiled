@@ -29,7 +29,7 @@ abstract class SocketConnector {
         return new java.net.Socket(this.host, this.port);
     }
 
-    final static CoverageBitmapFont a(int param0, int param1, int param2, ResourceArchive param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadCoverageFontById(int param0, int param1, int param2, ResourceArchive param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         ResourceArchive var6 = null;
         Object stackIn_4_0 = null;
@@ -43,10 +43,10 @@ abstract class SocketConnector {
         try {
           if (param0 >= -75) {
             var6 = (ResourceArchive) null;
-            SocketConnector.a(77, 31, 80, (ResourceArchive) null, (ResourceArchive) null);
+            SocketConnector.loadCoverageFontById(77, 31, 80, (ResourceArchive) null, (ResourceArchive) null);
           }
           if (SpriteSheetLoader.loadSpriteSheet(param1, param3, -1, param2)) {
-            stackIn_6_0 = CombineTextureOperation.a(param4.getFile(param1, 100, param2), 7028);
+            stackIn_6_0 = CombineTextureOperation.buildDecodedCoverageFont(param4.getFile(param1, 100, param2), 7028);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
@@ -73,21 +73,21 @@ abstract class SocketConnector {
 
     abstract java.net.Socket openSocket(int param0) throws IOException;
 
-    final static void a(int param0, int param1) {
+    final static void sortAndLimitRankingRows(int param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Torquing.field_u;
         try {
-          ThresholdTextureOperation.a(param1, param0 ^ -8141, true, ActiveSampleStreamNode.field_l, 0, ClientException.field_c, PlayerBall.field_o);
+          ThresholdTextureOperation.sortRankingRowRange(param1, param0 ^ -8141, true, ActiveSampleStreamNode.field_l, 0, ClientException.field_c, PlayerBall.field_o);
           if (param0 != 8191) {
             return;
           }
           for (var2_int = 0; var2_int < PlayerBall.field_o; var2_int++) {
             AppletHostSupport.field_g[param1 + var2_int] = var2_int;
           }
-          ThresholdTextureOperation.a(param1 + param1, param0 ^ -8153, false, ShapeRasterState.field_g, param1, SecondaryNodeDeque.field_d, param1 + PlayerBall.field_o);
+          ThresholdTextureOperation.sortRankingRowRange(param1 + param1, param0 ^ -8153, false, ShapeRasterState.field_g, param1, SecondaryNodeDeque.field_d, param1 + PlayerBall.field_o);
           if (PlayerBall.field_o > param1) {
             PlayerBall.field_o = param1;
           }

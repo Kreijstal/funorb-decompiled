@@ -47,21 +47,21 @@ class IncomingPacketSupport extends GameServiceRequestQueue {
 
     final static boolean isIncomingPayloadReady(int param0) {
         if (PacketReceiveState.field_a == -1) {
-          if (!BufferedSocket.a(1, 0)) {
+          if (!BufferedSocket.pollPacketBytes(1, 0)) {
             return false;
           }
           PacketReceiveState.field_a = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
           ScaledVectorShape.field_d.position = 0;
         }
         if (PacketReceiveState.field_a == -2) {
-          if (!BufferedSocket.a(2, 0)) {
+          if (!BufferedSocket.pollPacketBytes(2, 0)) {
             return false;
           }
           PacketReceiveState.field_a = ScaledVectorShape.field_d.readUnsignedShort(7088);
           ScaledVectorShape.field_d.position = 0;
         }
         if (param0 == 2) {
-          return BufferedSocket.a(PacketReceiveState.field_a, 0);
+          return BufferedSocket.pollPacketBytes(PacketReceiveState.field_a, 0);
         }
         return true;
     }

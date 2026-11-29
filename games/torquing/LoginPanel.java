@@ -355,7 +355,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (PlayerBall.allowsEmptyCredentials(0) ||
           !(this.field_C.text.length() <= 0) &&
           !(0 >= this.field_L.text.length())) {
-          AudioService.a(this.field_C.text, 122, this.field_L.text);
+          AudioService.submitLoginFields(this.field_C.text, 122, this.field_L.text);
         }
         if (param0 < 120) {
           this.handleKey(99, (UiWidget) null, 'ﾠ', 63);

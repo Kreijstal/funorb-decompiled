@@ -106,7 +106,7 @@ final class ColorToGrayscaleTextureOperation extends TextureOperation {
         }
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void resetMembershipScreen(byte param0, boolean param1) {
         AccountIdentifierState.field_a = 0;
         NameSuggestionsPanel.field_E = 0;
         RankingMetricSupport.field_c = 0;

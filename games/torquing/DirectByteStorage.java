@@ -25,7 +25,7 @@ final class DirectByteStorage extends ByteStorage {
         field_d = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingAchievementRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         AchievementProgressUpdate var4 = null;
@@ -64,7 +64,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void printClientError(int param0, String param1) {
         if (param0 == 3) {
           System.out.println("Error: " + ProgressDialog.replaceAllOccurrences(param1, "%0a", "\n", (byte) -82));
           return;
@@ -81,7 +81,7 @@ final class DirectByteStorage extends ByteStorage {
         if (param1 <= -85) {
           return;
         }
-        DirectByteStorage.a(63, 58);
+        DirectByteStorage.resendPendingAchievementRequests(63, 58);
     }
 
     static {

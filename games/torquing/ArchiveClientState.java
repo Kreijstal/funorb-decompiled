@@ -166,7 +166,7 @@ final class ArchiveClientState {
               }
               var3 = var3 + param0;
             }
-            DirectByteStorage.a(3, var3);
+            DirectByteStorage.printClientError(3, var3);
             var3 = ProgressDialog.replaceAllOccurrences(var3, ":", "%3a", (byte) -77);
             var3 = ProgressDialog.replaceAllOccurrences(var3, "@", "%40", (byte) -71);
             var3 = ProgressDialog.replaceAllOccurrences(var3, "&", "%26", (byte) -85);

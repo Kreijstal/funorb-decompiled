@@ -154,10 +154,10 @@ final class FlipTextureOperation extends TextureOperation {
         }
         FullscreenExitSupport.restoreCanvasAfterFullscreen(param0 ^ -105);
         if (QuickChatParameterKind.field_d != null) {
-          SpriteSheetDecoder.a(-93, QuickChatParameterKind.field_d);
+          SpriteSheetDecoder.detachCanvasInputHandlers(-93, QuickChatParameterKind.field_d);
         }
         CombineTextureOperation.a(true);
-        ShapeRasterState.b(param0 ^ 1);
+        ShapeRasterState.clearPointerHandlerReference(param0 ^ 1);
         AccountValidationSupport.closeClientCacheResources(0);
         if (PolygonShadowCaster.hasLoginOrSessionSocket((byte) -34)) {
           OutgoingPacketState.field_d.writeCipheredOpcode(121, 1);
@@ -188,7 +188,7 @@ final class FlipTextureOperation extends TextureOperation {
           try {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, (byte) -85, "getcookies"));
-              var4 = ToneCurveTextureOperation.a(';', var3, 0);
+              var4 = ToneCurveTextureOperation.splitStringOnCharacter(';', var3, 0);
               var5 = -110 / ((param2 + 25) / 51);
               for (var6 = 0; var4.length > var6; var6++) {
                 var7 = var4[var6].indexOf('=');

@@ -16,7 +16,7 @@ final class AccountRequestState {
         field_b = null;
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, int param1, ResourceArchive param2, int param3, int param4) {
+    final static BinaryBitmapFont loadBitmapFontById(ResourceArchive param0, int param1, ResourceArchive param2, int param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         BinaryBitmapFont stackIn_4_0 = null;

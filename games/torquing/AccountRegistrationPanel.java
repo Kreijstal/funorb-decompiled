@@ -281,7 +281,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           var2 = Integer.parseInt(this.field_I.text);
         } catch (NumberFormatException numberFormatException) {
         }
-        return ArchiveLoadProgress.a(this, this.field_B.text, var2, this.field_F.field_A, param0 ^ -7014, this.field_K.text, this.field_E.text);
+        return ArchiveLoadProgress.beginAccountCreation(this, this.field_B.text, var2, this.field_F.field_A, param0 ^ -7014, this.field_K.text, this.field_E.text);
     }
 
     private final int addLabeledFieldWithValidationIcon(int param0, String param1, int param2, UiWidget param3, int param4) {
@@ -325,7 +325,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         }
     }
 
-    final static String a(String param0, String param1, int param2, String param3) {
+    final static String replaceAllLiteral(String param0, String param1, int param2, String param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -419,7 +419,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         field_H = null;
     }
 
-    final static String i(int param0) {
+    final static String getLoginIdentifierText(int param0) {
         if (RankingRequestQueue.field_a == ByteArrayPoolSupport.field_b) {
           return ThemedButtonRenderer.field_u;
         }

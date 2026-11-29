@@ -316,7 +316,7 @@ final class ArchiveLoadProgress {
         }
     }
 
-    final static boolean a(AccountRegistrationPanel param0, String param1, int param2, boolean param3, int param4, String param5, String param6) {
+    final static boolean beginAccountCreation(AccountRegistrationPanel param0, String param1, int param2, boolean param3, int param4, String param5, String param6) {
         AccountCreationResultPanel var7 = null;
         RuntimeException var7_ref = null;
         RuntimeException stackIn_17_0 = null;

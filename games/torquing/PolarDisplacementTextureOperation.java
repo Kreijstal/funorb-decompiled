@@ -7,7 +7,7 @@ final class PolarDisplacementTextureOperation extends TextureOperation {
     static int field_s;
     static String field_u;
 
-    final static Sprite[] a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static Sprite[] loadRgbSpriteFramesById(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         Sprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;

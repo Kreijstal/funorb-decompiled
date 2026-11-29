@@ -170,7 +170,7 @@ final class SoundCache {
             stackIn_6_0 = HorizontalCoordinateTextureOperation.field_s;
             return stackIn_6_0;
           }
-          var3 = ToneCurveTextureOperation.a('.', param1, 0);
+          var3 = ToneCurveTextureOperation.splitStringOnCharacter('.', param1, 0);
           if (2 > var3.length) {
             stackIn_9_0 = CheckboxRenderer.field_l;
             return stackIn_9_0;

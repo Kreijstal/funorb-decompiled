@@ -39,17 +39,17 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var10 = var16.field_u << 1;
           if (ByteStorage.field_b == null) {
             ByteStorage.field_b = new Sprite(var9, var10);
-            GzipDecompressor.a((byte) 99, ByteStorage.field_b);
+            GzipDecompressor.pushSpriteRasterTarget((byte) 99, ByteStorage.field_b);
           } else {
             if (ByteStorage.field_b.field_s < var9) {
               ByteStorage.field_b = new Sprite(var9, var10);
-              GzipDecompressor.a((byte) 99, ByteStorage.field_b);
+              GzipDecompressor.pushSpriteRasterTarget((byte) 99, ByteStorage.field_b);
             } else {
               if (var10 > ByteStorage.field_b.field_t) {
                 ByteStorage.field_b = new Sprite(var9, var10);
-                GzipDecompressor.a((byte) 99, ByteStorage.field_b);
+                GzipDecompressor.pushSpriteRasterTarget((byte) 99, ByteStorage.field_b);
               } else {
-                GzipDecompressor.a((byte) -105, ByteStorage.field_b);
+                GzipDecompressor.pushSpriteRasterTarget((byte) -105, ByteStorage.field_b);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -77,17 +77,17 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var10Lifetime1 = var15.field_u << 1;
         if (ByteStorage.field_b == null) {
           ByteStorage.field_b = new Sprite(var9Lifetime1, var10Lifetime1);
-          GzipDecompressor.a((byte) 99, ByteStorage.field_b);
+          GzipDecompressor.pushSpriteRasterTarget((byte) 99, ByteStorage.field_b);
         } else {
           if (ByteStorage.field_b.field_s < var9Lifetime1) {
             ByteStorage.field_b = new Sprite(var9Lifetime1, var10Lifetime1);
-            GzipDecompressor.a((byte) 99, ByteStorage.field_b);
+            GzipDecompressor.pushSpriteRasterTarget((byte) 99, ByteStorage.field_b);
           } else {
             if (var10Lifetime1 > ByteStorage.field_b.field_t) {
               ByteStorage.field_b = new Sprite(var9Lifetime1, var10Lifetime1);
-              GzipDecompressor.a((byte) 99, ByteStorage.field_b);
+              GzipDecompressor.pushSpriteRasterTarget((byte) 99, ByteStorage.field_b);
             } else {
-              GzipDecompressor.a((byte) -105, ByteStorage.field_b);
+              GzipDecompressor.pushSpriteRasterTarget((byte) -105, ByteStorage.field_b);
               SoftwareRasterizer.clearRaster();
             }
           }

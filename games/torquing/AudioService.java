@@ -89,9 +89,9 @@ final class AudioService implements Runnable {
         }
     }
 
-    final static void a(String param0, int param1, String param2) {
+    final static void submitLoginFields(String param0, int param1, String param2) {
         try {
-          GuestPlayConfirmationForm.a(false, -78, param2, param0);
+          GuestPlayConfirmationForm.beginLogin(false, -78, param2, param0);
           if (param1 < 121) {
             field_d = (Random) null;
           }

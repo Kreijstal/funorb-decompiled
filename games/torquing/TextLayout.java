@@ -6,7 +6,7 @@ abstract class TextLayout {
     static BufferedRandomAccessFile[] field_b;
     TextLineMetrics[] field_c;
 
-    final static void a(String param0, int param1, String param2) {
+    final static void replaceLoginPanel(String param0, int param1, String param2) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;

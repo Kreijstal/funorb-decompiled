@@ -39,7 +39,7 @@ final class Bzip2State {
     int field_H;
     int field_m;
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         RuntimeException stackIn_5_0 = null;
@@ -121,7 +121,7 @@ final class Bzip2State {
         field_F = null;
         if (param0 != 44) {
           java.awt.Canvas var2 = (java.awt.Canvas) null;
-          Bzip2State.a((java.awt.Canvas) null, (byte) -16);
+          Bzip2State.detachCanvasInputListeners((java.awt.Canvas) null, (byte) -16);
           field_a = null;
           return;
         }

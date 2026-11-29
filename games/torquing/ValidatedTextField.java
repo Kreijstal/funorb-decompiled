@@ -59,7 +59,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           this.field_N = param0;
           if (param1 <= 74) {
-            ValidatedTextField.j((byte) 91);
+            ValidatedTextField.showLoadingProgressDialog((byte) 91);
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "gp.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -78,7 +78,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         field_Q = null;
     }
 
-    final static void j(byte param0) {
+    final static void showLoadingProgressDialog(byte param0) {
         DialogHostState.field_a.closeAllDialogs(6);
         if (param0 == -34) {
           if (CacheEntry.field_r == null) {

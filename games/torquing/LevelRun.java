@@ -109,7 +109,7 @@ final class LevelRun {
           }
           this.setObjectType31FaceValues(false, 0);
           this.field_w = false;
-          this.field_T = AccountRegistrationPanel.a("ff9040", "ffffff", 93, this.field_T);
+          this.field_T = AccountRegistrationPanel.replaceAllLiteral("ff9040", "ffffff", 93, this.field_T);
           this.field_z = 0;
           this.field_k = this.field_d.getTimeLimitMillis(-31648);
           this.field_r = 3000;
@@ -213,7 +213,7 @@ final class LevelRun {
             this.field_s = this.field_U;
             this.awardAchievement(12, (byte) 61, 243);
           }
-          this.field_T = AccountRegistrationPanel.a("ff9040", "ff0000", -104, this.field_T);
+          this.field_T = AccountRegistrationPanel.replaceAllLiteral("ff9040", "ff0000", -104, this.field_T);
           var5 = this.field_d.field_q;
           for (var6 = 0; this.field_D.length > var6; var6++) {
             if (null == this.field_D[var6] &&
@@ -1266,7 +1266,7 @@ final class LevelRun {
               continue;
             }
             this.field_k = 0;
-            this.field_T = AccountRegistrationPanel.a("ff9040", "ffffff", -93, this.field_T.toString());
+            this.field_T = AccountRegistrationPanel.replaceAllLiteral("ff9040", "ffffff", -93, this.field_T.toString());
             this.completeLevelRun(62);
             IterableNodeHashTable.field_c = null;
             if (!UnderlinedTextRenderer.isGuestSession((byte) 117)) {

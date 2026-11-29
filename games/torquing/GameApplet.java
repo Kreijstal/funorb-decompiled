@@ -579,7 +579,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (AppletContextSupport.isDecimalInteger((byte) -104, (CharSequence) ((Object) var4)) &&
-                        !(ToneCurveTextureOperation.a((byte) -85, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(ToneCurveTextureOperation.parseDecimalInt((byte) -85, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(10, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }

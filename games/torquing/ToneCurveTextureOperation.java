@@ -79,7 +79,7 @@ final class ToneCurveTextureOperation extends TextureOperation {
         int[] var5 = this.field_s[this.field_s.length - 1];
         if (param0 < 27) {
           CharSequence var6 = (CharSequence) null;
-          ToneCurveTextureOperation.a((byte) -52, (CharSequence) null);
+          ToneCurveTextureOperation.parseDecimalInt((byte) -52, (CharSequence) null);
         }
         this.field_y = new int[]{var4[0] - var5[0] + var4[0], var4[1] + (-var5[1] + var4[1])};
         this.field_u = new int[]{var10[0] + var10[0] - var13[0], var10[1] - var13[1] + var10[1]};
@@ -222,7 +222,7 @@ final class ToneCurveTextureOperation extends TextureOperation {
         return var8;
     }
 
-    final static int a(byte param0, CharSequence param1) {
+    final static int parseDecimalInt(byte param0, CharSequence param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int stackIn_1_0 = 0;
@@ -266,13 +266,13 @@ final class ToneCurveTextureOperation extends TextureOperation {
         }
         if (param0 <= 123) {
           ResourceArchive var3 = (ResourceArchive) null;
-          ToneCurveTextureOperation.a(76, (ResourceArchive) null, (ResourceArchive) null);
+          ToneCurveTextureOperation.setMembershipInterfaceArchives(76, (ResourceArchive) null, (ResourceArchive) null);
         }
         FixedPointTrigSupport.initializeTextureTrigTables(14837);
         this.buildToneCurveLookup(false);
     }
 
-    final static String[] a(char param0, String param1, int param2) {
+    final static String[] splitStringOnCharacter(char param0, String param1, int param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -320,11 +320,11 @@ final class ToneCurveTextureOperation extends TextureOperation {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1, ResourceArchive param2) {
+    final static void setMembershipInterfaceArchives(int param0, ResourceArchive param1, ResourceArchive param2) {
         try {
           if (param0 != 1) {
             String var4 = (String) null;
-            ToneCurveTextureOperation.a('\021', (String) null, -20);
+            ToneCurveTextureOperation.splitStringOnCharacter('\021', (String) null, -20);
           }
           ContactLookupSupport.field_a = param1;
           ContactRosterEntry.field_mb = param2;

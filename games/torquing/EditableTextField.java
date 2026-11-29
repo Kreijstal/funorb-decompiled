@@ -160,14 +160,14 @@ class EditableTextField extends InteractiveWidget {
                         var18 = -1 + (TriangleRasterizer.field_p - var17);
                       }
                       if (var17 >= 0) {
-                        GzipDecompressor.a(var18, var16Lifetime2 + var17, -98, param6, param2);
+                        GzipDecompressor.fillHalfAlphaSpan(var18, var16Lifetime2 + var17, -98, param6, param2);
                       } else {
-                        GzipDecompressor.a(var18 + var17, var16Lifetime2, -114, param6, param2);
+                        GzipDecompressor.fillHalfAlphaSpan(var18 + var17, var16Lifetime2, -114, param6, param2);
                       }
                     } else {
                       if (var17 >= 0 &&
                         var17 < TriangleRasterizer.field_p) {
-                        GzipDecompressor.a(var18, var17 + var16Lifetime2, -104, param6, param2);
+                        GzipDecompressor.fillHalfAlphaSpan(var18, var17 + var16Lifetime2, -104, param6, param2);
                       }
                     }
                   }
@@ -236,16 +236,16 @@ class EditableTextField extends InteractiveWidget {
                 if (0 == var17Lifetime1) {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < TriangleRasterizer.field_p) {
-                    GzipDecompressor.a(var17Lifetime1, var16Lifetime1 + var15Lifetime1, -98, param6, param2);
+                    GzipDecompressor.fillHalfAlphaSpan(var17Lifetime1, var16Lifetime1 + var15Lifetime1, -98, param6, param2);
                   }
                 } else {
                   if (var17Lifetime1 + var16Lifetime1 >= TriangleRasterizer.field_p) {
                     var17Lifetime1 = TriangleRasterizer.field_p - var16Lifetime1 - 1;
                   }
                   if (0 <= var16Lifetime1) {
-                    GzipDecompressor.a(var17Lifetime1, var16Lifetime1 + var15Lifetime1, -114, param6, param2);
+                    GzipDecompressor.fillHalfAlphaSpan(var17Lifetime1, var16Lifetime1 + var15Lifetime1, -114, param6, param2);
                   } else {
-                    GzipDecompressor.a(var17Lifetime1 + var16Lifetime1, var15Lifetime1, -123, param6, param2);
+                    GzipDecompressor.fillHalfAlphaSpan(var17Lifetime1 + var16Lifetime1, var15Lifetime1, -123, param6, param2);
                   }
                 }
               }

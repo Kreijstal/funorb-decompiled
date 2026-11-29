@@ -56,7 +56,7 @@ final class VoronoiTextureOperation extends TextureOperation {
           var5_int = param1.getGroupIdByName(param4 ^ -256, param2);
           var6 = param1.getFileIdByName(param3, -112, var5_int);
           if (param4 == 255) {
-            stackIn_4_0 = AccountRequestState.a(param1, var5_int, param0, var6, param4 ^ 237);
+            stackIn_4_0 = AccountRequestState.loadBitmapFontById(param1, var5_int, param0, var6, param4 ^ 237);
             return stackIn_4_0;
           }
           stackIn_2_0 = (BinaryBitmapFont) null;

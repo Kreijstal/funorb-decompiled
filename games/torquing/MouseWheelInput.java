@@ -9,7 +9,7 @@ abstract class MouseWheelInput {
 
     abstract int pollRotation(int param0);
 
-    final static void a(Sprite param0, boolean param1) {
+    final static void setMembershipLogoSprite(Sprite param0, boolean param1) {
         try {
           ScaledVectorShape.field_b = param0;
           if (param1) {
@@ -20,7 +20,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static boolean a(boolean param0, int param1, int param2, int param3) {
+    final static boolean rankingRowPrecedes(boolean param0, int param1, int param2, int param3) {
         int var4;
         int var5;
         int var4Lifetime1;
@@ -91,7 +91,7 @@ abstract class MouseWheelInput {
         field_c = null;
     }
 
-    final static QuickChatParameterKind[] c(int param0) {
+    final static QuickChatParameterKind[] getQuickChatParameterKinds(int param0) {
         if (param0 == 0) {
           return new QuickChatParameterKind[]{SocketJs5Transport.field_t, NanoFrameTimer.field_k, LevelFileLoadState.field_a, Js5Transport.field_p, MembershipTextResources.field_b, ActiveSampleStreamNode.field_k, ValidatedTextField.field_L, DiskArchiveRequest.field_z, AccountIdentifierState.field_d, LevelCompletionUpdate.field_r, HighscoreRetrySupport.field_a, AccountFlowState.field_a, AppletContextSupport.field_a, ShapeRasterState.field_f};
         }

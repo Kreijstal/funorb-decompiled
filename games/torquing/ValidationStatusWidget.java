@@ -98,17 +98,17 @@ final class ValidationStatusWidget extends RichTextWidget {
             var12 = var34.field_u << 1;
             if (this.field_G == null) {
               this.field_G = new Sprite(var11, var12);
-              GzipDecompressor.a((byte) 97, this.field_G);
+              GzipDecompressor.pushSpriteRasterTarget((byte) 97, this.field_G);
             } else {
               if (var11 > this.field_G.field_s) {
                 this.field_G = new Sprite(var11, var12);
-                GzipDecompressor.a((byte) 97, this.field_G);
+                GzipDecompressor.pushSpriteRasterTarget((byte) 97, this.field_G);
               } else {
                 if (var12 > this.field_G.field_t) {
                   this.field_G = new Sprite(var11, var12);
-                  GzipDecompressor.a((byte) 97, this.field_G);
+                  GzipDecompressor.pushSpriteRasterTarget((byte) 97, this.field_G);
                 } else {
-                  GzipDecompressor.a((byte) 31, this.field_G);
+                  GzipDecompressor.pushSpriteRasterTarget((byte) 31, this.field_G);
                   SoftwareRasterizer.clearRaster();
                 }
               }
@@ -147,18 +147,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime2 = var29.field_u << 1;
           if (this.field_G == null) {
             this.field_G = new Sprite(var11Lifetime2, var12Lifetime2);
-            GzipDecompressor.a((byte) 97, this.field_G);
+            GzipDecompressor.pushSpriteRasterTarget((byte) 97, this.field_G);
           } else {
             if (var11Lifetime2 > this.field_G.field_s) {
               this.field_G = new Sprite(var11Lifetime2, var12Lifetime2);
-              GzipDecompressor.a((byte) 97, this.field_G);
+              GzipDecompressor.pushSpriteRasterTarget((byte) 97, this.field_G);
             } else {
               if (var12Lifetime2 <= this.field_G.field_t) {
-                GzipDecompressor.a((byte) 31, this.field_G);
+                GzipDecompressor.pushSpriteRasterTarget((byte) 31, this.field_G);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_G = new Sprite(var11Lifetime2, var12Lifetime2);
-                GzipDecompressor.a((byte) 97, this.field_G);
+                GzipDecompressor.pushSpriteRasterTarget((byte) 97, this.field_G);
               }
             }
           }
@@ -197,18 +197,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         var12Lifetime1 = var22.field_u << 1;
         if (this.field_G == null) {
           this.field_G = new Sprite(var11Lifetime1, var12Lifetime1);
-          GzipDecompressor.a((byte) 97, this.field_G);
+          GzipDecompressor.pushSpriteRasterTarget((byte) 97, this.field_G);
         } else {
           if (var11Lifetime1 > this.field_G.field_s) {
             this.field_G = new Sprite(var11Lifetime1, var12Lifetime1);
-            GzipDecompressor.a((byte) 97, this.field_G);
+            GzipDecompressor.pushSpriteRasterTarget((byte) 97, this.field_G);
           } else {
             if (var12Lifetime1 <= this.field_G.field_t) {
-              GzipDecompressor.a((byte) 31, this.field_G);
+              GzipDecompressor.pushSpriteRasterTarget((byte) 31, this.field_G);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_G = new Sprite(var11Lifetime1, var12Lifetime1);
-              GzipDecompressor.a((byte) 97, this.field_G);
+              GzipDecompressor.pushSpriteRasterTarget((byte) 97, this.field_G);
             }
           }
         }

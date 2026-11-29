@@ -5,7 +5,7 @@ final class RgbSpriteFrameLoader {
     static java.math.BigInteger field_b;
     static boolean field_a;
 
-    final static void a(int param0, String param1, String[] param2, int param3) {
+    final static void setAccountCreationResponse(int param0, String param1, String[] param2, int param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         int stackIn_12_0 = 0;

@@ -42,7 +42,7 @@ final class StartupLogoRenderer {
         if (SingleChildWidgetContainer.field_z > 200) {
           var5 = (-SingleChildWidgetContainer.field_z + 250 << 8) / 50;
         }
-        GzipDecompressor.a((byte) -106, field_a);
+        GzipDecompressor.pushSpriteRasterTarget((byte) -106, field_a);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
         VerticalCoordinateTextureOperation.drawStartupLogoMeshes(122);

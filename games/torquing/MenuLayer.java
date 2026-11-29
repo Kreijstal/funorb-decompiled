@@ -12,7 +12,7 @@ abstract class MenuLayer {
         int var4 = Torquing.field_u;
         try {
           var1 = new Sprite(540, 140);
-          GzipDecompressor.a((byte) -121, var1);
+          GzipDecompressor.pushSpriteRasterTarget((byte) -121, var1);
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
           SingleChildWidgetContainer.field_z = 0;

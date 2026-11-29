@@ -39,10 +39,10 @@ final class TriangleContactSupport extends IntrusiveNode {
           } else {
             LevelRun.field_u = ArchiveRequest.field_q;
           }
-          LevelRun.field_u = NetworkArchiveRequest.a(-115, new CharSequence[]{(CharSequence) ((Object) LevelRun.field_u), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) SpriteSheetDecoder.field_b)});
+          LevelRun.field_u = NetworkArchiveRequest.joinText(-115, new CharSequence[]{(CharSequence) ((Object) LevelRun.field_u), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) SpriteSheetDecoder.field_b)});
         }
         IsaacCipher.field_m.closeDialog(true);
-        ValidatedTextField.j((byte) -34);
+        ValidatedTextField.showLoadingProgressDialog((byte) -34);
         if (param0 <= -43) {
           return;
         }

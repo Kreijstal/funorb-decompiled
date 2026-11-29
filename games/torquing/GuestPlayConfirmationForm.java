@@ -128,7 +128,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         }
     }
 
-    final static void a(boolean param0, int param1, String param2, String param3) {
+    final static void beginLogin(boolean param0, int param1, String param2, String param3) {
         MembershipTextResources.field_a = param3;
         MenuScreenState.field_g = param2;
         if (param1 != -78) {
@@ -211,7 +211,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         field_F = null;
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean isRepeatedCharacterString(byte param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

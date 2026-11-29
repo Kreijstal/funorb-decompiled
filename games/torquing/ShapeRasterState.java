@@ -24,7 +24,7 @@ final class ShapeRasterState {
         field_f = null;
     }
 
-    final static void b(int param0) {
+    final static void clearPointerHandlerReference(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         if (Cp1252ExtensionTable.field_b != null) {
@@ -34,7 +34,7 @@ final class ShapeRasterState {
           }
         }
         if (param0 != 1) {
-          ShapeRasterState.b(60);
+          ShapeRasterState.clearPointerHandlerReference(60);
         }
     }
 
@@ -81,7 +81,7 @@ final class ShapeRasterState {
         }
     }
 
-    final static Boolean a(int param0) {
+    final static Boolean takeAccountResponseFlag(int param0) {
         Boolean var1 = FootballSkinMesh.field_T;
         FootballSkinMesh.field_T = null;
         if (param0 >= -12) {

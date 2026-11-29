@@ -27,7 +27,7 @@ final class DialogHostState {
           if (param3) {
             field_b = (String) null;
           }
-          stackIn_3_0 = SocketConnector.a(-97, var5_int, var6, param1, param2);
+          stackIn_3_0 = SocketConnector.loadCoverageFontById(-97, var5_int, var6, param1, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -15,12 +15,12 @@ final class MandelbrotTextureOperation extends TextureOperation {
         if (param0) {
           MandelbrotTextureOperation.clearStaticReferences(48);
         }
-        String var1 = AccountRegistrationPanel.i(20);
+        String var1 = AccountRegistrationPanel.getLoginIdentifierText(20);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new AccountIdentifierState(AccountRegistrationPanel.i(20), DialogHostState.b(true));
+        return new AccountIdentifierState(AccountRegistrationPanel.getLoginIdentifierText(20), DialogHostState.b(true));
     }
 
     final static void expandSpriteOutline(int param0, boolean param1, Sprite param2, int param3, int param4, int param5, int param6, int param7) {
@@ -122,7 +122,7 @@ final class MandelbrotTextureOperation extends TextureOperation {
         this.field_v = 0;
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, int param4, int param5) {
+    final static void appendRankingWorkspaceRow(int param0, int param1, boolean param2, int param3, int param4, int param5) {
         SecondaryNodeHashTable.field_a[PlayerBall.field_o] = param5;
         AppletHostSupport.field_g[PlayerBall.field_o] = PlayerBall.field_o;
         AccountNameAvailabilityValidator.field_o[PlayerBall.field_o] = param0;

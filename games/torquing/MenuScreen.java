@@ -2622,7 +2622,7 @@ final class MenuScreen {
                     stackIn_61_2 = 0;
                     stackIn_62_3 = (FixedPointTrigSupport.field_b.field_L != 0);
                     stackIn_65_4 = (AchievementUnlockState.field_b != 0);
-                    ((PalettedBitmapFont) (Object) stackIn_58_0).drawCentred(SpriteSheetDecoder.a(stackIn_59_1, stackIn_61_2, stackIn_62_3, stackIn_65_4), 321, 190 + MeshVertexNormal.field_c.field_x + 1, 0, -1);
+                    ((PalettedBitmapFont) (Object) stackIn_58_0).drawCentred(SpriteSheetDecoder.getSaveResultsRequirementLine(stackIn_59_1, stackIn_61_2, stackIn_62_3, stackIn_65_4), 321, 190 + MeshVertexNormal.field_c.field_x + 1, 0, -1);
                     stackIn_67_0 = CubicCurveRasterizer.field_c;
                     stackIn_68_1 = (FixedPointTrigSupport.field_b.field_s != 0);
                     stackIn_71_2 = (AchievementUnlockState.field_b != 0);
@@ -2648,7 +2648,7 @@ final class MenuScreen {
                   if (this.field_h != 11) {
                     break regionExit1;
                   }
-                  SlopeMagnitudeTextureOperation.b(-1);
+                  SlopeMagnitudeTextureOperation.loadBenefitsScreenAssets(-1);
                   AccountRequestState.field_a[AccountIdentifierState.field_a].drawTransparent(245, 199);
                   if (RangeRemapTextureOperation.field_t < DitheredSpriteRenderer.field_a.length << 2) {
                     DitheredSpriteRenderer.drawIndexedSpriteWithDither(-(RangeRemapTextureOperation.field_t >> 2) + DitheredSpriteRenderer.field_a.length, AccountRequestState.field_a[TextFieldValidator.field_h], 245, 199, DitheredSpriteRenderer.field_a);

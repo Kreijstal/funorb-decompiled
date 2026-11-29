@@ -95,7 +95,7 @@ final class ActiveSampleStreamNode extends IntrusiveNode {
                 return false;
               }
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, (byte) -85, "getcookies"));
-              var4 = ToneCurveTextureOperation.a(';', var3, 0);
+              var4 = ToneCurveTextureOperation.splitStringOnCharacter(';', var3, 0);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&

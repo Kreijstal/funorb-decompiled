@@ -36,7 +36,7 @@ final class QuickChatPhrase extends DualLinkNode {
         var9 = Torquing.field_u;
         try {
           if (param0 == param1) {
-            this.field_r = ToneCurveTextureOperation.a('<', param2.readString((byte) 122), 0);
+            this.field_r = ToneCurveTextureOperation.splitStringOnCharacter('<', param2.readString((byte) 122), 0);
           } else {
             if (param0 == 2) {
               var4_int = param2.readUnsignedByte((byte) -101);
