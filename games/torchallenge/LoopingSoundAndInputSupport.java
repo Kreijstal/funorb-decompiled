@@ -30,27 +30,27 @@ final class LoopingSoundAndInputSupport {
         if (param0 <= 120) {
           java.awt.Component var2 = (java.awt.Component) null;
           LoopingSoundAndInputSupport.detachKeyboardListeners((byte) -66, (java.awt.Component) null);
-          if (null != ki.field_d) {
-            WeightedLruCache.removeChildAudioStream((byte) 15, ki.field_d);
-            ub.field_n = -1;
-            ki.field_d = null;
+          if (null != NoticeTextAndSoundState.field_d) {
+            WeightedLruCache.removeChildAudioStream((byte) 15, NoticeTextAndSoundState.field_d);
+            BenefitsAndTileCollisionState.field_n = -1;
+            NoticeTextAndSoundState.field_d = null;
             IntrusiveDequeCursor.field_g = -1;
             return;
           }
-          ub.field_n = -1;
-          ki.field_d = null;
+          BenefitsAndTileCollisionState.field_n = -1;
+          NoticeTextAndSoundState.field_d = null;
           IntrusiveDequeCursor.field_g = -1;
           return;
         }
-        if (null == ki.field_d) {
-          ub.field_n = -1;
-          ki.field_d = null;
+        if (null == NoticeTextAndSoundState.field_d) {
+          BenefitsAndTileCollisionState.field_n = -1;
+          NoticeTextAndSoundState.field_d = null;
           IntrusiveDequeCursor.field_g = -1;
           return;
         }
-        WeightedLruCache.removeChildAudioStream((byte) 15, ki.field_d);
-        ub.field_n = -1;
-        ki.field_d = null;
+        WeightedLruCache.removeChildAudioStream((byte) 15, NoticeTextAndSoundState.field_d);
+        BenefitsAndTileCollisionState.field_n = -1;
+        NoticeTextAndSoundState.field_d = null;
         IntrusiveDequeCursor.field_g = -1;
     }
 
@@ -73,7 +73,7 @@ final class LoopingSoundAndInputSupport {
           param1.removeFocusListener(ClientClockAndInterfaceSupport.field_d);
           RichTextWidget.field_Q = -1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "sd.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "sd.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

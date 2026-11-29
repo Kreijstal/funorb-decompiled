@@ -55,25 +55,25 @@ abstract class ByteStorage {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
     final static TooltipAndWidgetTheme getDefaultWidgetTheme(int param0) {
-        if (pf.field_f == null) {
-          pf.field_f = new TooltipAndWidgetTheme();
-          pf.field_f.buildDefaultWidgetStyles(RasterBuffer.field_g, -22373);
-          pf.field_f.field_e = 7697781;
-          pf.field_f.field_r = 5;
-          pf.field_f.field_o = 4;
-          pf.field_f.field_h = 0;
-          pf.field_f.field_t = GameApplet.field_f;
-          pf.field_f.field_k = 6;
-          pf.field_f.field_n = 14;
-          pf.field_f.field_p = 2763306;
+        if (BenefitsAndVictoryAssets.field_f == null) {
+          BenefitsAndVictoryAssets.field_f = new TooltipAndWidgetTheme();
+          BenefitsAndVictoryAssets.field_f.buildDefaultWidgetStyles(RasterBuffer.field_g, -22373);
+          BenefitsAndVictoryAssets.field_f.field_e = 7697781;
+          BenefitsAndVictoryAssets.field_f.field_r = 5;
+          BenefitsAndVictoryAssets.field_f.field_o = 4;
+          BenefitsAndVictoryAssets.field_f.field_h = 0;
+          BenefitsAndVictoryAssets.field_f.field_t = GameApplet.field_f;
+          BenefitsAndVictoryAssets.field_f.field_k = 6;
+          BenefitsAndVictoryAssets.field_f.field_n = 14;
+          BenefitsAndVictoryAssets.field_f.field_p = 2763306;
         }
         int var1 = 24 % ((52 - param0) / 61);
-        return pf.field_f;
+        return BenefitsAndVictoryAssets.field_f;
     }
 
     public static void a(int param0) {
@@ -230,8 +230,8 @@ abstract class ByteStorage {
           if (param3 && (param4 == 0 ||
             param4 == 2)) {
             for (var20 = 0; var20 < 5; var20++) {
-              if (0 < (1 << var20 & vi.field_a)) {
-                var19 = TowerEntityAndLevelState.field_g[mh.field_d[var20]];
+              if (0 < (1 << var20 & EmailValidationError.field_a)) {
+                var19 = TowerEntityAndLevelState.field_g[AssetAndAccountSupport.field_d[var20]];
                 if (!ProgressMessageDialog.field_pb[-(TowerEntityAndLevelState.field_e * 5) + var19.variant] &&
                   var15 == 0) {
                   var17 = var19.field_D;
@@ -255,7 +255,7 @@ abstract class ByteStorage {
           if (param3 && (param4 == 0 ||
             param4 == 2)) {
             for (var20Lifetime1 = 0; var20Lifetime1 < 5; var20Lifetime1++) {
-              if ((vi.field_a & 1 << var20Lifetime1) > 0) {
+              if ((EmailValidationError.field_a & 1 << var20Lifetime1) > 0) {
                 if (var15 != 0 &&
                   var16 == var20Lifetime1) {
                   MusicPatchNode.field_j.drawBlendedTowardColor(var10 + param0, param1 + var11, -(5 * var17) + 255, 16777215);
@@ -365,7 +365,7 @@ abstract class ByteStorage {
             var11Lifetime3 = 6 + ArchiveSourceManager.field_a[1];
             var20Lifetime4 = 8;
             var10Lifetime3 = ArchiveSourceManager.field_a[0] + 7;
-            if (null != cj.field_f) {
+            if (null != LevelSelectionAndSoundState.field_f) {
               MenuSelectionInput.field_h[TowerAndBossState.field_e].drawTransparent(var10Lifetime3, var11Lifetime3);
             }
             var11Lifetime3Lifetime1 = ArchiveSourceManager.field_a[1] + (ArchiveSourceManager.field_a[3] - HealthIconAndSpriteBuffers.field_d[1].fullHeight >> 1);
@@ -377,9 +377,9 @@ abstract class ByteStorage {
             var12Lifetime3Lifetime1 = var21Lifetime1 * var20Lifetime4;
             var23Lifetime1 = 0;
             var24Lifetime1 = 0;
-            if (cj.field_f != null) {
-              var23Lifetime1 = cj.field_f.field_db;
-              var24Lifetime1 = cj.field_f.field_d;
+            if (LevelSelectionAndSoundState.field_f != null) {
+              var23Lifetime1 = LevelSelectionAndSoundState.field_f.field_db;
+              var24Lifetime1 = LevelSelectionAndSoundState.field_f.field_d;
               if (var23Lifetime1 <= 0) {
                 var23Lifetime1 = 0;
               }
@@ -410,10 +410,10 @@ abstract class ByteStorage {
             }
             SoftwareRasterizer.restoreClip(ArchiveRequest.field_w);
           }
-          var12Lifetime4 = oj.field_e[2];
-          var11Lifetime4 = oj.field_e[1];
-          var10Lifetime4 = oj.field_e[0];
-          var13Lifetime2 = oj.field_e[3];
+          var12Lifetime4 = LocalizedClientText.field_e[2];
+          var11Lifetime4 = LocalizedClientText.field_e[1];
+          var10Lifetime4 = LocalizedClientText.field_e[0];
+          var13Lifetime2 = LocalizedClientText.field_e[3];
           var10Lifetime4 = 2 + (var10Lifetime4 + (var12Lifetime4 >> 1) + 12);
           var18Lifetime1 = 24;
           var20Lifetime5 = 0;
@@ -461,14 +461,14 @@ abstract class ByteStorage {
           if ((0 == param4 ||
             param4 == 2) &&
             param3) {
-            TorChallenge.field_E = MenuAndAccountSupport.drawPlayerEnergyMeter(GameKeyHandler.field_b, TooltipAndWidgetTheme.field_a, CommonInterfaceAssets.field_c, param1 + ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][1], ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][0] + param0, 25, TorChallenge.field_E, hf.field_c);
+            TorChallenge.field_E = MenuAndAccountSupport.drawPlayerEnergyMeter(GameKeyHandler.field_b, TooltipAndWidgetTheme.field_a, CommonInterfaceAssets.field_c, param1 + ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][1], ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][0] + param0, 25, TorChallenge.field_E, AchievementAndSavedProgressSupport.field_c);
             return;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var5), "of.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var5), "of.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

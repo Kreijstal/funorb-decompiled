@@ -4,7 +4,7 @@
 final class DisplayMode {
     int field_c;
     int field_i;
-    static am field_g;
+    static LoginCredentialKind field_g;
     int field_d;
     int field_h;
     static int field_f;
@@ -68,7 +68,7 @@ final class DisplayMode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -79,7 +79,7 @@ final class DisplayMode {
 
     static {
         field_f = 0;
-        field_g = new am(2);
+        field_g = new LoginCredentialKind(2);
         field_e = new boolean[][]{new boolean[]{false, false, true, false, false, true}, new boolean[]{false, false, true, false, false, true}, new boolean[]{false, false, true, false, false, true}};
         field_j = new boolean[][]{new boolean[]{false, true, true}, new boolean[]{false, false, false}, new boolean[]{false, false, false}, new boolean[]{true, true, true}, new boolean[]{false, false, false}, new boolean[]{true, true, true}, new boolean[]{true, true, true}, new boolean[]{true, true, true}, new boolean[]{true}, new boolean[]{true}};
     }

@@ -16,7 +16,7 @@ final class CheckboxWidget extends InteractiveWidget {
         try {
           this.field_D = param2 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "hc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -35,7 +35,7 @@ final class CheckboxWidget extends InteractiveWidget {
         ClientTimingAndPlayback.playSoundEffectAtRate(-120, var8, var9);
     }
 
-    final static void a(PacketBuffer param0, byte param1) {
+    final static void writeClientRandomSeed(PacketBuffer param0, byte param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;
@@ -90,7 +90,7 @@ final class CheckboxWidget extends InteractiveWidget {
             } else {
               stackIn_21_2 = "{...}";
             }
-            throw oj.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+            throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -101,7 +101,7 @@ final class CheckboxWidget extends InteractiveWidget {
 
     final static void configureMembershipPricingLayout(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, Sprite param8) {
         ImageProducerRasterBuffer.field_u = param5;
-        vk.field_d = param8;
+        RosterEntryAndVolumeSupport.field_d = param8;
         MenuSelectionInput.field_f = param3;
         GameProgressAndPlayerNameSupport.field_b = param6;
         if (param1 < 86) {
@@ -110,10 +110,10 @@ final class CheckboxWidget extends InteractiveWidget {
         try {
           ModalDialogHost.field_J = param0;
           IterableNodeHashTable.field_f = param4;
-          vk.field_k = param7;
+          RosterEntryAndVolumeSupport.field_k = param7;
           PasswordValidator.field_t = param2;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "hc.EA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hc.EA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -265,10 +265,10 @@ final class CheckboxWidget extends InteractiveWidget {
           if (var2 == 1) {
             var3Lifetime1 = var28.readUnsignedShort(false);
             var4 = var28.readLong(param0 ^ 95);
-            var6 = (HighscoreSubmission) (wf.field_g.first((byte) 1));
+            var6 = (HighscoreSubmission) (NoticeAndArchiveSupport.field_g.first((byte) 1));
             while (var6 != null) {
               if (var6.field_l != var3Lifetime1) {
-                var6 = (HighscoreSubmission) (wf.field_g.next(-270));
+                var6 = (HighscoreSubmission) (NoticeAndArchiveSupport.field_g.next(-270));
                 continue;
               }
               break;
@@ -287,7 +287,7 @@ final class CheckboxWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "hc.BA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "hc.BA(" + param0 + ')');
         }
     }
 
@@ -296,7 +296,7 @@ final class CheckboxWidget extends InteractiveWidget {
         try {
           this.field_q = ArchiveProvider.field_e.field_l;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "hc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -330,7 +330,7 @@ final class CheckboxWidget extends InteractiveWidget {
         try {
           this.field_q = ArchiveProvider.field_e.field_l;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "hc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

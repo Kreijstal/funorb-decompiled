@@ -107,9 +107,9 @@ final class FullscreenNoticeType {
           }
           if (param1 == 2 &&
             !WeightedLruCache.field_i) {
-            cj.field_c.bindAsRenderTarget();
+            LevelSelectionAndSoundState.field_c.bindAsRenderTarget();
             WeightedLruCache.field_g.drawTransparentWithIntensity(0, 0, param8);
-            SpriteRasterEffects.makeSpriteRectangleOpaque(cj.field_c, 33, 30, 68, 90);
+            SpriteRasterEffects.makeSpriteRectangleOpaque(LevelSelectionAndSoundState.field_c, 33, 30, 68, 90);
             var16.drawTransparent(0, 0);
             SectorCacheStore.field_f.bindAsTarget(119);
             WeightedLruCache.field_i = true;
@@ -119,7 +119,7 @@ final class FullscreenNoticeType {
           if (2 != param1) {
             var16.drawScaled(var20, param7, var18, var16.fullHeight);
           } else {
-            cj.field_c.drawScaled(var20, param7, var18, cj.field_c.fullHeight);
+            LevelSelectionAndSoundState.field_c.drawScaled(var20, param7, var18, LevelSelectionAndSoundState.field_c.fullHeight);
           }
           if (1 == param1 ||
             param1 == 2) {
@@ -184,9 +184,9 @@ final class FullscreenNoticeType {
           }
           if (param1 == 2 &&
             !WeightedLruCache.field_i) {
-            cj.field_c.bindAsRenderTarget();
+            LevelSelectionAndSoundState.field_c.bindAsRenderTarget();
             WeightedLruCache.field_g.drawTransparentWithIntensity(0, 0, param8);
-            SpriteRasterEffects.makeSpriteRectangleOpaque(cj.field_c, 33, 30, 68, 90);
+            SpriteRasterEffects.makeSpriteRectangleOpaque(LevelSelectionAndSoundState.field_c, 33, 30, 68, 90);
             var16.drawTransparent(0, 0);
             SectorCacheStore.field_f.bindAsTarget(119);
             WeightedLruCache.field_i = true;
@@ -196,7 +196,7 @@ final class FullscreenNoticeType {
           if (2 != param1) {
             var16.drawScaled(var20Lifetime1, param7, var18Lifetime1, var16.fullHeight);
           } else {
-            cj.field_c.drawScaled(var20Lifetime1, param7, var18Lifetime1, cj.field_c.fullHeight);
+            LevelSelectionAndSoundState.field_c.drawScaled(var20Lifetime1, param7, var18Lifetime1, LevelSelectionAndSoundState.field_c.fullHeight);
           }
           if (1 == param1 ||
             param1 == 2) {
@@ -261,9 +261,9 @@ final class FullscreenNoticeType {
         }
         if (param1 == 2 &&
           !WeightedLruCache.field_i) {
-          cj.field_c.bindAsRenderTarget();
+          LevelSelectionAndSoundState.field_c.bindAsRenderTarget();
           WeightedLruCache.field_g.drawTransparentWithIntensity(0, 0, param8);
-          SpriteRasterEffects.makeSpriteRectangleOpaque(cj.field_c, 33, 30, 68, 90);
+          SpriteRasterEffects.makeSpriteRectangleOpaque(LevelSelectionAndSoundState.field_c, 33, 30, 68, 90);
           var16.drawTransparent(0, 0);
           SectorCacheStore.field_f.bindAsTarget(119);
           WeightedLruCache.field_i = true;
@@ -273,7 +273,7 @@ final class FullscreenNoticeType {
         if (2 != param1) {
           var16.drawScaled(var20Lifetime2, param7, var18Lifetime2, var16.fullHeight);
         } else {
-          cj.field_c.drawScaled(var20Lifetime2, param7, var18Lifetime2, cj.field_c.fullHeight);
+          LevelSelectionAndSoundState.field_c.drawScaled(var20Lifetime2, param7, var18Lifetime2, LevelSelectionAndSoundState.field_c.fullHeight);
         }
         if (1 == param1 ||
           param1 == 2) {

@@ -76,7 +76,7 @@ final class TriangleMesh {
         this.invalidateBounds(param2);
     }
 
-    final static void a(int param0, int param1, Sprite param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void drawClippedAdditiveOutline(int param0, int param1, Sprite param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var9_int = param2.offsetX + (param3 + (param1 - param7));
         int var10 = param6 + param3 + (param2.offsetX + param1);
         int var11 = (param2.storedHeight >> 1) + param2.offsetY + param4;
@@ -103,7 +103,7 @@ final class TriangleMesh {
           param2.drawAdditiveWithIntensity(param3 + 1, param4 + 1, param0);
           SoftwareRasterizer.restoreClip(PacketDiagnostics.field_c);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "vg.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "vg.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -133,7 +133,7 @@ final class TriangleMesh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "vg.D(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "vg.D(" + param0 + ',' + param1 + ')');
         }
     }
 

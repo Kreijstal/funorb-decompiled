@@ -45,7 +45,7 @@ final class IntrusiveDeque {
           param0.previous.next = param0;
           param0.next.previous = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "sl.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "sl.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -131,20 +131,20 @@ final class IntrusiveDeque {
             NodeHashTableIterator.field_b = ContactEntry.loadRgbSpriteByName("benefits", "button", IterableNodeHashTable.field_c, 0);
             GzipDecoder.field_b = ContactEntry.loadRgbSpriteByName("benefits", "signup_text", IterableNodeHashTable.field_c, 0);
             SocketConnector.field_h = ContactEntry.loadRgbSpriteByName("benefits", "menu_text", IterableNodeHashTable.field_c, 0);
-            ub.field_e = ContactEntry.loadRgbSpriteByName("benefits", "button_frame", IterableNodeHashTable.field_c, 0);
-            le.field_e = ContactEntry.loadRgbSpriteByName("benefits", "arrow", IterableNodeHashTable.field_c, 0);
+            BenefitsAndTileCollisionState.field_e = ContactEntry.loadRgbSpriteByName("benefits", "button_frame", IterableNodeHashTable.field_c, 0);
+            BenefitsAndLoginState.field_e = ContactEntry.loadRgbSpriteByName("benefits", "arrow", IterableNodeHashTable.field_c, 0);
             ValidationStatusIcon.field_R = (BitmapFont) ((Object) FullscreenFocusCanvas.loadBitmapFontByArchiveName(IterableNodeHashTable.field_c, QuickChatPhraseArchive.field_a, "benefits", "large_font", false));
             StripedProgressWidget.field_G = (BitmapFont) ((Object) FullscreenFocusCanvas.loadBitmapFontByArchiveName(IterableNodeHashTable.field_c, QuickChatPhraseArchive.field_a, "benefits", "small_font", false));
             var28 = SoftwareRasterizer.pixels;
             var2 = SoftwareRasterizer.width;
             var3 = SoftwareRasterizer.height;
             SoftwareRasterizer.saveClip(PacketDiagnostics.field_c);
-            var11 = new Sprite(4 + le.field_e.storedWidth, le.field_e.storedHeight + 4);
+            var11 = new Sprite(4 + BenefitsAndLoginState.field_e.storedWidth, BenefitsAndLoginState.field_e.storedHeight + 4);
             var11.bindAsRenderTarget();
-            le.field_e.drawTinted(2, 2, EmailAvailabilityResult.field_h);
+            BenefitsAndLoginState.field_e.drawTinted(2, 2, EmailAvailabilityResult.field_h);
             GuestPlayConfirmationForm.expandSpriteOutline(var11.storedWidth, 0, 4, var11.storedHeight, 2, var11, 0, 1);
-            le.field_e = var11;
-            ValidationStatusWidget.field_ab = le.field_e.copyMirroredHorizontally();
+            BenefitsAndLoginState.field_e = var11;
+            ValidationStatusWidget.field_ab = BenefitsAndLoginState.field_e.copyMirroredHorizontally();
             var12 = new Sprite(195, 221);
             var6 = var12.storedWidth / 2;
             var12.bindAsRenderTarget();
@@ -152,7 +152,7 @@ final class IntrusiveDeque {
             StripedProgressWidget.field_G.drawCentred(ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{WidgetStyleProperties.field_db}, 0, FrameTimer.field_d), var6, 60, 16777215, -1);
             ValidationStatusIcon.field_R.drawCentred(ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{LevelEntity.field_J}, 0, ConfirmedEmailAvailabilityValidator.field_t), var6, 110, 16777215, -1);
             StripedProgressWidget.field_G.drawCentred(ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{LevelEntity.field_J}, 0, CachedArchiveSource.field_n), var6, 130, 16777215, -1);
-            ValidationStatusIcon.field_R.drawCentred(ub.field_m, var6, 180, 16777215, -1);
+            ValidationStatusIcon.field_R.drawCentred(BenefitsAndTileCollisionState.field_m, var6, 180, 16777215, -1);
             StripedProgressWidget.field_G.drawCentred(IntHashTable.field_b, var6, 200, 16777215, -1);
             GuestPlayConfirmationForm.expandSpriteOutline(var12.storedWidth, 0, 4, var12.storedHeight, 3, var12, 0, 1);
             LinkTextRenderer.field_e.bindAsRenderTarget();
@@ -168,32 +168,32 @@ final class IntrusiveDeque {
             DualLinkNodeDeque.recolorGreenDominantPixels(SoftwareRasterizer.width, 2 * SoftwareRasterizer.height / 3, 64, 4, 0, 0);
             SoftwareRasterizer.setTarget(var28, var2, var3);
             SoftwareRasterizer.restoreClip(PacketDiagnostics.field_c);
-            DualLinkNodeDeque.field_a = 390 + (-ub.field_e.storedHeight + NodeHashTableIterator.field_b.storedHeight) / 2;
-            RankingAndTowerRenderState.field_b = (NodeHashTableIterator.field_b.storedWidth - ub.field_e.storedWidth) / 2 + 231;
+            DualLinkNodeDeque.field_a = 390 + (-BenefitsAndTileCollisionState.field_e.storedHeight + NodeHashTableIterator.field_b.storedHeight) / 2;
+            RankingAndTowerRenderState.field_b = (NodeHashTableIterator.field_b.storedWidth - BenefitsAndTileCollisionState.field_e.storedWidth) / 2 + 231;
             IterableNodeHashTable.field_c = null;
-            pf.field_e = (-ub.field_e.storedWidth + NodeHashTableIterator.field_b.storedWidth) / 2 + 434;
-            TowerEntityRenderState.field_i = 390 + (NodeHashTableIterator.field_b.storedHeight - ub.field_e.storedHeight) / 2;
+            BenefitsAndVictoryAssets.field_e = (-BenefitsAndTileCollisionState.field_e.storedWidth + NodeHashTableIterator.field_b.storedWidth) / 2 + 434;
+            TowerEntityRenderState.field_i = 390 + (NodeHashTableIterator.field_b.storedHeight - BenefitsAndTileCollisionState.field_e.storedHeight) / 2;
           }
           if (ResourceArchive.field_f == null) {
             return;
           }
-          if (vk.field_d != null &&
+          if (RosterEntryAndVolumeSupport.field_d != null &&
             ValidationStatusIcon.field_R != null) {
             var29 = SoftwareRasterizer.pixels;
             var2Lifetime1 = SoftwareRasterizer.width;
             var3Lifetime1 = SoftwareRasterizer.height;
             SoftwareRasterizer.saveClip(PacketDiagnostics.field_c);
-            var14 = ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{nk.field_g[CachedArchiveSource.field_A]}, 0, ClientException.field_f);
+            var14 = ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{FrameTimingAndBossAssets.field_g[CachedArchiveSource.field_A]}, 0, ClientException.field_f);
             var5 = ValidationStatusIcon.field_R.maxLineWidth(var14, IterableNodeHashTable.field_f);
             var6Lifetime1 = ValidationStatusIcon.field_R.textHeight(var14, IterableNodeHashTable.field_f, ValidationStatusIcon.field_R.field_K + ValidationStatusIcon.field_R.field_x);
             var7Lifetime1 = (IterableNodeHashTable.field_f - var5) / 2 + ModalDialogHost.field_J;
             var5 += 6;
             var7Lifetime1 -= 3;
-            var8 = vk.field_k + (GameProgressAndPlayerNameSupport.field_b - var6Lifetime1) / 2;
+            var8 = RosterEntryAndVolumeSupport.field_k + (GameProgressAndPlayerNameSupport.field_b - var6Lifetime1) / 2;
             if (var7Lifetime1 < 0) {
               var9_int = -var7Lifetime1;
-              vk.field_d.fullWidth = vk.field_d.fullWidth + var9_int * 2;
-              vk.field_d.offsetX = vk.field_d.offsetX + var9_int;
+              RosterEntryAndVolumeSupport.field_d.fullWidth = RosterEntryAndVolumeSupport.field_d.fullWidth + var9_int * 2;
+              RosterEntryAndVolumeSupport.field_d.offsetX = RosterEntryAndVolumeSupport.field_d.offsetX + var9_int;
               var7Lifetime1 = var7Lifetime1 + var9_int;
               var5 = var5 + var9_int * 2;
               ModalDialogHost.field_J = ModalDialogHost.field_J + var9_int;
@@ -201,44 +201,44 @@ final class IntrusiveDeque {
             }
             var8 -= 3;
             var6Lifetime1 += 6;
-            if (vk.field_d.fullWidth < var5 + var7Lifetime1) {
-              var9_intLifetime1 = -vk.field_d.fullWidth + (var5 + var7Lifetime1);
+            if (RosterEntryAndVolumeSupport.field_d.fullWidth < var5 + var7Lifetime1) {
+              var9_intLifetime1 = -RosterEntryAndVolumeSupport.field_d.fullWidth + (var5 + var7Lifetime1);
               MenuSelectionInput.field_f = MenuSelectionInput.field_f - var9_intLifetime1;
-              vk.field_d.fullWidth = vk.field_d.fullWidth + 2 * var9_intLifetime1;
+              RosterEntryAndVolumeSupport.field_d.fullWidth = RosterEntryAndVolumeSupport.field_d.fullWidth + 2 * var9_intLifetime1;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
               ModalDialogHost.field_J = ModalDialogHost.field_J + var9_intLifetime1;
-              vk.field_d.offsetX = vk.field_d.offsetX + var9_intLifetime1;
+              RosterEntryAndVolumeSupport.field_d.offsetX = RosterEntryAndVolumeSupport.field_d.offsetX + var9_intLifetime1;
               var5 = var5 + var9_intLifetime1 * 2;
             }
             if (var8 < 0) {
               var9_intLifetime2 = -var8;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime2;
-              vk.field_d.offsetY = vk.field_d.offsetY + var9_intLifetime2;
-              vk.field_d.fullHeight = vk.field_d.fullHeight + var9_intLifetime2 * 2;
-              vk.field_k = vk.field_k + var9_intLifetime2;
+              RosterEntryAndVolumeSupport.field_d.offsetY = RosterEntryAndVolumeSupport.field_d.offsetY + var9_intLifetime2;
+              RosterEntryAndVolumeSupport.field_d.fullHeight = RosterEntryAndVolumeSupport.field_d.fullHeight + var9_intLifetime2 * 2;
+              RosterEntryAndVolumeSupport.field_k = RosterEntryAndVolumeSupport.field_k + var9_intLifetime2;
               var8 = var8 + var9_intLifetime2;
               PasswordValidator.field_t = PasswordValidator.field_t - var9_intLifetime2;
             }
-            if (vk.field_d.fullHeight < var6Lifetime1 + var8) {
-              var9_intLifetime3 = var8 + (var6Lifetime1 - vk.field_d.fullHeight);
-              vk.field_d.offsetY = vk.field_d.offsetY + var9_intLifetime3;
-              vk.field_d.fullHeight = vk.field_d.fullHeight + 2 * var9_intLifetime3;
+            if (RosterEntryAndVolumeSupport.field_d.fullHeight < var6Lifetime1 + var8) {
+              var9_intLifetime3 = var8 + (var6Lifetime1 - RosterEntryAndVolumeSupport.field_d.fullHeight);
+              RosterEntryAndVolumeSupport.field_d.offsetY = RosterEntryAndVolumeSupport.field_d.offsetY + var9_intLifetime3;
+              RosterEntryAndVolumeSupport.field_d.fullHeight = RosterEntryAndVolumeSupport.field_d.fullHeight + 2 * var9_intLifetime3;
               var8 = var8 + var9_intLifetime3;
               PasswordValidator.field_t = PasswordValidator.field_t - var9_intLifetime3;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime3;
-              vk.field_k = vk.field_k + var9_intLifetime3;
+              RosterEntryAndVolumeSupport.field_k = RosterEntryAndVolumeSupport.field_k + var9_intLifetime3;
             }
-            vk.field_d.normalizeCanvas();
-            var9 = new Sprite(vk.field_d.fullWidth, vk.field_d.fullHeight);
+            RosterEntryAndVolumeSupport.field_d.normalizeCanvas();
+            var9 = new Sprite(RosterEntryAndVolumeSupport.field_d.fullWidth, RosterEntryAndVolumeSupport.field_d.fullHeight);
             var9.bindAsRenderTarget();
-            ValidationStatusIcon.field_R.drawParagraph(var14, ModalDialogHost.field_J, vk.field_k, IterableNodeHashTable.field_f, GameProgressAndPlayerNameSupport.field_b, 16777215, -1, 1, 1, ValidationStatusIcon.field_R.field_x + ValidationStatusIcon.field_R.field_K);
+            ValidationStatusIcon.field_R.drawParagraph(var14, ModalDialogHost.field_J, RosterEntryAndVolumeSupport.field_k, IterableNodeHashTable.field_f, GameProgressAndPlayerNameSupport.field_b, 16777215, -1, 1, 1, ValidationStatusIcon.field_R.field_x + ValidationStatusIcon.field_R.field_K);
             GuestPlayConfirmationForm.expandSpriteOutline(var9.fullWidth, 0, 4, var9.fullHeight, 3, var9, 0, 1);
-            vk.field_d.bindAsRenderTarget();
+            RosterEntryAndVolumeSupport.field_d.bindAsRenderTarget();
             var9.drawTransparent(0, 0);
             GameConnectionState.field_c = new Sprite(640, 480);
             GameConnectionState.field_c.bindAsRenderTarget();
-            vk.field_d.drawRotated(MenuSelectionInput.field_f + (vk.field_d.fullWidth >> 1), (vk.field_d.fullHeight >> 1) + PasswordValidator.field_t, ImageProducerRasterBuffer.field_u, 4096);
-            vk.field_d = null;
+            RosterEntryAndVolumeSupport.field_d.drawRotated(MenuSelectionInput.field_f + (RosterEntryAndVolumeSupport.field_d.fullWidth >> 1), (RosterEntryAndVolumeSupport.field_d.fullHeight >> 1) + PasswordValidator.field_t, ImageProducerRasterBuffer.field_u, 4096);
+            RosterEntryAndVolumeSupport.field_d = null;
             GameConnectionState.field_c.trimTransparentBorders();
             SoftwareRasterizer.setTarget(var29, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(PacketDiagnostics.field_c);
@@ -293,7 +293,7 @@ final class IntrusiveDeque {
             GameConnectionState.field_c.drawTransparent(0, 0);
           }
           if (null != NodeHashTableIterator.field_b &&
-            null != ub.field_e) {
+            null != BenefitsAndTileCollisionState.field_e) {
             NodeHashTableIterator.field_b.drawTransparent(231, 390);
             var1 = GzipDecoder.field_b;
             if (0 == ByteStorage.field_c.field_j) {
@@ -302,7 +302,7 @@ final class IntrusiveDeque {
             var1.drawTransparent(0, 0);
             stackIn_52_0 = 40;
             stackIn_52_1 = 124;
-            stackIn_52_2 = ub.field_h;
+            stackIn_52_2 = BenefitsAndTileCollisionState.field_h;
             if (ByteStorage.field_c.field_j != 0) {
               stackIn_53_3 = 3;
             } else {
@@ -320,35 +320,35 @@ final class IntrusiveDeque {
               var1.drawAdditiveWithIntensity(-1, -1, var2Lifetime4);
             }
             stackIn_59_0 = (ByteStorage.field_c.field_j == 0);
-            tj.a(stackIn_59_0, 5106, TowerEntityRenderState.field_i, RankingAndTowerRenderState.field_b);
+            BenefitsButtonHighlight.drawBenefitsButtonWithHighlight(stackIn_59_0, 5106, TowerEntityRenderState.field_i, RankingAndTowerRenderState.field_b);
           }
           if (null != NodeHashTableIterator.field_b &&
-            ub.field_e != null) {
+            BenefitsAndTileCollisionState.field_e != null) {
             NodeHashTableIterator.field_b.drawTransparent(434, 390);
             SocketConnector.field_h.drawTransparent(0, 0);
             if (ByteStorage.field_c.field_j == 1) {
               DualLinkNodeDeque.recolorGreenDominantPixels(NodeHashTableIterator.field_b.storedWidth - 4, 7 * NodeHashTableIterator.field_b.storedHeight / 12, 64, 4, 436, 392);
             }
             stackIn_68_0 = (1 == ByteStorage.field_c.field_j);
-            tj.a(stackIn_68_0, 5106, DualLinkNodeDeque.field_a, pf.field_e);
+            BenefitsButtonHighlight.drawBenefitsButtonWithHighlight(stackIn_68_0, 5106, DualLinkNodeDeque.field_a, BenefitsAndVictoryAssets.field_e);
           }
-          if (le.field_e != null) {
-            var1_int = 357 - le.field_e.fullHeight / 2;
-            le.field_e.drawTransparent(-le.field_e.fullWidth + 269, var1_int);
+          if (BenefitsAndLoginState.field_e != null) {
+            var1_int = 357 - BenefitsAndLoginState.field_e.fullHeight / 2;
+            BenefitsAndLoginState.field_e.drawTransparent(-BenefitsAndLoginState.field_e.fullWidth + 269, var1_int);
             ValidationStatusWidget.field_ab.drawTransparent(586, var1_int);
             if (var1_int < MarkedSliderRenderer.field_d &&
-              MarkedSliderRenderer.field_d < le.field_e.storedHeight + var1_int) {
-              var2Lifetime5 = (StatefulWidgetStyle.lookupFixedPointSineWithIntGuard(5, ub.field_h << 4) * 40 >> 16) + 40;
+              MarkedSliderRenderer.field_d < BenefitsAndLoginState.field_e.storedHeight + var1_int) {
+              var2Lifetime5 = (StatefulWidgetStyle.lookupFixedPointSineWithIntGuard(5, BenefitsAndTileCollisionState.field_h << 4) * 40 >> 16) + 40;
               if (var2Lifetime5 > 0) {
-                if (-le.field_e.storedWidth + 269 < ConfirmedEmailAvailabilityValidator.field_u &&
+                if (-BenefitsAndLoginState.field_e.storedWidth + 269 < ConfirmedEmailAvailabilityValidator.field_u &&
                   ConfirmedEmailAvailabilityValidator.field_u < 269) {
-                  le.field_e.drawAdditiveWithIntensity(269 + (-le.field_e.fullWidth - 1), -1 + var1_int, var2Lifetime5);
-                  le.field_e.drawAdditiveWithIntensity(1 - le.field_e.fullWidth + 269, -1 + var1_int, var2Lifetime5);
-                  le.field_e.drawAdditiveWithIntensity(268 - le.field_e.fullWidth, 1 + var1_int, var2Lifetime5);
-                  le.field_e.drawAdditiveWithIntensity(1 + (-le.field_e.fullWidth + 269), var1_int + 1, var2Lifetime5);
+                  BenefitsAndLoginState.field_e.drawAdditiveWithIntensity(269 + (-BenefitsAndLoginState.field_e.fullWidth - 1), -1 + var1_int, var2Lifetime5);
+                  BenefitsAndLoginState.field_e.drawAdditiveWithIntensity(1 - BenefitsAndLoginState.field_e.fullWidth + 269, -1 + var1_int, var2Lifetime5);
+                  BenefitsAndLoginState.field_e.drawAdditiveWithIntensity(268 - BenefitsAndLoginState.field_e.fullWidth, 1 + var1_int, var2Lifetime5);
+                  BenefitsAndLoginState.field_e.drawAdditiveWithIntensity(1 + (-BenefitsAndLoginState.field_e.fullWidth + 269), var1_int + 1, var2Lifetime5);
                 } else {
                   if (586 < ConfirmedEmailAvailabilityValidator.field_u &&
-                    ConfirmedEmailAvailabilityValidator.field_u < le.field_e.storedWidth + 586) {
+                    ConfirmedEmailAvailabilityValidator.field_u < BenefitsAndLoginState.field_e.storedWidth + 586) {
                     ValidationStatusWidget.field_ab.drawAdditiveWithIntensity(585, var1_int - 1, var2Lifetime5);
                     ValidationStatusWidget.field_ab.drawAdditiveWithIntensity(587, var1_int - 1, var2Lifetime5);
                     ValidationStatusWidget.field_ab.drawAdditiveWithIntensity(585, 1 + var1_int, var2Lifetime5);
@@ -357,17 +357,17 @@ final class IntrusiveDeque {
                 }
               }
             }
-            DualLinkNode.c(-128);
+            DualLinkNode.drawBenefitsScreenshotPreview(-128);
             SecondaryNodeDeque.field_i[DirectByteStorage.field_j].drawTransparent(269, 340);
           } else {
-            DualLinkNode.c(-128);
+            DualLinkNode.drawBenefitsScreenshotPreview(-128);
             SecondaryNodeDeque.field_i[DirectByteStorage.field_j].drawTransparent(269, 340);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "sl.F(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "sl.F(" + param0 + ')');
         }
     }
 
@@ -490,7 +490,7 @@ final class IntrusiveDeque {
           param1.previous.next = param1;
           param1.next.previous = param1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "sl.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "sl.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -37,7 +37,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -95,7 +95,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -177,7 +177,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -197,7 +197,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           }
           int var5 = -109 / ((param0 + 88) / 32);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ga.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ga.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -290,7 +290,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 
@@ -308,7 +308,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         try {
           param0.copyStatefulStyleTo(this, param1, 31);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ga.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ga.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -347,7 +347,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

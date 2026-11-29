@@ -92,7 +92,7 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 
@@ -364,7 +364,7 @@ final class MusicPatch extends IntrusiveNode {
               }
               var22 = var38.readVarInt(-98);
             }
-            this.field_j[var23] = (short)(this.field_j[var23] + jh.bitwiseAnd(32768, var22 - 1 << 14));
+            this.field_j[var23] = (short)(this.field_j[var23] + SavedProgressAndConnectionStatus.bitwiseAnd(32768, var22 - 1 << 14));
             this.field_m[var23] = var22;
             var20Lifetime2--;
           }
@@ -611,7 +611,7 @@ final class MusicPatch extends IntrusiveNode {
           } else {
             stackIn_205_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_204_0), ((StringBuilder) (Object) stackIn_204_1).append(stackIn_205_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_204_0), ((StringBuilder) (Object) stackIn_204_1).append(stackIn_205_2).append(')').toString());
         }
     }
 

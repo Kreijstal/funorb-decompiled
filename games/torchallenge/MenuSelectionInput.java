@@ -46,7 +46,7 @@ final class MenuSelectionInput {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -77,17 +77,17 @@ final class MenuSelectionInput {
         int var4_intLifetime1;
         if (param0) {
           for (var4_int = 0; var1 > var4_int; var4_int++) {
-            var3[var4_int] = WhirlpoolHasher.field_m[jh.bitwiseAnd((int) var7[var4_int], 255)];
+            var3[var4_int] = WhirlpoolHasher.field_m[SavedProgressAndConnectionStatus.bitwiseAnd((int) var7[var4_int], 255)];
           }
-          var4 = new Sprite(ij.field_B, le.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], var3);
+          var4 = new Sprite(PasswordFieldRenderer.field_B, BenefitsAndLoginState.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], var3);
           TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
           return var4;
         }
         field_c = 104;
         for (var4_intLifetime1 = 0; var1 > var4_intLifetime1; var4_intLifetime1++) {
-          var3[var4_intLifetime1] = WhirlpoolHasher.field_m[jh.bitwiseAnd((int) var7[var4_intLifetime1], 255)];
+          var3[var4_intLifetime1] = WhirlpoolHasher.field_m[SavedProgressAndConnectionStatus.bitwiseAnd((int) var7[var4_intLifetime1], 255)];
         }
-        var4Lifetime1 = new Sprite(ij.field_B, le.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], var3);
+        var4Lifetime1 = new Sprite(PasswordFieldRenderer.field_B, BenefitsAndLoginState.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], var3);
         TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
         return var4Lifetime1;
     }
@@ -219,10 +219,10 @@ final class MenuSelectionInput {
     final static void releaseGameResources(int param0) {
         int var1 = 0;
         int var1Lifetime1;
-        ij.leaveFullscreenAndRestoreCanvas((byte) -98);
+        PasswordFieldRenderer.leaveFullscreenAndRestoreCanvas((byte) -98);
         if (null == LabeledWidgetContainer.field_P) {
           var1 = 0 / ((-30 - param0) / 53);
-          cg.clearKeyboardListenerReference((byte) -102);
+          TowerAndMenuAssets.clearKeyboardListenerReference((byte) -102);
           LevelProgressRequest.clearMouseListenerReference(-119);
           IsaacPacketBuffer.closeArchiveAndCacheServices((byte) 109);
           if (WhirlpoolHasher.hasActiveGameConnection(20422)) {
@@ -234,7 +234,7 @@ final class MenuSelectionInput {
         }
         BufferedCacheFile.detachCanvasInputListeners((byte) -100, LabeledWidgetContainer.field_P);
         var1Lifetime1 = 0 / ((-30 - param0) / 53);
-        cg.clearKeyboardListenerReference((byte) -102);
+        TowerAndMenuAssets.clearKeyboardListenerReference((byte) -102);
         LevelProgressRequest.clearMouseListenerReference(-119);
         IsaacPacketBuffer.closeArchiveAndCacheServices((byte) 109);
         if (WhirlpoolHasher.hasActiveGameConnection(20422)) {
@@ -379,7 +379,7 @@ final class MenuSelectionInput {
         this.field_i = ArchiveNetworkClient.field_n;
         this.field_e = true;
         this.field_j = param2;
-        this.field_g = pl.field_a;
+        this.field_g = EmailAndAppletSupport.field_a;
         if (this.field_i == 0) {
           if (0 == ArchiveNetworkClient.field_n &&
             TowerSoundAndEffectState.field_e == 0) {

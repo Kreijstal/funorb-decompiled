@@ -52,13 +52,13 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
-    private final static boolean g(byte param0) {
+    private final static boolean canAdaptGameDisplaySize(byte param0) {
         if (param0 <= 84) {
-          FullscreenStatusDialog.a(true, 5, 82, -78);
+          FullscreenStatusDialog.rankingEntryPrecedes(true, 5, 82, -78);
           if (null == ArchiveIndex.field_h) {
             return false;
           }
@@ -76,7 +76,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         return false;
     }
 
-    final static boolean a(boolean param0, int param1, int param2, int param3) {
+    final static boolean rankingEntryPrecedes(boolean param0, int param1, int param2, int param3) {
         int var4;
         int var5;
         int var4Lifetime1;
@@ -172,7 +172,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -192,12 +192,12 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (SpriteDecodeAndPreviewSupport.field_b == param1) {
               this.field_l = this.field_l + 10;
               var3 = RadialSelectorWidget.field_T;
-              if (FullscreenStatusDialog.g((byte) 94)) {
+              if (FullscreenStatusDialog.canAdaptGameDisplaySize((byte) 94)) {
                 this.field_l = this.field_l + 20;
                 var3 = GzipDecoder.field_g;
               }
             } else {
-              if (tj.field_d == param1) {
+              if (BenefitsButtonHighlight.field_d == param1) {
                 var3 = ClientException.field_d;
                 this.field_l = this.field_l + 30;
               }
@@ -230,7 +230,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

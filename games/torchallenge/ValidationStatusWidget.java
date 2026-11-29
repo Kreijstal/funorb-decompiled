@@ -6,7 +6,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     static Sprite[][] field_cb;
     private String field_W;
     static Sprite field_Y;
-    static am field_V;
+    static LoginCredentialKind field_V;
     private FieldValidator field_bb;
     private int field_X;
     static Sprite field_ab;
@@ -23,7 +23,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param2) {
-            field_V = (am) null;
+            field_V = (LoginCredentialKind) null;
           }
           var4 = param1.getFlatFile(param0, -103);
           var3 = var4;
@@ -43,7 +43,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -54,11 +54,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_bb = param0;
           this.setBounds((byte) 118, param2, param5, param4, param3);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "dh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "dh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int roundUpToEightByteBoundary(int param0, int param1) {
         int var2 = 0;
         if (0 != (7 & param1)) {
           var2 = 8 - (param1 & 7);
@@ -78,7 +78,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         try {
           super.updatePointer(param0, param1, (byte) -103, param3);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "dh.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "dh.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -90,7 +90,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           field_V = null;
           return;
         }
-        ValidationStatusWidget.a(-110, -29);
+        ValidationStatusWidget.roundUpToEightByteBoundary(-110, -29);
         field_ab = null;
         field_V = null;
     }
@@ -152,20 +152,20 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9 = this.field_m + param1;
           var10 = var41.getTextOriginY((UiComponent) (this), 3, param0) + (var41.getTextLayout(102, (UiComponent) (this)).getLayoutHeight((byte) -63) >> 1);
           if (var6 != MarkerSliderWidget.field_S &&
-            jh.field_c != var6) {
+            SavedProgressAndConnectionStatus.field_c != var6) {
             if (SpriteLoader.field_c == var6) {
-              var19 = ub.field_f[2];
+              var19 = BenefitsAndTileCollisionState.field_f[2];
               var19.drawAdditiveWithIntensity(var9, -(var19.storedHeight >> 1) + var10, 256);
               return;
             }
             if (var6 != ArchiveIndex.field_w) {
               return;
             }
-            var20 = ub.field_f[1];
+            var20 = BenefitsAndTileCollisionState.field_f[1];
             var20.drawAdditiveWithIntensity(var9, var10 - (var20.storedHeight >> 1), 256);
             return;
           }
-          var21 = ub.field_f[0];
+          var21 = BenefitsAndTileCollisionState.field_f[0];
           var16 = var21;
           var11 = var21.fullWidth << 1;
           var12 = var21.fullHeight << 1;
@@ -183,7 +183,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_Z.drawAdditiveWithIntensity(-(var21.fullWidth >> 1) + var9, var10 - var21.fullHeight, 256);
           return;
         }
-        if (var6 != jh.field_c) {
+        if (var6 != SavedProgressAndConnectionStatus.field_c) {
           var5 = this.field_bb.getValidationMessage((byte) -10);
           if (var5 == null) {
             var5 = this.field_W;
@@ -198,20 +198,20 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime1 = this.field_m + param1;
           var10Lifetime1 = var43.getTextOriginY((UiComponent) (this), 3, param0) + (var43.getTextLayout(102, (UiComponent) (this)).getLayoutHeight((byte) -63) >> 1);
           if (var6 != MarkerSliderWidget.field_S &&
-            jh.field_c != var6) {
+            SavedProgressAndConnectionStatus.field_c != var6) {
             if (SpriteLoader.field_c == var6) {
-              var38 = ub.field_f[2];
+              var38 = BenefitsAndTileCollisionState.field_f[2];
               var38.drawAdditiveWithIntensity(var9Lifetime1, -(var38.storedHeight >> 1) + var10Lifetime1, 256);
               return;
             }
             if (var6 != ArchiveIndex.field_w) {
               return;
             }
-            var39 = ub.field_f[1];
+            var39 = BenefitsAndTileCollisionState.field_f[1];
             var39.drawAdditiveWithIntensity(var9Lifetime1, var10Lifetime1 - (var39.storedHeight >> 1), 256);
             return;
           }
-          var40 = ub.field_f[0];
+          var40 = BenefitsAndTileCollisionState.field_f[0];
           var11Lifetime1 = var40.fullWidth << 1;
           var12Lifetime1 = var40.fullHeight << 1;
           if (this.field_Z == null) {
@@ -247,7 +247,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var9Lifetime2 = this.field_m + param1;
         var10Lifetime2 = var42.getTextOriginY((UiComponent) (this), 3, param0) + (var42.getTextLayout(102, (UiComponent) (this)).getLayoutHeight((byte) -63) >> 1);
         if (var6Lifetime1 == MarkerSliderWidget.field_S) {
-          var25 = ub.field_f[0];
+          var25 = BenefitsAndTileCollisionState.field_f[0];
           var16Lifetime1 = var25;
           var11Lifetime2 = var25.fullWidth << 1;
           var12Lifetime2 = var25.fullHeight << 1;
@@ -265,20 +265,20 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_Z.drawAdditiveWithIntensity(-(var25.fullWidth >> 1) + var9Lifetime2, var10Lifetime2 - var25.fullHeight, 256);
           return;
         }
-        if (jh.field_c != var6Lifetime1) {
+        if (SavedProgressAndConnectionStatus.field_c != var6Lifetime1) {
           if (SpriteLoader.field_c == var6Lifetime1) {
-            var27 = ub.field_f[2];
+            var27 = BenefitsAndTileCollisionState.field_f[2];
             var27.drawAdditiveWithIntensity(var9Lifetime2, -(var27.storedHeight >> 1) + var10Lifetime2, 256);
             return;
           }
           if (var6Lifetime1 != ArchiveIndex.field_w) {
             return;
           }
-          var30 = ub.field_f[1];
+          var30 = BenefitsAndTileCollisionState.field_f[1];
           var30.drawAdditiveWithIntensity(var9Lifetime2, var10Lifetime2 - (var30.storedHeight >> 1), 256);
           return;
         }
-        var32 = ub.field_f[0];
+        var32 = BenefitsAndTileCollisionState.field_f[0];
         var16Lifetime2 = var32;
         var11Lifetime3 = var32.fullWidth << 1;
         var12Lifetime3 = var32.fullHeight << 1;
@@ -327,7 +327,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -374,6 +374,6 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     static {
-        field_V = new am(0);
+        field_V = new LoginCredentialKind(0);
     }
 }

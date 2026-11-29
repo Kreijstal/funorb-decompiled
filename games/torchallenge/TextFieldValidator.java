@@ -6,7 +6,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     static int field_j;
     static int field_k;
 
-    final static void e(int param0) {
+    final static void writePendingReflectionReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         IsaacPacketBuffer var1 = null;
@@ -24,27 +24,27 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            LoginMethodPreference.a(var1, -95);
+            LoginMethodPreference.writeReflectionCheckResults(var1, -95);
             TooltipAndWidgetTheme.field_s.patchByteLength(var1.position - var2, -111);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "ma.T(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "ma.T(" + param0 + ')');
         }
     }
 
-    final static vi b(String param0, byte param1) {
+    final static EmailValidationError validateEmailDomainLabel(String param0, byte param1) {
         int var4 = 0;
         int var2_int = 0;
         int var3 = 0;
         int var5 = 0;
         int var6 = 0;
-        vi stackIn_3_0 = null;
-        vi stackIn_6_0 = null;
-        vi stackIn_16_0 = null;
-        vi stackIn_19_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_16_0 = null;
+        EmailValidationError stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -88,7 +88,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -116,7 +116,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -146,7 +146,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           this.field_l = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ma.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ma.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -174,7 +174,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             this.field_l = (EditableTextField) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ma.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ma.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

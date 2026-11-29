@@ -31,7 +31,7 @@ final class ConnectionAndVolumeSupport {
         if (param0 != -26375) {
           field_a = (Sprite) null;
         }
-        stackIn_7_0 = (WidgetStyleLayer.field_c >= 10) && (!ResourceArchive.field_q) && (!hf.a(4));
+        stackIn_7_0 = (WidgetStyleLayer.field_c >= 10) && (!ResourceArchive.field_q) && (!AchievementAndSavedProgressSupport.isGameSocketLoggedIn(4));
         return stackIn_7_0;
     }
 
@@ -172,7 +172,7 @@ final class ConnectionAndVolumeSupport {
           } else {
             stackIn_80_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_79_1).append(stackIn_80_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_79_1).append(stackIn_80_2).append(')').toString());
         }
     }
 
@@ -180,7 +180,7 @@ final class ConnectionAndVolumeSupport {
         if (param1 != -1) {
           ConnectionAndVolumeSupport.a(127, (byte) -24);
         }
-        nk.field_h = param0;
+        FrameTimingAndBossAssets.field_h = param0;
         if (null != SectorCacheStore.field_a) {
           SectorCacheStore.field_a.setMasterVolume(param0, false);
         }

@@ -73,11 +73,11 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
-    final am getCredentialKind(boolean param0) {
+    final LoginCredentialKind getCredentialKind(boolean param0) {
         if (!param0) {
           AlternateNumericLoginCredentials.clearStaticReferences(-27);
           return ValidationStatusWidget.field_V;
@@ -93,7 +93,7 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
         }
         MusicPatchPcmStream.field_p = null;
         OverlayLayoutState.field_a = null;
-        PcmSample var1 = cj.field_h[10];
+        PcmSample var1 = LevelSelectionAndSoundState.field_h[10];
         if (param0 >= 122) {
           var2 = MusicPatchEnvelope.field_g[10];
           ClientTimingAndPlayback.playSoundEffectAtRate(-118, var1, var2);
@@ -107,10 +107,10 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
     final static void queueAccountPageAction(String param0, byte param1) {
         try {
           WidgetStyleProperties.field_P = param0;
-          fk.setPendingAccountDialogAction(true, 12);
+          TextFieldFrameRenderer.setPendingAccountDialogAction(true, 12);
           int var2_int = -108 / ((param1 + 3) / 57);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ri.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ri.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

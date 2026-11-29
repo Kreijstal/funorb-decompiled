@@ -54,7 +54,7 @@ final class ArchiveLoadRequirement {
                 break;
               }
               var7_ref_String = param2.substring(2 + var6_int, var5);
-              if (!Bzip2State.a((byte) -117, (CharSequence) ((Object) var7_ref_String))) {
+              if (!Bzip2State.isDecimalInteger((byte) -117, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var5 >= var3_int) {
@@ -88,7 +88,7 @@ final class ArchiveLoadRequirement {
               break;
             }
             var9 = param2.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!Bzip2State.a((byte) -117, (CharSequence) ((Object) var9))) {
+            if (!Bzip2State.isDecimalInteger((byte) -117, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var3_int <= var5Lifetime1) {
@@ -119,7 +119,7 @@ final class ArchiveLoadRequirement {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 
@@ -314,7 +314,7 @@ final class ArchiveLoadRequirement {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -327,10 +327,10 @@ final class ArchiveLoadRequirement {
         RuntimeException var2 = null;
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
-          var5 = (HighscoreSubmission) (wf.field_g.first((byte) 113));
+          var5 = (HighscoreSubmission) (NoticeAndArchiveSupport.field_g.first((byte) 113));
           while (var5 != null) {
             AchievementPopupEntry.writeHighscoreSubmission(-18261, var5, param0);
-            var5 = (HighscoreSubmission) (wf.field_g.next(-270));
+            var5 = (HighscoreSubmission) (NoticeAndArchiveSupport.field_g.next(-270));
           }
           var6 = (HighscoreQuery) (LevelResultSubmission.field_t.first((byte) 122));
           var3 = -23 % ((param1 - 23) / 38);
@@ -342,7 +342,7 @@ final class ArchiveLoadRequirement {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "ni.B(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "ni.B(" + param0 + ',' + param1 + ')');
         }
     }
 

@@ -190,7 +190,7 @@ final class SectorCacheStore {
             } else {
               stackIn_75_2 = "{...}";
             }
-            throw oj.wrapException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(',').append(param4).append(')').toString());
+            throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(',').append(param4).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -412,7 +412,7 @@ final class SectorCacheStore {
           } else {
             stackIn_42_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -454,7 +454,7 @@ final class SectorCacheStore {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -544,7 +544,7 @@ final class SectorCacheStore {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "la.F(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "la.F(" + param0 + ')');
         }
     }
 
@@ -576,7 +576,7 @@ final class SectorCacheStore {
           this.field_e = param2;
           this.field_c = param1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "la.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "la.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

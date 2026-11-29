@@ -27,7 +27,7 @@ final class ClientException extends RuntimeException {
         this.cause = param0;
     }
 
-    final static void a(byte param0) {
+    final static void drawStorySequenceFrame(byte param0) {
         int var10 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -74,17 +74,17 @@ final class ClientException extends RuntimeException {
           }
           SoftwareRasterizer.fillRectangle(0, 0, 640, 60, 1);
           SoftwareRasterizer.fillRectangle(0, 419, 640, 60, 1);
-          SoftwareRasterizer.saveClip(pf.field_g);
+          SoftwareRasterizer.saveClip(BenefitsAndVictoryAssets.field_g);
           SoftwareRasterizer.intersectClip(0, 59, 640, 419);
           if (param0 != 68) {
             field_g = (int[]) null;
           }
           for (var8 = 0; MidiNoteMask.field_l[var1_int] > var8; var8++) {
-            var2 = -cg.field_e[0] + (ReflectionCheckRequest.field_k[var1_int][var8][0] << 4);
-            var3 = -cg.field_e[1] + (ReflectionCheckRequest.field_k[var1_int][var8][1] + 59 << 4);
+            var2 = -TowerAndMenuAssets.field_e[0] + (ReflectionCheckRequest.field_k[var1_int][var8][0] << 4);
+            var3 = -TowerAndMenuAssets.field_e[1] + (ReflectionCheckRequest.field_k[var1_int][var8][1] + 59 << 4);
             AccountServiceResult.field_h[var1_int][var8].drawRotatedAbout(0, 0, var2, var3, 0, 4096);
           }
-          SoftwareRasterizer.restoreClip(pf.field_g);
+          SoftwareRasterizer.restoreClip(BenefitsAndVictoryAssets.field_g);
           if (var4 != 0) {
             AccountRegistrationPanel.scaleRasterBrightness(var5, true);
           }
@@ -111,7 +111,7 @@ final class ClientException extends RuntimeException {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), field_z + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), field_z + param0 + ')');
         }
     }
 

@@ -56,7 +56,7 @@ final class DelayedGamePacket extends IntrusiveNode {
         int var9Lifetime1;
         var10 = TorChallenge.field_F ? 1 : 0;
         try {
-          var7_int = ValidationStatusWidget.a(param2 + 8, param4);
+          var7_int = ValidationStatusWidget.roundUpToEightByteBoundary(param2 + 8, param4);
           if (TowerWallArtwork.field_d == null) {
             TowerWallArtwork.field_d = new java.security.SecureRandom();
           }
@@ -119,7 +119,7 @@ final class DelayedGamePacket extends IntrusiveNode {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 
@@ -174,7 +174,7 @@ final class DelayedGamePacket extends IntrusiveNode {
           this.field_q = param2;
           this.field_i = param1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "lc.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "lc.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

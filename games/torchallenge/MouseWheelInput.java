@@ -29,7 +29,7 @@ abstract class MouseWheelInput {
             }
             var2 = 1;
           }
-          DebouncedFieldValidator.field_c.updatePointerSelection((byte) 124, IntrusiveNodeHashTable.a(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, -37), IntrusiveNodeHashTable.a(AgeValidator.field_m, ik.field_a, -39));
+          DebouncedFieldValidator.field_c.updatePointerSelection((byte) 124, IntrusiveNodeHashTable.a(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, -37), IntrusiveNodeHashTable.a(AgeValidator.field_m, GameOverlayController.field_a, -39));
           if (DebouncedFieldValidator.field_c.isActivationRequested((byte) 92)) {
             var1_int = 1;
           }
@@ -61,7 +61,7 @@ abstract class MouseWheelInput {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "og.E(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "og.E(" + param0 + ')');
         }
     }
 
@@ -90,7 +90,7 @@ abstract class MouseWheelInput {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "og.F(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "og.F(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -119,7 +119,7 @@ abstract class MouseWheelInput {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -250,7 +250,7 @@ abstract class MouseWheelInput {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "og.G(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "og.G(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

@@ -56,7 +56,7 @@ abstract class TextLayout {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -135,7 +135,7 @@ abstract class TextLayout {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -213,7 +213,7 @@ abstract class TextLayout {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -280,7 +280,7 @@ abstract class TextLayout {
           }
           RadialSelectorWidget.playMusicTrack(param2, param1 - 3481, param0, 256);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "lg.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "lg.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -320,7 +320,7 @@ abstract class TextLayout {
         try {
           var2 = RadialSelectorRenderer.getCookieValue("jagex-last-login-method", (byte) 75, param0);
           if (var2 == null) {
-            stackIn_3_0 = ki.field_b;
+            stackIn_3_0 = NoticeTextAndSoundState.field_b;
             return stackIn_3_0;
           }
           var3 = AccountRegistrationPanel.getLoginMethodPreferences(1);
@@ -334,7 +334,7 @@ abstract class TextLayout {
           if (param1 <= 125) {
             field_d = (int[][]) null;
           }
-          stackIn_14_0 = ki.field_b;
+          stackIn_14_0 = NoticeTextAndSoundState.field_b;
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -346,7 +346,7 @@ abstract class TextLayout {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -50,7 +50,7 @@ abstract class SocketConnector {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+            throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -74,7 +74,7 @@ abstract class SocketConnector {
 
     abstract java.net.Socket openSocket(byte param0) throws IOException;
 
-    final static BinaryBitmapFont a(byte[] param0, byte param1) {
+    final static BinaryBitmapFont buildDecodedAlphaBitmapFont(byte[] param0, byte param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         byte[] var3 = null;
@@ -91,7 +91,7 @@ abstract class SocketConnector {
           TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
           if (param1 <= 107) {
             var3 = (byte[]) null;
-            SocketConnector.a((byte[]) null, (byte) -57);
+            SocketConnector.buildDecodedAlphaBitmapFont((byte[]) null, (byte) -57);
           }
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -105,7 +105,7 @@ abstract class SocketConnector {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 

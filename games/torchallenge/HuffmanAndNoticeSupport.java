@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ai {
+final class HuffmanAndNoticeSupport {
     static int field_a;
     static HuffmanDecoder field_b;
     static int field_c;
@@ -29,7 +29,7 @@ final class ai {
           }
           return stackIn_15_0;
         }
-        ai.resetStaticState(38);
+        HuffmanAndNoticeSupport.resetStaticState(38);
         param1 = param1 & 8191;
         if (4096 <= param1) {
           if (param1 < 6144) {
@@ -47,7 +47,7 @@ final class ai {
         return stackIn_5_0;
     }
 
-    final static void b(int param0) {
+    final static void clearCroppedTowerSpriteCache(int param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = 0;
@@ -69,14 +69,14 @@ final class ai {
             }
           }
           if (param0 != 0) {
-            ai.resetStaticState(68);
+            HuffmanAndNoticeSupport.resetStaticState(68);
           }
           AccountServiceResult.field_h = (Sprite[][]) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "ai.C(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "ai.C(" + param0 + ')');
         }
     }
 

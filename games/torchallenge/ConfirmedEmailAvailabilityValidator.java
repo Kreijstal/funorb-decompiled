@@ -50,7 +50,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 
@@ -1013,7 +1013,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_649_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_648_0), ((StringBuilder) (Object) stackIn_648_1).append(stackIn_649_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_648_0), ((StringBuilder) (Object) stackIn_648_1).append(stackIn_649_2).append(',').append(param1).append(')').toString());
         }
         if (GameApplet.field_k != 0) {
           TorChallenge.field_F = (var3 == 0);
@@ -1031,7 +1031,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           field_t = null;
           field_w = (int[][]) null;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "kc.E(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "kc.E(" + param0 + ')');
         }
     }
 
@@ -1068,7 +1068,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1086,7 +1086,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "kc.L(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "kc.L(" + param0 + ')');
         }
     }
 
@@ -1120,7 +1120,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -1142,7 +1142,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               var5 = param1;
               var6 = param3;
               var7 = param0;
-              var5[var6] = var7 + (jh.bitwiseAnd(16711422, var5[var6]) >> 1);
+              var5[var6] = var7 + (SavedProgressAndConnectionStatus.bitwiseAnd(16711422, var5[var6]) >> 1);
               param3++;
               if (var8 != 0) {
                 return;
@@ -1165,7 +1165,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -1176,7 +1176,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 2) {
-            stackIn_4_0 = new AccountInputValue(EmailFormatValidator.getAccountEmailInput(param0 ^ -24042), ah.isEmailAvailabilityPending((byte) -63));
+            stackIn_4_0 = new AccountInputValue(EmailFormatValidator.getAccountEmailInput(param0 ^ -24042), TowerProjectionSetup.isEmailAvailabilityPending((byte) -63));
             return stackIn_4_0;
           }
           stackIn_2_0 = (AccountInputValue) null;
@@ -1184,7 +1184,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "kc.A(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "kc.A(" + param0 + ')');
         }
     }
 
@@ -1206,7 +1206,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!param1.equals(this.field_q)) {
             var3 = ModalDialogHost.getEmailAvailabilityResult(param1, param0 + 89);
             if (!var3.hasAvailabilityReply(0)) {
-              stackIn_6_0 = jh.field_c;
+              stackIn_6_0 = SavedProgressAndConnectionStatus.field_c;
               return stackIn_6_0;
             }
             this.field_q = param1;
@@ -1228,7 +1228,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

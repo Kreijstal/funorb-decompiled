@@ -6,7 +6,7 @@ final class GameSocketAndScoreSupport {
     static int[][] field_c;
     static int[] field_b;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void recordProgressScoreDelta(int param0, int param1, int param2) {
         int var3 = param1;
         IsaacPacketBuffer.field_x = IsaacPacketBuffer.field_x + var3;
         if (!PasswordValidator.field_p) {
@@ -61,7 +61,7 @@ final class GameSocketAndScoreSupport {
             } else {
               stackIn_12_2 = "{...}";
             }
-            throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
+            throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -98,7 +98,7 @@ final class GameSocketAndScoreSupport {
           var2_int = param1.readUnsignedByte(-109);
           LogoMeshMaterial.field_e = 1835008 & var2_int << 18;
           if (param0 >= -30) {
-            GameSocketAndScoreSupport.a(127, -50, -88);
+            GameSocketAndScoreSupport.recordProgressScoreDelta(127, -50, -88);
           }
           TextHotspotBounds.field_j = TextHotspotBounds.field_j + (var2_int >> 3);
           LogoMeshMaterial.field_e = LogoMeshMaterial.field_e + (param1.readUnsignedShort(false) << 2);
@@ -111,7 +111,7 @@ final class GameSocketAndScoreSupport {
           RadialSelectorWidget.field_U = RadialSelectorWidget.field_U + (var2_intLifetime2 >> 1);
           StandardContentDialog.field_sb = StandardContentDialog.field_sb + param1.readUnsignedShort(false);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ob.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ob.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

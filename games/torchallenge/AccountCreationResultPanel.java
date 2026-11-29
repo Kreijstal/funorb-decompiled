@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountCreationResultPanel extends ProgressMessageDialog implements WidgetActivationListener {
-    static am field_Db;
+    static LoginCredentialKind field_Db;
     private AccountRegistrationPanel field_Bb;
     private boolean field_Cb;
     private boolean field_Eb;
@@ -21,7 +21,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           ProxyAuthenticationRequiredException.submitRegistrationLogin(30);
           this.closeDialog(77);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ta.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ta.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -48,7 +48,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -81,7 +81,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_Bb = param1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ta.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ta.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -174,7 +174,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -233,6 +233,6 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     static {
-        field_Db = new am(3);
+        field_Db = new LoginCredentialKind(3);
     }
 }

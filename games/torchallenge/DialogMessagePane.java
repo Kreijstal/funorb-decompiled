@@ -57,7 +57,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var4_int = this.field_Q == null ? 0 : this.field_P.textHeight(this.field_Q, 260, this.field_P.field_x);
           this.setBounds((byte) 106, 0, 22 + var4_int, 288, 0);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "sj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "sj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -87,7 +87,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -108,7 +108,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
             var7 = this.field_K[var6_int];
             if (var7 != -1) {
-              fk.setPendingAccountDialogAction(!param4, this.field_K[var6_int]);
+              TextFieldFrameRenderer.setPendingAccountDialogAction(!param4, this.field_K[var6_int]);
             } else {
               this.field_J.closeDialog(77);
             }
@@ -128,7 +128,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -173,7 +173,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 

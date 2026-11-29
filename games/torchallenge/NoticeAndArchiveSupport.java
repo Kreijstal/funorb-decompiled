@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wf {
+final class NoticeAndArchiveSupport {
     static IntrusiveDeque field_g;
     static Sprite field_b;
     static String[] field_e;
@@ -43,7 +43,7 @@ final class wf {
         RuntimeException var2_ref = null;
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (null == mh.field_e) {
+          if (null == AssetAndAccountSupport.field_e) {
             return null;
           }
           var7 = (CharSequence) ((Object) param1);
@@ -51,10 +51,10 @@ final class wf {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (ContactEntry) (mh.field_e.findFirstForKey(true, (long)var2.hashCode()));
+          var3 = (ContactEntry) (AssetAndAccountSupport.field_e.findFirstForKey(true, (long)var2.hashCode()));
           if (param0 != -123) {
             var6 = (String) null;
-            wf.findContactByName((byte) -81, (String) null);
+            NoticeAndArchiveSupport.findContactByName((byte) -81, (String) null);
           }
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_F);
@@ -66,7 +66,7 @@ final class wf {
               stackIn_15_0 = var3;
               return stackIn_15_0;
             }
-            var3 = (ContactEntry) (mh.field_e.findNextForKey((byte) 126));
+            var3 = (ContactEntry) (AssetAndAccountSupport.field_e.findNextForKey((byte) 126));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -79,7 +79,7 @@ final class wf {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

@@ -42,7 +42,7 @@ final class MidiPcmStream extends PcmStream {
         try {
           SocketArchiveNetworkClient.setLoginCredentialsAndContinue(-125, false, param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "kb.LA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "kb.LA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -53,7 +53,7 @@ final class MidiPcmStream extends PcmStream {
           }
           this.startTrack(true, param2, param1, 28050);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "kb.OA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "kb.OA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -97,7 +97,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -132,7 +132,7 @@ final class MidiPcmStream extends PcmStream {
         int var5 = 0;
         var3Lifetime1 = var5;
         while (var5 < 16) {
-          this.field_F[var5] = jh.bitwiseAnd(-128, this.field_q[var5]);
+          this.field_F[var5] = SavedProgressAndConnectionStatus.bitwiseAnd(-128, this.field_q[var5]);
           var5++;
         }
     }
@@ -147,7 +147,7 @@ final class MidiPcmStream extends PcmStream {
           param1.removeFocusListener(KeyboardAndLoginSupport.field_b);
           IndexedSpriteState.field_h = 0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "kb.NA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "kb.NA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -259,67 +259,67 @@ final class MidiPcmStream extends PcmStream {
         var5Lifetime4 = (32636 & param0) >> 8;
         var6Lifetime3 = 127 & param0 >> 16;
         if (var5Lifetime4 == 0) {
-          this.field_F[var4Lifetime4] = jh.bitwiseAnd(-2080769, this.field_F[var4Lifetime4]) + (var6Lifetime3 << 14);
+          this.field_F[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(-2080769, this.field_F[var4Lifetime4]) + (var6Lifetime3 << 14);
         }
         if (32 == var5Lifetime4) {
-          this.field_F[var4Lifetime4] = (var6Lifetime3 << 7) + jh.bitwiseAnd(-16257, this.field_F[var4Lifetime4]);
+          this.field_F[var4Lifetime4] = (var6Lifetime3 << 7) + SavedProgressAndConnectionStatus.bitwiseAnd(-16257, this.field_F[var4Lifetime4]);
         }
         if (1 == var5Lifetime4) {
-          this.field_o[var4Lifetime4] = jh.bitwiseAnd(-16257, this.field_o[var4Lifetime4]) + (var6Lifetime3 << 7);
+          this.field_o[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(-16257, this.field_o[var4Lifetime4]) + (var6Lifetime3 << 7);
         }
         if (var5Lifetime4 == 33) {
-          this.field_o[var4Lifetime4] = jh.bitwiseAnd(-128, this.field_o[var4Lifetime4]) + var6Lifetime3;
+          this.field_o[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(-128, this.field_o[var4Lifetime4]) + var6Lifetime3;
         }
         if (5 == var5Lifetime4) {
-          this.field_L[var4Lifetime4] = (var6Lifetime3 << 7) + jh.bitwiseAnd(-16257, this.field_L[var4Lifetime4]);
+          this.field_L[var4Lifetime4] = (var6Lifetime3 << 7) + SavedProgressAndConnectionStatus.bitwiseAnd(-16257, this.field_L[var4Lifetime4]);
         }
         if (37 == var5Lifetime4) {
-          this.field_L[var4Lifetime4] = jh.bitwiseAnd(-128, this.field_L[var4Lifetime4]) + var6Lifetime3;
+          this.field_L[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(-128, this.field_L[var4Lifetime4]) + var6Lifetime3;
         }
         if (var5Lifetime4 == 7) {
-          this.field_E[var4Lifetime4] = jh.bitwiseAnd(this.field_E[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
+          this.field_E[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(this.field_E[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
         }
         if (var5Lifetime4 == 39) {
-          this.field_E[var4Lifetime4] = jh.bitwiseAnd(this.field_E[var4Lifetime4], -128) + var6Lifetime3;
+          this.field_E[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(this.field_E[var4Lifetime4], -128) + var6Lifetime3;
         }
         if (var5Lifetime4 == 10) {
-          this.field_R[var4Lifetime4] = (var6Lifetime3 << 7) + jh.bitwiseAnd(this.field_R[var4Lifetime4], -16257);
+          this.field_R[var4Lifetime4] = (var6Lifetime3 << 7) + SavedProgressAndConnectionStatus.bitwiseAnd(this.field_R[var4Lifetime4], -16257);
         }
         if (42 == var5Lifetime4) {
-          this.field_R[var4Lifetime4] = jh.bitwiseAnd(this.field_R[var4Lifetime4], -128) + var6Lifetime3;
+          this.field_R[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(this.field_R[var4Lifetime4], -128) + var6Lifetime3;
         }
         if (var5Lifetime4 == 11) {
-          this.field_u[var4Lifetime4] = jh.bitwiseAnd(-16257, this.field_u[var4Lifetime4]) + (var6Lifetime3 << 7);
+          this.field_u[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(-16257, this.field_u[var4Lifetime4]) + (var6Lifetime3 << 7);
         }
         if (var5Lifetime4 == 43) {
-          this.field_u[var4Lifetime4] = jh.bitwiseAnd(-128, this.field_u[var4Lifetime4]) + var6Lifetime3;
+          this.field_u[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(-128, this.field_u[var4Lifetime4]) + var6Lifetime3;
         }
         if (var5Lifetime4 == 64) {
           if (var6Lifetime3 >= 64) {
             this.field_J[var4Lifetime4] = TowerProjectionAndSpriteState.bitwiseOr(this.field_J[var4Lifetime4], 1);
           } else {
-            this.field_J[var4Lifetime4] = jh.bitwiseAnd(this.field_J[var4Lifetime4], -2);
+            this.field_J[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(this.field_J[var4Lifetime4], -2);
           }
         }
         if (65 == var5Lifetime4) {
           if (var6Lifetime3 < 64) {
             this.releaseUnmappedVoices(var4Lifetime4, -101);
-            this.field_J[var4Lifetime4] = jh.bitwiseAnd(this.field_J[var4Lifetime4], -3);
+            this.field_J[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(this.field_J[var4Lifetime4], -3);
           } else {
             this.field_J[var4Lifetime4] = TowerProjectionAndSpriteState.bitwiseOr(this.field_J[var4Lifetime4], 2);
           }
         }
         if (var5Lifetime4 == 99) {
-          this.field_D[var4Lifetime4] = (var6Lifetime3 << 7) + jh.bitwiseAnd(this.field_D[var4Lifetime4], 127);
+          this.field_D[var4Lifetime4] = (var6Lifetime3 << 7) + SavedProgressAndConnectionStatus.bitwiseAnd(this.field_D[var4Lifetime4], 127);
         }
         if (98 == var5Lifetime4) {
-          this.field_D[var4Lifetime4] = var6Lifetime3 + jh.bitwiseAnd(this.field_D[var4Lifetime4], 16256);
+          this.field_D[var4Lifetime4] = var6Lifetime3 + SavedProgressAndConnectionStatus.bitwiseAnd(this.field_D[var4Lifetime4], 16256);
         }
         if (var5Lifetime4 == 101) {
-          this.field_D[var4Lifetime4] = (var6Lifetime3 << 7) + (jh.bitwiseAnd(this.field_D[var4Lifetime4], 127) + 16384);
+          this.field_D[var4Lifetime4] = (var6Lifetime3 << 7) + (SavedProgressAndConnectionStatus.bitwiseAnd(this.field_D[var4Lifetime4], 127) + 16384);
         }
         if (var5Lifetime4 == 100) {
-          this.field_D[var4Lifetime4] = var6Lifetime3 + (jh.bitwiseAnd(this.field_D[var4Lifetime4], 16256) + 16384);
+          this.field_D[var4Lifetime4] = var6Lifetime3 + (SavedProgressAndConnectionStatus.bitwiseAnd(this.field_D[var4Lifetime4], 16256) + 16384);
         }
         if (var5Lifetime4 == 120) {
           this.removeChannelVoices(true, var4Lifetime4);
@@ -333,27 +333,27 @@ final class MidiPcmStream extends PcmStream {
         if (var5Lifetime4 == 6) {
           var7 = this.field_D[var4Lifetime4];
           if (var7 == 16384) {
-            this.field_p[var4Lifetime4] = jh.bitwiseAnd(this.field_p[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
+            this.field_p[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(this.field_p[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
           }
         }
         if (var5Lifetime4 == 38) {
           var7Lifetime1 = this.field_D[var4Lifetime4];
           if (16384 == var7Lifetime1) {
-            this.field_p[var4Lifetime4] = var6Lifetime3 + jh.bitwiseAnd(-128, this.field_p[var4Lifetime4]);
+            this.field_p[var4Lifetime4] = var6Lifetime3 + SavedProgressAndConnectionStatus.bitwiseAnd(-128, this.field_p[var4Lifetime4]);
           }
         }
         if (16 == var5Lifetime4) {
-          this.field_y[var4Lifetime4] = jh.bitwiseAnd(this.field_y[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
+          this.field_y[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(this.field_y[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
         }
         if (var5Lifetime4 == 48) {
-          this.field_y[var4Lifetime4] = jh.bitwiseAnd(-128, this.field_y[var4Lifetime4]) + var6Lifetime3;
+          this.field_y[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(-128, this.field_y[var4Lifetime4]) + var6Lifetime3;
         }
         if (var5Lifetime4 == 81) {
           if (64 <= var6Lifetime3) {
             this.field_J[var4Lifetime4] = TowerProjectionAndSpriteState.bitwiseOr(this.field_J[var4Lifetime4], 4);
           } else {
             this.resetChannelVoicePhases(var4Lifetime4, -870);
-            this.field_J[var4Lifetime4] = jh.bitwiseAnd(this.field_J[var4Lifetime4], -5);
+            this.field_J[var4Lifetime4] = SavedProgressAndConnectionStatus.bitwiseAnd(this.field_J[var4Lifetime4], -5);
           }
         }
         if (var5Lifetime4 == 17) {
@@ -427,7 +427,7 @@ final class MidiPcmStream extends PcmStream {
           }
           LabeledWidgetContainer.initializeClientAudioOutputs(param5, param0, 1024, param0, param4, param2, -118, param3);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "kb.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "kb.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -487,7 +487,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -513,7 +513,7 @@ final class MidiPcmStream extends PcmStream {
           this.field_K = this.field_P.field_f[this.field_M];
           this.field_x = this.field_P.tickTime(this.field_K);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "kb.SA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "kb.SA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -740,7 +740,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -829,7 +829,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -879,7 +879,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -888,7 +888,7 @@ final class MidiPcmStream extends PcmStream {
           this.field_p = (int[]) null;
         }
         this.field_q[param1] = param0;
-        this.field_F[param1] = jh.bitwiseAnd(param0, -128);
+        this.field_F[param1] = SavedProgressAndConnectionStatus.bitwiseAnd(param0, -128);
         this.setProgram(param0, (byte) 122, param1);
     }
 
@@ -1025,7 +1025,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_71_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_70_1).append(stackIn_71_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_70_1).append(stackIn_71_2).append(')').toString());
         }
     }
 
@@ -1101,7 +1101,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1293,7 +1293,7 @@ final class MidiPcmStream extends PcmStream {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
         }
     }
 

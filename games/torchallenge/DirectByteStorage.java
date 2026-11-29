@@ -37,7 +37,7 @@ final class DirectByteStorage extends ByteStorage {
         var15 = TorChallenge.field_F ? 1 : 0;
         try {
           if (!ReflectionCheckRequest.field_x) {
-            GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][TowerEntityAndLevelState.field_e] = TowerProjectionAndSpriteState.bitwiseOr(GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][TowerEntityAndLevelState.field_e], vi.field_a);
+            GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][TowerEntityAndLevelState.field_e] = TowerProjectionAndSpriteState.bitwiseOr(GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][TowerEntityAndLevelState.field_e], EmailValidationError.field_a);
           }
           if (!ReflectionCheckRequest.field_x &&
             !param0) {
@@ -50,10 +50,10 @@ final class DirectByteStorage extends ByteStorage {
             TextLineMetrics.a(false);
           }
           var3_int = 28;
-          if (null == hf.field_d ||
-            !(var3_int <= hf.field_d.length)) {
-            hf.field_d = null;
-            hf.field_d = new byte[var3_int];
+          if (null == AchievementAndSavedProgressSupport.field_d ||
+            !(var3_int <= AchievementAndSavedProgressSupport.field_d.length)) {
+            AchievementAndSavedProgressSupport.field_d = null;
+            AchievementAndSavedProgressSupport.field_d = new byte[var3_int];
           }
           var4 = CommonInterfaceAssets.field_c;
           var5 = 8 * var4;
@@ -74,7 +74,7 @@ final class DirectByteStorage extends ByteStorage {
                     var9 = 16711680;
                     break;
                   default:
-                    var8 = var8 | hf.field_d[var5 + var10];
+                    var8 = var8 | AchievementAndSavedProgressSupport.field_d[var5 + var10];
                     var6 = var6 | (255 & var8) << 8 * var10 & var9;
                     break regionExit1;
                   case 3:
@@ -85,14 +85,14 @@ final class DirectByteStorage extends ByteStorage {
                     break;
                 }
               }
-              var8 = var8 | hf.field_d[var5 + var10];
+              var8 = var8 | AchievementAndSavedProgressSupport.field_d[var5 + var10];
               var6 = var6 | (255 & var8) << 8 * var10 & var9;
             }
           }
           for (var10 = 0; var10 < 4; var10++) {
             var8 = 0;
             var9 = 0;
-            var8 = var8 | hf.field_d[var10 + var5 + 4];
+            var8 = var8 | AchievementAndSavedProgressSupport.field_d[var10 + var5 + 4];
             if (0 == var10) {
               var9 = 255;
             } else {
@@ -128,10 +128,10 @@ final class DirectByteStorage extends ByteStorage {
               }
               if (var11 != 0) {
                 var5 = var4 * 8 + 4 * DelayedGamePacket.field_p[TowerEntityAndLevelState.field_e][var14];
-                hf.field_d[var5 + 0] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[var5 + 0], jh.bitwiseAnd(var12, 255));
-                hf.field_d[var5 + 1] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[var5 + 1], jh.bitwiseAnd(jh.bitwiseAnd(65280, var12) >> 8, 255));
-                hf.field_d[2 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[2 + var5], jh.bitwiseAnd(16741916, jh.bitwiseAnd(16711680, var12)) >> 16);
-                hf.field_d[3 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[3 + var5], jh.bitwiseAnd(255, jh.bitwiseAnd(var12 >> 24, -1)));
+                AchievementAndSavedProgressSupport.field_d[var5 + 0] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[var5 + 0], SavedProgressAndConnectionStatus.bitwiseAnd(var12, 255));
+                AchievementAndSavedProgressSupport.field_d[var5 + 1] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[var5 + 1], SavedProgressAndConnectionStatus.bitwiseAnd(SavedProgressAndConnectionStatus.bitwiseAnd(65280, var12) >> 8, 255));
+                AchievementAndSavedProgressSupport.field_d[2 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[2 + var5], SavedProgressAndConnectionStatus.bitwiseAnd(16741916, SavedProgressAndConnectionStatus.bitwiseAnd(16711680, var12)) >> 16);
+                AchievementAndSavedProgressSupport.field_d[3 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[3 + var5], SavedProgressAndConnectionStatus.bitwiseAnd(255, SavedProgressAndConnectionStatus.bitwiseAnd(var12 >> 24, -1)));
               }
               var11 = 0;
             }
@@ -154,10 +154,10 @@ final class DirectByteStorage extends ByteStorage {
               }
               if (var11 != 0) {
                 var5 = 8 * var4 + ModalDialog.field_N[TowerEntityAndLevelState.field_e] * 4;
-                hf.field_d[0 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[0 + var5], jh.bitwiseAnd(var12, 255));
-                hf.field_d[1 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[1 + var5], jh.bitwiseAnd(255, jh.bitwiseAnd(65280, var12) >> 8));
-                hf.field_d[2 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[2 + var5], jh.bitwiseAnd(jh.bitwiseAnd(16711680, var12), 16759179) >> 16);
-                hf.field_d[var5 + 3] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[var5 + 3], jh.bitwiseAnd(255, jh.bitwiseAnd(-16777216, var12) >> 24));
+                AchievementAndSavedProgressSupport.field_d[0 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[0 + var5], SavedProgressAndConnectionStatus.bitwiseAnd(var12, 255));
+                AchievementAndSavedProgressSupport.field_d[1 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[1 + var5], SavedProgressAndConnectionStatus.bitwiseAnd(255, SavedProgressAndConnectionStatus.bitwiseAnd(65280, var12) >> 8));
+                AchievementAndSavedProgressSupport.field_d[2 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[2 + var5], SavedProgressAndConnectionStatus.bitwiseAnd(SavedProgressAndConnectionStatus.bitwiseAnd(16711680, var12), 16759179) >> 16);
+                AchievementAndSavedProgressSupport.field_d[var5 + 3] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[var5 + 3], SavedProgressAndConnectionStatus.bitwiseAnd(255, SavedProgressAndConnectionStatus.bitwiseAnd(-16777216, var12) >> 24));
               }
               var11 = 0;
             }
@@ -179,16 +179,16 @@ final class DirectByteStorage extends ByteStorage {
             }
             if (var11 != 0) {
               var5 = GameScreen.field_f[var13] * 4 + 8 * var4;
-              hf.field_d[var5 + 0] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[var5 + 0], jh.bitwiseAnd(255, var12));
-              hf.field_d[var5 + 1] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[var5 + 1], jh.bitwiseAnd(jh.bitwiseAnd(var12, 65280), 65479) >> 8);
-              hf.field_d[var5 + 2] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[var5 + 2], jh.bitwiseAnd(16744105, jh.bitwiseAnd(16711680, var12)) >> 16);
-              hf.field_d[3 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[3 + var5], jh.bitwiseAnd(jh.bitwiseAnd(-16777216, var12) >> 24, 255));
+              AchievementAndSavedProgressSupport.field_d[var5 + 0] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[var5 + 0], SavedProgressAndConnectionStatus.bitwiseAnd(255, var12));
+              AchievementAndSavedProgressSupport.field_d[var5 + 1] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[var5 + 1], SavedProgressAndConnectionStatus.bitwiseAnd(SavedProgressAndConnectionStatus.bitwiseAnd(var12, 65280), 65479) >> 8);
+              AchievementAndSavedProgressSupport.field_d[var5 + 2] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[var5 + 2], SavedProgressAndConnectionStatus.bitwiseAnd(16744105, SavedProgressAndConnectionStatus.bitwiseAnd(16711680, var12)) >> 16);
+              AchievementAndSavedProgressSupport.field_d[3 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[3 + var5], SavedProgressAndConnectionStatus.bitwiseAnd(SavedProgressAndConnectionStatus.bitwiseAnd(-16777216, var12) >> 24, 255));
             }
             var11 = 0;
           }
           var11 = 0;
           var5 = 24;
-          var6 = hf.field_d[var5] + ((hf.field_d[var5 + 1] << 8) + ((hf.field_d[var5 + 2] << 16) + (hf.field_d[3 + var5] << 24)));
+          var6 = AchievementAndSavedProgressSupport.field_d[var5] + ((AchievementAndSavedProgressSupport.field_d[var5 + 1] << 8) + ((AchievementAndSavedProgressSupport.field_d[var5 + 2] << 16) + (AchievementAndSavedProgressSupport.field_d[3 + var5] << 24)));
           if (!ReflectionCheckRequest.field_x) {
             var12 = GzipDecoder.field_c[var4];
             if (ProxyAuthenticationRequiredException.field_a[var4] < 0) {
@@ -204,32 +204,32 @@ final class DirectByteStorage extends ByteStorage {
             }
             if (var11 != 0) {
               var5 = 4 * RasterBuffer.field_a[var4] + 24;
-              hf.field_d[0 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[0 + var5], jh.bitwiseAnd(var12, 255));
-              hf.field_d[1 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[1 + var5], jh.bitwiseAnd(65506, jh.bitwiseAnd(65280, var12)) >> 8);
-              hf.field_d[2 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[2 + var5], jh.bitwiseAnd(jh.bitwiseAnd(var12 >> 16, 255), 255));
-              hf.field_d[var5 + 3] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[var5 + 3], jh.bitwiseAnd(255, jh.bitwiseAnd(-16777216, var12) >> 24));
+              AchievementAndSavedProgressSupport.field_d[0 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[0 + var5], SavedProgressAndConnectionStatus.bitwiseAnd(var12, 255));
+              AchievementAndSavedProgressSupport.field_d[1 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[1 + var5], SavedProgressAndConnectionStatus.bitwiseAnd(65506, SavedProgressAndConnectionStatus.bitwiseAnd(65280, var12)) >> 8);
+              AchievementAndSavedProgressSupport.field_d[2 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[2 + var5], SavedProgressAndConnectionStatus.bitwiseAnd(SavedProgressAndConnectionStatus.bitwiseAnd(var12 >> 16, 255), 255));
+              AchievementAndSavedProgressSupport.field_d[var5 + 3] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[var5 + 3], SavedProgressAndConnectionStatus.bitwiseAnd(255, SavedProgressAndConnectionStatus.bitwiseAnd(-16777216, var12) >> 24));
             }
             var11 = 0;
           }
           if (param2 &&
             !PasswordValidator.field_p &&
             !GameClientBase.isOfflineMode(-113)) {
-            LevelProgressAndHelpState.field_b.addLast(new SavedGameUpdate(hf.field_d), -50);
+            LevelProgressAndHelpState.field_b.addLast(new SavedGameUpdate(AchievementAndSavedProgressSupport.field_d), -50);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "oi.J(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "oi.J(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3) {
+    final static void configureNoticeTextColors(int param0, int param1, boolean param2, int param3) {
         if (!param2) {
           DirectByteStorage.a(true, true, true);
         }
         AccountInputValue.field_f = param1;
-        ai.field_d = param0;
+        HuffmanAndNoticeSupport.field_d = param0;
         TextLayout.field_f = param3;
     }
 
@@ -276,7 +276,7 @@ final class DirectByteStorage extends ByteStorage {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "oi.G(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "oi.G(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -289,7 +289,7 @@ final class DirectByteStorage extends ByteStorage {
             DirectByteStorage.resetStaticState(-112);
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "oi.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "oi.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

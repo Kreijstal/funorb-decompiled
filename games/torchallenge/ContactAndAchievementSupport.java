@@ -25,7 +25,7 @@ class ContactAndAchievementSupport extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "rc.M(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "rc.M(" + param0 + ')');
         }
     }
 
@@ -182,7 +182,7 @@ class ContactAndAchievementSupport extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var9 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var9), "rc.K(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var9), "rc.K(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -221,8 +221,8 @@ class ContactAndAchievementSupport extends DualLinkNode {
           var1 = ClientTimingAndPacketState.field_b;
           var2 = var1.readUnsignedByte(-126);
           if (var2 == 0) {
-            if (mh.field_e == null) {
-              mh.field_e = new DualLinkNodeHashTable(128);
+            if (AssetAndAccountSupport.field_e == null) {
+              AssetAndAccountSupport.field_e = new DualLinkNodeHashTable(128);
               MouseWheelInput.field_a = 0;
             }
             stackIn_15_0 = (var1.readUnsignedByte(-107) != 1) ? 0 : 1;
@@ -231,21 +231,21 @@ class ContactAndAchievementSupport extends DualLinkNode {
             if (var3_int != 0) {
               var1.readString(false);
             }
-            var5_ref = wf.findContactByName((byte) -123, var4_ref_String);
+            var5_ref = NoticeAndArchiveSupport.findContactByName((byte) -123, var4_ref_String);
             var6_ref = var1.readString(false);
             var7_ref = EmailFormatValidator.normalizeAccountName((CharSequence) ((Object) var4_ref_String), (byte) 21);
             if (var7_ref == null) {
               var7_ref = var4_ref_String;
             }
             if (null == var5_ref) {
-              var5_ref = wf.findContactByName((byte) -123, var6_ref);
+              var5_ref = NoticeAndArchiveSupport.findContactByName((byte) -123, var6_ref);
               if (var5_ref != null) {
-                mh.field_e.put((long)var7_ref.hashCode(), var5_ref, -102);
+                AssetAndAccountSupport.field_e.put((long)var7_ref.hashCode(), var5_ref, -102);
               }
             }
             if (null == var5_ref) {
               var5_ref = new ContactEntry();
-              mh.field_e.put((long)var7_ref.hashCode(), var5_ref, 118);
+              AssetAndAccountSupport.field_e.put((long)var7_ref.hashCode(), var5_ref, 118);
               fieldTemp$1 = MouseWheelInput.field_a;
               MouseWheelInput.field_a = MouseWheelInput.field_a + 1;
               var5_ref.field_ob = fieldTemp$1;
@@ -256,14 +256,14 @@ class ContactAndAchievementSupport extends DualLinkNode {
           }
           if (var2 != 1) {
             if (var2 == 2) {
-              if (oj.field_f == 1) {
-                oj.field_f = 2;
+              if (LocalizedClientText.field_f == 1) {
+                LocalizedClientText.field_f = 2;
               }
               return;
             }
             if (var2 == 3) {
-              if (oj.field_f == 2) {
-                oj.field_f = 1;
+              if (LocalizedClientText.field_f == 2) {
+                LocalizedClientText.field_f = 1;
               }
               return;
             }
@@ -272,11 +272,11 @@ class ContactAndAchievementSupport extends DualLinkNode {
               GameSocketAndScoreSupport.closeGameSocket(-128);
               return;
             }
-            oj.field_f = 1;
+            LocalizedClientText.field_f = 1;
             var3 = var1.readString(false);
             LinkTextRenderer.field_d = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(-108);
-            NanoFrameTimer.a(-116, var4);
+            NanoFrameTimer.decodePackedVisibilityModes(-116, var4);
             return;
           }
           if (SocketConnector.field_e == null) {
@@ -341,7 +341,7 @@ class ContactAndAchievementSupport extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "rc.J(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "rc.J(" + param0 + ')');
         }
     }
 
@@ -393,29 +393,29 @@ class ContactAndAchievementSupport extends DualLinkNode {
             0 < ByteStorage.field_f &&
             !ReflectionCheckRequest.field_x &&
             ContactEntry.field_lb >= ByteStorage.field_f + LoginPanel.field_N) {
-            hf.unlockAchievement(255, param0 + 110, 0);
+            AchievementAndSavedProgressSupport.unlockAchievement(255, param0 + 110, 0);
           }
           if (!LoginCredentials.isBitSet(1, var4, 117) &&
             ByteStorage.field_f > 0 &&
             !ReflectionCheckRequest.field_x &&
             LevelProgressAndHelpState.field_a >= ByteStorage.field_f &&
             TowerEntityAndLevelState.field_e > 0) {
-            hf.unlockAchievement(254, 89, 1);
+            AchievementAndSavedProgressSupport.unlockAchievement(254, 89, 1);
           }
           if (!LoginCredentials.isBitSet(2, var4, 126) &&
-            0 < MatchingFieldValidator.a(GzipDecoder.field_c[CommonInterfaceAssets.field_c], (byte) 78)) {
-            hf.unlockAchievement(253, 13, 2);
+            0 < MatchingFieldValidator.countLowFiveBits(GzipDecoder.field_c[CommonInterfaceAssets.field_c], (byte) 78)) {
+            AchievementAndSavedProgressSupport.unlockAchievement(253, 13, 2);
           }
           if (!LoginCredentials.isBitSet(3, var4, 121) &&
-            MatchingFieldValidator.a(GzipDecoder.field_c[CommonInterfaceAssets.field_c], (byte) 78) >= 3) {
-            hf.unlockAchievement(252, param0 ^ -62, 3);
+            MatchingFieldValidator.countLowFiveBits(GzipDecoder.field_c[CommonInterfaceAssets.field_c], (byte) 78) >= 3) {
+            AchievementAndSavedProgressSupport.unlockAchievement(252, param0 ^ -62, 3);
           }
           if (!LoginCredentials.isBitSet(4, var4, 117)) {
             var5 = 0;
             while (true) {
               if (3 > var5) {
                 stackIn_58_0 = 3;
-                stackIn_58_1 = MatchingFieldValidator.a(GzipDecoder.field_c[var5], (byte) 78);
+                stackIn_58_1 = MatchingFieldValidator.countLowFiveBits(GzipDecoder.field_c[var5], (byte) 78);
                 if (var7 == 0) {
                   if (stackIn_58_0 <= stackIn_58_1) {
                     var1_int++;
@@ -430,21 +430,21 @@ class ContactAndAchievementSupport extends DualLinkNode {
               if (stackIn_58_0 < stackIn_58_1) {
                 break;
               }
-              hf.unlockAchievement(251, 121, 4);
+              AchievementAndSavedProgressSupport.unlockAchievement(251, 121, 4);
               break;
             }
           }
           if (!LoginCredentials.isBitSet(5, var4, 123) &&
             2 <= MusicPatchEnvelope.field_d) {
-            hf.unlockAchievement(250, 98, 5);
+            AchievementAndSavedProgressSupport.unlockAchievement(250, 98, 5);
           }
           if (!LoginCredentials.isBitSet(6, var4, 126) &&
             MusicPatchEnvelope.field_d >= 4) {
-            hf.unlockAchievement(249, 55, 6);
+            AchievementAndSavedProgressSupport.unlockAchievement(249, 55, 6);
           }
           if (!LoginCredentials.isBitSet(7, var4, 113) &&
             6 <= MusicPatchEnvelope.field_d) {
-            hf.unlockAchievement(248, 125, 7);
+            AchievementAndSavedProgressSupport.unlockAchievement(248, 125, 7);
           }
           boolean decompiledFrameCompleted0 = true;
           if (!LoginCredentials.isBitSet(8, var4, 116)) {
@@ -463,7 +463,7 @@ class ContactAndAchievementSupport extends DualLinkNode {
             }
             if (decompiledFrameCompleted0) {
               if (var2 > 0) {
-                hf.unlockAchievement(247, param0 ^ -68, 8);
+                AchievementAndSavedProgressSupport.unlockAchievement(247, param0 ^ -68, 8);
               }
               var2 = 0;
             }
@@ -492,7 +492,7 @@ class ContactAndAchievementSupport extends DualLinkNode {
               break;
             }
             if (stackIn_108_0 <= stackIn_108_1) {
-              hf.unlockAchievement(246, 112, 9);
+              AchievementAndSavedProgressSupport.unlockAchievement(246, 112, 9);
             }
             var2 = 0;
           }
@@ -516,7 +516,7 @@ class ContactAndAchievementSupport extends DualLinkNode {
               break;
             }
             if (stackIn_122_0 <= stackIn_122_1) {
-              hf.unlockAchievement(245, 86, 10);
+              AchievementAndSavedProgressSupport.unlockAchievement(245, 86, 10);
             }
             var2 = 0;
           }
@@ -547,7 +547,7 @@ class ContactAndAchievementSupport extends DualLinkNode {
                 stackIn_143_0 = -10;
               }
               if (stackIn_143_0 >= ~var2) {
-                hf.unlockAchievement(244, 113, 11);
+                AchievementAndSavedProgressSupport.unlockAchievement(244, 113, 11);
               }
               var2 = 0;
               break;
@@ -555,11 +555,11 @@ class ContactAndAchievementSupport extends DualLinkNode {
           }
           if (!LoginCredentials.isBitSet(12, var4, 117) &&
             BufferedCacheFile.countSealBits((byte) -119, GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c]) >= 20) {
-            hf.unlockAchievement(243, param0 + 172, 12);
+            AchievementAndSavedProgressSupport.unlockAchievement(243, param0 + 172, 12);
           }
           if (!LoginCredentials.isBitSet(13, var4, 113) &&
             30 <= BufferedCacheFile.countSealBits((byte) 118, GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c])) {
-            hf.unlockAchievement(242, 101, 13);
+            AchievementAndSavedProgressSupport.unlockAchievement(242, 101, 13);
           }
           if (!LoginCredentials.isBitSet(14, var4, 121)) {
             var5Lifetime5 = 0;
@@ -575,27 +575,27 @@ class ContactAndAchievementSupport extends DualLinkNode {
                   break;
                 }
               }
-              hf.unlockAchievement(241, 29, 14);
+              AchievementAndSavedProgressSupport.unlockAchievement(241, 29, 14);
               break;
             }
           }
           if (!LoginCredentials.isBitSet(15, var4, param0 + 196) &&
             ReflectionCheckRequest.field_m &&
             TowerEntityAndLevelState.field_e > 0) {
-            hf.unlockAchievement(240, 100, 15);
+            AchievementAndSavedProgressSupport.unlockAchievement(240, 100, 15);
           }
           if (!LoginCredentials.isBitSet(16, var4, 116) &&
             RadialSelectorRenderer.isGameFeatureEnabled(125, 0) &&
             RegistrationAgreementPane.field_J >= 150) {
             var5Lifetime6 = 16;
             var6Lifetime1 = 255 - var5Lifetime6;
-            hf.unlockAchievement(var6Lifetime1, param0 + 97, var5Lifetime6);
+            AchievementAndSavedProgressSupport.unlockAchievement(var6Lifetime1, param0 + 97, var5Lifetime6);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "rc.L(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "rc.L(" + param0 + ')');
         }
     }
 
@@ -614,7 +614,7 @@ class ContactAndAchievementSupport extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var4), "rc.I(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var4), "rc.I(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

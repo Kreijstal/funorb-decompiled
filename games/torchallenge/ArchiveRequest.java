@@ -11,14 +11,14 @@ abstract class ArchiveRequest extends DualLinkNode {
     static PlatformTaskDispatcher field_u;
     static int[] field_q;
 
-    final static void a(int param0, boolean param1) {
+    final static void initializeBenefitsSlideshow(int param0, boolean param1) {
         int var2 = 82 % ((param0 - 9) / 57);
-        ub.field_h = 0;
+        BenefitsAndTileCollisionState.field_h = 0;
         DirectByteStorage.field_j = 0;
         EmailLoginCredentials.field_i = 0;
         FullscreenNoticeType.field_d = SavedGameUpdate.field_k;
         ByteStorage.field_c = new MenuSelectionInput(2);
-        ByteStorage.field_c.initializeSelection((byte) -123, param1, -1, pf.a(MarkedSliderRenderer.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u));
+        ByteStorage.field_c.initializeSelection((byte) -123, param1, -1, BenefitsAndVictoryAssets.findBenefitsButtonAtPoint(MarkedSliderRenderer.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u));
     }
 
     final static void shadeTowerStripSprites(int param0, int param1, int[] param2, int param3, int[][] param4, int[][] param5, int param6) {
@@ -49,7 +49,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
             if (var7_int > 0) {
               SoftwareRasterizer.intersectClip(0, 0, var7_int, var8);
-              SpriteRasterEffects.drawOpaqueWithColumnBrightness(cg.field_b[var10][param0][var7_int - 1], param2);
+              SpriteRasterEffects.drawOpaqueWithColumnBrightness(TowerAndMenuAssets.field_b[var10][param0][var7_int - 1], param2);
               SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
               SectorCacheStore.field_f.bindAsTarget(-106);
             }
@@ -103,7 +103,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param6).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -123,7 +123,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         if (param0 >= -121) {
           field_r = 30;
         }
-        IndexedSprite var1 = new IndexedSprite(ij.field_B, le.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], NineSliceFrame.field_a[0], WhirlpoolHasher.field_m);
+        IndexedSprite var1 = new IndexedSprite(PasswordFieldRenderer.field_B, BenefitsAndLoginState.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], NineSliceFrame.field_a[0], WhirlpoolHasher.field_m);
         TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
         return var1;
     }

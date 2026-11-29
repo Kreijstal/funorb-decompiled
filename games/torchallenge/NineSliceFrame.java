@@ -71,7 +71,7 @@ final class NineSliceFrame {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -79,7 +79,7 @@ final class NineSliceFrame {
         if (param1 != 4) {
           return;
         }
-        PcmSample var2 = cg.field_a[param0];
+        PcmSample var2 = TowerAndMenuAssets.field_a[param0];
         int var3 = LoginMethodPreference.field_b[param0];
         ClientTimingAndPlayback.playSoundEffectAtRate(-127, var2, var3);
     }
@@ -95,7 +95,7 @@ final class NineSliceFrame {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "h.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "h.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -42,12 +42,12 @@ final class ButtonSpriteRenderer extends DefaultTextWidgetRenderer {
           var1_int = 120 % ((param0 + 61) / 54);
           if (PointerAndTowerProjectionSupport.field_b == 0) {
             PointerAndTowerProjectionSupport.field_b = 200;
-            var2 = (SoundEffectPlayback) (tj.field_e.first((byte) 112));
+            var2 = (SoundEffectPlayback) (BenefitsButtonHighlight.field_e.first((byte) 112));
             while (var2 != null) {
               if (!var2.field_k.isLinked(11163)) {
                 var2.unlink(true);
               }
-              var2 = (SoundEffectPlayback) (tj.field_e.next(-270));
+              var2 = (SoundEffectPlayback) (BenefitsButtonHighlight.field_e.next(-270));
             }
             if (TorChallenge.field_I != null) {
               var2Lifetime1 = (SoundEffectPlayback) (TorChallenge.field_I.first((byte) -118));
@@ -70,7 +70,7 @@ final class ButtonSpriteRenderer extends DefaultTextWidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "cl.M(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "cl.M(" + param0 + ')');
         }
     }
 
@@ -106,7 +106,7 @@ final class ButtonSpriteRenderer extends DefaultTextWidgetRenderer {
             }
           }
           var7 = stackIn_14_0;
-          DraggableWidgetContainer.a(var7, param3 ^ 96, param0.field_m + param2, (param0.field_l - this.field_t[0].fullHeight >> 1) + param0.field_i + param1, param0.field_p, this.field_t);
+          DraggableWidgetContainer.drawTintedHorizontalThreeSlice(var7, param3 ^ 96, param0.field_m + param2, (param0.field_l - this.field_t[0].fullHeight >> 1) + param0.field_i + param1, param0.field_p, this.field_t);
           if (param3 != 97) {
             ButtonSpriteRenderer.clearStaticReferences((byte) 98);
           }
@@ -124,7 +124,7 @@ final class ButtonSpriteRenderer extends DefaultTextWidgetRenderer {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

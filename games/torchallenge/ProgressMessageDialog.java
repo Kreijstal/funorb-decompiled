@@ -41,7 +41,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -53,7 +53,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (param0 != 77) {
           this.field_wb = true;
           if (this.field_tb) {
-            ContentTransitionDialog.g((byte) -118);
+            ContentTransitionDialog.returnToLoginFormFromProgress((byte) -118);
             return;
           }
           if (this.field_ob) {
@@ -63,7 +63,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         if (this.field_tb) {
-          ContentTransitionDialog.g((byte) -118);
+          ContentTransitionDialog.returnToLoginFormFromProgress((byte) -118);
           return;
         }
         if (!this.field_ob) {
@@ -101,7 +101,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             GameSocketAndScoreSupport.openAppletRelativePage("tochangedisplayname.ws", AppletAndFullscreenState.getActiveApplet(12476), (byte) 43);
             return;
           }
-          fk.setPendingAccountDialogAction(true, 3);
+          TextFieldFrameRenderer.setPendingAccountDialogAction(true, 3);
           this.closeDialog(77);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -114,7 +114,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -182,7 +182,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 }
               }
             } else {
-              var6.addActionButton(8, 2083, le.field_d);
+              var6.addActionButton(8, 2083, BenefitsAndLoginState.field_d);
             }
           } else {
             var6.addActionButton(7, 2083, AccountAndRankingSupport.field_a);
@@ -199,7 +199,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -215,7 +215,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.field_vb.field_L = true;
           this.addChild(0, this.field_vb);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "wa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "wa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 

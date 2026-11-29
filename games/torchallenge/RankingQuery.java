@@ -17,11 +17,11 @@ final class RankingQuery extends IntrusiveNode {
           var3.writeByte(0, (byte) 122);
           var3.writeByte(param0.field_j, (byte) 122);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ue.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ue.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static void b(byte param0) {
+    final static void buildMenuBorderSprites(byte param0) {
         int var1_int = 0;
         int var4 = 0;
         int var3 = 0;
@@ -105,7 +105,7 @@ final class RankingQuery extends IntrusiveNode {
           var6Lifetime1 = null;
           SectorCacheStore.field_f.bindAsTarget(112);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ue.E(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ue.E(" + param0 + ')');
         }
     }
 
@@ -164,7 +164,7 @@ final class RankingQuery extends IntrusiveNode {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

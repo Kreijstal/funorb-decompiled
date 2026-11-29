@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-class fk extends DefaultTextWidgetRenderer {
+class TextFieldFrameRenderer extends DefaultTextWidgetRenderer {
     static int[] field_u;
     static int[] field_v;
     static int[][] field_s;
@@ -25,15 +25,15 @@ class fk extends DefaultTextWidgetRenderer {
     public final void paintWidget(UiComponent param0, int param1, int param2, byte param3, boolean param4) {
         try {
           if (param4) {
-            ResizableModalDialog.b(param0.field_m + param2, param3 ^ 12105945, param0.field_p, param0.field_i + param1, param0.field_l);
+            ResizableModalDialog.drawGradientTextFieldFrame(param0.field_m + param2, param3 ^ 12105945, param0.field_p, param0.field_i + param1, param0.field_l);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "fk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "fk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
-    fk(int param0) {
+    TextFieldFrameRenderer(int param0) {
         this(RasterBuffer.field_g, param0);
     }
 
@@ -44,7 +44,7 @@ class fk extends DefaultTextWidgetRenderer {
         }
     }
 
-    fk(BitmapFont param0, int param1) {
+    TextFieldFrameRenderer(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_x, -1, 2147483647, false);
     }
 
@@ -113,7 +113,7 @@ class fk extends DefaultTextWidgetRenderer {
         var11Lifetime2 = var5;
         BufferedReader var6 = new BufferedReader((Reader) ((Object) new StringReader(var5)));
         if (param1 != -1) {
-          fk.setPendingAccountDialogAction(false, -103);
+          TextFieldFrameRenderer.setPendingAccountDialogAction(false, -103);
         } else {
           var25 = var6.readLine();
           var11Lifetime3 = var25;

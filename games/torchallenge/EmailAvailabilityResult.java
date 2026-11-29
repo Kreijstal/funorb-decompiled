@@ -5,7 +5,7 @@ final class EmailAvailabilityResult {
     private boolean field_f;
     static int field_h;
     private boolean field_e;
-    static vi field_b;
+    static EmailValidationError field_b;
     static String field_g;
     private String field_c;
     static LevelProgressRequest[] field_d;
@@ -32,7 +32,7 @@ final class EmailAvailabilityResult {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "vh.H(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "vh.H(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -136,7 +136,7 @@ final class EmailAvailabilityResult {
           } else {
             stackIn_42_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
         }
     }
 
@@ -281,7 +281,7 @@ final class EmailAvailabilityResult {
           } else {
             stackIn_37_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -308,14 +308,14 @@ final class EmailAvailabilityResult {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "vh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "vh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
     static {
         field_g = "By clicking Create, you agree to the <%0><hotspot=0>Terms of Use</hotspot><%1> and <%0><hotspot=1>Privacy Policy</hotspot><%1>.";
         field_d = null;
-        field_b = new vi();
+        field_b = new EmailValidationError();
         field_a = false;
     }
 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mh {
+final class AssetAndAccountSupport {
     static FieldValidationStatus field_b;
     static int field_a;
     static int[] field_d;
@@ -27,7 +27,7 @@ final class mh {
           var4_int = param1.getGroupIdByName(param3, -80);
           if (param0 <= 27) {
             var6 = (String) null;
-            mh.setLoadingProgress((String) null, (byte) -125, 0.009368140250444412f);
+            AssetAndAccountSupport.setLoadingProgress((String) null, (byte) -125, 0.009368140250444412f);
           }
           var5 = param1.getFileIdByName(var4_int, param2, (byte) 85);
           stackIn_3_0 = GrowableIntArray.loadIndexedSpriteFramesById(param1, var4_int, (byte) 6, var5);
@@ -54,7 +54,7 @@ final class mh {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -66,7 +66,7 @@ final class mh {
         try {
           LoadingStatusAndSavePackets.field_b = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "mh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "mh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -129,7 +129,7 @@ final class mh {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -160,7 +160,7 @@ final class mh {
           }
           if (!param1) {
             var4 = (String) null;
-            mh.loadNamedIndexedSpriteFrames(66, (ResourceArchive) null, (String) null, (String) null);
+            AssetAndAccountSupport.loadNamedIndexedSpriteFrames(66, (ResourceArchive) null, (String) null, (String) null);
           }
           if (DefaultTextWidgetRenderer.containsNameOrReverseWithoutUnderscores((byte) -128, param2, param0)) {
             return false;
@@ -185,7 +185,7 @@ final class mh {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 

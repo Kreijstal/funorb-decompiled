@@ -57,20 +57,20 @@ final class AccountAndRankingSupport {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(')').toString());
         }
     }
 
-    final static vi validateEmailAddress(String param0, boolean param1) {
+    final static EmailValidationError validateEmailAddress(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        vi var5 = null;
-        vi stackIn_4_0 = null;
-        vi stackIn_8_0 = null;
-        vi stackIn_13_0 = null;
-        vi stackIn_15_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_13_0 = null;
+        EmailValidationError stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -90,7 +90,7 @@ final class AccountAndRankingSupport {
             var4 = param0.substring(var2_int + 1);
             var5 = StrongCacheEntry.validateEmailLocalPart(var3, (byte) 104);
             if (var5 == null) {
-              stackIn_15_0 = pl.validateEmailDomain(var4, 96);
+              stackIn_15_0 = EmailAndAppletSupport.validateEmailDomain(var4, 96);
               return stackIn_15_0;
             }
             stackIn_13_0 = var5;
@@ -108,7 +108,7 @@ final class AccountAndRankingSupport {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -215,7 +215,7 @@ final class AccountAndRankingSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "aj.A(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "aj.A(" + param0 + ')');
         }
     }
 
@@ -260,35 +260,35 @@ final class AccountAndRankingSupport {
               SavedGameLoadRequest.field_l.field_j) {
               if (SocketConnector.field_a &&
                 null != SavedGameLoadRequest.field_l.field_q &&
-                null != hf.field_d) {
+                null != AchievementAndSavedProgressSupport.field_d) {
                 OfflineSessionAndSaveSupport.mergeSavedGameState(SavedGameLoadRequest.field_l.field_q, 10);
-                if (null != hf.field_d) {
+                if (null != AchievementAndSavedProgressSupport.field_d) {
                   FrameTimer.decodeSavedGameProgress((byte) 121);
                 }
                 if (!PasswordValidator.field_p &&
                   !GameClientBase.isOfflineMode(param0 ^ -99)) {
-                  LevelProgressAndHelpState.field_b.addLast(new SavedGameUpdate(hf.field_d), -55);
+                  LevelProgressAndHelpState.field_b.addLast(new SavedGameUpdate(AchievementAndSavedProgressSupport.field_d), -55);
                 }
                 if (EmailAvailabilityResult.field_d == null) {
                   SocketConnector.field_a = false;
                 }
               } else if (SocketConnector.field_a &&
                 null == SavedGameLoadRequest.field_l.field_q &&
-                hf.field_d != null) {
+                AchievementAndSavedProgressSupport.field_d != null) {
                 FrameTimer.decodeSavedGameProgress((byte) 123);
                 if (!PasswordValidator.field_p &&
                   !GameClientBase.isOfflineMode(-86)) {
-                  LevelProgressAndHelpState.field_b.addLast(new SavedGameUpdate(hf.field_d), -82);
+                  LevelProgressAndHelpState.field_b.addLast(new SavedGameUpdate(AchievementAndSavedProgressSupport.field_d), -82);
                 }
                 if (EmailAvailabilityResult.field_d == null) {
                   SocketConnector.field_a = false;
                 }
               } else {
-                hf.field_d = SavedGameLoadRequest.field_l.field_q;
+                AchievementAndSavedProgressSupport.field_d = SavedGameLoadRequest.field_l.field_q;
                 if (SocketConnector.field_a) {
                   SocketConnector.field_a = false;
                 }
-                if (null != hf.field_d) {
+                if (null != AchievementAndSavedProgressSupport.field_d) {
                   FrameTimer.decodeSavedGameProgress((byte) 114);
                   if (EmailAvailabilityResult.field_d == null) {
                     MouseInputHandler.clampProgressToUnlockedLevels((byte) 109);
@@ -328,7 +328,7 @@ final class AccountAndRankingSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "aj.E(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "aj.E(" + param0 + ')');
         }
     }
 

@@ -37,7 +37,7 @@ final class QuickChatPhrase extends DualLinkNode {
           }
           if (-1 != AlternateNumericLoginCredentials.field_i) {
             var1_int = AlternateNumericLoginCredentials.field_i;
-            fk.setPendingAccountDialogAction(true, -1);
+            TextFieldFrameRenderer.setPendingAccountDialogAction(true, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }
@@ -62,7 +62,7 @@ final class QuickChatPhrase extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "lh.F(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "lh.F(" + param0 + ')');
         }
     }
 
@@ -180,7 +180,7 @@ final class QuickChatPhrase extends DualLinkNode {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -231,7 +231,7 @@ final class QuickChatPhrase extends DualLinkNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 

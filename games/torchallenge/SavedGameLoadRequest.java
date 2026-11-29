@@ -47,7 +47,7 @@ final class SavedGameLoadRequest extends IntrusiveNode {
           GameKeyHandler.field_d = param6;
           GameConnectionState.field_f = param5;
           PacketBuffer.field_j = param2;
-          cj.field_d = param1;
+          LevelSelectionAndSoundState.field_d = param1;
           GameScreen.field_h = null;
           WidgetStyleLayer.field_a = InterfaceAndGamePacketState.field_i;
           ArchiveNetworkClient.field_m = param0;
@@ -80,7 +80,7 @@ final class SavedGameLoadRequest extends IntrusiveNode {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 

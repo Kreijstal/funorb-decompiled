@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vk {
+final class RosterEntryAndVolumeSupport {
     boolean field_e;
     static long field_f;
     static String field_c;
@@ -14,7 +14,7 @@ final class vk {
     static int field_k;
     static int field_j;
 
-    final static void a(int param0, byte param1) {
+    final static void setGameSoundVolume(int param0, byte param1) {
         SoundEffectPlayback var2 = null;
         int var3 = 0;
         boolean stackIn_15_0 = false;
@@ -27,14 +27,14 @@ final class vk {
           if (param1 < 66) {
             return;
           }
-          var2 = (SoundEffectPlayback) (tj.field_e.first((byte) 107));
+          var2 = (SoundEffectPlayback) (BenefitsButtonHighlight.field_e.first((byte) 107));
           while (var2 != null) {
             if (var2.field_k.isLinked(11163)) {
               var2.field_n.setVolume(128 + ArchiveRequest.field_r * var2.field_l >> 8);
             } else {
               var2.unlink(true);
             }
-            var2 = (SoundEffectPlayback) (tj.field_e.next(-270));
+            var2 = (SoundEffectPlayback) (BenefitsButtonHighlight.field_e.next(-270));
           }
           if (null == TorChallenge.field_I) {
             return;
@@ -53,7 +53,7 @@ final class vk {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "vk.A(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "vk.A(" + param0 + ',' + param1 + ')');
         }
     }
 

@@ -81,7 +81,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           this.field_a = null;
           this.field_f = this.field_b.sentinel.secondaryNext;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ag.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ag.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

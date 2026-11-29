@@ -4,7 +4,7 @@
 final class MarkedSliderRenderer implements WidgetRenderer {
     private int field_n;
     private int field_c;
-    static vk[] field_b;
+    static RosterEntryAndVolumeSupport[] field_b;
     private int field_j;
     private BitmapFont field_l;
     private int field_i;
@@ -75,7 +75,7 @@ final class MarkedSliderRenderer implements WidgetRenderer {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -101,7 +101,7 @@ final class MarkedSliderRenderer implements WidgetRenderer {
           this.field_g = param1;
           this.field_j = param4;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ph.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ph.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -109,10 +109,10 @@ final class MarkedSliderRenderer implements WidgetRenderer {
         int var0 = 0;
         field_a = new String[]{"Connection lost - attempting to reconnect", "Connection lost - attempting to reconnect.", "Connection lost - attempting to reconnect..", "Connection lost - attempting to reconnect..."};
         field_d = 0;
-        field_b = new vk[255];
+        field_b = new RosterEntryAndVolumeSupport[255];
         field_f = "Quit to website";
         for (var0 = 0; var0 < field_b.length; var0++) {
-          field_b[var0] = new vk();
+          field_b[var0] = new RosterEntryAndVolumeSupport();
         }
     }
 }

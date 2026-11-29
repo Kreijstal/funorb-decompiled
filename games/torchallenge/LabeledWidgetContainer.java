@@ -94,7 +94,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 
@@ -111,7 +111,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           var3.writeByte(param2.field_r, (byte) 122);
           var3.writeByte(param2.field_q, (byte) 122);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "bg.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "bg.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -124,15 +124,15 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           TowerEntityAndLevelState.field_f = param2 * 1000 / param1;
           StrongCacheEntry.field_B.setRootStream(GameKeyHandler.field_a);
           SectorCacheStore.field_a = param0;
-          SectorCacheStore.field_a.setMasterVolume(nk.field_h, false);
+          SectorCacheStore.field_a.setMasterVolume(FrameTimingAndBossAssets.field_h, false);
           int var8_int = -123 % ((param6 - 59) / 51);
           PasswordValidator.field_o.setRootStream(SectorCacheStore.field_a);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "bg.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "bg.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ')');
         }
     }
 
-    final static void a(int param0, byte param1, PlatformTaskDispatcher param2, PacketBuffer param3) {
+    final static void readAndQueueReflectionCheckRequest(int param0, byte param1, PlatformTaskDispatcher param2, PacketBuffer param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -253,7 +253,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 var18.field_o[var5] = -5;
               }
             }
-            pf.field_d.addLast(var18, -83);
+            BenefitsAndVictoryAssets.field_d.addLast(var18, -83);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter5) {
             decompiledCaughtException = decompiledCaughtParameter5;
@@ -271,7 +271,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             } else {
               stackIn_42_2 = "{...}";
             }
-            throw oj.wrapException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
+            throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -342,7 +342,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

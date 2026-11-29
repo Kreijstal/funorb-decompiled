@@ -16,12 +16,12 @@ final class GameConnectionState {
         if (param0 != 668905488) {
           field_f = 71;
         }
-        stackIn_8_0 = (this == ViewportSizingController.field_s) || (this == le.field_a) || (InterfaceAndGamePacketState.field_d == this);
+        stackIn_8_0 = (this == ViewportSizingController.field_s) || (this == BenefitsAndLoginState.field_a) || (InterfaceAndGamePacketState.field_d == this);
         return stackIn_8_0;
     }
 
     final static void printClientError(int param0, String param1) {
-        System.out.println("Error: " + ArchiveProvider.a(param1, "\n", 0, "%0a"));
+        System.out.println("Error: " + ArchiveProvider.replaceLiteralText(param1, "\n", 0, "%0a"));
         if (param0 != 1) {
           int[] var3 = (int[]) null;
           GameConnectionState.resampleTowerShadeColumns(41, (int[]) null, (int[]) null, -115, false);
@@ -112,7 +112,7 @@ final class GameConnectionState {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

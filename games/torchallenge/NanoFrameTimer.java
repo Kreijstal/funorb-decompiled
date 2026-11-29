@@ -15,7 +15,7 @@ final class NanoFrameTimer extends FrameTimer {
     static Boolean field_k;
     static String field_n;
 
-    final static void a(int param0, int param1) {
+    final static void decodePackedVisibilityModes(int param0, int param1) {
         int var2 = -81 % ((param0 - 24) / 63);
         AchievementAndSoundSupport.field_b = param1 >> 4 & 3;
         if (!(2 >= AchievementAndSoundSupport.field_b)) {
@@ -55,7 +55,7 @@ final class NanoFrameTimer extends FrameTimer {
         field_m = null;
     }
 
-    final static void d(int param0) {
+    final static void stopMusicTrack(int param0) {
         AccountInputValue.switchToMusicTrack(param0 ^ 120, (MusicTrack) null);
         if (param0 != 1) {
           field_k = (Boolean) null;
@@ -130,13 +130,13 @@ final class NanoFrameTimer extends FrameTimer {
     final static int pollArchiveConnections(int param0) {
         if (param0 != 0) {
           NanoFrameTimer.pollArchiveConnections(0);
-          wf.field_i.pollArchiveSources((byte) -120);
+          NoticeAndArchiveSupport.field_i.pollArchiveSources((byte) -120);
           if (!ArchiveAndInterfaceSupport.field_d.pollNetwork(-59)) {
             return RichTextWidget.pollArchiveConnection((byte) 35);
           }
           return 0;
         }
-        wf.field_i.pollArchiveSources((byte) -120);
+        NoticeAndArchiveSupport.field_i.pollArchiveSources((byte) -120);
         if (!ArchiveAndInterfaceSupport.field_d.pollNetwork(-59)) {
           return RichTextWidget.pollArchiveConnection((byte) 35);
         }
@@ -145,7 +145,7 @@ final class NanoFrameTimer extends FrameTimer {
 
     final void resetTiming(int param0) {
         if (param0 != 65280) {
-          NanoFrameTimer.a(-25, -91);
+          NanoFrameTimer.decodePackedVisibilityModes(-25, -91);
           if (this.field_i < this.field_p) {
             this.field_i = this.field_i + (this.field_p - this.field_i);
             this.field_r = 0L;

@@ -32,7 +32,7 @@ final class QuickChatFieldType {
         }
     }
 
-    final static void a(int param0) {
+    final static void showAccountRegistrationPanel(int param0) {
         GameApplet.field_n = new AccountRegistrationPanel();
         LabeledWidgetContainer.field_K.replaceContent(0, GameApplet.field_n);
         if (param0 != -14956) {
@@ -64,7 +64,7 @@ final class QuickChatFieldType {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

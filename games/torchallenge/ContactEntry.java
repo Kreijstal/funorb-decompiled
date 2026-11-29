@@ -74,7 +74,7 @@ final class ContactEntry extends WidgetStyleProperties {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var8 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var8), "qk.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var8), "qk.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
@@ -121,7 +121,7 @@ final class ContactEntry extends WidgetStyleProperties {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -136,7 +136,7 @@ final class ContactEntry extends WidgetStyleProperties {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawReconnectOverlay(boolean param0, int param1) {
         FullscreenNoticeType.drawDialogsOverStartupBackground(param1, true, param0);
     }
 

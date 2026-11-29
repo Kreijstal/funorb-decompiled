@@ -18,7 +18,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         return "</col></u>";
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void prepareMenuBackground(int param0, boolean param1) {
         int var2;
         int var3;
         int var4;
@@ -52,7 +52,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
         if (3 != param0) {
           if (DualLinkNodeDeque.field_h == null) {
-            RankingQuery.b((byte) 102);
+            RankingQuery.buildMenuBorderSprites((byte) 102);
           }
           SecondaryNodeDequeIterator.drawMenuBorder(52);
         } else {
@@ -79,13 +79,13 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var5Lifetime1 = GameSocketAndScoreSupport.field_b[3];
           QuickChatPhraseArchive.drawNineSliceIntoSprite(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3Lifetime1, var5Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -55);
         }
-        var4Lifetime2 = oj.field_e[2];
+        var4Lifetime2 = LocalizedClientText.field_e[2];
         if (!param1) {
           field_L = (String) null;
         }
-        var2Lifetime2 = oj.field_e[0];
-        var5Lifetime2 = oj.field_e[3];
-        var3Lifetime2 = oj.field_e[1];
+        var2Lifetime2 = LocalizedClientText.field_e[0];
+        var5Lifetime2 = LocalizedClientText.field_e[3];
+        var3Lifetime2 = LocalizedClientText.field_e[1];
         var10 = new Sprite(1 + var4Lifetime2 / 2, var5Lifetime2);
         QuickChatPhraseArchive.drawNineSliceIntoSprite(var10, MarkedSliderRenderer.field_h, 0, var5Lifetime2, 0, var4Lifetime2 / 2 + 1, (byte) -55);
         DraggableWidgetContainer.field_N.bindAsRenderTarget();
@@ -119,7 +119,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var3Lifetime4 = FullscreenStatusDialog.field_db[1];
           var2Lifetime4 = FullscreenStatusDialog.field_db[0];
           DraggableWidgetContainer.field_N.bindAsRenderTarget();
-          wf.field_b.drawTransparent(var2Lifetime4, var3Lifetime4);
+          NoticeAndArchiveSupport.field_b.drawTransparent(var2Lifetime4, var3Lifetime4);
         }
         SectorCacheStore.field_f.bindAsTarget(-53);
     }
@@ -160,7 +160,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -194,9 +194,9 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               TowerSoundAndEffectState.field_d.length > var1_int) {
               TowerSoundAndEffectState.field_d[var1_int] = false;
             }
-            if (fk.field_u != null &&
-              var1_int < fk.field_u.length) {
-              fk.field_u[var1_int] = 0;
+            if (TextFieldFrameRenderer.field_u != null &&
+              var1_int < TextFieldFrameRenderer.field_u.length) {
+              TextFieldFrameRenderer.field_u[var1_int] = 0;
             }
             if (TowerAndBossState.field_h != null &&
               TowerAndBossState.field_h.length > var1_int) {
@@ -207,7 +207,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "qh.F(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "qh.F(" + param0 + ')');
         }
     }
 
@@ -236,7 +236,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -283,7 +283,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -356,7 +356,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -385,7 +385,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -427,7 +427,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.addChild(0, this.field_K);
           this.setBounds((byte) 106, 0, var5 + 55 + var3, 300, 0);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "qh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "qh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

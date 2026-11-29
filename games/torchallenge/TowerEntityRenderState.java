@@ -33,10 +33,10 @@ final class TowerEntityRenderState {
     final static void a(int param0) {
         if (param0 <= 123) {
           TowerEntityRenderState.clearStaticReferences(99);
-          IntrusiveDequeCursor.b(-124);
+          IntrusiveDequeCursor.settleCurrentDialogs(-124);
           return;
         }
-        IntrusiveDequeCursor.b(-124);
+        IntrusiveDequeCursor.settleCurrentDialogs(-124);
     }
 
     static {

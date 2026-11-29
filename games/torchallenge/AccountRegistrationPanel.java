@@ -65,7 +65,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -119,7 +119,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -137,10 +137,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     }
 
     final static void repositionActiveSoundLoop(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8, int param9) {
-        if (!(ub.field_n < 0)) {
+        if (!(BenefitsAndTileCollisionState.field_n < 0)) {
           return;
         }
-        ub.field_n = param4;
+        BenefitsAndTileCollisionState.field_n = param4;
         if (param8 != -72) {
           AccountRegistrationPanel.repositionActiveSoundLoop(-29, 81, -13, -54, 74, -112, 103, -2, (byte) -114, 60);
         }
@@ -149,7 +149,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         if (var11 < 0) {
           var11 = 128;
         }
-        ki.field_d.rampScaledVolumeAndPan(param4, var10, var11);
+        NoticeTextAndSoundState.field_d.rampScaledVolumeAndPan(param4, var10, var11);
         IntrusiveDequeCursor.field_g = var10;
         QuickChatPhrase.field_s = param5;
     }
@@ -195,7 +195,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -234,7 +234,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -267,7 +267,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -312,7 +312,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -320,7 +320,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         if (param0 != 1) {
           return (LoginMethodPreference[]) null;
         }
-        return new LoginMethodPreference[]{LoopingSoundAndInputSupport.field_e, UiComponent.field_x, ki.field_b};
+        return new LoginMethodPreference[]{LoopingSoundAndInputSupport.field_e, UiComponent.field_x, NoticeTextAndSoundState.field_b};
     }
 
     private final String getLinkCloseMarkup(byte param0) {
@@ -357,7 +357,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var4 = param0;
           ((EditableTextField) ((Object) var3)).setText(var4, false, (byte) -21);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "dg.AA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "dg.AA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -394,7 +394,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -421,7 +421,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (MarkerSliderWidget.field_S == var4) {
             return false;
           }
-          if (var4 != mh.field_b) {
+          if (var4 != AssetAndAccountSupport.field_b) {
             return true;
           }
           return false;
@@ -435,7 +435,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -454,7 +454,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             this.field_Z = (InteractiveWidget) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "dg.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "dg.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -486,13 +486,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_Z.field_F = false;
         this.field_Z.field_q = (WidgetRenderer) ((Object) new ButtonSpriteRenderer());
         this.field_V.field_q = (WidgetRenderer) ((Object) new LinkTextRenderer());
-        this.field_Q.field_q = (WidgetRenderer) ((Object) new fk(10000536));
-        fk dupTemp$0 = new fk(10000536);
+        this.field_Q.field_q = (WidgetRenderer) ((Object) new TextFieldFrameRenderer(10000536));
+        TextFieldFrameRenderer dupTemp$0 = new TextFieldFrameRenderer(10000536);
         this.field_P.field_q = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_cb.field_q = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_S.field_q = (WidgetRenderer) ((Object) new fk(10000536));
-        this.field_W.field_q = (WidgetRenderer) ((Object) new hf());
-        ij dupTemp$1 = new ij(10000536);
+        this.field_S.field_q = (WidgetRenderer) ((Object) new TextFieldFrameRenderer(10000536));
+        this.field_W.field_q = (WidgetRenderer) ((Object) new AchievementAndSavedProgressSupport());
+        PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_K.field_q = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_X.field_q = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-19224), this.getLinkCloseMarkup((byte) 125)}, 0, EmailAvailabilityResult.field_g);
@@ -500,7 +500,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField((byte) -110, var3, SocketConnector.field_j, 170, this.field_cb);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, 60, "", var3, this.field_P, 170, FullscreenFocusCanvas.field_f));
         var3 = var3 + this.addLabeledField((byte) 127, var3, NanoFrameTimer.field_n, 170, this.field_X);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(false, this.field_K, var3, AlternateNumericLoginCredentials.field_k, 170, ua.field_b));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(false, this.field_K, var3, AlternateNumericLoginCredentials.field_k, 170, TextLayoutAndKeySprites.field_b));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(false, this.field_Q, var3, IsaacPacketBuffer.field_t, 170, KeyboardAndLoginSupport.field_a) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, this.field_S, MusicPatchEnvelope.field_m, 170, 124);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_W, true, this.field_p - 120, 5, GameApplet.field_f, 11579568, LogoMeshMaterial.field_a);
@@ -559,7 +559,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "dg.BA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "dg.BA(" + param0 + ')');
         }
     }
 
@@ -611,7 +611,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -628,10 +628,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RichTextLayout.field_q.fullWidth = SoftwareRasterizer.width;
         fieldTemp$0.storedWidth = SoftwareRasterizer.width;
         RichTextLayout.field_q.pixels = SoftwareRasterizer.pixels;
-        SoftwareRasterizer.saveClip(pf.field_g);
+        SoftwareRasterizer.saveClip(BenefitsAndVictoryAssets.field_g);
         SoftwareRasterizer.setClip(0, 0, SoftwareRasterizer.width, SoftwareRasterizer.height);
         RichTextLayout.field_q.drawTransparentWithIntensity(0, 0, param0);
-        SoftwareRasterizer.restoreClip(pf.field_g);
+        SoftwareRasterizer.restoreClip(BenefitsAndVictoryAssets.field_g);
     }
 
     static {

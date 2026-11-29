@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cg {
+final class TowerAndMenuAssets {
     static String[] levelNames;
     static byte[][][] field_i;
     static Sprite field_g;

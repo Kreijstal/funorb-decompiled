@@ -16,7 +16,7 @@ final class ClientTimingAndPlayback {
         if (param0 > -115) {
           return 44;
         }
-        return (int)(1000000000L / cj.field_i);
+        return (int)(1000000000L / LevelSelectionAndSoundState.field_i);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -56,7 +56,7 @@ final class ClientTimingAndPlayback {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -106,7 +106,7 @@ final class ClientTimingAndPlayback {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -133,20 +133,20 @@ final class ClientTimingAndPlayback {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
     final synchronized static long correctedCurrentTimeMillis(int param0) {
         long var1 = System.currentTimeMillis();
-        if (var1 < vk.field_f) {
-          mh.field_f = mh.field_f + (-var1 + vk.field_f);
+        if (var1 < RosterEntryAndVolumeSupport.field_f) {
+          AssetAndAccountSupport.field_f = AssetAndAccountSupport.field_f + (-var1 + RosterEntryAndVolumeSupport.field_f);
         }
         if (param0 != 256) {
           field_b = (String[]) null;
         }
-        vk.field_f = var1;
-        return var1 + mh.field_f;
+        RosterEntryAndVolumeSupport.field_f = var1;
+        return var1 + AssetAndAccountSupport.field_f;
     }
 
     static {

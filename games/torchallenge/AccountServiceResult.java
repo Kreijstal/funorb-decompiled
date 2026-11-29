@@ -17,14 +17,14 @@ final class AccountServiceResult {
     static int field_k;
     static Sprite[][] field_h;
 
-    final static void a(int param0, NineSliceFrame param1, byte param2, int param3) {
+    final static void configureNoticePanelFrame(int param0, NineSliceFrame param1, byte param2, int param3) {
         try {
           AchievementAndSoundSupport.field_d = param0;
           AccountNameAvailabilityValidator.field_m = param3;
           ArchiveAndInterfaceSupport.field_f = param1;
           int var4_int = 124 % ((-49 - param2) / 36);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ef.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ef.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -72,7 +72,7 @@ final class AccountServiceResult {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -108,7 +108,7 @@ final class AccountServiceResult {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ final class AccountServiceResult {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "ef.B(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "ef.B(" + param0 + ')');
         }
     }
 
@@ -231,7 +231,7 @@ final class AccountServiceResult {
           var5Lifetime1 = QuickChatPhraseArchive.field_b[11] >> 8;
           var6Lifetime1 = IndexedSpriteState.field_c << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = ai.sampleFixedPointSine(true, var6Lifetime1) >> 8;
+          var8Lifetime1 = HuffmanAndNoticeSupport.sampleFixedPointSine(true, var6Lifetime1) >> 8;
           var9Lifetime1 = DelayedGamePacket.lookupFixedPointCosine(param0 ^ -73, var6Lifetime1) >> 8;
           if (-1 != ConfirmedEmailAvailabilityValidator.field_u &&
             MarkedSliderRenderer.field_d != -1) {
@@ -270,7 +270,7 @@ final class AccountServiceResult {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "ef.F(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "ef.F(" + param0 + ')');
         }
     }
 
@@ -346,7 +346,7 @@ final class AccountServiceResult {
             } else {
               stackIn_8_2 = "{...}";
             }
-            throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+            throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

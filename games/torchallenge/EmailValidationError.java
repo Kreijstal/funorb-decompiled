@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vi {
+final class EmailValidationError {
     static String field_b;
     static int field_a;
 
@@ -12,7 +12,7 @@ final class vi {
     public static void a(int param0) {
         field_b = null;
         if (param0 > -36) {
-          vi.drawHalfBlendedRgbTriangle(-25, 18, -17, -128, 92, 64, -103, -44, 123, 104, -108, 74, -55, -102, 34, 61);
+          EmailValidationError.drawHalfBlendedRgbTriangle(-25, 18, -17, -128, 92, 64, -103, -44, 123, 104, -108, 74, -55, -102, 34, 61);
         }
     }
 

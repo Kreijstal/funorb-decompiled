@@ -28,11 +28,11 @@ final class AudioVolumeControls {
             if (1 != param1) {
               return;
             }
-            var3 = nk.field_h;
+            var3 = FrameTimingAndBossAssets.field_h;
           }
           if (param2 * 7 >> 3 <= var3) {
             if (0 == param1) {
-              vk.a(param2, (byte) 87);
+              RosterEntryAndVolumeSupport.setGameSoundVolume(param2, (byte) 87);
               return;
             }
             if (1 != param1) {
@@ -48,7 +48,7 @@ final class AudioVolumeControls {
             var5 = param2;
           }
           if (0 == param1) {
-            vk.a(var5, (byte) 106);
+            RosterEntryAndVolumeSupport.setGameSoundVolume(var5, (byte) 106);
             return;
           }
           if (param1 != 1) {
@@ -62,7 +62,7 @@ final class AudioVolumeControls {
           var3Lifetime1 = ArchiveRequest.field_r;
           if (param2 * 7 >> 3 <= var3Lifetime1) {
             if (0 == param1) {
-              vk.a(param2, (byte) 87);
+              RosterEntryAndVolumeSupport.setGameSoundVolume(param2, (byte) 87);
               return;
             }
             if (1 != param1) {
@@ -78,7 +78,7 @@ final class AudioVolumeControls {
             var5Lifetime1 = param2;
           }
           if (0 == param1) {
-            vk.a(var5Lifetime1, (byte) 106);
+            RosterEntryAndVolumeSupport.setGameSoundVolume(var5Lifetime1, (byte) 106);
             return;
           }
           if (param1 != 1) {
@@ -90,10 +90,10 @@ final class AudioVolumeControls {
         if (1 != param1) {
           return;
         }
-        var3Lifetime2 = nk.field_h;
+        var3Lifetime2 = FrameTimingAndBossAssets.field_h;
         if (param2 * 7 >> 3 <= var3Lifetime2) {
           if (0 == param1) {
-            vk.a(param2, (byte) 87);
+            RosterEntryAndVolumeSupport.setGameSoundVolume(param2, (byte) 87);
             return;
           }
           if (1 != param1) {
@@ -109,7 +109,7 @@ final class AudioVolumeControls {
           var5Lifetime2 = param2;
         }
         if (0 == param1) {
-          vk.a(var5Lifetime2, (byte) 106);
+          RosterEntryAndVolumeSupport.setGameSoundVolume(var5Lifetime2, (byte) 106);
           return;
         }
         if (param1 != 1) {

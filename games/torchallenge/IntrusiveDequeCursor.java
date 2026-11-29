@@ -18,7 +18,7 @@ final class IntrusiveDequeCursor {
           }
           ProxySocketConnector.field_m = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "nj.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "nj.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -44,17 +44,17 @@ final class IntrusiveDequeCursor {
         return var2Lifetime1;
     }
 
-    final static void b(int param0) {
+    final static void settleCurrentDialogs(int param0) {
         int var1 = -127 % ((42 - param0) / 60);
         if (null != LoginCredentials.field_b) {
           LoginCredentials.field_b.snapAndPruneDialogs((byte) -37);
         }
         if (ArchiveSourceManager.field_k == null) {
-          ValidatedTextField.n(19630);
+          ValidatedTextField.resetNoticeDisplayState(19630);
           return;
         }
         ArchiveSourceManager.field_k.freezeNormalProgressAnimation(100);
-        ValidatedTextField.n(19630);
+        ValidatedTextField.resetNoticeDisplayState(19630);
     }
 
     final IntrusiveNode beginBackwardAt(IntrusiveNode param0, int param1) {
@@ -92,7 +92,7 @@ final class IntrusiveDequeCursor {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -131,7 +131,7 @@ final class IntrusiveDequeCursor {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -185,17 +185,17 @@ final class IntrusiveDequeCursor {
 
     final static QuickChatFieldType[] getShortValueTypes(byte param0) {
         if (param0 >= 86) {
-          return new QuickChatFieldType[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, WhirlpoolAndBrowserSupport.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, EnemyIndexAndChatSupport.field_e, CachedArchiveSource.field_F, field_h};
+          return new QuickChatFieldType[]{PasswordFieldRenderer.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, WhirlpoolAndBrowserSupport.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, BenefitsAndLoginState.field_f, SpriteLoader.field_d, SpriteLoader.field_a, EnemyIndexAndChatSupport.field_e, CachedArchiveSource.field_F, field_h};
         }
         IntrusiveDequeCursor.getShortValueTypes((byte) 105);
-        return new QuickChatFieldType[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, WhirlpoolAndBrowserSupport.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, EnemyIndexAndChatSupport.field_e, CachedArchiveSource.field_F, field_h};
+        return new QuickChatFieldType[]{PasswordFieldRenderer.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, WhirlpoolAndBrowserSupport.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, BenefitsAndLoginState.field_f, SpriteLoader.field_d, SpriteLoader.field_a, EnemyIndexAndChatSupport.field_e, CachedArchiveSource.field_F, field_h};
     }
 
     IntrusiveDequeCursor(IntrusiveDeque param0) {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "nj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "nj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -234,7 +234,7 @@ final class IntrusiveDequeCursor {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -305,7 +305,7 @@ final class IntrusiveDequeCursor {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 

@@ -28,7 +28,7 @@ final class IterableNodeHashTable implements Iterable {
           param1.key = param2;
           param1.next.previous = param1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "fd.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "fd.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -97,7 +97,7 @@ final class IterableNodeHashTable implements Iterable {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ final class IterableNodeHashTable implements Iterable {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -210,7 +210,7 @@ final class IterableNodeHashTable implements Iterable {
     }
 
     final static void startTimedSoundLoop(byte param0) {
-        PcmSample var1 = cj.field_h[9];
+        PcmSample var1 = LevelSelectionAndSoundState.field_h[9];
         int var2 = MusicPatchEnvelope.field_g[9];
         var1.field_l = var1.field_k.length;
         if (param0 == -86) {

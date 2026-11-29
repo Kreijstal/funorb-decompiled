@@ -11,7 +11,7 @@ class EditableTextField extends InteractiveWidget {
     private boolean field_ab;
     private int field_S;
     static Sprite field_O;
-    static vi field_W;
+    static EmailValidationError field_W;
     static IndexedSprite[] field_V;
     static FullscreenNoticeType field_P;
     static ResourceArchive field_cb;
@@ -78,7 +78,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_ab = true;
           this.field_X = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "dj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "dj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -141,7 +141,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -253,7 +253,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -265,12 +265,12 @@ class EditableTextField extends InteractiveWidget {
         this.deleteSelection(true);
     }
 
-    final static void f(byte param0) {
+    final static void returnFromOfflinePlayToAccountPrompt(byte param0) {
         if (!ResourceArchive.field_q) {
           throw new IllegalStateException();
         }
         TowerAndBossState.field_g = true;
-        BufferedSocket.a(true, (byte) -73);
+        BufferedSocket.openLoginDialogForOfflineExit(true, (byte) -73);
         if (param0 > -51) {
           EditableTextField.createMouseWheelInput((byte) -1);
         }
@@ -315,7 +315,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -451,7 +451,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
         }
     }
 
@@ -597,12 +597,12 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
     static {
-        field_W = new vi();
+        field_W = new EmailValidationError();
         field_Q = -1;
         field_P = new FullscreenNoticeType();
     }

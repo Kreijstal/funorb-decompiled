@@ -31,18 +31,18 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           this.field_gb = ConfirmedEmailAvailabilityValidator.field_u - this.field_m - param1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "rf.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "rf.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    final static void n(int param0) {
+    final static void resetNoticeDisplayState(int param0) {
         RasterStateAndInterfaceResources.field_g = null;
         AchievementPopupEntry.field_n = -1;
         LevelResultSubmission.field_p = 0;
         DialogMessagePane.field_R = false;
         TowerEntityRenderState.field_h = -1;
         if (param0 != 19630) {
-          ValidatedTextField.m(119);
+          ValidatedTextField.drawFramedNotice(119);
         }
     }
 
@@ -59,7 +59,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           WidgetStyleLayer.field_a = AchievementAndSoundSupport.field_c;
           SavedGameUpdate.field_p = AchievementAndSoundSupport.field_c;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "rf.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "rf.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -97,7 +97,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             this.notifyTextChanged(-38);
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "rf.EA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "rf.EA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -112,7 +112,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         super(param0, param1, param2);
     }
 
-    final static void m(int param0) {
+    final static void drawFramedNotice(int param0) {
         int var1 = 0;
         int var2 = 0;
         if (param0 == 62) {

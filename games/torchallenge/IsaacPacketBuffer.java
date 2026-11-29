@@ -53,7 +53,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -113,7 +113,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -161,14 +161,14 @@ final class IsaacPacketBuffer extends PacketBuffer {
         while (param0 > var4) {
           incrementValue$0 = var3;
           var3++;
-          var5 = var5 + ((this.payload[incrementValue$0] & ah.field_e[var4]) << -var4 + param0);
+          var5 = var5 + ((this.payload[incrementValue$0] & TowerProjectionSetup.field_e[var4]) << -var4 + param0);
           param0 = param0 - var4;
           var4 = 8;
         }
         if (param0 != var4) {
-          var5 = var5 + (this.payload[var3] >> -param0 + var4 & ah.field_e[param0]);
+          var5 = var5 + (this.payload[var3] >> -param0 + var4 & TowerProjectionSetup.field_e[param0]);
         } else {
-          var5 = var5 + (this.payload[var3] & ah.field_e[var4]);
+          var5 = var5 + (this.payload[var3] & TowerProjectionSetup.field_e[var4]);
         }
         return var5;
     }
@@ -184,7 +184,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
           }
           this.field_w = new IsaacRandom(param1);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "pa.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "pa.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -215,11 +215,11 @@ final class IsaacPacketBuffer extends PacketBuffer {
             if (param0 != 109) {
               field_z = (int[]) null;
             }
-            if (null != ij.field_y) {
-              for (var1_int = 0; var1_int < ij.field_y.length; var1_int++) {
-                if (null != ij.field_y[var1_int]) {
+            if (null != PasswordFieldRenderer.field_y) {
+              for (var1_int = 0; var1_int < PasswordFieldRenderer.field_y.length; var1_int++) {
+                if (null != PasswordFieldRenderer.field_y[var1_int]) {
                   try {
-                    ij.field_y[var1_int].close((byte) -57);
+                    PasswordFieldRenderer.field_y[var1_int].close((byte) -57);
                   } catch (java.io.IOException decompiledCaughtParameter1) {
                     decompiledCaughtException = decompiledCaughtParameter1;
                     var2_ref = (IOException) (Object) decompiledCaughtException;
@@ -232,7 +232,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             var1 = (RuntimeException) (Object) decompiledCaughtException;
-            throw oj.wrapException((Throwable) ((Object) var1), "pa.H(" + param0 + ')');
+            throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "pa.H(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

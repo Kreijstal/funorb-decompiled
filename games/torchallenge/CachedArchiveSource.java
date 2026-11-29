@@ -13,7 +13,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private byte[] field_k;
     private byte[] field_i;
     private ArchiveIndex field_C;
-    static vi field_g;
+    static EmailValidationError field_g;
     static int field_A;
     static byte[][] field_E;
     private IntrusiveNodeHashTable field_j;
@@ -40,7 +40,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         byte[] var7 = null;
         var4 = TorChallenge.field_F ? 1 : 0;
         if (param0 != 0) {
-          field_g = (vi) null;
+          field_g = (EmailValidationError) null;
         }
         if (null != this.field_C) {
           return this.field_C;
@@ -184,9 +184,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var5 != null &&
               2 < var18.length) {
-              vc.field_c.reset();
-              vc.field_c.update(var5, 0, var18.length - 2);
-              var6_int = (int)vc.field_c.getValue();
+              ChecksumAndOverlayState.field_c.reset();
+              ChecksumAndOverlayState.field_c.update(var5, 0, var18.length - 2);
+              var6_int = (int)ChecksumAndOverlayState.field_c.getValue();
               if (this.field_C.field_t[param0] != var6_int) {
                 throw new RuntimeException();
               }
@@ -234,9 +234,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           if (var5 != null &&
             var18.length > 2) {
-            vc.field_c.reset();
-            vc.field_c.update(var5, 0, -2 + var18.length);
-            var6_int = (int)vc.field_c.getValue();
+            ChecksumAndOverlayState.field_c.reset();
+            ChecksumAndOverlayState.field_c.update(var5, 0, -2 + var18.length);
+            var6_int = (int)ChecksumAndOverlayState.field_c.getValue();
             if (this.field_C.field_t[param0] != var6_int) {
               throw new RuntimeException();
             }
@@ -588,13 +588,13 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
     static {
         field_E = new byte[1000][];
-        field_g = new vi();
+        field_g = new EmailValidationError();
         field_F = new QuickChatFieldType(14, 0, 4, 1);
         field_B = " - Not available to this monk.";
         field_n = "achievements to collect";

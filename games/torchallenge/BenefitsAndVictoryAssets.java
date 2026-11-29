@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pf {
+final class BenefitsAndVictoryAssets {
     static IntrusiveDeque field_d;
     static GameConnectionState field_b;
     static int field_e;
@@ -10,8 +10,8 @@ final class pf {
     static TooltipAndWidgetTheme field_f;
     static Sprite[] field_a;
 
-    final static int a(int param0, int param1, int param2) {
-        if (null == ub.field_e) {
+    final static int findBenefitsButtonAtPoint(int param0, int param1, int param2) {
+        if (null == BenefitsAndTileCollisionState.field_e) {
           return -1;
         }
         if (param2 < RankingAndTowerRenderState.field_b) {
@@ -22,7 +22,7 @@ final class pf {
             field_c = (BitmapFont) null;
             return -1;
           }
-          if (param2 >= ub.field_e.storedWidth + field_e) {
+          if (param2 >= BenefitsAndTileCollisionState.field_e.storedWidth + field_e) {
             if (param1 == -19503) {
               return -1;
             }
@@ -30,7 +30,7 @@ final class pf {
             return -1;
           }
           if (DualLinkNodeDeque.field_a <= param0) {
-            if (ub.field_e.storedHeight + DualLinkNodeDeque.field_a > param0) {
+            if (BenefitsAndTileCollisionState.field_e.storedHeight + DualLinkNodeDeque.field_a > param0) {
               return 1;
             }
             if (param1 == -19503) {
@@ -45,7 +45,7 @@ final class pf {
           field_c = (BitmapFont) null;
           return -1;
         }
-        if (ub.field_e.storedWidth + RankingAndTowerRenderState.field_b <= param2) {
+        if (BenefitsAndTileCollisionState.field_e.storedWidth + RankingAndTowerRenderState.field_b <= param2) {
           if (field_e > param2) {
             if (param1 == -19503) {
               return -1;
@@ -53,7 +53,7 @@ final class pf {
             field_c = (BitmapFont) null;
             return -1;
           }
-          if (param2 >= ub.field_e.storedWidth + field_e) {
+          if (param2 >= BenefitsAndTileCollisionState.field_e.storedWidth + field_e) {
             if (param1 != -19503) {
               field_c = (BitmapFont) null;
               return -1;
@@ -61,7 +61,7 @@ final class pf {
             return -1;
           }
           if (DualLinkNodeDeque.field_a <= param0) {
-            if (ub.field_e.storedHeight + DualLinkNodeDeque.field_a <= param0) {
+            if (BenefitsAndTileCollisionState.field_e.storedHeight + DualLinkNodeDeque.field_a <= param0) {
               if (param1 != -19503) {
                 field_c = (BitmapFont) null;
                 return -1;
@@ -77,13 +77,13 @@ final class pf {
           return -1;
         }
         if (TowerEntityRenderState.field_i <= param0 &&
-          param0 < ub.field_e.storedHeight + TowerEntityRenderState.field_i) {
+          param0 < BenefitsAndTileCollisionState.field_e.storedHeight + TowerEntityRenderState.field_i) {
           return 0;
         }
         if (field_e <= param2 &&
-          param2 < ub.field_e.storedWidth + field_e &&
+          param2 < BenefitsAndTileCollisionState.field_e.storedWidth + field_e &&
           DualLinkNodeDeque.field_a <= param0) {
-          if (ub.field_e.storedHeight + DualLinkNodeDeque.field_a <= param0) {
+          if (BenefitsAndTileCollisionState.field_e.storedHeight + DualLinkNodeDeque.field_a <= param0) {
             if (param1 != -19503) {
               field_c = (BitmapFont) null;
               return -1;

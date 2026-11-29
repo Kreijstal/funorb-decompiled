@@ -56,7 +56,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -83,7 +83,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -128,7 +128,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var6), "dd.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var6), "dd.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -158,7 +158,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -195,7 +195,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -221,7 +221,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -249,7 +249,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             var1_int = stackIn_8_0;
             SavedGameLoadRequest.field_n = false;
             ContentTransitionDialog.field_kb = (int[][][]) null;
-            vk.field_i = null;
+            RosterEntryAndVolumeSupport.field_i = null;
             AmbientSoundController.field_b = false;
             var3 = 124 % ((param0 - 72) / 47);
             ProxyAuthenticationRequiredException.a((byte) 71);
@@ -295,7 +295,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               PacketBuffer.initializeFixedPointCosineTable(-7668);
             }
             if (null == IsaacPacketBuffer.field_z) {
-              StandardContentDialog.m(96);
+              StandardContentDialog.initializeFixedPointTangentTable(96);
             }
             if (ResourceArchive.field_j == null) {
               ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
@@ -304,7 +304,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             if (null == WeightedLruCache.field_c[TowerEntityAndLevelState.field_e]) {
               try {
                 var4 = var2.length;
-                AccountNameAvailabilityValidator.a(var2, (byte) 108, var4, new File(cg.levelNames[TowerEntityAndLevelState.field_e]));
+                AccountNameAvailabilityValidator.a(var2, (byte) 108, var4, new File(TowerAndMenuAssets.levelNames[TowerEntityAndLevelState.field_e]));
               } catch (java.lang.Exception decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var4_ref_Exception = (Exception) (Object) decompiledCaughtException;
@@ -345,7 +345,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
                 PacketBuffer.initializeFixedPointCosineTable(-7668);
               }
               if (IsaacPacketBuffer.field_z == null) {
-                StandardContentDialog.m(106);
+                StandardContentDialog.initializeFixedPointTangentTable(106);
               }
               if (ResourceArchive.field_j == null) {
                 ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
@@ -365,7 +365,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var1 = (RuntimeException) (Object) decompiledCaughtException;
-            throw oj.wrapException((Throwable) ((Object) var1), "dd.D(" + param0 + ')');
+            throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "dd.D(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -393,7 +393,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "dd.F(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "dd.F(" + param0 + ')');
         }
     }
 
@@ -408,7 +408,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           this.field_k.setPixels(0, 0, this.width, this.height, this.field_s, this.pixels, 0, this.width);
           this.field_k.imageComplete(2);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "dd.E(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "dd.E(" + param0 + ')');
         }
     }
 
@@ -431,7 +431,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -456,7 +456,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

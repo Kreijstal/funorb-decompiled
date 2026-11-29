@@ -26,7 +26,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static void e(byte param0) {
+    final static void buildGameNoticeFrameSprites(byte param0) {
         int var15 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -148,7 +148,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "si.F(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "si.F(" + param0 + ')');
         }
     }
 
@@ -193,7 +193,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         try {
           if (param1 < 22) {
             var3 = (Sprite[]) null;
-            ModalDialogHost.a(true, (Sprite[]) null, -120, -97);
+            ModalDialogHost.drawNoticeWithFrameSprites(true, (Sprite[]) null, -120, -97);
           }
           if (HighscoreSubmission.field_k.hasAvailabilityReply(0) &&
             !param0.equals(HighscoreSubmission.field_k.getEmailAddress(0))) {
@@ -211,11 +211,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void a(boolean param0, Sprite[] param1, int param2, int param3) {
+    final static void drawNoticeWithFrameSprites(boolean param0, Sprite[] param1, int param2, int param3) {
         try {
           ArchiveAndInterfaceSupport.field_f = new NineSliceFrame(param1);
           if (!param0) {
@@ -223,9 +223,9 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           }
           AccountNameAvailabilityValidator.field_m = param3;
           AchievementAndSoundSupport.field_d = param2;
-          ValidatedTextField.m(62);
+          ValidatedTextField.drawFramedNotice(62);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "si.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "si.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -300,7 +300,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -378,7 +378,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
         this.field_A = null;
         if (param0 != 8389905) {
-          ModalDialogHost.e((byte) 49);
+          ModalDialogHost.buildGameNoticeFrameSprites((byte) 49);
         }
     }
 
@@ -396,7 +396,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3.field_K = true;
           var3.takeFocus((UiComponent) (this), 0);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "si.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "si.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

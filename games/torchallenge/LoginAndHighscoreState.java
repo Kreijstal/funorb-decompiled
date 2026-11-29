@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class a {
+final class LoginAndHighscoreState {
     static String field_e;
     static int field_c;
     static int field_a;
@@ -17,12 +17,12 @@ final class a {
         field_d = (int[][][][]) null;
     }
 
-    final static String a(byte param0) {
+    final static String getActiveLoginPassword(byte param0) {
         if (WidgetStyleLayer.field_a == InterfaceAndGamePacketState.field_i) {
           return PacketBuffer.field_j;
         }
         if (param0 < 124) {
-          a.a((byte) -113);
+          LoginAndHighscoreState.getActiveLoginPassword((byte) -113);
           return DisplayMode.field_b;
         }
         return DisplayMode.field_b;

@@ -108,7 +108,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -138,8 +138,8 @@ final class MusicPatchPcmStream extends PcmStream {
           }
           var3 = var9.readUnsignedByte(-107);
           var4 = var9.readInt(29);
-          if (var4 >= 0 && (ai.field_c == 0 ||
-            !(ai.field_c < var4))) {
+          if (var4 >= 0 && (HuffmanAndNoticeSupport.field_c == 0 ||
+            !(HuffmanAndNoticeSupport.field_c < var4))) {
             if (var3 == 0) {
               var13 = new byte[var4];
               var11 = var13;
@@ -149,8 +149,8 @@ final class MusicPatchPcmStream extends PcmStream {
               return stackIn_23_0;
             }
             var5_int = var9.readInt(92);
-            if (var5_int >= 0 && (ai.field_c == 0 ||
-              !(ai.field_c < var5_int))) {
+            if (var5_int >= 0 && (HuffmanAndNoticeSupport.field_c == 0 ||
+              !(HuffmanAndNoticeSupport.field_c < var5_int))) {
               var12 = new byte[var5_int];
               var10 = var12;
               var6 = var10;
@@ -178,7 +178,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -234,7 +234,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -318,7 +318,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -355,7 +355,7 @@ final class MusicPatchPcmStream extends PcmStream {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "pg.C(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "pg.C(" + param0 + ')');
         }
     }
 
@@ -395,7 +395,7 @@ final class MusicPatchPcmStream extends PcmStream {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -405,7 +405,7 @@ final class MusicPatchPcmStream extends PcmStream {
         try {
           this.field_t = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "pg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "pg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -45,18 +45,18 @@ final class SpriteDecodeAndPreviewSupport {
               var9 = new int[var3];
               var27 = var9;
               for (var6_int = 0; var3 > var6_int; var6_int++) {
-                var9[var6_int] = WhirlpoolHasher.field_m[jh.bitwiseAnd((int) var26[var6_int], 255)];
+                var9[var6_int] = WhirlpoolHasher.field_m[SavedProgressAndConnectionStatus.bitwiseAnd((int) var26[var6_int], 255)];
               }
-              var1[var2] = new Sprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var27);
+              var1[var2] = new Sprite(PasswordFieldRenderer.field_B, BenefitsAndLoginState.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var27);
             } else {
               var28 = MatchingFieldValidator.field_t[var2];
               var16 = new int[var3];
               var13 = var16;
               var6 = var13;
               for (var7 = 0; var3 > var7; var7++) {
-                var6[var7] = TowerProjectionAndSpriteState.bitwiseOr(jh.bitwiseAnd(255, (int) var28[var7]) << 24, WhirlpoolHasher.field_m[jh.bitwiseAnd(255, (int) var26[var7])]);
+                var6[var7] = TowerProjectionAndSpriteState.bitwiseOr(SavedProgressAndConnectionStatus.bitwiseAnd(255, (int) var28[var7]) << 24, WhirlpoolHasher.field_m[SavedProgressAndConnectionStatus.bitwiseAnd(255, (int) var26[var7])]);
               }
-              var1[var2] = (Sprite) ((Object) new ArgbSprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var16));
+              var1[var2] = (Sprite) ((Object) new ArgbSprite(PasswordFieldRenderer.field_B, BenefitsAndLoginState.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var16));
             }
           }
         } else {
@@ -69,18 +69,18 @@ final class SpriteDecodeAndPreviewSupport {
               var9 = new int[var3];
               var30 = var9;
               for (var6_int = 0; var3 > var6_int; var6_int++) {
-                var9[var6_int] = WhirlpoolHasher.field_m[jh.bitwiseAnd((int) var29[var6_int], 255)];
+                var9[var6_int] = WhirlpoolHasher.field_m[SavedProgressAndConnectionStatus.bitwiseAnd((int) var29[var6_int], 255)];
               }
-              var1[var2] = new Sprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var30);
+              var1[var2] = new Sprite(PasswordFieldRenderer.field_B, BenefitsAndLoginState.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var30);
             } else {
               var31 = MatchingFieldValidator.field_t[var2];
               var16 = new int[var3];
               var13 = var16;
               var6 = var13;
               for (var7 = 0; var3 > var7; var7++) {
-                var6[var7] = TowerProjectionAndSpriteState.bitwiseOr(jh.bitwiseAnd(255, (int) var31[var7]) << 24, WhirlpoolHasher.field_m[jh.bitwiseAnd(255, (int) var29[var7])]);
+                var6[var7] = TowerProjectionAndSpriteState.bitwiseOr(SavedProgressAndConnectionStatus.bitwiseAnd(255, (int) var31[var7]) << 24, WhirlpoolHasher.field_m[SavedProgressAndConnectionStatus.bitwiseAnd(255, (int) var29[var7])]);
               }
-              var1[var2] = (Sprite) ((Object) new ArgbSprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var16));
+              var1[var2] = (Sprite) ((Object) new ArgbSprite(PasswordFieldRenderer.field_B, BenefitsAndLoginState.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var16));
             }
           }
         }
@@ -97,7 +97,7 @@ final class SpriteDecodeAndPreviewSupport {
         RuntimeException decompiledCaughtException = null;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          var4 = (ReflectionCheckRequest) (pf.field_d.first((byte) -66));
+          var4 = (ReflectionCheckRequest) (BenefitsAndVictoryAssets.field_d.first((byte) -66));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -119,7 +119,7 @@ final class SpriteDecodeAndPreviewSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "de.D(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "de.D(" + param0 + ')');
         }
     }
 
@@ -144,7 +144,7 @@ final class SpriteDecodeAndPreviewSupport {
             return;
           }
           var2 = TowerSceneRenderer.field_k[TextFieldValidator.field_j];
-          if (!var2[a.field_c]) {
+          if (!var2[LoginAndHighscoreState.field_c]) {
             return;
           }
           var3 = FullscreenStatusDialog.field_hb[TextFieldValidator.field_j];
@@ -156,9 +156,9 @@ final class SpriteDecodeAndPreviewSupport {
           }
           var7 = var3 * var6;
           var8 = AccountServiceResult.field_k % var7 / var6;
-          cj.field_j = -var8 + a.field_c;
-          if (cj.field_j < 0) {
-            cj.field_j = cj.field_j + var3;
+          LevelSelectionAndSoundState.field_j = -var8 + LoginAndHighscoreState.field_c;
+          if (LevelSelectionAndSoundState.field_j < 0) {
+            LevelSelectionAndSoundState.field_j = LevelSelectionAndSoundState.field_j + var3;
           }
           var10 = 0;
           var8Lifetime1 = var10;
@@ -172,7 +172,7 @@ final class SpriteDecodeAndPreviewSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "de.B(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "de.B(" + param0 + ')');
         }
     }
 
@@ -198,7 +198,7 @@ final class SpriteDecodeAndPreviewSupport {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 

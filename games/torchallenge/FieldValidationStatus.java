@@ -29,7 +29,7 @@ final class FieldValidationStatus {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "rj.A(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "rj.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -143,7 +143,7 @@ final class FieldValidationStatus {
               }
               else {
                 if (stackIn_65_0 <= stackIn_65_1) {
-                  tj.field_a[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
+                  BenefitsButtonHighlight.field_a[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
                   ModalDialogHost.field_K[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
                   if (var8 < var29Lifetime1) {
                     var8 = var29Lifetime1;
@@ -268,7 +268,7 @@ final class FieldValidationStatus {
           } else {
             stackIn_88_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_87_1).append(stackIn_88_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_87_1).append(stackIn_88_2).append(')').toString());
         }
     }
 
@@ -290,7 +290,7 @@ final class FieldValidationStatus {
             TowerSoundAndEffectState.field_c = param10;
             FullscreenNoticeType.field_f = param8;
             IsaacRandom.field_e = param4;
-            mh.field_a = param7;
+            AssetAndAccountSupport.field_a = param7;
             HighscoreQuery.field_x = param3;
             NumericLoginCredentials.field_c = param0;
             NetworkArchiveRequest.field_y = param12;
@@ -325,7 +325,7 @@ final class FieldValidationStatus {
             } else {
               stackIn_18_2 = "{...}";
             }
-            throw oj.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+            throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -342,7 +342,7 @@ final class FieldValidationStatus {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "rj.toString()");
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "rj.toString()");
         }
     }
 
@@ -356,7 +356,7 @@ final class FieldValidationStatus {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var4), "rj.D(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var4), "rj.D(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -372,7 +372,7 @@ final class FieldValidationStatus {
             field_f = (ResourceArchive) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "rj.E(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "rj.E(" + param0 + ')');
         }
     }
 
@@ -411,7 +411,7 @@ final class FieldValidationStatus {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param4).append(')').toString());
         }
     }
 

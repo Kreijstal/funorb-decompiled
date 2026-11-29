@@ -82,7 +82,7 @@ final class ViewportSizingController {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -103,9 +103,9 @@ final class ViewportSizingController {
         }
         var6 = 0;
         if (!param2) {
-          stackIn_9_0 = (!ub.field_i) ? 0 : 1;
+          stackIn_9_0 = (!BenefitsAndTileCollisionState.field_i) ? 0 : 1;
           var6 = stackIn_9_0;
-          ub.field_i = false;
+          BenefitsAndTileCollisionState.field_i = false;
         }
         SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
         NodeHashTableIterator.field_j = null;
@@ -115,7 +115,7 @@ final class ViewportSizingController {
         BufferedSocket.field_p.drawLevelEntity((byte) 79, RichTextWidget.field_R, DualLinkNodeHashTable.field_g);
         if (param1 != -1) {
           if (DualLinkNodeDeque.field_d) {
-            RegistrationAgreementPane.a(param1, true);
+            RegistrationAgreementPane.prepareMenuBackground(param1, true);
             DualLinkNodeDeque.field_d = false;
           }
           ByteStorage.a(0, 0, (byte) 40, param4, param1);
@@ -125,7 +125,7 @@ final class ViewportSizingController {
           AccountRegistrationPanel.scaleRasterBrightness(param0, true);
         }
         if (!param2) {
-          ub.field_i = var6 != 0;
+          BenefitsAndTileCollisionState.field_i = var6 != 0;
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ua {
+final class TextLayoutAndKeySprites {
     static String field_a;
     static IndexedSprite[] field_d;
     static volatile boolean field_c;
@@ -27,7 +27,7 @@ final class ua {
           var5_int = 0;
           var6 = -1;
           if (param1 != -113) {
-            ua.clearStaticReferences(125);
+            TextLayoutAndKeySprites.clearStaticReferences(125);
           }
           for (var7 = 1; var7 < param3.length(); var7++) {
             var8 = param3.charAt(var7);
@@ -69,7 +69,7 @@ final class ua {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 

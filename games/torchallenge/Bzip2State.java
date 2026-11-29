@@ -37,7 +37,7 @@ final class Bzip2State {
     int[][] field_e;
     int field_o;
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void playRateLimitedTowerSound(byte param0, int param1, int param2) {
         int var3;
         int var4;
         int var3Lifetime1;
@@ -82,7 +82,7 @@ final class Bzip2State {
         }
     }
 
-    final static boolean a(byte param0, CharSequence param1) {
+    final static boolean isDecimalInteger(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -105,7 +105,7 @@ final class Bzip2State {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

@@ -28,7 +28,7 @@ final class SecondaryNodeDeque implements Iterable {
           param0.secondaryPrevious.secondaryNext = param0;
           param0.secondaryNext.secondaryPrevious = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ak.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ak.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -48,14 +48,14 @@ final class SecondaryNodeDeque implements Iterable {
           }
           if (null != AppletAndFullscreenState.field_d &&
             AppletAndFullscreenState.field_d.field_i) {
-            ij.leaveFullscreenAndRestoreCanvas((byte) -109);
+            PasswordFieldRenderer.leaveFullscreenAndRestoreCanvas((byte) -109);
             TorChallenge.field_H.showDialog((byte) 123, (UiComponent) (new FullscreenStatusDialog(TorChallenge.field_H, SpriteDecodeAndPreviewSupport.field_b)));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "ak.G(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "ak.G(" + param0 + ')');
         }
     }
 
@@ -108,7 +108,7 @@ final class SecondaryNodeDeque implements Iterable {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 

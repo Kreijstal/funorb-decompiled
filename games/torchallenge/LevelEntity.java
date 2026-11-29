@@ -97,7 +97,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.O(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.O(" + param0 + ')');
         }
     }
 
@@ -159,7 +159,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var4), "qe.FB(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var4), "qe.FB(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -193,7 +193,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var4), "qe.JD(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var4), "qe.JD(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -202,18 +202,18 @@ final class LevelEntity {
         RuntimeException var2 = null;
         try {
           PacketBuffer.field_k = false;
-          ah.field_i = false;
+          TowerProjectionSetup.field_i = false;
           this.field_D = 0;
           if (param0 != LogoMeshMaterial.field_d) {
             this.field_kb = 0;
           }
           this.clearEnemyHitMarkers(96);
-          vk.field_b = false;
+          RosterEntryAndVolumeSupport.field_b = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.EA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.EA(" + param0 + ')');
         }
     }
 
@@ -252,7 +252,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.BD(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.BD(" + param0 + ')');
         }
     }
 
@@ -312,7 +312,7 @@ final class LevelEntity {
             var3 = DirectByteStorage.a((byte) -75, BufferedSocket.field_p.y);
           }
           if (var3 >= 0) {
-            var4 = ub.a(var3, 48, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
+            var4 = BenefitsAndTileCollisionState.a(var3, 48, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
           }
           stackIn_35_0 = (ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 - this.field_w + this.field_z)) ? 0 : 1;
           var5 = stackIn_35_0;
@@ -321,7 +321,7 @@ final class LevelEntity {
             var6 = DirectByteStorage.a((byte) -58, this.y);
           }
           if (var6 >= 0) {
-            ub.a(var6, 87, this.field_e, this.field_I);
+            BenefitsAndTileCollisionState.a(var6, 87, this.field_e, this.field_I);
           }
           var7 = 8 / ((param0 + 53) / 60);
           if (var5 == 0 &&
@@ -527,7 +527,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.DA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.DA(" + param0 + ')');
         }
     }
 
@@ -561,7 +561,7 @@ final class LevelEntity {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -599,7 +599,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "qe.KB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "qe.KB(" + param0 + ')');
         }
     }
 
@@ -651,7 +651,7 @@ final class LevelEntity {
           this.field_B = 256 * (this.field_e % 32) / 32;
           this.x = this.field_e / 32;
           this.y = this.field_z / 64;
-          var9 = this.isWithinTileRegion((byte) -50, vc.field_b) ? 1 : 0;
+          var9 = this.isWithinTileRegion((byte) -50, ChecksumAndOverlayState.field_b) ? 1 : 0;
           if (var9 == 0) {
             stackIn_23_0 = null;
             return (LevelEntity) (stackIn_23_0);
@@ -665,7 +665,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.VB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.VB(" + param0 + ')');
         }
     }
 
@@ -679,7 +679,7 @@ final class LevelEntity {
           field_A = null;
           field_E = null;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "qe.CB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "qe.CB(" + param0 + ')');
         }
     }
 
@@ -693,7 +693,7 @@ final class LevelEntity {
             field_A = (int[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "qe.WC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "qe.WC(" + param0 + ')');
         }
     }
 
@@ -723,7 +723,7 @@ final class LevelEntity {
         var21 = TorChallenge.field_F ? 1 : 0;
         try {
           var5 = IsaacPacketBuffer.field_v[1];
-          var6 = wf.field_c;
+          var6 = NoticeAndArchiveSupport.field_c;
           var7 = 2048;
           var8 = 32 * var6[param3][0];
           if (var8 >= var7) {
@@ -791,7 +791,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var5_ref), "qe.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var5_ref), "qe.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -841,12 +841,12 @@ final class LevelEntity {
         int var18Lifetime2;
         var21 = TorChallenge.field_F ? 1 : 0;
         try {
-          var2_int = this.isWithinTileRegion((byte) -50, fk.field_s) ? 1 : 0;
+          var2_int = this.isWithinTileRegion((byte) -50, TextFieldFrameRenderer.field_s) ? 1 : 0;
           if (var2_int == 0) {
-            var3_int = fk.field_s[0][0] * 32;
-            var4_int = 32 * fk.field_s[0][1] + 32;
-            var5 = fk.field_s[1][0] * 64;
-            var6 = 64 * (fk.field_s[1][1] + 1);
+            var3_int = TextFieldFrameRenderer.field_s[0][0] * 32;
+            var4_int = 32 * TextFieldFrameRenderer.field_s[0][1] + 32;
+            var5 = TextFieldFrameRenderer.field_s[1][0] * 64;
+            var6 = 64 * (TextFieldFrameRenderer.field_s[1][1] + 1);
             var7 = this.field_e;
             var8 = this.field_I + var7;
             var9 = this.field_z;
@@ -988,7 +988,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.LB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.LB(" + param0 + ')');
         }
     }
 
@@ -1023,7 +1023,7 @@ final class LevelEntity {
                 }
                 if (decompiledFrameRemainder1) {
                   if ((this.type == 7 ||
-                    !(this.field_D > -ik.field_d[2][AccountRegistrationPanel.field_T[this.type]][this.variant] + 200) ||
+                    !(this.field_D > -GameOverlayController.field_d[2][AccountRegistrationPanel.field_T[this.type]][this.variant] + 200) ||
                     this.field_L != 0) &&
                     this.field_L != 1) {
                     if (this.field_L == 0) {
@@ -1079,7 +1079,7 @@ final class LevelEntity {
               }
             }
             if (decompiledFrameCompleted0) {
-              this.field_P = (AccountServiceResult.field_k - this.field_p) / ik.field_d[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant];
+              this.field_P = (AccountServiceResult.field_k - this.field_p) / GameOverlayController.field_d[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant];
             }
             if (RegistrationAgreementPane.field_O[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant]) {
               this.field_P = this.field_P % NineSliceFrame.field_b[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant];
@@ -1102,7 +1102,7 @@ final class LevelEntity {
                       this.field_p = AccountServiceResult.field_k;
                       this.field_v = false;
                     }
-                    if ((AccountServiceResult.field_k - this.field_p) > ik.field_d[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant]) {
+                    if ((AccountServiceResult.field_k - this.field_p) > GameOverlayController.field_d[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant]) {
                       this.field_eb = false;
                     }
                     this.field_P = 1;
@@ -1133,7 +1133,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.IB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.IB(" + param0 + ')');
         }
     }
 
@@ -1142,7 +1142,7 @@ final class LevelEntity {
           int var2_int = -5 / ((17 - param0) / 63);
           this.resetEntityFrameFlags(96);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "qe.AB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "qe.AB(" + param0 + ')');
         }
     }
 
@@ -1228,7 +1228,7 @@ final class LevelEntity {
                         ConfirmedEmailAvailabilityValidator.field_w[0][0] = 0;
                       }
                       ResourceArchive.field_b = 0;
-                      hf.field_c = 0;
+                      AchievementAndSavedProgressSupport.field_c = 0;
                       TowerAndBossState.field_d = 0;
                       PreviewAndSpriteDecodeState.field_b = true;
                       TooltipAndWidgetTheme.field_a = 0;
@@ -1239,11 +1239,11 @@ final class LevelEntity {
                       if (!(BufferedSocket.field_p.field_db > 0)) {
                         TowerSoundAndEffectState.playIndexedTowerSound(CommonInterfaceAssets.field_c, 10, -125);
                         if (var11 != 0) {
-                          Bzip2State.a((byte) 66, BufferedSocket.field_p.field_db % 3 + 11, CommonInterfaceAssets.field_c);
+                          Bzip2State.playRateLimitedTowerSound((byte) 66, BufferedSocket.field_p.field_db % 3 + 11, CommonInterfaceAssets.field_c);
                         }
                       }
                     } else {
-                      Bzip2State.a((byte) 66, BufferedSocket.field_p.field_db % 3 + 11, CommonInterfaceAssets.field_c);
+                      Bzip2State.playRateLimitedTowerSound((byte) 66, BufferedSocket.field_p.field_db % 3 + 11, CommonInterfaceAssets.field_c);
                     }
                     CollectedSealAndAchievementState.field_d = false;
                     BufferedSocket.field_p.field_L = 12;
@@ -1284,7 +1284,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.B(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.B(" + param0 + ')');
         }
     }
 
@@ -1356,7 +1356,7 @@ final class LevelEntity {
                       decompiledFrameRemainder0 = false;
                     }
                     else {
-                      IndexedSpriteState.b(TowerAndBossState.field_e, 1, 1);
+                      IndexedSpriteState.playRateLimitedCharacterSound(TowerAndBossState.field_e, 1, 1);
                     }
                   }
                 }
@@ -1382,7 +1382,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.QA(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.QA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1562,7 +1562,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.JC(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.JC(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1599,7 +1599,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.UA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.UA(" + param0 + ')');
         }
     }
 
@@ -1617,7 +1617,7 @@ final class LevelEntity {
           var3 = HuffmanDecoder.field_a[param0 + var2_int];
           var4 = var3[0] << 3;
           var5 = var3[1] << 3;
-          var6 = ki.field_e[AccountRegistrationPanel.field_T[23]];
+          var6 = NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[23]];
           var7 = new LevelEntity(this.x, this.y, 23, 0);
           var7.field_e = this.field_e;
           var7.field_z = var5 + (-this.field_w + this.field_z);
@@ -1641,7 +1641,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.I(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.I(" + param0 + ')');
         }
     }
 
@@ -1702,7 +1702,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.C(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.C(" + param0 + ')');
         }
     }
 
@@ -1827,7 +1827,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.NB(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.NB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1860,17 +1860,17 @@ final class LevelEntity {
             }
           }
           if (TooltipAndWidgetTheme.field_a >= 4) {
-            if (hf.field_c == 0) {
+            if (AchievementAndSavedProgressSupport.field_c == 0) {
               GameKeyHandler.field_b = true;
               PreviewAndSpriteDecodeState.field_b = true;
-              hf.field_c = 250;
+              AchievementAndSavedProgressSupport.field_c = 250;
             }
             TowerAndBossState.field_d = 0;
             TooltipAndWidgetTheme.field_a = 4;
-            if (hf.field_c > 0) {
-              hf.field_c = hf.field_c - 1;
+            if (AchievementAndSavedProgressSupport.field_c > 0) {
+              AchievementAndSavedProgressSupport.field_c = AchievementAndSavedProgressSupport.field_c - 1;
             }
-            if (hf.field_c == 0) {
+            if (AchievementAndSavedProgressSupport.field_c == 0) {
               GameKeyHandler.field_b = false;
               ResourceArchive.field_b = 0;
               PreviewAndSpriteDecodeState.field_b = true;
@@ -1893,7 +1893,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.IA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.IA(" + param0 + ')');
         }
     }
 
@@ -1999,7 +1999,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.A(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -2207,7 +2207,7 @@ final class LevelEntity {
                             AccountInputValue.playRateLimitedPositionalSound(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, param0 ^ -30, 3, BufferedSocket.field_p.x, 25, this.variant);
                           }
                         } else {
-                          IndexedSpriteState.b(TowerAndBossState.field_e, 1, 0);
+                          IndexedSpriteState.playRateLimitedCharacterSound(TowerAndBossState.field_e, 1, 0);
                         }
                       } else {
                         TowerSoundAndEffectState.playIndexedTowerSound(CommonInterfaceAssets.field_c, 0, param0 - 82);
@@ -2283,7 +2283,7 @@ final class LevelEntity {
               if (decompiledFrameRemainder10) {
                 if (this.field_ib &&
                   this.type == 0 &&
-                  TowerAndPanelRenderSupport.field_a[CommonInterfaceAssets.field_c][pl.field_e[10]] &&
+                  TowerAndPanelRenderSupport.field_a[CommonInterfaceAssets.field_c][EmailAndAppletSupport.field_e[10]] &&
                   this.field_h > 0 &&
                   !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(param0 ^ 31, this.field_e, (-this.field_w + 160) / 2, this.field_I, this.field_z)) {
                   this.field_kb = 0;
@@ -2340,7 +2340,7 @@ final class LevelEntity {
               if ((decompiledFrameRemainder10) &&
                 (decompiledFrameRemainder10 = (this.field_ib)) &&
                 (decompiledFrameRemainder10 = (0 == this.type)) &&
-                (decompiledFrameRemainder10 = !(!TowerAndPanelRenderSupport.field_a[CommonInterfaceAssets.field_c][pl.field_e[10]]))) {
+                (decompiledFrameRemainder10 = !(!TowerAndPanelRenderSupport.field_a[CommonInterfaceAssets.field_c][EmailAndAppletSupport.field_e[10]]))) {
                 LogoMeshMaterial.field_d = 10;
                 this.field_L = 10;
                 DropTargetWidgetContainer.field_F = 0;
@@ -2511,7 +2511,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3_ref), "qe.J(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3_ref), "qe.J(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -2593,8 +2593,8 @@ final class LevelEntity {
             this.field_L = 8;
             this.field_D = 0;
             BufferedSocket.field_p.field_Y = false;
-            var10 = fk.field_s[0][0] * 32;
-            var11 = 32 * fk.field_s[0][1] + 32;
+            var10 = TextFieldFrameRenderer.field_s[0][0] * 32;
+            var11 = 32 * TextFieldFrameRenderer.field_s[0][1] + 32;
             var12 = var11 + var10 >> 1;
             if (var7Lifetime1 <= var12) {
               this.field_a = 1;
@@ -2622,7 +2622,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.WB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.WB(" + param0 + ')');
         }
     }
 
@@ -2701,7 +2701,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.HA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.HA(" + param0 + ')');
         }
     }
 
@@ -2741,7 +2741,7 @@ final class LevelEntity {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -2764,7 +2764,7 @@ final class LevelEntity {
                 TowerAndBossState.field_d = 0;
                 GameKeyHandler.field_b = false;
                 TooltipAndWidgetTheme.field_a = 0;
-                hf.field_c = 0;
+                AchievementAndSavedProgressSupport.field_c = 0;
                 ResourceArchive.field_b = 0;
               }
               if (SocketConnector.field_k > 0) {
@@ -2807,7 +2807,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "qe.BC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "qe.BC(" + param0 + ')');
         }
     }
 
@@ -2871,7 +2871,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3_ref), "qe.HC(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3_ref), "qe.HC(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -2896,7 +2896,7 @@ final class LevelEntity {
         int var4Lifetime1;
         try {
           var4 = 0;
-          var5 = this.isWithinTileRegion((byte) -50, fk.field_s) ? 1 : 0;
+          var5 = this.isWithinTileRegion((byte) -50, TextFieldFrameRenderer.field_s) ? 1 : 0;
           if (var5 == 0) {
             if (!BufferedCacheFile.field_e) {
               stackIn_10_0 = !(BufferedCacheFile.field_e);
@@ -2953,7 +2953,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.KA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.KA(" + param0 + ')');
         }
     }
 
@@ -3162,7 +3162,7 @@ final class LevelEntity {
                 }
                 if ((AccountNameAvailabilityValidator.field_r == 17) &&
                   (0 == this.field_D) &&
-                  (cg.field_h[var3_int][ContentTransitionDialog.field_jb])) {
+                  (TowerAndMenuAssets.field_h[var3_int][ContentTransitionDialog.field_jb])) {
                   TowerSoundAndEffectState.playIndexedTowerSound(CommonInterfaceAssets.field_c, 4, -114);
                   if (var7 != 0) {
                     if (AccountServiceResult.field_k + (-this.field_p - PcmOutputWorker.field_k[AccountNameAvailabilityValidator.field_r][var3_int]) <= 0) {
@@ -3238,7 +3238,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.TA(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.TA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -3259,7 +3259,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.OD(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.OD(" + param0 + ')');
         }
     }
 
@@ -3513,7 +3513,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.ID(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.ID(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -3909,7 +3909,7 @@ final class LevelEntity {
           } else {
             stackIn_384_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_379_0), ((StringBuilder) (Object) stackIn_383_1).append(stackIn_384_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_379_0), ((StringBuilder) (Object) stackIn_383_1).append(stackIn_384_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -3920,7 +3920,7 @@ final class LevelEntity {
           this.field_jb = false;
           this.field_mb = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "qe.DD(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "qe.DD(" + param0 + ')');
         }
     }
 
@@ -3982,7 +3982,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3_ref), "qe.DC(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3_ref), "qe.DC(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -4323,7 +4323,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "qe.AA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "qe.AA(" + param0 + ')');
         }
     }
 
@@ -4431,7 +4431,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.NC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.NC(" + param0 + ')');
         }
     }
 
@@ -4479,7 +4479,7 @@ final class LevelEntity {
         int var3_intLifetime3Lifetime1;
         try {
           var3_int = 1;
-          var4 = fk.field_s[1];
+          var4 = TextFieldFrameRenderer.field_s[1];
           var5 = 16;
           var6 = var4[0] * 64 + var5;
           var7 = 64 + 64 * var4[1];
@@ -4566,7 +4566,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.LD(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.LD(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -4605,7 +4605,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.PA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.PA(" + param0 + ')');
         }
     }
 
@@ -4680,7 +4680,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "qe.FC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "qe.FC(" + param0 + ')');
         }
     }
 
@@ -4788,8 +4788,8 @@ final class LevelEntity {
                             break;
                           }
                           if (stackIn_100_0 <= stackIn_100_1) {
-                            vi.field_a = vi.field_a | 1 << var3;
-                            mh.field_d[var3] = this.field_y;
+                            EmailValidationError.field_a = EmailValidationError.field_a | 1 << var3;
+                            AssetAndAccountSupport.field_d[var3] = this.field_y;
                           }
                           this.field_nb = false;
                           GzipDecoder.field_d = GzipDecoder.field_d + 1;
@@ -4817,14 +4817,14 @@ final class LevelEntity {
                       }
                       if (decompiledFrameRemainder0) {
                         if (this.type == 20) {
-                          ij.field_z = true;
+                          PasswordFieldRenderer.field_z = true;
                           this.field_L = 0;
                           var3Lifetime1 = 0;
                           var4Lifetime1 = 0;
                           while (true) {
                             if (var4Lifetime1 < var2_int) {
                               stackIn_127_0 = 0;
-                              stackIn_127_1 = vi.field_a & 1 << var4Lifetime1;
+                              stackIn_127_1 = EmailValidationError.field_a & 1 << var4Lifetime1;
                               if (var5 == 0) {
                                 if (stackIn_127_0 < stackIn_127_1) {
                                   var3Lifetime1++;
@@ -4936,7 +4936,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.MC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.MC(" + param0 + ')');
         }
     }
 
@@ -4978,7 +4978,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.MD(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.MD(" + param0 + ')');
         }
     }
 
@@ -5049,7 +5049,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var4), "qe.UB(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var4), "qe.UB(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -5093,7 +5093,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3_ref), "qe.L(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3_ref), "qe.L(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -5114,7 +5114,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.KC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.KC(" + param0 + ')');
         }
     }
 
@@ -5236,7 +5236,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.V(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.V(" + param0 + ')');
         }
     }
 
@@ -5267,7 +5267,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.LA(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.LA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -5286,7 +5286,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.P(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.P(" + param0 + ')');
         }
     }
 
@@ -5311,7 +5311,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.CA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.CA(" + param0 + ')');
         }
     }
 
@@ -5330,7 +5330,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.SA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.SA(" + param0 + ')');
         }
     }
 
@@ -5340,7 +5340,7 @@ final class LevelEntity {
         try {
           this.field_I = QuickChatPhrase.field_B[TowerAndBossState.field_e];
           this.field_w = QuickChatPhrase.field_p[TowerAndBossState.field_e];
-          this.field_db = ah.field_f[TowerAndBossState.field_e];
+          this.field_db = TowerProjectionSetup.field_f[TowerAndBossState.field_e];
           this.field_K = FieldValidationStatus.field_e[TowerAndBossState.field_e];
           if (TowerAndBossState.field_e == 2 &&
             null != BufferedSocket.field_p) {
@@ -5353,7 +5353,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.CC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.CC(" + param0 + ')');
         }
     }
 
@@ -5371,7 +5371,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.LC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.LC(" + param0 + ')');
         }
     }
 
@@ -5405,7 +5405,7 @@ final class LevelEntity {
           var14 = param4 - param1 / 32;
           var15 = this.field_I;
           if (TriangleMesh.isTileIndexedEnemyType(param5, -1)) {
-            var15 = ki.field_e[AccountRegistrationPanel.field_T[param5]];
+            var15 = NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[param5]];
           }
           var16 = 32 * var14 - var13 - (var15 - this.field_I >> 1);
           var17 = var16 + var15;
@@ -5516,9 +5516,9 @@ final class LevelEntity {
                 if (var21 != 0) {
                   var9_intLifetime1 = (-this.field_I + (var9_intLifetime1 + var10Lifetime1)) / 2;
                   var10Lifetime1 = this.field_I + var9_intLifetime1;
-                  if (ki.field_e[AccountRegistrationPanel.field_T[param5]] > var10Lifetime1 - var9_intLifetime1) {
-                    var9_intLifetime1 = (-ki.field_e[AccountRegistrationPanel.field_T[param5]] + (var10Lifetime1 + var9_intLifetime1)) / 2;
-                    var10Lifetime1 = ki.field_e[AccountRegistrationPanel.field_T[param5]] + var9_intLifetime1;
+                  if (NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[param5]] > var10Lifetime1 - var9_intLifetime1) {
+                    var9_intLifetime1 = (-NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[param5]] + (var10Lifetime1 + var9_intLifetime1)) / 2;
+                    var10Lifetime1 = NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[param5]] + var9_intLifetime1;
                   }
                 }
               }
@@ -5526,15 +5526,15 @@ final class LevelEntity {
               var9_intLifetime1 = (-this.field_I + (var9_intLifetime1 + var10Lifetime1)) / 2;
               var10Lifetime1 = this.field_I + var9_intLifetime1;
               if ((var21 != 0) &&
-                (ki.field_e[AccountRegistrationPanel.field_T[param5]] > var10Lifetime1 - var9_intLifetime1)) {
-                var9_intLifetime1 = (-ki.field_e[AccountRegistrationPanel.field_T[param5]] + (var10Lifetime1 + var9_intLifetime1)) / 2;
-                var10Lifetime1 = ki.field_e[AccountRegistrationPanel.field_T[param5]] + var9_intLifetime1;
+                (NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[param5]] > var10Lifetime1 - var9_intLifetime1)) {
+                var9_intLifetime1 = (-NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[param5]] + (var10Lifetime1 + var9_intLifetime1)) / 2;
+                var10Lifetime1 = NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[param5]] + var9_intLifetime1;
               }
             }
           } else {
-            if (ki.field_e[AccountRegistrationPanel.field_T[param5]] > var10Lifetime1 - var9_intLifetime1) {
-              var9_intLifetime1 = (-ki.field_e[AccountRegistrationPanel.field_T[param5]] + (var10Lifetime1 + var9_intLifetime1)) / 2;
-              var10Lifetime1 = ki.field_e[AccountRegistrationPanel.field_T[param5]] + var9_intLifetime1;
+            if (NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[param5]] > var10Lifetime1 - var9_intLifetime1) {
+              var9_intLifetime1 = (-NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[param5]] + (var10Lifetime1 + var9_intLifetime1)) / 2;
+              var10Lifetime1 = NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[param5]] + var9_intLifetime1;
             }
           }
           MusicPatchNode.field_n[2] = var11Lifetime1;
@@ -5544,7 +5544,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var9 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var9), "qe.N(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var9), "qe.N(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
@@ -5595,7 +5595,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.ND(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.ND(" + param0 + ')');
         }
     }
 
@@ -5619,7 +5619,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.H(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.H(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -5656,13 +5656,13 @@ final class LevelEntity {
           if (var7_int != 2) {
             return;
           }
-          var8 = pl.field_e[this.field_L];
+          var8 = EmailAndAppletSupport.field_e[this.field_L];
           if (var8 >= 0 &&
-            var8 < cg.field_f.length) {
-            if (0 > cg.field_f[var8][0]) {
+            var8 < TowerAndMenuAssets.field_f.length) {
+            if (0 > TowerAndMenuAssets.field_f[var8][0]) {
               return;
             }
-            var9 = cg.field_f[var8][2];
+            var9 = TowerAndMenuAssets.field_f[var8][2];
             if (this.field_kb >= 0 &&
               TowerWallArtwork.field_e[var8].length > this.field_kb) {
               var10 = TowerWallArtwork.field_e[var8][this.field_kb][0];
@@ -5691,8 +5691,8 @@ final class LevelEntity {
                 var17 = var13;
                 var18 = 0;
                 if (var9 == 1) {
-                  var19_int = cg.field_f[var8][0];
-                  var20 = cg.field_f[var8][1];
+                  var19_int = TowerAndMenuAssets.field_f[var8][0];
+                  var20 = TowerAndMenuAssets.field_f[var8][1];
                   if (var19_int <= this.field_kb &&
                     this.field_kb <= var20) {
                     var21 = 0;
@@ -5750,11 +5750,11 @@ final class LevelEntity {
                     } else {
                       var22 = var22 + var24;
                     }
-                    var25 = cg.field_f[var8][3];
+                    var25 = TowerAndMenuAssets.field_f[var8][3];
                     if (this.field_L == 10) {
                       var14 = var25;
                     }
-                    var26 = cg.field_f[var8][4];
+                    var26 = TowerAndMenuAssets.field_f[var8][4];
                     if (this.field_L == 10 &&
                       var23 >= 0) {
                       if (var23 >= var21) {
@@ -5766,7 +5766,7 @@ final class LevelEntity {
                       }
                       var14 = (var26 - var25) * var23 / (2 * var21) + var25;
                     }
-                    var16 = cg.field_f[var8][5];
+                    var16 = TowerAndMenuAssets.field_f[var8][5];
                     decompiledFrameRemainder2 = false;
                   }
                   else {
@@ -5864,7 +5864,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var7), "qe.U(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var7), "qe.U(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -5909,7 +5909,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.SB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.SB(" + param0 + ')');
         }
     }
 
@@ -5960,7 +5960,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.UC(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.UC(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -5979,7 +5979,7 @@ final class LevelEntity {
         RuntimeException decompiledCaughtException = null;
         var7 = TorChallenge.field_F ? 1 : 0;
         try {
-          var2 = wf.field_c;
+          var2 = NoticeAndArchiveSupport.field_c;
           if (!param0) {
             this.field_ib = false;
           }
@@ -6013,7 +6013,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "qe.T(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "qe.T(" + param0 + ')');
         }
     }
 
@@ -6087,7 +6087,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var6), "qe.QC(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var6), "qe.QC(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -6131,7 +6131,7 @@ final class LevelEntity {
               BufferedSocket.field_p.field_db = BufferedSocket.field_p.field_db - var6;
               boolean decompiledSharedTail0 = !(BufferedSocket.field_p.field_db > 0);
               if (!decompiledSharedTail0) {
-                Bzip2State.a((byte) 66, 11 + BufferedSocket.field_p.field_db % 3, CommonInterfaceAssets.field_c);
+                Bzip2State.playRateLimitedTowerSound((byte) 66, 11 + BufferedSocket.field_p.field_db % 3, CommonInterfaceAssets.field_c);
                 decompiledSharedTail0 = (TorChallenge.field_F);
               }
               if ((decompiledSharedTail0) &&
@@ -6157,7 +6157,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.NA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.NA(" + param0 + ')');
         }
     }
 
@@ -6167,14 +6167,14 @@ final class LevelEntity {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = AccountRegistrationPanel.field_T[param0];
-          this.field_I = pl.field_b[var3_int];
+          this.field_I = EmailAndAppletSupport.field_b[var3_int];
           this.field_w = HighscoreQuery.field_A[var3_int];
           if (this.variant > 2) {
             return;
           }
           this.field_db = MusicPatchNode.field_C[var3_int][this.variant];
           this.field_nb = SpriteDecodeAndPreviewSupport.field_c[var3_int][this.variant];
-          this.field_K = mh.field_c[var3_int][this.variant];
+          this.field_K = AssetAndAccountSupport.field_c[var3_int][this.variant];
           this.field_M = PacketDiagnostics.field_a[var3_int];
           this.field_cb = DefaultTextWidgetRenderer.field_l[var3_int];
           this.field_C = FullscreenNoticeType.field_k[var3_int][this.variant];
@@ -6186,7 +6186,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "qe.HD(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "qe.HD(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -6225,7 +6225,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.MB(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.MB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -6395,7 +6395,7 @@ final class LevelEntity {
               if (decompiledFrameRemainder0) {
                 ArchiveSourceManager.field_g = (AccountServiceResult.field_k - this.field_p) / TextLineMetrics.field_f[AsyncUrlDownload.field_j][TowerAndBossState.field_e];
                 if ((-1 + EmailLoginCredentials.field_h[AsyncUrlDownload.field_j][TowerAndBossState.field_e]) <= ArchiveSourceManager.field_g &&
-                  !jh.field_b[AsyncUrlDownload.field_j][TowerAndBossState.field_e]) {
+                  !SavedProgressAndConnectionStatus.field_b[AsyncUrlDownload.field_j][TowerAndBossState.field_e]) {
                   ArchiveSourceManager.field_g = EmailLoginCredentials.field_h[AsyncUrlDownload.field_j][TowerAndBossState.field_e] - 1;
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
@@ -6428,14 +6428,14 @@ final class LevelEntity {
             var3 = GameProgressAndPlayerNameSupport.field_g[TowerAndBossState.field_e][ArchiveSourceManager.field_g] ? 1 : 0;
             if (var3 != 0 &&
               0 == (-this.field_p + AccountServiceResult.field_k) % TextLineMetrics.field_f[AsyncUrlDownload.field_j][TowerAndBossState.field_e]) {
-              IndexedSpriteState.b(TowerAndBossState.field_e, 1, 3);
+              IndexedSpriteState.playRateLimitedCharacterSound(TowerAndBossState.field_e, 1, 3);
             }
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.BA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.BA(" + param0 + ')');
         }
     }
 
@@ -6579,7 +6579,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.OB(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.OB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -6605,13 +6605,13 @@ final class LevelEntity {
           }
           ArchiveIndex.field_o = ArchiveIndex.field_o + var3_int;
           GameScreen.field_c = GameScreen.field_c - var3_int;
-          ub.field_j = ub.field_j - 1;
+          BenefitsAndTileCollisionState.field_j = BenefitsAndTileCollisionState.field_j - 1;
           GameProgressAndPlayerNameSupport.field_f = GameProgressAndPlayerNameSupport.field_f - DiskArchiveRequest.field_z;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.GB(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.GB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -6654,7 +6654,7 @@ final class LevelEntity {
           if (this.type == 24) {
             if (this.field_a < 0) {
               if (TowerPassageAndCombatState.field_f == null) {
-                TowerPassageAndCombatState.field_f = new Sprite(ki.field_e[AccountRegistrationPanel.field_T[24]], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[24]]);
+                TowerPassageAndCombatState.field_f = new Sprite(NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[24]], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[24]]);
               }
               TowerPassageAndCombatState.field_f.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
@@ -6669,19 +6669,19 @@ final class LevelEntity {
             return;
           }
           if (0 <= AccountRegistrationPanel.field_T[this.type] &&
-            AccountRegistrationPanel.field_T[this.type] < ah.field_d.length) {
+            AccountRegistrationPanel.field_T[this.type] < TowerProjectionSetup.field_d.length) {
             if (this.field_g >= 0 &&
-              this.field_g < ah.field_d[AccountRegistrationPanel.field_T[this.type]].length) {
+              this.field_g < TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]].length) {
               if (this.variant >= 0 &&
-                ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g].length > this.variant) {
+                TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g].length > this.variant) {
                 if (0 <= this.field_P &&
-                  this.field_P < ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant].length) {
+                  this.field_P < TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant].length) {
                   if (this.type == 5 &&
                     this.field_D == 0) {
                     SoftwareRasterizer.saveClip(ReceivedChatMessage.field_l);
                     HealthIconAndSpriteBuffers.field_e.bindAsRenderTarget();
                     SoftwareRasterizer.clearRaster();
-                    ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(0, 0, param5 - param2, var10);
+                    TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(0, 0, param5 - param2, var10);
                     IndexedSpriteState.field_i.bindAsRenderTarget();
                     SoftwareRasterizer.clearRaster();
                     HealthIconAndSpriteBuffers.field_e.drawFlippedVertical(0, var10 - this.field_w >> 1);
@@ -6692,7 +6692,7 @@ final class LevelEntity {
                     SoftwareRasterizer.saveClip(ReceivedChatMessage.field_l);
                     HealthIconAndSpriteBuffers.field_e.bindAsRenderTarget();
                     SoftwareRasterizer.clearRaster();
-                    ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(0, 0, param5 - param2, var10);
+                    TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(0, 0, param5 - param2, var10);
                     CollectedSealAndAchievementState.field_e.bindAsRenderTarget();
                     SoftwareRasterizer.clearRaster();
                     if (5 != this.type ||
@@ -6715,28 +6715,28 @@ final class LevelEntity {
                       }
                       if (var9 != 0 ||
                         var15 != 0) {
-                        this.projectEntityBoundsToScreen(param1, param0, 256 * (16 + (this.field_I - pl.field_b[AccountRegistrationPanel.field_T[22]])) / 32 + this.field_B, this.y, this.x, 22, 2657, -128 + this.field_u);
+                        this.projectEntityBoundsToScreen(param1, param0, 256 * (16 + (this.field_I - EmailAndAppletSupport.field_b[AccountRegistrationPanel.field_T[22]])) / 32 + this.field_B, this.y, this.x, 22, 2657, -128 + this.field_u);
                       }
-                      ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], MusicPatchNode.field_n[1] - MusicPatchNode.field_n[0], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[22]]);
+                      TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], MusicPatchNode.field_n[1] - MusicPatchNode.field_n[0], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[22]]);
                       if ((var15 != 0) && (this.field_P == 1 &&
                         !this.field_T)) {
                         if (var9 != 0) {
-                          this.projectEntityBoundsToScreen(param1, param0, this.field_B + (-32 + (-pl.field_b[AccountRegistrationPanel.field_T[22]] + this.field_I)) * 256 / 32, this.y, this.x, 22, 2657, -256 + this.field_u);
+                          this.projectEntityBoundsToScreen(param1, param0, this.field_B + (-32 + (-EmailAndAppletSupport.field_b[AccountRegistrationPanel.field_T[22]] + this.field_I)) * 256 / 32, this.y, this.x, 22, 2657, -256 + this.field_u);
                         }
                         this.projectEntityBoundsToScreen(param1, param0, 256 + this.field_B, this.y, this.x, 22, 2657, this.field_u - 256);
-                        ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], -MusicPatchNode.field_n[0] + MusicPatchNode.field_n[1], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[22]]);
+                        TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], -MusicPatchNode.field_n[0] + MusicPatchNode.field_n[1], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[22]]);
                       }
                     } else {
                       if (this.field_P == 1 &&
                         !this.field_T) {
                         if (var9 != 0) {
-                          this.projectEntityBoundsToScreen(param1, param0, this.field_B + (-32 + (-pl.field_b[AccountRegistrationPanel.field_T[22]] + this.field_I)) * 256 / 32, this.y, this.x, 22, 2657, -256 + this.field_u);
+                          this.projectEntityBoundsToScreen(param1, param0, this.field_B + (-32 + (-EmailAndAppletSupport.field_b[AccountRegistrationPanel.field_T[22]] + this.field_I)) * 256 / 32, this.y, this.x, 22, 2657, -256 + this.field_u);
                         }
                         if (var9 == 0 ||
                           var15 != 0) {
                           this.projectEntityBoundsToScreen(param1, param0, 256 + this.field_B, this.y, this.x, 22, 2657, this.field_u - 256);
                         }
-                        ah.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], -MusicPatchNode.field_n[0] + MusicPatchNode.field_n[1], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[22]]);
+                        TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[22]][1][this.variant][0].drawScaled(MusicPatchNode.field_n[0], MusicPatchNode.field_n[2], -MusicPatchNode.field_n[0] + MusicPatchNode.field_n[1], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[22]]);
                       }
                     }
                   }
@@ -6751,9 +6751,9 @@ final class LevelEntity {
                             break regionExit1;
                           }
                         }
-                        var13 = (AccountServiceResult.field_k - this.field_p << 7) / ik.field_d[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant] + 128;
+                        var13 = (AccountServiceResult.field_k - this.field_p << 7) / GameOverlayController.field_d[this.field_g][AccountRegistrationPanel.field_T[this.type]][this.variant] + 128;
                         if (var9 == 0) {
-                          ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaledAlpha(param2, param3, -param2 + param5, var10, var13);
+                          TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaledAlpha(param2, param3, -param2 + param5, var10, var13);
                         }
                         if (var9 != 0 ||
                           var15 != 0) {
@@ -6796,7 +6796,7 @@ final class LevelEntity {
                           }
                           if (this.field_g != 4 ||
                             var12 != 0) {
-                            ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(var7_intLifetime1, var8Lifetime1, -param2 + param5, var10);
+                            TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(var7_intLifetime1, var8Lifetime1, -param2 + param5, var10);
                             if (var15 == 0) {
                               break regionExit1;
                             }
@@ -6804,7 +6804,7 @@ final class LevelEntity {
                           SoftwareRasterizer.saveClip(ReceivedChatMessage.field_l);
                           HealthIconAndSpriteBuffers.field_e.bindAsRenderTarget();
                           SoftwareRasterizer.clearRaster();
-                          ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(0, 0, -param2 + param5, var10);
+                          TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(0, 0, -param2 + param5, var10);
                           SectorCacheStore.field_f.bindAsTarget(100);
                           SoftwareRasterizer.restoreClip(ReceivedChatMessage.field_l);
                           this.drawRotatingDefeatedSprite(HealthIconAndSpriteBuffers.field_e, var8Lifetime1, var7_intLifetime1, 34);
@@ -6887,7 +6887,7 @@ final class LevelEntity {
                           if (5 == this.type) {
                             var8Lifetime1Lifetime1 = -(var10 - this.field_w >> 1) + var8Lifetime1Lifetime1;
                           }
-                          ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawBlendedTowardColor(var7_intLifetime1Lifetime1, var8Lifetime1Lifetime1, var13Lifetime1, 16711680);
+                          TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawBlendedTowardColor(var7_intLifetime1Lifetime1, var8Lifetime1Lifetime1, var13Lifetime1, 16711680);
                         }
                       }
                       if ((decompiledFrameRemainder0) &&
@@ -6913,10 +6913,10 @@ final class LevelEntity {
                         }
                       }
                       if (var15 != 0) {
-                        this.drawRocketWithExhaustTrail(param3, param5, (byte) 87, param2, ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P], this.field_P);
+                        this.drawRocketWithExhaustTrail(param3, param5, (byte) 87, param2, TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P], this.field_P);
                       }
                     } else {
-                      this.drawRocketWithExhaustTrail(param3, param5, (byte) 87, param2, ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P], this.field_P);
+                      this.drawRocketWithExhaustTrail(param3, param5, (byte) 87, param2, TowerProjectionSetup.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P], this.field_P);
                     }
                   }
                   if (this.field_g == 7) {
@@ -6934,7 +6934,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var7), "qe.Q(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var7), "qe.Q(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -6976,7 +6976,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.M(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.M(" + param0 + ')');
         }
     }
 
@@ -6999,7 +6999,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.W(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.W(" + param0 + ')');
         }
     }
 
@@ -7260,7 +7260,7 @@ final class LevelEntity {
                 boolean decompiledFrameRemainder0 = true;
                 if (var13Lifetime1 > var14) {
                   stackIn_177_0 = -1;
-                  stackIn_177_1 = ~(1 << var14 & vi.field_a);
+                  stackIn_177_1 = ~(1 << var14 & EmailValidationError.field_a);
                   if (var19 == 0) {
                     if (stackIn_177_0 <= stackIn_177_1) {
                     }
@@ -7353,7 +7353,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var4), "qe.JB(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var4), "qe.JB(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -7384,7 +7384,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.WA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.WA(" + param0 + ')');
         }
     }
 
@@ -7417,7 +7417,7 @@ final class LevelEntity {
           if (var5 != 0) {
             var8 = SoundCache.field_b[TowerAndBossState.field_e][var3_int][this.field_kb];
             if (var8 >= 0) {
-              IndexedSpriteState.b(TowerAndBossState.field_e, 1, var8);
+              IndexedSpriteState.playRateLimitedCharacterSound(TowerAndBossState.field_e, 1, var8);
             }
           }
           if ((var5 != 0 ||
@@ -7430,7 +7430,7 @@ final class LevelEntity {
             if (decompiledSharedTail0) {
               DelayedGamePacket.field_r = this.applyBossAttackHitToPlayer(-7);
               if (DelayedGamePacket.field_r) {
-                IndexedSpriteState.b(TowerAndBossState.field_e, 1, 5);
+                IndexedSpriteState.playRateLimitedCharacterSound(TowerAndBossState.field_e, 1, 5);
               }
             }
           }
@@ -7496,7 +7496,7 @@ final class LevelEntity {
                 }
                 if (var5 != 0 &&
                   !DelayedGamePacket.field_r) {
-                  IndexedSpriteState.b(TowerAndBossState.field_e, 1, 2);
+                  IndexedSpriteState.playRateLimitedCharacterSound(TowerAndBossState.field_e, 1, 2);
                 }
                 this.field_D = 0;
                 this.field_kb = this.field_kb + 1;
@@ -7553,7 +7553,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.TC(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.TC(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -7711,7 +7711,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.BB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.BB(" + param0 + ')');
         }
     }
 
@@ -7752,7 +7752,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "qe.RA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "qe.RA(" + param0 + ')');
         }
     }
 
@@ -7768,7 +7768,7 @@ final class LevelEntity {
         boolean stackIn_38_0 = false;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2_int = this.isWithinTileRegion((byte) -50, fk.field_s) ? 1 : 0;
+          var2_int = this.isWithinTileRegion((byte) -50, TextFieldFrameRenderer.field_s) ? 1 : 0;
           if (var2_int == 0) {
             EnemyIndexAndChatSupport.field_d = 2;
             this.field_h = 0;
@@ -7811,7 +7811,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.D(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.D(" + param0 + ')');
         }
     }
 
@@ -7864,7 +7864,7 @@ final class LevelEntity {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -7908,7 +7908,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "qe.FD(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "qe.FD(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -7927,7 +7927,7 @@ final class LevelEntity {
         int stackIn_5_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = fk.field_s[param0];
+          var2 = TextFieldFrameRenderer.field_s[param0];
           var3 = 16;
           var4 = var3 + 64 * var2[0];
           var5 = var2[1] * 64 + 64;
@@ -7942,7 +7942,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "qe.OA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "qe.OA(" + param0 + ')');
         }
     }
 
@@ -7983,7 +7983,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.OC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.OC(" + param0 + ')');
         }
     }
 
@@ -8014,7 +8014,7 @@ final class LevelEntity {
         try {
           var2_int = AccountServiceResult.field_i[this.field_L][TowerAndBossState.field_e];
           var3 = RasterStateAndInterfaceResources.field_b[TowerAndBossState.field_e][var2_int][this.field_kb];
-          var4 = ah.field_j[TowerAndBossState.field_e][var2_int][this.field_kb];
+          var4 = TowerProjectionSetup.field_j[TowerAndBossState.field_e][var2_int][this.field_kb];
           var5 = QuickChatFieldType.field_c[TowerAndBossState.field_e][var2_int][this.field_kb];
           stackIn_5_0 = (0 >= var3) ? 0 : 1;
           var6 = stackIn_5_0;
@@ -8109,7 +8109,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.AC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.AC(" + param0 + ')');
         }
     }
 
@@ -8146,7 +8146,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "qe.SC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "qe.SC(" + param0 + ')');
         }
     }
 
@@ -8161,9 +8161,9 @@ final class LevelEntity {
         int var7 = 0;
         int var8 = 0;
         try {
-          var2_int = tj.field_c[0] << 3;
-          var3 = tj.field_c[1] << 3;
-          var4 = ki.field_e[AccountRegistrationPanel.field_T[24]];
+          var2_int = BenefitsButtonHighlight.field_c[0] << 3;
+          var3 = BenefitsButtonHighlight.field_c[1] << 3;
+          var4 = NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[24]];
           var5 = new LevelEntity(this.x, this.y, 24, 0);
           var5.field_e = this.field_e;
           boolean decompiledSharedTail0 = !(this.field_a >= 0);
@@ -8202,7 +8202,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.GC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.GC(" + param0 + ')');
         }
     }
 
@@ -8235,7 +8235,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.HB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.HB(" + param0 + ')');
         }
     }
 
@@ -8269,7 +8269,7 @@ final class LevelEntity {
             var5 = ((LevelEntity) (var4)).field_I / 2 + this.field_e;
             var6 = this.field_z - ((LevelEntity) (var4)).field_w / param1;
             var7 = CommonInterfaceAssets.field_c;
-            var8 = pl.field_e[this.field_L];
+            var8 = EmailAndAppletSupport.field_e[this.field_L];
             var9 = SpriteState.field_w[var7][var8][this.field_kb];
             if (param2) {
               var9 = MusicPatchEnvelope.field_e;
@@ -8307,7 +8307,7 @@ final class LevelEntity {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -8422,7 +8422,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var4), "qe.AD(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var4), "qe.AD(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -8527,7 +8527,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "qe.RB(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "qe.RB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -8693,7 +8693,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var7), "qe.PB(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var7), "qe.PB(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -8759,7 +8759,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "qe.FA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "qe.FA(" + param0 + ')');
         }
     }
 
@@ -8796,7 +8796,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.CD(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.CD(" + param0 + ')');
         }
     }
 
@@ -8826,7 +8826,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.KD(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.KD(" + param0 + ')');
         }
     }
 
@@ -8906,7 +8906,7 @@ final class LevelEntity {
                 var5 = 0;
                 while (var5 < var4) {
                   stackIn_131_0 = 0;
-                  stackIn_131_1 = 1 << var5 & vi.field_a;
+                  stackIn_131_1 = 1 << var5 & EmailValidationError.field_a;
                   if (var6 != 0) {
                     break regionExit1;
                   }
@@ -8949,7 +8949,7 @@ final class LevelEntity {
                 {
                   while (true) {
                     if (var4 > var5) {
-                      stackIn_118_0 = vi.field_a & 1 << var5;
+                      stackIn_118_0 = EmailValidationError.field_a & 1 << var5;
                       if (var6 == 0) {
                         if (stackIn_118_0 > 0) {
                           var3++;
@@ -8996,7 +8996,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.TB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.TB(" + param0 + ')');
         }
     }
 
@@ -9082,7 +9082,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.EB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.EB(" + param0 + ')');
         }
     }
 
@@ -9120,12 +9120,12 @@ final class LevelEntity {
         try {
           boolean decompiledFrameRemainder0 = true;
           var2_int = CommonInterfaceAssets.field_c;
-          var3 = pl.field_e[this.field_L];
+          var3 = EmailAndAppletSupport.field_e[this.field_L];
           var4 = 0;
           var5 = DefaultTextWidgetRenderer.field_h[var2_int][var3][this.field_kb] ? 1 : 0;
           var6 = SpriteAndPanelRenderSupport.field_e[var2_int][var3][this.field_kb] ? 1 : 0;
           var7 = 0;
-          var8 = vc.field_d[var2_int][var3][this.field_kb] ? 1 : 0;
+          var8 = ChecksumAndOverlayState.field_d[var2_int][var3][this.field_kb] ? 1 : 0;
           if ((!this.field_c ||
             this.field_a >= 0) && (!this.field_N ||
             0 >= this.field_a)) {
@@ -9145,13 +9145,13 @@ final class LevelEntity {
               }
               if (var11 >= 0 &&
                 var11 < 14) {
-                Bzip2State.a((byte) 66, var11, var2_int);
+                Bzip2State.playRateLimitedTowerSound((byte) 66, var11, var2_int);
               }
             }
           }
           if (param0 == var2_int &&
             this.field_L == 9 &&
-            ~(-1 + ah.field_a[var2_int][var3]) == ~this.field_kb) {
+            ~(-1 + TowerProjectionSetup.field_a[var2_int][var3]) == ~this.field_kb) {
             var7 = 1;
           }
           boolean decompiledFrameCompleted0 = true;
@@ -9171,7 +9171,7 @@ final class LevelEntity {
               } else {
                 PacketBuffer.field_k = this.applyPlayerAttackHitToEntity(TowerEntityAndLevelState.field_g[var10Lifetime1], false, false);
                 if (PacketBuffer.field_k) {
-                  Bzip2State.a((byte) 66, 5, var2_int);
+                  Bzip2State.playRateLimitedTowerSound((byte) 66, 5, var2_int);
                 }
               }
               if (var7 != 0) {
@@ -9182,7 +9182,7 @@ final class LevelEntity {
           }
           if (decompiledFrameCompleted0) {
             this.applyPlayerActionFrameMotion(3);
-            stackIn_61_0 = -1 + ah.field_a[var2_int][var3];
+            stackIn_61_0 = -1 + TowerProjectionSetup.field_a[var2_int][var3];
           }
           stackIn_65_0 = (stackIn_61_0 != this.field_kb) ? 0 : 1;
           var10Lifetime2 = stackIn_65_0;
@@ -9190,13 +9190,13 @@ final class LevelEntity {
           var12 = FullscreenNoticeType.field_j[var2_int][var3][this.field_kb] ? 1 : 0;
           stackIn_69_0 = (this.field_D < var11Lifetime1) ? 0 : 1;
           var13 = stackIn_69_0;
-          if (!ah.field_i) {
+          if (!TowerProjectionSetup.field_i) {
             stackIn_88_0 = ((this.field_ab &&
               !(this.field_s) &&
-              TowerAndPanelRenderSupport.field_a[var2_int][pl.field_e[7]]) ||
+              TowerAndPanelRenderSupport.field_a[var2_int][EmailAndAppletSupport.field_e[7]]) ||
               (this.field_ab &&
-              !(TowerAndPanelRenderSupport.field_a[var2_int][pl.field_e[7]])));
-            ah.field_i = stackIn_88_0;
+              !(TowerAndPanelRenderSupport.field_a[var2_int][EmailAndAppletSupport.field_e[7]])));
+            TowerProjectionSetup.field_i = stackIn_88_0;
           }
           if ((!this.field_c ||
             this.field_a <= 0) &&
@@ -9212,28 +9212,28 @@ final class LevelEntity {
             this.field_L == 7 ||
             DropTargetWidgetContainer.field_F != 6 &&
             DropTargetWidgetContainer.field_F != 7) {
-            DropTargetWidgetContainer.field_F = a.field_d[var2_int][var3][this.field_kb][0];
-            var4 = a.field_d[var2_int][var3][this.field_kb][1];
+            DropTargetWidgetContainer.field_F = LoginAndHighscoreState.field_d[var2_int][var3][this.field_kb][0];
+            var4 = LoginAndHighscoreState.field_d[var2_int][var3][this.field_kb][1];
           }
           if (10 == this.field_L ||
             this.field_L == 6 ||
             this.field_L == 9 ||
             !this.field_ib ||
             var14 == 0 ||
-            !TowerAndPanelRenderSupport.field_a[var2_int][pl.field_e[6]]) {
+            !TowerAndPanelRenderSupport.field_a[var2_int][EmailAndAppletSupport.field_e[6]]) {
             if (this.field_L == 10 ||
               this.field_L == 7 ||
               !this.field_ib ||
               !this.field_s ||
-              !TowerAndPanelRenderSupport.field_a[var2_int][pl.field_e[7]]) {
+              !TowerAndPanelRenderSupport.field_a[var2_int][EmailAndAppletSupport.field_e[7]]) {
               if (this.field_L == 10 ||
                 this.field_L == 7 ||
                 !this.field_ib ||
-                !ah.field_i) {
+                !TowerProjectionSetup.field_i) {
                 if ((this.field_L != 10) &&
                   (this.field_L != 7) &&
                   (!this.field_ib) &&
-                  (ah.field_i)) {
+                  (TowerProjectionSetup.field_i)) {
                   var4 = 0;
                   DropTargetWidgetContainer.field_F = 1;
                   if (var15 != 0) {
@@ -9377,7 +9377,7 @@ final class LevelEntity {
                       this.field_L != 7) && DropTargetWidgetContainer.field_F == 10) {
                       this.field_h = -this.field_M;
                       if ((var15 != 0) &&
-                        (TowerAndPanelRenderSupport.field_a[var2_int][pl.field_e[9]] &&
+                        (TowerAndPanelRenderSupport.field_a[var2_int][EmailAndAppletSupport.field_e[9]] &&
                         !this.field_ab &&
                         this.field_n &&
                         var9 != 0)) {
@@ -9386,7 +9386,7 @@ final class LevelEntity {
                         this.field_a = -this.field_a;
                       }
                     } else {
-                      if (TowerAndPanelRenderSupport.field_a[var2_int][pl.field_e[9]] &&
+                      if (TowerAndPanelRenderSupport.field_a[var2_int][EmailAndAppletSupport.field_e[9]] &&
                         !this.field_ab &&
                         this.field_n &&
                         var9 != 0) {
@@ -9410,7 +9410,7 @@ final class LevelEntity {
           }
           if (var2_int == 2 &&
             this.field_L == 9 &&
-            this.field_kb == -1 + ah.field_a[var2_int][var3]) {
+            this.field_kb == -1 + TowerProjectionSetup.field_a[var2_int][var3]) {
             this.field_eb = true;
             AudioVolumeControls.field_a.field_h = 64;
           }
@@ -9418,7 +9418,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.EC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.EC(" + param0 + ')');
         }
     }
 
@@ -9435,7 +9435,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.JA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.JA(" + param0 + ')');
         }
     }
 
@@ -9458,7 +9458,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.PC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.PC(" + param0 + ')');
         }
     }
 
@@ -9503,7 +9503,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.IC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.IC(" + param0 + ')');
         }
     }
 
@@ -9522,7 +9522,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.F(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.F(" + param0 + ')');
         }
     }
 
@@ -9557,7 +9557,7 @@ final class LevelEntity {
         try {
           var4_int = param1 ? 1 : 0;
           var7 = CommonInterfaceAssets.field_c;
-          var8 = pl.field_e[this.field_L];
+          var8 = EmailAndAppletSupport.field_e[this.field_L];
           var9 = DefaultTextWidgetRenderer.field_h[var7][var8][this.field_kb] ? 1 : 0;
           var10 = SpriteAndPanelRenderSupport.field_e[var7][var8][this.field_kb] ? 1 : 0;
           var11 = TowerProjectionAndSpriteState.field_e[var7][var8][this.field_kb];
@@ -9665,7 +9665,7 @@ final class LevelEntity {
               param0.type == 23) {
               if ((!(param0.field_db > 0)) &&
                 (param0.type == 28)) {
-                IndexedSpriteState.b(TowerAndBossState.field_e, 1, 7);
+                IndexedSpriteState.playRateLimitedCharacterSound(TowerAndBossState.field_e, 1, 7);
                 if (var12 != 0) {
                   CheckboxWidget.playPositionalSoundEffect(91, BufferedSocket.field_p.y, param0.variant, 0, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[param0.type], param0.y, param0.x);
                 }
@@ -9684,7 +9684,7 @@ final class LevelEntity {
             }
             if (param0.type == 28) {
               if (param0.field_db > 0) {
-                IndexedSpriteState.b(TowerAndBossState.field_e, 1, 8);
+                IndexedSpriteState.playRateLimitedCharacterSound(TowerAndBossState.field_e, 1, 8);
               }
               param0.field_D = 0;
               param0.field_L = 12;
@@ -9753,7 +9753,7 @@ final class LevelEntity {
           } else {
             stackIn_242_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_241_0), ((StringBuilder) (Object) stackIn_241_1).append(stackIn_242_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_241_0), ((StringBuilder) (Object) stackIn_241_1).append(stackIn_242_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -9769,16 +9769,16 @@ final class LevelEntity {
         int var10 = 0;
         var10 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (null == oj.field_b) {
-            oj.field_b = new Sprite(ImageProducerRasterBuffer.field_m[0].fullWidth * 3 + param4.fullWidth, this.field_w);
+          if (null == LocalizedClientText.field_b) {
+            LocalizedClientText.field_b = new Sprite(ImageProducerRasterBuffer.field_m[0].fullWidth * 3 + param4.fullWidth, this.field_w);
           }
           SoftwareRasterizer.saveClip(ReceivedChatMessage.field_l);
-          oj.field_b.bindAsRenderTarget();
+          LocalizedClientText.field_b.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           if (param2 < 12) {
             return;
           }
-          param4.drawOpaque(oj.field_b.fullWidth >> 1, 0);
+          param4.drawOpaque(LocalizedClientText.field_b.fullWidth >> 1, 0);
           var9 = 0;
           do {
             if (var9 >= 3) {
@@ -9792,12 +9792,12 @@ final class LevelEntity {
             var9++;
           } while (var10 == 0);
           if (this.field_a < 0) {
-            oj.field_b.flipHorizontal();
+            LocalizedClientText.field_b.flipHorizontal();
           }
           if (-param3 + param1 >= 128) {
-            if (!(oj.field_b.fullWidth >= param1 - param3)) {
-              param3 = -(oj.field_b.fullWidth >> 1) + (param3 + param1 >> 1);
-              param1 = param3 + oj.field_b.fullWidth;
+            if (!(LocalizedClientText.field_b.fullWidth >= param1 - param3)) {
+              param3 = -(LocalizedClientText.field_b.fullWidth >> 1) + (param3 + param1 >> 1);
+              param1 = param3 + LocalizedClientText.field_b.fullWidth;
               if (var10 != 0) {
                 param3 = (param3 + param1 >> 1) - 64;
                 param1 = 128 + param3;
@@ -9807,7 +9807,7 @@ final class LevelEntity {
             param3 = (param3 + param1 >> 1) - 64;
             param1 = 128 + param3;
           }
-          oj.field_b.drawScaled(param3, param0, param1 - param3, this.field_w);
+          LocalizedClientText.field_b.drawScaled(param3, param0, param1 - param3, this.field_w);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -9819,7 +9819,7 @@ final class LevelEntity {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -9846,7 +9846,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "qe.S(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "qe.S(" + param0 + ')');
         }
     }
 
@@ -9876,7 +9876,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.VA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.VA(" + param0 + ')');
         }
     }
 
@@ -9908,7 +9908,7 @@ final class LevelEntity {
         var13 = TorChallenge.field_F ? 1 : 0;
         try {
           var2_int = CommonInterfaceAssets.field_c;
-          var3 = pl.field_e[this.field_L];
+          var3 = EmailAndAppletSupport.field_e[this.field_L];
           var4 = ContentTransitionDialog.field_db[var2_int][var3][this.field_kb];
           var5 = StatefulWidgetStyle.field_x[var2_int][var3][this.field_kb];
           var6 = DelayedGamePacket.field_k[var2_int][var3][this.field_kb];
@@ -10017,9 +10017,9 @@ final class LevelEntity {
             var2_int == 2 &&
             BufferedSocket.field_p.field_ab &&
             this.field_h == 1 &&
-            !vk.field_b) {
+            !RosterEntryAndVolumeSupport.field_b) {
             this.field_h = this.field_h - 23;
-            vk.field_b = true;
+            RosterEntryAndVolumeSupport.field_b = true;
           }
           stackIn_139_1 = true;
           stackIn_140_2 = (10 != this.field_L);
@@ -10037,7 +10037,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.E(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.E(" + param0 + ')');
         }
     }
 
@@ -10098,7 +10098,7 @@ final class LevelEntity {
                   return;
                 }
               }
-              ij.field_z = true;
+              PasswordFieldRenderer.field_z = true;
               FieldValidationStatus.field_d = QuickChatFieldType.field_h;
               if (var4 == 0) {
                 return;
@@ -10129,7 +10129,7 @@ final class LevelEntity {
           }
           if (var3 != 0 &&
             this.field_n &&
-            TowerAndPanelRenderSupport.field_a[var2_int][pl.field_e[9]] &&
+            TowerAndPanelRenderSupport.field_a[var2_int][EmailAndAppletSupport.field_e[9]] &&
             !SocketConnector.field_f) {
             this.field_L = 9;
             LogoMeshMaterial.field_d = 9;
@@ -10149,7 +10149,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.QB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.QB(" + param0 + ')');
         }
     }
 
@@ -10203,10 +10203,10 @@ final class LevelEntity {
             var11 = AccountServiceResult.field_i[this.field_L][TowerAndBossState.field_e];
             var12_int = StatefulWidgetStyle.field_s[TowerAndBossState.field_e][var11];
             if (this.field_kb == var12_int - 1) {
-              var13 = tj.field_c[0] << 3;
-              var14 = tj.field_c[1] << 3;
+              var13 = BenefitsButtonHighlight.field_c[0] << 3;
+              var14 = BenefitsButtonHighlight.field_c[1] << 3;
               var15 = param4 + param0;
-              var16 = ki.field_e[AccountRegistrationPanel.field_T[24]];
+              var16 = NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[24]];
               if (var6_int == 0) {
                 var15 = var15 + var13;
               }
@@ -10217,7 +10217,7 @@ final class LevelEntity {
               boolean decompiledSharedTail0 = (var6_int == 0);
               if (!decompiledSharedTail0) {
                 if (TowerPassageAndCombatState.field_f == null) {
-                  TowerPassageAndCombatState.field_f = new Sprite(ki.field_e[AccountRegistrationPanel.field_T[24]], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[24]]);
+                  TowerPassageAndCombatState.field_f = new Sprite(NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[24]], HighscoreQuery.field_s[AccountRegistrationPanel.field_T[24]]);
                 }
                 TowerPassageAndCombatState.field_f.bindAsRenderTarget();
                 SoftwareRasterizer.clearRaster();
@@ -10346,7 +10346,7 @@ final class LevelEntity {
             var13Lifetime3 = var12[0] << 3;
             var14Lifetime2 = var12[1] << 3;
             var15Lifetime2 = param4 + param0;
-            var16Lifetime2 = ki.field_e[AccountRegistrationPanel.field_T[23]];
+            var16Lifetime2 = NoticeTextAndSoundState.field_e[AccountRegistrationPanel.field_T[23]];
             if (this.field_a < 0) {
               var15Lifetime2 = var15Lifetime2 + (-var16Lifetime2 + (-var13Lifetime3 + this.field_I));
               if (var17 != 0) {
@@ -10361,7 +10361,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var6), "qe.GD(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var6), "qe.GD(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -10385,7 +10385,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "qe.DB(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "qe.DB(" + param0 + ')');
         }
     }
 
@@ -10460,7 +10460,7 @@ final class LevelEntity {
                   if ((param2 != 15 ||
                     var6 != 0) &&
                     (param2 == 20)) {
-                    vk.field_i = this;
+                    RosterEntryAndVolumeSupport.field_i = this;
                     this.field_Z = true;
                     this.field_I = 128;
                     this.field_w = 128;
@@ -10482,7 +10482,7 @@ final class LevelEntity {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var5), "qe.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var5), "qe.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

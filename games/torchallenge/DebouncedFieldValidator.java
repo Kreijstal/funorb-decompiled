@@ -103,7 +103,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -119,12 +119,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
           MenuFontResources.field_e = new IndexedSprite[8];
-          MenuFontResources.field_e[1] = ua.field_d[1];
-          MenuFontResources.field_e[0] = ua.field_d[0];
-          MenuFontResources.field_e[3] = ua.field_d[3];
-          MenuFontResources.field_e[2] = ua.field_d[2];
-          MenuFontResources.field_e[4] = ua.field_d[5];
-          MenuFontResources.field_e[7] = ua.field_d[4];
+          MenuFontResources.field_e[1] = TextLayoutAndKeySprites.field_d[1];
+          MenuFontResources.field_e[0] = TextLayoutAndKeySprites.field_d[0];
+          MenuFontResources.field_e[3] = TextLayoutAndKeySprites.field_d[3];
+          MenuFontResources.field_e[2] = TextLayoutAndKeySprites.field_d[2];
+          MenuFontResources.field_e[4] = TextLayoutAndKeySprites.field_d[5];
+          MenuFontResources.field_e[7] = TextLayoutAndKeySprites.field_d[4];
           MenuFontResources.field_e[5] = EditableTextField.field_V[0];
           SoundEffectPlayback.field_p = new int[8][];
           RankingAndTowerRenderState.field_d = new int[8];
@@ -145,13 +145,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "ui.R(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "ui.R(" + param0 + ')');
         }
     }
 
     public final FieldValidationStatus getValidationStatus(int param0) {
         if (this.hasMissingInput(6650)) {
-          return mh.field_b;
+          return AssetAndAccountSupport.field_b;
         }
         if (ClientTimingAndPlayback.correctedCurrentTimeMillis(256) < this.field_a + 350L) {
           return MarkerSliderWidget.field_S;

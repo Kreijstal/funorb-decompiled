@@ -42,7 +42,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -72,7 +72,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -96,7 +96,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             SocketConnector.field_b = null;
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "wk.Q(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "wk.Q(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -181,11 +181,11 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           var2 = AccountRegistrationPanel.field_M[var3Lifetime1][0][1];
           var1_int = AccountRegistrationPanel.field_M[var3Lifetime1][0][0];
           if (var5 < 0) {
-            cg.field_g.bindAsRenderTarget();
+            TowerAndMenuAssets.field_g.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             var13.drawFlippedHorizontal(0, 0);
             SectorCacheStore.field_f.bindAsTarget(117);
-            var7Lifetime2 = cg.field_g;
+            var7Lifetime2 = TowerAndMenuAssets.field_g;
           }
           var7Lifetime2.drawAdditiveWithIntensity(var1_int - var6, -var6 + var2, 256);
           var14 = AsyncUrlDownload.field_m[1 + var3Lifetime1];
@@ -202,11 +202,11 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           var7Lifetime4 = var15Lifetime2;
           var5Lifetime1 = AccountRegistrationPanel.field_M[var4Lifetime1][1][2];
           if (var5Lifetime1 < 0) {
-            cg.field_g.bindAsRenderTarget();
+            TowerAndMenuAssets.field_g.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             var15Lifetime2.drawFlippedHorizontal(0, 0);
             SectorCacheStore.field_f.bindAsTarget(126);
-            var7Lifetime4 = cg.field_g;
+            var7Lifetime4 = TowerAndMenuAssets.field_g;
           }
           var7Lifetime4.drawAdditiveWithIntensity(-var6 + var1_intLifetime1, -var6 + var2Lifetime1, 256);
           var16 = AsyncUrlDownload.field_m[var4Lifetime1 + 1];
@@ -224,7 +224,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "wk.R(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "wk.R(" + param0 + ')');
         }
     }
 
@@ -233,7 +233,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           this.field_A = param6;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "wk.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "wk.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

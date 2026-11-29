@@ -51,12 +51,12 @@ final class InterfaceAndGamePacketState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "qc.C(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "qc.C(" + param0 + ')');
         }
     }
 
     final static void setAppletStartupMarker(int param0) {
-        cj.setAppletStartupMarker((byte) 118, AppletAndFullscreenState.getActiveApplet(param0 ^ 12476));
+        LevelSelectionAndSoundState.setAppletStartupMarker((byte) 118, AppletAndFullscreenState.getActiveApplet(param0 ^ 12476));
         if (param0 != 0) {
           field_i = (AccountRequestState) null;
         }
@@ -127,7 +127,7 @@ final class InterfaceAndGamePacketState {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

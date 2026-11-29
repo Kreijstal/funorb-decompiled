@@ -53,7 +53,7 @@ final class StripedProgressWidget extends UiComponent {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "ek.C(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "ek.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -116,7 +116,7 @@ final class StripedProgressWidget extends UiComponent {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -186,7 +186,7 @@ final class StripedProgressWidget extends UiComponent {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -220,7 +220,7 @@ final class StripedProgressWidget extends UiComponent {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -228,7 +228,7 @@ final class StripedProgressWidget extends UiComponent {
         if (param0 != 1) {
           field_C = (QuickChatFieldType) null;
         }
-        fk.setPendingAccountDialogAction(true, 4);
+        TextFieldFrameRenderer.setPendingAccountDialogAction(true, 4);
     }
 
     final static void reloadAppletPage(byte param0, java.applet.Applet param1) {

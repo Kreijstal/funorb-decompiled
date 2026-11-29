@@ -19,7 +19,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         try {
           this.field_r = param1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "gf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "gf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -88,7 +88,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(')').toString());
         }
     }
 
@@ -129,11 +129,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int countLowFiveBits(int param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -158,7 +158,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "gf.E(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "gf.E(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -194,7 +194,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (var3 != null) {
               if (var3.getValidationStatus(110) == ArchiveIndex.field_w &&
                 !param0.equals(this.field_r.field_v)) {
-                stackIn_10_0 = ki.field_c;
+                stackIn_10_0 = NoticeTextAndSoundState.field_c;
                 return stackIn_10_0;
               }
               stackIn_12_0 = var3.getValidationMessage((byte) -10);
@@ -204,7 +204,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param0.equals(this.field_r.field_v)) {
             return null;
           }
-          stackIn_16_0 = ki.field_c;
+          stackIn_16_0 = NoticeTextAndSoundState.field_c;
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -216,7 +216,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
         }
     }
 

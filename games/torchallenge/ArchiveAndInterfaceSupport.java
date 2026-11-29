@@ -12,11 +12,11 @@ final class ArchiveAndInterfaceSupport {
     final static void configureAndOpenNoticeOverlay(int param0, int param1, BitmapFont param2, int param3, Sprite[] param4, Sprite[] param5, boolean param6, int param7, BitmapFont param8, int param9, int param10, int param11, int param12, int param13, int param14) {
         try {
           Sprite[] var16 = (Sprite[]) null;
-          PasswordValidator.configureNoticeThemeFromSprites(param10, param14, ai.field_d, 0, param4, AccountInputValue.field_f, param9, param5, param7, param12, param3, param13, 0, param0, param8, param11, -96, 480, (Sprite[]) null, TextLayout.field_f, param2);
+          PasswordValidator.configureNoticeThemeFromSprites(param10, param14, HuffmanAndNoticeSupport.field_d, 0, param4, AccountInputValue.field_f, param9, param5, param7, param12, param3, param13, 0, param0, param8, param11, -96, 480, (Sprite[]) null, TextLayout.field_f, param2);
           int var15_int = -62 % ((param1 - 1) / 55);
-          ik.openInitialGameOverlay(param6, -27055);
+          GameOverlayController.openInitialGameOverlay(param6, -27055);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "gb.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ',' + param9 + ',' + param10 + ',' + param11 + ',' + param12 + ',' + param13 + ',' + param14 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "gb.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ',' + param9 + ',' + param10 + ',' + param11 + ',' + param12 + ',' + param13 + ',' + param14 + ')');
         }
     }
 
@@ -51,19 +51,19 @@ final class ArchiveAndInterfaceSupport {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
-    final static vi rejectNumericEmailDomainLabel(int param0, String param1) {
+    final static EmailValidationError rejectNumericEmailDomainLabel(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        vi stackIn_3_0 = null;
+        EmailValidationError stackIn_3_0 = null;
         Object stackIn_10_0 = null;
-        vi stackIn_13_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -72,7 +72,7 @@ final class ArchiveAndInterfaceSupport {
         try {
           var2_int = param1.length();
           if (param0 >= -86) {
-            stackIn_3_0 = (vi) null;
+            stackIn_3_0 = (EmailValidationError) null;
             return stackIn_3_0;
           }
           var3 = 0;
@@ -92,7 +92,7 @@ final class ArchiveAndInterfaceSupport {
             break;
           }
           stackIn_10_0 = null;
-          return (vi) (stackIn_10_0);
+          return (EmailValidationError) (stackIn_10_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
@@ -103,7 +103,7 @@ final class ArchiveAndInterfaceSupport {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

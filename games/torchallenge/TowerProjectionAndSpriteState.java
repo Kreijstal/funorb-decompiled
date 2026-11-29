@@ -173,7 +173,7 @@ final class TowerProjectionAndSpriteState {
           } else {
             stackIn_40_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(')').toString());
         }
     }
 

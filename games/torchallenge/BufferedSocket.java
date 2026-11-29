@@ -72,11 +72,11 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void openLoginDialogForOfflineExit(boolean param0, byte param1) {
         UiComponent.showLoginDialog(param0, 1, false);
         if (param1 <= -66) {
           return;
@@ -147,7 +147,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 
@@ -330,7 +330,7 @@ final class BufferedSocket implements Runnable {
           this.field_f = this.field_i.getOutputStream();
           this.field_g = param2;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "wb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "wb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -339,7 +339,7 @@ final class BufferedSocket implements Runnable {
           return 0;
         }
         if (param0 != 0) {
-          BufferedSocket.a(false, (byte) 115);
+          BufferedSocket.openLoginDialogForOfflineExit(false, (byte) 115);
           return this.field_b.available();
         }
         return this.field_b.available();

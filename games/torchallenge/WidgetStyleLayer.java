@@ -36,7 +36,7 @@ final class WidgetStyleLayer {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -86,7 +86,7 @@ final class WidgetStyleLayer {
           param0.field_i = this.field_i;
           param0.field_f = this.field_f;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "gj.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "gj.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -139,7 +139,7 @@ final class WidgetStyleLayer {
           AppletAndFullscreenState.field_c = true;
           RandomAccessCacheFile.field_c = param1;
           if (param0 == ~RandomAccessCacheFile.field_c) {
-            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, FullscreenNoticeType.field_c);
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, BenefitsAndVictoryAssets.field_c, NoticeAndArchiveSupport.field_e, AccountAndRankingSupport.field_b, FullscreenNoticeType.field_c);
             var4 = 3 + var3_int;
             MusicPatchNode.field_s = new int[var4];
             MatchingFieldValidator.field_s = new String[var4];
@@ -148,7 +148,7 @@ final class WidgetStyleLayer {
             }
             ProgressDialog.field_db = new int[2];
             for (var5 = 0; var5 < var3_int; var5++) {
-              MatchingFieldValidator.field_s[var5] = wf.field_e[var5];
+              MatchingFieldValidator.field_s[var5] = NoticeAndArchiveSupport.field_e[var5];
             }
             MatchingFieldValidator.field_s[-3 + var4] = "";
             MatchingFieldValidator.field_s[var4 - 2] = TowerPassageAndCombatState.field_d;
@@ -158,7 +158,7 @@ final class WidgetStyleLayer {
             MusicPatchNode.field_s[-1 + var4] = 1;
             ProgressDialog.field_db[1] = 5;
           } else if (RandomAccessCacheFile.field_c == 1) {
-            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, FullscreenNoticeType.field_c);
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, BenefitsAndVictoryAssets.field_c, NoticeAndArchiveSupport.field_e, AccountAndRankingSupport.field_b, FullscreenNoticeType.field_c);
             var4 = 2 + var3_int;
             MatchingFieldValidator.field_s = new String[var4];
             MusicPatchNode.field_s = new int[var4];
@@ -167,7 +167,7 @@ final class WidgetStyleLayer {
             }
             ProgressDialog.field_db = new int[1];
             for (var5 = 0; var3_int > var5; var5++) {
-              MatchingFieldValidator.field_s[var5] = wf.field_e[var5];
+              MatchingFieldValidator.field_s[var5] = NoticeAndArchiveSupport.field_e[var5];
             }
             MatchingFieldValidator.field_s[var4 - 2] = "";
             MatchingFieldValidator.field_s[-1 + var4] = MusicPatchEnvelope.field_n;
@@ -176,9 +176,9 @@ final class WidgetStyleLayer {
           } else if (RandomAccessCacheFile.field_c != 2) {
             if (3 == RandomAccessCacheFile.field_c) {
               if (!ArchiveRequest.field_u.privilegedTasksEnabled) {
-                var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, GameClientBase.field_z);
+                var3_int = StatefulWidgetStyle.wrapBalancedText(0, BenefitsAndVictoryAssets.field_c, NoticeAndArchiveSupport.field_e, AccountAndRankingSupport.field_b, GameClientBase.field_z);
               } else {
-                var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, cj.field_a);
+                var3_int = StatefulWidgetStyle.wrapBalancedText(0, BenefitsAndVictoryAssets.field_c, NoticeAndArchiveSupport.field_e, AccountAndRankingSupport.field_b, LevelSelectionAndSoundState.field_a);
               }
               var4 = var3_int + 2;
               MatchingFieldValidator.field_s = new String[var4];
@@ -188,14 +188,14 @@ final class WidgetStyleLayer {
               }
               ProgressDialog.field_db = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                MatchingFieldValidator.field_s[var5] = wf.field_e[var5];
+                MatchingFieldValidator.field_s[var5] = NoticeAndArchiveSupport.field_e[var5];
               }
               MatchingFieldValidator.field_s[-2 + var4] = "";
               MatchingFieldValidator.field_s[-1 + var4] = MusicPatchEnvelope.field_n;
               MusicPatchNode.field_s[-1 + var4] = 0;
               ProgressDialog.field_db[0] = 5;
             } else if (RandomAccessCacheFile.field_c == 4) {
-              var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, RadialSelectorWidget.field_T);
+              var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, BenefitsAndVictoryAssets.field_c, NoticeAndArchiveSupport.field_e, AccountAndRankingSupport.field_b, RadialSelectorWidget.field_T);
               var4 = 2 + var3_int;
               MatchingFieldValidator.field_s = new String[var4];
               MusicPatchNode.field_s = new int[var4];
@@ -204,7 +204,7 @@ final class WidgetStyleLayer {
               }
               ProgressDialog.field_db = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                MatchingFieldValidator.field_s[var5] = wf.field_e[var5];
+                MatchingFieldValidator.field_s[var5] = NoticeAndArchiveSupport.field_e[var5];
               }
               MatchingFieldValidator.field_s[var4 - 2] = "";
               MatchingFieldValidator.field_s[-1 + var4] = MusicPatchEnvelope.field_n;
@@ -214,7 +214,7 @@ final class WidgetStyleLayer {
               if (RandomAccessCacheFile.field_c != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ClientException.field_d);
+              var3_int = StatefulWidgetStyle.wrapBalancedText(0, BenefitsAndVictoryAssets.field_c, NoticeAndArchiveSupport.field_e, AccountAndRankingSupport.field_b, ClientException.field_d);
               var4 = 3 + var3_int;
               MatchingFieldValidator.field_s = new String[var4];
               MusicPatchNode.field_s = new int[var4];
@@ -223,7 +223,7 @@ final class WidgetStyleLayer {
               }
               ProgressDialog.field_db = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
-                MatchingFieldValidator.field_s[var5] = wf.field_e[var5];
+                MatchingFieldValidator.field_s[var5] = NoticeAndArchiveSupport.field_e[var5];
               }
               MatchingFieldValidator.field_s[-3 + var4] = "";
               MatchingFieldValidator.field_s[-2 + var4] = SecondaryNodeDeque.field_g;
@@ -234,10 +234,10 @@ final class WidgetStyleLayer {
               ProgressDialog.field_db[1] = 5;
             }
           } else {
-            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, MenuFontResources.field_b));
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, BenefitsAndVictoryAssets.field_c, NoticeAndArchiveSupport.field_e, AccountAndRankingSupport.field_b, ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, MenuFontResources.field_b));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(wf.field_e[var5])) {
+              if (!"<%0>".equals(NoticeAndArchiveSupport.field_e[var5])) {
                 continue;
               }
               var4 = var5;
@@ -247,13 +247,13 @@ final class WidgetStyleLayer {
               throw new IllegalStateException();
             }
             HighscoreSubmission.field_n = new String[var4];
-            ArrayBlockSupport.copyObjectRange(wf.field_e, 0, HighscoreSubmission.field_n, 0, var4);
+            ArrayBlockSupport.copyObjectRange(NoticeAndArchiveSupport.field_e, 0, HighscoreSubmission.field_n, 0, var4);
             FrameTimer.field_c = new String[-1 + (var3_int - var4)];
-            ArrayBlockSupport.copyObjectRange(wf.field_e, var4 + 1, FrameTimer.field_c, 0, -var4 + var3_int - 1);
-            var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
+            ArrayBlockSupport.copyObjectRange(NoticeAndArchiveSupport.field_e, var4 + 1, FrameTimer.field_c, 0, -var4 + var3_int - 1);
+            var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, BenefitsAndVictoryAssets.field_c, NoticeAndArchiveSupport.field_e, AccountAndRankingSupport.field_b, ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
-              if (!"<%0>".equals(wf.field_e[var5])) {
+              if (!"<%0>".equals(NoticeAndArchiveSupport.field_e[var5])) {
                 continue;
               }
               var4 = var5;
@@ -263,9 +263,9 @@ final class WidgetStyleLayer {
               throw new IllegalStateException();
             }
             PointerAndTowerProjectionSupport.field_c = new String[var4];
-            ArrayBlockSupport.copyObjectRange(wf.field_e, 0, PointerAndTowerProjectionSupport.field_c, 0, var4);
+            ArrayBlockSupport.copyObjectRange(NoticeAndArchiveSupport.field_e, 0, PointerAndTowerProjectionSupport.field_c, 0, var4);
             TextLineMetrics.field_b = new String[-1 + (-var4 + var3_int)];
-            ArrayBlockSupport.copyObjectRange(wf.field_e, 1 + var4, TextLineMetrics.field_b, 0, -1 + (-var4 + var3_int));
+            ArrayBlockSupport.copyObjectRange(NoticeAndArchiveSupport.field_e, 1 + var4, TextLineMetrics.field_b, 0, -1 + (-var4 + var3_int));
             if (PointerAndTowerProjectionSupport.field_c.length > HighscoreSubmission.field_n.length) {
               stackIn_29_0 = PointerAndTowerProjectionSupport.field_c.length;
             } else {
@@ -287,7 +287,7 @@ final class WidgetStyleLayer {
             MusicPatchNode.field_s[1] = 0;
             MatchingFieldValidator.field_s[0] = ArchiveProvider.field_c;
             ProgressDialog.field_db = new int[2];
-            MatchingFieldValidator.field_s[1] = ua.field_a;
+            MatchingFieldValidator.field_s[1] = TextLayoutAndKeySprites.field_a;
             MatchingFieldValidator.field_s[2] = MusicPatch.field_i;
             MatchingFieldValidator.field_s[3] = LogoMeshMaterial.field_c;
             ProgressDialog.field_db[0] = 5;
@@ -326,7 +326,7 @@ final class WidgetStyleLayer {
           for (var4Lifetime1 = 0; var4Lifetime1 < MatchingFieldValidator.field_s.length; var4Lifetime1++) {
             stackIn_88_0 = -18;
             stackIn_89_1 = !(MusicPatchNode.field_s[var4Lifetime1] < 0);
-            var5Lifetime1 = ki.measureSelectedFontTextWidthWithIntGuard(stackIn_88_0, stackIn_89_1, MatchingFieldValidator.field_s[var4Lifetime1]);
+            var5Lifetime1 = NoticeTextAndSoundState.measureSelectedFontTextWidthWithIntGuard(stackIn_88_0, stackIn_89_1, MatchingFieldValidator.field_s[var4Lifetime1]);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -336,7 +336,7 @@ final class WidgetStyleLayer {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = ki.measureSelectedFontTextWidthWithIntGuard(-18, false, var11);
+              var7Lifetime1 = NoticeTextAndSoundState.measureSelectedFontTextWidthWithIntGuard(-18, false, var11);
               if (var7Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -344,14 +344,14 @@ final class WidgetStyleLayer {
             var4_ref_String__Lifetime1 = FrameTimer.field_c;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = ki.measureSelectedFontTextWidthWithIntGuard(-18, false, var12);
+              var7Lifetime1Lifetime1 = NoticeTextAndSoundState.measureSelectedFontTextWidthWithIntGuard(-18, false, var12);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
             }
           }
           LevelEntity.field_R = AccountRegistrationPanel.field_ab - (var3_intLifetime1 >> 1);
-          TowerAndBossState.field_c = DebouncedFieldValidator.field_c.field_b * (ai.field_a + RadialSelectorWidget.field_Y << 1);
+          TowerAndBossState.field_c = DebouncedFieldValidator.field_c.field_b * (HuffmanAndNoticeSupport.field_a + RadialSelectorWidget.field_Y << 1);
           LoopingSoundAndInputSupport.field_a = -(var3_intLifetime1 >> 1) + (var3_intLifetime1 + AccountRegistrationPanel.field_ab);
           for (var4Lifetime2 = 0; MatchingFieldValidator.field_s.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_112_0 = TowerAndBossState.field_c;
@@ -371,15 +371,15 @@ final class WidgetStyleLayer {
             if (0 > var6Lifetime1) {
               var5Lifetime3 = var5Lifetime3 + OverlayLayoutState.field_e;
             } else {
-              var7Lifetime2 = ki.measureSelectedFontTextWidthWithIntGuard(-18, true, MatchingFieldValidator.field_s[var4Lifetime3]);
+              var7Lifetime2 = NoticeTextAndSoundState.measureSelectedFontTextWidthWithIntGuard(-18, true, MatchingFieldValidator.field_s[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + RadialSelectorWidget.field_Y;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + AccountRegistrationPanel.field_ab;
               ArchiveLoadProgress.field_h[var4Lifetime3] = new int[4];
               ArchiveLoadProgress.field_h[var4Lifetime3][0] = var8Lifetime1 - ArchiveLoadRequirement.field_i;
               ArchiveLoadProgress.field_h[var4Lifetime3][1] = var5Lifetime3;
               ArchiveLoadProgress.field_h[var4Lifetime3][2] = (ArchiveLoadRequirement.field_i << 1) + var7Lifetime2;
-              var5Lifetime3 = var5Lifetime3 + (RadialSelectorWidget.field_Y + (ai.field_a << 1) + IntrusiveDeque.field_f);
-              ArchiveLoadProgress.field_h[var4Lifetime3][3] = IntrusiveDeque.field_f + (ai.field_a << 1);
+              var5Lifetime3 = var5Lifetime3 + (RadialSelectorWidget.field_Y + (HuffmanAndNoticeSupport.field_a << 1) + IntrusiveDeque.field_f);
+              ArchiveLoadProgress.field_h[var4Lifetime3][3] = IntrusiveDeque.field_f + (HuffmanAndNoticeSupport.field_a << 1);
             }
             var4Lifetime3++;
           }
@@ -392,7 +392,7 @@ final class WidgetStyleLayer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "gj.M(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "gj.M(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -486,7 +486,7 @@ final class WidgetStyleLayer {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -562,7 +562,7 @@ final class WidgetStyleLayer {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 

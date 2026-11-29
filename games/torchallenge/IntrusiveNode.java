@@ -24,7 +24,7 @@ class IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    final static void defineMenuPageLayout(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         try {
           TextHotspotBounds.field_p[param5] = param6;
           AccountRequestState.field_b[param5] = param0;
@@ -33,7 +33,7 @@ class IntrusiveNode {
           int var7_int = -98 / ((9 - param3) / 48);
           TowerEntityAndLevelState.field_d[param5] = param2;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "da.SB(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "da.SB(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

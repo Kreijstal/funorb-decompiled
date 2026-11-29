@@ -21,7 +21,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         MatchingFieldValidator.field_q.addLast(var4, -104);
         RankingQuery.writeLevelProgressQuery(var4, param1 ^ 258, param2);
         if (param1 != 256) {
-          ResizableModalDialog.b(-126, -115, -75, 79, 102);
+          ResizableModalDialog.drawGradientTextFieldFrame(-126, -115, -75, 79, 102);
         }
         return var4;
     }
@@ -201,7 +201,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           ResizableModalDialog.loadTrimmedNineSliceFramesByName((String) null, 32, (String) null, (ResourceArchive) null);
         }
         if (IndexedSpriteState.field_c >= 150) {
-          hf.field_a.drawTransparentWithOpacity(var3 + 15, var4 + 10, var5);
+          AchievementAndSavedProgressSupport.field_a.drawTransparentWithOpacity(var3 + 15, var4 + 10, var5);
         } else {
           NanoFrameTimer.field_t.drawHalfSize(var3, var4);
         }
@@ -242,11 +242,11 @@ abstract class ResizableModalDialog extends ModalDialog {
           LabeledWidgetContainer.field_K = new StandardContentDialog(LoginCredentials.field_b, MidiPcmStream.field_O);
           LoginCredentials.field_b.showDialog((byte) 88, (UiComponent) (LabeledWidgetContainer.field_K));
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "v.QA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "v.QA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static boolean f(byte param0) {
+    final static boolean scheduleGameReconnect(byte param0) {
         if (param0 != -105) {
           field_Z = 65;
         }
@@ -308,7 +308,7 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     boolean snapDialogAnimation(int param0) {
         if (param0 <= 83) {
-          ResizableModalDialog.b(-11, -50, 45, -103, 85);
+          ResizableModalDialog.drawGradientTextFieldFrame(-11, -50, 45, -103, 85);
         }
         this.finishResize(true);
         return super.snapDialogAnimation(88);
@@ -367,7 +367,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -380,7 +380,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         field_Y = null;
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawGradientTextFieldFrame(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         int var5_int = 0;
         int var6 = 0;
@@ -411,13 +411,13 @@ abstract class ResizableModalDialog extends ModalDialog {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var5), "v.LA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var5), "v.LA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
     final static void prepareStartupLogoSequence(byte param0, PcmStreamMixer param1, int param2, ResourceArchive param3) {
         try {
-          vk.field_h = param2 * ClientTimingAndPlayback.getConfiguredTickRate(-128) / 1000;
+          RosterEntryAndVolumeSupport.field_h = param2 * ClientTimingAndPlayback.getConfiguredTickRate(-128) / 1000;
           GameApplet.decodeStartupLogoAudio(0, param3);
           TowerLevelSession.loadStartupLogoMeshesAndMaterials(-2681, param3);
           SoundCache.splitSpriteIntoVerticalPanels(true, param3);
@@ -426,9 +426,9 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (param0 != 127) {
             ResizableModalDialog.createSolidPanelSprites(30, -88, 66, -60);
           }
-          IndexedSpriteState.field_c = 0 - vk.field_h;
+          IndexedSpriteState.field_c = 0 - RosterEntryAndVolumeSupport.field_h;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "v.FA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "v.FA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -514,7 +514,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           } else {
             stackIn_41_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -551,7 +551,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           LabeledWidgetContainer.field_K = new StandardContentDialog(LoginCredentials.field_b, MidiPcmStream.field_O);
           LoginCredentials.field_b.showDialog((byte) 88, (UiComponent) (LabeledWidgetContainer.field_K));
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "v.QA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "v.QA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 }

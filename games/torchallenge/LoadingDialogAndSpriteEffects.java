@@ -89,7 +89,7 @@ final class LoadingDialogAndSpriteEffects {
                     if (255 >= var15) {
                       var18 = SoftwareRasterizer.pixels[var8];
                       var19 = var15 * (16711935 & var17) + var16 * (var18 & 16711935) >> 8 & 16711935;
-                      SoftwareRasterizer.pixels[var8] = var19 + jh.bitwiseAnd(var16 * jh.bitwiseAnd(65280, var18) + var15 * jh.bitwiseAnd(65280, var17) >> 8, 65280);
+                      SoftwareRasterizer.pixels[var8] = var19 + SavedProgressAndConnectionStatus.bitwiseAnd(var16 * SavedProgressAndConnectionStatus.bitwiseAnd(65280, var18) + var15 * SavedProgressAndConnectionStatus.bitwiseAnd(65280, var17) >> 8, 65280);
                     } else {
                       SoftwareRasterizer.pixels[var8] = var17;
                     }
@@ -116,7 +116,7 @@ final class LoadingDialogAndSpriteEffects {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -205,7 +205,7 @@ final class LoadingDialogAndSpriteEffects {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "c.G(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "c.G(" + param0 + ')');
         }
     }
 
@@ -232,7 +232,7 @@ final class LoadingDialogAndSpriteEffects {
     final static void showLoadingProgressDialog(String param0, int param1, boolean param2, float param3) {
         try {
           if (null == ArchiveSourceManager.field_k) {
-            ArchiveSourceManager.field_k = new ProgressDialog(LoginCredentials.field_b, jh.field_a);
+            ArchiveSourceManager.field_k = new ProgressDialog(LoginCredentials.field_b, SavedProgressAndConnectionStatus.field_a);
             LoginCredentials.field_b.showDialog((byte) 86, (UiComponent) (ArchiveSourceManager.field_k));
           }
           ArchiveSourceManager.field_k.setProgress(param2, param0, param3, false);
@@ -240,7 +240,7 @@ final class LoadingDialogAndSpriteEffects {
           int var4_int = -58 / ((-64 - param1) / 51);
           LoadingDialogAndSpriteEffects.drawDialogLayers(true, false);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "c.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "c.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

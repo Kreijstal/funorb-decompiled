@@ -44,13 +44,13 @@ class DualLinkNode extends IntrusiveNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
         }
     }
 
     public static void b(byte param0) {
         if (param0 != 68) {
-          DualLinkNode.c(46);
+          DualLinkNode.drawBenefitsScreenshotPreview(46);
         }
         field_n = null;
         field_j = null;
@@ -82,7 +82,7 @@ class DualLinkNode extends IntrusiveNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -102,7 +102,7 @@ class DualLinkNode extends IntrusiveNode {
     protected DualLinkNode() {
     }
 
-    final static void c(int param0) {
+    final static void drawBenefitsScreenshotPreview(int param0) {
         RuntimeException decompiledCaughtException = null;
         Sprite var1 = null;
         RuntimeException var1_ref = null;
@@ -176,7 +176,7 @@ class DualLinkNode extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "w.BC(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "w.BC(" + param0 + ')');
         }
     }
 

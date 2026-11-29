@@ -74,7 +74,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -111,13 +111,13 @@ final class ArchiveSourceManager {
         ShortValueRequest.field_m = stackIn_3_0;
         DraggableWidgetContainer.field_L = 127 & var3;
         GuestPlayConfirmationForm.field_K = var9.readUnsignedByte(-85);
-        ik.field_b = var9.readLong(-123);
+        GameOverlayController.field_b = var9.readLong(-123);
         if (DraggableWidgetContainer.field_L != 2) {
           CheckboxWidget.field_O = 0;
-          hf.field_e = 0;
+          AchievementAndSavedProgressSupport.field_e = 0;
         } else {
           CheckboxWidget.field_O = var9.readUnsignedShort(false);
-          hf.field_e = var9.readUnsignedMedium(0);
+          AchievementAndSavedProgressSupport.field_e = var9.readUnsignedMedium(0);
         }
         if (!param1) {
           var8 = (Random) null;
@@ -125,9 +125,9 @@ final class ArchiveSourceManager {
         }
         stackIn_11_0 = (1 != var9.readUnsignedByte(-111)) ? 0 : 1;
         var4 = stackIn_11_0;
-        vc.field_f = var9.readString(false);
+        ChecksumAndOverlayState.field_f = var9.readString(false);
         if (var4 == 0) {
-          SpriteLoader.field_b = vc.field_f;
+          SpriteLoader.field_b = ChecksumAndOverlayState.field_f;
         } else {
           SpriteLoader.field_b = var9.readString(false);
         }
@@ -335,7 +335,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -388,7 +388,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

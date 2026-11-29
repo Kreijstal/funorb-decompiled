@@ -21,7 +21,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           this.field_H = 256;
           this.field_A = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "hi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -70,7 +70,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var5_int = 0;
           var6 = 5;
           for (var7 = 0; var7 < var6; var7++) {
-            if ((1 << var7 & vi.field_a) > 0) {
+            if ((1 << var7 & EmailValidationError.field_a) > 0) {
               var5_int++;
             }
           }
@@ -88,18 +88,18 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           if (0 >= var12) {
             return;
           }
-          if (null == vk.field_i) {
+          if (null == RosterEntryAndVolumeSupport.field_i) {
             return;
           }
-          var13 = vk.field_i.x;
-          var14 = vk.field_i.y;
+          var13 = RosterEntryAndVolumeSupport.field_i.x;
+          var14 = RosterEntryAndVolumeSupport.field_i.y;
           var15 = 1 + var13;
           var16 = var13 + 2;
           var17 = 0;
           var18 = 0;
           var19 = 0;
           var20 = 0;
-          if (!pl.isRegisteredPassageEndpoint(var14, -4346, var15)) {
+          if (!EmailAndAppletSupport.isRegisteredPassageEndpoint(var14, -4346, var15)) {
             var22 = SingleChildWidgetContainer.field_E[var15][var14];
             if ((var22 & 1) <= 0) {
               if ((var22 & 2) > 0) {
@@ -118,7 +118,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var20Lifetime1 = 64;
           }
           var22Lifetime1 = var14 + 1;
-          var21 = pl.isRegisteredPassageEndpoint(var22Lifetime1, -4346, var15) ? 1 : 0;
+          var21 = EmailAndAppletSupport.isRegisteredPassageEndpoint(var22Lifetime1, -4346, var15) ? 1 : 0;
           var23 = 0;
           if (var21 == 0 &&
             var20Lifetime1 == 64 &&
@@ -233,7 +233,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var5), "hi.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var5), "hi.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

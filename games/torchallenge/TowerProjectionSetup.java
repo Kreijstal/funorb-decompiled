@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ah {
+final class TowerProjectionSetup {
     static String field_g;
     static int[] field_e;
     static int[][] field_a;
@@ -13,7 +13,7 @@ final class ah {
     static int[][][] field_j;
     static int field_b;
 
-    final static void b(int param0, int param1) {
+    final static void initializeTowerProjection(int param0, int param1) {
         int var2;
         SpriteAndPanelRenderSupport.field_i = null;
         var2 = 32 + 4 * param0;
@@ -30,7 +30,7 @@ final class ah {
           PacketBuffer.initializeFixedPointCosineTable(-7668);
         }
         if (null == IsaacPacketBuffer.field_z) {
-          StandardContentDialog.m(115);
+          StandardContentDialog.initializeFixedPointTangentTable(115);
         }
         if (null == ResourceArchive.field_j) {
           ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
@@ -102,7 +102,7 @@ final class ah {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -145,7 +145,7 @@ final class ah {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "ah.D(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "ah.D(" + param0 + ',' + param1 + ')');
         }
     }
 

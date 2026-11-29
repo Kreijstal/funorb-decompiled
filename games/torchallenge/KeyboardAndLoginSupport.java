@@ -78,7 +78,7 @@ final class KeyboardAndLoginSupport {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 
@@ -119,7 +119,7 @@ final class KeyboardAndLoginSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "te.B(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "te.B(" + param0 + ')');
         }
     }
 
@@ -134,7 +134,7 @@ final class KeyboardAndLoginSupport {
           var3.writeByte(param2.field_p, (byte) 122);
           var3.writeShort(param2.field_o, (byte) 106);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "te.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "te.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

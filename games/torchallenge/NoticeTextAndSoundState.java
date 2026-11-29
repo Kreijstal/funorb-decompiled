@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ki {
+final class NoticeTextAndSoundState {
     static RawPcmStream field_d;
     static LoginMethodPreference field_b;
     static int[] field_e;
@@ -16,7 +16,7 @@ final class ki {
             field_b = (LoginMethodPreference) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ki.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ki.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -31,13 +31,13 @@ final class ki {
         field_d = null;
     }
 
-    final static void a(byte param0) {
-        if (!vc.a(0)) {
+    final static void openOverlayMenuIfActive(byte param0) {
+        if (!ChecksumAndOverlayState.isGameOverlayActive(0)) {
           return;
         }
         WidgetStyleLayer.openGameOverlayMenu(-1, 4, false);
         if (param0 != 116) {
-          ki.clearStaticReferences(76);
+          NoticeTextAndSoundState.clearStaticReferences(76);
         }
     }
 
@@ -53,13 +53,13 @@ final class ki {
         try {
           if (param0 != -18) {
             var4 = (SavedGameUpdate) null;
-            ki.submitSavedGameUpdate((SavedGameUpdate) null, -37, 108);
+            NoticeTextAndSoundState.submitSavedGameUpdate((SavedGameUpdate) null, -37, 108);
           }
           if (param1) {
             stackIn_6_0 = TourAndOverlayState.field_c.stringWidth(param2);
             return stackIn_6_0;
           }
-          stackIn_4_0 = pf.field_c.stringWidth(param2);
+          stackIn_4_0 = BenefitsAndVictoryAssets.field_c.stringWidth(param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -71,7 +71,7 @@ final class ki {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -96,13 +96,13 @@ final class ki {
         try {
           if (param0 != -18) {
             var4 = (SavedGameUpdate) null;
-            ki.submitSavedGameUpdate((SavedGameUpdate) null, -37, 108);
+            NoticeTextAndSoundState.submitSavedGameUpdate((SavedGameUpdate) null, -37, 108);
           }
           if (param1) {
             stackIn_6_0 = TourAndOverlayState.field_c.stringWidth(param2);
             return stackIn_6_0;
           }
-          stackIn_4_0 = pf.field_c.stringWidth(param2);
+          stackIn_4_0 = BenefitsAndVictoryAssets.field_c.stringWidth(param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -114,7 +114,7 @@ final class ki {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 }

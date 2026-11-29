@@ -47,27 +47,27 @@ final class LevelDecoder {
           0 < MarkerSliderWidget.field_P) {
           fieldTemp$4 = MarkerSliderWidget.field_P - 1;
           MarkerSliderWidget.field_P = MarkerSliderWidget.field_P - 1;
-          var2_ref_byte__Lifetime1 = nk.field_b[fieldTemp$4];
-          nk.field_b[MarkerSliderWidget.field_P] = null;
+          var2_ref_byte__Lifetime1 = FrameTimingAndBossAssets.field_b[fieldTemp$4];
+          FrameTimingAndBossAssets.field_b[MarkerSliderWidget.field_P] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param0 == 30000 &&
-          0 < oj.field_c) {
-          fieldTemp$5 = oj.field_c - 1;
-          oj.field_c = oj.field_c - 1;
+          0 < LocalizedClientText.field_c) {
+          fieldTemp$5 = LocalizedClientText.field_c - 1;
+          LocalizedClientText.field_c = LocalizedClientText.field_c - 1;
           var2_ref_byte__Lifetime2 = ViewportSizingController.field_j[fieldTemp$5];
-          ViewportSizingController.field_j[oj.field_c] = null;
+          ViewportSizingController.field_j[LocalizedClientText.field_c] = null;
           return var2_ref_byte__Lifetime2;
         }
-        if (null != cg.field_i) {
+        if (null != TowerAndMenuAssets.field_i) {
           for (var2 = 0; var2 < ProgressDialog.field_gb.length; var2++) {
             if (param0 == ProgressDialog.field_gb[var2] &&
-              fk.field_v[var2] > 0) {
-              dupTemp$6 = fk.field_v[var2] - 1;
-              arrayValue$7 = cg.field_i[var2];
-              fk.field_v[var2] = dupTemp$6;
+              TextFieldFrameRenderer.field_v[var2] > 0) {
+              dupTemp$6 = TextFieldFrameRenderer.field_v[var2] - 1;
+              arrayValue$7 = TowerAndMenuAssets.field_i[var2];
+              TextFieldFrameRenderer.field_v[var2] = dupTemp$6;
               var3 = arrayValue$7[dupTemp$6];
-              cg.field_i[var2][fk.field_v[var2]] = null;
+              TowerAndMenuAssets.field_i[var2][TextFieldFrameRenderer.field_v[var2]] = null;
               return var3;
             }
           }
@@ -175,7 +175,7 @@ final class LevelDecoder {
               var13 = param1[var4_int++];
               TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1] = new LevelEntity(var11, var12, var10, var13);
               if (var10 == 28) {
-                cj.field_f = TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1];
+                LevelSelectionAndSoundState.field_f = TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1];
               }
               if (var10 == 19) {
                 incrementValue$10 = var4_int;
@@ -246,26 +246,26 @@ final class LevelDecoder {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static void b(int param0) {
+    final static void initializeGameMenuPages(int param0) {
         int[] var17 = null;
         int[] var8 = null;
         int[] var4 = new int[]{5};
         int[] var15 = TextLayout.field_d[4];
-        IntrusiveNode.a(200, 440, var15[6] + var15[8], 61, var15[3], 4, var4);
+        IntrusiveNode.defineMenuPageLayout(200, 440, var15[6] + var15[8], 61, var15[3], 4, var4);
         GameApplet.screens[4] = new GameScreen(4, MenuAndAccountSupport.field_e);
         int[] var16 = TextLayout.field_d[2];
         int[] var6 = new int[]{8, 9, 10, 5};
-        IntrusiveNode.a(var16[1], var16[2], var16[6] + var16[8], 74, var16[3], param0, var6);
+        IntrusiveNode.defineMenuPageLayout(var16[1], var16[2], var16[6] + var16[8], 74, var16[3], param0, var6);
         GameApplet.screens[2] = new GameScreen(2, MenuAndAccountSupport.field_e);
         if (0 < UiComponent.field_o &&
           ClientTimingAndPlayback.isPlatformFullscreenAvailable((byte) -119, ArchiveRequest.field_u)) {
           var17 = TextLayout.field_d[1];
           var8 = new int[]{1, 12, 13, 4, 31, 3, 7};
-          IntrusiveNode.a(var17[1], var17[2], var17[6] + var17[8], 118, var17[3], 1, var8);
+          IntrusiveNode.defineMenuPageLayout(var17[1], var17[2], var17[6] + var17[8], 118, var17[3], 1, var8);
           GameApplet.screens[1] = new GameScreen(1, MenuAndAccountSupport.field_e);
         }
         FullscreenNoticeType.field_b = -1;

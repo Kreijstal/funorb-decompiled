@@ -15,7 +15,7 @@ final class OfflineSessionAndSaveSupport {
           field_a = (PlatformTaskDispatcher) null;
         }
         TowerAndBossState.field_g = true;
-        BufferedSocket.a(false, (byte) -80);
+        BufferedSocket.openLoginDialogForOfflineExit(false, (byte) -80);
         WidgetStyleLayer.field_c = 0;
     }
 
@@ -25,7 +25,7 @@ final class OfflineSessionAndSaveSupport {
         StatefulWidgetStyle.field_y = true;
         int var1 = 45 / ((-48 - param0) / 48);
         LoginCredentials.field_b.closeAllDialogs(8389905);
-        ReflectionCheckRequest.showLoginProgressDialog((byte) -116, ub.field_g, false);
+        ReflectionCheckRequest.showLoginProgressDialog((byte) -116, BenefitsAndTileCollisionState.field_g, false);
     }
 
     final static void mergeSavedGameState(byte[] param0, int param1) {
@@ -41,19 +41,19 @@ final class OfflineSessionAndSaveSupport {
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param0 != null &&
-            hf.field_d != null) {
+            AchievementAndSavedProgressSupport.field_d != null) {
             var2_int = 28;
             if (var2_int <= param0.length &&
-              var2_int <= hf.field_d.length) {
-              if (hf.field_d.length != param0.length) {
+              var2_int <= AchievementAndSavedProgressSupport.field_d.length) {
+              if (AchievementAndSavedProgressSupport.field_d.length != param0.length) {
                 return;
               }
               if (param1 < 6) {
                 field_d = (boolean[][][]) null;
               }
-              var3 = hf.field_d.length;
+              var3 = AchievementAndSavedProgressSupport.field_d.length;
               for (var4 = 0; var4 < var3; var4++) {
-                hf.field_d[var4] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[var4], (int) param0[var4]);
+                AchievementAndSavedProgressSupport.field_d[var4] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) AchievementAndSavedProgressSupport.field_d[var4], (int) param0[var4]);
               }
               return;
             }
@@ -70,7 +70,7 @@ final class OfflineSessionAndSaveSupport {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 

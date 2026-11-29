@@ -29,9 +29,9 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           var9 = var11;
           var5 = var9;
           for (var6 = 0; var6 < var3; var6++) {
-            var5[var6] = WhirlpoolHasher.field_m[jh.bitwiseAnd((int) var10[var6], 255)];
+            var5[var6] = WhirlpoolHasher.field_m[SavedProgressAndConnectionStatus.bitwiseAnd((int) var10[var6], 255)];
           }
-          var1[var2] = new Sprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var11);
+          var1[var2] = new Sprite(PasswordFieldRenderer.field_B, BenefitsAndLoginState.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var11);
         }
         TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
         return var1;
@@ -106,7 +106,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "lb.E(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "lb.E(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -142,7 +142,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "lb.C(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "lb.C(" + param0 + ')');
         }
     }
 

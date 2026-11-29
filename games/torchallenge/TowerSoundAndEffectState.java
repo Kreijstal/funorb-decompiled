@@ -44,7 +44,7 @@ final class TowerSoundAndEffectState {
           var2_int = param1.length();
           var3 = 0;
           for (var4 = 0; var4 < var2_int; var4++) {
-            var3 = (var3 << 5) - var3 + wf.encodeCp1252Character((byte) -126, param1.charAt(var4));
+            var3 = (var3 << 5) - var3 + NoticeAndArchiveSupport.encodeCp1252Character((byte) -126, param1.charAt(var4));
           }
           if (param0 != 68) {
             var6 = (CharSequence) null;
@@ -62,7 +62,7 @@ final class TowerSoundAndEffectState {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 

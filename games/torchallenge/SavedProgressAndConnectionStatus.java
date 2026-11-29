@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jh {
+final class SavedProgressAndConnectionStatus {
     static FieldValidationStatus field_c;
     static String field_a;
     static boolean[][] field_b;
@@ -39,7 +39,7 @@ final class jh {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -73,7 +73,7 @@ final class jh {
         field_c = null;
         field_b = (boolean[][]) null;
         if (param0 != -14282) {
-          jh.isSavedProgressReady((byte) -122);
+          SavedProgressAndConnectionStatus.isSavedProgressReady((byte) -122);
         }
     }
 

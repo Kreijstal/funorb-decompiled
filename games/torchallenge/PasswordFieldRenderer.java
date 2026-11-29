@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ij extends fk {
+final class PasswordFieldRenderer extends TextFieldFrameRenderer {
     static QuickChatFieldType field_w;
     static boolean field_z;
     static long[] field_A;
@@ -18,7 +18,7 @@ final class ij extends fk {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -6782) {
-            ij.leaveFullscreenAndRestoreCanvas((byte) -111);
+            PasswordFieldRenderer.leaveFullscreenAndRestoreCanvas((byte) -111);
           }
           stackIn_3_0 = SectorCacheStore.repeatCharacter((byte) 123, param0.field_v.length(), '*');
           return stackIn_3_0;
@@ -32,15 +32,15 @@ final class ij extends fk {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    ij(int param0) {
+    PasswordFieldRenderer(int param0) {
         this(RasterBuffer.field_g, param0);
     }
 
-    private ij(BitmapFont param0, int param1) {
+    private PasswordFieldRenderer(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 
@@ -75,7 +75,7 @@ final class ij extends fk {
           field_A = null;
           return;
         }
-        ij.clearStaticReferences(50);
+        PasswordFieldRenderer.clearStaticReferences(50);
         field_y = null;
         field_x = null;
         field_w = null;

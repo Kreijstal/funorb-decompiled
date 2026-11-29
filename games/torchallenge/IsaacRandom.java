@@ -164,7 +164,7 @@ final class IsaacRandom {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void tickLevelEntitiesAndAudio(byte param0, int param1) {
         int stackIn_30_0 = 0;
         int stackIn_30_1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -229,8 +229,8 @@ final class IsaacRandom {
             }
           }
           if (CheckboxWidget.field_Q &&
-            ub.field_n >= 0) {
-            ub.field_n = ub.field_n - 1;
+            BenefitsAndTileCollisionState.field_n >= 0) {
+            BenefitsAndTileCollisionState.field_n = BenefitsAndTileCollisionState.field_n - 1;
             TowerPassageAndCombatState.updateNearestRocketeerActivity(25, BufferedSocket.field_p.y, (byte) 93, BufferedSocket.field_p.x);
           }
           LoginCredentials.tickTransientEffectTimers(true);
@@ -263,7 +263,7 @@ final class IsaacRandom {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "ed.E(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "ed.E(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -277,7 +277,7 @@ final class IsaacRandom {
           }
           this.initializeState(-82);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ed.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ed.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -311,10 +311,10 @@ final class IsaacRandom {
             }
           }
           this.field_a = this.field_a + this.field_b[255 & 128 + var2];
-          dupTemp$1 = this.field_b[jh.bitwiseAnd(var3 >> 2, 255)] + this.field_a + this.field_f;
+          dupTemp$1 = this.field_b[SavedProgressAndConnectionStatus.bitwiseAnd(var3 >> 2, 255)] + this.field_a + this.field_f;
           var4 = dupTemp$1;
           this.field_b[var2] = dupTemp$1;
-          dupTemp$2 = this.field_b[jh.bitwiseAnd(var4 >> 8 >> 2, 255)] + var3;
+          dupTemp$2 = this.field_b[SavedProgressAndConnectionStatus.bitwiseAnd(var4 >> 8 >> 2, 255)] + var3;
           this.field_f = dupTemp$2;
           this.field_g[var2] = dupTemp$2;
         }

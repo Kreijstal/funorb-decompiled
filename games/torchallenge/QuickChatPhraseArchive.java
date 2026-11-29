@@ -47,7 +47,7 @@ final class QuickChatPhraseArchive {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3_ref), "sf.A(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3_ref), "sf.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -104,7 +104,7 @@ final class QuickChatPhraseArchive {
             stackIn_12_0 = stackIn_7_0;
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -122,7 +122,7 @@ final class QuickChatPhraseArchive {
           var2 = 99 / ((72 - param0) / 41);
           var1_int = -1;
           var3 = FieldValidationStatus.field_g;
-          var4 = cj.field_b ? 1 : 0;
+          var4 = LevelSelectionAndSoundState.field_b ? 1 : 0;
           if (MusicPatchPcmStream.field_q > 0) {
             MusicPatchPcmStream.field_q = MusicPatchPcmStream.field_q - 1;
           }
@@ -219,7 +219,7 @@ final class QuickChatPhraseArchive {
             var1_int = SecondaryNodeDequeIterator.field_d;
           }
           if (~SecondaryNodeDequeIterator.field_d != ~var1_int) {
-            NanoFrameTimer.d(1);
+            NanoFrameTimer.stopMusicTrack(1);
             if (var1_int != -1) {
               MusicPatchPcmStream.field_q = 10;
             }
@@ -238,7 +238,7 @@ final class QuickChatPhraseArchive {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "sf.B(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "sf.B(" + param0 + ')');
         }
     }
 
@@ -251,7 +251,7 @@ final class QuickChatPhraseArchive {
           field_b = null;
           field_a = null;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "sf.D(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "sf.D(" + param0 + ')');
         }
     }
 
@@ -263,7 +263,7 @@ final class QuickChatPhraseArchive {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "sf.<init>()");
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "sf.<init>()");
         }
     }
 

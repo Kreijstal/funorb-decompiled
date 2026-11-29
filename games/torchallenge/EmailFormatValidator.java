@@ -46,7 +46,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -93,13 +93,13 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void openConfiguredGameNoticeOverlay(boolean param0, int param1) {
         if (null == HighscoreSubmission.field_p) {
-          ModalDialogHost.e((byte) 125);
+          ModalDialogHost.buildGameNoticeFrameSprites((byte) 125);
         }
         if (param1 != 0) {
           return;
@@ -163,7 +163,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             }
           }
           if (param1 != 21) {
-            EmailFormatValidator.a(true, -106);
+            EmailFormatValidator.openConfiguredGameNoticeOverlay(true, -106);
           }
           if (var5.length() != 0) {
             return var5.toString();
@@ -179,11 +179,11 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void drawLoadingOverlayToCanvas(int param0, java.awt.Canvas param1) {
         if (11 == WidgetStyleLayer.field_c) {
           LevelDecoder.clearDeclaredStaticReferences(-122);
         }
@@ -194,7 +194,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           LoadingDialogAndSpriteEffects.showLoadingProgressDialog(LoadingStatusAndSavePackets.field_b, 127, AmbientSoundController.field_d, LabeledWidgetContainer.field_G);
           IntrusiveDequeCursor.drawRasterToCanvas(0, 0, param1, param0 + 20895);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "il.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "il.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

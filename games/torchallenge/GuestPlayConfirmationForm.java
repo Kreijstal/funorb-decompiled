@@ -14,7 +14,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_M = new InteractiveWidget(RandomAccessCacheFile.field_a, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(DraggableWidgetContainer.field_Q, (WidgetEventListener) null);
-        this.field_L = new InteractiveWidget(cj.field_k, (WidgetEventListener) null);
+        this.field_L = new InteractiveWidget(LevelSelectionAndSoundState.field_k, (WidgetEventListener) null);
         ButtonSpriteRenderer var1 = new ButtonSpriteRenderer();
         this.field_M.field_q = (WidgetRenderer) ((Object) var1);
         this.field_P.field_q = (WidgetRenderer) ((Object) var1);
@@ -28,8 +28,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_P.field_k = (WidgetEventListener) (this);
         this.field_M.field_k = (WidgetEventListener) (this);
         this.field_L.field_k = (WidgetEventListener) (this);
-        this.field_M.field_r = am.field_c;
-        this.field_L.field_r = vk.field_c;
+        this.field_M.field_r = LoginCredentialKind.field_c;
+        this.field_L.field_r = RosterEntryAndVolumeSupport.field_c;
         this.addChild(0, this.field_P);
         this.addChild(0, this.field_M);
         this.addChild(0, this.field_L);
@@ -46,10 +46,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           if (param0 != this.field_P) {
             if (param0 == this.field_M) {
-              QuickChatFieldType.a(-14956);
+              QuickChatFieldType.showAccountRegistrationPanel(-14956);
             } else {
               if (param0 == this.field_L) {
-                hf.a((byte) -111);
+                AchievementAndSavedProgressSupport.a((byte) -111);
               }
             }
           } else {
@@ -69,7 +69,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -91,7 +91,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         NetworkArchiveRequest.field_B = 0;
         TowerSceneRenderer.field_q = false;
         TooltipAndWidgetTheme.field_a = 0;
-        ah.field_i = false;
+        TowerProjectionSetup.field_i = false;
         InteractiveWidget.field_I = 0;
         ArchiveLoadRequirement.field_b = false;
         DelayedGamePacket.field_r = false;
@@ -106,7 +106,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         LoopingSoundAndInputSupport.field_d = 0;
         ConfirmedEmailAvailabilityValidator.field_w = (int[][]) null;
         TowerAndBossState.field_d = 0;
-        vi.field_a = 0;
+        EmailValidationError.field_a = 0;
         ContentTransitionDialog.field_jb = 0;
         ProxySocketConnector.field_o = 0;
         if (param0 <= 84) {
@@ -121,7 +121,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         ContactEntry.field_lb = 0;
         FieldValidationStatus.field_d = null;
         PacketBuffer.field_k = false;
-        hf.field_c = 0;
+        AchievementAndSavedProgressSupport.field_c = 0;
         SocketConnector.field_f = false;
         GameProgressAndPlayerNameSupport.field_c = null;
         ClientTimingAndPacketState.field_d = (int[][]) null;
@@ -184,7 +184,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -286,7 +286,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 

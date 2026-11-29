@@ -170,8 +170,8 @@ final class SpriteAndPanelRenderSupport {
           MusicPatchPcmStream.field_r = new int[OfflineSessionAndSaveSupport.field_b];
           ImageProducerRasterBuffer.field_t = new int[OfflineSessionAndSaveSupport.field_b];
           var17.position = param0.length - 7 - 8 * OfflineSessionAndSaveSupport.field_b;
-          ij.field_B = var17.readUnsignedShort(false);
-          le.field_g = var17.readUnsignedShort(false);
+          PasswordFieldRenderer.field_B = var17.readUnsignedShort(false);
+          BenefitsAndLoginState.field_g = var17.readUnsignedShort(false);
           var3 = 1 + (255 & var17.readUnsignedByte(-94));
           for (var4 = 0; OfflineSessionAndSaveSupport.field_b > var4; var4++) {
             GameApplet.field_e[var4] = var16.readUnsignedShort(false);
@@ -264,14 +264,14 @@ final class SpriteAndPanelRenderSupport {
           } else {
             stackIn_54_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param1).append(')').toString());
         }
     }
 
     final static void showProgressDialog(byte param0) {
         LoginCredentials.field_b.closeAllDialogs(param0 + 8389890);
         if (ArchiveSourceManager.field_k == null) {
-          ArchiveSourceManager.field_k = new ProgressDialog(LoginCredentials.field_b, jh.field_a);
+          ArchiveSourceManager.field_k = new ProgressDialog(LoginCredentials.field_b, SavedProgressAndConnectionStatus.field_a);
         }
         LoginCredentials.field_b.showDialog((byte) 53, (UiComponent) (ArchiveSourceManager.field_k));
         if (param0 != 15) {

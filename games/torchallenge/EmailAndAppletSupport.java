@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class pl {
+final class EmailAndAppletSupport {
     static Random field_d;
     static Sprite[] field_f;
     static Sprite[] field_c;
@@ -11,21 +11,21 @@ final class pl {
     static int[] field_b;
     static int[] field_e;
 
-    final static vi validateEmailDomain(String param0, int param1) {
+    final static EmailValidationError validateEmailDomain(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        vi var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        vi stackIn_3_0 = null;
-        vi stackIn_7_0 = null;
-        vi stackIn_11_0 = null;
-        vi stackIn_14_0 = null;
-        vi stackIn_19_0 = null;
-        vi stackIn_22_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_11_0 = null;
+        EmailValidationError stackIn_14_0 = null;
+        EmailValidationError stackIn_19_0 = null;
+        EmailValidationError stackIn_22_0 = null;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -48,7 +48,7 @@ final class pl {
           }
           var4 = var3;
           if (param1 != 96) {
-            stackIn_14_0 = (vi) null;
+            stackIn_14_0 = (EmailValidationError) null;
             return stackIn_14_0;
           }
           var5 = 0;
@@ -58,7 +58,7 @@ final class pl {
               return stackIn_22_0;
             }
             var6 = var4[var5];
-            var7 = TextFieldValidator.b(var6, (byte) -25);
+            var7 = TextFieldValidator.validateEmailDomainLabel(var6, (byte) -25);
             if (var7 == null) {
               var5++;
               continue;
@@ -77,7 +77,7 @@ final class pl {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -113,7 +113,7 @@ final class pl {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "pl.F(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "pl.F(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -125,7 +125,7 @@ final class pl {
             field_f = (Sprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "pl.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "pl.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -137,7 +137,7 @@ final class pl {
           }
           TextHotspotBounds.field_l = param1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "pl.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "pl.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -192,7 +192,7 @@ final class pl {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 

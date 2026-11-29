@@ -46,7 +46,7 @@ final class ReceivedChatMessage {
           if (param0 != -116) {
             return -107;
           }
-          if (2 != oj.field_f) {
+          if (2 != LocalizedClientText.field_f) {
             return 0;
           }
           if (AccountCreationResultPanel.hasContactWithName(-93, this.field_a)) {
@@ -70,7 +70,7 @@ final class ReceivedChatMessage {
           if (param1 != 1) {
             return;
           }
-          var3 = nk.field_h;
+          var3 = FrameTimingAndBossAssets.field_h;
         } else {
           var3 = ArchiveRequest.field_r;
         }
@@ -85,7 +85,7 @@ final class ReceivedChatMessage {
             var6 = (7 * param0 >> 3) - var5;
           }
           if (0 == param1) {
-            vk.a(var6, (byte) 74);
+            RosterEntryAndVolumeSupport.setGameSoundVolume(var6, (byte) 74);
           } else {
             if (param1 == 1) {
               ConnectionAndVolumeSupport.setMusicVolume(var6, -1);
@@ -97,13 +97,13 @@ final class ReceivedChatMessage {
               ConnectionAndVolumeSupport.setMusicVolume(0, -1);
             }
           } else {
-            vk.a(0, (byte) 81);
+            RosterEntryAndVolumeSupport.setGameSoundVolume(0, (byte) 81);
           }
         }
     }
 
     ReceivedChatMessage(boolean param0) {
-        this.field_e = ik.field_b;
+        this.field_e = GameOverlayController.field_b;
         this.field_k = CheckboxWidget.field_O;
         this.field_b = DraggableWidgetContainer.field_L;
         this.field_a = SpriteLoader.field_b;
@@ -115,7 +115,7 @@ final class ReceivedChatMessage {
         this.field_h = GuestPlayConfirmationForm.field_K;
         this.field_n = WhirlpoolHasher.field_q;
         this.field_i = ShortValueRequest.field_m;
-        this.field_m = hf.field_e;
+        this.field_m = AchievementAndSavedProgressSupport.field_e;
     }
 
     static {

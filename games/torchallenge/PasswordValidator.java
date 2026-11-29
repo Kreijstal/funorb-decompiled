@@ -30,7 +30,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_3_0 = SpriteLoader.field_c;
             return stackIn_3_0;
           }
-          if (!mh.passesPasswordRestrictions(var3, true, var4)) {
+          if (!AssetAndAccountSupport.passesPasswordRestrictions(var3, true, var4)) {
             stackIn_6_0 = SpriteLoader.field_c;
             return stackIn_6_0;
           }
@@ -53,7 +53,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -119,7 +119,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -129,7 +129,7 @@ final class PasswordValidator extends TextFieldValidator {
           this.field_n = param2;
           this.field_s = param1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "bh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "bh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -175,7 +175,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -226,17 +226,17 @@ final class PasswordValidator extends TextFieldValidator {
           var8 = RandomAccessCacheFile.field_e - var6;
           var2Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][LevelProgressAndHelpState.field_e][0];
           if (var9 != 0) {
-            cg.field_e[1] = (var4Lifetime1 << 4) + ((var5Lifetime1 - var4Lifetime1) * var8 << 4) / var9;
-            cg.field_e[0] = (var2Lifetime1 << 4) + ((-var2Lifetime1 + var3Lifetime1) * var8 << 4) / var9;
+            TowerAndMenuAssets.field_e[1] = (var4Lifetime1 << 4) + ((var5Lifetime1 - var4Lifetime1) * var8 << 4) / var9;
+            TowerAndMenuAssets.field_e[0] = (var2Lifetime1 << 4) + ((-var2Lifetime1 + var3Lifetime1) * var8 << 4) / var9;
           } else {
-            cg.field_e[0] = var2Lifetime1 << 4;
-            cg.field_e[1] = var4Lifetime1 << 4;
+            TowerAndMenuAssets.field_e[0] = var2Lifetime1 << 4;
+            TowerAndMenuAssets.field_e[1] = var4Lifetime1 << 4;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "bh.B(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "bh.B(" + param0 + ')');
         }
     }
 
@@ -279,7 +279,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_13_0;
           }
           if (MenuFontResources.hasUniformCharacters(-8503, var5)) {
-            stackIn_17_0 = ah.field_c;
+            stackIn_17_0 = TowerProjectionSetup.field_c;
             return stackIn_17_0;
           }
           if (this.containsEmailComponent(-1, param0)) {
@@ -314,7 +314,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param1).append(')').toString());
         }
     }
 

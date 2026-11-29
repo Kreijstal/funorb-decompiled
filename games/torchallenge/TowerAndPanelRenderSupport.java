@@ -41,16 +41,16 @@ final class TowerAndPanelRenderSupport {
             }
             RankingBufferAndRotationSupport.field_c = (int[][][]) null;
           }
-          if (am.field_b != null) {
-            for (var1_intLifetime1 = 0; am.field_b.length > var1_intLifetime1; var1_intLifetime1++) {
-              if (am.field_b[var1_intLifetime1] != null) {
-                for (var2Lifetime1 = 0; var2Lifetime1 < am.field_b[var1_intLifetime1].length; var2Lifetime1++) {
-                  am.field_b[var1_intLifetime1][var2Lifetime1] = null;
+          if (LoginCredentialKind.field_b != null) {
+            for (var1_intLifetime1 = 0; LoginCredentialKind.field_b.length > var1_intLifetime1; var1_intLifetime1++) {
+              if (LoginCredentialKind.field_b[var1_intLifetime1] != null) {
+                for (var2Lifetime1 = 0; var2Lifetime1 < LoginCredentialKind.field_b[var1_intLifetime1].length; var2Lifetime1++) {
+                  LoginCredentialKind.field_b[var1_intLifetime1][var2Lifetime1] = null;
                 }
-                am.field_b[var1_intLifetime1] = (int[][]) null;
+                LoginCredentialKind.field_b[var1_intLifetime1] = (int[][]) null;
               }
             }
-            am.field_b = (int[][][]) null;
+            LoginCredentialKind.field_b = (int[][][]) null;
           }
           NumericLoginCredentials.field_f = false;
           ResourceArchive.field_n = null;
@@ -79,18 +79,18 @@ final class TowerAndPanelRenderSupport {
               CollectedSealAndAchievementState.field_a[var1_intLifetime4] = null;
             }
           }
-          oj.field_d = null;
+          LocalizedClientText.field_d = null;
           RichTextLayout.field_q = null;
           CollectedSealAndAchievementState.field_a = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "ch.D(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "ch.D(" + param0 + ')');
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5, Sprite[] param6) {
+    final static void drawNineSliceFrameWithOpacity(int param0, int param1, int param2, int param3, boolean param4, int param5, Sprite[] param6) {
         int var22 = 0;
         int stackIn_12_0 = 0;
         int stackIn_15_0 = 0;
@@ -253,7 +253,7 @@ final class TowerAndPanelRenderSupport {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
         }
     }
 
@@ -271,7 +271,7 @@ final class TowerAndPanelRenderSupport {
         try {
           RegistrationAgreementPane.quicksortPairedIntRangeDescending(param2, param1, (byte) 75, param0, -1 + param0.length);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ch.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ch.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

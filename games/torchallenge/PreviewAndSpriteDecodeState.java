@@ -32,12 +32,12 @@ final class PreviewAndSpriteDecodeState {
             PreviewAndSpriteDecodeState.getRegistrationAge(-60);
           }
           CommonInterfaceAssets.field_d = null;
-          cg.field_g = null;
+          TowerAndMenuAssets.field_g = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "vd.A(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "vd.A(" + param0 + ')');
         }
     }
 

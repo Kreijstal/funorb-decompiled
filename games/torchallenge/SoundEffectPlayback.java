@@ -17,7 +17,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
         if (param0 != 57) {
           SoundEffectPlayback.b((byte) -85);
         }
-        return ArchiveSourceManager.nextBoundedRandomInt((byte) -126, param1, pl.field_d);
+        return ArchiveSourceManager.nextBoundedRandomInt((byte) -126, param1, EmailAndAppletSupport.field_d);
     }
 
     final static Sprite createSolidColorSquare(int param0, int param1, byte param2) {
@@ -70,12 +70,12 @@ final class SoundEffectPlayback extends IntrusiveNode {
             SectorCacheStore.field_f.bindAsTarget(-32);
             CommonInterfaceAssets.field_d[var4].trimTransparentBorders();
           }
-          cg.field_g = new Sprite(var2_int, var3);
+          TowerAndMenuAssets.field_g = new Sprite(var2_int, var3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "e.C(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "e.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -86,7 +86,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
           this.field_k = param1;
           this.field_n.setVolume(128 + this.field_l * ArchiveRequest.field_r >> 8);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "e.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "e.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -109,7 +109,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "e.E(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "e.E(" + param0 + ',' + param1 + ')');
         }
     }
 

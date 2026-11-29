@@ -23,7 +23,7 @@ abstract class IndexedSpriteState {
           field_j = (String[]) null;
         }
         for (var2 = 0; var2 < OfflineSessionAndSaveSupport.field_b; var2++) {
-          var1[var2] = new IndexedSprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], NineSliceFrame.field_a[var2], WhirlpoolHasher.field_m);
+          var1[var2] = new IndexedSprite(PasswordFieldRenderer.field_B, BenefitsAndLoginState.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], NineSliceFrame.field_a[var2], WhirlpoolHasher.field_m);
         }
         TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
         return var1;
@@ -140,7 +140,7 @@ abstract class IndexedSpriteState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var5), "jc.M(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var5), "jc.M(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -152,7 +152,7 @@ abstract class IndexedSpriteState {
         field_j = null;
     }
 
-    final static void b(int param0, int param1, int param2) {
+    final static void playRateLimitedCharacterSound(int param0, int param1, int param2) {
         int var3;
         int var4;
         if (param1 != 1) {
@@ -202,7 +202,7 @@ abstract class IndexedSpriteState {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ik {
+final class GameOverlayController {
     static String[] field_c;
     static int[][][] field_d;
     static int field_a;
@@ -16,7 +16,7 @@ final class ik {
           if (GameClientBase.isOfflineMode(-110)) {
             var2 = 0;
             if (param1 != -27055) {
-              ik.clearStaticReferences(false);
+              GameOverlayController.clearStaticReferences(false);
             }
             if (ArchiveIndex.field_h != null) {
               return;
@@ -42,7 +42,7 @@ final class ik {
           }
         }
         if (param1 != -27055) {
-          ik.clearStaticReferences(false);
+          GameOverlayController.clearStaticReferences(false);
         }
         if (ArchiveIndex.field_h != null) {
           return;
@@ -59,7 +59,7 @@ final class ik {
         if (param0) {
           return;
         }
-        ik.clearStaticReferences(true);
+        GameOverlayController.clearStaticReferences(true);
     }
 
     final static int updateMembershipSlides(byte param0, boolean param1) {
@@ -82,7 +82,7 @@ final class ik {
             field_b = 6L;
           }
           while (65536 <= CrossfadingMidiPcmStream.multiplyFixed16(1870096848, EmailLoginCredentials.field_i, SavedGameUpdate.field_o)) {
-            ub.field_h = ub.field_h + 1;
+            BenefitsAndTileCollisionState.field_h = BenefitsAndTileCollisionState.field_h + 1;
             EmailLoginCredentials.field_i = EmailLoginCredentials.field_i - SavedGameUpdate.field_o;
           }
           var2_int = -1;
@@ -128,20 +128,20 @@ final class ik {
               PasswordValidator.field_r = true;
             }
           }
-          if (le.field_e != null) {
-            var3 = -(le.field_e.fullHeight / 2) + 357;
+          if (BenefitsAndLoginState.field_e != null) {
+            var3 = -(BenefitsAndLoginState.field_e.fullHeight / 2) + 357;
             var4 = 0;
             if (ArchiveNetworkClient.field_n != 0 &&
               var3 < AgeValidator.field_m &&
-              le.field_e.storedHeight + var3 > AgeValidator.field_m) {
-              if (field_a > 269 - le.field_e.storedWidth &&
+              BenefitsAndLoginState.field_e.storedHeight + var3 > AgeValidator.field_m) {
+              if (field_a > 269 - BenefitsAndLoginState.field_e.storedWidth &&
                 field_a < 269) {
                 PasswordValidator.field_r = false;
                 var4 = 1;
                 FullscreenNoticeType.field_d = SavedGameUpdate.field_m;
               }
               if (586 < field_a &&
-                586 + le.field_e.storedWidth > field_a) {
+                586 + BenefitsAndLoginState.field_e.storedWidth > field_a) {
                 var4 = 1;
                 PasswordValidator.field_r = true;
                 FullscreenNoticeType.field_d = SavedGameUpdate.field_m;
@@ -150,19 +150,19 @@ final class ik {
             if (var4 == 0 &&
               FullscreenNoticeType.field_d > SavedGameUpdate.field_k &&
               MarkedSliderRenderer.field_d > var3 &&
-              MarkedSliderRenderer.field_d < var3 + le.field_e.storedHeight) {
-              if (-le.field_e.storedWidth + 269 < ConfirmedEmailAvailabilityValidator.field_u &&
+              MarkedSliderRenderer.field_d < var3 + BenefitsAndLoginState.field_e.storedHeight) {
+              if (-BenefitsAndLoginState.field_e.storedWidth + 269 < ConfirmedEmailAvailabilityValidator.field_u &&
                 269 > ConfirmedEmailAvailabilityValidator.field_u) {
                 FullscreenNoticeType.field_d = SavedGameUpdate.field_k;
               }
               if (ConfirmedEmailAvailabilityValidator.field_u > 586 &&
-                586 + le.field_e.storedWidth > ConfirmedEmailAvailabilityValidator.field_u) {
+                586 + BenefitsAndLoginState.field_e.storedWidth > ConfirmedEmailAvailabilityValidator.field_u) {
                 FullscreenNoticeType.field_d = SavedGameUpdate.field_k;
               }
             }
           }
           if (param1) {
-            ByteStorage.field_c.updatePointerSelection((byte) 34, pf.a(MarkedSliderRenderer.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), pf.a(AgeValidator.field_m, -19503, field_a));
+            ByteStorage.field_c.updatePointerSelection((byte) 34, BenefitsAndVictoryAssets.findBenefitsButtonAtPoint(MarkedSliderRenderer.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), BenefitsAndVictoryAssets.findBenefitsButtonAtPoint(AgeValidator.field_m, -19503, field_a));
             if (ByteStorage.field_c.isActivationRequested((byte) 49)) {
               if (ByteStorage.field_c.field_j == 0) {
                 stackIn_58_0 = 3;
@@ -197,7 +197,7 @@ final class ik {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "ik.C(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "ik.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -229,7 +229,7 @@ final class ik {
             field_b = 6L;
           }
           while (65536 <= CrossfadingMidiPcmStream.multiplyFixed16(1870096848, EmailLoginCredentials.field_i, SavedGameUpdate.field_o)) {
-            ub.field_h = ub.field_h + 1;
+            BenefitsAndTileCollisionState.field_h = BenefitsAndTileCollisionState.field_h + 1;
             EmailLoginCredentials.field_i = EmailLoginCredentials.field_i - SavedGameUpdate.field_o;
           }
           var2_int = -1;
@@ -275,20 +275,20 @@ final class ik {
               PasswordValidator.field_r = true;
             }
           }
-          if (le.field_e != null) {
-            var3 = -(le.field_e.fullHeight / 2) + 357;
+          if (BenefitsAndLoginState.field_e != null) {
+            var3 = -(BenefitsAndLoginState.field_e.fullHeight / 2) + 357;
             var4 = 0;
             if (ArchiveNetworkClient.field_n != 0 &&
               var3 < AgeValidator.field_m &&
-              le.field_e.storedHeight + var3 > AgeValidator.field_m) {
-              if (field_a > 269 - le.field_e.storedWidth &&
+              BenefitsAndLoginState.field_e.storedHeight + var3 > AgeValidator.field_m) {
+              if (field_a > 269 - BenefitsAndLoginState.field_e.storedWidth &&
                 field_a < 269) {
                 PasswordValidator.field_r = false;
                 var4 = 1;
                 FullscreenNoticeType.field_d = SavedGameUpdate.field_m;
               }
               if (586 < field_a &&
-                586 + le.field_e.storedWidth > field_a) {
+                586 + BenefitsAndLoginState.field_e.storedWidth > field_a) {
                 var4 = 1;
                 PasswordValidator.field_r = true;
                 FullscreenNoticeType.field_d = SavedGameUpdate.field_m;
@@ -297,19 +297,19 @@ final class ik {
             if (var4 == 0 &&
               FullscreenNoticeType.field_d > SavedGameUpdate.field_k &&
               MarkedSliderRenderer.field_d > var3 &&
-              MarkedSliderRenderer.field_d < var3 + le.field_e.storedHeight) {
-              if (-le.field_e.storedWidth + 269 < ConfirmedEmailAvailabilityValidator.field_u &&
+              MarkedSliderRenderer.field_d < var3 + BenefitsAndLoginState.field_e.storedHeight) {
+              if (-BenefitsAndLoginState.field_e.storedWidth + 269 < ConfirmedEmailAvailabilityValidator.field_u &&
                 269 > ConfirmedEmailAvailabilityValidator.field_u) {
                 FullscreenNoticeType.field_d = SavedGameUpdate.field_k;
               }
               if (ConfirmedEmailAvailabilityValidator.field_u > 586 &&
-                586 + le.field_e.storedWidth > ConfirmedEmailAvailabilityValidator.field_u) {
+                586 + BenefitsAndLoginState.field_e.storedWidth > ConfirmedEmailAvailabilityValidator.field_u) {
                 FullscreenNoticeType.field_d = SavedGameUpdate.field_k;
               }
             }
           }
           if (param1) {
-            ByteStorage.field_c.updatePointerSelection((byte) 34, pf.a(MarkedSliderRenderer.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), pf.a(AgeValidator.field_m, -19503, field_a));
+            ByteStorage.field_c.updatePointerSelection((byte) 34, BenefitsAndVictoryAssets.findBenefitsButtonAtPoint(MarkedSliderRenderer.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), BenefitsAndVictoryAssets.findBenefitsButtonAtPoint(AgeValidator.field_m, -19503, field_a));
             if (ByteStorage.field_c.isActivationRequested((byte) 49)) {
               if (ByteStorage.field_c.field_j == 0) {
                 stackIn_58_0 = 3;
@@ -344,7 +344,7 @@ final class ik {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "ik.C(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "ik.C(" + param0 + ',' + param1 + ')');
         }
     }
 }

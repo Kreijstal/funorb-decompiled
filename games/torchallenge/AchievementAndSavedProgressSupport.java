@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hf implements WidgetRenderer {
+final class AchievementAndSavedProgressSupport implements WidgetRenderer {
     static Sprite field_a;
     static int field_c;
     static byte[] field_d;
@@ -9,7 +9,7 @@ final class hf implements WidgetRenderer {
     static int field_e;
     static AccountRequestState field_b;
 
-    final static boolean a(int param0) {
+    final static boolean isGameSocketLoggedIn(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 4) {
           return true;
@@ -76,7 +76,7 @@ final class hf implements WidgetRenderer {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -94,11 +94,11 @@ final class hf implements WidgetRenderer {
         SavedGameUpdate.field_l = SavedGameUpdate.field_l | var3;
         NetworkArchiveRequest.field_D.addLast(new AchievementPopupEntry(param2), -83);
         if (!PasswordValidator.field_p) {
-          RankingAndTowerRenderState.field_g.addLast(new AchievementSubmission(param2, param0, DiskArchiveRequest.field_z, GameProgressAndPlayerNameSupport.field_a, GameProgressAndPlayerNameSupport.field_f, ub.field_j), -53);
+          RankingAndTowerRenderState.field_g.addLast(new AchievementSubmission(param2, param0, DiskArchiveRequest.field_z, GameProgressAndPlayerNameSupport.field_a, GameProgressAndPlayerNameSupport.field_f, BenefitsAndTileCollisionState.field_j), -53);
         }
     }
 
-    final static byte[] a(int param0, byte[] param1, int param2, IsaacPacketBuffer param3) {
+    final static byte[] readPackedByteArray(int param0, byte[] param1, int param2, IsaacPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -153,7 +153,7 @@ final class hf implements WidgetRenderer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -172,7 +172,7 @@ final class hf implements WidgetRenderer {
         if (param0 >= -105) {
           return;
         }
-        fk.setPendingAccountDialogAction(true, 4);
+        TextFieldFrameRenderer.setPendingAccountDialogAction(true, 4);
     }
 
     public final void paintWidget(UiComponent param0, int param1, int param2, byte param3, boolean param4) {
@@ -190,8 +190,8 @@ final class hf implements WidgetRenderer {
             field_c = -88;
           }
           var7 = param1 + param0.field_i;
-          ResizableModalDialog.b(var6_int, 12105912, param0.field_p, var7, param0.field_l);
-          var8 = ub.field_f[1];
+          ResizableModalDialog.drawGradientTextFieldFrame(var6_int, 12105912, param0.field_p, var7, param0.field_l);
+          var8 = BenefitsAndTileCollisionState.field_f[1];
           if (param0 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param0)).field_D) {
             var8.drawAdditiveWithIntensity(var6_int + 1 + (param0.field_p - var8.fullWidth >> 1), (-var8.fullHeight + param0.field_l >> 1) + (var7 + 1), 256);
@@ -210,7 +210,7 @@ final class hf implements WidgetRenderer {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -279,7 +279,7 @@ final class hf implements WidgetRenderer {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param5).append(')').toString());
         }
     }
 }

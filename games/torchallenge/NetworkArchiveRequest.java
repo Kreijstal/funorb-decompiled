@@ -44,7 +44,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "db.A(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "db.A(" + param0 + ')');
         }
     }
 
@@ -122,7 +122,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "db.F(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "db.F(" + param0 + ')');
         }
     }
 
@@ -150,9 +150,9 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         try {
           var2 = 68 / ((param0 + 12) / 39);
           var3 = 5;
-          if (null != vk.field_i &&
+          if (null != RosterEntryAndVolumeSupport.field_i &&
             SavedGameLoadRequest.field_n) {
-            var7 = vk.field_i;
+            var7 = RosterEntryAndVolumeSupport.field_i;
             var9 = var7;
             var1_int = ContactEntry.getDistanceAttenuatedVolume(-1, var9.x, var9.y, -1, 123, BufferedSocket.field_p.y, -1, BufferedSocket.field_p.x);
             var1_int = ArchiveRequest.field_r * var1_int / 256;
@@ -177,7 +177,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "db.C(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "db.C(" + param0 + ')');
         }
     }
 

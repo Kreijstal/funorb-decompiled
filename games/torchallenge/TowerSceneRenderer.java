@@ -249,13 +249,13 @@ final class TowerSceneRenderer {
           this.field_n[1][1] = var11;
           if (param4 == 3 &&
             param2) {
-            if (ub.field_i) {
+            if (BenefitsAndTileCollisionState.field_i) {
               SoftwareRasterizer.intersectClip(0, 0, 640, 480 - WhirlpoolHasher.field_n);
             }
             SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 25, this.field_a * 64, 14022908, 10533565);
             SoftwareRasterizer.fillRectangleVerticalGradient(615, 0, 25, 64 * this.field_a, 14022908, 10533565);
             MouseWheelInput.drawScrollingBackgroundClouds(param5, param6, -15516);
-            if (ub.field_i) {
+            if (BenefitsAndTileCollisionState.field_i) {
               SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
             }
           }
@@ -749,7 +749,7 @@ final class TowerSceneRenderer {
             ConnectionAndVolumeSupport.bucketVisibleEntitiesByTile((byte) 42, this.field_n);
           }
           if (param4 == 6 &&
-            ub.field_i) {
+            BenefitsAndTileCollisionState.field_i) {
             var18Lifetime1 = WhirlpoolHasher.field_n >> 4;
             if (0 < WhirlpoolHasher.field_n - (var18Lifetime1 << 4)) {
               var18Lifetime1++;
@@ -783,7 +783,7 @@ final class TowerSceneRenderer {
           } else {
             stackIn_132_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_131_0), ((StringBuilder) (Object) stackIn_131_1).append(stackIn_132_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_131_0), ((StringBuilder) (Object) stackIn_131_1).append(stackIn_132_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -898,7 +898,7 @@ final class TowerSceneRenderer {
               stackIn_36_0 = -1;
             }
             var12Lifetime2 = stackIn_36_0;
-            this.field_h[var13][0] = (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var8Lifetime3, ub.field_k[var9] << 16) >> 16) * var12Lifetime2 + ub.field_a[var9];
+            this.field_h[var13][0] = (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var8Lifetime3, BenefitsAndTileCollisionState.field_k[var9] << 16) >> 16) * var12Lifetime2 + BenefitsAndTileCollisionState.field_a[var9];
           } else {
             this.field_h[var13][0] = this.field_h[-1 + var13][31];
           }
@@ -917,7 +917,7 @@ final class TowerSceneRenderer {
               stackIn_45_0 = -1;
             }
             var12Lifetime1Lifetime1 = stackIn_45_0;
-            this.field_h[var13][31] = (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var8Lifetime4, ub.field_k[var9] << 16) >> 16) * var12Lifetime1Lifetime1 + ub.field_a[var9];
+            this.field_h[var13][31] = (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var8Lifetime4, BenefitsAndTileCollisionState.field_k[var9] << 16) >> 16) * var12Lifetime1Lifetime1 + BenefitsAndTileCollisionState.field_a[var9];
           }
           NineSliceFrame.interpolateArrayBetweenEndpoints(0, this.field_h[var13][31], this.field_h[var13], this.field_h[var13][0], 32);
           var13++;
@@ -943,9 +943,9 @@ final class TowerSceneRenderer {
         for (var3 = 0; var3 < 3; var3++) {
           for (var4 = 0; var4 <= 1; var4++) {
             for (var5 = 0; 32 > var5; var5++) {
-              cg.field_b[var3][var4][var5] = new Sprite(var5 + 1, ub.field_c[var3][var4].fullHeight);
-              cg.field_b[var3][var4][var5].bindAsRenderTarget();
-              SpriteRasterEffects.drawHorizontallyDownsampledSprite(ub.field_c[var3][var4], 0, 0, var5 + 1, 0);
+              TowerAndMenuAssets.field_b[var3][var4][var5] = new Sprite(var5 + 1, BenefitsAndTileCollisionState.field_c[var3][var4].fullHeight);
+              TowerAndMenuAssets.field_b[var3][var4][var5].bindAsRenderTarget();
+              SpriteRasterEffects.drawHorizontallyDownsampledSprite(BenefitsAndTileCollisionState.field_c[var3][var4], 0, 0, var5 + 1, 0);
             }
           }
         }
@@ -1104,7 +1104,7 @@ final class TowerSceneRenderer {
         SingleChildWidgetContainer.field_E = new int[64][this.field_a];
         for (var3_int = 0; var3_int < 3; var3_int++) {
           for (var4 = 0; var4 <= 1; var4++) {
-            ub.field_c[var3_int][var4] = SingleChildWidgetContainer.field_D[var4 + (param1 * 12 + 2 * var3_int)];
+            BenefitsAndTileCollisionState.field_c[var3_int][var4] = SingleChildWidgetContainer.field_D[var4 + (param1 * 12 + 2 * var3_int)];
             SectorCacheStore.field_f.bindAsTarget(-73);
           }
         }

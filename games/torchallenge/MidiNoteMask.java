@@ -57,7 +57,7 @@ final class MidiNoteMask extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -82,7 +82,7 @@ final class MidiNoteMask extends IntrusiveNode {
           AccountNameAvailabilityValidator.field_q = dupTemp$1;
           LoginAndClientSupport.field_e = dupTemp$1;
           if (MatchingFieldValidator.field_o.status != 1) {
-            AccountAndRankingSupport.field_c = pf.field_b;
+            AccountAndRankingSupport.field_c = BenefitsAndVictoryAssets.field_b;
           } else {
             try {
               MenuFontResources.field_a = new BufferedSocket((java.net.Socket) (MatchingFieldValidator.field_o.result), OfflineSessionAndSaveSupport.field_a);
@@ -95,12 +95,12 @@ final class MidiNoteMask extends IntrusiveNode {
               AchievementPopupEntry.field_j = stackIn_11_0;
               RadialSelectorWidget.field_X = stackIn_11_0;
               NodeHashTableIterator.field_i = stackIn_11_0;
-              ClientClockAndInterfaceSupport.writeUpdateServerHandshake(TooltipAndWidgetTheme.field_s, 12, MarkedSliderRenderer.field_e, NetworkArchiveRequest.field_y, mh.field_a);
+              ClientClockAndInterfaceSupport.writeUpdateServerHandshake(TooltipAndWidgetTheme.field_s, 12, MarkedSliderRenderer.field_e, NetworkArchiveRequest.field_y, AssetAndAccountSupport.field_a);
               ConnectionAndVolumeSupport.flushOutgoingGamePackets(-1, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              AccountAndRankingSupport.field_c = pf.field_b;
+              AccountAndRankingSupport.field_c = BenefitsAndVictoryAssets.field_b;
               MatchingFieldValidator.field_o = null;
               return true;
             }
@@ -131,7 +131,7 @@ final class MidiNoteMask extends IntrusiveNode {
         try {
           this.field_o = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "s.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "s.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

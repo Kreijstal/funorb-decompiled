@@ -21,7 +21,7 @@ abstract class ArchiveProvider {
         field_d = null;
     }
 
-    final static String a(String param0, String param1, int param2, String param3) {
+    final static String replaceLiteralText(String param0, String param1, int param2, String param3) {
         int var4 = 0;
         int var5 = 0;
         String stackIn_6_0 = null;

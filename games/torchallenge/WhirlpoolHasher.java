@@ -37,7 +37,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = TorChallenge.field_F ? 1 : 0;
         try {
-          this.field_b[this.field_a] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) this.field_b[this.field_a], 128 >>> jh.bitwiseAnd(this.field_g, 7));
+          this.field_b[this.field_a] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) this.field_b[this.field_a], 128 >>> SavedProgressAndConnectionStatus.bitwiseAnd(this.field_g, 7));
           this.field_a = this.field_a + 1;
           if (this.field_a > 32) {
             while (this.field_a < 64) {
@@ -84,7 +84,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -124,7 +124,7 @@ final class WhirlpoolHasher {
           }
           RasterStateAndInterfaceResources.popRasterState((byte) -9);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "td.A(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "td.A(" + param0 + ')');
         }
     }
 
@@ -175,7 +175,7 @@ final class WhirlpoolHasher {
                 this.field_g = 0;
                 this.field_a = 0;
               }
-              this.field_b[this.field_a] = (byte)jh.bitwiseAnd(255, var8 << -var7 + 8);
+              this.field_b[this.field_a] = (byte)SavedProgressAndConnectionStatus.bitwiseAnd(255, var8 << -var7 + 8);
               param0 = param0 - 8L;
               var5_int++;
               this.field_g = this.field_g + var7;
@@ -200,7 +200,7 @@ final class WhirlpoolHasher {
               this.field_g = 0;
               this.field_a = 0;
             }
-            this.field_b[this.field_a] = (byte)jh.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
+            this.field_b[this.field_a] = (byte)SavedProgressAndConnectionStatus.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
             this.field_g = this.field_g + (int)param0;
           } else {
             this.field_g = (int)((long)this.field_g + param0);
@@ -216,7 +216,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -261,7 +261,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_f[var3Lifetime1] = GameClientBase.bitwiseXor(this.field_f[var3Lifetime1], WhirlpoolAndBrowserSupport.field_b[var4][jh.bitwiseAnd(255, (int)(this.field_h[jh.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5))]);
+              this.field_f[var3Lifetime1] = GameClientBase.bitwiseXor(this.field_f[var3Lifetime1], WhirlpoolAndBrowserSupport.field_b[var4][SavedProgressAndConnectionStatus.bitwiseAnd(255, (int)(this.field_h[SavedProgressAndConnectionStatus.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5))]);
               var5 -= 8;
               var4++;
             }
@@ -276,7 +276,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_f[var3Lifetime1Lifetime2] = GameClientBase.bitwiseXor(this.field_f[var3Lifetime1Lifetime2], WhirlpoolAndBrowserSupport.field_b[var7][jh.bitwiseAnd(255, (int)(this.field_p[jh.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1))]);
+              this.field_f[var3Lifetime1Lifetime2] = GameClientBase.bitwiseXor(this.field_f[var3Lifetime1Lifetime2], WhirlpoolAndBrowserSupport.field_b[var7][SavedProgressAndConnectionStatus.bitwiseAnd(255, (int)(this.field_p[SavedProgressAndConnectionStatus.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1))]);
               var7++;
               var5Lifetime1 -= 8;
             }
@@ -311,7 +311,7 @@ final class WhirlpoolHasher {
           try {
             var3 = "";
             if (param1 != null) {
-              var3 = fk.formatCompactExceptionTrace(param1, -1);
+              var3 = TextFieldFrameRenderer.formatCompactExceptionTrace(param1, -1);
             }
             if (param0 != null) {
               if (param1 != null) {
@@ -320,10 +320,10 @@ final class WhirlpoolHasher {
               var3 = var3 + param0;
             }
             GameConnectionState.printClientError(1, var3);
-            var3 = ArchiveProvider.a(var3, "%3a", 0, ":");
-            var3 = ArchiveProvider.a(var3, "%40", 0, "@");
-            var3 = ArchiveProvider.a(var3, "%26", 0, "&");
-            var7 = ArchiveProvider.a(var3, "%23", 0, "#");
+            var3 = ArchiveProvider.replaceLiteralText(var3, "%3a", 0, ":");
+            var3 = ArchiveProvider.replaceLiteralText(var3, "%40", 0, "@");
+            var3 = ArchiveProvider.replaceLiteralText(var3, "%26", 0, "&");
+            var7 = ArchiveProvider.replaceLiteralText(var3, "%23", 0, "#");
             if (null == NameSuggestionsPanel.field_O) {
               return;
             }

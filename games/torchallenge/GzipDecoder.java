@@ -43,7 +43,7 @@ final class GzipDecoder {
             } else {
               stackIn_7_2 = "{...}";
             }
-            throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+            throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -103,7 +103,7 @@ final class GzipDecoder {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -282,7 +282,7 @@ final class GzipDecoder {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -308,7 +308,7 @@ final class GzipDecoder {
             }
             this.field_e.reset();
           } catch (RuntimeException runtimeException) {
-            throw oj.wrapException((Throwable) ((Object) runtimeException), "hd.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hd.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -323,14 +323,14 @@ final class GzipDecoder {
 
     final static boolean b(byte param0) {
         int var1 = 73 % ((16 - param0) / 48);
-        return cj.field_d;
+        return LevelSelectionAndSoundState.field_d;
     }
 
     final static void initializeArchiveServices(int param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7, PlatformTaskDispatcher param8) {
         ContactAndAchievementSupport.field_t = param8;
         ArchiveNetworkClient.field_r = param6;
         AchievementAndSoundSupport.field_e = param3;
-        vk.field_j = param5;
+        RosterEntryAndVolumeSupport.field_j = param5;
         MusicPatchPcmStream.field_m = param2;
         CheckboxRenderer.field_o = param1;
         MouseInputHandler.field_d = param7;
@@ -341,9 +341,9 @@ final class GzipDecoder {
         }
         try {
           AppletAndFullscreenState.field_a = new DiskCacheWorker(param8);
-          wf.field_i = new ArchiveSourceManager(ArchiveAndInterfaceSupport.field_d, AppletAndFullscreenState.field_a);
+          NoticeAndArchiveSupport.field_i = new ArchiveSourceManager(ArchiveAndInterfaceSupport.field_d, AppletAndFullscreenState.field_a);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "hd.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hd.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }
     }
 

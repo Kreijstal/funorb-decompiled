@@ -16,12 +16,12 @@ final class LevelProgressRequest extends IntrusiveNode {
           if (param2 != 27) {
             LevelProgressRequest.clearMouseListenerReference(-10);
           }
-          ai.field_a = param3;
+          HuffmanAndNoticeSupport.field_a = param3;
           ArchiveIndex.field_f = param0;
           RadialSelectorWidget.field_Y = param5;
           ArchiveLoadRequirement.field_i = param4;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "tc.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "tc.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 

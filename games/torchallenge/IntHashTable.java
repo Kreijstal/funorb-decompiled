@@ -33,7 +33,7 @@ final class IntHashTable {
             var10 = (int[]) null;
             IntHashTable.submitHighscore(85, 87, (int[]) null, (byte) -123, -94, 96, 7, -66, 33);
           }
-          wf.field_g.addLast(var9, param3 - 188);
+          NoticeAndArchiveSupport.field_g.addLast(var9, param3 - 188);
           AchievementPopupEntry.writeHighscoreSubmission(-18261, var9, param8);
           stackIn_3_0 = var9;
           return stackIn_3_0;
@@ -47,7 +47,7 @@ final class IntHashTable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -68,7 +68,7 @@ final class IntHashTable {
           if (param1 <= 90) {
             IntHashTable.hasCurrentAppletStartupMarker(2);
           }
-          if (hf.field_b == SavedGameUpdate.field_p &&
+          if (AchievementAndSavedProgressSupport.field_b == SavedGameUpdate.field_p &&
             param0.equals(AccountCreationResultPanel.field_zb)) {
             SavedGameUpdate.field_p = AchievementAndSoundSupport.field_c;
             stackIn_11_0 = MatchingFieldValidator.field_w;
@@ -89,7 +89,7 @@ final class IntHashTable {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -138,7 +138,7 @@ final class IntHashTable {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

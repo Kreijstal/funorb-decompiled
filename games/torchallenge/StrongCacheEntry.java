@@ -62,14 +62,14 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         return var6 != 0;
     }
 
-    final static vi validateEmailLocalPart(String param0, byte param1) {
-        vi stackIn_4_0 = null;
-        vi stackIn_8_0 = null;
-        vi stackIn_13_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, byte param1) {
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         int stackIn_21_0 = 0;
-        vi stackIn_25_0 = null;
-        vi stackIn_40_0 = null;
-        vi stackIn_44_0 = null;
+        EmailValidationError stackIn_25_0 = null;
+        EmailValidationError stackIn_40_0 = null;
+        EmailValidationError stackIn_44_0 = null;
         RuntimeException stackIn_50_0 = null;
         StringBuilder stackIn_50_1 = null;
         String stackIn_51_2 = null;
@@ -156,7 +156,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           } else {
             stackIn_51_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_50_0), ((StringBuilder) (Object) stackIn_50_1).append(stackIn_51_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_50_0), ((StringBuilder) (Object) stackIn_50_1).append(stackIn_51_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -199,7 +199,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             } else {
               stackIn_8_2 = "{...}";
             }
-            throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+            throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -213,7 +213,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         try {
           this.field_y = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "re.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "re.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -249,7 +249,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

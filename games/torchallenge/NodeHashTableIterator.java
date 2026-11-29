@@ -54,7 +54,7 @@ final class NodeHashTableIterator implements Iterator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "md.next()");
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "md.next()");
         }
     }
 
@@ -67,7 +67,7 @@ final class NodeHashTableIterator implements Iterator {
         try {
           this.field_g = this.field_e.buckets[0].next;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "md.C(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "md.C(" + param0 + ')');
         }
     }
 
@@ -98,7 +98,7 @@ final class NodeHashTableIterator implements Iterator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "md.A(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "md.A(" + param0 + ')');
         }
     }
 
@@ -110,7 +110,7 @@ final class NodeHashTableIterator implements Iterator {
           field_j = null;
           field_b = null;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "md.B(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "md.B(" + param0 + ')');
         }
     }
 
@@ -175,10 +175,10 @@ final class NodeHashTableIterator implements Iterator {
             stackIn_10_0 = stackOut_9_0;
             if (var20 == 0) {
               if (stackIn_10_0) {
-                var13 = tj.field_a[var10];
+                var13 = BenefitsButtonHighlight.field_a[var10];
                 var14 = ModalDialogHost.field_K[var10];
-                var15 = -var13 + tj.field_a[var11];
-                var16 = -var13 + tj.field_a[var12];
+                var15 = -var13 + BenefitsButtonHighlight.field_a[var11];
+                var16 = -var13 + BenefitsButtonHighlight.field_a[var12];
                 var17 = ModalDialogHost.field_K[var11] - var14;
                 var18 = ModalDialogHost.field_K[var12] - var14;
               }
@@ -262,7 +262,7 @@ final class NodeHashTableIterator implements Iterator {
           } else {
             stackIn_60_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_59_1).append(stackIn_60_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_59_1).append(stackIn_60_2).append(')').toString());
         }
     }
 
@@ -293,7 +293,7 @@ final class NodeHashTableIterator implements Iterator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "md.hasNext()");
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "md.hasNext()");
         }
     }
 
@@ -310,7 +310,7 @@ final class NodeHashTableIterator implements Iterator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "md.remove()");
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "md.remove()");
         }
     }
 
@@ -335,7 +335,7 @@ final class NodeHashTableIterator implements Iterator {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

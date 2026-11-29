@@ -36,7 +36,7 @@ final class LoginMethodPreference {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -74,11 +74,11 @@ final class LoginMethodPreference {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static void a(IsaacPacketBuffer param0, int param1) {
+    final static void writeReflectionCheckResults(IsaacPacketBuffer param0, int param1) {
         try {
           int var6 = 0;
           int var11_int = 0;
@@ -130,7 +130,7 @@ final class LoginMethodPreference {
           var23 = null;
           var13 = TorChallenge.field_F ? 1 : 0;
           try {
-            var14 = (ReflectionCheckRequest) (pf.field_d.first((byte) -79));
+            var14 = (ReflectionCheckRequest) (BenefitsAndVictoryAssets.field_d.first((byte) -79));
             var19 = var14;
             if (var19 == null) {
               return;
@@ -278,7 +278,7 @@ final class LoginMethodPreference {
             } else {
               stackIn_66_2 = "{...}";
             }
-            throw oj.wrapException((Throwable) ((Object) stackIn_65_0), ((StringBuilder) (Object) stackIn_65_1).append(stackIn_66_2).append(',').append(param1).append(')').toString());
+            throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_65_0), ((StringBuilder) (Object) stackIn_65_1).append(stackIn_66_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -294,7 +294,7 @@ final class LoginMethodPreference {
             field_f = 78;
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "hb.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hb.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -317,7 +317,7 @@ final class LoginMethodPreference {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "hb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

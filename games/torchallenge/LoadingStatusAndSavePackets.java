@@ -29,13 +29,13 @@ final class LoadingStatusAndSavePackets {
           return TowerSceneRenderer.field_m + " - " + IntrusiveDeque.field_a.getGroupLoadPercentByName(112, "commonui") + "%";
         }
         if (!MatchingFieldValidator.field_p.ensureIndexLoaded(-7957)) {
-          return wf.field_a;
+          return NoticeAndArchiveSupport.field_a;
         }
         if (!param0) {
           field_b = (String) null;
         }
         if (!MatchingFieldValidator.field_p.tryLoadGroupByName(5, "commonui")) {
-          return ij.field_x + " - " + MatchingFieldValidator.field_p.getGroupLoadPercentByName(125, "commonui") + "%";
+          return PasswordFieldRenderer.field_x + " - " + MatchingFieldValidator.field_p.getGroupLoadPercentByName(125, "commonui") + "%";
         }
         if (!FrameTimer.field_b.ensureIndexLoaded(-7957)) {
           return ProgressMessageDialog.field_qb;
@@ -76,7 +76,7 @@ final class LoadingStatusAndSavePackets {
           param2.field_j = var5.readInt(67);
           var5.patchByteLength(var5.position - var4, -112);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "sa.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "sa.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

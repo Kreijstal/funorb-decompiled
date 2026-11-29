@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class le {
+final class BenefitsAndLoginState {
     static String field_b;
     static String field_d;
     static int field_g;
@@ -21,7 +21,7 @@ final class le {
           field_e = null;
           return;
         }
-        le.clearStaticReferences(true);
+        BenefitsAndLoginState.clearStaticReferences(true);
         field_a = null;
         field_c = null;
         field_d = null;

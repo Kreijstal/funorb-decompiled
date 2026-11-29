@@ -25,8 +25,8 @@ final class AmbientSoundController {
           }
           NetworkArchiveRequest.updateAmbientSoundSources(-56);
           for (var5 = 0; var5 < 2; var5++) {
-            if (fk.field_u[var5] > 0) {
-              fk.field_u[var5] = fk.field_u[var5] - 1;
+            if (TextFieldFrameRenderer.field_u[var5] > 0) {
+              TextFieldFrameRenderer.field_u[var5] = TextFieldFrameRenderer.field_u[var5] - 1;
             }
             boolean decompiledFrameRemainder0 = true;
             if (0 >= TowerAndBossState.field_h[var5]) {
@@ -50,13 +50,13 @@ final class AmbientSoundController {
                   }
                   decompiledFrameRemainder0 = !(var4 < 0);
                   if (decompiledFrameRemainder0) {
-                    var3 = cj.field_h[var4];
+                    var3 = LevelSelectionAndSoundState.field_h[var4];
                     SpriteState.field_r[var5] = RawPcmStream.createForPlaybackRate(var3, 100, var1_int);
                     SpriteState.field_r[var5].setLoopCount(-1);
                     SpriteState.field_r[var5].setLoopBounds(0, var3.field_k.length);
                     IntrusiveNode.field_g[var5] = AsyncUrlDownload.registerSoundEffectStream(SpriteState.field_r[var5], 6222);
                     TowerSoundAndEffectState.field_d[var5] = true;
-                    fk.field_u[var5] = 25;
+                    TextFieldFrameRenderer.field_u[var5] = 25;
                   }
                 }
                 if (decompiledFrameRemainder0) {
@@ -64,12 +64,12 @@ final class AmbientSoundController {
                     SpriteState.field_r[var5].setScaledVolume(var1_int);
                     IntrusiveNode.field_g[var5] = AsyncUrlDownload.registerSoundEffectStream(SpriteState.field_r[var5], 6222);
                     TowerSoundAndEffectState.field_d[var5] = true;
-                    fk.field_u[var5] = 25;
+                    TextFieldFrameRenderer.field_u[var5] = 25;
                   }
                   if (TowerSoundAndEffectState.field_d[var5] &&
-                    fk.field_u[var5] == 0) {
+                    TextFieldFrameRenderer.field_u[var5] == 0) {
                     SpriteState.field_r[var5].rampScaledVolume(25, var1_int);
-                    fk.field_u[var5] = 25;
+                    TextFieldFrameRenderer.field_u[var5] = 25;
                   }
                 }
               }
@@ -82,7 +82,7 @@ final class AmbientSoundController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "hk.A(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "hk.A(" + param0 + ')');
         }
     }
 

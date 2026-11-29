@@ -42,16 +42,16 @@ final class PcmOutputWorker implements Runnable {
               var6 = new SectorCacheStore(255, CollectedSealAndAchievementState.field_b, new BufferedCacheFile(ContactAndAchievementSupport.field_t.field_i, 12000, 0), 2097152);
             }
             if (CollectedSealAndAchievementState.field_b != null) {
-              if (ij.field_y == null) {
-                ij.field_y = new BufferedCacheFile[ContactAndAchievementSupport.field_t.field_r.length];
+              if (PasswordFieldRenderer.field_y == null) {
+                PasswordFieldRenderer.field_y = new BufferedCacheFile[ContactAndAchievementSupport.field_t.field_r.length];
               }
-              if (ij.field_y[param0] == null) {
-                ij.field_y[param0] = new BufferedCacheFile(ContactAndAchievementSupport.field_t.field_r[param0], 12000, 0);
+              if (PasswordFieldRenderer.field_y[param0] == null) {
+                PasswordFieldRenderer.field_y[param0] = new BufferedCacheFile(ContactAndAchievementSupport.field_t.field_r[param0], 12000, 0);
                 ContactAndAchievementSupport.field_t.field_r[param0] = null;
               }
-              var7 = new SectorCacheStore(param0, CollectedSealAndAchievementState.field_b, ij.field_y[param0], 2097152);
+              var7 = new SectorCacheStore(param0, CollectedSealAndAchievementState.field_b, PasswordFieldRenderer.field_y[param0], 2097152);
             }
-            var8 = wf.field_i.getOrCreateArchiveSource(param0, (SectorCacheStore) (var7), param4, (byte) 15, (SectorCacheStore) (var6));
+            var8 = NoticeAndArchiveSupport.field_i.getOrCreateArchiveSource(param0, (SectorCacheStore) (var7), param4, (byte) 15, (SectorCacheStore) (var6));
             if (param5) {
               var8.prefetchAllGroups(14);
             }

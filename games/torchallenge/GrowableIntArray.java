@@ -86,7 +86,7 @@ final class GrowableIntArray {
               var5 = AccountInputValue.field_f;
             } else {
               if (DebouncedFieldValidator.field_c.field_j != var4) {
-                var5 = ai.field_d;
+                var5 = HuffmanAndNoticeSupport.field_d;
               } else {
                 var5 = TextLayout.field_f;
               }
@@ -130,7 +130,7 @@ final class GrowableIntArray {
             }
             stackIn_38_0 = -18;
             stackIn_39_1 = !(var4 < 0);
-            var7Lifetime1 = ki.measureSelectedFontTextWidthWithIntGuard(stackIn_38_0, stackIn_39_1, var6);
+            var7Lifetime1 = NoticeTextAndSoundState.measureSelectedFontTextWidthWithIntGuard(stackIn_38_0, stackIn_39_1, var6);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + AccountRegistrationPanel.field_ab;
             if (var4 >= 0) {
               var1_int = var1_int + RadialSelectorWidget.field_Y;
@@ -141,15 +141,15 @@ final class GrowableIntArray {
               }
               var9 = stackIn_44_0;
               if (var9 != null) {
-                var9.drawNineSlice(IntrusiveDeque.field_f + (ai.field_a << 1), var1_int, -1, -ArchiveLoadRequirement.field_i + var8Lifetime1, (ArchiveLoadRequirement.field_i << 1) + var7Lifetime1);
+                var9.drawNineSlice(IntrusiveDeque.field_f + (HuffmanAndNoticeSupport.field_a << 1), var1_int, -1, -ArchiveLoadRequirement.field_i + var8Lifetime1, (ArchiveLoadRequirement.field_i << 1) + var7Lifetime1);
               }
-              var1_int = var1_int + ai.field_a;
+              var1_int = var1_int + HuffmanAndNoticeSupport.field_a;
             }
             if (var4 >= 0) {
               TourAndOverlayState.field_c.drawString(var6, var8Lifetime1, StrongCacheEntry.field_A + var1_int, var5, -1);
-              var1_int = var1_int + (IntrusiveDeque.field_f + (ai.field_a + RadialSelectorWidget.field_Y));
+              var1_int = var1_int + (IntrusiveDeque.field_f + (HuffmanAndNoticeSupport.field_a + RadialSelectorWidget.field_Y));
             } else {
-              pf.field_c.drawString(var6, var8Lifetime1, var1_int + LoginMethodPreference.field_d, var5, -1);
+              BenefitsAndVictoryAssets.field_c.drawString(var6, var8Lifetime1, var1_int + LoginMethodPreference.field_d, var5, -1);
               var1_int = var1_int + OverlayLayoutState.field_e;
             }
           }
@@ -160,7 +160,7 @@ final class GrowableIntArray {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "m.J(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "m.J(" + param0 + ')');
         }
     }
 
@@ -195,7 +195,7 @@ final class GrowableIntArray {
               SocketArchiveNetworkClient.field_t[var3] != null) {
               var1 = SocketArchiveNetworkClient.field_t[var3];
             }
-            IntrusiveNode.a(var1[1], var1[2], var1[8] + var1[6], param0 ^ -26, var1[3], var3, var9);
+            IntrusiveNode.defineMenuPageLayout(var1[1], var1[2], var1[8] + var1[6], param0 ^ -26, var1[3], var3, var9);
           }
           UiComponent.field_s = ArchiveIndex.field_x.stringWidth(AsyncUrlDownload.field_c[12][0]);
           if (param0 != -98) {
@@ -212,7 +212,7 @@ final class GrowableIntArray {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "m.H(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "m.H(" + param0 + ')');
         }
     }
 
@@ -275,7 +275,7 @@ final class GrowableIntArray {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -319,7 +319,7 @@ final class GrowableIntArray {
         RuntimeException var4_ref = null;
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
-          SavedGameUpdate.field_p = hf.field_b;
+          SavedGameUpdate.field_p = AchievementAndSavedProgressSupport.field_b;
           if (param2) {
             var6 = (String[]) null;
             GrowableIntArray.completeAccountValidationRequest(120, (String) null, true, (String[]) null);
@@ -357,7 +357,7 @@ final class GrowableIntArray {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 

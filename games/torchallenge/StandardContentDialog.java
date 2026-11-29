@@ -13,7 +13,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           super.replaceContent(param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "jf.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "jf.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -28,7 +28,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         field_qb = null;
     }
 
-    final static void m(int param0) {
+    final static void initializeFixedPointTangentTable(int param0) {
         int var10 = 0;
         double var1_double = 0.0;
         double var3 = 0.0;
@@ -68,7 +68,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "jf.R(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "jf.R(" + param0 + ')');
         }
     }
 

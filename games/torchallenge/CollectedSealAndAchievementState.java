@@ -53,7 +53,7 @@ final class CollectedSealAndAchievementState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "jj.C(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "jj.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -81,7 +81,7 @@ final class CollectedSealAndAchievementState {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -114,7 +114,7 @@ final class CollectedSealAndAchievementState {
           for (var4 = 0; var4 < 6; var4++) {
             var3Lifetime1 = GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][var4];
             if (var4 == TowerEntityAndLevelState.field_e) {
-              var3Lifetime1 = var3Lifetime1 | vi.field_a;
+              var3Lifetime1 = var3Lifetime1 | EmailValidationError.field_a;
             }
             for (var5 = 0; var1_int > var5; var5++) {
               if ((var3Lifetime1 & 1 << var5) > 0) {
@@ -127,7 +127,7 @@ final class CollectedSealAndAchievementState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "jj.A(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "jj.A(" + param0 + ')');
         }
     }
 

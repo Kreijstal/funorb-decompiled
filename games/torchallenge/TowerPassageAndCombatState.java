@@ -19,10 +19,10 @@ final class TowerPassageAndCombatState {
           TowerSoundAndEffectState.field_e = IndexedSpriteState.field_h;
           ConfirmedEmailAvailabilityValidator.field_u = ProxyAuthenticationRequiredException.mouseX;
           MarkedSliderRenderer.field_d = PointerAndTowerProjectionSupport.mouseY;
-          StripedProgressWidget.field_P = ua.field_c;
-          ua.field_c = false;
+          StripedProgressWidget.field_P = TextLayoutAndKeySprites.field_c;
+          TextLayoutAndKeySprites.field_c = false;
           ArchiveNetworkClient.field_n = SoundEffectPlayback.field_o;
-          ik.field_a = DualLinkNodeHashTable.pressX;
+          GameOverlayController.field_a = DualLinkNodeHashTable.pressX;
           if (param0 != 30210) {
             TowerPassageAndCombatState.updateNearestRocketeerActivity(71, 118, (byte) -25, 29);
           }
@@ -124,7 +124,7 @@ final class TowerPassageAndCombatState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) (var4), "cb.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) (var4), "cb.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

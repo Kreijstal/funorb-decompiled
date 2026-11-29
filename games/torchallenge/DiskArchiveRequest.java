@@ -42,7 +42,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     }
 
     final static void setTargetFrameRate(int param0, boolean param1) {
-        cj.field_i = 1000000000L / (long)param0;
+        LevelSelectionAndSoundState.field_i = 1000000000L / (long)param0;
         if (!param1) {
           field_x = (MusicTrack[]) null;
         }
@@ -82,7 +82,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           var5_int = 69 / ((param4 + 78) / 40);
-          stackIn_4_0 = SocketConnector.a(param3.getFile(param2, param1, 0), (byte) 110);
+          stackIn_4_0 = SocketConnector.buildDecodedAlphaBitmapFont(param3.getFile(param2, param1, 0), (byte) 110);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -100,7 +100,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param4).append(')').toString());
         }
     }
 

@@ -41,11 +41,11 @@ abstract class LoginCredentials {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "t.J(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "t.J(" + param0 + ')');
         }
     }
 
-    final static void a(int param0) {
+    final static void initializeGameMenuLabels(int param0) {
         AsyncUrlDownload.field_c = new String[37][];
         AsyncUrlDownload.field_c[5] = new String[]{ImageProducerRasterBuffer.field_o};
         AsyncUrlDownload.field_c[13] = new String[]{LoopingSoundAndInputSupport.field_f};
@@ -55,15 +55,15 @@ abstract class LoginCredentials {
         int var1 = 106 / ((31 - param0) / 53);
         AsyncUrlDownload.field_c[16] = new String[]{DualLinkNodeHashTable.field_b};
         AsyncUrlDownload.field_c[4] = new String[]{MouseWheelInput.field_b};
-        AsyncUrlDownload.field_c[2] = new String[]{a.field_e};
+        AsyncUrlDownload.field_c[2] = new String[]{LoginAndHighscoreState.field_e};
         AsyncUrlDownload.field_c[6] = new String[]{ImageProducerRasterBuffer.field_o};
         AsyncUrlDownload.field_c[0] = new String[]{ModalDialogHost.field_M};
         AsyncUrlDownload.field_c[12] = new String[]{DequeWidgetContainer.field_H};
         AsyncUrlDownload.field_c[3] = new String[]{DebouncedFieldValidator.field_g};
         AsyncUrlDownload.field_c[1] = new String[]{SavedGameLoadRequest.field_i};
         AsyncUrlDownload.field_c[11] = new String[]{ResourceArchive.field_d};
-        AsyncUrlDownload.field_c[17] = new String[]{ik.field_e};
-        AsyncUrlDownload.field_c[20] = new String[]{wf.field_f, ContactAndAchievementSupport.field_q};
+        AsyncUrlDownload.field_c[17] = new String[]{GameOverlayController.field_e};
+        AsyncUrlDownload.field_c[20] = new String[]{NoticeAndArchiveSupport.field_f, ContactAndAchievementSupport.field_q};
         AsyncUrlDownload.field_c[31] = new String[]{ReflectionCheckRequest.field_i, ShortValueRequest.field_n};
         AsyncUrlDownload.field_c[18] = new String[]{ClientClockAndInterfaceSupport.field_a};
         AsyncUrlDownload.field_c[19] = new String[]{DebouncedFieldValidator.field_d};
@@ -82,7 +82,7 @@ abstract class LoginCredentials {
         int var1 = -33 % ((-11 - param0) / 32);
     }
 
-    abstract am getCredentialKind(boolean param0);
+    abstract LoginCredentialKind getCredentialKind(boolean param0);
 
     final static String getQueuedAccountPagePath(int param0) {
         int var1 = -94 / ((46 - param0) / 33);
@@ -90,8 +90,8 @@ abstract class LoginCredentials {
     }
 
     final static void advanceStartupIntroTick(int param0) {
-        if (0 - vk.field_h != IndexedSpriteState.field_c &&
-          IndexedSpriteState.field_c == 250 - vk.field_h) {
+        if (0 - RosterEntryAndVolumeSupport.field_h != IndexedSpriteState.field_c &&
+          IndexedSpriteState.field_c == 250 - RosterEntryAndVolumeSupport.field_h) {
         }
         if (param0 != 3870) {
           return;

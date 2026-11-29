@@ -31,18 +31,18 @@ final class CheckboxRenderer implements WidgetRenderer {
         if (param0 <= 86) {
           return;
         }
-        jh.field_a = null;
+        SavedProgressAndConnectionStatus.field_a = null;
         if (SavedGameLoadRequest.field_m) {
           IntrusiveNode.field_c.showConnectionFailure(13);
         } else {
           var1 = DraggableWidgetContainer.field_H;
           if (0 < var1) {
             if (var1 == 1) {
-              jh.field_a = ButtonSpriteRenderer.field_A;
+              SavedProgressAndConnectionStatus.field_a = ButtonSpriteRenderer.field_A;
             } else {
-              jh.field_a = ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 0, ReflectionCheckRequest.field_r);
+              SavedProgressAndConnectionStatus.field_a = ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 0, ReflectionCheckRequest.field_r);
             }
-            jh.field_a = AccountInputValue.joinAllText(119, new CharSequence[]{(CharSequence) ((Object) jh.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NanoFrameTimer.field_j)});
+            SavedProgressAndConnectionStatus.field_a = AccountInputValue.joinAllText(119, new CharSequence[]{(CharSequence) ((Object) SavedProgressAndConnectionStatus.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NanoFrameTimer.field_j)});
           }
           IntrusiveNode.field_c.closeDialog(77);
           SpriteAndPanelRenderSupport.showProgressDialog((byte) 15);
@@ -67,9 +67,9 @@ final class CheckboxRenderer implements WidgetRenderer {
             stackIn_2_0 = (java.net.URL) null;
             return stackIn_2_0;
           }
-          if (null != ah.field_g &&
-            !ah.field_g.equals(param2.getParameter("settings"))) {
-            var3 = ah.field_g;
+          if (null != TowerProjectionSetup.field_g &&
+            !TowerProjectionSetup.field_g.equals(param2.getParameter("settings"))) {
+            var3 = TowerProjectionSetup.field_g;
             var4 = var3;
             var4 = var3;
           }
@@ -95,7 +95,7 @@ final class CheckboxRenderer implements WidgetRenderer {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) (stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) (stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -152,7 +152,7 @@ final class CheckboxRenderer implements WidgetRenderer {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -180,7 +180,7 @@ final class CheckboxRenderer implements WidgetRenderer {
           this.field_b = param0;
           this.field_a = param6;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "mc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "mc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ')');
         }
     }
 

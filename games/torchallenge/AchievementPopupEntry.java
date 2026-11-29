@@ -74,7 +74,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
           if (null != var45.field_z &&
             1 < var45.field_s) {
             var61 = var45.field_z;
-            mh.groupBucketedFacesByPriority(0, var61, GrowableIntArray.field_i, 0, false);
+            AssetAndAccountSupport.groupBucketedFacesByPriority(0, var61, GrowableIntArray.field_i, 0, false);
           } else {
             NetworkArchiveRequest.compactFaceDepthBuckets(2);
           }
@@ -148,11 +148,11 @@ final class AchievementPopupEntry extends IntrusiveNode {
               stackIn_38_0 = null;
             }
             var21 = stackIn_38_0;
-            var22 = tj.field_a[var15Lifetime1];
+            var22 = BenefitsButtonHighlight.field_a[var15Lifetime1];
             var23 = ModalDialogHost.field_K[var15Lifetime1];
-            var24 = tj.field_a[var16];
+            var24 = BenefitsButtonHighlight.field_a[var16];
             var25 = ModalDialogHost.field_K[var16];
-            var26 = tj.field_a[var17];
+            var26 = BenefitsButtonHighlight.field_a[var17];
             var27 = ModalDialogHost.field_K[var17];
             if (var19 == var18 &&
               var19 == var20) {
@@ -190,7 +190,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
               var39 = -1375666432 & var30 * var36 >>> 8 | (var30 * var35 & -16711780) >>> 8;
               var37 = var37 + var31 * 65793;
               var39 = var39 + var33 * 65793;
-              vi.drawHalfBlendedRgbTriangle(var38 >> 16, var37 >> 16, var26, var24, (var39 & 65303) >> 8, var38 & 255, var23, var25, var39 >> 16, 255 & var37 >> 8, var37 & 255, var27, 255 & var39, param7 ^ -16711780, var22, (65338 & var38) >> 8);
+              EmailValidationError.drawHalfBlendedRgbTriangle(var38 >> 16, var37 >> 16, var26, var24, (var39 & 65303) >> 8, var38 & 255, var23, var25, var39 >> 16, 255 & var37 >> 8, var37 & 255, var27, 255 & var39, param7 ^ -16711780, var22, (65338 & var38) >> 8);
             }
             var44++;
           }
@@ -208,7 +208,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -246,7 +246,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
           var8.appendCrc32(var4, 14430);
           var8.patchByteLength(var8.position - var4, -120);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ul.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ul.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -263,7 +263,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
         if (param0 != -1) {
           return false;
         }
-        return wf.field_i.loadMasterIndex(-11982);
+        return NoticeAndArchiveSupport.field_i.loadMasterIndex(-11982);
     }
 
     final static void setMembershipAnimationArchives(ResourceArchive param0, int param1, ResourceArchive param2) {
@@ -275,7 +275,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
             AchievementPopupEntry.drawLitMeshFaces(-64, -22, 5, -39, 95, (TriangleMesh) null, -87, -81);
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ul.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ul.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

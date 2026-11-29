@@ -58,7 +58,7 @@ final class RandomAccessCacheFile {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -135,7 +135,7 @@ final class RandomAccessCacheFile {
           }
           this.field_b.seek(0L);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "nd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "nd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -145,9 +145,9 @@ final class RandomAccessCacheFile {
           if (!param0) {
             field_a = (String) null;
           }
-          ReflectionCheckRequest.showLoginProgressDialog((byte) -116, nk.field_c, false);
+          ReflectionCheckRequest.showLoginProgressDialog((byte) -116, FrameTimingAndBossAssets.field_c, false);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "nd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "nd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -164,7 +164,7 @@ final class RandomAccessCacheFile {
           this.field_b.write(param0, param1, param2);
           this.field_d = this.field_d + (long)param2;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "nd.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "nd.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -205,7 +205,7 @@ final class RandomAccessCacheFile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "nd.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "nd.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -264,7 +264,7 @@ final class RandomAccessCacheFile {
             var5.field_M = DebouncedFieldValidator.readPackedShortArray(param0, -92, var5.field_M, 16);
           }
           if (SocketArchiveNetworkClient.readBooleanBit(param0, (byte) 107)) {
-            var5.field_z = hf.a(param1 + 24, var5.field_z, 16, param0);
+            var5.field_z = AchievementAndSavedProgressSupport.readPackedByteArray(param1 + 24, var5.field_z, 16, param0);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_z.length; var7++) {
               if ((var5.field_z[var7] & 255) > var6) {
@@ -289,7 +289,7 @@ final class RandomAccessCacheFile {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(')').toString());
         }
     }
 

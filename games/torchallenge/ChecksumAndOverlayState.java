@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class vc {
+final class ChecksumAndOverlayState {
     private static long[] field_g;
     static java.util.zip.CRC32 field_c;
     static String field_f;
@@ -14,7 +14,7 @@ final class vc {
 
     public static void clearStaticReferences(boolean param0) {
         if (param0) {
-          vc.clearStaticReferences(true);
+          ChecksumAndOverlayState.clearStaticReferences(true);
         }
         field_b = (int[][]) null;
         field_f = null;
@@ -23,7 +23,7 @@ final class vc {
         field_g = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isGameOverlayActive(int param0) {
         if (param0 != 0) {
           return true;
         }

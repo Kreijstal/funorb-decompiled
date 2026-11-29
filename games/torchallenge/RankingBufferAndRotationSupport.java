@@ -10,9 +10,9 @@ final class RankingBufferAndRotationSupport {
         if (param1 != 7429) {
           RankingBufferAndRotationSupport.buildRotationTransform(-62, -101, 108);
         }
-        int var3 = ai.sampleFixedPointSine(true, param0);
+        int var3 = HuffmanAndNoticeSupport.sampleFixedPointSine(true, param0);
         int var4 = DelayedGamePacket.lookupFixedPointCosine(-88, param0);
-        int var5 = ai.sampleFixedPointSine(true, param2);
+        int var5 = HuffmanAndNoticeSupport.sampleFixedPointSine(true, param2);
         int var6 = DelayedGamePacket.lookupFixedPointCosine(-116, param2);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);

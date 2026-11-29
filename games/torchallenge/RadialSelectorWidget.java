@@ -56,7 +56,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -126,7 +126,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -175,7 +175,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -195,13 +195,13 @@ final class RadialSelectorWidget extends InteractiveWidget {
           CheckboxWidget.field_Q = true;
           var12 = TextHotspotBounds.field_i[param4][AccountRegistrationPanel.field_T[4]][0];
           var12.field_l = var12.field_k.length;
-          ki.field_d = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(var12, 100, var10, var11);
-          ki.field_d.setLoopCount(-1);
-          ki.field_d.setLoopBounds(0, var12.field_k.length);
-          AsyncUrlDownload.registerSoundEffectStream(ki.field_d, 6222);
+          NoticeTextAndSoundState.field_d = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(var12, 100, var10, var11);
+          NoticeTextAndSoundState.field_d.setLoopCount(-1);
+          NoticeTextAndSoundState.field_d.setLoopBounds(0, var12.field_k.length);
+          AsyncUrlDownload.registerSoundEffectStream(NoticeTextAndSoundState.field_d, 6222);
           IntrusiveDequeCursor.field_g = var10;
           QuickChatPhrase.field_s = param0;
-          ub.field_n = param9;
+          BenefitsAndTileCollisionState.field_n = param9;
         }
     }
 

@@ -116,7 +116,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -141,7 +141,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var8 = var10;
           var7 = var8;
           var1 = var7;
-          var2 = mh.loadNamedIndexedSpriteFrames(122, SingleChildWidgetContainer.field_C, "font", "");
+          var2 = AssetAndAccountSupport.loadNamedIndexedSpriteFrames(122, SingleChildWidgetContainer.field_C, "font", "");
           ProxySocketConnector.field_p = ClientTimingAndPacketState.createBitmapFontFromGlyphSprites(var10, var2, 256);
           var3 = EmailAvailabilityResult.buildOutlinedBitmapFont(var2, 2, 33, var10, 16301089, 8015912);
           ArchiveIndex.field_x = (BitmapFont) ((Object) var3);
@@ -170,7 +170,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1_ref), "tk.UA(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1_ref), "tk.UA(" + param0 + ')');
         }
     }
 
@@ -182,7 +182,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           this.field_S = this.field_S + 1;
           super.updatePointer(param0, param1, (byte) -112, param3);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "tk.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "tk.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -240,7 +240,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -266,16 +266,16 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var6 = (this.field_l >> 1) + this.field_i + param0;
         var8 = this.field_O.getValidationStatus(-53);
         if (MarkerSliderWidget.field_S != var8 &&
-          jh.field_c != var8) {
+          SavedProgressAndConnectionStatus.field_c != var8) {
           if (SpriteLoader.field_c == var8) {
-            var14 = ub.field_f[2];
+            var14 = BenefitsAndTileCollisionState.field_f[2];
             var14.drawAdditiveWithIntensity(var5 - (var14.storedWidth >> 1), var6 - (var14.storedHeight >> 1), 256);
           } else if (var8 == ArchiveIndex.field_w) {
-            var13 = ub.field_f[1];
+            var13 = BenefitsAndTileCollisionState.field_f[1];
             var13.drawAdditiveWithIntensity(-(var13.storedWidth >> 1) + var5, var6 - (var13.storedHeight >> 1), 256);
           }
         } else {
-          var12 = ub.field_f[0];
+          var12 = BenefitsAndTileCollisionState.field_f[0];
           var9 = var12.fullWidth << 1;
           var10 = var12.fullHeight << 1;
           if (QuickChatPhrase.field_v != null &&
@@ -297,7 +297,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         try {
           this.field_O = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "tk.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "tk.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -73,7 +73,7 @@ final class RankingAndTowerRenderState {
             for (var8Lifetime1 = param3; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = AlphaWidgetContainer.field_G[var8Lifetime1];
               var10Lifetime1 = AlphaWidgetContainer.field_G[1 + var8Lifetime1];
-              if (FullscreenStatusDialog.a(param0, 0, var9Lifetime1, var10Lifetime1)) {
+              if (FullscreenStatusDialog.rankingEntryPrecedes(param0, 0, var9Lifetime1, var10Lifetime1)) {
                 AlphaWidgetContainer.field_G[var8Lifetime1] = var10Lifetime1;
                 AlphaWidgetContainer.field_G[1 + var8Lifetime1] = var9Lifetime1;
               }
@@ -83,7 +83,7 @@ final class RankingAndTowerRenderState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var7), "wc.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var7), "wc.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -237,7 +237,7 @@ final class RankingAndTowerRenderState {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 

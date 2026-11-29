@@ -32,7 +32,7 @@ final class ClientTimingAndPacketState {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -109,7 +109,7 @@ final class ClientTimingAndPacketState {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -130,17 +130,17 @@ final class ClientTimingAndPacketState {
         try {
           ClientClockAndInterfaceSupport.field_b.resetTiming(65280);
           for (var1_int = 0; var1_int < 32; var1_int++) {
-            cj.field_l[var1_int] = 0L;
+            LevelSelectionAndSoundState.field_l[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-            ij.field_A[var1_intLifetime1] = 0L;
+            PasswordFieldRenderer.field_A[var1_intLifetime1] = 0L;
           }
           if (param0 < 45) {
             field_c = (String) null;
           }
           QuickChatFieldType.field_g = 0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "id.D(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "id.D(" + param0 + ')');
         }
     }
 

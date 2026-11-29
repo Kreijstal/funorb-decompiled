@@ -26,23 +26,23 @@ final class ProxyAuthenticationRequiredException extends IOException {
             ProgressMessageDialog.field_pb = new boolean[5];
           }
           for (var1_int = 0; var1_int < 5; var1_int++) {
-            mh.field_d[var1_int] = -1;
+            AssetAndAccountSupport.field_d[var1_int] = -1;
             ProgressMessageDialog.field_pb[var1_int] = false;
           }
           ReflectionCheckRequest.field_m = false;
           TowerEntityRenderState.field_f = false;
-          vi.field_a = 0;
+          EmailValidationError.field_a = 0;
           CollectedSealAndAchievementState.field_d = false;
           ContactEntry.field_lb = 0;
           LevelProgressAndHelpState.field_a = 0;
           GuestPlayConfirmationForm.resetLevelSimulationState(param0 ^ 55);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "bj.B(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "bj.B(" + param0 + ')');
         }
     }
 
     final static void a(boolean param0) {
-        fk.setPendingAccountDialogAction(param0, 17);
+        TextFieldFrameRenderer.setPendingAccountDialogAction(param0, 17);
     }
 
     ProxyAuthenticationRequiredException(String param0) {
@@ -128,7 +128,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var5), "bj.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var5), "bj.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

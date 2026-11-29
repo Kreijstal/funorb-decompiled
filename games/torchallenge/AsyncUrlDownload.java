@@ -60,7 +60,7 @@ final class AsyncUrlDownload implements Runnable {
         RuntimeException decompiledCaughtException = null;
         try {
           var2 = new SoundEffectPlayback(param0, param0);
-          tj.field_e.addLast(var2, param1 - 6300);
+          BenefitsButtonHighlight.field_e.addLast(var2, param1 - 6300);
           if (param1 != 6222) {
             AsyncUrlDownload.hasOpenGameDialog(false);
           }
@@ -77,7 +77,7 @@ final class AsyncUrlDownload implements Runnable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -231,7 +231,7 @@ final class AsyncUrlDownload implements Runnable {
           this.field_b = param0;
           this.field_d = new PacketBuffer(param2);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "we.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "we.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

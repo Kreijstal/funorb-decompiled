@@ -8,13 +8,13 @@ final class LogoMeshMaterial {
     static String field_c;
     static int field_d;
 
-    final static void a(String param0, int param1) {
+    final static void handleCountryListResponse(String param0, int param1) {
         try {
           if (param1 > -90) {
             field_d = 111;
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ti.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ti.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -25,7 +25,7 @@ final class LogoMeshMaterial {
           return;
         }
         String var2 = (String) null;
-        LogoMeshMaterial.a((String) null, 103);
+        LogoMeshMaterial.handleCountryListResponse((String) null, 103);
         field_c = null;
         field_a = null;
     }

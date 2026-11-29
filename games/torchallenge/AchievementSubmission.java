@@ -14,7 +14,7 @@ final class AchievementSubmission extends IntrusiveNode {
 
     final static void selectLocalizedLoadingMessages(int param0, byte param1) {
         AccountCreationResultPanel.field_Ab = GameSocketAndScoreSupport.field_a[param0];
-        ClientTimingAndPlayback.field_f = ik.field_c[param0];
+        ClientTimingAndPlayback.field_f = GameOverlayController.field_c[param0];
         LoopingSoundAndInputSupport.field_g = DelegatingCanvas.field_c[param0];
         if (param1 < 85) {
           field_i = (Sprite[]) null;
@@ -61,7 +61,7 @@ final class AchievementSubmission extends IntrusiveNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
         }
     }
 

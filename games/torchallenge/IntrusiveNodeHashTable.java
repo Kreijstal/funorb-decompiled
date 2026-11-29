@@ -32,14 +32,14 @@ final class IntrusiveNodeHashTable {
             if (var5 < 0) {
               var4 = var4 + OverlayLayoutState.field_e;
             } else {
-              var6 = ki.measureSelectedFontTextWidthWithIntGuard(-18, true, MatchingFieldValidator.field_s[var3_int]);
+              var6 = NoticeTextAndSoundState.measureSelectedFontTextWidthWithIntGuard(-18, true, MatchingFieldValidator.field_s[var3_int]);
               var7 = -(var6 >> 1) + AccountRegistrationPanel.field_ab;
               var4 = var4 + RadialSelectorWidget.field_Y;
-              if (WidgetStyleProperties.containsPointInRectangle((byte) -121, var4, var6 + (ArchiveLoadRequirement.field_i << 1), var7 - ArchiveLoadRequirement.field_i, param1, param0, (ai.field_a << 1) + IntrusiveDeque.field_f)) {
+              if (WidgetStyleProperties.containsPointInRectangle((byte) -121, var4, var6 + (ArchiveLoadRequirement.field_i << 1), var7 - ArchiveLoadRequirement.field_i, param1, param0, (HuffmanAndNoticeSupport.field_a << 1) + IntrusiveDeque.field_f)) {
                 stackIn_9_0 = var5;
                 return stackIn_9_0;
               }
-              var4 = var4 + (IntrusiveDeque.field_f + (RadialSelectorWidget.field_Y + (ai.field_a << 1)));
+              var4 = var4 + (IntrusiveDeque.field_f + (RadialSelectorWidget.field_Y + (HuffmanAndNoticeSupport.field_a << 1)));
             }
             var3_int++;
           }
@@ -48,7 +48,7 @@ final class IntrusiveNodeHashTable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var3), "ha.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var3), "ha.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -159,7 +159,7 @@ final class IntrusiveNodeHashTable {
           int var6 = 80 / ((-24 - param0) / 40);
           param1.key = param2;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ha.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ha.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

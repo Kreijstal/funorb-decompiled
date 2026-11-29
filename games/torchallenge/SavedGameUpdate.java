@@ -73,7 +73,7 @@ final class SavedGameUpdate extends IntrusiveNode {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -93,20 +93,20 @@ final class SavedGameUpdate extends IntrusiveNode {
         }
     }
 
-    final static void b(byte param0) {
+    final static void initializeBenefitsPanelState(byte param0) {
         if (param0 >= -45) {
           field_l = -119;
-          pf.field_d = new IntrusiveDeque();
+          BenefitsAndVictoryAssets.field_d = new IntrusiveDeque();
           return;
         }
-        pf.field_d = new IntrusiveDeque();
+        BenefitsAndVictoryAssets.field_d = new IntrusiveDeque();
     }
 
     SavedGameUpdate(byte[] param0) {
         try {
           this.field_i = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "eh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "eh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

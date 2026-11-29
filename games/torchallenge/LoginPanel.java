@@ -18,7 +18,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     final static void resetAccountFlow(int param0) {
         SavedGameLoadRequest.field_m = false;
         ClientClockAndInterfaceSupport.field_e = false;
-        fk.setPendingAccountDialogAction(true, -1);
+        TextFieldFrameRenderer.setPendingAccountDialogAction(true, -1);
         SavedGameUpdate.field_p = AchievementAndSoundSupport.field_c;
         WidgetStyleLayer.field_a = AchievementAndSoundSupport.field_c;
         int var1 = -11 / ((83 - param0) / 37);
@@ -58,7 +58,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2_ref), "fg.J(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2_ref), "fg.J(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -79,7 +79,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var3.setText(var4, false, (byte) -21);
           this.field_Q.clearText(-22617);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "fg.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "fg.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -129,7 +129,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (this.field_K) {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = cj.field_k;
+              stackIn_19_3 = LevelSelectionAndSoundState.field_k;
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
@@ -144,8 +144,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_R = new InteractiveWidget(MarkedSliderRenderer.field_f, (WidgetEventListener) null);
             this.field_T.field_F = false;
           }
-          this.field_T.field_q = (WidgetRenderer) ((Object) new fk(10000536));
-          this.field_Q.field_q = (WidgetRenderer) ((Object) new ij(10000536));
+          this.field_T.field_q = (WidgetRenderer) ((Object) new TextFieldFrameRenderer(10000536));
+          this.field_Q.field_q = (WidgetRenderer) ((Object) new PasswordFieldRenderer(10000536));
           var6 = new ButtonSpriteRenderer();
           this.field_J.field_q = (WidgetRenderer) ((Object) var6);
           if (null != this.field_R) {
@@ -156,13 +156,13 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           this.field_T.field_r = MenuFontResources.field_d;
           if (this.field_O != null) {
-            this.field_O.field_r = am.field_c;
+            this.field_O.field_r = LoginCredentialKind.field_c;
           }
           if (!this.field_P) {
             if (!this.field_K) {
               this.field_R.field_q = (WidgetRenderer) ((Object) new LinkTextRenderer());
             } else {
-              this.field_R.field_r = vk.field_c;
+              this.field_R.field_r = RosterEntryAndVolumeSupport.field_c;
               this.field_R.field_q = (WidgetRenderer) ((Object) new LinkTextRenderer());
             }
           } else {
@@ -243,7 +243,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_63_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -276,7 +276,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_U = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "fg.M(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "fg.M(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -307,7 +307,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -355,7 +355,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -370,7 +370,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         try {
           if (param0 != this.field_J) {
             if (this.field_O == param0) {
-              QuickChatFieldType.a(-14956);
+              QuickChatFieldType.showAccountRegistrationPanel(-14956);
             } else {
               if (this.field_R == param0) {
                 if (this.field_P) {
@@ -401,7 +401,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

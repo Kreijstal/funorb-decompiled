@@ -36,7 +36,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -63,7 +63,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -123,7 +123,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -150,7 +150,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -210,7 +210,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -258,7 +258,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -321,7 +321,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
             var15 = -(var13 >> 1) + param0;
             var16 = MarkedSliderRenderer.field_m[0].fullWidth;
             var17 = MarkedSliderRenderer.field_m[0].fullHeight;
-            TowerAndPanelRenderSupport.a(240, var14 - var16 * 2, -(2 * var17) + var15, var13 + 4 * var17, true, var16 * 4 + var11, MarkedSliderRenderer.field_m);
+            TowerAndPanelRenderSupport.drawNineSliceFrameWithOpacity(240, var14 - var16 * 2, -(2 * var17) + var15, var13 + 4 * var17, true, var16 * 4 + var11, MarkedSliderRenderer.field_m);
             if (16 >= param1) {
               return;
             }
@@ -344,7 +344,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -397,7 +397,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -408,7 +408,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           }
           int var7_int = -37 % ((param1 + 29) / 39);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "ic.Q(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "ic.Q(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -442,7 +442,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -469,7 +469,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -581,7 +581,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -663,7 +663,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
             var15 = -(var13 >> 1) + param0;
             var16 = MarkedSliderRenderer.field_m[0].fullWidth;
             var17 = MarkedSliderRenderer.field_m[0].fullHeight;
-            TowerAndPanelRenderSupport.a(240, var14 - var16 * 2, -(2 * var17) + var15, var13 + 4 * var17, true, var16 * 4 + var11, MarkedSliderRenderer.field_m);
+            TowerAndPanelRenderSupport.drawNineSliceFrameWithOpacity(240, var14 - var16 * 2, -(2 * var17) + var15, var13 + 4 * var17, true, var16 * 4 + var11, MarkedSliderRenderer.field_m);
             if (16 >= param1) {
               return;
             }
@@ -686,7 +686,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 }

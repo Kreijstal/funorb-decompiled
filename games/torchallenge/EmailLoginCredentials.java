@@ -11,9 +11,9 @@ final class EmailLoginCredentials extends LoginCredentials {
     private String field_f;
     static NineSliceFrame field_e;
 
-    final am getCredentialKind(boolean param0) {
+    final LoginCredentialKind getCredentialKind(boolean param0) {
         if (!param0) {
-          return (am) null;
+          return (LoginCredentialKind) null;
         }
         return AccountCreationResultPanel.field_Db;
     }
@@ -87,7 +87,7 @@ final class EmailLoginCredentials extends LoginCredentials {
             EmailLoginCredentials.getDefaultTextRenderer(true);
           }
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "kk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "kk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -111,7 +111,7 @@ final class EmailLoginCredentials extends LoginCredentials {
               var3_int = param2;
             }
             var4 = new byte[var3_int];
-            param0.position = param0.position + ai.field_b.decodeHuffmanBytes(25790, param0.position, 0, var3_int, var4, param0.payload);
+            param0.position = param0.position + HuffmanAndNoticeSupport.field_b.decodeHuffmanBytes(25790, param0.position, 0, var3_int, var4, param0.payload);
             if (param1 > -70) {
               stackIn_5_0 = (String) null;
               return stackIn_5_0;
@@ -135,7 +135,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -152,7 +152,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         try {
           RegistrationAgreementPane.field_J = RegistrationAgreementPane.field_J + 1;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "kk.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "kk.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -161,7 +161,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           this.field_g = param1;
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "kk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "kk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

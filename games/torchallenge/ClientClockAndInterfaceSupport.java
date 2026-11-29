@@ -54,7 +54,7 @@ final class ClientClockAndInterfaceSupport {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -82,7 +82,7 @@ final class ClientClockAndInterfaceSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var1), "hl.B(" + param0 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var1), "hl.B(" + param0 + ')');
         }
     }
 
@@ -99,7 +99,7 @@ final class ClientClockAndInterfaceSupport {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            ah.field_g = param2;
+            TowerProjectionSetup.field_g = param2;
             try {
               var6 = param1.getParameter("cookieprefix");
               var5 = var6;
@@ -123,7 +123,7 @@ final class ClientClockAndInterfaceSupport {
             }
             OverlayLayoutState.updatePageLinks(param1, -1);
           } catch (RuntimeException runtimeException) {
-            throw oj.wrapException((Throwable) ((Object) runtimeException), "hl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -166,7 +166,7 @@ final class ClientClockAndInterfaceSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw oj.wrapException((Throwable) ((Object) var2), "hl.C(" + param0 + ',' + param1 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) var2), "hl.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -184,7 +184,7 @@ final class ClientClockAndInterfaceSupport {
         RuntimeException var4 = null;
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
-          WidgetStyleLayer.field_a = hf.field_b;
+          WidgetStyleLayer.field_a = AchievementAndSavedProgressSupport.field_b;
           if (param0 != 0) {
             var6 = (IndexedSprite) null;
             ClientClockAndInterfaceSupport.a((IndexedSprite) null, true, -103);
@@ -218,7 +218,7 @@ final class ClientClockAndInterfaceSupport {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw oj.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw LocalizedClientText.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -230,7 +230,7 @@ final class ClientClockAndInterfaceSupport {
           param0.writeShort(param4, (byte) 106);
           param0.writeByte(param2, (byte) 122);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "hl.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hl.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -238,12 +238,12 @@ final class ClientClockAndInterfaceSupport {
         try {
           int var4_int = -83 % ((param2 + 5) / 60);
           TourAndOverlayState.field_c = param1;
-          pf.field_c = param0;
+          BenefitsAndVictoryAssets.field_c = param0;
           AccountAndRankingSupport.field_b = param3;
           OverlayLayoutState.setOverlayCenter(SoftwareRasterizer.width / 2, SoftwareRasterizer.height / 2, (byte) -128);
           InterfaceAndGamePacketState.configureOverlayFontMetrics((byte) -48, param0.field_t + param0.field_K, param0.field_t, param1.field_K + param1.field_t, param1.field_t);
         } catch (RuntimeException runtimeException) {
-          throw oj.wrapException((Throwable) ((Object) runtimeException), "hl.F(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw LocalizedClientText.wrapException((Throwable) ((Object) runtimeException), "hl.F(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
