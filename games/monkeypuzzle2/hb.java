@@ -25,7 +25,7 @@ final class hb extends PacketBuffer {
           }
           this.field_j = new IsaacRandom(param0);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "hb.DB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hb.DB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -91,7 +91,7 @@ final class hb extends PacketBuffer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "hb.FB(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "hb.FB(" + param0 + ')');
         }
     }
 
@@ -134,7 +134,7 @@ final class hb extends PacketBuffer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -169,7 +169,7 @@ final class hb extends PacketBuffer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hb.QA(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hb.QA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -177,7 +177,7 @@ final class hb extends PacketBuffer {
         super(param0);
     }
 
-    final static int a(int param0, aj param1, aj param2) {
+    final static int a(int param0, AccountFormTextValue param1, AccountFormTextValue param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -210,7 +210,7 @@ final class hb extends PacketBuffer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -238,7 +238,7 @@ final class hb extends PacketBuffer {
 
     final static void b(int param0, boolean param1) {
         int var2 = -57 % ((param0 - 52) / 40);
-        MouseWheelInput.a(192, true, param1);
+        MouseWheelInput.drawAccountDialogBackdrop(192, true, param1);
     }
 
     static {

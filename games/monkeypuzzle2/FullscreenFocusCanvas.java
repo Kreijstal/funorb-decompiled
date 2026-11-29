@@ -19,7 +19,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         try {
           rk.exitFullscreenFrame(param1, this.fullscreenFrame, false);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "r.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "r.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -27,7 +27,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         try {
           this.focusLost = true;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "r.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "r.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

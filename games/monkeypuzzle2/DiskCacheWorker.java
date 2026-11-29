@@ -61,7 +61,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -105,11 +105,11 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
-    final static IndexedSprite[] a(String param0, String param1, ResourceArchive param2, boolean param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(String param0, String param1, ResourceArchive param2, boolean param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -152,7 +152,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -226,10 +226,10 @@ final class DiskCacheWorker implements Runnable {
     }
 
     final static void b(int param0) {
-        hd.field_u.moveAllToFront(ri.field_b, param0 + 0);
-        ok.field_a.moveAllToFront(ri.field_b, 0);
-        ArchiveIndex.field_h.moveAllToFront(ri.field_b, 0);
-        ArchiveProvider.field_a.moveAllToFront(aj.field_b, param0 + param0);
+        hd.field_u.moveAllToFront(GameAssetsAndSpriteSupport.field_b, param0 + 0);
+        ok.field_a.moveAllToFront(GameAssetsAndSpriteSupport.field_b, 0);
+        ArchiveIndex.field_h.moveAllToFront(GameAssetsAndSpriteSupport.field_b, 0);
+        ArchiveProvider.field_a.moveAllToFront(AccountFormTextValue.field_b, param0 + param0);
         RichTextLayout.field_m.bindAsRenderTarget();
         SoftwareRasterizer.clearRaster();
         ac.field_a.setAsRasterTarget((byte) 114);
@@ -269,7 +269,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -316,7 +316,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.a((Throwable) (stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw la.wrapClientException((Throwable) (stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -382,7 +382,7 @@ final class DiskCacheWorker implements Runnable {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -401,7 +401,7 @@ final class DiskCacheWorker implements Runnable {
           }
           this.field_a = (Thread) (var2.result);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "uj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "uj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

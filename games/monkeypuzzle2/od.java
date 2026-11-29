@@ -12,7 +12,7 @@ final class od extends f {
         Sprite var4 = null;
         int var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var1 = StandardContentDialog.field_ab[0] * da.field_c[0];
-        byte[] var2 = cb.field_b[0];
+        byte[] var2 = GameSocketAndFontSupport.field_b[0];
         int[] var3 = new int[var1];
         if (param0 >= 55) {
           for (var4_int = 0; var1 > var4_int; var4_int++) {
@@ -78,7 +78,7 @@ final class od extends f {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

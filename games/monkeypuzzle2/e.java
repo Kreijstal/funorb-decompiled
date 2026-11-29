@@ -69,7 +69,7 @@ final class e {
           int var5_int = 123 / ((param2 - 0) / 41);
           TextLineMetrics.a(param3, param1, -101, 0, param4.position, param0, param4.payload);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "e.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "e.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -185,9 +185,9 @@ final class e {
             var7_ref_ki.a((byte) -65);
             var7_ref_ki = (ki) (bd.field_b.nextBackward((byte) 63));
           }
-          for (var7 = 0; ii.field_E > var7; var7++) {
-            if (ii.field_U[var7] >= 0) {
-              w.field_b[ii.field_U[var7]].draw((int)((float)(-(w.field_b[0].field_m >> 1)) + jc.field_f[var7][0]) + var2, (int)((float)(-(w.field_b[0].field_n >> 1)) + jc.field_f[var7][1] + (float)var1_int));
+          for (var7 = 0; WidgetStyleProperties.field_E > var7; var7++) {
+            if (WidgetStyleProperties.field_U[var7] >= 0) {
+              w.field_b[WidgetStyleProperties.field_U[var7]].draw((int)((float)(-(w.field_b[0].field_m >> 1)) + jc.field_f[var7][0]) + var2, (int)((float)(-(w.field_b[0].field_n >> 1)) + jc.field_f[var7][1] + (float)var1_int));
             }
           }
           f.a(m.field_h - 374, (byte) 84);
@@ -195,11 +195,11 @@ final class e {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "e.F(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "e.F(" + param0 + ')');
         }
     }
 
-    final static void a(gg param0, int param1, int param2, int param3, int param4, gg param5) {
+    final static void a(NineSliceFrame param0, int param1, int param2, int param3, int param4, NineSliceFrame param5) {
         try {
           mg.field_u = param5;
           vf.field_b = param3;
@@ -210,7 +210,7 @@ final class e {
             field_b = (int[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "e.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "e.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 

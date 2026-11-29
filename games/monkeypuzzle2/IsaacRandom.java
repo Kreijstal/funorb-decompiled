@@ -206,7 +206,7 @@ final class IsaacRandom {
           DisplayMode.field_c = var17.readUnsignedShort(17277);
           StandardContentDialog.field_ab = new int[DisplayMode.field_c];
           j.field_d = new boolean[DisplayMode.field_c];
-          cb.field_b = new byte[DisplayMode.field_c][];
+          GameSocketAndFontSupport.field_b = new byte[DisplayMode.field_c][];
           ValidatedTextField.field_P = new int[DisplayMode.field_c];
           da.field_c = new int[DisplayMode.field_c];
           mb.field_b = new int[DisplayMode.field_c];
@@ -246,7 +246,7 @@ final class IsaacRandom {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            cb.field_b[var4Lifetime5] = var20;
+            GameSocketAndFontSupport.field_b[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
@@ -309,7 +309,7 @@ final class IsaacRandom {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -359,7 +359,7 @@ final class IsaacRandom {
           }
           this.initializeState(8273);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ol.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ol.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

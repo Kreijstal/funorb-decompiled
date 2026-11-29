@@ -85,12 +85,12 @@ final class hj {
           if (var5 >= 50) {
             var6 = (-(60 * (-50 + var5)) + 6000) / 100;
             if (var6 > 5) {
-              var4_int = hc.field_h[param2][1] - Math.abs((int)((float)var6 * ProxySocketConnector.a(true, 0.10000000149011612f * (float)(var5 - 50))));
+              var4_int = WidgetAppearanceState.field_h[param2][1] - Math.abs((int)((float)var6 * ProxySocketConnector.a(true, 0.10000000149011612f * (float)(var5 - 50))));
             } else {
-              var4_int = hc.field_h[param2][1];
+              var4_int = WidgetAppearanceState.field_h[param2][1];
             }
           } else {
-            var4_int = 2 * ((hc.field_h[param2][1] + (480 - hc.field_h[param2][1])) * var5) / 100 + (-480 + hc.field_h[param2][1]);
+            var4_int = 2 * ((WidgetAppearanceState.field_h[param2][1] + (480 - WidgetAppearanceState.field_h[param2][1])) * var5) / 100 + (-480 + WidgetAppearanceState.field_h[param2][1]);
           }
           var6Lifetime1 = 86 % ((param0 - 30) / 41);
           stackIn_7_0 = var4_int;
@@ -98,7 +98,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var4), "hj.F(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var4), "hj.F(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -121,7 +121,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.I(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.I(" + param0 + ')');
         }
     }
 
@@ -136,7 +136,7 @@ final class hj {
           this.field_Y = 0;
           this.field_nb = 0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "hj.B(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hj.B(" + param0 + ')');
         }
     }
 
@@ -179,7 +179,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.G(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.G(" + param0 + ')');
         }
     }
 
@@ -200,7 +200,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.N(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.N(" + param0 + ')');
         }
     }
 
@@ -235,7 +235,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var7), "hj.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var7), "hj.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -246,7 +246,7 @@ final class hj {
           }
           IntHashTable.a(TextLayout.field_a, 112);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "hj.P(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hj.P(" + param0 + ')');
         }
     }
 
@@ -270,7 +270,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.J(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.J(" + param0 + ')');
         }
     }
 
@@ -292,7 +292,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.D(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.D(" + param0 + ')');
         }
     }
 
@@ -301,11 +301,11 @@ final class hj {
           if (this.field_A > 0 &&
             !this.field_o &&
             null == ProxyAuthenticationRequiredException.field_b) {
-            ProxyAuthenticationRequiredException.field_b = di.a(rk.field_d, 65494, h.field_a, ByteArrayPoolSupport.field_b, new int[]{this.field_A}, 41, cl.field_d, 3, (byte) 100);
+            ProxyAuthenticationRequiredException.field_b = HighscoreSubmissionAndStartupSupport.queueHighscoreSubmission(rk.field_d, 65494, h.field_a, ByteArrayPoolSupport.field_b, new int[]{this.field_A}, 41, cl.field_d, 3, (byte) 100);
           }
           int var2_int = -67 / ((param0 + 63) / 42);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "hj.E(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hj.E(" + param0 + ')');
         }
     }
 
@@ -347,7 +347,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.H(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.H(" + param0 + ')');
         }
     }
 
@@ -358,7 +358,7 @@ final class hj {
           }
           field_D = null;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "hj.M(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hj.M(" + param0 + ')');
         }
     }
 
@@ -382,7 +382,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2_ref), "hj.O(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2_ref), "hj.O(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -423,7 +423,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.A(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.A(" + param0 + ')');
         }
     }
 
@@ -456,7 +456,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.K(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.K(" + param0 + ')');
         }
     }
 
@@ -505,7 +505,7 @@ final class hj {
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var2_ref = (RuntimeException) (Object) decompiledCaughtException;
-            throw la.a((Throwable) ((Object) var2_ref), "hj.L(" + param0 + ',' + param1 + ')');
+            throw la.wrapClientException((Throwable) ((Object) var2_ref), "hj.L(" + param0 + ',' + param1 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -563,7 +563,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.R(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.R(" + param0 + ')');
         }
     }
 
@@ -718,7 +718,7 @@ final class hj {
               ej.field_b = 0;
               return;
             }
-            if (ec.field_d >= 2) {
+            if (ClientStartupAndDialogSupport.field_d >= 2) {
               if (DropTargetWidgetContainer.field_H == 99) {
                 this.field_o = true;
                 if (!dl.field_c[82]) {
@@ -746,7 +746,7 @@ final class hj {
               this.field_T = 1;
               AccountServiceResult.a((byte) -18, ke.field_h[1]);
             }
-            if (ec.field_d >= 2) {
+            if (ClientStartupAndDialogSupport.field_d >= 2) {
               if (DropTargetWidgetContainer.field_H == 26 &&
                 IterableNodeHashTable.field_c > 0) {
                 this.field_M = 320;
@@ -802,12 +802,12 @@ final class hj {
             }
             var3 = 1;
           }
-          if (ec.field_d >= 2 &&
+          if (ClientStartupAndDialogSupport.field_d >= 2 &&
             dl.field_c[48]) {
             this.field_o = true;
             e.a(255, (byte) 40, 0);
           }
-          if (ec.field_d >= 2 &&
+          if (ClientStartupAndDialogSupport.field_d >= 2 &&
             dl.field_c[68]) {
             this.field_o = true;
             e.a(254, (byte) 40, 1);
@@ -821,7 +821,7 @@ final class hj {
             AccountNameAvailabilityValidator.f(8500);
             DisplayNameSelectionPanel.d((byte) -93);
             PcmOutputWorker.a(this.field_O, -6961);
-            if (ub.field_a) {
+            if (RasterBufferAndIntroSupport.field_a) {
               this.field_J = jf.a(-2147483648);
             }
             if (gb.field_o == this.field_r &&
@@ -941,7 +941,7 @@ final class hj {
               if (this.field_u == 0 &&
                 50 > -90 + this.field_O - this.field_W) {
                 this.field_u = 6;
-                ve.a(125, 8, 0, WeightedObjectCache.field_i);
+                ve.switchTrackerMusic(125, 8, 0, WeightedObjectCache.field_i);
               } else {
                 if (((this.field_u == 6)) &&
                   (!(-90 + this.field_O - this.field_W <= 50))) {
@@ -1120,10 +1120,10 @@ final class hj {
                       TextHotspotBounds.a(50, kb.field_d);
                       this.field_R.bindAsRenderTarget();
                       GuestPlayConfirmationForm.a(0, 340, (byte) 24, NodeHashTableIterator.field_e, 0, 40);
-                      RichTextLayout.field_r.drawCentred(gg.substituteIndexedPlaceholders(new String[]{Integer.toString(10000)}, sc.field_d, true), 170, RichTextLayout.field_r.field_C, 1, -1);
+                      RichTextLayout.field_r.drawCentred(NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(10000)}, sc.field_d, true), 170, RichTextLayout.field_r.field_C, 1, -1);
                       this.field_f.bindAsRenderTarget();
                       GuestPlayConfirmationForm.a(0, 340, (byte) -14, NodeHashTableIterator.field_e, 0, 40);
-                      RichTextLayout.field_r.drawCentred(gg.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_I)}, PcmOutputWorker.field_a, true), 170, RichTextLayout.field_r.field_C, 1, -1);
+                      RichTextLayout.field_r.drawCentred(NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_I)}, PcmOutputWorker.field_a, true), 170, RichTextLayout.field_r.field_C, 1, -1);
                       ac.field_a.setAsRasterTarget((byte) 119);
                       if (IterableNodeHashTable.field_c == 19) {
                         e.a(254, (byte) 40, 1);
@@ -1321,7 +1321,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.S(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.S(" + param0 + ')');
         }
     }
 
@@ -1683,7 +1683,7 @@ final class hj {
                 if (this.field_lb[var8Lifetime4 - 1] < 0) {
                   var10_ref_le = tl.field_b;
                 } else {
-                  var10_ref_le = ak.field_t[this.field_lb[-1 + var8Lifetime4]];
+                  var10_ref_le = StatefulStyledWidget.field_t[this.field_lb[-1 + var8Lifetime4]];
                 }
                 if (this.field_cb[var8Lifetime4 - 1] >= 10) {
                   var10_ref_le.draw((int)((float)var9_ref_ki.field_G + var9_ref_ki.field_B), (int)(var9_ref_ki.field_q + (float)var9_ref_ki.field_y));
@@ -1709,7 +1709,7 @@ final class hj {
             if (this.field_lb[-1 + var8Lifetime4] < 0) {
               var9_ref_le = tl.field_b;
             } else {
-              var9_ref_le = ak.field_t[this.field_lb[var8Lifetime4 - 1]];
+              var9_ref_le = StatefulStyledWidget.field_t[this.field_lb[var8Lifetime4 - 1]];
             }
             var10Lifetime2 = 148 + 59 * var8Lifetime4 - 59;
             if (this.field_cb[-1 + var8Lifetime4] < 10) {
@@ -1775,7 +1775,7 @@ final class hj {
                         }
                         ph.field_d.drawOpaque(0, 0);
                         for (var12 = 0; var12 < SecondaryNodeDeque.field_c.length; var12++) {
-                          SecondaryNodeDeque.field_c[var12].b(el.field_b[var12][0], el.field_b[var12][1]);
+                          SecondaryNodeDeque.field_c[var12].drawOpaque(el.field_b[var12][0], el.field_b[var12][1]);
                         }
                         if (this.field_d / 2 < 255) {
                           stackIn_291_0 = this.field_d / 2;
@@ -1790,7 +1790,7 @@ final class hj {
                         RichTextLayout.field_r.drawCentred(TextFieldValidator.field_h, 320, 169, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(TextFieldValidator.field_h, 320, 170, 16724736, -1);
                         RichTextLayout.field_r.drawCentredAlpha(TextFieldValidator.field_h, 330, 180, 6776679, -1, 50);
-                        var13 = gg.substituteIndexedPlaceholders(new String[]{this.field_j.toString()}, cl.field_b, true);
+                        var13 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{this.field_j.toString()}, cl.field_b, true);
                         RichTextLayout.field_r.drawCentred(var13, 321, 320, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(var13, 319, 320, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(var13, 320, 321, 6776679, -1);
@@ -1819,8 +1819,8 @@ final class hj {
                     } else {
                       if (this.field_d < 400) {
                         ph.field_d.drawOpaque(0, 0);
-                        SecondaryNodeDeque.field_c[0].b(el.field_b[0][0], el.field_b[0][1]);
-                        NameSuggestionsPanel.field_F[this.field_Y].draw(hc.field_h[TextLayout.field_a][0], this.a(-97, 0, TextLayout.field_a));
+                        SecondaryNodeDeque.field_c[0].drawOpaque(el.field_b[0][0], el.field_b[0][1]);
+                        NameSuggestionsPanel.field_F[this.field_Y].draw(WidgetAppearanceState.field_h[TextLayout.field_a][0], this.a(-97, 0, TextLayout.field_a));
                       }
                       if (this.field_d > 350 &&
                         400 > this.field_d) {
@@ -1849,10 +1849,10 @@ final class hj {
                       3 > TextLayout.field_a) {
                       ph.field_d.drawOpaque(0, 0);
                       for (var13_int = 0; var13_int <= TextLayout.field_a + 1; var13_int++) {
-                        SecondaryNodeDeque.field_c[var13_int].b(el.field_b[var13_int][0], el.field_b[var13_int][1]);
+                        SecondaryNodeDeque.field_c[var13_int].drawOpaque(el.field_b[var13_int][0], el.field_b[var13_int][1]);
                       }
-                      var13_int = hc.field_h[1 + TextLayout.field_a][0] + (NameSuggestionsPanel.field_F[this.field_Y].field_m - ValidatedTextField.field_L[this.field_Y].field_m) / 2;
-                      var14 = (-ValidatedTextField.field_L[this.field_Y].field_n + NameSuggestionsPanel.field_F[this.field_Y].field_n) / 2 + hc.field_h[1 + TextLayout.field_a][1];
+                      var13_int = WidgetAppearanceState.field_h[1 + TextLayout.field_a][0] + (NameSuggestionsPanel.field_F[this.field_Y].field_m - ValidatedTextField.field_L[this.field_Y].field_m) / 2;
+                      var14 = (-ValidatedTextField.field_L[this.field_Y].field_n + NameSuggestionsPanel.field_F[this.field_Y].field_n) / 2 + WidgetAppearanceState.field_h[1 + TextLayout.field_a][1];
                       if (this.field_d >= 650) {
                         if (this.field_d < 700) {
                           if (TextLayout.field_a != 2) {
@@ -1861,11 +1861,11 @@ final class hj {
                             ValidatedTextField.field_L[this.field_Y].drawFlippedHorizontal(var13_int, var14);
                           }
                         }
-                        NameSuggestionsPanel.field_F[this.field_Y].draw(hc.field_h[TextLayout.field_a + 1][0], this.a(89, 650, TextLayout.field_a + 1));
+                        NameSuggestionsPanel.field_F[this.field_Y].draw(WidgetAppearanceState.field_h[TextLayout.field_a + 1][0], this.a(89, 650, TextLayout.field_a + 1));
                       } else {
                         var15 = -400 + this.field_d - 50;
-                        var16 = hc.field_h[TextLayout.field_a][0] + (NameSuggestionsPanel.field_F[this.field_Y].field_m - ValidatedTextField.field_L[this.field_Y].field_m) / 2;
-                        var17 = (NameSuggestionsPanel.field_F[this.field_Y].field_n - ValidatedTextField.field_L[this.field_Y].field_n) / 2 + hc.field_h[TextLayout.field_a][1];
+                        var16 = WidgetAppearanceState.field_h[TextLayout.field_a][0] + (NameSuggestionsPanel.field_F[this.field_Y].field_m - ValidatedTextField.field_L[this.field_Y].field_m) / 2;
+                        var17 = (NameSuggestionsPanel.field_F[this.field_Y].field_n - ValidatedTextField.field_L[this.field_Y].field_n) / 2 + WidgetAppearanceState.field_h[TextLayout.field_a][1];
                         var18 = var16 + (-var16 + var13_int) * var15 / 200;
                         var19 = (var14 - var17) * var15 / 200 + var17;
                         if (TextLayout.field_a == 2) {
@@ -1923,7 +1923,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "hj.Q(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "hj.Q(" + param0 + ')');
         }
     }
 
@@ -2016,7 +2016,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "hj.<init>()");
+          throw la.wrapClientException((Throwable) ((Object) var1), "hj.<init>()");
         }
     }
 
@@ -2045,7 +2045,7 @@ final class hj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2_ref), "hj.O(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2_ref), "hj.O(" + param0 + ',' + param1 + ')');
         }
     }
 }

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ri {
+final class GameAssetsAndSpriteSupport {
     static ed[] field_c;
     static String field_d;
     static IntrusiveDeque field_b;
     static ResourceArchive field_a;
 
-    final static IndexedSprite a(IndexedSprite param0, boolean param1, int[] param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(IndexedSprite param0, boolean param1, int[] param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_3_0 = null;
@@ -48,7 +48,7 @@ final class ri {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -202,7 +202,7 @@ final class ri {
             var12Lifetime1 = var12Lifetime1 - var13Lifetime1;
             var20.drawString(wk.field_c + ve.field_y[var5], 15, var12Lifetime1, 1, -1);
             for (var18Lifetime1 = 0; f.field_j[var5] > var18Lifetime1; var18Lifetime1++) {
-              aj.field_e.drawQuarterSizeAveraged(15 * var18Lifetime1 + 15, 143);
+              AccountFormTextValue.field_e.drawQuarterSizeAveraged(15 * var18Lifetime1 + 15, 143);
             }
             ke.field_f[2].bindAsRenderTarget();
             if (var15 == 0) {
@@ -241,28 +241,28 @@ final class ri {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var3), "ri.C(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var3), "ri.C(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static void a(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
+    final static void loadGameAudioAssets(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
         String[] var8 = null;
         int var5 = 0;
         PcmSample var6 = null;
         int var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          ii.field_D = new PcmResampler(22050, AudioOutput.field_i);
+          WidgetStyleProperties.field_D = new PcmResampler(22050, AudioOutput.field_i);
           ArchiveIndex.field_i = new SoundCache(param2, param3);
-          WeightedObjectCache.field_i = IterableNodeHashTable.a(2570, "music/Monkey Puzzle Panic", "", ArchiveIndex.field_i, param0);
-          uh.field_e = IterableNodeHashTable.a(2570, "music/Monkey Puzzle TitleScreen", "", ArchiveIndex.field_i, param0);
-          ah.field_g[0] = IterableNodeHashTable.a(2570, "music/Monkey Puzzle countryside", "", ArchiveIndex.field_i, param0);
-          ah.field_g[1] = IterableNodeHashTable.a(2570, "music/Monkey Puzzle jungle", "", ArchiveIndex.field_i, param0);
-          ah.field_g[2] = IterableNodeHashTable.a(2570, "music/Monkey Puzzle water", "", ArchiveIndex.field_i, param0);
-          ah.field_g[3] = IterableNodeHashTable.a(2570, "music/Monkey Puzzle aztec", "", ArchiveIndex.field_i, param0);
-          kb.field_d = IterableNodeHashTable.a(2570, "music/monkey_puzzle_level_complete_jingle", "", ArchiveIndex.field_i, param0);
-          TextHotspotBounds.field_g = IterableNodeHashTable.a(2570, "music/Monkey_Puzzle_game_over_Jingle", "", ArchiveIndex.field_i, param0);
-          b.field_l = IterableNodeHashTable.a(param1 ^ 2570, "music/Monkey_Puzzle_world_Complete_Jingle", "", ArchiveIndex.field_i, param0);
-          wf.field_h = IterableNodeHashTable.a(2570, "music/Monkey_Puzzle_Game_Complete_Jingle", "", ArchiveIndex.field_i, param0);
+          WeightedObjectCache.field_i = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle Panic", "", ArchiveIndex.field_i, param0);
+          uh.field_e = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle TitleScreen", "", ArchiveIndex.field_i, param0);
+          ah.field_g[0] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle countryside", "", ArchiveIndex.field_i, param0);
+          ah.field_g[1] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle jungle", "", ArchiveIndex.field_i, param0);
+          ah.field_g[2] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle water", "", ArchiveIndex.field_i, param0);
+          ah.field_g[3] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle aztec", "", ArchiveIndex.field_i, param0);
+          kb.field_d = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/monkey_puzzle_level_complete_jingle", "", ArchiveIndex.field_i, param0);
+          TextHotspotBounds.field_g = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey_Puzzle_game_over_Jingle", "", ArchiveIndex.field_i, param0);
+          b.field_l = IterableNodeHashTable.loadTrackerMusicByName(param1 ^ 2570, "music/Monkey_Puzzle_world_Complete_Jingle", "", ArchiveIndex.field_i, param0);
+          wf.field_h = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey_Puzzle_Game_Complete_Jingle", "", ArchiveIndex.field_i, param0);
           var8 = new String[]{"menu_select", "MP_throw_coconut", "MP_deflect3", "MP_deflect_ceiling", "MP_monkeyhit", "MP_coconut_hit", "MP_coconut_fall", "MP_monkeyfall", "MP_splash_2", "MP_splash_3", "MP_splash_4", "MP_splash_5", "MP_intro_screen_appear", "MP_intro_screen_close", "MP_intro_screen_monkey_fall", "MP_intro_screen_rain", "MP_intro_screen_ambience_1", "MP_intro_screen_ambience_2", "MP_lvl_end_vine", "MP_lvl_end_climb", "MP_monkey_amb1", "MP_monkey_amb2", "MP_monkey_amb3", "MP_monkey_amb4", "MP_monkey_amb5", "MP_monkey_laugh1", "MP_monkey_laugh2", "MP_monkey_laugh3", "MP_lvl_end_climb_step1", "MP_lvl_end_climb_step2", "MP_lvl_end_climb_step3", "mp_level_complete"};
           String[] var4 = var8;
           for (var5 = param1; var5 < 32; var5++) {
@@ -270,22 +270,22 @@ final class ri {
             if (var6 == null) {
               System.out.println(var8[var5]);
             }
-            ke.field_h[var5] = var6.resample(ii.field_D);
+            ke.field_h[var5] = var6.resample(WidgetStyleProperties.field_D);
           }
           ArchiveIndex.field_i = null;
-          ii.field_D = null;
+          WidgetStyleProperties.field_D = null;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ri.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ri.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearGameAssetReferences(byte param0) {
         field_b = null;
         field_d = null;
         field_c = null;
         if (param0 != -66) {
           ResourceArchive var2 = (ResourceArchive) null;
-          ri.a((ResourceArchive) null, 38, (ResourceArchive) null, (ResourceArchive) null);
+          GameAssetsAndSpriteSupport.loadGameAudioAssets((ResourceArchive) null, 38, (ResourceArchive) null, (ResourceArchive) null);
         }
         field_a = null;
     }

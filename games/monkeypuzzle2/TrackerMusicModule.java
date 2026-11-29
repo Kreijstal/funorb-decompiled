@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lg {
+final class TrackerMusicModule {
     static ArchiveNetworkClient field_n;
     PcmSample[] field_h;
     int[] field_k;
@@ -21,7 +21,7 @@ final class lg {
     int[] field_c;
     private SoundCache field_i;
     int[][] field_t;
-    static lg field_M;
+    static TrackerMusicModule field_M;
     int[][] field_y;
     private int[] field_p;
     int[] field_N;
@@ -44,26 +44,26 @@ final class lg {
     private int field_D;
     static String field_I;
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_I = null;
         if (param0 != -24358) {
-          lg.a((byte) 12);
+          TrackerMusicModule.readLocalDisplayName((byte) 12);
         }
         field_M = null;
         field_E = null;
         field_n = null;
     }
 
-    final static void a(byte param0) {
+    final static void readLocalDisplayName(byte param0) {
         if (param0 < 62) {
-          lg.a((byte) 84);
+          TrackerMusicModule.readLocalDisplayName((byte) 84);
         }
         cl.field_e = MonkeyPuzzle2.field_D.readString(-1);
         CharSequence var2 = (CharSequence) ((Object) cl.field_e);
         DiskCacheWorker.field_f = BoundedRandomAccessFile.a((byte) 112, var2);
     }
 
-    private final void a(int param0) {
+    private final void loadPendingInstrumentSamples(int param0) {
         int var3 = 0;
         int var2;
         int var5;
@@ -74,7 +74,7 @@ final class lg {
         }
         var2 = 1;
         if (param0 != -1) {
-          lg.a((byte) -30);
+          TrackerMusicModule.readLocalDisplayName((byte) -30);
         }
         for (var3 = 0; var3 < this.field_h.length; var3++) {
           if (this.field_h[var3] == null) {
@@ -98,7 +98,7 @@ final class lg {
         }
     }
 
-    lg(PacketBuffer param0, SoundCache param1) {
+    TrackerMusicModule(PacketBuffer param0, SoundCache param1) {
         int var3_int = 0;
         int var4 = 0;
         int dupTemp$0 = 0;
@@ -270,9 +270,9 @@ final class lg {
               }
             }
           }
-          this.a(-1);
+          this.loadPendingInstrumentSamples(-1);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "lg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "lg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -9,7 +9,7 @@ final class ah {
     static int field_j;
     static int[] field_i;
     static int field_d;
-    static lg[] field_g;
+    static TrackerMusicModule[] field_g;
     static vd field_b;
     static volatile long field_e;
     private static String field_z;
@@ -31,7 +31,7 @@ final class ah {
         field_z = "ah.A(";
         field_c = new byte[65536];
         ArrayBlockSupport.fillByteArrayRange(field_c, 0, 65536, (byte) -128);
-        field_g = new lg[4];
+        field_g = new TrackerMusicModule[4];
         field_d = 0;
         field_h = false;
         field_a = new ih[255];

@@ -21,7 +21,7 @@ final class sg {
           ld.a(param0, (byte) -13);
           vi.a(k.field_k, 12345, false);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "sg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -78,7 +78,7 @@ final class sg {
 
     final static int a(int param0, boolean param1, int param2, int param3) {
         int var4 = -19 / ((-92 - param2) / 34);
-        return ec.a(1);
+        return ClientStartupAndDialogSupport.pollAccountDialogAction(1);
     }
 
     final void e(int param0) {
@@ -159,7 +159,7 @@ final class sg {
         if (this.field_f != 0 &&
           SecondaryNodeDeque.field_a != 0) {
           if (this.field_e <= 0) {
-            this.field_e = aj.field_f;
+            this.field_e = AccountFormTextValue.field_f;
             this.field_c = this.field_f;
           }
           this.field_e = this.field_e - 1;
@@ -236,7 +236,7 @@ final class sg {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 

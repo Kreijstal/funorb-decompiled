@@ -93,7 +93,7 @@ final class kk {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -250,23 +250,23 @@ final class kk {
                     }
                     if ((decompiledFrameRemainder0) &&
                       (this.field_g == 8)) {
-                      ri.a((byte) -122, this.field_i, false);
+                      GameAssetsAndSpriteSupport.a((byte) -122, this.field_i, false);
                       if (var6 != 0) {
-                        ri.a((byte) -101, this.field_i, true);
-                        ri.a((byte) -100, this.field_i, false);
+                        GameAssetsAndSpriteSupport.a((byte) -101, this.field_i, true);
+                        GameAssetsAndSpriteSupport.a((byte) -100, this.field_i, false);
                         this.b(69);
                       }
                     }
                   }
                 } else {
-                  ri.a((byte) -101, this.field_i, true);
+                  GameAssetsAndSpriteSupport.a((byte) -101, this.field_i, true);
                   if (var6 != 0) {
-                    ri.a((byte) -100, this.field_i, false);
+                    GameAssetsAndSpriteSupport.a((byte) -100, this.field_i, false);
                     this.b(69);
                   }
                 }
               } else {
-                ri.a((byte) -100, this.field_i, false);
+                GameAssetsAndSpriteSupport.a((byte) -100, this.field_i, false);
                 if (var6 != 0) {
                   this.b(69);
                 }
@@ -344,12 +344,12 @@ final class kk {
             } else {
               var6 = hb.a(false);
               if (qb.field_b) {
-                stackIn_12_0 = gg.substituteIndexedPlaceholders(new String[]{Integer.toString(var6), Integer.toString(5)}, AccountCreationResultPanel.field_kb, true);
+                stackIn_12_0 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(var6), Integer.toString(5)}, AccountCreationResultPanel.field_kb, true);
               } else {
-                stackIn_12_0 = lg.field_I;
+                stackIn_12_0 = TrackerMusicModule.field_I;
               }
               var7 = stackIn_12_0;
-              var5.drawParagraph(gg.substituteIndexedPlaceholders(new String[]{var7}, WeightedObjectCache.field_a, true), 14, 53, var3 - 30, var4, 1, -1, 0, 0, 14);
+              var5.drawParagraph(NineSliceFrame.substituteIndexedPlaceholders(new String[]{var7}, WeightedObjectCache.field_a, true), 14, 53, var3 - 30, var4, 1, -1, 0, 0, 14);
             }
             ac.field_a.setAsRasterTarget((byte) 118);
             var6 = this.field_i * var4 / 20;
@@ -785,7 +785,7 @@ final class kk {
             stackIn_7_3 = qg.field_b;
           }
           stackIn_6_1[stackIn_6_2] = stackIn_7_3;
-          var7 = gg.substituteIndexedPlaceholders(stackIn_6_0, var7, true);
+          var7 = NineSliceFrame.substituteIndexedPlaceholders(stackIn_6_0, var7, true);
           if ((var14 != 0) && (var6 == 5 &&
             this.field_g == 2)) {
             var7 = BoundedRandomAccessFile.field_c;
@@ -1011,7 +1011,7 @@ final class kk {
             boolean decompiledFrameRemainder1 = true;
             if (!qb.field_b) {
               if (ok.a(false) &&
-                lg.field_w == 0) {
+                TrackerMusicModule.field_w == 0) {
                 qb.field_b = true;
                 decompiledFrameRemainder1 = (var8 != 0);
               }
@@ -1019,7 +1019,7 @@ final class kk {
                 (FullscreenStatusDialog.field_S != null)) {
                 if (!FullscreenStatusDialog.field_S.field_l) {
                   FullscreenStatusDialog.field_S = null;
-                  lg.field_w = lg.field_w + 1;
+                  TrackerMusicModule.field_w = TrackerMusicModule.field_w + 1;
                   ProxyAuthenticationRequiredException.field_b = null;
                   DebouncedFieldValidator.field_f = new hj();
                   this.field_e = -1;
@@ -1036,7 +1036,7 @@ final class kk {
             }
             if (decompiledFrameRemainder0) {
               FullscreenStatusDialog.field_S = null;
-              lg.field_w = lg.field_w + 1;
+              TrackerMusicModule.field_w = TrackerMusicModule.field_w + 1;
               ProxyAuthenticationRequiredException.field_b = null;
               DebouncedFieldValidator.field_f = new hj();
               this.field_e = -1;
@@ -1161,10 +1161,10 @@ final class kk {
               }
             case 12:
               if (this.field_c.c(102)) {
-                w.a(-1, 0);
+                w.setMusicVolume(-1, 0);
               }
               if (this.field_c.b(-29996)) {
-                w.a(-1, 256);
+                w.setMusicVolume(-1, 256);
               }
               {
                 if (this.field_c.a((byte) 10)) {
@@ -1172,23 +1172,23 @@ final class kk {
                   var6 = 30 + (this.a(param0, (byte) 52) - (-this.b(-6162, param0) + var5) >> 1) + lh.field_b;
                   var7 = 256 * (ei.field_a - (var6 - 18)) / 146;
                   if (var7 <= 0) {
-                    w.a(-1, 0);
+                    w.setMusicVolume(-1, 0);
                     if (var8 != 0) {
                       if (var7 >= 256) {
-                        w.a(-1, 256);
-                        w.a(-1, var7);
+                        w.setMusicVolume(-1, 256);
+                        w.setMusicVolume(-1, var7);
                       } else {
-                        w.a(-1, var7);
+                        w.setMusicVolume(-1, var7);
                       }
                     }
                   } else {
                     if (var7 >= 256) {
-                      w.a(-1, 256);
+                      w.setMusicVolume(-1, 256);
                       if (var8 != 0) {
-                        w.a(-1, var7);
+                        w.setMusicVolume(-1, var7);
                       }
                     } else {
-                      w.a(-1, var7);
+                      w.setMusicVolume(-1, var7);
                     }
                   }
                 }
@@ -1390,7 +1390,7 @@ final class kk {
               if (AwtRasterBuffer.field_f != null) {
                 rb.h(3591);
               }
-              hd.openQuitPage(true, ii.a(false));
+              hd.openQuitPage(true, WidgetStyleProperties.getActiveApplet(false));
               if (var8 == 0) {
                 break;
               }

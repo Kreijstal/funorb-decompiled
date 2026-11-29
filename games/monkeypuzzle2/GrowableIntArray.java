@@ -100,7 +100,7 @@ final class GrowableIntArray {
     }
 
     final static void a(int param0) {
-        GzipDecompressor.field_b = gg.b(-11451);
+        GzipDecompressor.field_b = NineSliceFrame.b(-11451);
         wg.field_j = new ModalDialogHost();
         if (param0 != -2) {
           GrowableIntArray.a(-67);
@@ -189,7 +189,7 @@ final class GrowableIntArray {
           }
           if (ArchiveIndex.field_h.size(-113) < 6 &&
             hd.field_u.isEmpty(11253) &&
-            !ub.field_a &&
+            !RasterBufferAndIntroSupport.field_a &&
             !lc.field_f) {
             var4 = 0;
             var5 = 0;
@@ -346,7 +346,7 @@ final class GrowableIntArray {
                   }
                 }
               }
-              var19_ref = (ki) (ri.field_b.removeLast(4011));
+              var19_ref = (ki) (GameAssetsAndSpriteSupport.field_b.removeLast(4011));
               if (!(Math.random() < 0.95) &&
                 IterableNodeHashTable.field_c >= 3 &&
                 var10 <= 1) {
@@ -365,7 +365,7 @@ final class GrowableIntArray {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "oi.J(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "oi.J(" + param0 + ')');
         }
     }
 

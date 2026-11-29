@@ -7,12 +7,12 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     private String checkedName;
     private boolean nameAvailable;
     static gb[] field_n;
-    static gg field_u;
+    static NineSliceFrame field_u;
     static String field_t;
     static volatile boolean field_o;
 
     final static void f(int param0) {
-        ub.field_a = lc.field_f;
+        RasterBufferAndIntroSupport.field_a = lc.field_f;
         lc.field_f = false;
         ImageProducerRasterBuffer.b(true);
         DropTargetWidgetContainer.j(-118);
@@ -72,7 +72,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -108,7 +108,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -168,7 +168,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             AccountNameAvailabilityValidator.measureSelectedFontTextWidthWithIntGuard(87, (String) null, false);
           }
           if (this.nameAvailable) {
-            stackIn_17_0 = ub.field_c;
+            stackIn_17_0 = RasterBufferAndIntroSupport.field_c;
             return stackIn_17_0;
           }
           stackIn_15_0 = me.field_l;
@@ -183,7 +183,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -264,7 +264,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "hh.F(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "hh.F(" + param0 + ')');
         }
     }
 
@@ -304,7 +304,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 }

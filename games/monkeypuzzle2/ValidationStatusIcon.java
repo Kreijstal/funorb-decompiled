@@ -96,7 +96,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           var2_long = pf.correctedCurrentTimeMillis(0);
           if (PcmOutputWorker.field_g != 0 &&
             RichTextLayout.field_f < 0) {
-            var4_ref_nh = (nh) (cb.field_a.beginBackward((byte) -117));
+            var4_ref_nh = (nh) (GameSocketAndFontSupport.field_a.beginBackward((byte) -117));
             if (var4_ref_nh != null &&
               var2_long > var4_ref_nh.field_e) {
               var4_ref_nh.unlink(-19822);
@@ -147,7 +147,7 @@ final class ValidationStatusIcon extends ButtonWidget {
             for (var6 = 0; rc.field_f > var6; var6++) {
               var5.field_h[var6] = MonkeyPuzzle2.field_D.payload[var6];
             }
-            cb.field_a.addFirst(-8212, var5);
+            GameSocketAndFontSupport.field_a.addFirst(-8212, var5);
             RichTextLayout.field_f = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -160,7 +160,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           } else {
             stackIn_41_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -189,7 +189,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -202,7 +202,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           j.field_e = new LoginPanel(param0, param1, false, true, true);
           StripedProgressWidget.field_C.replaceContent((byte) 67, j.field_e);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "vh.G(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vh.G(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -215,7 +215,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           }
           super.updatePointer(param0, param1, param2, (byte) -44);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "vh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -250,7 +250,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -271,7 +271,7 @@ final class ValidationStatusIcon extends ButtonWidget {
         try {
           this.field_J = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "vh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -17,8 +17,8 @@ final class dj {
         if (2 > mc.field_a) {
           return MonkeyPuzzle2.field_E;
         }
-        if (null != ec.field_a) {
-          if (!ec.field_a.ensureIndexLoaded(71)) {
+        if (null != ClientStartupAndDialogSupport.field_a) {
+          if (!ClientStartupAndDialogSupport.field_a.ensureIndexLoaded(71)) {
             return IntrusiveNode.field_b;
           }
           return KeyboardInputHandler.field_a;
@@ -36,11 +36,11 @@ final class dj {
           return ek.field_e + " - " + DebouncedFieldValidator.field_a.getGroupLoadPercentByName("commonui", (byte) -81) + "%";
         }
         var1 = 112 % ((param0 - 21) / 62);
-        if (!ii.field_m.ensureIndexLoaded(-108)) {
+        if (!WidgetStyleProperties.field_m.ensureIndexLoaded(-108)) {
           return h.field_f;
         }
-        if (!ii.field_m.tryLoadAllGroups(0)) {
-          return db.field_b + " - " + ii.field_m.getArchiveLoadPercent(true) + "%";
+        if (!WidgetStyleProperties.field_m.tryLoadAllGroups(0)) {
+          return db.field_b + " - " + WidgetStyleProperties.field_m.getArchiveLoadPercent(true) + "%";
         }
         return DisplayMode.field_h;
     }

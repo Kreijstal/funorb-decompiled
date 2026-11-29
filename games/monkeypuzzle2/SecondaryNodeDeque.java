@@ -66,7 +66,7 @@ final class SecondaryNodeDeque implements Iterable {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -83,7 +83,7 @@ final class SecondaryNodeDeque implements Iterable {
           param1.field_e.field_g = param1;
           param1.field_g.field_e = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ni.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ni.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -97,7 +97,7 @@ final class SecondaryNodeDeque implements Iterable {
           param0.removeFocusListener(TextFieldValidator.field_k);
           vf.field_a = -1;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ni.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ni.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

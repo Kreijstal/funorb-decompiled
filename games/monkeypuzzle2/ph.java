@@ -45,7 +45,7 @@ final class ph {
           if (AlphaWidgetContainer.a(param2, param0, (byte) -84)) {
             return false;
           }
-          if (!di.a(95, param0, param2)) {
+          if (!HighscoreSubmissionAndStartupSupport.containsTextOrReverseIgnoringSeparators(95, param0, param2)) {
             return true;
           }
           return false;
@@ -65,7 +65,7 @@ final class ph {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 

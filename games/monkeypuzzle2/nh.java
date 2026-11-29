@@ -62,7 +62,7 @@ final class nh extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "nh.D(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "nh.D(" + param0 + ')');
         }
     }
 
@@ -109,7 +109,7 @@ final class nh extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "nh.E(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "nh.E(" + param0 + ')');
         }
     }
 
@@ -119,7 +119,7 @@ final class nh extends IntrusiveNode {
           this.field_g = param1;
           this.field_h = param2;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "nh.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "nh.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -137,7 +137,7 @@ final class nh extends IntrusiveNode {
           var4 = -1L;
           wg.a(var2, param1, var3, -26372, var4);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "nh.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "nh.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

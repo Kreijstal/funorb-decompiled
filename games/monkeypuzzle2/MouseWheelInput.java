@@ -7,7 +7,7 @@ abstract class MouseWheelInput {
 
     abstract void detach(int param0, java.awt.Component param1);
 
-    final static void b(boolean param0) {
+    final static void initializeLogoRasterization(boolean param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -17,7 +17,7 @@ abstract class MouseWheelInput {
         int var1_intLifetime1;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          ig.b();
+          MeshViewport.syncViewportToRasterClip();
           FullscreenFocusCanvas.field_a = new int[260];
           uc.field_b = 11;
           for (var1_int = 0; 256 > var1_int; var1_int++) {
@@ -37,13 +37,13 @@ abstract class MouseWheelInput {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "cc.F(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "cc.F(" + param0 + ')');
         }
     }
 
     abstract int pollRotation(boolean param0);
 
-    final static void a(int param0, boolean param1, boolean param2) {
+    final static void drawAccountDialogBackdrop(int param0, boolean param1, boolean param2) {
         if (param1) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g, 0, 192);
           vj.a(1, param1);

@@ -15,7 +15,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_jb = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "jg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "jg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -93,7 +93,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -128,7 +128,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           SoundCache.a(49);
           this.closeDialog((byte) -75);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "jg.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "jg.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -174,10 +174,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     private final static void i(byte param0) {
         if (param0 < 73) {
           field_lb = -14;
-          nh.setAppletStartupMarker((byte) 93, ii.a(false));
+          nh.setAppletStartupMarker((byte) 93, WidgetStyleProperties.getActiveApplet(false));
           return;
         }
-        nh.setAppletStartupMarker((byte) 93, ii.a(false));
+        nh.setAppletStartupMarker((byte) 93, WidgetStyleProperties.getActiveApplet(false));
     }
 
     final static int a(byte param0, int param1, Random param2) {
@@ -221,7 +221,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

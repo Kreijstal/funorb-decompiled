@@ -38,7 +38,7 @@ final class tl {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "tl.C(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "tl.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -72,7 +72,7 @@ final class tl {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -114,7 +114,7 @@ final class tl {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

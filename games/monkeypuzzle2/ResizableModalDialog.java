@@ -214,7 +214,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             } else {
               stackIn_70_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -343,12 +343,12 @@ abstract class ResizableModalDialog extends ModalDialog {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
     final static void a(int param0, byte param1, int param2, int param3) {
-        ve.a(74, param2, param3, ah.field_g[param0]);
+        ve.switchTrackerMusic(74, param2, param3, ah.field_g[param0]);
         if (param1 != 115) {
           field_M = 40;
         }

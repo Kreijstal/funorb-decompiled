@@ -30,7 +30,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           this.field_v = param6;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "oa.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "oa.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -84,7 +84,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             } else {
               stackIn_26_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -127,7 +127,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -139,7 +139,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           }
           param1[0] = param1[0] * param0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "oa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "oa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -248,7 +248,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               6 == var2_refLifetime2.field_w ||
               var2_refLifetime2.field_w == 5 ||
               var2_refLifetime2.field_w == 0) &&
-              pa.a(var2_refLifetime2.field_I, (int)(var2_refLifetime2.field_B + (float)var2_refLifetime2.field_G), (int)var2_refLifetime2.field_q + var2_refLifetime2.field_y, RichTextLayout.field_m, 80, 0)) {
+              SpriteOverlapTest.hasNontransparentPixelOverlap(var2_refLifetime2.field_I, (int)(var2_refLifetime2.field_B + (float)var2_refLifetime2.field_G), (int)var2_refLifetime2.field_q + var2_refLifetime2.field_y, RichTextLayout.field_m, 80, 0)) {
               stackIn_69_0 = (!RichTextWidget.a(-32680, var2_refLifetime2, -80 + (var2_refLifetime2.field_G + (int)var2_refLifetime2.field_B), var2_refLifetime2.field_y + (int)var2_refLifetime2.field_q)) ? 0 : 1;
               var3Lifetime1 = stackIn_69_0;
               var2_refLifetime2.field_x = var2_refLifetime2.field_x | var3Lifetime1 != 0;
@@ -271,7 +271,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var2_refLifetime2 = (ki) (ok.field_a.nextBackward((byte) 63));
               continue;
             }
-            var2_refLifetime2.field_t = ri.field_b;
+            var2_refLifetime2.field_t = GameAssetsAndSpriteSupport.field_b;
             var2_refLifetime2.c((byte) -114);
             var2_refLifetime2 = (ki) (ok.field_a.nextBackward((byte) 63));
           }
@@ -280,7 +280,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "oa.D(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "oa.D(" + param0 + ')');
         }
     }
 

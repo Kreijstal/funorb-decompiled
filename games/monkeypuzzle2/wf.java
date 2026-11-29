@@ -10,7 +10,7 @@ final class wf extends IntrusiveNode {
     static int[] field_m;
     int field_g;
     int field_j;
-    static lg field_h;
+    static TrackerMusicModule field_h;
 
     final static long a(int param0) {
         if (param0 < 44) {

@@ -43,7 +43,7 @@ final class db implements WidgetRenderer {
           var1 = AlphaWidgetContainer.field_G;
           if (var1 > 0) {
             if (var1 != 1) {
-              rc.field_i = gg.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, IntrusiveDeque.field_d, true);
+              rc.field_i = NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, IntrusiveDeque.field_d, true);
             } else {
               rc.field_i = mc.field_i;
             }
@@ -78,7 +78,7 @@ final class db implements WidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "db.A(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "db.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -142,7 +142,7 @@ final class db implements WidgetRenderer {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -216,7 +216,7 @@ final class db implements WidgetRenderer {
           this.field_g = param2;
           this.field_c = param5;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "db.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "db.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 

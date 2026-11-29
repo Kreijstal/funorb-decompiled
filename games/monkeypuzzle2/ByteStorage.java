@@ -6,7 +6,7 @@ abstract class ByteStorage {
     static Sprite field_b;
 
     final static void b(int param0) {
-        DisplayMode.field_d[TextLayout.field_a].b(param0, 0);
+        DisplayMode.field_d[TextLayout.field_a].drawOpaque(param0, 0);
     }
 
     final static String c(int param0) {

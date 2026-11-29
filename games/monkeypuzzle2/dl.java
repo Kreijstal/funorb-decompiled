@@ -88,7 +88,7 @@ final class dl {
           int var3_int = 73 % ((param1 - 44) / 45);
           param0.field_g.field_e = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "dl.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "dl.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -172,7 +172,7 @@ final class dl {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -185,11 +185,11 @@ final class dl {
         if (param0 != 0) {
           return (AccountServiceResult) null;
         }
-        if (di.field_a == BufferedRandomAccessFile.field_d) {
+        if (HighscoreSubmissionAndStartupSupport.field_a == BufferedRandomAccessFile.field_d) {
           throw new IllegalStateException();
         }
         if (f.field_i == BufferedRandomAccessFile.field_d) {
-          BufferedRandomAccessFile.field_d = di.field_a;
+          BufferedRandomAccessFile.field_d = HighscoreSubmissionAndStartupSupport.field_a;
           return IntrusiveNodeHashTable.field_a;
         }
         return null;
@@ -226,7 +226,7 @@ final class dl {
           param1.field_e.field_g = param1;
           param1.field_g.field_e = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "dl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "dl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -251,7 +251,7 @@ final class dl {
           dj.field_b.field_q = ki.field_H.field_j;
           tj.b(653);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "dl.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "dl.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

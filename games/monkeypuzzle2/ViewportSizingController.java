@@ -40,7 +40,7 @@ final class ViewportSizingController {
           var3.writeByte(param0.field_g, -49152);
           var3.writeByte(param0.field_j, -49152);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "oe.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "oe.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -61,14 +61,14 @@ final class ViewportSizingController {
           this.field_n = false;
         }
         if (!this.field_n) {
-          if (this.field_j <= ub.field_b) {
+          if (this.field_j <= RasterBufferAndIntroSupport.field_b) {
             if (this.field_j > 0) {
               AlphaWidgetContainer.field_D = 0;
             }
           } else {
-            AlphaWidgetContainer.field_D = (-ub.field_b + this.field_j) / 2;
+            AlphaWidgetContainer.field_D = (-RasterBufferAndIntroSupport.field_b + this.field_j) / 2;
           }
-          if (ub.field_b != this.field_p) {
+          if (RasterBufferAndIntroSupport.field_b != this.field_p) {
             this.field_r.resizeViewport(this.field_q, this.field_p, -116);
           } else {
             if (this.field_q != GuestPlayConfirmationForm.field_z) {
@@ -120,7 +120,7 @@ final class ViewportSizingController {
           }
           AccountRegistrationPanel.field_E = 0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "oe.F(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "oe.F(" + param0 + ')');
         }
     }
 
@@ -171,12 +171,12 @@ final class ViewportSizingController {
             }
           }
         }
-        if (ub.field_b != var2 ||
+        if (RasterBufferAndIntroSupport.field_b != var2 ||
           var3 != GuestPlayConfirmationForm.field_z) {
           this.field_r.resizeViewport(var3, var2, -121);
         }
         if (this.field_j > 0) {
-          AlphaWidgetContainer.field_D = (-ub.field_b + this.field_j) / 2;
+          AlphaWidgetContainer.field_D = (-RasterBufferAndIntroSupport.field_b + this.field_j) / 2;
         }
     }
 

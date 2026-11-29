@@ -34,7 +34,7 @@ final class n {
           if (param2 <= 114) {
             field_d = (float[][]) null;
           }
-          stackIn_6_0 = IntrusiveDeque.a((byte) 101, param1.getFile(255, param4, param3));
+          stackIn_6_0 = IntrusiveDeque.buildDecodedBinaryBitmapFont((byte) 101, param1.getFile(255, param4, param3));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -52,7 +52,7 @@ final class n {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

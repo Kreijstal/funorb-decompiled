@@ -25,7 +25,7 @@ abstract class ModalDialog extends WidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "rh.EB(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "rh.EB(" + param0 + ')');
         }
     }
 
@@ -47,7 +47,7 @@ abstract class ModalDialog extends WidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2_ref), "rh.CB(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2_ref), "rh.CB(" + param0 + ')');
         }
     }
 
@@ -67,7 +67,7 @@ abstract class ModalDialog extends WidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "rh.SA(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "rh.SA(" + param0 + ')');
         }
     }
 
@@ -93,7 +93,7 @@ abstract class ModalDialog extends WidgetContainer {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -112,7 +112,7 @@ abstract class ModalDialog extends WidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "rh.BB(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "rh.BB(" + param0 + ')');
         }
     }
 
@@ -146,7 +146,7 @@ abstract class ModalDialog extends WidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var5), "rh.P(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var5), "rh.P(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -166,7 +166,7 @@ abstract class ModalDialog extends WidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "rh.Q(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "rh.Q(" + param0 + ')');
         }
     }
 
@@ -251,7 +251,7 @@ abstract class ModalDialog extends WidgetContainer {
           }
           var2Lifetime8 = PcmResampler.a((byte) 76, "notShowingTips");
           if (var2Lifetime8 != null) {
-            lg.field_I = TextLineMetrics.a(var2Lifetime8, (byte) -57);
+            TrackerMusicModule.field_I = TextLineMetrics.a(var2Lifetime8, (byte) -57);
           }
           var2Lifetime9 = PcmResampler.a((byte) 76, "youHaveSeen");
           if (null != var2Lifetime9) {
@@ -388,7 +388,7 @@ abstract class ModalDialog extends WidgetContainer {
           } else {
             stackIn_145_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_144_0), ((StringBuilder) (Object) stackIn_144_1).append(stackIn_145_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_144_0), ((StringBuilder) (Object) stackIn_144_1).append(stackIn_145_2).append(')').toString());
         }
     }
 
@@ -397,7 +397,7 @@ abstract class ModalDialog extends WidgetContainer {
           this.setBounds(param0, 13361, tf.field_b - param2 >> 1, param2, -param0 + DiskCacheWorker.field_l >> 1);
           int var4_int = -46 / ((60 - param1) / 49);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "rh.AB(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "rh.AB(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -424,7 +424,7 @@ abstract class ModalDialog extends WidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "rh.BA(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "rh.BA(" + param0 + ')');
         }
     }
 
@@ -572,7 +572,7 @@ abstract class ModalDialog extends WidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1_ref), "rh.DB(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1_ref), "rh.DB(" + param0 + ')');
         }
     }
 

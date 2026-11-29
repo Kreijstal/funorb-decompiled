@@ -26,7 +26,7 @@ final class ci {
           }
           SoftwareRasterizer.setClip(0, 0, 640, 480);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ci.C(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ci.C(" + param0 + ')');
         }
     }
 
@@ -41,7 +41,7 @@ final class ci {
           i.field_r[param4] = param6;
           mc.field_b[param4] = param3;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ci.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ci.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ')');
         }
     }
 

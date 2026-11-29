@@ -40,7 +40,7 @@ final class d extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2_ref), "d.A(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2_ref), "d.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -65,7 +65,7 @@ final class d extends IntrusiveNode {
           AsyncUrlDownload.field_a = AsyncUrlDownload.field_a + 1;
           this.field_n = fieldTemp$0 & 65535;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "d.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "d.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

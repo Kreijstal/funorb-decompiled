@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hc {
+final class WidgetAppearanceState {
     Sprite[] field_e;
     private int field_i;
     private int field_c;
@@ -21,7 +21,7 @@ final class hc {
         field_h = (int[][]) null;
     }
 
-    final void a(int param0, ak param1, int param2, int param3, UiWidget param4, hc param5) {
+    final void applyDefinedAppearance(int param0, StatefulStyledWidget param1, int param2, int param3, UiWidget param4, WidgetAppearanceState param5) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -33,8 +33,8 @@ final class hc {
         RuntimeException var7 = null;
         try {
           if (this.field_d) {
-            param5.a(param1, param4, (byte) -2, param2, param0);
-            param5.a(0);
+            param5.drawWidgetAppearance(param1, param4, (byte) -2, param2, param0);
+            param5.resetAppearance(0);
           }
           if (this.field_g != -2147483648) {
             param5.field_g = this.field_g;
@@ -60,7 +60,7 @@ final class hc {
           if (param3 > 75) {
             return;
           }
-          this.b(-78, 124);
+          this.setHorizontalContentOffset(-78, 124);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -84,11 +84,11 @@ final class hc {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 
-    final static void a(byte param0, PacketBuffer param1) {
+    final static void readPackedScoreRow(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;
@@ -110,13 +110,13 @@ final class hc {
           AccountRequestState.field_a = AccountRequestState.field_a + (var2_intLifetime2 >> 1);
           mk.field_i = mk.field_i + param1.readUnsignedShort(17277);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "hc.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hc.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final hc a(int param0, int param1) {
+    final WidgetAppearanceState setVerticalContentOffset(int param0, int param1) {
         if (param1 != 215650672) {
-          this.a((byte) 54, true);
+          this.setPaintBeforeApplying((byte) 54, true);
           this.field_g = param0;
           return this;
         }
@@ -144,9 +144,9 @@ final class hc {
         }
     }
 
-    final hc a(int param0, byte param1) {
+    final WidgetAppearanceState setTextColor(int param0, byte param1) {
         if (param1 != -3) {
-          hc.clearStaticReferences((byte) 54);
+          WidgetAppearanceState.clearStaticReferences((byte) 54);
           this.field_f = param0;
           return this;
         }
@@ -154,9 +154,9 @@ final class hc {
         return this;
     }
 
-    final hc a(int param0, Sprite[] param1) {
+    final WidgetAppearanceState setFrameSprites(int param0, Sprite[] param1) {
         RuntimeException var3 = null;
-        hc var4 = null;
+        WidgetAppearanceState var4 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -164,8 +164,8 @@ final class hc {
         try {
           this.field_e = param1;
           if (param0 != -20433) {
-            var4 = (hc) null;
-            this.a(-59, (hc) null);
+            var4 = (WidgetAppearanceState) null;
+            this.copyAppearanceTo(-59, (WidgetAppearanceState) null);
           }
           return this;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -178,11 +178,11 @@ final class hc {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
-    final void a(ak param0, UiWidget param1, byte param2, int param3, int param4) {
+    final void drawWidgetAppearance(StatefulStyledWidget param0, UiWidget param1, byte param2, int param3, int param4) {
         BitmapFont stackIn_21_0;
         String stackIn_21_1;
         int stackIn_21_2;
@@ -286,27 +286,27 @@ final class hc {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
-    final hc b(int param0, int param1) {
+    final WidgetAppearanceState setHorizontalContentOffset(int param0, int param1) {
         if (param0 < 117) {
-          return (hc) null;
+          return (WidgetAppearanceState) null;
         }
         this.field_i = param1;
         return this;
     }
 
-    final hc a(boolean param0, int param1) {
+    final WidgetAppearanceState setTextShadowColor(boolean param0, int param1) {
         if (!param0) {
-          return (hc) null;
+          return (WidgetAppearanceState) null;
         }
         this.field_b = param1;
         return this;
     }
 
-    final void a(int param0, hc param1) {
+    final void copyAppearanceTo(int param0, WidgetAppearanceState param1) {
         try {
           param1.field_d = this.field_d;
           param1.field_g = this.field_g;
@@ -318,19 +318,19 @@ final class hc {
           param1.field_i = this.field_i;
           param1.field_b = this.field_b;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "hc.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hc.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final hc a(byte param0, boolean param1) {
+    final WidgetAppearanceState setPaintBeforeApplying(byte param0, boolean param1) {
         if (param0 != -48) {
-          return (hc) null;
+          return (WidgetAppearanceState) null;
         }
         this.field_d = param1 ? true : false;
         return this;
     }
 
-    final void a(int param0) {
+    final void resetAppearance(int param0) {
         this.field_i = param0;
         this.field_g = 0;
         this.field_e = null;
@@ -340,7 +340,7 @@ final class hc {
         this.field_c = 256;
     }
 
-    hc() {
+    WidgetAppearanceState() {
         this.field_i = -2147483648;
         this.field_b = -2;
         this.field_e = null;

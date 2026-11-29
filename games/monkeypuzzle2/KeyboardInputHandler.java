@@ -11,7 +11,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           if (null != TextFieldValidator.field_k) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 && var2_int != 65535 &&
-              ak.isSupportedCp1252KeyCharacter(-1, (char) var2_int)) {
+              StatefulStyledWidget.isSupportedCp1252KeyCharacter(-1, (char) var2_int)) {
               var3 = 1 + SingleChildWidgetContainer.field_w & 127;
               if (PcmResampler.field_b != var3) {
                 GrowableIntArray.field_e[SingleChildWidgetContainer.field_w] = -1;
@@ -22,7 +22,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           param0.consume();
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "tk.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "tk.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -45,8 +45,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           WeightedObjectCache.field_c = 0;
           var2_int = param0.getKeyCode();
           if (var2_int >= 0 &&
-            var2_int < cb.field_c.length) {
-            var2_int = cb.field_c[var2_int];
+            var2_int < GameSocketAndFontSupport.field_c.length) {
+            var2_int = GameSocketAndFontSupport.field_c[var2_int];
             if ((var2_int & 128) != 0) {
               var2_int = -1;
             }
@@ -87,7 +87,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -103,8 +103,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             WeightedObjectCache.field_c = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              var2_int < cb.field_c.length) {
-              var2_int = cb.field_c[var2_int] & -129;
+              var2_int < GameSocketAndFontSupport.field_c.length) {
+              var2_int = GameSocketAndFontSupport.field_c[var2_int] & -129;
             } else {
               var2_int = -1;
             }
@@ -129,7 +129,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -187,7 +187,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -206,7 +206,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             vf.field_a = -1;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "tk.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "tk.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

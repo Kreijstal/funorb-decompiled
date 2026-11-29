@@ -10,7 +10,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     static int field_m;
     static byte[][] field_k;
     static int field_f;
-    static lg field_g;
+    static TrackerMusicModule field_g;
     int field_l;
     int field_h;
 
@@ -23,14 +23,14 @@ final class TextHotspotBounds extends IntrusiveNode {
         field_g = null;
     }
 
-    final static void a(int param0, lg param1) {
+    final static void a(int param0, TrackerMusicModule param1) {
         try {
           if (param0 != 50) {
             TextHotspotBounds.clearDeclaredStaticReferences(87);
           }
-          ve.a(82, 0, 0, param1);
+          ve.switchTrackerMusic(82, 0, 0, param1);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "bl.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "bl.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -3,12 +3,12 @@
  */
 import java.io.*;
 
-final class cb {
+final class GameSocketAndFontSupport {
     static int[] field_c;
     static byte[][] field_b;
     static IntrusiveDeque field_a;
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean pollGameSocketConnection(int param0, boolean param1) {
         try {
           long dupTemp$1 = 0L;
           hb var2_ref_hb = null;
@@ -17,7 +17,7 @@ final class cb {
           int stackIn_10_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == qg.field_a) {
-            qg.field_a = IntrusiveDeque.field_g.requestDirectSocket(di.field_d, 0, IntrusiveNodeHashTable.field_g);
+            qg.field_a = IntrusiveDeque.field_g.requestDirectSocket(HighscoreSubmissionAndStartupSupport.field_d, 0, IntrusiveNodeHashTable.field_g);
           }
           if (qg.field_a.status == 0) {
             return false;
@@ -36,7 +36,7 @@ final class cb {
               bk.field_f = stackIn_10_0;
               il.field_e = stackIn_10_0;
               hk.field_l = stackIn_10_0;
-              dk.field_h = ii.field_r;
+              dk.field_h = WidgetStyleProperties.field_r;
               var2_ref_hb.position = 0;
               LoginPanel.a(j.field_a, SectorCacheStore.field_c, kc.field_c, false, rl.field_a);
               SocketConnector.a((byte) -71, -1);
@@ -59,7 +59,7 @@ final class cb {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void clearSharedInputHandler(boolean param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
@@ -84,7 +84,7 @@ final class cb {
         field_b = (byte[][]) null;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isGameSessionConnected(boolean param0) {
         if (param0) {
           field_c = (int[]) null;
           if (null == IsaacRandom.field_g) {
@@ -104,7 +104,7 @@ final class cb {
         return false;
     }
 
-    final static CoverageBitmapFont a(String param0, ResourceArchive param1, int param2, ResourceArchive param3, String param4) {
+    final static CoverageBitmapFont loadCoverageBitmapFontByName(String param0, ResourceArchive param1, int param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -123,7 +123,7 @@ final class cb {
           var5_int = param3.getGroupIdByName(param0, (byte) -105);
           var6 = param3.getFileIdByName(param4, var5_int, -28459);
           if (param2 > -66) {
-            cb.a(false);
+            GameSocketAndFontSupport.isGameSessionConnected(false);
           }
           stackIn_3_0 = ArchiveNetworkClient.a(param1, -26348, param3, var6, var5_int);
           return stackIn_3_0;
@@ -155,7 +155,7 @@ final class cb {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

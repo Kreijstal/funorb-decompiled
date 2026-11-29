@@ -9,7 +9,7 @@ final class vl extends IntrusiveNode {
     static boolean field_j;
     int field_l;
     int field_i;
-    static qf field_h;
+    static TrackerModulePlayer field_h;
     int field_n;
     int field_k;
 

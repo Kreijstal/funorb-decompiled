@@ -4,7 +4,7 @@
 final class WeightedObjectCache {
     private IterableNodeHashTable field_b;
     static String field_a;
-    static lg field_i;
+    static TrackerMusicModule field_i;
     static volatile int field_c;
     static boolean field_h;
     private int field_e;
@@ -31,7 +31,7 @@ final class WeightedObjectCache {
           this.field_g.addLast(12, var6_ref);
           ((b) ((Object) var6_ref)).field_f = (long)param2;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "je.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "je.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -70,7 +70,7 @@ final class WeightedObjectCache {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -79,7 +79,7 @@ final class WeightedObjectCache {
           int var5_int = -91 / ((-39 - param2) / 45);
           this.a(param1, 1, 0, param0);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "je.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "je.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

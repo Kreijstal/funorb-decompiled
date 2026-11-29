@@ -77,7 +77,7 @@ abstract class kc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1_ref), "kc.I(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1_ref), "kc.I(" + param0 + ')');
         }
     }
 

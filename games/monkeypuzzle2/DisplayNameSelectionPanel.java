@@ -38,7 +38,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -82,7 +82,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -95,7 +95,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           }
           this.field_D.field_w = this.canSubmitDisplayName(-110);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "eb.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "eb.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -110,7 +110,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           var4 = param0;
           ((EditableTextField) ((Object) var3)).setText(false, -5905, var4);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "eb.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "eb.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -148,7 +148,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var5), "eb.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var5), "eb.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -217,7 +217,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1_ref), "eb.S(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1_ref), "eb.S(" + param0 + ')');
         }
     }
 
@@ -307,10 +307,10 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               var1.unlinkSecondary(7847);
               ok.field_a.addFirst(-8212, var1);
             } else {
-              if (ri.field_b == var1.field_t) {
+              if (GameAssetsAndSpriteSupport.field_b == var1.field_t) {
                 var1.unlink(-19822);
                 var1.unlinkSecondary(7847);
-                ri.field_b.addFirst(-8212, var1);
+                GameAssetsAndSpriteSupport.field_b.addFirst(-8212, var1);
               }
             }
             var1.field_t = null;
@@ -375,7 +375,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                       if (var5.field_j == var4 ||
                         var4 == var5.field_i) {
                         var5.unlink(-19822);
-                        aj.field_b.addFirst(-8212, var5);
+                        AccountFormTextValue.field_b.addFirst(-8212, var5);
                       }
                       var5 = (il) (ArchiveProvider.field_a.nextBackward((byte) 63));
                     }
@@ -661,15 +661,15 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               }
               if ((decompiledFrameCompleted8) &&
                 (decompiledFrameCompleted7) &&
-                (ri.field_b == var4.field_t)) {
-                ri.field_b.addFirst(-8212, var4);
+                (GameAssetsAndSpriteSupport.field_b == var4.field_t)) {
+                GameAssetsAndSpriteSupport.field_b.addFirst(-8212, var4);
               }
               var4.field_t = null;
             }
             var4 = (ki) (ok.field_a.nextBackward((byte) 63));
           }
           if (var1_int == 0) {
-            if (ub.field_a) {
+            if (RasterBufferAndIntroSupport.field_a) {
               IterableNodeHashTable.field_e = 0;
             }
           } else {
@@ -710,7 +710,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1_ref), "eb.G(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1_ref), "eb.G(" + param0 + ')');
         }
     }
 
@@ -772,7 +772,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -819,7 +819,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param6).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -856,7 +856,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

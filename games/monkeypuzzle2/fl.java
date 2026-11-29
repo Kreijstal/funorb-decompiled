@@ -24,7 +24,7 @@ final class fl {
           TextHotspotBounds.field_f = 640;
           LabeledWidgetContainer.field_D = 640;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "fl.C(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "fl.C(" + param0 + ')');
         }
     }
 
@@ -38,10 +38,10 @@ final class fl {
 
     final static void a(int param0) {
         if (~IsaacRandom.field_e > param0) {
-          w.a(-1, 32 + IsaacRandom.field_e);
+          w.setMusicVolume(-1, 32 + IsaacRandom.field_e);
           return;
         }
-        w.a(-1, 256);
+        w.setMusicVolume(-1, 256);
     }
 
     static {

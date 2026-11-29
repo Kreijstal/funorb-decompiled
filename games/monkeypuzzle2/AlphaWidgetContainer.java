@@ -40,7 +40,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -72,7 +72,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           this.field_F = 256;
           this.field_v = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ue.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ue.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

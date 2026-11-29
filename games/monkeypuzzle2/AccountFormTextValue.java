@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj {
+final class AccountFormTextValue {
     static Sprite field_e;
     static IntrusiveDeque field_b;
     static String field_d;
@@ -10,14 +10,14 @@ final class aj {
     static volatile boolean field_c;
     static int field_f;
 
-    final boolean b(int param0) {
+    final boolean shouldIncludeText(int param0) {
         if (param0 != 0) {
           return true;
         }
         return this.field_g;
     }
 
-    aj(String param0) {
+    AccountFormTextValue(String param0) {
         this(param0, false);
     }
 
@@ -26,11 +26,11 @@ final class aj {
         field_d = null;
         field_e = null;
         if (param0 != -14958) {
-          aj.clearStaticReferences(-119);
+          AccountFormTextValue.clearStaticReferences(-119);
         }
     }
 
-    final String a(byte param0) {
+    final String getText(byte param0) {
         if (param0 >= -75) {
           field_f = -96;
           return this.field_a;
@@ -38,7 +38,7 @@ final class aj {
         return this.field_a;
     }
 
-    aj(String param0, boolean param1) {
+    AccountFormTextValue(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_11_0 = null;
@@ -67,7 +67,7 @@ final class aj {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -11,12 +11,12 @@ final class IterableNodeHashTable implements Iterable {
     static String field_b;
     static int field_c;
 
-    final static lg a(int param0, String param1, String param2, SoundCache param3, ResourceArchive param4) {
+    final static TrackerMusicModule loadTrackerMusicByName(int param0, String param1, String param2, SoundCache param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
-        lg stackIn_2_0 = null;
-        lg stackIn_4_0 = null;
+        TrackerMusicModule stackIn_2_0 = null;
+        TrackerMusicModule stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -29,12 +29,12 @@ final class IterableNodeHashTable implements Iterable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 2570) {
-            stackIn_2_0 = (lg) null;
+            stackIn_2_0 = (TrackerMusicModule) null;
             return stackIn_2_0;
           }
           var5_int = param4.getGroupIdByName(param2, (byte) -105);
           var6 = param4.getFileIdByName(param1, var5_int, -28459);
-          stackIn_4_0 = ei.a(param4, (byte) 115, param3, var6, var5_int);
+          stackIn_4_0 = ei.loadTrackerMusicById(param4, (byte) 115, param3, var6, var5_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -64,7 +64,7 @@ final class IterableNodeHashTable implements Iterable {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -79,7 +79,7 @@ final class IterableNodeHashTable implements Iterable {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        IterableNodeHashTable.a(54, (String) null, (String) null, (SoundCache) null, (ResourceArchive) null);
+        IterableNodeHashTable.loadTrackerMusicByName(54, (String) null, (String) null, (SoundCache) null, (ResourceArchive) null);
         StripedProgressWidget.field_C.replaceContent((byte) 121, ResizableModalDialog.field_F);
     }
 
@@ -87,7 +87,7 @@ final class IterableNodeHashTable implements Iterable {
         throw new Error();
     }
 
-    final static void a(byte param0) {
+    final static void clearMeshFaceDepthBuckets(byte param0) {
         int[] var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
@@ -119,7 +119,7 @@ final class IterableNodeHashTable implements Iterable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1_ref), "dc.E(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1_ref), "dc.E(" + param0 + ')');
         }
     }
 
@@ -146,7 +146,7 @@ final class IterableNodeHashTable implements Iterable {
           param2.previous.next = param2;
           param2.key = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "dc.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "dc.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

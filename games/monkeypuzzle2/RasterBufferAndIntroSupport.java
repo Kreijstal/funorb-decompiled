@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ub {
+final class RasterBufferAndIntroSupport {
     static String field_d;
     static int field_b;
     static String field_c;
@@ -13,7 +13,7 @@ final class ub {
         }
     }
 
-    final static AwtRasterBuffer a(byte param0, int param1, java.awt.Component param2, int param3) {
+    final static AwtRasterBuffer createComponentRasterBuffer(byte param0, int param1, java.awt.Component param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -29,7 +29,7 @@ final class ub {
           try {
             try {
               if (param0 >= -46) {
-                ub.clearStaticReferences(-125);
+                RasterBufferAndIntroSupport.clearStaticReferences(-125);
               }
               var4 = Class.forName("BufferedImageRasterBuffer");
               var5 = (AwtRasterBuffer) (var4.newInstance());
@@ -54,7 +54,7 @@ final class ub {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -63,7 +63,7 @@ final class ub {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean hasStartupIntroFinished(boolean param0) {
         if (param0) {
           return DiskCacheWorker.field_i > 250 ? true : false;
         }
@@ -71,11 +71,11 @@ final class ub {
         return DiskCacheWorker.field_i > 250 ? true : false;
     }
 
-    public static void a(boolean param0) {
+    public static void clearRasterSupportReferences(boolean param0) {
         field_d = null;
         field_c = null;
         if (param0) {
-          ub.b(true);
+          RasterBufferAndIntroSupport.hasStartupIntroFinished(true);
         }
     }
 

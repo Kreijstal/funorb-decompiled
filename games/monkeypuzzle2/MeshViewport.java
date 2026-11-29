@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ig {
+final class MeshViewport {
     static int[] field_i;
     private static int[] field_g;
     static int field_a;
@@ -12,8 +12,8 @@ final class ig {
     static int field_c;
     private static int[] field_e;
 
-    final static void b() {
-        ig.a(SoftwareRasterizer.field_a, SoftwareRasterizer.field_f, SoftwareRasterizer.field_j, SoftwareRasterizer.field_k);
+    final static void syncViewportToRasterClip() {
+        MeshViewport.setViewportBounds(SoftwareRasterizer.field_a, SoftwareRasterizer.field_f, SoftwareRasterizer.field_j, SoftwareRasterizer.field_k);
     }
 
     public static void clearStaticReferences() {
@@ -24,16 +24,16 @@ final class ig {
         field_g = null;
     }
 
-    private final static void c() {
+    private final static void centerProjection() {
         field_h = field_c / 2;
         field_f = field_a / 2;
     }
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void setViewportBounds(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         field_c = param2 - param0;
         field_a = param3 - param1;
-        ig.c();
+        MeshViewport.centerProjection();
         if (field_i.length < field_a) {
           field_i = new int[i.roundUpPowerOfTwo(field_a, true)];
         }

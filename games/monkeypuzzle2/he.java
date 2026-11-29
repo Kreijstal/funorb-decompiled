@@ -14,9 +14,9 @@ final class he extends IntrusiveNode {
         try {
           for (var1_int = param0; 1000 > var1_int; var1_int++) {
             var2 = new ki(-1, 0, var1_int);
-            ri.field_b.addFirst(-8212, var2);
+            GameAssetsAndSpriteSupport.field_b.addFirst(-8212, var2);
             e.field_a[var1_int] = var2;
-            aj.field_b.addFirst(param0 ^ -8212, new il((ki) null, (ki) null, 32.0f));
+            AccountFormTextValue.field_b.addFirst(param0 ^ -8212, new il((ki) null, (ki) null, 32.0f));
           }
           SecondaryNodeDequeIterator.field_b.bindAsRenderTarget();
           SoftwareRasterizer.fillCircle(SecondaryNodeDequeIterator.field_b.field_m >> 1, SecondaryNodeDequeIterator.field_b.field_n >> 1, (SecondaryNodeDequeIterator.field_b.field_m >> 1) - 1, 16711680);
@@ -26,7 +26,7 @@ final class he extends IntrusiveNode {
           ok.field_d = false;
           sc.field_c = 0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "he.C(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "he.C(" + param0 + ')');
         }
     }
 

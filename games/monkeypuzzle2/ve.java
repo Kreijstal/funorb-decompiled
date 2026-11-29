@@ -48,51 +48,51 @@ final class ve extends mg {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void a(int param0, int param1, int param2, lg param3) {
+    final static void switchTrackerMusic(int param0, int param1, int param2, TrackerMusicModule param3) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          if (lg.field_M == param3) {
+          if (TrackerMusicModule.field_M == param3) {
             return;
           }
           if (null != vl.field_h &&
             param3 != null &&
             param1 != 0) {
-            vl.field_h.a(param3, param2, 0, param1);
+            vl.field_h.scheduleModuleTransition(param3, param2, 0, param1);
           } else {
             if (vl.field_h != null) {
               i.field_p.removeOwnedListener(vl.field_h);
               vl.field_h = null;
             }
             if (param3 != null) {
-              vl.field_h = new qf(param3);
-              w.a(-1, IsaacRandom.field_e);
+              vl.field_h = new TrackerModulePlayer(param3);
+              w.setMusicVolume(-1, IsaacRandom.field_e);
               if (param3 == kb.field_d) {
-                vl.field_h.a(false);
+                vl.field_h.setLoopPlayback(false);
                 i.field_p.addListener(vl.field_h);
               } else {
                 if (TextHotspotBounds.field_g == param3) {
-                  vl.field_h.a(false);
+                  vl.field_h.setLoopPlayback(false);
                   i.field_p.addListener(vl.field_h);
                 } else {
                   if (param3 != b.field_l) {
                     i.field_p.addListener(vl.field_h);
                   } else {
-                    vl.field_h.a(false);
+                    vl.field_h.setLoopPlayback(false);
                     i.field_p.addListener(vl.field_h);
                   }
                 }
               }
             }
           }
-          lg.field_M = param3;
+          TrackerMusicModule.field_M = param3;
           if (param0 > 64) {
             return;
           }
@@ -108,7 +108,7 @@ final class ve extends mg {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 

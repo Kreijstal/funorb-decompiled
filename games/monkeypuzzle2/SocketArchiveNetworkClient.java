@@ -371,7 +371,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             } else {
               stackIn_27_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -435,9 +435,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         he var1 = var3;
         if (var1 != null) {
           var2 = em.field_B;
-          GuestPlayConfirmationForm.a(10, BoundedRandomAccessFile.field_j, (byte) -128, NodeHashTableIterator.field_e, var2, ii.field_B);
+          GuestPlayConfirmationForm.a(10, BoundedRandomAccessFile.field_j, (byte) -128, NodeHashTableIterator.field_e, var2, WidgetStyleProperties.field_B);
           IntHashTable.field_b[var3.field_h].drawQuarterSizeAveraged(25, var2 + 15);
-          BoundedRandomAccessFile.field_e.drawParagraph(rb.field_hb[var3.field_h], 67, var2 + 15, BoundedRandomAccessFile.field_j - 72, ii.field_B - 30, 1, -1, 1, 1, BoundedRandomAccessFile.field_e.field_C + BoundedRandomAccessFile.field_e.field_D);
+          BoundedRandomAccessFile.field_e.drawParagraph(rb.field_hb[var3.field_h], 67, var2 + 15, BoundedRandomAccessFile.field_j - 72, WidgetStyleProperties.field_B - 30, 1, -1, 1, 1, BoundedRandomAccessFile.field_e.field_C + BoundedRandomAccessFile.field_e.field_D);
         }
         if (param0 != 1) {
           SocketArchiveNetworkClient.f(47);

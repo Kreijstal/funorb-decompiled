@@ -44,15 +44,15 @@ final class wg extends IntrusiveNode {
                   LoginPanel.field_K[3].drawDownscaledAreaAveraged(15, 79, 32, 32);
                 } else {
                   if (var3 == 1) {
-                    ak.field_t[1].draw(15, 15);
-                    ak.field_t[2].draw(15, 47);
+                    StatefulStyledWidget.field_t[1].draw(15, 15);
+                    StatefulStyledWidget.field_t[2].draw(15, 47);
                     tl.field_b.draw(15, 79);
                   } else {
                     if (var3 == 2) {
                       SoftwareRasterizer.setClip(15, 15, 42, 106);
                       NodeHashTableIterator.field_h.draw(15, 15);
                       hb.field_m[4][0].draw(15, 47);
-                      ak.field_t[4].draw(15, 79);
+                      StatefulStyledWidget.field_t[4].draw(15, 79);
                     }
                   }
                 }
@@ -63,8 +63,8 @@ final class wg extends IntrusiveNode {
               }
             } else {
               nh.field_f[0][0][0].draw(15, 15);
-              ak.field_t[0].draw(15, 47);
-              ak.field_t[0].draw(15, 79);
+              StatefulStyledWidget.field_t[0].draw(15, 47);
+              StatefulStyledWidget.field_t[0].draw(15, 79);
             }
           }
           ac.field_a.setAsRasterTarget((byte) 118);
@@ -77,7 +77,7 @@ final class wg extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "wg.A(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "wg.A(" + param0 + ')');
         }
     }
 
@@ -110,7 +110,7 @@ final class wg extends IntrusiveNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -139,7 +139,7 @@ final class wg extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -208,7 +208,7 @@ final class wg extends IntrusiveNode {
             } else {
               stackIn_18_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(',').append(param4).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -276,7 +276,7 @@ final class wg extends IntrusiveNode {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -317,7 +317,7 @@ final class wg extends IntrusiveNode {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
         }
     }
 

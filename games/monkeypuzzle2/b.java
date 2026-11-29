@@ -7,7 +7,7 @@ abstract class b extends DualLinkNode {
     int field_n;
     static int field_m;
     static volatile int field_k;
-    static lg field_l;
+    static TrackerMusicModule field_l;
 
     public static void e(int param0) {
         try {
@@ -16,7 +16,7 @@ abstract class b extends DualLinkNode {
           field_l = null;
           int var1_int = -21 % ((param0 - 32) / 58);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "b.B(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "b.B(" + param0 + ')');
         }
     }
 
@@ -111,8 +111,8 @@ abstract class b extends DualLinkNode {
           var9 = param2[3] * var21Lifetime1 + var22Lifetime1 * param2[4] + var23Lifetime1 * param2[5] >> 16 - uc.field_b;
           var10 = param2[8] * var23Lifetime1 + (var22Lifetime1 * param2[7] + param2[6] * var21Lifetime1) >> 16 - uc.field_b;
           var11 = var21Lifetime1 * param2[9] - (-(param2[10] * var22Lifetime1) - var23Lifetime1 * param2[11]) >> 16;
-          var21Lifetime2 = ig.field_h;
-          var22Lifetime2 = ig.field_f;
+          var21Lifetime2 = MeshViewport.field_h;
+          var22Lifetime2 = MeshViewport.field_f;
           var23Lifetime2 = 0;
           scanLoop1: while (true) {
             if (param4.field_e > var23Lifetime2) {
@@ -186,7 +186,7 @@ abstract class b extends DualLinkNode {
               stackIn_55_1 = -19;
             }
             if (stackIn_55_0 > stackIn_55_1) {
-              field_l = (lg) null;
+              field_l = (TrackerMusicModule) null;
             }
             break;
           }
@@ -249,7 +249,7 @@ abstract class b extends DualLinkNode {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -260,12 +260,12 @@ abstract class b extends DualLinkNode {
           if (param0 != -21342) {
             field_m = 117;
           }
-          ec.a(1);
+          ClientStartupAndDialogSupport.pollAccountDialogAction(1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "b.D(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "b.D(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -285,7 +285,7 @@ abstract class b extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var5), "b.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var5), "b.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -293,7 +293,7 @@ abstract class b extends DualLinkNode {
         try {
           this.field_n = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "b.<init>(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "b.<init>(" + param0 + ')');
         }
     }
 
@@ -311,7 +311,7 @@ abstract class b extends DualLinkNode {
             return (IndexedSprite[]) (stackIn_2_0);
           }
           if (param1 != 10) {
-            field_l = (lg) null;
+            field_l = (TrackerMusicModule) null;
           }
           stackIn_7_0 = hk.a((byte) 1);
           return stackIn_7_0;
@@ -325,7 +325,7 @@ abstract class b extends DualLinkNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
         }
     }
 

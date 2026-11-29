@@ -3,14 +3,14 @@
  */
 import java.util.*;
 
-final class ec {
+final class ClientStartupAndDialogSupport {
     static String field_c;
     static AsyncUrlDownload field_e;
     static ResourceArchive field_a;
     static Calendar field_b;
     static int field_d;
 
-    final static int a(int param0) {
+    final static int pollAccountDialogAction(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -60,7 +60,7 @@ final class ec {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "ec.D(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "ec.D(" + param0 + ')');
         }
     }
 
@@ -74,7 +74,7 @@ final class ec {
         field_c = null;
     }
 
-    final static void b(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -179,11 +179,11 @@ final class ec {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "ec.B(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "ec.B(" + param0 + ')');
         }
     }
 
-    final static String a(ResourceArchive param0, String param1, String param2, int param3) {
+    final static String formatArchiveLoadingStatus(ResourceArchive param0, String param1, String param2, int param3) {
         RuntimeException var4 = null;
         String stackIn_2_0 = null;
         String stackIn_6_0 = null;
@@ -227,7 +227,7 @@ final class ec {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 

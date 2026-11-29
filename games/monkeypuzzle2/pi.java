@@ -46,7 +46,7 @@ final class pi extends DualLinkNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -111,7 +111,7 @@ final class pi extends DualLinkNode {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -147,13 +147,13 @@ final class pi extends DualLinkNode {
           m.field_h = m.field_h + 1;
           var1_int = 6;
           if (0 == m.field_h % var1_int) {
-            for (var2 = 0; var2 < ii.field_E; var2++) {
+            for (var2 = 0; var2 < WidgetStyleProperties.field_E; var2++) {
               stackIn_20_0 = -1;
-              stackIn_20_1 = ~ii.field_U[var2];
+              stackIn_20_1 = ~WidgetStyleProperties.field_U[var2];
               if (stackIn_20_0 >= stackIn_20_1) {
-                ii.field_U[var2] = ii.field_U[var2] + 1;
-                if (3 <= ii.field_U[var2]) {
-                  ii.field_U[var2] = -2;
+                WidgetStyleProperties.field_U[var2] = WidgetStyleProperties.field_U[var2] + 1;
+                if (3 <= WidgetStyleProperties.field_U[var2]) {
+                  WidgetStyleProperties.field_U[var2] = -2;
                 }
               }
             }
@@ -211,8 +211,8 @@ final class pi extends DualLinkNode {
                   var5 = 1.0f;
                 }
                 if (var5 >= 0.9700000286102295f &&
-                  ii.field_U[var7] == -1) {
-                  ii.field_U[var7] = 0;
+                  WidgetStyleProperties.field_U[var7] == -1) {
+                  WidgetStyleProperties.field_U[var7] = 0;
                   AccountServiceResult.a((byte) 113, ke.field_h[5]);
                 }
                 var3.field_B = rl.field_c[var7][0] + (-rl.field_c[var7][0] + da.field_b[var7][0]) * var5;
@@ -238,7 +238,7 @@ final class pi extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "pi.E(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "pi.E(" + param0 + ')');
         }
     }
 
@@ -314,7 +314,7 @@ final class pi extends DualLinkNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

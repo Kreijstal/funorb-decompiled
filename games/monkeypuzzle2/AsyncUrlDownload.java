@@ -17,7 +17,7 @@ final class AsyncUrlDownload implements Runnable {
     static int field_a;
     private PlatformTask field_c;
 
-    final static void a(byte param0, gg param1, int param2, int param3) {
+    final static void a(byte param0, NineSliceFrame param1, int param2, int param3) {
         AccountNameAvailabilityValidator.field_u = param1;
         wg.field_h = param2;
         if (param0 != -39) {
@@ -26,7 +26,7 @@ final class AsyncUrlDownload implements Runnable {
         try {
           rb.field_cb = param3;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "qa.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "qa.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -37,8 +37,8 @@ final class AsyncUrlDownload implements Runnable {
           field_b = null;
           return;
         }
-        gg var2 = (gg) null;
-        AsyncUrlDownload.a((byte) -50, (gg) null, 114, 54);
+        NineSliceFrame var2 = (NineSliceFrame) null;
+        AsyncUrlDownload.a((byte) -50, (NineSliceFrame) null, 114, 54);
         field_i = null;
         field_b = null;
     }
@@ -217,7 +217,7 @@ final class AsyncUrlDownload implements Runnable {
           this.field_f = param1;
           this.field_e = new PacketBuffer(param2);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "qa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "qa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

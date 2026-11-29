@@ -37,7 +37,7 @@ final class jf extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "jf.B(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "jf.B(" + param0 + ')');
         }
     }
 
@@ -55,7 +55,7 @@ final class jf extends IntrusiveNode {
             this.a(67, 55, 21, -107, -21, 22, 114, (int[]) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "jf.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "jf.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ')');
         }
     }
 

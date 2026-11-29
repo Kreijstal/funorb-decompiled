@@ -18,7 +18,7 @@ final class rl {
           if (param1 == null) {
             return null;
           }
-          var2 = new CoverageBitmapFont(param1, ValidatedTextField.field_P, mb.field_b, da.field_c, StandardContentDialog.field_ab, fk.field_d, cb.field_b);
+          var2 = new CoverageBitmapFont(param1, ValidatedTextField.field_P, mb.field_b, da.field_c, StandardContentDialog.field_ab, fk.field_d, GameSocketAndFontSupport.field_b);
           gb.a(param0 + 32415);
           if (param0 != -32466) {
             field_c = (float[][]) null;
@@ -35,7 +35,7 @@ final class rl {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 

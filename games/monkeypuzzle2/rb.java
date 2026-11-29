@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rb extends ii {
+final class rb extends WidgetStyleProperties {
     String field_bb;
     static int field_cb;
     static int field_eb;
@@ -18,14 +18,14 @@ final class rb extends ii {
           return 0;
         }
         if (fe.field_h != 0) {
-          if (ec.field_a != null) {
-            if (!ec.field_a.ensureIndexLoaded(-58)) {
+          if (ClientStartupAndDialogSupport.field_a != null) {
+            if (!ClientStartupAndDialogSupport.field_a.ensureIndexLoaded(-58)) {
               return 14;
             }
-            if (!ec.field_a.hasGroupName("", (byte) -102)) {
+            if (!ClientStartupAndDialogSupport.field_a.hasGroupName("", (byte) -102)) {
               return 29;
             }
-            if (!ec.field_a.tryLoadGroupByName(0, "")) {
+            if (!ClientStartupAndDialogSupport.field_a.tryLoadGroupByName(0, "")) {
               return 29;
             }
           }
@@ -41,10 +41,10 @@ final class rb extends ii {
           if (!DebouncedFieldValidator.field_a.tryLoadGroupByName(0, "commonui")) {
             return 80;
           }
-          if (!ii.field_m.ensureIndexLoaded(-47)) {
+          if (!WidgetStyleProperties.field_m.ensureIndexLoaded(-47)) {
             return 82;
           }
-          if (!ii.field_m.tryLoadAllGroups(0)) {
+          if (!WidgetStyleProperties.field_m.tryLoadAllGroups(0)) {
             return 86;
           }
         } else {
@@ -60,10 +60,10 @@ final class rb extends ii {
           if (!DebouncedFieldValidator.field_a.tryLoadGroupByName(0, "commonui")) {
             return 60;
           }
-          if (!ii.field_m.ensureIndexLoaded(107)) {
+          if (!WidgetStyleProperties.field_m.ensureIndexLoaded(107)) {
             return 70;
           }
-          if (!ii.field_m.tryLoadAllGroups(0)) {
+          if (!WidgetStyleProperties.field_m.tryLoadAllGroups(0)) {
             return 80;
           }
         }
@@ -126,9 +126,9 @@ final class rb extends ii {
           var5 = var3.readUnsignedShort(17277);
           if (var4 != 0) {
             for (var6_int = 0; var5 > var6_int; var6_int++) {
-              var19_ref = (ki) (ri.field_b.removeLast(param1 + 4069));
+              var19_ref = (ki) (GameAssetsAndSpriteSupport.field_b.removeLast(param1 + 4069));
               var19_ref.a((byte) 126, var3);
-              ri.field_b.addFirst(-8212, var19_ref);
+              GameAssetsAndSpriteSupport.field_b.addFirst(-8212, var19_ref);
             }
             var5 = var3.readUnsignedShort(17277);
           }
@@ -140,7 +140,7 @@ final class rb extends ii {
           var21 = var24;
           var7 = var21;
           for (var8 = 0; var5 > var8; var8++) {
-            var9_ref_ki = (ki) (ri.field_b.removeLast(4011));
+            var9_ref_ki = (ki) (GameAssetsAndSpriteSupport.field_b.removeLast(4011));
             var9_ref_ki.a((byte) 116, var3);
             if (var9_ref_ki.field_w == 2) {
               h.a(3, true);
@@ -219,7 +219,7 @@ final class rb extends ii {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2_ref), "rb.B(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2_ref), "rb.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -242,7 +242,7 @@ final class rb extends ii {
     }
 
     rb() {
-        super(0L, (ii) null);
+        super(0L, (WidgetStyleProperties) null);
     }
 
     static {

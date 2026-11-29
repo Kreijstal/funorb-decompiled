@@ -71,7 +71,7 @@ final class lc implements WidgetRenderer {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -131,7 +131,7 @@ final class lc implements WidgetRenderer {
             } else {
               stackIn_23_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -147,12 +147,12 @@ final class lc implements WidgetRenderer {
           }
           bb.field_a = ProxySocketConnector.a(-66, "");
           bb.field_a.b(16564, false);
-          lh.a(param2, param0, param4, param3 - 3249767);
+          lh.loadCommonInterfaceAssets(param2, param0, param4, param3 - 3249767);
           GrowableIntArray.a(-2);
-          ed.field_c = di.field_a;
-          BufferedRandomAccessFile.field_d = di.field_a;
+          ed.field_c = HighscoreSubmissionAndStartupSupport.field_a;
+          BufferedRandomAccessFile.field_d = HighscoreSubmissionAndStartupSupport.field_a;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "lc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "lc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -168,7 +168,7 @@ final class lc implements WidgetRenderer {
           this.field_g = param0;
           this.field_a = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "lc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "lc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

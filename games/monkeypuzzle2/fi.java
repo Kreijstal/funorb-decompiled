@@ -12,7 +12,7 @@ final class fi {
         if (IntHashTable.field_e != null) {
           ValidationStatusIcon.a(IntHashTable.field_e, (byte) -118);
         }
-        cb.b(true);
+        GameSocketAndFontSupport.clearSharedInputHandler(true);
         MatchingFieldValidator.c(false);
         sc.b(param0);
         if (!bd.a(param0 + 25951)) {

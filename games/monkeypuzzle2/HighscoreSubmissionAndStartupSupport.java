@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class di {
+final class HighscoreSubmissionAndStartupSupport {
     static String field_b;
     static int field_c;
     static String field_d;
@@ -58,11 +58,11 @@ final class di {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static d a(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, byte param8) {
+    final static d queueHighscoreSubmission(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, byte param8) {
         d var9 = null;
         RuntimeException var9_ref = null;
         int var10 = 0;
@@ -88,7 +88,7 @@ final class di {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -161,11 +161,11 @@ final class di {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean containsTextOrReverseIgnoringSeparators(int param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -196,7 +196,7 @@ final class di {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 

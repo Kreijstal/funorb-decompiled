@@ -61,7 +61,7 @@ final class IndexedSprite extends IndexedSpriteState {
         return new Sprite(this.field_c, this.field_l, this.field_a, this.field_k, this.field_i, this.field_d, var2);
     }
 
-    final void b(int param0, int param1) {
+    final void drawOpaque(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;

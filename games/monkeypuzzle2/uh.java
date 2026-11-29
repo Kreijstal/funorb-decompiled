@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class uh extends IntrusiveNode {
-    static lg field_e;
+    static TrackerMusicModule field_e;
 
     final static float[] a(float[] param0, float param1, byte param2) {
         float[] var3 = null;
@@ -35,7 +35,7 @@ final class uh extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -50,7 +50,7 @@ final class uh extends IntrusiveNode {
           ProxyAuthenticationRequiredException.field_d[param1].field_e = param1;
           return;
         }
-        field_e = (lg) null;
+        field_e = (TrackerMusicModule) null;
         ProxyAuthenticationRequiredException.field_d[param1].field_e = param1;
     }
 

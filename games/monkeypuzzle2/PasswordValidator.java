@@ -27,7 +27,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           SoftwareRasterizer.setClip(0, 0, 640, 480);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "df.BA(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "df.BA(" + param0 + ')');
         }
     }
 
@@ -59,7 +59,7 @@ final class PasswordValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "df.C(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "df.C(" + param0 + ')');
         }
     }
 
@@ -79,7 +79,7 @@ final class PasswordValidator extends TextFieldValidator {
           this.field_r = param2;
           this.field_n = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "df.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "df.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -140,7 +140,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_27_0 = DequeCursor.field_d;
             return stackIn_27_0;
           }
-          if (!di.a(95, var6, var5)) {
+          if (!HighscoreSubmissionAndStartupSupport.containsTextOrReverseIgnoringSeparators(95, var6, var5)) {
             return ClientException.field_a;
           }
           stackIn_31_0 = GameApplet.field_b;
@@ -155,7 +155,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_37_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(')').toString());
         }
     }
 
@@ -204,7 +204,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -268,7 +268,7 @@ final class PasswordValidator extends TextFieldValidator {
             } else {
               stackIn_23_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -320,7 +320,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -371,7 +371,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 

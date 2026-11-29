@@ -117,7 +117,7 @@ final class m extends IntrusiveNode {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -148,7 +148,7 @@ final class m extends IntrusiveNode {
             }
             if (param3) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, ub.field_b, GuestPlayConfirmationForm.field_z);
+              var9.fillRect(0, 0, RasterBufferAndIntroSupport.field_b, GuestPlayConfirmationForm.field_z);
             }
             if (param1 == null) {
               param1 = new java.awt.Color(140, 17, 17);
@@ -167,11 +167,11 @@ final class m extends IntrusiveNode {
               var10.setFont(de.field_o);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (-(param0.length() * 6) + 304) / 2, 22);
-              var9.drawImage(ei.field_b, -152 + ub.field_b / 2, -18 + GuestPlayConfirmationForm.field_z / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(ei.field_b, -152 + RasterBufferAndIntroSupport.field_b / 2, -18 + GuestPlayConfirmationForm.field_z / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
-              var7 = ub.field_b / 2 - 152;
+              var7 = RasterBufferAndIntroSupport.field_b / 2 - 152;
               var8 = GuestPlayConfirmationForm.field_z / 2 - 18;
               var9.setColor(param1);
               var9.drawRect(var7, var8, 303, 33);
@@ -186,7 +186,7 @@ final class m extends IntrusiveNode {
             if (null != EditableTextField.field_B) {
               var9.setFont(de.field_o);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(EditableTextField.field_B, ub.field_b / 2 - 6 * EditableTextField.field_B.length() / 2, -26 + GuestPlayConfirmationForm.field_z / 2);
+              var9.drawString(EditableTextField.field_B, RasterBufferAndIntroSupport.field_b / 2 - 6 * EditableTextField.field_B.length() / 2, -26 + GuestPlayConfirmationForm.field_z / 2);
             }
             if (param4 != -3) {
               field_e = (int[]) null;
@@ -213,7 +213,7 @@ final class m extends IntrusiveNode {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -268,7 +268,7 @@ final class m extends IntrusiveNode {
             }
             RichTextLayout.b(2, var5, var4);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              hc.a((byte) 82, var15);
+              WidgetAppearanceState.readPackedScoreRow((byte) 82, var15);
               if (var6_intLifetime1 != 0) {
                 hb.a(de.field_m, var6_intLifetime1, qd.field_a, mk.field_i, 1000, AccountRequestState.field_a);
               } else {
@@ -322,7 +322,7 @@ final class m extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "m.E(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "m.E(" + param0 + ')');
         }
     }
 

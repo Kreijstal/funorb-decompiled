@@ -39,7 +39,7 @@ class RichTextWidget extends ButtonWidget {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -69,7 +69,7 @@ class RichTextWidget extends ButtonWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -102,7 +102,7 @@ class RichTextWidget extends ButtonWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -466,7 +466,7 @@ class RichTextWidget extends ButtonWidget {
           } else {
             stackIn_135_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_134_0), ((StringBuilder) (Object) stackIn_134_1).append(stackIn_135_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_134_0), ((StringBuilder) (Object) stackIn_134_1).append(stackIn_135_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -498,14 +498,14 @@ class RichTextWidget extends ButtonWidget {
           }
           var4 = 0;
           var1_intLifetime1 = var4;
-          while (ii.field_E > var4) {
-            ii.field_U[var4] = -1;
+          while (WidgetStyleProperties.field_E > var4) {
+            WidgetStyleProperties.field_U[var4] = -1;
             var4++;
           }
           TextHotspotBounds.a(50, uh.field_e);
           int var2 = 93 / ((-18 - param0) / 35);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "jj.D(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "jj.D(" + param0 + ')');
         }
     }
 
@@ -530,7 +530,7 @@ class RichTextWidget extends ButtonWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1_ref), "jj.K(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1_ref), "jj.K(" + param0 + ')');
         }
     }
 
@@ -632,7 +632,7 @@ class RichTextWidget extends ButtonWidget {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -658,7 +658,7 @@ class RichTextWidget extends ButtonWidget {
         try {
           this.field_h = param1;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "jj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "jj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

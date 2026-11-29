@@ -26,14 +26,14 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var3.setText(false, param1 ^ 5937, var4);
           this.field_H.clearText((byte) -64);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "qi.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "qi.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
     final static void a(java.awt.Canvas param0, byte param1) {
         try {
           if (k.field_g == 11) {
-            ub.clearStaticReferences(250);
+            RasterBufferAndIntroSupport.clearStaticReferences(250);
           }
           if (param1 >= -82) {
             field_A = (String) null;
@@ -41,7 +41,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           FullscreenNoticeType.a(TextLineMetrics.field_d, lh.field_e, IntrusiveDeque.field_h, -9089);
           oh.drawRasterToCanvas(0, (byte) 63, 0, param0);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "qi.RA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "qi.RA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -72,7 +72,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -87,7 +87,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           param1.writeShort(param0, 125);
           param1.writeByte(param4, -49152);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "qi.GA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "qi.GA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -145,7 +145,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -179,7 +179,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.getAccountIdentifier(-58);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "qi.EA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "qi.EA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -274,7 +274,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_e = this.field_e + (var7.textHeight(this.field_B, this.field_l - 40, var7.field_C) + 5);
           }
           var8 = wf.field_i;
-          var9 = ei.readRememberedLoginMethod(ii.a(false), (byte) 125);
+          var9 = ei.readRememberedLoginMethod(WidgetStyleProperties.getActiveApplet(false), (byte) 125);
           if (var9 != ViewportSizingController.field_l) {
             if (dh.field_d == var9) {
               var8 = tj.field_e;
@@ -286,7 +286,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var12 = dupTemp$0;
           this.addChild((byte) -100, dupTemp$0);
           this.field_e = this.field_e + (5 + ((UiWidget) ((Object) var12)).field_p);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_e, -20 + this.field_l, 25, this.field_H, false, 80, 3, var7, 16777215, ec.field_c);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_e, -20 + this.field_l, 25, this.field_H, false, 80, 3, var7, 16777215, ClientStartupAndDialogSupport.field_c);
           var13 = dupTemp$1;
           this.addChild((byte) -78, dupTemp$1);
           this.field_e = this.field_e + (((UiWidget) ((Object) var13)).field_p + 5);
@@ -343,7 +343,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             stackIn_63_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -389,7 +389,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -429,7 +429,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "qi.DA(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "qi.DA(" + param0 + ',' + param1 + ')');
         }
     }
 

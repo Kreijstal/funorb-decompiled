@@ -23,7 +23,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3.field_z = true;
           var3.takeFocus((UiWidget) (this), false);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "kj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "kj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -73,7 +73,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -138,7 +138,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1_ref), "kj.B(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1_ref), "kj.B(" + param0 + ')');
         }
     }
 
@@ -215,7 +215,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             kc.field_c = param4;
             mk.field_h = param5;
             rl.field_a = param0;
-            di.field_d = param6;
+            HighscoreSubmissionAndStartupSupport.field_d = param6;
             if (param11 > -105) {
               ModalDialogHost.a(true, -74);
             }
@@ -247,7 +247,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

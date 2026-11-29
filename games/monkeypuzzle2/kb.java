@@ -5,7 +5,7 @@ final class kb {
     static int field_c;
     static int field_b;
     static Sprite[] field_a;
-    static lg field_d;
+    static TrackerMusicModule field_d;
     private static String field_z;
 
     public static void clearStaticReferences(int param0) {

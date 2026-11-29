@@ -13,7 +13,7 @@ final class ld {
             ld.a((String) null, (byte) -41);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ld.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ld.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -38,7 +38,7 @@ final class ld {
             }
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ld.B(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ld.B(" + param0 + ')');
         }
     }
 
@@ -96,7 +96,7 @@ final class ld {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -107,7 +107,7 @@ final class ld {
             return false;
           }
           if (!ProgressMessageDialog.field_db) {
-            return !cb.a(false) ? true : false;
+            return !GameSocketAndFontSupport.isGameSessionConnected(false) ? true : false;
           }
           return false;
         }
@@ -115,7 +115,7 @@ final class ld {
           return false;
         }
         if (!ProgressMessageDialog.field_db) {
-          return !cb.a(false) ? true : false;
+          return !GameSocketAndFontSupport.isGameSessionConnected(false) ? true : false;
         }
         return false;
     }

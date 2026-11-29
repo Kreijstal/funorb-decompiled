@@ -30,11 +30,11 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&
-          ak.field_r > 0) {
-          fieldTemp$4 = ak.field_r - 1;
-          ak.field_r = ak.field_r - 1;
+          StatefulStyledWidget.field_r > 0) {
+          fieldTemp$4 = StatefulStyledWidget.field_r - 1;
+          StatefulStyledWidget.field_r = StatefulStyledWidget.field_r - 1;
           var2_ref_byte__Lifetime1 = hk.field_f[fieldTemp$4];
-          hk.field_f[ak.field_r] = null;
+          hk.field_f[StatefulStyledWidget.field_r] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param1 == 30000 &&
@@ -62,9 +62,9 @@ final class ByteArrayPoolSupport {
     }
 
     final static int a(boolean param0, int param1, String param2, String param3, boolean param4, int param5, String param6) {
-        aj var7 = null;
+        AccountFormTextValue var7 = null;
         RuntimeException var7_ref = null;
-        aj var8 = null;
+        AccountFormTextValue var8 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -78,8 +78,8 @@ final class ByteArrayPoolSupport {
           if (!param4) {
             ByteArrayPoolSupport.acquireByteArray(-90, 124);
           }
-          var7 = new aj(param3);
-          var8 = new aj(param6);
+          var7 = new AccountFormTextValue(param3);
+          var8 = new AccountFormTextValue(param6);
           stackIn_3_0 = MouseInputHandler.a(param5, var8, -1, param0, var7, param1, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -104,7 +104,7 @@ final class ByteArrayPoolSupport {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -141,9 +141,9 @@ final class ByteArrayPoolSupport {
           var5 = (-DiskCacheWorker.field_i + 250 << 8) / 50;
         }
         mc.a(-8497, EditableTextField.field_H);
-        ig.b();
+        MeshViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
-        ec.b(-128);
+        ClientStartupAndDialogSupport.drawStartupLogoMeshes(-128);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g, 0, 256 - var5);
         }

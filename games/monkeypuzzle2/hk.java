@@ -58,15 +58,15 @@ final class hk extends IntrusiveNode {
         var42 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (0 <= param4 &&
-            ig.field_a > param12) {
+            MeshViewport.field_a > param12) {
             if (param10 < 0 &&
               0 > param11 &&
               0 > param8) {
               return;
             }
-            if (ig.field_c <= param10 &&
-              param11 >= ig.field_c &&
-              param8 >= ig.field_c) {
+            if (MeshViewport.field_c <= param10 &&
+              param11 >= MeshViewport.field_c &&
+              param8 >= MeshViewport.field_c) {
               return;
             }
             if (param16 != -972948528) {
@@ -134,17 +134,17 @@ final class hk extends IntrusiveNode {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = ig.field_i[param12];
+                var36Lifetime2 = MeshViewport.field_i[param12];
                 while (param12 < param13) {
                   var37 = var17_int >> 16;
-                  if (ig.field_c > var37) {
+                  if (MeshViewport.field_c > var37) {
                     var38 = (var18 >> 16) - (var17_int >> 16);
                     if (0 != var38) {
                       var39 = (var22 - var21) / var38;
                       var40 = (-var25 + var26) / var38;
                       var41 = (var30 - var29) / var38;
-                      if (var37 + var38 >= ig.field_c) {
-                        var38 = -1 + ig.field_c - var37;
+                      if (var37 + var38 >= MeshViewport.field_c) {
+                        var38 = -1 + MeshViewport.field_c - var37;
                       }
                       if (var37 < 0) {
                         SecondaryNodeDequeIterator.a(var36Lifetime2, var38 + var37, var41, param2, var39, -23487, var29 - var41 * var37, var40, -(var40 * var37) + var25, -(var39 * var37) + var21);
@@ -153,13 +153,13 @@ final class hk extends IntrusiveNode {
                       }
                     } else {
                       if (0 <= var37 &&
-                        var37 < ig.field_c) {
+                        var37 < MeshViewport.field_c) {
                         SecondaryNodeDequeIterator.a(var37 + var36Lifetime2, var38, 0, param2, 0, -23487, var29, 0, var25, var21);
                       }
                     }
                   }
                   param12++;
-                  if (param12 >= ig.field_a) {
+                  if (param12 >= MeshViewport.field_a) {
                     return;
                   }
                   var26 = var26 + var28;
@@ -290,22 +290,22 @@ final class hk extends IntrusiveNode {
               var17_int = var17_int + param12 * var19;
               param12 = 0;
             }
-            var35Lifetime1 = ig.field_i[param12];
+            var35Lifetime1 = MeshViewport.field_i[param12];
             while (param4 > param12) {
               var36Lifetime1 = var17_int >> 16;
-              if (ig.field_c > var36Lifetime1) {
+              if (MeshViewport.field_c > var36Lifetime1) {
                 var37Lifetime1 = (var18 >> 16) - (var17_int >> 16);
                 if (var37Lifetime1 == 0) {
                   if (var36Lifetime1 >= 0 &&
-                    var36Lifetime1 < ig.field_c) {
+                    var36Lifetime1 < MeshViewport.field_c) {
                     SecondaryNodeDequeIterator.a(var35Lifetime1 + var36Lifetime1, var37Lifetime1, 0, param2, 0, -23487, var29, 0, var25, var21);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
                   var39Lifetime1 = (-var25 + var26) / var37Lifetime1;
                   var40Lifetime1 = (-var29 + var30) / var37Lifetime1;
-                  if (ig.field_c <= var37Lifetime1 + var36Lifetime1) {
-                    var37Lifetime1 = -1 + (ig.field_c - var36Lifetime1);
+                  if (MeshViewport.field_c <= var37Lifetime1 + var36Lifetime1) {
+                    var37Lifetime1 = -1 + (MeshViewport.field_c - var36Lifetime1);
                   }
                   if (var36Lifetime1 < 0) {
                     SecondaryNodeDequeIterator.a(var35Lifetime1, var37Lifetime1 + var36Lifetime1, var40Lifetime1, param2, var38Lifetime1, param16 ^ 972971921, var29 - var36Lifetime1 * var40Lifetime1, var39Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var21 - var38Lifetime1 * var36Lifetime1);
@@ -315,7 +315,7 @@ final class hk extends IntrusiveNode {
                 }
               }
               param12++;
-              if (ig.field_a <= param12) {
+              if (MeshViewport.field_a <= param12) {
                 return;
               }
               var29 = var29 + var31;
@@ -341,7 +341,7 @@ final class hk extends IntrusiveNode {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
         }
     }
 
@@ -454,7 +454,7 @@ final class hk extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var5), "hk.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var5), "hk.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -466,7 +466,7 @@ final class hk extends IntrusiveNode {
           return (IndexedSprite[]) null;
         }
         for (var2 = 0; DisplayMode.field_c > var2; var2++) {
-          var1[var2] = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], cb.field_b[var2], fk.field_d);
+          var1[var2] = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], GameSocketAndFontSupport.field_b[var2], fk.field_d);
         }
         gb.a(-119);
         return var1;
@@ -563,10 +563,10 @@ final class hk extends IntrusiveNode {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = di.resolveTypeDescriptor(var10[var17], -112);
+                      var12[var17] = HighscoreSubmissionAndStartupSupport.resolveTypeDescriptor(var10[var17], -112);
                       var17++;
                     }
-                    var18.field_s[var5] = param1.requestDeclaredMethod(102, var12, di.resolveTypeDescriptor(var20, -63), var21);
+                    var18.field_s[var5] = param1.requestDeclaredMethod(102, var12, HighscoreSubmissionAndStartupSupport.resolveTypeDescriptor(var20, -63), var21);
                     var18.field_f[var5] = var22;
                   }
                 } else {
@@ -580,7 +580,7 @@ final class hk extends IntrusiveNode {
                   }
                   var18.field_q[var5] = var6_int;
                   var18.field_g[var5] = var9;
-                  var18.field_k[var5] = param1.requestDeclaredField(false, di.resolveTypeDescriptor(var15, param2 - 64), var16);
+                  var18.field_k[var5] = param1.requestDeclaredField(false, HighscoreSubmissionAndStartupSupport.resolveTypeDescriptor(var15, param2 - 64), var16);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
@@ -622,7 +622,7 @@ final class hk extends IntrusiveNode {
             } else {
               stackIn_43_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -638,7 +638,7 @@ final class hk extends IntrusiveNode {
           this.field_h = param1;
           this.field_g.setVolume(re.field_e * this.field_j / 256);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "hk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "hk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

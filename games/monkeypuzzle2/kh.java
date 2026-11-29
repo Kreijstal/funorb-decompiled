@@ -17,13 +17,13 @@ final class kh {
           String var2 = (String) null;
           kh.a((String) null, -3, false, (String) null, 109, (AccountRegistrationPanel) null, (String) null);
           ArchiveSourceManager.field_h.pollArchiveSources(true);
-          if (lg.field_n.pollNetwork((byte) -122)) {
+          if (TrackerMusicModule.field_n.pollNetwork((byte) -122)) {
             return 0;
           }
           return lf.a(3);
         }
         ArchiveSourceManager.field_h.pollArchiveSources(true);
-        if (lg.field_n.pollNetwork((byte) -122)) {
+        if (TrackerMusicModule.field_n.pollNetwork((byte) -122)) {
           return 0;
         }
         return lf.a(3);
@@ -43,7 +43,7 @@ final class kh {
         String stackIn_25_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (di.field_a != BufferedRandomAccessFile.field_d) {
+          if (HighscoreSubmissionAndStartupSupport.field_a != BufferedRandomAccessFile.field_d) {
             return false;
           }
           var8 = new AccountCreationResultPanel(wg.field_j, param5);
@@ -91,7 +91,7 @@ final class kh {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 

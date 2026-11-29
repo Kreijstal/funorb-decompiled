@@ -127,7 +127,7 @@ final class ki extends DualLinkNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -180,7 +180,7 @@ final class ki extends DualLinkNode {
             this.f(113);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ki.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ki.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -188,7 +188,7 @@ final class ki extends DualLinkNode {
         try {
           int var2_int = 11 % ((-86 - param0) / 39);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ki.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ki.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -241,7 +241,7 @@ final class ki extends DualLinkNode {
             var6 = var6 | 16;
           }
           SectorCacheStore.field_c.writeByte(var6, -49152);
-          var7 = lc.readSavedAppletSettings(ii.a(false), (byte) -89);
+          var7 = lc.readSavedAppletSettings(WidgetStyleProperties.getActiveApplet(false), (byte) -89);
           if (var7 == null) {
             var7 = "";
           }
@@ -263,7 +263,7 @@ final class ki extends DualLinkNode {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -319,7 +319,7 @@ final class ki extends DualLinkNode {
           }
           this.field_w = param0.readUnsignedByte((byte) 114);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ki.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ki.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -470,7 +470,7 @@ final class ki extends DualLinkNode {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -480,7 +480,7 @@ final class ki extends DualLinkNode {
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (this.field_w != 0) {
           if (this.field_w == 1) {
-            this.field_I = ak.field_t[this.field_i];
+            this.field_I = StatefulStyledWidget.field_t[this.field_i];
           } else {
             if (this.field_w == 2) {
               this.field_I = LoginPanel.field_K[0];

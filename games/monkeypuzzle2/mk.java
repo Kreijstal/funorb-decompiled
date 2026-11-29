@@ -25,7 +25,7 @@ final class mk extends IntrusiveNode {
         var1 = ValidatedTextField.field_N;
         if (var1 == 0) {
           em.field_B = em.field_B - 1;
-          if (-ii.field_B - 10 + 480 >= em.field_B) {
+          if (-WidgetStyleProperties.field_B - 10 + 480 >= em.field_B) {
             ValidatedTextField.field_N = 1;
             FullscreenStatusDialog.field_O = 0;
           }
@@ -189,7 +189,7 @@ final class mk extends IntrusiveNode {
           try {
             tf.a((byte) -85, param2);
           } catch (RuntimeException runtimeException) {
-            throw la.a((Throwable) ((Object) runtimeException), "mk.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw la.wrapClientException((Throwable) ((Object) runtimeException), "mk.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

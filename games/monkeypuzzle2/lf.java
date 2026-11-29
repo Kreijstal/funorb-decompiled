@@ -37,40 +37,40 @@ final class lf {
           int var1_int = 0;
           IOException var1 = null;
           PacketBuffer var2 = null;
-          if (4 <= lg.field_n.field_b) {
-            if (-1 == lg.field_n.field_a) {
+          if (4 <= TrackerMusicModule.field_n.field_b) {
+            if (-1 == TrackerMusicModule.field_n.field_a) {
               return 3;
             }
-            if (lg.field_n.field_a == -2) {
+            if (TrackerMusicModule.field_n.field_a == -2) {
               return 4;
             }
             return 1;
           }
           try {
-            if (ii.field_T == 0) {
+            if (WidgetStyleProperties.field_T == 0) {
               kd.field_a = rk.field_g.requestDirectSocket(fi.field_d, 0, oh.field_c);
-              ii.field_T = ii.field_T + 1;
+              WidgetStyleProperties.field_T = WidgetStyleProperties.field_T + 1;
             }
-            if (ii.field_T == 1) {
+            if (WidgetStyleProperties.field_T == 1) {
               if (2 == kd.field_a.status) {
                 stackIn_14_0 = dh.a(true, -1);
                 return stackIn_14_0;
               }
               if (kd.field_a.status == 1) {
-                ii.field_T = ii.field_T + 1;
+                WidgetStyleProperties.field_T = WidgetStyleProperties.field_T + 1;
               }
             }
-            if (ii.field_T == 2) {
+            if (WidgetStyleProperties.field_T == 2) {
               ProxyAuthenticationRequiredException.field_a = new BufferedSocket((java.net.Socket) (kd.field_a.result), rk.field_g);
               var2 = new PacketBuffer(13);
               LoginPanel.a(fl.field_d, var2, SocketArchiveNetworkClient.field_q, false, rb.field_eb);
               var2.writeByte(15, -49152);
               var2.writeInt(param0 - 803539347, mk.field_f);
               ProxyAuthenticationRequiredException.field_a.enqueueWrite(var2.payload, 0, (byte) 93, 13);
-              ii.field_T = ii.field_T + 1;
+              WidgetStyleProperties.field_T = WidgetStyleProperties.field_T + 1;
               wi.field_f = 30000L + pf.correctedCurrentTimeMillis(0);
             }
-            if (ii.field_T == param0) {
+            if (WidgetStyleProperties.field_T == param0) {
               if (ProxyAuthenticationRequiredException.field_a.availableBytes(72) <= 0) {
                 if (wi.field_f < pf.correctedCurrentTimeMillis(param0 ^ 3)) {
                   stackIn_31_0 = dh.a(true, -2);
@@ -82,16 +82,16 @@ final class lf {
                   stackIn_26_0 = dh.a(true, var1_int);
                   return stackIn_26_0;
                 }
-                ii.field_T = ii.field_T + 1;
+                WidgetStyleProperties.field_T = WidgetStyleProperties.field_T + 1;
               }
             }
-            if (ii.field_T != 4) {
+            if (WidgetStyleProperties.field_T != 4) {
               return -1;
             }
-            lg.field_n.attachSocket(-105, jf.field_i, ProxyAuthenticationRequiredException.field_a);
+            TrackerMusicModule.field_n.attachSocket(-105, jf.field_i, ProxyAuthenticationRequiredException.field_a);
             kd.field_a = null;
             ProxyAuthenticationRequiredException.field_a = null;
-            ii.field_T = 0;
+            WidgetStyleProperties.field_T = 0;
             stackIn_35_0 = 0;
             return stackIn_35_0;
           } catch (java.io.IOException decompiledCaughtParameter0) {

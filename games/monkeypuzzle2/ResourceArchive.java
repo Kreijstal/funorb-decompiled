@@ -72,7 +72,7 @@ final class ResourceArchive {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -135,7 +135,7 @@ final class ResourceArchive {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw la.a((Throwable) (stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) (stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -189,7 +189,7 @@ final class ResourceArchive {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -201,7 +201,7 @@ final class ResourceArchive {
             field_f = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ad.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ad.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -241,7 +241,7 @@ final class ResourceArchive {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -312,7 +312,7 @@ final class ResourceArchive {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -435,7 +435,7 @@ final class ResourceArchive {
             stackIn_34_0 = var11_ref_RuntimeException;
             stackIn_34_1 = new StringBuilder();
             stackIn_35_2 = (param1 != null);
-            throw la.a((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param3).append(" ").append(var9.length).append(" ").append(w.computeCrc32Prefix(var9.length, var9, -18694)).append(" ").append(w.computeCrc32Prefix(-2 + var9.length, var9, param0 ^ 18702)).append(" ").append(this.field_a.field_j[param3]).append(" ").append(this.field_a.field_d).toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param3).append(" ").append(var9.length).append(" ").append(w.computeCrc32Prefix(var9.length, var9, -18694)).append(" ").append(w.computeCrc32Prefix(-2 + var9.length, var9, param0 ^ 18702)).append(" ").append(this.field_a.field_j[param3]).append(" ").append(this.field_a.field_d).toString());
           }
           if (param0 != -12) {
             this.getGroupLoadPercentByName((String) (this.field_h[11]), (byte) 73);
@@ -564,7 +564,7 @@ final class ResourceArchive {
           } else {
             stackIn_107_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_106_0), ((StringBuilder) (Object) stackIn_106_1).append(stackIn_107_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_106_0), ((StringBuilder) (Object) stackIn_106_1).append(stackIn_107_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -600,7 +600,7 @@ final class ResourceArchive {
         if (param0) {
           field_g = (int[]) null;
         }
-        return DropTargetWidgetContainer.isAppletStartupMarkerSet((byte) -127, ii.a(false));
+        return DropTargetWidgetContainer.isAppletStartupMarkerSet((byte) -127, WidgetStyleProperties.getActiveApplet(false));
     }
 
     final byte[] getFile(int param0, int param1, int param2) {
@@ -657,7 +657,7 @@ final class ResourceArchive {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -692,7 +692,7 @@ final class ResourceArchive {
           mk.writeAppletSessionCookie("", (byte) -5, param0);
           Bzip2State.reloadAppletPage(param0, -106);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ad.T(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ad.T(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -767,7 +767,7 @@ final class ResourceArchive {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -795,7 +795,7 @@ final class ResourceArchive {
           this.field_e = param2;
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ad.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ad.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -832,11 +832,11 @@ final class ResourceArchive {
           var9 = MonkeyPuzzle2.field_F ? 1 : 0;
           try {
             if (null == IsaacRandom.field_g &&
-              !cb.a(param1 ^ 665, param3)) {
+              !GameSocketAndFontSupport.pollGameSocketConnection(param1 ^ 665, param3)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
-            if (dk.field_h == ii.field_r) {
+            if (dk.field_h == WidgetStyleProperties.field_r) {
               if (!param3) {
                 IntrusiveDeque.field_b = h.a(param1 ^ -739, false, param4, param5);
               } else {
@@ -897,7 +897,7 @@ final class ResourceArchive {
             if (dk.field_h == ea.field_a &&
               gb.a(true)) {
               ProxySocketConnector.field_f = MonkeyPuzzle2.field_D.readLong(103);
-              ec.field_d = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
+              ClientStartupAndDialogSupport.field_d = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               af.field_c = MonkeyPuzzle2.field_D.readUnsignedShort(17277);
               var6 = MonkeyPuzzle2.field_D.readNullableString(-1185292952);
@@ -930,26 +930,26 @@ final class ResourceArchive {
               dk.field_h = wh.field_b;
               if (IntrusiveDeque.field_b.a(false) != te.field_a) {
                 if (IntrusiveDeque.field_b.a(false) == sj.field_g) {
-                  dh.field_d.rememberLoginMethod(false, ii.a(false));
+                  dh.field_d.rememberLoginMethod(false, WidgetStyleProperties.getActiveApplet(false));
                 }
               } else {
-                ViewportSizingController.field_l.rememberLoginMethod(false, ii.a(false));
+                ViewportSizingController.field_l.rememberLoginMethod(false, WidgetStyleProperties.getActiveApplet(false));
               }
               DequeCursor.field_e = false;
               if (var6 != null) {
-                pe.writeAppletSettingsCookie(var6, (byte) -108, ii.a(false));
+                pe.writeAppletSettingsCookie(var6, (byte) -108, WidgetStyleProperties.getActiveApplet(false));
               }
               if (af.field_c <= 0 &&
                 !fj.field_J) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(-26159, "unzap", ii.a(false));
+                  JavaScriptBridge.callWithoutArguments(-26159, "unzap", WidgetStyleProperties.getActiveApplet(false));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(126, "zap", ii.a(false), new Object[]{mk.decodeBase37DisplayName(ProxySocketConnector.field_f, 480)});
+                  JavaScriptBridge.callWithArguments(126, "zap", WidgetStyleProperties.getActiveApplet(false), new Object[]{mk.decodeBase37DisplayName(ProxySocketConnector.field_f, 480)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -1021,7 +1021,7 @@ final class ResourceArchive {
             } else {
               stackIn_105_2 = "{...}";
             }
-            throw la.a((Throwable) ((Object) stackIn_101_0), ((StringBuilder) (Object) stackIn_104_1).append(stackIn_105_2).append(')').toString());
+            throw la.wrapClientException((Throwable) ((Object) stackIn_101_0), ((StringBuilder) (Object) stackIn_104_1).append(stackIn_105_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -1063,7 +1063,7 @@ final class ResourceArchive {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 

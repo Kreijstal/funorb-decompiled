@@ -38,7 +38,7 @@ final class ib {
           SingleChildWidgetContainer.field_C[var2] = PcmSampleStream.createForPlaybackRate(ke.field_h[2], param0, 96);
           na.a((byte) 38, SingleChildWidgetContainer.field_C[var2]);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ib.B(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ib.B(" + param0 + ')');
         }
     }
 

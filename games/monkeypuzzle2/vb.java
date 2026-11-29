@@ -103,7 +103,7 @@ class vb extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "vb.F(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "vb.F(" + param0 + ')');
         }
     }
 
@@ -132,7 +132,7 @@ class vb extends DualLinkNode {
           var3.writeByte(0, -49152);
           var3.writeByte(param1.field_e, -49152);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "vb.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "vb.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

@@ -30,7 +30,7 @@ final class w {
           var3.writeByte(param2.field_h, -49152);
           var3.writeByte(param2.field_e, -49152);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "w.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "w.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -99,7 +99,7 @@ final class w {
               }
             }
             if (param0 >= -65) {
-              w.a(-28, 119);
+              w.setMusicVolume(-28, 119);
             }
             w.a((byte) -80, param1, var8, param3, param4, var9, param6);
             w.a((byte) -74, var10, param2, var8, param4, param5, param6);
@@ -119,7 +119,7 @@ final class w {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var7), "w.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var7), "w.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -146,14 +146,14 @@ final class w {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setMusicVolume(int param0, int param1) {
         IsaacRandom.field_e = param1;
         if (null != vl.field_h) {
-          vl.field_h.a(IsaacRandom.field_e * 80 / 256);
+          vl.field_h.setMasterVolume(IsaacRandom.field_e * 80 / 256);
         }
         if (param0 == -1) {
           return;

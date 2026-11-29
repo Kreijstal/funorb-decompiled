@@ -118,11 +118,11 @@ final class sj {
           BoundedRandomAccessFile.field_e = vd.a(true, "kartika13", param2, param1, "");
           ke.field_i = ma.a(param3, "background", param4 + 16711680, "");
           fi.field_a = GuestPlayConfirmationForm.a(false, "", param3, "river_background");
-          var13 = DiskCacheWorker.a("", "jungle_background", param3, false);
+          var13 = DiskCacheWorker.loadIndexedSpriteFramesByName("", "jungle_background", param3, false);
           m.field_k = var13[0];
           m.field_k.encodeTransparentRuns();
           ib.field_b = var13[1].toRgbSprite();
-          ne.field_a = DiskCacheWorker.a("", "waterfall_background", param3, false);
+          ne.field_a = DiskCacheWorker.loadIndexedSpriteFramesByName("", "waterfall_background", param3, false);
           for (var6_int = 0; var6_int < ne.field_a.length; var6_int++) {
             ne.field_a[var6_int].encodeTransparentRuns();
           }
@@ -136,7 +136,7 @@ final class sj {
             DisplayMode.field_d[var6_intLifetime1].encodeTransparentRuns();
           }
           ByteStorage.field_b = ma.a(param1, "unachieved", 16711680, "basic");
-          aj.field_e = ma.a(param1, "orbcoin", 16711680, "basic");
+          AccountFormTextValue.field_e = ma.a(param1, "orbcoin", 16711680, "basic");
           ma.a(param1, "locked", 16711680, "basic");
           GuestPlayConfirmationForm.field_E = GuestPlayConfirmationForm.a(false, "", param3, "totems");
           dj.field_a = GuestPlayConfirmationForm.a(false, "", param3, "vines");
@@ -213,7 +213,7 @@ final class sj {
           DequeCursor.field_a = GuestPlayConfirmationForm.a(false, "", param3, "basket");
           j.field_g = ma.a(param3, "raft", 16711680, "");
           ci.field_d = ma.a(param3, "arrow", 16711680, "");
-          ak.field_t = GuestPlayConfirmationForm.a(false, "", param3, "sprite_coconuts");
+          StatefulStyledWidget.field_t = GuestPlayConfirmationForm.a(false, "", param3, "sprite_coconuts");
           MouseInputHandler.field_a = GuestPlayConfirmationForm.a(false, "", param3, "gecko");
           SpriteState.field_p = GuestPlayConfirmationForm.a(false, "", param3, "waterfall_central");
           cl.field_c = GuestPlayConfirmationForm.a(false, "", param3, "waterfall_bottom");
@@ -282,7 +282,7 @@ final class sj {
           BoundedRandomAccessFile.field_e.setInlineSprites(var9, var20);
           ac.field_a.setAsRasterTarget((byte) 110);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "sj.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sj.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -302,18 +302,18 @@ final class sj {
     }
 
     final static void initializePunctuationKeyMappings(int param0) {
-        cb.field_c[91] = 42;
-        cb.field_c[47] = 73;
-        cb.field_c[93] = 43;
-        cb.field_c[222] = 58;
-        cb.field_c[520] = 59;
-        cb.field_c[192] = 28;
-        cb.field_c[59] = 57;
-        cb.field_c[param0] = 74;
-        cb.field_c[44] = 71;
-        cb.field_c[46] = 72;
-        cb.field_c[61] = 27;
-        cb.field_c[45] = 26;
+        GameSocketAndFontSupport.field_c[91] = 42;
+        GameSocketAndFontSupport.field_c[47] = 73;
+        GameSocketAndFontSupport.field_c[93] = 43;
+        GameSocketAndFontSupport.field_c[222] = 58;
+        GameSocketAndFontSupport.field_c[520] = 59;
+        GameSocketAndFontSupport.field_c[192] = 28;
+        GameSocketAndFontSupport.field_c[59] = 57;
+        GameSocketAndFontSupport.field_c[param0] = 74;
+        GameSocketAndFontSupport.field_c[44] = 71;
+        GameSocketAndFontSupport.field_c[46] = 72;
+        GameSocketAndFontSupport.field_c[61] = 27;
+        GameSocketAndFontSupport.field_c[45] = 26;
     }
 
     public static void b(int param0) {

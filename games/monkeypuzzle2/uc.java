@@ -54,7 +54,7 @@ final class uc {
         nc.field_e = (var13 - param1) * var9;
         IntrusiveNodeHashTable.field_h = (var12 - param0) * var8;
         Bzip2State.field_u = (var12 - param0) * var9;
-        ak.field_u = param7;
+        StatefulStyledWidget.field_u = param7;
         uc.a(param0, param1, param4, param5, 0, 0, var10, SoftwareRasterizer.field_i, var13 * SoftwareRasterizer.field_h + var12, param6, var8, var9, var13 - var15, var12 - var14, SoftwareRasterizer.field_h - (var14 - var12));
     }
 
@@ -100,9 +100,9 @@ final class uc {
                 param4 = stackIn_16_0;
                 param5 = param1 * param4 * DualLinkNode.field_h >> 8;
                 if (param5 < 0) {
-                  stackIn_19_0 = ak.field_u[param4 + param5];
+                  stackIn_19_0 = StatefulStyledWidget.field_u[param4 + param5];
                 } else {
-                  stackIn_19_0 = ak.field_u[param4 - param5];
+                  stackIn_19_0 = StatefulStyledWidget.field_u[param4 - param5];
                 }
                 param1 = stackIn_19_0;
                 var16 = (param1 & 16711935) * param3;
@@ -156,7 +156,7 @@ final class uc {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 

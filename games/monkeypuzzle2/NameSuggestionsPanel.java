@@ -29,9 +29,9 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         if (2 < PcmResampler.field_a) {
           PcmResampler.field_a = 2;
         }
-        ak.field_v = param0 & 3;
-        if (!(ak.field_v <= 2)) {
-          ak.field_v = 2;
+        StatefulStyledWidget.field_v = param0 & 3;
+        if (!(StatefulStyledWidget.field_v <= 2)) {
+          StatefulStyledWidget.field_v = 2;
         }
     }
 
@@ -86,7 +86,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -95,7 +95,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         try {
           this.field_H = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "cm.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "cm.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -144,7 +144,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -191,7 +191,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -206,10 +206,10 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         try {
           var1 = new Sprite(540, 140);
           mc.a(param0 - 8512, var1);
-          ig.b();
+          MeshViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           DiskCacheWorker.field_i = 0;
-          ec.b(-128);
+          ClientStartupAndDialogSupport.drawStartupLogoMeshes(-128);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -225,7 +225,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1_ref), "cm.B(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1_ref), "cm.B(" + param0 + ')');
         }
     }
 

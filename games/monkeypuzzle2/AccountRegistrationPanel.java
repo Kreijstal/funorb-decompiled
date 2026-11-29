@@ -58,7 +58,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -96,7 +96,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -136,7 +136,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -176,7 +176,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -444,7 +444,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -491,7 +491,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -517,7 +517,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           }
           ((EditableTextField) ((Object) var3)).setText(false, -5905, var4);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "bg.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "bg.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -532,13 +532,13 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         int var1 = 1;
         this.field_O = new em("", (WidgetEventListener) null, var1 != 0);
         this.field_z = new ButtonWidget(BoundedRandomAccessFile.field_b, (WidgetEventListener) null);
-        this.field_K = new ButtonWidget(aj.field_d, (WidgetEventListener) null);
+        this.field_K = new ButtonWidget(AccountFormTextValue.field_d, (WidgetEventListener) null);
         this.field_N.field_m = DropTargetWidgetContainer.field_E;
         this.field_D.field_m = ResourceArchive.field_f;
         this.field_I.field_m = ArchiveProvider.field_b;
         this.field_H.field_m = kd.field_d;
         this.field_J.field_m = BufferedSocket.field_h;
-        this.field_F.field_m = ri.field_d;
+        this.field_F.field_m = GameAssetsAndSpriteSupport.field_d;
         this.field_O.field_m = DefaultTextWidgetRenderer.field_j;
         this.field_N.setFieldValidator(new AccountNameAvailabilityValidator(this.field_N), true);
         this.field_D.setFieldValidator(new EmailFormatValidator(this.field_D), true);
@@ -558,11 +558,11 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         ve dupTemp$1 = new ve(10000536);
         this.field_J.field_h = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_H.field_h = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = gg.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -95), this.getLinkCloseMarkup(false)}, EmailFormatValidator.field_p, true);
+        String var2 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -95), this.getLinkCloseMarkup(false)}, EmailFormatValidator.field_p, true);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(-107, TextLineMetrics.field_e, this.field_D, 170, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, var3, ef.field_a, 170, this.field_I, 3, ""));
-        var3 = var3 + this.addLabeledField(-112, ec.field_c, this.field_H, 170, var3);
+        var3 = var3 + this.addLabeledField(-112, ClientStartupAndDialogSupport.field_c, this.field_H, 170, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage((byte) 98, 170, this.field_J, ce.field_a, var3, RichTextWidget.field_B));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage((byte) 122, 170, this.field_N, ke.field_e, var3, TextFieldValidator.field_l));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, 93, 170, mg.field_v, this.field_F);
@@ -623,7 +623,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -660,7 +660,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -701,7 +701,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -767,7 +767,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           super.updatePointer(param0, param1, param2, (byte) -23);
           this.field_z.field_w = this.canSubmitRegistration(-2706);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "bg.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "bg.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

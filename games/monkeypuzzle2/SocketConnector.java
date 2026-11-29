@@ -30,7 +30,7 @@ abstract class SocketConnector {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -57,7 +57,7 @@ abstract class SocketConnector {
           tj.field_a.draw(0, 0);
           return;
         }
-        ne.field_a[1].b(0, 0);
+        ne.field_a[1].drawOpaque(0, 0);
         var3 = 50 + (int)(ProxySocketConnector.a(true, 0.14000000059604645f * (float)param0) * 30.0f + 10.0f * ProgressMessageDialog.a((byte) 51, (float)param0 * 0.11999999731779099f));
         ne.field_a[0].b(0, 0, var3);
         SoftwareRasterizer.setClip(80, 0, 560, 480);
@@ -171,7 +171,7 @@ abstract class SocketConnector {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var3), "al.I(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var3), "al.I(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

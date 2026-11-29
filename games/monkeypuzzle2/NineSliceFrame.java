@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gg {
+final class NineSliceFrame {
     static String field_b;
     private Sprite[] field_a;
 
@@ -71,7 +71,7 @@ final class gg {
               discarded$0 = var6.append(param1.substring(var7));
               if (!param2) {
                 var12 = (byte[]) null;
-                gg.a((int[]) null, 25, (byte[]) null, 86, -42);
+                NineSliceFrame.groupMeshFacesByPriority((int[]) null, 25, (byte[]) null, 86, -42);
               }
               stackIn_27_0 = var6.toString();
               return stackIn_27_0;
@@ -114,11 +114,11 @@ final class gg {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(')').toString());
         }
     }
 
-    final static void a(int[] param0, int param1, byte[] param2, int param3, int param4) {
+    final static void groupMeshFacesByPriority(int[] param0, int param1, byte[] param2, int param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -138,7 +138,7 @@ final class gg {
         try {
           if (param4 <= 71) {
             var8 = (String) null;
-            gg.substituteIndexedPlaceholders((String[]) null, (String) null, false);
+            NineSliceFrame.substituteIndexedPlaceholders((String[]) null, (String) null, false);
           }
           var5_int = 0;
           while (true) {
@@ -179,7 +179,7 @@ final class gg {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -190,14 +190,14 @@ final class gg {
         field_b = null;
     }
 
-    final void a(int param0, int param1, boolean param2, int param3, int param4) {
+    final void drawFrame(int param0, int param1, boolean param2, int param3, int param4) {
         GuestPlayConfirmationForm.a(param1, param0, (byte) -123, this.field_a, param3, param4);
         if (param2) {
           this.field_a = (Sprite[]) null;
         }
     }
 
-    final static int c(int param0) {
+    final static int getClientTickRate(int param0) {
         if (param0 != 0) {
           field_b = (String) null;
         }
@@ -223,11 +223,11 @@ final class gg {
         return ok.field_f;
     }
 
-    gg(Sprite[] param0) {
+    NineSliceFrame(Sprite[] param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "gg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

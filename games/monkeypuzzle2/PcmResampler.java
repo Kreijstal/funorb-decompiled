@@ -26,7 +26,7 @@ final class PcmResampler {
         return param0;
     }
 
-    final static Sprite[] a(boolean param0) {
+    final static Sprite[] buildDecodedRgbSpriteFrames(boolean param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -36,7 +36,7 @@ final class PcmResampler {
         Sprite[] var1 = new Sprite[DisplayMode.field_c];
         for (var2 = 0; var2 < DisplayMode.field_c; var2++) {
           var3 = StandardContentDialog.field_ab[var2] * da.field_c[var2];
-          var4 = cb.field_b[var2];
+          var4 = GameSocketAndFontSupport.field_b[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = fk.field_d[BufferedRandomAccessFile.bitwiseAnd((int) var4[var6], 255)];
@@ -136,7 +136,7 @@ final class PcmResampler {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -149,7 +149,7 @@ final class PcmResampler {
           param0.addMouseMotionListener(UiWidget.field_n);
           param0.addFocusListener(UiWidget.field_n);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "o.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "o.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -197,7 +197,7 @@ final class PcmResampler {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

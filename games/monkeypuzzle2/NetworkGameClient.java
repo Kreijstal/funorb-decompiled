@@ -85,7 +85,7 @@ abstract class NetworkGameClient extends GameApplet {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -206,7 +206,7 @@ abstract class NetworkGameClient extends GameApplet {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -245,7 +245,7 @@ abstract class NetworkGameClient extends GameApplet {
     private final void readSessionCookieUpdate(byte param0) {
         int var3 = 83 / ((param0 - 76) / 33);
         String var2 = lh.a((byte) -110);
-        mk.writeAppletSessionCookie(var2, (byte) -5, ii.a(false));
+        mk.writeAppletSessionCookie(var2, (byte) -5, WidgetStyleProperties.getActiveApplet(false));
     }
 
     final void updateLoginFlow(int param0) {
@@ -260,8 +260,8 @@ abstract class NetworkGameClient extends GameApplet {
         } else {
           if (mc.field_a < 10) {
           } else {
-            if (!ub.b(true)) {
-              ak.a((byte) 99);
+            if (!RasterBufferAndIntroSupport.hasStartupIntroFinished(true)) {
+              StatefulStyledWidget.a((byte) 99);
             } else {
               if (k.field_g == 0) {
                 discarded$3 = this.processAccountUiActions(false, true, false);
@@ -338,7 +338,7 @@ abstract class NetworkGameClient extends GameApplet {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -375,8 +375,8 @@ abstract class NetworkGameClient extends GameApplet {
         if (param0 != 99) {
           this.field_v = -121;
         }
-        if (cb.a(false)) {
-          var3 = 1200 * gg.c(0);
+        if (GameSocketAndFontSupport.isGameSessionConnected(false)) {
+          var3 = 1200 * NineSliceFrame.getClientTickRate(0);
           if (this.field_q ||
             !(var3 >= AsyncUrlDownload.b(125)) &&
             !(var3 >= ModalDialog.a(1))) {
@@ -470,40 +470,40 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (mc.field_a == 1) {
           if (fe.field_h != 0) {
-            ec.field_a = IsaacRandom.a(-107, BoundedRandomAccessFile.field_g);
+            ClientStartupAndDialogSupport.field_a = IsaacRandom.a(-107, BoundedRandomAccessFile.field_g);
           }
           fj.field_B = b.a(false, 1, true, ph.field_c, (byte) 125);
           DebouncedFieldValidator.field_a = b.a(false, 1, true, SecondaryNodeDequeIterator.field_e, (byte) -118);
-          ii.field_m = b.a(false, 1, true, EmailFormatValidator.field_q, (byte) -51);
+          WidgetStyleProperties.field_m = b.a(false, 1, true, EmailFormatValidator.field_q, (byte) -51);
           mc.field_a = 2;
           TextFieldValidator.field_j = fj.field_B;
-          ri.field_a = DebouncedFieldValidator.field_a;
+          GameAssetsAndSpriteSupport.field_a = DebouncedFieldValidator.field_a;
         }
         if (mc.field_a == 2) {
-          if (ec.field_a != null &&
-            ec.field_a.ensureIndexLoaded(73)) {
-            if (!ec.field_a.hasGroupName("", (byte) -111)) {
-              ec.field_a = null;
+          if (ClientStartupAndDialogSupport.field_a != null &&
+            ClientStartupAndDialogSupport.field_a.ensureIndexLoaded(73)) {
+            if (!ClientStartupAndDialogSupport.field_a.hasGroupName("", (byte) -111)) {
+              ClientStartupAndDialogSupport.field_a = null;
             } else {
-              if (ec.field_a.tryLoadGroupByName(0, "")) {
-                ll.loadSharedInterfaceText(2, ec.field_a);
-                ec.field_a = null;
+              if (ClientStartupAndDialogSupport.field_a.tryLoadGroupByName(0, "")) {
+                ll.loadSharedInterfaceText(2, ClientStartupAndDialogSupport.field_a);
+                ClientStartupAndDialogSupport.field_a = null;
                 ViewportSizingController.resetFrameTiming((byte) 119);
               }
             }
           }
-          if (ec.field_a == null) {
+          if (ClientStartupAndDialogSupport.field_a == null) {
             mc.field_a = 3;
           }
         }
         if (mc.field_a == 3 &&
-          di.areStartupUiAssetsReady(fj.field_B, DebouncedFieldValidator.field_a, ii.field_m, (byte) 104) &&
-          SocketConnector.a(ii.field_m, (byte) 39)) {
+          HighscoreSubmissionAndStartupSupport.areStartupUiAssetsReady(fj.field_B, DebouncedFieldValidator.field_a, WidgetStyleProperties.field_m, (byte) 104) &&
+          SocketConnector.a(WidgetStyleProperties.field_m, (byte) 39)) {
           pb.a(false);
           dj.b(param0 ^ -25469);
           cf.field_c = false;
           TextLineMetrics.field_d = j.field_h;
-          lc.a(fj.field_B, mb.field_c, DebouncedFieldValidator.field_a, param0 + 3249773, ii.field_m);
+          lc.a(fj.field_B, mb.field_c, DebouncedFieldValidator.field_a, param0 + 3249773, WidgetStyleProperties.field_m);
           if (sd.field_d ||
             FullscreenNoticeType.field_d != null) {
             stackIn_110_0 = !(sd.field_d);
@@ -518,8 +518,8 @@ abstract class NetworkGameClient extends GameApplet {
             dk.field_e = vd.a(false);
             SocketArchiveNetworkClient.field_p = ne.a(param0 ^ -100);
           }
-          GameApplet.a(dk.field_e, (byte) 111, ii.field_m, SocketArchiveNetworkClient.field_p);
-          ii.field_m = null;
+          GameApplet.a(dk.field_e, (byte) 111, WidgetStyleProperties.field_m, SocketArchiveNetworkClient.field_p);
+          WidgetStyleProperties.field_m = null;
           fj.field_B = null;
           DebouncedFieldValidator.field_a = null;
           uc.a((java.applet.Applet) (this), 0);
@@ -536,7 +536,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (mc.field_a == 11) {
           if (BufferedRandomAccessFile.field_j != null && (!BufferedRandomAccessFile.field_j.ensureIndexLoaded(-124) ||
             !BufferedRandomAccessFile.field_j.tryLoadAllGroups(0))) {
-            ResourceArchive.setLoadingStatus(ec.a(BufferedRandomAccessFile.field_j, IntrusiveNode.field_b, KeyboardInputHandler.field_a, 0), param0 ^ -24150, 0.0f);
+            ResourceArchive.setLoadingStatus(ClientStartupAndDialogSupport.formatArchiveLoadingStatus(BufferedRandomAccessFile.field_j, IntrusiveNode.field_b, KeyboardInputHandler.field_a, 0), param0 ^ -24150, 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -560,7 +560,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
         }
         if (!param1 &&
-          aj.field_c) {
+          AccountFormTextValue.field_c) {
           ValidationStatusIcon.a(IntHashTable.field_e, (byte) -115);
           this.a(false);
           af.a(20, IntHashTable.field_e);
@@ -577,7 +577,7 @@ abstract class NetworkGameClient extends GameApplet {
             this.field_o = 99;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "bi.O(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "bi.O(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -616,7 +616,7 @@ abstract class NetworkGameClient extends GameApplet {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -631,7 +631,7 @@ abstract class NetworkGameClient extends GameApplet {
         fe.field_h = this.field_o;
         AccountCreationResultPanel.a(3860, fe.field_h);
         ModalDialogHost.a(fe.field_h, this.field_x, this.field_t, 5000, param0, this.field_p, this.field_u, this.field_w, param5, 5000, this.field_v, (byte) -111, this.field_r, rc.field_k);
-        ii.a(rc.field_k, this.field_u, this.field_x, fe.field_h, this.field_r, param0, this.field_p, this.field_v, -2045);
+        WidgetStyleProperties.initializeArchiveServices(rc.field_k, this.field_u, this.field_x, fe.field_h, this.field_r, param0, this.field_p, this.field_v, -2045);
         sj.initializePunctuationKeyMappings(92);
         DisplayNameSelectionPanel.field_A = cf.createMouseWheelInput(param4 + 25427);
         af.a(20, IntHashTable.field_e);
@@ -700,7 +700,7 @@ abstract class NetworkGameClient extends GameApplet {
                             var3 = DiskArchiveRequest.a(stackIn_32_0, 0);
                             cd.a(var3, (byte) 20);
                           } else {
-                            lg.a((byte) 122);
+                            TrackerMusicModule.readLocalDisplayName((byte) 122);
                           }
                         } else {
                           hk.a(MonkeyPuzzle2.field_D, rc.field_k, -1, rc.field_f);
@@ -766,7 +766,7 @@ abstract class NetworkGameClient extends GameApplet {
         int var4 = rc.field_f - 1;
         byte[] var5 = new byte[var4];
         MonkeyPuzzle2.field_D.a((byte) 118, 0, var4, var5);
-        BoundedRandomAccessFile.a(var3 != 0, 12430, ii.a(false), TextLineMetrics.a(var5, (byte) -49));
+        BoundedRandomAccessFile.a(var3 != 0, 12430, WidgetStyleProperties.getActiveApplet(false), TextLineMetrics.a(var5, (byte) -49));
     }
 
     private final int processAccountUiActions(boolean param0, boolean param1, boolean param2) {
@@ -838,7 +838,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           if (4 == var4) {
             if (mb.field_c) {
-              ResourceArchive.clearSessionAndReloadPage(ii.a(!param1), true);
+              ResourceArchive.clearSessionAndReloadPage(WidgetStyleProperties.getActiveApplet(!param1), true);
             } else {
               ProgressMessageDialog.field_db = true;
               k.field_g = 10;
@@ -847,37 +847,37 @@ abstract class NetworkGameClient extends GameApplet {
           if (var4 == 5) {
             stackIn_38_0 = true;
             stackIn_39_1 = (param1) ? false : true;
-            hd.openQuitPage(stackIn_38_0, ii.a(stackIn_39_1));
+            hd.openQuitPage(stackIn_38_0, WidgetStyleProperties.getActiveApplet(stackIn_39_1));
           }
           if (var4 == 6 &&
             cf.field_c) {
             k.field_g = 10;
           }
           if (7 == var4) {
-            TextLayout.openServerListPage(-126, ii.a(false));
+            TextLayout.openServerListPage(-126, WidgetStyleProperties.getActiveApplet(false));
           }
           if (var4 == 8) {
-            ResourceArchive.clearSessionAndReloadPage(ii.a(false), true);
+            ResourceArchive.clearSessionAndReloadPage(WidgetStyleProperties.getActiveApplet(false), true);
           }
           if (var4 == 9) {
-            m.openSupportPage((byte) -79, ii.a(false));
+            m.openSupportPage((byte) -79, WidgetStyleProperties.getActiveApplet(false));
           }
           if (var4 == 10) {
             SectorCacheStore.field_c.b(true, 17);
           }
           if (var4 == 11) {
-            Bzip2State.reloadAppletPage(ii.a(false), -120);
+            Bzip2State.reloadAppletPage(WidgetStyleProperties.getActiveApplet(false), -120);
           }
           if (12 == var4) {
-            k.a(ii.a(false), (byte) 91, IntrusiveDeque.b(true));
+            k.a(WidgetStyleProperties.getActiveApplet(false), (byte) 91, IntrusiveDeque.b(true));
           }
           if (13 == var4) {
             try {
-              if (null == ec.field_e) {
-                ec.field_e = new AsyncUrlDownload(rc.field_k, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+              if (null == ClientStartupAndDialogSupport.field_e) {
+                ClientStartupAndDialogSupport.field_e = new AsyncUrlDownload(rc.field_k, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (ec.field_e.pollDownloadCompletion(90)) {
-                var12 = ec.field_e.getDownloadedResponse(18);
+              if (ClientStartupAndDialogSupport.field_e.pollDownloadCompletion(90)) {
+                var12 = ClientStartupAndDialogSupport.field_e.getDownloadedResponse(18);
                 if (var12 != null) {
                   var7 = sc.decodeCp1252String(var12.payload, var12.position, 78, 0);
                   ki.a(-125, var7);
@@ -885,7 +885,7 @@ abstract class NetworkGameClient extends GameApplet {
                   var9 = (String) null;
                   ki.a(44, (String) null);
                 }
-                ec.field_e = null;
+                ClientStartupAndDialogSupport.field_e = null;
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -893,7 +893,7 @@ abstract class NetworkGameClient extends GameApplet {
               kk.a("S1", (byte) 67, (Throwable) ((Object) var5));
               var10 = (String) null;
               ki.a(67, (String) null);
-              ec.field_e = null;
+              ClientStartupAndDialogSupport.field_e = null;
             }
           }
           if (var4 == 15) {

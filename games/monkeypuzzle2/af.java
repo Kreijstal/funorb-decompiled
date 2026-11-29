@@ -50,19 +50,19 @@ final class af {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
     final static void a(int param0, Sprite[] param1, int param2, int param3) {
         try {
-          AccountNameAvailabilityValidator.field_u = new gg(param1);
+          AccountNameAvailabilityValidator.field_u = new NineSliceFrame(param1);
           wg.field_h = param0;
           rb.field_cb = param2;
           int var4_int = 69 / ((param3 + 60) / 41);
           vj.a((byte) -123);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "af.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "af.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 

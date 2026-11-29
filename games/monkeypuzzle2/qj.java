@@ -48,13 +48,13 @@ final class qj extends ButtonWidget {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
-    final static aj l(int param0) {
+    final static AccountFormTextValue l(int param0) {
         int var1 = -66 % ((param0 - 51) / 60);
-        return new aj(BoundedRandomAccessFile.a((byte) -69), bb.a((byte) -121));
+        return new AccountFormTextValue(BoundedRandomAccessFile.a((byte) -69), bb.a((byte) -121));
     }
 
     final int a(boolean param0) {
@@ -130,7 +130,7 @@ final class qj extends ButtonWidget {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 

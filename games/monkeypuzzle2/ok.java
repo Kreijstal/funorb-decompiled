@@ -61,12 +61,12 @@ final class ok {
         ma.field_a[10] = f.field_e;
         ma.field_a[12] = dl.field_f;
         ma.field_a[2] = AccountRequestState.field_b;
-        ma.field_a[0] = di.field_b;
+        ma.field_a[0] = HighscoreSubmissionAndStartupSupport.field_b;
         ma.field_a[4] = ValidationStatusIcon.field_F;
         ma.field_a[13] = AccountNameAvailabilityValidator.field_t;
         ma.field_a[11] = rk.field_a;
         ma.field_a[5] = vj.field_c;
-        ma.field_a[14] = gg.field_b;
+        ma.field_a[14] = NineSliceFrame.field_b;
         ma.field_a[6] = me.field_n;
         ma.field_a[15] = lh.field_a;
         if (param0 == -29387) {

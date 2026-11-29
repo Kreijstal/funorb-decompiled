@@ -20,7 +20,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             this.requestTopDownLeftRightResend((java.awt.image.ImageConsumer) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "sl.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sl.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -72,7 +72,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2_ref), "sl.G(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2_ref), "sl.G(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -104,7 +104,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           param1.prepareImage(this.field_b, (java.awt.image.ImageObserver) (this));
           this.setAsRasterTarget((byte) 112);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "sl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -116,7 +116,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           param0.setColorModel(this.field_m);
           param0.setHints(14);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "sl.addConsumer(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sl.addConsumer(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -135,7 +135,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
               var1.b((byte) -106);
               var1.f(-7);
               if ((float)var1.field_y + var1.field_q >= 480.0f) {
-                var1.field_t = ri.field_b;
+                var1.field_t = GameAssetsAndSpriteSupport.field_b;
               } else {
                 if (var1.field_E &&
                   var1.field_q - (float)var1.field_y >= (float)DebouncedFieldValidator.field_f.field_O) {
@@ -149,7 +149,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                     var1.field_t = ok.field_a;
                     AccountServiceResult.a((byte) -73, ke.field_h[3]);
                   } else {
-                    if (pa.a(var1.field_I, (int)((float)var1.field_G + var1.field_B), var1.field_y + (int)var1.field_q, RichTextLayout.field_m, 80, 0)) {
+                    if (SpriteOverlapTest.hasNontransparentPixelOverlap(var1.field_I, (int)((float)var1.field_G + var1.field_B), var1.field_y + (int)var1.field_q, RichTextLayout.field_m, 80, 0)) {
                       RichTextWidget.a(-32680, var1, var1.field_G + ((int)var1.field_B - 80), (int)var1.field_q + var1.field_y);
                       if (0 >= var1.field_m &&
                         !var1.field_x) {
@@ -188,7 +188,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1_ref), "sl.H(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1_ref), "sl.H(" + param0 + ')');
         }
     }
 
@@ -213,7 +213,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -235,7 +235,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var2), "sl.F(" + param0 + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var2), "sl.F(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -245,7 +245,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             this.field_l = null;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "sl.removeConsumer(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sl.removeConsumer(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -268,7 +268,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         try {
           this.addConsumer(param0);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "sl.startProduction(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "sl.startProduction(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

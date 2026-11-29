@@ -185,15 +185,15 @@ final class CachedArchiveSource extends ArchiveProvider {
         var19 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (param8 >= 0 &&
-            param2 < ig.field_a) {
+            param2 < MeshViewport.field_a) {
             if (0 > param3 &&
               0 > param1 &&
               param4 < 0) {
               return;
             }
-            if (param3 >= ig.field_c &&
-              ig.field_c <= param1 &&
-              param4 >= ig.field_c) {
+            if (param3 >= MeshViewport.field_c &&
+              MeshViewport.field_c <= param1 &&
+              param4 >= MeshViewport.field_c) {
               return;
             }
             var14 = param8 - param2;
@@ -255,14 +255,14 @@ final class CachedArchiveSource extends ArchiveProvider {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = ig.field_i[param2];
+                var16Lifetime2 = MeshViewport.field_i[param2];
                 while (param5 > param2) {
                   var17 = var9_int >> 16;
-                  if (ig.field_c > var17) {
+                  if (MeshViewport.field_c > var17) {
                     var18 = (var10 >> 16) - (var9_int >> 16);
                     if (var18 != 0) {
-                      if (var18 + var17 >= ig.field_c) {
-                        var18 = ig.field_c + (-var17 - 1);
+                      if (var18 + var17 >= MeshViewport.field_c) {
+                        var18 = MeshViewport.field_c + (-var17 - 1);
                       }
                       if (var17 >= 0) {
                         tl.a(var18, param0, (byte) -76, var16Lifetime2 + var17, param6);
@@ -271,13 +271,13 @@ final class CachedArchiveSource extends ArchiveProvider {
                       }
                     } else {
                       if (var17 >= 0 &&
-                        ig.field_c > var17) {
+                        MeshViewport.field_c > var17) {
                         tl.a(var18, param0, (byte) -97, var17 + var16Lifetime2, param6);
                       }
                     }
                   }
                   param2++;
-                  if (ig.field_a <= param2) {
+                  if (MeshViewport.field_a <= param2) {
                     return;
                   }
                   var16Lifetime2 = var16Lifetime2 + SoftwareRasterizer.field_h;
@@ -309,19 +309,19 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (param7 != -18427) {
               field_n = (String) null;
             }
-            var15Lifetime1 = ig.field_i[param2];
+            var15Lifetime1 = MeshViewport.field_i[param2];
             while (param2 < param8) {
               var16Lifetime1 = var9_int >> 16;
-              if (ig.field_c > var16Lifetime1) {
+              if (MeshViewport.field_c > var16Lifetime1) {
                 var17Lifetime1 = (var10 >> 16) - (var9_int >> 16);
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
-                    ig.field_c > var16Lifetime1) {
+                    MeshViewport.field_c > var16Lifetime1) {
                     tl.a(var17Lifetime1, param0, (byte) -106, var15Lifetime1 + var16Lifetime1, param6);
                   }
                 } else {
-                  if (var16Lifetime1 + var17Lifetime1 >= ig.field_c) {
-                    var17Lifetime1 = -var16Lifetime1 + (ig.field_c - 1);
+                  if (var16Lifetime1 + var17Lifetime1 >= MeshViewport.field_c) {
+                    var17Lifetime1 = -var16Lifetime1 + (MeshViewport.field_c - 1);
                   }
                   if (0 > var16Lifetime1) {
                     tl.a(var17Lifetime1 + var16Lifetime1, param0, (byte) -91, var15Lifetime1, param6);
@@ -331,7 +331,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 }
               }
               param2++;
-              if (ig.field_a <= param2) {
+              if (MeshViewport.field_a <= param2) {
                 return;
               }
               var10 = var10 + var12;
@@ -351,7 +351,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_80_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_79_1).append(stackIn_80_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_79_1).append(stackIn_80_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -777,7 +777,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

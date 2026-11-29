@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ii extends vb {
+class WidgetStyleProperties extends vb {
     private Sprite[] field_k;
     private String field_I;
     private Sprite field_O;
@@ -47,7 +47,7 @@ class ii extends vb {
     static int field_T;
     static PcmResampler field_D;
 
-    final static void a(PlatformTaskDispatcher param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void initializeArchiveServices(PlatformTaskDispatcher param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         try {
           rk.field_g = param0;
           SocketArchiveNetworkClient.field_q = param5;
@@ -57,18 +57,18 @@ class ii extends vb {
           oh.field_c = param4;
           rb.field_eb = param3;
           mk.field_f = param6;
-          lg.field_n = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+          TrackerMusicModule.field_n = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           jc.field_c = new DiskCacheWorker(param0);
           if (param8 != -2045) {
-            ii.clearStaticReferences((byte) 62);
+            WidgetStyleProperties.clearStaticReferences((byte) 62);
           }
-          ArchiveSourceManager.field_h = new ArchiveSourceManager(lg.field_n, jc.field_c);
+          ArchiveSourceManager.field_h = new ArchiveSourceManager(TrackerMusicModule.field_n, jc.field_c);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ii.L(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ii.L(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
-    final static java.applet.Applet a(boolean param0) {
+    final static java.applet.Applet getActiveApplet(boolean param0) {
         if (ll.field_b != null) {
           return ll.field_b;
         }
@@ -78,7 +78,7 @@ class ii extends vb {
         return (java.applet.Applet) ((Object) m.field_f);
     }
 
-    ii(long param0, ii param1) {
+    WidgetStyleProperties(long param0, WidgetStyleProperties param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
@@ -92,17 +92,17 @@ class ii extends vb {
         field_m = null;
     }
 
-    private final void a(ii param0, boolean param1) {
+    private final void inheritDefinedStyleProperties(WidgetStyleProperties param0, boolean param1) {
         RuntimeException stackIn_98_0 = null;
         StringBuilder stackIn_98_1 = null;
         String stackIn_99_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
-        ii var4 = null;
+        WidgetStyleProperties var4 = null;
         try {
           if (!param1) {
-            var4 = (ii) null;
-            this.a((ii) null, true);
+            var4 = (WidgetStyleProperties) null;
+            this.inheritDefinedStyleProperties((WidgetStyleProperties) null, true);
           }
           if (param0 != null) {
             if (param0.field_X) {
@@ -229,11 +229,11 @@ class ii extends vb {
           } else {
             stackIn_99_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_98_0), ((StringBuilder) (Object) stackIn_98_1).append(stackIn_99_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_98_0), ((StringBuilder) (Object) stackIn_98_1).append(stackIn_99_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    private ii(long param0, ii param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetStyleProperties(long param0, WidgetStyleProperties param1, int param2, int param3, int param4, int param5, String param6) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -256,7 +256,7 @@ class ii extends vb {
         this.field_L = -1;
         try {
           this.key = param0;
-          this.a(param1, true);
+          this.inheritDefinedStyleProperties(param1, true);
           if (param6 != null) {
             this.field_I = param6;
           }
@@ -277,7 +277,7 @@ class ii extends vb {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 

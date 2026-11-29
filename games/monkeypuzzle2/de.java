@@ -4,7 +4,7 @@
 final class de extends IntrusiveNode {
     int field_e;
     static IntrusiveDeque field_n;
-    static gg field_j;
+    static NineSliceFrame field_j;
     String[][] field_g;
     int field_h;
     int[][] field_i;

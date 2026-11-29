@@ -40,7 +40,7 @@ final class jc {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -117,8 +117,8 @@ final class jc {
             fieldTemp$3 = param0.field_m;
             param0.field_m = param0.field_m + 1;
             param0.field_o[fieldTemp$3] = param2;
-            if (!aj.field_b.isEmpty(11253)) {
-              var6 = (il) (aj.field_b.removeLast(4011));
+            if (!AccountFormTextValue.field_b.isEmpty(11253)) {
+              var6 = (il) (AccountFormTextValue.field_b.removeLast(4011));
               var3_ref = var6;
               var6.a(-1, param2, 32.0f, param0);
             } else {
@@ -162,7 +162,7 @@ final class jc {
           } else {
             stackIn_52_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(')').toString());
         }
     }
 

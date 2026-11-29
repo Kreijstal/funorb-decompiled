@@ -8,7 +8,7 @@ final class lh {
     static boolean field_e;
     static String[] field_d;
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
+    final static void loadCommonInterfaceAssets(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
         Sprite var18 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -32,12 +32,12 @@ final class lh {
           af.field_e = ma.a(param1, "jagex_logo_grey", 16711680, "commonui");
           qj.field_C = GuestPlayConfirmationForm.a(false, "commonui", param1, "button");
           hk.field_i = MatchingFieldValidator.a("validation", param1, 0, "commonui");
-          pf.field_c = (BitmapFont) ((Object) cb.a("commonui", param0, -103, param1, "arezzo12"));
-          ButtonWidget.field_z = (BitmapFont) ((Object) cb.a("commonui", param0, -99, param1, "arezzo14"));
-          IntrusiveDeque.field_c = (BitmapFont) ((Object) cb.a("commonui", param0, -75, param1, "arezzo14bold"));
+          pf.field_c = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -103, param1, "arezzo12"));
+          ButtonWidget.field_z = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -99, param1, "arezzo14"));
+          IntrusiveDeque.field_c = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -75, param1, "arezzo14bold"));
           var18 = new Sprite(param2.getFileByName("", "button.gif", -128), (java.awt.Component) ((Object) IntHashTable.field_e));
           PasswordValidator.a("commonui", param1, (byte) 118, "dropdown");
-          var5 = DiskCacheWorker.a("commonui", "screen_options", param1, false);
+          var5 = DiskCacheWorker.loadIndexedSpriteFramesByName("commonui", "screen_options", param1, false);
           vj.field_d = new IndexedSprite[4];
           DropTargetWidgetContainer.field_D = new IndexedSprite[4];
           tf.field_a = new IndexedSprite[4];
@@ -57,7 +57,7 @@ final class lh {
             var15 = var6[var9];
             IndexedSprite[] var10 = var15;
             for (var11_int = 0; var11_int < var15.length; var11_int++) {
-              var15[var11_int] = ri.a(var5[var9], true, var20[var11_int]);
+              var15[var11_int] = GameAssetsAndSpriteSupport.copyIndexedSpriteWithPalette(var5[var9], true, var20[var11_int]);
             }
           }
           var9Lifetime1 = var18.field_j;
@@ -78,7 +78,7 @@ final class lh {
           tj.b(653);
           qj.field_C = new Sprite[]{var16, var13, var11};
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "lh.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "lh.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -109,7 +109,7 @@ final class lh {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 

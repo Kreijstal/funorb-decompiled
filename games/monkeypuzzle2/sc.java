@@ -23,8 +23,8 @@ final class sc {
           IOException var2 = null;
           var3 = MonkeyPuzzle2.field_F ? 1 : 0;
           try {
-            if (lg.field_n != null) {
-              lg.field_n.close((byte) 7);
+            if (TrackerMusicModule.field_n != null) {
+              TrackerMusicModule.field_n.close((byte) 7);
             }
             if (null != jc.field_c) {
               jc.field_c.shutdown(true);
@@ -57,7 +57,7 @@ final class sc {
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             var1 = (RuntimeException) (Object) decompiledCaughtException;
-            throw la.a((Throwable) ((Object) var1), "sc.A(" + param0 + ')');
+            throw la.wrapClientException((Throwable) ((Object) var1), "sc.A(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -129,7 +129,7 @@ final class sc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "sc.B(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "sc.B(" + param0 + ')');
         }
     }
 
@@ -210,7 +210,7 @@ final class sc {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

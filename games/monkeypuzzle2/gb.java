@@ -35,7 +35,7 @@ final class gb extends IntrusiveNode {
         da.field_c = null;
         mb.field_b = null;
         StandardContentDialog.field_ab = null;
-        cb.field_b = (byte[][]) null;
+        GameSocketAndFontSupport.field_b = (byte[][]) null;
     }
 
     final static boolean a(boolean param0) {
@@ -127,7 +127,7 @@ final class gb extends IntrusiveNode {
           this.field_m = false;
           this.field_k = param0;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "gb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -140,7 +140,7 @@ final class gb extends IntrusiveNode {
           this.field_k = param0;
           this.field_g[1] = param2;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "gb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "gb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

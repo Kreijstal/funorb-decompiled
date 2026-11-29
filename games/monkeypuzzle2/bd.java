@@ -31,7 +31,7 @@ final class bd {
           StripedProgressWidget.field_C = new StandardContentDialog(wg.field_j, j.field_e);
           wg.field_j.showDialog((byte) -101, StripedProgressWidget.field_C);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -66,7 +66,7 @@ final class bd {
           StripedProgressWidget.field_C = new StandardContentDialog(wg.field_j, j.field_e);
           wg.field_j.showDialog((byte) -101, StripedProgressWidget.field_C);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 }

@@ -30,7 +30,7 @@ final class em extends ButtonWidget {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -89,19 +89,19 @@ final class em extends ButtonWidget {
         if (param1) {
           field_C = (IntrusiveDeque) null;
           if (0L == param0 % 10L) {
-            hc.sleepIgnoringInterrupts(param0 - 1L, (byte) -50);
-            hc.sleepIgnoringInterrupts(1L, (byte) -50);
+            WidgetAppearanceState.sleepIgnoringInterrupts(param0 - 1L, (byte) -50);
+            WidgetAppearanceState.sleepIgnoringInterrupts(1L, (byte) -50);
             return;
           }
-          hc.sleepIgnoringInterrupts(param0, (byte) -50);
+          WidgetAppearanceState.sleepIgnoringInterrupts(param0, (byte) -50);
           return;
         }
         if (0L == param0 % 10L) {
-          hc.sleepIgnoringInterrupts(param0 - 1L, (byte) -50);
-          hc.sleepIgnoringInterrupts(1L, (byte) -50);
+          WidgetAppearanceState.sleepIgnoringInterrupts(param0 - 1L, (byte) -50);
+          WidgetAppearanceState.sleepIgnoringInterrupts(1L, (byte) -50);
           return;
         }
-        hc.sleepIgnoringInterrupts(param0, (byte) -50);
+        WidgetAppearanceState.sleepIgnoringInterrupts(param0, (byte) -50);
     }
 
     public static void resetDeclaredStaticState(int param0) {
@@ -118,7 +118,7 @@ final class em extends ButtonWidget {
         try {
           this.field_h = GzipDecompressor.field_b.field_l;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "em.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "em.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -177,7 +177,7 @@ final class em extends ButtonWidget {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -186,7 +186,7 @@ final class em extends ButtonWidget {
         try {
           this.field_h = GzipDecompressor.field_b.field_l;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "em.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "em.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -205,7 +205,7 @@ final class em extends ButtonWidget {
         try {
           this.field_u = param2 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "em.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "em.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

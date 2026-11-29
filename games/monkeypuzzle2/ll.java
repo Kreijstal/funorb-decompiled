@@ -12,7 +12,7 @@ final class ll {
           int var1_int = -100 % ((40 - param0) / 55);
           field_b = null;
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ll.A(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ll.A(" + param0 + ')');
         }
     }
 
@@ -1042,7 +1042,7 @@ final class ll {
                 }
                 var2 = te.a("playfreeversion", -51);
                 if (var2 != null) {
-                  ub.field_d = TextLineMetrics.a(var2, (byte) 101);
+                  RasterBufferAndIntroSupport.field_d = TextLineMetrics.a(var2, (byte) 101);
                 }
                 var2 = te.a("reloadgame", -46);
                 if (null != var2) {
@@ -1078,7 +1078,7 @@ final class ll {
                 }
                 var2 = te.a("goback", -67);
                 if (var2 != null) {
-                  aj.field_d = TextLineMetrics.a(var2, (byte) 85);
+                  AccountFormTextValue.field_d = TextLineMetrics.a(var2, (byte) 85);
                 }
                 var2 = te.a("otheroptions", -19);
                 if (var2 != null) {
@@ -1410,7 +1410,7 @@ final class ll {
                 }
                 var2 = te.a("create_password", param0 ^ -50);
                 if (null != var2) {
-                  ec.field_c = TextLineMetrics.a(var2, (byte) -116);
+                  ClientStartupAndDialogSupport.field_c = TextLineMetrics.a(var2, (byte) -116);
                 }
                 var2 = te.a("create_password_confirm", -11);
                 if (var2 != null) {
@@ -1554,7 +1554,7 @@ final class ll {
                 }
                 var2 = te.a("create_age_tooltip", param0 ^ -99);
                 if (null != var2) {
-                  ri.field_d = TextLineMetrics.a(var2, (byte) -51);
+                  GameAssetsAndSpriteSupport.field_d = TextLineMetrics.a(var2, (byte) -51);
                 }
                 var2 = te.a("create_optin_news_tooltip", param0 - 102);
                 if (var2 != null) {
@@ -1590,7 +1590,7 @@ final class ll {
                 }
                 var2 = te.a("create_username_available", -75);
                 if (var2 != null) {
-                  ub.field_c = TextLineMetrics.a(var2, (byte) -66);
+                  RasterBufferAndIntroSupport.field_c = TextLineMetrics.a(var2, (byte) -66);
                 }
                 var2 = te.a("create_alert_namelength", param0 - 72);
                 if (null != var2) {
@@ -1944,7 +1944,7 @@ final class ll {
                 }
                 var2 = te.a("login_createaccount", param0 - 67);
                 if (var2 != null) {
-                  gg.field_b = TextLineMetrics.a(var2, (byte) -113);
+                  NineSliceFrame.field_b = TextLineMetrics.a(var2, (byte) -113);
                 }
                 var2 = te.a("tohighscores", -117);
                 if (var2 != null) {
@@ -1988,7 +1988,7 @@ final class ll {
                 }
                 var2 = te.a("startgame", param0 ^ -66);
                 if (var2 != null) {
-                  di.field_b = TextLineMetrics.a(var2, (byte) -91);
+                  HighscoreSubmissionAndStartupSupport.field_b = TextLineMetrics.a(var2, (byte) -91);
                 }
                 var2 = te.a("newgame", -82);
                 if (null != var2) {
@@ -3051,7 +3051,7 @@ final class ll {
                   } else {
                     stackIn_2610_2 = "{...}";
                   }
-                  throw la.a((Throwable) ((Object) stackIn_2609_0), ((StringBuilder) (Object) stackIn_2609_1).append(stackIn_2610_2).append(')').toString());
+                  throw la.wrapClientException((Throwable) ((Object) stackIn_2609_0), ((StringBuilder) (Object) stackIn_2609_1).append(stackIn_2610_2).append(')').toString());
                 }
                 if (var3 != 0) {
                   stackIn_2618_0 = (!GameApplet.field_c);
@@ -3070,7 +3070,7 @@ final class ll {
         try {
           bd.showLoginDialogWithIntGuard(param2, 98, param1, (String) null);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "ll.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ll.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -3149,7 +3149,7 @@ final class ll {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) runtimeException), "ll.C(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "ll.C(" + param0 + ')');
         }
     }
 

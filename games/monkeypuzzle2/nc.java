@@ -49,7 +49,7 @@ final class nc {
           var11 = var9;
           var3 = var11.readUnsignedByte((byte) 114);
           var11.p(8);
-          ri.field_c = SecondaryNodeDeque.a(12, var11);
+          GameAssetsAndSpriteSupport.field_c = SecondaryNodeDeque.a(12, var11);
           nl.field_a = new int[var3][];
           WidgetContainer.field_x = new sj[var3];
           if (param1 != 2) {
@@ -82,7 +82,7 @@ final class nc {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 

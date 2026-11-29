@@ -61,7 +61,7 @@ final class dh {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -70,22 +70,22 @@ final class dh {
         int var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var2Lifetime1;
         kd.field_a = null;
-        ii.field_T = 0;
+        WidgetStyleProperties.field_T = 0;
         ProxyAuthenticationRequiredException.field_a = null;
         if (!param0) {
           field_a = (String) null;
           var2 = oh.field_c;
           oh.field_c = pi.field_o;
           if (param1 == 51) {
-            lg.field_n.field_a = 2;
+            TrackerMusicModule.field_n.field_a = 2;
             pi.field_o = var2;
-            lg.field_n.field_b = lg.field_n.field_b + 1;
-            if (lg.field_n.field_b < 2) {
-              if (lg.field_n.field_b >= 2 &&
+            TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
+            if (TrackerMusicModule.field_n.field_b < 2) {
+              if (TrackerMusicModule.field_n.field_b >= 2 &&
                 param1 == 50) {
                 return 5;
               }
-              if (!(lg.field_n.field_b < 4)) {
+              if (!(TrackerMusicModule.field_n.field_b < 4)) {
                 return 1;
               }
               return -1;
@@ -93,8 +93,8 @@ final class dh {
             if (51 == param1) {
               return 2;
             }
-            if (lg.field_n.field_b < 2) {
-              if (!(lg.field_n.field_b < 4)) {
+            if (TrackerMusicModule.field_n.field_b < 2) {
+              if (!(TrackerMusicModule.field_n.field_b < 4)) {
                 return 1;
               }
               return -1;
@@ -102,21 +102,21 @@ final class dh {
             if (param1 == 50) {
               return 5;
             }
-            if (!(lg.field_n.field_b < 4)) {
+            if (!(TrackerMusicModule.field_n.field_b < 4)) {
               return 1;
             }
             return -1;
           }
           if (50 != param1) {
-            lg.field_n.field_a = 1;
+            TrackerMusicModule.field_n.field_a = 1;
             pi.field_o = var2;
-            lg.field_n.field_b = lg.field_n.field_b + 1;
-            if (lg.field_n.field_b < 2) {
-              if (lg.field_n.field_b >= 2 &&
+            TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
+            if (TrackerMusicModule.field_n.field_b < 2) {
+              if (TrackerMusicModule.field_n.field_b >= 2 &&
                 param1 == 50) {
                 return 5;
               }
-              if (!(lg.field_n.field_b < 4)) {
+              if (!(TrackerMusicModule.field_n.field_b < 4)) {
                 return 1;
               }
               return -1;
@@ -124,8 +124,8 @@ final class dh {
             if (51 == param1) {
               return 2;
             }
-            if (lg.field_n.field_b < 2) {
-              if (!(lg.field_n.field_b < 4)) {
+            if (TrackerMusicModule.field_n.field_b < 2) {
+              if (!(TrackerMusicModule.field_n.field_b < 4)) {
                 return 1;
               }
               return -1;
@@ -133,20 +133,20 @@ final class dh {
             if (param1 == 50) {
               return 5;
             }
-            if (!(lg.field_n.field_b < 4)) {
+            if (!(TrackerMusicModule.field_n.field_b < 4)) {
               return 1;
             }
             return -1;
           }
-          lg.field_n.field_a = 5;
+          TrackerMusicModule.field_n.field_a = 5;
           pi.field_o = var2;
-          lg.field_n.field_b = lg.field_n.field_b + 1;
-          if (lg.field_n.field_b < 2) {
-            if (lg.field_n.field_b >= 2 &&
+          TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
+          if (TrackerMusicModule.field_n.field_b < 2) {
+            if (TrackerMusicModule.field_n.field_b >= 2 &&
               param1 == 50) {
               return 5;
             }
-            if (!(lg.field_n.field_b < 4)) {
+            if (!(TrackerMusicModule.field_n.field_b < 4)) {
               return 1;
             }
             return -1;
@@ -154,8 +154,8 @@ final class dh {
           if (51 == param1) {
             return 2;
           }
-          if (lg.field_n.field_b < 2) {
-            if (!(lg.field_n.field_b < 4)) {
+          if (TrackerMusicModule.field_n.field_b < 2) {
+            if (!(TrackerMusicModule.field_n.field_b < 4)) {
               return 1;
             }
             return -1;
@@ -163,7 +163,7 @@ final class dh {
           if (param1 == 50) {
             return 5;
           }
-          if (!(lg.field_n.field_b < 4)) {
+          if (!(TrackerMusicModule.field_n.field_b < 4)) {
             return 1;
           }
           return -1;
@@ -171,78 +171,78 @@ final class dh {
         var2Lifetime1 = oh.field_c;
         oh.field_c = pi.field_o;
         if (param1 == 51) {
-          lg.field_n.field_a = 2;
+          TrackerMusicModule.field_n.field_a = 2;
           pi.field_o = var2Lifetime1;
-          lg.field_n.field_b = lg.field_n.field_b + 1;
-          if (lg.field_n.field_b >= 2) {
+          TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
+          if (TrackerMusicModule.field_n.field_b >= 2) {
             if (51 == param1) {
               return 2;
             }
-            if (lg.field_n.field_b >= 2 &&
+            if (TrackerMusicModule.field_n.field_b >= 2 &&
               param1 == 50) {
               return 5;
             }
-            if (!(lg.field_n.field_b < 4)) {
+            if (!(TrackerMusicModule.field_n.field_b < 4)) {
               return 1;
             }
             return -1;
           }
-          if (lg.field_n.field_b >= 2 &&
+          if (TrackerMusicModule.field_n.field_b >= 2 &&
             param1 == 50) {
             return 5;
           }
-          if (!(lg.field_n.field_b < 4)) {
+          if (!(TrackerMusicModule.field_n.field_b < 4)) {
             return 1;
           }
           return -1;
         }
         if (50 != param1) {
-          lg.field_n.field_a = 1;
+          TrackerMusicModule.field_n.field_a = 1;
           pi.field_o = var2Lifetime1;
-          lg.field_n.field_b = lg.field_n.field_b + 1;
-          if (lg.field_n.field_b >= 2) {
+          TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
+          if (TrackerMusicModule.field_n.field_b >= 2) {
             if (51 == param1) {
               return 2;
             }
-            if (lg.field_n.field_b >= 2 &&
+            if (TrackerMusicModule.field_n.field_b >= 2 &&
               param1 == 50) {
               return 5;
             }
-            if (!(lg.field_n.field_b < 4)) {
+            if (!(TrackerMusicModule.field_n.field_b < 4)) {
               return 1;
             }
             return -1;
           }
-          if (lg.field_n.field_b >= 2 &&
+          if (TrackerMusicModule.field_n.field_b >= 2 &&
             param1 == 50) {
             return 5;
           }
-          if (!(lg.field_n.field_b < 4)) {
+          if (!(TrackerMusicModule.field_n.field_b < 4)) {
             return 1;
           }
           return -1;
         }
-        lg.field_n.field_a = 5;
+        TrackerMusicModule.field_n.field_a = 5;
         pi.field_o = var2Lifetime1;
-        lg.field_n.field_b = lg.field_n.field_b + 1;
-        if (lg.field_n.field_b >= 2) {
+        TrackerMusicModule.field_n.field_b = TrackerMusicModule.field_n.field_b + 1;
+        if (TrackerMusicModule.field_n.field_b >= 2) {
           if (51 == param1) {
             return 2;
           }
-          if (lg.field_n.field_b >= 2 &&
+          if (TrackerMusicModule.field_n.field_b >= 2 &&
             param1 == 50) {
             return 5;
           }
-          if (!(lg.field_n.field_b < 4)) {
+          if (!(TrackerMusicModule.field_n.field_b < 4)) {
             return 1;
           }
           return -1;
         }
-        if (lg.field_n.field_b >= 2 &&
+        if (TrackerMusicModule.field_n.field_b >= 2 &&
           param1 == 50) {
           return 5;
         }
-        if (!(lg.field_n.field_b < 4)) {
+        if (!(TrackerMusicModule.field_n.field_b < 4)) {
           return 1;
         }
         return -1;

@@ -49,7 +49,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -110,7 +110,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -293,7 +293,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_41_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(')').toString());
         }
     }
 
@@ -339,7 +339,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -391,7 +391,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.field_Q = param4;
           this.installContent(param1, 6);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "pc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "pc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -431,7 +431,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             if (var3_int != 0) {
               if (hj.field_L) {
-                param2 = gg.substituteIndexedPlaceholders(new String[]{param2}, ek.field_c, true);
+                param2 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{param2}, ek.field_c, true);
               }
               if (RegistrationAgreementPane.field_F) {
                 param2 = DropTargetWidgetContainer.field_F;
@@ -459,7 +459,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 

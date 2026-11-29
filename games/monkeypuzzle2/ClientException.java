@@ -107,7 +107,7 @@ final class ClientException extends RuntimeException {
           } else {
             stackIn_48_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_47_0), ((StringBuilder) (Object) stackIn_47_1).append(stackIn_48_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_47_0), ((StringBuilder) (Object) stackIn_47_1).append(stackIn_48_2).append(',').append(param1).append(')').toString());
         }
     }
 

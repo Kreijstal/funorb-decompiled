@@ -99,7 +99,7 @@ final class dk {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -165,7 +165,7 @@ final class dk {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 
@@ -192,32 +192,32 @@ final class dk {
 
     final void a(BitmapFont param0, boolean param1) {
         DefaultTextWidgetRenderer var17 = null;
-        ak var4 = null;
+        StatefulStyledWidget var4 = null;
         Sprite[] var5 = null;
         ArgbSprite var16 = null;
         ArgbSprite var18 = null;
         int var7_int = 0;
-        ak var6 = null;
-        ak var7 = null;
+        StatefulStyledWidget var6 = null;
+        StatefulStyledWidget var7 = null;
         db discarded$0 = null;
         mc discarded$1 = null;
-        ak var8 = null;
+        StatefulStyledWidget var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
         Sprite dupTemp$2 = null;
-        ak var11 = null;
-        ak var12 = null;
+        StatefulStyledWidget var11 = null;
+        StatefulStyledWidget var12 = null;
         Sprite var13 = null;
-        ak var14 = null;
-        ak var19 = null;
+        StatefulStyledWidget var14 = null;
+        StatefulStyledWidget var19 = null;
         int var15 = MonkeyPuzzle2.field_F ? 1 : 0;
-        ak var14Lifetime1;
-        ak var14Lifetime2;
+        StatefulStyledWidget var14Lifetime1;
+        StatefulStyledWidget var14Lifetime2;
         try {
           var17 = new DefaultTextWidgetRenderer(param0, 2, 2, 2236962, 1, 1, 1, param0.field_C + param0.field_D + 2);
           var17.field_f = 16777215;
           this.field_a = (WidgetRenderer) ((Object) var17);
-          var4 = new ak();
+          var4 = new StatefulStyledWidget();
           var17.copyStyleTo(false, var4);
           this.field_m = param0;
           this.field_s = 5592405;
@@ -230,9 +230,9 @@ final class dk {
           this.field_k = 3;
           var4.field_k = 15658734;
           this.field_c = 15658734;
-          var4.a((byte) -102, 0).a(15658734, (byte) -3).a(-20433, vl.a(10066329, 7829367, 8947848, true));
-          var4.a((byte) -102, 1).a(-20433, vl.a(10066329, 13421772, 11184810, true));
-          var4.a((byte) -102, 3).a(-20433, vl.a(7829367, 10066329, 8947848, !param1 ? true : false)).b(122, 1).a(1, 215650672);
+          var4.createAppearanceForState((byte) -102, 0).setTextColor(15658734, (byte) -3).setFrameSprites(-20433, vl.a(10066329, 7829367, 8947848, true));
+          var4.createAppearanceForState((byte) -102, 1).setFrameSprites(-20433, vl.a(10066329, 13421772, 11184810, true));
+          var4.createAppearanceForState((byte) -102, 3).setFrameSprites(-20433, vl.a(7829367, 10066329, 8947848, !param1 ? true : false)).setHorizontalContentOffset(122, 1).setVerticalContentOffset(1, 215650672);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -240,22 +240,22 @@ final class dk {
             var16.field_s[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var18);
-          var4.a((byte) -102, 4).a((byte) -48, true).a(-20433, var5);
-          var4.a((byte) -102, 5).a(-20433, jc.a(65793, 0, 64, 0, 0)).a((byte) -48, true).a(-1, (byte) -3);
+          var4.createAppearanceForState((byte) -102, 4).setPaintBeforeApplying((byte) -48, true).setFrameSprites(-20433, var5);
+          var4.createAppearanceForState((byte) -102, 5).setFrameSprites(-20433, jc.a(65793, 0, 64, 0, 0)).setPaintBeforeApplying((byte) -48, true).setTextColor(-1, (byte) -3);
           this.field_i = (WidgetRenderer) ((Object) var4);
-          var6 = new ak(var4, true);
+          var6 = new StatefulStyledWidget(var4, true);
           var6.field_l = 0;
-          var7 = new ak(var4, true);
+          var7 = new StatefulStyledWidget(var4, true);
           var7.field_l = 0;
-          var7.a(DequeCursor.a(8947848, -14377), 250);
-          var7.a((byte) -102, 1).a(-20433, DequeCursor.a(11184810, -14377)).a(2236962, (byte) -3);
+          var7.setFrameSpritesForAllStates(DequeCursor.a(8947848, -14377), 250);
+          var7.createAppearanceForState((byte) -102, 1).setFrameSprites(-20433, DequeCursor.a(11184810, -14377)).setTextColor(2236962, (byte) -3);
           this.field_l = (WidgetRenderer) ((Object) new pb(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new db(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new mc(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new ak();
+          var8 = new StatefulStyledWidget();
           var17.copyStyleTo(param1, var8);
-          var8.a((byte) -102, 0).a(-20433, vl.a(7829367, 10066329, 15658734, true)).a(1118481, (byte) -3).a(true, -1);
-          var8.a((byte) -102, 4).a((byte) -48, true).a(-20433, var5);
+          var8.createAppearanceForState((byte) -102, 0).setFrameSprites(-20433, vl.a(7829367, 10066329, 15658734, true)).setTextColor(1118481, (byte) -3).setTextShadowColor(true, -1);
+          var8.createAppearanceForState((byte) -102, 4).setPaintBeforeApplying((byte) -48, true).setFrameSprites(-20433, var5);
           this.field_o = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
           var9[4] = new Sprite(2, 1);
@@ -264,25 +264,25 @@ final class dk {
           dupTemp$2 = var9[4];
           dupTemp$2.field_s = new int[]{6710886, 7829367};
           var10[4].field_s = new int[]{6710886, 7829367};
-          var11 = new ak();
-          var12 = new ak();
-          var11.a(var9, 4986, 0);
-          var12.a(var10, 4986, 0);
+          var11 = new StatefulStyledWidget();
+          var12 = new StatefulStyledWidget();
+          var11.setFrameSpritesForState(var9, 4986, 0);
+          var12.setFrameSpritesForState(var10, 4986, 0);
           var13 = new Sprite(7, 4);
           var13.field_s = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new ak(var4, true);
-          var14.a((byte) 1, var13.copy());
+          var14 = new StatefulStyledWidget(var4, true);
+          var14.setOverlaySpriteForAllStates((byte) 1, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime1 = new ak(var4, true);
-          var14Lifetime1.a((byte) 1, var13.copy());
+          var14Lifetime1 = new StatefulStyledWidget(var4, true);
+          var14Lifetime1.setOverlaySpriteForAllStates((byte) 1, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime2 = new ak(var4, true);
-          var14Lifetime2.a((byte) 1, var13.copy());
+          var14Lifetime2 = new StatefulStyledWidget(var4, true);
+          var14Lifetime2.setOverlaySpriteForAllStates((byte) 1, var13.copy());
           var13.rotateClockwise();
-          var19 = new ak(var4, true);
-          var19.a((byte) 1, var13);
+          var19 = new StatefulStyledWidget(var4, true);
+          var19.setOverlaySpriteForAllStates((byte) 1, var13);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "dk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "dk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -324,7 +324,7 @@ final class dk {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -354,7 +354,7 @@ final class dk {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

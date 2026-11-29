@@ -31,17 +31,17 @@ final class NodeHashTableIterator implements Iterator {
         this.field_i = null;
     }
 
-    final static aj a(byte param0) {
+    final static AccountFormTextValue a(byte param0) {
         String var1 = GuestPlayConfirmationForm.d((byte) -56);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
         if (param0 > 90) {
-          return new aj(GuestPlayConfirmationForm.d((byte) -56), EmailFormatValidator.f(20));
+          return new AccountFormTextValue(GuestPlayConfirmationForm.d((byte) -56), EmailFormatValidator.f(20));
         }
         field_g = (String) null;
-        return new aj(GuestPlayConfirmationForm.d((byte) -56), EmailFormatValidator.f(20));
+        return new AccountFormTextValue(GuestPlayConfirmationForm.d((byte) -56), EmailFormatValidator.f(20));
     }
 
     final static void a(String param0, boolean param1) {
@@ -52,7 +52,7 @@ final class NodeHashTableIterator implements Iterator {
             field_e = (Sprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "wc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "wc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -137,7 +137,7 @@ final class NodeHashTableIterator implements Iterator {
           this.field_b = param0;
           this.reset(true);
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "wc.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "wc.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

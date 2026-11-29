@@ -64,7 +64,7 @@ final class ne {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -77,7 +77,7 @@ final class ne {
         int stackIn_39_0 = 0;
         String stackIn_39_1 = null;
         boolean stackIn_40_2 = false;
-        gg stackIn_44_0 = null;
+        NineSliceFrame stackIn_44_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -88,7 +88,7 @@ final class ne {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        gg var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -168,7 +168,7 @@ final class ne {
               var9 = stackIn_44_0;
               var1_int = var1_int + SoundCache.field_a;
               if (var9 != null) {
-                var9.a(var7Lifetime1 + (BoundedRandomAccessFile.field_h << 1), var8Lifetime1 - BoundedRandomAccessFile.field_h, false, var1_int, hb.field_n + (vf.field_b << 1));
+                var9.drawFrame(var7Lifetime1 + (BoundedRandomAccessFile.field_h << 1), var8Lifetime1 - BoundedRandomAccessFile.field_h, false, var1_int, hb.field_n + (vf.field_b << 1));
               }
               var1_int = var1_int + vf.field_b;
             }
@@ -184,7 +184,7 @@ final class ne {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw la.a((Throwable) ((Object) var1), "ne.C(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) var1), "ne.C(" + param0 + ')');
         }
     }
 

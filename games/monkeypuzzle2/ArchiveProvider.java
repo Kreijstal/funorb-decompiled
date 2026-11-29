@@ -44,7 +44,7 @@ abstract class ArchiveProvider {
           var5_int = ResizableModalDialog.bitLength(3 * (-param2 + param0), true);
           var6 = 3 * param2;
           var7 = var5_int + param1;
-          IterableNodeHashTable.a((byte) 114);
+          IterableNodeHashTable.clearMeshFaceDepthBuckets((byte) 114);
           if (0 < param4.field_D &&
             param4.field_N != null) {
             PasswordValidator.h(-22);
@@ -145,7 +145,7 @@ abstract class ArchiveProvider {
           } else {
             stackIn_65_2 = "{...}";
           }
-          throw la.a((Throwable) ((Object) stackIn_64_0), ((StringBuilder) (Object) stackIn_64_1).append(stackIn_65_2).append(')').toString());
+          throw la.wrapClientException((Throwable) ((Object) stackIn_64_0), ((StringBuilder) (Object) stackIn_64_1).append(stackIn_65_2).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ abstract class ArchiveProvider {
             ArchiveProvider.a(true);
           }
         } catch (RuntimeException runtimeException) {
-          throw la.a((Throwable) ((Object) runtimeException), "rf.J(" + param0 + ')');
+          throw la.wrapClientException((Throwable) ((Object) runtimeException), "rf.J(" + param0 + ')');
         }
     }
 

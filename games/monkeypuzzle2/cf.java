@@ -50,7 +50,7 @@ final class cf {
         var1 = new Sprite[DisplayMode.field_c];
         for (var2 = 0; var2 < DisplayMode.field_c; var2++) {
           var3 = da.field_c[var2] * StandardContentDialog.field_ab[var2];
-          var21 = cb.field_b[var2];
+          var21 = GameSocketAndFontSupport.field_b[var2];
           if (!j.field_d[var2]) {
             var10 = new int[var3];
             var22 = var10;
