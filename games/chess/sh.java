@@ -73,7 +73,7 @@ final class sh {
             stackIn_4_0 = null;
             return (BinaryBitmapFont) (stackIn_4_0);
           }
-          var2 = new BinaryBitmapFont(param1, be.field_a, FullscreenFocusCanvas.field_c, ArchiveNetworkClient.field_b, b.field_c, vk.field_d);
+          var2 = new BinaryBitmapFont(param1, be.field_a, FullscreenFocusCanvas.field_c, ArchiveNetworkClient.field_b, b.field_c, ChatAndSpriteState.field_d);
           ProgressDialog.clearDecodedSpriteWorkspace(4210752);
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -198,7 +198,7 @@ final class sh {
     }
 
     final static void a(boolean param0) {
-        vk.field_g = 0;
+        ChatAndSpriteState.field_g = 0;
         if (param0) {
           return;
         }

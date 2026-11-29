@@ -334,8 +334,8 @@ final class NanoFrameTimer extends FrameTimer {
                     NetworkGameClient.field_t = ((PacketBuffer) ((Object) var1)).readLong((byte) 116);
                     return;
                   }
-                  fg.a((Throwable) null, (byte) -77, "L1: " + DisplayMode.b((byte) -123));
-                  ImageProducerRasterBuffer.d(param0 ^ 65297);
+                  fg.a((Throwable) null, (byte) -77, "L1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -123));
+                  ImageProducerRasterBuffer.closeLobbySocket(param0 ^ 65297);
                   return;
                 }
                 var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong((byte) -84);
@@ -498,7 +498,7 @@ final class NanoFrameTimer extends FrameTimer {
           ChessScreenController.loadChessLogoMeshes(-8428, param3);
           ChessReplayButton.loadLogoFinalFrame((byte) 127, param3);
           LobbyTextIconWidget.initializeLogoShadingTable(false);
-          ie.b(540);
+          ie.buildStartupLogoGlowSprite(540);
           if (param0 > -121) {
             NanoFrameTimer.clearStaticReferences(115);
           }

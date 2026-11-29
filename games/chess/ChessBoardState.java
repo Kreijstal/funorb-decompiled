@@ -24,13 +24,13 @@ class ChessBoardState {
         RuntimeException var4 = null;
         try {
           AsyncUrlDownload.field_h = param3;
-          pg.field_s = param0;
+          LeaderboardQuery.field_s = param0;
           MultiMarkerSliderWidget.field_T = 0;
           if (param2 != 28333) {
             ChessBoardState.clearBoardStaticReferences(-83);
           }
           if (AsyncUrlDownload.field_h == 0) {
-            pg.field_s = AsyncUrlDownload.field_h;
+            LeaderboardQuery.field_s = AsyncUrlDownload.field_h;
             DequeWidgetContainer.field_D = false;
           }
           if (CachedArchiveSource.isLobbyScreenIndex(AsyncUrlDownload.field_h, true)) {

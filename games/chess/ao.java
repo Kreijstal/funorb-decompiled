@@ -89,24 +89,24 @@ final class ao {
           field_i = (String) null;
           uc.clearMouseInputHandler((byte) -72);
           BrowserLoginMethod.closeArchiveAndCacheServices((byte) -91);
-          if (m.a(param0 ^ 25329)) {
+          if (ChessBoardAndScoreSupport.isLobbyConnectionReady(param0 ^ 25329)) {
             EditableTextField.field_U.writeCipheredByte(1, param0 ^ 25285);
             vh.a(0, (byte) -58);
-            ImageProducerRasterBuffer.d(65280);
+            ImageProducerRasterBuffer.closeLobbySocket(65280);
             return;
           }
-          ImageProducerRasterBuffer.d(65280);
+          ImageProducerRasterBuffer.closeLobbySocket(65280);
           return;
         }
         uc.clearMouseInputHandler((byte) -72);
         BrowserLoginMethod.closeArchiveAndCacheServices((byte) -91);
-        if (!m.a(param0 ^ 25329)) {
-          ImageProducerRasterBuffer.d(65280);
+        if (!ChessBoardAndScoreSupport.isLobbyConnectionReady(param0 ^ 25329)) {
+          ImageProducerRasterBuffer.closeLobbySocket(65280);
           return;
         }
         EditableTextField.field_U.writeCipheredByte(1, param0 ^ 25285);
         vh.a(0, (byte) -58);
-        ImageProducerRasterBuffer.d(65280);
+        ImageProducerRasterBuffer.closeLobbySocket(65280);
     }
 
     public static void clearStaticReferences(int param0) {

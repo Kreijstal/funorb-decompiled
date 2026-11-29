@@ -19,12 +19,12 @@ final class EmailFormatValidator extends TextFieldValidator {
 
     final static void b(byte param0) {
         int var1 = -45 % ((param0 + 50) / 58);
-        dc.field_q = new LobbyWidget(0L, (LobbyWidget) null);
+        PendingProgressSubmission.field_q = new LobbyWidget(0L, (LobbyWidget) null);
         if (bo.field_c) {
-          dc.field_q.addChildWidget((byte) 127, SoundCache.field_h);
+          PendingProgressSubmission.field_q.addChildWidget((byte) 127, SoundCache.field_h);
         }
-        dc.field_q.addChildWidget((byte) 124, ArrayWidgetContainer.field_G);
-        LoginPanel.field_W = new LobbyTabLayout(DirectByteStorage.field_c, dc.field_q);
+        PendingProgressSubmission.field_q.addChildWidget((byte) 124, ArrayWidgetContainer.field_G);
+        LoginPanel.field_W = new LobbyTabLayout(DirectByteStorage.field_c, PendingProgressSubmission.field_q);
         ByteArrayPoolSupport.field_d = new LobbyWidget(0L, (LobbyWidget) null);
         ByteArrayPoolSupport.field_d.addChildWidget((byte) 124, LoginPanel.field_W.field_a);
         ByteArrayPoolSupport.field_d.addChildWidget((byte) 123, LobbyTableRow.field_cc);

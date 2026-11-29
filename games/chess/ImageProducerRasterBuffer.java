@@ -61,7 +61,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void d(int param0) {
+    final static void closeLobbySocket(int param0) {
         if (param0 != 65280) {
           return;
         }
@@ -83,7 +83,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static String f(int param0) {
+    final static String getLoginPasswordText(int param0) {
         if (DelegatingCanvas.field_a == LobbyWidget.field_ub) {
           return NumericDateInputWidget.field_Q;
         }

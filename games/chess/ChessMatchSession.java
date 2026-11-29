@@ -332,7 +332,7 @@ final class ChessMatchSession {
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 179, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 178, 90, 42, 1);
         EncodedNameLoginCredentials.field_l.draw(8, 173);
-        RichTextWidget.drawChessClockDigits(16777215, pg.field_v, 20, 186, 3, param0 + 166, 0, this.field_e / 50, 35, CachedArchiveSource.field_y);
+        RichTextWidget.drawChessClockDigits(16777215, LeaderboardQuery.field_v, 20, 186, 3, param0 + 166, 0, this.field_e / 50, 35, CachedArchiveSource.field_y);
         stackIn_14_0 = DirectByteStorage.field_g;
         stackIn_14_1 = var2;
         stackIn_14_2 = 111;
@@ -341,7 +341,7 @@ final class ChessMatchSession {
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 121, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 120, 90, 42, 1);
         EncodedNameLoginCredentials.field_l.draw(8, 115);
-        RichTextWidget.drawChessClockDigits(16711680, pg.field_v, 20, 128, 3, 60, 0, this.field_v / 50, 35, CachedArchiveSource.field_y);
+        RichTextWidget.drawChessClockDigits(16711680, LeaderboardQuery.field_v, 20, 128, 3, 60, 0, this.field_v / 50, 35, CachedArchiveSource.field_y);
         var4 = 4;
         var5 = 70;
         var6 = 30;
@@ -511,7 +511,7 @@ final class ChessMatchSession {
           this.recordSpecialMoveAchievements(-96, false, true);
         }
         if (!this.field_b) {
-          if (0 != vk.field_b) {
+          if (0 != ChatAndSpriteState.field_b) {
             var3 = param1 ? 1 : 0;
             ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var3 != 0, 28333, 6);
           } else {
@@ -985,7 +985,7 @@ final class ChessMatchSession {
         if ((wc.field_w & var4) != 0) {
           return;
         }
-        vk.field_b = vk.field_b | var4;
+        ChatAndSpriteState.field_b = ChatAndSpriteState.field_b | var4;
         wc.field_w = wc.field_w | var4;
         IndexedSpriteState.field_l.addFirst((IntrusiveNode) (new AchievementNotification(param1)), (byte) 98);
         WidgetThemeAndTooltipStyle.field_e.addFirst((IntrusiveNode) (new ChessAchievementSubmission(param1, param2, this.field_D, this.field_E, this.field_j, this.field_r)), (byte) 98);

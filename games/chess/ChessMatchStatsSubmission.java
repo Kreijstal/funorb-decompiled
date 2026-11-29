@@ -175,7 +175,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
         String[] var18 = null;
         try {
           if (param11 != 22193) {
-            ChessMatchStatsSubmission.c((byte) -125);
+            ChessMatchStatsSubmission.initializeWidgetThemeAndDialogHost((byte) -125);
           }
           var18 = (String[]) null;
           Chess.configureSharedInterfaceResources(param8, (String[]) null, param1, param6, param14, param7, param2, param4, param12, param15, param9, param13, 1, param3, param10, param0, param16, 1, param5);
@@ -266,7 +266,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
         }
     }
 
-    final static void c(byte param0) {
+    final static void initializeWidgetThemeAndDialogHost(byte param0) {
         FullscreenFocusCanvas.field_a = hm.a(-64);
         LobbyOverlayState.field_e = new ModalDialogHost();
         if (param0 >= -87) {
@@ -275,7 +275,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
         FullscreenAndMenuSupport.a((byte) 112, true, true);
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean shouldDrawClientFrame(boolean param0) {
         if (!param0) {
           Object var2 = (Object) null;
           ChessMatchStatsSubmission.postAwtWakeupEvent((PlatformTaskDispatcher) null, (byte) 23, (Object) null);

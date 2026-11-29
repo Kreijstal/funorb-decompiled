@@ -6,7 +6,7 @@ final class ce {
     static LobbyWidget field_d;
     static BitmapFont field_a;
     static int field_e;
-    static pg field_b;
+    static LeaderboardQuery field_b;
 
     static int bitwiseAnd(int param0, int param1) {
         return param0 & param1;

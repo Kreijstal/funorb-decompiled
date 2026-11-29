@@ -39,9 +39,9 @@ final class SavedRasterState extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingLeaderboardRequests(int param0, int param1) {
         int var3 = 0;
-        pg var4 = null;
+        LeaderboardQuery var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Chess.field_G;
@@ -49,10 +49,10 @@ final class SavedRasterState extends IntrusiveNode {
           if (param1 != 0) {
             return;
           }
-          var4 = (pg) (CheckboxWidgetRenderer.field_h.beginBackward(-18110));
+          var4 = (LeaderboardQuery) (CheckboxWidgetRenderer.field_h.beginBackward(-18110));
           while (var4 != null) {
-            DisplayMode.a(false, var4, param0);
-            var4 = (pg) (CheckboxWidgetRenderer.field_h.nextBackward((byte) -122));
+            DisplayMode.writeLeaderboardQueryPacket(false, var4, param0);
+            var4 = (LeaderboardQuery) (CheckboxWidgetRenderer.field_h.nextBackward((byte) -122));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

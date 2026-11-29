@@ -12,7 +12,7 @@ final class DisplayMode {
     static String field_b;
     static String field_h;
 
-    final static void a(boolean param0, pg param1, int param2) {
+    final static void writeLeaderboardQueryPacket(boolean param0, LeaderboardQuery param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = EditableTextField.field_U;
@@ -36,7 +36,7 @@ final class DisplayMode {
         }
     }
 
-    final static String b(byte param0) {
+    final static String formatIncomingPacketDiagnostic(byte param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -53,7 +53,7 @@ final class DisplayMode {
           if (param0 <= -119) {
             return var1;
           }
-          DisplayMode.b((byte) 71);
+          DisplayMode.formatIncomingPacketDiagnostic((byte) 71);
           return var1;
         }
         var1Lifetime1 = var6 + ":";
@@ -79,7 +79,7 @@ final class DisplayMode {
         if (param0 <= -119) {
           return var1Lifetime1;
         }
-        DisplayMode.b((byte) 71);
+        DisplayMode.formatIncomingPacketDiagnostic((byte) 71);
         return var1Lifetime1;
     }
 

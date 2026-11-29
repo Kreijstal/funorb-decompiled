@@ -122,7 +122,7 @@ final class ProgressDialog extends ResizableModalDialog {
     }
 
     final static void clearDecodedSpriteWorkspace(int param0) {
-        vk.field_d = (byte[][]) null;
+        ChatAndSpriteState.field_d = (byte[][]) null;
         if (param0 == 4210752) {
           b.field_c = null;
           AccountNameAvailabilityValidator.field_r = null;

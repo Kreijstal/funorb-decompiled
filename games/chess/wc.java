@@ -44,7 +44,7 @@ class wc extends DefaultTextWidgetRenderer {
             wc.b(false);
           }
           if (param3) {
-            AwtRasterBuffer.a(param4.field_r + param2, param4.field_C, param4.field_y, (byte) 120, param4.field_u + param1);
+            AwtRasterBuffer.drawBeveledBorder(param4.field_r + param2, param4.field_C, param4.field_y, (byte) 120, param4.field_u + param1);
           }
           super.paintWidget((byte) 127, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
@@ -198,7 +198,7 @@ class wc extends DefaultTextWidgetRenderer {
               break;
             }
             if (var4_ref == null) {
-              ImageProducerRasterBuffer.d(param0 ^ -65325);
+              ImageProducerRasterBuffer.closeLobbySocket(param0 ^ -65325);
               return;
             }
             var5 = var27.readUnsignedByte(-110);
@@ -293,13 +293,13 @@ class wc extends DefaultTextWidgetRenderer {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                ImageProducerRasterBuffer.d(65280);
+                ImageProducerRasterBuffer.closeLobbySocket(65280);
                 return;
               }
             }
             if (decompiledFrameRemainder0) {
-              fg.a((Throwable) null, (byte) -77, "HS1: " + DisplayMode.b((byte) -123));
-              ImageProducerRasterBuffer.d(param0 + 65325);
+              fg.a((Throwable) null, (byte) -77, "HS1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -123));
+              ImageProducerRasterBuffer.closeLobbySocket(param0 + 65325);
             }
           }
           if (param0 != -45) {

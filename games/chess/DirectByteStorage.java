@@ -29,7 +29,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void initializeLobbyContactWidgets(ResourceArchive param0, int param1) {
         RuntimeException runtimeException = null;
         LobbyWidget var2 = null;
         LobbyWidget var3 = null;
@@ -107,7 +107,7 @@ final class DirectByteStorage extends ByteStorage {
         RuntimeException var3 = null;
         try {
           if (param1 != 199) {
-            DirectByteStorage.a((LogoMeshData) null, -70, (byte) -122, -75, true);
+            DirectByteStorage.bucketVisibleMeshFacesByDepth((LogoMeshData) null, -70, (byte) -122, -75, true);
           }
           this.buffer = java.nio.ByteBuffer.allocateDirect(param0.length);
           this.buffer.position(0);
@@ -127,7 +127,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void a(LogoMeshData param0, int param1, byte param2, int param3, boolean param4) {
+    final static void bucketVisibleMeshFacesByDepth(LogoMeshData param0, int param1, byte param2, int param3, boolean param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_14_0 = false;
         int stackIn_34_0 = 0;

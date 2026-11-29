@@ -94,24 +94,24 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           ChessAchievementSubmission.field_l == null) {
           var3 = 0;
         }
-        if (vk.field_g == 0 &&
+        if (ChatAndSpriteState.field_g == 0 &&
           ib.field_d != null) {
           var3 = 0;
         }
-        if (2 == vk.field_g &&
+        if (2 == ChatAndSpriteState.field_g &&
           !BrowserLoginMethod.b((byte) 75)) {
           var3 = 0;
         }
         if (vg.field_a == 84) {
           if (var3 == 0) {
-            if (vk.field_g == 0) {
+            if (ChatAndSpriteState.field_g == 0) {
               return true;
             }
           } else {
             if (sg.field_c.length() > 0) {
               var5_ref_String = sg.field_c.toString();
               if (!EncodedNameLoginCredentials.a((byte) -125, var5_ref_String)) {
-                var6 = vk.field_g;
+                var6 = ChatAndSpriteState.field_g;
                 if (var6 == 0 &&
                   LobbyScrollbar.field_Rb != null) {
                   var6 = 1;
@@ -119,7 +119,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                 if (lg.getChatVisibilityPreference(-74, var6) == 2) {
                   ChessMoveRecord.setContactVisibilityPreference(var6, (byte) -99, 1, param1);
                 }
-                IsaacCipher.a(9822, vk.field_g, FullscreenNoticeType.field_c, param0, -1, var5_ref_String);
+                IsaacCipher.a(9822, ChatAndSpriteState.field_g, FullscreenNoticeType.field_c, param0, -1, var5_ref_String);
               } else {
                 var14 = (String) null;
                 var13 = (String) null;
@@ -155,7 +155,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var18 = LobbyWidget.field_J;
         var17 = DiskCacheWorker.a(-11307, var18);
         var19 = var17;
-        if (2 == vk.field_g) {
+        if (2 == ChatAndSpriteState.field_g) {
           var33 = (CharSequence) ((Object) FullscreenNoticeType.field_c);
           var21 = MatchingFieldValidator.substituteIndexedPlaceholders(vf.field_d, new String[]{MouseInputHandler.canonicalizeDisplayName(var33, (byte) -70)}, (byte) -80);
           var9 = MatchingFieldValidator.substituteIndexedPlaceholders(EmailSyntaxResult.field_d, new String[]{var17}, (byte) -74);
@@ -172,7 +172,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var6Lifetime1 = var6Lifetime1 - var10;
         } else {
           var8 = "";
-          if (vk.field_g == 0) {
+          if (ChatAndSpriteState.field_g == 0) {
             if (null == LobbyScrollbar.field_Rb) {
               if (!QuickChatMenuSupport.field_b) {
                 if (null == LobbyScrollbar.field_Rb) {

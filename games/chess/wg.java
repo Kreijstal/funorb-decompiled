@@ -54,7 +54,7 @@ final class wg extends MatchPointerControl {
         CharSequence var5 = null;
         try {
           FullscreenNoticeType.field_c = param0;
-          vk.field_g = 2;
+          ChatAndSpriteState.field_g = 2;
           var5 = (CharSequence) ((Object) param0);
           PasswordLoginCredentials.field_f = DualLinkDeque.normalizeDisplayName(var5, -2);
           TextHotspotBounds.field_p = param2;

@@ -8,7 +8,7 @@ final class ChessBoardAndInterfaceAssets {
     static String field_b;
     static String field_e;
 
-    final static int[] a(int param0, int param1, int param2) {
+    final static int[] buildRotationTransform(int param0, int param1, int param2) {
         int var3 = GzipInflater.sampleFixedPointSine(param1 ^ -105, param0);
         int var4 = rf.a(param0, 255);
         int var5 = GzipInflater.sampleFixedPointSine(110, param2);
@@ -23,7 +23,7 @@ final class ChessBoardAndInterfaceAssets {
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    final static void a(byte param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void rasterizeHalfBlendTriangle(byte param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         RuntimeException stackIn_75_0 = null;
         StringBuilder stackIn_75_1 = null;
         String stackIn_76_2 = null;
@@ -102,16 +102,16 @@ final class ChessBoardAndInterfaceAssets {
                     if (var19 == 0) {
                       if (var18 >= 0 &&
                         var18 < TriangleRasterizer.field_o) {
-                        SpriteGeometry.a(0, var19, param4, param2, var17Lifetime2 + var18);
+                        SpriteGeometry.fillHalfBlendSpan(0, var19, param4, param2, var17Lifetime2 + var18);
                       }
                     } else {
                       if (var19 + var18 >= TriangleRasterizer.field_o) {
                         var19 = TriangleRasterizer.field_o - var18 - 1;
                       }
                       if (0 > var18) {
-                        SpriteGeometry.a(0, var18 + var19, param4, param2, var17Lifetime2);
+                        SpriteGeometry.fillHalfBlendSpan(0, var18 + var19, param4, param2, var17Lifetime2);
                       } else {
-                        SpriteGeometry.a(0, var19, param4, param2, var17Lifetime2 + var18);
+                        SpriteGeometry.fillHalfBlendSpan(0, var19, param4, param2, var17Lifetime2 + var18);
                       }
                     }
                   }
@@ -182,14 +182,14 @@ final class ChessBoardAndInterfaceAssets {
                     var18Lifetime1 = -1 + (-var17Lifetime1 + TriangleRasterizer.field_o);
                   }
                   if (var17Lifetime1 >= 0) {
-                    SpriteGeometry.a(0, var18Lifetime1, param4, param2, var17Lifetime1 + var16Lifetime1);
+                    SpriteGeometry.fillHalfBlendSpan(0, var18Lifetime1, param4, param2, var17Lifetime1 + var16Lifetime1);
                   } else {
-                    SpriteGeometry.a(0, var18Lifetime1 + var17Lifetime1, param4, param2, var16Lifetime1);
+                    SpriteGeometry.fillHalfBlendSpan(0, var18Lifetime1 + var17Lifetime1, param4, param2, var16Lifetime1);
                   }
                 } else {
                   if (0 <= var17Lifetime1 &&
                     var17Lifetime1 < TriangleRasterizer.field_o) {
-                    SpriteGeometry.a(0, var18Lifetime1, param4, param2, var16Lifetime1 + var17Lifetime1);
+                    SpriteGeometry.fillHalfBlendSpan(0, var18Lifetime1, param4, param2, var16Lifetime1 + var17Lifetime1);
                   }
                 }
               }

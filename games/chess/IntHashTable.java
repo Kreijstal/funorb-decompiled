@@ -304,9 +304,9 @@ final class IntHashTable {
               var5Lifetime3 = var5Lifetime3 + MouseWheelInput.field_b;
               var8Lifetime1 = SocketArchiveNetworkClient.field_C - (var7Lifetime2 >> 1);
               cb.field_h[var4Lifetime3] = new int[4];
-              cb.field_h[var4Lifetime3][0] = -m.field_d + var8Lifetime1;
+              cb.field_h[var4Lifetime3][0] = -ChessBoardAndScoreSupport.field_d + var8Lifetime1;
               cb.field_h[var4Lifetime3][1] = var5Lifetime3;
-              cb.field_h[var4Lifetime3][2] = (m.field_d << 1) + var7Lifetime2;
+              cb.field_h[var4Lifetime3][2] = (ChessBoardAndScoreSupport.field_d << 1) + var7Lifetime2;
               var5Lifetime3 = var5Lifetime3 + ((IntrusiveNodeHashTable.field_i << 1) - (-MouseWheelInput.field_b - vh.field_c));
               cb.field_h[var4Lifetime3][3] = vh.field_c + (IntrusiveNodeHashTable.field_i << 1);
             } else {

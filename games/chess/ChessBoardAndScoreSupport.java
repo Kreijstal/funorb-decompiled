@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class m {
+final class ChessBoardAndScoreSupport {
     static fn[] field_e;
     static int field_d;
     static MeshData field_a;
     static int field_b;
     static String field_c;
 
-    final static boolean a(int param0) {
+    final static boolean isLobbyConnectionReady(int param0) {
         java.applet.Applet var2;
         boolean stackIn_6_0 = false;
         if (param0 > -40) {
           var2 = (java.applet.Applet) null;
-          m.readSavedAppletSettings((java.applet.Applet) null, (byte) 61);
+          ChessBoardAndScoreSupport.readSavedAppletSettings((java.applet.Applet) null, (byte) 61);
         }
         stackIn_6_0 = (null != ArchiveIndex.field_a) && (tb.field_f.canCommunicate((byte) -121));
         return stackIn_6_0;
@@ -93,10 +93,10 @@ final class m {
         field_e = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingProgressRequests(int param0, int param1) {
         int var3 = 0;
-        dc var4 = null;
-        pa var5 = null;
+        PendingProgressSubmission var4 = null;
+        PendingProgressQuery var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Chess.field_G;
@@ -104,15 +104,15 @@ final class m {
           if (param1 != 0) {
             field_a = (MeshData) null;
           }
-          var4 = (dc) (GameAppletShell.field_j.beginBackward(param1 - 18110));
+          var4 = (PendingProgressSubmission) (GameAppletShell.field_j.beginBackward(param1 - 18110));
           while (var4 != null) {
-            ArrayWidgetContainer.a(var4, (byte) 46, param0);
-            var4 = (dc) (GameAppletShell.field_j.nextBackward((byte) -92));
+            ArrayWidgetContainer.writeProgressSubmissionPacket(var4, (byte) 46, param0);
+            var4 = (PendingProgressSubmission) (GameAppletShell.field_j.nextBackward((byte) -92));
           }
-          var5 = (pa) (ContactListRow.field_Nb.beginBackward(param1 ^ -18110));
+          var5 = (PendingProgressQuery) (ContactListRow.field_Nb.beginBackward(param1 ^ -18110));
           while (var5 != null) {
-            BirthDateValidator.a(param1 - 1281, var5, param0);
-            var5 = (pa) (ContactListRow.field_Nb.nextBackward((byte) -111));
+            BirthDateValidator.writeProgressQueryPacket(param1 - 1281, var5, param0);
+            var5 = (PendingProgressQuery) (ContactListRow.field_Nb.nextBackward((byte) -111));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

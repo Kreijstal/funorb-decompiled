@@ -298,14 +298,14 @@ final class CachedArchiveSource extends ArchiveProvider {
               ProxySocketConnector.field_h.writeInt(EncodedNameLoginCredentials.field_d.nextInt(), (byte) -81);
               ProxySocketConnector.field_h.writePrefixedString(true, var7);
               ProxySocketConnector.field_h.writePrefixedString(true, var8);
-              ProxySocketConnector.field_h.writePrefixedString(true, ChessTextAndInterfaceSupport.a((CharSequence) ((Object) param2), (byte) -57));
+              ProxySocketConnector.field_h.writePrefixedString(true, ChessTextAndInterfaceSupport.normalizeAccountNameForRequest((CharSequence) ((Object) param2), (byte) -57));
               ProxySocketConnector.field_h.writeShort(param0, 86);
               ProxySocketConnector.field_h.writeByte(param4, (byte) 92);
               ProxySocketConnector.field_h.writeByte(var9, (byte) -107);
               EditableTextField.field_U.writeByte(18, (byte) 96);
               EditableTextField.field_U.position = EditableTextField.field_U.position + 2;
               var10 = EditableTextField.field_U.position;
-              var11_ref_String = m.readSavedAppletSettings(ArrayWidgetContainer.getActiveApplet(81), (byte) 87);
+              var11_ref_String = ChessBoardAndScoreSupport.readSavedAppletSettings(ArrayWidgetContainer.getActiveApplet(81), (byte) 87);
               if (null == var11_ref_String) {
                 var11_ref_String = "";
               }
@@ -352,7 +352,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (var9 == 248) {
                 bo.setAppletStartupMarker(ArrayWidgetContainer.getActiveApplet(81), (byte) -12);
                 n.field_c = rb.field_d;
-                ImageProducerRasterBuffer.d(param5 + 65350);
+                ImageProducerRasterBuffer.closeLobbySocket(param5 + 65350);
                 DirectByteStorage.field_f = false;
                 stackIn_49_0 = var9;
                 return stackIn_49_0;
@@ -392,7 +392,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 var12 = 0;
                 do {
                   if (var12 >= var11) {
-                    ImageProducerRasterBuffer.d(65280);
+                    ImageProducerRasterBuffer.closeLobbySocket(65280);
                     DirectByteStorage.field_f = false;
                     break;
                   }
@@ -417,7 +417,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 ChessScreenController.writeAppletSettingsCookie(ArrayWidgetContainer.getActiveApplet(81), -1, var9_ref_String);
               }
             }
-            ImageProducerRasterBuffer.d(65280);
+            ImageProducerRasterBuffer.closeLobbySocket(65280);
             DirectByteStorage.field_f = false;
             stackIn_91_0 = wg.field_B;
             return stackIn_91_0;

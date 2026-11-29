@@ -328,7 +328,7 @@ final class GrowableIntArray {
 
     final static void resetChatTextInput(int param0) {
         sg.field_c.setLength(param0);
-        vk.field_g = 0;
+        ChatAndSpriteState.field_g = 0;
     }
 
     final void append(int param0, byte param1) {

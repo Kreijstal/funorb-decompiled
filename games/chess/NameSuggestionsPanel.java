@@ -311,7 +311,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 if (null != BitPacketBuffer.field_r &&
                   null != BitPacketBuffer.field_r[var7] &&
                   (BitPacketBuffer.field_r[var7][var9] & ~cb.field_c) > 0) {
-                  var15 = ie.a(BitPacketBuffer.field_r[var7][var9] & ~cb.field_c, (byte) -59);
+                  var15 = ie.highestOneBit(BitPacketBuffer.field_r[var7][var9] & ~cb.field_c, (byte) -59);
                   var14 = 1;
                 }
                 if (field_L != null &&
@@ -538,7 +538,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 if (var21 != null) {
                   var32 = "<col=A00000>" + (String) (var21);
-                  var33 = Bzip2State.a("<br>", "<br><col=A00000>", var32, (byte) 107);
+                  var33 = Bzip2State.replaceAllLiteral("<br>", "<br><col=A00000>", var32, (byte) 107);
                   if (var20 != null) {
                     var20 = (String) (var20) + "<br>" + var33;
                   } else {

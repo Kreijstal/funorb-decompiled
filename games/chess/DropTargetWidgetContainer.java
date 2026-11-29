@@ -206,7 +206,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  ImageProducerRasterBuffer.d(65280);
+                  ImageProducerRasterBuffer.closeLobbySocket(65280);
                   DirectByteStorage.field_f = false;
                   stackIn_31_0 = var7Lifetime1;
                   return stackIn_31_0;
@@ -297,7 +297,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
             if (MusicPatchNode.field_m == tb.field_f &&
               jl.a(false)) {
-              ImageProducerRasterBuffer.d(65280);
+              ImageProducerRasterBuffer.closeLobbySocket(65280);
               if (wg.field_B == 7 &&
                 !DirectByteStorage.field_f) {
                 DirectByteStorage.field_f = true;

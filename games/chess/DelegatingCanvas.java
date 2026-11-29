@@ -28,7 +28,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             stackIn_4_0 = null;
             return (CoverageBitmapFont) (stackIn_4_0);
           }
-          var2 = new CoverageBitmapFont(param0, be.field_a, FullscreenFocusCanvas.field_c, ArchiveNetworkClient.field_b, b.field_c, AccountNameAvailabilityValidator.field_r, vk.field_d);
+          var2 = new CoverageBitmapFont(param0, be.field_a, FullscreenFocusCanvas.field_c, ArchiveNetworkClient.field_b, b.field_c, AccountNameAvailabilityValidator.field_r, ChatAndSpriteState.field_d);
           ProgressDialog.clearDecodedSpriteWorkspace(param1 + 4210625);
           stackIn_6_0 = var2;
           return stackIn_6_0;

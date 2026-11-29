@@ -78,7 +78,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         }
     }
 
-    final static void a(dc param0, byte param1, int param2) {
+    final static void writeProgressSubmissionPacket(PendingProgressSubmission param0, byte param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -371,11 +371,11 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
     }
 
     final static boolean e(byte param0) {
-        dc var2;
+        PendingProgressSubmission var2;
         boolean stackIn_7_0 = false;
         if (param0 != 55) {
-          var2 = (dc) null;
-          ArrayWidgetContainer.a((dc) null, (byte) 43, 62);
+          var2 = (PendingProgressSubmission) null;
+          ArrayWidgetContainer.writeProgressSubmissionPacket((PendingProgressSubmission) null, (byte) 43, 62);
         }
         stackIn_7_0 = (hm.field_g) || (PcmOutputWorker.a(param0 - 58));
         return stackIn_7_0;

@@ -12,12 +12,12 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
         if (param0 != 78) {
           field_sb = 57;
-          if (vk.field_g == 0) {
+          if (ChatAndSpriteState.field_g == 0) {
             return true;
           }
           return false;
         }
-        if (vk.field_g == 0) {
+        if (ChatAndSpriteState.field_g == 0) {
           return true;
         }
         return false;

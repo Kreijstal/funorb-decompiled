@@ -953,7 +953,7 @@ final class ReportPlayerPanel extends LobbyWidget {
               if (var9 < 1) {
                 var9 = 1;
               }
-              var8.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(pa.field_n, new String[]{Integer.toString(var9)}, (byte) -119);
+              var8.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(PendingProgressQuery.field_n, new String[]{Integer.toString(var9)}, (byte) -119);
             }
             PasswordLoginCredentials.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(SecondaryNodeHashTable.field_a, new String[]{Integer.toString(LobbyScrollbar.field_Rb.field_Xb), Integer.toString(LobbyScrollbar.field_Rb.field_hc)}, (byte) -44);
           }

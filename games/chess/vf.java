@@ -61,7 +61,7 @@ final class vf implements WidgetRenderer {
           }
           var6_int = param1 + param4.field_u;
           var7 = param4.field_r + param2;
-          AwtRasterBuffer.a(var7, param4.field_C, param4.field_y, (byte) 119, var6_int);
+          AwtRasterBuffer.drawBeveledBorder(var7, param4.field_C, param4.field_y, (byte) 119, var6_int);
           var8 = AccountNameAvailabilityValidator.field_p[1];
           if (param4 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param4)).field_I) {

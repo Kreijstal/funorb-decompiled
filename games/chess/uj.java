@@ -248,15 +248,15 @@ final class uj extends IntrusiveNode {
         return '_';
     }
 
-    final static void a(int param0) {
+    final static void readProgressServiceReply(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        pa var4_ref_pa = null;
-        dc var5 = null;
+        PendingProgressQuery var4_ref_pa = null;
+        PendingProgressSubmission var5 = null;
         int var5_int = 0;
         int[] var6 = null;
         int var8 = 0;
@@ -272,9 +272,9 @@ final class uj extends IntrusiveNode {
           var2 = var9.readUnsignedByte(-128);
           var3 = var9.readUnsignedByte(-128);
           if (var2 == 0) {
-            var4_ref_pa = (pa) (ContactListRow.field_Nb.beginBackward(-18110));
+            var4_ref_pa = (PendingProgressQuery) (ContactListRow.field_Nb.beginBackward(-18110));
             if (var4_ref_pa == null) {
-              ImageProducerRasterBuffer.d(65280);
+              ImageProducerRasterBuffer.closeLobbySocket(65280);
               return;
             }
             var5_int = -var9.position + StandardContentDialog.field_sb;
@@ -292,24 +292,24 @@ final class uj extends IntrusiveNode {
           }
           if (1 == var2) {
             var4 = var9.readSignedSmart(false);
-            var5 = (dc) (GameAppletShell.field_j.beginBackward(-18110));
+            var5 = (PendingProgressSubmission) (GameAppletShell.field_j.beginBackward(-18110));
             while (var5 != null) {
               if (~var5.field_j != ~var3 ||
                 var4 != var5.field_l) {
-                var5 = (dc) (GameAppletShell.field_j.nextBackward((byte) -128));
+                var5 = (PendingProgressSubmission) (GameAppletShell.field_j.nextBackward((byte) -128));
                 continue;
               }
               break;
             }
             if (var5 == null) {
-              ImageProducerRasterBuffer.d(param0 + 65523);
+              ImageProducerRasterBuffer.closeLobbySocket(param0 + 65523);
               return;
             }
             var5.unlink(-2193);
             return;
           }
-          fg.a((Throwable) null, (byte) -77, "LR1: " + DisplayMode.b((byte) -127));
-          ImageProducerRasterBuffer.d(65280);
+          fg.a((Throwable) null, (byte) -77, "LR1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -127));
+          ImageProducerRasterBuffer.closeLobbySocket(65280);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -82,7 +82,7 @@ final class LogoMeshData {
         this.field_c = false;
     }
 
-    final static void b(boolean param0) {
+    final static void clearChatHistory(boolean param0) {
         int var1_int = 0;
         int var2 = Chess.field_G;
         try {

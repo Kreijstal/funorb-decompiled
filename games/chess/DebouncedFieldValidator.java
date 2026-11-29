@@ -69,7 +69,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return;
         }
         AccountRegistrationPanel.a((byte) -23, param1);
-        ChessScreenTransitionSupport.a(0, param1);
+        ChessScreenTransitionSupport.drawLobbyOverlays(0, param1);
     }
 
     public static void clearStaticReferences(int param0) {

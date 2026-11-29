@@ -34,7 +34,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
             if (SocketConnector.field_e &&
               DequeWidgetContainer.field_D) {
               stackIn_29_0 = -7093;
-              stackIn_30_1 = (param1) && (ChessMatchStatsSubmission.a(true));
+              stackIn_30_1 = (param1) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true));
               DebouncedFieldValidator.a(stackIn_29_0, stackIn_30_1);
             }
             return;
@@ -43,7 +43,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
           if (SocketConnector.field_e &&
             DequeWidgetContainer.field_D) {
             stackIn_37_0 = -7093;
-            stackIn_38_1 = (param1) && (ChessMatchStatsSubmission.a(true));
+            stackIn_38_1 = (param1) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true));
             DebouncedFieldValidator.a(stackIn_37_0, stackIn_38_1);
           }
           return;
@@ -53,7 +53,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
           if (SocketConnector.field_e &&
             DequeWidgetContainer.field_D) {
             stackIn_10_0 = -7093;
-            stackIn_11_1 = (param1) && (ChessMatchStatsSubmission.a(true));
+            stackIn_11_1 = (param1) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true));
             DebouncedFieldValidator.a(stackIn_10_0, stackIn_11_1);
           }
           return;
@@ -66,7 +66,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
           return;
         }
         stackIn_19_0 = -7093;
-        stackIn_20_1 = (param1) && (ChessMatchStatsSubmission.a(true));
+        stackIn_20_1 = (param1) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true));
         DebouncedFieldValidator.a(stackIn_19_0, stackIn_20_1);
     }
 

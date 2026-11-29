@@ -77,13 +77,13 @@ final class ReflectionCheckRequest extends IntrusiveNode {
             var7 = (String) null;
             ReflectionCheckRequest.openQuickChatPhraseMenu((int[]) null, -126L, 111, (String) null, (byte) 60);
           }
-          vk.field_g = param2;
+          ChatAndSpriteState.field_g = param2;
           FullscreenNoticeType.field_c = param3;
           var8 = (CharSequence) ((Object) param3);
           PasswordLoginCredentials.field_f = DualLinkDeque.normalizeDisplayName(var8, -2);
           TextHotspotBounds.field_p = param1;
           var6 = QuickChatMenuSupport.buildQuickChatPhraseMenu(AccountAndContactSupport.field_d, param0, AwtRasterBuffer.field_g, wk.field_c, 13911);
-          pg.showQuickChatMenu((byte) -18, var6);
+          LeaderboardQuery.showQuickChatMenu((byte) -18, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

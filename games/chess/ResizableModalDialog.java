@@ -21,7 +21,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.field_X = param3;
         this.field_U = param1;
         if (param2 != -18807) {
-          ResizableModalDialog.a(true, 101);
+          ResizableModalDialog.drawLobbyNoticePanel(true, 101);
         }
         this.field_W = this.field_y;
         this.field_S = 0;
@@ -41,7 +41,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         int var1 = -88 / ((80 - param0) / 36);
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawLobbyNoticePanel(boolean param0, int param1) {
         if (param1 < 19) {
           field_T = (String) null;
         }
@@ -153,7 +153,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
           var7Lifetime1++;
         }
-        vk.field_a.draw(-90 + this.field_y + param2, param1 + 10);
+        ChatAndSpriteState.field_a.draw(-90 + this.field_y + param2, param1 + 10);
         GrowableIntArray.drawThreePartHorizontalFrame(35 + param1, IntrusiveDeque.field_d, 5 + param2, -128, this.field_y - 10);
         GrowableIntArray.drawThreePartHorizontalFrame(-22 + (this.field_C + param1), LobbyNoticeAndLoadingText.field_e, param2, -127, this.field_y);
         var4Lifetime2 = this.field_C - 79;

@@ -49,7 +49,7 @@ final class ChessMatchState {
         RgbSprite[] var1 = new RgbSprite[SavedRasterState.field_n];
         for (var2 = 0; SavedRasterState.field_n > var2; var2++) {
           var3 = b.field_c[var2] * ArchiveNetworkClient.field_b[var2];
-          var4 = vk.field_d[var2];
+          var4 = ChatAndSpriteState.field_d[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = AccountNameAvailabilityValidator.field_r[ce.bitwiseAnd(255, (int) var4[var6])];

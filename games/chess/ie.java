@@ -14,7 +14,7 @@ final class ie {
         field_c = null;
     }
 
-    final static int a(int param0, byte param1) {
+    final static int highestOneBit(int param0, byte param1) {
         int var2 = param0 >>> 1;
         var2 = var2 | var2 >>> 1;
         var2 = var2 | var2 >>> 2;
@@ -27,7 +27,7 @@ final class ie {
         return param0 & ~var2;
     }
 
-    final static void b(int param0) {
+    final static void buildStartupLogoGlowSprite(int param0) {
         RgbSprite var1 = null;
         RgbSprite var2 = null;
         int var3 = 0;

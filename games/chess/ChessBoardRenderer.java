@@ -563,9 +563,9 @@ final class ChessBoardRenderer extends ChessBoardState {
         var8[2] = (int)((double)var8[2] - ProxySocketConnector.a(this.field_T, 2278) * (double)var9);
         if (this.field_F == null) {
           this.field_F = new RgbSprite(640, 480);
-          vk.field_e = true;
+          ChatAndSpriteState.field_e = true;
         }
-        if (vk.field_e) {
+        if (ChatAndSpriteState.field_e) {
           this.renderBoardScenery(var11, var2, 0, var4);
         }
         this.field_F.drawOpaque(0, 0);
@@ -611,7 +611,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         try {
           AsyncUrlDownload.field_k.field_t = SoftwareRasterizer.field_c;
           AsyncUrlDownload.field_k.field_w = SoftwareRasterizer.field_h;
-          vk.field_e = false;
+          ChatAndSpriteState.field_e = false;
           AsyncUrlDownload.field_k.field_x = SoftwareRasterizer.field_d;
           this.field_F.bindAsRenderTarget();
           var5_int = 170 + ((int)(500.0 * this.field_t) + PasswordLoginCredentials.getBoardVerticalOffset((byte) -63) / 2);
@@ -1078,7 +1078,7 @@ final class ChessBoardRenderer extends ChessBoardState {
 
     final void setCameraOrbit(double param0, double param1, boolean param2) {
         NameSuggestionsPanel.field_Q = true;
-        vk.field_e = param2 ? true : false;
+        ChatAndSpriteState.field_e = param2 ? true : false;
         this.field_T = param1 % 6.283185307179586;
         this.field_t = param0 % 6.283185307179586;
         if (this.field_t > -0.1) {

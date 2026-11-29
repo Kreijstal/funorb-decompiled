@@ -149,7 +149,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var2 = -56 % ((param0 + 30) / 39);
         PendingAccountFlagQuery var3 = new PendingAccountFlagQuery();
         ArrayWidgetContainer.field_D.addFirst((IntrusiveNode) (var3), (byte) 109);
-        StrongCacheEntry.a(4, param1);
+        StrongCacheEntry.writeAccountFlagQuery(4, param1);
         return var3;
     }
 

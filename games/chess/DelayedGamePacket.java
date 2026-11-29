@@ -77,7 +77,7 @@ final class DelayedGamePacket extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void layoutAccountOverlayPanels(int param0) {
         int var1 = (-640 + PcmOutputWorker.field_d) / 2;
         int var2 = LoginCredentialType.field_b * LoginCredentialType.field_b;
         int var3 = -(an.field_e * an.field_e) + var2;

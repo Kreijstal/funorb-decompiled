@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dc extends IntrusiveNode {
+final class PendingProgressSubmission extends IntrusiveNode {
     int field_o;
     int field_j;
     static LobbyWidget field_q;
@@ -24,7 +24,7 @@ final class dc extends IntrusiveNode {
 
     final static void showAccountCreationForm(byte param0) {
         if (param0 < 124) {
-          dc.isAccountCreationPromptActive(-70);
+          PendingProgressSubmission.isAccountCreationPromptActive(-70);
         }
         DraggableWidgetContainer.field_O = new AccountRegistrationPanel();
         StatefulWidgetRenderer.field_w.replaceContent(DraggableWidgetContainer.field_O, 79);
@@ -86,8 +86,8 @@ final class dc extends IntrusiveNode {
                 }
               }
             }
-            dc.sortRankingRange(var9, param1, param2, (byte) -124, param4, var8, param6);
-            dc.sortRankingRange(param0, param1, param2, (byte) -122, var10, param5, var8);
+            PendingProgressSubmission.sortRankingRange(var9, param1, param2, (byte) -124, param4, var8, param6);
+            PendingProgressSubmission.sortRankingRange(param0, param1, param2, (byte) -122, var10, param5, var8);
             return;
           }
           for (var7_intLifetime1 = param5 - 1; param6 < var7_intLifetime1; var7_intLifetime1--) {
@@ -113,7 +113,7 @@ final class dc extends IntrusiveNode {
         return SecondaryNodeHashTable.field_g;
     }
 
-    private dc() throws Throwable {
+    private PendingProgressSubmission() throws Throwable {
         throw new Error();
     }
 

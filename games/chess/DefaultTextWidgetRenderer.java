@@ -535,7 +535,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var4_int = 0;
         int var5 = Chess.field_G;
         int var1 = b.field_c[0] * ArchiveNetworkClient.field_b[0];
-        byte[] var2 = vk.field_d[0];
+        byte[] var2 = ChatAndSpriteState.field_d[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var1 > var4_int; var4_int++) {
           var3[var4_int] = AccountNameAvailabilityValidator.field_r[ce.bitwiseAnd((int) var2[var4_int], 255)];

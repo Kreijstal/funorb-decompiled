@@ -13,7 +13,7 @@ final class pi {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        pg var3 = null;
+        LeaderboardQuery var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -39,16 +39,16 @@ final class pi {
           if (param0 < 102) {
             field_d = (LobbyContextMenuController) null;
           }
-          var3 = (pg) (CheckboxWidgetRenderer.field_h.beginBackward(-18110));
+          var3 = (LeaderboardQuery) (CheckboxWidgetRenderer.field_h.beginBackward(-18110));
           while (var3 != null) {
             if (var2 != var3.field_q) {
-              var3 = (pg) (CheckboxWidgetRenderer.field_h.nextBackward((byte) -102));
+              var3 = (LeaderboardQuery) (CheckboxWidgetRenderer.field_h.nextBackward((byte) -102));
               continue;
             }
             break;
           }
           if (var3 == null) {
-            ImageProducerRasterBuffer.d(65280);
+            ImageProducerRasterBuffer.closeLobbySocket(65280);
             return;
           }
           var4 = var15.readUnsignedByte(-89);

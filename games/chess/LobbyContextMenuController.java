@@ -16,7 +16,7 @@ final class LobbyContextMenuController {
 
     private final boolean openPlayerReportIfRequested(int param0, int param1, int param2) {
         if (17 == param1) {
-          GzipInflater.field_h = new ReportPlayerPanel(this.field_k.field_U, this.field_k.field_wb, this.field_k.field_M, this.field_k.field_pb, param0, ToggleCheckboxWidget.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, this.field_i, this.field_j);
+          GzipInflater.field_h = new ReportPlayerPanel(this.field_k.field_U, this.field_k.field_wb, this.field_k.field_M, this.field_k.field_pb, param0, ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, this.field_i, this.field_j);
           return true;
         }
         if (param2 == 13563) {
@@ -123,7 +123,7 @@ final class LobbyContextMenuController {
                     this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
                   } else {
                     this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
-                    this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Fb, new String[]{var5}, (byte) -81), 1);
+                    this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(QuickChatHelpOverlay.field_Fb, new String[]{var5}, (byte) -81), 1);
                   }
                 }
               }
@@ -175,7 +175,7 @@ final class LobbyContextMenuController {
               this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
             } else {
               this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Fb, new String[]{var5}, (byte) -81), 1);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(QuickChatHelpOverlay.field_Fb, new String[]{var5}, (byte) -81), 1);
             }
           }
         }
@@ -265,7 +265,7 @@ final class LobbyContextMenuController {
     final static void c(byte param0) {
         hh var1 = (hh) (ModalDialog.field_R.beginBackward(-18110));
         if (var1 == null) {
-          ImageProducerRasterBuffer.d(65280);
+          ImageProducerRasterBuffer.closeLobbySocket(65280);
           return;
         }
         BitPacketBuffer var2 = GameConnectionStage.field_h;

@@ -304,7 +304,7 @@ final class WhirlpoolHasher {
         if (!param0) {
           WhirlpoolHasher.clearStaticReferences(43);
         }
-        pg.showQuickChatMenu((byte) -18, ng.field_c);
+        LeaderboardQuery.showQuickChatMenu((byte) -18, ng.field_c);
     }
 
     final void reset(int param0) {

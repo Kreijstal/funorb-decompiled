@@ -252,7 +252,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     private final void submitLogin(byte param0) {
         int var2;
-        if (dc.isAccountCreationPromptActive(124) ||
+        if (PendingProgressSubmission.isAccountCreationPromptActive(124) ||
           !(this.field_N.field_v.length() <= 0) &&
           !(this.field_U.field_v.length() <= 0)) {
           cb.a(82, this.field_U.field_v, this.field_N.field_v);
@@ -283,7 +283,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 }
               }
             } else {
-              dc.showAccountCreationForm((byte) 127);
+              PendingProgressSubmission.showAccountCreationForm((byte) 127);
             }
           } else {
             this.submitLogin((byte) -121);

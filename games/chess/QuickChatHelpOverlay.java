@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class w extends LobbyWidget {
+final class QuickChatHelpOverlay extends LobbyWidget {
     static String field_Fb;
     private LobbyWidget field_Eb;
     static String field_Gb;
     static String field_Hb;
 
-    final boolean a(int param0, boolean param1) {
+    final boolean shouldCloseQuickChatHelp(int param0, boolean param1) {
         boolean stackIn_9_0 = false;
         if (param0 != -23647) {
-          w.clearDeclaredStaticReferences(100);
+          QuickChatHelpOverlay.clearDeclaredStaticReferences(100);
         }
         boolean decompiledFrameRemainder0 = true;
         this.updateRootWidgetInput(true, (byte) 88);
@@ -25,7 +25,7 @@ final class w extends LobbyWidget {
         return stackIn_9_0;
     }
 
-    w(LobbyWidget param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, LobbyWidget param4, LobbyWidget param5) {
+    QuickChatHelpOverlay(LobbyWidget param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, LobbyWidget param4, LobbyWidget param5) {
         int var12 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;

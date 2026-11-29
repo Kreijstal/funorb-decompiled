@@ -184,7 +184,7 @@ final class rc {
         an.field_c = false;
         if (null != LobbyTextIconWidget.field_Fb) {
           LobbyTextIconWidget.field_Fb.closeQuickChatSubmenu(-116);
-          if (param0 != vk.field_g) {
+          if (param0 != ChatAndSpriteState.field_g) {
             GrowableIntArray.resetChatTextInput(0);
             ArchiveLoadingTask.field_g = 0;
             return;
@@ -192,7 +192,7 @@ final class rc {
           ArchiveLoadingTask.field_g = 0;
           return;
         }
-        if (param0 == vk.field_g) {
+        if (param0 == ChatAndSpriteState.field_g) {
           ArchiveLoadingTask.field_g = 0;
           return;
         }

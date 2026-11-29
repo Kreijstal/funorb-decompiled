@@ -238,7 +238,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
             }
             var15 = (PendingAccountFlagQuery) (ArrayWidgetContainer.field_D.beginBackward(-18110));
             if (var15 == null) {
-              ImageProducerRasterBuffer.d(65280);
+              ImageProducerRasterBuffer.closeLobbySocket(65280);
               return;
             }
             var15.field_j = var16[0];
@@ -251,7 +251,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
             if (var2 == 2) {
               var13 = (PendingAccountFlagQuery) (ArrayWidgetContainer.field_D.beginBackward(-18110));
               if (var13 == null) {
-                ImageProducerRasterBuffer.d(65280);
+                ImageProducerRasterBuffer.closeLobbySocket(65280);
                 return;
               }
               var13.field_o = FullscreenAndMenuSupport.a((byte) 20);
@@ -259,13 +259,13 @@ final class ScrollableLobbyPanel extends LobbyWidget {
               var13.field_m = true;
               var13.unlink(-2193);
             } else {
-              fg.a((Throwable) null, (byte) -77, "A1: " + DisplayMode.b((byte) -122));
-              ImageProducerRasterBuffer.d(65280);
+              fg.a((Throwable) null, (byte) -77, "A1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -122));
+              ImageProducerRasterBuffer.closeLobbySocket(65280);
             }
           } else {
             var11 = (ChessAchievementSubmission) (ProgressMessageDialog.field_vb.beginBackward(-18110));
             if (var11 == null) {
-              ImageProducerRasterBuffer.d(65280);
+              ImageProducerRasterBuffer.closeLobbySocket(65280);
               return;
             }
             var11.unlink(-2193);

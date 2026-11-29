@@ -134,7 +134,7 @@ final class QuickChatMenu extends LobbyWidget {
               var9 = stackIn_45_0;
               var1_int = var1_int + MouseWheelInput.field_b;
               if (var9 != null) {
-                var9.drawNineSlicePanelFrame(-m.field_d + var8Lifetime1, var7Lifetime1 + (m.field_d << 1), (IntrusiveNodeHashTable.field_i << 1) + vh.field_c, true, var1_int);
+                var9.drawNineSlicePanelFrame(-ChessBoardAndScoreSupport.field_d + var8Lifetime1, var7Lifetime1 + (ChessBoardAndScoreSupport.field_d << 1), (IntrusiveNodeHashTable.field_i << 1) + vh.field_c, true, var1_int);
               }
               var1_int = var1_int + IntrusiveNodeHashTable.field_i;
             }
@@ -215,7 +215,7 @@ final class QuickChatMenu extends LobbyWidget {
             this.setQuickChatAnimationStep(0, (byte) -120);
             this.field_Jb = param2;
             this.field_Kb = this.field_Mb[this.field_Jb];
-            ChessTextAndInterfaceSupport.a(this.field_Kb, 0);
+            ChessTextAndInterfaceSupport.attachQuickChatSubmenu(this.field_Kb, 0);
             this.field_Kb.setQuickChatAnimationStep(12, (byte) -73);
           } else {
             if (this.field_Gb[param2] == -1) {
@@ -223,7 +223,7 @@ final class QuickChatMenu extends LobbyWidget {
               rc.b(0);
             } else {
               var5 = this.field_Gb[param2] | 32768;
-              var6 = vk.field_g;
+              var6 = ChatAndSpriteState.field_g;
               if (var6 == 0 &&
                 null != LobbyScrollbar.field_Rb) {
                 var6 = 1;
@@ -232,8 +232,8 @@ final class QuickChatMenu extends LobbyWidget {
                 ChessMoveRecord.setContactVisibilityPreference(var6, (byte) -99, 1, param3);
               }
               var8 = (String) null;
-              IsaacCipher.a(9822, vk.field_g, FullscreenNoticeType.field_c, param1, var5, (String) null);
-              BufferedSocket.a(FullscreenNoticeType.field_c, vk.field_g, (byte) -54, var5, TextHotspotBounds.field_p);
+              IsaacCipher.a(9822, ChatAndSpriteState.field_g, FullscreenNoticeType.field_c, param1, var5, (String) null);
+              BufferedSocket.a(FullscreenNoticeType.field_c, ChatAndSpriteState.field_g, (byte) -54, var5, TextHotspotBounds.field_p);
               rc.b(param0 ^ 24);
               DialogMessagePane.h((byte) -120);
             }

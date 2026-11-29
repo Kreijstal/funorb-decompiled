@@ -38,7 +38,7 @@ final class GameConnectionStage {
         return true;
     }
 
-    final static void a(int param0) {
+    final static void disposeClientAudioOutputs(int param0) {
         if (param0 == -2919) {
           if (null != AccountNameCheck.field_d) {
             AccountNameCheck.field_d.dispose();
@@ -68,7 +68,7 @@ final class GameConnectionStage {
           field_d = null;
           return;
         }
-        GameConnectionStage.a(-49);
+        GameConnectionStage.disposeClientAudioOutputs(-49);
         field_h = null;
         field_f = null;
         field_c = null;
@@ -107,9 +107,9 @@ final class GameConnectionStage {
               ValidationStatusWidget.i((byte) -128) <= 30000L) {
               return false;
             }
-            ImageProducerRasterBuffer.d(65280);
+            ImageProducerRasterBuffer.closeLobbySocket(65280);
           } catch (IOException iOException) {
-            ImageProducerRasterBuffer.d(65280);
+            ImageProducerRasterBuffer.closeLobbySocket(65280);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

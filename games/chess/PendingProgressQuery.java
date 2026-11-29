@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pa extends IntrusiveNode {
+final class PendingProgressQuery extends IntrusiveNode {
     static String field_k;
     static String field_n;
     static int[] field_o;
@@ -171,7 +171,7 @@ final class pa extends IntrusiveNode {
         }
     }
 
-    private pa() throws Throwable {
+    private PendingProgressQuery() throws Throwable {
         throw new Error();
     }
 

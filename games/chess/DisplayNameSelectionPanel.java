@@ -542,7 +542,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                   } else {
                     if (var6 <= var12.field_Pb) {
                       if (0 != (var8 & ~var12.field_Wb)) {
-                        var25_int = ie.a(var8 & ~var12.field_Wb, (byte) -59);
+                        var25_int = ie.highestOneBit(var8 & ~var12.field_Wb, (byte) -59);
                         var24 = MatchingFieldValidator.substituteIndexedPlaceholders(IntrusiveDeque.field_b, new String[]{var20}, (byte) -94);
                         if (var25_int > 0 &&
                           la.field_b != null &&
@@ -566,7 +566,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                       var24 = MatchingFieldValidator.substituteIndexedPlaceholders(MenuSelectionInput.field_b, new String[]{null, Integer.toString(var6)}, (byte) -124);
                     } else {
                       if ((~var12.field_Wb & var8) != 0) {
-                        var25_int = ie.a(var8 & ~var12.field_Wb, (byte) -59);
+                        var25_int = ie.highestOneBit(var8 & ~var12.field_Wb, (byte) -59);
                         var24 = SocketArchiveNetworkClient.field_x;
                         if (0 < var25_int &&
                           null != la.field_b &&

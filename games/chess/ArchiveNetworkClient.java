@@ -134,7 +134,7 @@ abstract class ArchiveNetworkClient {
           LobbyRosterAndInterfaceSupport.field_g = new LobbyWidget(0L, DialogMessagePane.field_M, IntrusiveDequeIterator.field_h);
           NanoFrameTimer.field_l = new LobbyWidget(0L, DialogMessagePane.field_M, uj.field_l);
           lg.field_c = new LobbyWidget(0L, DialogMessagePane.field_M, vh.field_d);
-          vk.field_i = new LobbyWidget(0L, DualLinkNode.field_j, RegistrationAgreementPane.field_R);
+          ChatAndSpriteState.field_i = new LobbyWidget(0L, DualLinkNode.field_j, RegistrationAgreementPane.field_R);
           LobbyWidget.field_zb = new ScrollableLobbyPanel(0L, new LobbyWidget(0L, (LobbyWidget) null), FrameTimer.field_b, Bzip2State.field_o);
           ImageProducerRasterBuffer.field_l = new LobbyWidget(0L, StatefulWidgetRenderer.field_x, ClientContextException.field_c.toUpperCase());
           ImageProducerRasterBuffer.field_l.field_tb = bo.field_c;
@@ -162,7 +162,7 @@ abstract class ArchiveNetworkClient {
             oh.field_a.addChildWidget((byte) 126, NanoFrameTimer.field_l);
           }
           oh.field_a.addChildWidget((byte) 124, lg.field_c);
-          oh.field_a.addChildWidget((byte) 125, vk.field_i);
+          oh.field_a.addChildWidget((byte) 125, ChatAndSpriteState.field_i);
           oh.field_a.addChildWidget((byte) 125, LobbyWidget.field_zb);
           if (bo.field_c) {
             rb.field_c.addChildWidget((byte) 125, ImageProducerRasterBuffer.field_l);
@@ -289,8 +289,8 @@ abstract class ArchiveNetworkClient {
           BirthDateValidator.field_k.addChildWidget((byte) 123, uj.field_j);
           BirthDateValidator.field_k.addChildWidget((byte) 123, ChessScreenController.field_g);
           BirthDateValidator.field_k.addChildWidget((byte) 126, tn.field_j);
-          qf.field_f = new LobbyWidget(0L, dc.field_s, AccountNameAvailabilityValidator.field_v.toUpperCase());
-          BufferedSocket.field_d = new LobbyWidget(0L, PacketBuffer.field_k, vk.field_f.toUpperCase());
+          qf.field_f = new LobbyWidget(0L, PendingProgressSubmission.field_s, AccountNameAvailabilityValidator.field_v.toUpperCase());
+          BufferedSocket.field_d = new LobbyWidget(0L, PacketBuffer.field_k, ChatAndSpriteState.field_f.toUpperCase());
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -94,7 +94,7 @@ final class LobbyContactSupport {
           if (param0) {
             field_b = (String) null;
           }
-          if (vk.field_g == 2 &&
+          if (ChatAndSpriteState.field_g == 2 &&
             PasswordLoginCredentials.field_f != null &&
             PasswordLoginCredentials.field_f.equals(DualLinkDeque.normalizeDisplayName((CharSequence) ((Object) param1), -2))) {
             return true;
@@ -258,8 +258,8 @@ final class LobbyContactSupport {
               return;
             }
             if (var2 != 4) {
-              fg.a((Throwable) null, (byte) -77, "F1: " + DisplayMode.b((byte) -128));
-              ImageProducerRasterBuffer.d(65280);
+              fg.a((Throwable) null, (byte) -77, "F1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -128));
+              ImageProducerRasterBuffer.closeLobbySocket(65280);
               return;
             }
             LobbyChatMessage.field_g = 1;

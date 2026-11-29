@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vk {
+final class ChatAndSpriteState {
     static int field_b;
     static int field_g;
     static String field_c;
@@ -12,7 +12,7 @@ final class vk {
     static boolean field_e;
     static String field_f;
 
-    final static void a(boolean param0, boolean param1) {
+    final static void drawQuickChatHelpOverlay(boolean param0, boolean param1) {
         if (!param0) {
           if (null != ChessReplayButton.field_x) {
             SoftwareRasterizer.darkenRectangleHalf(SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_j - SoftwareRasterizer.field_i, -SoftwareRasterizer.field_a + SoftwareRasterizer.field_b);

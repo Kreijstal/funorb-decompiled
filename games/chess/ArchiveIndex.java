@@ -38,7 +38,7 @@ final class ArchiveIndex {
           an.field_e = an.field_e - 1;
         }
         if (an.field_e > 0) {
-          DelayedGamePacket.a(90);
+          DelayedGamePacket.layoutAccountOverlayPanels(90);
         }
         if (AccountServiceResult.field_c > 0) {
           ByteStorage.a(AccountServiceResult.field_c, true);
@@ -283,7 +283,7 @@ final class ArchiveIndex {
     final static void a(String param0, long param1, int param2) {
         CharSequence var5 = null;
         try {
-          vk.field_g = 2;
+          ChatAndSpriteState.field_g = 2;
           FullscreenNoticeType.field_c = param0;
           var5 = (CharSequence) ((Object) param0);
           PasswordLoginCredentials.field_f = DualLinkDeque.normalizeDisplayName(var5, -2);

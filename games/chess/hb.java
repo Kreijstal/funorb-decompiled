@@ -124,7 +124,7 @@ final class hb {
                   var21 = param5.field_F[var18];
                   AccountAndLobbyOverlaySupport.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
                   ArchiveRequest.field_r[var18] = var19 * var10 + var20 * var13 + var16 * var21 >> 16;
-                  pa.field_o[var18] = var21 * var17 + var14 * var20 + var19 * var11 >> 16;
+                  PendingProgressQuery.field_o[var18] = var21 * var17 + var14 * var20 + var19 * var11 >> 16;
                   var18++;
                   break scanLoop1;
                 }
@@ -217,12 +217,12 @@ final class hb {
               var21 = param5.field_F[var18];
               AccountAndLobbyOverlaySupport.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
               ArchiveRequest.field_r[var18] = var19 * var10 + var20 * var13 + var16 * var21 >> 16;
-              pa.field_o[var18] = var21 * var17 + var14 * var20 + var19 * var11 >> 16;
+              PendingProgressQuery.field_o[var18] = var21 * var17 + var14 * var20 + var19 * var11 >> 16;
               var18++;
             } while (var30 == 0);
             break;
           }
-          DirectByteStorage.a(param5, var8, (byte) -100, var7_int, param4);
+          DirectByteStorage.bucketVisibleMeshFacesByDepth(param5, var8, (byte) -100, var7_int, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

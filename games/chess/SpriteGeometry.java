@@ -21,7 +21,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         return var2;
     }
 
-    final static void a(int param0, int param1, int param2, int[] param3, int param4) {
+    final static void fillHalfBlendSpan(int param0, int param1, int param2, int[] param3, int param4) {
         int[] var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;
@@ -40,7 +40,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               if (param0 == 0) {
                 return;
               }
-              SpriteGeometry.a(true, -123);
+              SpriteGeometry.configureDefaultAccountOverlayTheme(true, -123);
               return;
             }
             var9 = param3;
@@ -64,7 +64,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void configureDefaultAccountOverlayTheme(boolean param0, int param1) {
         FullscreenFocusCanvas.field_d = false;
         LobbyTabLayout.applyAccountOverlayTheme(240, 320, 2, gh.field_b, param0, (byte) -105, WeightedLruCache.field_j, 8, gh.field_b, 8, -4 + (WeightedLruCache.field_j.field_t + WeightedLruCache.field_j.field_H), WeightedLruCache.field_j.field_H);
         if (param1 != 15) {

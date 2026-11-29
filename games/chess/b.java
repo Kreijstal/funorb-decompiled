@@ -303,7 +303,7 @@ final class b {
           FullscreenFocusCanvas.field_c = new int[SavedRasterState.field_n];
           ViewportSizingController.field_y = new byte[SavedRasterState.field_n][];
           FullscreenAndMenuSupport.field_c = new boolean[SavedRasterState.field_n];
-          vk.field_d = new byte[SavedRasterState.field_n][];
+          ChatAndSpriteState.field_d = new byte[SavedRasterState.field_n][];
           be.field_a = new int[SavedRasterState.field_n];
           field_c = new int[SavedRasterState.field_n];
           var17.position = -(8 * SavedRasterState.field_n) - 7 + param1.length;
@@ -342,7 +342,7 @@ final class b {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            vk.field_d[var4Lifetime5] = var20;
+            ChatAndSpriteState.field_d[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;

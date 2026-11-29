@@ -43,7 +43,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     abstract void initializeGame(int param0);
 
-    final static void a(ChessAchievementSubmission param0, int param1, int param2) {
+    final static void writeChessAchievementSubmission(ChessAchievementSubmission param0, int param1, int param2) {
         RuntimeException runtimeException = null;
         BitPacketBuffer var3 = null;
         int var4 = 0;
@@ -300,7 +300,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         return super.getCodeBase();
     }
 
-    final static LobbyChatMessage a(int param0, boolean param1) {
+    final static LobbyChatMessage readLobbyChatMessage(int param0, boolean param1) {
         boolean stackIn_5_0 = false;
         int stackIn_15_0 = 0;
         int[] stackIn_39_0 = null;

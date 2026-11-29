@@ -123,7 +123,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var64 = new int[param1.field_t];
           var62 = AccountAndLobbyOverlaySupport.field_c;
           var63 = ArchiveRequest.field_r;
-          var61 = pa.field_o;
+          var61 = PendingProgressQuery.field_o;
           if (param4 != 29521) {
             AlphaWidgetContainer.getStartupResourceProgressPercent(-127);
           }
@@ -177,12 +177,12 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               stackIn_33_0 = -1;
             }
             var20 = stackIn_33_0;
-            if (null != m.field_e &&
+            if (null != ChessBoardAndScoreSupport.field_e &&
               null != param1.field_G &&
               param1.field_G.length > var14Lifetime1 &&
               -1 != param1.field_G[var14Lifetime1] &&
-              m.field_e.length > param1.field_G[var14Lifetime1]) {
-              stackIn_40_0 = m.field_e[param1.field_G[var14Lifetime1]];
+              ChessBoardAndScoreSupport.field_e.length > param1.field_G[var14Lifetime1]) {
+              stackIn_40_0 = ChessBoardAndScoreSupport.field_e[param1.field_G[var14Lifetime1]];
             } else {
               stackIn_40_0 = null;
             }

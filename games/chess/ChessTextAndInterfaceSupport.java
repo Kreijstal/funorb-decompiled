@@ -143,27 +143,27 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime10 = vh.readLocalizedGameTextBytes((byte) 82, "HELP,0");
           if (null != var2Lifetime10) {
-            pa.field_j[0] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime10);
+            PendingProgressQuery.field_j[0] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime10);
           }
           var2Lifetime11 = vh.readLocalizedGameTextBytes((byte) 61, "HELP,1");
           if (var2Lifetime11 != null) {
-            pa.field_j[1] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime11);
+            PendingProgressQuery.field_j[1] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime11);
           }
           var2Lifetime12 = vh.readLocalizedGameTextBytes((byte) 70, "HELP,2");
           if (var2Lifetime12 != null) {
-            pa.field_j[2] = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime12);
+            PendingProgressQuery.field_j[2] = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime12);
           }
           var2Lifetime13 = vh.readLocalizedGameTextBytes((byte) 111, "HELP,3");
           if (null != var2Lifetime13) {
-            pa.field_j[3] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime13);
+            PendingProgressQuery.field_j[3] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime13);
           }
           var2Lifetime14 = vh.readLocalizedGameTextBytes((byte) 104, "HELP,4");
           if (null != var2Lifetime14) {
-            pa.field_j[4] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime14);
+            PendingProgressQuery.field_j[4] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime14);
           }
           var2Lifetime15 = vh.readLocalizedGameTextBytes((byte) 88, "HELP,5");
           if (var2Lifetime15 != null) {
-            pa.field_j[5] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime15);
+            PendingProgressQuery.field_j[5] = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime15);
           }
           var2Lifetime16 = vh.readLocalizedGameTextBytes((byte) 76, "achievement_names,0");
           if (null != var2Lifetime16) {
@@ -468,7 +468,7 @@ final class ChessTextAndInterfaceSupport {
         }
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String normalizeAccountNameForRequest(CharSequence param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -541,7 +541,7 @@ final class ChessTextAndInterfaceSupport {
         }
     }
 
-    final static void a(QuickChatMenu param0, int param1) {
+    final static void attachQuickChatSubmenu(QuickChatMenu param0, int param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -573,7 +573,7 @@ final class ChessTextAndInterfaceSupport {
           field_a = null;
           field_c = null;
           if (param0 != 5) {
-            ChessTextAndInterfaceSupport.a((CharSequence) null, (byte) 34);
+            ChessTextAndInterfaceSupport.normalizeAccountNameForRequest((CharSequence) null, (byte) 34);
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "q.C(" + param0 + ')');
@@ -592,14 +592,14 @@ final class ChessTextAndInterfaceSupport {
               var2 = ArrayWidgetContainer.field_D.beginBackward(-18110);
               break;
             }
-            GameAppletShell.a((ChessAchievementSubmission) (var2), 15079, param0);
+            GameAppletShell.writeChessAchievementSubmission((ChessAchievementSubmission) (var2), 15079, param0);
             var2 = (ChessAchievementSubmission) (ProgressMessageDialog.field_vb.nextBackward((byte) -106));
           } while (var3 == 0);
           if (param1 < 30) {
             field_c = (String) null;
           }
           while (null != var2) {
-            StrongCacheEntry.a(4, param0);
+            StrongCacheEntry.writeAccountFlagQuery(4, param0);
             var2 = ArrayWidgetContainer.field_D.nextBackward((byte) -117);
             if (var3 != 0) {
               return;
@@ -648,7 +648,7 @@ final class ChessTextAndInterfaceSupport {
             }
           }
           if (param0 != -6844) {
-            ChessTextAndInterfaceSupport.a((CharSequence) null, (byte) 55);
+            ChessTextAndInterfaceSupport.normalizeAccountNameForRequest((CharSequence) null, (byte) 55);
           }
           var4_int = 0;
           boolean decompiledNaturalLoopExit0 = false;
@@ -673,7 +673,7 @@ final class ChessTextAndInterfaceSupport {
             stackIn_36_0 = ContentTransitionDialog.field_jb;
           }
           if (stackIn_36_0.field_L != 0) {
-            GzipInflater.field_h = new ReportPlayerPanel(ContentTransitionDialog.field_jb.field_U, ContentTransitionDialog.field_jb.field_wb, ContentTransitionDialog.field_jb.field_M, ContentTransitionDialog.field_jb.field_pb, param3, ToggleCheckboxWidget.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, (String) null, 0L);
+            GzipInflater.field_h = new ReportPlayerPanel(ContentTransitionDialog.field_jb.field_U, ContentTransitionDialog.field_jb.field_wb, ContentTransitionDialog.field_jb.field_M, ContentTransitionDialog.field_jb.field_pb, param3, ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, (String) null, 0L);
           }
           var4 = TextLineMetrics.a(BirthDateValidator.field_g, param1, SoundCache.field_g, param0 ^ -6836);
           if (var4 != null) {

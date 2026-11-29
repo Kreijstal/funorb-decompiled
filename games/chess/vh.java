@@ -74,7 +74,7 @@ final class vh {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                ImageProducerRasterBuffer.d(65280);
+                ImageProducerRasterBuffer.closeLobbySocket(65280);
               }
               EditableTextField.field_U.position = 0;
             }

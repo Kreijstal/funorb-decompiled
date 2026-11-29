@@ -118,7 +118,7 @@ final class LobbyTextIconWidget extends LobbyWidget {
     final static void a(ChessAchievementSubmission param0, int param1, byte param2) {
         try {
           ProgressMessageDialog.field_vb.addFirst((IntrusiveNode) (param0), (byte) 119);
-          GameAppletShell.a(param0, param2 ^ 14994, param1);
+          GameAppletShell.writeChessAchievementSubmission(param0, param2 ^ 14994, param1);
           if (param2 != 117) {
             field_Gb = (PlatformTask) null;
           }

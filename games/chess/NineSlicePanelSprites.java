@@ -86,11 +86,11 @@ final class NineSlicePanelSprites {
             stackIn_3_0 = (String) null;
             return stackIn_3_0;
           }
-          if (vk.field_g == 0 &&
+          if (ChatAndSpriteState.field_g == 0 &&
             null != ib.field_d) {
             var2 = BufferedRandomAccessFile.field_l;
           }
-          if (vk.field_g == 2 &&
+          if (ChatAndSpriteState.field_g == 2 &&
             !BrowserLoginMethod.b((byte) 75)) {
             boolean decompiledSharedTail0 = !(RichTextLayout.a(PasswordLoginCredentials.field_f, 75));
             if (!decompiledSharedTail0) {
@@ -117,7 +117,7 @@ final class NineSlicePanelSprites {
             var3 = DiskCacheWorker.a(-11307, var3);
             var4 = "";
             var5 = "|";
-            var6 = vk.field_g;
+            var6 = ChatAndSpriteState.field_g;
             var7 = 0;
             if (var6 == 2) {
               var4 = MatchingFieldValidator.substituteIndexedPlaceholders(vf.field_d, new String[]{FullscreenNoticeType.field_c}, (byte) -97);
@@ -189,7 +189,7 @@ final class NineSlicePanelSprites {
               uc.field_c.field_F = false;
             }
             if (uc.field_c.field_F) {
-              var1 = MatchingFieldValidator.substituteIndexedPlaceholders(vk.field_h, new String[]{var3, FullscreenNoticeType.field_c}, (byte) -50);
+              var1 = MatchingFieldValidator.substituteIndexedPlaceholders(ChatAndSpriteState.field_h, new String[]{var3, FullscreenNoticeType.field_c}, (byte) -50);
             }
           }
           stackIn_103_0 = var1;
@@ -239,7 +239,7 @@ final class NineSlicePanelSprites {
         }
     }
 
-    final static void a(byte param0) {
+    final static void drawAlignedMenuEntries(byte param0) {
         String stackIn_16_0 = null;
         int stackIn_16_1 = 0;
         boolean stackIn_17_2 = false;

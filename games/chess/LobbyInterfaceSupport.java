@@ -139,8 +139,8 @@ final class LobbyInterfaceSupport {
           var12 = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "popup_mouseover", 2993, "lobby"), -9568);
           var13 = ao.loadSpriteFramesByName(param0, "button", 2993, "lobby");
           var14 = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "tab_active", 2993, "lobby"), param3 - 9463);
-          dc.field_s = new LobbyWidget(0L, var8);
-          dc.field_s.field_Ab = var14;
+          PendingProgressSubmission.field_s = new LobbyWidget(0L, var8);
+          PendingProgressSubmission.field_s.field_Ab = var14;
           SectorCacheStore.field_b = new LobbyWidget(0L, (LobbyWidget) null);
           SectorCacheStore.field_b.field_jb = wk.a(param0, param3 + 106, "closebutton", "lobby");
           SectorCacheStore.field_b.field_Bb = wk.a(param0, 1, "closebutton_mouseover", "lobby");
@@ -209,24 +209,24 @@ final class LobbyInterfaceSupport {
           StatefulWidgetRenderer.field_x.field_y = 1;
           StatefulWidgetRenderer.field_x.field_fb = 1;
           PacketBuffer.field_k = new LobbyWidget(0L, StatefulWidgetRenderer.field_x);
-          pa.field_m = new LobbyWidget(0L, sj.field_k);
-          pa.field_m.field_y = 1;
-          pa.field_m.field_G = 1;
-          pa.field_m.field_bb = 1;
-          pa.field_m.field_R = 1;
-          pa.field_m.field_fb = 1;
-          BrowserLoginMethod.field_b = new LobbyWidget(0L, pa.field_m);
-          bo.field_b = new LobbyWidget(0L, pa.field_m);
+          PendingProgressQuery.field_m = new LobbyWidget(0L, sj.field_k);
+          PendingProgressQuery.field_m.field_y = 1;
+          PendingProgressQuery.field_m.field_G = 1;
+          PendingProgressQuery.field_m.field_bb = 1;
+          PendingProgressQuery.field_m.field_R = 1;
+          PendingProgressQuery.field_m.field_fb = 1;
+          BrowserLoginMethod.field_b = new LobbyWidget(0L, PendingProgressQuery.field_m);
+          bo.field_b = new LobbyWidget(0L, PendingProgressQuery.field_m);
           sc.field_h = new LobbyWidget(0L, StatefulWidgetRenderer.field_x);
-          GameConnectionStage.field_d = new LobbyWidget(0L, pa.field_m);
-          fi.field_b = new LobbyWidget(0L, pa.field_m);
-          BufferedRandomAccessFile.field_f = new LobbyWidget(0L, pa.field_m);
-          pa.field_m.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton", 2993, "lobby"), -9568);
-          pa.field_m.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton_mouseover", 2993, "lobby"), -9568);
+          GameConnectionStage.field_d = new LobbyWidget(0L, PendingProgressQuery.field_m);
+          fi.field_b = new LobbyWidget(0L, PendingProgressQuery.field_m);
+          BufferedRandomAccessFile.field_f = new LobbyWidget(0L, PendingProgressQuery.field_m);
+          PendingProgressQuery.field_m.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton", 2993, "lobby"), -9568);
+          PendingProgressQuery.field_m.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton_mouseover", 2993, "lobby"), -9568);
           dupTemp$0 = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton_active", 2993, "lobby"), -9568);
-          pa.field_m.field_ab = dupTemp$0;
-          pa.field_m.field_Z = dupTemp$0;
-          pa.field_m.field_D = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton_disabled", 2993, "lobby"), -9568);
+          PendingProgressQuery.field_m.field_ab = dupTemp$0;
+          PendingProgressQuery.field_m.field_Z = dupTemp$0;
+          PendingProgressQuery.field_m.field_D = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "smallbutton_disabled", 2993, "lobby"), -9568);
           PacketBuffer.field_k.field_Ab = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "mediumbutton", 2993, "lobby"), param3 - 9463);
           PacketBuffer.field_k.field_Q = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "mediumbutton_mouseover", 2993, "lobby"), -9568);
           PacketBuffer.field_k.field_Z = ArchiveLoadingProgress.useFullSpriteBounds(ao.loadSpriteFramesByName(param0, "mediumbutton_mouseheld", param3 ^ -3034, "lobby"), -9568);
@@ -283,7 +283,7 @@ final class LobbyInterfaceSupport {
           ChessMenuAndNotationSupport.field_f.field_hb = wk.a(param0, 1, "downbutton_mouseheld", "lobby");
           ChessMenuAndNotationSupport.field_f.field_nb = wk.a(param0, 1, "downbutton_disabled", "lobby");
           Bzip2State.field_o = new LobbyScrollbar(0L, wk.field_f, ChessMenuAndNotationSupport.field_f, ContentTransitionDialog.field_ob, DateInputWidget.field_K);
-          SecondaryNodeDeque.field_b = new ScrollableLobbyPane(0L, (LobbyWidget) null, FrameTimer.field_b, Bzip2State.field_o, pa.field_m, (String) null, (String) null);
+          SecondaryNodeDeque.field_b = new ScrollableLobbyPane(0L, (LobbyWidget) null, FrameTimer.field_b, Bzip2State.field_o, PendingProgressQuery.field_m, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -325,22 +325,22 @@ final class LobbyInterfaceSupport {
         }
         if (param3 > param5) {
           if (param3 < param7) {
-            ChessBoardAndInterfaceAssets.a((byte) -123, param7, SoftwareRasterizer.field_d, param1, param2, param5, param4, param0, param3);
+            ChessBoardAndInterfaceAssets.rasterizeHalfBlendTriangle((byte) -123, param7, SoftwareRasterizer.field_d, param1, param2, param5, param4, param0, param3);
           } else {
             if (param7 <= param5) {
-              ChessBoardAndInterfaceAssets.a((byte) 108, param3, SoftwareRasterizer.field_d, param4, param2, param7, param0, param1, param5);
+              ChessBoardAndInterfaceAssets.rasterizeHalfBlendTriangle((byte) 108, param3, SoftwareRasterizer.field_d, param4, param2, param7, param0, param1, param5);
             } else {
-              ChessBoardAndInterfaceAssets.a((byte) -69, param3, SoftwareRasterizer.field_d, param4, param2, param5, param1, param0, param7);
+              ChessBoardAndInterfaceAssets.rasterizeHalfBlendTriangle((byte) -69, param3, SoftwareRasterizer.field_d, param4, param2, param5, param1, param0, param7);
             }
           }
         } else {
           if (param7 > param5) {
-            ChessBoardAndInterfaceAssets.a((byte) -69, param7, SoftwareRasterizer.field_d, param1, param2, param3, param0, param4, param5);
+            ChessBoardAndInterfaceAssets.rasterizeHalfBlendTriangle((byte) -69, param7, SoftwareRasterizer.field_d, param1, param2, param3, param0, param4, param5);
           } else {
             if (param3 >= param7) {
-              ChessBoardAndInterfaceAssets.a((byte) -37, param5, SoftwareRasterizer.field_d, param0, param2, param7, param4, param1, param3);
+              ChessBoardAndInterfaceAssets.rasterizeHalfBlendTriangle((byte) -37, param5, SoftwareRasterizer.field_d, param0, param2, param7, param4, param1, param3);
             } else {
-              ChessBoardAndInterfaceAssets.a((byte) 119, param5, SoftwareRasterizer.field_d, param0, param2, param3, param1, param4, param7);
+              ChessBoardAndInterfaceAssets.rasterizeHalfBlendTriangle((byte) 119, param5, SoftwareRasterizer.field_d, param0, param2, param3, param1, param4, param7);
             }
           }
         }

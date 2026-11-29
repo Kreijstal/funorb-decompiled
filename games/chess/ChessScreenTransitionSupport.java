@@ -231,7 +231,7 @@ final class ChessScreenTransitionSupport {
         field_c = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawLobbyOverlays(int param0, boolean param1) {
         if (param0 != 0) {
           BitPacketBuffer var3 = (BitPacketBuffer) null;
           ChessScreenTransitionSupport.a((BitPacketBuffer) null, (byte) -114);
@@ -242,11 +242,11 @@ final class ChessScreenTransitionSupport {
         if (null != pi.field_d) {
           pi.field_d.drawContextMenuOverlay(-65, param1);
         }
-        ResizableModalDialog.a(param1, param0 ^ 100);
+        ResizableModalDialog.drawLobbyNoticePanel(param1, param0 ^ 100);
         if (GzipInflater.field_h != null) {
           GzipInflater.field_h.drawWidgetFromRoot(false, param1);
         }
-        vk.a(false, param1);
+        ChatAndSpriteState.drawQuickChatHelpOverlay(false, param1);
     }
 
     final static void applyPendingScreenTransition(int param0) {
@@ -271,7 +271,7 @@ final class ChessScreenTransitionSupport {
           WidgetThemeAndTooltipStyle.field_e = new IntrusiveDeque();
           wc.field_w = 0;
           UiWidget.field_o = false;
-          vk.field_b = 0;
+          ChatAndSpriteState.field_b = 0;
         }
         if (DropTargetWidgetContainer.field_P) {
           TextLineMetrics.a(param0 + 31645);

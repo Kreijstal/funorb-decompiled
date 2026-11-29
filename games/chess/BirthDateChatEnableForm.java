@@ -39,7 +39,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         if (param0 >= -50) {
           return;
         }
-        vk.field_g = 0;
+        ChatAndSpriteState.field_g = 0;
     }
 
     final static RgbSprite[] loadRgbOrArgbSpritesById(byte param0, int param1, ResourceArchive param2, int param3) {

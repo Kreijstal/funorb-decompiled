@@ -131,7 +131,7 @@ final class BrowserLoginMethod {
           return SocketConnector.field_g + " - " + bi.field_a.getArchiveLoadPercent((byte) -91) + "%";
         }
         if (!param0) {
-          return m.field_c;
+          return ChessBoardAndScoreSupport.field_c;
         }
         return (String) null;
     }

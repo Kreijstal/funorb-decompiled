@@ -12,11 +12,11 @@ final class qm {
     static String field_e;
     static int field_b;
 
-    final static void a(RgbSprite[] param0, int param1, int param2, int param3) {
+    final static void configureLobbyMenuFrame(RgbSprite[] param0, int param1, int param2, int param3) {
         try {
           if (param1 >= -54) {
             RgbSprite[] var5 = (RgbSprite[]) null;
-            qm.a((RgbSprite[]) null, 95, 62, -2);
+            qm.configureLobbyMenuFrame((RgbSprite[]) null, 95, 62, -2);
           }
           ChessScreenTransitionSupport.field_c = new NineSlicePanelSprites(param0);
           LobbyInterfaceSupport.field_b = param2;
@@ -437,7 +437,7 @@ final class qm {
         }
     }
 
-    final static void a(int param0) {
+    final static void pollAccountFlagsAndEnterScreen(int param0) {
         if (param0 < 70) {
           return;
         }
@@ -448,7 +448,7 @@ final class qm {
           ModelResourceBase.field_d = KeyboardInputHandler.requestAccountFlags(-122, 4);
         }
         if (ModelResourceBase.field_d.field_m) {
-          vk.field_b = vk.field_b & ~ModelResourceBase.field_d.field_j;
+          ChatAndSpriteState.field_b = ChatAndSpriteState.field_b & ~ModelResourceBase.field_d.field_j;
           wc.field_w = wc.field_w | ModelResourceBase.field_d.field_j;
           ModelResourceBase.field_d = null;
           hm.field_g = true;
@@ -457,7 +457,7 @@ final class qm {
           QuickChatMenuSupport.finishClientDialogTransitions(true);
           WhirlpoolHasher.configureMatchScreenMenus((byte) 102);
           if (6 == IntrusiveDeque.field_f &&
-            vk.field_b == 0) {
+            ChatAndSpriteState.field_b == 0) {
             IntrusiveDeque.field_f = 0;
             ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, false, 28333, 0);
           }

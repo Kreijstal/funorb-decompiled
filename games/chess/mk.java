@@ -313,7 +313,7 @@ final class mk {
               boolean decompiledFrameRemainder1 = true;
               if (var12.field_Vb) {
                 if (var12.field_pc >= 0) {
-                  var12.field_Qb.field_db = pg.field_n;
+                  var12.field_Qb.field_db = LeaderboardQuery.field_n;
                 } else {
                   if (var12.field_ac && (var12.field_Pb ||
                     var12.field_dc)) {
@@ -474,7 +474,7 @@ final class mk {
                 var31 = var31 + SoundCache.field_g;
               }
               if (var12.field_Tb) {
-                var12.field_Lb.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Hb, new String[]{var32}, (byte) -105);
+                var12.field_Lb.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(QuickChatHelpOverlay.field_Hb, new String[]{var32}, (byte) -105);
                 var12.field_Lb.setWidgetBounds(BirthDateValidator.field_g, -(2 * BirthDateValidator.field_g) + var12.field_M, -2147483648, SoundCache.field_g, var31);
                 var31 = var31 + SoundCache.field_g;
               }

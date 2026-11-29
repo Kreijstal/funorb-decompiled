@@ -102,7 +102,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
 
     public static void h(int param0) {
         if (param0 != 1) {
-          BirthDateValidator.a(94, (byte) 26);
+          BirthDateValidator.openGameResourceArchive(94, (byte) 26);
           field_k = null;
           field_h = null;
           return;
@@ -118,7 +118,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         return this.field_j.isDateEmpty((byte) -123);
     }
 
-    final static void a(int param0, pa param1, int param2) {
+    final static void writeProgressQueryPacket(int param0, PendingProgressQuery param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = EditableTextField.field_U;
@@ -158,7 +158,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         }
     }
 
-    final static ResourceArchive a(int param0, byte param1) {
+    final static ResourceArchive openGameResourceArchive(int param0, byte param1) {
         if (param1 < 126) {
           return (ResourceArchive) null;
         }

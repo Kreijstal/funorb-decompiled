@@ -67,7 +67,7 @@ final class tb {
         boolean stackIn_59_1 = false;
         int var4;
         var4 = 48 % ((param3 + 48) / 44);
-        DelayedGamePacket.a(90);
+        DelayedGamePacket.layoutAccountOverlayPanels(90);
         if (0 > ModalDialogHost.field_W) {
           SoundCache.field_h.field_db = null;
           stackIn_7_0 = ByteArrayPoolSupport.field_d;
@@ -94,7 +94,7 @@ final class tb {
               mk.field_c != SocketConnector.field_d[0]) {
               mk.field_c = SocketConnector.field_d[0];
             }
-            ChessReplayButton.a(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
+            ChessReplayButton.writeLobbySettingsPacket(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
           }
           if (MenuSelectionInput.field_i.field_L != 0) {
             ModalDialogHost.field_V = false;
@@ -133,13 +133,13 @@ final class tb {
           if (1 == SocketConnector.field_d.length &&
             mk.field_c != SocketConnector.field_d[0]) {
             mk.field_c = SocketConnector.field_d[0];
-            ChessReplayButton.a(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
+            ChessReplayButton.writeLobbySettingsPacket(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
             if (MenuSelectionInput.field_i.field_L != 0) {
               ModalDialogHost.field_V = false;
             }
             return;
           }
-          ChessReplayButton.a(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
+          ChessReplayButton.writeLobbySettingsPacket(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
         }
         if (MenuSelectionInput.field_i.field_L == 0) {
           return;

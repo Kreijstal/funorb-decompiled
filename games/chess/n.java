@@ -66,7 +66,7 @@ final class n {
           pi.field_c = la.createAccountNameCheck(true, "");
           pi.field_c.completeNameCheck(false, -1730123902);
           BufferedSocket.a(param3 ^ 86, param4, param1, param0);
-          ChessMatchStatsSubmission.c((byte) -128);
+          ChessMatchStatsSubmission.initializeWidgetThemeAndDialogHost((byte) -128);
           MidiPcmStream.field_A = DropTargetWidgetContainer.field_T;
           if (param3 != 0) {
             field_b = (MeshData[]) null;

@@ -40,7 +40,7 @@ final class rf {
         var1 = new RgbSprite[SavedRasterState.field_n];
         for (var2 = 0; var2 < SavedRasterState.field_n; var2++) {
           var3 = b.field_c[var2] * ArchiveNetworkClient.field_b[var2];
-          var21 = vk.field_d[var2];
+          var21 = ChatAndSpriteState.field_d[var2];
           if (!FullscreenAndMenuSupport.field_c[var2]) {
             var10 = new int[var3];
             var22 = var10;
@@ -105,7 +105,7 @@ final class rf {
           return;
         }
         if (null != ChessReplayButton.field_x &&
-          ChessReplayButton.field_x.a(-23647, param1)) {
+          ChessReplayButton.field_x.shouldCloseQuickChatHelp(-23647, param1)) {
           ChessReplayButton.field_x = null;
         }
     }

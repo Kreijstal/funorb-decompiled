@@ -16,7 +16,7 @@ final class StrongCacheEntry extends CacheEntry {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeAccountFlagQuery(int param0, int param1) {
         BitPacketBuffer var2 = EditableTextField.field_U;
         var2.writeCipheredByte(param1, -60);
         if (param0 == 4) {

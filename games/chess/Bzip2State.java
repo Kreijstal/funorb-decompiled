@@ -60,7 +60,7 @@ final class Bzip2State {
         field_o = null;
     }
 
-    final static String a(String param0, String param1, String param2, byte param3) {
+    final static String replaceAllLiteral(String param0, String param1, String param2, byte param3) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

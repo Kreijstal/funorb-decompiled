@@ -140,38 +140,38 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static pg a(boolean param0, int param1, int param2, int param3) {
+    final static LeaderboardQuery getOrRequestLeaderboard(boolean param0, int param1, int param2, int param3) {
         Object var4 = null;
-        pg var4_ref = null;
+        LeaderboardQuery var4_ref = null;
         int var5 = 0;
-        pg stackIn_7_0 = null;
-        pg stackIn_11_0 = null;
-        pg stackIn_13_0 = null;
+        LeaderboardQuery stackIn_7_0 = null;
+        LeaderboardQuery stackIn_11_0 = null;
+        LeaderboardQuery stackIn_13_0 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4_ref2 = null;
-        pg var6 = null;
-        pg var4_refLifetime1;
+        LeaderboardQuery var6 = null;
+        LeaderboardQuery var4_refLifetime1;
         var4 = null;
         var5 = Chess.field_G;
         try {
-          var4_ref = (pg) (CheckboxWidgetRenderer.field_h.beginBackward(-18110));
+          var4_ref = (LeaderboardQuery) (CheckboxWidgetRenderer.field_h.beginBackward(-18110));
           while (var4_ref != null) {
             if (var4_ref.field_q == param2) {
               stackIn_7_0 = var4_ref;
               return stackIn_7_0;
             }
-            var4_ref = (pg) (CheckboxWidgetRenderer.field_h.nextBackward((byte) -111));
+            var4_ref = (LeaderboardQuery) (CheckboxWidgetRenderer.field_h.nextBackward((byte) -111));
           }
-          var6 = new pg();
+          var6 = new LeaderboardQuery();
           var4_refLifetime1 = var6;
           var6.field_u = param3;
           if (!param0) {
-            stackIn_11_0 = (pg) null;
+            stackIn_11_0 = (LeaderboardQuery) null;
             return stackIn_11_0;
           }
           var4_refLifetime1.field_q = param2;
           CheckboxWidgetRenderer.field_h.addFirst((IntrusiveNode) (var4_refLifetime1), (byte) 102);
-          DisplayMode.a(false, var4_refLifetime1, param1);
+          DisplayMode.writeLeaderboardQueryPacket(false, var4_refLifetime1, param1);
           stackIn_13_0 = var4_refLifetime1;
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pg extends IntrusiveNode {
+final class LeaderboardQuery extends IntrusiveNode {
     int field_r;
     static IndexedSprite[] field_v;
     int field_q;
@@ -47,7 +47,7 @@ final class pg extends IntrusiveNode {
         return new vg(DebouncedFieldValidator.getActiveAccountIdentifier(param0 ^ -12410), DraggableWidgetContainer.j(param0 + 12205));
     }
 
-    pg() {
+    LeaderboardQuery() {
     }
 
     static {

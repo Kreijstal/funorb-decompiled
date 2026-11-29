@@ -130,7 +130,7 @@ final class ChessScreenController {
           var3 == 4 ||
           5 == var3 &&
           (0 == AsyncUrlDownload.field_h ||
-          pg.field_s == 0) ||
+          LeaderboardQuery.field_s == 0) ||
           var3 == 8) {
           MusicPatchNode.field_w.drawProjectedChessBoard(param0 ^ -113);
           var4 = 32;
@@ -143,7 +143,7 @@ final class ChessScreenController {
             var3 != 1 &&
             var3 != 9 && (5 != var3 ||
             0 == AsyncUrlDownload.field_h ||
-            pg.field_s == 0)) {
+            LeaderboardQuery.field_s == 0)) {
             if (3 == var3 ||
               var3 == 10) {
               this.drawMatchReplayScreen(17922);
@@ -167,7 +167,7 @@ final class ChessScreenController {
           this.field_c == 11)) {
           MouseWheelInput.a(16777215, ChessMatchStatsSubmission.field_m[this.field_c] - 50, -100 + (var2 + 320), 10, ChessMatchStatsSubmission.field_m[this.field_c] - 25, 0, (byte) 63, 100 + var2 + 320);
           stackIn_51_0 = 16777215;
-          stackIn_51_1 = pg.field_v;
+          stackIn_51_1 = LeaderboardQuery.field_v;
           stackIn_51_2 = 320 + (var2 - 90);
           stackIn_51_3 = ChessMatchStatsSubmission.field_m[this.field_c] - 50;
           stackIn_51_4 = 3;
@@ -184,7 +184,7 @@ final class ChessScreenController {
           }
           RichTextWidget.drawChessClockDigits(stackIn_51_0, stackIn_51_1, stackIn_51_2, stackIn_51_3, stackIn_51_4, stackIn_51_5, stackIn_51_6, stackIn_51_7, stackIn_51_8 | stackIn_55_9, CachedArchiveSource.field_y);
           stackIn_57_0 = 16711680;
-          stackIn_57_1 = pg.field_v;
+          stackIn_57_1 = LeaderboardQuery.field_v;
           stackIn_57_2 = 10 + (320 + var2);
           stackIn_57_3 = -50 + ChessMatchStatsSubmission.field_m[this.field_c];
           stackIn_57_4 = 3;
@@ -200,9 +200,9 @@ final class ChessScreenController {
           }
           RichTextWidget.drawChessClockDigits(stackIn_57_0, stackIn_57_1, stackIn_57_2, stackIn_57_3, stackIn_57_4, stackIn_57_5, stackIn_57_6, stackIn_57_7, stackIn_61_8 | 3, CachedArchiveSource.field_y);
         }
-        if (this.field_c < dc.field_n.length &&
-          dc.field_n[this.field_c] != null) {
-          dc.field_n[this.field_c].draw(var2, 0);
+        if (this.field_c < PendingProgressSubmission.field_n.length &&
+          PendingProgressSubmission.field_n[this.field_c] != null) {
+          PendingProgressSubmission.field_n[this.field_c].draw(var2, 0);
         }
         var8 = 0;
         var9 = ChessMatchStatsSubmission.field_m[this.field_c];
@@ -226,7 +226,7 @@ final class ChessScreenController {
               var3 == 10) {
               var8 = 0;
               while (5 > var8) {
-                ScrollableLobbyPane.field_Ib[var8].c((byte) 56);
+                ScrollableLobbyPane.field_Ib[var8].drawReplayButton((byte) 56);
                 var8++;
                 if (var10 != 0) {
                   decompiledFrameCompleted0 = false;
@@ -337,12 +337,12 @@ final class ChessScreenController {
             ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, false, 28333, var3);
             if ((var4 != 0) &&
               (7 != IntrusiveDeque.field_f)) {
-              var2 = pg.field_s;
+              var2 = LeaderboardQuery.field_s;
               ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, false, 28333, var2);
             }
           } else {
             if (7 != IntrusiveDeque.field_f) {
-              var2 = pg.field_s;
+              var2 = LeaderboardQuery.field_s;
               ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, false, 28333, var2);
             }
           }
@@ -668,11 +668,11 @@ final class ChessScreenController {
           var4 = sg.field_a;
           if (var9 != 0) {
             var4 = IntrusiveNode.field_i[var5];
-            var3 = pa.field_j[var5];
+            var3 = PendingProgressQuery.field_j[var5];
           }
         } else {
           var4 = IntrusiveNode.field_i[var5];
-          var3 = pa.field_j[var5];
+          var3 = PendingProgressQuery.field_j[var5];
         }
         tb.field_a.draw(-param0, 0);
         SoftwareRasterizer.drawRectangleShadow(tb.field_a.field_s + 1 - param0, tb.field_a.field_r + 1, tb.field_a.field_w - 1, tb.field_a.field_t - 1, 1);
@@ -771,7 +771,7 @@ final class ChessScreenController {
           }
           var3 = var9.readUnsignedByte(param0 ^ 8372);
           var9.beginBitAccess(param0 ^ 18713);
-          m.field_e = cl.a(param0 ^ 13190, var9);
+          ChessBoardAndScoreSupport.field_e = cl.a(param0 ^ 13190, var9);
           LobbyWidgetNode.field_v = new LogoMeshData[var3];
           ByteArrayPoolSupport.field_a = new int[var3][];
           var4 = 0;
@@ -1235,7 +1235,7 @@ final class ChessScreenController {
                   if (!this.field_e.isClickOrConfirmRequested((byte) 40)) {
                     break regionExit1;
                   }
-                  var9Lifetime2 = pg.field_s;
+                  var9Lifetime2 = LeaderboardQuery.field_s;
                   var10 = param0 ? 1 : 0;
                   ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var10 != 0, 28333, var9Lifetime2);
                   if (var11 == 0) {
@@ -1404,7 +1404,7 @@ final class ChessScreenController {
                       break regionExit2;
                     }
                   }
-                  SpriteGeometry.a(param0, 15);
+                  SpriteGeometry.configureDefaultAccountOverlayTheme(param0, 15);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1859,7 +1859,7 @@ final class ChessScreenController {
             stackIn_18_0 = param1 ? 1 : 0;
           }
           if (stackIn_18_0 != 0) {
-            stackIn_21_0 = vk.field_b;
+            stackIn_21_0 = ChatAndSpriteState.field_b;
           } else {
             stackIn_21_0 = wc.field_w;
           }
@@ -2121,13 +2121,13 @@ final class ChessScreenController {
           var9Lifetime1 = stackIn_17_0;
           if (!PcmOutputWorker.a(-3)) {
             if (ce.field_b == null) {
-              ce.field_b = FullscreenStatusDialog.a(true, 7, 0, 10);
+              ce.field_b = FullscreenStatusDialog.getOrRequestLeaderboard(true, 7, 0, 10);
             }
             boolean decompiledFrameRemainder0 = true;
             boolean decompiledFrameCompleted0 = true;
             var10_int = GameConnectionStage.field_e;
             if (!ce.field_b.field_l) {
-              var11_ref_String = m.field_c;
+              var11_ref_String = ChessBoardAndScoreSupport.field_c;
               decompiledFrameRemainder0 = (var29 != 0);
             }
             if (decompiledFrameRemainder0) {

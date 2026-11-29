@@ -464,7 +464,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_U.field_j = DiskArchiveRequest.field_A;
         this.field_Z.field_j = wk.field_a;
         this.field_W.field_j = ModalDialogHost.field_P;
-        this.field_P.field_j = pa.field_k;
+        this.field_P.field_j = PendingProgressQuery.field_k;
         this.field_T.setFieldValidator(-96, new AccountNameAvailabilityValidator(this.field_T));
         this.field_Q.setFieldValidator(-123, new EmailFormatValidator(this.field_Q));
         this.field_L.setFieldValidator(-66, new ConfirmedEmailAvailabilityValidator(this.field_L, this.field_Q));

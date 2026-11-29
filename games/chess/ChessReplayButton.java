@@ -5,7 +5,7 @@ final class ChessReplayButton extends MatchPointerControl {
     private boolean field_w;
     private int field_v;
     private String field_m;
-    static w field_x;
+    static QuickChatHelpOverlay field_x;
     private BitmapFont field_t;
     private int field_o;
     static int field_p;
@@ -16,7 +16,7 @@ final class ChessReplayButton extends MatchPointerControl {
     private IndexedSprite field_r;
     private int field_n;
 
-    final void c(byte param0) {
+    final void drawReplayButton(byte param0) {
         int var3;
         var3 = Chess.field_G;
         if (this.field_v == bi.field_f) {
@@ -67,7 +67,7 @@ final class ChessReplayButton extends MatchPointerControl {
         }
     }
 
-    private final boolean c(int param0) {
+    private final boolean isReplayButtonPressActive(int param0) {
         int var2 = 71 / ((-5 - param0) / 50);
         if (!this.containsPointer((byte) -9)) {
           return false;
@@ -96,7 +96,7 @@ final class ChessReplayButton extends MatchPointerControl {
         return param0 & param1;
     }
 
-    private final void d(byte param0) {
+    private final void updateReplayButtonState(byte param0) {
         boolean stackIn_19_1 = false;
         boolean stackIn_39_1 = false;
         boolean stackIn_54_1 = false;
@@ -111,7 +111,7 @@ final class ChessReplayButton extends MatchPointerControl {
         if (this.field_d) {
           this.field_v = bi.field_f;
           if (!this.field_y) {
-            if (this.c(91)) {
+            if (this.isReplayButtonPressActive(91)) {
               this.field_d = true;
             } else {
               this.field_d = false;
@@ -120,15 +120,15 @@ final class ChessReplayButton extends MatchPointerControl {
               return;
             }
             var4 = (byte[]) null;
-            ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
+            ChessReplayButton.writeLobbySettingsPacket(67, (byte[]) null, true, -63, -46, 41);
             return;
           }
-          if (!this.c(82)) {
+          if (!this.isReplayButtonPressActive(82)) {
             if (param0 == 34) {
               return;
             }
             var4Lifetime3 = (byte[]) null;
-            ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
+            ChessReplayButton.writeLobbySettingsPacket(67, (byte[]) null, true, -63, -46, 41);
             return;
           }
           stackIn_77_1 = !(this.field_d);
@@ -137,23 +137,23 @@ final class ChessReplayButton extends MatchPointerControl {
             return;
           }
           var4Lifetime4 = (byte[]) null;
-          ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
+          ChessReplayButton.writeLobbySettingsPacket(67, (byte[]) null, true, -63, -46, 41);
           return;
         }
         if (!this.containsPointer((byte) -9)) {
           this.field_v = MusicPatchPcmStream.field_r;
           if (this.field_y) {
-            if (!this.c(82)) {
+            if (!this.isReplayButtonPressActive(82)) {
               if (param0 != 34) {
                 var4Lifetime1 = (byte[]) null;
-                ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
+                ChessReplayButton.writeLobbySettingsPacket(67, (byte[]) null, true, -63, -46, 41);
               }
               return;
             }
             stackIn_54_1 = !(this.field_d);
             this.field_d = stackIn_54_1;
           } else {
-            if (this.c(91)) {
+            if (this.isReplayButtonPressActive(91)) {
               this.field_d = true;
             } else {
               this.field_d = false;
@@ -163,21 +163,21 @@ final class ChessReplayButton extends MatchPointerControl {
           if (1 == wh.field_f) {
             this.field_v = bi.field_f;
             if (!this.field_y) {
-              if (!this.c(91)) {
+              if (!this.isReplayButtonPressActive(91)) {
                 this.field_d = false;
               } else {
                 this.field_d = true;
               }
               if (param0 != 34) {
                 var4Lifetime1 = (byte[]) null;
-                ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
+                ChessReplayButton.writeLobbySettingsPacket(67, (byte[]) null, true, -63, -46, 41);
               }
               return;
             }
-            if (!this.c(82)) {
+            if (!this.isReplayButtonPressActive(82)) {
               if (param0 != 34) {
                 var4Lifetime1 = (byte[]) null;
-                ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
+                ChessReplayButton.writeLobbySettingsPacket(67, (byte[]) null, true, -63, -46, 41);
               }
               return;
             }
@@ -186,21 +186,21 @@ final class ChessReplayButton extends MatchPointerControl {
           } else {
             this.field_v = DropTargetWidgetContainer.field_O;
             if (!this.field_y) {
-              if (!this.c(91)) {
+              if (!this.isReplayButtonPressActive(91)) {
                 this.field_d = false;
               } else {
                 this.field_d = true;
               }
               if (param0 != 34) {
                 var4Lifetime1 = (byte[]) null;
-                ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
+                ChessReplayButton.writeLobbySettingsPacket(67, (byte[]) null, true, -63, -46, 41);
               }
               return;
             }
-            if (!this.c(82)) {
+            if (!this.isReplayButtonPressActive(82)) {
               if (param0 != 34) {
                 var4Lifetime1 = (byte[]) null;
-                ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
+                ChessReplayButton.writeLobbySettingsPacket(67, (byte[]) null, true, -63, -46, 41);
               }
               return;
             }
@@ -212,7 +212,7 @@ final class ChessReplayButton extends MatchPointerControl {
           return;
         }
         var4Lifetime2 = (byte[]) null;
-        ChessReplayButton.a(67, (byte[]) null, true, -63, -46, 41);
+        ChessReplayButton.writeLobbySettingsPacket(67, (byte[]) null, true, -63, -46, 41);
     }
 
     final static void loadLogoFinalFrame(byte param0, ResourceArchive param1) {
@@ -250,7 +250,7 @@ final class ChessReplayButton extends MatchPointerControl {
         field_x = null;
     }
 
-    final static void a(int param0, byte[] param1, boolean param2, int param3, int param4, int param5) {
+    final static void writeLobbySettingsPacket(int param0, byte[] param1, boolean param2, int param3, int param4, int param5) {
         BitPacketBuffer var6 = null;
         int var7 = 0;
         int var9 = 0;
@@ -275,7 +275,7 @@ final class ChessReplayButton extends MatchPointerControl {
     }
 
     final void updateReplayButtonInput(int param0) {
-        this.d((byte) 34);
+        this.updateReplayButtonState((byte) 34);
         this.field_u = wh.field_f == 1 ? true : false;
         if (param0 > -70) {
           ChessReplayButton.resetStaticState(18);

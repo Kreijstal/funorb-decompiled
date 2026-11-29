@@ -386,7 +386,7 @@ final class LobbyContextMenu extends LobbyWidget {
         int var8Lifetime1;
         var11 = Chess.field_G;
         if (this.field_Sb == 0) {
-          this.field_Gb[this.field_Sb] = new LobbyTextIconWidget(0L, (LobbyWidget) null, (LobbyWidget) null, this.field_Hb, (RgbSprite) null, w.field_Gb);
+          this.field_Gb[this.field_Sb] = new LobbyTextIconWidget(0L, (LobbyWidget) null, (LobbyWidget) null, this.field_Hb, (RgbSprite) null, QuickChatHelpOverlay.field_Gb);
           this.field_Gb[this.field_Sb].field_cb = 1;
           this.addChildWidget((byte) 127, this.field_Gb[this.field_Sb]);
           this.field_Kb[this.field_Sb] = -1;

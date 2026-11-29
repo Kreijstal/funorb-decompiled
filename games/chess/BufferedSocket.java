@@ -242,7 +242,7 @@ final class BufferedSocket implements Runnable {
         int var9Lifetime1;
         IntrusiveDeque.field_d = ao.loadSpriteFramesByName(param3, "frame_top", 2993, "commonui");
         LobbyNoticeAndLoadingText.field_e = ao.loadSpriteFramesByName(param3, "frame_bottom", 2993, "commonui");
-        vk.field_a = wk.a(param3, 1, "jagex_logo_grey", "commonui");
+        ChatAndSpriteState.field_a = wk.a(param3, 1, "jagex_logo_grey", "commonui");
         ContentTransitionDialog.field_db = ao.loadSpriteFramesByName(param3, "button", 2993, "commonui");
         AccountNameAvailabilityValidator.field_p = AccountRegistrationPanel.a(param3, "validation", "commonui", (byte) -117);
         rc.field_a = (BitmapFont) ((Object) rc.a("commonui", 19131, "arezzo12", param3, param1));
@@ -316,7 +316,7 @@ final class BufferedSocket implements Runnable {
           if (param2 != -54) {
             BufferedSocket.b(50);
           }
-          dc.field_m = true;
+          PendingProgressSubmission.field_m = true;
           DirectByteStorage.field_i = param3;
           vg.field_f = param1;
           EmailFormatValidator.field_m = param4;

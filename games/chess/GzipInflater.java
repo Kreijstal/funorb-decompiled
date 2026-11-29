@@ -87,7 +87,7 @@ final class GzipInflater {
             var6 = var6 | 16;
           }
           EditableTextField.field_U.writeByte(var6, (byte) 52);
-          var7 = m.readSavedAppletSettings(ArrayWidgetContainer.getActiveApplet(81), (byte) 87);
+          var7 = ChessBoardAndScoreSupport.readSavedAppletSettings(ArrayWidgetContainer.getActiveApplet(81), (byte) 87);
           if (var7 == null) {
             var7 = "";
           }

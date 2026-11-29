@@ -140,7 +140,7 @@ final class LobbyRosterAndInterfaceSupport {
           boolean decompiledFrameRemainder1 = true;
           if (2 != LobbyChatMessage.field_g) {
             hb.field_a.field_tb = false;
-            ChessMoveRecord.field_c.field_db = m.field_c;
+            ChessMoveRecord.field_c.field_db = ChessBoardAndScoreSupport.field_c;
             if (LobbyChatMessage.field_g == 1) {
               ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = ProgressDialog.field_db;
               if (var19 != 0) {
