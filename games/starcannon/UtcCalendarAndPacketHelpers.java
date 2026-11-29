@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ha {
+final class UtcCalendarAndPacketHelpers {
     static Calendar field_b;
     static int field_d;
     static int field_c;
@@ -29,7 +29,7 @@ final class ha {
             }
             var4 = new byte[var3_int];
             param0.position = param0.position + GraphicsAndResumeMenuLabels.field_a.a((byte) 125, param0.payload, var3_int, var4, param0.position, 0);
-            var5 = va.decodeCp1252String(param2, param2 ^ 71, var4, var3_int);
+            var5 = ReflectionCheckRequest.decodeCp1252String(param2, param2 ^ 71, var4, var3_int);
             stackIn_3_0 = var5;
             return stackIn_3_0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -89,7 +89,7 @@ final class ha {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, rh param2) {
+    final static void a(int param0, int param1, ReflectionReplyAndUiResources param2) {
         BitPacketBuffer var3 = null;
         if (param1 <= 40) {
           return;

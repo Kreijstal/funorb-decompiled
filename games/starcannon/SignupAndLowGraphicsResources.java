@@ -75,9 +75,9 @@ final class SignupAndLowGraphicsResources {
     }
 
     final static void a(byte param0) {
-        if (null != m.field_b) {
-          m.field_b.close((byte) -52);
-          m.field_b = null;
+        if (null != StartupAndTriangleRenderingSupport.field_b) {
+          StartupAndTriangleRenderingSupport.field_b.close((byte) -52);
+          StartupAndTriangleRenderingSupport.field_b = null;
           if (param0 != 27) {
             SignupAndLowGraphicsResources.clearStaticReferences(72);
             return;

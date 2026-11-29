@@ -23,7 +23,7 @@ final class DelayedPacketAndLoginHelpers {
             return false;
           }
           var2_long = ClientClockAndFramePresentation.correctedCurrentTimeMillis(param1 + 198);
-          if (jl.field_h != 0 &&
+          if (MenuScreen.field_h != 0 &&
             0 > CachedArchiveSource.field_C) {
             var4_ref_q = (DelayedIncomingPacket) (ProxyAuthenticationRequiredException.field_e.beginForward(-3905));
             if (var4_ref_q != null &&
@@ -57,7 +57,7 @@ final class DelayedPacketAndLoginHelpers {
             if (!Bzip2State.a(false)) {
               return false;
             }
-            if (jl.field_h == 0) {
+            if (MenuScreen.field_h == 0) {
               GameTitleAndFullscreenText.field_i = LoginCredentials.field_a;
               LoginCredentials.field_a = SecondaryNodeDeque.field_d;
               SecondaryNodeDeque.field_d = SocketArchiveNetworkClient.field_t;
@@ -65,7 +65,7 @@ final class DelayedPacketAndLoginHelpers {
               CachedArchiveSource.field_C = -1;
               return true;
             }
-            var4 = jl.field_h;
+            var4 = MenuScreen.field_h;
             if (DialogFrameAndLogoTiming.field_b != 0.0) {
               var4 = (int)((double)var4 + AgeValidator.field_l.nextGaussian() * DialogFrameAndLogoTiming.field_b);
               if (0 > var4) {

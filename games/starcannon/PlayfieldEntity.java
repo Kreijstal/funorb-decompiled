@@ -61,8 +61,8 @@ final class PlayfieldEntity extends IntrusiveNode {
                   var10.field_o == 65280) {
                   var10.field_i = this.field_k;
                 }
-                na.field_d = na.field_d + 1;
-                DialogFrameAndLogoTiming.field_e = DialogFrameAndLogoTiming.field_e + ((param4 << 1) - jl.field_d);
+                ScoreAndInputEventState.field_d = ScoreAndInputEventState.field_d + 1;
+                DialogFrameAndLogoTiming.field_e = DialogFrameAndLogoTiming.field_e + ((param4 << 1) - MenuScreen.field_d);
                 var10.field_o = 0;
                 this.field_k = this.field_k - var10.field_i;
                 BitPacketBuffer.field_k = BitPacketBuffer.field_k + param4;
@@ -210,10 +210,10 @@ final class PlayfieldEntity extends IntrusiveNode {
 
     private final void d(int param0) {
         if (param0 == SpriteState.field_p &&
-          ha.field_d > 0) {
+          UtcCalendarAndPacketHelpers.field_d > 0) {
           FrameTimer.field_e.field_k = FrameTimer.field_e.field_k - 1;
         } else {
-          ha.field_d = 512;
+          UtcCalendarAndPacketHelpers.field_d = 512;
           if (0 == SpriteState.field_p) {
             SpriteState.field_p = 16;
           }
@@ -277,13 +277,13 @@ final class PlayfieldEntity extends IntrusiveNode {
                 16 > Math.abs(-var7.field_q + this.field_u)) {
                 param1[var6].field_h = 0;
                 param1[var6].field_p = 256;
-                if (ha.field_d > 0 &&
+                if (UtcCalendarAndPacketHelpers.field_d > 0 &&
                   SpriteState.field_p == 0) {
                   this.field_k = this.field_k - param1[var6].field_i;
                 } else {
                   param1[var6].field_p = 16;
                   SpriteState.field_p = 16;
-                  ha.field_d = 512;
+                  UtcCalendarAndPacketHelpers.field_d = 512;
                   LoginMethodCookie.a(96, 12, 0, 27, 100);
                 }
               }
@@ -291,7 +291,7 @@ final class PlayfieldEntity extends IntrusiveNode {
             this.field_m = (this.field_m + 1) % 8;
             if (this.field_j > 0) {
               this.field_j = this.field_j + 1;
-              var6Lifetime1 = qb.field_e;
+              var6Lifetime1 = AccountValidationResult.field_e;
               if (var6Lifetime1 != 0) {
                 if (var6Lifetime1 == 1) {
                   this.a(param1, -70, param3, var5_int, param0);
@@ -328,14 +328,14 @@ final class PlayfieldEntity extends IntrusiveNode {
                   LoginCredentials.field_c = 0;
                   FullscreenCountdownAndTooltipState.field_l = 0;
                   field_w = 0;
-                  ha.field_c = 0;
+                  UtcCalendarAndPacketHelpers.field_c = 0;
                   LoginMethodCookie.a(255, 12, 0, 32, 100);
-                  jl.field_j = 5;
+                  MenuScreen.field_j = 5;
                   MatchingFieldValidator.field_m = 2;
                   this.field_r = 256;
                   if (!MouseInput.a(119)) {
                     ScoreMilestoneState.unlockScoreMilestoneAchievements(true, (byte) -98);
-                    HighscoreAndAccountCharacterSupport.a(WhirlpoolHasher.field_l + 3 * na.field_a, 23820);
+                    HighscoreAndAccountCharacterSupport.a(WhirlpoolHasher.field_l + 3 * ScoreAndInputEventState.field_a, 23820);
                     DialogFrameAndLogoTiming.field_e = DialogFrameAndLogoTiming.field_e - (BitPacketBuffer.field_k << 1);
                     BitPacketBuffer.field_k = 0;
                   } else {
@@ -356,7 +356,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                   DraggableWidgetContainer.field_G = 150;
                   this.field_r = 0;
                   this.field_u = 580;
-                  ha.field_d = 512;
+                  UtcCalendarAndPacketHelpers.field_d = 512;
                   this.field_k = 1;
                   SpriteState.field_p = 16;
                 }
@@ -1415,12 +1415,12 @@ final class PlayfieldEntity extends IntrusiveNode {
         try {
           var13 = param5.b(123);
           var8 = param4.b(123);
-          if (m.field_b == null &&
+          if (StartupAndTriangleRenderingSupport.field_b == null &&
             !LoginAndLeaderboardMenuState.a((byte) -68, false)) {
             stackIn_4_0 = -1;
             return stackIn_4_0;
           }
-          if (BossMusicAndConnectionState.field_c == ua.field_b) {
+          if (BossMusicAndConnectionState.field_c == Windows1252AndPowerupState.field_b) {
             PlayfieldEffect.field_b.position = 0;
             SolidSpriteFactoryAndAppletState.field_g = null;
             if (param2 != null) {
@@ -1540,10 +1540,10 @@ final class PlayfieldEntity extends IntrusiveNode {
             stackIn_52_0 = SocketArchiveNetworkClient.field_t;
             return stackIn_52_0;
           }
-          if (null == m.field_b) {
+          if (null == StartupAndTriangleRenderingSupport.field_b) {
             if (BenefitsScreenResources.field_f) {
               if (30000L >= LoginDialogAndElapsedTime.getElapsedStartupMillis((byte) -71)) {
-                UiWidget.field_r = va.field_o;
+                UiWidget.field_r = ReflectionCheckRequest.field_o;
               } else {
                 UiWidget.field_r = ArchiveProvider.field_g;
               }
@@ -2257,7 +2257,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                           var9 != 14) {
                           if (var9 == 7) {
                             if (!(FrameTimer.field_e.field_k <= 0)) {
-                              vc.field_m[1].draw(var4 - 16, this.field_u - 16);
+                              PendingRankingTableRequest.field_m[1].draw(var4 - 16, this.field_u - 16);
                             }
                           } else {
                             if (var9 != 8 &&
@@ -2300,7 +2300,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                   if (0 >= FrameTimer.field_e.field_k) {
                                     break regionExit1;
                                   }
-                                  vc.field_m[2].draw(var4 - 16, -16 + this.field_u);
+                                  PendingRankingTableRequest.field_m[2].draw(var4 - 16, -16 + this.field_u);
                                   AlphaWidgetContainer.field_A[this.field_o % 14].drawAdditive(-8 + var4, this.field_u - 16, 3 * this.field_o);
                                   if (StarCannon.field_z != -1) {
                                     break regionExit1;
@@ -2345,13 +2345,13 @@ final class PlayfieldEntity extends IntrusiveNode {
                               }
                             }
                             if (!(0 >= FrameTimer.field_e.field_k)) {
-                              vc.field_m[3 + this.field_v].draw(-16 + var4, this.field_u - 16);
+                              PendingRankingTableRequest.field_m[3 + this.field_v].draw(-16 + var4, this.field_u - 16);
                             }
                           }
                           break regionExit1;
                         }
                         if (FrameTimer.field_e.field_k > 0) {
-                          vc.field_m[0].draw(var4 - 16, -16 + this.field_u);
+                          PendingRankingTableRequest.field_m[0].draw(var4 - 16, -16 + this.field_u);
                         }
                       }
                     }
@@ -2378,11 +2378,11 @@ final class PlayfieldEntity extends IntrusiveNode {
               if (0 < SpriteState.field_p &&
                 !ArchiveProvider.field_d) {
                 SoftwareRasterizer.fillCircleAlpha(var4, this.field_u, SpriteState.field_p, 65535, -(SpriteState.field_p * 255 / RotarySelectorRenderer.field_l) + 256);
-              } else if (0 < ha.field_d &&
+              } else if (0 < UtcCalendarAndPacketHelpers.field_d &&
                 !ArchiveProvider.field_d) {
                 for (var9 = 0; 314 > var9; var9 += 16) {
-                  var10 = var4 + (int)(Math.cos((double)(var9 + ha.field_d) / 50.1) * (double)ha.field_d);
-                  var11 = (int)(Math.sin((double)(var9 + ha.field_d) / 50.1) * (double)ha.field_d) + this.field_u;
+                  var10 = var4 + (int)(Math.cos((double)(var9 + UtcCalendarAndPacketHelpers.field_d) / 50.1) * (double)UtcCalendarAndPacketHelpers.field_d);
+                  var11 = (int)(Math.sin((double)(var9 + UtcCalendarAndPacketHelpers.field_d) / 50.1) * (double)UtcCalendarAndPacketHelpers.field_d) + this.field_u;
                   SoftwareRasterizer.fillCircleAlpha(var10, var11, 3, 65535, 128);
                 }
               } else {
@@ -2394,7 +2394,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 SoftwareRasterizer.fillCircleAlpha(var4 + (4 - this.field_v), this.field_u, 14, 10551295, 32);
                 SoftwareRasterizer.fillCircleAlpha(-this.field_v + (var4 + 4), this.field_u, 12, 15794175, 32);
               }
-              var9 = jl.field_j;
+              var9 = MenuScreen.field_j;
               switch (var9) {
                 case 5:
                   if (DraggableWidgetContainer.field_G % 2 == 0 ||

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class InheritableWidgetStyle extends rd {
+class InheritableWidgetStyle extends BaseMenuWidgetStyle {
     private boolean field_J;
     private boolean field_x;
     private boolean field_L;

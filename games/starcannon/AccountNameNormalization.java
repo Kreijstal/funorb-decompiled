@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class md {
+final class AccountNameNormalization {
     static int field_c;
     static String field_b;
     static int field_a;
@@ -36,7 +36,7 @@ final class md {
             12 >= var3_int) {
             if (param2 != -81) {
               var9 = (String) null;
-              md.hasInvalidPasswordLength(-31, (String) null);
+              AccountNameNormalization.hasInvalidPasswordLength(-31, (String) null);
             }
             var4 = CheckBoxRenderer.a(116, param1);
             if (var4 != null &&

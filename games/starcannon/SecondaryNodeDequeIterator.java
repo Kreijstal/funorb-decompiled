@@ -23,7 +23,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           NodeHashTableIterator.b(81);
           LoginScreenState.field_a = 11;
         }
-        kb.field_a = true;
+        CommonUiAndMeshRenderingSupport.field_a = true;
     }
 
     final static void b(int param0) {

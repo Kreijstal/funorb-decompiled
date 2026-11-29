@@ -5,7 +5,7 @@ final class LoadingTextAndAchievementArtwork {
     static LoginCredentialType field_d;
     static int[] field_b;
     static Sprite[] field_c;
-    static vc field_a;
+    static PendingRankingTableRequest field_a;
     static int field_e;
 
     public static void a(int param0) {

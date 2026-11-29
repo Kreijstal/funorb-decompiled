@@ -81,8 +81,8 @@ final class ByteArrayPoolSupport {
           WidgetThemeAndAccountAlphabet.field_q > 0) {
           fieldTemp$4 = WidgetThemeAndAccountAlphabet.field_q - 1;
           WidgetThemeAndAccountAlphabet.field_q = WidgetThemeAndAccountAlphabet.field_q - 1;
-          var2_ref_byte__Lifetime1 = we.field_h[fieldTemp$4];
-          we.field_h[WidgetThemeAndAccountAlphabet.field_q] = null;
+          var2_ref_byte__Lifetime1 = AccountIdentifierAndBytePoolState.field_h[fieldTemp$4];
+          AccountIdentifierAndBytePoolState.field_h[WidgetThemeAndAccountAlphabet.field_q] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param1 == 30000 &&

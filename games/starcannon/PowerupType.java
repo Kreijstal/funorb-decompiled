@@ -23,7 +23,7 @@ final class PowerupType {
         try {
           var4_int = param0.getGroupIdByName(param1, param3);
           var5 = param0.getFileIdByName(param2, true, var4_int);
-          stackIn_1_0 = jl.a(var4_int, param0, (byte) 64, var5);
+          stackIn_1_0 = MenuScreen.a(var4_int, param0, (byte) 64, var5);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -81,21 +81,21 @@ final class PowerupType {
 
     final static void initializeMenuLabels(boolean param0) {
         LoginMethodCookie.field_c = new String[22];
-        LoginMethodCookie.field_c[12] = vc.field_f;
+        LoginMethodCookie.field_c[12] = PendingRankingTableRequest.field_f;
         LoginMethodCookie.field_c[6] = StarCannon.field_C;
         LoginMethodCookie.field_c[2] = HighscoreAndBackdropResources.field_c;
         LoginMethodCookie.field_c[14] = AgeAndAchievementMenuResources.field_b;
         LoginMethodCookie.field_c[5] = StarCannon.field_C;
-        LoginMethodCookie.field_c[1] = rd.field_n;
+        LoginMethodCookie.field_c[1] = BaseMenuWidgetStyle.field_n;
         LoginMethodCookie.field_c[4] = GzipDecompressor.field_e;
         LoginMethodCookie.field_c[15] = TextHotspotBounds.field_n;
         LoginMethodCookie.field_c[11] = ConfirmedEmailAvailabilityValidator.field_j;
         LoginMethodCookie.field_c[13] = QuickChatDefinitionCache.field_g;
-        LoginMethodCookie.field_c[7] = mf.field_b;
+        LoginMethodCookie.field_c[7] = CanvasAndAudioSetup.field_b;
         LoginMethodCookie.field_c[0] = ProxySocketConnector.field_i;
         LoginMethodCookie.field_c[3] = InstructionsAndAchievementResources.field_c;
         if (!param0) {
-          LoginMethodCookie.field_c[16] = qb.field_l;
+          LoginMethodCookie.field_c[16] = AccountValidationResult.field_l;
           LoginMethodCookie.field_c[17] = MatchingFieldValidator.field_j;
           LoginMethodCookie.field_c[8] = LeaderboardFilterAndInputState.field_b[0];
           LoginMethodCookie.field_c[10] = LeaderboardFilterAndInputState.field_b[2];
@@ -104,7 +104,7 @@ final class PowerupType {
           return;
         }
         field_b = (String) null;
-        LoginMethodCookie.field_c[16] = qb.field_l;
+        LoginMethodCookie.field_c[16] = AccountValidationResult.field_l;
         LoginMethodCookie.field_c[17] = MatchingFieldValidator.field_j;
         LoginMethodCookie.field_c[8] = LeaderboardFilterAndInputState.field_b[0];
         LoginMethodCookie.field_c[10] = LeaderboardFilterAndInputState.field_b[2];

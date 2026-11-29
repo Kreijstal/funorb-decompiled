@@ -259,7 +259,7 @@ final class HuffmanDecoder {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_3_0 = qb.field_b;
+            stackIn_3_0 = AccountValidationResult.field_b;
             return stackIn_3_0;
           }
           if (var2_int > 255) {
@@ -268,7 +268,7 @@ final class HuffmanDecoder {
           }
           var3 = UiWidget.a(-29, '.', param0);
           if (var3.length < 2) {
-            stackIn_10_0 = qb.field_b;
+            stackIn_10_0 = AccountValidationResult.field_b;
             return stackIn_10_0;
           }
           var4 = var3;

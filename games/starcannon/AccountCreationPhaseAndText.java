@@ -51,7 +51,7 @@ final class AccountCreationPhaseAndText {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!qb.a((byte) -111, param1, param3, param2)) {
+          if (!AccountValidationResult.a((byte) -111, param1, param3, param2)) {
             stackIn_2_0 = null;
             return (Sprite[]) (stackIn_2_0);
           }
@@ -118,22 +118,22 @@ final class AccountCreationPhaseAndText {
         int var7Lifetime1;
         int var8Lifetime1;
         int var9Lifetime1;
-        ha.field_b.setTime(new Date(param1));
-        int var3 = ha.field_b.get(7);
-        int var4 = ha.field_b.get(5);
-        int var5 = ha.field_b.get(2);
+        UtcCalendarAndPacketHelpers.field_b.setTime(new Date(param1));
+        int var3 = UtcCalendarAndPacketHelpers.field_b.get(7);
+        int var4 = UtcCalendarAndPacketHelpers.field_b.get(5);
+        int var5 = UtcCalendarAndPacketHelpers.field_b.get(2);
         if (param0 == -36) {
-          var6 = ha.field_b.get(1);
-          var7 = ha.field_b.get(11);
-          var8 = ha.field_b.get(12);
-          var9 = ha.field_b.get(13);
+          var6 = UtcCalendarAndPacketHelpers.field_b.get(1);
+          var7 = UtcCalendarAndPacketHelpers.field_b.get(11);
+          var8 = UtcCalendarAndPacketHelpers.field_b.get(12);
+          var9 = UtcCalendarAndPacketHelpers.field_b.get(13);
           return BenefitsScreenResources.field_d[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + LoginDialogAndElapsedTime.field_c[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
         }
         field_a = (String) null;
-        var6Lifetime1 = ha.field_b.get(1);
-        var7Lifetime1 = ha.field_b.get(11);
-        var8Lifetime1 = ha.field_b.get(12);
-        var9Lifetime1 = ha.field_b.get(13);
+        var6Lifetime1 = UtcCalendarAndPacketHelpers.field_b.get(1);
+        var7Lifetime1 = UtcCalendarAndPacketHelpers.field_b.get(11);
+        var8Lifetime1 = UtcCalendarAndPacketHelpers.field_b.get(12);
+        var9Lifetime1 = UtcCalendarAndPacketHelpers.field_b.get(13);
         return BenefitsScreenResources.field_d[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + LoginDialogAndElapsedTime.field_c[var5] + "-" + var6Lifetime1 + " " + var7Lifetime1 / 10 + var7Lifetime1 % 10 + ":" + var8Lifetime1 / 10 + var8Lifetime1 % 10 + ":" + var9Lifetime1 / 10 + var9Lifetime1 % 10 + " GMT";
     }
 

@@ -26,7 +26,7 @@ final class IsaacRandom {
         int var1;
         boolean stackIn_4_0 = false;
         var1 = -9 / ((param0 + 66) / 52);
-        stackIn_4_0 = (m.field_b != null) && (BossMusicAndConnectionState.field_c.a((byte) 11));
+        stackIn_4_0 = (StartupAndTriangleRenderingSupport.field_b != null) && (BossMusicAndConnectionState.field_c.a((byte) 11));
         return stackIn_4_0;
     }
 

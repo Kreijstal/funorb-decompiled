@@ -18,11 +18,11 @@ abstract class ByteStorage {
           if (param1 < 10) {
             field_d = 21;
           }
-          ji.a(MusicTrackData.field_s, 0, DelayedPcmStream.field_p, (byte) 44, true, param0, FullscreenAndMenuSpriteState.field_b);
+          RasterAndIndexedSpriteHelpers.a(MusicTrackData.field_s, 0, DelayedPcmStream.field_p, (byte) 44, true, param0, FullscreenAndMenuSpriteState.field_b);
           for (var2_int = 0; var2_int < DelayedPcmStream.field_p; var2_int++) {
             DisplayMode.field_c[param0 + var2_int] = var2_int;
           }
-          ji.a(EmailFormatValidator.field_j, param0, param0 + DelayedPcmStream.field_p, (byte) 121, false, param0 + param0, CachedArchiveSource.field_u);
+          RasterAndIndexedSpriteHelpers.a(EmailFormatValidator.field_j, param0, param0 + DelayedPcmStream.field_p, (byte) 121, false, param0 + param0, CachedArchiveSource.field_u);
           if (param0 < DelayedPcmStream.field_p) {
             DelayedPcmStream.field_p = param0;
           }

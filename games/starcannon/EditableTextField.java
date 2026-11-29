@@ -532,7 +532,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_l == 1) {
             if (this.field_o instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_o);
-              var6 = var7.findTextOffsetAtScreenPosition(AgeAndAchievementMenuResources.field_d, la.field_c, (UiWidget) (this), param1, param3, true);
+              var6 = var7.findTextOffsetAtScreenPosition(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, (UiWidget) (this), param1, param3, true);
               if (var6 != -1) {
                 if (this.field_G && var6 < this.field_C &&
                   this.field_D < var6) {
@@ -565,7 +565,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_o instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_o)).findTextOffsetAtScreenPosition(AgeAndAchievementMenuResources.field_d, la.field_c, (UiWidget) (this), param2, param3, true);
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_o)).findTextOffsetAtScreenPosition(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, (UiWidget) (this), param2, param3, true);
           if (var8_int == -1) {
             stackIn_7_1 = 0;
           } else {

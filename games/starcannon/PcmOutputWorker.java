@@ -27,7 +27,7 @@ final class PcmOutputWorker implements Runnable {
               }
             }
             DebouncedFieldValidator.sleepMillis(-94, 10L);
-            ea.postAwtWakeupEvent((Object) null, 105, this.field_d);
+            EventQueueAndGameDataSupport.postAwtWakeupEvent((Object) null, 105, this.field_d);
           }
         } catch (Exception exception) {
           String var5 = (String) null;
@@ -59,7 +59,7 @@ final class PcmOutputWorker implements Runnable {
           }
           try {
             if (0 == KeyboardInput.field_a) {
-              AccountTextComparisonAndLayout.field_d = DirectByteStorage.field_f.requestDirectSocket(va.field_s, 90, md.field_b);
+              AccountTextComparisonAndLayout.field_d = DirectByteStorage.field_f.requestDirectSocket(ReflectionCheckRequest.field_s, 90, AccountNameNormalization.field_b);
               KeyboardInput.field_a = KeyboardInput.field_a + 1;
             }
             if (param0 < 124) {
@@ -82,11 +82,11 @@ final class PcmOutputWorker implements Runnable {
               var2.writeInt((byte) -113, PowerOrbAndMembershipResources.field_e);
               AccountCreationResultPanel.field_sb.enqueueWrite(0, var2.payload, (byte) 87, 13);
               KeyboardInput.field_a = KeyboardInput.field_a + 1;
-              wf.field_f = ClientClockAndFramePresentation.correctedCurrentTimeMillis(69) + 30000L;
+              AchievementUnlockNotice.field_f = ClientClockAndFramePresentation.correctedCurrentTimeMillis(69) + 30000L;
             }
             if (KeyboardInput.field_a == 3) {
               if (0 >= AccountCreationResultPanel.field_sb.availableBytes(122)) {
-                if (wf.field_f < ClientClockAndFramePresentation.correctedCurrentTimeMillis(63)) {
+                if (AchievementUnlockNotice.field_f < ClientClockAndFramePresentation.correctedCurrentTimeMillis(63)) {
                   stackIn_33_0 = StrongCacheEntry.a(2, -2);
                   return stackIn_33_0;
                 }

@@ -158,7 +158,7 @@ final class BoundedRandomAccessFile {
           var4 = var15.readUnsignedByte(7909);
           if (0 != var4) {
             var5 = var3.field_h;
-            DiskCacheWorker.field_f[0] = we.field_i;
+            DiskCacheWorker.field_f[0] = AccountIdentifierAndBytePoolState.field_i;
             for (var6_int = 1; var6_int < var4; var6_int++) {
               DiskCacheWorker.field_f[var6_int] = var12.readString(-103);
             }
@@ -233,13 +233,13 @@ final class BoundedRandomAccessFile {
     }
 
     final static String b(boolean param0) {
-        if (we.field_i == null) {
+        if (AccountIdentifierAndBytePoolState.field_i == null) {
           return "";
         }
         if (!param0) {
           field_c = (ResourceArchive) null;
         }
-        return we.field_i;
+        return AccountIdentifierAndBytePoolState.field_i;
     }
 
     protected final void finalize() throws Throwable {

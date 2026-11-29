@@ -160,7 +160,7 @@ final class ResourceArchive {
         while (0L != param0) {
           var7 = param0;
           param0 = param0 / 37L;
-          var9 = rh.field_j[(int)(var7 - 37L * param0)];
+          var9 = ReflectionReplyAndUiResources.field_j[(int)(var7 - 37L * param0)];
           if (var9 == 95) {
             var10 = var6.length() - 1;
             var6.setCharAt(var10, Character.toUpperCase(var6.charAt(var10)));
@@ -800,7 +800,7 @@ final class ResourceArchive {
           if (param1 > -57) {
             ResourceArchive.clearStaticReferences(-26);
           }
-          if (!qb.a((byte) -106, param3, param2, param4)) {
+          if (!AccountValidationResult.a((byte) -106, param3, param2, param4)) {
             return null;
           }
           stackIn_6_0 = SocketConnector.a(5, param0.getFile(param3, true, param2));

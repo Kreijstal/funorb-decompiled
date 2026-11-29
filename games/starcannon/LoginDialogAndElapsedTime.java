@@ -48,7 +48,7 @@ final class LoginDialogAndElapsedTime {
           StandardContentDialog.a(false, param3);
           WeaponInstructionsAndLoginMethod.a((byte) -68);
           FrameTimer.c((byte) -96);
-          qb.field_h = -EmailFormatValidator.field_k + param1;
+          AccountValidationResult.field_h = -EmailFormatValidator.field_k + param1;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "kg.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

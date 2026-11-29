@@ -11,11 +11,11 @@ final class LeaderboardFilterAndInputState {
 
     final static void a(int param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5, int param6, String param7, int param8) {
         try {
-          md.field_b = param7;
+          AccountNameNormalization.field_b = param7;
           int var9_int = 22 / ((param4 + 10) / 56);
           LoginAccountCreationResources.field_b = param1;
           ResizableModalDialog.field_M = param6;
-          va.field_s = param8;
+          ReflectionCheckRequest.field_s = param8;
           PowerOrbAndMembershipResources.field_e = param5;
           ContactListEntry.field_fb = param0;
           DirectByteStorage.field_f = param2;

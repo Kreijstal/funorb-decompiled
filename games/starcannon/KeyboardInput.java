@@ -17,7 +17,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               65535 != var2_int &&
-              ua.isSupportedCp1252KeyCharacter((char) var2_int, 0)) {
+              Windows1252AndPowerupState.isSupportedCp1252KeyCharacter((char) var2_int, 0)) {
               var3 = 127 & AccountFeedbackMessages.field_b + 1;
               if (BrowserCookieAndGameResources.field_b != var3) {
                 AgeAndAchievementMenuResources.field_e[AccountFeedbackMessages.field_b] = -1;
@@ -226,10 +226,10 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
                 }
                 var6 = stackIn_25_0;
               }
-              if (ChatRecordAndNameSuggestionText.field_c.length >= rd.field_q.length) {
+              if (ChatRecordAndNameSuggestionText.field_c.length >= BaseMenuWidgetStyle.field_q.length) {
                 stackIn_29_0 = ChatRecordAndNameSuggestionText.field_c.length;
               } else {
-                stackIn_29_0 = rd.field_q.length;
+                stackIn_29_0 = BaseMenuWidgetStyle.field_q.length;
               }
               var8 = stackIn_29_0;
               if (var3 >= 7 + var7 &&
@@ -259,7 +259,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               var9 = stackIn_45_0;
               var1_int = var1_int + ByteArrayPoolSupport.field_h;
               if (var9 != null) {
-                var9.a(-rh.field_i + var8Lifetime1, (rh.field_i << 1) + var7Lifetime1, param0 ^ -947, var1_int, PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S << 1));
+                var9.a(-ReflectionReplyAndUiResources.field_i + var8Lifetime1, (ReflectionReplyAndUiResources.field_i << 1) + var7Lifetime1, param0 ^ -947, var1_int, PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S << 1));
               }
               var1_int = var1_int + ResizableModalDialog.field_S;
             }
@@ -267,7 +267,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               NodeHashTableWithCursor.field_h.drawString(var6, var8Lifetime1, var1_int + LoginPanel.field_D, var5, -1);
               var1_int = var1_int + (PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S + ByteArrayPoolSupport.field_h));
             } else {
-              rh.field_h.drawString(var6, var8Lifetime1, SingleChildWidgetContainer.field_v + var1_int, var5, -1);
+              ReflectionReplyAndUiResources.field_h.drawString(var6, var8Lifetime1, SingleChildWidgetContainer.field_v + var1_int, var5, -1);
               var1_int = var1_int + WidgetThemeAndAccountAlphabet.field_e;
             }
           }

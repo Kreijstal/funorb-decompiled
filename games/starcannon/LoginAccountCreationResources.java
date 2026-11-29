@@ -129,7 +129,7 @@ final class LoginAccountCreationResources {
     }
 
     final static void b(boolean param0) {
-        ScoreSubmissionAndVictoryText var1 = (ScoreSubmissionAndVictoryText) (va.field_h.removeLast(77));
+        ScoreSubmissionAndVictoryText var1 = (ScoreSubmissionAndVictoryText) (ReflectionCheckRequest.field_h.removeLast(77));
         if (var1 == null) {
           var1 = new ScoreSubmissionAndVictoryText();
         }

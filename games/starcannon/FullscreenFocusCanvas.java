@@ -150,12 +150,12 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           int var6_intLifetime2;
           int var8Lifetime1;
           try {
-            if (m.field_b == null &&
+            if (StartupAndTriangleRenderingSupport.field_b == null &&
               !LoginAndLeaderboardMenuState.a((byte) -68, param3)) {
               stackIn_4_0 = -1;
               return stackIn_4_0;
             }
-            if (BossMusicAndConnectionState.field_c == ua.field_b) {
+            if (BossMusicAndConnectionState.field_c == Windows1252AndPowerupState.field_b) {
               if (!param3) {
                 LoginAndLeaderboardMenuState.field_h = DelayedPacketAndLoginHelpers.a(false, (byte) -49, param5, param0);
               } else {
@@ -222,7 +222,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               BoundedRandomAccessFile.field_a = RichTextLayout.field_p.readLong((byte) 5);
               LabeledWidgetContainer.field_y = RichTextLayout.field_p.readUnsignedByte(7909);
               RichTextLayout.field_p.readUnsignedByte(7909);
-              u.field_d = RichTextLayout.field_p.readUnsignedShort(param4 ^ 1174051991);
+              AccountMenuAndOfferState.field_d = RichTextLayout.field_p.readUnsignedShort(param4 ^ 1174051991);
               var6 = RichTextLayout.field_p.readNullableString((byte) 108);
               var7 = RichTextLayout.field_p.readUnsignedByte(7909);
               if ((1 & var7) != 0) {
@@ -240,19 +240,19 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
                 RichTextLayout.field_p.readUnsignedByte(param4 ^ -7910);
                 RichTextLayout.field_p.readUnsignedByte(param4 ^ -7910);
                 RichTextLayout.field_p.readInt((byte) -105);
-                na.field_f = RichTextLayout.field_p.readUnsignedShort(-1174051992);
-                qb.field_m = new byte[na.field_f];
-                for (var8 = 0; var8 < na.field_f; var8++) {
-                  qb.field_m[var8] = RichTextLayout.field_p.readByte(false);
+                ScoreAndInputEventState.field_f = RichTextLayout.field_p.readUnsignedShort(-1174051992);
+                AccountValidationResult.field_m = new byte[ScoreAndInputEventState.field_f];
+                for (var8 = 0; var8 < ScoreAndInputEventState.field_f; var8++) {
+                  AccountValidationResult.field_m[var8] = RichTextLayout.field_p.readByte(false);
                 }
               }
-              we.field_i = RichTextLayout.field_p.readString(-110);
-              var11 = (CharSequence) ((Object) we.field_i);
+              AccountIdentifierAndBytePoolState.field_i = RichTextLayout.field_p.readString(-110);
+              var11 = (CharSequence) ((Object) AccountIdentifierAndBytePoolState.field_i);
               IntrusiveDequeIterator.field_e = CheckBoxRenderer.a(param4 ^ -117, var11);
               RegistrationAgreementPane.field_F = RichTextLayout.field_p.readUnsignedByte(7909);
               BossMusicAndConnectionState.field_c = IncomingChatAndAccountDialog.field_a;
               if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) != LoadingTextAndAchievementArtwork.field_d) {
-                if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) == na.field_b) {
+                if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) == ScoreAndInputEventState.field_b) {
                   SecondaryNodeDeque.field_b.rememberLoginMethod(DelayedPacketAndLoginHelpers.getActiveApplet(119), true);
                 }
               } else {
@@ -262,7 +262,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               if (var6 != null) {
                 RegistrationAndArchiveErrorText.writeAppletSettingsCookie(var6, 118, DelayedPacketAndLoginHelpers.getActiveApplet(param4 + 81));
               }
-              if (u.field_d <= 0 &&
+              if (AccountMenuAndOfferState.field_d <= 0 &&
                 !LoginAndLeaderboardMenuState.field_d) {
                 try {
                   JavaScriptBridge.callWithoutArguments(DelayedPacketAndLoginHelpers.getActiveApplet(param4 + 89), "unzap", true);
@@ -278,14 +278,14 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (u.field_d > 0) {
+              if (AccountMenuAndOfferState.field_d > 0) {
                 QuickChatHelpAndProjection.field_i = true;
               }
-              PlayfieldEffect.field_b.setCipherSeed(jl.field_b, (byte) 122);
+              PlayfieldEffect.field_b.setCipherSeed(MenuScreen.field_b, (byte) 122);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
-                jl.field_b[var8Lifetime1] = jl.field_b[var8Lifetime1] + 50;
+                MenuScreen.field_b[var8Lifetime1] = MenuScreen.field_b[var8Lifetime1] + 50;
               }
-              RichTextLayout.field_p.setCipherSeed(jl.field_b, (byte) -82);
+              RichTextLayout.field_p.setCipherSeed(MenuScreen.field_b, (byte) -82);
               stackIn_73_0 = SocketArchiveNetworkClient.field_t;
               return stackIn_73_0;
             }
@@ -306,12 +306,12 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               stackIn_82_0 = SocketArchiveNetworkClient.field_t;
               return stackIn_82_0;
             }
-            if (m.field_b == null) {
+            if (StartupAndTriangleRenderingSupport.field_b == null) {
               if (BenefitsScreenResources.field_f) {
                 if (LoginDialogAndElapsedTime.getElapsedStartupMillis((byte) -71) > 30000L) {
                   UiWidget.field_r = ArchiveProvider.field_g;
                 } else {
-                  UiWidget.field_r = va.field_o;
+                  UiWidget.field_r = ReflectionCheckRequest.field_o;
                 }
                 BenefitsScreenResources.field_f = false;
                 stackIn_92_0 = 3;

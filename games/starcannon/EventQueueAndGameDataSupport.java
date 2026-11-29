@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ea {
+final class EventQueueAndGameDataSupport {
     static char[] field_c;
     static Sprite[] field_b;
     static MenuSelectionInput field_a;
@@ -91,11 +91,11 @@ final class ea {
         }
         ArchiveProvider.field_b.showDialog((byte) 81, (UiWidget) (GrowableIntArray.field_f));
         if (param0 > -19) {
-          ea.clearStaticReferences((byte) -78);
+          EventQueueAndGameDataSupport.clearStaticReferences((byte) -78);
         }
     }
 
-    final static void a(byte param0, vc param1, int param2) {
+    final static void writeRankingTableRequest(byte param0, PendingRankingTableRequest param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param0 < 39) {

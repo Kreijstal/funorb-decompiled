@@ -19,7 +19,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             RichTextWidget.clearStaticReferences((byte) -114);
           }
           int var2_int = -70 / ((-59 - param1) / 54);
-          StatefulWidgetTheme.a(PowerupType.field_b, (byte) 86, kb.field_a, LogoMeshAndSoftwareDrawing.field_a);
+          StatefulWidgetTheme.a(PowerupType.field_b, (byte) 86, CommonUiAndMeshRenderingSupport.field_a, LogoMeshAndSoftwareDrawing.field_a);
           ClientClockAndFramePresentation.drawRasterToCanvas(param0, 0, 0, -23466);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "oi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

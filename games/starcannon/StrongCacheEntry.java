@@ -46,8 +46,8 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         AccountTextComparisonAndLayout.field_d = null;
         KeyboardInput.field_a = 0;
         AccountCreationResultPanel.field_sb = null;
-        var2 = va.field_s;
-        va.field_s = SecondaryNodeDequeIterator.field_b;
+        var2 = ReflectionCheckRequest.field_s;
+        ReflectionCheckRequest.field_s = SecondaryNodeDequeIterator.field_b;
         if (param1 == 51) {
           LoginAndLeaderboardMenuState.field_b.field_d = 2;
           LoginAndLeaderboardMenuState.field_b.field_p = LoginAndLeaderboardMenuState.field_b.field_p + 1;

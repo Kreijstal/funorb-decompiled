@@ -77,7 +77,7 @@ final class IterableNodeHashTable implements Iterable {
         if (param0 >= -44) {
           return true;
         }
-        return !LoadingTextAndDialogState.field_a.b(false) ? true : false;
+        return !LoadingTextAndDialogState.field_a.hasValidationResponse(false) ? true : false;
     }
 
     private IterableNodeHashTable() throws Throwable {

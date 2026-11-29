@@ -72,22 +72,22 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     abstract WeaponInstructionsAndLoginMethod evaluateValidationStatus(int param0);
 
     final static void d(int param0) {
-        if (qb.field_h == -EmailFormatValidator.field_k + 0) {
+        if (AccountValidationResult.field_h == -EmailFormatValidator.field_k + 0) {
           if (param0 == 1) {
-            qb.field_h = qb.field_h + 1;
+            AccountValidationResult.field_h = AccountValidationResult.field_h + 1;
             return;
           }
           return;
         }
-        if (qb.field_h != 250 - EmailFormatValidator.field_k) {
+        if (AccountValidationResult.field_h != 250 - EmailFormatValidator.field_k) {
           if (param0 == 1) {
-            qb.field_h = qb.field_h + 1;
+            AccountValidationResult.field_h = AccountValidationResult.field_h + 1;
             return;
           }
           return;
         }
         if (param0 == 1) {
-          qb.field_h = qb.field_h + 1;
+          AccountValidationResult.field_h = AccountValidationResult.field_h + 1;
           return;
         }
     }

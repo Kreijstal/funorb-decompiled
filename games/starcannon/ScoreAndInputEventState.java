@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class na {
+final class ScoreAndInputEventState {
     static FullscreenAndMenuSpriteState field_e;
     static int field_d;
     static LoginCredentialType field_b;

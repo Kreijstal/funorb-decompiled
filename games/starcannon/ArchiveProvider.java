@@ -39,14 +39,14 @@ abstract class ArchiveProvider {
     final static void a(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
-        rh var4 = null;
+        ReflectionReplyAndUiResources var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = StarCannon.field_A;
         try {
-          var4 = (rh) (PowerupDescriptionsAndTypes.field_f.beginForward(-3905));
+          var4 = (ReflectionReplyAndUiResources) (PowerupDescriptionsAndTypes.field_f.beginForward(-3905));
           while (var4 != null) {
-            ha.a(param1, 121, var4);
-            var4 = (rh) (PowerupDescriptionsAndTypes.field_f.nextForward(-16913));
+            UtcCalendarAndPacketHelpers.a(param1, 121, var4);
+            var4 = (ReflectionReplyAndUiResources) (PowerupDescriptionsAndTypes.field_f.nextForward(-16913));
           }
           if (param0 > 32) {
             return;

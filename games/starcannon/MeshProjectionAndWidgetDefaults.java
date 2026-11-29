@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cd {
+final class MeshProjectionAndWidgetDefaults {
     static int[] field_b;
     static WeaponInstructionsAndLoginMethod field_a;
     static int field_c;
@@ -9,7 +9,7 @@ final class cd {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 8192) {
-          cd.clearStaticReferences(-57);
+          MeshProjectionAndWidgetDefaults.clearStaticReferences(-57);
           field_b = null;
           field_a = null;
           return;

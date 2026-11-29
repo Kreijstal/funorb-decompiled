@@ -21,27 +21,27 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (param1) {
           ProgressMessageDialog.a(-49, false, 94);
           ValidationStatusIcon.field_H = ValidationStatusIcon.field_H | var3;
-          PasswordErrorAndFrameResources.field_a.addLast(90, new wf(param2));
+          PasswordErrorAndFrameResources.field_a.addLast(90, new AchievementUnlockNotice(param2));
           if (PowerupDescriptionsAndTypes.field_a) {
             return;
           }
           if (!MouseInput.a(112)) {
-            rh.a(param0, PendingAchievementStatusRequest.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
+            ReflectionReplyAndUiResources.a(param0, PendingAchievementStatusRequest.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
             return;
           }
-          SecondaryNodeDeque.field_e.addLast(86, new hb(param2, param0, SoundCache.field_d, SocketConnector.field_a, SpriteBackedWidgetStyle.field_i, PendingAchievementStatusRequest.field_h));
+          SecondaryNodeDeque.field_e.addLast(86, new PendingAchievementSubmission(param2, param0, SoundCache.field_d, SocketConnector.field_a, SpriteBackedWidgetStyle.field_i, PendingAchievementStatusRequest.field_h));
           return;
         }
         ValidationStatusIcon.field_H = ValidationStatusIcon.field_H | var3;
-        PasswordErrorAndFrameResources.field_a.addLast(90, new wf(param2));
+        PasswordErrorAndFrameResources.field_a.addLast(90, new AchievementUnlockNotice(param2));
         if (PowerupDescriptionsAndTypes.field_a) {
           return;
         }
         if (!MouseInput.a(112)) {
-          rh.a(param0, PendingAchievementStatusRequest.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
+          ReflectionReplyAndUiResources.a(param0, PendingAchievementStatusRequest.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
           return;
         }
-        SecondaryNodeDeque.field_e.addLast(86, new hb(param2, param0, SoundCache.field_d, SocketConnector.field_a, SpriteBackedWidgetStyle.field_i, PendingAchievementStatusRequest.field_h));
+        SecondaryNodeDeque.field_e.addLast(86, new PendingAchievementSubmission(param2, param0, SoundCache.field_d, SocketConnector.field_a, SpriteBackedWidgetStyle.field_i, PendingAchievementStatusRequest.field_h));
     }
 
     final void showConnectionFailure(int param0) {

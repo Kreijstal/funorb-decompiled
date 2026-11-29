@@ -3,7 +3,7 @@
  */
 final class IndexedSpriteLoadingAndMenuGraphics {
     static Sprite[] field_c;
-    static jl[] field_a;
+    static MenuScreen[] field_a;
     static int[] field_b;
 
     final static IndexedSprite[] loadIndexedSpriteFramesByName(ResourceArchive param0, String param1, String param2, boolean param3) {
@@ -28,7 +28,7 @@ final class IndexedSpriteLoadingAndMenuGraphics {
           stackIn_2_1 = (String) (param1);
           stackIn_3_2 = !(param3);
           var5 = ((ResourceArchive) (Object) stackIn_2_0).getFileIdByName(stackIn_2_1, stackIn_3_2, var4_int);
-          stackIn_7_0 = ji.loadIndexedSpriteFramesById(!param3, param0, var5, var4_int);
+          stackIn_7_0 = RasterAndIndexedSpriteHelpers.loadIndexedSpriteFramesById(!param3, param0, var5, var4_int);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -70,7 +70,7 @@ final class IndexedSpriteLoadingAndMenuGraphics {
           if (param0 != 32513) {
             field_b = (int[]) null;
           }
-          u.field_c = new HighscoreAndBackdropResources(param1);
+          AccountMenuAndOfferState.field_c = new HighscoreAndBackdropResources(param1);
           TextFieldValidator.field_g = param2;
           FullscreenFocusCanvas.field_g = param3;
           GzipDecompressor.a((byte) 83);

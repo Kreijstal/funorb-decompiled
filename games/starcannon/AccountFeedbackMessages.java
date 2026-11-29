@@ -38,7 +38,7 @@ final class AccountFeedbackMessages {
                 param0 = ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(RankedRowsAndReconnectState.field_b, param2 ^ -50, new String[]{param0});
               }
               if (FullscreenStatusDialog.field_V) {
-                param0 = jl.field_k;
+                param0 = MenuScreen.field_k;
               }
               StripedProgressWidget.field_G.showResult(param0, param1, true);
             }

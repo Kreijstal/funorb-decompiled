@@ -57,10 +57,10 @@ final class WeightedObjectCache {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
-          if (null != mf.field_c) {
+          if (null != CanvasAndAudioSetup.field_c) {
             try {
-              mf.field_c.seek(0L, 0);
-              mf.field_c.write(RichTextLayout.field_p.position, 24, false, RichTextLayout.field_p.payload);
+              CanvasAndAudioSetup.field_c.seek(0L, 0);
+              CanvasAndAudioSetup.field_c.write(RichTextLayout.field_p.position, 24, false, RichTextLayout.field_p.payload);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var1 = (Exception) (Object) decompiledCaughtException;

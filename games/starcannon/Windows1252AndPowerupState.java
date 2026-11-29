@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ua {
+final class Windows1252AndPowerupState {
     static PowerupType field_d;
     static int field_c;
     static AccountCreationPhaseAndText field_b;

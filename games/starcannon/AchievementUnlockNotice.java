@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wf extends IntrusiveNode {
+final class AchievementUnlockNotice extends IntrusiveNode {
     static long field_f;
     int field_g;
 
-    final static void a(java.awt.Canvas param0, boolean param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, boolean param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -15,7 +15,7 @@ final class wf extends IntrusiveNode {
           DisplayMode.detachKeyboardListeners(param1, (java.awt.Component) ((Object) param0));
           MouseInput.detachMouseListeners((java.awt.Component) ((Object) param0), (byte) -64);
           if (param1) {
-            wf.a(1);
+            AchievementUnlockNotice.a(1);
           }
           if (null == ContentTransitionDialog.field_eb) {
             return;
@@ -36,16 +36,16 @@ final class wf extends IntrusiveNode {
         }
     }
 
-    wf(int param0) {
+    AchievementUnlockNotice(int param0) {
         this.field_g = param0;
     }
 
     final static boolean d(int param0) {
         if (param0 == -15200) {
-          return AlphaWidgetContainer.field_x == jl.field_a ? true : false;
+          return AlphaWidgetContainer.field_x == MenuScreen.field_a ? true : false;
         }
         field_f = -51L;
-        return AlphaWidgetContainer.field_x == jl.field_a ? true : false;
+        return AlphaWidgetContainer.field_x == MenuScreen.field_a ? true : false;
     }
 
     final static void a(int param0) {
@@ -57,14 +57,14 @@ final class wf extends IntrusiveNode {
           SoftwareRasterizer.setRasterBuffer(var1.field_m, var1.field_o, var1.field_g);
           SoftwareRasterizer.setClip(var1.field_f, var1.field_k, var1.field_n, var1.field_i);
           var1.field_m = null;
-          va.field_h.addLast(120, var1);
+          ReflectionCheckRequest.field_h.addLast(120, var1);
           return;
         }
         field_f = -72L;
         SoftwareRasterizer.setRasterBuffer(var1.field_m, var1.field_o, var1.field_g);
         SoftwareRasterizer.setClip(var1.field_f, var1.field_k, var1.field_n, var1.field_i);
         var1.field_m = null;
-        va.field_h.addLast(120, var1);
+        ReflectionCheckRequest.field_h.addLast(120, var1);
     }
 
     static {

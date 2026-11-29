@@ -23,11 +23,11 @@ class InteractiveWidget extends UiWidget {
           super.updatePointer(102, param1, param2, param3);
           if (0 != this.field_l &&
             this.field_l != NameValidationAndMenuSelection.field_b) {
-            if (this.containsPointer(param3, param1, la.field_c, AgeAndAchievementMenuResources.field_d, -12790) &&
+            if (this.containsPointer(param3, param1, PowerupGuideAndOverlaySupport.field_c, AgeAndAchievementMenuResources.field_d, -12790) &&
               NameValidationAndMenuSelection.field_b == 0) {
-              this.activateFromInput(la.field_c - param3, 67, -param1 + AgeAndAchievementMenuResources.field_d, this.field_l);
+              this.activateFromInput(PowerupGuideAndOverlaySupport.field_c - param3, 67, -param1 + AgeAndAchievementMenuResources.field_d, this.field_l);
             }
-            this.pointerReleased(la.field_c, param3, param1, param2, (byte) -22, AgeAndAchievementMenuResources.field_d);
+            this.pointerReleased(PowerupGuideAndOverlaySupport.field_c, param3, param1, param2, (byte) -22, AgeAndAchievementMenuResources.field_d);
           }
           if (param0 <= 27) {
             var6 = (UiWidget) null;
@@ -158,7 +158,7 @@ class InteractiveWidget extends UiWidget {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (u.isAsciiLetterOrDigit(param1 ^ 9566, param0)) {
+          if (AccountMenuAndOfferState.isAsciiLetterOrDigit(param1 ^ 9566, param0)) {
             return true;
           }
           var10 = MouseWheelSource.field_d;
@@ -171,7 +171,7 @@ class InteractiveWidget extends UiWidget {
               return true;
             }
           }
-          var11 = ea.field_c;
+          var11 = EventQueueAndGameDataSupport.field_c;
           var9 = var11;
           var6 = var9;
           var2Lifetime1 = var6;

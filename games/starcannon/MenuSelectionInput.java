@@ -169,7 +169,7 @@ final class MenuSelectionInput {
           if (this.field_e != 0 &&
             NameValidationAndMenuSelection.field_b != 0) {
             if (this.field_d <= 0) {
-              this.field_d = md.field_c;
+              this.field_d = AccountNameNormalization.field_c;
               this.field_c = this.field_e;
             }
             this.field_d = this.field_d - 1;
@@ -232,7 +232,7 @@ final class MenuSelectionInput {
         }
         this.field_i = true;
         this.field_e = LoginDialogAndElapsedTime.field_a;
-        this.field_d = m.field_e;
+        this.field_d = StartupAndTriangleRenderingSupport.field_e;
         this.field_k = param0;
         this.field_c = LoginDialogAndElapsedTime.field_a;
         this.field_h = LoginDialogAndElapsedTime.field_a;
@@ -307,7 +307,7 @@ final class MenuSelectionInput {
             }
             return;
           }
-          this.field_d = md.field_c;
+          this.field_d = AccountNameNormalization.field_c;
           this.field_c = this.field_e;
           this.field_d = this.field_d - 1;
           if (LoginDialogAndElapsedTime.field_a == 0 &&

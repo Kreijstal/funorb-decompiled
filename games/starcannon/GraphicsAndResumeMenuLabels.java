@@ -90,10 +90,10 @@ final class GraphicsAndResumeMenuLabels {
             if (param1 > -108) {
               return;
             }
-            if (null != mf.field_c) {
+            if (null != CanvasAndAudioSetup.field_c) {
               try {
-                mf.field_c.seek(0L, 0);
-                mf.field_c.readFully(var5, 15);
+                CanvasAndAudioSetup.field_c.seek(0L, 0);
+                CanvasAndAudioSetup.field_c.readFully(var5, 15);
                 for (var3_int = 0; var3_int < 24; var3_int++) {
                   if (var5[var3_int] == 0) {
                     continue;
@@ -138,7 +138,7 @@ final class GraphicsAndResumeMenuLabels {
         if (param1 != 0) {
           GraphicsAndResumeMenuLabels.a(98, 30);
         }
-        md.field_a = param0;
+        AccountNameNormalization.field_a = param0;
     }
 
     public static void clearStaticReferences(int param0) {

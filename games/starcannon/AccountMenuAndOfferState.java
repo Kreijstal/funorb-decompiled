@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class u {
+final class AccountMenuAndOfferState {
     static int field_d;
     static String field_a;
     static int field_b;
@@ -14,7 +14,7 @@ final class u {
         NetworkGameClient var3;
         if (param0 != 9476) {
           var3 = (NetworkGameClient) null;
-          u.a((NetworkGameClient) null, false, (byte) -98);
+          AccountMenuAndOfferState.a((NetworkGameClient) null, false, (byte) -98);
           if (param1 < 48) {
             if (param1 >= 65 &&
               param1 <= 90) {
@@ -97,7 +97,7 @@ final class u {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 < 58) {
-            u.isAsciiLetterOrDigit(120, '#');
+            AccountMenuAndOfferState.isAsciiLetterOrDigit(120, '#');
           }
           stackIn_3_0 = param0.pollAccountUiActions(17, param1);
           return stackIn_3_0;

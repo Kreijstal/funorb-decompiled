@@ -71,7 +71,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
         if (null == MenuSelectionInput.field_a) {
           return;
         }
-        wf.a(MenuSelectionInput.field_a, false);
+        AchievementUnlockNotice.detachCanvasInputListeners(MenuSelectionInput.field_a, false);
         if (param0 != 0) {
           return;
         }

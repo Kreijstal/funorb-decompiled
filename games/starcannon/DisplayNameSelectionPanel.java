@@ -91,26 +91,26 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static vc b(int param0, int param1, int param2, int param3, int param4) {
+    final static PendingRankingTableRequest b(int param0, int param1, int param2, int param3, int param4) {
         int var6 = StarCannon.field_A;
-        vc var5 = (vc) (IndexedSpriteState.field_c.beginForward(-3905));
+        PendingRankingTableRequest var5 = (PendingRankingTableRequest) (IndexedSpriteState.field_c.beginForward(-3905));
         while (var5 != null) {
           if (~var5.field_i == ~param1) {
             return var5;
           }
-          var5 = (vc) (IndexedSpriteState.field_c.nextForward(-16913));
+          var5 = (PendingRankingTableRequest) (IndexedSpriteState.field_c.nextForward(-16913));
         }
-        var5 = new vc();
+        var5 = new PendingRankingTableRequest();
         var5.field_i = param1;
         var5.field_l = param2;
         var5.field_h = param4;
         IndexedSpriteState.field_c.addLast(117, var5);
         if (param3 < -68) {
-          ea.a((byte) 70, var5, param0);
+          EventQueueAndGameDataSupport.writeRankingTableRequest((byte) 70, var5, param0);
           return var5;
         }
         field_D = (String) null;
-        ea.a((byte) 70, var5, param0);
+        EventQueueAndGameDataSupport.writeRankingTableRequest((byte) 70, var5, param0);
         return var5;
     }
 
@@ -129,7 +129,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         RuntimeException var2_ref = null;
         var5 = StarCannon.field_A;
         try {
-          if (m.field_d == null) {
+          if (StartupAndTriangleRenderingSupport.field_d == null) {
             return null;
           }
           if (param1 == null) {
@@ -146,7 +146,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (var2 == null) {
             return null;
           }
-          var3 = (ContactListEntry) (m.field_d.a((long)var2.hashCode(), 26));
+          var3 = (ContactListEntry) (StartupAndTriangleRenderingSupport.field_d.a((long)var2.hashCode(), 26));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_kb);
             var4 = CheckBoxRenderer.a(108, var7);
@@ -154,7 +154,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (ContactListEntry) (m.field_d.nextNodeWithMatchingKey(param0 ^ 121));
+            var3 = (ContactListEntry) (StartupAndTriangleRenderingSupport.field_d.nextNodeWithMatchingKey(param0 ^ 121));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

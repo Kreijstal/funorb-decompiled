@@ -80,7 +80,7 @@ final class LoginAndLeaderboardMenuState {
             BossMusicAndConnectionState.field_c = PacketBuffer.field_h;
           } else {
             try {
-              m.field_b = new BufferedSocket((java.net.Socket) (QuickChatHelpAndProjection.field_e.result), FullscreenAndMenuSpriteState.field_a);
+              StartupAndTriangleRenderingSupport.field_b = new BufferedSocket((java.net.Socket) (QuickChatHelpAndProjection.field_e.result), FullscreenAndMenuSpriteState.field_a);
               PlayfieldEffect.field_b.position = 0;
               var4 = RichTextLayout.field_p;
               var5 = var4;
@@ -89,7 +89,7 @@ final class LoginAndLeaderboardMenuState {
               LoginCredentials.field_a = stackIn_11_0;
               SecondaryNodeDeque.field_d = stackIn_11_0;
               var5.position = 0;
-              BossMusicAndConnectionState.field_c = ua.field_b;
+              BossMusicAndConnectionState.field_c = Windows1252AndPowerupState.field_b;
               SocketConnector.a(BossMusicAndConnectionState.field_d, 32, PlayfieldEffect.field_b, PlayfieldEntity.field_s, ValidationStatusIcon.field_A);
               WhirlpoolHasher.a(-1, (byte) 95);
             } catch (java.io.IOException decompiledCaughtParameter0) {

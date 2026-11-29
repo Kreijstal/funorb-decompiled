@@ -105,8 +105,8 @@ final class BufferedRandomAccessFile {
         }
         if (param0 >= TextFieldValidator.field_e &&
           TextFieldValidator.field_e + KeyboardInput.field_c.field_u > param0 &&
-          mf.field_d <= param1 &&
-          mf.field_d + KeyboardInput.field_c.field_v > param1) {
+          CanvasAndAudioSetup.field_d <= param1 &&
+          CanvasAndAudioSetup.field_d + KeyboardInput.field_c.field_v > param1) {
           return 1;
         }
         if (param2) {

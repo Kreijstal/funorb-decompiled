@@ -269,7 +269,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         try {
           var2_int = param1.length();
           if (var2_int == 0) {
-            stackIn_4_0 = qb.field_b;
+            stackIn_4_0 = AccountValidationResult.field_b;
             return stackIn_4_0;
           }
           if (var2_int > 63) {

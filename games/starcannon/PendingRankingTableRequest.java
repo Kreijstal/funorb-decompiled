@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vc extends IntrusiveNode {
+final class PendingRankingTableRequest extends IntrusiveNode {
     static String field_k;
     boolean field_j;
     static String field_f;
@@ -21,7 +21,7 @@ final class vc extends IntrusiveNode {
           FullscreenStatusDialog.field_ab = param2;
           return;
         }
-        vc.clearStaticReferences((byte) 96);
+        PendingRankingTableRequest.clearStaticReferences((byte) 96);
         QuickChatPhraseDefinition.field_o = param0;
         TextLineMetrics.field_e = 1;
         IsaacRandom.field_e = 0;
@@ -32,7 +32,7 @@ final class vc extends IntrusiveNode {
         field_f = null;
         field_k = null;
         if (param0 != 35) {
-          vc.clearStaticReferences((byte) -120);
+          PendingRankingTableRequest.clearStaticReferences((byte) -120);
           field_m = null;
           return;
         }
@@ -47,7 +47,7 @@ final class vc extends IntrusiveNode {
         FullscreenCountdownAndTooltipState.field_n = param0;
     }
 
-    vc() {
+    PendingRankingTableRequest() {
     }
 
     static {

@@ -32,7 +32,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         Sprite var6 = new Sprite(this.field_t.field_i, this.field_t.field_f);
         ScoreSubmissionAndVictoryText.a(var6, 26095);
         this.field_t.drawWidget(param0, 0, param2, 0);
-        wf.a(-110);
+        AchievementUnlockNotice.a(-110);
         var6.drawWithOpacity(this.field_s + param1, this.field_j + param3, this.field_w);
     }
 
@@ -78,8 +78,8 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             AlphaWidgetContainer.clearStaticReferences(-121);
           }
           if (param3 == 255) {
-            stackIn_6_0 = !(qb.field_a >= 13);
-            mf.field_a = ConfirmedEmailAvailabilityValidator.createAccountSuccessResult(stackIn_6_0, false);
+            stackIn_6_0 = !(AccountValidationResult.field_a >= 13);
+            CanvasAndAudioSetup.field_a = ConfirmedEmailAvailabilityValidator.createAccountSuccessResult(stackIn_6_0, false);
             var5 = (String[]) null;
             IntHashTable.a((byte) -12, (String[]) null);
             return;
@@ -88,10 +88,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             param3 <= 105) {
             var4 = param2;
             IntHashTable.a((byte) -12, var4);
-            mf.field_a = ClientErrorReportingAndSignupText.createAccountSuggestionsResult(param2, 0);
+            CanvasAndAudioSetup.field_a = ClientErrorReportingAndSignupText.createAccountSuggestionsResult(param2, 0);
             return;
           }
-          mf.field_a = ChatRecordAndNameSuggestionText.createAccountErrorResult(param1, param3, 0);
+          CanvasAndAudioSetup.field_a = ChatRecordAndNameSuggestionText.createAccountErrorResult(param1, param3, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

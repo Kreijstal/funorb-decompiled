@@ -14,12 +14,12 @@ final class LoginIdentifier {
 
     final static boolean a(int param0) {
         int var2 = 0;
-        va var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
-        va var3 = null;
+        ReflectionCheckRequest var3 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = (va) (CharacterEncodingAndFrameState.field_a.beginForward(-3905));
+          var3 = (ReflectionCheckRequest) (CharacterEncodingAndFrameState.field_a.beginForward(-3905));
           var1 = var3;
           if (var1 == null) {
             return false;

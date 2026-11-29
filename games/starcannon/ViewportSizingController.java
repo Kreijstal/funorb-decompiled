@@ -114,18 +114,18 @@ final class ViewportSizingController {
     final boolean canUseAdaptiveSize(int param0) {
         if (param0 != 0) {
           this.applyAdaptiveSize((byte) -125);
-          if (this.field_i > la.field_b) {
+          if (this.field_i > PowerupGuideAndOverlaySupport.field_b) {
             return false;
           }
-          if (u.field_d > 0) {
+          if (AccountMenuAndOfferState.field_d > 0) {
             return true;
           }
           return false;
         }
-        if (this.field_i > la.field_b) {
+        if (this.field_i > PowerupGuideAndOverlaySupport.field_b) {
           return false;
         }
-        if (u.field_d > 0) {
+        if (AccountMenuAndOfferState.field_d > 0) {
           return true;
         }
         return false;
@@ -139,7 +139,7 @@ final class ViewportSizingController {
         if (param0 != 44) {
           return;
         }
-        if (0 >= u.field_d) {
+        if (0 >= AccountMenuAndOfferState.field_d) {
           this.field_a = false;
         }
         if (this.field_a) {
@@ -149,7 +149,7 @@ final class ViewportSizingController {
             return;
           }
           this.field_e = this.field_c;
-          if (this.field_i > la.field_b) {
+          if (this.field_i > PowerupGuideAndOverlaySupport.field_b) {
             this.field_a = false;
           } else {
             this.applyAdaptiveSize((byte) 2);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mf {
+final class CanvasAndAudioSetup {
     static String field_b;
     static String field_e;
     static AccountServiceResult field_a;
@@ -58,7 +58,7 @@ final class mf {
         }
     }
 
-    final static void a(boolean param0, java.awt.Canvas param1) {
+    final static void attachCanvasInputListeners(boolean param0, java.awt.Canvas param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -94,7 +94,7 @@ final class mf {
         field_e = null;
         field_a = null;
         if (param0 != 23675) {
-          mf.clearStaticReferences(1);
+          CanvasAndAudioSetup.clearStaticReferences(1);
           field_c = null;
           return;
         }
@@ -112,7 +112,7 @@ final class mf {
           return;
         }
         java.awt.Component var2 = (java.awt.Component) null;
-        mf.a(24, (java.awt.Component) null, 34, 123);
+        CanvasAndAudioSetup.a(24, (java.awt.Component) null, 34, 123);
         LoginIdentifier.a(false, param0 + 58);
         LoginScreenState.field_a = 0;
     }

@@ -116,7 +116,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         int stackIn_45_0 = 0;
         int stackIn_59_0 = 0;
         if (param0 <= -97) {
-          cd.field_c = 0;
+          MeshProjectionAndWidgetDefaults.field_c = 0;
           ValidationStatusWidget.field_L = param1;
           if (StarCannon.field_z != -1) {
             if (StarCannon.field_z == 7) {
@@ -128,10 +128,10 @@ class UsernameLoginCredentials extends LoginCredentials {
             if (param1 != 1) {
               return;
             }
-            stackIn_59_0 = (u.field_d > 0) ? 0 : 7;
+            stackIn_59_0 = (AccountMenuAndOfferState.field_d > 0) ? 0 : 7;
             ProgressDialog.field_cb = stackIn_59_0;
           } else {
-            cd.field_c = 25;
+            MeshProjectionAndWidgetDefaults.field_c = 25;
             if (StarCannon.field_z == 7) {
               DirectByteStorage.a(0, param2);
             }
@@ -141,12 +141,12 @@ class UsernameLoginCredentials extends LoginCredentials {
             if (param1 != 1) {
               return;
             }
-            stackIn_45_0 = (u.field_d > 0) ? 0 : 7;
+            stackIn_45_0 = (AccountMenuAndOfferState.field_d > 0) ? 0 : 7;
             ProgressDialog.field_cb = stackIn_45_0;
           }
         } else {
           field_i = -12;
-          cd.field_c = 0;
+          MeshProjectionAndWidgetDefaults.field_c = 0;
           ValidationStatusWidget.field_L = param1;
           if (StarCannon.field_z != -1) {
             if (StarCannon.field_z == 7) {
@@ -158,10 +158,10 @@ class UsernameLoginCredentials extends LoginCredentials {
             if (param1 != 1) {
               return;
             }
-            stackIn_14_0 = (u.field_d > 0) ? 0 : 7;
+            stackIn_14_0 = (AccountMenuAndOfferState.field_d > 0) ? 0 : 7;
             ProgressDialog.field_cb = stackIn_14_0;
           } else {
-            cd.field_c = 25;
+            MeshProjectionAndWidgetDefaults.field_c = 25;
             if (StarCannon.field_z == 7) {
               DirectByteStorage.a(0, param2);
             }
@@ -171,7 +171,7 @@ class UsernameLoginCredentials extends LoginCredentials {
             if (param1 != 1) {
               return;
             }
-            stackIn_29_0 = (u.field_d > 0) ? 0 : 7;
+            stackIn_29_0 = (AccountMenuAndOfferState.field_d > 0) ? 0 : 7;
             ProgressDialog.field_cb = stackIn_29_0;
           }
         }
@@ -184,8 +184,8 @@ class UsernameLoginCredentials extends LoginCredentials {
     final static void c(byte param0) {
         ChatRecordAndNameSuggestionText.field_c = null;
         RichTextLayout.field_n = null;
-        rd.field_q = null;
-        m.field_c = false;
+        BaseMenuWidgetStyle.field_q = null;
+        StartupAndTriangleRenderingSupport.field_c = false;
         ArchiveFactoryAndPlayerNameState.field_b = null;
         if (param0 != 104) {
           UsernameLoginCredentials.a(-82, 126, false);
@@ -205,7 +205,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         if (param0 != 1) {
           return (LoginCredentialType) null;
         }
-        return na.field_b;
+        return ScoreAndInputEventState.field_b;
     }
 
     static {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class we extends IntrusiveNode {
+final class AccountIdentifierAndBytePoolState extends IntrusiveNode {
     static String field_i;
     static int field_k;
     int[] field_j;
@@ -10,23 +10,23 @@ final class we extends IntrusiveNode {
     static byte[][] field_h;
 
     final static String a(int param0) {
-        if (DualLinkNode.field_k == jl.field_a) {
+        if (DualLinkNode.field_k == MenuScreen.field_a) {
           return LoginAccountCreationResources.field_c;
         }
-        if (!LoadingTextAndDialogState.field_a.b(false)) {
-          return LoadingTextAndDialogState.field_a.a((byte) 2);
+        if (!LoadingTextAndDialogState.field_a.hasValidationResponse(false)) {
+          return LoadingTextAndDialogState.field_a.getValidatedIdentifier((byte) 2);
         }
-        if (AlphaWidgetContainer.field_x == jl.field_a) {
-          return LoadingTextAndDialogState.field_a.a((byte) 2);
+        if (AlphaWidgetContainer.field_x == MenuScreen.field_a) {
+          return LoadingTextAndDialogState.field_a.getValidatedIdentifier((byte) 2);
         }
         if (param0 != 29084) {
           CharSequence var2 = (CharSequence) null;
-          we.canParseIntInRadix((byte) -46, (CharSequence) null, false, -37);
+          AccountIdentifierAndBytePoolState.canParseIntInRadix((byte) -46, (CharSequence) null, false, -37);
         }
         return StandardContentDialog.field_hb;
     }
 
-    private we() throws Throwable {
+    private AccountIdentifierAndBytePoolState() throws Throwable {
         throw new Error();
     }
 
@@ -111,9 +111,9 @@ final class we extends IntrusiveNode {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearAccountAndBytePoolReferences(byte param0) {
         if (param0 != 95) {
-          we.a(-107);
+          AccountIdentifierAndBytePoolState.a(-107);
         }
         field_f = null;
         field_h = (byte[][]) null;

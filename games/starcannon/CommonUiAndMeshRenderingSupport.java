@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kb {
+final class CommonUiAndMeshRenderingSupport {
     static boolean field_a;
 
     final static boolean areStartupUiAssetsReady(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
@@ -240,7 +240,7 @@ final class kb {
               var32 = var30 & 65280;
               var33 = -1895760128 & var28 * var32 >>> 8 | -402718465 & var31 * var28 >>> 8;
               var33 = var33 + var29 * 65793;
-              m.a(var25, var26, var23, (16711422 & var33) >> 1, var22, var27, (byte) 48, var24);
+              StartupAndTriangleRenderingSupport.a(var25, var26, var23, (16711422 & var33) >> 1, var22, var27, (byte) 48, var24);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];
@@ -290,7 +290,7 @@ final class kb {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (la.containsNonAsciiAlphanumeric((byte) 96, param1)) {
+          if (PowerupGuideAndOverlaySupport.containsNonAsciiAlphanumeric((byte) 96, param1)) {
             return false;
           }
           if (GzipDecompressor.hasUniformCharacters(-100, param1)) {
@@ -299,7 +299,7 @@ final class kb {
           if (param2 != -28169) {
             return true;
           }
-          if (md.hasInvalidPasswordLength(-1, param1)) {
+          if (AccountNameNormalization.hasInvalidPasswordLength(-1, param1)) {
             return false;
           }
           if (0 == param0.length()) {

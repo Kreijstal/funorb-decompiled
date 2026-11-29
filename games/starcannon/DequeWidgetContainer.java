@@ -93,7 +93,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException var1_ref = null;
         int var2 = 0;
         PendingAchievementStatusRequest var3 = null;
-        hb var3_ref = null;
+        PendingAchievementSubmission var3_ref = null;
         int[] var3_array = null;
         int[] var4 = null;
         PendingAchievementStatusRequest var4_ref = null;
@@ -128,7 +128,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               }
             }
             if (decompiledFrameRemainder0) {
-              var3_ref = (hb) (DelegatingCanvas.field_f.beginForward(-3905));
+              var3_ref = (PendingAchievementSubmission) (DelegatingCanvas.field_f.beginForward(-3905));
               if (var3_ref == null) {
                 SignupAndLowGraphicsResources.a((byte) 27);
                 return;
@@ -491,7 +491,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           var2_int = param1.length();
           if (0 == var2_int) {
-            stackIn_3_0 = qb.field_b;
+            stackIn_3_0 = AccountValidationResult.field_b;
             return stackIn_3_0;
           }
           if (var2_int > 64) {
@@ -1168,8 +1168,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             StrongCacheEntry.b(true, var5);
             return;
           }
-          if (m.field_d == null) {
-            m.field_d = new NodeHashTableWithCursor(128);
+          if (StartupAndTriangleRenderingSupport.field_d == null) {
+            StartupAndTriangleRenderingSupport.field_d = new NodeHashTableWithCursor(128);
             SignupAndLowGraphicsResources.field_b = 0;
           }
           var4Lifetime1 = var1.readString(-42);
@@ -1182,12 +1182,12 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var7_ref == null) {
             var7_ref = DisplayNameSelectionPanel.a(120, var6_ref);
             if (null != var7_ref) {
-              m.field_d.a(2, (long)CheckBoxRenderer.a(107, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), var7_ref);
+              StartupAndTriangleRenderingSupport.field_d.a(2, (long)CheckBoxRenderer.a(107, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), var7_ref);
             }
           }
           if (null == var7_ref) {
             var7_ref = new ContactListEntry();
-            m.field_d.a(2, (long)CheckBoxRenderer.a(113, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), var7_ref);
+            StartupAndTriangleRenderingSupport.field_d.a(2, (long)CheckBoxRenderer.a(113, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), var7_ref);
             fieldTemp$1 = SignupAndLowGraphicsResources.field_b;
             SignupAndLowGraphicsResources.field_b = SignupAndLowGraphicsResources.field_b + 1;
             var7_ref.field_hb = fieldTemp$1;

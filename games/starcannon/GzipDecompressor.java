@@ -66,22 +66,22 @@ final class GzipDecompressor {
             var8 = ChatRecordAndNameSuggestionText.field_l[9] >> 2;
             var9 = ChatRecordAndNameSuggestionText.field_l[10] >> 2;
             var10_int = ChatRecordAndNameSuggestionText.field_l[11] >> 2;
-            var11 = var10_int * la.field_d[5] + (var9 * la.field_d[4] + var8 * la.field_d[3]) >> 14;
-            var12 = var10_int * la.field_d[8] + (la.field_d[7] * var9 + var8 * la.field_d[6]) >> 14;
-            var13 = la.field_d[11] * var10_int + (var8 * la.field_d[9] + var9 * la.field_d[10]) >> 14;
+            var11 = var10_int * PowerupGuideAndOverlaySupport.field_d[5] + (var9 * PowerupGuideAndOverlaySupport.field_d[4] + var8 * PowerupGuideAndOverlaySupport.field_d[3]) >> 14;
+            var12 = var10_int * PowerupGuideAndOverlaySupport.field_d[8] + (PowerupGuideAndOverlaySupport.field_d[7] * var9 + var8 * PowerupGuideAndOverlaySupport.field_d[6]) >> 14;
+            var13 = PowerupGuideAndOverlaySupport.field_d[11] * var10_int + (var8 * PowerupGuideAndOverlaySupport.field_d[9] + var9 * PowerupGuideAndOverlaySupport.field_d[10]) >> 14;
             var2[var3] = var5 * var11 + var6 * var12 + var7 * var13 >> 16;
           }
           var3Lifetime1 = ChatRecordAndNameSuggestionText.field_l[9] >> 8;
           var4 = ChatRecordAndNameSuggestionText.field_l[10] >> 8;
           var5Lifetime1 = ChatRecordAndNameSuggestionText.field_l[11] >> 8;
-          var6Lifetime1 = qb.field_h << 4;
+          var6Lifetime1 = AccountValidationResult.field_h << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = TextFieldValidator.sampleFixedPointSine(var6Lifetime1, (byte) -112) >> 8;
           var9Lifetime1 = ResourceArchive.cosineFixed16(var6Lifetime1, param0 ^ -1196777089) >> 8;
           if (AgeAndAchievementMenuResources.field_d != -1 &&
-            la.field_c != -1) {
+            PowerupGuideAndOverlaySupport.field_c != -1) {
             var9Lifetime1 = -128;
-            var8Lifetime1 = 240 - la.field_c;
+            var8Lifetime1 = 240 - PowerupGuideAndOverlaySupport.field_c;
             var7Lifetime1 = -320 + AgeAndAchievementMenuResources.field_d;
           }
           var10 = 256.0 / Math.sqrt((double)(var7Lifetime1 * var7Lifetime1 + var8Lifetime1 * var8Lifetime1 + var9Lifetime1 * var9Lifetime1));
@@ -106,10 +106,10 @@ final class GzipDecompressor {
             var17 = SliderTrackRenderer.field_g[var16];
             RegistrationAndArchiveErrorText.a(var16, 8710);
             for (var18 = 0; var18 < 3; var18++) {
-              la.field_d[var18] = la.field_d[var18] + PcmOutputWorker.field_h[var15][var18];
+              PowerupGuideAndOverlaySupport.field_d[var18] = PowerupGuideAndOverlaySupport.field_d[var18] + PcmOutputWorker.field_h[var15][var18];
             }
-            FullscreenNoticeResources.a(false, false, 88, la.field_d, var17, ChatRecordAndNameSuggestionText.field_l, true);
-            kb.a(var9Lifetime1, param0 ^ -1196711933, var12Lifetime1, var17, var14, var8Lifetime1, var7Lifetime1, var13Lifetime1);
+            FullscreenNoticeResources.a(false, false, 88, PowerupGuideAndOverlaySupport.field_d, var17, ChatRecordAndNameSuggestionText.field_l, true);
+            CommonUiAndMeshRenderingSupport.a(var9Lifetime1, param0 ^ -1196711933, var12Lifetime1, var17, var14, var8Lifetime1, var7Lifetime1, var13Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -309,8 +309,8 @@ final class GzipDecompressor {
             }
             if (var4 == 0 &&
               ByteStorage.field_a < IntrusiveDeque.field_a &&
-              var3 < la.field_c &&
-              la.field_c < var3 + AccountCreationPhaseAndText.field_b.field_v) {
+              var3 < PowerupGuideAndOverlaySupport.field_c &&
+              PowerupGuideAndOverlaySupport.field_c < var3 + AccountCreationPhaseAndText.field_b.field_v) {
               if (269 - AccountCreationPhaseAndText.field_b.field_u < AgeAndAchievementMenuResources.field_d &&
                 269 > AgeAndAchievementMenuResources.field_d) {
                 IntrusiveDeque.field_a = ByteStorage.field_a;
@@ -322,25 +322,25 @@ final class GzipDecompressor {
             }
           }
           if (param0) {
-            ea.field_a.updatePointerSelection(BufferedRandomAccessFile.a(LoginPanel.field_B, ResizableModalDialog.field_Q, true), BufferedRandomAccessFile.a(AgeAndAchievementMenuResources.field_d, la.field_c, true), -104);
-            if (ea.field_a.isClickOrConfirmRequested(0)) {
-              if (ea.field_a.field_k == 0) {
+            EventQueueAndGameDataSupport.field_a.updatePointerSelection(BufferedRandomAccessFile.a(LoginPanel.field_B, ResizableModalDialog.field_Q, true), BufferedRandomAccessFile.a(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, true), -104);
+            if (EventQueueAndGameDataSupport.field_a.isClickOrConfirmRequested(0)) {
+              if (EventQueueAndGameDataSupport.field_a.field_k == 0) {
                 stackIn_62_0 = 3;
                 return stackIn_62_0;
               }
-              if (1 == ea.field_a.field_k) {
+              if (1 == EventQueueAndGameDataSupport.field_a.field_k) {
                 stackIn_66_0 = 2;
                 return stackIn_66_0;
               }
             }
             while (LabeledWidgetContainer.e((byte) 93)) {
-              ea.field_a.handleArrowNavigation(0, param1 - 101);
-              if (ea.field_a.isClickOrConfirmRequested(0)) {
-                if (ea.field_a.field_k == 0) {
+              EventQueueAndGameDataSupport.field_a.handleArrowNavigation(0, param1 - 101);
+              if (EventQueueAndGameDataSupport.field_a.isClickOrConfirmRequested(0)) {
+                if (EventQueueAndGameDataSupport.field_a.field_k == 0) {
                   stackIn_73_0 = 3;
                   return stackIn_73_0;
                 }
-                if (ea.field_a.field_k == 1) {
+                if (EventQueueAndGameDataSupport.field_a.field_k == 1) {
                   stackIn_77_0 = 1;
                   return stackIn_77_0;
                 }
@@ -409,7 +409,7 @@ final class GzipDecompressor {
         }
         int var1 = ClientException.a(6940);
         int var2 = GameTitleAndFullscreenText.d(20);
-        u.field_c.a(-TextFieldValidator.field_g + WeaponInstructionsAndLoginMethod.field_g, (TextFieldValidator.field_g << 1) + var1, 122, AccountNameAvailabilityValidator.field_m - FullscreenFocusCanvas.field_g, var2 + (FullscreenFocusCanvas.field_g << 1));
+        AccountMenuAndOfferState.field_c.a(-TextFieldValidator.field_g + WeaponInstructionsAndLoginMethod.field_g, (TextFieldValidator.field_g << 1) + var1, 122, AccountNameAvailabilityValidator.field_m - FullscreenFocusCanvas.field_g, var2 + (FullscreenFocusCanvas.field_g << 1));
         KeyboardInput.b(1000);
     }
 

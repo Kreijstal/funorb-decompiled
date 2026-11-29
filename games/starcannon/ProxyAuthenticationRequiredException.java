@@ -39,7 +39,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             SliderWidget.field_I = param9;
             LoadingTextAndDialogState.field_e = param4;
             BossMusicAndConnectionState.field_d = param10;
-            ce.field_b = param8;
+            PowerupAndPendingRequests.field_b = param8;
             FullscreenAndMenuSpriteState.field_a = param3;
             CheckBoxWidget.field_B = param6;
             PlayfieldEntity.field_s = param12;
@@ -51,7 +51,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
               return;
             }
             try {
-              mf.field_c = new BufferedRandomAccessFile(FullscreenAndMenuSpriteState.field_a.field_c, 64, 0);
+              CanvasAndAudioSetup.field_c = new BufferedRandomAccessFile(FullscreenAndMenuSpriteState.field_a.field_c, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -146,7 +146,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!qb.a((byte) 116, param1, param0, param3)) {
+          if (!AccountValidationResult.a((byte) 116, param1, param0, param3)) {
             return null;
           }
           var4_int = 20 / ((-39 - param2) / 36);

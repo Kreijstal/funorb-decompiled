@@ -11,7 +11,7 @@ final class NodeHashTableIterator implements Iterator {
     private IntrusiveNode field_d;
 
     final static void b(int param0) {
-        qb.b(-1);
+        AccountValidationResult.b(-1);
         AppletWindowAndBenefitsState.field_a = true;
         if (param0 > 63) {
           ModalDialogHost.field_x = true;

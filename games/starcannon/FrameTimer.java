@@ -26,7 +26,7 @@ abstract class FrameTimer {
           ScoreSubmissionAndVictoryText.a(var1, 26095);
           RasterProjectionTables.syncRasterClip();
           SoftwareRasterizer.clearRaster();
-          qb.field_h = 0;
+          AccountValidationResult.field_h = 0;
           GzipDecompressor.a(-1196777214);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
@@ -35,7 +35,7 @@ abstract class FrameTimer {
           }
           ArchiveIndex.field_f.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          wf.a(-71);
+          AchievementUnlockNotice.a(-71);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fi.K(" + param0 + ')');
         }

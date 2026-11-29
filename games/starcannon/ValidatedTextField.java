@@ -29,7 +29,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_p == null) {
           return null;
         }
-        vc.a(la.field_c, AgeAndAchievementMenuResources.field_d - this.field_K + this.field_i, 1);
+        PendingRankingTableRequest.a(PowerupGuideAndOverlaySupport.field_c, AgeAndAchievementMenuResources.field_d - this.field_K + this.field_i, 1);
         if (param0 != 12606) {
           return (String) null;
         }
@@ -119,7 +119,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             }
             var2_int = param1.indexOf('@');
             if (var2_int == -1) {
-              stackIn_10_0 = qb.field_b;
+              stackIn_10_0 = AccountValidationResult.field_b;
               return stackIn_10_0;
             }
             var3 = param1.substring(0, var2_int);

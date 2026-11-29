@@ -98,18 +98,18 @@ final class BenefitsScreenResources {
             LoginCredentials.a(0, 0, 3, var12.field_v, false, 1, var12, var12.field_u);
             ConfirmedEmailAvailabilityValidator.field_q.bindAsRenderTarget();
             var12.draw(18 - ConfirmedEmailAvailabilityValidator.field_q.field_w, -ConfirmedEmailAvailabilityValidator.field_q.field_y + 241);
-            for (var7 = 0; var7 < va.field_t.length; var7++) {
+            for (var7 = 0; var7 < ReflectionCheckRequest.field_t.length; var7++) {
               ValidationStatusWidget.field_I[var7].bindAsRenderTarget();
-              QuickChatHelpAndProjection.field_d.drawParagraph(va.field_t[var7], 3, 3, ValidationStatusWidget.field_I[var7].field_u - 6, ValidationStatusWidget.field_I[var7].field_v - 6, ByteArrayPoolSupport.field_c, -1, 1, 1, QuickChatHelpAndProjection.field_d.field_p + QuickChatHelpAndProjection.field_d.field_q);
+              QuickChatHelpAndProjection.field_d.drawParagraph(ReflectionCheckRequest.field_t[var7], 3, 3, ValidationStatusWidget.field_I[var7].field_u - 6, ValidationStatusWidget.field_I[var7].field_v - 6, ByteArrayPoolSupport.field_c, -1, 1, 1, QuickChatHelpAndProjection.field_d.field_p + QuickChatHelpAndProjection.field_d.field_q);
               LoginCredentials.a(0, 0, 3, ValidationStatusWidget.field_I[var7].field_v, false, 1, ValidationStatusWidget.field_I[var7], ValidationStatusWidget.field_I[var7].field_u);
             }
-            va.field_t = null;
+            ReflectionCheckRequest.field_t = null;
             LoginAndLeaderboardMenuState.field_a = PendingHighscoreSubmission.field_f.copy();
             LoginAndLeaderboardMenuState.field_a.bindAsRenderTarget();
-            rh.a(0, SoftwareRasterizer.field_j, 2 * SoftwareRasterizer.field_f / 3, 0, 64, true);
+            ReflectionReplyAndUiResources.a(0, SoftwareRasterizer.field_j, 2 * SoftwareRasterizer.field_f / 3, 0, 64, true);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(GameTitleAndFullscreenText.field_b);
-            mf.field_d = (-KeyboardInput.field_c.field_v + PasswordHintAndPopupResources.field_a.field_v) / 2 + 390;
+            CanvasAndAudioSetup.field_d = (-KeyboardInput.field_c.field_v + PasswordHintAndPopupResources.field_a.field_v) / 2 + 390;
             TextLineMetrics.field_f = (-KeyboardInput.field_c.field_u + PasswordHintAndPopupResources.field_a.field_u) / 2 + 231;
             CalendarAndArchiveResources.field_a = null;
             TextFieldValidator.field_e = (-KeyboardInput.field_c.field_u + PasswordHintAndPopupResources.field_a.field_u) / 2 + 434;
@@ -124,7 +124,7 @@ final class BenefitsScreenResources {
             var2Lifetime1 = SoftwareRasterizer.field_j;
             var3Lifetime1 = SoftwareRasterizer.field_f;
             SoftwareRasterizer.saveClip(GameTitleAndFullscreenText.field_b);
-            var14 = ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(u.field_a, 114, new String[]{ResizableModalDialog.field_N[DialogFrameAndLogoTiming.field_c]});
+            var14 = ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(AccountMenuAndOfferState.field_a, 114, new String[]{ResizableModalDialog.field_N[DialogFrameAndLogoTiming.field_c]});
             var5 = HighscoreAndBackdropResources.field_b.maxLineWidth(var14, AccountNameAvailabilityValidator.field_k);
             var6Lifetime1 = HighscoreAndBackdropResources.field_b.textHeight(var14, AccountNameAvailabilityValidator.field_k, HighscoreAndBackdropResources.field_b.field_p + HighscoreAndBackdropResources.field_b.field_q);
             var7Lifetime1 = BoundedRandomAccessFile.field_f + (AccountNameAvailabilityValidator.field_k - var5) / 2;
@@ -238,13 +238,13 @@ final class BenefitsScreenResources {
             null != KeyboardInput.field_c) {
             PasswordHintAndPopupResources.field_a.draw(231, 390);
             var2_ref_hl = PendingHighscoreSubmission.field_f;
-            if (0 == ea.field_a.field_k) {
+            if (0 == EventQueueAndGameDataSupport.field_a.field_k) {
               var2_ref_hl = LoginAndLeaderboardMenuState.field_a;
             }
             var2_ref_hl.draw(0, 0);
             stackIn_48_0 = 40;
             stackIn_48_1 = Bzip2State.field_a;
-            if (ea.field_a.field_k != 0) {
+            if (EventQueueAndGameDataSupport.field_a.field_k != 0) {
               stackIn_49_2 = 3;
             } else {
               stackIn_49_2 = 4;
@@ -261,26 +261,26 @@ final class BenefitsScreenResources {
               var2_ref_hl.drawAdditive(-1, -1, var3Lifetime4);
             }
             stackIn_53_0 = 112;
-            stackIn_54_1 = (0 == ea.field_a.field_k);
-            m.drawBenefitsButtonFrameWithIntGuard(stackIn_53_0, stackIn_54_1, TextLineMetrics.field_f, ProgressDialog.field_Z);
+            stackIn_54_1 = (0 == EventQueueAndGameDataSupport.field_a.field_k);
+            StartupAndTriangleRenderingSupport.drawBenefitsButtonFrameWithIntGuard(stackIn_53_0, stackIn_54_1, TextLineMetrics.field_f, ProgressDialog.field_Z);
           }
           if (PasswordHintAndPopupResources.field_a != null &&
             null != KeyboardInput.field_c) {
             PasswordHintAndPopupResources.field_a.draw(434, 390);
             SpriteState.field_z.draw(0, 0);
-            if (ea.field_a.field_k == 1) {
-              rh.a(392, -4 + PasswordHintAndPopupResources.field_a.field_u, 7 * PasswordHintAndPopupResources.field_a.field_v / 12, 436, 64, true);
+            if (EventQueueAndGameDataSupport.field_a.field_k == 1) {
+              ReflectionReplyAndUiResources.a(392, -4 + PasswordHintAndPopupResources.field_a.field_u, 7 * PasswordHintAndPopupResources.field_a.field_v / 12, 436, 64, true);
             }
             stackIn_61_0 = 112;
-            stackIn_62_1 = (ea.field_a.field_k == 1);
-            m.drawBenefitsButtonFrameWithIntGuard(stackIn_61_0, stackIn_62_1, TextFieldValidator.field_e, mf.field_d);
+            stackIn_62_1 = (EventQueueAndGameDataSupport.field_a.field_k == 1);
+            StartupAndTriangleRenderingSupport.drawBenefitsButtonFrameWithIntGuard(stackIn_61_0, stackIn_62_1, TextFieldValidator.field_e, CanvasAndAudioSetup.field_d);
           }
           if (AccountCreationPhaseAndText.field_b != null) {
             var2Lifetime4 = -(AccountCreationPhaseAndText.field_b.field_q / 2) + 357;
             AccountCreationPhaseAndText.field_b.draw(-AccountCreationPhaseAndText.field_b.field_x + 269, var2Lifetime4);
             LoginIdentifier.field_b.draw(586, var2Lifetime4);
-            if (var2Lifetime4 < la.field_c &&
-              AccountCreationPhaseAndText.field_b.field_v + var2Lifetime4 > la.field_c) {
+            if (var2Lifetime4 < PowerupGuideAndOverlaySupport.field_c &&
+              AccountCreationPhaseAndText.field_b.field_v + var2Lifetime4 > PowerupGuideAndOverlaySupport.field_c) {
               var3Lifetime5 = (ArchiveProvider.b(Bzip2State.field_a << 4, 2047) * 40 >> 16) + 40;
               if (0 < var3Lifetime5) {
                 if (269 - AccountCreationPhaseAndText.field_b.field_u < AgeAndAchievementMenuResources.field_d &&

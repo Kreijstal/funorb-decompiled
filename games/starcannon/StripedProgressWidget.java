@@ -59,7 +59,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_x < 65536) {
           AlternateUsernameLoginCredentials.a(true, this.field_f + var6, (this.field_x * this.field_i >> 16) + var5, var6, var5 + this.field_i);
           this.drawStripeTexture(this.field_y[1], var5, var6, -22917);
-          wf.a(-127);
+          AchievementUnlockNotice.a(-127);
         }
     }
 
@@ -113,7 +113,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(var7 + this.field_C, var6, this.field_C, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_C + var7, var6, this.field_C, var12Lifetime1);
         }
-        wf.a(-68);
+        AchievementUnlockNotice.a(-68);
         return var13;
     }
 
@@ -153,7 +153,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 8 | var8 | var8 << 16);
           }
         }
-        wf.a(-117);
+        AchievementUnlockNotice.a(-117);
         return var3;
     }
 
@@ -225,13 +225,13 @@ final class StripedProgressWidget extends UiWidget {
           if (param3 != -22917) {
             this.field_x = 78;
           }
-          wf.a(param3 + 22830);
+          AchievementUnlockNotice.a(param3 + 22830);
           if (param1 + this.field_v.field_u >= SoftwareRasterizer.field_l) {
             ScoreSubmissionAndVictoryText.a(this.field_H, 26095);
             param0.draw(-this.field_I, 0);
             param0.draw(-this.field_I + this.field_C * 2, 0);
             this.field_J.drawMultiply(0, 0);
-            wf.a(-103);
+            AchievementUnlockNotice.a(-103);
             this.field_H.draw(param1, param2);
           }
           if (var5_int - this.field_v.field_u <= SoftwareRasterizer.field_g) {
@@ -241,7 +241,7 @@ final class StripedProgressWidget extends UiWidget {
             param0.draw(-var7, 0);
             param0.draw(this.field_C * 2 - var7, 0);
             this.field_v.drawMultiply(0, 0);
-            wf.a(-72);
+            AchievementUnlockNotice.a(-72);
             this.field_H.draw(var5_int - this.field_v.field_u, param2);
             return;
           }

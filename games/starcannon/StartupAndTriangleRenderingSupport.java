@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class m {
+final class StartupAndTriangleRenderingSupport {
     static BufferedSocket field_b;
     static boolean field_c;
     static int field_e;
@@ -17,7 +17,7 @@ final class m {
           field_f = null;
           return;
         }
-        m.drawBenefitsButtonFrameWithIntGuard(-98, true, -18, -57);
+        StartupAndTriangleRenderingSupport.drawBenefitsButtonFrameWithIntGuard(-98, true, -18, -57);
         field_b = null;
         field_f = null;
     }
@@ -50,12 +50,12 @@ final class m {
         ProxySocketConnector.a(param0, param1, param3, param7, param5, param4, SoftwareRasterizer.field_a, (byte) -43, param2);
     }
 
-    final static boolean a(int param0) {
+    final static boolean isStartupLogoAnimationFinished(int param0) {
         if (param0 < 0) {
-          return qb.field_h > 250 ? true : false;
+          return AccountValidationResult.field_h > 250 ? true : false;
         }
-        m.a(-56);
-        return qb.field_h > 250 ? true : false;
+        StartupAndTriangleRenderingSupport.isStartupLogoAnimationFinished(-56);
+        return AccountValidationResult.field_h > 250 ? true : false;
     }
 
     final static void drawBenefitsButtonFrame(byte param0, boolean param1, int param2, int param3) {

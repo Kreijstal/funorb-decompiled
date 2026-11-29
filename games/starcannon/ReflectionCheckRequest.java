@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class va extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     int[] field_q;
     int[] field_g;
     byte[][][] field_l;
@@ -42,7 +42,7 @@ final class va extends IntrusiveNode {
           var4 = var9;
           var5 = 0;
           if (param1 <= 59) {
-            va.clearStaticReferences((byte) 21);
+            ReflectionCheckRequest.clearStaticReferences((byte) 21);
           }
           for (var6 = 0; param3 > var6; var6++) {
             var7 = 255 & param2[param0 + var6];
@@ -85,7 +85,7 @@ final class va extends IntrusiveNode {
         field_t = null;
     }
 
-    va() {
+    ReflectionCheckRequest() {
     }
 
     static {

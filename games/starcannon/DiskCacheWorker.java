@@ -81,7 +81,7 @@ final class DiskCacheWorker implements Runnable {
     }
 
     final static void b(byte param0) {
-        rh var1 = (rh) (PowerupDescriptionsAndTypes.field_f.beginForward(param0 - 3848));
+        ReflectionReplyAndUiResources var1 = (ReflectionReplyAndUiResources) (PowerupDescriptionsAndTypes.field_f.beginForward(param0 - 3848));
         if (var1 == null) {
           SignupAndLowGraphicsResources.a((byte) 27);
           return;

@@ -21,7 +21,7 @@ final class DialogFrameAndLogoTiming {
           var2 = (ResourceArchive) null;
           DialogFrameAndLogoTiming.a((ResourceArchive) null, (ResourceArchive) null, (byte) 66, (ResourceArchive) null);
         }
-        stackIn_6_0 = (null != m.field_b) && (BossMusicAndConnectionState.field_c == IncomingChatAndAccountDialog.field_a);
+        stackIn_6_0 = (null != StartupAndTriangleRenderingSupport.field_b) && (BossMusicAndConnectionState.field_c == IncomingChatAndAccountDialog.field_a);
         return stackIn_6_0;
     }
 
@@ -56,7 +56,7 @@ final class DialogFrameAndLogoTiming {
           ArchiveProvider.field_e = SecondaryNodeDequeIterator.a("frame_bottom", 122, "commonui", param3);
           DisplayMode.field_g = DequeWidgetContainer.a("commonui", 63, "jagex_logo_grey", param3);
           CachedArchiveSource.field_r = SecondaryNodeDequeIterator.a("button", 94, "commonui", param3);
-          FrameTimer.field_g = hb.a(-990, "commonui", param3, "validation");
+          FrameTimer.field_g = PendingAchievementSubmission.loadRgbSpriteFramesByName(-990, "commonui", param3, "validation");
           LogoMeshAndSoftwareDrawing.field_b = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo12", param1));
           LogoMeshAndSoftwareDrawing.field_c = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo14", param1));
           AwtRasterBuffer.field_a = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo14bold", param1));
@@ -100,7 +100,7 @@ final class DialogFrameAndLogoTiming {
           var12 = new Sprite(var18.field_u - var9Lifetime1 * 2, var9Lifetime1);
           var12.bindAsRenderTarget();
           var18.drawOpaque(-var9Lifetime1, 0);
-          wf.a(-80);
+          AchievementUnlockNotice.a(-80);
           CachedArchiveSource.field_r = new Sprite[]{var16, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fc.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

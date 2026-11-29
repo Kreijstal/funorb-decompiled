@@ -27,7 +27,7 @@ final class CheckMarkBoxRenderer implements WidgetRenderer {
           if (!param4.isFocused(true)) {
             return;
           }
-          ji.drawClippedDottedRectangle(-4 + param4.field_i, -4 + param4.field_f, -140110815, 2 + var8, 2 + var6_int);
+          RasterAndIndexedSpriteHelpers.drawClippedDottedRectangle(-4 + param4.field_i, -4 + param4.field_f, -140110815, 2 + var8, 2 + var6_int);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

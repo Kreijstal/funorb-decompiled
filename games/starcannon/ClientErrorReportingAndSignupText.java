@@ -224,7 +224,7 @@ final class ClientErrorReportingAndSignupText {
             field_e = (String) null;
           }
           DialogFrameAndLogoTiming.a(param0, (byte) -102, param20);
-          jl.a(param12, param5, param2, -20, param18, param9);
+          MenuScreen.a(param12, param5, param2, -20, param18, param9);
           RadialSelectorWidget.a(param10, param11, param4, true);
           RotarySelectorRenderer.setMenuTextLayoutMetrics(param14, param6, (byte) -68, param7);
           return;
@@ -267,7 +267,7 @@ final class ClientErrorReportingAndSignupText {
     }
 
     final static String a(byte param0) {
-        if (DualLinkNode.field_k == jl.field_a) {
+        if (DualLinkNode.field_k == MenuScreen.field_a) {
           return MusicTrackData.field_D;
         }
         if (param0 < 93) {

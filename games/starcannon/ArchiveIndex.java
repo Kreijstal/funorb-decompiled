@@ -258,7 +258,7 @@ final class ArchiveIndex {
         BitPacketBuffer var2 = null;
         int var3 = 0;
         int var4 = 0;
-        vc var5 = null;
+        PendingRankingTableRequest var5 = null;
         long var5_long = 0L;
         int var6 = 0;
         int var7 = 0;
@@ -291,10 +291,10 @@ final class ArchiveIndex {
           var3 = var2.readUnsignedByte(7909);
           if (var3 == 0) {
             var4 = var2.readUnsignedShort(-1174051992);
-            var5 = (vc) (IndexedSpriteState.field_c.beginForward(-3905));
+            var5 = (PendingRankingTableRequest) (IndexedSpriteState.field_c.beginForward(-3905));
             while (var5 != null) {
               if (var4 != var5.field_i) {
-                var5 = (vc) (IndexedSpriteState.field_c.nextForward(-16913));
+                var5 = (PendingRankingTableRequest) (IndexedSpriteState.field_c.nextForward(-16913));
                 continue;
               }
               break;
@@ -307,7 +307,7 @@ final class ArchiveIndex {
             if (var6 != 0) {
               var7 = var5.field_h;
               AccountCreationResultPanel.field_rb[0].field_f = null;
-              AccountCreationResultPanel.field_rb[0].field_a = we.field_i;
+              AccountCreationResultPanel.field_rb[0].field_a = AccountIdentifierAndBytePoolState.field_i;
               var8 = var5.field_l;
               AccountCreationResultPanel.field_rb[0].field_e = false;
               for (var9_int = 1; var6 > var9_int; var9_int++) {
@@ -355,7 +355,7 @@ final class ArchiveIndex {
                   }
                   if (var22 != null &&
                     ByteArrayPoolSupport.a(var22, 0)) {
-                    var9[1][var14] = we.field_i;
+                    var9[1][var14] = AccountIdentifierAndBytePoolState.field_i;
                     var10[1][var14] = null;
                     var11[1][var14] = var23;
                     var2.position = var25;
@@ -615,7 +615,7 @@ final class ArchiveIndex {
                     if (var39 == 0) {
                       if (var38 >= 0 &&
                         var38 < RasterProjectionTables.field_f) {
-                        hb.a(0, var38 + var37Lifetime2, 0, var29, var25, 68, var39, param6, var21, 0);
+                        PendingAchievementSubmission.a(0, var38 + var37Lifetime2, 0, var29, var25, 68, var39, param6, var21, 0);
                       }
                     } else {
                       var40 = (-var21 + var22) / var39;
@@ -625,9 +625,9 @@ final class ArchiveIndex {
                         var39 = RasterProjectionTables.field_f - var38 - 1;
                       }
                       if (var38 >= 0) {
-                        hb.a(var42, var37Lifetime2 + var38, var40, var29, var25, -18, var39, param6, var21, var41);
+                        PendingAchievementSubmission.a(var42, var37Lifetime2 + var38, var40, var29, var25, -18, var39, param6, var21, var41);
                       } else {
-                        hb.a(var42, var37Lifetime2, var40, var29 - var42 * var38, -(var38 * var41) + var25, -39, var38 + var39, param6, var21 - var38 * var40, var41);
+                        PendingAchievementSubmission.a(var42, var37Lifetime2, var40, var29 - var42 * var38, -(var38 * var41) + var25, -39, var38 + var39, param6, var21 - var38 * var40, var41);
                       }
                     }
                   }
@@ -702,7 +702,7 @@ final class ArchiveIndex {
                 if (var38Lifetime1 == 0) {
                   if (var37Lifetime1 >= 0 &&
                     RasterProjectionTables.field_f > var37Lifetime1) {
-                    hb.a(0, var37Lifetime1 + var36Lifetime1, 0, var29, var25, 77, var38Lifetime1, param6, var21, 0);
+                    PendingAchievementSubmission.a(0, var37Lifetime1 + var36Lifetime1, 0, var29, var25, 77, var38Lifetime1, param6, var21, 0);
                   }
                 } else {
                   var39Lifetime1 = (var22 - var21) / var38Lifetime1;
@@ -712,9 +712,9 @@ final class ArchiveIndex {
                     var38Lifetime1 = RasterProjectionTables.field_f - var37Lifetime1 - 1;
                   }
                   if (var37Lifetime1 >= 0) {
-                    hb.a(var41Lifetime1, var36Lifetime1 + var37Lifetime1, var39Lifetime1, var29, var25, -22, var38Lifetime1, param6, var21, var40Lifetime1);
+                    PendingAchievementSubmission.a(var41Lifetime1, var36Lifetime1 + var37Lifetime1, var39Lifetime1, var29, var25, -22, var38Lifetime1, param6, var21, var40Lifetime1);
                   } else {
-                    hb.a(var41Lifetime1, var36Lifetime1, var39Lifetime1, -(var37Lifetime1 * var41Lifetime1) + var29, var25 - var40Lifetime1 * var37Lifetime1, -58, var38Lifetime1 + var37Lifetime1, param6, -(var37Lifetime1 * var39Lifetime1) + var21, var40Lifetime1);
+                    PendingAchievementSubmission.a(var41Lifetime1, var36Lifetime1, var39Lifetime1, -(var37Lifetime1 * var41Lifetime1) + var29, var25 - var40Lifetime1 * var37Lifetime1, -58, var38Lifetime1 + var37Lifetime1, param6, -(var37Lifetime1 * var39Lifetime1) + var21, var40Lifetime1);
                   }
                 }
               }

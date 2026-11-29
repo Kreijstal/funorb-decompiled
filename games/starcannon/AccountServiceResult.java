@@ -54,13 +54,13 @@ final class AccountServiceResult {
         int var5Lifetime2Lifetime1;
         int var7Lifetime1Lifetime1;
         try {
-          m.field_c = true;
+          StartupAndTriangleRenderingSupport.field_c = true;
           SecondaryNodeDeque.field_a = param1;
           if (param0 < 59) {
             field_b = 5;
           }
           if (0 == SecondaryNodeDeque.field_a) {
-            var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ImageProducerRasterBuffer.field_m, rh.field_h, -80);
+            var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ImageProducerRasterBuffer.field_m, ReflectionReplyAndUiResources.field_h, -80);
             var4 = 3 + var3_int;
             RotarySelectorRenderer.field_a = new int[var4];
             DualLinkNode.field_h = new String[var4];
@@ -79,7 +79,7 @@ final class AccountServiceResult {
             RotarySelectorRenderer.field_a[var4 - 1] = 1;
             UsernameLoginCredentials.field_h[1] = 5;
           } else if (1 == SecondaryNodeDeque.field_a) {
-            var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ImageProducerRasterBuffer.field_m, rh.field_h, -128);
+            var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ImageProducerRasterBuffer.field_m, ReflectionReplyAndUiResources.field_h, -128);
             var4 = var3_int + 2;
             DualLinkNode.field_h = new String[var4];
             RotarySelectorRenderer.field_a = new int[var4];
@@ -97,9 +97,9 @@ final class AccountServiceResult {
           } else if (SecondaryNodeDeque.field_a != 2) {
             if (SecondaryNodeDeque.field_a == 3) {
               if (!LogoMeshAndSoftwareDrawing.field_e.privilegedTasksEnabled) {
-                var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, GameTitleAndFullscreenText.field_h, rh.field_h, -110);
+                var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, GameTitleAndFullscreenText.field_h, ReflectionReplyAndUiResources.field_h, -110);
               } else {
-                var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, StandardContentDialog.field_fb, rh.field_h, -101);
+                var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, StandardContentDialog.field_fb, ReflectionReplyAndUiResources.field_h, -101);
               }
               var4 = 2 + var3_int;
               DualLinkNode.field_h = new String[var4];
@@ -116,7 +116,7 @@ final class AccountServiceResult {
               RotarySelectorRenderer.field_a[-1 + var4] = 0;
               UsernameLoginCredentials.field_h[0] = 5;
             } else if (SecondaryNodeDeque.field_a == 4) {
-              var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, NameSuggestionsPanel.field_D, rh.field_h, -62);
+              var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, NameSuggestionsPanel.field_D, ReflectionReplyAndUiResources.field_h, -62);
               var4 = 2 + var3_int;
               RotarySelectorRenderer.field_a = new int[var4];
               DualLinkNode.field_h = new String[var4];
@@ -135,7 +135,7 @@ final class AccountServiceResult {
               if (SecondaryNodeDeque.field_a != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ByteArrayPoolSupport.field_a, rh.field_h, -105);
+              var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ByteArrayPoolSupport.field_a, ReflectionReplyAndUiResources.field_h, -105);
               var4 = var3_int + 3;
               DualLinkNode.field_h = new String[var4];
               RotarySelectorRenderer.field_a = new int[var4];
@@ -155,7 +155,7 @@ final class AccountServiceResult {
               UsernameLoginCredentials.field_h[1] = 5;
             }
           } else {
-            var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(ProgressMessageDialog.field_gb, 110, new String[]{"<br><%0><br>"}), rh.field_h, -82);
+            var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(ProgressMessageDialog.field_gb, 110, new String[]{"<br><%0><br>"}), ReflectionReplyAndUiResources.field_h, -82);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(HighscoreAndBackdropResources.field_f[var5])) {
@@ -171,7 +171,7 @@ final class AccountServiceResult {
             ArrayBlockSupport.copyObjectRange(HighscoreAndBackdropResources.field_f, 0, RichTextLayout.field_n, 0, var4);
             ChatRecordAndNameSuggestionText.field_c = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(HighscoreAndBackdropResources.field_f, 1 + var4, ChatRecordAndNameSuggestionText.field_c, 0, -1 + (-var4 + var3_int));
-            var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(FullscreenCountdownAndTooltipState.field_j, 125, new String[]{"<br><%0><br>"}), rh.field_h, -64);
+            var3_int = MeshVertexData.wrapBalancedText(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(FullscreenCountdownAndTooltipState.field_j, 125, new String[]{"<br><%0><br>"}), ReflectionReplyAndUiResources.field_h, -64);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(HighscoreAndBackdropResources.field_f[var5])) {
@@ -185,18 +185,18 @@ final class AccountServiceResult {
             }
             ArchiveFactoryAndPlayerNameState.field_b = new String[var4];
             ArrayBlockSupport.copyObjectRange(HighscoreAndBackdropResources.field_f, 0, ArchiveFactoryAndPlayerNameState.field_b, 0, var4);
-            rd.field_q = new String[var3_int - var4 - 1];
-            ArrayBlockSupport.copyObjectRange(HighscoreAndBackdropResources.field_f, 1 + var4, rd.field_q, 0, var3_int + (-var4 - 1));
+            BaseMenuWidgetStyle.field_q = new String[var3_int - var4 - 1];
+            ArrayBlockSupport.copyObjectRange(HighscoreAndBackdropResources.field_f, 1 + var4, BaseMenuWidgetStyle.field_q, 0, var3_int + (-var4 - 1));
             if (RichTextLayout.field_n.length < ArchiveFactoryAndPlayerNameState.field_b.length) {
               stackIn_30_0 = ArchiveFactoryAndPlayerNameState.field_b.length;
             } else {
               stackIn_30_0 = RichTextLayout.field_n.length;
             }
             var5 = stackIn_30_0;
-            if (ChatRecordAndNameSuggestionText.field_c.length >= rd.field_q.length) {
+            if (ChatRecordAndNameSuggestionText.field_c.length >= BaseMenuWidgetStyle.field_q.length) {
               stackIn_33_0 = ChatRecordAndNameSuggestionText.field_c.length;
             } else {
-              stackIn_33_0 = rd.field_q.length;
+              stackIn_33_0 = BaseMenuWidgetStyle.field_q.length;
             }
             var6 = stackIn_33_0;
             var7 = var6 + (var5 + 7);
@@ -231,10 +231,10 @@ final class AccountServiceResult {
             for (var8Lifetime3 = 0; var6 > var8Lifetime3; var8Lifetime3++) {
               stackIn_46_0 = DualLinkNode.field_h;
               stackIn_46_1 = 7 + var5 + var8Lifetime3;
-              if (var8Lifetime3 >= rd.field_q.length) {
+              if (var8Lifetime3 >= BaseMenuWidgetStyle.field_q.length) {
                 stackIn_47_2 = "";
               } else {
-                stackIn_47_2 = rd.field_q[var8Lifetime3];
+                stackIn_47_2 = BaseMenuWidgetStyle.field_q[var8Lifetime3];
               }
               stackIn_46_0[stackIn_46_1] = stackIn_47_2;
             }
@@ -292,9 +292,9 @@ final class AccountServiceResult {
               var8Lifetime1 = -(var7Lifetime2 >> 1) + CharacterEncodingAndFrameState.field_b;
               var5Lifetime3 = var5Lifetime3 + ByteArrayPoolSupport.field_h;
               RankedRowsAndReconnectState.field_e[var4Lifetime3] = new int[4];
-              RankedRowsAndReconnectState.field_e[var4Lifetime3][0] = var8Lifetime1 - rh.field_i;
+              RankedRowsAndReconnectState.field_e[var4Lifetime3][0] = var8Lifetime1 - ReflectionReplyAndUiResources.field_i;
               RankedRowsAndReconnectState.field_e[var4Lifetime3][1] = var5Lifetime3;
-              RankedRowsAndReconnectState.field_e[var4Lifetime3][2] = var7Lifetime2 + (rh.field_i << 1);
+              RankedRowsAndReconnectState.field_e[var4Lifetime3][2] = var7Lifetime2 + (ReflectionReplyAndUiResources.field_i << 1);
               RankedRowsAndReconnectState.field_e[var4Lifetime3][3] = (ResizableModalDialog.field_S << 1) + PasswordErrorAndFrameResources.field_c;
               var5Lifetime3 = var5Lifetime3 + (PasswordErrorAndFrameResources.field_c + (ByteArrayPoolSupport.field_h + (ResizableModalDialog.field_S << 1)));
             } else {
@@ -303,7 +303,7 @@ final class AccountServiceResult {
             var4Lifetime3++;
           }
           if (SecondaryNodeDeque.field_a != 2) {
-            SoundCache.field_c.initializeSelection(false, param2, 0, SoundCache.findMenuActionAt(la.field_c, AgeAndAchievementMenuResources.field_d, 95));
+            SoundCache.field_c.initializeSelection(false, param2, 0, SoundCache.findMenuActionAt(PowerupGuideAndOverlaySupport.field_c, AgeAndAchievementMenuResources.field_d, 95));
           } else {
             SoundCache.field_c.initializeSelection(false, param2, -1, -1);
           }
@@ -324,7 +324,7 @@ final class AccountServiceResult {
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new LoginIdentifier(QuickChatPhraseDefinition.g(119), wf.d(-15200));
+        return new LoginIdentifier(QuickChatPhraseDefinition.g(119), AchievementUnlockNotice.d(-15200));
     }
 
     public static void clearStaticReferences(int param0) {

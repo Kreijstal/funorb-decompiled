@@ -61,10 +61,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             TextHotspotBounds.field_f = param0.getY();
             ClientClockAndFramePresentation.correctedCurrentTimeMillis(68);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              na.field_c = 2;
+              ScoreAndInputEventState.field_c = 2;
               DualLinkNode.field_i = 2;
             } else {
-              na.field_c = 1;
+              ScoreAndInputEventState.field_c = 1;
               DualLinkNode.field_i = 1;
             }
             var2_int = param0.getModifiers();
@@ -168,7 +168,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          va var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           String var21 = null;
@@ -176,7 +176,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           int var13Lifetime1;
           var14 = StarCannon.field_A;
           try {
-            var18 = new va();
+            var18 = new ReflectionCheckRequest();
             var18.field_n = param1.readUnsignedByte(7909);
             var18.field_k = param1.readInt((byte) -79);
             var18.field_r = new int[var18.field_n];

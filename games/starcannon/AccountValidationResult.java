@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qb {
+final class AccountValidationResult {
     private String field_i;
     static byte[] field_m;
     static int field_e;
@@ -46,7 +46,7 @@ final class qb {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void recordValidationResponse(boolean param0, boolean param1) {
         if (param1) {
           return;
         }
@@ -54,7 +54,7 @@ final class qb {
         this.field_f = param0 ? true : false;
     }
 
-    final String a(byte param0) {
+    final String getValidatedIdentifier(byte param0) {
         if (param0 != 2) {
           this.field_i = (String) null;
           return this.field_i;
@@ -88,14 +88,14 @@ final class qb {
         field_d = null;
     }
 
-    final boolean b(boolean param0) {
+    final boolean hasValidationResponse(boolean param0) {
         if (param0) {
           return false;
         }
         return this.field_k;
     }
 
-    final boolean b(byte param0) {
+    final boolean isValidationAccepted(byte param0) {
         int var2 = 14 % ((param0 + 8) / 44);
         return this.field_f;
     }
@@ -107,7 +107,7 @@ final class qb {
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
-    qb(String param0) {
+    AccountValidationResult(String param0) {
         this.field_f = false;
         this.field_k = false;
         try {

@@ -12,13 +12,13 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
 
     final static String g(int param0) {
         int var1 = 31 % ((param0 - 57) / 43);
-        if (jl.field_a == DualLinkNode.field_k) {
-          return jl.field_c;
+        if (MenuScreen.field_a == DualLinkNode.field_k) {
+          return MenuScreen.field_c;
         }
-        if (jl.field_a == AlphaWidgetContainer.field_x) {
+        if (MenuScreen.field_a == AlphaWidgetContainer.field_x) {
           return NameValidationAndMenuSelection.field_a;
         }
-        if (!LoadingTextAndDialogState.field_a.b(false)) {
+        if (!LoadingTextAndDialogState.field_a.hasValidationResponse(false)) {
           return NameValidationAndMenuSelection.field_a;
         }
         return StandardContentDialog.field_hb;

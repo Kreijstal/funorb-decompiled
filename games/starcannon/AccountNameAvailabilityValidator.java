@@ -52,7 +52,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               this.nameAvailable = var3.success;
               this.checkedName = param0;
             } else {
-              stackIn_11_0 = cd.field_a;
+              stackIn_11_0 = MeshProjectionAndWidgetDefaults.field_a;
               return stackIn_11_0;
             }
           }

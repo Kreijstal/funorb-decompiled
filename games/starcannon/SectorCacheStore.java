@@ -201,17 +201,17 @@ final class SectorCacheStore {
         return "" + this.field_c;
     }
 
-    final static qb a(String param0, int param1) {
+    final static AccountValidationResult a(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
-        qb stackIn_1_0 = null;
+        AccountValidationResult stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 11 / ((-49 - param1) / 55);
-          stackIn_1_0 = new qb(param0);
+          stackIn_1_0 = new AccountValidationResult(param0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

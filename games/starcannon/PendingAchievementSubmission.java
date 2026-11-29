@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb extends IntrusiveNode {
+final class PendingAchievementSubmission extends IntrusiveNode {
     private int field_h;
     private int field_j;
     private int field_k;
@@ -10,7 +10,7 @@ final class hb extends IntrusiveNode {
     private int field_f;
     static String field_g;
 
-    final static void a(int param0, int param1, hb param2) {
+    final static void writeAchievementSubmission(int param0, int param1, PendingAchievementSubmission param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
@@ -33,7 +33,7 @@ final class hb extends IntrusiveNode {
         }
     }
 
-    final static Sprite[] a(int param0, String param1, ResourceArchive param2, String param3) {
+    final static Sprite[] loadRgbSpriteFramesByName(int param0, String param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -80,7 +80,7 @@ final class hb extends IntrusiveNode {
         }
     }
 
-    hb(int param0, int param1, int param2, int param3, int param4, int param5) {
+    PendingAchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_i = param2;
         this.field_h = param3;
         this.field_j = param5;
@@ -126,8 +126,8 @@ final class hb extends IntrusiveNode {
     public static void a(int param0) {
         field_g = null;
         if (param0 != 9681) {
-          hb var2 = (hb) null;
-          hb.a(6, 30, (hb) null);
+          PendingAchievementSubmission var2 = (PendingAchievementSubmission) null;
+          PendingAchievementSubmission.writeAchievementSubmission(6, 30, (PendingAchievementSubmission) null);
         }
     }
 

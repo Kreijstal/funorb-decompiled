@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ji {
+final class RasterAndIndexedSpriteHelpers {
     static int field_a;
 
     final static void drawClippedDottedRectangle(int param0, int param1, int param2, int param3, int param4) {
@@ -129,7 +129,7 @@ final class ji {
             stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
-          if (qb.a((byte) 126, param3, param2, param1)) {
+          if (AccountValidationResult.a((byte) 126, param3, param2, param1)) {
             return DraggableWidgetContainer.h(126);
           }
           return null;
@@ -200,8 +200,8 @@ final class ji {
                 }
               }
             }
-            ji.a(param0, param1, var8, (byte) -124, param4, param5, var9);
-            ji.a(var11, var8, param2, (byte) -128, param4, param5, param6);
+            RasterAndIndexedSpriteHelpers.a(param0, param1, var8, (byte) -124, param4, param5, var9);
+            RasterAndIndexedSpriteHelpers.a(var11, var8, param2, (byte) -128, param4, param5, param6);
             return;
           }
           for (var7_intLifetime1 = -1 + param2; param1 < var7_intLifetime1; var7_intLifetime1--) {

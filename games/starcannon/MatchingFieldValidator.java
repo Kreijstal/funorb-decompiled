@@ -30,7 +30,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (var3 != null) {
               if (var3.getValidationStatus((byte) 12) == PlayfieldEntity.field_x &&
                 !param0.equals(this.field_n.field_k)) {
-                stackIn_14_0 = qb.field_d;
+                stackIn_14_0 = AccountValidationResult.field_d;
                 return stackIn_14_0;
               }
               stackIn_16_0 = var3.getValidationMessage(26162);
@@ -41,7 +41,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             stackIn_21_0 = null;
             return (String) (stackIn_21_0);
           }
-          stackIn_19_0 = qb.field_d;
+          stackIn_19_0 = AccountValidationResult.field_d;
           return stackIn_19_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -384,7 +384,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime45 = BoundedRandomAccessFile.a("scorecapscolon", (byte) -124);
           if (null != var2Lifetime45) {
-            rd.field_o = DualLinkNode.a(112, var2Lifetime45);
+            BaseMenuWidgetStyle.field_o = DualLinkNode.a(112, var2Lifetime45);
           }
           var2Lifetime46 = BoundedRandomAccessFile.a("collecttopowerup", (byte) -124);
           if (null != var2Lifetime46) {
@@ -460,7 +460,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime64 = BoundedRandomAccessFile.a("enginetext", (byte) -124);
           if (var2Lifetime64 != null) {
-            hb.field_g = DualLinkNode.a(126, var2Lifetime64);
+            PendingAchievementSubmission.field_g = DualLinkNode.a(126, var2Lifetime64);
           }
           var2Lifetime65 = BoundedRandomAccessFile.a("powerup2of2", (byte) -124);
           if (var2Lifetime65 != null) {
@@ -468,7 +468,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime66 = BoundedRandomAccessFile.a("collecttext", (byte) -124);
           if (var2Lifetime66 != null) {
-            la.field_a = DualLinkNode.a(117, var2Lifetime66);
+            PowerupGuideAndOverlaySupport.field_a = DualLinkNode.a(117, var2Lifetime66);
           }
           var2Lifetime67 = BoundedRandomAccessFile.a("lifetext", (byte) -124);
           if (null != var2Lifetime67) {
@@ -488,7 +488,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime71 = BoundedRandomAccessFile.a("powerup1of2", (byte) -124);
           if (null != var2Lifetime71) {
-            vc.field_k = DualLinkNode.a(127, var2Lifetime71);
+            PendingRankingTableRequest.field_k = DualLinkNode.a(127, var2Lifetime71);
           }
           var2Lifetime72 = BoundedRandomAccessFile.a("con7", (byte) -124);
           if (null != var2Lifetime72) {

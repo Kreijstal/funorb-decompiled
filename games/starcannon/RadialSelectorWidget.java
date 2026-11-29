@@ -27,7 +27,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     final static void a(HighscoreAndBackdropResources param0, int param1, int param2, boolean param3) {
         try {
           FullscreenFocusCanvas.field_g = param1;
-          u.field_c = param0;
+          AccountMenuAndOfferState.field_c = param0;
           if (!param3) {
             field_J = (Sprite) null;
           }

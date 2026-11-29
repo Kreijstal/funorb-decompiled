@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jl {
+final class MenuScreen {
     static int field_d;
     static int[] field_b;
     static String field_k;
@@ -105,10 +105,10 @@ final class jl {
         if (var3 != null) {
           var4 = -var22.field_u + 640 >> 1;
           if (100 == param1) {
-            rh.field_f[this.field_f].drawAdditive(var4, 35, 256);
+            ReflectionReplyAndUiResources.field_f[this.field_f].drawAdditive(var4, 35, 256);
             var22.draw(var4, 35);
           } else {
-            rh.field_f[this.field_f].drawAdditive(var4, 35, param1 * 256 / 100);
+            ReflectionReplyAndUiResources.field_f[this.field_f].drawAdditive(var4, 35, param1 * 256 / 100);
             var22.drawWithOpacity(var4, 35, param1 * 256 / 100);
           }
         }
@@ -247,7 +247,7 @@ final class jl {
         SoftwareRasterizer.saveClip(LoadingTextAndAchievementArtwork.field_b);
         SoftwareRasterizer.intersectClip(var4Lifetime1, var6, var8Lifetime2 + var4Lifetime1, var10Lifetime1 + var6);
         SoftwareRasterizer.fillRectangleAlpha(19 + var4Lifetime1, var6 + 14, -38 + var8Lifetime2, var10Lifetime1 - 28, 0, 128);
-        IntrusiveDequeIterator.a(var10Lifetime1, rd.field_p, (byte) 28, var4Lifetime1, var8Lifetime2, var6);
+        IntrusiveDequeIterator.a(var10Lifetime1, BaseMenuWidgetStyle.field_p, (byte) 28, var4Lifetime1, var8Lifetime2, var6);
         BufferedSocket.a(true, var8Lifetime2, 10596798, 0, var6, 16711680, var4Lifetime1, var10Lifetime1 >> 1);
         BufferedSocket.a(true, var8Lifetime2, 0, 10596798, (var10Lifetime1 >> 1) + var6, 16711680, var4Lifetime1, var10Lifetime1 - (var10Lifetime1 >> 1));
         SoftwareRasterizer.intersectClip(var4Lifetime1 + 19, var6 + 14, var8Lifetime2 + var4Lifetime1 - 19, var6 + var10Lifetime1 - 14);
@@ -287,10 +287,10 @@ final class jl {
             this.c(320, var8Lifetime2 >> 1);
           }
         } else {
-          this.c(-24071);
+          this.drawHighscoreTable(-24071);
         }
         if (param0 != 320) {
-          this.c(60);
+          this.drawHighscoreTable(60);
         }
         var11Lifetime2 = 0;
         while (var11Lifetime2 < this.field_e.field_b) {
@@ -300,7 +300,7 @@ final class jl {
           if (stackIn_133_0) {
             stackIn_136_1 = true;
             stackIn_137_2 = (this.field_e.field_k == var11Lifetime2);
-            this.a(stackIn_136_1, stackIn_137_2, var11Lifetime2);
+            this.drawMenuItem(stackIn_136_1, stackIn_137_2, var11Lifetime2);
           }
           var11Lifetime2++;
         }
@@ -368,11 +368,11 @@ final class jl {
         var8 = StarCannon.field_A;
         param1 -= 30;
         var3 = 130;
-        DropTargetWidgetContainer.field_y.drawRightAligned(SpriteState.field_t + (1 + we.field_k) + " / " + 4, param0 + param1, var3, 33023, 255);
+        DropTargetWidgetContainer.field_y.drawRightAligned(SpriteState.field_t + (1 + AccountIdentifierAndBytePoolState.field_k) + " / " + 4, param0 + param1, var3, 33023, 255);
         var4 = 320 - param1;
         var5 = param1 << 1;
         var6 = 1024;
-        var7 = we.field_k;
+        var7 = AccountIdentifierAndBytePoolState.field_k;
         if (var7 == 0) {
           DropTargetWidgetContainer.field_y.drawString(BufferedSocket.field_p, -param1 + 320, var3, 16777215, -1);
           var3 += 30;
@@ -394,7 +394,7 @@ final class jl {
             DropTargetWidgetContainer.field_y.drawCentred(BenefitsScreenResources.field_e, 320, var3, 16777215, -1);
           } else {
             if (var7 == 2) {
-              DropTargetWidgetContainer.field_y.drawString(vc.field_k, -param1 + 320, var3, 16777215, -1);
+              DropTargetWidgetContainer.field_y.drawString(PendingRankingTableRequest.field_k, -param1 + 320, var3, 16777215, -1);
               var3 += 30;
               DropTargetWidgetContainer.field_w[0 + 8 * AccountFeedbackMessages.field_a].draw(var4, -6 + var3);
               var3 = var3 + (14 * DropTargetWidgetContainer.field_y.drawParagraph(PulseLaserAndInputState.field_e, var4 + 40, var3, var5 - 40, var6, 49407, -1, 0, 0, 14) + 14);
@@ -404,13 +404,13 @@ final class jl {
               var3 = var3 + (14 + 14 * DropTargetWidgetContainer.field_y.drawParagraph(ImageProducerRasterBuffer.field_k, var4 + 40, var3, var5 - 40, var6, 49407, -1, 0, 0, 14));
               DropTargetWidgetContainer.field_w[8 * AccountFeedbackMessages.field_a + 5].draw(var4, -6 + var3);
               var3 = var3 + (14 * DropTargetWidgetContainer.field_y.drawParagraph(PowerupDescriptionsAndTypes.field_c, 40 + var4, var3, -40 + var5, var6, 49407, -1, 0, 0, 14) + 14);
-              DropTargetWidgetContainer.field_y.drawParagraph(la.field_a, var4, var3, var5, var6, 16777215, -1, 0, 0, 14);
+              DropTargetWidgetContainer.field_y.drawParagraph(PowerupGuideAndOverlaySupport.field_a, var4, var3, var5, var6, 16777215, -1, 0, 0, 14);
             } else {
               if (3 == var7) {
                 DropTargetWidgetContainer.field_y.drawString(AgeValidator.field_k, -param1 + 320, var3, 16777215, -1);
                 var3 += 30;
                 DropTargetWidgetContainer.field_w[AccountFeedbackMessages.field_a * 8 + 4].draw(var4, -6 + var3);
-                var3 = var3 + (14 + 14 * DropTargetWidgetContainer.field_y.drawParagraph(hb.field_g, 40 + var4, var3, -40 + var5, var6, 49407, -1, 0, 0, 14));
+                var3 = var3 + (14 + 14 * DropTargetWidgetContainer.field_y.drawParagraph(PendingAchievementSubmission.field_g, 40 + var4, var3, -40 + var5, var6, 49407, -1, 0, 0, 14));
                 DropTargetWidgetContainer.field_w[6 + 8 * AccountFeedbackMessages.field_a].draw(var4, var3 - 6);
                 var3 = var3 + (14 + DropTargetWidgetContainer.field_y.drawParagraph(CachedArchiveSource.field_x, 40 + var4, var3, -40 + var5, var6, 49407, -1, 0, 0, 14) * 14);
                 DropTargetWidgetContainer.field_w[AccountFeedbackMessages.field_a * 8 + 7].draw(var4, var3 - 6);
@@ -424,7 +424,7 @@ final class jl {
         }
     }
 
-    private final void a(byte param0) {
+    private final void updateMenuKeyboardSelection(byte param0) {
         int stackIn_30_0 = 0;
         int stackIn_33_0 = 0;
         int var2;
@@ -456,12 +456,12 @@ final class jl {
               2 >= this.field_e.field_k) {
               this.field_e.selectOption(-125, 3);
             } else {
-              this.field_e.selectOption(param0 - 4, ji.field_a);
+              this.field_e.selectOption(param0 - 4, RasterAndIndexedSpriteHelpers.field_a);
             }
           }
           if (MeshVertexData.field_B == 98) {
             if (this.field_e.field_k == 3) {
-              this.field_e.selectOption(param0 ^ -51, ji.field_a);
+              this.field_e.selectOption(param0 ^ -51, RasterAndIndexedSpriteHelpers.field_a);
             } else {
               this.field_e.selectOption(param0 ^ 29, 3);
             }
@@ -482,9 +482,9 @@ final class jl {
           this.field_e.handleHorizontalNavigation((byte) 92);
           return;
         }
-        stackIn_30_0 = (we.field_k != 0) ? 0 : 1;
+        stackIn_30_0 = (AccountIdentifierAndBytePoolState.field_k != 0) ? 0 : 1;
         var2 = stackIn_30_0;
-        stackIn_33_0 = (we.field_k != 3) ? 0 : 1;
+        stackIn_33_0 = (AccountIdentifierAndBytePoolState.field_k != 3) ? 0 : 1;
         var3 = stackIn_33_0;
         if ((var2 != 0 ||
           var3 != 0) && (MeshVertexData.field_B == 96 ||
@@ -523,7 +523,7 @@ final class jl {
         return this.a(true, param1) + PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[LoginAndLeaderboardMenuState.field_c[this.field_f][param1]]) + 20;
     }
 
-    private final void a(boolean param0, boolean param1, int param2) {
+    private final void drawMenuItem(boolean param0, boolean param1, int param2) {
         int var16 = 0;
         int stackIn_3_0 = 0;
         int stackIn_42_0 = 0;
@@ -579,7 +579,7 @@ final class jl {
           var7 == 10 ||
           var7 == 9) &&
           (!param1 &&
-          ~ji.field_a == ~(var7 - 8))) {
+          ~RasterAndIndexedSpriteHelpers.field_a == ~(var7 - 8))) {
           var6 = 65535;
         }
         if (var8 == null) {
@@ -629,7 +629,7 @@ final class jl {
         }
     }
 
-    private final void a(int param0, boolean param1, boolean param2) {
+    private final void handleMenuItemInput(int param0, boolean param1, boolean param2) {
         int stackIn_42_0 = 0;
         boolean stackIn_51_0 = false;
         int stackIn_72_0 = 0;
@@ -644,7 +644,7 @@ final class jl {
         var9 = StarCannon.field_A;
         if (!param2) {
           var10 = (ResourceArchive) null;
-          jl.a(37, (ResourceArchive) null, (byte) 99, -66);
+          MenuScreen.a(37, (ResourceArchive) null, (byte) 99, -66);
         }
         regionExit1: {
           var4 = LoginAndLeaderboardMenuState.field_c[this.field_f][param0];
@@ -668,7 +668,7 @@ final class jl {
                   }
                   if (var5 == 3) {
                     if (!(!this.field_e.isActivationRequested(-84))) {
-                      we.field_k = 0;
+                      AccountIdentifierAndBytePoolState.field_k = 0;
                       UsernameLoginCredentials.a(-112, 3, param1);
                       ProgressDialog.field_cb = this.field_f;
                       LoginMethodCookie.a(255, 12, 0, 12, 50);
@@ -830,27 +830,27 @@ final class jl {
                                 if (!this.field_e.isActivationRequested(-84)) {
                                   break;
                                 }
-                                ji.field_a = 1;
+                                RasterAndIndexedSpriteHelpers.field_a = 1;
                                 LoginMethodCookie.a(255, 12, 0, 12, 50);
                                 break;
                               case 10:
                                 if (!this.field_e.isActivationRequested(-84)) {
                                   break;
                                 }
-                                ji.field_a = 2;
+                                RasterAndIndexedSpriteHelpers.field_a = 2;
                                 LoginMethodCookie.a(255, 12, 0, 12, 50);
                                 break;
                               case 17:
                                 if (this.field_e.isActivationRequested(-84) &&
                                   this.b((byte) -118, param0)) {
-                                  we.field_k = we.field_k - 1;
+                                  AccountIdentifierAndBytePoolState.field_k = AccountIdentifierAndBytePoolState.field_k - 1;
                                   LoginMethodCookie.a(255, 12, 0, 12, 50);
                                 }
                                 break;
                               case 18:
                                 if (this.field_e.isActivationRequested(-84) &&
                                   this.b((byte) -103, param0)) {
-                                  we.field_k = we.field_k + 1;
+                                  AccountIdentifierAndBytePoolState.field_k = AccountIdentifierAndBytePoolState.field_k + 1;
                                   LoginMethodCookie.a(255, 12, 0, 12, 50);
                                 }
                                 break;
@@ -880,17 +880,17 @@ final class jl {
                                   if (this.field_f != 4 &&
                                     this.field_f != 2) {
                                     if (6 == this.field_f) {
-                                      vc.a(5, (byte) 60, 6);
+                                      PendingRankingTableRequest.a(5, (byte) 60, 6);
                                     }
                                   } else {
-                                    vc.a(this.field_f, (byte) 60, this.field_f);
+                                    PendingRankingTableRequest.a(this.field_f, (byte) 60, this.field_f);
                                   }
                                   LoginMethodCookie.a(255, 12, 0, 12, 50);
                                 }
                                 break;
                               case 8:
                                 if (this.field_e.isActivationRequested(-84)) {
-                                  ji.field_a = 0;
+                                  RasterAndIndexedSpriteHelpers.field_a = 0;
                                   LoginMethodCookie.a(255, 12, 0, 12, 50);
                                 }
                                 break;
@@ -920,7 +920,7 @@ final class jl {
             } else {
               if (this.field_e.isActivationRequested(-84)) {
                 UsernameLoginCredentials.a(-126, -1, param1);
-                stackIn_72_0 = (u.field_d > 0) ? 0 : 7;
+                stackIn_72_0 = (AccountMenuAndOfferState.field_d > 0) ? 0 : 7;
                 ProgressDialog.field_cb = stackIn_72_0;
                 if (ProgressDialog.field_cb == 7) {
                   DirectByteStorage.a(0, true);
@@ -931,15 +931,15 @@ final class jl {
           } else {
             if (this.field_e.isActivationRequested(-84)) {
               LoadingTextAndAchievementArtwork.field_a = null;
-              m.field_f = null;
+              StartupAndTriangleRenderingSupport.field_f = null;
               UsernameLoginCredentials.a(-98, -1, param1);
-              stackIn_42_0 = (u.field_d <= 0) ? 7 : 0;
+              stackIn_42_0 = (AccountMenuAndOfferState.field_d <= 0) ? 7 : 0;
               ProgressDialog.field_cb = stackIn_42_0;
               if (ProgressDialog.field_cb == 7) {
                 DirectByteStorage.a(0, true);
               }
               StartupAssetLoadingSequence.field_e = 0;
-              na.field_a = 0;
+              ScoreAndInputEventState.field_a = 0;
               TextFieldValidator.field_h = 0;
               BrowserCookieAndGameResources.field_e = 0;
               AccountRequestState.field_d = WhirlpoolHasher.field_l + 1;
@@ -950,7 +950,7 @@ final class jl {
               }
               DisplayMode.field_j = 0;
               HighscoreAndBackdropResources.field_g = true;
-              m.field_f = null;
+              StartupAndTriangleRenderingSupport.field_f = null;
               ValidationStatusIcon.field_H = 0;
               if (WhirlpoolHasher.field_l == 2) {
                 DisplayMode.field_j = 1;
@@ -959,9 +959,9 @@ final class jl {
               MatchingFieldValidator.field_m = 1;
               ClientExceptionSupport.field_c = 0;
               MouseWheelSource.field_c = 2;
-              qb.field_e = 0;
+              AccountValidationResult.field_e = 0;
               BitPacketBuffer.field_k = 0;
-              ua.field_c = -3;
+              Windows1252AndPowerupState.field_c = -3;
               field_j = 5;
               DiskArchiveRequest.field_y = 10;
               DelayedPcmStream.field_n = 0;
@@ -979,7 +979,7 @@ final class jl {
               DraggableWidgetContainer.field_G = 0;
               AlphaWidgetContainer.field_C = 0;
               FrameTimer.field_e.field_u = 580;
-              ha.field_d = 0;
+              UtcCalendarAndPacketHelpers.field_d = 0;
               var5_ref_bf = (PlayfieldEntity) (AccountRegistrationPanel.field_y.beginForward(-3905));
               while (var5_ref_bf != null) {
                 if (var5_ref_bf != FrameTimer.field_e) {
@@ -1017,7 +1017,7 @@ final class jl {
         ResizableModalDialog.field_S = param4;
         AlphaWidgetContainer.field_y = param0;
         ByteArrayPoolSupport.field_h = param2;
-        rh.field_i = param5;
+        ReflectionReplyAndUiResources.field_i = param5;
         if (param3 >= -5) {
           return;
         }
@@ -1079,7 +1079,7 @@ final class jl {
             decompiledFrameRemainder0 = !(param0);
             if ((decompiledFrameRemainder0) &&
               (decompiledFrameRemainder0 = (var7 != 5))) {
-              if (u.field_d <= 0 &&
+              if (AccountMenuAndOfferState.field_d <= 0 &&
                 (340 & 1 << var7) != 0) {
                 AccountSessionAndAchievementIconState.field_a.drawQuarterSizeAveraged(var3, var4);
               } else {
@@ -1092,8 +1092,8 @@ final class jl {
           if (decompiledFrameRemainder0) {
             if (var3 <= AgeAndAchievementMenuResources.field_d &&
               AgeAndAchievementMenuResources.field_d <= var3 + 32 &&
-              var4 <= la.field_c &&
-              (var4 + 32) >= la.field_c) {
+              var4 <= PowerupGuideAndOverlaySupport.field_c &&
+              (var4 + 32) >= PowerupGuideAndOverlaySupport.field_c) {
               var6 = var7;
               SoftwareRasterizer.drawRoundedRectangleOutline(-2 + var3, -2 + var4, 36, 36, 6, 8421504);
             }
@@ -1129,11 +1129,11 @@ final class jl {
           if (var9 != 0) {
             DropTargetWidgetContainer.field_y.drawCentred(PendingAchievementStatusRequest.field_f, 320, 247 + var8, 16777215, -1);
           } else {
-            DropTargetWidgetContainer.field_y.drawCentred(qb.field_c, 320, var8 + 247, 16727871, -1);
+            DropTargetWidgetContainer.field_y.drawCentred(AccountValidationResult.field_c, 320, var8 + 247, 16727871, -1);
           }
           var10 = (var8 << 1) + 247;
           if (var9 == 0) {
-            if (u.field_d <= 0 &&
+            if (AccountMenuAndOfferState.field_d <= 0 &&
               (1 << var6 & 340) != 0) {
               AccountSessionAndAchievementIconState.field_a.draw(128, -18 + var10);
             } else {
@@ -1180,7 +1180,7 @@ final class jl {
         if (this.field_f == 3) {
           var3 = 2;
         }
-        this.field_e.initializeSelection(false, param0, var3, this.a(AgeAndAchievementMenuResources.field_d, la.field_c, param1 ^ -24332));
+        this.field_e.initializeSelection(false, param0, var3, this.findMenuItemAt(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, param1 ^ -24332));
         this.field_g = -1;
         if (this.field_f == 2) {
           LoadingTextAndAchievementArtwork.field_a = null;
@@ -1236,7 +1236,7 @@ final class jl {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!qb.a((byte) -82, param0, param3, param1)) {
+          if (!AccountValidationResult.a((byte) -82, param0, param3, param1)) {
             return null;
           }
           if (param2 == 64) {
@@ -1271,11 +1271,11 @@ final class jl {
         boolean discarded$0 = false;
         if (this.field_f == 3) {
           if (param1 == 0 &&
-            we.field_k == 0) {
+            AccountIdentifierAndBytePoolState.field_k == 0) {
             return false;
           }
           if (2 == param1 &&
-            3 == we.field_k) {
+            3 == AccountIdentifierAndBytePoolState.field_k) {
             return false;
           }
         }
@@ -1306,7 +1306,7 @@ final class jl {
         return TooltipAndIndexedSpriteSupport.field_a[this.field_f];
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findMenuItemAt(int param0, int param1, int param2) {
         int var4 = 0;
         int var5;
         int var6;
@@ -1331,17 +1331,17 @@ final class jl {
         return -1;
     }
 
-    jl(int param0) {
+    MenuScreen(int param0) {
         this.field_i = -1;
         this.field_g = -1;
         this.field_f = param0;
         this.field_e = new MenuSelectionInput(LoginAndLeaderboardMenuState.field_c[param0].length);
     }
 
-    private final void c(int param0) {
+    private final void drawHighscoreTable(int param0) {
         String stackIn_30_0 = null;
         String var3;
-        vc var4_ref_vc;
+        PendingRankingTableRequest var4_ref_vc;
         int var4;
         String[] var5;
         int var7;
@@ -1376,9 +1376,9 @@ final class jl {
             } else {
               if (null != var4_ref_vc.field_n) {
                 var3 = HuffmanDecoder.field_a;
-                var5 = var4_ref_vc.field_n[ji.field_a];
-                var20 = var4_ref_vc.field_o[ji.field_a];
-                var7 = DraggableWidgetContainer.a(ji.field_a, -1, m.field_f, var4_ref_vc);
+                var5 = var4_ref_vc.field_n[RasterAndIndexedSpriteHelpers.field_a];
+                var20 = var4_ref_vc.field_o[RasterAndIndexedSpriteHelpers.field_a];
+                var7 = DraggableWidgetContainer.a(RasterAndIndexedSpriteHelpers.field_a, -1, StartupAndTriangleRenderingSupport.field_f, var4_ref_vc);
                 var8 = var16.field_p + 120;
                 var9 = 0;
                 while (var9 < 10) {
@@ -1409,9 +1409,9 @@ final class jl {
                   var8 += 20;
                   var9++;
                 }
-                if (null != m.field_f &&
+                if (null != StartupAndTriangleRenderingSupport.field_f &&
                   var7 == -1) {
-                  var16.drawString(we.field_i, 180, var8, 65535, -1);
+                  var16.drawString(AccountIdentifierAndBytePoolState.field_i, 180, var8, 65535, -1);
                   var9Lifetime1 = NameSuggestionsPanel.field_C % 3;
                   if (0 != var9Lifetime1) {
                     if (var9Lifetime1 == 1) {
@@ -1439,7 +1439,7 @@ final class jl {
         if (MouseInput.a(89)) {
           var16.drawCentred(MenuSelectionInput.field_g, 320, 140 + var16.field_p + 120, 33023, -1);
         } else {
-          var16.drawParagraph(va.field_u, this.a(true, 0), TooltipAndIndexedSpriteSupport.field_a[this.field_f] + HuffmanDecoder.field_c[this.field_f], -AccountTextComparisonAndLayout.field_c[this.field_f] + (620 - KeyboardAndBackdropState.field_c[this.field_f]), 1000, 16777215, -1, 1, 0, var16.field_p + var16.field_q);
+          var16.drawParagraph(ReflectionCheckRequest.field_u, this.a(true, 0), TooltipAndIndexedSpriteSupport.field_a[this.field_f] + HuffmanDecoder.field_c[this.field_f], -AccountTextComparisonAndLayout.field_c[this.field_f] + (620 - KeyboardAndBackdropState.field_c[this.field_f]), 1000, 16777215, -1, 1, 0, var16.field_p + var16.field_q);
         }
         return;
     }
@@ -1469,16 +1469,16 @@ final class jl {
           stackIn_25_0 = -14;
           stackIn_25_1 = ~MeshVertexData.field_B;
           if (stackIn_25_0 != stackIn_25_1) {
-            this.a((byte) 101);
+            this.updateMenuKeyboardSelection((byte) 101);
             if (this.field_e.field_k == -1) {
               continue;
             }
-            this.a(this.field_e.field_k, false, true);
+            this.handleMenuItemInput(this.field_e.field_k, false, true);
             continue;
           }
           if (this.field_f == 1) {
             UsernameLoginCredentials.a(-107, -1, false);
-            stackIn_21_0 = (u.field_d <= 0) ? 7 : 0;
+            stackIn_21_0 = (AccountMenuAndOfferState.field_d <= 0) ? 7 : 0;
             ProgressDialog.field_cb = stackIn_21_0;
             if (ProgressDialog.field_cb != 7) {
               continue;
@@ -1494,11 +1494,11 @@ final class jl {
           }
           UsernameLoginCredentials.a(param0 - 128, ProgressDialog.field_cb, false);
         }
-        this.field_e.updatePointerSelection(this.a(LoginPanel.field_B, ResizableModalDialog.field_Q, -24332), this.a(AgeAndAchievementMenuResources.field_d, la.field_c, -24332), 126);
+        this.field_e.updatePointerSelection(this.findMenuItemAt(LoginPanel.field_B, ResizableModalDialog.field_Q, -24332), this.findMenuItemAt(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, -24332), 126);
         stackIn_25_0Lifetime1 = 0;
         stackIn_25_1Lifetime1 = ~this.field_e.field_k;
         if (stackIn_25_0Lifetime1 != stackIn_25_1Lifetime1) {
-          this.a(this.field_e.field_k, true, true);
+          this.handleMenuItemInput(this.field_e.field_k, true, true);
         }
         if (LoginDialogAndElapsedTime.field_a != param0) {
           this.field_i = LoginPanel.field_B;

@@ -36,7 +36,7 @@ final class WhirlpoolHasher {
             var3 = (AccountRegistrationPanel) null;
             WhirlpoolHasher.a(true, (String) null, (String) null, 96, (String) null, 67, (AccountRegistrationPanel) null);
           }
-          if (null != m.field_b && (0 > param0 ||
+          if (null != StartupAndTriangleRenderingSupport.field_b && (0 > param0 ||
             IncomingChatAndAccountDialog.field_a == BossMusicAndConnectionState.field_c)) {
             if (PlayfieldEffect.field_b.position == 0 &&
               InheritableWidgetStyle.field_Y + 10000L < ClientClockAndFramePresentation.correctedCurrentTimeMillis(57)) {
@@ -44,7 +44,7 @@ final class WhirlpoolHasher {
             }
             if (PlayfieldEffect.field_b.position > 0) {
               try {
-                m.field_b.enqueueWrite(0, PlayfieldEffect.field_b.payload, (byte) 87, PlayfieldEffect.field_b.position);
+                StartupAndTriangleRenderingSupport.field_b.enqueueWrite(0, PlayfieldEffect.field_b.payload, (byte) 87, PlayfieldEffect.field_b.position);
                 InheritableWidgetStyle.field_Y = ClientClockAndFramePresentation.correctedCurrentTimeMillis(84);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
@@ -238,9 +238,9 @@ final class WhirlpoolHasher {
             var8.showAccountCreationConnectionFailure(10341);
             return true;
           }
-          DualLinkNode.field_k = jl.field_a;
-          qb.field_a = param3;
-          jl.field_c = param2;
+          DualLinkNode.field_k = MenuScreen.field_a;
+          AccountValidationResult.field_a = param3;
+          MenuScreen.field_c = param2;
           LoginAccountCreationResources.field_c = param4;
           MouseWheelSource.field_a = null;
           MusicTrackData.field_D = param1;

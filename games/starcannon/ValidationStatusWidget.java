@@ -301,7 +301,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var9 = this.field_s + param1;
             var10 = var35.getTextOriginY((byte) -95, (UiWidget) (this), param3) + (var35.getTextLayout((UiWidget) (this), (byte) -38).getLayoutHeight(param2 - 169) >> 1);
             if (var6 != StartupAssetLoadingSequence.field_g &&
-              cd.field_a != var6) {
+              MeshProjectionAndWidgetDefaults.field_a != var6) {
               if (var6 == BufferedSocket.field_n) {
                 var20 = FrameTimer.field_g[2];
                 var20.drawAdditive(var9, var10 - (var20.field_v >> 1), 256);
@@ -327,7 +327,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
             }
             var21.drawRotatedAboutBilinear(112, 144, var21.field_x << 4, var21.field_q << 4, -this.field_N << 10, 4096);
-            wf.a(-85);
+            AchievementUnlockNotice.a(-85);
             this.field_K.drawAdditive(var9 - (var21.field_x >> 1), var10 - var21.field_q, 256);
             return;
           }
@@ -337,7 +337,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime3 = this.field_s + param1;
           var10Lifetime3 = var36.getTextOriginY((byte) -95, (UiWidget) (this), param3) + (var36.getTextLayout((UiWidget) (this), (byte) -38).getLayoutHeight(param2 - 169) >> 1);
           if (var6 != StartupAssetLoadingSequence.field_g &&
-            cd.field_a != var6) {
+            MeshProjectionAndWidgetDefaults.field_a != var6) {
             if (var6 == BufferedSocket.field_n) {
               var24 = FrameTimer.field_g[2];
               var24.drawAdditive(var9Lifetime3, var10Lifetime3 - (var24.field_v >> 1), 256);
@@ -371,11 +371,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var25.drawRotatedAboutBilinear(112, 144, var25.field_x << 4, var25.field_q << 4, -this.field_N << 10, 4096);
-          wf.a(-85);
+          AchievementUnlockNotice.a(-85);
           this.field_K.drawAdditive(var9Lifetime3 - (var25.field_x >> 1), var10Lifetime3 - var25.field_q, 256);
           return;
         }
-        if (cd.field_a != var6) {
+        if (MeshProjectionAndWidgetDefaults.field_a != var6) {
           var5 = this.field_O.getValidationMessage(26162);
           if (var5 == null) {
             var5 = this.field_M;
@@ -390,7 +390,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime1 = this.field_s + param1;
           var10Lifetime1 = var38.getTextOriginY((byte) -95, (UiWidget) (this), param3) + (var38.getTextLayout((UiWidget) (this), (byte) -38).getLayoutHeight(param2 - 169) >> 1);
           if (var6Lifetime1 != StartupAssetLoadingSequence.field_g &&
-            cd.field_a != var6Lifetime1) {
+            MeshProjectionAndWidgetDefaults.field_a != var6Lifetime1) {
             if (var6Lifetime1 == BufferedSocket.field_n) {
               var33 = FrameTimer.field_g[2];
               var33.drawAdditive(var9Lifetime1, var10Lifetime1 - (var33.field_v >> 1), 256);
@@ -424,7 +424,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var34.drawRotatedAboutBilinear(112, 144, var34.field_x << 4, var34.field_q << 4, -this.field_N << 10, 4096);
-          wf.a(-85);
+          AchievementUnlockNotice.a(-85);
           this.field_K.drawAdditive(var9Lifetime1 - (var34.field_x >> 1), var10Lifetime1 - var34.field_q, 256);
           return;
         }
@@ -449,11 +449,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
           }
           var27.drawRotatedAboutBilinear(112, 144, var27.field_x << 4, var27.field_q << 4, -this.field_N << 10, 4096);
-          wf.a(-85);
+          AchievementUnlockNotice.a(-85);
           this.field_K.drawAdditive(var9Lifetime2 - (var27.field_x >> 1), var10Lifetime2 - var27.field_q, 256);
           return;
         }
-        if (cd.field_a != var6Lifetime2) {
+        if (MeshProjectionAndWidgetDefaults.field_a != var6Lifetime2) {
           if (var6Lifetime2 == BufferedSocket.field_n) {
             var29 = FrameTimer.field_g[2];
             var29.drawAdditive(var9Lifetime2, var10Lifetime2 - (var29.field_v >> 1), 256);
@@ -488,7 +488,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var30.drawRotatedAboutBilinear(112, 144, var30.field_x << 4, var30.field_q << 4, -this.field_N << 10, 4096);
-        wf.a(-85);
+        AchievementUnlockNotice.a(-85);
         this.field_K.drawAdditive(var9Lifetime2 - (var30.field_x >> 1), var10Lifetime2 - var30.field_q, 256);
         return;
     }

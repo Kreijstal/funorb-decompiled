@@ -32,7 +32,7 @@ final class CharacterEncodingAndFrameState {
             }
             SliderTrackRenderer.drawStartupProgressBar(SignupAndLowGraphicsResources.getCommonUiLoadProgress((byte) -128), LogoMeshAndSoftwareDrawing.field_d, LoadingTextAndAchievementArtwork.formatAssetLoadingStatus(-127), var3_int != 0, param0 - 28066);
           } else {
-            if (m.a(param0 - 436)) {
+            if (StartupAndTriangleRenderingSupport.isStartupLogoAnimationFinished(param0 - 436)) {
               if (LoginScreenState.field_a != 0) {
                 TextHotspotBounds.a(param1, (byte) 67);
               } else {

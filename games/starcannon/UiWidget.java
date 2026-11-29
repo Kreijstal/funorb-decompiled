@@ -166,7 +166,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(param3, param1, la.field_c, AgeAndAchievementMenuResources.field_d, -12790) ? 1 : 0;
+          var5_int = this.containsPointer(param3, param1, PowerupGuideAndOverlaySupport.field_c, AgeAndAchievementMenuResources.field_d, -12790) ? 1 : 0;
           if (param0 < 27) {
             this.field_l = 90;
           }
@@ -471,7 +471,7 @@ class UiWidget extends IntrusiveNode {
         if (param1) {
           if (MusicTrackData.field_I != 0 &&
             var5 != 0) {
-            this.handleWheel(param3, param2, MusicTrackData.field_I, la.field_c, this, AgeAndAchievementMenuResources.field_d, -81);
+            this.handleWheel(param3, param2, MusicTrackData.field_I, PowerupGuideAndOverlaySupport.field_c, this, AgeAndAchievementMenuResources.field_d, -81);
           }
           if (LoginDialogAndElapsedTime.field_a != 0) {
             if (!this.pointerPressed(this, ResizableModalDialog.field_Q, param2, param3, (byte) -11, LoginPanel.field_B, LoginDialogAndElapsedTime.field_a)) {
@@ -484,7 +484,7 @@ class UiWidget extends IntrusiveNode {
           }
           if (NameValidationAndMenuSelection.field_b == 0 &&
             ArchiveDataAndUnreadMessageState.field_f != 0) {
-            this.pointerReleased(la.field_c, param3, param2, this, (byte) -22, AgeAndAchievementMenuResources.field_d);
+            this.pointerReleased(PowerupGuideAndOverlaySupport.field_c, param3, param2, this, (byte) -22, AgeAndAchievementMenuResources.field_d);
             var6 = SpriteBackedWidgetStyle.field_k;
             if (var6 != null) {
               if (var6.field_g instanceof WidgetDropListener) {
@@ -552,7 +552,7 @@ class UiWidget extends IntrusiveNode {
         }
         String var5 = MeshVertexData.a(-110);
         if (var5 != null) {
-          ArchiveNetworkClient.field_j.b(ua.field_a, -128, var5, ArchiveProvider.field_c);
+          ArchiveNetworkClient.field_j.b(Windows1252AndPowerupState.field_a, -128, var5, ArchiveProvider.field_c);
         }
     }
 

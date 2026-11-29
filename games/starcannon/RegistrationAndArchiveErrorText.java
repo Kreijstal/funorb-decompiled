@@ -191,7 +191,7 @@ final class RegistrationAndArchiveErrorText {
         if (param1 != 8710) {
           RegistrationAndArchiveErrorText.a(-73, -1);
         }
-        var3 = qb.field_h;
+        var3 = AccountValidationResult.field_h;
         if (var3 < 5) {
           var2 = var3 * (var3 * 8192) / 1100;
         } else {
@@ -248,7 +248,7 @@ final class RegistrationAndArchiveErrorText {
           var5 = 1;
           var4 = 1;
         }
-        la.field_d = QuickChatHelpAndProjection.a(var5 * var2, (byte) 61, var2 * var4);
+        PowerupGuideAndOverlaySupport.field_d = QuickChatHelpAndProjection.a(var5 * var2, (byte) 61, var2 * var4);
     }
 
     static {

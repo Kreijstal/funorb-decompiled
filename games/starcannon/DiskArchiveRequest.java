@@ -22,10 +22,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final static LoginIdentifier d(byte param0) {
         if (param0 == 10) {
-          return new LoginIdentifier(we.a(29084), IterableNodeHashTable.a(-86));
+          return new LoginIdentifier(AccountIdentifierAndBytePoolState.a(29084), IterableNodeHashTable.a(-86));
         }
         field_x = (PasswordRuleResultAndLinePainter) null;
-        return new LoginIdentifier(we.a(29084), IterableNodeHashTable.a(-86));
+        return new LoginIdentifier(AccountIdentifierAndBytePoolState.a(29084), IterableNodeHashTable.a(-86));
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -58,7 +58,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (jl.field_a == AlphaWidgetContainer.field_x) {
+          if (MenuScreen.field_a == AlphaWidgetContainer.field_x) {
             return null;
           }
           if (param0 > -27) {
@@ -68,11 +68,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
           if (AlphaWidgetContainer.field_x == LoginCredentialType.field_f &&
             param1.equals(NameValidationAndMenuSelection.field_a)) {
             AlphaWidgetContainer.field_x = AlternateUsernameLoginCredentials.field_k;
-            stackIn_9_0 = mf.field_a;
+            stackIn_9_0 = CanvasAndAudioSetup.field_a;
             return stackIn_9_0;
           }
-          mf.field_a = null;
-          AlphaWidgetContainer.field_x = jl.field_a;
+          CanvasAndAudioSetup.field_a = null;
+          AlphaWidgetContainer.field_x = MenuScreen.field_a;
           NameValidationAndMenuSelection.field_a = param1;
           stackIn_11_0 = null;
           return (AccountServiceResult) (stackIn_11_0);

@@ -339,10 +339,10 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(int param0, byte param1, hb param2) {
+    final static void a(int param0, byte param1, PendingAchievementSubmission param2) {
         try {
           DelegatingCanvas.field_f.addLast(105, param2);
-          hb.a(-114, param0, param2);
+          PendingAchievementSubmission.writeAchievementSubmission(-114, param0, param2);
           if (param1 != -41) {
             field_o = (String) null;
           }
@@ -355,7 +355,7 @@ final class BufferedSocket implements Runnable {
         if (param1 < 93) {
           field_f = (String) null;
         }
-        LoadingTextAndDialogState.field_a.a(param0, false);
+        LoadingTextAndDialogState.field_a.recordValidationResponse(param0, false);
     }
 
     final void enqueueWrite(int param0, byte[] param1, byte param2, int param3) throws IOException {

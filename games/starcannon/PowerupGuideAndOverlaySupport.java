@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class la {
+final class PowerupGuideAndOverlaySupport {
     static String field_a;
     static int field_b;
     static int field_c;
@@ -55,7 +55,7 @@ final class la {
     final static void a(int param0) {
         PendingHighscoreSubmission.a(param0 ^ param0);
         if (DialogMessagePane.field_E != null) {
-          wf.a(DialogMessagePane.field_E, false);
+          AchievementUnlockNotice.detachCanvasInputListeners(DialogMessagePane.field_E, false);
         }
         NameValidationAndMenuSelection.a((byte) 98);
         SpriteAlignmentAndEntityQueue.a(1392);
@@ -73,7 +73,7 @@ final class la {
         int var1 = -33 / ((param0 + 66) / 38);
     }
 
-    final static void a(int param0, we param1, int param2) {
+    final static void a(int param0, AccountIdentifierAndBytePoolState param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = PlayfieldEffect.field_b;

@@ -213,8 +213,8 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           while (LabeledWidgetContainer.e((byte) 107)) {
             ArchiveProvider.field_b.processKeyInput(MeshVertexData.field_B, -119, StarCannon.field_E);
           }
-          if (md.field_a != -1) {
-            var1_int = md.field_a;
+          if (AccountNameNormalization.field_a != -1) {
+            var1_int = AccountNameNormalization.field_a;
             GraphicsAndResumeMenuLabels.a(-1, param0 + 78);
             stackIn_6_0 = var1_int;
             return stackIn_6_0;
@@ -226,15 +226,15 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           if (param0 != -78) {
             field_i = (AccountCreationPhaseAndText) null;
           }
-          if (AlphaWidgetContainer.field_x == jl.field_a) {
+          if (AlphaWidgetContainer.field_x == MenuScreen.field_a) {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
-          if (!LoadingTextAndDialogState.field_a.b(false)) {
+          if (!LoadingTextAndDialogState.field_a.hasValidationResponse(false)) {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (DualLinkNode.field_k != jl.field_a) {
+          if (DualLinkNode.field_k != MenuScreen.field_a) {
             return -1;
           }
           stackIn_22_0 = 2;

@@ -75,7 +75,7 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
     final static void a(int param0, int param1) {
         int var3 = 0;
         java.applet.Applet var4 = null;
-        we var5 = null;
+        AccountIdentifierAndBytePoolState var5 = null;
         FullscreenCountdownAndTooltipState var6 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -90,10 +90,10 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
             DraggableWidgetContainer.a((byte) 69, var6, param0);
             var6 = (FullscreenCountdownAndTooltipState) (MatchingFieldValidator.field_k.nextForward(param1 - 25013));
           }
-          var5 = (we) (LoginIdentifier.field_h.beginForward(-3905));
+          var5 = (AccountIdentifierAndBytePoolState) (LoginIdentifier.field_h.beginForward(-3905));
           while (var5 != null) {
-            la.a(0, var5, param0);
-            var5 = (we) (LoginIdentifier.field_h.nextForward(param1 - 25013));
+            PowerupGuideAndOverlaySupport.a(0, var5, param0);
+            var5 = (AccountIdentifierAndBytePoolState) (LoginIdentifier.field_h.nextForward(param1 - 25013));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

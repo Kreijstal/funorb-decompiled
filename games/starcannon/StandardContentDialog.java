@@ -44,14 +44,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
           var3 = var2.field_u;
           var4 = var2.field_v;
           LoginAccountCreationResources.b(true);
-          m.field_a = new Sprite(var3, var4 * 3 / 4);
-          m.field_a.bindAsRenderTarget();
+          StartupAndTriangleRenderingSupport.field_a = new Sprite(var3, var4 * 3 / 4);
+          StartupAndTriangleRenderingSupport.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          NodeHashTableWithCursor.field_g = new Sprite(var3, -m.field_a.field_v + var4);
+          NodeHashTableWithCursor.field_g = new Sprite(var3, -StartupAndTriangleRenderingSupport.field_a.field_v + var4);
           NodeHashTableWithCursor.field_g.bindAsRenderTarget();
-          var2.drawOpaque(0, -m.field_a.field_v);
-          NodeHashTableWithCursor.field_g.field_y = m.field_a.field_v;
-          wf.a(-61);
+          var2.drawOpaque(0, -StartupAndTriangleRenderingSupport.field_a.field_v);
+          NodeHashTableWithCursor.field_g.field_y = StartupAndTriangleRenderingSupport.field_a.field_v;
+          AchievementUnlockNotice.a(-61);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "lc.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

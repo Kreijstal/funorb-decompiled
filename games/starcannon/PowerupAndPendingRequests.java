@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ce {
+final class PowerupAndPendingRequests {
     static PowerupType field_a;
     static int field_b;
 
@@ -42,26 +42,26 @@ final class ce {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedGameDataRequests(int param0, int param1) {
         int var3 = 0;
         PendingHighscoreSubmission var4 = null;
-        vc var5 = null;
+        PendingRankingTableRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = StarCannon.field_A;
         try {
           if (param1 >= -46) {
-            ce.clearStaticReferences(55);
+            PowerupAndPendingRequests.clearStaticReferences(55);
           }
           var4 = (PendingHighscoreSubmission) (LoginCredentialType.field_e.beginForward(-3905));
           while (var4 != null) {
             SocketArchiveNetworkClient.a(param0, var4, 0);
             var4 = (PendingHighscoreSubmission) (LoginCredentialType.field_e.nextForward(-16913));
           }
-          var5 = (vc) (IndexedSpriteState.field_c.beginForward(-3905));
+          var5 = (PendingRankingTableRequest) (IndexedSpriteState.field_c.beginForward(-3905));
           while (var5 != null) {
-            ea.a((byte) 66, var5, param0);
-            var5 = (vc) (IndexedSpriteState.field_c.nextForward(-16913));
+            EventQueueAndGameDataSupport.writeRankingTableRequest((byte) 66, var5, param0);
+            var5 = (PendingRankingTableRequest) (IndexedSpriteState.field_c.nextForward(-16913));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

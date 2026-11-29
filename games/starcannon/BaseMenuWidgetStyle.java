@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class rd extends DualLinkNode {
+class BaseMenuWidgetStyle extends DualLinkNode {
     static String field_n;
     static Sprite[] field_p;
     static String field_o;
@@ -25,7 +25,7 @@ class rd extends DualLinkNode {
         return LoginCredentials.field_d;
     }
 
-    rd() {
+    BaseMenuWidgetStyle() {
     }
 
     final static byte[] loadNamedTextResourceBytes(String param0, int param1) {

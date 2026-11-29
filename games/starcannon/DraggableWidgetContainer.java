@@ -76,7 +76,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(int param0, int param1, PendingHighscoreSubmission param2, vc param3) {
+    final static int a(int param0, int param1, PendingHighscoreSubmission param2, PendingRankingTableRequest param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -188,7 +188,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((InteractiveWidget) (this.field_t)).field_u) &&
             this.field_l == 1) {
             var5_int = -this.field_A + (AgeAndAchievementMenuResources.field_d - param1);
-            var6 = -param3 + (la.field_c - this.field_x);
+            var6 = -param3 + (PowerupGuideAndOverlaySupport.field_c - this.field_x);
             if (var5_int != this.field_s ||
               var6 != this.field_j) {
               this.field_j = var6;

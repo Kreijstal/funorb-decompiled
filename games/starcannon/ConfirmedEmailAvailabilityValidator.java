@@ -51,7 +51,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final WeaponInstructionsAndLoginMethod getValidationStatus(String param0, int param1) {
-        qb var3 = null;
+        AccountValidationResult var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
         WeaponInstructionsAndLoginMethod stackIn_5_0 = null;
@@ -72,12 +72,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param0.equals(this.field_n)) {
             var3 = DirectByteStorage.getOrStartEmailValidation(param0, (byte) -51);
-            if (!var3.b(false)) {
-              stackIn_9_0 = cd.field_a;
+            if (!var3.hasValidationResponse(false)) {
+              stackIn_9_0 = MeshProjectionAndWidgetDefaults.field_a;
               return stackIn_9_0;
             }
             this.field_n = param0;
-            this.field_l = var3.b((byte) -72);
+            this.field_l = var3.isValidationAccepted((byte) -72);
           }
           if (this.field_l) {
             stackIn_14_0 = PlayfieldEntity.field_x;
@@ -103,11 +103,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         LoginAndLeaderboardMenuState.field_c[4] = new int[]{5};
         if (param0 >= -64) {
           field_s = (String) null;
-          IndexedSpriteLoadingAndMenuGraphics.field_a[4] = new jl(4);
+          IndexedSpriteLoadingAndMenuGraphics.field_a[4] = new MenuScreen(4);
           LabeledWidgetContainer.a(2, new int[]{8, 9, 10, 6}, true);
-          IndexedSpriteLoadingAndMenuGraphics.field_a[2] = new jl(2);
-          if (0 >= u.field_d) {
-            if (u.field_d <= 0) {
+          IndexedSpriteLoadingAndMenuGraphics.field_a[2] = new MenuScreen(2);
+          if (0 >= AccountMenuAndOfferState.field_d) {
+            if (AccountMenuAndOfferState.field_d <= 0) {
               return;
             }
             if (7 == ProgressDialog.field_cb) {
@@ -116,8 +116,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
             return;
           }
-          if (!ha.a(100, LogoMeshAndSoftwareDrawing.field_e)) {
-            if (u.field_d <= 0) {
+          if (!UtcCalendarAndPacketHelpers.a(100, LogoMeshAndSoftwareDrawing.field_e)) {
+            if (AccountMenuAndOfferState.field_d <= 0) {
               return;
             }
             if (7 == ProgressDialog.field_cb) {
@@ -127,8 +127,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return;
           }
           LabeledWidgetContainer.a(1, new int[]{1, 12, 13, 20, 4, 3, 7}, true);
-          IndexedSpriteLoadingAndMenuGraphics.field_a[1] = new jl(1);
-          if (u.field_d <= 0) {
+          IndexedSpriteLoadingAndMenuGraphics.field_a[1] = new MenuScreen(1);
+          if (AccountMenuAndOfferState.field_d <= 0) {
             return;
           }
           if (7 == ProgressDialog.field_cb) {
@@ -137,14 +137,14 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           return;
         }
-        IndexedSpriteLoadingAndMenuGraphics.field_a[4] = new jl(4);
+        IndexedSpriteLoadingAndMenuGraphics.field_a[4] = new MenuScreen(4);
         LabeledWidgetContainer.a(2, new int[]{8, 9, 10, 6}, true);
-        IndexedSpriteLoadingAndMenuGraphics.field_a[2] = new jl(2);
-        if (0 < u.field_d &&
-          ha.a(100, LogoMeshAndSoftwareDrawing.field_e)) {
+        IndexedSpriteLoadingAndMenuGraphics.field_a[2] = new MenuScreen(2);
+        if (0 < AccountMenuAndOfferState.field_d &&
+          UtcCalendarAndPacketHelpers.a(100, LogoMeshAndSoftwareDrawing.field_e)) {
           LabeledWidgetContainer.a(1, new int[]{1, 12, 13, 20, 4, 3, 7}, true);
-          IndexedSpriteLoadingAndMenuGraphics.field_a[1] = new jl(1);
-          if (u.field_d <= 0) {
+          IndexedSpriteLoadingAndMenuGraphics.field_a[1] = new MenuScreen(1);
+          if (AccountMenuAndOfferState.field_d <= 0) {
             return;
           }
           if (7 == ProgressDialog.field_cb) {
@@ -153,7 +153,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           return;
         }
-        if (u.field_d <= 0) {
+        if (AccountMenuAndOfferState.field_d <= 0) {
           return;
         }
         if (7 == ProgressDialog.field_cb) {

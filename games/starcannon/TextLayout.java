@@ -78,7 +78,7 @@ abstract class TextLayout {
             }
             var2 = 1;
           }
-          SoundCache.field_c.updatePointerSelection(SoundCache.findMenuActionAt(ResizableModalDialog.field_Q, LoginPanel.field_B, 100), SoundCache.findMenuActionAt(la.field_c, AgeAndAchievementMenuResources.field_d, param0 - 31284), -113);
+          SoundCache.field_c.updatePointerSelection(SoundCache.findMenuActionAt(ResizableModalDialog.field_Q, LoginPanel.field_B, 100), SoundCache.findMenuActionAt(PowerupGuideAndOverlaySupport.field_c, AgeAndAchievementMenuResources.field_d, param0 - 31284), -113);
           if (SoundCache.field_c.isClickOrConfirmRequested(0)) {
             var1_int = 1;
           }

@@ -82,15 +82,15 @@ final class RichTextLayout extends TextLayout {
         int var6 = 0;
         String var7 = null;
         try {
-          jl.field_b[param2] = AgeValidator.field_l.nextInt();
-          jl.field_b[1] = AgeValidator.field_l.nextInt();
+          MenuScreen.field_b[param2] = AgeValidator.field_l.nextInt();
+          MenuScreen.field_b[1] = AgeValidator.field_l.nextInt();
           PcmOutputWorker.field_g.position = 0;
-          jl.field_b[3] = (int)WeightedCacheEntry.field_o;
-          jl.field_b[2] = (int)(WeightedCacheEntry.field_o >> 32);
-          PcmOutputWorker.field_g.writeInt((byte) -113, jl.field_b[0]);
-          PcmOutputWorker.field_g.writeInt((byte) -71, jl.field_b[1]);
-          PcmOutputWorker.field_g.writeInt((byte) -109, jl.field_b[2]);
-          PcmOutputWorker.field_g.writeInt((byte) -107, jl.field_b[3]);
+          MenuScreen.field_b[3] = (int)WeightedCacheEntry.field_o;
+          MenuScreen.field_b[2] = (int)(WeightedCacheEntry.field_o >> 32);
+          PcmOutputWorker.field_g.writeInt((byte) -113, MenuScreen.field_b[0]);
+          PcmOutputWorker.field_g.writeInt((byte) -71, MenuScreen.field_b[1]);
+          PcmOutputWorker.field_g.writeInt((byte) -109, MenuScreen.field_b[2]);
+          PcmOutputWorker.field_g.writeInt((byte) -107, MenuScreen.field_b[3]);
           GraphicsAndResumeMenuLabels.a(PcmOutputWorker.field_g, (byte) -111);
           PcmOutputWorker.field_g.writeShort(param3, param2 - 306);
           param1.writeCredentials((byte) 69, PcmOutputWorker.field_g);
@@ -102,7 +102,7 @@ final class RichTextLayout extends TextLayout {
           }
           PlayfieldEffect.field_b.position = PlayfieldEffect.field_b.position + 2;
           var5_int = PlayfieldEffect.field_b.position;
-          PlayfieldEffect.field_b.writeInt((byte) -123, ce.field_b);
+          PlayfieldEffect.field_b.writeInt((byte) -123, PowerupAndPendingRequests.field_b);
           PlayfieldEffect.field_b.writeLong(true, CheckBoxWidget.field_B);
           var6 = 0;
           if (QuickChatHelpAndProjection.field_i) {
@@ -410,7 +410,7 @@ final class RichTextLayout extends TextLayout {
         int var2;
         int var2Lifetime1;
         int var2Lifetime2;
-        if (0 >= u.field_d) {
+        if (0 >= AccountMenuAndOfferState.field_d) {
           if (MouseInput.a(param1 ^ 421)) {
             var2 = 0;
             if (param1 != 480) {
@@ -453,7 +453,7 @@ final class RichTextLayout extends TextLayout {
           field_t = (String) null;
         } else {
           var2Lifetime1 = 2;
-          mf.a(true, MenuSelectionInput.field_a);
+          CanvasAndAudioSetup.attachCanvasInputListeners(true, MenuSelectionInput.field_a);
           if (param1 != 480) {
             field_t = (String) null;
           }

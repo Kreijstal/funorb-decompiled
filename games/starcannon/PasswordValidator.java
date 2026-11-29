@@ -39,7 +39,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_4_0 = BufferedSocket.field_n;
             return stackIn_4_0;
           }
-          if (!kb.a(var3, var4, -28169)) {
+          if (!CommonUiAndMeshRenderingSupport.a(var3, var4, -28169)) {
             stackIn_8_0 = BufferedSocket.field_n;
             return stackIn_8_0;
           }
@@ -90,11 +90,11 @@ final class PasswordValidator extends TextFieldValidator {
             field_k = (String) null;
           }
           var5 = var4;
-          if (md.hasInvalidPasswordLength(-1, var5)) {
+          if (AccountNameNormalization.hasInvalidPasswordLength(-1, var5)) {
             stackIn_7_0 = BenefitsScreenResources.field_g;
             return stackIn_7_0;
           }
-          if (la.containsNonAsciiAlphanumeric((byte) 96, var5)) {
+          if (PowerupGuideAndOverlaySupport.containsNonAsciiAlphanumeric((byte) 96, var5)) {
             stackIn_10_0 = GameTitleAndFullscreenText.field_e;
             return stackIn_10_0;
           }

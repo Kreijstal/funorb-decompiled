@@ -67,14 +67,14 @@ final class ArchiveFactoryAndPlayerNameState {
 
     final static void readServerDisplayName(int param0) {
         CharSequence var3 = null;
-        we.field_i = RichTextLayout.field_p.readString(-104);
+        AccountIdentifierAndBytePoolState.field_i = RichTextLayout.field_p.readString(-104);
         if (param0 == 12000) {
-          var3 = (CharSequence) ((Object) we.field_i);
+          var3 = (CharSequence) ((Object) AccountIdentifierAndBytePoolState.field_i);
           IntrusiveDequeIterator.field_e = CheckBoxRenderer.a(param0 - 11877, var3);
           return;
         }
         field_b = (String[]) null;
-        CharSequence var2 = (CharSequence) ((Object) we.field_i);
+        CharSequence var2 = (CharSequence) ((Object) AccountIdentifierAndBytePoolState.field_i);
         IntrusiveDequeIterator.field_e = CheckBoxRenderer.a(param0 - 11877, var2);
     }
 

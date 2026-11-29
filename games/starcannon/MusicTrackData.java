@@ -68,17 +68,17 @@ final class MusicTrackData {
         int var6Lifetime1;
         int var7Lifetime1;
         var8 = StarCannon.field_A;
-        if (qb.field_h < 0) {
+        if (AccountValidationResult.field_h < 0) {
           return;
         }
         var3 = -135 + param2;
         var4 = -35 + param0;
         var5 = 256;
-        if (75 > qb.field_h) {
-          var5 = (qb.field_h << 8) / 75;
+        if (75 > AccountValidationResult.field_h) {
+          var5 = (AccountValidationResult.field_h << 8) / 75;
         }
-        if (qb.field_h > 200) {
-          var5 = (250 - qb.field_h << 8) / 50;
+        if (AccountValidationResult.field_h > 200) {
+          var5 = (250 - AccountValidationResult.field_h << 8) / 50;
         }
         ScoreSubmissionAndVictoryText.a(LoginAccountCreationResources.field_g, 26095);
         RasterProjectionTables.syncRasterClip();
@@ -87,13 +87,13 @@ final class MusicTrackData {
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f, 0, 256 - var5);
         }
-        wf.a(-123);
-        if (qb.field_h >= 150) {
-          m.field_a.drawWithOpacity(var3 + 15, 10 + var4, var5);
+        AchievementUnlockNotice.a(-123);
+        if (AccountValidationResult.field_h >= 150) {
+          StartupAndTriangleRenderingSupport.field_a.drawWithOpacity(var3 + 15, 10 + var4, var5);
         } else {
           LoginAccountCreationResources.field_g.drawHalfSize(var3, var4);
         }
-        var6 = -125 + qb.field_h;
+        var6 = -125 + AccountValidationResult.field_h;
         if (var6 > 0 &&
           var6 < 50) {
           if (var6 < 20) {
@@ -108,7 +108,7 @@ final class MusicTrackData {
             }
           }
         }
-        var6Lifetime1 = -140 + qb.field_h;
+        var6Lifetime1 = -140 + AccountValidationResult.field_h;
         if (var6Lifetime1 > 0) {
           var7Lifetime1 = 256;
           if (var6Lifetime1 < 20) {

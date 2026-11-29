@@ -18,7 +18,7 @@ final class HighscoreAndAccountCharacterSupport {
         }
         if (!MouseInput.a(80)) {
           NameSuggestionsPanel.field_C = param0;
-          m.field_f = NetworkArchiveRequest.a(1, na.field_d, jl.field_d, (BitPacketBuffer.field_k << 2) + WhirlpoolHasher.field_l, new int[]{param0}, param1 - 23899, DialogFrameAndLogoTiming.field_e, 65534, 3);
+          StartupAndTriangleRenderingSupport.field_f = NetworkArchiveRequest.a(1, ScoreAndInputEventState.field_d, MenuScreen.field_d, (BitPacketBuffer.field_k << 2) + WhirlpoolHasher.field_l, new int[]{param0}, param1 - 23899, DialogFrameAndLogoTiming.field_e, 65534, 3);
           return;
         }
         NameSuggestionsPanel.field_C = 0;
@@ -28,7 +28,7 @@ final class HighscoreAndAccountCharacterSupport {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (u.isAsciiLetterOrDigit(9476, param1)) {
+        if (AccountMenuAndOfferState.isAsciiLetterOrDigit(9476, param1)) {
           return true;
         }
         if (param0 != -121) {

@@ -77,11 +77,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
           }
           var16.drawRotatedAboutBilinear(112, 144, var16.field_x << 4, var16.field_q << 4, -this.field_G << 10, 4096);
-          wf.a(-120);
+          AchievementUnlockNotice.a(-120);
           EditableTextField.field_H.drawAdditive(var5 - var16.field_x, -var16.field_q + var6, 256);
           return;
         }
-        if (var8 != cd.field_a) {
+        if (var8 != MeshProjectionAndWidgetDefaults.field_a) {
           if (var8 == BufferedSocket.field_n) {
             var14 = FrameTimer.field_g[2];
             var14.drawAdditive(var5 - (var14.field_u >> 1), var6 - (var14.field_v >> 1), 256);
@@ -115,7 +115,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
         }
         var15.drawRotatedAboutBilinear(112, 144, var15.field_x << 4, var15.field_q << 4, -this.field_G << 10, 4096);
-        wf.a(-120);
+        AchievementUnlockNotice.a(-120);
         EditableTextField.field_H.drawAdditive(var5 - var15.field_x, -var15.field_q + var6, 256);
     }
 

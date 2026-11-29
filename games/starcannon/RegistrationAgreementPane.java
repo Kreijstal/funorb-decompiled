@@ -32,7 +32,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (param3 > -92) {
             RegistrationAgreementPane.clearStaticReferences(32);
           }
-          if (!qb.a((byte) 94, param0, param2, param1)) {
+          if (!AccountValidationResult.a((byte) 94, param0, param2, param1)) {
             return null;
           }
           stackIn_6_0 = ModalDialog.a(param4.getFile(param0, true, param2), (byte) -71);

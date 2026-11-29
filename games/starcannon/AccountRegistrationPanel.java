@@ -69,7 +69,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_J.field_p = ContactListEntry.field_jb;
         this.field_z.field_p = DelayedIncomingPacket.field_h;
         this.field_E.field_p = InheritableWidgetStyle.field_M;
-        this.field_L.field_p = mf.field_e;
+        this.field_L.field_p = CanvasAndAudioSetup.field_e;
         this.field_G.field_p = MusicTrackData.field_n;
         this.field_K.field_p = SecondaryNodeDequeIterator.field_a;
         this.field_D.field_p = StrongCacheEntry.field_q;

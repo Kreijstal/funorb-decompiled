@@ -3,7 +3,7 @@
  */
 final class LoadingTextAndDialogState {
     static String[] field_d;
-    static qb field_a;
+    static AccountValidationResult field_a;
     static AsyncUrlDownload field_b;
     static boolean field_e;
     static int field_c;
@@ -20,7 +20,7 @@ final class LoadingTextAndDialogState {
         try {
           DualLinkNode.field_k = LoginCredentialType.field_f;
           if (param0 == 255) {
-            stackIn_9_0 = !(qb.field_a >= 13);
+            stackIn_9_0 = !(AccountValidationResult.field_a >= 13);
             MouseWheelSource.field_a = ConfirmedEmailAvailabilityValidator.createAccountSuccessResult(stackIn_9_0, false);
           } else {
             if (param0 < 100) {
@@ -36,7 +36,7 @@ final class LoadingTextAndDialogState {
           if (param3 >= 24) {
             return;
           }
-          field_a = (qb) null;
+          field_a = (AccountValidationResult) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

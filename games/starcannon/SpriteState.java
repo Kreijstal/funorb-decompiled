@@ -75,7 +75,7 @@ abstract class SpriteState extends DualLinkNode {
 
     final static void a(int param0, int param1, BitmapFont param2, BitmapFont param3) {
         try {
-          rh.field_h = param2;
+          ReflectionReplyAndUiResources.field_h = param2;
           NodeHashTableWithCursor.field_h = param3;
           LoadingTextAndDialogState.field_c = param1;
           if (param0 != 640) {

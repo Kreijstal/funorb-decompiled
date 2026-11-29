@@ -89,7 +89,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
             }
           }
           this.field_t.a(param0, 56, param3, this, param4);
-          wf.a(-107);
+          AchievementUnlockNotice.a(-107);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -208,7 +208,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
             WidgetThemeAndAccountAlphabet.field_n = LoginPanel.a(true, new CharSequence[]{(CharSequence) ((Object) WidgetThemeAndAccountAlphabet.field_n), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BufferedSocket.field_f)});
           }
           StripedProgressWidget.field_G.closeDialog(3);
-          ea.a(-101);
+          EventQueueAndGameDataSupport.a(-101);
         } else {
           StripedProgressWidget.field_G.showConnectionFailure(param0 + 109);
         }

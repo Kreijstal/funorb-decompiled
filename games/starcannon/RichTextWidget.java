@@ -32,7 +32,7 @@ class RichTextWidget extends InteractiveWidget {
           var7 = var5.getTextOriginX((UiWidget) (this), (byte) 12, param1);
           var8 = var5.getTextOriginY((byte) -69, (UiWidget) (this), param3);
           do {
-            ji.drawClippedDottedRectangle(2 + var6.field_k, 2 + var6.field_l, -140110815, -2 + (var8 + var6.field_h), -2 + var6.field_g + var7);
+            RasterAndIndexedSpriteHelpers.drawClippedDottedRectangle(2 + var6.field_k, 2 + var6.field_l, -140110815, -2 + (var8 + var6.field_h), -2 + var6.field_g + var7);
             var6 = var6.field_o;
           } while (var6 != null);
         }
@@ -169,7 +169,7 @@ class RichTextWidget extends InteractiveWidget {
           this.field_E = null;
           if (this.field_h) {
             var5_int = -this.field_s - param1 + AgeAndAchievementMenuResources.field_d;
-            var6 = -param3 + la.field_c - this.field_j;
+            var6 = -param3 + PowerupGuideAndOverlaySupport.field_c - this.field_j;
             this.field_E = this.findHotspotAt(var6, -256, var5_int);
           }
         } catch (RuntimeException runtimeException) {

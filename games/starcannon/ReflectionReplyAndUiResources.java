@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class rh extends IntrusiveNode {
+final class ReflectionReplyAndUiResources extends IntrusiveNode {
     int field_l;
     int field_k;
     static String field_g;
@@ -22,11 +22,11 @@ final class rh extends IntrusiveNode {
         field_h = null;
     }
 
-    private rh() throws Throwable {
+    private ReflectionReplyAndUiResources() throws Throwable {
         throw new Error();
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7;
         boolean stackIn_6_0 = false;
         var7 = 91 % ((param6 - 41) / 38);
@@ -95,13 +95,13 @@ final class rh extends IntrusiveNode {
         }
     }
 
-    final static hb a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
-        hb var8 = new hb(param7, param0, param2, param4, param3, param1);
+    final static PendingAchievementSubmission a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+        PendingAchievementSubmission var8 = new PendingAchievementSubmission(param7, param0, param2, param4, param3, param1);
         DelegatingCanvas.field_f.addLast(101, var8);
         if (param5 != -1893600464) {
-          rh.clearStaticReferences(false);
+          ReflectionReplyAndUiResources.clearStaticReferences(false);
         }
-        hb.a(-16, param6, var8);
+        PendingAchievementSubmission.writeAchievementSubmission(-16, param6, var8);
         return var8;
     }
 
@@ -134,10 +134,10 @@ final class rh extends IntrusiveNode {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          va var13 = null;
+          ReflectionCheckRequest var13 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          va var17 = null;
+          ReflectionCheckRequest var17 = null;
           Object var18 = null;
           Object var19 = null;
           java.lang.reflect.Field var20 = null;
@@ -156,7 +156,7 @@ final class rh extends IntrusiveNode {
           var23 = null;
           var12 = StarCannon.field_A;
           try {
-            var13 = (va) (CharacterEncodingAndFrameState.field_a.beginForward(-3905));
+            var13 = (ReflectionCheckRequest) (CharacterEncodingAndFrameState.field_a.beginForward(-3905));
             var17 = var13;
             if (var17 == null) {
               return;

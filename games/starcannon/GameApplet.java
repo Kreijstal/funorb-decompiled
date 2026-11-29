@@ -324,9 +324,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 WeightedCacheEntry.recordMaximumHeapMegabytes((byte) -6);
                 this.e(-121);
-                DisplayNameSelectionPanel.field_y = mf.a(ArchiveNetworkClient.field_n, (java.awt.Component) ((Object) DialogMessagePane.field_E), DiskCacheWorker.field_d, -21880);
+                DisplayNameSelectionPanel.field_y = CanvasAndAudioSetup.a(ArchiveNetworkClient.field_n, (java.awt.Component) ((Object) DialogMessagePane.field_E), DiskCacheWorker.field_d, -21880);
                 this.initializeClient(-108);
-                WeaponInstructionsAndLoginMethod.field_d = qb.a(true);
+                WeaponInstructionsAndLoginMethod.field_d = AccountValidationResult.a(true);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != SliderTrackRenderer.field_b) {
@@ -345,7 +345,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(WidgetThemeAndAccountAlphabet.field_k > var3)) {
                       this.renderAppletFrame((byte) -99);
-                      ea.postAwtWakeupEvent(DialogMessagePane.field_E, -90, LogoMeshAndSoftwareDrawing.field_e);
+                      EventQueueAndGameDataSupport.postAwtWakeupEvent(DialogMessagePane.field_E, -90, LogoMeshAndSoftwareDrawing.field_e);
                       break;
                     }
                     this.processClientTick((byte) 85);

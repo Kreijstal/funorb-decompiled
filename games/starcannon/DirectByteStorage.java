@@ -10,8 +10,8 @@ final class DirectByteStorage extends ByteStorage {
         NetworkGameClient.field_o = 0;
         PcmOutputWorker.field_f = 0;
         Bzip2State.field_a = param0;
-        ea.field_a = new MenuSelectionInput(2);
-        ea.field_a.initializeSelection(false, param1, -1, BufferedRandomAccessFile.a(AgeAndAchievementMenuResources.field_d, la.field_c, true));
+        EventQueueAndGameDataSupport.field_a = new MenuSelectionInput(2);
+        EventQueueAndGameDataSupport.field_a.initializeSelection(false, param1, -1, BufferedRandomAccessFile.a(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, true));
     }
 
     final void setBytes(int param0, byte[] param1) {
@@ -27,24 +27,24 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static qb getOrStartEmailValidation(String param0, byte param1) {
+    final static AccountValidationResult getOrStartEmailValidation(String param0, byte param1) {
         RuntimeException var2 = null;
-        qb stackIn_5_0 = null;
-        qb stackIn_7_0 = null;
+        AccountValidationResult stackIn_5_0 = null;
+        AccountValidationResult stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (LoadingTextAndDialogState.field_a.b(false) &&
-            !param0.equals(LoadingTextAndDialogState.field_a.a((byte) 2))) {
+          if (LoadingTextAndDialogState.field_a.hasValidationResponse(false) &&
+            !param0.equals(LoadingTextAndDialogState.field_a.getValidatedIdentifier((byte) 2))) {
             LoadingTextAndDialogState.field_a = SectorCacheStore.a(param0, 17);
           }
           if (param1 == -51) {
             stackIn_7_0 = LoadingTextAndDialogState.field_a;
             return stackIn_7_0;
           }
-          stackIn_5_0 = (qb) null;
+          stackIn_5_0 = (AccountValidationResult) null;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

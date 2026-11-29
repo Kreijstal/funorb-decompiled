@@ -103,7 +103,7 @@ final class ChatRecordAndNameSuggestionText {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            rh.a(var1, (byte) -68);
+            ReflectionReplyAndUiResources.a(var1, (byte) -68);
             PlayfieldEffect.field_b.backpatchByteLength(var1.position - var2, 31700);
           }
           return;
@@ -178,7 +178,7 @@ final class ChatRecordAndNameSuggestionText {
             stackIn_7_0 = NodeHashTableWithCursor.field_h.stringWidth(param0);
             return stackIn_7_0;
           }
-          stackIn_5_0 = rh.field_h.stringWidth(param0);
+          stackIn_5_0 = ReflectionReplyAndUiResources.field_h.stringWidth(param0);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -308,7 +308,7 @@ final class ChatRecordAndNameSuggestionText {
           if (param0 >= -124) {
             field_e = (String) null;
           }
-          if (this.field_s == va.field_j) {
+          if (this.field_s == ReflectionCheckRequest.field_j) {
             return 1;
           }
           if (TextLayout.field_f != 2) {
@@ -381,7 +381,7 @@ final class ChatRecordAndNameSuggestionText {
             stackIn_7_0 = NodeHashTableWithCursor.field_h.stringWidth(param0);
             return stackIn_7_0;
           }
-          stackIn_5_0 = rh.field_h.stringWidth(param0);
+          stackIn_5_0 = ReflectionReplyAndUiResources.field_h.stringWidth(param0);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

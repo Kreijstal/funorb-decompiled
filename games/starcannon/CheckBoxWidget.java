@@ -18,22 +18,22 @@ final class CheckBoxWidget extends InteractiveWidget {
     final static void a(byte param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        hb var4 = null;
+        PendingAchievementSubmission var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = StarCannon.field_A;
         try {
-          var4 = (hb) (DelegatingCanvas.field_f.beginForward(-3905));
+          var4 = (PendingAchievementSubmission) (DelegatingCanvas.field_f.beginForward(-3905));
           while (var4 != null) {
-            hb.a(107, param1, var4);
-            var4 = (hb) (DelegatingCanvas.field_f.nextForward(-16913));
+            PendingAchievementSubmission.writeAchievementSubmission(107, param1, var4);
+            var4 = (PendingAchievementSubmission) (DelegatingCanvas.field_f.nextForward(-16913));
           }
           var2 = ClientExceptionSupport.field_d.beginForward(-3905);
           if (param0 >= -27) {
             field_A = (String) null;
           }
           while (var2 != null) {
-            u.a(param1, 1);
+            AccountMenuAndOfferState.a(param1, 1);
             var2 = ClientExceptionSupport.field_d.nextForward(-16913);
           }
           return;
@@ -76,9 +76,9 @@ final class CheckBoxWidget extends InteractiveWidget {
     final static boolean f(int param0) {
         if (param0 != -23093) {
           CheckBoxWidget.f(-117);
-          return m.field_c;
+          return StartupAndTriangleRenderingSupport.field_c;
         }
-        return m.field_c;
+        return StartupAndTriangleRenderingSupport.field_c;
     }
 
     final void activateFromInput(int param0, int param1, int param2, int param3) {

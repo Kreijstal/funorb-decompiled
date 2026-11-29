@@ -37,7 +37,7 @@ final class SoundCache {
               var6 = ChatRecordAndNameSuggestionText.measureSelectedFontTextWidthWithIntGuard(DualLinkNode.field_h[var3_int], 26, true);
               var4 = var4 + ByteArrayPoolSupport.field_h;
               var7 = CharacterEncodingAndFrameState.field_b - (var6 >> 1);
-              if (rh.a(PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S << 1), param1, (rh.field_i << 1) + var6, -rh.field_i + var7, var4, param0, -89)) {
+              if (ReflectionReplyAndUiResources.containsPointInRectangle(PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S << 1), param1, (ReflectionReplyAndUiResources.field_i << 1) + var6, -ReflectionReplyAndUiResources.field_i + var7, var4, param0, -89)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }

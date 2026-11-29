@@ -60,7 +60,7 @@ final class IncomingChatAndAccountDialog {
           }
         }
         if (!param1) {
-          EmailLoginCredentials.field_e = ha.readHuffmanCompressedText(var8, 80, 0);
+          EmailLoginCredentials.field_e = UtcCalendarAndPacketHelpers.readHuffmanCompressedText(var8, 80, 0);
           RichTextLayout.field_o = null;
           return new ChatRecordAndNameSuggestionText(param1);
         }
@@ -68,7 +68,7 @@ final class IncomingChatAndAccountDialog {
         try {
           var9 = LabeledWidgetContainer.field_C.loadQuickChatPhrase(var5, -32769);
           EmailLoginCredentials.field_e = var9.e(-95);
-          if (ChatRecordAndNameSuggestionText.field_e.equals(we.field_i)) {
+          if (ChatRecordAndNameSuggestionText.field_e.equals(AccountIdentifierAndBytePoolState.field_i)) {
             stackIn_24_0 = null;
           } else {
             stackIn_24_0 = var9.field_s;

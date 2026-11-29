@@ -15,9 +15,9 @@ final class FullscreenCountdownAndTooltipState extends IntrusiveNode {
     final static int b(byte param0) {
         if (param0 != -18) {
           FullscreenCountdownAndTooltipState.resetTooltipState(-106);
-          return qb.field_a;
+          return AccountValidationResult.field_a;
         }
-        return qb.field_a;
+        return AccountValidationResult.field_a;
     }
 
     final static void resetTooltipState(int param0) {
@@ -27,7 +27,7 @@ final class FullscreenCountdownAndTooltipState extends IntrusiveNode {
         }
         AgeValidator.field_m = 0;
         RotarySelectorRenderer.field_h = false;
-        ua.field_a = -1;
+        Windows1252AndPowerupState.field_a = -1;
         AccountSessionAndAchievementIconState.field_c = null;
     }
 

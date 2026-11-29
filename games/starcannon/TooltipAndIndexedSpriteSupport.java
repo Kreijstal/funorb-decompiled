@@ -21,7 +21,7 @@ final class TooltipAndIndexedSpriteSupport {
           if (PowerupDescriptionsAndTypes.field_e == -1 &&
             FullscreenCountdownAndTooltipState.field_n == -1) {
             PowerupDescriptionsAndTypes.field_e = AgeAndAchievementMenuResources.field_d;
-            FullscreenCountdownAndTooltipState.field_n = la.field_c;
+            FullscreenCountdownAndTooltipState.field_n = PowerupGuideAndOverlaySupport.field_c;
           }
           boolean decompiledFrameRemainder0 = true;
           AgeValidator.field_m = AgeValidator.field_m + 1;
@@ -58,7 +58,7 @@ final class TooltipAndIndexedSpriteSupport {
               AgeValidator.field_m = 0;
             }
             ArchiveProvider.field_c = PowerupDescriptionsAndTypes.field_e;
-            ua.field_a = FullscreenCountdownAndTooltipState.field_n;
+            Windows1252AndPowerupState.field_a = FullscreenCountdownAndTooltipState.field_n;
             if (param1 == null) {
               if (var2_int != 0) {
                 RotarySelectorRenderer.field_h = true;
@@ -71,7 +71,7 @@ final class TooltipAndIndexedSpriteSupport {
           if (!RotarySelectorRenderer.field_h &&
             ProxyAuthenticationRequiredException.field_a > AgeValidator.field_m &&
             SectorCacheStore.field_d) {
-            ua.field_a = FullscreenCountdownAndTooltipState.field_n;
+            Windows1252AndPowerupState.field_a = FullscreenCountdownAndTooltipState.field_n;
             ArchiveProvider.field_c = PowerupDescriptionsAndTypes.field_e;
             AgeValidator.field_m = 0;
           }

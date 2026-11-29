@@ -51,7 +51,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
             } else {
               var11 = var11 + (-var9 + param4.field_f);
             }
-            ji.drawClippedDottedRectangle(var8 + 4, var9, -140110815, 2 + var11, var10 - 2);
+            RasterAndIndexedSpriteHelpers.drawClippedDottedRectangle(var8 + 4, var9, -140110815, 2 + var11, var10 - 2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -122,7 +122,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
           for (var8 = 0; param4.length > var8; var8++) {
             ValidationStatusWidget.field_I[var8] = new Sprite(317, 34);
           }
-          va.field_t = param4;
+          ReflectionCheckRequest.field_t = param4;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -151,7 +151,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        we var4_ref_we = null;
+        AccountIdentifierAndBytePoolState var4_ref_we = null;
         FullscreenCountdownAndTooltipState var5 = null;
         int var5_int = 0;
         int[] var6 = null;
@@ -166,7 +166,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
           var2 = var9.readUnsignedByte(7909);
           var3 = var9.readUnsignedByte(7909);
           if (var2 == 0) {
-            var4_ref_we = (we) (LoginIdentifier.field_h.beginForward(param0 - 3804));
+            var4_ref_we = (AccountIdentifierAndBytePoolState) (LoginIdentifier.field_h.beginForward(param0 - 3804));
             if (var4_ref_we == null) {
               SignupAndLowGraphicsResources.a((byte) 27);
               return;

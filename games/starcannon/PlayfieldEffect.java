@@ -396,7 +396,7 @@ final class PlayfieldEffect {
                       case 4:
                         var4 = this.field_d + (param0 >> 5);
                         if (WeightedObjectCache.field_d <= 8) {
-                          ea.field_b[WeightedObjectCache.field_d].a(this.field_q, 0, -125, var4, 128);
+                          EventQueueAndGameDataSupport.field_b[WeightedObjectCache.field_d].a(this.field_q, 0, -125, var4, 128);
                         }
                         if (WeightedObjectCache.field_d < 9) {
                           break regionExit1;
