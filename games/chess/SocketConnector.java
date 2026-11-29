@@ -8,7 +8,7 @@ abstract class SocketConnector {
     static String field_g;
     static boolean field_f;
     String field_a;
-    static tg field_b;
+    static WidgetThemeAndTooltipStyle field_b;
     int field_c;
     static boolean field_e;
 

@@ -10,11 +10,11 @@ final class li {
     static ResourceArchive field_g;
     static java.awt.Font field_f;
 
-    final static hg a(int param0, int param1) {
+    final static QuickChatParameterType a(int param0, int param1) {
         int var3 = 0;
-        hg[] var2;
+        QuickChatParameterType[] var2;
         int var4;
-        hg[] var5;
+        QuickChatParameterType[] var5;
         var4 = Chess.field_G;
         var5 = LobbyTableRow.l(2);
         var2 = var5;

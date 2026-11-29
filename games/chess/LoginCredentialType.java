@@ -33,15 +33,15 @@ final class LoginCredentialType {
         if (!param0) {
           return true;
         }
-        return in.field_a;
+        return FullscreenAndMenuSupport.field_a;
     }
 
     final static LobbyPlayerRow findLobbyPlayerById(byte param0, long param1) {
         if (param0 <= -75) {
-          return (LobbyPlayerRow) (d.field_Mb.get(param1, 3000));
+          return (LobbyPlayerRow) (LobbyTabbedPanel.field_Mb.get(param1, 3000));
         }
         LoginCredentialType.findLobbyPlayerById((byte) -33, -47L);
-        return (LobbyPlayerRow) (d.field_Mb.get(param1, 3000));
+        return (LobbyPlayerRow) (LobbyTabbedPanel.field_Mb.get(param1, 3000));
     }
 
     static {

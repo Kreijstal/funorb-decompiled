@@ -44,7 +44,7 @@ final class LobbyRosterAndInterfaceSupport {
           if (param0 != 13369344) {
             return;
           }
-          he.attachMouseListeners(-108, (java.awt.Component) ((Object) param1));
+          LobbyCheckbox.attachMouseListeners(-108, (java.awt.Component) ((Object) param1));
           if (null != GuestPlayConfirmationForm.field_L) {
             GuestPlayConfirmationForm.field_L.attach((byte) 123, (java.awt.Component) ((Object) param1));
           }
@@ -164,11 +164,11 @@ final class LobbyRosterAndInterfaceSupport {
                 var8 = 0;
                 if (var19 == 0) {
                   if (null == var7.field_I) {
-                    var7.field_Mb = new LobbyWidget(0L, hg.field_f);
+                    var7.field_Mb = new LobbyWidget(0L, QuickChatParameterType.field_f);
                     var7.addChildWidget((byte) 127, var7.field_Mb);
                     var7.field_Jb = new LobbyWidget(0L, sk.field_v);
                     var7.addChildWidget((byte) 127, var7.field_Jb);
-                    var7.field_Eb = new LobbyWidget(0L, hg.field_f);
+                    var7.field_Eb = new LobbyWidget(0L, QuickChatParameterType.field_f);
                     var7.addChildWidget((byte) 123, var7.field_Eb);
                     var7.field_Jb.field_fb = 2;
                     var7.hideDescendantAppearances(0);

@@ -6,7 +6,7 @@ final class ka implements WidgetRenderer {
     static String field_b;
     private int field_m;
     private int field_n;
-    static hg field_j;
+    static QuickChatParameterType field_j;
     private BitmapFont field_p;
     private int field_k;
     private int field_i;
@@ -91,13 +91,13 @@ final class ka implements WidgetRenderer {
         RuntimeException var2 = null;
         var3 = Chess.field_G;
         try {
-          var5 = (ChessMatchStatsSubmission) (nc.field_O.beginBackward(-18110));
+          var5 = (ChessMatchStatsSubmission) (MultiMarkerSliderWidget.field_O.beginBackward(-18110));
           if (param0 > -31) {
             return;
           }
           while (var5 != null) {
             sj.a(0, param1, var5);
-            var5 = (ChessMatchStatsSubmission) (nc.field_O.nextBackward((byte) -112));
+            var5 = (ChessMatchStatsSubmission) (MultiMarkerSliderWidget.field_O.nextBackward((byte) -112));
           }
           var4 = (fd) (InteractiveWidget.field_L.beginBackward(-18110));
           while (var4 != null) {
@@ -121,7 +121,7 @@ final class ka implements WidgetRenderer {
           field_e = null;
           return;
         }
-        field_j = (hg) null;
+        field_j = (QuickChatParameterType) null;
         field_g = null;
         field_j = null;
         field_b = null;
@@ -147,7 +147,7 @@ final class ka implements WidgetRenderer {
     static {
         field_b = "Report abuse";
         field_h = 1;
-        field_j = new hg(4, 1, 1, 1);
+        field_j = new QuickChatParameterType(4, 1, 1, 1);
         field_c = 0;
         field_e = "Creating your account";
     }

@@ -10,11 +10,11 @@ final class hm {
     static boolean field_g;
     static LobbyWidget[] field_c;
 
-    final static tg a(int param0) {
+    final static WidgetThemeAndTooltipStyle a(int param0) {
         if (param0 <= -54) {
           if (SocketConnector.field_b == null) {
-            SocketConnector.field_b = new tg();
-            SocketConnector.field_b.a(rb.field_b, 7829367);
+            SocketConnector.field_b = new WidgetThemeAndTooltipStyle();
+            SocketConnector.field_b.initializeWidgetThemeStyles(rb.field_b, 7829367);
             SocketConnector.field_b.field_n = 6;
             SocketConnector.field_b.field_h = rc.field_a;
             SocketConnector.field_b.field_l = 0;
@@ -26,7 +26,7 @@ final class hm {
           }
           return SocketConnector.field_b;
         }
-        return (tg) null;
+        return (WidgetThemeAndTooltipStyle) null;
     }
 
     public static void clearStaticReferences(byte param0) {

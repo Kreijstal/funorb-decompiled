@@ -396,7 +396,7 @@ final class MenuSelectionInput {
             return stackIn_32_0;
           }
           if (param0 == 12) {
-            stackIn_36_0 = MatchingFieldValidator.substituteIndexedPlaceholders(he.field_Lb, new String[]{param2}, (byte) -85);
+            stackIn_36_0 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyCheckbox.field_Lb, new String[]{param2}, (byte) -85);
             return stackIn_36_0;
           }
           if (param0 != 13) {

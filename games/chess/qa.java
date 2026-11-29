@@ -8,7 +8,7 @@ final class qa {
     static String field_b;
     static String field_g;
     static ResourceArchive field_c;
-    static id field_f;
+    static LobbyTabLayout field_f;
 
     final static void writeAppletSessionCookie(byte param0, String param1, java.applet.Applet param2) {
         try {

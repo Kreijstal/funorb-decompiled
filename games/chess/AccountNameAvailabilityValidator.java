@@ -148,7 +148,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var3_int = -38 / ((-49 - param0) / 62);
           var5 = (CharSequence) ((Object) param1);
-          if (!eb.a(var5, -1)) {
+          if (!RoundedTextButton.a(var5, -1)) {
             stackIn_3_0 = AsyncUrlDownload.field_b;
             return stackIn_3_0;
           }

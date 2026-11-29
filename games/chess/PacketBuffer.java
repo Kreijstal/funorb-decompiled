@@ -692,11 +692,11 @@ class PacketBuffer extends IntrusiveNode {
         this.data[param1 - param0 + this.position] = (byte)param0;
     }
 
-    final static j a(int param0) {
+    final static QuickChatCategoryDefinition a(int param0) {
         int var1_int = 0;
-        j var2 = null;
+        QuickChatCategoryDefinition var2 = null;
         int var3 = 0;
-        j stackIn_4_0 = null;
+        QuickChatCategoryDefinition stackIn_4_0 = null;
         Throwable decompiledCaughtException = null;
         IllegalArgumentException var1 = null;
         var3 = Chess.field_G;

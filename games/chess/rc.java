@@ -186,18 +186,18 @@ final class rc {
           LobbyTextIconWidget.field_Fb.closeQuickChatSubmenu(-116);
           if (param0 != vk.field_g) {
             GrowableIntArray.a(0);
-            hf.field_g = 0;
+            ArchiveLoadingTask.field_g = 0;
             return;
           }
-          hf.field_g = 0;
+          ArchiveLoadingTask.field_g = 0;
           return;
         }
         if (param0 == vk.field_g) {
-          hf.field_g = 0;
+          ArchiveLoadingTask.field_g = 0;
           return;
         }
         GrowableIntArray.a(0);
-        hf.field_g = 0;
+        ArchiveLoadingTask.field_g = 0;
     }
 
     public static void a(int param0) {

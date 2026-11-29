@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qc {
+final class QuickChatPhraseCache {
     static RgbSprite[][] field_d;
     private WeightedLruCache field_f;
     static long field_a;
@@ -10,7 +10,7 @@ final class qc {
     static int field_e;
     static String field_c;
 
-    final QuickChatPhraseDefinition a(byte param0, int param1) {
+    final QuickChatPhraseDefinition getQuickChatPhraseDefinition(byte param0, int param1) {
         QuickChatPhraseDefinition var3;
         byte[] var4;
         QuickChatPhraseDefinition var3Lifetime1;
@@ -37,7 +37,7 @@ final class qc {
         return var3Lifetime1;
     }
 
-    final static String a(CharSequence param0, boolean param1, byte param2) {
+    final static String getDisplayNameStructureError(CharSequence param0, boolean param1, byte param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_8_0 = null;
@@ -68,7 +68,7 @@ final class qc {
             var4 = DualLinkDeque.a(param0, -2);
             if (param2 < 63) {
               var9 = (CharSequence) null;
-              qc.a((CharSequence) null, false, (byte) 34);
+              QuickChatPhraseCache.getDisplayNameStructureError((CharSequence) null, false, (byte) 34);
             }
             if (var4 != null &&
               var4.length() >= 1) {
@@ -124,7 +124,7 @@ final class qc {
         field_d = (RgbSprite[][]) null;
     }
 
-    qc(int param0, ResourceArchive param1, ResourceArchive param2, ui param3) {
+    QuickChatPhraseCache(int param0, ResourceArchive param1, ResourceArchive param2, ui param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

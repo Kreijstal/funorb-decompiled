@@ -115,7 +115,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             stackIn_30_0 = 0;
                             stackIn_31_1 = (var2 == 12);
                             var3 = GameAppletShell.a(stackIn_30_0, stackIn_31_1);
-                            d.a((byte) 126, var3);
+                            LobbyTabbedPanel.appendUniqueChatMessage((byte) 126, var3);
                           }
                         }
                       }
@@ -152,7 +152,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (this.field_g) {
           return -1;
         }
-        if (!nc.j(param0 ^ 127)) {
+        if (!MultiMarkerSliderWidget.canAttemptLogin(param0 ^ 127)) {
           return -1;
         }
         if (ValidatedTextField.field_ab) {
@@ -352,7 +352,7 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     private final static void e(int param0) {
         li.field_f = null;
-        ga.field_a = null;
+        ClientDisplaySupport.field_a = null;
         if (param0 != -5) {
           NetworkGameClient.i(110);
         }
@@ -443,7 +443,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 != 0 &&
             LobbyContextMenu.field_Lb == 0 &&
             StripedProgressWidget.field_Q == 11 &&
-            !nc.j(125)) {
+            !MultiMarkerSliderWidget.canAttemptLogin(125)) {
             NetworkGameClient.i(-29025);
           }
           if (-1 != LobbyContextMenu.field_Lb &&
@@ -497,7 +497,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if ((LobbyContextMenu.field_Lb != -1 &&
           LobbyContextMenu.field_Lb != 0 ||
-          nc.j(121)) &&
+          MultiMarkerSliderWidget.canAttemptLogin(121)) &&
           ud.correctedCurrentTimeMillis(2) >= DequeWidgetContainer.field_E) {
           ValidatedTextField.field_ab = false;
           if (LobbyContextMenu.field_Lb != -1 &&
@@ -507,7 +507,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (LobbyContextMenu.field_Lb == 0 &&
-          !nc.j(121)) {
+          !MultiMarkerSliderWidget.canAttemptLogin(121)) {
           ViewportSizingController.field_n = false;
         }
         if (0 == il.field_a &&
@@ -556,7 +556,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             stackIn_103_1 = 2;
             stackIn_103_2 = LabeledWidgetContainer.field_O;
             stackIn_104_3 = !(gf.field_e);
-            StatefulWidgetRenderer.a(stackIn_101_0, stackIn_103_1, stackIn_103_2, stackIn_104_3);
+            StatefulWidgetRenderer.showLoginDialog(stackIn_101_0, stackIn_103_1, stackIn_103_2, stackIn_104_3);
           }
           if (RichTextWidget.field_X) {
             BirthDateChatEnableForm.b(true);
@@ -583,7 +583,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (il.field_a == 11) {
           if (null != MidiNoteMask.field_o && (!MidiNoteMask.field_o.ensureIndexLoaded((byte) 123) ||
             !MidiNoteMask.field_o.tryLoadAllGroups((byte) -40))) {
-            StatefulWidgetRenderer.a(-20, CachedArchiveSource.formatArchiveLoadingProgress(ChessBoardState.field_a, DialogMessagePane.field_T, MidiNoteMask.field_o, -123), 0.0f);
+            StatefulWidgetRenderer.setStartupLoadingStatus(-20, CachedArchiveSource.formatArchiveLoadingProgress(ChessBoardState.field_a, DialogMessagePane.field_T, MidiNoteMask.field_o, -123), 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -600,14 +600,14 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (null != wj.field_c) {
             stackIn_134_0 = (!wj.field_c.pollArchiveLoadingProgress(-1)) ? 0 : 1;
             var4Lifetime1 = stackIn_134_0;
-            StatefulWidgetRenderer.a(-20, wj.field_c.field_d, wj.field_c.field_i);
+            StatefulWidgetRenderer.setStartupLoadingStatus(-20, wj.field_c.field_d, wj.field_c.field_i);
           }
           if (var4Lifetime1 != 0) {
             il.field_a = 20;
           }
         }
         if (!param0 &&
-          hf.field_a) {
+          ArchiveLoadingTask.field_a) {
           IntrusiveNodeHashTable.a(DirectByteStorage.field_h, (byte) -114);
           this.recreateAppletCanvas((byte) 125);
           LobbyRosterAndInterfaceSupport.attachCanvasInputListeners(13369344, DirectByteStorage.field_h);

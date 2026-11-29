@@ -29,7 +29,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         if (param0 >= -21) {
           return true;
         }
-        return !pi.field_c.b((byte) 98) ? true : false;
+        return !pi.field_c.isNameCheckComplete((byte) 98) ? true : false;
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

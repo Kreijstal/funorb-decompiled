@@ -148,7 +148,7 @@ final class mk {
               var14 = stackIn_11_0;
               var12.addChildWidget((byte) 127, var12.field_Qb);
               var12.field_Qb.field_fb = 1;
-              var12.field_uc = new LobbyWidget(0L, hg.field_f);
+              var12.field_uc = new LobbyWidget(0L, QuickChatParameterType.field_f);
               var12.addChildWidget((byte) 125, var12.field_uc);
               var12.field_Zb = new LobbyWidget(0L, sk.field_v);
               var12.addChildWidget((byte) 126, var12.field_Zb);
@@ -156,7 +156,7 @@ final class mk {
               var12.field_nc = new LobbyWidget(0L, sk.field_v);
               var12.addChildWidget((byte) 125, var12.field_nc);
               var12.field_nc.field_z = 0;
-              var12.field_tc = new LobbyWidget(0L, hg.field_f);
+              var12.field_tc = new LobbyWidget(0L, QuickChatParameterType.field_f);
               var12.addChildWidget((byte) 123, var12.field_tc);
               var12.field_tc.field_fb = 2;
               stackIn_13_0 = var12;
@@ -170,7 +170,7 @@ final class mk {
               } else {
                 stackIn_14_1 = null;
                 stackIn_14_2 = null;
-                stackIn_14_4 = hg.field_f;
+                stackIn_14_4 = QuickChatParameterType.field_f;
               }
               stackIn_13_0.field_fc = new LobbyWidget(stackIn_13_3, stackIn_14_4);
               var12.addChildWidget((byte) 123, var12.field_fc);
@@ -216,12 +216,12 @@ final class mk {
               } else {
                 stackIn_33_1 = null;
                 stackIn_33_2 = null;
-                stackIn_33_4 = hg.field_f;
+                stackIn_33_4 = QuickChatParameterType.field_f;
               }
               stackIn_32_0.field_gc = new LobbyWidget(stackIn_32_3, stackIn_33_4);
               var12.addChildWidget((byte) 124, var12.field_gc);
               var12.field_gc.field_fb = 2;
-              var12.field_Nb = new LobbyWidget(0L, hg.field_f);
+              var12.field_Nb = new LobbyWidget(0L, QuickChatParameterType.field_f);
               var12.addChildWidget((byte) 127, var12.field_Nb);
               var12.field_mc = new LobbyWidget(0L, sj.field_k);
               var12.addChildWidget((byte) 127, var12.field_mc);
@@ -334,7 +334,7 @@ final class mk {
                   if (var12.field_Yb) {
                     var12.field_Qb.field_db = bc.field_a;
                   } else {
-                    var12.field_Qb.field_db = in.field_h;
+                    var12.field_Qb.field_db = FullscreenAndMenuSupport.field_h;
                   }
                   decompiledFrameRemainder1 = false;
                 }
@@ -369,12 +369,12 @@ final class mk {
               stackIn_72_0 = (bo.field_c) ? 250 : 200;
               var33_intLifetime1 = stackIn_72_0;
               var12.field_fc.setWidgetBounds(var33_intLifetime1, -var33_intLifetime1 + 365 - 2, -2147483648, SoundCache.field_g, var31);
-              var34_int = qc.field_e;
+              var34_int = QuickChatPhraseCache.field_e;
               if ((var14Lifetime1 & 1 << BufferedSocket.field_p) != 0) {
                 var50_ref = sh.field_b[var12.field_ic];
                 var12.field_kc.field_jb = var50_ref;
                 var12.field_kc.setWidgetBounds(var34_int, var50_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
-                var34_int = var34_int + (var50_ref.field_v + qc.field_e);
+                var34_int = var34_int + (var50_ref.field_v + QuickChatPhraseCache.field_e);
               }
               if ((var14Lifetime1 & 1 << IntrusiveDequeIterator.field_f) != 0) {
                 if (!var12.field_Pb) {
@@ -392,13 +392,13 @@ final class mk {
                 var51_ref = stackIn_83_0[stackIn_84_1];
                 var12.field_Eb.field_jb = var51_ref;
                 var12.field_Eb.setWidgetBounds(var34_int, var51_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
-                var34_int = var34_int + (qc.field_e + var51_ref.field_v);
+                var34_int = var34_int + (QuickChatPhraseCache.field_e + var51_ref.field_v);
               }
               if ((1 << SocketArchiveNetworkClient.field_t & var14Lifetime1) != 0) {
                 var52_ref = gi.field_c[-1 + var12.field_Mb];
                 var12.field_Ib.field_jb = var52_ref;
                 var12.field_Ib.setWidgetBounds(var34_int, var52_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
-                var34_int = var34_int + (var52_ref.field_v + qc.field_e);
+                var34_int = var34_int + (var52_ref.field_v + QuickChatPhraseCache.field_e);
               }
               if ((var14Lifetime1 & 1 << IsaacCipher.field_d) != 0) {
                 stackIn_89_0 = DualLinkDeque.field_c;
@@ -410,7 +410,7 @@ final class mk {
                 var53_ref = stackIn_89_0[stackIn_92_1];
                 var12.field_Wb.field_jb = var53_ref;
                 var12.field_Wb.setWidgetBounds(var34_int, var53_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
-                var34_int = var34_int + (var53_ref.field_v + qc.field_e);
+                var34_int = var34_int + (var53_ref.field_v + QuickChatPhraseCache.field_e);
               }
               if (null != ClientContextException.field_b) {
                 for (var36Lifetime1 = 0; qa.field_e > var36Lifetime1; var36Lifetime1++) {
@@ -420,7 +420,7 @@ final class mk {
                     var54 = var42;
                     var12.field_Ob[var36Lifetime1].field_jb = var42;
                     var12.field_Ob[var36Lifetime1].setWidgetBounds(var34_int, var54.field_v, -2147483648, var12.field_fc.field_pb, 0);
-                    var34_int = var34_int + (var54.field_v + qc.field_e);
+                    var34_int = var34_int + (var54.field_v + QuickChatPhraseCache.field_e);
                   }
                 }
               }
@@ -495,11 +495,11 @@ final class mk {
             }
             for (var34_intLifetime2 = 0; qa.field_e > var34_intLifetime2; var34_intLifetime2++) {
               if (var12.field_Ob[var34_intLifetime2].field_F) {
-                if (in.field_f == null) {
+                if (FullscreenAndMenuSupport.field_f == null) {
                   var35 = null;
                 } else {
-                  if (in.field_f[var34_intLifetime2] != null) {
-                    var35 = in.field_f[var34_intLifetime2][var12.field_sc[var34_intLifetime2] & 255];
+                  if (FullscreenAndMenuSupport.field_f[var34_intLifetime2] != null) {
+                    var35 = FullscreenAndMenuSupport.field_f[var34_intLifetime2][var12.field_sc[var34_intLifetime2] & 255];
                   } else {
                     var35 = null;
                   }

@@ -61,7 +61,7 @@ final class AccountNameCheck {
         field_f = null;
     }
 
-    final void a(boolean param0, int param1) {
+    final void completeNameCheck(boolean param0, int param1) {
         if (param1 == -1730123902) {
           this.field_h = param0 ? true : false;
           this.field_c = true;
@@ -72,7 +72,7 @@ final class AccountNameCheck {
         this.field_c = true;
     }
 
-    final boolean b(byte param0) {
+    final boolean isNameCheckComplete(byte param0) {
         if (param0 < 94) {
           AccountNameCheck.clearStaticReferences(35);
           return this.field_c;
@@ -80,7 +80,7 @@ final class AccountNameCheck {
         return this.field_c;
     }
 
-    final boolean c(int param0) {
+    final boolean getNameCheckResult(int param0) {
         if (param0 > -14) {
           this.field_b = (String) null;
           return this.field_h;
@@ -88,7 +88,7 @@ final class AccountNameCheck {
         return this.field_h;
     }
 
-    final String a(byte param0) {
+    final String getCheckedAccountName(byte param0) {
         int var2 = 34 % ((param0 + 10) / 60);
         return this.field_b;
     }

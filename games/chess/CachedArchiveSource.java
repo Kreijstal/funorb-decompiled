@@ -425,7 +425,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (null == ArchiveIndex.field_a) {
             if (DirectByteStorage.field_f) {
               if (ValidationStatusWidget.i((byte) -121) > 30000L) {
-                n.field_c = nc.field_Q;
+                n.field_c = MultiMarkerSliderWidget.field_Q;
                 if (var13 != 0) {
                   n.field_c = li.field_b;
                 }

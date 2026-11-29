@@ -362,7 +362,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
               }
               if (sk.field_t >= 2 &&
-                ok.field_Jb[12]) {
+                ScrollableLobbyPane.field_Jb[12]) {
                 var11 = 0;
                 var13 = 0;
                 var10 = 0;
@@ -387,10 +387,10 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 var9 >= 0 &&
                 IndexedSpriteState.field_n != null && (!param1 ||
                 !ud.field_b)) {
-                d.field_Gb = false;
-                if (null == d.field_Jb) {
+                LobbyTabbedPanel.field_Gb = false;
+                if (null == LobbyTabbedPanel.field_Jb) {
                   bi.field_d = new boolean[qa.field_e];
-                  d.field_Jb = new byte[qa.field_e];
+                  LobbyTabbedPanel.field_Jb = new byte[qa.field_e];
                 }
                 MatchPointerControl.field_g = false;
                 for (var17_int = 0; var7 > var17_int; var17_int++) {
@@ -398,7 +398,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 b.a(var9, -78, 0, -1, var7, -1, param0, param1);
                 if (sk.field_t >= 2 &&
-                  ok.field_Jb[12]) {
+                  ScrollableLobbyPane.field_Jb[12]) {
                   MatchPointerControl.field_g = true;
                 }
                 if (!MatchPointerControl.field_g) {
@@ -439,11 +439,11 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                     var18_ref = LobbyTableRow.field_qc[var7][var9];
                   }
                 }
-                if (null == in.field_f) {
+                if (null == FullscreenAndMenuSupport.field_f) {
                   var19 = null;
                 } else {
-                  if (null != in.field_f[var7]) {
-                    var19 = in.field_f[var7][var9];
+                  if (null != FullscreenAndMenuSupport.field_f[var7]) {
+                    var19 = FullscreenAndMenuSupport.field_f[var7][var9];
                   } else {
                     var19 = null;
                   }
@@ -505,7 +505,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 if (var4_int != 0 &&
                   !MatchPointerControl.field_g) {
                   var22 = null;
-                  if (d.field_Gb) {
+                  if (LobbyTabbedPanel.field_Gb) {
                     var22 = "</col>" + DisplayMode.field_h + "<col=A00000>";
                     var25Lifetime1 = var22;
                     var22 = var25Lifetime1;
@@ -531,7 +531,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                     }
                   }
                   if (var23 != 0) {
-                    var21 = eb.field_G + (String) (var22);
+                    var21 = RoundedTextButton.field_G + (String) (var22);
                   } else {
                     var21 = MatchingFieldValidator.substituteIndexedPlaceholders(TextLineMetrics.field_b, new String[]{(String) (var22)}, (byte) -100);
                   }

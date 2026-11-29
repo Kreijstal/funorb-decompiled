@@ -124,7 +124,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var5 = (this.field_y >> 1) + param3 + this.field_u;
           var6 = param0 - (-this.field_r - (this.field_C >> 1));
           var8 = this.field_O.getValidationStatus(21314);
-          if (in.field_g == var8) {
+          if (FullscreenAndMenuSupport.field_g == var8) {
             var16 = AccountNameAvailabilityValidator.field_p[0];
             var9 = var16.field_v << 1;
             var10 = var16.field_u << 1;
@@ -188,7 +188,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var5Lifetime1 = (this.field_y >> 1) + param3 + this.field_u;
         var6Lifetime1 = param0 - (-this.field_r - (this.field_C >> 1));
         var8Lifetime1 = this.field_O.getValidationStatus(21314);
-        if (in.field_g == var8Lifetime1) {
+        if (FullscreenAndMenuSupport.field_g == var8Lifetime1) {
           var20 = AccountNameAvailabilityValidator.field_p[0];
           var9Lifetime1 = var20.field_v << 1;
           var10Lifetime1 = var20.field_u << 1;
@@ -272,7 +272,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             LobbyContactSupport.field_d = param2;
             TextHotspotBounds.field_n = param1;
             DiskCacheWorker.field_a = param10;
-            qc.field_a = param7;
+            QuickChatPhraseCache.field_a = param7;
             LobbyTableRow.field_Kb = param0;
             bk.field_n = param11;
             if (null != TextHotspotBounds.field_n.field_d) {

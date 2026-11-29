@@ -545,7 +545,7 @@ final class MusicPatch extends IntrusiveNode {
               var31 = var15[1 + var29Lifetime3Lifetime1];
               var32 = (var30 - var27Lifetime6Lifetime1) / 2 + (-var27Lifetime6Lifetime1 + var30) * var28;
               for (var33 = var27Lifetime6Lifetime1; var33 < var30; var33++) {
-                var34 = hf.floorDivideByPositiveDivisor(var32, 1022407519, var30 - var27Lifetime6Lifetime1);
+                var34 = ArchiveLoadingTask.floorDivideByPositiveDivisor(var32, 1022407519, var30 - var27Lifetime6Lifetime1);
                 this.field_k[var33] = (byte)(32 + this.field_k[var33] * var34 >> 6);
                 var32 = var32 + (var31 - var28);
               }
@@ -584,7 +584,7 @@ final class MusicPatch extends IntrusiveNode {
               var37 = var27Lifetime7Lifetime1;
               var33Lifetime1 = var37;
               while (var30Lifetime1Lifetime1 > var37) {
-                var34Lifetime1 = hf.floorDivideByPositiveDivisor(var32Lifetime1, 1022407519, -var27Lifetime7Lifetime1 + var30Lifetime1Lifetime1);
+                var34Lifetime1 = ArchiveLoadingTask.floorDivideByPositiveDivisor(var32Lifetime1, 1022407519, -var27Lifetime7Lifetime1 + var30Lifetime1Lifetime1);
                 var35 = (this.field_q[var37] & 255) + var34Lifetime1;
                 if (0 > var35) {
                   var35 = 0;
@@ -670,7 +670,7 @@ final class MusicPatch extends IntrusiveNode {
             return false;
           }
           vg.field_a = ag.field_a[EncodedNameLoginCredentials.field_h];
-          d.field_Ib = ArchiveSourceManager.field_a[EncodedNameLoginCredentials.field_h];
+          LobbyTabbedPanel.field_Ib = ArchiveSourceManager.field_a[EncodedNameLoginCredentials.field_h];
           if (param0 != 18954) {
             var3 = (java.awt.Canvas) null;
             MusicPatch.drawRasterToCanvas(-30, (byte) -26, (java.awt.Canvas) null, 72);

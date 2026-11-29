@@ -255,7 +255,7 @@ final class MusicPatchPcmStream extends PcmStream {
         boolean stackIn_40_10;
         boolean stackIn_42_11 = false;
         int var2;
-        nc.i(20579);
+        MultiMarkerSliderWidget.expireLobbyRowTransitions(20579);
         if (param0 != -78) {
           MusicPatchPcmStream.a((byte) 66, true);
         }
@@ -294,11 +294,11 @@ final class MusicPatchPcmStream extends PcmStream {
               EditableTextField.field_U.writeCipheredByte(57, param0 ^ 28);
               SocketArchiveNetworkClient.field_w = false;
             }
-            if (!tg.field_p) {
+            if (!WidgetThemeAndTooltipStyle.field_p) {
               return;
             }
             EditableTextField.field_U.writeCipheredByte(10, -68);
-            tg.field_p = false;
+            WidgetThemeAndTooltipStyle.field_p = false;
             return;
           }
           var2 = 0;
@@ -320,11 +320,11 @@ final class MusicPatchPcmStream extends PcmStream {
           EditableTextField.field_U.writeCipheredByte(57, param0 ^ 28);
           SocketArchiveNetworkClient.field_w = false;
         }
-        if (!tg.field_p) {
+        if (!WidgetThemeAndTooltipStyle.field_p) {
           return;
         }
         EditableTextField.field_U.writeCipheredByte(10, -68);
-        tg.field_p = false;
+        WidgetThemeAndTooltipStyle.field_p = false;
     }
 
     final int getSchedulingCost() {

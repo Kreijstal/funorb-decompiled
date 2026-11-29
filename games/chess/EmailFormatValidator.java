@@ -24,7 +24,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           dc.field_q.addChildWidget((byte) 127, SoundCache.field_h);
         }
         dc.field_q.addChildWidget((byte) 124, ArrayWidgetContainer.field_G);
-        LoginPanel.field_W = new id(DirectByteStorage.field_c, dc.field_q);
+        LoginPanel.field_W = new LobbyTabLayout(DirectByteStorage.field_c, dc.field_q);
         ByteArrayPoolSupport.field_d = new LobbyWidget(0L, (LobbyWidget) null);
         ByteArrayPoolSupport.field_d.addChildWidget((byte) 124, LoginPanel.field_W.field_a);
         ByteArrayPoolSupport.field_d.addChildWidget((byte) 123, LobbyTableRow.field_cc);

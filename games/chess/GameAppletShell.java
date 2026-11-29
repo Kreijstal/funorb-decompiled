@@ -132,7 +132,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   return;
                 }
               }
-              hf.field_a = true;
+              ArchiveLoadingTask.field_a = true;
             }
             return;
           }
@@ -364,7 +364,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             var7 != 0) {
             var5 = var2.readUnsignedShort(674914976);
             try {
-              var6 = ProxyAuthenticationRequiredException.field_b.a((byte) 79, var5);
+              var6 = ProxyAuthenticationRequiredException.field_b.getQuickChatPhraseDefinition((byte) 79, var5);
               HuffmanCodec.field_g = var6.getPhrasePreviewText((byte) -125);
               if (!oh.field_e.equals(LobbyWidget.field_J)) {
                 stackIn_39_0 = var6.field_u;
@@ -943,7 +943,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           wc.field_x = true;
           b.field_f = true;
           od.field_W = true;
-          hf.field_a = false;
+          ArchiveLoadingTask.field_a = false;
           GzipInflater.field_g = ud.correctedCurrentTimeMillis(2);
           if (param0 != 125) {
             field_k = (String) null;

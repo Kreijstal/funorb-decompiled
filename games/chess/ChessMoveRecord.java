@@ -71,7 +71,7 @@ final class ChessMoveRecord {
             return stackIn_6_0;
           }
           if (255 < var2_int) {
-            stackIn_10_0 = ok.field_Ob;
+            stackIn_10_0 = ScrollableLobbyPane.field_Ob;
             return stackIn_10_0;
           }
           var3 = gl.splitOnCharacter((byte) -118, '.', param0);

@@ -10,7 +10,7 @@ final class wg extends MatchPointerControl {
     private RgbSprite field_t;
     private IndexedSprite field_m;
     private boolean field_v;
-    static hg field_r;
+    static QuickChatParameterType field_r;
     int field_y;
     static String field_p;
     static ResourceArchive field_q;
@@ -422,7 +422,7 @@ final class wg extends MatchPointerControl {
     }
 
     static {
-        field_r = new hg(8, 0, 4, 1);
+        field_r = new QuickChatParameterType(8, 0, 4, 1);
         field_B = -1;
     }
 }

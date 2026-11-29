@@ -5,7 +5,7 @@ final class an {
     static boolean field_c;
     static String field_d;
     static int field_e;
-    static hg field_b;
+    static QuickChatParameterType field_b;
     static String field_a;
 
     public static void clearStaticReferences(byte param0) {
@@ -50,6 +50,6 @@ final class an {
     static {
         field_d = "To play a multiplayer game, please log in or create a free account.";
         field_c = false;
-        field_b = new hg(6, 0, 4, 2);
+        field_b = new QuickChatParameterType(6, 0, 4, 2);
     }
 }

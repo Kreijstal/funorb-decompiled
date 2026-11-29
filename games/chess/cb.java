@@ -46,7 +46,7 @@ final class cb {
             ImageProducerRasterBuffer.field_o = ImageProducerRasterBuffer.field_o + 1;
             if (0 > AccountAndLobbyOverlaySupport.field_e) {
               for (var2 = 0; var2 < 112; var2++) {
-                ok.field_Jb[var2] = false;
+                ScrollableLobbyPane.field_Jb[var2] = false;
               }
               AccountAndLobbyOverlaySupport.field_e = sc.field_i;
             } else {
@@ -54,10 +54,10 @@ final class cb {
                 var2 = IntrusiveNodeHashTable.field_h[sc.field_i];
                 sc.field_i = 1 + sc.field_i & 127;
                 if (0 <= var2) {
-                  ok.field_Jb[var2] = true;
+                  ScrollableLobbyPane.field_Jb[var2] = true;
                   continue;
                 }
-                ok.field_Jb[~var2] = false;
+                ScrollableLobbyPane.field_Jb[~var2] = false;
               }
             }
             ta.field_y = ce.field_e;

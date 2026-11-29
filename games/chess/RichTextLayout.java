@@ -10,7 +10,7 @@ final class RichTextLayout extends TextLayout {
     private int field_n;
     private int field_l;
     private int field_o;
-    static hg field_g;
+    static QuickChatParameterType field_g;
     private BitmapFont field_h;
 
     final void layoutSingleLineCentered(int param0, String param1, int param2, int param3, BitmapFont param4) {
@@ -361,6 +361,6 @@ final class RichTextLayout extends TextLayout {
     }
 
     static {
-        field_g = new hg(2, 4, 4, 0);
+        field_g = new QuickChatParameterType(2, 4, 4, 0);
     }
 }

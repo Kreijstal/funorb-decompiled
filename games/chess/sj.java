@@ -113,15 +113,15 @@ final class sj implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        nc var12 = null;
+        MultiMarkerSliderWidget var12 = null;
         var11 = Chess.field_G;
         try {
-          if (!(param4 instanceof nc)) {
+          if (!(param4 instanceof MultiMarkerSliderWidget)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param4);
           }
-          var12 = (nc) (stackIn_4_0);
+          var12 = (MultiMarkerSliderWidget) (stackIn_4_0);
           if (var12 == null) {
           }
           SoftwareRasterizer.fillRectangle(param1 + param4.field_u, param4.field_r + param2, param4.field_y, param4.field_C, this.field_o);
@@ -129,8 +129,8 @@ final class sj implements WidgetRenderer {
           var8 = param4.field_u + param1 + var12.field_U;
           var9 = var12.field_M + (param4.field_r + param2);
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_r);
-          for (var10 = -1 + var12.a(-1); var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var8 + var12.a(var10, (byte) 86) * var7 / var12.f((byte) 118), var9, this.field_q, this.field_b);
+          for (var10 = -1 + var12.getMarkerCount(-1); var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var8 + var12.getMarkerPosition(var10, (byte) 86) * var7 / var12.getSliderRange((byte) 118), var9, this.field_q, this.field_b);
           }
           if (param0 < 58) {
             sj.a((byte) 20);

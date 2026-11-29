@@ -279,7 +279,7 @@ final class GrowableIntArray {
           if (param3) {
             if (SecondaryNodeDeque.field_g == pi.field_d.field_d) {
               var13 = pi.field_d;
-              var14 = MatchingFieldValidator.substituteIndexedPlaceholders(qc.field_c, new String[]{param0}, (byte) -54);
+              var14 = MatchingFieldValidator.substituteIndexedPlaceholders(QuickChatPhraseCache.field_c, new String[]{param0}, (byte) -54);
               var13.field_b.addContextMenuItem((byte) -12, var14, 16);
             } else {
               var11 = pi.field_d;

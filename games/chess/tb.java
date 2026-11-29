@@ -79,14 +79,14 @@ final class tb {
           stackIn_19_0 = la.field_c;
           stackIn_20_1 = (param2) && (!param1) && (ModalDialogHost.field_V);
           ((LobbyWidget) (Object) stackIn_19_0).updateRootWidgetInput(stackIn_20_1, (byte) 88);
-          LoginPanel.field_W.field_a.f((byte) 109);
+          LoginPanel.field_W.field_a.processTabSelection((byte) 109);
           if (LobbyTableRow.field_cc.field_L != 0) {
-            tg.field_p = true;
+            WidgetThemeAndTooltipStyle.field_p = true;
           }
           if (0 != ImageProducerRasterBuffer.field_l.field_L && (AlphaWidgetContainer.field_U ||
             !(0 >= cl.field_d) ||
             !(sk.field_t < 2) &&
-            ok.field_Jb[12])) {
+            ScrollableLobbyPane.field_Jb[12])) {
             ArchiveLoadingProgress.a(0, param0);
           }
           if (wj.field_g.field_L != 0) {
@@ -111,9 +111,9 @@ final class tb {
         stackIn_58_0 = la.field_c;
         stackIn_59_1 = (param2) && (!param1) && (ModalDialogHost.field_V);
         ((LobbyWidget) (Object) stackIn_58_0).updateRootWidgetInput(stackIn_59_1, (byte) 88);
-        LoginPanel.field_W.field_a.f((byte) 109);
+        LoginPanel.field_W.field_a.processTabSelection((byte) 109);
         if (LobbyTableRow.field_cc.field_L != 0) {
-          tg.field_p = true;
+          WidgetThemeAndTooltipStyle.field_p = true;
         }
         if (0 != ImageProducerRasterBuffer.field_l.field_L) {
           if (AlphaWidgetContainer.field_U) {
@@ -123,7 +123,7 @@ final class tb {
               ArchiveLoadingProgress.a(0, param0);
             } else {
               if (sk.field_t >= 2 &&
-                ok.field_Jb[12]) {
+                ScrollableLobbyPane.field_Jb[12]) {
                 ArchiveLoadingProgress.a(0, param0);
               }
             }

@@ -129,7 +129,7 @@ final class QuickChatMenu extends LobbyWidget {
               if (var4 != AccountRegistrationPanel.field_R.field_h) {
                 stackIn_45_0 = ie.field_b;
               } else {
-                stackIn_45_0 = in.field_d;
+                stackIn_45_0 = FullscreenAndMenuSupport.field_d;
               }
               var9 = stackIn_45_0;
               var1_int = var1_int + MouseWheelInput.field_b;
@@ -470,7 +470,7 @@ final class QuickChatMenu extends LobbyWidget {
           rc.b(0);
           return true;
         }
-        int var6 = d.field_Ib;
+        int var6 = LobbyTabbedPanel.field_Ib;
         if (var6 <= 0) {
           return false;
         }

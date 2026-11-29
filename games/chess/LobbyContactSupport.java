@@ -317,7 +317,7 @@ final class LobbyContactSupport {
               return;
             }
           }
-          he.a(var6Lifetime1, var7_ref, true);
+          LobbyCheckbox.insertNodeBefore(var6Lifetime1, var7_ref, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

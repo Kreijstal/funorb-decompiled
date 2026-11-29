@@ -75,7 +75,7 @@ final class ContactListRow extends LobbyWidget {
           LobbyOverlayState.field_e.processPointerInput(-120, IndexedSpriteState.field_d, AwtRasterBuffer.field_h, true);
           LobbyOverlayState.field_e.advanceDialogs((byte) 70);
           while (MusicPatch.d(param0 ^ -19010)) {
-            LobbyOverlayState.field_e.processKeyInput(d.field_Ib, 57, vg.field_a);
+            LobbyOverlayState.field_e.processKeyInput(LobbyTabbedPanel.field_Ib, 57, vg.field_a);
           }
           if (rn.field_a != -1) {
             var1_int = rn.field_a;
@@ -91,7 +91,7 @@ final class ContactListRow extends LobbyWidget {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
-          if (!pi.field_c.b((byte) 125)) {
+          if (!pi.field_c.isNameCheckComplete((byte) 125)) {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }

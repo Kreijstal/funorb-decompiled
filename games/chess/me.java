@@ -5,7 +5,7 @@ final class me {
     static RgbSprite field_d;
     static kd field_a;
     static IntrusiveDeque field_e;
-    static hg field_b;
+    static QuickChatParameterType field_b;
     static IndexedSprite[] field_c;
 
     final static void a(String param0, int param1, TextLineMetrics param2, BitmapFont param3, byte param4) {
@@ -97,6 +97,6 @@ final class me {
     }
 
     static {
-        field_b = new hg(9, 0, 4, 1);
+        field_b = new QuickChatParameterType(9, 0, 4, 1);
     }
 }

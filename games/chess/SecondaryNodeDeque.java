@@ -6,7 +6,7 @@ import java.util.*;
 final class SecondaryNodeDeque implements Iterable {
     static String field_a;
     DualLinkNode sentinel;
-    static ok field_b;
+    static ScrollableLobbyPane field_b;
     static String field_e;
     static String field_d;
     static int field_g;

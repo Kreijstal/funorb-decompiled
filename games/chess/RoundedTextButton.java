@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eb extends MatchPointerControl {
+final class RoundedTextButton extends MatchPointerControl {
     static String field_t;
     int field_w;
     static int field_y;
@@ -32,7 +32,7 @@ final class eb extends MatchPointerControl {
     private int field_O;
     private int field_D;
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    private final void drawRoundedButtonFace(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         SoftwareRasterizer.fillRoundedRectangleAlpha(this.field_i, this.field_k, this.field_l, this.field_c, -1 + (this.field_c >> 1), param8, param5);
         int var11 = this.field_c - (this.field_K << 1);
         SoftwareRasterizer.fillRoundedRectangleAlpha(this.field_K + this.field_i, this.field_k + this.field_K, this.field_l - (this.field_K << 1), var11, (var11 >> 1) - 1, param4, param3);
@@ -84,7 +84,7 @@ final class eb extends MatchPointerControl {
         }
     }
 
-    final void c(byte param0) {
+    final void updateButtonClickState(byte param0) {
         boolean stackIn_10_1 = false;
         boolean stackIn_13_1 = false;
         boolean stackIn_23_1 = false;
@@ -106,7 +106,7 @@ final class eb extends MatchPointerControl {
           this.field_f = stackIn_26_1;
           return;
         }
-        eb.clearStaticReferences(8);
+        RoundedTextButton.clearStaticReferences(8);
         if (!this.field_e) {
           this.field_f = false;
           this.field_d = false;
@@ -123,7 +123,7 @@ final class eb extends MatchPointerControl {
         this.field_f = stackIn_13_1;
     }
 
-    final void d(byte param0) {
+    final void drawButtonForPointerState(byte param0) {
         int var5 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -172,7 +172,7 @@ final class eb extends MatchPointerControl {
           var8 = this.field_H >>> uc.field_d;
           var10 = this.field_F;
           var11 = this.field_r;
-          this.a(var10, var11, var3, var6, var5, var8, 12054, var4, var7, var2);
+          this.drawRoundedButtonFace(var10, var11, var3, var6, var5, var8, 12054, var4, var7, var2);
           return;
         }
         if (wh.field_f == 0) {
@@ -185,7 +185,7 @@ final class eb extends MatchPointerControl {
           var11Lifetime1 = this.field_I;
           var10Lifetime1 = this.field_A;
           var8Lifetime1 = this.field_s >>> uc.field_d;
-          this.a(var10Lifetime1, var11Lifetime1, var3Lifetime1, var6Lifetime1, var5Lifetime1, var8Lifetime1, 12054, var4Lifetime1, var7Lifetime1, var2Lifetime1);
+          this.drawRoundedButtonFace(var10Lifetime1, var11Lifetime1, var3Lifetime1, var6Lifetime1, var5Lifetime1, var8Lifetime1, 12054, var4Lifetime1, var7Lifetime1, var2Lifetime1);
           return;
         }
         var5Lifetime2 = bk.field_k & this.field_u;
@@ -197,7 +197,7 @@ final class eb extends MatchPointerControl {
         var10Lifetime2 = this.field_v;
         var11Lifetime2 = this.field_w;
         var8Lifetime2 = this.field_N >>> uc.field_d;
-        this.a(var10Lifetime2, var11Lifetime2, var3Lifetime2, var6Lifetime2, var5Lifetime2, var8Lifetime2, 12054, var4Lifetime2, var7Lifetime2, var2Lifetime2);
+        this.drawRoundedButtonFace(var10Lifetime2, var11Lifetime2, var3Lifetime2, var6Lifetime2, var5Lifetime2, var8Lifetime2, 12054, var4Lifetime2, var7Lifetime2, var2Lifetime2);
     }
 
     final static boolean a(CharSequence param0, int param1) {
@@ -227,7 +227,7 @@ final class eb extends MatchPointerControl {
         }
     }
 
-    eb(int param0, int param1, int param2, int param3, String param4) {
+    RoundedTextButton(int param0, int param1, int param2, int param3, String param4) {
         this.field_v = 0;
         this.field_z = -2147483647;
         this.field_x = 0;

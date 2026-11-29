@@ -60,7 +60,7 @@ final class WidgetAppearance {
           }
           var5 = null;
           if (MatchPointerControl.field_b == 0) {
-            var5 = hf.a(param2, 79, var4);
+            var5 = ArchiveLoadingTask.requestAddFriend(param2, 79, var4);
           }
           if (MatchPointerControl.field_b == 1) {
             var5 = ArchiveRequest.removeFriendByName(param2, param1 + 21247, var4);

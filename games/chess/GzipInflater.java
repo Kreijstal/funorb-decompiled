@@ -69,7 +69,7 @@ final class GzipInflater {
           EditableTextField.field_U.position = EditableTextField.field_U.position + 2;
           var5_int = EditableTextField.field_U.position;
           EditableTextField.field_U.writeInt(NetworkGameClient.field_s, (byte) -81);
-          EditableTextField.field_U.writeLong(-97, qc.field_a);
+          EditableTextField.field_U.writeLong(-97, QuickChatPhraseCache.field_a);
           var6 = 0;
           if (param1 != -27359) {
             return;

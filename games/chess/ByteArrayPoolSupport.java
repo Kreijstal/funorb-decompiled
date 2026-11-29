@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ByteArrayPoolSupport {
-    static hg field_g;
+    static QuickChatParameterType field_g;
     static int[][] field_a;
     static LobbyWidget field_d;
     static char field_f;
@@ -62,8 +62,8 @@ final class ByteArrayPoolSupport {
             return var2;
           }
           if (null != RichTextWidget.field_Y) {
-            for (var2_int = 0; he.field_Fb.length > var2_int; var2_int++) {
-              if (he.field_Fb[var2_int] == param1 &&
+            for (var2_int = 0; LobbyCheckbox.field_Fb.length > var2_int; var2_int++) {
+              if (LobbyCheckbox.field_Fb[var2_int] == param1 &&
                 sg.field_g[var2_int] > 0) {
                 dupTemp$4 = sg.field_g[var2_int] - 1;
                 arrayValue$5 = RichTextWidget.field_Y[var2_int];
@@ -85,8 +85,8 @@ final class ByteArrayPoolSupport {
               return var2;
             }
             if (null != RichTextWidget.field_Y) {
-              for (var2_int = 0; he.field_Fb.length > var2_int; var2_int++) {
-                if (he.field_Fb[var2_int] == param1 &&
+              for (var2_int = 0; LobbyCheckbox.field_Fb.length > var2_int; var2_int++) {
+                if (LobbyCheckbox.field_Fb[var2_int] == param1 &&
                   sg.field_g[var2_int] > 0) {
                   dupTemp$13 = sg.field_g[var2_int] - 1;
                   arrayValue$14 = RichTextWidget.field_Y[var2_int];
@@ -107,8 +107,8 @@ final class ByteArrayPoolSupport {
             }
             if (param1 != 30000) {
               if (null != RichTextWidget.field_Y) {
-                for (var2_int = 0; he.field_Fb.length > var2_int; var2_int++) {
-                  if (he.field_Fb[var2_int] == param1 &&
+                for (var2_int = 0; LobbyCheckbox.field_Fb.length > var2_int; var2_int++) {
+                  if (LobbyCheckbox.field_Fb[var2_int] == param1 &&
                     sg.field_g[var2_int] > 0) {
                     dupTemp$9 = sg.field_g[var2_int] - 1;
                     arrayValue$10 = RichTextWidget.field_Y[var2_int];
@@ -128,8 +128,8 @@ final class ByteArrayPoolSupport {
                 return var2;
               }
               if (null != RichTextWidget.field_Y) {
-                for (var2_int = 0; he.field_Fb.length > var2_int; var2_int++) {
-                  if (he.field_Fb[var2_int] == param1 &&
+                for (var2_int = 0; LobbyCheckbox.field_Fb.length > var2_int; var2_int++) {
+                  if (LobbyCheckbox.field_Fb[var2_int] == param1 &&
                     sg.field_g[var2_int] > 0) {
                     dupTemp$7 = sg.field_g[var2_int] - 1;
                     arrayValue$8 = RichTextWidget.field_Y[var2_int];
@@ -195,7 +195,7 @@ final class ByteArrayPoolSupport {
     }
 
     static {
-        field_g = new hg(7, 0, 1, 1);
+        field_g = new QuickChatParameterType(7, 0, 1, 1);
         field_f = '/';
         field_c = true;
         field_e = "Player";

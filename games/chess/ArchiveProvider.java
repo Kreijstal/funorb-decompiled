@@ -4,7 +4,7 @@
 abstract class ArchiveProvider {
     static int[] field_b;
     static ProgressMessageDialog field_d;
-    static hg field_a;
+    static QuickChatParameterType field_a;
     static String field_c;
     static String field_e;
 
@@ -36,7 +36,7 @@ abstract class ArchiveProvider {
     }
 
     static {
-        field_a = new hg(14, 0, 4, 1);
+        field_a = new QuickChatParameterType(14, 0, 4, 1);
         field_c = "Log in";
         field_e = "Hide lobby chat";
     }

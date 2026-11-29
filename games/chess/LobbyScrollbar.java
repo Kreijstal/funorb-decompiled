@@ -124,7 +124,7 @@ final class LobbyScrollbar extends LobbyWidget {
           for (var2_int = 0; var2_int < AccountRequestState.field_b; var2_int++) {
             ProgressMessageDialog.field_Ab[var2_int + param0] = var2_int;
           }
-          dc.a(ArrayWidgetContainer.field_F, param0 + param0, false, (byte) -118, eb.field_y, AccountRequestState.field_b + param0, param0);
+          dc.a(ArrayWidgetContainer.field_F, param0 + param0, false, (byte) -118, RoundedTextButton.field_y, AccountRequestState.field_b + param0, param0);
           if (param1 >= -102) {
             LobbyScrollbar.a(-89, -57, 110);
           }

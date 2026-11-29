@@ -22,7 +22,7 @@ final class vf implements WidgetRenderer {
             LobbyInterfaceSupport.field_d.clear(-31023);
             LobbyInterfaceSupport.field_d = null;
           }
-          d.field_Mb = null;
+          LobbyTabbedPanel.field_Mb = null;
           if (null != BitPacketBuffer.field_t) {
             BitPacketBuffer.field_t.clear(-31023);
             BitPacketBuffer.field_t = null;
@@ -33,13 +33,13 @@ final class vf implements WidgetRenderer {
             LobbyScrollbar.field_Sb = null;
           }
           CacheEntry.field_v = null;
-          if (null != d.field_Mb) {
-            var3 = (LobbyPlayerRow) (d.field_Mb.first(false));
+          if (null != LobbyTabbedPanel.field_Mb) {
+            var3 = (LobbyPlayerRow) (LobbyTabbedPanel.field_Mb.first(false));
             while (var3 != null) {
               var3.unlinkSecondary(-1);
-              var3 = (LobbyPlayerRow) (d.field_Mb.next(0));
+              var3 = (LobbyPlayerRow) (LobbyTabbedPanel.field_Mb.next(0));
             }
-            d.field_Mb = null;
+            LobbyTabbedPanel.field_Mb = null;
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "vf.B(" + param0 + ')');
@@ -101,7 +101,7 @@ final class vf implements WidgetRenderer {
     }
 
     final static void a(boolean param0, int param1) {
-        in.a((byte) 123, param0, false);
+        FullscreenAndMenuSupport.a((byte) 123, param0, false);
         if (param1 > -121) {
           field_b = (String[]) null;
         }

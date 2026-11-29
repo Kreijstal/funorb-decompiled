@@ -177,14 +177,14 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var7 = GameConnectionStage.field_h.readUnsignedByte(-89);
               GameConnectionStage.field_h.position = 0;
               if (0 == var7) {
-                tb.field_f = tg.field_d;
+                tb.field_f = WidgetThemeAndTooltipStyle.field_d;
               } else {
                 tb.field_f = MusicPatchNode.field_m;
                 wg.field_B = var7;
                 StandardContentDialog.field_sb = -1;
               }
             }
-            if (tb.field_f == tg.field_d &&
+            if (tb.field_f == WidgetThemeAndTooltipStyle.field_d &&
               GameConnectionStage.readIncomingBytes(120, 8)) {
               sj.field_h = GameConnectionStage.field_h.readLong((byte) 116);
               GameConnectionStage.field_h.position = 0;
@@ -233,7 +233,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 stackIn_43_0 = ((8 & var8) != 0);
                 qf.field_b = stackIn_43_0;
                 stackIn_46_0 = ((var8 & 4) != 0);
-                j.field_u = stackIn_46_0;
+                QuickChatCategoryDefinition.field_u = stackIn_46_0;
                 stackIn_49_0 = (0 != (var8 & 2));
                 NanoFrameTimer.field_o = stackIn_49_0;
                 if (qf.field_b) {
@@ -269,7 +269,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 ChessScreenController.writeAppletSettingsCookie(ArrayWidgetContainer.getActiveApplet(81), -1, var7_ref_String);
               }
               if (cl.field_d <= 0 &&
-                !j.field_u) {
+                !QuickChatCategoryDefinition.field_u) {
                 try {
                   JavaScriptBridge.callWithoutArguments(true, "unzap", ArrayWidgetContainer.getActiveApplet(81));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -315,7 +315,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             if (ArchiveIndex.field_a == null) {
               if (DirectByteStorage.field_f) {
                 if (ValidationStatusWidget.i((byte) 17) > 30000L) {
-                  n.field_c = nc.field_Q;
+                  n.field_c = MultiMarkerSliderWidget.field_Q;
                 } else {
                   n.field_c = li.field_b;
                 }

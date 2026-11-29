@@ -175,7 +175,7 @@ final class qm {
             return stackIn_3_0;
           }
           if (var2_int > 64) {
-            stackIn_7_0 = ok.field_Ob;
+            stackIn_7_0 = ScrollableLobbyPane.field_Ob;
             return stackIn_7_0;
           }
           if (34 == param1.charAt(0)) {

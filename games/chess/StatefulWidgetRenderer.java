@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
-    static hg field_v;
+    static QuickChatParameterType field_v;
     private WidgetAppearance field_s;
     static int field_t;
     private WidgetAppearance[] field_y;
@@ -174,7 +174,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         var1.resetAppearanceDefaults((byte) 102);
     }
 
-    final static void a(int param0, String param1, float param2) {
+    final static void setStartupLoadingStatus(int param0, String param1, float param2) {
         try {
           ka.field_o = param2;
           NumericDateInputWidget.field_T = param1;
@@ -245,7 +245,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(RgbSprite[] param0, byte param1, int param2, int param3) {
+    final static void configurePopupFrame(RgbSprite[] param0, byte param1, int param2, int param3) {
         try {
           IterableNodeHashTable.field_d = new NineSlicePanelSprites(param0);
           tn.field_m = param3;
@@ -330,7 +330,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(byte param0, int param1, RgbSprite[] param2) {
+    final void setStateFrameSprites(byte param0, int param1, RgbSprite[] param2) {
         int var4_int = param1;
         if (param0 != -32) {
           return;
@@ -404,7 +404,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final WidgetAppearance a(int param0, int param1) {
+    final WidgetAppearance createStateAppearance(int param0, int param1) {
         WidgetAppearance dupTemp$0 = null;
         if (param0 > 59) {
           dupTemp$0 = new WidgetAppearance();
@@ -417,7 +417,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         return dupTemp$1;
     }
 
-    final static void a(boolean param0, int param1, String param2, boolean param3) {
+    final static void showLoginDialog(boolean param0, int param1, String param2, boolean param3) {
         bo.a((byte) 123);
         LobbyOverlayState.field_e.closeAllDialogs(0);
         ResourceArchive.field_b = new LoginPanel(pi.field_a, (String) null, SecondaryNodeHashTable.field_g, param0, param3);
@@ -433,7 +433,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     }
 
     static {
-        field_v = new hg(13, 0, 1, 0);
+        field_v = new QuickChatParameterType(13, 0, 1, 0);
         field_u = new MenuSelectionInput(1);
         field_z = "Unfortunately you are not eligible to create an account.";
     }

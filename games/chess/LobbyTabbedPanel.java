@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d extends LobbyWidget {
+final class LobbyTabbedPanel extends LobbyWidget {
     static String field_Lb;
     private LobbyWidget[] field_Kb;
     static boolean field_Gb;
@@ -18,7 +18,7 @@ final class d extends LobbyWidget {
         return StripedProgressWidget.field_Q == 11 ? true : false;
     }
 
-    final static void a(MidiPcmStream param0, int param1, MidiPcmStream param2, PlatformTaskDispatcher param3, java.awt.Component param4, boolean param5, byte param6) {
+    final static void initializeClientAudioOutputs(MidiPcmStream param0, int param1, MidiPcmStream param2, PlatformTaskDispatcher param3, java.awt.Component param4, boolean param5, byte param6) {
         try {
           AudioOutput.configureAudio(param1, param5, 10);
           AccountNameCheck.field_d = AudioOutput.createOutput(param3, param4, 0, 22050);
@@ -39,7 +39,7 @@ final class d extends LobbyWidget {
         }
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void layoutTabsAndContent(int param0, int param1, int param2) {
         LobbyWidget dupTemp$0 = null;
         int var4;
         int var5;
@@ -69,7 +69,7 @@ final class d extends LobbyWidget {
         }
     }
 
-    d(long param0, LobbyWidget param1, String[] param2, LobbyWidget param3, LobbyWidget[] param4, int param5) {
+    LobbyTabbedPanel(long param0, LobbyWidget param1, String[] param2, LobbyWidget param3, LobbyWidget[] param4, int param5) {
         super(param0, (LobbyWidget) null);
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -138,7 +138,7 @@ final class d extends LobbyWidget {
         }
     }
 
-    final void f(byte param0) {
+    final void processTabSelection(byte param0) {
         int var2 = 0;
         LobbyWidget dupTemp$0 = null;
         LobbyWidget dupTemp$1 = null;
@@ -159,11 +159,11 @@ final class d extends LobbyWidget {
         }
         if (param0 != 109) {
           var4 = (java.awt.Component) null;
-          d.a((MidiPcmStream) null, -126, (MidiPcmStream) null, (PlatformTaskDispatcher) null, (java.awt.Component) null, false, (byte) 69);
+          LobbyTabbedPanel.initializeClientAudioOutputs((MidiPcmStream) null, -126, (MidiPcmStream) null, (PlatformTaskDispatcher) null, (java.awt.Component) null, false, (byte) 69);
         }
     }
 
-    final static void l(int param0) {
+    final static void compactMeshFaceDepthBuckets(int param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -189,7 +189,7 @@ final class d extends LobbyWidget {
         }
     }
 
-    final static void a(byte param0, LobbyChatMessage param1) {
+    final static void appendUniqueChatMessage(byte param0, LobbyChatMessage param1) {
         int var2_int = 0;
         LobbyChatMessage var3 = null;
         int var4 = 0;
@@ -245,13 +245,13 @@ final class d extends LobbyWidget {
         field_Mb = null;
     }
 
-    final void a(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void setTabbedPanelBounds(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var8 = -14 / ((param0 + 10) / 47);
         this.field_V = param1;
         this.field_M = param2;
         this.field_pb = param6;
         this.field_mb = param3;
-        this.a(0, param4, param5);
+        this.layoutTabsAndContent(0, param4, param5);
     }
 
     static {

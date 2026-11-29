@@ -622,7 +622,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (80 != var6) {
             return false;
           }
-          if (!ok.field_Jb[81]) {
+          if (!ScrollableLobbyPane.field_Jb[81]) {
             stackIn_17_0 = this.focusNextChild(param3, (byte) -73);
           } else {
             stackIn_17_0 = this.focusPreviousChild(param3, 27964);

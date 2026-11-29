@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nc extends InteractiveWidget {
+final class MultiMarkerSliderWidget extends InteractiveWidget {
     private int field_R;
     int field_M;
     static GzipInflater field_N;
@@ -12,7 +12,7 @@ final class nc extends InteractiveWidget {
     static String field_P;
     static int field_T;
 
-    final int a(int param0, byte param1) {
+    final int getMarkerPosition(int param0, byte param1) {
         if (param1 != 86) {
           return 60;
         }
@@ -33,7 +33,7 @@ final class nc extends InteractiveWidget {
         field_O = null;
     }
 
-    final int f(byte param0) {
+    final int getSliderRange(byte param0) {
         if (param0 < 51) {
           this.field_S = (GrowableIntArray) null;
           return this.field_R;
@@ -103,7 +103,7 @@ final class nc extends InteractiveWidget {
         }
     }
 
-    final int a(int param0) {
+    final int getMarkerCount(int param0) {
         if (param0 != -1) {
           field_P = (String) null;
           return this.field_S.size(true);
@@ -111,9 +111,9 @@ final class nc extends InteractiveWidget {
         return this.field_S.size(true);
     }
 
-    final static boolean j(int param0) {
+    final static boolean canAttemptLogin(int param0) {
         if (param0 < 120) {
-          nc.clearStaticReferences((byte) -4);
+          MultiMarkerSliderWidget.clearStaticReferences((byte) -4);
           if (StripedProgressWidget.field_Q < 10) {
             return false;
           }
@@ -131,7 +131,7 @@ final class nc extends InteractiveWidget {
         return false;
     }
 
-    final static void i(int param0) {
+    final static void expireLobbyRowTransitions(int param0) {
         RuntimeException decompiledCaughtException = null;
         LobbyPlayerRow var1 = null;
         LobbyTableRow var1_ref = null;
@@ -167,7 +167,7 @@ final class nc extends InteractiveWidget {
             var1_ref = (LobbyTableRow) (BitPacketBuffer.field_t.nextBackward((byte) -114));
           }
           if (param0 != 20579) {
-            nc.j(-85);
+            MultiMarkerSliderWidget.canAttemptLogin(-85);
           }
           var1Lifetime1 = (LobbyPlayerRow) (LobbyScrollbar.field_Sb.beginBackward(-18110));
           while (var1Lifetime1 != null) {
@@ -192,7 +192,7 @@ final class nc extends InteractiveWidget {
         }
     }
 
-    private nc() throws Throwable {
+    private MultiMarkerSliderWidget() throws Throwable {
         throw new Error();
     }
 

@@ -261,7 +261,7 @@ class EditableTextField extends InteractiveWidget {
         if (param1 < 55) {
           this.field_W = false;
         }
-        if (!ok.field_Jb[81]) {
+        if (!ScrollableLobbyPane.field_Jb[81]) {
           this.field_X = this.field_Q;
         }
     }
@@ -310,13 +310,13 @@ class EditableTextField extends InteractiveWidget {
             return stackIn_3_0;
           }
           var3_int = 0;
-          var4 = id.field_c;
+          var4 = LobbyTabLayout.field_c;
           while (var3_int < bd.field_e.length) {
             var5 = PasswordLoginCredentials.field_l[var3_int];
             if (var5 < 0) {
               var4 = var4 + MusicPatchNode.field_r;
             } else {
-              var6 = in.a(bd.field_e[var3_int], 71, true);
+              var6 = FullscreenAndMenuSupport.measureMenuTextWidth(bd.field_e[var3_int], 71, true);
               var4 = var4 + UiWidget.field_z;
               var7 = MenuSelectionInput.field_k - (var6 >> 1);
               if (ContactListRow.isPointInsideRectangle(var4, var7 - FrameTimer.field_e, var6 + (FrameTimer.field_e << 1), param2, (fh.field_e << 1) + LoginCredentialType.field_a, 2, param1)) {
@@ -431,7 +431,7 @@ class EditableTextField extends InteractiveWidget {
               }
               if (param1 == 96) {
                 if (this.field_Q > 0) {
-                  if (!ok.field_Jb[82]) {
+                  if (!ScrollableLobbyPane.field_Jb[82]) {
                     stackIn_57_1 = this.field_Q - 1;
                   } else {
                     stackIn_57_1 = this.findPreviousWordBoundary(param2 ^ -113);
@@ -442,7 +442,7 @@ class EditableTextField extends InteractiveWidget {
               } else {
                 if (param1 == 97) {
                   if (this.field_Q < this.field_v.length()) {
-                    if (ok.field_Jb[82]) {
+                    if (ScrollableLobbyPane.field_Jb[82]) {
                       stackIn_51_1 = this.findNextWordBoundary(-23811);
                     } else {
                       stackIn_51_1 = this.field_Q + 1;
@@ -463,17 +463,17 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText(true);
                     return true;
                   }
-                  if (ok.field_Jb[82] &&
+                  if (ScrollableLobbyPane.field_Jb[82] &&
                     param1 == 65) {
                     this.cutSelection((byte) 79);
                     return true;
                   }
-                  if (ok.field_Jb[82] &&
+                  if (ScrollableLobbyPane.field_Jb[82] &&
                     66 == param1) {
                     this.copySelection((byte) 122);
                     return true;
                   }
-                  if (ok.field_Jb[82] &&
+                  if (ScrollableLobbyPane.field_Jb[82] &&
                     param1 == 67) {
                     this.pasteClipboardText((byte) -18);
                     return true;

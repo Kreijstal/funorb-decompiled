@@ -7,7 +7,7 @@ final class fg {
     static String field_a;
     static IntrusiveDeque field_c;
     static boolean field_b;
-    static ok field_d;
+    static ScrollableLobbyPane field_d;
 
     public static void clearStaticReferences(boolean param0) {
         field_c = null;

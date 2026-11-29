@@ -5,7 +5,7 @@ import java.io.*;
 
 final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     static int field_t;
-    static hg field_v;
+    static QuickChatParameterType field_v;
     static String field_r;
     static int field_C;
     static String field_y;
@@ -210,7 +210,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param0 > -98) {
           SocketArchiveNetworkClient.d((byte) 73);
         }
-        if (!pi.field_c.b((byte) 107)) {
+        if (!pi.field_c.isNameCheckComplete((byte) 107)) {
           return BufferedRandomAccessFile.field_e;
         }
         return pi.field_a;
@@ -486,7 +486,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         field_t = 2;
         field_r = "Game options";
         field_y = "Quick Chat Help";
-        field_v = new hg(10, 2, 2, 0);
+        field_v = new QuickChatParameterType(10, 2, 2, 0);
         field_u = new int[8192];
         field_x = "You have not yet unlocked this option for use.";
         field_A = "(1 player wants to join)";

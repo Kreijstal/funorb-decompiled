@@ -181,7 +181,7 @@ final class LobbyContextMenuController {
         }
     }
 
-    final static void setUnknownQuickChatPhrase(int param0, j param1) {
+    final static void setUnknownQuickChatPhrase(int param0, QuickChatCategoryDefinition param1) {
         try {
           int var2_int = 22 / ((35 - param0) / 41);
           param1.field_s = new char[]{(char)63};
@@ -255,7 +255,7 @@ final class LobbyContextMenuController {
             if (WeightedLruCache.field_d == 0) {
               this.field_b.addContextMenuItem((byte) -12, LoginPanel.field_X, 12);
             }
-            this.field_b.addContextMenuItem((byte) -12, in.field_e, 13);
+            this.field_b.addContextMenuItem((byte) -12, FullscreenAndMenuSupport.field_e, 13);
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "dh.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -371,8 +371,8 @@ final class LobbyContextMenuController {
           discarded$5 = this.openPlayerReportIfRequested(param3, var6, 13563);
           return true;
         }
-        j var7 = (j) null;
-        LobbyContextMenuController.setUnknownQuickChatPhrase(113, (j) null);
+        QuickChatCategoryDefinition var7 = (QuickChatCategoryDefinition) null;
+        LobbyContextMenuController.setUnknownQuickChatPhrase(113, (QuickChatCategoryDefinition) null);
         boolean discarded$6 = this.handleContactListAction(false, var6, param2);
         boolean discarded$7 = this.handleChatContextAction(var6, param4 + 120, param2);
         boolean discarded$8 = this.openPlayerReportIfRequested(param3, var6, 13563);
@@ -507,8 +507,8 @@ final class LobbyContextMenuController {
           }
           return;
         }
-        j var3 = (j) null;
-        LobbyContextMenuController.setUnknownQuickChatPhrase(57, (j) null);
+        QuickChatCategoryDefinition var3 = (QuickChatCategoryDefinition) null;
+        LobbyContextMenuController.setUnknownQuickChatPhrase(57, (QuickChatCategoryDefinition) null);
         if (this.field_i != null &&
           this.field_j != NetworkGameClient.field_t) {
           var4 = this.getTargetDisplayName(72);
@@ -622,7 +622,7 @@ final class LobbyContextMenuController {
         }
         var4 = null;
         if (param1 == 4) {
-          var6 = hf.a(param2, 107, this.field_i);
+          var6 = ArchiveLoadingTask.requestAddFriend(param2, 107, this.field_i);
           if (var6 == null) {
             return true;
           }

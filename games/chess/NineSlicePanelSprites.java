@@ -263,8 +263,8 @@ final class NineSlicePanelSprites {
           var1_int = -vh.field_g + tf.field_o;
           vh.field_g = -(var1_int >> 1) + MenuSelectionInput.field_k;
           tf.field_o = var1_int + vh.field_g;
-          id.field_c = -(bd.field_d >> 1) + LobbyScrollbar.field_Fb;
-          var2 = id.field_c;
+          LobbyTabLayout.field_c = -(bd.field_d >> 1) + LobbyScrollbar.field_Fb;
+          var2 = LobbyTabLayout.field_c;
           var3 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var3 < bd.field_e.length)))) {
@@ -285,7 +285,7 @@ final class NineSlicePanelSprites {
               stackIn_16_0 = var6;
               stackIn_16_1 = 26;
               stackIn_17_2 = !(0 > var4);
-              var7 = in.a(stackIn_16_0, stackIn_16_1, stackIn_17_2);
+              var7 = FullscreenAndMenuSupport.measureMenuTextWidth(stackIn_16_0, stackIn_16_1, stackIn_17_2);
               var8 = MenuSelectionInput.field_k - (var7 >> 1);
               if (var4 >= 0) {
                 if (~StatefulWidgetRenderer.field_u.field_h == ~var4) {

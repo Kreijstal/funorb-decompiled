@@ -77,7 +77,7 @@ final class b {
                         bi.field_d[var13_int] = true;
                       }
                     } else {
-                      d.field_Gb = true;
+                      LobbyTabbedPanel.field_Gb = true;
                     }
                   }
                   break scanLoop1;
@@ -92,7 +92,7 @@ final class b {
                     if (var13_intLifetime1 >= param3) {
                       break scanLoop1;
                     }
-                    if ((255 & d.field_Jb[var13_intLifetime1]) != var14) {
+                    if ((255 & LobbyTabbedPanel.field_Jb[var13_intLifetime1]) != var14) {
                       break scanLoop1;
                     }
                   }
@@ -160,7 +160,7 @@ final class b {
                 }
                 for (var11 = 0; var11 < var18.length - 1; var11++) {
                   if (param3 != -1) {
-                    d.field_Jb[param3] = (byte)var11;
+                    LobbyTabbedPanel.field_Jb[param3] = (byte)var11;
                   } else {
                     param5 = var11;
                   }
@@ -172,7 +172,7 @@ final class b {
                 break;
               }
               if (param3 != -1) {
-                d.field_Jb[param3] = (byte)var11;
+                LobbyTabbedPanel.field_Jb[param3] = (byte)var11;
               } else {
                 param5 = var11;
               }
@@ -302,7 +302,7 @@ final class b {
           ArchiveNetworkClient.field_b = new int[SavedRasterState.field_n];
           FullscreenFocusCanvas.field_c = new int[SavedRasterState.field_n];
           ViewportSizingController.field_y = new byte[SavedRasterState.field_n][];
-          in.field_c = new boolean[SavedRasterState.field_n];
+          FullscreenAndMenuSupport.field_c = new boolean[SavedRasterState.field_n];
           vk.field_d = new byte[SavedRasterState.field_n][];
           be.field_a = new int[SavedRasterState.field_n];
           field_c = new int[SavedRasterState.field_n];
@@ -390,7 +390,7 @@ final class b {
                 }
               }
             }
-            in.field_c[var4Lifetime5] = var10 != 0;
+            FullscreenAndMenuSupport.field_c[var4Lifetime5] = var10 != 0;
             var4Lifetime5++;
           }
           return;

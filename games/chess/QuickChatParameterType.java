@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hg {
+final class QuickChatParameterType {
     static LobbyWidget field_f;
     static wg field_b;
     static String field_a;
@@ -11,7 +11,7 @@ final class hg {
 
     final static int a(int param0, boolean param1, int param2) {
         if (param1) {
-          hg.a(-93, false, -114);
+          QuickChatParameterType.a(-93, false, -114);
           if (param2 >= 2) {
             return 2;
           }
@@ -29,7 +29,7 @@ final class hg {
         return 1;
     }
 
-    final static void a(int param0, int param1, LobbyWidget param2, int param3, LobbyWidget param4, int param5, boolean param6, int param7, LobbyWidget param8, byte[] param9) {
+    final static void initializeLobbyCollections(int param0, int param1, LobbyWidget param2, int param3, LobbyWidget param4, int param5, boolean param6, int param7, LobbyWidget param8, byte[] param9) {
         int var11 = 0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
@@ -68,7 +68,7 @@ final class hg {
           }
           LobbyInterfaceSupport.field_d = param2.field_I;
           LobbyInterfaceSupport.field_d.clear(-31023);
-          d.field_Mb = new SecondaryNodeHashTable(param5);
+          LobbyTabbedPanel.field_Mb = new SecondaryNodeHashTable(param5);
           ModalDialogHost.field_W = -1;
           jf.field_b = -1;
           SecondaryNodeDeque.field_g = 0;
@@ -120,7 +120,7 @@ final class hg {
         }
     }
 
-    final static double a(byte param0, double param1, double param2) {
+    final static double vectorLength2D(byte param0, double param1, double param2) {
         if (param0 == 26) {
           return Math.sqrt(param1 * param1 + param2 * param2);
         }
@@ -142,7 +142,7 @@ final class hg {
         throw new IllegalStateException();
     }
 
-    hg(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_e = param0;
         this.field_c = param3;
     }

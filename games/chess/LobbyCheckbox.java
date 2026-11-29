@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class he extends LobbyWidget {
+final class LobbyCheckbox extends LobbyWidget {
     static LobbyWidget field_Hb;
     static String field_Jb;
     private LobbyWidget field_Ib;
@@ -11,7 +11,7 @@ final class he extends LobbyWidget {
     static int[] field_Fb;
     private LobbyWidget field_Kb;
 
-    final static void a(IntrusiveNode param0, IntrusiveNode param1, boolean param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, IntrusiveNode param1, boolean param2) {
         try {
           if (null != param0.next) {
             param0.unlink(-2193);
@@ -28,13 +28,13 @@ final class he extends LobbyWidget {
         }
     }
 
-    final void a(int param0, int param1, byte param2, int param3, int param4, int param5) {
+    final void setCheckboxBounds(int param0, int param1, byte param2, int param3, int param4, int param5) {
         this.setWidgetBounds(param1, param4, -2147483648, param0, param5);
         int var7 = 7 / ((param2 - 94) / 32);
-        this.a(param3, (byte) -3);
+        this.layoutCheckboxIndicatorAndLabel(param3, (byte) -3);
     }
 
-    private final void a(int param0, byte param1) {
+    private final void layoutCheckboxIndicatorAndLabel(int param0, byte param1) {
         int var3 = 0;
         int var3Lifetime1;
         this.field_Ib.setWidgetBounds(0, this.field_Ib.measureUnconstrainedWidth((byte) -101), -2147483648, this.field_pb, 0);
@@ -43,7 +43,7 @@ final class he extends LobbyWidget {
           this.field_Kb.setWidgetBounds(var3, -var3 + this.field_M, param1 - 2147483645, this.field_pb, 0);
           return;
         }
-        this.a((byte) 94, -58);
+        this.measureCheckboxWidth((byte) 94, -58);
         var3Lifetime1 = this.field_Ib.field_M + param0;
         this.field_Kb.setWidgetBounds(var3Lifetime1, -var3Lifetime1 + this.field_M, param1 - 2147483645, this.field_pb, 0);
     }
@@ -71,20 +71,20 @@ final class he extends LobbyWidget {
         field_Gb = null;
     }
 
-    he(long param0, he param1, String param2) {
+    LobbyCheckbox(long param0, LobbyCheckbox param1, String param2) {
         this(param0, param1.field_Ib, param1.field_Kb, param2);
     }
 
-    final int a(byte param0, int param1) {
+    final int measureCheckboxWidth(byte param0, int param1) {
         if (param0 >= 101) {
           return param1 + (this.field_Ib.measureUnconstrainedWidth((byte) 118) + this.field_Kb.measureUnconstrainedWidth((byte) 76));
         }
         java.awt.Component var4 = (java.awt.Component) null;
-        he.attachMouseListeners(-34, (java.awt.Component) null);
+        LobbyCheckbox.attachMouseListeners(-34, (java.awt.Component) null);
         return param1 + (this.field_Ib.measureUnconstrainedWidth((byte) 118) + this.field_Kb.measureUnconstrainedWidth((byte) 76));
     }
 
-    he(long param0, RgbSprite param1, RgbSprite param2, int param3, LobbyWidget param4, String param5) {
+    LobbyCheckbox(long param0, RgbSprite param1, RgbSprite param2, int param3, LobbyWidget param4, String param5) {
         this(param0, (LobbyWidget) null, param4, param5);
         try {
           this.field_Ib.field_sb = param1;
@@ -95,7 +95,7 @@ final class he extends LobbyWidget {
         }
     }
 
-    private he(long param0, LobbyWidget param1, LobbyWidget param2, String param3) {
+    private LobbyCheckbox(long param0, LobbyWidget param1, LobbyWidget param2, String param3) {
         super(param0, (LobbyWidget) null);
         try {
           this.field_Ib = new LobbyWidget(0L, param1);

@@ -359,7 +359,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (AsyncUrlDownload.field_b == var5) {
             return false;
           }
-          if (in.field_g == var5) {
+          if (FullscreenAndMenuSupport.field_g == var5) {
             return false;
           }
           if (qf.field_d != var5) {
@@ -497,8 +497,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(rb.field_b, 0, 0, 0, 0, 16777215, -1, 0, 0, rb.field_b.field_C, -1, 2147483647, true);
         this.field_K = new RichTextWidget(var2, var5);
         this.field_K.field_j = "";
-        this.field_K.setHotspotTooltip(-23750, 0, ok.field_Gb);
-        this.field_K.setHotspotTooltip(-23750, 1, ok.field_Gb);
+        this.field_K.setHotspotTooltip(-23750, 0, ScrollableLobbyPane.field_Gb);
+        this.field_K.setHotspotTooltip(-23750, 1, ScrollableLobbyPane.field_Gb);
         this.field_K.field_p = (WidgetEventListener) (this);
         this.field_K.setTextBounds(46, var3, 1, -90 + this.field_y);
         var3 = var3 + (15 + this.field_K.field_C);

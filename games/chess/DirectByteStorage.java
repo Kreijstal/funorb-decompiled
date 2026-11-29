@@ -39,8 +39,8 @@ final class DirectByteStorage extends ByteStorage {
         RuntimeException decompiledCaughtException = null;
         try {
           wk.field_g = wk.a(param0, 1, "display_name_changed", "basic");
-          ValidationStatusWidget.field_bb = new ok(0L, SecondaryNodeDeque.field_b, tn.field_l, AchievementNotification.field_m);
-          fg.field_d = new ok(0L, SecondaryNodeDeque.field_b, d.field_Lb, KeyboardInputHandler.field_b);
+          ValidationStatusWidget.field_bb = new ScrollableLobbyPane(0L, SecondaryNodeDeque.field_b, tn.field_l, AchievementNotification.field_m);
+          fg.field_d = new ScrollableLobbyPane(0L, SecondaryNodeDeque.field_b, LobbyTabbedPanel.field_Lb, KeyboardInputHandler.field_b);
           hb.field_a = new LobbyWidget(0L, (LobbyWidget) null);
           ChessMoveRecord.field_c = new LobbyWidget(0L, EditableTextField.field_P);
           ChessMoveRecord.field_c.field_fb = param1;

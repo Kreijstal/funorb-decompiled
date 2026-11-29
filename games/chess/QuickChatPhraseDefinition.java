@@ -114,9 +114,9 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               var12 = var14;
               var7 = var12;
               if (var4 != 1) {
-                var8 = nc.field_N;
+                var8 = MultiMarkerSliderWidget.field_N;
                 synchronized (var8) {
-                  nc.field_N.decompress(var14, (byte) -34, var10);
+                  MultiMarkerSliderWidget.field_N.decompress(var14, (byte) -34, var10);
                 }
               } else {
                 Bzip2Decompressor.decompress(var14, var6, param0, var5, 9);
@@ -316,7 +316,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        hg var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         CharSequence var10 = null;
         var9 = Chess.field_G;

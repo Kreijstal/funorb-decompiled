@@ -156,8 +156,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
     public static void a(int param0) {
         field_b = null;
         if (param0 != 0) {
-          j var2 = (j) null;
-          KeyboardInputHandler.a((byte) 113, (LobbyWidget) null, (LobbyWidget) null, (LobbyWidget) null, (j) null);
+          QuickChatCategoryDefinition var2 = (QuickChatCategoryDefinition) null;
+          KeyboardInputHandler.a((byte) 113, (LobbyWidget) null, (LobbyWidget) null, (LobbyWidget) null, (QuickChatCategoryDefinition) null);
         }
         field_c = null;
         field_a = null;
@@ -209,9 +209,9 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           while (var6 != null) {
             var7 = 0;
             if (var6.field_I == null) {
-              var6.field_Mb = new LobbyWidget(0L, hg.field_f);
+              var6.field_Mb = new LobbyWidget(0L, QuickChatParameterType.field_f);
               var6.addChildWidget((byte) 127, var6.field_Mb);
-              var6.field_Eb = new LobbyWidget(0L, hg.field_f);
+              var6.field_Eb = new LobbyWidget(0L, QuickChatParameterType.field_f);
               var6.addChildWidget((byte) 126, var6.field_Eb);
               var7 = 1;
               var6.hideDescendantAppearances(0);
@@ -287,7 +287,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static QuickChatMenu a(byte param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, j param4) {
+    final static QuickChatMenu a(byte param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, QuickChatCategoryDefinition param4) {
         int var14 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
@@ -312,7 +312,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int[] var10 = null;
         QuickChatMenu[] var11 = null;
         int var12 = 0;
-        j var13_ref_j = null;
+        QuickChatCategoryDefinition var13_ref_j = null;
         int var13 = 0;
         int var15 = 0;
         QuickChatPhraseDefinition var16 = null;
@@ -362,7 +362,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             for (var14 = 0; param4.field_t.length > var14; var14++) {
               var15 = param4.field_t[var14];
               if (-1 != var15) {
-                var16 = ProxyAuthenticationRequiredException.field_b.a((byte) 79, var15);
+                var16 = ProxyAuthenticationRequiredException.field_b.getQuickChatPhraseDefinition((byte) 79, var15);
                 var8[var12Lifetime1 + var14] = var16.getPhrasePreviewText((byte) -119);
                 var9[var12Lifetime1 + var14] = param4.field_s[var14];
                 if (var9[var12Lifetime1 + var14] <= 0) {

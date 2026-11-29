@@ -133,7 +133,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           return;
         }
         if (var6 == 1) {
-          var9 = he.field_Eb;
+          var9 = LobbyCheckbox.field_Eb;
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, param1 - 3, 198, 96, 6, 1, 170);
           var6 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
           WeightedLruCache.field_j.drawCentred(var9, 120, var6, 16777215, -1);
@@ -174,7 +174,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           field_Fb = (wg) null;
           return;
         }
-        var11 = ok.field_Nb;
+        var11 = ScrollableLobbyPane.field_Nb;
         SoftwareRasterizer.fillRoundedRectangleAlpha(21, param1 - 3, 198, 96, 6, 1, 170);
         var6Lifetime1 = 32 + (10 - (-param1 - WeightedLruCache.field_j.field_C / 2));
         WeightedLruCache.field_j.drawCentred(var11, 120, var6Lifetime1, 16777215, -1);
@@ -225,7 +225,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
             return;
           }
           if (var2 == 0) {
-            var10 = in.a((byte) 20);
+            var10 = FullscreenAndMenuSupport.a((byte) 20);
             var16 = var10;
             var14 = var16;
             var3 = var14;
@@ -254,7 +254,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
                 ImageProducerRasterBuffer.d(65280);
                 return;
               }
-              var13.field_o = in.a((byte) 20);
+              var13.field_o = FullscreenAndMenuSupport.a((byte) 20);
               var13.field_j = var13.field_o[0];
               var13.field_m = true;
               var13.unlink(-2193);

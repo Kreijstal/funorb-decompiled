@@ -69,7 +69,7 @@ final class dc extends IntrusiveNode {
               if (!param2) {
                 stackIn_26_0 = gh.field_a[var12];
               } else {
-                stackIn_26_0 = hg.field_d[var12];
+                stackIn_26_0 = QuickChatParameterType.field_d[var12];
               }
               var13 = stackIn_26_0;
               if (var13 > var7_int) {

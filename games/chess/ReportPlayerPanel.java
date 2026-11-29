@@ -12,7 +12,7 @@ final class ReportPlayerPanel extends LobbyWidget {
     private LobbyWidget field_Nb;
     private LobbyWidget field_Ob;
     static String field_Qb;
-    private he field_Kb;
+    private LobbyCheckbox field_Kb;
     private StringBuilder field_Pb;
     static String field_Mb;
 
@@ -57,7 +57,7 @@ final class ReportPlayerPanel extends LobbyWidget {
         }
     }
 
-    ReportPlayerPanel(int param0, int param1, int param2, int param3, int param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7, LobbyWidget param8, he param9, LobbyWidget param10, String param11, long param12) {
+    ReportPlayerPanel(int param0, int param1, int param2, int param3, int param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7, LobbyWidget param8, LobbyCheckbox param9, LobbyWidget param10, String param11, long param12) {
         super(0L, param5);
         StringBuilder discarded$1 = null;
         RuntimeException runtimeException = null;
@@ -77,13 +77,13 @@ final class ReportPlayerPanel extends LobbyWidget {
         int var27 = 0;
         LobbyWidget[] var28 = null;
         Object stackIn_7_0;
-        he stackIn_7_1;
-        he stackIn_7_2;
+        LobbyCheckbox stackIn_7_1;
+        LobbyCheckbox stackIn_7_2;
         long stackIn_7_3;
-        he stackIn_7_4;
+        LobbyCheckbox stackIn_7_4;
         Object stackIn_8_0;
-        he stackIn_8_1;
-        he stackIn_8_2;
+        LobbyCheckbox stackIn_8_1;
+        LobbyCheckbox stackIn_8_2;
         String stackIn_8_5;
         LobbyWidget stackIn_15_0 = null;
         boolean stackIn_16_1 = false;
@@ -106,11 +106,11 @@ final class ReportPlayerPanel extends LobbyWidget {
         String stackIn_74_2 = null;
         RuntimeException decompiledCaughtException = null;
         Object stackIn_7_0Lifetime1;
-        he stackIn_7_1Lifetime1;
-        he stackIn_7_2Lifetime1;
+        LobbyCheckbox stackIn_7_1Lifetime1;
+        LobbyCheckbox stackIn_7_2Lifetime1;
         Object stackIn_8_0Lifetime1;
-        he stackIn_8_1Lifetime1;
-        he stackIn_8_2Lifetime1;
+        LobbyCheckbox stackIn_8_1Lifetime1;
+        LobbyCheckbox stackIn_8_2Lifetime1;
         int var16Lifetime1;
         int var17Lifetime1;
         int var18Lifetime1;
@@ -158,7 +158,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                 stackIn_7_1 = null;
                 stackIn_7_2 = null;
                 stackIn_7_3 = 0L;
-                stackIn_7_4 = (he) (param9);
+                stackIn_7_4 = (LobbyCheckbox) (param9);
                 if (StandardContentDialog.field_rb < 7) {
                   stackIn_7_0Lifetime1 = this;
                   stackIn_7_1Lifetime1 = null;
@@ -176,7 +176,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                 stackIn_8_2Lifetime1 = null;
                 stackIn_8_5 = SavedRasterState.field_m;
               }
-              this.field_Kb = new he(stackIn_7_3, stackIn_7_4, stackIn_8_5);
+              this.field_Kb = new LobbyCheckbox(stackIn_7_3, stackIn_7_4, stackIn_8_5);
               this.field_Eb.addChildWidget((byte) 127, this.field_Kb);
             }
             var28 = new LobbyWidget[3];
@@ -285,7 +285,7 @@ final class ReportPlayerPanel extends LobbyWidget {
               var19 = var20;
             }
             if (null != this.field_Kb) {
-              var20Lifetime2 = this.field_Kb.a((byte) 119, 4);
+              var20Lifetime2 = this.field_Kb.measureCheckboxWidth((byte) 119, 4);
               if (var20Lifetime2 > var19) {
                 var19 = var20Lifetime2;
               }
@@ -300,8 +300,8 @@ final class ReportPlayerPanel extends LobbyWidget {
             this.field_Ib.setWidgetBounds(0, 0, -2147483648, SoundCache.field_g, var21);
             var21 = var21 + (10 + SoundCache.field_g);
             if (this.field_Kb != null) {
-              var20Lifetime3 = this.field_Kb.a((byte) 123, 4);
-              this.field_Kb.a(SoundCache.field_g, 13 + (-var20Lifetime3 + var19) / 2, (byte) 127, 4, var20Lifetime3, var21);
+              var20Lifetime3 = this.field_Kb.measureCheckboxWidth((byte) 123, 4);
+              this.field_Kb.setCheckboxBounds(SoundCache.field_g, 13 + (-var20Lifetime3 + var19) / 2, (byte) 127, 4, var20Lifetime3, var21);
               var21 = var21 + (SoundCache.field_g + 10);
             }
             var28[0].setWidgetBounds(13, var16Lifetime2, -2147483648, var17Lifetime4, var21);
@@ -441,7 +441,7 @@ final class ReportPlayerPanel extends LobbyWidget {
     }
 
     final int pollReportReasonSelection(boolean param0, byte param1) {
-        he stackIn_6_0 = null;
+        LobbyCheckbox stackIn_6_0 = null;
         boolean stackIn_7_1 = false;
         LobbyWidget stackIn_15_0 = null;
         boolean stackIn_16_1 = false;
@@ -616,7 +616,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                   decompiledSharedTail2 = (var19 != 0);
                 }
                 if (decompiledSharedTail2) {
-                  var10_ref_String = MatchingFieldValidator.substituteIndexedPlaceholders(tg.field_b, new String[]{Integer.toString(cb.field_f)}, (byte) -119);
+                  var10_ref_String = MatchingFieldValidator.substituteIndexedPlaceholders(WidgetThemeAndTooltipStyle.field_b, new String[]{Integer.toString(cb.field_f)}, (byte) -119);
                 }
                 uj.field_j.field_db = uj.field_j.field_db + "<br>" + var10_ref_String;
                 if ((16 & DelegatingCanvas.field_c) == 0 &&
@@ -632,9 +632,9 @@ final class ReportPlayerPanel extends LobbyWidget {
               stackIn_19_0.field_tb = stackIn_20_1;
               var10 = 2;
               if (null != IndexedSpriteState.field_n) {
-                if (null == d.field_Jb) {
+                if (null == LobbyTabbedPanel.field_Jb) {
                   bi.field_d = new boolean[qa.field_e];
-                  d.field_Jb = new byte[qa.field_e];
+                  LobbyTabbedPanel.field_Jb = new byte[qa.field_e];
                 }
                 var11_int = 0;
                 do {
@@ -724,7 +724,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                   break;
                 }
                 if (!(stackIn_69_0 < ~sk.field_t) &&
-                  ok.field_Jb[12]) {
+                  ScrollableLobbyPane.field_Jb[12]) {
                   var10 = 2;
                 }
               }
@@ -837,7 +837,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                   break;
                 }
                 if (stackIn_131_0 >= ~sk.field_t &&
-                  ok.field_Jb[12]) {
+                  ScrollableLobbyPane.field_Jb[12]) {
                   var16 = 0;
                 }
                 if ((var16 == 0) &&
@@ -966,7 +966,7 @@ final class ReportPlayerPanel extends LobbyWidget {
           stackIn_194_0 = RichTextLayout.field_i;
           stackIn_195_1 = (param0) && (!param3) && (LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_194_0).updateRootWidgetInput(stackIn_195_1, (byte) 88);
-          qa.field_f.field_a.f((byte) 109);
+          qa.field_f.field_a.processTabSelection((byte) 109);
           var5_int = -71 % ((-3 - param1) / 54);
           if (null != LobbyScrollbar.field_Rb) {
             if (sc.field_d.field_L != 0) {

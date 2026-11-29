@@ -69,7 +69,7 @@ final class fh {
             break;
           }
           if (var2 != null) {
-            he.a(param1, var2, true);
+            LobbyCheckbox.insertNodeBefore(param1, var2, true);
             return;
           }
           BitPacketBuffer.field_t.addFirst((IntrusiveNode) (param1), (byte) 125);

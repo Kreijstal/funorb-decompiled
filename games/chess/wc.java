@@ -9,7 +9,7 @@ class wc extends DefaultTextWidgetRenderer {
     static boolean field_E;
     static String field_A;
     static LobbyWidget field_B;
-    static eb field_s;
+    static RoundedTextButton field_s;
     private static int[][] field_C;
     static int[][][] field_z;
     static String field_G;
@@ -80,10 +80,10 @@ class wc extends DefaultTextWidgetRenderer {
               param0 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (ga.field_a == null) {
-                ga.field_a = DirectByteStorage.field_h.createImage(304, 34);
+              if (ClientDisplaySupport.field_a == null) {
+                ClientDisplaySupport.field_a = DirectByteStorage.field_h.createImage(304, 34);
               }
-              var10 = ga.field_a.getGraphics();
+              var10 = ClientDisplaySupport.field_a.getGraphics();
               var10.setColor(param0);
               if (param4) {
                 return;
@@ -96,7 +96,7 @@ class wc extends DefaultTextWidgetRenderer {
               var10.setFont(li.field_f);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (304 - 6 * param2.length()) / 2, 22);
-              var9.drawImage(ga.field_a, -152 + DisplayMode.field_c / 2, -18 + LogoMeshData.field_O / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(ClientDisplaySupport.field_a, -152 + DisplayMode.field_c / 2, -18 + LogoMeshData.field_O / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
@@ -280,10 +280,10 @@ class wc extends DefaultTextWidgetRenderer {
             if (var2 == 1) {
               var3 = var27.readUnsignedShort(674914976);
               var27.readLong((byte) -13);
-              var4 = (ChessMatchStatsSubmission) (nc.field_O.beginBackward(-18110));
+              var4 = (ChessMatchStatsSubmission) (MultiMarkerSliderWidget.field_O.beginBackward(-18110));
               while (var4 != null) {
                 if (~var3 != ~var4.field_s) {
-                  var4 = (ChessMatchStatsSubmission) (nc.field_O.nextBackward((byte) -102));
+                  var4 = (ChessMatchStatsSubmission) (MultiMarkerSliderWidget.field_O.nextBackward((byte) -102));
                   continue;
                 }
                 break;

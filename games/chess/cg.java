@@ -92,7 +92,7 @@ final class cg {
         int var8Lifetime2;
         var10 = Chess.field_G;
         try {
-          in.field_a = true;
+          FullscreenAndMenuSupport.field_a = true;
           TextLineMetrics.field_g = param2;
           var11 = param1;
           if (!param3) {
@@ -146,7 +146,7 @@ final class cg {
             stackIn_25_0 = bd.field_e[var8Lifetime1];
             stackIn_25_1 = param0 ^ -70;
             stackIn_26_2 = !(PasswordLoginCredentials.field_l[var8Lifetime1] < 0);
-            var9Lifetime1 = in.a(stackIn_25_0, stackIn_25_1, stackIn_26_2);
+            var9Lifetime1 = FullscreenAndMenuSupport.measureMenuTextWidth(stackIn_25_0, stackIn_25_1, stackIn_26_2);
             if (-1 != PasswordLoginCredentials.field_l[var8Lifetime1]) {
               var9Lifetime1 = var9Lifetime1 + 2 * FrameTimer.field_e;
             }
@@ -169,7 +169,7 @@ final class cg {
             }
             bd.field_d = stackIn_38_0 + stackIn_39_1;
           }
-          id.field_c = LobbyScrollbar.field_Fb - (bd.field_d >> 1);
+          LobbyTabLayout.field_c = LobbyScrollbar.field_Fb - (bd.field_d >> 1);
           StatefulWidgetRenderer.field_u.initializeSelection(0, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b), param4, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

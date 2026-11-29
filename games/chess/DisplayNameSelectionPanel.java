@@ -341,7 +341,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           while (var12 != null) {
             var13 = 0;
             if (var12.field_I == null) {
-              var12.field_Ob = new LobbyWidget(0L, hg.field_f);
+              var12.field_Ob = new LobbyWidget(0L, QuickChatParameterType.field_f);
               var12.addChildWidget((byte) 127, var12.field_Ob);
               var12.field_Kb = new LobbyWidget(0L, sk.field_v);
               if (bo.field_c) {
@@ -430,7 +430,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                   var12.field_Ub.field_db = ue.field_b;
                 } else {
                   if (!var12.field_Qb) {
-                    var12.field_Gb.field_db = ok.field_Eb;
+                    var12.field_Gb.field_db = ScrollableLobbyPane.field_Eb;
                   } else {
                     var12.field_Ob.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(ChessMatchStatsSubmission.field_x, new String[]{var20}, (byte) -110);
                     var12.field_Gb.field_db = sk.field_s;
@@ -734,7 +734,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_L = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(rc.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, rb.field_b.field_C, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(ce.field_c, var1, (WidgetEventListener) null);
-        this.field_N = new InteractiveWidget(hg.field_a, (WidgetEventListener) null);
+        this.field_N = new InteractiveWidget(QuickChatParameterType.field_a, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(ue.field_b, (WidgetEventListener) null);
         this.field_L.field_j = KeyboardInputHandler.field_a;
         this.field_L.setFieldValidator(-107, new AccountNameAvailabilityValidator(this.field_L));

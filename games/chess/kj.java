@@ -9,7 +9,7 @@ final class kj {
     static BufferedRandomAccessFile field_a;
     static int field_h;
     static String field_f;
-    static he field_g;
+    static LobbyCheckbox field_g;
 
     final static void a(boolean param0, int param1, int param2) {
         int var3 = 0;
@@ -46,11 +46,11 @@ final class kj {
         }
     }
 
-    final j a(int param0, int param1) {
+    final QuickChatCategoryDefinition a(int param0, int param1) {
         byte[] var4 = null;
-        j var3 = (j) (this.field_d.get((byte) -77, (long)param0));
+        QuickChatCategoryDefinition var3 = (QuickChatCategoryDefinition) (this.field_d.get((byte) -77, (long)param0));
         if (param1 != 0) {
-          return (j) null;
+          return (QuickChatCategoryDefinition) null;
         }
         if (var3 != null) {
           return var3;
@@ -60,11 +60,11 @@ final class kj {
         } else {
           var4 = this.field_e.getFile(0, param0, 5847);
         }
-        j var5 = new j();
+        QuickChatCategoryDefinition var5 = new QuickChatCategoryDefinition();
         if (var4 != null) {
-          var5.a(new PacketBuffer(var4), param1 ^ 0);
+          var5.decodeQuickChatCategory(new PacketBuffer(var4), param1 ^ 0);
           if (param0 >= 32768) {
-            var5.f(0);
+            var5.markCategoryLinksGlobal(0);
             this.field_d.put((long)param0, 1, var5);
             return var5;
           }
@@ -75,7 +75,7 @@ final class kj {
           this.field_d.put((long)param0, 1, var5);
           return var5;
         }
-        var5.f(0);
+        var5.markCategoryLinksGlobal(0);
         this.field_d.put((long)param0, 1, var5);
         return var5;
     }

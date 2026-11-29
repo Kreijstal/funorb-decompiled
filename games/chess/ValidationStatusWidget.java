@@ -5,7 +5,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     private FieldValidator field_fb;
     static String field_P;
     static MeshData field_cb;
-    static ok field_bb;
+    static ScrollableLobbyPane field_bb;
     private String field_eb;
     private int field_db;
     private RgbSprite field_T;
@@ -90,7 +90,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         var6 = this.field_fb.getValidationStatus(21314);
-        if (in.field_g == var6) {
+        if (FullscreenAndMenuSupport.field_g == var6) {
           var17 = NetworkArchiveRequest.field_v;
           if (!var17.equals(this.field_v)) {
             this.field_v = var17;
@@ -101,7 +101,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var43 = (TextWidgetRenderer) ((Object) this.field_n);
           var9 = param3 + this.field_u;
           var10 = var43.getTextOriginY(0, param0, (UiWidget) (this)) + (var43.getTextLayout((UiWidget) (this), -23159).getLayoutHeight((byte) 34) >> 1);
-          if (in.field_g != var6 &&
+          if (FullscreenAndMenuSupport.field_g != var6 &&
             var6 != MouseWheelInput.field_d) {
             if (var6 == AsyncUrlDownload.field_b) {
               var19 = AccountNameAvailabilityValidator.field_p[2];
@@ -151,7 +151,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var44 = (TextWidgetRenderer) ((Object) this.field_n);
           var9Lifetime1 = param3 + this.field_u;
           var10Lifetime1 = var44.getTextOriginY(0, param0, (UiWidget) (this)) + (var44.getTextLayout((UiWidget) (this), -23159).getLayoutHeight((byte) 34) >> 1);
-          if (in.field_g != var6 &&
+          if (FullscreenAndMenuSupport.field_g != var6 &&
             var6 != MouseWheelInput.field_d) {
             if (var6 == AsyncUrlDownload.field_b) {
               var24 = AccountNameAvailabilityValidator.field_p[2];
@@ -201,7 +201,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var46 = (TextWidgetRenderer) ((Object) this.field_n);
           var9Lifetime2 = param3 + this.field_u;
           var10Lifetime2 = var46.getTextOriginY(0, param0, (UiWidget) (this)) + (var46.getTextLayout((UiWidget) (this), -23159).getLayoutHeight((byte) 34) >> 1);
-          if (in.field_g != var6Lifetime1 &&
+          if (FullscreenAndMenuSupport.field_g != var6Lifetime1 &&
             var6Lifetime1 != MouseWheelInput.field_d) {
             if (var6Lifetime1 == AsyncUrlDownload.field_b) {
               var40 = AccountNameAvailabilityValidator.field_p[2];
@@ -247,7 +247,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var45 = (TextWidgetRenderer) ((Object) this.field_n);
         var9Lifetime3 = param3 + this.field_u;
         var10Lifetime3 = var45.getTextOriginY(0, param0, (UiWidget) (this)) + (var45.getTextLayout((UiWidget) (this), -23159).getLayoutHeight((byte) 34) >> 1);
-        if (in.field_g == var6Lifetime2) {
+        if (FullscreenAndMenuSupport.field_g == var6Lifetime2) {
           var29 = AccountNameAvailabilityValidator.field_p[0];
           var16 = var29;
           var11Lifetime3 = var29.field_v << 1;
@@ -348,7 +348,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final static int h(byte param0) {
         if (param0 != -16) {
-          field_bb = (ok) null;
+          field_bb = (ScrollableLobbyPane) null;
           return ImageProducerRasterBuffer.field_o;
         }
         return ImageProducerRasterBuffer.field_o;

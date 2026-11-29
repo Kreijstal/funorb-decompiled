@@ -200,8 +200,8 @@ final class va {
             stackIn_2_0 = (AccountNameCheck) null;
             return stackIn_2_0;
           }
-          if (pi.field_c.b((byte) 108) &&
-            !param1.equals(pi.field_c.a((byte) -91))) {
+          if (pi.field_c.isNameCheckComplete((byte) 108) &&
+            !param1.equals(pi.field_c.getCheckedAccountName((byte) -91))) {
             pi.field_c = la.createAccountNameCheck(true, param1);
           }
           stackIn_7_0 = pi.field_c;

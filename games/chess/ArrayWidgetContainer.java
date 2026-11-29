@@ -508,7 +508,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
           if (var5_int != 80) {
             return false;
           }
-          if (!ok.field_Jb[81]) {
+          if (!ScrollableLobbyPane.field_Jb[81]) {
             stackIn_19_0 = this.focusNextChild(param3, (byte) 121);
           } else {
             stackIn_19_0 = this.focusPreviousChild(param3, param2 + 2);

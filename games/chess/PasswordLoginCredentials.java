@@ -8,7 +8,7 @@ final class PasswordLoginCredentials extends LoginCredentials {
     static LobbyWidget field_j;
     static int[] field_l;
     static java.awt.Frame field_e;
-    static eb field_d;
+    static RoundedTextButton field_d;
     static String field_f;
     static String field_g;
 
@@ -88,10 +88,10 @@ final class PasswordLoginCredentials extends LoginCredentials {
         int var5Lifetime1;
         int var6Lifetime1;
         if (param3) {
-          if (hg.field_d[param1] < hg.field_d[param2]) {
+          if (QuickChatParameterType.field_d[param1] < QuickChatParameterType.field_d[param2]) {
             return true;
           }
-          if (hg.field_d[param1] > hg.field_d[param2]) {
+          if (QuickChatParameterType.field_d[param1] > QuickChatParameterType.field_d[param2]) {
             return false;
           }
           if (gh.field_a[param1] < gh.field_a[param2]) {
@@ -101,8 +101,8 @@ final class PasswordLoginCredentials extends LoginCredentials {
             return false;
           }
           var5 = 28 / ((param0 - 59) / 61);
-          var4 = in.field_j[param1] + (BufferedSocket.field_e[param1] + MatchingFieldValidator.field_n[param1]);
-          var6 = in.field_j[param2] + BufferedSocket.field_e[param2] + MatchingFieldValidator.field_n[param2];
+          var4 = FullscreenAndMenuSupport.field_j[param1] + (BufferedSocket.field_e[param1] + MatchingFieldValidator.field_n[param1]);
+          var6 = FullscreenAndMenuSupport.field_j[param2] + BufferedSocket.field_e[param2] + MatchingFieldValidator.field_n[param2];
           if (var6 > var4) {
             return true;
           }
@@ -117,15 +117,15 @@ final class PasswordLoginCredentials extends LoginCredentials {
         if (gh.field_a[param1] > gh.field_a[param2]) {
           return false;
         }
-        if (hg.field_d[param2] > hg.field_d[param1]) {
+        if (QuickChatParameterType.field_d[param2] > QuickChatParameterType.field_d[param1]) {
           return true;
         }
-        if (hg.field_d[param1] > hg.field_d[param2]) {
+        if (QuickChatParameterType.field_d[param1] > QuickChatParameterType.field_d[param2]) {
           return false;
         }
         var5Lifetime1 = 28 / ((param0 - 59) / 61);
-        var4Lifetime1 = in.field_j[param1] + (BufferedSocket.field_e[param1] + MatchingFieldValidator.field_n[param1]);
-        var6Lifetime1 = in.field_j[param2] + BufferedSocket.field_e[param2] + MatchingFieldValidator.field_n[param2];
+        var4Lifetime1 = FullscreenAndMenuSupport.field_j[param1] + (BufferedSocket.field_e[param1] + MatchingFieldValidator.field_n[param1]);
+        var6Lifetime1 = FullscreenAndMenuSupport.field_j[param2] + BufferedSocket.field_e[param2] + MatchingFieldValidator.field_n[param2];
         if (var6Lifetime1 > var4Lifetime1) {
           return true;
         }

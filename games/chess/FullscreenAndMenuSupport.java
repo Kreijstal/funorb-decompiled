@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class in {
+final class FullscreenAndMenuSupport {
     static int[] field_j;
     static mk field_g;
     static String field_e;
@@ -13,7 +13,7 @@ final class in {
     static LobbyWidget field_b;
     static NineSlicePanelSprites field_d;
 
-    final static java.awt.Frame a(int param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {
+    final static java.awt.Frame openFullscreenFrame(int param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_7_0 = null;
         Object stackIn_26_0 = null;
@@ -102,7 +102,7 @@ final class in {
 
     final static void a(byte param0, boolean param1, boolean param2) {
         String var4 = (String) null;
-        StatefulWidgetRenderer.a(param1, 2, (String) null, param2);
+        StatefulWidgetRenderer.showLoginDialog(param1, 2, (String) null, param2);
         if (param0 < 78) {
           field_j = (int[]) null;
         }
@@ -120,7 +120,7 @@ final class in {
         field_j = null;
     }
 
-    final static int a(String param0, int param1, boolean param2) {
+    final static int measureMenuTextWidth(String param0, int param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;

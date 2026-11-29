@@ -59,19 +59,19 @@ final class kd extends LobbyWidget {
             this.field_Jb.length() > 0) {
             rb.resizeBuilderWithPadding(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) -105);
           }
-          if (PacketBuffer.a((CharSequence) ((Object) this.field_Jb), d.field_Ib, -13)) {
-            discarded$1 = this.field_Jb.append(d.field_Ib);
+          if (PacketBuffer.a((CharSequence) ((Object) this.field_Jb), LobbyTabbedPanel.field_Ib, -13)) {
+            discarded$1 = this.field_Jb.append(LobbyTabbedPanel.field_Ib);
           } else {
             if (0 == this.field_Jb.length() &&
-              d.field_Ib == 91) {
-              discarded$2 = this.field_Jb.append(d.field_Ib);
+              LobbyTabbedPanel.field_Ib == 91) {
+              discarded$2 = this.field_Jb.append(LobbyTabbedPanel.field_Ib);
             } else {
               if (this.field_Jb.length() == 1 &&
-                35 == d.field_Ib) {
-                discarded$3 = this.field_Jb.append(d.field_Ib);
+                35 == LobbyTabbedPanel.field_Ib) {
+                discarded$3 = this.field_Jb.append(LobbyTabbedPanel.field_Ib);
               } else {
-                if (93 == d.field_Ib) {
-                  discarded$4 = this.field_Jb.append(d.field_Ib);
+                if (93 == LobbyTabbedPanel.field_Ib) {
+                  discarded$4 = this.field_Jb.append(LobbyTabbedPanel.field_Ib);
                 }
               }
             }
@@ -125,7 +125,7 @@ final class kd extends LobbyWidget {
             }
             return true;
           }
-          var2 = Character.toLowerCase(d.field_Ib);
+          var2 = Character.toLowerCase(LobbyTabbedPanel.field_Ib);
           if (var2 == 32) {
             var2 = 95;
           }
@@ -195,7 +195,7 @@ final class kd extends LobbyWidget {
           this.field_Gb = 1;
           return true;
         }
-        var2Lifetime1 = Character.toLowerCase(d.field_Ib);
+        var2Lifetime1 = Character.toLowerCase(LobbyTabbedPanel.field_Ib);
         if (var2Lifetime1 == 32) {
           var2Lifetime1 = 95;
         }

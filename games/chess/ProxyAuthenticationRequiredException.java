@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class ProxyAuthenticationRequiredException extends IOException {
-    static qc field_b;
+    static QuickChatPhraseCache field_b;
     static mk field_a;
     static String field_c;
 

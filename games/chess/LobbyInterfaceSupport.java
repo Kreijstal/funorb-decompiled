@@ -104,7 +104,7 @@ final class LobbyInterfaceSupport {
           BirthDateValidator.field_g = 4;
           BirthDateChatEnableForm.field_I = 11;
           SoundCache.field_g = 15;
-          qc.field_e = 2;
+          QuickChatPhraseCache.field_e = 2;
           var7 = LoginCredentials.a(0, param0, "largefont", param2, "lobby");
           WeightedLruCache.field_k = LoginCredentials.a(0, param0, "generalfont", param2, "lobby");
           MatchPointerControl.field_a = LoginCredentials.a(param3 ^ -105, param0, "chatfont", param2, "lobby");
@@ -178,10 +178,10 @@ final class LobbyInterfaceSupport {
           LobbyPlayerRow.field_Tb.field_z = 2;
           sk.field_v = new LobbyWidget(0L, ic.field_c);
           sk.field_v.inheritDefinedStyleProperties(sj.field_k, -2147483648);
-          hg.field_f = new LobbyWidget(0L, LobbyPlayerRow.field_Tb);
-          hg.field_f.inheritDefinedStyleProperties(sj.field_k, param3 ^ 2147483543);
+          QuickChatParameterType.field_f = new LobbyWidget(0L, LobbyPlayerRow.field_Tb);
+          QuickChatParameterType.field_f.inheritDefinedStyleProperties(sj.field_k, param3 ^ 2147483543);
           var16 = ao.loadSpriteFramesByName(param0, "button_mouseover", 2993, "lobby");
-          bd.field_a = new LobbyContextMenu(od.field_V, var12, EditableTextField.field_P, sj.field_k, 3, 2, qc.field_e, 3, SoundCache.field_g);
+          bd.field_a = new LobbyContextMenu(od.field_V, var12, EditableTextField.field_P, sj.field_k, 3, 2, QuickChatPhraseCache.field_e, 3, SoundCache.field_g);
           GrowableIntArray.field_f = new LobbyWidget(0L, sj.field_k);
           GrowableIntArray.field_f.field_G = 1;
           GrowableIntArray.field_f.field_Q = var16;
@@ -261,7 +261,7 @@ final class LobbyInterfaceSupport {
           fi.field_b.field_ab = dupTemp$3;
           fi.field_b.field_Z = dupTemp$3;
           var17 = ao.loadSpriteFramesByName(param0, "checkbox", 2993, "lobby");
-          kj.field_g = new he(0L, var17[1], var17[0], 1, sj.field_k, (String) null);
+          kj.field_g = new LobbyCheckbox(0L, var17[1], var17[0], 1, sj.field_k, (String) null);
           ContentTransitionDialog.field_ob = new LobbyWidget(0L, (LobbyWidget) null);
           ContentTransitionDialog.field_ob.field_Ab = ChessScreenController.createSingleTileFrameSprites(wk.a(param0, 1, "slideregion", "lobby"), 4);
           ContentTransitionDialog.field_ob.field_Q = ChessScreenController.createSingleTileFrameSprites(wk.a(param0, 1, "slideregion_mouseover", "lobby"), 4);
@@ -283,7 +283,7 @@ final class LobbyInterfaceSupport {
           jf.field_f.field_hb = wk.a(param0, 1, "downbutton_mouseheld", "lobby");
           jf.field_f.field_nb = wk.a(param0, 1, "downbutton_disabled", "lobby");
           Bzip2State.field_o = new LobbyScrollbar(0L, wk.field_f, jf.field_f, ContentTransitionDialog.field_ob, DateInputWidget.field_K);
-          SecondaryNodeDeque.field_b = new ok(0L, (LobbyWidget) null, FrameTimer.field_b, Bzip2State.field_o, pa.field_m, (String) null, (String) null);
+          SecondaryNodeDeque.field_b = new ScrollableLobbyPane(0L, (LobbyWidget) null, FrameTimer.field_b, Bzip2State.field_o, pa.field_m, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -449,11 +449,11 @@ final class LobbyInterfaceSupport {
         }
         int var5 = LobbyTextIconWidget.field_Fb.getExpandedMenuWidth(49) + LobbyTextIconWidget.field_Fb.field_U;
         if (var5 > 640) {
-          hf.field_g = hf.field_g + 5;
+          ArchiveLoadingTask.field_g = ArchiveLoadingTask.field_g + 5;
         } else {
           if (var5 < 635 &&
-            hf.field_g > 0) {
-            hf.field_g = hf.field_g - 5;
+            ArchiveLoadingTask.field_g > 0) {
+            ArchiveLoadingTask.field_g = ArchiveLoadingTask.field_g - 5;
           }
         }
     }

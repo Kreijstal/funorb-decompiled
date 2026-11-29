@@ -13,12 +13,12 @@ final class cl {
 
     final static void completeAccountNameCheck(int param0, boolean param1) {
         if (param0 == -1) {
-          pi.field_c.a(param1, -1730123902);
+          pi.field_c.completeNameCheck(param1, -1730123902);
           return;
         }
         BitPacketBuffer var3 = (BitPacketBuffer) null;
         cl.a(-24, (BitPacketBuffer) null);
-        pi.field_c.a(param1, -1730123902);
+        pi.field_c.completeNameCheck(param1, -1730123902);
     }
 
     final static void a(byte param0) {

@@ -32,7 +32,7 @@ final class ResourceArchive {
         if (param0 != 5) {
           field_c = (RgbSprite) null;
         }
-        in.field_a = false;
+        FullscreenAndMenuSupport.field_a = false;
     }
 
     private final synchronized boolean validateGroupId(int param0, int param1) {
@@ -90,12 +90,12 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           param2 = param2.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_d.field_e.findIndex(ga.a((byte) -75, var6), (byte) 17);
+          var4_int = this.field_d.field_e.findIndex(ClientDisplaySupport.hashCp1252Text((byte) -75, var6), (byte) 17);
           if (!this.validateGroupId(0, var4_int)) {
             return null;
           }
           var7 = (CharSequence) ((Object) param2);
-          var5 = this.field_d.field_j[var4_int].findIndex(ga.a((byte) -106, var7), (byte) 17);
+          var5 = this.field_d.field_j[var4_int].findIndex(ClientDisplaySupport.hashCp1252Text((byte) -106, var7), (byte) 17);
           stackIn_10_0 = this.getFile(var4_int, var5, 5847);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -227,7 +227,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_d.field_e.findIndex(ga.a((byte) -110, var4), (byte) 17);
+          var3_int = this.field_d.field_e.findIndex(ClientDisplaySupport.hashCp1252Text((byte) -110, var4), (byte) 17);
           stackIn_7_0 = this.tryLoadGroup(var3_int, (byte) -72);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -293,7 +293,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_d.field_e.findIndex(ga.a((byte) -100, var4), (byte) 17);
+          var3_int = this.field_d.field_e.findIndex(ClientDisplaySupport.hashCp1252Text((byte) -100, var4), (byte) 17);
           if (var3_int >= 0) {
             return true;
           }
@@ -623,7 +623,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var4_int = this.field_d.field_j[param2].findIndex(ga.a((byte) -77, var5), (byte) 17);
+          var4_int = this.field_d.field_j[param2].findIndex(ClientDisplaySupport.hashCp1252Text((byte) -77, var5), (byte) 17);
           if (this.validateFileId(param2, var4_int, 0)) {
             return var4_int;
           }
@@ -672,14 +672,14 @@ final class ResourceArchive {
             MusicPatchNode.field_w = new ChessBoardRenderer();
           }
           MusicPatchPcmStream.field_q = new wg(100, 100, 150, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
-          hg.field_b = new wg(100, 100, 150, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
+          QuickChatParameterType.field_b = new wg(100, 100, 150, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
           MusicPatchPcmStream.field_q.field_y = 80;
-          hg.field_b.field_y = 80;
+          QuickChatParameterType.field_b.field_y = 80;
           if (param0 != 640) {
             field_g = (PlatformTaskDispatcher) null;
           }
           for (var1_int = 0; var1_int < 5; var1_int++) {
-            stackIn_9_0 = ok.field_Ib;
+            stackIn_9_0 = ScrollableLobbyPane.field_Ib;
             stackIn_9_1 = var1_int;
             stackIn_9_2 = null;
             stackIn_9_3 = null;
@@ -790,12 +790,12 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_d.field_e.findIndex(ga.a((byte) -109, var6), (byte) 17);
+          var4_int = this.field_d.field_e.findIndex(ClientDisplaySupport.hashCp1252Text((byte) -109, var6), (byte) 17);
           if (!this.validateGroupId(0, var4_int)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_d.field_j[var4_int].findIndex(ga.a((byte) -112, var7), (byte) 17);
+          var5 = this.field_d.field_j[var4_int].findIndex(ClientDisplaySupport.hashCp1252Text((byte) -112, var7), (byte) 17);
           stackIn_9_0 = this.tryLoadFile((byte) -80, var4_int, var5);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -835,7 +835,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_d.field_e.findIndex(ga.a((byte) -124, var4), (byte) 17);
+          var3_int = this.field_d.field_e.findIndex(ClientDisplaySupport.hashCp1252Text((byte) -124, var4), (byte) 17);
           if (this.validateGroupId(param1, var3_int)) {
             return var3_int;
           }
@@ -900,7 +900,7 @@ final class ResourceArchive {
             this.tryLoadGroup(-40, ((byte[]) (((Object[]) (this.field_m[9]))[4]))[14]);
           }
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_d.field_e.findIndex(ga.a((byte) -94, var4), (byte) 17);
+          var3_int = this.field_d.field_e.findIndex(ClientDisplaySupport.hashCp1252Text((byte) -94, var4), (byte) 17);
           stackIn_7_0 = this.getGroupLoadPercent(var3_int, param1 - 47);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -166,7 +166,7 @@ final class NanoFrameTimer extends FrameTimer {
               var9 = stackIn_12_0;
               if (var18 == null) {
                 var8_ref_r = new LobbyPlayerRow(var20, var19, var3_long);
-                d.field_Mb.put(true, var8_ref_r, var3_long);
+                LobbyTabbedPanel.field_Mb.put(true, var8_ref_r, var3_long);
               } else {
                 if (var9 != 0) {
                   var18.setLobbyPlayerNames(1, var19, var20);
@@ -393,7 +393,7 @@ final class NanoFrameTimer extends FrameTimer {
             var3_ref_r.unlinkSecondary(param0 ^ -18);
             var3_ref_r = (LobbyPlayerRow) (LobbyScrollbar.field_Sb.nextBackward((byte) -107));
           }
-          var3_ref_rLifetime1 = (LobbyPlayerRow) (d.field_Mb.first(false));
+          var3_ref_rLifetime1 = (LobbyPlayerRow) (LobbyTabbedPanel.field_Mb.first(false));
           while (var3_ref_rLifetime1 != null) {
             if (var3_ref_rLifetime1.field_ac ||
               var3_ref_rLifetime1.field_Qb) {
@@ -404,7 +404,7 @@ final class NanoFrameTimer extends FrameTimer {
               }
               ta.insertLobbyPlayerInOrder(var3_ref_rLifetime1, -98);
             }
-            var3_ref_rLifetime1 = (LobbyPlayerRow) (d.field_Mb.next(0));
+            var3_ref_rLifetime1 = (LobbyPlayerRow) (LobbyTabbedPanel.field_Mb.next(0));
           }
           if (var2 == 1 &&
             LobbyScrollbar.field_Rb != null) {

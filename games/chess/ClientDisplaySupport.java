@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ga {
+final class ClientDisplaySupport {
     static java.awt.Image field_a;
     static ag field_b;
 
@@ -12,13 +12,13 @@ final class ga {
         return DraggableWidgetContainer.field_S;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void layoutLobbyChatAndQuickChat(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         ArchiveLoadingProgress.field_c.setWidgetBounds(param0, param1, -2147483648, param5, param2);
         if (param3 != 22478) {
           field_a = (java.awt.Image) null;
         }
         if (LobbyTextIconWidget.field_Fb != null) {
-          LobbyTextIconWidget.field_Fb.layoutQuickChatMenu(param5, param6, -hf.field_g + param4, param5, param4, 6);
+          LobbyTextIconWidget.field_Fb.layoutQuickChatMenu(param5, param6, -ArchiveLoadingTask.field_g + param4, param5, param4, 6);
         }
     }
 
@@ -30,7 +30,7 @@ final class ga {
         field_a = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void updateClientDisplayMode(boolean param0, int param1) {
         int var2;
         int var3;
         var3 = Chess.field_G;
@@ -59,7 +59,7 @@ final class ga {
         }
     }
 
-    final static int a(byte param0, CharSequence param1) {
+    final static int hashCp1252Text(byte param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

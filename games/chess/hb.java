@@ -167,7 +167,7 @@ final class hb {
                 var25 = param5.field_Q[var23];
                 var26 = param5.field_w[var23];
                 wj.field_d[var23] = (var25 * var15 + var24 * var12 + var26 * var18 >> 16) + var9;
-                he.field_Gb[var23] = (var25 * var16 + (var24 * var13 + var19 * var26) >> 16) + var10;
+                LobbyCheckbox.field_Gb[var23] = (var25 * var16 + (var24 * var13 + var19 * var26) >> 16) + var10;
                 IntHashTable.field_e[var23] = var11 + (var25 * var17 + var24 * var14 + var20 * var26 >> 16);
                 var24 = param5.field_h[var23];
                 var25 = param5.field_L[var23];

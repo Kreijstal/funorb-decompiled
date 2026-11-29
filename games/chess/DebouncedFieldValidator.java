@@ -28,7 +28,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var2 = var1 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;
           var3 = cb.field_a + var2 * (-cb.field_a + Chess.field_E) / var1;
           AccountNameAvailabilityValidator.field_m.setWidgetBounds(ReflectionCheckRequest.field_x, 640, -2147483648, 120, var3);
-          ga.a(5, 640, 0, 22478, BirthDateValidator.field_g, -24 + Chess.field_E, qc.field_e);
+          ClientDisplaySupport.layoutLobbyChatAndQuickChat(5, 640, 0, 22478, BirthDateValidator.field_g, -24 + Chess.field_E, QuickChatPhraseCache.field_e);
           return;
         }
         field_c = (String) null;
@@ -36,7 +36,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         var2Lifetime1 = var1Lifetime1 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;
         var3Lifetime1 = cb.field_a + var2Lifetime1 * (-cb.field_a + Chess.field_E) / var1Lifetime1;
         AccountNameAvailabilityValidator.field_m.setWidgetBounds(ReflectionCheckRequest.field_x, 640, -2147483648, 120, var3Lifetime1);
-        ga.a(5, 640, 0, 22478, BirthDateValidator.field_g, -24 + Chess.field_E, qc.field_e);
+        ClientDisplaySupport.layoutLobbyChatAndQuickChat(5, 640, 0, 22478, BirthDateValidator.field_g, -24 + Chess.field_E, QuickChatPhraseCache.field_e);
     }
 
     public final String getValidationMessage(boolean param0) {
@@ -88,7 +88,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           lg.field_f = param8;
           LobbyTableRow.field_oc = param6;
           uj.field_n = param7;
-          tg.field_t = param2;
+          WidgetThemeAndTooltipStyle.field_t = param2;
           ue.field_e = param3;
           AccountRegistrationPanel.field_N = param5;
           IntHashTable.field_c = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
@@ -107,11 +107,11 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (DelegatingCanvas.field_a == LobbyWidget.field_ub) {
           return MatchingFieldValidator.field_o;
         }
-        if (!pi.field_c.b((byte) 107)) {
-          return pi.field_c.a((byte) -98);
+        if (!pi.field_c.isNameCheckComplete((byte) 107)) {
+          return pi.field_c.getCheckedAccountName((byte) -98);
         }
         if (MidiPcmStream.field_A == LobbyWidget.field_ub) {
-          return pi.field_c.a((byte) -83);
+          return pi.field_c.getCheckedAccountName((byte) -83);
         }
         return pi.field_a;
     }
@@ -121,7 +121,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return qf.field_d;
         }
         if (!(ud.correctedCurrentTimeMillis(2) >= (350L + this.field_a))) {
-          return in.field_g;
+          return FullscreenAndMenuSupport.field_g;
         }
         if (param0 == 21314) {
           return this.evaluateValidationStatus(param0 - 21310);

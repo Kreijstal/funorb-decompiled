@@ -54,7 +54,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           }
           var5_int = param1;
           if (var5_int == 80) {
-            if (ok.field_Jb[81]) {
+            if (ScrollableLobbyPane.field_Jb[81]) {
               stackIn_10_0 = this.focusPreviousChild(param3, 82);
             } else {
               stackIn_10_0 = this.focusNextChild(param3, (byte) 2);

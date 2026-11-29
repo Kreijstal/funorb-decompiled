@@ -44,7 +44,7 @@ final class ie {
             var2.drawSilhouette(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          tg.field_u.bindAsRenderTarget();
+          WidgetThemeAndTooltipStyle.field_u.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           fd.restoreRasterTargetFromStack(28773);
         } catch (RuntimeException runtimeException) {
@@ -107,7 +107,7 @@ final class ie {
             return stackIn_7_0;
           }
           if (63 < var2_int) {
-            stackIn_10_0 = ok.field_Ob;
+            stackIn_10_0 = ScrollableLobbyPane.field_Ob;
             return stackIn_10_0;
           }
           for (var3 = 0; var3 < var2_int; var3++) {

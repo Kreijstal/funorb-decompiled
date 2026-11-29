@@ -40,7 +40,7 @@ final class fn {
             var8 = (CharSequence) null;
             fn.parseDecimalInteger((CharSequence) null, -47);
           }
-          var9 = in.a(param0, param4, param5, param2, 3160, param1);
+          var9 = FullscreenAndMenuSupport.openFullscreenFrame(param0, param4, param5, param2, 3160, param1);
           var6 = var9;
           if (var9 == null) {
             return null;
@@ -110,7 +110,7 @@ final class fn {
 
     final static boolean routeLobbyKeyboardInput(int param0, int param1, int param2, int param3) {
         if (qf.field_b) {
-          return AccountRegistrationPanel.field_O.processKeyInput(d.field_Ib, 73, vg.field_a);
+          return AccountRegistrationPanel.field_O.processKeyInput(LobbyTabbedPanel.field_Ib, 73, vg.field_a);
         }
         if (an.field_c) {
           return vh.a(83, param3, param2);

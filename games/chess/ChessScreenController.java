@@ -97,8 +97,8 @@ final class ChessScreenController {
         int[] var14 = null;
         var10 = Chess.field_G;
         var2 = this.getScreenTransitionOffset(param0 ^ -40);
-        if (nc.field_T != 0 &&
-          16 <= nc.field_T) {
+        if (MultiMarkerSliderWidget.field_T != 0 &&
+          16 <= MultiMarkerSliderWidget.field_T) {
           stackIn_5_0 = AsyncUrlDownload.field_h;
         } else {
           stackIn_5_0 = this.field_c;
@@ -116,7 +116,7 @@ final class ChessScreenController {
         }
         if (rn.field_b == 2 && (AccountNameAvailabilityValidator.i(23156) == null ||
           AccountNameAvailabilityValidator.i(23156).field_g &&
-          nc.field_T == 0)) {
+          MultiMarkerSliderWidget.field_T == 0)) {
           if (null == b.field_a) {
             b.field_a = new RgbSprite(SoftwareRasterizer.field_h, SoftwareRasterizer.field_c);
           }
@@ -226,7 +226,7 @@ final class ChessScreenController {
               var3 == 10) {
               var8 = 0;
               while (5 > var8) {
-                ok.field_Ib[var8].c((byte) 56);
+                ScrollableLobbyPane.field_Ib[var8].c((byte) 56);
                 var8++;
                 if (var10 != 0) {
                   decompiledFrameCompleted0 = false;
@@ -277,7 +277,7 @@ final class ChessScreenController {
         if (null != b.field_a &&
           2 == rn.field_b && (AccountNameAvailabilityValidator.i(23156) == null ||
           AccountNameAvailabilityValidator.i(23156).field_g &&
-          nc.field_T == 0)) {
+          MultiMarkerSliderWidget.field_T == 0)) {
           b.field_a.drawWithOpacity(0, 0, var4 << 1);
         }
         if (MatchingFieldValidator.field_p != null) {
@@ -558,7 +558,7 @@ final class ChessScreenController {
           }
           var12 = stackIn_35_0;
           if (var7 != 14) {
-            stackIn_38_0 = hg.field_b;
+            stackIn_38_0 = QuickChatParameterType.field_b;
           } else {
             stackIn_38_0 = MusicPatchPcmStream.field_q;
           }
@@ -576,9 +576,9 @@ final class ChessScreenController {
             var12_ref_wg.field_k = param2 + 8;
             var12_ref_wg.a(-116);
             var13 = 0;
-            while (!(ok.field_Ib.length <= var13)) {
-              ok.field_Ib[var13].field_i = var12_ref_wg.field_i + 22 * var13;
-              ok.field_Ib[var13].field_k = WeightedLruCache.field_j.field_q + (param2 + 6);
+            while (!(ScrollableLobbyPane.field_Ib.length <= var13)) {
+              ScrollableLobbyPane.field_Ib[var13].field_i = var12_ref_wg.field_i + 22 * var13;
+              ScrollableLobbyPane.field_Ib[var13].field_k = WeightedLruCache.field_j.field_q + (param2 + 6);
               var13++;
               if (var14 != 0) {
                 return;
@@ -693,14 +693,14 @@ final class ChessScreenController {
         int var3;
         var2 = 0;
         var3 = 87 % ((param0 - 70) / 52);
-        if (nc.field_T != 0) {
-          if (16 > nc.field_T) {
-            var2 = nc.field_T * 640 / 16;
+        if (MultiMarkerSliderWidget.field_T != 0) {
+          if (16 > MultiMarkerSliderWidget.field_T) {
+            var2 = MultiMarkerSliderWidget.field_T * 640 / 16;
             if (Chess.field_G != 0) {
-              var2 = (-nc.field_T * 640 + 20480) / 16;
+              var2 = (-MultiMarkerSliderWidget.field_T * 640 + 20480) / 16;
             }
           } else {
-            var2 = (-nc.field_T * 640 + 20480) / 16;
+            var2 = (-MultiMarkerSliderWidget.field_T * 640 + 20480) / 16;
           }
         }
         return var2;
@@ -1345,11 +1345,11 @@ final class ChessScreenController {
                     rf.setMasterVolumeFromLevel(80, 80);
                   }
                   if (this.field_e.isPointerHeld(false)) {
-                    hg.field_b.c((byte) 90);
-                    if (hg.field_b.field_d) {
-                      rf.setMasterVolumeFromLevel(80, hg.field_b.field_x);
+                    QuickChatParameterType.field_b.c((byte) 90);
+                    if (QuickChatParameterType.field_b.field_d) {
+                      rf.setMasterVolumeFromLevel(80, QuickChatParameterType.field_b.field_x);
                       if (var11 != 0) {
-                        if (hg.field_b.field_i > BufferedSocket.field_k) {
+                        if (QuickChatParameterType.field_b.field_i > BufferedSocket.field_k) {
                           rf.setMasterVolumeFromLevel(param1 ^ 82, 0);
                           rf.setMasterVolumeFromLevel(param1 + 78, 80);
                         } else {
@@ -1357,7 +1357,7 @@ final class ChessScreenController {
                         }
                       }
                     } else {
-                      if (hg.field_b.field_i > BufferedSocket.field_k) {
+                      if (QuickChatParameterType.field_b.field_i > BufferedSocket.field_k) {
                         rf.setMasterVolumeFromLevel(param1 ^ 82, 0);
                         if (var11 != 0) {
                           rf.setMasterVolumeFromLevel(param1 + 78, 80);
@@ -1374,7 +1374,7 @@ final class ChessScreenController {
                     cl.a((byte) 27);
                   }
                   if (var5Lifetime1 != bc.field_b) {
-                    hg.field_b.field_x = bc.field_b;
+                    QuickChatParameterType.field_b.field_x = bc.field_b;
                     LoginPanel.a(ResourceArchive.field_l[0], -77);
                   }
                   ib.field_a = bc.field_b;
@@ -1702,7 +1702,7 @@ final class ChessScreenController {
         var3 = Chess.field_G;
         var2 = 0;
         while (var2 < 5) {
-          ok.field_Ib[var2].updateReplayButtonInput(-108);
+          ScrollableLobbyPane.field_Ib[var2].updateReplayButtonInput(-108);
           var2++;
           if (var3 == 0) {
             continue;
@@ -1712,24 +1712,24 @@ final class ChessScreenController {
         var4 = ScrollableLobbyPanel.field_Fb;
         var5 = var4;
         if (var5 != null) {
-          if (ok.field_Ib[0].field_d) {
+          if (ScrollableLobbyPane.field_Ib[0].field_d) {
             var4.field_x = 0;
           }
-          if (ok.field_Ib[1].field_d) {
+          if (ScrollableLobbyPane.field_Ib[1].field_d) {
             var5.field_x = var5.field_x - 1;
           }
-          if (ok.field_Ib[2].field_u) {
+          if (ScrollableLobbyPane.field_Ib[2].field_u) {
             this.field_b = 50 + LobbyPlayerRow.field_Eb;
           }
-          if (ok.field_Ib[2].field_d &&
+          if (ScrollableLobbyPane.field_Ib[2].field_d &&
             this.field_b <= LobbyPlayerRow.field_Eb) {
             this.field_b = LobbyPlayerRow.field_Eb + 50;
             var5.field_x = var5.field_x + 1;
           }
-          if (ok.field_Ib[3].field_d) {
+          if (ScrollableLobbyPane.field_Ib[3].field_d) {
             var5.field_x = var5.field_x + 1;
           }
-          if (ok.field_Ib[4].field_d) {
+          if (ScrollableLobbyPane.field_Ib[4].field_d) {
             var5.field_x = var5.field_y;
           }
           var5.c((byte) 73);
@@ -2278,7 +2278,7 @@ final class ChessScreenController {
     private final void drawMatchReplayScreen(int param0) {
         int stackIn_51_0 = 0;
         int stackIn_51_1 = 0;
-        eb stackIn_57_0 = null;
+        RoundedTextButton stackIn_57_0 = null;
         boolean stackIn_59_1 = false;
         Object var2 = null;
         RgbSprite var2_ref = null;
@@ -2361,10 +2361,10 @@ final class ChessScreenController {
           if (decompiledFrameRemainder2) {
             var2_ref = LobbyOverlayState.field_b;
           }
-          boolean decompiledSharedTail0 = !(16 <= nc.field_T);
+          boolean decompiledSharedTail0 = !(16 <= MultiMarkerSliderWidget.field_T);
           if (!decompiledSharedTail0) {
             this.drawMatchBoardBackdrop(param0 - 17792);
-            var2_ref.drawWithOpacity(0, 0, (-4096 + nc.field_T * 256) / 16);
+            var2_ref.drawWithOpacity(0, 0, (-4096 + MultiMarkerSliderWidget.field_T * 256) / 16);
             decompiledSharedTail0 = (var15 != 0);
           }
           if (decompiledSharedTail0) {
@@ -2450,7 +2450,7 @@ final class ChessScreenController {
         stackIn_57_0 = IntHashTable.field_b;
         stackIn_59_1 = (DefaultTextWidgetRenderer.field_h) || (MatchPointerControl.field_j);
         stackIn_57_0.field_C = stackIn_59_1;
-        IntHashTable.field_b.d((byte) -2);
+        IntHashTable.field_b.drawButtonForPointerState((byte) -2);
     }
 
     private final void drawMatchBoardBackdrop(int param0) {

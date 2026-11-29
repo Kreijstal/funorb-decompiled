@@ -25,7 +25,7 @@ class ChessBoardState {
         try {
           AsyncUrlDownload.field_h = param3;
           pg.field_s = param0;
-          nc.field_T = 0;
+          MultiMarkerSliderWidget.field_T = 0;
           if (param2 != 28333) {
             ChessBoardState.clearBoardStaticReferences(-83);
           }

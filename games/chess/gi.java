@@ -49,7 +49,7 @@ final class gi {
           }
           IntrusiveNodeHashTable.field_i = param2;
           ie.field_b = param4;
-          in.field_d = param1;
+          FullscreenAndMenuSupport.field_d = param1;
           m.field_d = param0;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "gi.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');

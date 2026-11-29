@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class IntHashTable {
-    static eb field_b;
+    static RoundedTextButton field_b;
     static int[] field_e;
     static String field_d;
     static ArchiveNetworkClient field_c;
@@ -283,17 +283,17 @@ final class IntHashTable {
           }
           LobbyRosterAndInterfaceSupport.field_j = -(var3_intLifetime1 >> 1) + (var3_intLifetime1 + SocketArchiveNetworkClient.field_C);
           WidgetAppearance.field_j = SocketArchiveNetworkClient.field_C - (var3_intLifetime1 >> 1);
-          in.field_i = (IntrusiveNodeHashTable.field_i + MouseWheelInput.field_b << 1) * AccountRegistrationPanel.field_R.field_f;
+          FullscreenAndMenuSupport.field_i = (IntrusiveNodeHashTable.field_i + MouseWheelInput.field_b << 1) * AccountRegistrationPanel.field_R.field_f;
           for (var4Lifetime2 = 0; ka.field_g.length > var4Lifetime2; var4Lifetime2++) {
-            stackIn_116_0 = in.field_i;
+            stackIn_116_0 = FullscreenAndMenuSupport.field_i;
             if (cb.field_k[var4Lifetime2] < 0) {
               stackIn_117_1 = fd.field_n;
             } else {
               stackIn_117_1 = vh.field_c;
             }
-            in.field_i = stackIn_116_0 + stackIn_117_1;
+            FullscreenAndMenuSupport.field_i = stackIn_116_0 + stackIn_117_1;
           }
-          ChessMatchStatsSubmission.field_j = kd.field_Hb - (in.field_i >> 1);
+          ChessMatchStatsSubmission.field_j = kd.field_Hb - (FullscreenAndMenuSupport.field_i >> 1);
           cb.field_h = new int[ka.field_g.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = ChessMatchStatsSubmission.field_j;

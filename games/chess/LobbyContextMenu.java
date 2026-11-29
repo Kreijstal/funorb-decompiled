@@ -80,7 +80,7 @@ final class LobbyContextMenu extends LobbyWidget {
             stackIn_4_0 = AccountRequestState.field_c;
           }
           ByteStorage.a(stackIn_4_0, true);
-          qa.field_f.a(ModalDialogHost.field_T.field_M, 0, 0, -2 + (-40 + ModalDialogHost.field_T.field_pb), true);
+          qa.field_f.layoutLobbyTabContents(ModalDialogHost.field_T.field_M, 0, 0, -2 + (-40 + ModalDialogHost.field_T.field_pb), true);
           PasswordLoginCredentials.field_j.setWidgetBounds(0, ChessScreenTransitionSupport.field_d.field_M, -2147483648, SoundCache.field_g, 0);
           stackIn_6_0 = LobbyTableRow.field_vc;
           stackIn_6_1 = 0;
@@ -176,7 +176,7 @@ final class LobbyContextMenu extends LobbyWidget {
                   hm.field_c[var6].setWidgetBounds(5, 103, -2147483648, var3, var5);
                   var8 = 110;
                   if (param1) {
-                    RegistrationAgreementPane.field_P[var6][0].setBoundsAndLayoutContents(38, qc.field_e, var3, var8, var5, (byte) -22, 2);
+                    RegistrationAgreementPane.field_P[var6][0].setBoundsAndLayoutContents(38, QuickChatPhraseCache.field_e, var3, var8, var5, (byte) -22, 2);
                     var8 += 40;
                   } else {
                     if (RegistrationAgreementPane.field_P[var6][0] != null) {
@@ -189,7 +189,7 @@ final class LobbyContextMenu extends LobbyWidget {
                   var10_int = RegistrationAgreementPane.field_P[var6].length - 1;
                   for (var11 = 0; var10_int > var11; var11++) {
                     var12 = var9_int * var11 / var10_int;
-                    RegistrationAgreementPane.field_P[var6][1 + var11].setBoundsAndLayoutContents(-var12 + ((1 + var11) * var9_int / var10_int - 2), qc.field_e, var3, var12 + var8, var5, (byte) -22, 2);
+                    RegistrationAgreementPane.field_P[var6][1 + var11].setBoundsAndLayoutContents(-var12 + ((1 + var11) * var9_int / var10_int - 2), QuickChatPhraseCache.field_e, var3, var12 + var8, var5, (byte) -22, 2);
                   }
                   var5 = var5 + (2 + var3);
                 }
@@ -302,7 +302,7 @@ final class LobbyContextMenu extends LobbyWidget {
         RuntimeException var3_ref = null;
         var5 = Chess.field_G;
         try {
-          var3 = qc.a(param0, param2, (byte) 109);
+          var3 = QuickChatPhraseCache.getDisplayNameStructureError(param0, param2, (byte) 109);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;

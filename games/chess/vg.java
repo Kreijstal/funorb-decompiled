@@ -121,18 +121,18 @@ final class vg {
               if (var8 != 0) {
                 stackIn_40_1 = BitPacketBuffer.field_u;
               } else {
-                stackIn_40_1 = he.field_Jb;
+                stackIn_40_1 = LobbyCheckbox.field_Jb;
               }
               stackIn_39_0.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_40_1, new String[]{ChessScreenController.field_g.field_db}, (byte) -77);
               sc.field_d.field_tb = true;
               tn.field_j.field_db = jl.field_b;
               MatchPointerControl.field_g = true;
               if (IndexedSpriteState.field_n != null) {
-                d.field_Gb = false;
+                LobbyTabbedPanel.field_Gb = false;
                 MatchPointerControl.field_g = false;
-                if (d.field_Jb == null) {
+                if (LobbyTabbedPanel.field_Jb == null) {
                   bi.field_d = new boolean[qa.field_e];
-                  d.field_Jb = new byte[qa.field_e];
+                  LobbyTabbedPanel.field_Jb = new byte[qa.field_e];
                 }
                 var13 = 0;
                 var9_intLifetime1 = var13;
@@ -142,7 +142,7 @@ final class vg {
                 }
                 b.a(-1, -43, 0, -1, qa.field_e, -1, ib.field_d, true);
                 if (!(2 > sk.field_t) &&
-                  ok.field_Jb[12]) {
+                  ScrollableLobbyPane.field_Jb[12]) {
                   MatchPointerControl.field_g = true;
                 }
               }
@@ -150,7 +150,7 @@ final class vg {
                 ChessScreenController.field_g.field_tb = false;
                 if (ChessScreenController.field_g.field_Db) {
                   var9 = null;
-                  if (d.field_Gb) {
+                  if (LobbyTabbedPanel.field_Gb) {
                     var9 = "<col=A00000>" + DisplayMode.field_h + "</col>";
                     var11 = var9;
                     var9 = var11;
@@ -176,7 +176,7 @@ final class vg {
               ao.field_b.field_db = MusicPatchNode.field_G;
               sc.field_d.field_tb = false;
               if (var8 == 0) {
-                stackIn_25_0 = eb.field_t;
+                stackIn_25_0 = RoundedTextButton.field_t;
               } else {
                 stackIn_25_0 = b.field_g;
               }
@@ -212,7 +212,7 @@ final class vg {
           stackIn_80_0 = RichTextLayout.field_i;
           stackIn_81_1 = (param3) && (!param0) && (LobbyOverlayState.field_a);
           ((LobbyWidget) (Object) stackIn_80_0).updateRootWidgetInput(stackIn_81_1, (byte) 88);
-          qa.field_f.field_a.f((byte) 109);
+          qa.field_f.field_a.processTabSelection((byte) 109);
           if (null != ib.field_d) {
             if (sc.field_d.field_L != 0) {
               SecondaryNodeDequeIterator.a(param1, (byte) -128);

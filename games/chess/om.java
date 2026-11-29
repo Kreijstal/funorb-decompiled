@@ -8,7 +8,7 @@ final class om extends IntrusiveNode {
     static boolean field_l;
 
     final static void a(int param0) {
-        if (!ga.a(true)) {
+        if (!ClientDisplaySupport.a(true)) {
           return;
         }
         int var1 = 79 / ((-32 - param0) / 61);

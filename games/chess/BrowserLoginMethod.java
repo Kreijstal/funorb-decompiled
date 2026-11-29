@@ -122,7 +122,7 @@ final class BrowserLoginMethod {
           return HuffmanCodec.field_d;
         }
         if (!Chess.field_B.tryLoadGroupByName("commonui", 100)) {
-          return nc.field_P + " - " + Chess.field_B.getGroupLoadPercentByName("commonui", 0) + "%";
+          return MultiMarkerSliderWidget.field_P + " - " + Chess.field_B.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!bi.field_a.ensureIndexLoaded((byte) 120)) {
           return LobbyChatMessage.field_a;

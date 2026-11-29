@@ -72,8 +72,8 @@ final class ChessMatchSession {
 
     final void drawMatchChatToggle(int param0, boolean param1) {
         int stackIn_10_0 = 0;
-        eb stackIn_12_0 = null;
-        eb stackIn_12_1 = null;
+        RoundedTextButton stackIn_12_0 = null;
+        RoundedTextButton stackIn_12_1 = null;
         int stackIn_13_2 = 0;
         int var3;
         if (EncodedNameLoginCredentials.field_k &&
@@ -93,7 +93,7 @@ final class ChessMatchSession {
         stackIn_13_2 = (var3 == 0) ? -2147483647 : -1;
         stackIn_12_1.field_N = stackIn_13_2;
         stackIn_12_0.field_H = stackIn_13_2;
-        IntHashTable.field_b.d((byte) -124);
+        IntHashTable.field_b.drawButtonForPointerState((byte) -124);
     }
 
     private final String getSelectedPieceCannotMoveMessage(int param0) {
@@ -189,7 +189,7 @@ final class ChessMatchSession {
           this.advanceMatchMoveCounters(true, 1);
         }
         if (!this.field_b) {
-          eb.a(this.field_l, -16773121 & this.field_t.field_f[param0], this.field_t.field_f[this.field_t.getSelectedSquare(0)] & -16773121, 3);
+          RoundedTextButton.a(this.field_l, -16773121 & this.field_t.field_f[param0], this.field_t.field_f[this.field_t.getSelectedSquare(0)] & -16773121, 3);
           this.field_t.applyMove((byte) 19, this.field_l, this.field_t.getSelectedSquare(0), param0);
           this.field_l = 0;
           stackIn_7_1 = this.field_B;
@@ -305,7 +305,7 @@ final class ChessMatchSession {
         if (this.isMatchResultTransitionActive(25)) {
           stackIn_3_0 = this.field_d;
         } else {
-          stackIn_3_0 = nc.field_T;
+          stackIn_3_0 = MultiMarkerSliderWidget.field_T;
         }
         var3 = stackIn_3_0;
         if (var3 != 0) {
@@ -351,7 +351,7 @@ final class ChessMatchSession {
         var10 = 218;
         for (var12 = this.field_t.field_g.length - 1; var12 >= 0; var12--) {
           if (rn.field_b == 0) {
-            var27 = qc.field_d[0][this.field_t.field_g[var12]];
+            var27 = QuickChatPhraseCache.field_d[0][this.field_t.field_g[var12]];
             var27.draw(var9, var10);
             var9 = var9 + var27.field_w / 3;
             if (var9 > var5) {
@@ -371,7 +371,7 @@ final class ChessMatchSession {
         for (var12Lifetime1 = -1 + this.field_t.field_i.length; 0 <= var12Lifetime1; var12Lifetime1--) {
           boolean decompiledFrameRemainder0 = true;
           if (0 == rn.field_b) {
-            var29 = qc.field_d[1][this.field_t.field_i[var12Lifetime1]];
+            var29 = QuickChatPhraseCache.field_d[1][this.field_t.field_i[var12Lifetime1]];
             var29.draw(var7, var8);
             var7 = var7 + var29.field_w / 3;
             decompiledFrameRemainder0 = !(var7 <= var5);
@@ -421,7 +421,7 @@ final class ChessMatchSession {
             rf.field_d.a(true);
             b.field_b.a(true);
           }
-          wc.field_s.d((byte) 66);
+          wc.field_s.drawButtonForPointerState((byte) 66);
           stackIn_59_0 = (this.field_b) ? 40 : 20;
           var16Lifetime2 = stackIn_59_0;
           var17Lifetime2 = 150 + var16Lifetime2;
@@ -741,7 +741,7 @@ final class ChessMatchSession {
         }
         if (this.field_b) {
           if (param0) {
-            IntHashTable.field_b.c((byte) -95);
+            IntHashTable.field_b.updateButtonClickState((byte) -95);
             if (IntHashTable.field_b.field_d) {
               stackIn_23_0 = !(SocketConnector.field_f);
               SocketConnector.field_f = stackIn_23_0;
@@ -759,16 +759,16 @@ final class ChessMatchSession {
 
     private final void processBoardOrbitControls(byte param0) {
         if (this.field_g) {
-          if (ok.field_Jb[96]) {
+          if (ScrollableLobbyPane.field_Jb[96]) {
             this.field_t.increaseCameraYaw(48);
           }
-          if (ok.field_Jb[97]) {
+          if (ScrollableLobbyPane.field_Jb[97]) {
             this.field_t.decreaseCameraYaw(-28628);
           }
-          if (ok.field_Jb[98]) {
+          if (ScrollableLobbyPane.field_Jb[98]) {
             this.field_t.decreaseCameraTilt(param0 ^ -9);
           }
-          if (ok.field_Jb[99]) {
+          if (ScrollableLobbyPane.field_Jb[99]) {
             this.field_t.increaseCameraTilt(-4083);
           }
         }
@@ -871,7 +871,7 @@ final class ChessMatchSession {
                 }
                 var9 = ue.field_a;
               } else {
-                var9 = tg.field_i;
+                var9 = WidgetThemeAndTooltipStyle.field_i;
               }
             } else {
               var20 = this.field_B.field_i[var8];
@@ -966,7 +966,7 @@ final class ChessMatchSession {
             rf.applyMatchButtonStyle(-124);
           }
           WhirlpoolHasher.applyMatchButtonStyle(PasswordLoginCredentials.field_d, param0 - 16777215);
-          PasswordLoginCredentials.field_d.d((byte) 126);
+          PasswordLoginCredentials.field_d.drawButtonForPointerState((byte) 126);
         }
         if (sk.field_t >= 2 &&
           ByteArrayPoolSupport.field_c) {
@@ -988,7 +988,7 @@ final class ChessMatchSession {
         vk.field_b = vk.field_b | var4;
         wc.field_w = wc.field_w | var4;
         IndexedSpriteState.field_l.addFirst((IntrusiveNode) (new AchievementNotification(param1)), (byte) 98);
-        tg.field_e.addFirst((IntrusiveNode) (new ChessAchievementSubmission(param1, param2, this.field_D, this.field_E, this.field_j, this.field_r)), (byte) 98);
+        WidgetThemeAndTooltipStyle.field_e.addFirst((IntrusiveNode) (new ChessAchievementSubmission(param1, param2, this.field_D, this.field_E, this.field_j, this.field_r)), (byte) 98);
     }
 
     final void sendResignRequest(int param0) {
@@ -1053,7 +1053,7 @@ final class ChessMatchSession {
           IndexedSpriteState.field_g.a(-108);
           rf.field_d.a(-88);
           b.field_b.a(87);
-          wc.field_s.c((byte) -95);
+          wc.field_s.updateButtonClickState((byte) -95);
           this.processBoardOrbitControls((byte) -126);
           this.updateBoardOrbitFromPointerDrag(false);
           if (this.field_y) {
@@ -1153,7 +1153,7 @@ final class ChessMatchSession {
         else {
           PasswordLoginCredentials.field_d.field_C = false;
         }
-        PasswordLoginCredentials.field_d.c((byte) -95);
+        PasswordLoginCredentials.field_d.updateButtonClickState((byte) -95);
     }
 
     ChessMatchSession(boolean param0, int param1, String[] param2, int param3, int param4, boolean param5) {
@@ -1194,7 +1194,7 @@ final class ChessMatchSession {
           stackIn_10_0 = (DefaultTextWidgetRenderer.field_h) ? 400 : 0;
           qb.field_a = stackIn_10_0;
           this.field_w = -1;
-          wc.field_s = new eb(552, 10, 81, 24, vh.field_f);
+          wc.field_s = new RoundedTextButton(552, 10, 81, 24, vh.field_f);
           WhirlpoolHasher.applyMatchButtonStyle(wc.field_s, 0);
           EmailFormatValidator.field_n = new ta(554, 62, ng.field_b, me.field_d, (RgbSprite) null, false, true);
           IndexedSpriteState.field_g = new ta(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);

@@ -7,7 +7,7 @@ class UiWidget extends IntrusiveNode {
     int field_r;
     static String field_x;
     int field_C;
-    static hg field_m;
+    static QuickChatParameterType field_m;
     String field_v;
     static String field_B;
     int field_q;
@@ -225,7 +225,7 @@ class UiWidget extends IntrusiveNode {
         try {
           ka.field_a.playTrack(false, param0, param1 + 113);
           if (param1 != 0) {
-            field_m = (hg) null;
+            field_m = (QuickChatParameterType) null;
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "mf.UB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -699,7 +699,7 @@ class UiWidget extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        FullscreenFocusCanvas.field_a.a(var5, ModalDialogHost.field_S, 106, ProgressMessageDialog.field_Db);
+        FullscreenFocusCanvas.field_a.drawTooltip(var5, ModalDialogHost.field_S, 106, ProgressMessageDialog.field_Db);
     }
 
     protected UiWidget() {
@@ -743,6 +743,6 @@ class UiWidget extends IntrusiveNode {
     static {
         field_x = "Accept draw";
         field_B = "Please remove <%0> from your friend list first.";
-        field_m = new hg(11, 0, 1, 2);
+        field_m = new QuickChatParameterType(11, 0, 1, 2);
     }
 }

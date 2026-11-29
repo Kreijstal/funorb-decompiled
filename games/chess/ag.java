@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ag {
-    static hg field_g;
+    static QuickChatParameterType field_g;
     static String field_c;
     static boolean field_e;
     static String field_b;
@@ -51,7 +51,7 @@ final class ag {
 
     static {
         field_c = "Kick";
-        field_g = new hg(12, 0, 1, 0);
+        field_g = new QuickChatParameterType(12, 0, 1, 0);
         field_e = false;
         field_d = new String[255];
         field_b = "Cancel";

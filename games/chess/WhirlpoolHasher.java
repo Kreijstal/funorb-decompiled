@@ -93,7 +93,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void applyMatchButtonStyle(eb param0, int param1) {
+    final static void applyMatchButtonStyle(RoundedTextButton param0, int param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;

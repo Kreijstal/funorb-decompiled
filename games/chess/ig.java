@@ -4,7 +4,7 @@
 final class ig {
     static String field_e;
     static NineSlicePanelSprites field_b;
-    static hg field_d;
+    static QuickChatParameterType field_d;
     static int field_c;
     static RgbSprite field_h;
     static LobbyWidget[] field_i;
@@ -67,6 +67,6 @@ final class ig {
         field_c = 5;
         field_f = new SoftwareModelMesh[7];
         field_a = "<%0> has resigned.";
-        field_d = new hg(1, 2, 2, 0);
+        field_d = new QuickChatParameterType(1, 2, 2, 0);
     }
 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class j extends DualLinkNode {
+final class QuickChatCategoryDefinition extends DualLinkNode {
     int[] field_q;
     boolean field_w;
     char[] field_s;
@@ -11,7 +11,7 @@ final class j extends DualLinkNode {
     int[] field_t;
     static boolean field_u;
 
-    final void f(int param0) {
+    final void markCategoryLinksGlobal(int param0) {
         int var5 = 0;
         int var2 = 0;
         int var3 = Chess.field_G;
@@ -23,7 +23,7 @@ final class j extends DualLinkNode {
         }
         if (param0 != 0) {
           PacketBuffer var4 = (PacketBuffer) null;
-          this.a((PacketBuffer) null, -30);
+          this.decodeQuickChatCategory((PacketBuffer) null, -30);
         }
         if (null != this.field_q) {
           var5 = 0;
@@ -40,7 +40,7 @@ final class j extends DualLinkNode {
         field_v = null;
     }
 
-    private final void a(int param0, PacketBuffer param1, boolean param2) {
+    private final void decodeQuickChatCategoryTag(int param0, PacketBuffer param1, boolean param2) {
         char[] stackIn_11_0 = null;
         int stackIn_11_1 = 0;
         char stackIn_12_2 = 0;
@@ -59,7 +59,7 @@ final class j extends DualLinkNode {
         var7 = Chess.field_G;
         try {
           if (!param2) {
-            j.clearStaticReferences((byte) 104);
+            QuickChatCategoryDefinition.clearStaticReferences((byte) 104);
           }
           if (param0 != 1) {
             if (param0 == 2) {
@@ -118,7 +118,7 @@ final class j extends DualLinkNode {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void decodeQuickChatCategory(PacketBuffer param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -129,14 +129,14 @@ final class j extends DualLinkNode {
         var4 = Chess.field_G;
         try {
           if (param1 != 0) {
-            j.clearStaticReferences((byte) 71);
+            QuickChatCategoryDefinition.clearStaticReferences((byte) 71);
           }
           while (true) {
             var3_int = param0.readUnsignedByte(-96);
             if (0 == var3_int) {
               return;
             }
-            this.a(var3_int, param0, true);
+            this.decodeQuickChatCategoryTag(var3_int, param0, true);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -152,7 +152,7 @@ final class j extends DualLinkNode {
         }
     }
 
-    j() {
+    QuickChatCategoryDefinition() {
         this.field_w = false;
     }
 

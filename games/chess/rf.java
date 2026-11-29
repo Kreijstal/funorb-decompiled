@@ -41,7 +41,7 @@ final class rf {
         for (var2 = 0; var2 < SavedRasterState.field_n; var2++) {
           var3 = b.field_c[var2] * ArchiveNetworkClient.field_b[var2];
           var21 = vk.field_d[var2];
-          if (!in.field_c[var2]) {
+          if (!FullscreenAndMenuSupport.field_c[var2]) {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var3 > var6; var6++) {

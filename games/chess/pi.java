@@ -84,12 +84,12 @@ final class pi {
             while (var8 > var9) {
               var11 = ProgressMessageDialog.field_Ab[var9];
               var6[0][var10] = ag.field_d[var11];
-              var7[0][var10 * 4] = hg.field_d[var11];
+              var7[0][var10 * 4] = QuickChatParameterType.field_d[var11];
               var7[0][1 + 4 * var10] = BufferedSocket.field_e[var11];
-              var7[0][2 + 4 * var10] = in.field_j[var11];
+              var7[0][2 + 4 * var10] = FullscreenAndMenuSupport.field_j[var11];
               var7[0][3 + 4 * var10] = MatchingFieldValidator.field_n[var11];
               if (MusicPatchNode.matchesLocalDisplayName((byte) 13, ag.field_d[var11]) &&
-                in.field_j[var11] + (BufferedSocket.field_e[var11] + MatchingFieldValidator.field_n[var11]) == 0) {
+                FullscreenAndMenuSupport.field_j[var11] + (BufferedSocket.field_e[var11] + MatchingFieldValidator.field_n[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -102,12 +102,12 @@ final class pi {
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = ProgressMessageDialog.field_Ab[var9Lifetime1 + var5];
               var6[1][var14] = ag.field_d[var11Lifetime1];
-              var7[1][4 * var14] = hg.field_d[var11Lifetime1];
+              var7[1][4 * var14] = QuickChatParameterType.field_d[var11Lifetime1];
               var7[1][1 + 4 * var14] = BufferedSocket.field_e[var11Lifetime1];
-              var7[1][2 + var14 * 4] = in.field_j[var11Lifetime1];
+              var7[1][2 + var14 * 4] = FullscreenAndMenuSupport.field_j[var11Lifetime1];
               var7[1][3 + var14 * 4] = MatchingFieldValidator.field_n[var11Lifetime1];
               if (MusicPatchNode.matchesLocalDisplayName((byte) 13, ag.field_d[var11Lifetime1]) &&
-                0 == BufferedSocket.field_e[var11Lifetime1] - (-in.field_j[var11Lifetime1] - MatchingFieldValidator.field_n[var11Lifetime1])) {
+                0 == BufferedSocket.field_e[var11Lifetime1] - (-FullscreenAndMenuSupport.field_j[var11Lifetime1] - MatchingFieldValidator.field_n[var11Lifetime1])) {
                 var6[1][var14] = null;
                 var14--;
               }

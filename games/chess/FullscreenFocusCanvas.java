@@ -11,7 +11,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     static boolean field_d;
     volatile boolean focusLost;
     java.awt.Frame fullscreenFrame;
-    static tg field_a;
+    static WidgetThemeAndTooltipStyle field_a;
     static float field_h;
 
     final void exitFullscreen(PlatformTaskDispatcher param0, int param1) {

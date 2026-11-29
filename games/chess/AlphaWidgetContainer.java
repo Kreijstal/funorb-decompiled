@@ -23,15 +23,15 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     final static void a(int param0, byte param1, int param2, int param3, int param4, int param5) {
         NetworkGameClient.field_A[AccountRequestState.field_b] = param3;
         ProgressMessageDialog.field_Ab[AccountRequestState.field_b] = AccountRequestState.field_b;
-        hg.field_d[AccountRequestState.field_b] = param5;
+        QuickChatParameterType.field_d[AccountRequestState.field_b] = param5;
         if (!(StatefulWidgetRenderer.field_t <= param5)) {
           ArrayWidgetContainer.field_F = param5;
         }
         if (param5 > ContentTransitionDialog.field_gb) {
-          eb.field_y = param5;
+          RoundedTextButton.field_y = param5;
         }
         BufferedSocket.field_e[AccountRequestState.field_b] = param0;
-        in.field_j[AccountRequestState.field_b] = param2;
+        FullscreenAndMenuSupport.field_j[AccountRequestState.field_b] = param2;
         MatchingFieldValidator.field_n[AccountRequestState.field_b] = param4;
         int var6 = param4 + param2 + param0;
         int var7 = var6 == 0 ? 0 : 1000 * param0 / var6;
@@ -43,8 +43,8 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           AlphaWidgetContainer.a(-126, (byte) -125, 10, 121, 120, 92);
         }
         AccountRequestState.field_b = AccountRequestState.field_b + 1;
-        if (eb.field_y < var7) {
-          eb.field_y = var7;
+        if (RoundedTextButton.field_y < var7) {
+          RoundedTextButton.field_y = var7;
         }
     }
 
@@ -114,7 +114,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var60 = var44.field_y;
             SavedRasterState.groupMeshFacesByPriority(var60, 0, param4 ^ 1187586933, BufferedRandomAccessFile.field_n, 0);
           } else {
-            d.l(465918340);
+            LobbyTabbedPanel.compactMeshFaceDepthBuckets(465918340);
           }
           var54 = new int[param1.field_t];
           var49 = var54;

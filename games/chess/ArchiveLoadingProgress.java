@@ -4,7 +4,7 @@
 final class ArchiveLoadingProgress {
     private int field_h;
     private int field_g;
-    private hf[] field_f;
+    private ArchiveLoadingTask[] field_f;
     private int field_b;
     static int[] field_a;
     float field_i;
@@ -65,9 +65,9 @@ final class ArchiveLoadingProgress {
     }
 
     final boolean pollArchiveLoadingProgress(int param0) {
-        hf var2;
+        ArchiveLoadingTask var2;
         int var3;
-        hf var4;
+        ArchiveLoadingTask var4;
         var3 = Chess.field_G;
         while (this.field_b < this.field_h) {
           var4 = this.field_f[this.field_b];
@@ -107,7 +107,7 @@ final class ArchiveLoadingProgress {
         var2.writeByte(param0, (byte) 45);
     }
 
-    private final void updateDisplayedLoadProgress(hf param0, int param1, int param2) {
+    private final void updateDisplayedLoadProgress(ArchiveLoadingTask param0, int param1, int param2) {
         float var4_float = 0.0f;
         int var5 = 0;
         RuntimeException stackIn_6_0 = null;

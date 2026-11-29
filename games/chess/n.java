@@ -38,7 +38,7 @@ final class n {
           if (param11 < 123) {
             field_d = (String[]) null;
           }
-          ga.a(param2, 121);
+          ClientDisplaySupport.updateClientDisplayMode(param2, 121);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "n.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + param10 + ',' + param11 + ',' + param12 + ',' + param13 + ',' + (param14 != null ? "{...}" : "null") + ')');
         }
@@ -64,7 +64,7 @@ final class n {
     final static void a(ResourceArchive param0, ResourceArchive param1, boolean param2, int param3, ResourceArchive param4) {
         try {
           pi.field_c = la.createAccountNameCheck(true, "");
-          pi.field_c.a(false, -1730123902);
+          pi.field_c.completeNameCheck(false, -1730123902);
           BufferedSocket.a(param3 ^ 86, param4, param1, param0);
           ChessMatchStatsSubmission.c((byte) -128);
           MidiPcmStream.field_A = DropTargetWidgetContainer.field_T;

@@ -43,7 +43,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
 
     final static void a(ChessMatchStatsSubmission param0, int param1, int param2) {
         try {
-          nc.field_O.addFirst((IntrusiveNode) (param0), (byte) 114);
+          MultiMarkerSliderWidget.field_O.addFirst((IntrusiveNode) (param0), (byte) 114);
           if (param1 > -58) {
             field_Q = (byte[]) null;
           }
@@ -140,7 +140,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           }
           return true;
         }
-        var5 = d.field_Ib;
+        var5 = LobbyTabbedPanel.field_Ib;
         if (!sj.isAcceptedTextInputCharacter((byte) -122, (char) var5)) {
           return false;
         }
@@ -264,8 +264,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var4 = new DefaultTextWidgetRenderer(rb.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, rb.field_b.field_C, -1, 2147483647, true);
           this.field_S = new RichTextWidget(var7, var4);
           this.field_S.field_j = "";
-          this.field_S.setHotspotTooltip(-23750, 0, ok.field_Gb);
-          this.field_S.setHotspotTooltip(-23750, 1, ok.field_Gb);
+          this.field_S.setHotspotTooltip(-23750, 0, ScrollableLobbyPane.field_Gb);
+          this.field_S.setHotspotTooltip(-23750, 1, ScrollableLobbyPane.field_Gb);
           this.field_S.field_p = (WidgetEventListener) (this);
           this.field_S.field_y = -40 + this.field_y;
           this.field_S.setTextBounds(26, var3, 1, -40 + this.field_y);

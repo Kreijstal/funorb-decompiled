@@ -12,7 +12,7 @@ final class rb {
           StringBuilder var2 = (StringBuilder) null;
           rb.resizeBuilderWithPadding('\177', (StringBuilder) null, 120, (byte) -15);
         }
-        return in.field_i;
+        return FullscreenAndMenuSupport.field_i;
     }
 
     final static byte[] a(byte[] param0, byte param1, BitPacketBuffer param2, int param3) {

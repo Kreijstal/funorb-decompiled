@@ -180,7 +180,7 @@ final class ta extends MatchPointerControl {
             LobbyInterfaceSupport.field_d.addFirst((IntrusiveNode) (param0), (byte) -43);
             return;
           }
-          he.a(param0, var2, true);
+          LobbyCheckbox.insertNodeBefore(param0, var2, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

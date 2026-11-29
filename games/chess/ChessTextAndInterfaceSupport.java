@@ -291,7 +291,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime47 = vh.readLocalizedGameTextBytes((byte) 44, "VICTORY_BLACK");
           if (null != var2Lifetime47) {
-            he.field_Eb = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime47);
+            LobbyCheckbox.field_Eb = DualLinkDeque.decodeCp1252Bytes(-29410, var2Lifetime47);
           }
           var2Lifetime48 = vh.readLocalizedGameTextBytes((byte) 64, "VICTORY_NONE");
           if (var2Lifetime48 != null) {
@@ -299,7 +299,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime49 = vh.readLocalizedGameTextBytes((byte) 66, "VICTORY_STALEMATE");
           if (var2Lifetime49 != null) {
-            ok.field_Nb = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime49);
+            ScrollableLobbyPane.field_Nb = DualLinkDeque.decodeCp1252Bytes(param0 - 29415, var2Lifetime49);
           }
           var2Lifetime50 = vh.readLocalizedGameTextBytes((byte) 74, "USER_RAN_OUT_OF_TIME");
           if (null != var2Lifetime50) {

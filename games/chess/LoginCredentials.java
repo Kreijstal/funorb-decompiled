@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class LoginCredentials {
-    static hg field_c;
+    static QuickChatParameterType field_c;
     static String field_a;
     static PlatformTask field_b;
 
@@ -94,7 +94,7 @@ abstract class LoginCredentials {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        j var4 = null;
+        QuickChatCategoryDefinition var4 = null;
         int var5 = 0;
         int var6 = 0;
         int var9 = 0;
@@ -114,7 +114,7 @@ abstract class LoginCredentials {
           param1.field_f = 0;
           param1.field_k = false;
           ChessMatchStatsSubmission.field_u = new kj(var3_int, param1, param1);
-          ProxyAuthenticationRequiredException.field_b = new qc(var3_int, param1, param1, new th());
+          ProxyAuthenticationRequiredException.field_b = new QuickChatPhraseCache(var3_int, param1, param1, new th());
           var4 = PacketBuffer.a(param2 - 1529624);
           if (var4 == null) {
             var11 = (Throwable) null;
@@ -159,7 +159,7 @@ abstract class LoginCredentials {
     }
 
     static {
-        field_c = new hg(15, 0, 1, 0);
+        field_c = new QuickChatParameterType(15, 0, 1, 0);
         field_a = "Fastest";
     }
 }

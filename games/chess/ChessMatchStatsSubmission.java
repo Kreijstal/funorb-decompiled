@@ -272,7 +272,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
         if (param0 >= -87) {
           return;
         }
-        in.a((byte) 112, true, true);
+        FullscreenAndMenuSupport.a((byte) 112, true, true);
     }
 
     final static boolean a(boolean param0) {

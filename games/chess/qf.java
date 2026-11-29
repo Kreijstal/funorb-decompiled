@@ -119,7 +119,7 @@ final class qf {
             var33.field_b.addContextMenuItemWithIcon((byte) -110, var34, var35, 12);
             var36 = pi.field_d;
             var38 = StrongCacheEntry.field_z[2];
-            var37 = in.field_e;
+            var37 = FullscreenAndMenuSupport.field_e;
             var36.field_b.addContextMenuItemWithIcon((byte) -110, var37, var38, 13);
           }
           var39 = pi.field_d;

@@ -304,7 +304,7 @@ final class ViewportSizingController {
         this.field_t = DisplayMode.field_c;
         this.field_f.resizeViewport(this.field_x, this.field_w, (byte) -101);
         if (param0 == 101) {
-          hf.field_a = false;
+          ArchiveLoadingTask.field_a = false;
           var2 = fn.createFullscreenCanvas(0, this.field_x, 0, 66, this.field_w, MatchingFieldValidator.field_l);
           if (var2 == null) {
             this.restoreWindowedSize((byte) -104);

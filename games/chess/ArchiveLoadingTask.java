@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hf {
+final class ArchiveLoadingTask {
     int field_f;
     String field_e;
     String field_b;
@@ -101,7 +101,7 @@ final class hf {
         return (var3Lifetime1 + param0) / param2 - var3Lifetime1;
     }
 
-    final static String a(int param0, int param1, String param2) {
+    final static String requestAddFriend(int param0, int param1, String param2) {
         String stackIn_3_0 = null;
         String stackIn_7_0 = null;
         String stackIn_11_0 = null;
@@ -177,7 +177,7 @@ final class hf {
         }
     }
 
-    private hf() throws Throwable {
+    private ArchiveLoadingTask() throws Throwable {
         throw new Error();
     }
 

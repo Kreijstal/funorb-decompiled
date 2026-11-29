@@ -264,11 +264,11 @@ final class ChessScreenTransitionSupport {
           MatchingFieldValidator.field_p = null;
           BufferedRandomAccessFile.field_q = false;
         }
-        nc.field_T = 0;
+        MultiMarkerSliderWidget.field_T = 0;
         SocketConnector.field_e = DequeWidgetContainer.field_D;
         if (UiWidget.field_o) {
           cb.field_e = null;
-          tg.field_e = new IntrusiveDeque();
+          WidgetThemeAndTooltipStyle.field_e = new IntrusiveDeque();
           wc.field_w = 0;
           UiWidget.field_o = false;
           vk.field_b = 0;

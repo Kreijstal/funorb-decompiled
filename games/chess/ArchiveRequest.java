@@ -212,8 +212,8 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[5] = KeyboardInputHandler.field_c;
         ModalDialogHost.field_R[25] = ChessAchievementSubmission.field_p;
         ModalDialogHost.field_R[1] = qa.field_a;
-        PasswordLoginCredentials.field_d = new eb(0, 0, 120, 24, ModalDialogHost.field_R[9]);
-        IntHashTable.field_b = new eb(0, 0, 120, 24, AchievementNotification.field_l);
+        PasswordLoginCredentials.field_d = new RoundedTextButton(0, 0, 120, 24, ModalDialogHost.field_R[9]);
+        IntHashTable.field_b = new RoundedTextButton(0, 0, 120, 24, AchievementNotification.field_l);
     }
 
     ArchiveRequest() {

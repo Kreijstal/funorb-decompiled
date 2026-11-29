@@ -15,7 +15,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     static String field_S;
     static String field_P;
     private boolean field_K;
-    static id field_W;
+    static LobbyTabLayout field_W;
     private EditableTextField field_U;
 
     public final void onTextSubmitted(EditableTextField param0, int param1) {
@@ -229,7 +229,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     public static void clearDeclaredStaticReferences(int param0) {
         field_S = null;
         if (param0 != 35) {
-          field_W = (id) null;
+          field_W = (LobbyTabLayout) null;
         }
         field_W = null;
         field_X = null;

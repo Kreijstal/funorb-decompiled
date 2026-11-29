@@ -290,13 +290,13 @@ final class IntrusiveDeque {
           if (var6 >= 20) {
             if (var6 >= 30) {
               var7 = (50 - var6) * 256 / 20;
-              tg.field_u.drawAdditive(var3, var4, var7);
+              WidgetThemeAndTooltipStyle.field_u.drawAdditive(var3, var4, var7);
             } else {
-              tg.field_u.drawAdditive(var3, var4, 256);
+              WidgetThemeAndTooltipStyle.field_u.drawAdditive(var3, var4, 256);
             }
           } else {
             var7 = 256 * var6 / 20;
-            tg.field_u.drawAdditive(var3, var4, var7);
+            WidgetThemeAndTooltipStyle.field_u.drawAdditive(var3, var4, var7);
           }
         }
         var6Lifetime1 = -140 + sl.field_a;
