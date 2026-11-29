@@ -66,9 +66,9 @@ final class ClientClockAndFramePresentation {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isActiveAppletStartupMarked(byte param0) {
         if (param0 <= 25) {
-          ClientClockAndFramePresentation.a((byte) 121);
+          ClientClockAndFramePresentation.isActiveAppletStartupMarked((byte) 121);
           return AccountSessionAndAchievementIconState.isAppletStartupMarkerSet(DelayedPacketAndLoginHelpers.getActiveApplet(116), true);
         }
         return AccountSessionAndAchievementIconState.isAppletStartupMarkerSet(DelayedPacketAndLoginHelpers.getActiveApplet(116), true);

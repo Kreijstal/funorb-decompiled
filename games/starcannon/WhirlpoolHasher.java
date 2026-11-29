@@ -49,7 +49,7 @@ final class WhirlpoolHasher {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                SignupAndLowGraphicsResources.a((byte) 27);
+                SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
               }
               PlayfieldEffect.field_b.position = 0;
             }
@@ -234,7 +234,7 @@ final class WhirlpoolHasher {
           }
           var8 = new AccountCreationResultPanel(ArchiveProvider.field_b, param6);
           ArchiveProvider.field_b.showDialog((byte) 72, (UiWidget) (var8));
-          if (ClientClockAndFramePresentation.a((byte) 77)) {
+          if (ClientClockAndFramePresentation.isActiveAppletStartupMarked((byte) 77)) {
             var8.showAccountCreationConnectionFailure(10341);
             return true;
           }

@@ -23,7 +23,7 @@ abstract class FrameTimer {
             field_g = (Sprite[]) null;
           }
           var1 = new Sprite(540, 140);
-          ScoreSubmissionAndVictoryText.a(var1, 26095);
+          ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(var1, 26095);
           RasterProjectionTables.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           AccountValidationResult.field_h = 0;

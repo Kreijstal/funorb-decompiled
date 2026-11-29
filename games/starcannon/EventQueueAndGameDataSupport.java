@@ -17,7 +17,7 @@ final class EventQueueAndGameDataSupport {
         field_d = null;
     }
 
-    final static void b(byte param0) {
+    final static void handleSavedDataResponse(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -39,7 +39,7 @@ final class EventQueueAndGameDataSupport {
           if (var2 == 0) {
             var8 = (ScoreMilestoneState) (RichTextWidget.field_H.beginForward(-3905));
             if (var8 == null) {
-              SignupAndLowGraphicsResources.a((byte) 27);
+              SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
               return;
             }
             var4 = var9.readUnsignedByte(7909);
@@ -51,7 +51,7 @@ final class EventQueueAndGameDataSupport {
             }
             var9.position = var9.position + 4;
             if (!var9.verifyCrc32(0)) {
-              SignupAndLowGraphicsResources.a((byte) 27);
+              SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
               return;
             }
             var8.unlink(4);
@@ -70,11 +70,11 @@ final class EventQueueAndGameDataSupport {
                 var4_ref_of.unlink(4);
                 return;
               }
-              SignupAndLowGraphicsResources.a((byte) 27);
+              SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
               return;
             }
             ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "A1: " + SocketConnector.formatIncomingPacketDiagnostic(-121), (byte) 74);
-            SignupAndLowGraphicsResources.a((byte) 27);
+            SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -84,7 +84,7 @@ final class EventQueueAndGameDataSupport {
         }
     }
 
-    final static void a(int param0) {
+    final static void showConnectionProgressDialog(int param0) {
         ArchiveProvider.field_b.closeAllDialogs(26756);
         if (null == GrowableIntArray.field_f) {
           GrowableIntArray.field_f = new ProgressDialog(ArchiveProvider.field_b, WidgetThemeAndAccountAlphabet.field_n);

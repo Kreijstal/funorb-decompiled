@@ -96,7 +96,7 @@ final class MenuScreen {
           SoftwareRasterizer.saveClip(LoadingTextAndAchievementArtwork.field_b);
           var3_int = 480 * param1 / 100;
           SoftwareRasterizer.intersectClip(0, -var3_int + 480 >> 1, 640, var3_int + 480 >> 1);
-          BenefitsScreenResources.a(74);
+          BenefitsScreenResources.drawMembershipBenefitsScreen(74);
           SoftwareRasterizer.restoreClip(LoadingTextAndAchievementArtwork.field_b);
           return;
         }

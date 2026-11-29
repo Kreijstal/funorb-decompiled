@@ -99,12 +99,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void e(byte param0) {
+    final static void initializeGameMenuScreens(byte param0) {
         SecondaryNodeQueueWithCursor.field_c[4] = new int[]{5};
         if (param0 >= -64) {
           field_s = (String) null;
           IndexedSpriteLoadingAndMenuGraphics.field_a[4] = new MenuScreen(4);
-          LabeledWidgetContainer.a(2, new int[]{8, 9, 10, 6}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(2, new int[]{8, 9, 10, 6}, true);
           IndexedSpriteLoadingAndMenuGraphics.field_a[2] = new MenuScreen(2);
           if (0 >= AccountMenuAndOfferState.field_d) {
             if (AccountMenuAndOfferState.field_d <= 0) {
@@ -126,7 +126,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
             return;
           }
-          LabeledWidgetContainer.a(1, new int[]{1, 12, 13, 20, 4, 3, 7}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(1, new int[]{1, 12, 13, 20, 4, 3, 7}, true);
           IndexedSpriteLoadingAndMenuGraphics.field_a[1] = new MenuScreen(1);
           if (AccountMenuAndOfferState.field_d <= 0) {
             return;
@@ -138,11 +138,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           return;
         }
         IndexedSpriteLoadingAndMenuGraphics.field_a[4] = new MenuScreen(4);
-        LabeledWidgetContainer.a(2, new int[]{8, 9, 10, 6}, true);
+        LabeledWidgetContainer.configureMenuEntriesAndBounds(2, new int[]{8, 9, 10, 6}, true);
         IndexedSpriteLoadingAndMenuGraphics.field_a[2] = new MenuScreen(2);
         if (0 < AccountMenuAndOfferState.field_d &&
           UtcCalendarAndPacketHelpers.isPlatformFullscreenAvailable(100, LogoMeshAndSoftwareDrawing.field_e)) {
-          LabeledWidgetContainer.a(1, new int[]{1, 12, 13, 20, 4, 3, 7}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(1, new int[]{1, 12, 13, 20, 4, 3, 7}, true);
           IndexedSpriteLoadingAndMenuGraphics.field_a[1] = new MenuScreen(1);
           if (AccountMenuAndOfferState.field_d <= 0) {
             return;

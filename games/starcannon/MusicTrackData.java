@@ -80,7 +80,7 @@ final class MusicTrackData {
         if (AccountValidationResult.field_h > 200) {
           var5 = (250 - AccountValidationResult.field_h << 8) / 50;
         }
-        ScoreSubmissionAndVictoryText.a(LoginAccountCreationResources.field_g, 26095);
+        ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(LoginAccountCreationResources.field_g, 26095);
         RasterProjectionTables.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         GzipDecompressor.a(-1196777214);

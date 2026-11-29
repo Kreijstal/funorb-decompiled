@@ -16,17 +16,17 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     final LoginCredentialType getCredentialType(byte param0) {
         if (param0 != 1) {
           int[] var3 = (int[]) null;
-          AlternateUsernameLoginCredentials.a(-8, (Sprite) null, false, true, (int[]) null, -126);
+          AlternateUsernameLoginCredentials.createSpriteGlow(-8, (Sprite) null, false, true, (int[]) null, -126);
         }
         return DiskCacheWorker.field_e;
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4) {
+    final static void pushRasterClip(boolean param0, int param1, int param2, int param3, int param4) {
         LoginAccountCreationResources.b(param0);
         SoftwareRasterizer.intersectClip(param2, param3, param4, param1);
     }
 
-    final static Sprite a(int param0, Sprite param1, boolean param2, boolean param3, int[] param4, int param5) {
+    final static Sprite createSpriteGlow(int param0, Sprite param1, boolean param2, boolean param3, int[] param4, int param5) {
         int var13 = 0;
         int var17 = 0;
         int var18 = 0;

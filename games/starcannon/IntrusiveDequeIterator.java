@@ -81,7 +81,7 @@ final class IntrusiveDequeIterator {
           return;
         }
         String var4 = (String) null;
-        FullscreenNoticeType.a((String) null, param1, 0, param0);
+        FullscreenNoticeType.showAccountLoginPanel((String) null, param1, 0, param0);
     }
 
     final static boolean isDecimalInteger(int param0, CharSequence param1) {

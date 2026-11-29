@@ -13,7 +13,7 @@ final class ArchiveConnectionAndLogoAudioSupport {
         field_b = null;
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadLogoSound(byte param0, ResourceArchive param1) {
         VorbisSample.decodeSetup(param1.getFileByName("headers.packvorbis", (byte) 45, ""));
         VorbisSample var2 = VorbisSample.loadByName(param1, "jagex logo2.packvorbis", "");
         if (param0 != 115) {

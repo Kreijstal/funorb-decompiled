@@ -72,7 +72,7 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingIntValueRequests(int param0, int param1) {
         int var3 = 0;
         java.applet.Applet var4 = null;
         AccountIdentifierAndBytePoolState var5 = null;

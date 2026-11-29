@@ -37,7 +37,7 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static int a(byte param0) {
+    final static int pollArchiveSocketConnection(byte param0) {
         try {
           int stackIn_16_0 = 0;
           int stackIn_28_0 = 0;
@@ -121,14 +121,14 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static int b(byte param0) {
+    final static int getGameSocketIdleCount(byte param0) {
         int var1 = -97 / ((param0 - 32) / 58);
         return AlphaWidgetContainer.field_D;
     }
 
     public static void clearStaticReferences(boolean param0) {
         if (param0) {
-          PcmOutputWorker.b((byte) 79);
+          PcmOutputWorker.getGameSocketIdleCount((byte) 79);
         }
         field_g = null;
         field_h = (int[][]) null;

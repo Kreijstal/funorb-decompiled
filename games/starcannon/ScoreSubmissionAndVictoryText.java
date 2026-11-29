@@ -13,7 +13,7 @@ final class ScoreSubmissionAndVictoryText extends IntrusiveNode {
     int field_g;
     int field_o;
 
-    final static void a(Sprite param0, int param1) {
+    final static void pushSpriteRasterTarget(Sprite param0, int param1) {
         try {
           if (param1 != 26095) {
             field_l = (String) null;
@@ -25,7 +25,7 @@ final class ScoreSubmissionAndVictoryText extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, boolean param7) {
+    final void captureRasterState(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, boolean param7) {
         try {
           this.field_m = param3;
           this.field_i = param2;
@@ -33,7 +33,7 @@ final class ScoreSubmissionAndVictoryText extends IntrusiveNode {
           this.field_g = param6;
           if (param7) {
             Sprite var10 = (Sprite) null;
-            ScoreSubmissionAndVictoryText.a((Sprite) null, -47);
+            ScoreSubmissionAndVictoryText.pushSpriteRasterTarget((Sprite) null, -47);
           }
           this.field_n = param1;
           this.field_k = param5;

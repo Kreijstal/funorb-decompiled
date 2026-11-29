@@ -38,7 +38,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static Sprite[] b(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] createSolidFrameSprites(int param0, int param1, int param2, int param3, int param4) {
         if (param1 != -25343) {
           return (Sprite[]) null;
         }
@@ -51,7 +51,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static void e(int param0) {
+    final static void drawBenefitsScreenshotPreview(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;

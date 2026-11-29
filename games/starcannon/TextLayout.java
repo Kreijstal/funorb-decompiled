@@ -51,7 +51,7 @@ abstract class TextLayout {
         return var2;
     }
 
-    final static int b(int param0) {
+    final static int pollMenuAction(int param0) {
         int stackIn_27_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -65,7 +65,7 @@ abstract class TextLayout {
         try {
           var1_int = 0;
           if (param0 != 31380) {
-            TextLayout.b(121);
+            TextLayout.pollMenuAction(121);
           }
           var2 = 0;
           while (LabeledWidgetContainer.pollKeyEvent((byte) -115)) {
@@ -128,7 +128,7 @@ abstract class TextLayout {
             return -1;
           }
           if (param1 != 19) {
-            TextLayout.b(74);
+            TextLayout.pollMenuAction(74);
           }
           if (this.field_d.length == 1) {
             return this.field_d[0].findNearestCharacterIndex(param0, -1);

@@ -159,7 +159,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    final static void b(int param0) {
+    final static void drawMenuChoices(int param0) {
         int var3 = 0;
         int stackIn_20_0 = 0;
         String stackIn_25_0 = null;
@@ -259,7 +259,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               var9 = stackIn_45_0;
               var1_int = var1_int + ByteArrayPoolSupport.field_h;
               if (var9 != null) {
-                var9.a(-ReflectionReplyAndUiResources.field_i + var8Lifetime1, (ReflectionReplyAndUiResources.field_i << 1) + var7Lifetime1, param0 ^ -947, var1_int, PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S << 1));
+                var9.drawFrame(-ReflectionReplyAndUiResources.field_i + var8Lifetime1, (ReflectionReplyAndUiResources.field_i << 1) + var7Lifetime1, param0 ^ -947, var1_int, PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S << 1));
               }
               var1_int = var1_int + ResizableModalDialog.field_S;
             }

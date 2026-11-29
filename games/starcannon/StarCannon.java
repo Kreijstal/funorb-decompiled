@@ -120,7 +120,7 @@ public final class StarCannon extends NetworkGameClient {
                                             if (FullscreenFocusCanvas.field_c[var3].field_h == 4) {
                                                 /* Inlined CFG state: 6. */
                                                 {
-                                                    FullscreenFocusCanvas.field_c[var3].a(320 - FrameTimer.field_e.field_f, 123);
+                                                    FullscreenFocusCanvas.field_c[var3].drawPlayfieldEffect(320 - FrameTimer.field_e.field_f, 123);
                                                     statePc = 7;
                                                     continue scanLoop1;
                                                 }
@@ -164,7 +164,7 @@ public final class StarCannon extends NetworkGameClient {
                                             if (FullscreenFocusCanvas.field_c[var3].field_h == 3) {
                                                 /* Inlined CFG state: 17. */
                                                 {
-                                                    FullscreenFocusCanvas.field_c[var3].a(320 - FrameTimer.field_e.field_f, -91);
+                                                    FullscreenFocusCanvas.field_c[var3].drawPlayfieldEffect(320 - FrameTimer.field_e.field_f, -91);
                                                     statePc = 18;
                                                     continue scanLoop1;
                                                 }
@@ -269,7 +269,7 @@ public final class StarCannon extends NetworkGameClient {
                     if (FullscreenFocusCanvas.field_c[var3].field_h != 4) {
                         /* Inlined CFG state: 32. */
                         {
-                            FullscreenFocusCanvas.field_c[var3].a(-FrameTimer.field_e.field_f + 320, 54);
+                            FullscreenFocusCanvas.field_c[var3].drawPlayfieldEffect(-FrameTimer.field_e.field_f + 320, 54);
                             statePc = 33;
                             continue scanLoop1;
                         }
@@ -290,7 +290,7 @@ public final class StarCannon extends NetworkGameClient {
                             if (FullscreenFocusCanvas.field_d == 2) {
                                 /* Inlined CFG state: 44. */
                                 {
-                                    HighscoreAndBackdropResources.a(param1 - 7302);
+                                    HighscoreAndBackdropResources.drawPlayfieldGlow(param1 - 7302);
                                     statePc = 45;
                                     continue scanLoop1;
                                 }
@@ -320,7 +320,7 @@ public final class StarCannon extends NetworkGameClient {
                                                 /* Inlined CFG state: 40. */
                                                 {
                                                     FullscreenFocusCanvas.field_c[var3].drawMovingParticleMarker(-FrameTimer.field_e.field_f + 320, 128);
-                                                    FullscreenFocusCanvas.field_c[var3].a(-FrameTimer.field_e.field_f + 320, param1 ^ 7322);
+                                                    FullscreenFocusCanvas.field_c[var3].drawPlayfieldEffect(-FrameTimer.field_e.field_f + 320, param1 ^ 7322);
                                                     statePc = 41;
                                                     continue scanLoop1;
                                                 }
@@ -368,7 +368,7 @@ public final class StarCannon extends NetworkGameClient {
                                             /* Inlined CFG state: 51. */
                                             {
                                                 FullscreenFocusCanvas.field_c[var3].drawMovingParticleMarker(-FrameTimer.field_e.field_f + 320, param1 ^ 7178);
-                                                FullscreenFocusCanvas.field_c[var3].a(320 - FrameTimer.field_e.field_f, -56);
+                                                FullscreenFocusCanvas.field_c[var3].drawPlayfieldEffect(320 - FrameTimer.field_e.field_f, -56);
                                                 statePc = 52;
                                                 continue scanLoop1;
                                             }
@@ -955,7 +955,7 @@ public final class StarCannon extends NetworkGameClient {
                     return;
                 }
                 case 147: {
-                    ((PlayfieldEffect) (Object) stackIn_147_0).a(320 - FrameTimer.field_e.field_f, -56);
+                    ((PlayfieldEffect) (Object) stackIn_147_0).drawPlayfieldEffect(320 - FrameTimer.field_e.field_f, -56);
                     statePc = 151;
                     continue scanLoop1;
                 }
@@ -1002,7 +1002,7 @@ public final class StarCannon extends NetworkGameClient {
                     continue scanLoop1;
                 }
                 case 158: {
-                    ((PlayfieldEffect) (Object) stackIn_158_0).a(320 - FrameTimer.field_e.field_f, -56);
+                    ((PlayfieldEffect) (Object) stackIn_158_0).drawPlayfieldEffect(320 - FrameTimer.field_e.field_f, -56);
                     statePc = 162;
                     continue scanLoop1;
                 }
@@ -1568,7 +1568,7 @@ public final class StarCannon extends NetworkGameClient {
               ValidationStatusIcon.field_H = ValidationStatusIcon.field_H & ~RankedRowsAndReconnectState.field_a.field_k;
               RankedRowsAndReconnectState.field_a = null;
               RegistrationAgreementPane.i(122);
-              ConfirmedEmailAvailabilityValidator.e((byte) -117);
+              ConfirmedEmailAvailabilityValidator.initializeGameMenuScreens((byte) -117);
               if (field_z == 5 &&
                 ValidationStatusIcon.field_H == 0) {
                 field_z = 2;
@@ -1577,7 +1577,7 @@ public final class StarCannon extends NetworkGameClient {
             }
           } else {
             if (!CheckBoxWidget.f(-23093)) {
-              if (BoundedRandomAccessFile.a(false)) {
+              if (BoundedRandomAccessFile.refreshSessionRetryAndCheckLoginStage(false)) {
                 stackIn_39_1 = (null != MenuSelectionInput.field_a);
                 var2 = AccountMenuAndOfferState.pollAccountMenuActions((NetworkGameClient) (this), stackIn_39_1, (byte) 112);
                 if (var2 == 1) {
@@ -1599,7 +1599,7 @@ public final class StarCannon extends NetworkGameClient {
               if (TextLineMetrics.field_e != 0) {
                 this.updateMenuBackground(true);
               } else {
-                var2 = TextLayout.b(31380);
+                var2 = TextLayout.pollMenuAction(31380);
                 if (var2 == 2) {
                   PendingHighscoreSubmission.a(0);
                 }
@@ -1880,7 +1880,7 @@ public final class StarCannon extends NetworkGameClient {
           var11Lifetime1 = var14;
           while (var14 < 8) {
             if (LoginFieldRenderer.field_r[var14] != null) {
-              ReflectionReplyAndUiResources.field_f[var14] = AlternateUsernameLoginCredentials.a(5, LoginFieldRenderer.field_r[var14], true, false, var24, 255);
+              ReflectionReplyAndUiResources.field_f[var14] = AlternateUsernameLoginCredentials.createSpriteGlow(5, LoginFieldRenderer.field_r[var14], true, false, var24, 255);
             }
             var14++;
           }
@@ -1934,7 +1934,7 @@ public final class StarCannon extends NetworkGameClient {
         var20 = SecondaryNodeDequeIterator.loadNamedSpriteFrames("screenshots", -105, "", ValidationStatusIcon.field_F);
         ByteStorage.setMembershipPanelArtworkAndText(DequeWidgetContainer.loadNamedSprite("", 59, "mbfg", ValidationStatusIcon.field_F), -60, GameTitleAndFullscreenText.field_g);
         QuickChatDefinitionCache.a(DequeWidgetContainer.loadNamedSprite("", param1 ^ -1510, "mb_logo", ValidationStatusIcon.field_F), param1 + 1319);
-        DelayedPcmStream.a(0, 125, 123, PowerupDescriptionsAndTypes.field_b, 1500, -52, 9, 9, 16777215, 0, DequeWidgetContainer.loadNamedSprite("", 60, "mbpb", ValidationStatusIcon.field_F));
+        DelayedPcmStream.configureProgressDialogStyle(0, 125, 123, PowerupDescriptionsAndTypes.field_b, 1500, -52, 9, 9, 16777215, 0, DequeWidgetContainer.loadNamedSprite("", 60, "mbpb", ValidationStatusIcon.field_F));
         NameValidationAndMenuSelection.setSlideshowSprites(126, var20);
         ProgressDialog.field_eb = null;
         var4_array = new IndexedSprite[1];
@@ -2635,7 +2635,7 @@ public final class StarCannon extends NetworkGameClient {
         }
         for (var3Lifetime4 = 0; 4000 > var3Lifetime4; var3Lifetime4++) {
           if (null != FullscreenFocusCanvas.field_c[var3Lifetime4] &&
-            null == FullscreenFocusCanvas.field_c[var3Lifetime4].a((byte) 108)) {
+            null == FullscreenFocusCanvas.field_c[var3Lifetime4].updatePlayfieldEffect((byte) 108)) {
             FullscreenFocusCanvas.field_c[var3Lifetime4] = null;
             if (var3Lifetime4 < FrameTimer.field_d) {
               FrameTimer.field_d = var3Lifetime4;
@@ -3299,7 +3299,7 @@ public final class StarCannon extends NetworkGameClient {
         DelayedPacketAndLoginHelpers.clearStaticReferences(-1);
         CharacterEncodingAndFrameState.clearStaticReferences((byte) 79);
         EmailValidationAndDialogState.clearStaticReferences(64);
-        LoginScreenState.a(-29584);
+        LoginScreenState.clearLoginScreenReferences(-29584);
         PowerOrbAndMembershipResources.clearStaticReferences((byte) -77);
         PowerupDescriptionsAndTypes.clearPowerupSupportReferences(-1);
         AgeAndAchievementMenuResources.clearStaticReferences((byte) 93);
@@ -3573,9 +3573,9 @@ public final class StarCannon extends NetworkGameClient {
         if (CheckBoxWidget.f(-23093)) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
           SoftwareRasterizer.fillRectangle(-12 + (-(ClientException.a(6940) / 2) + 320), -12 - GameTitleAndFullscreenText.d(20) / 2 + 240, 24 + ClientException.a(6940), 24 + GameTitleAndFullscreenText.d(20), 0);
-          IndexedSpriteLoadingAndMenuGraphics.a(32513, DisplayMode.field_f, 12, 12);
+          IndexedSpriteLoadingAndMenuGraphics.setMenuFrameStyle(32513, DisplayMode.field_f, 12, 12);
         }
-        if (BoundedRandomAccessFile.a(false) &&
+        if (BoundedRandomAccessFile.refreshSessionRetryAndCheckLoginStage(false) &&
           !CheckBoxWidget.f(param0 ^ -23075)) {
           stackIn_88_0 = (MenuSelectionInput.field_a != null);
           MediumDifficultyPromptAndScratchBuffer.a(stackIn_88_0, param0 ^ 106);

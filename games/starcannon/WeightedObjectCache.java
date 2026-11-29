@@ -10,7 +10,7 @@ final class WeightedObjectCache {
     private IterableNodeHashTable field_b;
     static int field_d;
 
-    final static int a(boolean param0) {
+    final static int getValidationReplyLength(boolean param0) {
         if (!param0) {
           return 73;
         }
@@ -112,7 +112,7 @@ final class WeightedObjectCache {
           this.removeEntry((byte) 23, var4);
           return;
         }
-        WeightedObjectCache.a(false);
+        WeightedObjectCache.getValidationReplyLength(false);
         this.removeEntry((byte) 23, var4);
     }
 

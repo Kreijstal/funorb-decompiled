@@ -13,14 +13,14 @@ final class PasswordHintAndPopupResources {
         int var1 = PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[13]);
         if (var1 > ArchiveIndex.field_e) {
           ArchiveIndex.field_e = var1;
-          LabeledWidgetContainer.a(0, new int[]{0, 3, 19, 12, 13, 4, 20, 2, 14, 11}, true);
-          LabeledWidgetContainer.a(1, new int[]{1, 12, 13, 20, 3, 7}, true);
-          LabeledWidgetContainer.a(2, new int[]{15, 5}, true);
-          LabeledWidgetContainer.a(3, new int[]{17, 6, 18}, true);
-          LabeledWidgetContainer.a(4, new int[]{15, 5}, true);
-          LabeledWidgetContainer.a(5, new int[]{2, 6}, true);
-          LabeledWidgetContainer.a(6, new int[]{15, 16}, true);
-          LabeledWidgetContainer.a(7, new int[]{21, 5}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(0, new int[]{0, 3, 19, 12, 13, 4, 20, 2, 14, 11}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(1, new int[]{1, 12, 13, 20, 3, 7}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(2, new int[]{15, 5}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(3, new int[]{17, 6, 18}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(4, new int[]{15, 5}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(5, new int[]{2, 6}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(6, new int[]{15, 16}, true);
+          LabeledWidgetContainer.configureMenuEntriesAndBounds(7, new int[]{21, 5}, true);
           var2 = PowerupDescriptionsAndTypes.field_b.field_q + PowerupDescriptionsAndTypes.field_b.field_r + 4;
           if (param0 == -5695) {
             TooltipAndIndexedSpriteSupport.field_a[6] = PowerupDescriptionsAndTypes.field_b.field_q + (PowerupDescriptionsAndTypes.field_b.field_p + 200) + var2;
@@ -29,14 +29,14 @@ final class PasswordHintAndPopupResources {
           }
           return;
         }
-        LabeledWidgetContainer.a(0, new int[]{0, 3, 19, 12, 13, 4, 20, 2, 14, 11}, true);
-        LabeledWidgetContainer.a(1, new int[]{1, 12, 13, 20, 3, 7}, true);
-        LabeledWidgetContainer.a(2, new int[]{15, 5}, true);
-        LabeledWidgetContainer.a(3, new int[]{17, 6, 18}, true);
-        LabeledWidgetContainer.a(4, new int[]{15, 5}, true);
-        LabeledWidgetContainer.a(5, new int[]{2, 6}, true);
-        LabeledWidgetContainer.a(6, new int[]{15, 16}, true);
-        LabeledWidgetContainer.a(7, new int[]{21, 5}, true);
+        LabeledWidgetContainer.configureMenuEntriesAndBounds(0, new int[]{0, 3, 19, 12, 13, 4, 20, 2, 14, 11}, true);
+        LabeledWidgetContainer.configureMenuEntriesAndBounds(1, new int[]{1, 12, 13, 20, 3, 7}, true);
+        LabeledWidgetContainer.configureMenuEntriesAndBounds(2, new int[]{15, 5}, true);
+        LabeledWidgetContainer.configureMenuEntriesAndBounds(3, new int[]{17, 6, 18}, true);
+        LabeledWidgetContainer.configureMenuEntriesAndBounds(4, new int[]{15, 5}, true);
+        LabeledWidgetContainer.configureMenuEntriesAndBounds(5, new int[]{2, 6}, true);
+        LabeledWidgetContainer.configureMenuEntriesAndBounds(6, new int[]{15, 16}, true);
+        LabeledWidgetContainer.configureMenuEntriesAndBounds(7, new int[]{21, 5}, true);
         var2Lifetime1 = PowerupDescriptionsAndTypes.field_b.field_q + PowerupDescriptionsAndTypes.field_b.field_r + 4;
         if (param0 == -5695) {
           TooltipAndIndexedSpriteSupport.field_a[6] = PowerupDescriptionsAndTypes.field_b.field_q + (PowerupDescriptionsAndTypes.field_b.field_p + 200) + var2Lifetime1;

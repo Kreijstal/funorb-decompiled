@@ -224,7 +224,7 @@ final class PlayfieldEntity extends IntrusiveNode {
     final static int pollArchiveDownloadState(int param0) {
         LoginScreenState.field_b.pollArchiveSources((byte) -71);
         if (!SecondaryNodeQueueWithCursor.field_b.pollNetwork((byte) -62)) {
-          return PcmOutputWorker.a((byte) 125);
+          return PcmOutputWorker.pollArchiveSocketConnection((byte) 125);
         }
         if (param0 != 0) {
           return -127;
@@ -1434,7 +1434,7 @@ final class PlayfieldEntity extends IntrusiveNode {
               PcmOutputWorker.field_g.writePrefixedString(false, var13);
               PcmOutputWorker.field_g.writePrefixedString(false, var8);
               var14 = (CharSequence) ((Object) param2);
-              PcmOutputWorker.field_g.writePrefixedString(false, PasswordValidator.a(20755, var14));
+              PcmOutputWorker.field_g.writePrefixedString(false, PasswordValidator.normalizeAsciiAccountIdentifier(20755, var14));
               PcmOutputWorker.field_g.writeShort(param6, -306);
               PcmOutputWorker.field_g.writeByte(param0, param3 - 133);
               PcmOutputWorker.field_g.writeByte(var9, -107);
@@ -1489,7 +1489,7 @@ final class PlayfieldEntity extends IntrusiveNode {
               if (var9Lifetime1 == 248) {
                 WeightedCacheEntry.setAppletStartupMarker(param3 ^ 1048582, DelayedPacketAndLoginHelpers.getActiveApplet(param3 ^ 109));
                 UiWidget.field_r = DequeWidgetContainer.field_x;
-                SignupAndLowGraphicsResources.a((byte) 27);
+                SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
                 BenefitsScreenResources.field_f = false;
                 stackIn_31_0 = var9Lifetime1;
                 return stackIn_31_0;
@@ -1499,7 +1499,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 SpriteBackedWidgetStyle.field_g = -1;
                 SocketArchiveNetworkClient.field_t = var9Lifetime1;
               } else {
-                NetworkGameClient.pollIncomingPacketBytes(124, WeightedObjectCache.a(true));
+                NetworkGameClient.pollIncomingPacketBytes(124, WeightedObjectCache.getValidationReplyLength(true));
                 SolidSpriteFactoryAndAppletState.field_g = new Boolean(LevelFourAndEmailValidation.readByteEqualsOne(RichTextLayout.field_p, param3 - 6));
                 RichTextLayout.field_p.position = 0;
               }
@@ -1515,7 +1515,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 for (var12 = 0; var12 < var11; var12++) {
                   ProgressMessageDialog.field_nb[var12] = RichTextLayout.field_p.readPrefixedString(-12287);
                 }
-                SignupAndLowGraphicsResources.a((byte) 27);
+                SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
                 BenefitsScreenResources.field_f = false;
                 stackIn_41_0 = var11 + 100;
                 return stackIn_41_0;
@@ -1526,7 +1526,7 @@ final class PlayfieldEntity extends IntrusiveNode {
             PlayfieldEntity.resetStaticState(-76);
           }
           if (BossMusicAndConnectionState.field_c == RichTextWidget.field_F &&
-            Bzip2State.a(false)) {
+            Bzip2State.pollLengthPrefixedPacket(false)) {
             if (255 == SocketArchiveNetworkClient.field_t) {
               var9_ref_String = RichTextLayout.field_p.readNullableString((byte) -86);
               if (var9_ref_String != null) {
@@ -1535,7 +1535,7 @@ final class PlayfieldEntity extends IntrusiveNode {
             } else {
               UiWidget.field_r = RichTextLayout.field_p.readString(-125);
             }
-            SignupAndLowGraphicsResources.a((byte) 27);
+            SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
             BenefitsScreenResources.field_f = false;
             stackIn_52_0 = SocketArchiveNetworkClient.field_t;
             return stackIn_52_0;

@@ -19,7 +19,7 @@ final class PasswordErrorAndFrameResources {
     }
 
     final static void a(byte param0) {
-        EventQueueAndGameDataSupport.a(-123);
+        EventQueueAndGameDataSupport.showConnectionProgressDialog(-123);
         if (param0 != -64) {
           PasswordErrorAndFrameResources.a((byte) 86);
           GraphicsAndResumeMenuLabels.setAccountDialogResult(4, 0);

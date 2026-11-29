@@ -241,7 +241,7 @@ final class GzipDecompressor {
         var5 = StarCannon.field_A;
         try {
           PcmOutputWorker.field_f = PcmOutputWorker.field_f + 65536;
-          while (Bzip2State.a(PcmOutputWorker.field_f, ByteStorage.field_e, (byte) -117) >= 65536) {
+          while (Bzip2State.multiplyFixed16(PcmOutputWorker.field_f, ByteStorage.field_e, (byte) -117) >= 65536) {
             Bzip2State.field_a = Bzip2State.field_a + 1;
             PcmOutputWorker.field_f = PcmOutputWorker.field_f - ByteStorage.field_e;
           }
@@ -409,8 +409,8 @@ final class GzipDecompressor {
         }
         int var1 = ClientException.a(6940);
         int var2 = GameTitleAndFullscreenText.d(20);
-        AccountMenuAndOfferState.field_c.a(-TextFieldValidator.field_g + WeaponInstructionsAndLoginMethod.field_g, (TextFieldValidator.field_g << 1) + var1, 122, AccountNameAvailabilityValidator.field_m - FullscreenFocusCanvas.field_g, var2 + (FullscreenFocusCanvas.field_g << 1));
-        KeyboardInput.b(1000);
+        AccountMenuAndOfferState.field_c.drawFrame(-TextFieldValidator.field_g + WeaponInstructionsAndLoginMethod.field_g, (TextFieldValidator.field_g << 1) + var1, 122, AccountNameAvailabilityValidator.field_m - FullscreenFocusCanvas.field_g, var2 + (FullscreenFocusCanvas.field_g << 1));
+        KeyboardInput.drawMenuChoices(1000);
     }
 
     private GzipDecompressor(int param0, int param1, int param2) {

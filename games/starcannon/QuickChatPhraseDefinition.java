@@ -24,7 +24,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         return StandardContentDialog.field_hb;
     }
 
-    final static boolean a(int param0, ContactListEntry param1, ContactListEntry param2) {
+    final static boolean sortsAfterContact(int param0, ContactListEntry param1, ContactListEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -200,7 +200,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         int var3 = 1;
         if (param0 > -5) {
           ContactListEntry var5 = (ContactListEntry) null;
-          QuickChatPhraseDefinition.a(-127, (ContactListEntry) null, (ContactListEntry) null);
+          QuickChatPhraseDefinition.sortsAfterContact(-127, (ContactListEntry) null, (ContactListEntry) null);
         }
         while (this.field_t.length > var3) {
           discarded$1 = var7.append("...");

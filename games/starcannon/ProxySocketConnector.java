@@ -12,7 +12,7 @@ final class ProxySocketConnector extends SocketConnector {
     static TrackerMusicPlayer field_h;
     static int[] field_e;
 
-    final static boolean d(int param0) {
+    final static boolean isSecondaryDialogBlockingInput(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 897584976) {
           return true;
@@ -21,7 +21,7 @@ final class ProxySocketConnector extends SocketConnector {
         return stackIn_6_0;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, byte param7, int param8) {
+    final static void rasterizeFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, byte param7, int param8) {
         RuntimeException stackIn_81_0 = null;
         StringBuilder stackIn_81_1 = null;
         String stackIn_82_2 = null;

@@ -352,7 +352,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static void a(IntrusiveNode param0, IntrusiveNode param1, boolean param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, IntrusiveNode param1, boolean param2) {
         try {
           if (param1.previous != null) {
             param1.unlink(4);

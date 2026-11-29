@@ -12,13 +12,13 @@ final class PowerupAndPendingRequests {
         }
     }
 
-    final static void a(byte param0) {
+    final static void updateSecondaryDialogInput(byte param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         var2 = StarCannon.field_A;
         try {
-          if (!ProxySocketConnector.d(897584976)) {
+          if (!ProxySocketConnector.isSecondaryDialogBlockingInput(897584976)) {
             if (MenuSelectionInput.field_a != null &&
               MenuSelectionInput.field_a.focusLost) {
               PendingHighscoreSubmission.a(0);

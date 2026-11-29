@@ -99,7 +99,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static Sprite[] b(int param0, int param1, int param2, int param3) {
+    final static Sprite[] createBeveledButtonFrame(int param0, int param1, int param2, int param3) {
         if (param1 != 22396) {
           return (Sprite[]) null;
         }

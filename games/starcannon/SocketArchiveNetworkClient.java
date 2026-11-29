@@ -397,7 +397,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           DelayedPcmStream.clearMeshPriorityCounts(-121);
           if (param2.field_O > 0 &&
             param2.field_u != null) {
-            FullscreenNoticeType.a(-5607);
+            FullscreenNoticeType.clearFaceDepthBucketOffsets(-5607);
           }
           LoginAccountCreationResources.field_e = 0;
           var8 = 0;

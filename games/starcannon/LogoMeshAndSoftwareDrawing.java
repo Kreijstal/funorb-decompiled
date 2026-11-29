@@ -350,22 +350,22 @@ final class LogoMeshAndSoftwareDrawing {
         var17 = StarCannon.field_A;
         if (param4 >= param11) {
           if (param4 < param5) {
-            ArchiveIndex.a(param11, param3, param5, param13, param4, (byte) -44, SoftwareRasterizer.field_a, param15, param2, param6, param8, param1, param10, param9, param7, param14, param12);
+            ArchiveIndex.rasterizeHalfBlendedRgbTriangle(param11, param3, param5, param13, param4, (byte) -44, SoftwareRasterizer.field_a, param15, param2, param6, param8, param1, param10, param9, param7, param14, param12);
           } else {
             if (param11 < param5) {
-              ArchiveIndex.a(param11, param3, param4, param15, param5, (byte) 93, SoftwareRasterizer.field_a, param13, param2, param6, param7, param12, param9, param10, param8, param14, param1);
+              ArchiveIndex.rasterizeHalfBlendedRgbTriangle(param11, param3, param4, param15, param5, (byte) 93, SoftwareRasterizer.field_a, param13, param2, param6, param7, param12, param9, param10, param8, param14, param1);
             } else {
-              ArchiveIndex.a(param5, param10, param4, param15, param11, (byte) -116, SoftwareRasterizer.field_a, param2, param13, param7, param6, param14, param9, param3, param8, param12, param1);
+              ArchiveIndex.rasterizeHalfBlendedRgbTriangle(param5, param10, param4, param15, param11, (byte) -116, SoftwareRasterizer.field_a, param2, param13, param7, param6, param14, param9, param3, param8, param12, param1);
             }
           }
         } else {
           if (param11 < param5) {
-            ArchiveIndex.a(param4, param9, param5, param13, param11, (byte) -73, SoftwareRasterizer.field_a, param2, param15, param8, param6, param14, param10, param3, param7, param1, param12);
+            ArchiveIndex.rasterizeHalfBlendedRgbTriangle(param4, param9, param5, param13, param11, (byte) -73, SoftwareRasterizer.field_a, param2, param15, param8, param6, param14, param10, param3, param7, param1, param12);
           } else {
             if (param4 < param5) {
-              ArchiveIndex.a(param4, param9, param11, param2, param5, (byte) -120, SoftwareRasterizer.field_a, param13, param15, param8, param7, param12, param3, param10, param6, param1, param14);
+              ArchiveIndex.rasterizeHalfBlendedRgbTriangle(param4, param9, param11, param2, param5, (byte) -120, SoftwareRasterizer.field_a, param13, param15, param8, param7, param12, param3, param10, param6, param1, param14);
             } else {
-              ArchiveIndex.a(param5, param10, param11, param2, param4, (byte) 108, SoftwareRasterizer.field_a, param15, param13, param7, param8, param1, param3, param9, param6, param12, param14);
+              ArchiveIndex.rasterizeHalfBlendedRgbTriangle(param5, param10, param11, param2, param4, (byte) 108, SoftwareRasterizer.field_a, param15, param13, param7, param8, param1, param3, param9, param6, param12, param14);
             }
           }
         }

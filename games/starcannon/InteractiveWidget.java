@@ -122,10 +122,10 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isNameSeparator(byte param0, char param1) {
         boolean stackIn_9_0 = false;
         if (param0 >= -117) {
-          InteractiveWidget.a((byte) -26, 'y');
+          InteractiveWidget.isNameSeparator((byte) -26, 'y');
         }
         stackIn_9_0 = (param1 == 160) || (param1 == 32) || (param1 == 95) || (param1 == 45);
         return stackIn_9_0;
@@ -138,7 +138,7 @@ class InteractiveWidget extends UiWidget {
         this.field_u = true;
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedAccountNameCharacter(char param0, byte param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;

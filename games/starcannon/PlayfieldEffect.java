@@ -32,7 +32,7 @@ final class PlayfieldEffect {
         this.field_j = 0;
     }
 
-    final PlayfieldEffect a(byte param0) {
+    final PlayfieldEffect updatePlayfieldEffect(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -334,7 +334,7 @@ final class PlayfieldEffect {
         this(param0 - 3, param1 - 3, 0, 0, 0, 5, param2, 0);
     }
 
-    final void a(int param0, int param1) {
+    final void drawPlayfieldEffect(int param0, int param1) {
         int var3;
         int var4;
         int var5;

@@ -206,7 +206,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  SignupAndLowGraphicsResources.a((byte) 27);
+                  SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
                   BenefitsScreenResources.field_f = false;
                   stackIn_30_0 = var6_intLifetime1;
                   return stackIn_30_0;
@@ -218,7 +218,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               }
             }
             if (BossMusicAndConnectionState.field_c == ClientClockAndFramePresentation.field_b &&
-              Bzip2State.a(false)) {
+              Bzip2State.pollLengthPrefixedPacket(false)) {
               BoundedRandomAccessFile.field_a = RichTextLayout.field_p.readLong((byte) 5);
               LabeledWidgetContainer.field_y = RichTextLayout.field_p.readUnsignedByte(7909);
               RichTextLayout.field_p.readUnsignedByte(7909);
@@ -290,8 +290,8 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               return stackIn_73_0;
             }
             if (ImageProducerRasterBuffer.field_i == BossMusicAndConnectionState.field_c &&
-              Bzip2State.a(false)) {
-              SignupAndLowGraphicsResources.a((byte) 27);
+              Bzip2State.pollLengthPrefixedPacket(false)) {
+              SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
               if (SocketArchiveNetworkClient.field_t == 7 &&
                 !BenefitsScreenResources.field_f) {
                 BenefitsScreenResources.field_f = true;

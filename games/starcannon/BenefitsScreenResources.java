@@ -10,7 +10,7 @@ final class BenefitsScreenResources {
     static Sprite[] field_b;
     static String[] field_d;
 
-    final static void a(int param0) {
+    final static void drawMembershipBenefitsScreen(int param0) {
         int stackIn_48_0 = 0;
         int stackIn_48_1 = 0;
         int stackIn_49_2 = 0;
@@ -300,10 +300,10 @@ final class BenefitsScreenResources {
                 }
               }
             }
-            RichTextWidget.e(-67);
+            RichTextWidget.drawBenefitsScreenshotPreview(-67);
             ValidationStatusWidget.field_I[NetworkGameClient.field_o].draw(269, 340);
           } else {
-            RichTextWidget.e(-67);
+            RichTextWidget.drawBenefitsScreenshotPreview(-67);
             ValidationStatusWidget.field_I[NetworkGameClient.field_o].draw(269, 340);
           }
           return;
@@ -319,7 +319,7 @@ final class BenefitsScreenResources {
         field_g = null;
         field_b = null;
         if (!param0) {
-          BenefitsScreenResources.a(-99);
+          BenefitsScreenResources.drawMembershipBenefitsScreen(-99);
         }
         field_d = null;
         field_a = null;

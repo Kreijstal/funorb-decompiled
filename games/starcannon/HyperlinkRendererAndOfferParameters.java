@@ -168,7 +168,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
           if (var2 == 0) {
             var4_ref_we = (AccountIdentifierAndBytePoolState) (LoginIdentifier.field_h.beginForward(param0 - 3804));
             if (var4_ref_we == null) {
-              SignupAndLowGraphicsResources.a((byte) 27);
+              SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
               return;
             }
             var5_int = -var9.position + SpriteBackedWidgetStyle.field_g;
@@ -195,7 +195,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
                 break;
               }
               if (var5 == null) {
-                SignupAndLowGraphicsResources.a((byte) 27);
+                SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
                 return;
               }
               var5.unlink(4);
@@ -203,7 +203,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
             }
             else {
               ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "LR1: " + SocketConnector.formatIncomingPacketDiagnostic(59), (byte) 85);
-              SignupAndLowGraphicsResources.a((byte) 27);
+              SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
             }
           }
           if (param0 == -101) {

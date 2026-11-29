@@ -59,7 +59,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
 
     final static void i(int param0) {
         int var1 = -33 % ((58 - param0) / 42);
-        CalendarAndArchiveResources.a(21975);
+        CalendarAndArchiveResources.snapAccountDialogsAndFreezeProgress(21975);
     }
 
     public final void onTextHotspotActivated(int param0, byte param1, int param2, RichTextWidget param3) {

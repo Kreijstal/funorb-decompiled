@@ -248,7 +248,7 @@ final class RegistrationAndArchiveErrorText {
           var5 = 1;
           var4 = 1;
         }
-        PowerupGuideAndOverlaySupport.field_d = QuickChatHelpAndProjection.a(var5 * var2, (byte) 61, var2 * var4);
+        PowerupGuideAndOverlaySupport.field_d = QuickChatHelpAndProjection.createPitchYawTransform(var5 * var2, (byte) 61, var2 * var4);
     }
 
     static {

@@ -65,7 +65,7 @@ final class IndexedSpriteLoadingAndMenuGraphics {
         field_c = null;
     }
 
-    final static void a(int param0, Sprite[] param1, int param2, int param3) {
+    final static void setMenuFrameStyle(int param0, Sprite[] param1, int param2, int param3) {
         try {
           if (param0 != 32513) {
             field_b = (int[]) null;

@@ -280,7 +280,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeAsciiAccountIdentifier(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -297,7 +297,7 @@ final class PasswordValidator extends TextFieldValidator {
         try {
           if (param0 != 20755) {
             var6 = (CharSequence) null;
-            PasswordValidator.a(103, (CharSequence) null);
+            PasswordValidator.normalizeAsciiAccountIdentifier(103, (CharSequence) null);
           }
           var2_int = param1.length();
           if (var2_int > 20) {

@@ -12,7 +12,7 @@ final class FullscreenCountdownAndTooltipState extends IntrusiveNode {
     int field_f;
     static String field_j;
 
-    final static int b(byte param0) {
+    final static int getRequestedAccountAge(byte param0) {
         if (param0 != -18) {
           FullscreenCountdownAndTooltipState.resetTooltipState(-106);
           return AccountValidationResult.field_a;

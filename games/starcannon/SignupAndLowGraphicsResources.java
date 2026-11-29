@@ -74,7 +74,7 @@ final class SignupAndLowGraphicsResources {
         return 100;
     }
 
-    final static void a(byte param0) {
+    final static void closeGameSocket(byte param0) {
         if (null != StartupAndTriangleRenderingSupport.field_b) {
           StartupAndTriangleRenderingSupport.field_b.close((byte) -52);
           StartupAndTriangleRenderingSupport.field_b = null;

@@ -6,7 +6,7 @@ final class LoginScreenState {
     static String field_c;
     static ArchiveSourceManager field_b;
 
-    public static void a(int param0) {
+    public static void clearLoginScreenReferences(int param0) {
         if (param0 == -29584) {
           field_c = null;
           field_b = null;

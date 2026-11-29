@@ -54,7 +54,7 @@ final class DelayedPacketAndLoginHelpers {
               RichTextLayout.field_p.position = 0;
               SpriteBackedWidgetStyle.field_g = param0[CachedArchiveSource.field_C];
             }
-            if (!Bzip2State.a(false)) {
+            if (!Bzip2State.pollLengthPrefixedPacket(false)) {
               return false;
             }
             if (MenuScreen.field_h == 0) {

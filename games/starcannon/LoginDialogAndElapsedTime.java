@@ -43,7 +43,7 @@ final class LoginDialogAndElapsedTime {
     final static void a(PcmStreamMixer param0, int param1, int param2, ResourceArchive param3) {
         try {
           EmailFormatValidator.field_k = GameTitleAndFullscreenText.getConfiguredTickRate(-43) * param2 / 1000;
-          ArchiveConnectionAndLogoAudioSupport.a((byte) 115, param3);
+          ArchiveConnectionAndLogoAudioSupport.loadLogoSound((byte) 115, param3);
           LogoMeshAndSoftwareDrawing.loadStartupLogoMeshes(param3, (byte) 124);
           StandardContentDialog.a(false, param3);
           WeaponInstructionsAndLoginMethod.initializeLogoRasterization((byte) -68);

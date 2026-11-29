@@ -75,9 +75,9 @@ final class AccountCreationPhaseAndText {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean isEstablishedAccountConnectionPhase(byte param0) {
         if (param0 != 11) {
-          this.a((byte) -70);
+          this.isEstablishedAccountConnectionPhase((byte) -70);
           if (DebouncedFieldValidator.field_a == this) {
             return true;
           }

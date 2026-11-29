@@ -64,7 +64,7 @@ final class PowerupGuideAndOverlaySupport {
           PlayfieldEffect.field_b.writeCipheredByte((byte) 76, 1);
           WhirlpoolHasher.flushPendingGamePackets(0, (byte) 95);
         }
-        SignupAndLowGraphicsResources.a((byte) 27);
+        SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
     }
 
     public static void clearStaticReferences(byte param0) {

@@ -134,7 +134,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         this.field_F.drawParagraph(this.field_A, var7 + (var5 + this.field_B), var6 + this.field_B, -this.field_B + this.field_w, -(2 * this.field_B) + this.field_f, this.field_x, -1, this.field_E ? 0 : 2, 1, this.field_F.field_p);
     }
 
-    final static void a(int param0, int[] param1, boolean param2) {
+    final static void configureMenuEntriesAndBounds(int param0, int[] param1, boolean param2) {
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;

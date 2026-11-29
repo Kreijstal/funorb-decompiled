@@ -140,13 +140,13 @@ final class RotarySelectorRenderer implements WidgetRenderer {
           ClientExceptionSupport.field_a = param0;
           return;
         }
-        RotarySelectorRenderer.b((byte) 99);
+        RotarySelectorRenderer.releaseSpriteDecoderMetadata((byte) 99);
         AccountServiceResult.field_b = param1;
         BufferedSocket.field_m = param3;
         ClientExceptionSupport.field_a = param0;
     }
 
-    final static void b(byte param0) {
+    final static void releaseSpriteDecoderMetadata(byte param0) {
         if (param0 >= -20) {
           return;
         }

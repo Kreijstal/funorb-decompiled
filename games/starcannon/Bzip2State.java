@@ -38,7 +38,7 @@ final class Bzip2State {
     int field_A;
     int field_h;
 
-    final static int a(int param0, int param1, byte param2) {
+    final static int multiplyFixed16(int param0, int param1, byte param2) {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -70,7 +70,7 @@ final class Bzip2State {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean pollLengthPrefixedPacket(boolean param0) {
         if (param0) {
           return true;
         }

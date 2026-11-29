@@ -438,7 +438,7 @@ final class RichTextLayout extends TextLayout {
           MenuSelectionInput.field_a = PendingHighscoreSubmission.createFullscreenCanvas(0, LogoMeshAndSoftwareDrawing.field_e, 0, true, 640, 480);
         } else {
           MenuSelectionInput.field_a = NameSuggestionsPanel.field_B.enterFullscreen(2);
-          FullscreenNoticeType.a(2, (byte) 31);
+          FullscreenNoticeType.notifyBrowserOfResize(2, (byte) 31);
         }
         if (MenuSelectionInput.field_a == null) {
           var2Lifetime1 = 3;

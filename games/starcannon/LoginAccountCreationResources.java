@@ -134,13 +134,13 @@ final class LoginAccountCreationResources {
           var1 = new ScoreSubmissionAndVictoryText();
         }
         if (param0) {
-          var1.a(SoftwareRasterizer.field_j, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_l, SoftwareRasterizer.field_e, SoftwareRasterizer.field_f, false);
+          var1.captureRasterState(SoftwareRasterizer.field_j, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_l, SoftwareRasterizer.field_e, SoftwareRasterizer.field_f, false);
           HighscoreAndBackdropResources.field_a.addLast(70, var1);
           return;
         }
         Sprite[] var2 = (Sprite[]) null;
         LoginAccountCreationResources.drawHorizontalThreeSlice(-47, (Sprite[]) null, 85, -18, 75);
-        var1.a(SoftwareRasterizer.field_j, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_l, SoftwareRasterizer.field_e, SoftwareRasterizer.field_f, false);
+        var1.captureRasterState(SoftwareRasterizer.field_j, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_l, SoftwareRasterizer.field_e, SoftwareRasterizer.field_f, false);
         HighscoreAndBackdropResources.field_a.addLast(70, var1);
     }
 

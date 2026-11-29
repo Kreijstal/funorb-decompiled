@@ -300,7 +300,7 @@ final class ArchiveIndex {
               break;
             }
             if (var5 == null) {
-              SignupAndLowGraphicsResources.a((byte) 27);
+              SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
               return;
             }
             var6 = var2.readUnsignedByte(7909);
@@ -399,7 +399,7 @@ final class ArchiveIndex {
               break;
             }
             if (var7_ref_re == null) {
-              SignupAndLowGraphicsResources.a((byte) 27);
+              SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
               return;
             }
             var7_ref_re.field_k = var5_long;
@@ -407,7 +407,7 @@ final class ArchiveIndex {
             return;
           }
           ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "HS1: " + SocketConnector.formatIncomingPacketDiagnostic(-109), (byte) 70);
-          SignupAndLowGraphicsResources.a((byte) 27);
+          SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -416,7 +416,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, byte param5, int[] param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeHalfBlendedRgbTriangle(int param0, int param1, int param2, int param3, int param4, byte param5, int[] param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;

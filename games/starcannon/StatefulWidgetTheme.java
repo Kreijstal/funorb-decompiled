@@ -48,7 +48,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
             stackIn_3_0 = (UiWidget) (param4);
           }
           var11 = (InteractiveWidget) (stackIn_3_0);
-          AlternateUsernameLoginCredentials.a(true, param4.field_f + param4.field_j + param3, param0 + param4.field_s, param3 + param4.field_j, param4.field_i + (param4.field_s + param0));
+          AlternateUsernameLoginCredentials.pushRasterClip(true, param4.field_f + param4.field_j + param3, param0 + param4.field_s, param3 + param4.field_j, param4.field_i + (param4.field_s + param0));
           if (var11 != null) {
             param1 = param1 & var11.field_u;
           }
@@ -208,7 +208,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
             WidgetThemeAndAccountAlphabet.field_n = LoginPanel.concatenateText(true, new CharSequence[]{(CharSequence) ((Object) WidgetThemeAndAccountAlphabet.field_n), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BufferedSocket.field_f)});
           }
           StripedProgressWidget.field_G.closeDialog(3);
-          EventQueueAndGameDataSupport.a(-101);
+          EventQueueAndGameDataSupport.showConnectionProgressDialog(-101);
         } else {
           StripedProgressWidget.field_G.showConnectionFailure(param0 + 109);
         }

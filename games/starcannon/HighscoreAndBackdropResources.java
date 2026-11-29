@@ -10,7 +10,7 @@ final class HighscoreAndBackdropResources {
     static BitmapFont field_b;
     static boolean field_g;
 
-    final static Sprite[] a(int param0, int param1) {
+    final static Sprite[] createCenterOnlyFrameSprites(int param0, int param1) {
         Sprite[] var3 = null;
         Sprite[] var2 = null;
         Sprite[] var3Lifetime1;
@@ -28,7 +28,7 @@ final class HighscoreAndBackdropResources {
         return var2Lifetime1;
     }
 
-    final static void a(int param0) {
+    final static void drawPlayfieldGlow(int param0) {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -68,7 +68,7 @@ final class HighscoreAndBackdropResources {
         field_b = null;
         field_a = null;
         if (param0 != 640) {
-          HighscoreAndBackdropResources.a(-22, -65);
+          HighscoreAndBackdropResources.createCenterOnlyFrameSprites(-22, -65);
         }
     }
 
@@ -80,7 +80,7 @@ final class HighscoreAndBackdropResources {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
         int var6 = -49 % ((param2 - 30) / 40);
         IntrusiveDequeIterator.drawNineSliceFrame(param4, this.field_d, (byte) 43, param0, param1, param3);
     }

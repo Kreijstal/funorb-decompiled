@@ -92,7 +92,7 @@ final class BoundedRandomAccessFile {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 > -72) {
-            BoundedRandomAccessFile.a((byte) 54);
+            BoundedRandomAccessFile.handleLeaderboardRankingPacket((byte) 54);
           }
           var5_int = this.field_h.read(param0, param1, param2);
           if (var5_int > 0) {
@@ -114,7 +114,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleLeaderboardRankingPacket(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -149,7 +149,7 @@ final class BoundedRandomAccessFile {
             break;
           }
           if (var3 == null) {
-            SignupAndLowGraphicsResources.a((byte) 27);
+            SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
             return;
           }
           if (param0 > -93) {
@@ -166,9 +166,9 @@ final class BoundedRandomAccessFile {
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               PowerupType.a(-20954, var15);
               if (var6_intLifetime1 != 0) {
-                StripedProgressWidget.a(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, QuickChatDefinitionCache.field_e, -106);
+                StripedProgressWidget.appendRankingWorkspaceRow(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, QuickChatDefinitionCache.field_e, -106);
               } else {
-                StripedProgressWidget.a(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, QuickChatDefinitionCache.field_e, 12);
+                StripedProgressWidget.appendRankingWorkspaceRow(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, QuickChatDefinitionCache.field_e, 12);
               }
             }
             ByteStorage.a(var5, 42);
@@ -249,9 +249,9 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean refreshSessionRetryAndCheckLoginStage(boolean param0) {
         if (param0) {
-          BoundedRandomAccessFile.a(true);
+          BoundedRandomAccessFile.refreshSessionRetryAndCheckLoginStage(true);
         }
         return AccountNameAvailabilityValidator.b(true);
     }

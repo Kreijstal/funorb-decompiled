@@ -5,7 +5,7 @@ final class FullscreenNoticeType {
     static int[] field_b;
     static String field_a;
 
-    final static void a(int param0) {
+    final static void clearFaceDepthBucketOffsets(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -21,7 +21,7 @@ final class FullscreenNoticeType {
           var2 = 0;
           if (param0 != -5607) {
             var5 = (String) null;
-            FullscreenNoticeType.a((String) null, true, -70, true);
+            FullscreenNoticeType.showAccountLoginPanel((String) null, true, -70, true);
           }
           var3 = var6.length;
           while (var3 > var2) {
@@ -42,7 +42,7 @@ final class FullscreenNoticeType {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void notifyBrowserOfResize(int param0, byte param1) {
         try {
           Throwable decompiledCaughtException = null;
           int var2_int = 0;
@@ -71,7 +71,7 @@ final class FullscreenNoticeType {
         field_a = null;
     }
 
-    final static void a(String param0, boolean param1, int param2, boolean param3) {
+    final static void showAccountLoginPanel(String param0, boolean param1, int param2, boolean param3) {
         AccountValidationResult.b(-1);
         ArchiveProvider.field_b.closeAllDialogs(26756);
         if (param2 != 0) {

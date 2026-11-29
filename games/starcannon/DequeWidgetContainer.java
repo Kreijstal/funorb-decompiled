@@ -111,13 +111,13 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             if (var2 != 1) {
               if (2 != var2) {
                 ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "A1: " + SocketConnector.formatIncomingPacketDiagnostic(87), (byte) 72);
-                SignupAndLowGraphicsResources.a((byte) 27);
+                SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
                 decompiledFrameRemainder0 = (var8 != 0);
               }
               if (decompiledFrameRemainder0) {
                 var3 = (PendingAchievementStatusRequest) (ClientExceptionSupport.field_d.beginForward(-3905));
                 if (var3 == null) {
-                  SignupAndLowGraphicsResources.a((byte) 27);
+                  SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
                   return;
                 }
                 var3.field_g = HyperlinkRendererAndOfferParameters.createScratchWords((byte) -109);
@@ -130,7 +130,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             if (decompiledFrameRemainder0) {
               var3_ref = (PendingAchievementSubmission) (DelegatingCanvas.field_f.beginForward(-3905));
               if (var3_ref == null) {
-                SignupAndLowGraphicsResources.a((byte) 27);
+                SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
                 return;
               }
               var3_ref.unlink(4);
@@ -155,7 +155,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             if (decompiledFrameCompleted0) {
               var4_ref = (PendingAchievementStatusRequest) (ClientExceptionSupport.field_d.beginForward(-3905));
               if (var4_ref == null) {
-                SignupAndLowGraphicsResources.a((byte) 27);
+                SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
                 return;
               }
               var4_ref.field_n = true;
@@ -1158,7 +1158,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             }
             if (var2 != 4) {
               ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "F1: " + SocketConnector.formatIncomingPacketDiagnostic(73), (byte) 106);
-              SignupAndLowGraphicsResources.a((byte) 27);
+              SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
               return;
             }
             TextLayout.field_f = 1;
@@ -1201,7 +1201,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           var7_ref.unlink(4);
           var8_ref = (ContactListEntry) (ArchiveProvider.field_a.beginForward(-3905));
           while (var8_ref != null) {
-            if (QuickChatPhraseDefinition.a(80, var7_ref, var8_ref)) {
+            if (QuickChatPhraseDefinition.sortsAfterContact(80, var7_ref, var8_ref)) {
               var8_ref = (ContactListEntry) (ArchiveProvider.field_a.nextForward(-16913));
               if (var9 == 0) {
                 continue;
@@ -1215,7 +1215,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               return;
             }
           }
-          EditableTextField.a(var8_ref, var7_ref, false);
+          EditableTextField.insertNodeBefore(var8_ref, var7_ref, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

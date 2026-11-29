@@ -320,11 +320,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (this.field_K != null &&
               var11 <= this.field_K.field_u &&
               var12 <= this.field_K.field_v) {
-              ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+              ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_K = new Sprite(var11, var12);
-              ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+              ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
             }
             var21.drawRotatedAboutBilinear(112, 144, var21.field_x << 4, var21.field_q << 4, -this.field_N << 10, 4096);
             AchievementUnlockNotice.a(-85);
@@ -355,17 +355,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime4 = var25.field_q << 1;
           if (this.field_K == null) {
             this.field_K = new Sprite(var11Lifetime4, var12Lifetime4);
-            ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+            ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
           } else {
             if (var11Lifetime4 > this.field_K.field_u) {
               this.field_K = new Sprite(var11Lifetime4, var12Lifetime4);
-              ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+              ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
             } else {
               if (var12Lifetime4 > this.field_K.field_v) {
                 this.field_K = new Sprite(var11Lifetime4, var12Lifetime4);
-                ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+                ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
               } else {
-                ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+                ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -408,17 +408,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime1 = var34.field_q << 1;
           if (this.field_K == null) {
             this.field_K = new Sprite(var11Lifetime1, var12Lifetime1);
-            ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+            ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
           } else {
             if (var11Lifetime1 > this.field_K.field_u) {
               this.field_K = new Sprite(var11Lifetime1, var12Lifetime1);
-              ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+              ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
             } else {
               if (var12Lifetime1 > this.field_K.field_v) {
                 this.field_K = new Sprite(var11Lifetime1, var12Lifetime1);
-                ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+                ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
               } else {
-                ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+                ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -442,11 +442,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (this.field_K != null &&
             var11Lifetime2 <= this.field_K.field_u &&
             var12Lifetime2 <= this.field_K.field_v) {
-            ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+            ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_K = new Sprite(var11Lifetime2, var12Lifetime2);
-            ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+            ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
           }
           var27.drawRotatedAboutBilinear(112, 144, var27.field_x << 4, var27.field_q << 4, -this.field_N << 10, 4096);
           AchievementUnlockNotice.a(-85);
@@ -472,18 +472,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         var12Lifetime3 = var30.field_q << 1;
         if (this.field_K == null) {
           this.field_K = new Sprite(var11Lifetime3, var12Lifetime3);
-          ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+          ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
         } else {
           if (var11Lifetime3 > this.field_K.field_u) {
             this.field_K = new Sprite(var11Lifetime3, var12Lifetime3);
-            ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+            ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
           } else {
             if (var12Lifetime3 <= this.field_K.field_v) {
-              ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+              ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_K = new Sprite(var11Lifetime3, var12Lifetime3);
-              ScoreSubmissionAndVictoryText.a(this.field_K, 26095);
+              ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
             }
           }
         }

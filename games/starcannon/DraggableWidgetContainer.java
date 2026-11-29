@@ -294,12 +294,12 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             var4 = CheckBoxRenderer.normalizeAccountName(127, param2);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!InteractiveWidget.a((byte) -121, var4.charAt(0)) &&
-                !InteractiveWidget.a((byte) -127, var4.charAt(var4.length() - 1))) {
+              if (!InteractiveWidget.isNameSeparator((byte) -121, var4.charAt(0)) &&
+                !InteractiveWidget.isNameSeparator((byte) -127, var4.charAt(var4.length() - 1))) {
                 var5 = 0;
                 for (var6 = 0; var6 < param2.length(); var6++) {
                   var7 = param2.charAt(var6);
-                  if (InteractiveWidget.a((byte) -122, (char) var7)) {
+                  if (InteractiveWidget.isNameSeparator((byte) -122, (char) var7)) {
                     var5++;
                   } else {
                     var5 = 0;

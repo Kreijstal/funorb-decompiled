@@ -5,11 +5,11 @@ final class CalendarAndArchiveResources {
     static ResourceArchive field_a;
     static String[] field_b;
 
-    final static void a(int param0) {
+    final static void snapAccountDialogsAndFreezeProgress(int param0) {
         if (null != ArchiveProvider.field_b) {
           ArchiveProvider.field_b.snapAndPruneDialogs(param0 - 21975);
           if (param0 != 21975) {
-            CalendarAndArchiveResources.a(99);
+            CalendarAndArchiveResources.snapAccountDialogsAndFreezeProgress(99);
             if (null != GrowableIntArray.field_f) {
               GrowableIntArray.field_f.freezeNormalProgressAnimation(260);
             }
@@ -29,7 +29,7 @@ final class CalendarAndArchiveResources {
           FullscreenCountdownAndTooltipState.resetTooltipState(11199);
           return;
         }
-        CalendarAndArchiveResources.a(99);
+        CalendarAndArchiveResources.snapAccountDialogsAndFreezeProgress(99);
         if (null != GrowableIntArray.field_f) {
           GrowableIntArray.field_f.freezeNormalProgressAnimation(260);
         }

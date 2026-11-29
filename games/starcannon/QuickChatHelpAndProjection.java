@@ -29,7 +29,7 @@ final class QuickChatHelpAndProjection {
         field_f = null;
     }
 
-    final static int[] a(int param0, byte param1, int param2) {
+    final static int[] createPitchYawTransform(int param0, byte param1, int param2) {
         int var3 = TextFieldValidator.sampleFixedPointSine(param2, (byte) -57);
         int var4 = ResourceArchive.cosineFixed16(param2, 123);
         int var5 = TextFieldValidator.sampleFixedPointSine(param0, (byte) -78);

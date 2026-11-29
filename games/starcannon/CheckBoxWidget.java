@@ -15,7 +15,7 @@ final class CheckBoxWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingAchievementRequests(byte param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         PendingAchievementSubmission var4 = null;

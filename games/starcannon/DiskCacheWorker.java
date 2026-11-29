@@ -80,10 +80,10 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void b(byte param0) {
+    final static void acknowledgeQueuedShortRequest(byte param0) {
         ReflectionReplyAndUiResources var1 = (ReflectionReplyAndUiResources) (PowerupDescriptionsAndTypes.field_f.beginForward(param0 - 3848));
         if (var1 == null) {
-          SignupAndLowGraphicsResources.a((byte) 27);
+          SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
           return;
         }
         BitPacketBuffer var2 = RichTextLayout.field_p;
