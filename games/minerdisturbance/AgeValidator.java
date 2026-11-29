@@ -143,7 +143,7 @@ final class AgeValidator extends TextFieldValidator {
           var3_int = NamedSpriteLoader.parseDecimalInt(var6, true);
           if (var3_int > 0 &&
             var3_int <= 130) {
-            return sc.field_a;
+            return BeveledFrameFactory.field_a;
           }
           stackIn_10_0 = CsvAndClientPacketSupport.field_d;
           return stackIn_10_0;

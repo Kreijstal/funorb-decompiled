@@ -23,7 +23,7 @@ final class gl extends IntrusiveNode {
           gl.a(-79);
           return;
         }
-        if (!sc.field_b) {
+        if (!BeveledFrameFactory.field_b) {
           if (param1 == 25) {
             return;
           }

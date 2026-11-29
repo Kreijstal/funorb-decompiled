@@ -166,9 +166,9 @@ final class FullscreenNoticeType {
         }
     }
 
-    final static Sprite[] a(byte param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] createWidgetBeveledFrame(byte param0, int param1, int param2, int param3, int param4) {
         int var5 = -91 / ((param0 + 27) / 36);
-        return sc.a(3, param1, 1, param3, param4, 1, (byte) -81, param2, 1);
+        return BeveledFrameFactory.createBeveledFrameSprites(3, param1, 1, param3, param4, 1, (byte) -81, param2, 1);
     }
 
     final static void a(int param0) {

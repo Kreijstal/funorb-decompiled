@@ -202,10 +202,10 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               }
               if (decompiledFrameRemainder0) {
                 PlaceRockEditorTool.field_d = -1;
-                GuestPlayConfirmationForm.field_Q = wi.field_s;
+                GuestPlayConfirmationForm.field_Q = TintedButtonRenderer.field_s;
               }
             }
-            if (GuestPlayConfirmationForm.field_Q == wi.field_s &&
+            if (GuestPlayConfirmationForm.field_Q == TintedButtonRenderer.field_s &&
               kj.b(-9319)) {
               MarkerSlider.field_Q = kj.field_a.readLong(71);
               AgeValidator.field_j = kj.field_a.readUnsignedByte((byte) -54);

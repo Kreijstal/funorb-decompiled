@@ -92,7 +92,7 @@ final class WeightedLruCache {
     }
 
     final static void a(byte param0) {
-        WidgetAppearance.field_i[AlphaWidgetContainer.field_J].initializeMenuSelection(-1, mc.field_w);
+        WidgetAppearance.field_i[AlphaWidgetContainer.field_J].initializeMenuSelection(-1, MinerMarket.field_w);
         if (param0 >= -117) {
           field_e = 125;
         }

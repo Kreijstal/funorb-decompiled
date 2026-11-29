@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vi {
+final class WidgetTheme {
     int field_k;
     int field_g;
     BitmapFont field_p;
@@ -21,14 +21,14 @@ final class vi {
     int field_r;
     WidgetRenderer field_o;
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillWidgetRectangleAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param1 != 0) {
-          vi.clearStaticReferences(69);
+          WidgetTheme.clearStaticReferences(69);
         }
         SoftwareRasterizer.fillRectangleAlpha(param5, param6, param4, param2, param3, param0);
     }
 
-    final void a(int param0, BitmapFont param1) {
+    final void initializeDefaultWidgetTheme(int param0, BitmapFont param1) {
         DefaultTextWidgetRenderer var17 = null;
         StatefulWidgetRenderer var4 = null;
         Sprite[] var5 = null;
@@ -79,7 +79,7 @@ final class vi {
           }
           var5[4] = (Sprite) ((Object) var18);
           var4.createStateAppearance((byte) -103, 4).setDrawBeforeMerge(-13903, true).setFrameSprites(var5, 7392);
-          var4.createStateAppearance((byte) -119, 5).setFrameSprites(FullscreenNoticeType.a((byte) 93, 0, 0, param0, 0), 7392).setDrawBeforeMerge(-13903, true).setTextColor(116, -1);
+          var4.createStateAppearance((byte) -119, 5).setFrameSprites(FullscreenNoticeType.createWidgetBeveledFrame((byte) 93, 0, 0, param0, 0), 7392).setDrawBeforeMerge(-13903, true).setTextColor(116, -1);
           this.field_m = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetRenderer(var4, true);
           var6.field_j = 0;
@@ -124,7 +124,7 @@ final class vi {
         }
     }
 
-    final void a(int param0, int param1, String param2, byte param3) {
+    final void drawTooltip(int param0, int param1, String param2, byte param3) {
         String var6 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -133,13 +133,13 @@ final class vi {
         RuntimeException var5 = null;
         try {
           if (!this.field_j) {
-            this.a(4, param2, param1, param0);
+            this.drawSingleLineTooltip(4, param2, param1, param0);
           } else {
-            this.a(param0, param1, param3 + 2444, param2);
+            this.drawWrappedTooltip(param0, param1, param3 + 2444, param2);
           }
           if (param3 != 49) {
             var6 = (String) null;
-            this.a(116, 2, -74, (String) null);
+            this.drawWrappedTooltip(116, 2, -74, (String) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -163,7 +163,7 @@ final class vi {
         field_c = (String[][]) null;
     }
 
-    private final void a(int param0, String param1, int param2, int param3) {
+    private final void drawSingleLineTooltip(int param0, String param1, int param2, int param3) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -187,7 +187,7 @@ final class vi {
         }
     }
 
-    private final void a(int param0, int param1, int param2, String param3) {
+    private final void drawWrappedTooltip(int param0, int param1, int param2, String param3) {
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;
@@ -243,7 +243,7 @@ final class vi {
           }
           if (param2 != 2493) {
             var16 = (String) null;
-            this.a(-39, -84, -19, (String) null);
+            this.drawWrappedTooltip(-39, -84, -19, (String) null);
           }
           var12 = param0;
           if (var9 + (var12 + var5_int) > SoftwareRasterizer.field_g) {
@@ -271,11 +271,11 @@ final class vi {
         }
     }
 
-    public vi() {
+    public WidgetTheme() {
         this.field_j = true;
     }
 
-    final void a(int param0, int param1, int param2, byte param3, int param4, int param5) {
+    final void drawWidgetLine(int param0, int param1, int param2, byte param3, int param4, int param5) {
         if (param3 < 92) {
           return;
         }

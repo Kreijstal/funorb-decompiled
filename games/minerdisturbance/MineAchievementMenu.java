@@ -82,8 +82,8 @@ final class MineAchievementMenu {
               !param3 &&
               (!(0 >= PlaceMythEditorTool.field_a) ||
               !IntrusiveNode.field_e[var12])) {
-              if (var8Lifetime1 <= wi.field_w &&
-                wi.field_w <= var8Lifetime1 + 32 &&
+              if (var8Lifetime1 <= TintedButtonRenderer.field_w &&
+                TintedButtonRenderer.field_w <= var8Lifetime1 + 32 &&
                 GameAppletShell.field_e >= var9Lifetime1 &&
                 GameAppletShell.field_e <= 32 + var9Lifetime1) {
                 qh.field_c = 0;

@@ -127,7 +127,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        wi var6 = null;
+        TintedButtonRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -172,7 +172,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           this.field_P.field_A = (WidgetRenderer) ((Object) new gk(10000536));
           this.field_L.field_A = (WidgetRenderer) ((Object) new mn(10000536));
-          var6 = new wi();
+          var6 = new TintedButtonRenderer();
           this.field_S.field_A = (WidgetRenderer) ((Object) var6);
           if (null != this.field_Q) {
             this.field_Q.field_A = (WidgetRenderer) ((Object) var6);

@@ -54,7 +54,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           if (param1 <= 28) {
             this.field_P = (int[]) null;
           }
-          var4.field_A = (WidgetRenderer) ((Object) new wi());
+          var4.field_A = (WidgetRenderer) ((Object) new TintedButtonRenderer());
           var5 = -2 + this.field_q;
           this.setBounds(this.field_q + 34, -88, 0, this.field_v, 0);
           var4.setBounds(30, -89, 7, -14 + this.field_v, var5);

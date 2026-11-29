@@ -192,7 +192,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var19.drawAdditive(var9, var10 - (var19.field_C >> 1), 256);
               return;
             }
-            if (sc.field_a != var6) {
+            if (BeveledFrameFactory.field_a != var6) {
               return;
             }
             var20 = AccountServiceResult.field_g[1];
@@ -242,7 +242,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var24.drawAdditive(var9Lifetime1, var10Lifetime1 - (var24.field_C >> 1), 256);
               return;
             }
-            if (sc.field_a != var6) {
+            if (BeveledFrameFactory.field_a != var6) {
               return;
             }
             var25 = AccountServiceResult.field_g[1];
@@ -292,7 +292,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var29.drawAdditive(var9Lifetime2, var10Lifetime2 - (var29.field_C >> 1), 256);
               return;
             }
-            if (sc.field_a != var6Lifetime1) {
+            if (BeveledFrameFactory.field_a != var6Lifetime1) {
               return;
             }
             var30 = AccountServiceResult.field_g[1];
@@ -341,7 +341,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var34.drawAdditive(var9Lifetime3, var10Lifetime3 - (var34.field_C >> 1), 256);
             return;
           }
-          if (sc.field_a != var6Lifetime2) {
+          if (BeveledFrameFactory.field_a != var6Lifetime2) {
             return;
           }
           var35 = AccountServiceResult.field_g[1];

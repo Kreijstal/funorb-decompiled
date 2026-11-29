@@ -9,7 +9,7 @@ final class df {
     final static void a(int param0, int param1, int param2) {
         WidgetAppearance.field_i[param0].initializeMenuSelection(param1 ^ -5495, param2);
         WidgetAppearance.field_i[param0].resetMenuPage((byte) -81);
-        mc.field_w = param2;
+        MinerMarket.field_w = param2;
         if (param1 == 5494) {
           MineGridAndClientState.field_c = param0;
           AlphaWidgetContainer.field_J = param0;

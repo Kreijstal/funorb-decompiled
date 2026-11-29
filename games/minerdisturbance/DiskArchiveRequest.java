@@ -76,8 +76,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
         MusicPatchPcmStream.field_B = false;
         ClearFluidEditorTool.field_b = false;
         AlphaWidgetContainer.a(param0, 3);
-        ProxySocketConnector.field_l = mc.field_t;
-        AccountRequestState.field_h = mc.field_t;
+        ProxySocketConnector.field_l = MinerMarket.field_t;
+        AccountRequestState.field_h = MinerMarket.field_t;
     }
 
     final static void a(int param0, int param1, boolean param2, int param3, int param4) {
@@ -87,7 +87,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         DiskCacheWorker.field_e = param4;
         CrossfadingMidiPcmStream.field_z = param0;
         he.field_a = param1;
-        nk.field_u = param3;
+        RasterTargetSnapshot.field_u = param3;
     }
 
     DiskArchiveRequest() {

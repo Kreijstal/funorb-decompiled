@@ -166,7 +166,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             0 == PlaceGoldOreEditorTool.field_f &&
             fh.field_b == 11 &&
             !AwtRasterBuffer.a(82)) {
-            mc.c(-78);
+            MinerMarket.showMenuAfterConnectionChange(-78);
           }
           if (PlaceGoldOreEditorTool.field_f != -1 &&
             0 != PlaceGoldOreEditorTool.field_f) {
@@ -278,7 +278,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             stackIn_97_1 = !(nc.field_e);
             stackIn_99_2 = RichTextLayout.field_q;
             stackIn_100_3 = !(nc.field_e);
-            bb.a(stackIn_96_0, stackIn_97_1, stackIn_99_2, stackIn_100_3);
+            LoginDialogSupport.openLoginPanelDialog(stackIn_96_0, stackIn_97_1, stackIn_99_2, stackIn_100_3);
           }
           if (AccountRequestState.field_d) {
             km.a((byte) -69);
@@ -305,7 +305,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (SavedDataReadRequest.field_u == 11) {
           if (fh.field_c != null && (!fh.field_c.ensureIndexLoaded((byte) 84) ||
             !fh.field_c.tryLoadAllGroups(-1))) {
-            pa.setStartupProgress(true, ValidationStatusIcon.a(ge.field_d, ProxySocketConnector.field_g, false, fh.field_c), 0.0f);
+            LoadingStatusDisplay.setStartupProgress(true, ValidationStatusIcon.a(ge.field_d, ProxySocketConnector.field_g, false, fh.field_c), 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -322,7 +322,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (null != qg.field_d) {
             stackIn_130_0 = (!qg.field_d.pollArchiveRequirements(true)) ? 0 : 1;
             var3Lifetime2 = stackIn_130_0;
-            pa.setStartupProgress(true, qg.field_d.field_g, qg.field_d.field_c);
+            LoadingStatusDisplay.setStartupProgress(true, qg.field_d.field_g, qg.field_d.field_c);
           }
           if (var3Lifetime2 != 0) {
             SavedDataReadRequest.field_u = 20;
@@ -377,7 +377,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (11 == fh.field_b &&
           PlaceGoldOreEditorTool.field_f == 0) {
-          mc.c(-73);
+          MinerMarket.showMenuAfterConnectionChange(-73);
         }
         return var2;
     }
@@ -617,7 +617,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   TextLayout.field_g = null;
                 } else {
                   RankingResponseHandler.field_n = MarkerSlider.field_Q;
-                  mc.c(-100);
+                  MinerMarket.showMenuAfterConnectionChange(-100);
                   SecondaryNodeDeque.field_b = false;
                   fh.field_b = 10;
                 }
@@ -762,7 +762,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             DequeWidgetContainer.a(var3, (byte) -51);
                           }
                         } else {
-                          ff.a(qa.field_a, kj.field_a, PlaceRockEditorTool.field_d, true);
+                          MineMenuRenderSupport.a(qa.field_a, kj.field_a, PlaceRockEditorTool.field_d, true);
                         }
                       } else {
                         this.readSessionCookieUpdate(-18);

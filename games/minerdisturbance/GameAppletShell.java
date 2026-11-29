@@ -359,7 +359,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 mb.recordMaximumHeapMegabytes((byte) -71);
                 this.recreateGameCanvas(-10);
-                ResourceArchive.field_e = CanvasSupport.createComponentRasterBuffer((byte) -98, nk.field_x, (java.awt.Component) ((Object) ef.field_c), MineMenuPage.field_a);
+                ResourceArchive.field_e = CanvasSupport.createComponentRasterBuffer((byte) -98, RasterTargetSnapshot.field_x, (java.awt.Component) ((Object) ef.field_c), MineMenuPage.field_a);
                 this.initializeClient(47);
                 eb.field_d = AccountRegistrationPanel.f((byte) -2);
                 do {
@@ -516,7 +516,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (50 < fieldTemp$1) {
             jb.field_p = jb.field_p - 50;
             FullscreenStatusDialog.field_cb = true;
-            ef.field_c.setSize(nk.field_x, MineMenuPage.field_a);
+            ef.field_c.setSize(RasterTargetSnapshot.field_x, MineMenuPage.field_a);
             ef.field_c.setVisible(true);
             boolean decompiledSharedTail0 = (null != nd.field_f &&
               null == IndexedSpriteState.field_h);
@@ -653,7 +653,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           ef.field_c = (java.awt.Canvas) ((Object) new GameCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) ef.field_c));
-          ef.field_c.setSize(nk.field_x, MineMenuPage.field_a);
+          ef.field_c.setSize(RasterTargetSnapshot.field_x, MineMenuPage.field_a);
           var3 = 9 / ((53 - param0) / 42);
           ef.field_c.setVisible(true);
           if (var2 == nd.field_f) {
@@ -818,7 +818,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               PlaceGoldOreEditorTool.field_h = param2;
               MineMenuPage.field_a = param5;
               BoundedRandomAccessFile.field_h = param5;
-              nk.field_x = param0;
+              RasterTargetSnapshot.field_x = param0;
               TextLayout.field_h = param0;
               IntrusiveNodeHashTable.field_f = 0;
               AccountNameAvailabilityValidator.field_j = 0;

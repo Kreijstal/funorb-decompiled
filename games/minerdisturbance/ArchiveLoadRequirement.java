@@ -84,7 +84,7 @@ final class ArchiveLoadRequirement {
           var10.beginBitAccess((byte) 16);
           CacheValueEntry.field_v = PlaceEffluviumOreEditorTool.a(-123, var10);
           CenterCameraOnMinerAction.field_b = new SoftwareMesh[var3];
-          pa.field_b = new int[var3][];
+          LoadingStatusDisplay.field_b = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
             CenterCameraOnMinerAction.field_b[var4] = lj.a(var8, (byte) -62);
           }
@@ -96,7 +96,7 @@ final class ArchiveLoadRequirement {
             var5.scaleVertices(1, 6, 6, 6, (byte) -81);
             var5.computeBoundsIfNeeded(true);
             var6 = new int[]{var5.field_v + var5.field_H >> 1, var5.field_h + var5.field_l >> 1, var5.field_J + var5.field_j >> 1};
-            pa.field_b[var9] = var6;
+            LoadingStatusDisplay.field_b[var9] = var6;
             var5.translateVerticesFromIndex(-var6[2], -var6[1], 0, -var6[0]);
             var9++;
           }

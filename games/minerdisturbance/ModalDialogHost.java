@@ -206,7 +206,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             stackIn_6_0 = LoginCredentialKind.field_d;
             return stackIn_6_0;
           }
-          var3 = h.a('.', param1, param0);
+          var3 = h.splitOnCharacter('.', param1, param0);
           if (var3.length < 2) {
             stackIn_9_0 = dh.field_d;
             return stackIn_9_0;

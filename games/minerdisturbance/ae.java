@@ -26,7 +26,7 @@ final class ae {
           if (this == MenuSelectionInput.field_m) {
             return true;
           }
-          if (wi.field_s != this) {
+          if (TintedButtonRenderer.field_s != this) {
             return SoftwareMesh.field_c == this ? true : false;
           }
           return true;
@@ -34,7 +34,7 @@ final class ae {
         if (this == MenuSelectionInput.field_m) {
           return true;
         }
-        if (wi.field_s == this) {
+        if (TintedButtonRenderer.field_s == this) {
           return true;
         }
         if (SoftwareMesh.field_c != this) {

@@ -17,7 +17,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (this.field_yb) {
           return super.advanceDialogAnimation(-4);
         }
-        AccountServiceResult var2 = pa.pollAccountCreationResult((byte) -107);
+        AccountServiceResult var2 = LoadingStatusDisplay.pollAccountCreationResult((byte) -107);
         if (var2 == null) {
           return super.advanceDialogAnimation(-4);
         }

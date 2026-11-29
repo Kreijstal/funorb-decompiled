@@ -47,12 +47,12 @@ final class EmailFormatValidator extends TextFieldValidator {
         synchronized (var1_ref) {
           CipherPacketBuffer.field_B = GuestPlayConfirmationForm.field_J;
           DirectByteStorage.field_c = DirectByteStorage.field_c + 1;
-          nk.field_w = sa.field_o;
+          RasterTargetSnapshot.field_w = sa.field_o;
           NodeHashTableIterator.field_e = DiskCacheWorker.field_a;
           field_i = DecodedSpriteFrames.field_d;
           DecodedSpriteFrames.field_d = false;
           ContentTransitionDialog.field_ab = ProxySocketConnector.field_n;
-          wi.field_w = DualLinkNode.field_n;
+          TintedButtonRenderer.field_w = DualLinkNode.field_n;
           GameAppletShell.field_e = DiskArchiveRequest.field_G;
           if (param0 != 10525) {
             return;
@@ -114,7 +114,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             this.getValidationStatus((String) null, -75);
           }
           if (var3_int != 0) {
-            return sc.field_a;
+            return BeveledFrameFactory.field_a;
           }
           stackIn_8_0 = CsvAndClientPacketSupport.field_d;
           return stackIn_8_0;

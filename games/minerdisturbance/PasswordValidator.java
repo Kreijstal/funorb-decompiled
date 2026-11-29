@@ -164,7 +164,7 @@ final class PasswordValidator extends TextFieldValidator {
             discarded$1 = this.containsEmailComponent(3, (String) null);
           }
           if (!this.containsEmailComponent(0, param0)) {
-            return sc.field_a;
+            return BeveledFrameFactory.field_a;
           }
           stackIn_11_0 = CsvAndClientPacketSupport.field_d;
           return stackIn_11_0;

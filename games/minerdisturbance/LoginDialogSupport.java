@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bb {
+final class LoginDialogSupport {
     static String field_b;
     static IntrusiveDeque field_a;
 
-    final static void a(String param0, int param1, BitmapFont param2, int param3, int param4) {
+    final static void drawPointerTooltip(String param0, int param1, BitmapFont param2, int param3, int param4) {
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -60,7 +60,7 @@ final class bb {
         field_a = null;
     }
 
-    final static Sprite a(String param0, ResourceArchive param1, int param2, String param3) {
+    final static Sprite loadNamedRgbOrArgbSprite(String param0, ResourceArchive param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -107,7 +107,7 @@ final class bb {
         }
     }
 
-    final static void a(int param0, boolean param1, String param2, boolean param3) {
+    final static void openLoginPanelDialog(int param0, boolean param1, String param2, boolean param3) {
         try {
           DiskArchiveRequest.h(param0 ^ -19932);
           mb.field_b.closeAllDialogs(21974);

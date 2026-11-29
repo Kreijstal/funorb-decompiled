@@ -27,8 +27,8 @@ final class ClearFluidEditorTool implements MineEditorAction {
         int[] var5 = null;
         int var6 = 0;
         int var7 = MinerDisturbance.field_ab;
-        Sprite[] var1 = new Sprite[sc.field_d];
-        for (var2 = 0; sc.field_d > var2; var2++) {
+        Sprite[] var1 = new Sprite[BeveledFrameFactory.field_d];
+        for (var2 = 0; BeveledFrameFactory.field_d > var2; var2++) {
           var3 = MusicPatchEnvelope.field_e[var2] * qk.field_b[var2];
           var4 = ClientException.field_b[var2];
           var5 = new int[var3];

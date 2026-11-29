@@ -21,7 +21,7 @@ final class MineMenuPage {
     static int field_a;
     private int field_f;
 
-    private final int b(int param0, int param1) {
+    private final int activateMenuOption(int param0, int param1) {
         boolean stackIn_87_0 = false;
         boolean stackIn_127_1 = false;
         MembershipExpansionPanel stackIn_142_0 = null;
@@ -40,7 +40,7 @@ final class MineMenuPage {
         }
         var3 = this.field_r[param1];
         var4 = -2;
-        var5 = (lj.field_t + ProgressMessageDialog.field_sb + (nk.field_w + GameAppletShell.field_e)) % 8;
+        var5 = (lj.field_t + ProgressMessageDialog.field_sb + (RasterTargetSnapshot.field_w + GameAppletShell.field_e)) % 8;
         if (var5 != 0) {
           if (var5 == 1) {
             MidiPcmStream.field_X = MidiPcmStream.field_X + NineSliceFrame.field_b;
@@ -80,7 +80,7 @@ final class MineMenuPage {
           MidiPcmStream.field_X = MidiPcmStream.field_X + GuestPlayConfirmationForm.field_M;
           NineSliceFrame.field_b = NineSliceFrame.field_b - 1;
         }
-        var5 = (lj.field_t + (ProgressMessageDialog.field_sb + (nk.field_w + GameAppletShell.field_e))) % 4;
+        var5 = (lj.field_t + (ProgressMessageDialog.field_sb + (RasterTargetSnapshot.field_w + GameAppletShell.field_e))) % 4;
         if (var5 != 0) {
           if (1 == var5) {
             PlaceIceEditorTool.field_b = PlaceIceEditorTool.field_b - GrowableIntArray.field_b;
@@ -137,7 +137,7 @@ final class MineMenuPage {
                                     if (0 == var5) {
                                       if (this.field_o.isActivationRequested((byte) 15)) {
                                         PlaceEffluviumOreEditorTool.field_a = true;
-                                        if (0 == mc.field_w &&
+                                        if (0 == MinerMarket.field_w &&
                                           AlphaWidgetContainer.field_J != 2 &&
                                           AlphaWidgetContainer.field_J != 5) {
                                           var4 = 0;
@@ -178,7 +178,7 @@ final class MineMenuPage {
                                             if (kb.field_c == 2) {
                                               var5 += 20;
                                             }
-                                            var6 = -var5 - 134 + nk.field_w;
+                                            var6 = -var5 - 134 + RasterTargetSnapshot.field_w;
                                             if (var6 > 0) {
                                               if (144 <= var6) {
                                                 QuickChatPhrase.setGameMusicVolume(256, (byte) 62);
@@ -193,7 +193,7 @@ final class MineMenuPage {
                                             LoginPanel.p(param0 - 403);
                                           }
                                           if (this.field_o.isRightPressed((byte) 126)) {
-                                            ol.a((byte) -94);
+                                            MineStoryText.a((byte) -94);
                                           }
                                         } else {
                                           if (22 == var5) {
@@ -237,7 +237,7 @@ final class MineMenuPage {
                                                             if (kb.field_c == 2) {
                                                               var5 += 20;
                                                             }
-                                                            var6 = nk.field_w - (var5 + 134);
+                                                            var6 = RasterTargetSnapshot.field_w - (var5 + 134);
                                                             if (var6 <= 0) {
                                                               EmailLoginCredentials.field_f = 0;
                                                             } else {
@@ -285,23 +285,23 @@ final class MineMenuPage {
                                                       AchievementPopupEntry.field_n = AchievementPopupEntry.field_n + 1;
                                                     }
                                                     if (!d.field_c) {
-                                                      sc.field_b = false;
+                                                      BeveledFrameFactory.field_b = false;
                                                       if (0 == AchievementPopupEntry.field_n) {
-                                                        sc.field_b = true;
-                                                        if (sc.field_b) {
+                                                        BeveledFrameFactory.field_b = true;
+                                                        if (BeveledFrameFactory.field_b) {
                                                           stackIn_209_0 = !(AgeValidator.g(122));
-                                                          sc.field_b = stackIn_209_0;
+                                                          BeveledFrameFactory.field_b = stackIn_209_0;
                                                         }
                                                       }
                                                       sn.field_b[1] = null;
                                                       sn.field_b[0] = null;
-                                                      GzipDecompressor.field_b.field_Q = new mc(GzipDecompressor.field_b, this.field_o.field_d);
+                                                      GzipDecompressor.field_b.field_Q = new MinerMarket(GzipDecompressor.field_b, this.field_o.field_d);
                                                       var4 = -1;
                                                       el.field_c = true;
                                                     } else {
                                                       sn.field_b[1] = null;
                                                       sn.field_b[0] = null;
-                                                      GzipDecompressor.field_b.field_Q = new mc(GzipDecompressor.field_b, this.field_o.field_d);
+                                                      GzipDecompressor.field_b.field_Q = new MinerMarket(GzipDecompressor.field_b, this.field_o.field_d);
                                                       var4 = -1;
                                                       el.field_c = true;
                                                     }
@@ -354,7 +354,7 @@ final class MineMenuPage {
                               !this.isMenuPanelTransitionActive(99)) {
                               this.beginMenuPanelTransition(3, -502);
                               this.field_i = (1 + this.field_i) % 2;
-                              stackIn_127_1 = (nk.field_w > 468) && (520 > nk.field_w);
+                              stackIn_127_1 = (RasterTargetSnapshot.field_w > 468) && (520 > RasterTargetSnapshot.field_w);
                               this.field_p = stackIn_127_1;
                             }
                           }
@@ -413,11 +413,11 @@ final class MineMenuPage {
             } else {
               if (this.field_o.isActivationRequested((byte) 16)) {
                 d.field_c = true;
-                if (sc.field_b) {
+                if (BeveledFrameFactory.field_b) {
                   TextLineMetrics.clearMineHintPopups((byte) -125);
                 }
-                stackIn_87_0 = !(sc.field_b);
-                sc.field_b = stackIn_87_0;
+                stackIn_87_0 = !(BeveledFrameFactory.field_b);
+                BeveledFrameFactory.field_b = stackIn_87_0;
               }
             }
           } else {
@@ -432,7 +432,7 @@ final class MineMenuPage {
         return var4;
     }
 
-    final boolean c(int param0) {
+    final boolean allowsPageTransition(int param0) {
         if (param0 >= -29) {
           return true;
         }
@@ -787,7 +787,7 @@ final class MineMenuPage {
                 stackIn_34_0 = this;
                 stackIn_34_5 = true;
               }
-              this.a(stackIn_30_1, stackIn_31_2, (byte) stackIn_33_3, stackIn_33_4, stackIn_34_5);
+              this.drawMenuOption(stackIn_30_1, stackIn_31_2, (byte) stackIn_33_3, stackIn_33_4, stackIn_34_5);
             }
           } else {
             this.drawHighscorePanel(param2, false, this.field_f, (byte) 121);
@@ -799,11 +799,11 @@ final class MineMenuPage {
               jb.drawAchievementGridWithIntGuard(true, -59, false, param2, false);
             } else {
               if (var5 == 7) {
-                this.a(80, param2);
+                this.drawNoHighscoresPanel(80, param2);
               } else {
                 if (1 == var5) {
                   if (!this.isMenuPanelTransitionActive(121)) {
-                    this.a(this.field_k, param1 + 22674, false, param2);
+                    this.drawMineStoryPage(this.field_k, param1 + 22674, false, param2);
                   } else {
                     stackIn_49_1 = this.field_g;
                     stackIn_49_2 = 0;
@@ -814,12 +814,12 @@ final class MineMenuPage {
                       stackIn_50_0 = this;
                       stackIn_50_3 = true;
                     }
-                    this.a(stackIn_49_1, stackIn_49_2, stackIn_50_3, param2);
-                    this.a(this.field_k, 0, this.field_p, param2);
+                    this.drawMineStoryPage(stackIn_49_1, stackIn_49_2, stackIn_50_3, param2);
+                    this.drawMineStoryPage(this.field_k, 0, this.field_p, param2);
                   }
                 } else {
                   if (var5 == 6) {
-                    this.b(param2, (byte) -125);
+                    this.drawUnsavedResultsPanel(param2, (byte) -125);
                   } else {
                     if (var5 == 11) {
                       SoftwareRasterizer.setClip(-param2, 0, 640, 480);
@@ -857,7 +857,7 @@ final class MineMenuPage {
             stackIn_37_1 = 43;
             stackIn_37_2 = false;
             stackIn_37_3 = param2;
-            stackIn_38_4 = (mc.field_w == 0);
+            stackIn_38_4 = (MinerMarket.field_w == 0);
             if (!jb.drawAchievementGridWithIntGuard(stackIn_37_0, stackIn_37_1, stackIn_37_2, stackIn_37_3, stackIn_38_4) &&
               kj.a(false)) {
               if (this.field_n != 8) {
@@ -872,7 +872,7 @@ final class MineMenuPage {
           for (var4Lifetime1 = 0; var4Lifetime1 < this.field_r.length; var4Lifetime1++) {
             stackIn_65_1 = param2;
             stackIn_66_2 = (this.field_o.field_e == var4Lifetime1);
-            this.a(stackIn_65_1, stackIn_66_2, (byte) 85, var4Lifetime1, false);
+            this.drawMenuOption(stackIn_65_1, stackIn_66_2, (byte) 85, var4Lifetime1, false);
           }
         }
     }
@@ -883,7 +883,7 @@ final class MineMenuPage {
         this.resetMenuPanelTransition(-111);
     }
 
-    private final void a(int param0, int param1, boolean param2, int param3) {
+    private final void drawMineStoryPage(int param0, int param1, boolean param2, int param3) {
         int stackIn_3_0 = 0;
         int stackIn_4_1 = 0;
         int stackIn_8_0 = 0;
@@ -914,7 +914,7 @@ final class MineMenuPage {
         int var14Lifetime1;
         int var15Lifetime1;
         var16 = MinerDisturbance.field_ab;
-        var19 = ol.field_b[param0];
+        var19 = MineStoryText.field_b[param0];
         if (!this.field_p) {
           stackIn_8_0 = (param2) ? 0 : 640;
           var7 = stackIn_8_0 + this.field_e;
@@ -1137,7 +1137,7 @@ final class MineMenuPage {
         }
     }
 
-    final int e(int param0) {
+    final int handleMenuPageInput(int param0) {
         int stackIn_5_0 = 0;
         int var2;
         int var3;
@@ -1259,7 +1259,7 @@ final class MineMenuPage {
         }
         var2Lifetime1 = -2;
         if (this.field_o.field_e != -1) {
-          var2Lifetime1 = this.b(468, this.field_o.field_e);
+          var2Lifetime1 = this.activateMenuOption(468, this.field_o.field_e);
         }
         return var2Lifetime1;
     }
@@ -1304,7 +1304,7 @@ final class MineMenuPage {
         int var2 = 122 % ((78 - param0) / 47);
     }
 
-    private final void a(int param0, boolean param1, byte param2, int param3, boolean param4) {
+    private final void drawMenuOption(int param0, boolean param1, byte param2, int param3, boolean param4) {
         StringBuilder stackIn_19_0 = null;
         String stackIn_20_1 = null;
         StringBuilder stackIn_24_0 = null;
@@ -1386,7 +1386,7 @@ final class MineMenuPage {
         }
         if (19 == var6) {
           stackIn_24_0 = new StringBuilder().append(var9Lifetime2);
-          if (!sc.field_b) {
+          if (!BeveledFrameFactory.field_b) {
             stackIn_25_1 = MineDebrisParticles.field_a;
           } else {
             stackIn_25_1 = gm.field_b;
@@ -1394,7 +1394,7 @@ final class MineMenuPage {
           var9Lifetime2 = ((StringBuilder) (Object) stackIn_24_0).append(stackIn_25_1).toString();
         }
         if (var6 == 0 &&
-          mc.field_w == 0 && (this.field_n == 1 ||
+          MinerMarket.field_w == 0 && (this.field_n == 1 ||
           this.field_n == 3)) {
           var9Lifetime2 = a.field_b;
         }
@@ -1435,14 +1435,14 @@ final class MineMenuPage {
             var15Lifetime1 = stackIn_51_0 + this.field_e;
           }
           var10 = var15Lifetime1 - param0 + 120;
-          if (nk.field_w > 120) {
-            stackIn_62_0 = (nk.field_w < 172) ? 1 : 0;
+          if (RasterTargetSnapshot.field_w > 120) {
+            stackIn_62_0 = (RasterTargetSnapshot.field_w < 172) ? 1 : 0;
           } else {
             stackIn_62_0 = 0;
           }
           var17 = stackIn_62_0;
-          if (nk.field_w > 468) {
-            stackIn_68_0 = (nk.field_w < 520) ? 1 : 0;
+          if (RasterTargetSnapshot.field_w > 468) {
+            stackIn_68_0 = (RasterTargetSnapshot.field_w < 520) ? 1 : 0;
           } else {
             stackIn_68_0 = 0;
           }
@@ -1550,7 +1550,7 @@ final class MineMenuPage {
         if (param1 >= -107) {
           return 83;
         }
-        return dj.field_g[param0 & 2047];
+        return SoftwareRasterProjection.field_g[param0 & 2047];
     }
 
     final static void copySpriteWithRecoloredEdges(byte param0, int param1, Sprite param2, Sprite param3) {
@@ -1819,7 +1819,7 @@ final class MineMenuPage {
           var11 = var11 + ak.field_a[1].field_A;
         }
         ArchiveIndex.drawNineSliceFrame(80, var11, var9 + (var8 - var10) / 2, var10, (byte) 113, ak.field_a);
-        ff.field_f.draw(var9 + (var8 - ff.field_f.field_x) / 2, 85);
+        MineMenuRenderSupport.field_f.draw(var9 + (var8 - MineMenuRenderSupport.field_f.field_x) / 2, 85);
         if (0 != var5) {
           stackIn_46_0 = PlaceRockEditorTool.field_a;
         } else {
@@ -1908,7 +1908,7 @@ final class MineMenuPage {
                 DisplaySupport.field_b.drawCentred(var10, param4 + param2 / 2, var11, 16689702, -1);
               }
             } else {
-              var7 = ff.field_d;
+              var7 = MineMenuRenderSupport.field_d;
               var8 = DisplaySupport.field_b.field_I + 100 + 76;
               DisplaySupport.field_b.drawCentred(var7, param4 + param2 / 2, var8, 16689702, -1);
             }
@@ -1972,19 +1972,19 @@ final class MineMenuPage {
           if (this.field_n != 6) {
             this.field_o.updatePointerSelectionFromBounds(this.field_q, this.field_m, 140, this.field_l, this.field_h + this.field_m);
           } else {
-            var2Lifetime1 = this.findVerticalMenuItemAtPoint(-21377, GameAppletShell.field_e, wi.field_w);
-            var3 = this.findVerticalMenuItemAtPoint(-21377, NodeHashTableIterator.field_e, nk.field_w);
+            var2Lifetime1 = this.findVerticalMenuItemAtPoint(-21377, GameAppletShell.field_e, TintedButtonRenderer.field_w);
+            var3 = this.findVerticalMenuItemAtPoint(-21377, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w);
             this.field_o.updatePointerSelection(var3, var2Lifetime1, -1);
           }
         } else {
           var2Lifetime1 = -1;
           var3 = -1;
           if (this.field_n != 11) {
-            var2Lifetime1 = this.findHorizontalMenuItemAtPoint(640, wi.field_w, GameAppletShell.field_e);
-            var3 = this.findHorizontalMenuItemAtPoint(param0 - 8139, nk.field_w, NodeHashTableIterator.field_e);
+            var2Lifetime1 = this.findHorizontalMenuItemAtPoint(640, TintedButtonRenderer.field_w, GameAppletShell.field_e);
+            var3 = this.findHorizontalMenuItemAtPoint(param0 - 8139, RasterTargetSnapshot.field_w, NodeHashTableIterator.field_e);
             this.field_o.updatePointerSelection(var3, var2Lifetime1, param0 ^ -8780);
           } else {
-            var4 = wk.field_a.a(true, 1);
+            var4 = wk.field_a.updateExpansionSlidesAndInput(true, 1);
             if (1 == var4) {
               PlaceEffluviumOreEditorTool.field_a = true;
               return 4;
@@ -1996,7 +1996,7 @@ final class MineMenuPage {
           }
         }
         if (this.field_o.field_e != -1) {
-          return this.b(468, this.field_o.field_e);
+          return this.activateMenuOption(468, this.field_o.field_e);
         }
         return -2;
     }
@@ -2065,7 +2065,7 @@ final class MineMenuPage {
         return dh.field_c[1][9];
     }
 
-    private final void b(int param0, byte param1) {
+    private final void drawUnsavedResultsPanel(int param0, byte param1) {
         int var3 = param0 + 172;
         int var4 = 70;
         int var5 = 296;
@@ -2083,7 +2083,7 @@ final class MineMenuPage {
         MineAchievementMenu.field_d.drawParagraph(MineEditorTools.field_a, var3 + 10, 310, var5 - 20, 300, 0, -1, 1, 0, 14);
     }
 
-    private final void a(int param0, int param1) {
+    private final void drawNoHighscoresPanel(int param0, int param1) {
         int var3 = this.field_e;
         int var4 = var3 + (-param1 + 755);
         StatefulWidgetRenderer.field_x.draw(var3 + (-param1 + 640 + (320 - (StatefulWidgetRenderer.field_x.field_x >> 1))), 15);

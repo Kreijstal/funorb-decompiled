@@ -25,11 +25,11 @@ final class DecodedSpriteFrames {
         byte[] var21;
         int[] var22;
         var8 = MinerDisturbance.field_ab;
-        var1 = new Sprite[sc.field_d];
+        var1 = new Sprite[BeveledFrameFactory.field_d];
         if (param0 < 83) {
           DecodedSpriteFrames.buildDecodedRgbOrArgbSpriteFrames(45);
         }
-        for (var2 = 0; sc.field_d > var2; var2++) {
+        for (var2 = 0; BeveledFrameFactory.field_d > var2; var2++) {
           var3 = qk.field_b[var2] * MusicPatchEnvelope.field_e[var2];
           var21 = ClientException.field_b[var2];
           if (!ContentTransitionDialog.field_gb[var2]) {

@@ -137,7 +137,7 @@ class RichTextWidget extends InteractiveWidget {
             discarded$1 = this.findHotspotAt(38, 48, -19);
           }
           if (this.field_x) {
-            var5_int = -this.field_u + (-param1 + nk.field_w);
+            var5_int = -this.field_u + (-param1 + RasterTargetSnapshot.field_w);
             var6 = -this.field_t - param0 + NodeHashTableIterator.field_e;
             this.field_N = this.findHotspotAt(var6, -2, var5_int);
           }

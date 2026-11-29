@@ -12,7 +12,7 @@ final class AccountRequestState {
     static boolean field_d;
     static int field_g;
     static String field_i;
-    static vi field_c;
+    static WidgetTheme field_c;
 
     public static void releaseStatics(byte param0) {
         field_j = null;

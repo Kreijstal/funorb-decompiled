@@ -167,7 +167,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var13.drawAdditive(-(var13.field_y >> 1) + var5, -(var13.field_C >> 1) + var6, 256);
           return;
         }
-        if (var8 != sc.field_a) {
+        if (var8 != BeveledFrameFactory.field_a) {
           return;
         }
         Sprite var12 = AccountServiceResult.field_g[1];

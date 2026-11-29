@@ -41,7 +41,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         String stackIn_27_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (mc.field_t != ProxySocketConnector.field_l) {
+          if (MinerMarket.field_t != ProxySocketConnector.field_l) {
             return false;
           }
           if (param4 > -81) {
@@ -132,7 +132,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_13_0;
           }
           if (this.nameAvailable) {
-            stackIn_17_0 = sc.field_a;
+            stackIn_17_0 = BeveledFrameFactory.field_a;
           } else {
             stackIn_17_0 = CsvAndClientPacketSupport.field_d;
           }

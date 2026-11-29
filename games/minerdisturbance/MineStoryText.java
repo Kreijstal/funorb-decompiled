@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ol {
+final class MineStoryText {
     static Sprite field_a;
     static String[][] field_b;
     static Sprite field_c;

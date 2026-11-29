@@ -18,7 +18,7 @@ final class MineHintAndSpriteState {
         }
         if (!ValidatedTextField.field_X[param1] &&
           ValidatedTextField.field_V &&
-          sc.field_b &&
+          BeveledFrameFactory.field_b &&
           !d.hasSeenMineHint(param1, AchievementPopupEntry.field_o, (byte) 68)) {
           boolean decompiledFrameRemainder0 = true;
           if (0 <= param3 &&
@@ -118,7 +118,7 @@ final class MineHintAndSpriteState {
               var9 = param0.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments((byte) 18, "getcookies", param0));
-              var5 = h.a(';', param1, var4);
+              var5 = h.splitOnCharacter(';', param1, var4);
               for (var6 = 0; var6 < var5.length; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&

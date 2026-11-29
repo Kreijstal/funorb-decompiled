@@ -50,7 +50,7 @@ final class EmailAvailabilityQuery {
           }
         }
         var9Lifetime1 = var17.field_C;
-        ti.a((byte) -15);
+        ti.pushRasterTarget((byte) -15);
         var17.bindAsRenderTarget();
         SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_g, SoftwareRasterizer.field_c);
         Sprite var15 = new Sprite(var9Lifetime1, var9Lifetime1);

@@ -18,7 +18,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         return WeightedLruCache.field_i;
     }
 
-    final static void f(int param0) {
+    final static void updateMineMenu(int param0) {
         int stackIn_13_0 = 0;
         int stackIn_40_0 = 0;
         int stackIn_60_0 = 0;
@@ -40,7 +40,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           AlternateEncodedNameLoginCredentials.field_q = AlternateEncodedNameLoginCredentials.field_q + 1;
           if (PlaceEffluviumOreEditorTool.field_a) {
             if (-1 == AlphaWidgetContainer.field_J ||
-              WidgetAppearance.field_i[AlphaWidgetContainer.field_J].c(-41)) {
+              WidgetAppearance.field_i[AlphaWidgetContainer.field_J].allowsPageTransition(-41)) {
               stackIn_13_0 = (11 >= MineGridAndClientState.field_c) ? 0 : 1;
               var1_int = stackIn_13_0;
               if (var1_int == 0) {
@@ -53,7 +53,7 @@ final class EmailLoginCredentials extends LoginCredentials {
                 if (el.field_c) {
                   TextHotspotBounds.field_q = false;
                   fl.field_d = true;
-                  mc.field_w = -1;
+                  MinerMarket.field_w = -1;
                   PlaceGoldOreEditorTool.field_e = true;
                   if (null != GzipDecompressor.field_b) {
                     GzipDecompressor.field_b.field_K = false;
@@ -67,11 +67,11 @@ final class EmailLoginCredentials extends LoginCredentials {
                     sn.field_b[0] = null;
                     sn.field_b[1] = null;
                   }
-                  mc.field_w = AlphaWidgetContainer.field_J;
+                  MinerMarket.field_w = AlphaWidgetContainer.field_J;
                   AlphaWidgetContainer.field_J = MineGridAndClientState.field_c;
                   if (AlphaWidgetContainer.field_J == 5 ||
                     AlphaWidgetContainer.field_J == 2) {
-                    mc.field_w = 4;
+                    MinerMarket.field_w = 4;
                   }
                 }
               }
@@ -86,7 +86,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           var1_intLifetime1 = -2;
           if (EditableTextField.field_L != 0) {
             if (AlphaWidgetContainer.field_J >= 0) {
-              stackIn_40_0 = (WidgetAppearance.field_i[AlphaWidgetContainer.field_J].c(-39)) ? 1 : 0;
+              stackIn_40_0 = (WidgetAppearance.field_i[AlphaWidgetContainer.field_J].allowsPageTransition(-39)) ? 1 : 0;
             } else {
               stackIn_40_0 = 0;
             }
@@ -110,17 +110,17 @@ final class EmailLoginCredentials extends LoginCredentials {
                 }
                 var3 = stackIn_60_0;
                 if (var3 != 0 &&
-                  mc.field_w == 0) {
-                  mc.field_w = 4;
-                } else if (mc.field_w == 6) {
+                  MinerMarket.field_w == 0) {
+                  MinerMarket.field_w = 4;
+                } else if (MinerMarket.field_w == 6) {
                   var1_intLifetime1 = 4;
                 } else {
-                  var1_intLifetime1 = mc.field_w;
+                  var1_intLifetime1 = MinerMarket.field_w;
                 }
               } else {
                 if (AlphaWidgetContainer.field_J != -1 &&
                   var2 == 0) {
-                  var3 = WidgetAppearance.field_i[AlphaWidgetContainer.field_J].e(1);
+                  var3 = WidgetAppearance.field_i[AlphaWidgetContainer.field_J].handleMenuPageInput(1);
                   if (var3 > -2) {
                     var1_intLifetime1 = var3;
                   }
@@ -178,8 +178,8 @@ final class EmailLoginCredentials extends LoginCredentials {
             }
             var3 = 20 + (-ak.field_c.field_x + 640) - EditableTextField.field_L;
             var4 = 500 - ak.field_c.field_A;
-            if (nk.field_w >= var3 &&
-              640 > nk.field_w &&
+            if (RasterTargetSnapshot.field_w >= var3 &&
+              640 > RasterTargetSnapshot.field_w &&
               var4 <= NodeHashTableIterator.field_e &&
               NodeHashTableIterator.field_e < 480) {
               fa.field_e = true;
@@ -197,7 +197,7 @@ final class EmailLoginCredentials extends LoginCredentials {
             }
           }
           if (param0 != -18627) {
-            EmailLoginCredentials.e(5);
+            EmailLoginCredentials.clearEmailCredentialSharedReferences(5);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -264,18 +264,18 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearEmailCredentialSharedReferences(int param0) {
         field_i = null;
         field_j = null;
         field_l = null;
         field_e = null;
         if (param0 != -640) {
-          EmailLoginCredentials.f(74);
+          EmailLoginCredentials.updateMineMenu(74);
         }
         field_h = null;
     }
 
-    final static boolean d(int param0) {
+    final static boolean isClientNoticeVisible(int param0) {
         if (param0 <= 42) {
           ResourceArchive var2 = (ResourceArchive) null;
           EmailLoginCredentials.loadNamedCoverageBitmapFont((ResourceArchive) null, (byte) -68, (String) null, (String) null, (ResourceArchive) null);

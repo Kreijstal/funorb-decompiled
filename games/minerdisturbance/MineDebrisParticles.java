@@ -82,7 +82,7 @@ final class MineDebrisParticles {
     final static void a(boolean param0, boolean param1, int param2) {
         int var3 = -122 % ((param2 - 18) / 60);
         String var4 = (String) null;
-        bb.a(19931, param0, (String) null, param1);
+        LoginDialogSupport.openLoginPanelDialog(19931, param0, (String) null, param1);
     }
 
     final void updateDebrisParticles(int param0) {

@@ -50,12 +50,12 @@ final class ByteArrayPoolSupport {
           if (param1 != 5000) {
             var2 = -83 % ((-16 - param0) / 34);
             if (param1 == 30000 &&
-              ff.field_b > 0) {
+              MineMenuRenderSupport.field_b > 0) {
               fieldTemp$4 = qa.field_b;
-              fieldTemp$5 = ff.field_b - 1;
-              ff.field_b = ff.field_b - 1;
+              fieldTemp$5 = MineMenuRenderSupport.field_b - 1;
+              MineMenuRenderSupport.field_b = MineMenuRenderSupport.field_b - 1;
               var3_ref_byte__ = fieldTemp$4[fieldTemp$5];
-              qa.field_b[ff.field_b] = null;
+              qa.field_b[MineMenuRenderSupport.field_b] = null;
               return var3_ref_byte__;
             }
             if (dk.field_d == null) {
@@ -83,12 +83,12 @@ final class ByteArrayPoolSupport {
           }
           var2Lifetime3 = -83 % ((-16 - param0) / 34);
           if (param1 == 30000 &&
-            ff.field_b > 0) {
+            MineMenuRenderSupport.field_b > 0) {
             fieldTemp$9 = qa.field_b;
-            fieldTemp$10 = ff.field_b - 1;
-            ff.field_b = ff.field_b - 1;
+            fieldTemp$10 = MineMenuRenderSupport.field_b - 1;
+            MineMenuRenderSupport.field_b = MineMenuRenderSupport.field_b - 1;
             var3_ref_byte__Lifetime3 = fieldTemp$9[fieldTemp$10];
-            qa.field_b[ff.field_b] = null;
+            qa.field_b[MineMenuRenderSupport.field_b] = null;
             return var3_ref_byte__Lifetime3;
           }
           if (dk.field_d == null) {
@@ -118,12 +118,12 @@ final class ByteArrayPoolSupport {
         if (param1 != 5000) {
           var2Lifetime1 = -83 % ((-16 - param0) / 34);
           if (param1 == 30000 &&
-            ff.field_b > 0) {
+            MineMenuRenderSupport.field_b > 0) {
             fieldTemp$20 = qa.field_b;
-            fieldTemp$21 = ff.field_b - 1;
-            ff.field_b = ff.field_b - 1;
+            fieldTemp$21 = MineMenuRenderSupport.field_b - 1;
+            MineMenuRenderSupport.field_b = MineMenuRenderSupport.field_b - 1;
             var3_ref_byte__Lifetime1 = fieldTemp$20[fieldTemp$21];
-            qa.field_b[ff.field_b] = null;
+            qa.field_b[MineMenuRenderSupport.field_b] = null;
             return var3_ref_byte__Lifetime1;
           }
           if (dk.field_d == null) {
@@ -167,12 +167,12 @@ final class ByteArrayPoolSupport {
           }
           return new byte[param1];
         }
-        if (ff.field_b > 0) {
+        if (MineMenuRenderSupport.field_b > 0) {
           fieldTemp$16 = qa.field_b;
-          fieldTemp$17 = ff.field_b - 1;
-          ff.field_b = ff.field_b - 1;
+          fieldTemp$17 = MineMenuRenderSupport.field_b - 1;
+          MineMenuRenderSupport.field_b = MineMenuRenderSupport.field_b - 1;
           var3_ref_byte__Lifetime2 = fieldTemp$16[fieldTemp$17];
-          qa.field_b[ff.field_b] = null;
+          qa.field_b[MineMenuRenderSupport.field_b] = null;
           return var3_ref_byte__Lifetime2;
         }
         if (dk.field_d == null) {

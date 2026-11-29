@@ -220,10 +220,10 @@ final class AchievementSubmission extends IntrusiveNode {
         }
     }
 
-    final static vi e(int param0) {
+    final static WidgetTheme e(int param0) {
         if (Bzip2State.field_v == null) {
-          Bzip2State.field_v = new vi();
-          Bzip2State.field_v.a(65793, FinishEditingAction.field_d);
+          Bzip2State.field_v = new WidgetTheme();
+          Bzip2State.field_v.initializeDefaultWidgetTheme(65793, FinishEditingAction.field_d);
           Bzip2State.field_v.field_n = 14;
           Bzip2State.field_v.field_i = 0;
           Bzip2State.field_v.field_l = 4;

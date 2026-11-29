@@ -1488,7 +1488,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(90, "create_optin_news");
                 if (null != var2) {
-                  mc.field_x = FullscreenStatusDialog.a(var2, -120);
+                  MinerMarket.field_x = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = PasswordValidator.a(param0 - 9373, "create_agreeterms");
                 if (var2 != null) {
@@ -2293,7 +2293,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(118, "notyetachieved");
                 if (null != var2) {
-                  mc.field_e = FullscreenStatusDialog.a(var2, 66);
+                  MinerMarket.field_e = FullscreenStatusDialog.a(var2, 66);
                 }
                 var2 = PasswordValidator.a(-121, "achieved");
                 if (var2 != null) {
@@ -2693,7 +2693,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(91, "fs_accept_aftercancel");
                 if (null != var2) {
-                  bb.field_b = FullscreenStatusDialog.a(var2, 127);
+                  LoginDialogSupport.field_b = FullscreenStatusDialog.a(var2, 127);
                 }
                 var2 = PasswordValidator.a(param0 ^ 9228, "fs_accept_countdown_sing");
                 if (var2 != null) {
@@ -2701,7 +2701,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(95, "fs_accept_countdown_pl");
                 if (null != var2) {
-                  ff.field_e = FullscreenStatusDialog.a(var2, -123);
+                  MineMenuRenderSupport.field_e = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = PasswordValidator.a(52, "fs_nonmember");
                 if (null != var2) {
@@ -2853,7 +2853,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(param0 ^ -9288, "serviceunavailable");
                 if (null != var2) {
-                  ff.field_d = FullscreenStatusDialog.a(var2, 30);
+                  MineMenuRenderSupport.field_d = FullscreenStatusDialog.a(var2, 30);
                 }
                 var2 = PasswordValidator.a(param0 - 9365, "createtouse");
                 if (null != var2) {

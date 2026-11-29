@@ -51,7 +51,7 @@ final class ViewportSizingController {
         FullscreenFocusCanvas var2Lifetime1;
         if (param0 == -70) {
           this.field_e = MineMenuPage.field_a;
-          this.field_q = nk.field_x;
+          this.field_q = RasterTargetSnapshot.field_x;
           this.field_l.resizeViewport(this.field_j, (byte) -53, this.field_u);
           fa.field_a = false;
           var2 = pe.createFullscreenFocusCanvas((byte) -89, this.field_u, 0, this.field_j, 0, qa.field_a);
@@ -62,7 +62,7 @@ final class ViewportSizingController {
         }
         this.applyAdaptiveSize(71);
         this.field_e = MineMenuPage.field_a;
-        this.field_q = nk.field_x;
+        this.field_q = RasterTargetSnapshot.field_x;
         this.field_l.resizeViewport(this.field_j, (byte) -53, this.field_u);
         fa.field_a = false;
         var2Lifetime1 = pe.createFullscreenFocusCanvas((byte) -89, this.field_u, 0, this.field_j, 0, qa.field_a);
@@ -146,7 +146,7 @@ final class ViewportSizingController {
               }
             }
           }
-          if (nk.field_x != var2) {
+          if (RasterTargetSnapshot.field_x != var2) {
             this.field_l.resizeViewport(var3, (byte) -82, var2);
           } else {
             if (MineMenuPage.field_a != var3) {
@@ -154,7 +154,7 @@ final class ViewportSizingController {
             }
           }
           if (this.field_r > 0) {
-            IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
+            IntrusiveNodeHashTable.field_f = (this.field_r - RasterTargetSnapshot.field_x) / 2;
           }
           return;
         }
@@ -177,7 +177,7 @@ final class ViewportSizingController {
           if (this.field_g > var3Lifetime1) {
             var3Lifetime1 = this.field_g;
             if (!(0.0f < this.field_i)) {
-              if (nk.field_x != var2) {
+              if (RasterTargetSnapshot.field_x != var2) {
                 this.field_l.resizeViewport(var3Lifetime1, (byte) -82, var2);
               } else {
                 if (MineMenuPage.field_a != var3Lifetime1) {
@@ -185,7 +185,7 @@ final class ViewportSizingController {
                 }
               }
               if (this.field_r > 0) {
-                IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
+                IntrusiveNodeHashTable.field_f = (this.field_r - RasterTargetSnapshot.field_x) / 2;
               }
               return;
             }
@@ -197,7 +197,7 @@ final class ViewportSizingController {
             } else {
               var3Lifetime1 = (int)((float)var2 / this.field_i);
             }
-            if (nk.field_x != var2) {
+            if (RasterTargetSnapshot.field_x != var2) {
               this.field_l.resizeViewport(var3Lifetime1, (byte) -82, var2);
             } else {
               if (MineMenuPage.field_a != var3Lifetime1) {
@@ -207,7 +207,7 @@ final class ViewportSizingController {
             if (this.field_r <= 0) {
               return;
             }
-            IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
+            IntrusiveNodeHashTable.field_f = (this.field_r - RasterTargetSnapshot.field_x) / 2;
             return;
           }
         }
@@ -215,17 +215,17 @@ final class ViewportSizingController {
           var4Lifetime2 = (int)(0.5f + (float)var3Lifetime1 * this.field_i);
           if (var4Lifetime2 > var2) {
             var3Lifetime1 = (int)((float)var2 / this.field_i);
-            if (nk.field_x == var2 &&
+            if (RasterTargetSnapshot.field_x == var2 &&
               MineMenuPage.field_a == var3Lifetime1) {
               if (this.field_r <= 0) {
                 return;
               }
-              IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
+              IntrusiveNodeHashTable.field_f = (this.field_r - RasterTargetSnapshot.field_x) / 2;
               return;
             }
             this.field_l.resizeViewport(var3Lifetime1, (byte) -82, var2);
             if (this.field_r > 0) {
-              IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
+              IntrusiveNodeHashTable.field_f = (this.field_r - RasterTargetSnapshot.field_x) / 2;
             }
             return;
           }
@@ -233,7 +233,7 @@ final class ViewportSizingController {
             var2 = var4Lifetime2;
           }
         }
-        if (nk.field_x != var2) {
+        if (RasterTargetSnapshot.field_x != var2) {
           this.field_l.resizeViewport(var3Lifetime1, (byte) -82, var2);
         } else {
           if (MineMenuPage.field_a != var3Lifetime1) {
@@ -243,7 +243,7 @@ final class ViewportSizingController {
         if (this.field_r <= 0) {
           return;
         }
-        IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
+        IntrusiveNodeHashTable.field_f = (this.field_r - RasterTargetSnapshot.field_x) / 2;
         return;
     }
 
@@ -271,14 +271,14 @@ final class ViewportSizingController {
             }
             return;
           }
-          if (this.field_r > nk.field_x) {
-            IntrusiveNodeHashTable.field_f = (-nk.field_x + this.field_r) / 2;
+          if (this.field_r > RasterTargetSnapshot.field_x) {
+            IntrusiveNodeHashTable.field_f = (-RasterTargetSnapshot.field_x + this.field_r) / 2;
           } else {
             if (0 < this.field_r) {
               IntrusiveNodeHashTable.field_f = 0;
             }
           }
-          if (this.field_o == nk.field_x &&
+          if (this.field_o == RasterTargetSnapshot.field_x &&
             MineMenuPage.field_a == this.field_t) {
             return;
           }
@@ -287,14 +287,14 @@ final class ViewportSizingController {
         }
         this.field_n = false;
         if (!this.field_n) {
-          if (this.field_r <= nk.field_x) {
+          if (this.field_r <= RasterTargetSnapshot.field_x) {
             if (0 < this.field_r) {
               IntrusiveNodeHashTable.field_f = 0;
             }
           } else {
-            IntrusiveNodeHashTable.field_f = (-nk.field_x + this.field_r) / 2;
+            IntrusiveNodeHashTable.field_f = (-RasterTargetSnapshot.field_x + this.field_r) / 2;
           }
-          if (this.field_o != nk.field_x) {
+          if (this.field_o != RasterTargetSnapshot.field_x) {
             this.field_l.resizeViewport(this.field_t, (byte) -27, this.field_o);
           } else {
             if (MineMenuPage.field_a != this.field_t) {

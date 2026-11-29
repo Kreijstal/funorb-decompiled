@@ -17,7 +17,7 @@ final class kf {
         WidgetAppearance.field_i = new MineMenuPage[12];
         EditableTextField.field_L = -640;
         GzipDecompressor.field_b = param0;
-        mc.field_w = 4;
+        MinerMarket.field_w = 4;
         MineGridAndClientState.field_c = 4;
         AlphaWidgetContainer.field_J = 4;
         int[] var3 = new int[]{24, 23, 22, 1, 2, 3, 4};

@@ -383,7 +383,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_O.setFieldValidator(new MatchingFieldValidator(this.field_O, this.field_J), 1048576);
         this.field_Q.setFieldValidator(new AgeValidator(this.field_Q), 1048576);
         this.field_K.field_E = false;
-        this.field_K.field_A = (WidgetRenderer) ((Object) new wi());
+        this.field_K.field_A = (WidgetRenderer) ((Object) new TintedButtonRenderer());
         this.field_R.field_A = (WidgetRenderer) ((Object) new nc());
         this.field_I.field_A = (WidgetRenderer) ((Object) new gk(10000536));
         gk dupTemp$0 = new gk(10000536);
@@ -402,7 +402,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, MidiPcmStream.field_E, var3, this.field_O, -100, DirectByteStorage.field_d));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, SpriteState.field_w, var3, this.field_I, -100, PcmResampler.field_c));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(EmailLoginCredentials.field_j, this.field_Q, 170, var3, 105);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_v - 90, 25, this.field_V, true, -120 + this.field_v, 5, AchievementSubmission.field_q, 11579568, mc.field_x);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_v - 90, 25, this.field_V, true, -120 + this.field_v, 5, AchievementSubmission.field_q, 11579568, MinerMarket.field_x);
         this.addChild(-1, var4);
         var3 = var3 + var4.field_q;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(FinishEditingAction.field_d, 0, 0, 0, 0, 16777215, -1, 0, 0, FinishEditingAction.field_d.field_I, -1, 2147483647, true);
@@ -552,13 +552,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               }
               var9 = stackIn_45_0;
               if (var9 != null) {
-                var9.drawFrame(nk.field_u + (sn.field_d << 1), var1_int, var7Lifetime1 + (FillWaterEditorTool.field_a << 1), 26202, var8Lifetime1 - FillWaterEditorTool.field_a);
+                var9.drawFrame(RasterTargetSnapshot.field_u + (sn.field_d << 1), var1_int, var7Lifetime1 + (FillWaterEditorTool.field_a << 1), 26202, var8Lifetime1 - FillWaterEditorTool.field_a);
               }
               var1_int = var1_int + sn.field_d;
             }
             if (var4 >= 0) {
               IntrusiveDeque.field_b.drawString(var6, var8Lifetime1, DiskCacheWorker.field_e + var1_int, var5, -1);
-              var1_int = var1_int + (SpriteState.field_z + (sn.field_d + nk.field_u));
+              var1_int = var1_int + (SpriteState.field_z + (sn.field_d + RasterTargetSnapshot.field_u));
             } else {
               gh.field_b.drawString(var6, var8Lifetime1, var1_int + he.field_a, var5, -1);
               var1_int = var1_int + CrossfadingMidiPcmStream.field_z;

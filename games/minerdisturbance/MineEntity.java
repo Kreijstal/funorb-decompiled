@@ -53,8 +53,8 @@ final class MineEntity {
           var5 = this.field_k / 10 + (32 * this.field_n - 32 * NanoFrameTimer.field_k) - PlaceSnowEditorTool.field_d / 10;
           var6 = -(hf.field_t * 32) - (IsaacRandom.field_i / 10 - this.field_p * 32 - this.field_f / 10);
           var7 = (int)Math.sqrt((double)(var6 * var6 + var5 * var5)) / this.field_d;
-          var2_int = (int)((double)var2_int + (double)var7 * Math.sin((double)pa.field_d * 3.14 / 16384.0) / 3.0);
-          var3 = (int)((double)var3 + Math.cos((double)pa.field_d * 3.14 / 16384.0) * (double)var7 / 3.0);
+          var2_int = (int)((double)var2_int + (double)var7 * Math.sin((double)LoadingStatusDisplay.field_d * 3.14 / 16384.0) / 3.0);
+          var3 = (int)((double)var3 + Math.cos((double)LoadingStatusDisplay.field_d * 3.14 / 16384.0) * (double)var7 / 3.0);
           for (var8 = 0; var8 < 4; var8++) {
             SoftwareRasterizer.fillCircleAlpha(var2_int, var3, -(var8 * 8) + 64, 16777215, 16);
           }
@@ -527,7 +527,7 @@ final class MineEntity {
               this.field_i > -40) {
               this.field_i = this.field_i - 2;
             }
-            if (sc.field_b &&
+            if (BeveledFrameFactory.field_b &&
               MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
               MineHintAndSpriteState.queueMineHintIfEligible(true, 1, 32 * this.field_p, 32 * this.field_n);
             }
@@ -611,7 +611,7 @@ final class MineEntity {
         var11 = MinerDisturbance.field_ab;
         try {
           this.field_c = this.field_c + 1;
-          if (sc.field_b &&
+          if (BeveledFrameFactory.field_b &&
             MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
             MineHintAndSpriteState.queueMineHintIfEligible(true, 32, this.field_p * 32, 32 * this.field_n);
           }
@@ -856,7 +856,7 @@ final class MineEntity {
               var4Lifetime1 > this.field_m) {
               this.field_m = this.field_m + 1;
             }
-            if (sc.field_b &&
+            if (BeveledFrameFactory.field_b &&
               MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
               MineHintAndSpriteState.queueMineHintIfEligible(true, 32, this.field_p * 32, 32 * this.field_n);
             }
@@ -1112,7 +1112,7 @@ final class MineEntity {
                     qe.field_b[var5Lifetime8] = true;
                     MineEditorTools.field_d = 0;
                     ArchiveNetworkClient.field_h = -var5Lifetime8 * 3 - 3;
-                    pa.field_c = var5Lifetime8;
+                    LoadingStatusDisplay.field_c = var5Lifetime8;
                     stackIn_220_0 = null;
                     return (MineEntity) (stackIn_220_0);
                   }
@@ -1188,8 +1188,8 @@ final class MineEntity {
                   DiskCacheWorker.field_g[this.field_h] = DiskCacheWorker.field_g[this.field_h] + 1;
                 }
                 if (MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 1)) {
-                  vi.field_q = vi.field_q + 1;
-                  if (vi.field_q == 25 &&
+                  WidgetTheme.field_q = WidgetTheme.field_q + 1;
+                  if (WidgetTheme.field_q == 25 &&
                     ValidatedTextField.field_V) {
                     fn.unlockMineAchievement(11, 244, 3);
                   }
@@ -1384,7 +1384,7 @@ final class MineEntity {
               this.field_g = 0;
               this.field_h = 8;
               this.field_b = 0;
-              if (sc.field_b) {
+              if (BeveledFrameFactory.field_b) {
                 MineHintAndSpriteState.queueMineHintIfEligible(true, 11, this.field_p * 32, 32 * this.field_n);
               }
               return this;
@@ -1532,7 +1532,7 @@ final class MineEntity {
                         MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_E = false;
                         MineGridAndClientState.field_b[var5Lifetime2][var6Lifetime2].field_v = false;
                         MineTile.field_O.fillTileWithWater(var5Lifetime2, 4, var6Lifetime2);
-                        if (sc.field_b) {
+                        if (BeveledFrameFactory.field_b) {
                           MineHintAndSpriteState.queueMineHintIfEligible(param0, 25, 32 * var6Lifetime2, var5Lifetime2 * 32);
                         }
                       }
@@ -1711,7 +1711,7 @@ final class MineEntity {
             }
           }
           if (this.field_h == 20) {
-            if (sc.field_b &&
+            if (BeveledFrameFactory.field_b &&
               MineGridAndClientState.field_b[this.field_n][this.field_p].field_V) {
               MineHintAndSpriteState.queueMineHintIfEligible(param0, 26, 32 * this.field_p, this.field_n * 32);
             }
@@ -1816,7 +1816,7 @@ final class MineEntity {
             if (3 == this.field_g) {
               this.field_g = 0;
             }
-            if (sc.field_b &&
+            if (BeveledFrameFactory.field_b &&
               MineGridAndClientState.field_b[this.field_n][this.field_p].field_i == 0) {
               var4Lifetime8 = NanoFrameTimer.field_k - this.field_n;
               var5Lifetime7 = -this.field_p + hf.field_t;

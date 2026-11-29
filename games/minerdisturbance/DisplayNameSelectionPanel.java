@@ -220,7 +220,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_N.field_n = ImageProducerRasterBuffer.field_l;
         this.field_N.setFieldValidator(new AccountNameAvailabilityValidator(this.field_N), 1048576);
         this.field_P.field_E = false;
-        this.field_P.field_A = (WidgetRenderer) ((Object) new wi());
+        this.field_P.field_A = (WidgetRenderer) ((Object) new TintedButtonRenderer());
         this.field_J.field_A = (WidgetRenderer) ((Object) new nc());
         this.field_N.field_A = (WidgetRenderer) ((Object) new gk(10000536));
         int var3 = 20;
@@ -375,7 +375,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param0 < 25) {
             field_M = (ae) null;
           }
-          stackIn_8_0 = (var4 == sc.field_a);
+          stackIn_8_0 = (var4 == BeveledFrameFactory.field_a);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -420,7 +420,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
             EmailFormatValidator.field_i) {
             WeightedLruCache.field_e = 0;
-            im.field_c = nk.field_w;
+            im.field_c = RasterTargetSnapshot.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           }
           if (fh.field_d) {
@@ -444,7 +444,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               WeightedLruCache.field_e = CipherPacketBuffer.field_w;
             }
           }
-          im.field_c = nk.field_w;
+          im.field_c = RasterTargetSnapshot.field_w;
           GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           if (param0 != -1) {
             fh.field_d = false;
@@ -458,7 +458,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
             EmailFormatValidator.field_i) {
             WeightedLruCache.field_e = 0;
-            im.field_c = nk.field_w;
+            im.field_c = RasterTargetSnapshot.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           }
           if (fh.field_d &&
@@ -480,7 +480,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               WeightedLruCache.field_e = CipherPacketBuffer.field_w;
             }
           }
-          im.field_c = nk.field_w;
+          im.field_c = RasterTargetSnapshot.field_w;
           GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           if (param0 != -1) {
             fh.field_d = false;
@@ -494,7 +494,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
             EmailFormatValidator.field_i) {
             WeightedLruCache.field_e = 0;
-            im.field_c = nk.field_w;
+            im.field_c = RasterTargetSnapshot.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
           }
           if (fh.field_d &&
@@ -512,7 +512,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (!fh.field_d &&
             var2Lifetime2 == 0) {
             WeightedLruCache.field_e = 0;
-            im.field_c = nk.field_w;
+            im.field_c = RasterTargetSnapshot.field_w;
             GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
             if (param0 != -1) {
               fh.field_d = false;
@@ -523,7 +523,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
               EmailFormatValidator.field_i) {
               WeightedLruCache.field_e = 0;
-              im.field_c = nk.field_w;
+              im.field_c = RasterTargetSnapshot.field_w;
               GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
             }
             if (fh.field_d &&
@@ -535,7 +535,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           WeightedLruCache.field_e = CipherPacketBuffer.field_w;
         }
-        im.field_c = nk.field_w;
+        im.field_c = RasterTargetSnapshot.field_w;
         GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
         if (param0 != -1) {
           fh.field_d = false;
@@ -549,7 +549,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           CipherPacketBuffer.field_w > WeightedLruCache.field_e &&
           EmailFormatValidator.field_i) {
           WeightedLruCache.field_e = 0;
-          im.field_c = nk.field_w;
+          im.field_c = RasterTargetSnapshot.field_w;
           GuestPlayConfirmationForm.field_P = NodeHashTableIterator.field_e;
         }
         if (!fh.field_d) {

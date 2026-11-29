@@ -7,7 +7,7 @@ final class dg {
 
     final static void a(byte param0) {
         DiskArchiveRequest.h(-1);
-        wi.field_C = true;
+        TintedButtonRenderer.field_C = true;
         MusicPatchPcmStream.field_B = true;
         if (param0 == 117) {
           mb.field_b.closeAllDialogs(21974);

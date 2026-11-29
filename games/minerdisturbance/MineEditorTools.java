@@ -37,7 +37,7 @@ final class MineEditorTools {
         if (PlaceGoldOreEditorTool.field_a == 0) {
           return;
         }
-        if (0 <= nk.field_w) {
+        if (0 <= RasterTargetSnapshot.field_w) {
           if (NodeHashTableIterator.field_e < 0) {
             if (param0 >= -57) {
               field_d = -48;
@@ -45,7 +45,7 @@ final class MineEditorTools {
             }
             return;
           }
-          var2 = nk.field_w + ToggleEndGameScreenAction.field_c;
+          var2 = RasterTargetSnapshot.field_w + ToggleEndGameScreenAction.field_c;
           var3 = NodeHashTableIterator.field_e + ClientException.field_d;
           var4 = var2 / 32 * 32 - ToggleEndGameScreenAction.field_c;
           var5 = -ClientException.field_d + 32 * (var3 / 32);
@@ -94,7 +94,7 @@ final class MineEditorTools {
         if (param0 == 32) {
           if (PlaceGoldOreEditorTool.field_a != 0 &&
             AgeValidator.field_j >= 2) {
-            if (wi.field_w < 0) {
+            if (TintedButtonRenderer.field_w < 0) {
               return;
             }
             if (GameAppletShell.field_e < 0) {
@@ -103,7 +103,7 @@ final class MineEditorTools {
             if (ContentTransitionDialog.field_ab == 0) {
               return;
             }
-            var2 = nk.field_w + ToggleEndGameScreenAction.field_c;
+            var2 = RasterTargetSnapshot.field_w + ToggleEndGameScreenAction.field_c;
             var3 = ClientException.field_d + NodeHashTableIterator.field_e;
             var4 = var2 / 32;
             var5 = var3 / 32;
@@ -186,7 +186,7 @@ final class MineEditorTools {
         if (AgeValidator.field_j < 2) {
           return;
         }
-        if (wi.field_w < 0) {
+        if (TintedButtonRenderer.field_w < 0) {
           return;
         }
         if (GameAppletShell.field_e < 0) {
@@ -195,7 +195,7 @@ final class MineEditorTools {
         if (ContentTransitionDialog.field_ab == 0) {
           return;
         }
-        var2Lifetime1 = nk.field_w + ToggleEndGameScreenAction.field_c;
+        var2Lifetime1 = RasterTargetSnapshot.field_w + ToggleEndGameScreenAction.field_c;
         var3Lifetime1 = ClientException.field_d + NodeHashTableIterator.field_e;
         var4Lifetime1 = var2Lifetime1 / 32;
         var5Lifetime1 = var3Lifetime1 / 32;

@@ -34,7 +34,7 @@ final class IntHashTable {
         RuntimeException var3 = null;
         try {
           ClearFluidEditorTool.field_b = false;
-          wi.field_C = false;
+          TintedButtonRenderer.field_C = false;
           if (null != sj.field_h &&
             sj.field_h.field_K) {
             if (param2 == 8) {
@@ -52,7 +52,7 @@ final class IntHashTable {
               var3_int = 0;
             }
             if (var3_int != 0) {
-              if (wi.field_C) {
+              if (TintedButtonRenderer.field_C) {
                 param1 = oa.substituteIndexedPlaceholders((byte) -93, UiWidget.field_r, new String[]{param1});
               }
               if (StrongCacheValueEntry.field_F) {

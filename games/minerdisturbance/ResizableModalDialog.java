@@ -194,7 +194,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (param2 != 8) {
           field_N = (String) null;
         }
-        ti.a((byte) 127);
+        ti.pushRasterTarget((byte) 127);
         SoftwareRasterizer.intersectClip(param1, param0, param3, param4);
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ff {
+final class MineMenuRenderSupport {
     static bg field_a;
     static Sprite[] field_c;
     static Sprite field_f;
@@ -9,14 +9,14 @@ final class ff {
     static String field_d;
     static String field_e;
 
-    final static void a(boolean param0) {
+    final static void drawActiveMineMenu(boolean param0) {
         MineMenuPage stackIn_18_0 = null;
         int stackIn_18_1 = 0;
         int stackIn_18_2 = 0;
         int stackIn_19_3;
         if (AlphaWidgetContainer.field_J > 11) {
           if (AlphaWidgetContainer.field_J < 9) {
-            WidgetAppearance.field_i[mc.field_w].drawMenuPage(AlternateEncodedNameLoginCredentials.field_q, -22674, 0);
+            WidgetAppearance.field_i[MinerMarket.field_w].drawMenuPage(AlternateEncodedNameLoginCredentials.field_q, -22674, 0);
             nj.a(!param0);
           } else {
             if (GzipDecompressor.field_b.field_K &&
@@ -34,7 +34,7 @@ final class ff {
           stackIn_18_0 = WidgetAppearance.field_i[AlphaWidgetContainer.field_J];
           stackIn_18_1 = AlternateEncodedNameLoginCredentials.field_q;
           stackIn_18_2 = -22674;
-          if (11 < mc.field_w &&
+          if (11 < MinerMarket.field_w &&
             !PlaceEffluviumOreEditorTool.field_a) {
             stackIn_19_3 = 0;
           } else {
@@ -43,7 +43,7 @@ final class ff {
           ((MineMenuPage) (Object) stackIn_18_0).drawMenuPage(stackIn_18_1, stackIn_18_2, stackIn_19_3);
         }
         if (param0) {
-          ff.a(true);
+          MineMenuRenderSupport.drawActiveMineMenu(true);
         }
     }
 

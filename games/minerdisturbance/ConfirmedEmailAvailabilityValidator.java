@@ -115,7 +115,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.field_m = var3.isEmailAvailable(-118);
           }
           if (this.field_m) {
-            stackIn_16_0 = sc.field_a;
+            stackIn_16_0 = BeveledFrameFactory.field_a;
           } else {
             stackIn_16_0 = CsvAndClientPacketSupport.field_d;
           }
@@ -148,12 +148,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           boolean decompiledFrameCompleted0 = true;
           if (param1 != 35) {
             if (36 == param1) {
-              if (wi.field_v != null &&
-                !wi.field_v.isSamplePositionOutOfRange()) {
+              if (TintedButtonRenderer.field_v != null &&
+                !TintedButtonRenderer.field_v.isSamplePositionOutOfRange()) {
                 return;
               }
-              wi.field_v = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
-              TextLineMetrics.registerSoundEffectStream(1963987425, wi.field_v);
+              TintedButtonRenderer.field_v = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
+              TextLineMetrics.registerSoundEffectStream(1963987425, TintedButtonRenderer.field_v);
             } else {
               if (param1 != 42) {
                 if (46 == param1) {

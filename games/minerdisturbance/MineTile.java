@@ -574,7 +574,7 @@ final class MineTile {
           var28 = var28 * var30 >> 8;
           var29 = var29 * var30 >> 8;
           var18Lifetime1 = (var21 + var27 & 255) << 16 | (var22 + var28 & 255) << 8 | var23 + var29 & 255;
-          if (!vi.field_h) {
+          if (!WidgetTheme.field_h) {
             stackIn_22_0 = (!PcmResampler.field_e) ? 1 : 0;
           } else {
             stackIn_22_0 = 0;
@@ -1331,7 +1331,7 @@ final class MineTile {
         var6 = NanoFrameTimer.field_k * 32 - ToggleEndGameScreenAction.field_c + PlaceSnowEditorTool.field_d / 10;
         var7 = hf.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
         if (!PcmResampler.field_e) {
-          stackIn_14_0 = (!vi.field_h) ? 1 : 0;
+          stackIn_14_0 = (!WidgetTheme.field_h) ? 1 : 0;
         } else {
           stackIn_14_0 = 0;
         }
@@ -2919,7 +2919,7 @@ final class MineTile {
                 } else {
                   dupTemp$0 = field_I[var3_intLifetime2][var2Lifetime2];
                   dupTemp$0.field_i = dupTemp$0.field_i - 1;
-                  if (sc.field_b &&
+                  if (BeveledFrameFactory.field_b &&
                     field_I[var3_intLifetime2][var2Lifetime2].field_i > 160) {
                     var4Lifetime2Lifetime1 = NanoFrameTimer.field_k - var3_intLifetime2;
                     var5Lifetime2Lifetime1 = hf.field_t - var2Lifetime2;

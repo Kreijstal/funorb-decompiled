@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sc {
+final class BeveledFrameFactory {
     static int field_c;
     static MineHintAndSpriteState field_a;
     static int field_d;
@@ -10,7 +10,7 @@ final class sc {
     public static void a(int param0) {
         if (param0 != 5565) {
           Object var2 = (Object) null;
-          sc.extractBytes(true, true, (Object) null);
+          BeveledFrameFactory.extractBytes(true, true, (Object) null);
         }
         field_a = null;
     }
@@ -64,7 +64,7 @@ final class sc {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7, int param8) {
+    final static Sprite[] createBeveledFrameSprites(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7, int param8) {
         int var14 = 0;
         int var9;
         Sprite[] var10;

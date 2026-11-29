@@ -43,11 +43,11 @@ final class MembershipExpansionPanel {
         }
     }
 
-    private final int b(int param0) {
+    private final int handleExpansionKeyboardInput(int param0) {
         this.field_c.handleVerticalNavigation((byte) -34);
         if (param0 != 1) {
           String var3 = (String) null;
-          this.a((byte) -68, -0.07744473218917847f, (Sprite) null, (int[]) null, (BitmapFont) null, -71, 72, (String) null, -74, -38);
+          this.drawScaledGradientText((byte) -68, -0.07744473218917847f, (Sprite) null, (int[]) null, (BitmapFont) null, -71, 72, (String) null, -74, -38);
         }
         if (this.field_c.isClickOrConfirmRequested(true)) {
           if (this.field_c.field_e == 0) {
@@ -64,7 +64,7 @@ final class MembershipExpansionPanel {
         return 0;
     }
 
-    private final void a(int param0) {
+    private final void prepareExpansionTitleAndPriceArtwork(int param0) {
         int var2 = 0;
         int var3 = 0;
         int[] var15 = null;
@@ -87,10 +87,10 @@ final class MembershipExpansionPanel {
           var2 = 16448250;
           var3 = 10068666;
           var15 = DisplayMode.a(var3, var2, (byte) 105);
-          this.a(622, this.field_h, DualLinkNode.field_r, (byte) 120, var15, 0, 47, 0);
+          this.drawVerticalGradientText(622, this.field_h, DualLinkNode.field_r, (byte) 120, var15, 0, 47, 0);
           PlaceEffluviumOreEditorTool.b(true);
           this.field_a = new Sprite(475, 24);
-          this.a((byte) 99, 0.75f, this.field_a, var15, DualLinkNode.field_r, -4, 475, StatefulWidgetRenderer.field_z, 24, 0);
+          this.drawScaledGradientText((byte) 99, 0.75f, this.field_a, var15, DualLinkNode.field_r, -4, 475, StatefulWidgetRenderer.field_z, 24, 0);
           var13 = DisplayMode.a(526344, 526344, (byte) 105);
           var11 = var13;
           var9 = var11;
@@ -100,9 +100,9 @@ final class MembershipExpansionPanel {
           SoftwareRasterizer.fillRectangleVerticalGradient(0, var5.field_C / 2, var5.field_y, var5.field_C, 16306250, 15568919);
           var6 = MineDebrisParticle.field_s;
           var7 = sn.field_e;
-          this.a((byte) 116, 0.5f, var5, var13, DualLinkNode.field_r, -16, var5.field_y, var6, var5.field_C, 0);
-          this.a((byte) 113, 0.5f, var5, var13, DualLinkNode.field_r, 20, var5.field_y, var7, var5.field_C, 0);
-          this.a((byte) 100, 0.699999988079071f, var5, var9, DualLinkNode.field_r, 12 + (-DualLinkNode.field_r.field_I + var5.field_C / 2), var5.field_y, ShowMinerAndLightAction.field_a[this.field_m], var5.field_C / 3, 0);
+          this.drawScaledGradientText((byte) 116, 0.5f, var5, var13, DualLinkNode.field_r, -16, var5.field_y, var6, var5.field_C, 0);
+          this.drawScaledGradientText((byte) 113, 0.5f, var5, var13, DualLinkNode.field_r, 20, var5.field_y, var7, var5.field_C, 0);
+          this.drawScaledGradientText((byte) 100, 0.699999988079071f, var5, var9, DualLinkNode.field_r, 12 + (-DualLinkNode.field_r.field_I + var5.field_C / 2), var5.field_y, ShowMinerAndLightAction.field_a[this.field_m], var5.field_C / 3, 0);
           PlaceEffluviumOreEditorTool.b(true);
           this.field_g = new Sprite(121, 122);
           ArchiveProvider.a(this.field_g, 127);
@@ -112,7 +112,7 @@ final class MembershipExpansionPanel {
         }
     }
 
-    private final void b(byte param0) {
+    private final void drawExpansionSlide(byte param0) {
         IndexedSprite var2;
         int var3;
         int var4;
@@ -161,7 +161,7 @@ final class MembershipExpansionPanel {
         this.field_n = IntrusiveNodeHashTable.field_g;
         this.field_s = 0;
         this.field_f = 0;
-        this.field_c.initializeSelection(0, -1, this.findExpansionButtonAtPoint(nk.field_w, 11852, NodeHashTableIterator.field_e), param0);
+        this.field_c.initializeSelection(0, -1, this.findExpansionButtonAtPoint(RasterTargetSnapshot.field_w, 11852, NodeHashTableIterator.field_e), param0);
         if (!param1) {
           MembershipExpansionPanel.initializeExpansionMenuSelection(-19, (byte) -79);
         }
@@ -270,7 +270,7 @@ final class MembershipExpansionPanel {
           var2Lifetime1++;
           var3Lifetime1 += 91;
         }
-        this.b((byte) 72);
+        this.drawExpansionSlide((byte) 72);
         if (wk.field_c != null &&
           wk.field_c.ensureIndexLoaded((byte) 105) &&
           wk.field_c.tryLoadGroupByName(false, "members_expansion_screen") &&
@@ -284,13 +284,13 @@ final class MembershipExpansionPanel {
           ah.field_d = RankingResponseHandler.loadNamedRgbSprite("arrow", -29553, "members_expansion_screen", wk.field_c);
           MineDepthProfile.field_m = rd.loadNamedBinaryBitmapFont("arialish12", -102, AccountCreationResultPanel.field_xb, wk.field_c, "");
           DualLinkNode.field_r = EmailLoginCredentials.loadNamedCoverageBitmapFont(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", wk.field_c);
-          DisplaySupport.field_c = bb.a("benefit_orbs", wk.field_c, -115, "members_expansion_screen");
-          ClientException.field_f = bb.a("button_text", wk.field_c, param0 - 235, "members_expansion_screen");
+          DisplaySupport.field_c = LoginDialogSupport.loadNamedRgbOrArgbSprite("benefit_orbs", wk.field_c, -115, "members_expansion_screen");
+          ClientException.field_f = LoginDialogSupport.loadNamedRgbOrArgbSprite("button_text", wk.field_c, param0 - 235, "members_expansion_screen");
           PcmResampler.field_g = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("button_highlights", wk.field_c, 10, "members_expansion_screen");
           wk.field_c = null;
           AccountCreationResultPanel.field_xb = null;
         }
-        this.a(param0 ^ -27);
+        this.prepareExpansionTitleAndPriceArtwork(param0 ^ -27);
         if (null == RegistrationAgreementPane.field_K) {
           return;
         }
@@ -304,15 +304,15 @@ final class MembershipExpansionPanel {
             NodeHashTableIterator.field_e < 290) {
             var2Lifetime2 = 40 + (40 * MineMenuPage.lookupFixedPointSine(this.field_t << 4, (byte) -114) >> 16);
             if (0 < var2Lifetime2) {
-              if (nk.field_w > 9 &&
-                82 > nk.field_w) {
+              if (RasterTargetSnapshot.field_w > 9 &&
+                82 > RasterTargetSnapshot.field_w) {
                 ah.field_d.drawAdditive(8, 256, var2Lifetime2);
                 ah.field_d.drawAdditive(10, 256, var2Lifetime2);
                 ah.field_d.drawAdditive(8, 258, var2Lifetime2);
                 ah.field_d.drawAdditive(10, 258, var2Lifetime2);
               } else {
-                if (nk.field_w > 558 &&
-                  nk.field_w < 631) {
+                if (RasterTargetSnapshot.field_w > 558 &&
+                  RasterTargetSnapshot.field_w < 631) {
                   ah.field_d.flipHorizontal();
                   ah.field_d.drawAdditive(557, 256, var2Lifetime2);
                   ah.field_d.drawAdditive(559, 256, var2Lifetime2);
@@ -361,7 +361,7 @@ final class MembershipExpansionPanel {
         return -1;
     }
 
-    private final void a(int param0, String param1, BitmapFont param2, byte param3, int[] param4, int param5, int param6, int param7) {
+    private final void drawVerticalGradientText(int param0, String param1, BitmapFont param2, byte param3, int[] param4, int param5, int param6, int param7) {
         int var9_int = 0;
         int var10 = 0;
         int var11 = 0;
@@ -378,7 +378,7 @@ final class MembershipExpansionPanel {
         RuntimeException var9 = null;
         var12 = MinerDisturbance.field_ab;
         try {
-          ti.a((byte) 127);
+          ti.pushRasterTarget((byte) 127);
           for (var9_int = param5; param6 > var9_int; var9_int++) {
             SoftwareRasterizer.setClip(param7, var9_int, param0, 1 + var9_int);
             var10 = param4.length * var9_int / param6;
@@ -417,14 +417,14 @@ final class MembershipExpansionPanel {
         }
     }
 
-    final static void a(byte param0) {
+    final static void initializeLocalHintHistory(byte param0) {
         PlaceMythEditorTool.field_c = new MineHintHistory();
         if (param0 < 22) {
-          MembershipExpansionPanel.a((byte) 62);
+          MembershipExpansionPanel.initializeLocalHintHistory((byte) 62);
         }
     }
 
-    private final void a(byte param0, float param1, Sprite param2, int[] param3, BitmapFont param4, int param5, int param6, String param7, int param8, int param9) {
+    private final void drawScaledGradientText(byte param0, float param1, Sprite param2, int[] param3, BitmapFont param4, int param5, int param6, String param7, int param8, int param9) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -447,7 +447,7 @@ final class MembershipExpansionPanel {
           var13 = new Sprite(var11_int, var12);
           ArchiveProvider.a(var13, 126);
           param2.drawScaled((int)((float)(-param9) / param1), (int)((float)(-param5) / param1), (int)((float)param2.field_y / param1), (int)((float)param2.field_C / param1));
-          this.a(var11_int, param7, param4, (byte) 116, param3, 0, var12, 0);
+          this.drawVerticalGradientText(var11_int, param7, param4, (byte) 116, param3, 0, var12, 0);
           PlaceEffluviumOreEditorTool.b(true);
           ArchiveProvider.a(param2, 127);
           var13.drawScaledAveraged(param9, param5, param6, param8);
@@ -485,7 +485,7 @@ final class MembershipExpansionPanel {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearExpansionArtworkAndText(int param0) {
         field_p = null;
         field_b = (String[][]) null;
         field_k = null;
@@ -497,7 +497,7 @@ final class MembershipExpansionPanel {
         field_e = null;
     }
 
-    final int a(boolean param0, int param1) {
+    final int updateExpansionSlidesAndInput(boolean param0, int param1) {
         int var3;
         int var4;
         int var5;
@@ -556,14 +556,14 @@ final class MembershipExpansionPanel {
           if (ContentTransitionDialog.field_ab != 0 &&
             257 < GameAppletShell.field_e &&
             GameAppletShell.field_e < 290) {
-            if (wi.field_w > 9 &&
-              82 > wi.field_w) {
+            if (TintedButtonRenderer.field_w > 9 &&
+              82 > TintedButtonRenderer.field_w) {
               var4 = 1;
               this.field_o = false;
               this.field_n = IntrusiveNodeHashTable.field_i;
             }
-            if (wi.field_w > 558 &&
-              wi.field_w < 631) {
+            if (TintedButtonRenderer.field_w > 558 &&
+              TintedButtonRenderer.field_w < 631) {
               this.field_o = true;
               this.field_n = IntrusiveNodeHashTable.field_i;
               var4 = 1;
@@ -573,12 +573,12 @@ final class MembershipExpansionPanel {
             IntrusiveNodeHashTable.field_g < this.field_n &&
             GameAppletShell.field_e > 257 &&
             290 > GameAppletShell.field_e) {
-            if (nk.field_w > 9 &&
-              82 > nk.field_w) {
+            if (RasterTargetSnapshot.field_w > 9 &&
+              82 > RasterTargetSnapshot.field_w) {
               this.field_n = IntrusiveNodeHashTable.field_g;
             }
-            if (558 < nk.field_w &&
-              631 > nk.field_w) {
+            if (558 < RasterTargetSnapshot.field_w &&
+              631 > RasterTargetSnapshot.field_w) {
               this.field_n = IntrusiveNodeHashTable.field_g;
             }
           }
@@ -586,7 +586,7 @@ final class MembershipExpansionPanel {
         if (!param0) {
           return 0;
         }
-        this.field_c.updatePointerSelection(this.findExpansionButtonAtPoint(nk.field_w, 11852, NodeHashTableIterator.field_e), this.findExpansionButtonAtPoint(wi.field_w, 11852, GameAppletShell.field_e), param1 ^ -2);
+        this.field_c.updatePointerSelection(this.findExpansionButtonAtPoint(RasterTargetSnapshot.field_w, 11852, NodeHashTableIterator.field_e), this.findExpansionButtonAtPoint(TintedButtonRenderer.field_w, 11852, GameAppletShell.field_e), param1 ^ -2);
         var4Lifetime1 = 0;
         if (this.field_c.isClickOrConfirmRequested(true)) {
           if (this.field_c.field_e == 0) {
@@ -598,7 +598,7 @@ final class MembershipExpansionPanel {
         }
         if (ClientException.field_e) {
           while (PrintMineValueAction.b((byte) 38)) {
-            var5 = this.b(param1 + 0);
+            var5 = this.handleExpansionKeyboardInput(param1 + 0);
             if (var5 == 0) {
               continue;
             }

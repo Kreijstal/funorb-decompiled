@@ -171,7 +171,7 @@ final class MineFluidGrid {
                   var11 = -(var8 >> 2) + NanoFrameTimer.field_k;
                   var12 = -(var6 >> 2) + hf.field_t;
                   var13 = var11 * var11 + var12 * var12;
-                  if (sc.field_b &&
+                  if (BeveledFrameFactory.field_b &&
                     !ByteStorage.a(6, 11764) &&
                     var13 < 40) {
                     MineHintAndSpriteState.queueMineHintIfEligible(true, 6, 8 * var6, var8 * 8);
@@ -1423,7 +1423,7 @@ final class MineFluidGrid {
         int var16Lifetime2;
         var18 = MinerDisturbance.field_ab;
         try {
-          if (!vi.field_h &&
+          if (!WidgetTheme.field_h &&
             !PcmResampler.field_e) {
             for (var10 = param2 * 4; var10 <= 4 + 4 * param0; var10++) {
               for (var11 = param3 * 4; var11 >= 4 + param1 * 4; var11--) {

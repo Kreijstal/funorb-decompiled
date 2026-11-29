@@ -472,110 +472,110 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,0,0");
                 if (null != var2) {
-                  ol.field_b[0][0] = FullscreenStatusDialog.a(var2, -126);
+                  MineStoryText.field_b[0][0] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,0,1");
                 if (var2 != null) {
-                  ol.field_b[0][1] = FullscreenStatusDialog.a(var2, 56);
+                  MineStoryText.field_b[0][1] = FullscreenStatusDialog.a(var2, 56);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,0,2");
                 if (var2 != null) {
-                  ol.field_b[0][2] = FullscreenStatusDialog.a(var2, 63);
+                  MineStoryText.field_b[0][2] = FullscreenStatusDialog.a(var2, 63);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,0,3");
                 if (var2 != null) {
-                  ol.field_b[0][3] = FullscreenStatusDialog.a(var2, -6);
+                  MineStoryText.field_b[0][3] = FullscreenStatusDialog.a(var2, -6);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,0,4");
                 if (null != var2) {
-                  ol.field_b[0][4] = FullscreenStatusDialog.a(var2, 109);
+                  MineStoryText.field_b[0][4] = FullscreenStatusDialog.a(var2, 109);
                 }
                 if (param1 >= -35) {
                   lg.loadGameInterfaceText((ResourceArchive) null, -75);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,1,0");
                 if (var2 != null) {
-                  ol.field_b[1][0] = FullscreenStatusDialog.a(var2, 12);
+                  MineStoryText.field_b[1][0] = FullscreenStatusDialog.a(var2, 12);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,1,1");
                 if (var2 != null) {
-                  ol.field_b[1][1] = FullscreenStatusDialog.a(var2, -125);
+                  MineStoryText.field_b[1][1] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,1,2");
                 if (var2 != null) {
-                  ol.field_b[1][2] = FullscreenStatusDialog.a(var2, -125);
+                  MineStoryText.field_b[1][2] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,1,3");
                 if (var2 != null) {
-                  ol.field_b[1][3] = FullscreenStatusDialog.a(var2, 41);
+                  MineStoryText.field_b[1][3] = FullscreenStatusDialog.a(var2, 41);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,2,0");
                 if (null != var2) {
-                  ol.field_b[2][0] = FullscreenStatusDialog.a(var2, -127);
+                  MineStoryText.field_b[2][0] = FullscreenStatusDialog.a(var2, -127);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,2,1");
                 if (var2 != null) {
-                  ol.field_b[2][1] = FullscreenStatusDialog.a(var2, -124);
+                  MineStoryText.field_b[2][1] = FullscreenStatusDialog.a(var2, -124);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,2,2");
                 if (var2 != null) {
-                  ol.field_b[2][2] = FullscreenStatusDialog.a(var2, 8);
+                  MineStoryText.field_b[2][2] = FullscreenStatusDialog.a(var2, 8);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,2,3");
                 if (null != var2) {
-                  ol.field_b[2][3] = FullscreenStatusDialog.a(var2, 45);
+                  MineStoryText.field_b[2][3] = FullscreenStatusDialog.a(var2, 45);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,2,4");
                 if (var2 != null) {
-                  ol.field_b[2][4] = FullscreenStatusDialog.a(var2, 126);
+                  MineStoryText.field_b[2][4] = FullscreenStatusDialog.a(var2, 126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,2,5");
                 if (null != var2) {
-                  ol.field_b[2][5] = FullscreenStatusDialog.a(var2, -124);
+                  MineStoryText.field_b[2][5] = FullscreenStatusDialog.a(var2, -124);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,2,6");
                 if (null != var2) {
-                  ol.field_b[2][6] = FullscreenStatusDialog.a(var2, -121);
+                  MineStoryText.field_b[2][6] = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,3,0");
                 if (var2 != null) {
-                  ol.field_b[3][0] = FullscreenStatusDialog.a(var2, 88);
+                  MineStoryText.field_b[3][0] = FullscreenStatusDialog.a(var2, 88);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,4,0");
                 if (null != var2) {
-                  ol.field_b[4][0] = FullscreenStatusDialog.a(var2, -125);
+                  MineStoryText.field_b[4][0] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,4,1");
                 if (null != var2) {
-                  ol.field_b[4][1] = FullscreenStatusDialog.a(var2, -121);
+                  MineStoryText.field_b[4][1] = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,4,2");
                 if (null != var2) {
-                  ol.field_b[4][2] = FullscreenStatusDialog.a(var2, -120);
+                  MineStoryText.field_b[4][2] = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,5,0");
                 if (null != var2) {
-                  ol.field_b[5][0] = FullscreenStatusDialog.a(var2, 81);
+                  MineStoryText.field_b[5][0] = FullscreenStatusDialog.a(var2, 81);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,5,1");
                 if (var2 != null) {
-                  ol.field_b[5][1] = FullscreenStatusDialog.a(var2, -119);
+                  MineStoryText.field_b[5][1] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,5,2");
                 if (null != var2) {
-                  ol.field_b[5][2] = FullscreenStatusDialog.a(var2, -125);
+                  MineStoryText.field_b[5][2] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,5,3");
                 if (var2 != null) {
-                  ol.field_b[5][3] = FullscreenStatusDialog.a(var2, 46);
+                  MineStoryText.field_b[5][3] = FullscreenStatusDialog.a(var2, 46);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,5,4");
                 if (null != var2) {
-                  ol.field_b[5][4] = FullscreenStatusDialog.a(var2, -122);
+                  MineStoryText.field_b[5][4] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,6,0");
                 if (null != var2) {
-                  ol.field_b[6][0] = FullscreenStatusDialog.a(var2, -126);
+                  MineStoryText.field_b[6][0] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION_TITLES,0");
                 if (var2 != null) {
@@ -735,7 +735,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingFrozen");
                 if (null != var2) {
-                  wi.field_z = FullscreenStatusDialog.a(var2, -119);
+                  TintedButtonRenderer.field_z = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingInsipid");
                 if (null != var2) {
@@ -1353,7 +1353,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseDefault");
                 if (var2 != null) {
-                  mc.field_z = FullscreenStatusDialog.a(var2, 51);
+                  MinerMarket.field_z = FullscreenStatusDialog.a(var2, 51);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "achievementsSavedIfLogin");
                 if (var2 != null) {
@@ -1397,7 +1397,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialGas,0,0");
                 if (var2 != null) {
-                  nk.field_v[0][0] = FullscreenStatusDialog.a(var2, -123);
+                  RasterTargetSnapshot.field_v[0][0] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialMonster,0,0");
                 if (null != var2) {
@@ -1409,35 +1409,35 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialBoulders,0,0");
                 if (null != var2) {
-                  wi.field_u[0][0] = FullscreenStatusDialog.a(var2, -121);
+                  TintedButtonRenderer.field_u[0][0] = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre,0,0");
                 if (var2 != null) {
-                  vi.field_c[0][0] = FullscreenStatusDialog.a(var2, 29);
+                  WidgetTheme.field_c[0][0] = FullscreenStatusDialog.a(var2, 29);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre,0,1");
                 if (null != var2) {
-                  vi.field_c[0][1] = FullscreenStatusDialog.a(var2, -123);
+                  WidgetTheme.field_c[0][1] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre,0,2");
                 if (var2 != null) {
-                  vi.field_c[0][2] = FullscreenStatusDialog.a(var2, -124);
+                  WidgetTheme.field_c[0][2] = FullscreenStatusDialog.a(var2, -124);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre,0,3");
                 if (var2 != null) {
-                  vi.field_c[0][3] = FullscreenStatusDialog.a(var2, -118);
+                  WidgetTheme.field_c[0][3] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre,0,4");
                 if (var2 != null) {
-                  vi.field_c[0][4] = FullscreenStatusDialog.a(var2, 116);
+                  WidgetTheme.field_c[0][4] = FullscreenStatusDialog.a(var2, 116);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre,0,5");
                 if (var2 != null) {
-                  vi.field_c[0][5] = FullscreenStatusDialog.a(var2, 37);
+                  WidgetTheme.field_c[0][5] = FullscreenStatusDialog.a(var2, 37);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre,0,6");
                 if (null != var2) {
-                  vi.field_c[0][6] = FullscreenStatusDialog.a(var2, 73);
+                  WidgetTheme.field_c[0][6] = FullscreenStatusDialog.a(var2, 73);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialCavein,0,0");
                 if (null != var2) {
@@ -1461,7 +1461,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOxygenMeter,0,0");
                 if (var2 != null) {
-                  wi.field_x[0][0] = FullscreenStatusDialog.a(var2, -122);
+                  TintedButtonRenderer.field_x[0][0] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialDynamite,0,0");
                 if (null != var2) {
@@ -1797,7 +1797,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopWoolyJumper");
                 if (var2 != null) {
-                  ol.field_d = FullscreenStatusDialog.a(var2, 23);
+                  MineStoryText.field_d = FullscreenStatusDialog.a(var2, 23);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopCrampons");
                 if (var2 != null) {

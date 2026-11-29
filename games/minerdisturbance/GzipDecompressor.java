@@ -31,7 +31,7 @@ final class GzipDecompressor {
           var5 = (-mn.field_x + 250 << 8) / 50;
         }
         ArchiveProvider.a(MenuSelectionInput.field_c, 127);
-        dj.syncProjectionToRasterClip();
+        SoftwareRasterProjection.syncProjectionToRasterClip();
         SoftwareRasterizer.clearRaster();
         AlphaWidgetContainer.o(-1236579128);
         if (var5 < 256) {

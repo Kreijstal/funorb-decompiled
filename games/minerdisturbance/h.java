@@ -7,7 +7,7 @@ final class h {
     static int[] field_a;
     static MusicTrack field_d;
 
-    final static String[] a(char param0, boolean param1, String param2) {
+    final static String[] splitOnCharacter(char param0, boolean param1, String param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -26,7 +26,7 @@ final class h {
         var9 = MinerDisturbance.field_ab;
         try {
           var10 = (CharSequence) ((Object) param2);
-          var3_int = UiWidget.a((byte) 74, param0, var10);
+          var3_int = UiWidget.countCharacterOccurrences((byte) 74, param0, var10);
           var4 = new String[var3_int + 1];
           var5 = 0;
           var6 = 0;
@@ -74,7 +74,7 @@ final class h {
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void rasterizeHalfBlendedFlatTriangle(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         RuntimeException stackIn_80_0 = null;
         StringBuilder stackIn_80_1 = null;
         String stackIn_81_2 = null;
@@ -100,15 +100,15 @@ final class h {
         var19 = MinerDisturbance.field_ab;
         try {
           if (param4 >= 0 &&
-            param1 < dj.field_f) {
+            param1 < SoftwareRasterProjection.field_f) {
             if (param8 < 0 &&
               param3 < 0 &&
               param5 < 0) {
               return;
             }
-            if (dj.field_b <= param8 &&
-              dj.field_b <= param3 &&
-              param5 >= dj.field_b) {
+            if (SoftwareRasterProjection.field_b <= param8 &&
+              SoftwareRasterProjection.field_b <= param3 &&
+              param5 >= SoftwareRasterProjection.field_b) {
               return;
             }
             var14 = param4 - param1;
@@ -143,14 +143,14 @@ final class h {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = dj.field_a[param1];
+                var16Lifetime2 = SoftwareRasterProjection.field_a[param1];
                 while (param1 < param0) {
                   var17 = var9_int >> 16;
-                  if (dj.field_b > var17) {
+                  if (SoftwareRasterProjection.field_b > var17) {
                     var18 = -(var9_int >> 16) + (var10 >> 16);
                     if (var18 != 0) {
-                      if (dj.field_b <= var18 + var17) {
-                        var18 = -var17 + (dj.field_b - 1);
+                      if (SoftwareRasterProjection.field_b <= var18 + var17) {
+                        var18 = -var17 + (SoftwareRasterProjection.field_b - 1);
                       }
                       if (0 > var17) {
                         RadialSelectorWidget.a(param2, -1, var16Lifetime2, param7, var17 + var18);
@@ -159,13 +159,13 @@ final class h {
                       }
                     } else {
                       if (var17 >= 0 &&
-                        var17 < dj.field_b) {
+                        var17 < SoftwareRasterProjection.field_b) {
                         RadialSelectorWidget.a(param2, param6 ^ 13611, var17 + var16Lifetime2, param7, var18);
                       }
                     }
                   }
                   param1++;
-                  if (param1 >= dj.field_f) {
+                  if (param1 >= SoftwareRasterProjection.field_f) {
                     return;
                   }
                   var9_int = var9_int + var11;
@@ -224,19 +224,19 @@ final class h {
               var9_int = var9_int + param1 * var11;
               param1 = 0;
             }
-            var15Lifetime1 = dj.field_a[param1];
+            var15Lifetime1 = SoftwareRasterProjection.field_a[param1];
             while (param4 > param1) {
               var16Lifetime1 = var9_int >> 16;
-              if (var16Lifetime1 < dj.field_b) {
+              if (var16Lifetime1 < SoftwareRasterProjection.field_b) {
                 var17Lifetime1 = (var10 >> 16) - (var9_int >> 16);
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
-                    var16Lifetime1 < dj.field_b) {
+                    var16Lifetime1 < SoftwareRasterProjection.field_b) {
                     RadialSelectorWidget.a(param2, param6 + 13611, var16Lifetime1 + var15Lifetime1, param7, var17Lifetime1);
                   }
                 } else {
-                  if (var16Lifetime1 + var17Lifetime1 >= dj.field_b) {
-                    var17Lifetime1 = -1 + (dj.field_b - var16Lifetime1);
+                  if (var16Lifetime1 + var17Lifetime1 >= SoftwareRasterProjection.field_b) {
+                    var17Lifetime1 = -1 + (SoftwareRasterProjection.field_b - var16Lifetime1);
                   }
                   if (0 <= var16Lifetime1) {
                     RadialSelectorWidget.a(param2, -1, var15Lifetime1 + var16Lifetime1, param7, var17Lifetime1);
@@ -246,7 +246,7 @@ final class h {
                 }
               }
               param1++;
-              if (param1 >= dj.field_f) {
+              if (param1 >= SoftwareRasterProjection.field_f) {
                 return;
               }
               var15Lifetime1 = var15Lifetime1 + SoftwareRasterizer.field_g;
@@ -271,7 +271,7 @@ final class h {
     }
 
     final static void a(int param0) {
-        if (!EmailLoginCredentials.d(param0 + 59)) {
+        if (!EmailLoginCredentials.isClientNoticeVisible(param0 + 59)) {
           return;
         }
         GuestPlayConfirmationForm.a(126, false, param0);
@@ -297,7 +297,7 @@ final class h {
           var10 = kj.field_a;
           if (param0 <= 105) {
             var7 = (int[]) null;
-            h.a(66, 0, (int[]) null, -109, -10, 74, -76, 25, -33);
+            h.rasterizeHalfBlendedFlatTriangle(66, 0, (int[]) null, -109, -10, 74, -76, 25, -33);
           }
           var2 = var10.readUnsignedByte((byte) -54);
           if (0 == var2) {

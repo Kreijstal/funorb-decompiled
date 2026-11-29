@@ -261,7 +261,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             ResizableModalDialog.a(param3 + param4.field_t, param1 + param4.field_u, (byte) 8, param1 + param4.field_u + param4.field_v, param4.field_q + (param3 + param4.field_t));
-            AccountRequestState.field_c.a(var10, var12, var11, (byte) 97, var10, this.field_a);
+            AccountRequestState.field_c.drawWidgetLine(var10, var12, var11, (byte) 97, var10, this.field_a);
             PlaceEffluviumOreEditorTool.b(true);
           }
           if (param0 != 13034) {
@@ -565,7 +565,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 }
               }
               var15 = stackIn_18_0;
-              AccountRequestState.field_c.a(this.field_r >>> 24, 0, var13.field_i, this.field_r, var15 - var14, this.getUnalignedTextOriginX(param1, param3, -4, var14), param1.field_o + (this.field_c + (param1.field_t + (param2 + var13.field_h))));
+              AccountRequestState.field_c.fillWidgetRectangleAlpha(this.field_r >>> 24, 0, var13.field_i, this.field_r, var15 - var14, this.getUnalignedTextOriginX(param1, param3, -4, var14), param1.field_o + (this.field_c + (param1.field_t + (param2 + var13.field_h))));
             }
             PlaceEffluviumOreEditorTool.b(true);
           }

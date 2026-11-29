@@ -204,7 +204,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final void updatePointer(int param0, int param1, byte param2, UiWidget param3) {
         try {
           super.updatePointer(param0, param1, (byte) 62, param3);
-          this.field_T = -param1 + (nk.field_w - this.field_u);
+          this.field_T = -param1 + (RasterTargetSnapshot.field_w - this.field_u);
           if (param2 <= 49) {
             Random var6 = (Random) null;
             ValidatedTextField.a(-45, -96, (Random) null);
@@ -221,7 +221,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (null == this.field_n) {
           return null;
         }
-        qh.a(NodeHashTableIterator.field_e, nk.field_w + (-this.field_T + this.field_v), 1);
+        qh.a(NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w + (-this.field_T + this.field_v), 1);
         if (param0 == -27867) {
           return this.field_n;
         }

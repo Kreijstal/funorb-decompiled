@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc {
+final class MinerMarket {
     private int field_d;
     private int[] field_p;
     static String field_x;
@@ -29,7 +29,7 @@ final class mc {
     private int field_v;
     static int field_w;
 
-    private final void a(int param0, byte param1, int param2) {
+    private final void activateMarketSelection(int param0, byte param1, int param2) {
         int stackIn_63_1 = 0;
         boolean stackIn_80_0 = false;
         int stackIn_102_0 = 0;
@@ -59,7 +59,7 @@ final class mc {
         }
         if (param2 == -5) {
           if (this.field_f == 0 &&
-            !this.a(-7)) {
+            !this.hasIncompleteEquipmentSelection(-7)) {
             for (var5 = 0; var5 < 21; var5++) {
               FinishEditingAction.field_b[var5] = qe.field_b[var5];
             }
@@ -184,13 +184,13 @@ final class mc {
           if (-4 != param2) {
             param2 = WidgetAppearance.field_g[ah.field_f][param2];
           } else {
-            stackIn_80_0 = !(sc.field_b);
-            sc.field_b = stackIn_80_0;
+            stackIn_80_0 = !(BeveledFrameFactory.field_b);
+            BeveledFrameFactory.field_b = stackIn_80_0;
             d.field_c = true;
           }
         }
         if (param1 != 18) {
-          this.a(-119, -15, -28, 91);
+          this.updateMarketScreen(-119, -15, -28, 91);
         }
         if (0 <= param2 &&
           21 > param2) {
@@ -265,7 +265,7 @@ final class mc {
         MarkerSlider.playMineSound(2, 63);
     }
 
-    private final void a(boolean param0, byte param1, String param2, int param3, boolean param4, boolean param5, boolean param6, int param7) {
+    private final void drawOutlinedMarketLabel(boolean param0, byte param1, String param2, int param3, boolean param4, boolean param5, boolean param6, int param7) {
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
@@ -335,7 +335,7 @@ final class mc {
         }
     }
 
-    final static void c(int param0) {
+    final static void showMenuAfterConnectionChange(int param0) {
         int var1;
         int var2;
         var2 = MinerDisturbance.field_ab;
@@ -361,7 +361,7 @@ final class mc {
         }
     }
 
-    private final boolean a(int param0) {
+    private final boolean hasIncompleteEquipmentSelection(int param0) {
         int var3 = 0;
         int var2;
         int var4;
@@ -401,11 +401,11 @@ final class mc {
         return (var2 != 6);
     }
 
-    private final void a(int param0, boolean param1, String param2, int param3, byte param4, boolean param5) {
+    private final void drawMarketActionLabel(int param0, boolean param1, String param2, int param3, byte param4, boolean param5) {
         try {
-          this.a(false, (byte) -103, param2, param0, param1, param5, false, param3);
+          this.drawOutlinedMarketLabel(false, (byte) -103, param2, param0, param1, param5, false, param3);
           if (param4 != -66) {
-            this.a(70, 121, 47, -17);
+            this.updateMarketScreen(70, 121, 47, -17);
           }
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "mc.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
@@ -417,14 +417,14 @@ final class mc {
         field_u = null;
         field_m = null;
         if (param0 != -43) {
-          mc.clearStaticReferences((byte) -122);
+          MinerMarket.clearStaticReferences((byte) -122);
         }
         field_t = null;
         field_z = null;
         field_e = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void updateMarketScreen(int param0, int param1, int param2, int param3) {
         int var14 = 0;
         int stackIn_21_0 = 0;
         boolean stackIn_80_0 = false;
@@ -750,7 +750,7 @@ final class mc {
         var11Lifetime1 = stackIn_204_0;
         if (var10 != 0 &&
           this.field_a != -1) {
-          this.a(param0, (byte) 18, this.field_a);
+          this.activateMarketSelection(param0, (byte) 18, this.field_a);
         }
         if (param1 != -5) {
           return;
@@ -762,7 +762,7 @@ final class mc {
         return;
     }
 
-    final void b(int param0) {
+    final void drawMarketScreen(int param0) {
         int stackIn_10_0 = 0;
         int stackIn_56_0 = 0;
         BinaryBitmapFont stackIn_70_0;
@@ -996,20 +996,20 @@ final class mc {
         stackIn_84_5 = (this.field_a == -5);
         stackIn_86_0 = this;
         stackIn_87_6 = (this.field_f != 0);
-        this.a(stackIn_81_1, (byte) stackIn_83_2, stackIn_83_3, stackIn_83_4, stackIn_84_5, stackIn_87_6, false, 457);
+        this.drawOutlinedMarketLabel(stackIn_81_1, (byte) stackIn_83_2, stackIn_83_3, stackIn_83_4, stackIn_84_5, stackIn_87_6, false, 457);
         stackIn_89_1 = 450;
         stackIn_90_2 = (this.field_a == -4);
         stackIn_92_0 = this;
         stackIn_92_3 = new StringBuilder().append(MusicPatchPcmStream.field_t);
-        if (!sc.field_b) {
+        if (!BeveledFrameFactory.field_b) {
           stackIn_93_4 = MineDebrisParticles.field_a;
         } else {
           stackIn_93_4 = gm.field_b;
         }
-        this.a(stackIn_89_1, stackIn_90_2, ((StringBuilder) (Object) stackIn_92_3).append(stackIn_93_4).toString(), 315, (byte) -66, false);
+        this.drawMarketActionLabel(stackIn_89_1, stackIn_90_2, ((StringBuilder) (Object) stackIn_92_3).append(stackIn_93_4).toString(), 315, (byte) -66, false);
         stackIn_95_1 = 450;
         stackIn_96_2 = (-3 == this.field_a);
-        this.a(stackIn_95_1, stackIn_96_2, mn.field_v, 40, (byte) -66, false);
+        this.drawMarketActionLabel(stackIn_95_1, stackIn_96_2, mn.field_v, 40, (byte) -66, false);
         if (0 == this.field_f) {
           a.field_a[this.field_b + 16].draw(this.field_v + 590, -a.field_a[0].field_u - a.field_a[0].field_C + 480);
         }
@@ -1102,7 +1102,7 @@ final class mc {
                                             }
                                           } else {
                                             RichTextWidget.field_K[15].drawOpaque(487, 326);
-                                            var13_ref = ol.field_d;
+                                            var13_ref = MineStoryText.field_d;
                                           }
                                         } else {
                                           RichTextWidget.field_K[14].drawOpaque(487, 326);
@@ -1180,9 +1180,9 @@ final class mc {
         return;
     }
 
-    private final void a(boolean param0, byte param1) {
+    private final void initializeMarketPointerTracking(boolean param0, byte param1) {
         if (!param0) {
-          this.field_s = nk.field_w;
+          this.field_s = RasterTargetSnapshot.field_w;
           this.field_n = NodeHashTableIterator.field_e;
           this.field_a = 0;
         } else {
@@ -1194,7 +1194,7 @@ final class mc {
         }
     }
 
-    mc(MinerDisturbance param0, boolean param1) {
+    MinerMarket(MinerDisturbance param0, boolean param1) {
         int var3_int = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -1241,7 +1241,7 @@ final class mc {
           this.field_l = -1;
           this.field_y = 0;
           this.field_r = new Sprite(MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A);
-          this.a(param1, (byte) 27);
+          this.initializeMarketPointerTracking(param1, (byte) 27);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

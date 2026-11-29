@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi extends DefaultTextWidgetRenderer {
+final class TintedButtonRenderer extends DefaultTextWidgetRenderer {
     private int field_y;
     private int field_B;
     static boolean field_C;
@@ -70,7 +70,7 @@ final class wi extends DefaultTextWidgetRenderer {
         }
     }
 
-    public wi() {
+    public TintedButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 
@@ -84,7 +84,7 @@ final class wi extends DefaultTextWidgetRenderer {
         int var1 = 103 % ((90 - param0) / 36);
     }
 
-    private wi(int param0, int param1, int param2) {
+    private TintedButtonRenderer(int param0, int param1, int param2) {
         this.field_D = param2;
         this.field_E = FullscreenNoticeType.field_a;
         this.field_k = Bzip2State.field_g;

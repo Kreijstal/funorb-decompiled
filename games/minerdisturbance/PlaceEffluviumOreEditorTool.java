@@ -12,7 +12,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
     static String field_c;
 
     final static void b(boolean param0) {
-        nk var1 = (nk) (eb.field_f.removeLast(51510));
+        RasterTargetSnapshot var1 = (RasterTargetSnapshot) (eb.field_f.removeLast(51510));
         if (var1 == null) {
           throw new IllegalStateException();
         }
@@ -201,7 +201,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
               param1.readBits((byte) -126, 12);
               var4[var5] = var7;
             } else {
-              var7_int = param1.readBits((byte) -110, ol.a(var5 - 1, 8));
+              var7_int = param1.readBits((byte) -110, MineStoryText.a(var5 - 1, 8));
               var4[var5] = var4[var7_int];
             }
             var5++;

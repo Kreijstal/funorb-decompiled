@@ -172,7 +172,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if ((!(this.field_I instanceof InteractiveWidget) ||
             ((InteractiveWidget) (this.field_I)).field_E) &&
             this.field_w == 1) {
-            var5_int = -param1 + nk.field_w - this.field_N;
+            var5_int = -param1 + RasterTargetSnapshot.field_w - this.field_N;
             var6 = -param0 + (-this.field_K + NodeHashTableIterator.field_e);
             if (var5_int != this.field_u ||
               this.field_t != var6) {

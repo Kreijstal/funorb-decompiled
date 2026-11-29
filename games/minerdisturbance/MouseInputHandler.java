@@ -157,10 +157,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (param0 != -1) {
             MouseInputHandler.a(-47, -60);
           }
-          var4 = (bi) (bb.field_a.beginForward(92));
+          var4 = (bi) (LoginDialogSupport.field_a.beginForward(92));
           while (var4 != null) {
             PlaceEffluviumOreEditorTool.a(var4, param1, (byte) -102);
-            var4 = (bi) (bb.field_a.nextForward((byte) 56));
+            var4 = (bi) (LoginDialogSupport.field_a.nextForward((byte) 56));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

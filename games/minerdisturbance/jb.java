@@ -46,7 +46,7 @@ final class jb extends IntrusiveNode {
         var26 = MinerDisturbance.field_ab;
         try {
           param3 = 640 + (-param3 - 640);
-          ol.field_c.draw(param3 + (320 - (ol.field_c.field_x >> 1)), 15);
+          MineStoryText.field_c.draw(param3 + (320 - (MineStoryText.field_c.field_x >> 1)), 15);
           var6 = -33 % ((-13 - param1) / 33);
           if (!param0) {
             stackIn_4_0 = sj.field_d;
@@ -112,8 +112,8 @@ final class jb extends IntrusiveNode {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (nk.field_w >= var12 &&
-                var12 + 32 >= nk.field_w &&
+              if (RasterTargetSnapshot.field_w >= var12 &&
+                var12 + 32 >= RasterTargetSnapshot.field_w &&
                 var13 <= NodeHashTableIterator.field_e &&
                 NodeHashTableIterator.field_e <= 32 + var13) {
                 if (qh.field_c < 0) {
@@ -166,7 +166,7 @@ final class jb extends IntrusiveNode {
             if (var22 == 0) {
               ha.field_c.draw(30 + var19, var21 + 7);
               var21 += 30;
-              PrintMineValueAction.field_a.drawString(mc.field_e, 150 + var19, var21, 33023, -1);
+              PrintMineValueAction.field_a.drawString(MinerMarket.field_e, 150 + var19, var21, 33023, -1);
             } else {
               nj.field_c[var15].draw(var19 + 30, 7 + var21);
               var21 += 30;
@@ -221,7 +221,7 @@ final class jb extends IntrusiveNode {
                   var25_ref = oa.substituteIndexedPlaceholders((byte) -113, en.field_a[var15], new String[]{"" + MidiNoteMask.field_p});
                 }
                 if (var15 == 11) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -127, en.field_a[var15], new String[]{"" + vi.field_q});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -127, en.field_a[var15], new String[]{"" + WidgetTheme.field_q});
                 }
                 if (var15 == 12) {
                   var25_ref = oa.substituteIndexedPlaceholders((byte) -81, en.field_a[var15], new String[]{"" + SingleChildWidgetContainer.field_H});
@@ -333,7 +333,7 @@ final class jb extends IntrusiveNode {
         var26 = MinerDisturbance.field_ab;
         try {
           param3 = 640 + (-param3 - 640);
-          ol.field_c.draw(param3 + (320 - (ol.field_c.field_x >> 1)), 15);
+          MineStoryText.field_c.draw(param3 + (320 - (MineStoryText.field_c.field_x >> 1)), 15);
           var6 = -33 % ((-13 - param1) / 33);
           if (!param0) {
             stackIn_4_0 = sj.field_d;
@@ -399,8 +399,8 @@ final class jb extends IntrusiveNode {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (nk.field_w >= var12 &&
-                var12 + 32 >= nk.field_w &&
+              if (RasterTargetSnapshot.field_w >= var12 &&
+                var12 + 32 >= RasterTargetSnapshot.field_w &&
                 var13 <= NodeHashTableIterator.field_e &&
                 NodeHashTableIterator.field_e <= 32 + var13) {
                 if (qh.field_c < 0) {
@@ -453,7 +453,7 @@ final class jb extends IntrusiveNode {
             if (var22 == 0) {
               ha.field_c.draw(30 + var19, var21 + 7);
               var21 += 30;
-              PrintMineValueAction.field_a.drawString(mc.field_e, 150 + var19, var21, 33023, -1);
+              PrintMineValueAction.field_a.drawString(MinerMarket.field_e, 150 + var19, var21, 33023, -1);
             } else {
               nj.field_c[var15].draw(var19 + 30, 7 + var21);
               var21 += 30;
@@ -508,7 +508,7 @@ final class jb extends IntrusiveNode {
                   var25_ref = oa.substituteIndexedPlaceholders((byte) -113, en.field_a[var15], new String[]{"" + MidiNoteMask.field_p});
                 }
                 if (var15 == 11) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -127, en.field_a[var15], new String[]{"" + vi.field_q});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -127, en.field_a[var15], new String[]{"" + WidgetTheme.field_q});
                 }
                 if (var15 == 12) {
                   var25_ref = oa.substituteIndexedPlaceholders((byte) -81, en.field_a[var15], new String[]{"" + SingleChildWidgetContainer.field_H});

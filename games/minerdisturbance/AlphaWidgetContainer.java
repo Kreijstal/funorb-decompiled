@@ -72,11 +72,11 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var7Lifetime1 = 0;
           var8Lifetime1 = DiskCacheWorker.sampleFixedPointSine(var6Lifetime1, (byte) -128) >> 8;
           var9Lifetime1 = PcmOutputWorker.cosineFixed16At8192Angle(var6Lifetime1, -50) >> 8;
-          if (nk.field_w != -1 &&
+          if (RasterTargetSnapshot.field_w != -1 &&
             -1 != NodeHashTableIterator.field_e) {
             var9Lifetime1 = -128;
             var8Lifetime1 = -NodeHashTableIterator.field_e + 240;
-            var7Lifetime1 = -320 + nk.field_w;
+            var7Lifetime1 = -320 + RasterTargetSnapshot.field_w;
           }
           var10 = 256.0 / Math.sqrt((double)(var7Lifetime1 * var7Lifetime1 + var8Lifetime1 * var8Lifetime1 + var9Lifetime1 * var9Lifetime1));
           var9Lifetime1 = (int)((double)var9Lifetime1 * var10);
@@ -104,7 +104,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var17 = CenterCameraOnMinerAction.field_b[var16];
             WidgetStyleProperties.updateStartupLogoRotation(3300, var16);
             for (var18 = 0; var18 < 3; var18++) {
-              PlaceEffluviumOreEditorTool.field_d[var18] = PlaceEffluviumOreEditorTool.field_d[var18] + pa.field_b[var15][var18];
+              PlaceEffluviumOreEditorTool.field_d[var18] = PlaceEffluviumOreEditorTool.field_d[var18] + LoadingStatusDisplay.field_b[var15][var18];
             }
             MineHintPopup.projectMeshAndBucketFaces(var17, -363953584, EncodedNameLoginCredentials.field_g, PlaceEffluviumOreEditorTool.field_d, true, false, false);
             AchievementSubmission.drawLitMeshFaces(-1, var8Lifetime1, var12Lifetime1, var7Lifetime1, var17, var13Lifetime1, var9Lifetime1, var14);

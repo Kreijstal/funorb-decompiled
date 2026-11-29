@@ -129,7 +129,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(NodeHashTableIterator.field_e, param1, param0, nk.field_w, -102) ? 1 : 0;
+          var5_int = this.containsPointer(NodeHashTableIterator.field_e, param1, param0, RasterTargetSnapshot.field_w, -102) ? 1 : 0;
           if (param2 < 49) {
             this.field_A = (WidgetRenderer) null;
           }
@@ -182,7 +182,7 @@ class UiWidget extends IntrusiveNode {
           de.field_a.replaceContent((byte) -65, (UiWidget) (kb.field_b));
           return;
         }
-        UiWidget.a((byte) 55, 'ﾗ', (CharSequence) null);
+        UiWidget.countCharacterOccurrences((byte) 55, 'ﾗ', (CharSequence) null);
         kb.field_b = new AccountRegistrationPanel();
         de.field_a.replaceContent((byte) -65, (UiWidget) (kb.field_b));
     }
@@ -287,7 +287,7 @@ class UiWidget extends IntrusiveNode {
         field_z = null;
         field_r = null;
         if (param0 > -48) {
-          UiWidget.a((byte) -5, '\031', (CharSequence) null);
+          UiWidget.countCharacterOccurrences((byte) -5, '\031', (CharSequence) null);
         }
     }
 
@@ -315,17 +315,17 @@ class UiWidget extends IntrusiveNode {
             this.blur(4966);
             if (var7 != 0) {
               if (0 != AchievementQuery.field_n) {
-                this.handleWheel(param1, AchievementQuery.field_n, NodeHashTableIterator.field_e, nk.field_w, (byte) -123, this, param2);
+                this.handleWheel(param1, AchievementQuery.field_n, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w, (byte) -123, this, param2);
               }
               if (ContentTransitionDialog.field_ab != 0) {
-                if (this.pointerPressed(wi.field_w, param1, param3 + 0, GameAppletShell.field_e, ContentTransitionDialog.field_ab, this, param2)) {
+                if (this.pointerPressed(TintedButtonRenderer.field_w, param1, param3 + 0, GameAppletShell.field_e, ContentTransitionDialog.field_ab, this, param2)) {
                   param0 = false;
                 }
                 this.blur(4966);
               }
               if (CipherPacketBuffer.field_B == 0 &&
                 WidgetAppearance.field_f != 0) {
-                this.pointerReleased(param2, NodeHashTableIterator.field_e, nk.field_w, param1, this, 0);
+                this.pointerReleased(param2, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w, param1, this, 0);
                 var8 = PcmOutputWorker.field_d;
                 if (var8 != null) {
                   if (var8.field_y instanceof WidgetDropListener) {
@@ -340,7 +340,7 @@ class UiWidget extends IntrusiveNode {
           if (0 != AchievementQuery.field_n) {
             if (var5 == 0) {
               if (ContentTransitionDialog.field_ab != 0 &&
-                this.pointerPressed(wi.field_w, param1, param3 + 0, GameAppletShell.field_e, ContentTransitionDialog.field_ab, this, param2)) {
+                this.pointerPressed(TintedButtonRenderer.field_w, param1, param3 + 0, GameAppletShell.field_e, ContentTransitionDialog.field_ab, this, param2)) {
                 param0 = false;
                 if (var7 == 0) {
                 }
@@ -361,7 +361,7 @@ class UiWidget extends IntrusiveNode {
                 IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
                 return param0;
               }
-              this.pointerReleased(param2, NodeHashTableIterator.field_e, nk.field_w, param1, this, 0);
+              this.pointerReleased(param2, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w, param1, this, 0);
               var9 = PcmOutputWorker.field_d;
               if (var9 != null) {
                 if (var9.field_y instanceof WidgetDropListener) {
@@ -376,11 +376,11 @@ class UiWidget extends IntrusiveNode {
               IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
               return param0;
             }
-            this.handleWheel(param1, AchievementQuery.field_n, NodeHashTableIterator.field_e, nk.field_w, (byte) -123, this, param2);
+            this.handleWheel(param1, AchievementQuery.field_n, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w, (byte) -123, this, param2);
           }
           regionExit1: {
             if (ContentTransitionDialog.field_ab != 0) {
-              if (this.pointerPressed(wi.field_w, param1, param3 + 0, GameAppletShell.field_e, ContentTransitionDialog.field_ab, this, param2)) {
+              if (this.pointerPressed(TintedButtonRenderer.field_w, param1, param3 + 0, GameAppletShell.field_e, ContentTransitionDialog.field_ab, this, param2)) {
                 param0 = false;
                 if (var7 == 0) {
                   break regionExit1;
@@ -390,7 +390,7 @@ class UiWidget extends IntrusiveNode {
                 this.blur(4966);
                 if (CipherPacketBuffer.field_B == 0 &&
                   WidgetAppearance.field_f != 0) {
-                  this.pointerReleased(param2, NodeHashTableIterator.field_e, nk.field_w, param1, this, 0);
+                  this.pointerReleased(param2, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w, param1, this, 0);
                   var10 = PcmOutputWorker.field_d;
                   if (var10 == null) {
                     WidgetAppearance.field_f = CipherPacketBuffer.field_B;
@@ -429,7 +429,7 @@ class UiWidget extends IntrusiveNode {
           }
           if (CipherPacketBuffer.field_B == 0 &&
             WidgetAppearance.field_f != 0) {
-            this.pointerReleased(param2, NodeHashTableIterator.field_e, nk.field_w, param1, this, 0);
+            this.pointerReleased(param2, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w, param1, this, 0);
             var11 = PcmOutputWorker.field_d;
             if (var11 != null) {
               if (var11.field_y instanceof WidgetDropListener) {
@@ -499,7 +499,7 @@ class UiWidget extends IntrusiveNode {
         }
         var6 = a.a(true);
         if (var6 != null) {
-          AccountRequestState.field_c.a(MusicPatchEnvelope.field_l, lj.field_q, var6, (byte) 49);
+          AccountRequestState.field_c.drawTooltip(MusicPatchEnvelope.field_l, lj.field_q, var6, (byte) 49);
         }
     }
 
@@ -567,7 +567,7 @@ class UiWidget extends IntrusiveNode {
         return 250 < mn.field_x ? true : false;
     }
 
-    final static int a(byte param0, char param1, CharSequence param2) {
+    final static int countCharacterOccurrences(byte param0, char param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

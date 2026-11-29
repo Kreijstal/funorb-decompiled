@@ -370,9 +370,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             var10 = var10 ^ 285L;
           }
           var12 = var10 ^ var2;
-          field_h[0][var0] = pa.bitwiseOr(var12, pa.bitwiseOr(pa.bitwiseOr(pa.bitwiseOr(pa.bitwiseOr(var2 << 32, pa.bitwiseOr(pa.bitwiseOr(var2 << 48, var2 << 56), var6 << 40)), var10 << 24), var8 << 16), var4 << 8));
+          field_h[0][var0] = LoadingStatusDisplay.bitwiseOr(var12, LoadingStatusDisplay.bitwiseOr(LoadingStatusDisplay.bitwiseOr(LoadingStatusDisplay.bitwiseOr(LoadingStatusDisplay.bitwiseOr(var2 << 32, LoadingStatusDisplay.bitwiseOr(LoadingStatusDisplay.bitwiseOr(var2 << 48, var2 << 56), var6 << 40)), var10 << 24), var8 << 16), var4 << 8));
           for (var14 = 1; 8 > var14; var14++) {
-            field_h[var14][var0] = pa.bitwiseOr(field_h[var14 - 1][var0] >>> 8, field_h[var14 - 1][var0] << 56);
+            field_h[var14][var0] = LoadingStatusDisplay.bitwiseOr(field_h[var14 - 1][var0] >>> 8, field_h[var14 - 1][var0] << 56);
           }
           var0++;
         }

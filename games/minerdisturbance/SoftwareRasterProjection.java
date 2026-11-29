@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dj {
+final class SoftwareRasterProjection {
     static int field_d;
     static int field_b;
     private static int[] field_i;
@@ -18,14 +18,14 @@ final class dj {
     }
 
     final static void syncProjectionToRasterClip() {
-        dj.setProjectionViewportBounds(SoftwareRasterizer.field_a, SoftwareRasterizer.field_d, SoftwareRasterizer.field_k, SoftwareRasterizer.field_e);
+        SoftwareRasterProjection.setProjectionViewportBounds(SoftwareRasterizer.field_a, SoftwareRasterizer.field_d, SoftwareRasterizer.field_k, SoftwareRasterizer.field_e);
     }
 
     private final static void setProjectionViewportBounds(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         field_b = param2 - param0;
         field_f = param3 - param1;
-        dj.centerProjection();
+        SoftwareRasterProjection.centerProjection();
         if (field_a.length < field_f) {
           field_a = new int[CanvasSupport.roundUpPowerOfTwo(field_f, 15952)];
         }

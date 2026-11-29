@@ -6,7 +6,7 @@ final class im {
     static int field_c;
     static id[] field_a;
 
-    final static void a(ResourceArchive param0, byte param1, ResourceArchive param2) {
+    final static void setExpansionPanelArchives(ResourceArchive param0, byte param1, ResourceArchive param2) {
         try {
           AccountCreationResultPanel.field_xb = param2;
           if (param1 <= 68) {
@@ -47,7 +47,7 @@ final class im {
           var2_long = sf.correctedCurrentTimeMillis((byte) 116);
           if (SecondaryNodeDeque.field_f != param1 &&
             qh.field_a < 0) {
-            var4_ref_jn = (RankingResponseHandler) (mc.field_m.beginForward(74));
+            var4_ref_jn = (RankingResponseHandler) (MinerMarket.field_m.beginForward(74));
             if (var4_ref_jn != null &&
               var2_long > var4_ref_jn.field_o) {
               var4_ref_jn.unlink(34);
@@ -95,7 +95,7 @@ final class im {
             for (var6 = 0; PlaceRockEditorTool.field_d > var6; var6++) {
               var5.field_s[var6] = kj.field_a.payload[var6];
             }
-            mc.field_m.addLast((byte) 50, var5);
+            MinerMarket.field_m.addLast((byte) 50, var5);
             qh.field_a = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -166,7 +166,7 @@ final class im {
         return new sj[]{ak.field_b, ArchiveLoadRequirement.field_e, ToggleEndGameScreenAction.field_d};
     }
 
-    final static void a(int param0, byte[] param1) {
+    final static void decodeIndexedSpriteSheet(int param0, byte[] param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_32_0 = 0;
@@ -207,34 +207,34 @@ final class im {
           var16 = new PacketBuffer(param1);
           var17 = var16;
           var17.position = -2 + param1.length;
-          sc.field_d = var17.readUnsignedShort(-120);
-          ClientException.field_b = new byte[sc.field_d][];
-          ContentTransitionDialog.field_gb = new boolean[sc.field_d];
-          EmailLoginCredentials.field_e = new int[sc.field_d];
-          bg.field_d = new int[sc.field_d];
-          MusicPatchEnvelope.field_e = new int[sc.field_d];
-          qk.field_b = new int[sc.field_d];
-          AwtRasterBuffer.field_a = new byte[sc.field_d][];
-          var17.position = -(8 * sc.field_d) + param1.length - 7;
+          BeveledFrameFactory.field_d = var17.readUnsignedShort(-120);
+          ClientException.field_b = new byte[BeveledFrameFactory.field_d][];
+          ContentTransitionDialog.field_gb = new boolean[BeveledFrameFactory.field_d];
+          EmailLoginCredentials.field_e = new int[BeveledFrameFactory.field_d];
+          bg.field_d = new int[BeveledFrameFactory.field_d];
+          MusicPatchEnvelope.field_e = new int[BeveledFrameFactory.field_d];
+          qk.field_b = new int[BeveledFrameFactory.field_d];
+          AwtRasterBuffer.field_a = new byte[BeveledFrameFactory.field_d][];
+          var17.position = -(8 * BeveledFrameFactory.field_d) + param1.length - 7;
           pf.field_c = var17.readUnsignedShort(-72);
           wd.field_a = var17.readUnsignedShort(-68);
           var3 = 1 + (var17.readUnsignedByte((byte) -54) & 255);
-          for (var4 = 0; sc.field_d > var4; var4++) {
+          for (var4 = 0; BeveledFrameFactory.field_d > var4; var4++) {
             bg.field_d[var4] = var16.readUnsignedShort(-89);
           }
-          for (var4Lifetime1 = 0; var4Lifetime1 < sc.field_d; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; var4Lifetime1 < BeveledFrameFactory.field_d; var4Lifetime1++) {
             EmailLoginCredentials.field_e[var4Lifetime1] = var17.readUnsignedShort(-43);
           }
           if (param0 > -4) {
             field_a = (id[]) null;
           }
-          for (var4Lifetime2 = 0; var4Lifetime2 < sc.field_d; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; var4Lifetime2 < BeveledFrameFactory.field_d; var4Lifetime2++) {
             qk.field_b[var4Lifetime2] = var17.readUnsignedShort(-120);
           }
-          for (var4Lifetime3 = 0; sc.field_d > var4Lifetime3; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; BeveledFrameFactory.field_d > var4Lifetime3; var4Lifetime3++) {
             MusicPatchEnvelope.field_e[var4Lifetime3] = var17.readUnsignedShort(-118);
           }
-          var17.position = -(var3 * 3) + (3 + (-(sc.field_d * 8) + param1.length) - 7);
+          var17.position = -(var3 * 3) + (3 + (-(BeveledFrameFactory.field_d * 8) + param1.length) - 7);
           SavedDataReadRequest.field_p = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
             SavedDataReadRequest.field_p[var4Lifetime4] = var17.readUnsignedMedium(71);
@@ -243,7 +243,7 @@ final class im {
             }
           }
           var17.position = 0;
-          for (var4Lifetime5 = 0; sc.field_d > var4Lifetime5; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; BeveledFrameFactory.field_d > var4Lifetime5; var4Lifetime5++) {
             var5 = qk.field_b[var4Lifetime5];
             var6 = MusicPatchEnvelope.field_e[var4Lifetime5];
             var7 = var5 * var6;

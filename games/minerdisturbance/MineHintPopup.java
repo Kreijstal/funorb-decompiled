@@ -149,8 +149,8 @@ final class MineHintPopup extends IntrusiveNode {
           var9 = var23Lifetime1 * param2[5] + (var22Lifetime1 * param2[4] + param2[3] * var21Lifetime1) >> -MineMenuPage.field_d + 16;
           var11 = param2[10] * var22Lifetime1 + var21Lifetime1 * param2[9] + var23Lifetime1 * param2[11] >> 16;
           var10 = var22Lifetime1 * param2[7] + var21Lifetime1 * param2[6] + param2[8] * var23Lifetime1 >> -MineMenuPage.field_d + 16;
-          var21Lifetime2 = dj.field_d;
-          var22Lifetime2 = dj.field_c;
+          var21Lifetime2 = SoftwareRasterProjection.field_d;
+          var22Lifetime2 = SoftwareRasterProjection.field_c;
           if (param1 != -363953584) {
             field_I = 80;
           }

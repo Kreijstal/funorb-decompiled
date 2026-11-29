@@ -26,7 +26,7 @@ final class rf {
           }
           if (AccountRequestState.field_h == MembershipExpansionPanel.field_p &&
             param1.equals(ProxySocketConnector.field_m)) {
-            AccountRequestState.field_h = mc.field_t;
+            AccountRequestState.field_h = MinerMarket.field_t;
             stackIn_11_0 = IterableNodeHashTable.field_d;
             return stackIn_11_0;
           }

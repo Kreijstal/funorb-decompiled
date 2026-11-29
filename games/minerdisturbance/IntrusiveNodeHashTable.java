@@ -59,7 +59,7 @@ final class IntrusiveNodeHashTable {
           pe.field_pb = pe.field_pb + 1;
           if (h.field_b == -1 &&
             CrossfadingMidiPcmStream.field_y == -1) {
-            h.field_b = nk.field_w;
+            h.field_b = RasterTargetSnapshot.field_w;
             CrossfadingMidiPcmStream.field_y = NodeHashTableIterator.field_e;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -145,8 +145,8 @@ final class IntrusiveNodeHashTable {
           field_f = 31;
           ArchiveRequest.field_B = null;
           var2 = kb.field_a;
-          kb.field_a = sc.field_c;
-          sc.field_c = var2;
+          kb.field_a = BeveledFrameFactory.field_c;
+          BeveledFrameFactory.field_c = var2;
           if (param0 == 51) {
             CenterCameraOnMinerAction.field_c.field_j = 2;
           } else {
@@ -172,8 +172,8 @@ final class IntrusiveNodeHashTable {
         }
         ArchiveRequest.field_B = null;
         var2Lifetime1 = kb.field_a;
-        kb.field_a = sc.field_c;
-        sc.field_c = var2Lifetime1;
+        kb.field_a = BeveledFrameFactory.field_c;
+        BeveledFrameFactory.field_c = var2Lifetime1;
         if (param0 == 51) {
           CenterCameraOnMinerAction.field_c.field_j = 2;
           CenterCameraOnMinerAction.field_c.field_o = CenterCameraOnMinerAction.field_c.field_o + 1;

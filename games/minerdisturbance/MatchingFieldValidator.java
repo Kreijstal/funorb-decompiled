@@ -21,7 +21,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_i instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_i)).getFieldValidator(35);
             if (var3 != null &&
-              var3.getValidationStatus(24595) != sc.field_a) {
+              var3.getValidationStatus(24595) != BeveledFrameFactory.field_a) {
               stackIn_4_0 = CsvAndClientPacketSupport.field_d;
               return stackIn_4_0;
             }
@@ -33,7 +33,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!param0.equals(this.field_i.field_s)) {
             stackIn_10_0 = CsvAndClientPacketSupport.field_d;
           } else {
-            stackIn_10_0 = sc.field_a;
+            stackIn_10_0 = BeveledFrameFactory.field_a;
           }
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -97,7 +97,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_i instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_i)).getFieldValidator(35);
             if (var3 != null) {
-              if (var3.getValidationStatus(24595) == sc.field_a &&
+              if (var3.getValidationStatus(24595) == BeveledFrameFactory.field_a &&
                 !param1.equals(this.field_i.field_s)) {
                 stackIn_7_0 = PacketBuffer.field_q;
                 return stackIn_7_0;

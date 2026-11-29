@@ -57,15 +57,15 @@ final class of {
         var42 = MinerDisturbance.field_ab;
         try {
           if (0 <= param7 &&
-            param6 < dj.field_f) {
+            param6 < SoftwareRasterProjection.field_f) {
             if (param13 < 0 &&
               param3 < 0 &&
               param4 < 0) {
               return;
             }
-            if (dj.field_b <= param13 &&
-              dj.field_b <= param3 &&
-              param4 >= dj.field_b) {
+            if (SoftwareRasterProjection.field_b <= param13 &&
+              SoftwareRasterProjection.field_b <= param3 &&
+              param4 >= SoftwareRasterProjection.field_b) {
               return;
             }
             var34 = -param6 + param7;
@@ -199,22 +199,22 @@ final class of {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = dj.field_a[param6];
+                var36Lifetime2 = SoftwareRasterProjection.field_a[param6];
                 while (param6 < param8) {
                   var37 = var17_int >> 16;
-                  if (dj.field_b > var37) {
+                  if (SoftwareRasterProjection.field_b > var37) {
                     var38 = -(var17_int >> 16) + (var18 >> 16);
                     if (var38 == 0) {
                       if (var37 >= 0 &&
-                        var37 < dj.field_b) {
+                        var37 < SoftwareRasterProjection.field_b) {
                         nj.a(var29, var38, 0, var37 + var36Lifetime2, 0, 255, param11, var25, var21, 0);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
                       var40 = (-var25 + var26) / var38;
                       var41 = (-var29 + var30) / var38;
-                      if (var37 + var38 >= dj.field_b) {
-                        var38 = -var37 + dj.field_b - 1;
+                      if (var37 + var38 >= SoftwareRasterProjection.field_b) {
+                        var38 = -var37 + SoftwareRasterProjection.field_b - 1;
                       }
                       if (var37 >= 0) {
                         nj.a(var29, var38, var39, var36Lifetime2 + var37, var41, 255, param11, var25, var21, var40);
@@ -224,7 +224,7 @@ final class of {
                     }
                   }
                   param6++;
-                  if (dj.field_f <= param6) {
+                  if (SoftwareRasterProjection.field_f <= param6) {
                     return;
                   }
                   var36Lifetime2 = var36Lifetime2 + SoftwareRasterizer.field_g;
@@ -286,17 +286,17 @@ final class of {
               var21 = var21 + param6 * var23;
               param6 = 0;
             }
-            var35Lifetime1 = dj.field_a[param6];
+            var35Lifetime1 = SoftwareRasterProjection.field_a[param6];
             while (param6 < param7) {
               var36Lifetime1 = var17_int >> 16;
-              if (dj.field_b > var36Lifetime1) {
+              if (SoftwareRasterProjection.field_b > var36Lifetime1) {
                 var37Lifetime1 = -(var17_int >> 16) + (var18 >> 16);
                 if (var37Lifetime1 != 0) {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
                   var39Lifetime1 = (-var25 + var26) / var37Lifetime1;
                   var40Lifetime1 = (-var29 + var30) / var37Lifetime1;
-                  if (var36Lifetime1 + var37Lifetime1 >= dj.field_b) {
-                    var37Lifetime1 = dj.field_b - var36Lifetime1 - 1;
+                  if (var36Lifetime1 + var37Lifetime1 >= SoftwareRasterProjection.field_b) {
+                    var37Lifetime1 = SoftwareRasterProjection.field_b - var36Lifetime1 - 1;
                   }
                   if (var36Lifetime1 >= 0) {
                     nj.a(var29, var37Lifetime1, var38Lifetime1, var35Lifetime1 + var36Lifetime1, var40Lifetime1, 255, param11, var25, var21, var39Lifetime1);
@@ -305,13 +305,13 @@ final class of {
                   }
                 } else {
                   if (0 <= var36Lifetime1 &&
-                    dj.field_b > var36Lifetime1) {
+                    SoftwareRasterProjection.field_b > var36Lifetime1) {
                     nj.a(var29, var37Lifetime1, 0, var36Lifetime1 + var35Lifetime1, 0, 255, param11, var25, var21, 0);
                   }
                 }
               }
               param6++;
-              if (dj.field_f <= param6) {
+              if (SoftwareRasterProjection.field_f <= param6) {
                 return;
               }
               var22 = var22 + var24;

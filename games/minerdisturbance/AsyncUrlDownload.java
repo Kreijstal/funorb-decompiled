@@ -191,7 +191,7 @@ final class AsyncUrlDownload implements Runnable {
           if (param0 != -673) {
             field_b = (QuickChatPhraseRepository) null;
           }
-          wi.field_A = param1;
+          TintedButtonRenderer.field_A = param1;
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "lf.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

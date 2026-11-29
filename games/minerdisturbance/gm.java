@@ -27,15 +27,15 @@ final class gm {
             if (var1_int >= 3) {
               return;
             }
-            if (null != pa.field_a[var1_int] &&
-              !pa.field_a[var1_int].isSamplePositionOutOfRange()) {
+            if (null != LoadingStatusDisplay.field_a[var1_int] &&
+              !LoadingStatusDisplay.field_a[var1_int].isSamplePositionOutOfRange()) {
               var1_int++;
               continue;
             }
             break;
           }
-          pa.field_a[var1_int] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[BufferedSocket.a((byte) -73, 5) + 25], 100, EmailLoginCredentials.field_f);
-          TextLineMetrics.registerSoundEffectStream(1963987425, pa.field_a[var1_int]);
+          LoadingStatusDisplay.field_a[var1_int] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[BufferedSocket.a((byte) -73, 5) + 25], 100, EmailLoginCredentials.field_f);
+          TextLineMetrics.registerSoundEffectStream(1963987425, LoadingStatusDisplay.field_a[var1_int]);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

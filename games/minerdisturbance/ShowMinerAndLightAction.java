@@ -19,10 +19,10 @@ final class ShowMinerAndLightAction implements MineEditorAction {
         PcmResampler.field_e = true;
         if (param0) {
           field_a = (String[]) null;
-          vi.field_h = true;
+          WidgetTheme.field_h = true;
           return;
         }
-        vi.field_h = true;
+        WidgetTheme.field_h = true;
     }
 
     final static boolean a(int param0) {

@@ -158,7 +158,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_A instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_A)).findTextOffsetAtScreenPosition((UiWidget) (this), param6, false, NodeHashTableIterator.field_e, nk.field_w, param1);
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_A)).findTextOffsetAtScreenPosition((UiWidget) (this), param6, false, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w, param1);
           stackIn_5_1 = 82;
           if (-1 != var8_int) {
             stackIn_6_2 = var8_int;
@@ -459,7 +459,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_w == 1) {
             if (this.field_A instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_A);
-              var6 = var7.findTextOffsetAtScreenPosition((UiWidget) (this), param1, false, NodeHashTableIterator.field_e, nk.field_w, param0);
+              var6 = var7.findTextOffsetAtScreenPosition((UiWidget) (this), param1, false, NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w, param0);
               if (var6 != -1) {
                 if (this.field_R && var6 < this.field_I &&
                   this.field_O < var6) {

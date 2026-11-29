@@ -32,9 +32,9 @@ final class ArchiveIndex {
         if (ra.field_b > param1) {
           ra.field_b = 2;
         }
-        wi.field_t = param0 & 3;
-        if (!(wi.field_t <= 2)) {
-          wi.field_t = 2;
+        TintedButtonRenderer.field_t = param0 & 3;
+        if (!(TintedButtonRenderer.field_t <= 2)) {
+          TintedButtonRenderer.field_t = 2;
         }
     }
 

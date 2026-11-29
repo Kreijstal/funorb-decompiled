@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pa {
+final class LoadingStatusDisplay {
     static int field_d;
     static int field_c;
     static RawPcmStream[] field_a;
     static int[][] field_b;
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
-        if (ProxySocketConnector.field_l == mc.field_t) {
+        if (ProxySocketConnector.field_l == MinerMarket.field_t) {
           throw new IllegalStateException();
         }
         if (param0 >= -19) {
           return (AccountServiceResult) null;
         }
         if (MembershipExpansionPanel.field_p == ProxySocketConnector.field_l) {
-          ProxySocketConnector.field_l = mc.field_t;
+          ProxySocketConnector.field_l = MinerMarket.field_t;
           return DisplayMode.field_g;
         }
         return null;
@@ -35,7 +35,7 @@ final class pa {
           MouseWheelInput.field_d = param2;
           if (!param0) {
             String var4 = (String) null;
-            pa.setStartupProgress(false, (String) null, -0.23309962451457977f);
+            LoadingStatusDisplay.setStartupProgress(false, (String) null, -0.23309962451457977f);
           }
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "pa.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');

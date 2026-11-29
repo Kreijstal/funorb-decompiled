@@ -17,7 +17,7 @@ final class ul {
         int var1_intLifetime1;
         var4 = MinerDisturbance.field_ab;
         try {
-          dj.syncProjectionToRasterClip();
+          SoftwareRasterProjection.syncProjectionToRasterClip();
           MineMenuPage.field_d = 11;
           ValidationStatusWidget.field_R = new int[260];
           for (var1_int = 0; var1_int < 256; var1_int++) {

@@ -532,7 +532,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           try {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments((byte) 18, "getcookies", param2));
-              var4 = h.a(';', true, var3);
+              var4 = h.splitOnCharacter(';', true, var3);
               if (param1 != 114) {
                 field_D = (String[][]) null;
               }
