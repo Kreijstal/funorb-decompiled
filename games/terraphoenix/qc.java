@@ -11,7 +11,7 @@ final class qc {
     static Sprite[] field_f;
     static String field_e;
 
-    final static boolean a(byte param0) {
+    final static boolean useFullscreenStartupPresentation(byte param0) {
         if (param0 > -125) {
           return true;
         }

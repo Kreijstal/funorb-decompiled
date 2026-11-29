@@ -20,7 +20,7 @@ final class pb {
           if (param1) {
             pb.getActiveAccountName((byte) 72);
           }
-          stackIn_6_0 = dj.c(-9);
+          stackIn_6_0 = MeshMaterial.buildDecodedRgbSpriteFrames(-9);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -38,7 +38,7 @@ final class pb {
 
     final static String getActiveAccountName(byte param0) {
         if (IsaacCipher.field_f == SectorCacheStore.field_d) {
-          return ra.field_m;
+          return DelayedGamePacket.field_m;
         }
         if (param0 != -47) {
           return (String) null;

@@ -6,7 +6,7 @@ final class wd {
     static int field_a;
     private static String field_z;
 
-    final static void a(boolean param0) {
+    final static void initializePunctuationKeyMappings(boolean param0) {
         lf.field_a[61] = 27;
         lf.field_a[47] = 73;
         lf.field_a[45] = 26;
@@ -22,7 +22,7 @@ final class wd {
           lf.field_a[92] = 74;
           return;
         }
-        wd.a(true);
+        wd.initializePunctuationKeyMappings(true);
         lf.field_a[222] = 58;
         lf.field_a[192] = 28;
         lf.field_a[44] = 71;

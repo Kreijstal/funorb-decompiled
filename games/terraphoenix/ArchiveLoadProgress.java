@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wg {
+final class ArchiveLoadProgress {
     String field_e;
-    private bb[] field_d;
+    private ArchiveLoadRequirement[] field_d;
     private int field_a;
     private int field_j;
     static QuickChatParameterType field_b;
@@ -15,7 +15,7 @@ final class wg {
     static String field_g;
     static String[] field_h;
 
-    private final void a(int param0, bb param1, int param2) {
+    private final void updateArchiveLoadingProgress(int param0, ArchiveLoadRequirement param1, int param2) {
         float var4_float = 0.0f;
         try {
           if (param2 < 105) {
@@ -33,31 +33,31 @@ final class wg {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean pollArchiveRequirements(int param0) {
         int var3;
-        bb var4;
+        ArchiveLoadRequirement var4;
         var3 = Terraphoenix.field_V;
         while (this.field_a < this.field_i) {
           var4 = this.field_d[this.field_a];
           if (!var4.field_a.ensureIndexLoaded(0)) {
-            this.a(0, var4, param0 ^ 111);
+            this.updateArchiveLoadingProgress(0, var4, param0 ^ 111);
             return false;
           }
           if (var4.field_e >= 0 &&
             !var4.field_a.tryLoadGroup(var4.field_e, 4)) {
-            this.a(var4.field_a.getGroupLoadPercent((byte) 107, var4.field_e), var4, param0 ^ 127);
+            this.updateArchiveLoadingProgress(var4.field_a.getGroupLoadPercent((byte) 107, var4.field_e), var4, param0 ^ 127);
             return false;
           }
           if (var4.field_g != null &&
             !var4.field_a.tryLoadGroupByName(-3, var4.field_g)) {
-            this.a(var4.field_a.getGroupLoadPercentByName(99, var4.field_g), var4, param0 + 107);
+            this.updateArchiveLoadingProgress(var4.field_a.getGroupLoadPercentByName(99, var4.field_g), var4, param0 + 107);
             return false;
           }
           if (0 > var4.field_e &&
             null == var4.field_g &&
             null != var4.field_b &&
             !var4.field_a.tryLoadAllGroups((byte) -128)) {
-            this.a(var4.field_a.getArchiveLoadPercent((byte) 127), var4, param0 ^ 124);
+            this.updateArchiveLoadingProgress(var4.field_a.getArchiveLoadPercent((byte) 127), var4, param0 ^ 124);
             return false;
           }
           this.field_a = this.field_a + 1;
@@ -80,7 +80,7 @@ final class wg {
         field_h = null;
     }
 
-    private wg() throws Throwable {
+    private ArchiveLoadProgress() throws Throwable {
         throw new Error();
     }
 

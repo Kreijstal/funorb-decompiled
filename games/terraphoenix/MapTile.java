@@ -41,7 +41,7 @@ final class MapTile {
           }
           try {
             var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
-            param1.getAppletContext().showDocument(bb.applyAppletSessionSettingsToUrl((byte) 119, var2, param1), "_top");
+            param1.getAppletContext().showDocument(ArchiveLoadRequirement.applyAppletSessionSettingsToUrl((byte) 119, var2, param1), "_top");
           } catch (Exception exception) {
             exception.printStackTrace();
           }
@@ -377,7 +377,7 @@ final class MapTile {
               var4Lifetime2 = var4Lifetime2 + var2.substring(var3);
             }
             var5 = new java.net.URL(param0.getCodeBase(), var4Lifetime2);
-            param0.getAppletContext().showDocument(bb.applyAppletSessionSettingsToUrl((byte) 124, var5, param0), "_self");
+            param0.getAppletContext().showDocument(ArchiveLoadRequirement.applyAppletSessionSettingsToUrl((byte) 124, var5, param0), "_self");
           } catch (Exception exception) {
             exception.printStackTrace();
           }
@@ -1699,14 +1699,14 @@ final class MapTile {
                         var38 = -1 + (-var37 + RasterViewport.field_i);
                       }
                       if (var37 < 0) {
-                        fl.a(var38 + var37, param3, var41, 6, var25 - var37 * var40, -(var37 * var39) + var21, -(var41 * var37) + var29, var40, var36Lifetime2, var39);
+                        fl.fillHalfBlendGouraudSpan(var38 + var37, param3, var41, 6, var25 - var37 * var40, -(var37 * var39) + var21, -(var41 * var37) + var29, var40, var36Lifetime2, var39);
                       } else {
-                        fl.a(var38, param3, var41, 6, var25, var21, var29, var40, var37 + var36Lifetime2, var39);
+                        fl.fillHalfBlendGouraudSpan(var38, param3, var41, 6, var25, var21, var29, var40, var37 + var36Lifetime2, var39);
                       }
                     } else {
                       if (var37 >= 0 &&
                         var37 < RasterViewport.field_i) {
-                        fl.a(var38, param3, 0, 6, var25, var21, var29, 0, var37 + var36Lifetime2, 0);
+                        fl.fillHalfBlendGouraudSpan(var38, param3, 0, 6, var25, var21, var29, 0, var37 + var36Lifetime2, 0);
                       }
                     }
                   }
@@ -1781,7 +1781,7 @@ final class MapTile {
                 if (0 == var37Lifetime1) {
                   if (var36Lifetime1 >= 0 &&
                     var36Lifetime1 < RasterViewport.field_i) {
-                    fl.a(var37Lifetime1, param3, 0, 6, var25, var21, var29, 0, var36Lifetime1 + var35Lifetime1, 0);
+                    fl.fillHalfBlendGouraudSpan(var37Lifetime1, param3, 0, 6, var25, var21, var29, 0, var36Lifetime1 + var35Lifetime1, 0);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
@@ -1791,9 +1791,9 @@ final class MapTile {
                     var37Lifetime1 = -1 - var36Lifetime1 + RasterViewport.field_i;
                   }
                   if (var36Lifetime1 < 0) {
-                    fl.a(var36Lifetime1 + var37Lifetime1, param3, var40Lifetime1, 6, -(var39Lifetime1 * var36Lifetime1) + var25, var21 - var38Lifetime1 * var36Lifetime1, var29 - var40Lifetime1 * var36Lifetime1, var39Lifetime1, var35Lifetime1, var38Lifetime1);
+                    fl.fillHalfBlendGouraudSpan(var36Lifetime1 + var37Lifetime1, param3, var40Lifetime1, 6, -(var39Lifetime1 * var36Lifetime1) + var25, var21 - var38Lifetime1 * var36Lifetime1, var29 - var40Lifetime1 * var36Lifetime1, var39Lifetime1, var35Lifetime1, var38Lifetime1);
                   } else {
-                    fl.a(var37Lifetime1, param3, var40Lifetime1, 6, var25, var21, var29, var39Lifetime1, var35Lifetime1 + var36Lifetime1, var38Lifetime1);
+                    fl.fillHalfBlendGouraudSpan(var37Lifetime1, param3, var40Lifetime1, 6, var25, var21, var29, var39Lifetime1, var35Lifetime1 + var36Lifetime1, var38Lifetime1);
                   }
                 }
               }

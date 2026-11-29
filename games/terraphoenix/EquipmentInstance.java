@@ -25,7 +25,7 @@ final class EquipmentInstance {
             field_f = -86;
           }
           param1 = je.replaceCharacter(80, "", param1, '_');
-          var3 = wa.a((byte) -117, param1);
+          var3 = wa.reverseString((byte) -117, param1);
           stackIn_7_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

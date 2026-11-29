@@ -37,10 +37,10 @@ class IntrusiveNode {
         RuntimeException var2_ref = null;
         var3 = Terraphoenix.field_V;
         try {
-          var4 = (AchievementUpdateRequest) (ic.field_s.beginBackward(param0 - 11568));
+          var4 = (AchievementUpdateRequest) (ActionButtonStyle.field_s.beginBackward(param0 - 11568));
           while (var4 != null) {
             qc.writeAchievementUpdate(param1, var4, (byte) -110);
-            var4 = (AchievementUpdateRequest) (ic.field_s.nextBackward((byte) -119));
+            var4 = (AchievementUpdateRequest) (ActionButtonStyle.field_s.nextBackward((byte) -119));
           }
           var2 = FrameTimer.field_g.beginBackward(param0 ^ 30032);
           if (param0 != 20840) {

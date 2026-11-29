@@ -14,7 +14,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         RuntimeException var2 = null;
         try {
           if (BattleMessage.field_g != null) {
-            dj.field_e = -1;
+            MeshMaterial.field_e = -1;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -53,19 +53,19 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             } else {
               var2_int = -1;
             }
-            if (0 <= dj.field_e &&
+            if (0 <= MeshMaterial.field_e &&
               var2_int >= 0) {
-              sj.field_g[dj.field_e] = var2_int;
-              dj.field_e = dj.field_e + 1 & 127;
-              if (SquadEquipmentScreen.field_h == dj.field_e) {
-                dj.field_e = -1;
+              sj.field_g[MeshMaterial.field_e] = var2_int;
+              MeshMaterial.field_e = MeshMaterial.field_e + 1 & 127;
+              if (SquadEquipmentScreen.field_h == MeshMaterial.field_e) {
+                MeshMaterial.field_e = -1;
               }
             }
             if (var2_int >= 0) {
               var3 = 1 + u.field_g & 127;
               if (var3 != BattleUnit.field_V) {
                 BrowserCookieSupport.field_b[u.field_g] = var2_int;
-                ah.field_E[u.field_g] = (char)0;
+                PasswordFieldStyle.field_E[u.field_g] = (char)0;
                 u.field_g = var3;
               }
             }
@@ -165,7 +165,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var3 = 127 & u.field_g + 1;
               if (BattleUnit.field_V != var3) {
                 BrowserCookieSupport.field_b[u.field_g] = -1;
-                ah.field_E[u.field_g] = (char)var2_int;
+                PasswordFieldStyle.field_E[u.field_g] = (char)var2_int;
                 u.field_g = var3;
               }
             }
@@ -205,12 +205,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             } else {
               var2_int = -1;
             }
-            if (dj.field_e >= 0 &&
+            if (MeshMaterial.field_e >= 0 &&
               0 <= var2_int) {
-              sj.field_g[dj.field_e] = ~var2_int;
-              dj.field_e = 1 + dj.field_e & 127;
-              if (SquadEquipmentScreen.field_h == dj.field_e) {
-                dj.field_e = -1;
+              sj.field_g[MeshMaterial.field_e] = ~var2_int;
+              MeshMaterial.field_e = 1 + MeshMaterial.field_e & 127;
+              if (SquadEquipmentScreen.field_h == MeshMaterial.field_e) {
+                MeshMaterial.field_e = -1;
               }
             }
           }

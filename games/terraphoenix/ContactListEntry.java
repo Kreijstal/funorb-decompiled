@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class q extends WidgetNode {
+final class ContactListEntry extends WidgetNode {
     int field_Mb;
     static String field_Nb;
     String field_Lb;
@@ -15,7 +15,7 @@ final class q extends WidgetNode {
     static int field_Jb;
     static String field_Ob;
 
-    q() {
+    ContactListEntry() {
         super(0L, (WidgetNode) null);
     }
 
@@ -60,7 +60,7 @@ final class q extends WidgetNode {
             return stackIn_20_0;
           }
           if (param0 <= 57) {
-            q.resetDeclaredStaticState(106);
+            ContactListEntry.resetDeclaredStaticState(106);
           }
           if (param1.equals("D")) {
             stackIn_25_0 = Double.TYPE;

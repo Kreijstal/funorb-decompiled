@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bb {
+final class ArchiveLoadRequirement {
     String field_c;
     Archive field_a;
     String field_b;
@@ -65,7 +65,7 @@ final class bb {
             if (var5 < 0) {
               var4 = var4 + DelegatingCanvas.field_b;
             } else {
-              var6 = bb.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var3_int]);
+              var6 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var3_int]);
               var7 = -(var6 >> 1) + HighscoreQuery.field_r;
               var4 = var4 + FullscreenStatusDialog.field_ab;
               if (WidgetContainer.containsPoint(var7 - BattleIndicator.field_j, var4, param2, (byte) 76, param1, var6 + (BattleIndicator.field_j << 1), (dc.field_b << 1) + lm.field_d)) {
@@ -92,7 +92,7 @@ final class bb {
         field_h = null;
         field_f = null;
         if (param0 != -1) {
-          bb.findNoticeMenuItemAt(97, 79, 46);
+          ArchiveLoadRequirement.findNoticeMenuItemAt(97, 79, 46);
         }
     }
 
@@ -102,9 +102,9 @@ final class bb {
           StartupMesh.decodeStartupLogoAudio((byte) 51, param0);
           IsaacCipher.loadStartupLogoMeshesAndMaterials(-28664, param0);
           if (param1 >= -60) {
-            bb.clearNoticeMenuStatics(2);
+            ArchiveLoadRequirement.clearNoticeMenuStatics(2);
           }
-          ik.a(param0, (byte) 100);
+          ik.loadStartupFinalFrameSlices(param0, (byte) 100);
           GuestPlayConfirmationForm.f((byte) -75);
           FrameTimer.a(true);
           kf.field_f = 0 - IntrusiveNode.field_e;
@@ -117,7 +117,7 @@ final class bb {
         StandardContentDialog.field_kb.field_i = 0;
         if (param0 != 3287) {
           PcmStreamMixer var2 = (PcmStreamMixer) null;
-          bb.initializeStartupLogo((Archive) null, 113, -67, (PcmStreamMixer) null);
+          ArchiveLoadRequirement.initializeStartupLogo((Archive) null, 113, -67, (PcmStreamMixer) null);
         }
         StandardContentDialog.field_kb.field_l = 0;
     }
@@ -136,7 +136,7 @@ final class bb {
           var3 = null;
           var4 = null;
           if (param0 < 105) {
-            bb.resetArchiveConnectionErrors(96);
+            ArchiveLoadRequirement.resetArchiveConnectionErrors(96);
           }
           if (null != va.field_g &&
             !va.field_g.equals(param2.getParameter("settings"))) {
@@ -170,7 +170,7 @@ final class bb {
         }
     }
 
-    private bb() throws Throwable {
+    private ArchiveLoadRequirement() throws Throwable {
         throw new Error();
     }
 

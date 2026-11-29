@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ic extends DefaultTextWidgetRenderer {
+final class ActionButtonStyle extends DefaultTextWidgetRenderer {
     private Sprite[] field_y;
     private int field_w;
     private int field_u;
@@ -20,7 +20,7 @@ final class ic extends DefaultTextWidgetRenderer {
         return var3;
     }
 
-    public ic() {
+    public ActionButtonStyle() {
         this(2188450, 2591221, 9543);
     }
 
@@ -87,7 +87,7 @@ final class ic extends DefaultTextWidgetRenderer {
         field_t = null;
     }
 
-    private ic(int param0, int param1, int param2) {
+    private ActionButtonStyle(int param0, int param1, int param2) {
         this.field_y = i.field_c;
         this.field_w = param1;
         this.field_u = param2;

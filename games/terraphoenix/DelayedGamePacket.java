@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ra extends IntrusiveNode {
+final class DelayedGamePacket extends IntrusiveNode {
     static BitmapFont field_l;
     int field_n;
     static String field_m;
@@ -42,7 +42,7 @@ final class ra extends IntrusiveNode {
         field_l = null;
     }
 
-    ra(long param0, int param1, byte[] param2) {
+    DelayedGamePacket(long param0, int param1, byte[] param2) {
         try {
           this.field_o = param0;
           this.field_k = param2;

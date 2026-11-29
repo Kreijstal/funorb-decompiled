@@ -247,8 +247,8 @@ final class GameLoginFlow {
                 return stackIn_95_0;
               }
               var6_intLifetime2 = MidiNoteMask.field_i;
-              MidiNoteMask.field_i = pg.field_f;
-              pg.field_f = var6_intLifetime2;
+              MidiNoteMask.field_i = EnemyUnitDefinition.field_f;
+              EnemyUnitDefinition.field_f = var6_intLifetime2;
               RichTextWidget.field_Q = true;
             }
             stackIn_97_0 = -1;
@@ -286,7 +286,7 @@ final class GameLoginFlow {
         if (param0 >= -17) {
           field_c = (GzipDecompressor) null;
         }
-        return ng.field_t;
+        return BeveledTextFieldStyle.field_t;
     }
 
     static {

@@ -610,7 +610,7 @@ final class LevelMap {
                   sj.field_b = -(var5 * 32) + 32 * var4;
                   vf.field_a = -1;
                   IntrusiveNode.field_c = -1;
-                  lg.field_c = var4 * 16 + var5 * 16;
+                  ArmorDefinition.field_c = var4 * 16 + var5 * 16;
                 }
                 SecondaryNodeQueue.field_a = true;
               }
@@ -2878,7 +2878,7 @@ final class LevelMap {
             var4 = this.state.field_F;
           }
           var5 = 320 - sj.field_b;
-          var6 = -lg.field_c + 240;
+          var6 = -ArmorDefinition.field_c + 240;
           var7 = 0;
           var8 = 1 + this.field_b - 2;
           var9 = 0;
@@ -2936,9 +2936,9 @@ final class LevelMap {
                       while (true) {
                         if (var11 != 0 &&
                           var12 != 0) {
-                          pf.a(this.state, (byte) 71, var5, var6);
+                          pf.drawFaintMapBoundaryScenery(this.state, (byte) 71, var5, var6);
                         } else {
-                          wi.a((byte) -80, this.state, var5, var6);
+                          MarkerScaleWidget.drawMapBoundaryScenery((byte) -80, this.state, var5, var6);
                         }
                         if (IntrusiveNode.field_c != var11) {
                           decompiledFrameCompleted7 = false;
@@ -2978,7 +2978,7 @@ final class LevelMap {
                               var15 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15) {
-                              ve.a((Sprite) (var15), -5353, var6 + 144 * var13, var6 - var13 * 48, -24 + var5);
+                              ve.drawDepthTestedBattleSprite((Sprite) (var15), -5353, var6 + 144 * var13, var6 - var13 * 48, -24 + var5);
                             }
                           } else {
                             var15 = NumericNameCredentials.field_p[0];
@@ -2988,7 +2988,7 @@ final class LevelMap {
                               var15 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15) {
-                              ve.a((Sprite) (var15), -5353, var6 + 144 * var13, var6 - 48 * var13, var5 - 24);
+                              ve.drawDepthTestedBattleSprite((Sprite) (var15), -5353, var6 + 144 * var13, var6 - 48 * var13, var5 - 24);
                             }
                             var16 = null;
                             if (!param1) {
@@ -3121,7 +3121,7 @@ final class LevelMap {
                               var15Lifetime2 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15Lifetime2) {
-                              ve.a((Sprite) (var15Lifetime2), -5353, var6 + 144 * var13Lifetime2, var6 - var13Lifetime2 * 48, -24 + var5);
+                              ve.drawDepthTestedBattleSprite((Sprite) (var15Lifetime2), -5353, var6 + 144 * var13Lifetime2, var6 - var13Lifetime2 * 48, -24 + var5);
                             }
                           } else {
                             var15Lifetime2 = NumericNameCredentials.field_p[0];
@@ -3131,7 +3131,7 @@ final class LevelMap {
                               var15Lifetime2 = NumericNameCredentials.field_p[1];
                             }
                             if (NumericNameCredentials.field_p[1] == var15Lifetime2) {
-                              ve.a((Sprite) (var15Lifetime2), -5353, var6 + 144 * var13Lifetime2, var6 - 48 * var13Lifetime2, var5 - 24);
+                              ve.drawDepthTestedBattleSprite((Sprite) (var15Lifetime2), -5353, var6 + 144 * var13Lifetime2, var6 - 48 * var13Lifetime2, var5 - 24);
                             }
                             var16Lifetime2 = null;
                             if (!param1) {
@@ -3221,7 +3221,7 @@ final class LevelMap {
                             var15Lifetime1 = NumericNameCredentials.field_p[1];
                           }
                           if (NumericNameCredentials.field_p[1] == var15Lifetime1) {
-                            ve.a((Sprite) (var15Lifetime1), -5353, var6 + 144 * var13Lifetime1, var6 - var13Lifetime1 * 48, -24 + var5);
+                            ve.drawDepthTestedBattleSprite((Sprite) (var15Lifetime1), -5353, var6 + 144 * var13Lifetime1, var6 - var13Lifetime1 * 48, -24 + var5);
                           }
                         } else {
                           var15Lifetime1 = NumericNameCredentials.field_p[0];
@@ -3231,7 +3231,7 @@ final class LevelMap {
                             var15Lifetime1 = NumericNameCredentials.field_p[1];
                           }
                           if (NumericNameCredentials.field_p[1] == var15Lifetime1) {
-                            ve.a((Sprite) (var15Lifetime1), -5353, var6 + 144 * var13Lifetime1, var6 - 48 * var13Lifetime1, var5 - 24);
+                            ve.drawDepthTestedBattleSprite((Sprite) (var15Lifetime1), -5353, var6 + 144 * var13Lifetime1, var6 - 48 * var13Lifetime1, var5 - 24);
                           }
                           var16Lifetime1 = null;
                           if (!param1) {
@@ -3647,8 +3647,8 @@ final class LevelMap {
               AchievementUpdateRequest.field_p = 0;
             }
             if (param2 == 50) {
-              var7Lifetime1Lifetime1 = -(sj.field_b * 5 / 64) + var5 + 5 * lg.field_c / 32;
-              var6Lifetime1Lifetime1 = sj.field_b * 5 / 64 + (var4_int + 5 * lg.field_c / 32);
+              var7Lifetime1Lifetime1 = -(sj.field_b * 5 / 64) + var5 + 5 * ArmorDefinition.field_c / 32;
+              var6Lifetime1Lifetime1 = sj.field_b * 5 / 64 + (var4_int + 5 * ArmorDefinition.field_c / 32);
               var16_intLifetime1 = 48;
               SoftwareRasterizer.setClip(var4_int, var5, var4_int + 5 * this.field_b, this.field_e * 5 + var5);
               SoftwareRasterizer.drawLine(-var16_intLifetime1 + (2 + var6Lifetime1Lifetime1), 2 + var7Lifetime1Lifetime1, 2 + var6Lifetime1Lifetime1, -var16_intLifetime1 + var7Lifetime1Lifetime1 + 2, 16777215);
@@ -3913,7 +3913,7 @@ final class LevelMap {
             this.field_m = 0;
             this.state = param0;
             sj.field_b = 0;
-            lg.field_c = 0;
+            ArmorDefinition.field_c = 0;
             GameApplet.field_m = false;
             jh.field_n = 0;
             var2_int = 0;

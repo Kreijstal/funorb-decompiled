@@ -63,7 +63,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 if (var2.width < AchievementNotification.field_i) {
                   return;
                 }
-                if (dj.field_a > var2.height) {
+                if (MeshMaterial.field_a > var2.height) {
                   return;
                 }
               }
@@ -319,12 +319,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    bb.field_d = ea.field_k.waitAndCountTicks(dm.field_f, -121);
+                    ArchiveLoadRequirement.field_d = ea.field_k.waitAndCountTicks(dm.field_f, -121);
                     stackIn_103_0 = 0;
                   }
                   var3 = stackIn_103_0;
                   do {
-                    if (!(var3 < bb.field_d)) {
+                    if (!(var3 < ArchiveLoadRequirement.field_d)) {
                       this.renderAppletFrame(0);
                       GameKeyHandler.postAwtWakeupEvent(DirectByteStorage.field_l, false, DisplayNameSelectionPanel.field_G);
                       break;
@@ -507,8 +507,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.awt.Insets var6 = null;
         try {
           var2_long = BrowserCookieSupport.correctedCurrentTimeMillis(param0 + 1000);
-          var4 = bb.field_f[FullscreenFocusCanvas.field_b];
-          bb.field_f[FullscreenFocusCanvas.field_b] = var2_long;
+          var4 = ArchiveLoadRequirement.field_f[FullscreenFocusCanvas.field_b];
+          ArchiveLoadRequirement.field_f[FullscreenFocusCanvas.field_b] = var2_long;
           if (var4 != 0L &&
             var4 < var2_long) {
             var6_int = (int)(var2_long - var4);
@@ -518,22 +518,22 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             GameApplet.writeClientRandomSeed(108, (PacketBuffer) null);
           }
           FullscreenFocusCanvas.field_b = FullscreenFocusCanvas.field_b + 1 & 31;
-          fieldTemp$1 = q.field_Db;
-          q.field_Db = q.field_Db + 1;
+          fieldTemp$1 = ContactListEntry.field_Db;
+          ContactListEntry.field_Db = ContactListEntry.field_Db + 1;
           if (50 < fieldTemp$1) {
             IntrusiveNodeHashTable.field_e = true;
-            q.field_Db = q.field_Db - 50;
+            ContactListEntry.field_Db = ContactListEntry.field_Db - 50;
             DisplayNameSelectionPanel.field_G.setSize(ClientScreenState.field_j, WeightedCacheEntry.field_p);
             DisplayNameSelectionPanel.field_G.setVisible(true);
             if (null != ContentTransitionDialog.field_W &&
               MouseWheelInput.field_e == null) {
               var6 = ContentTransitionDialog.field_W.getInsets();
-              DisplayNameSelectionPanel.field_G.setLocation(var6.left + ng.field_v, LoginPanel.field_P + var6.top);
+              DisplayNameSelectionPanel.field_G.setLocation(var6.left + BeveledTextFieldStyle.field_v, LoginPanel.field_P + var6.top);
               if (Terraphoenix.field_V != 0) {
-                DisplayNameSelectionPanel.field_G.setLocation(ng.field_v, LoginPanel.field_P);
+                DisplayNameSelectionPanel.field_G.setLocation(BeveledTextFieldStyle.field_v, LoginPanel.field_P);
               }
             } else {
-              DisplayNameSelectionPanel.field_G.setLocation(ng.field_v, LoginPanel.field_P);
+              DisplayNameSelectionPanel.field_G.setLocation(BeveledTextFieldStyle.field_v, LoginPanel.field_P);
             }
           }
           this.renderClientFrame((byte) -89);
@@ -662,12 +662,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           DisplayNameSelectionPanel.field_G.setVisible(true);
           if (var2 == ContentTransitionDialog.field_W) {
             var3 = ContentTransitionDialog.field_W.getInsets();
-            DisplayNameSelectionPanel.field_G.setLocation(ng.field_v + var3.left, LoginPanel.field_P + var3.top);
+            DisplayNameSelectionPanel.field_G.setLocation(BeveledTextFieldStyle.field_v + var3.left, LoginPanel.field_P + var3.top);
             if (var4 != 0) {
-              DisplayNameSelectionPanel.field_G.setLocation(ng.field_v, LoginPanel.field_P);
+              DisplayNameSelectionPanel.field_G.setLocation(BeveledTextFieldStyle.field_v, LoginPanel.field_P);
             }
           } else {
-            DisplayNameSelectionPanel.field_G.setLocation(ng.field_v, LoginPanel.field_P);
+            DisplayNameSelectionPanel.field_G.setLocation(BeveledTextFieldStyle.field_v, LoginPanel.field_P);
           }
           DisplayNameSelectionPanel.field_G.addFocusListener((java.awt.event.FocusListener) (this));
           DisplayNameSelectionPanel.field_G.requestFocus();
@@ -772,11 +772,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 return;
               }
               MusicPatchEnvelope.field_f = this;
-              ng.field_v = 0;
+              BeveledTextFieldStyle.field_v = 0;
               ClientScreenState.field_j = param4;
               AchievementNotification.field_i = param4;
               WeightedCacheEntry.field_p = param6;
-              dj.field_a = param6;
+              MeshMaterial.field_a = param6;
               if (param1 != 50) {
                 this.processClientTick(-55);
               }

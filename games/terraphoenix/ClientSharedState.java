@@ -43,7 +43,7 @@ final class ClientSharedState {
         try {
           var3_int = 81 / ((param1 - 57) / 41);
           param2 = je.replaceCharacter(125, "", param2, '_');
-          var4 = wa.a((byte) -117, param0);
+          var4 = wa.reverseString((byte) -117, param0);
           stackIn_5_0 = (param2.indexOf(param0) != -1) || (param2.indexOf(var4) != -1);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

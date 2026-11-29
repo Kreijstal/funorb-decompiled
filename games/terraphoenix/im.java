@@ -7,7 +7,7 @@ final class im {
     static String field_b;
     static String field_a;
 
-    final static int a(int param0, boolean param1) {
+    final static int sampleFixedPointSine(int param0, boolean param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -116,7 +116,7 @@ final class im {
         int var2 = param0 & 255;
         int var3Lifetime1;
         if (param1 != -24538) {
-          im.a(95, true);
+          im.sampleFixedPointSine(95, true);
           if (var2 == 0) {
             throw new IllegalArgumentException("" + Integer.toString(var2, 16));
           }

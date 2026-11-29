@@ -42,9 +42,9 @@ final class li {
           if (param0 != 22957) {
             field_a = true;
           }
-          wg.field_l = new Sprite[param1.length];
+          ArchiveLoadProgress.field_l = new Sprite[param1.length];
           for (var7 = 0; param1.length > var7; var7++) {
-            wg.field_l[var7] = new Sprite(317, 34);
+            ArchiveLoadProgress.field_l[var7] = new Sprite(317, 34);
           }
           vi.field_j = param1;
           return;

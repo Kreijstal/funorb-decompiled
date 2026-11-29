@@ -113,11 +113,11 @@ final class je {
         return param1 + var2;
     }
 
-    final static TooltipTheme a(int param0) {
+    final static TooltipTheme getDefaultWidgetTheme(int param0) {
         if (df.field_K == null) {
           df.field_K = new TooltipTheme();
           df.field_K.initializeWidgetTheme(WeightedObjectCache.field_e, (byte) -106);
-          df.field_K.field_b = ra.field_l;
+          df.field_K.field_b = DelayedGamePacket.field_l;
           df.field_K.field_u = 2763306;
           df.field_K.field_k = 4;
           df.field_K.field_v = 6;

@@ -42,7 +42,7 @@ final class ji extends IntrusiveNode {
         throw new Error();
     }
 
-    final static boolean a(byte param0, q param1, q param2) {
+    final static boolean a(byte param0, ContactListEntry param1, ContactListEntry param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_18_0 = null;
@@ -113,7 +113,7 @@ final class ji extends IntrusiveNode {
             StatefulWidgetStyle.field_x = param3;
             BattleProjectile.field_v = param11;
             ArmorSelection.field_a = param6;
-            pg.field_f = param0;
+            EnemyUnitDefinition.field_f = param0;
             var15_int = 61 % ((-9 - param4) / 59);
             MessageKeys.field_d = param12;
             wa.field_t = param5;

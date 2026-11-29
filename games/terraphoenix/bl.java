@@ -236,7 +236,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 89, "thousandseperator");
                 if (var2 != null) {
-                  ng.field_w = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  BeveledTextFieldStyle.field_w = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 96, "score_colon_space");
                 if (var2 != null) {
@@ -360,7 +360,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 99, "alienseen");
                 if (null != var2) {
-                  p.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 107, "clicktosetdest");
                 if (null != var2) {
@@ -368,7 +368,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 87, "clicktomovedest");
                 if (null != var2) {
-                  wg.field_k = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ArchiveLoadProgress.field_k = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 75, "clicktocollectob");
                 if (var2 != null) {
@@ -388,7 +388,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 94, "clicktofire");
                 if (null != var2) {
-                  q.field_Fb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ContactListEntry.field_Fb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 103, "clicktothrow");
                 if (var2 != null) {
@@ -488,7 +488,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 120, "selgren");
                 if (var2 != null) {
-                  wg.field_g = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ArchiveLoadProgress.field_g = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 120, "deselgren");
                 if (null != var2) {
@@ -1526,7 +1526,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 96, "Soldier_A");
                 if (null != var2) {
-                  ah.field_C = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  PasswordFieldStyle.field_C = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 80, "Kenetic_projection_armour");
                 if (var2 != null) {
@@ -1586,7 +1586,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 95, "MODELNAME_PULGREN");
                 if (null != var2) {
-                  bb.field_h = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 96, var2);
+                  ArchiveLoadRequirement.field_h = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 126, "MODELNAME_PULRIF");
                 if (var2 != null) {
@@ -1630,63 +1630,63 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 90, "missionnames,0");
                 if (var2 != null) {
-                  p.field_f[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 113, "missionnames,1");
                 if (null != var2) {
-                  p.field_f[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 106, "missionnames,2");
                 if (null != var2) {
-                  p.field_f[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 72, "missionnames,3");
                 if (null != var2) {
-                  p.field_f[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 76, "missionnames,4");
                 if (var2 != null) {
-                  p.field_f[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 71, "missionnames,5");
                 if (null != var2) {
-                  p.field_f[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 118, "missionnames,6");
                 if (null != var2) {
-                  p.field_f[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 77, "missionnames,7");
                 if (var2 != null) {
-                  p.field_f[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 117, "missionnames,8");
                 if (null != var2) {
-                  p.field_f[8] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[8] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 95, "missionnames,9");
                 if (null != var2) {
-                  p.field_f[9] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[9] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 105, "missionnames,10");
                 if (var2 != null) {
-                  p.field_f[10] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[10] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 121, "missionnames,11");
                 if (var2 != null) {
-                  p.field_f[11] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[11] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 113, "missionnames,12");
                 if (var2 != null) {
-                  p.field_f[12] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  BattleIndicatorBuffer.field_f[12] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 105, "missionnames,13");
                 if (var2 != null) {
-                  p.field_f[13] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_f[13] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 104, "missionnames,14");
                 if (null != var2) {
-                  p.field_f[14] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  BattleIndicatorBuffer.field_f[14] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 110, "yaysuccess");
                 if (var2 != null) {
@@ -1694,7 +1694,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 88, "boofailed");
                 if (null != var2) {
-                  sk.field_a = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  MarkerScaleStyle.field_a = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 98, "debriefstrings,0");
                 if (var2 != null) {
@@ -1816,331 +1816,331 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 96, "briefstrings,0");
                 if (var2 != null) {
-                  ic.field_x[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 73, "briefstrings,1");
                 if (var2 != null) {
-                  ic.field_x[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 107, "briefstrings,2");
                 if (null != var2) {
-                  ic.field_x[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 120, "briefstrings,3");
                 if (null != var2) {
-                  ic.field_x[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 106, "briefstrings,4");
                 if (null != var2) {
-                  ic.field_x[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 118, "briefstrings,5");
                 if (null != var2) {
-                  ic.field_x[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 95, "briefstrings,6");
                 if (var2 != null) {
-                  ic.field_x[6] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[6] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 80, "briefstrings,7");
                 if (null != var2) {
-                  ic.field_x[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 110, "briefstrings,8");
                 if (var2 != null) {
-                  ic.field_x[8] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[8] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 120, "briefstrings,9");
                 if (var2 != null) {
-                  ic.field_x[9] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[9] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 96, "briefstrings,10");
                 if (null != var2) {
-                  ic.field_x[10] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[10] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 98, "briefstrings,11");
                 if (null != var2) {
-                  ic.field_x[11] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[11] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 92, "briefstrings,12");
                 if (null != var2) {
-                  ic.field_x[12] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[12] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 71, "briefstrings,13");
                 if (null != var2) {
-                  ic.field_x[13] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[13] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 127, "briefstrings,14");
                 if (var2 != null) {
-                  ic.field_x[14] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[14] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 80, "briefstrings,15");
                 if (null != var2) {
-                  ic.field_x[15] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[15] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 111, "briefstrings,16");
                 if (var2 != null) {
-                  ic.field_x[16] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[16] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 112, "briefstrings,17");
                 if (var2 != null) {
-                  ic.field_x[17] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[17] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 90, "briefstrings,18");
                 if (var2 != null) {
-                  ic.field_x[18] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[18] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 83, "briefstrings,19");
                 if (var2 != null) {
-                  ic.field_x[19] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[19] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 109, "briefstrings,20");
                 if (var2 != null) {
-                  ic.field_x[20] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[20] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 97, "briefstrings,21");
                 if (var2 != null) {
-                  ic.field_x[21] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[21] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 102, "briefstrings,22");
                 if (null != var2) {
-                  ic.field_x[22] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[22] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 97, "briefstrings,23");
                 if (null != var2) {
-                  ic.field_x[23] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[23] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 116, "briefstrings,24");
                 if (null != var2) {
-                  ic.field_x[24] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[24] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 99, "briefstrings,25");
                 if (null != var2) {
-                  ic.field_x[25] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[25] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 104, "briefstrings,26");
                 if (var2 != null) {
-                  ic.field_x[26] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[26] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 86, "briefstrings,27");
                 if (null != var2) {
-                  ic.field_x[27] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[27] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 101, "briefstrings,28");
                 if (var2 != null) {
-                  ic.field_x[28] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[28] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 80, "briefstrings,29");
                 if (null != var2) {
-                  ic.field_x[29] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[29] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 78, "briefstrings,30");
                 if (var2 != null) {
-                  ic.field_x[30] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[30] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 71, "briefstrings,31");
                 if (null != var2) {
-                  ic.field_x[31] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[31] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 95, "briefstrings,32");
                 if (null != var2) {
-                  ic.field_x[32] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[32] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 93, "briefstrings,33");
                 if (null != var2) {
-                  ic.field_x[33] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[33] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 121, "briefstrings,34");
                 if (var2 != null) {
-                  ic.field_x[34] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[34] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 96, "briefstrings,35");
                 if (var2 != null) {
-                  ic.field_x[35] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[35] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 88, "briefstrings,36");
                 if (var2 != null) {
-                  ic.field_x[36] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[36] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 82, "briefstrings,37");
                 if (var2 != null) {
-                  ic.field_x[37] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[37] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 89, "briefstrings,38");
                 if (null != var2) {
-                  ic.field_x[38] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[38] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 73, "briefstrings,39");
                 if (null != var2) {
-                  ic.field_x[39] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[39] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 118, "briefstrings,40");
                 if (var2 != null) {
-                  ic.field_x[40] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[40] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 97, "briefstrings,41");
                 if (null != var2) {
-                  ic.field_x[41] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[41] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 126, "briefstrings,42");
                 if (null != var2) {
-                  ic.field_x[42] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[42] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 112, "briefstrings,43");
                 if (var2 != null) {
-                  ic.field_x[43] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[43] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 72, "briefstrings,44");
                 if (var2 != null) {
-                  ic.field_x[44] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[44] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 124, "briefstrings,45");
                 if (var2 != null) {
-                  ic.field_x[45] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[45] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 126, "briefstrings,46");
                 if (var2 != null) {
-                  ic.field_x[46] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[46] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 81, "briefstrings,47");
                 if (null != var2) {
-                  ic.field_x[47] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[47] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 85, "briefstrings,48");
                 if (null != var2) {
-                  ic.field_x[48] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[48] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 103, "briefstrings,49");
                 if (null != var2) {
-                  ic.field_x[49] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[49] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 83, "briefstrings,50");
                 if (null != var2) {
-                  ic.field_x[50] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[50] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 98, "briefstrings,51");
                 if (var2 != null) {
-                  ic.field_x[51] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[51] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 112, "briefstrings,52");
                 if (var2 != null) {
-                  ic.field_x[52] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[52] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 102, "briefstrings,53");
                 if (null != var2) {
-                  ic.field_x[53] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[53] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 81, "briefstrings,54");
                 if (var2 != null) {
-                  ic.field_x[54] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[54] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 95, "briefstrings,55");
                 if (var2 != null) {
-                  ic.field_x[55] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[55] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 112, "briefstrings,56");
                 if (null != var2) {
-                  ic.field_x[56] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[56] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 79, "briefstrings,57");
                 if (var2 != null) {
-                  ic.field_x[57] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[57] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 104, "briefstrings,58");
                 if (null != var2) {
-                  ic.field_x[58] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[58] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 73, "briefstrings,59");
                 if (var2 != null) {
-                  ic.field_x[59] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[59] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 94, "briefstrings,60");
                 if (null != var2) {
-                  ic.field_x[60] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[60] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 95, "briefstrings,61");
                 if (var2 != null) {
-                  ic.field_x[61] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[61] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 79, "briefstrings,62");
                 if (null != var2) {
-                  ic.field_x[62] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[62] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 110, "briefstrings,63");
                 if (var2 != null) {
-                  ic.field_x[63] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[63] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 77, "briefstrings,64");
                 if (var2 != null) {
-                  ic.field_x[64] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[64] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 113, "briefstrings,65");
                 if (var2 != null) {
-                  ic.field_x[65] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[65] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 84, "briefstrings,66");
                 if (var2 != null) {
-                  ic.field_x[66] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[66] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 112, "briefstrings,67");
                 if (var2 != null) {
-                  ic.field_x[67] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[67] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 105, "briefstrings,68");
                 if (var2 != null) {
-                  ic.field_x[68] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[68] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 108, "briefstrings,69");
                 if (var2 != null) {
-                  ic.field_x[69] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[69] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 74, "briefstrings,70");
                 if (null != var2) {
-                  ic.field_x[70] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[70] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 102, "briefstrings,71");
                 if (null != var2) {
-                  ic.field_x[71] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[71] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 91, "briefstrings,72");
                 if (null != var2) {
-                  ic.field_x[72] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[72] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 95, "briefstrings,73");
                 if (null != var2) {
-                  ic.field_x[73] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[73] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 106, "briefstrings,74");
                 if (null != var2) {
-                  ic.field_x[74] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[74] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 100, "briefstrings,75");
                 if (null != var2) {
-                  ic.field_x[75] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  ActionButtonStyle.field_x[75] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 102, "briefstrings,76");
                 if (null != var2) {
-                  ic.field_x[76] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  ActionButtonStyle.field_x[76] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 72, "briefstrings,77");
                 if (null != var2) {
-                  ic.field_x[77] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[77] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 104, "briefstrings,78");
                 if (var2 != null) {
-                  ic.field_x[78] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[78] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 90, "briefstrings,79");
                 if (null != var2) {
-                  ic.field_x[79] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[79] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 94, "briefstrings,80");
                 if (null != var2) {
-                  ic.field_x[80] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[80] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 126, "briefstrings,81");
                 if (var2 != null) {
-                  ic.field_x[81] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ActionButtonStyle.field_x[81] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 79, "diffeasy");
                 if (var2 != null) {
@@ -2160,7 +2160,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 99, "actII");
                 if (null != var2) {
-                  ah.field_D = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  PasswordFieldStyle.field_D = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 124, "actIII");
                 if (var2 != null) {
@@ -2252,7 +2252,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 78, "normalwarning");
                 if (null != var2) {
-                  dj.field_f = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  MeshMaterial.field_f = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 81, "acttext,0");
                 if (var2 != null) {

@@ -1626,7 +1626,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_optin_news", false);
                 if (var2 != null) {
-                  p.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_agreeterms", false);
                 if (null != var2) {
@@ -1686,7 +1686,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_displayname_tooltip", false);
                 if (var2 != null) {
-                  p.field_g = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_g = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_displayname_hint", false);
                 if (null != var2) {
@@ -1698,7 +1698,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_password_hint", false);
                 if (null != var2) {
-                  q.field_Kb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ContactListEntry.field_Kb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_password_confirm_tooltip", false);
                 if (null != var2) {
@@ -1986,7 +1986,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("loading_music", false);
                 if (var2 != null) {
-                  q.field_Nb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  ContactListEntry.field_Nb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("loading_instruments", false);
                 if (null != var2) {
@@ -2058,7 +2058,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("sound_colon", false);
                 if (var2 != null) {
-                  sk.field_d = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
+                  MarkerScaleStyle.field_d = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.a("music_colon", false);
                 if (var2 != null) {
@@ -2082,7 +2082,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("achievements", false);
                 if (var2 != null) {
-                  ra.field_j = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
+                  DelayedGamePacket.field_j = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.a("achievementsthisgame", false);
                 if (var2 != null) {
@@ -2812,7 +2812,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("fs_accept_beforeaccept", false);
                 if (null != var2) {
-                  p.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  BattleIndicatorBuffer.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("fs_button_accept", false);
                 if (var2 != null) {
@@ -2824,7 +2824,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("fs_button_cancel", false);
                 if (null != var2) {
-                  q.field_Ob = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
+                  ContactListEntry.field_Ob = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.a("fs_accept_aftercancel", false);
                 if (null != var2) {
@@ -2856,7 +2856,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("fs_unavailable_try_signed_applet", false);
                 if (var2 != null) {
-                  ra.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DelayedGamePacket.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("fs_focus", false);
                 if (null != var2) {

@@ -657,13 +657,13 @@ class UiWidget extends IntrusiveNode {
     }
 
     final static void c(byte param0) {
-        if (q.field_Jb == 10) {
+        if (ContactListEntry.field_Jb == 10) {
           ag.a(8468);
-          q.field_Jb = 11;
+          ContactListEntry.field_Jb = 11;
         } else {
           if (!TextNameCredentials.a((byte) -108)) {
             ag.a(8468);
-            q.field_Jb = 11;
+            ContactListEntry.field_Jb = 11;
           }
         }
         SoundCache.field_f = true;

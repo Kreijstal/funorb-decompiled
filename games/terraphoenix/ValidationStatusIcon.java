@@ -53,16 +53,16 @@ final class ValidationStatusIcon extends InteractiveWidget {
         return null;
     }
 
-    final static q findSecondaryContactByName(byte param0, String param1) {
+    final static ContactListEntry findSecondaryContactByName(byte param0, String param1) {
         String var2 = null;
-        q var3 = null;
+        ContactListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_7_0 = null;
         Object stackIn_10_0 = null;
-        q stackIn_17_0 = null;
+        ContactListEntry stackIn_17_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -78,15 +78,15 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           if (param1.length() == 0) {
             stackIn_7_0 = null;
-            return (q) (stackIn_7_0);
+            return (ContactListEntry) (stackIn_7_0);
           }
           var6 = (CharSequence) ((Object) param1);
           var2 = StripedProgressWidget.a(param0, var6);
           if (var2 == null) {
             stackIn_10_0 = null;
-            return (q) (stackIn_10_0);
+            return (ContactListEntry) (stackIn_10_0);
           }
-          var3 = (q) (WidgetContainer.field_z.get(71, (long)var2.hashCode()));
+          var3 = (ContactListEntry) (WidgetContainer.field_z.get(71, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Lb);
             var4 = StripedProgressWidget.a((byte) 124, var7);
@@ -94,7 +94,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (q) (WidgetContainer.field_z.findNextByKey((byte) -66));
+            var3 = (ContactListEntry) (WidgetContainer.field_z.findNextByKey((byte) -66));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

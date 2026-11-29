@@ -88,8 +88,8 @@ final class o {
         StripedProgressWidget.field_N = 0;
         bj.field_c = null;
         BattleProjectile.field_l = null;
-        var2 = lg.field_h;
-        lg.field_h = AlternateNumericNameCredentials.field_s;
+        var2 = ArmorDefinition.field_h;
+        ArmorDefinition.field_h = AlternateNumericNameCredentials.field_s;
         StandardContentDialog.field_kb.field_i = StandardContentDialog.field_kb.field_i + 1;
         if (param0 == 51) {
           StandardContentDialog.field_kb.field_l = 2;

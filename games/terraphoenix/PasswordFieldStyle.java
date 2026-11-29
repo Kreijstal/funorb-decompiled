@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ah extends ng {
+final class PasswordFieldStyle extends BeveledTextFieldStyle {
     static int field_A;
     static long field_z;
     static String field_D;
     static char[] field_E;
     static String field_C;
 
-    private ah(BitmapFont param0, int param1) {
+    private PasswordFieldStyle(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 
-    ah(int param0) {
+    PasswordFieldStyle(int param0) {
         this(WeightedObjectCache.field_e, param0);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawTextFieldBevel(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         int var5_int = 0;
         int var6 = 0;
@@ -104,7 +104,7 @@ final class ah extends ng {
         }
     }
 
-    final static SocketConnector a(String param0, int param1, int param2) {
+    final static SocketConnector createProxySocketConnector(String param0, int param1, int param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketConnector stackIn_3_0 = null;
@@ -135,10 +135,10 @@ final class ah extends ng {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearTextFieldStyleStatics(boolean param0) {
         if (param0) {
           String var2 = (String) null;
-          ah.a((String) null, -18, -98);
+          PasswordFieldStyle.createProxySocketConnector((String) null, -18, -98);
           field_D = null;
           field_E = null;
           field_C = null;

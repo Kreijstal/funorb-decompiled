@@ -64,7 +64,7 @@ final class nl {
             try {
               var3_int = -19 / ((param0 + 28) / 32);
               var4 = new java.net.URL(param2.getCodeBase(), param1);
-              var4 = bb.applyAppletSessionSettingsToUrl((byte) 119, var4, param2);
+              var4 = ArchiveLoadRequirement.applyAppletSessionSettingsToUrl((byte) 119, var4, param2);
               PcmResampler.a(param2, true, var4.toString(), 0);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -97,7 +97,7 @@ final class nl {
         }
     }
 
-    final static void a(int param0) {
+    final static void drawClientOverlayPane(int param0) {
         SoftwareRasterizer.fillRectangleAlpha(0, 74, 640, 406, 0, 192);
         if (param0 >= 72) {
           ArchiveRequest.field_B[bk.getSelectedVisibleMenuIndex(23196)].a(0, 0, 102);
@@ -178,7 +178,7 @@ final class nl {
           }
           return;
         }
-        nl.a(105);
+        nl.drawClientOverlayPane(105);
         ArchiveRequest.field_B[bk.getSelectedVisibleMenuIndex(23196)].a(0, 0, 102);
         SoftwareRasterizer.drawRectangleOutline(0, 74, 640, 406, 16777215);
         RasterStateSnapshot.field_j.draw(120, 76);

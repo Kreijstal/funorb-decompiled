@@ -408,7 +408,7 @@ final class EquipmentDefinition {
                               this.field_a = 61;
                             } else {
                               if (var2 == 11) {
-                                this.field_r = bb.field_h;
+                                this.field_r = ArchiveLoadRequirement.field_h;
                                 this.field_o = -1;
                                 this.field_g[0] = 100;
                                 this.field_p = 0;

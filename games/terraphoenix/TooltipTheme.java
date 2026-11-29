@@ -100,8 +100,8 @@ final class TooltipTheme {
           var11 = 1;
           if (var8 < var9 ||
             param1.indexOf("<br>") != -1) {
-            if (null == wg.field_h) {
-              wg.field_h = new String[16];
+            if (null == ArchiveLoadProgress.field_h) {
+              ArchiveLoadProgress.field_h = new String[16];
             }
             if (var8 >= var9) {
               var12 = var8;
@@ -109,11 +109,11 @@ final class TooltipTheme {
               var13 = var9 / var8;
               var12 = var8 + (-1 + var9 % var8 + var13) / var13 * 2;
             }
-            var11Lifetime1 = this.field_b.wrapText(param1, new int[]{var12}, wg.field_h);
+            var11Lifetime1 = this.field_b.wrapText(param1, new int[]{var12}, ArchiveLoadProgress.field_h);
             var9 = 0;
             var10 = var10 + var7 * (-1 + var11Lifetime1);
             for (var13Lifetime2 = 0; var13Lifetime2 < var11Lifetime1; var13Lifetime2++) {
-              var14 = this.field_b.stringWidth(wg.field_h[var13Lifetime2]);
+              var14 = this.field_b.stringWidth(ArchiveLoadProgress.field_h[var13Lifetime2]);
               if (var9 < var14) {
                 var9 = var14;
               }
@@ -150,7 +150,7 @@ final class TooltipTheme {
         StatefulWidgetStyle var6 = null;
         StatefulWidgetStyle var7 = null;
         f discarded$0 = null;
-        sk discarded$1 = null;
+        MarkerScaleStyle discarded$1 = null;
         StatefulWidgetStyle var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
@@ -204,7 +204,7 @@ final class TooltipTheme {
           var7.createStateStyleLayer(1, 3).setFrameSprites(Archive.createSolidColorSpriteArray(11184810, 4), (byte) 45).setTextColor(2236962, true);
           this.field_q = (WidgetActionListener) ((Object) new ea(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new f(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new sk(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$1 = new MarkerScaleStyle(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetStyle();
           var17.copyStyleTo(var8, -32);
           var8.createStateStyleLayer(0, 3).setFrameSprites(SecondaryNodeQueue.createSolidFrameSprites((byte) -81, 15658734, 10066329, 7829367), (byte) 45).setTextColor(1118481, true).setTextShadowColor(-19426, -1);

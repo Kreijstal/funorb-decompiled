@@ -88,7 +88,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param0) {
             field_W = (IndexedSprite[]) null;
           }
-          var4.listener = (WidgetActionListener) ((Object) new ic());
+          var4.listener = (WidgetActionListener) ((Object) new ActionButtonStyle());
           var5 = -6 + this.height;
           this.height = this.height + 38;
           var4.setBounds(var5, (byte) 80, -16 + (-14 + this.width), 15, 30);
@@ -129,7 +129,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (u.field_d == param1) {
-            var3 = ra.field_h;
+            var3 = DelayedGamePacket.field_h;
           } else {
             if (ProxySocketConnector.field_e != param1) {
               if (param1 == BattleProjectile.field_r) {
@@ -150,7 +150,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.y = 50;
           var4.width = this.width;
           var4.x = 0;
-          var4.listener = (WidgetActionListener) ((Object) new DefaultTextWidgetRenderer(ra.field_l, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var4.listener = (WidgetActionListener) ((Object) new DefaultTextWidgetRenderer(DelayedGamePacket.field_l, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild((byte) 95, var4);
           this.field_X = this.createCloseButton(false, RasterBuffer.field_e, (WidgetEventListener) (this));
           return;

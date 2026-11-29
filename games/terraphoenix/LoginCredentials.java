@@ -39,7 +39,7 @@ abstract class LoginCredentials {
         }
         wd.field_b = true;
         LoginCredentials.a(true, (byte) -126);
-        q.field_Jb = param0;
+        ContactListEntry.field_Jb = param0;
     }
 
     abstract void writeCredentials(byte param0, PacketBuffer param1);

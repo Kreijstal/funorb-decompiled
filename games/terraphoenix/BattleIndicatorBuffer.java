@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class p {
+final class BattleIndicatorBuffer {
     static BattleIndicator[] field_a;
     static String field_g;
     static String field_b;

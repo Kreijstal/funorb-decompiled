@@ -170,7 +170,7 @@ final class AgeValidator extends TextFieldValidator {
           StripedProgressWidget.field_L = 2147483647;
           ClientException.field_d = -2147483648;
           pb.field_b = 0;
-          ok.field_j = -2147483648;
+          AchievementProgressRequest.field_j = -2147483648;
           return;
         }
         ClientSharedState.field_c = new int[2 * param0];
@@ -200,7 +200,7 @@ final class AgeValidator extends TextFieldValidator {
           StripedProgressWidget.field_L = 2147483647;
           ClientException.field_d = -2147483648;
           pb.field_b = 0;
-          ok.field_j = -2147483648;
+          AchievementProgressRequest.field_j = -2147483648;
           return;
         }
         oa.field_c = new int[2 * param0];
@@ -239,7 +239,7 @@ final class AgeValidator extends TextFieldValidator {
         StripedProgressWidget.field_L = 2147483647;
         ClientException.field_d = -2147483648;
         pb.field_b = 0;
-        ok.field_j = -2147483648;
+        AchievementProgressRequest.field_j = -2147483648;
     }
 
     public static void clearDeclaredStaticReferences(byte param0) {

@@ -59,7 +59,7 @@ final class NineSliceFrame {
         }
         im.field_c = 127 & var3;
         stackIn_5_0 = ((128 & var3) != 0);
-        ng.field_s = stackIn_5_0;
+        BeveledTextFieldStyle.field_s = stackIn_5_0;
         SoundCache.field_d = var8.readUnsignedByte(-16384);
         AccountRegistrationPanel.field_Q = var8.readLong((byte) 78);
         if (im.field_c != 2) {

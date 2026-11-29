@@ -34,11 +34,11 @@ final class FullscreenNoticeType {
         if (param0 <= 52) {
           return false;
         }
-        if (q.field_Jb < 10) {
+        if (ContactListEntry.field_Jb < 10) {
           return false;
         }
         if (!ResizableModalDialog.field_R) {
-          return !ra.c((byte) 91) ? true : false;
+          return !DelayedGamePacket.c((byte) 91) ? true : false;
         }
         return false;
     }

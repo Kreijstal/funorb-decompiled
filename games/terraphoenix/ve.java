@@ -104,7 +104,7 @@ final class ve {
         }
     }
 
-    final static void a(Sprite param0, int param1, int param2, int param3, int param4) {
+    final static void drawDepthTestedBattleSprite(Sprite param0, int param1, int param2, int param3, int param4) {
         int var16 = 0;
         int incrementValue$2 = 0;
         int incrementValue$3 = 0;

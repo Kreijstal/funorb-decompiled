@@ -36,7 +36,7 @@ final class vf {
           }
           MidiPcmStream.field_Q = null;
           oe.field_a = param1;
-          ra.field_m = param5;
+          DelayedGamePacket.field_m = param5;
           GuestPlayConfirmationForm.field_H = param6;
           PcmPlayerPump.field_c = param2;
           IsaacCipher.field_f = SectorCacheStore.field_d;

@@ -27,7 +27,7 @@ abstract class ByteStorage {
             return;
           }
           for (var1_int = 0; 4 > var1_int; var1_int++) {
-            sj.field_a[var1_int] = new lg(var1_int);
+            sj.field_a[var1_int] = new ArmorDefinition(var1_int);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

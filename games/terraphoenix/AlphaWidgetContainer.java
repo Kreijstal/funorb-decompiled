@@ -121,11 +121,11 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           }
           for (var2 = 1; var2 < RichTextLayout.field_t; var2++) {
             for (var3 = RichTextLayout.field_t - 1; var2 <= var3; var3--) {
-              if (SecondaryNodeDeque.a(false, p.field_a[var3].field_a, 320, 240, p.field_a[var3].field_g) > SecondaryNodeDeque.a(false, p.field_a[-1 + var3].field_a, 320, 240, p.field_a[-1 + var3].field_g)) {
-                var5 = p.field_a[var3];
+              if (SecondaryNodeDeque.a(false, BattleIndicatorBuffer.field_a[var3].field_a, 320, 240, BattleIndicatorBuffer.field_a[var3].field_g) > SecondaryNodeDeque.a(false, BattleIndicatorBuffer.field_a[-1 + var3].field_a, 320, 240, BattleIndicatorBuffer.field_a[-1 + var3].field_g)) {
+                var5 = BattleIndicatorBuffer.field_a[var3];
                 var1 = var5;
-                p.field_a[var3] = p.field_a[var3 - 1];
-                p.field_a[var3 - 1] = var5;
+                BattleIndicatorBuffer.field_a[var3] = BattleIndicatorBuffer.field_a[var3 - 1];
+                BattleIndicatorBuffer.field_a[var3 - 1] = var5;
               }
             }
           }

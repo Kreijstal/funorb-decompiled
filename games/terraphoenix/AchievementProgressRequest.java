@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ok extends IntrusiveNode {
+final class AchievementProgressRequest extends IntrusiveNode {
     int field_m;
     boolean field_k;
     int[] field_l;
@@ -19,14 +19,14 @@ final class ok extends IntrusiveNode {
           SoundCache.a(0, param1);
           return var2;
         }
-        ok.a(false, -126);
+        AchievementProgressRequest.a(false, -126);
         var2Lifetime1 = new jh();
         qc.field_a.addFirst(var2Lifetime1, -16611);
         SoundCache.a(0, param1);
         return var2Lifetime1;
     }
 
-    ok() {
+    AchievementProgressRequest() {
         this.field_k = false;
     }
 

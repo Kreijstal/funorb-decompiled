@@ -95,7 +95,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ic var6 = null;
+        ActionButtonStyle var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -138,9 +138,9 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               this.field_K = new InteractiveWidget(IndexedSpriteState.field_j, (WidgetEventListener) (this));
             }
           }
-          this.field_N.listener = (WidgetActionListener) ((Object) new ng(10000536));
-          this.field_R.listener = (WidgetActionListener) ((Object) new ah(10000536));
-          var6 = new ic();
+          this.field_N.listener = (WidgetActionListener) ((Object) new BeveledTextFieldStyle(10000536));
+          this.field_R.listener = (WidgetActionListener) ((Object) new PasswordFieldStyle(10000536));
+          var6 = new ActionButtonStyle();
           this.field_F.listener = (WidgetActionListener) ((Object) var6);
           if (null != this.field_G) {
             this.field_G.listener = (WidgetActionListener) ((Object) var6);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sk implements WidgetActionListener {
+final class MarkerScaleStyle implements WidgetActionListener {
     private int field_e;
     private int field_i;
     private int field_j;
@@ -25,15 +25,15 @@ final class sk implements WidgetActionListener {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        wi var12 = null;
+        MarkerScaleWidget var12 = null;
         var11 = Terraphoenix.field_V;
         try {
-          if (param1 instanceof wi) {
+          if (param1 instanceof MarkerScaleWidget) {
             stackIn_4_0 = (UiWidget) (param1);
           } else {
             stackIn_4_0 = null;
           }
-          var12 = (wi) (stackIn_4_0);
+          var12 = (MarkerScaleWidget) (stackIn_4_0);
           if (var12 == null) {
           }
           SoftwareRasterizer.fillRectangle(param2 + param1.x, param1.y + param0, param1.width, param1.height, this.field_c);
@@ -42,10 +42,10 @@ final class sk implements WidgetActionListener {
           var9 = var12.field_K + (param0 + param1.y);
           SoftwareRasterizer.drawLine(var8, var9, var8 + var7, var9, this.field_j);
           if (param3 != -24381) {
-            sk.clearStaticReferences(false);
+            MarkerScaleStyle.clearStaticReferences(false);
           }
-          for (var10 = -1 + var12.g(1); var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var8 + var12.b(var10, 0) * var7 / var12.a(0), var9, this.field_e, this.field_h);
+          for (var10 = -1 + var12.getMarkerCount(1); var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var8 + var12.getMarkerPosition(var10, 0) * var7 / var12.getScaleMaximum(0), var9, this.field_e, this.field_h);
           }
           if (null == this.field_g) {
             return;
@@ -75,7 +75,7 @@ final class sk implements WidgetActionListener {
         }
     }
 
-    sk(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    MarkerScaleStyle(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_c = param4;
           this.field_f = param2;

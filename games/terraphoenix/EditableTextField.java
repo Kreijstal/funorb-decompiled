@@ -466,10 +466,10 @@ class EditableTextField extends InteractiveWidget {
           if (param0 != -12966) {
             EditableTextField.getRegistrationAgreementText((byte) -119);
           }
-          if (11 == q.field_Jb) {
+          if (11 == ContactListEntry.field_Jb) {
             ta.a(54);
           }
-          pg.a(ed.field_d, SoundCache.field_f, TutorialController.field_e, 101);
+          EnemyUnitDefinition.drawLoadingDialog(ed.field_d, SoundCache.field_f, TutorialController.field_e, 101);
           AccountNameAvailabilityValidator.drawRasterToCanvas(0, param1, 0, (byte) 116);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ej.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

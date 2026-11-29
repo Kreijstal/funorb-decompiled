@@ -11,7 +11,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
 
     abstract boolean isSoftReference(int param0);
 
-    final static void a(BattleState param0, int param1, int param2, int param3) {
+    final static void drawBattleIndicators(BattleState param0, int param1, int param2, int param3) {
         BattleIndicator dupTemp$0 = null;
         int stackIn_61_0 = 0;
         int stackIn_64_0 = 0;
@@ -79,46 +79,46 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             var5Lifetime1 = 1;
             var6 = 32;
             var7 = 32;
-            if (p.field_a[var4_intLifetime1].field_g < 0) {
+            if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g < 0) {
               var5Lifetime1 = 0;
               var7 = 1;
-              p.field_a[var4_intLifetime1].field_g = 0;
+              BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g = 0;
             }
-            if (p.field_a[var4_intLifetime1].field_g > param2) {
-              p.field_a[var4_intLifetime1].field_g = param2;
+            if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g > param2) {
+              BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g = param2;
               var7 = 1;
               var5Lifetime1 = 0;
             }
-            if (p.field_a[var4_intLifetime1].field_a < 40) {
+            if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a < 40) {
               var5Lifetime1 = 0;
               var6 = 1;
-              p.field_a[var4_intLifetime1].field_a = 40;
+              BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a = 40;
             }
-            if (param1 < p.field_a[var4_intLifetime1].field_a) {
-              p.field_a[var4_intLifetime1].field_a = param1;
+            if (param1 < BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a) {
+              BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a = param1;
               var6 = 1;
               var5Lifetime1 = 0;
             }
             if (var5Lifetime1 != 0 &&
-              ArmorSelection.field_b[p.field_a[var4_intLifetime1].field_g][p.field_a[var4_intLifetime1].field_a]) {
+              ArmorSelection.field_b[BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g][BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a]) {
               var7 = 1;
               var6 = 1;
               var5Lifetime1 = 0;
             }
             if (var5Lifetime1 == 0) {
-              var8 = p.field_a[var4_intLifetime1].field_g;
-              var9 = p.field_a[var4_intLifetime1].field_a;
+              var8 = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g;
+              var9 = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a;
               var10 = 32767;
-              var11 = p.field_a[var4_intLifetime1].field_g - p.field_a[var4_intLifetime1].field_i;
-              var12 = p.field_a[var4_intLifetime1].field_g + p.field_a[var4_intLifetime1].field_i;
-              var13 = -p.field_a[var4_intLifetime1].field_i + p.field_a[var4_intLifetime1].field_a;
+              var11 = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g - BattleIndicatorBuffer.field_a[var4_intLifetime1].field_i;
+              var12 = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_i;
+              var13 = -BattleIndicatorBuffer.field_a[var4_intLifetime1].field_i + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a;
               if (var11 < 0) {
                 var11 = 0;
               }
               if (param2 <= var12) {
                 var12 = param2;
               }
-              var14 = p.field_a[var4_intLifetime1].field_a + p.field_a[var4_intLifetime1].field_i;
+              var14 = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_i;
               if (var13 < 40) {
                 var13 = 40;
               }
@@ -128,7 +128,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
               for (var15 = var11; var12 >= var15; var15 = var15 + var6) {
                 for (var16 = var13; var14 >= var16; var16 = var16 + var7) {
                   if (!ArmorSelection.field_b[var15][var16]) {
-                    var17 = Math.abs(var15 - p.field_a[var4_intLifetime1].field_g) + Math.abs(var16 - p.field_a[var4_intLifetime1].field_a);
+                    var17 = Math.abs(var15 - BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g) + Math.abs(var16 - BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a);
                     if (var10 > var17) {
                       var9 = var16;
                       var10 = var17;
@@ -138,44 +138,44 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                 }
               }
               if (32767 == var10) {
-                dupTemp$0 = p.field_a[var4_intLifetime1];
+                dupTemp$0 = BattleIndicatorBuffer.field_a[var4_intLifetime1];
                 dupTemp$0.field_i = dupTemp$0.field_i + 32;
               } else {
-                p.field_a[var4_intLifetime1].field_g = var8;
-                p.field_a[var4_intLifetime1].field_a = var9;
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g = var8;
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a = var9;
               }
-              if (p.field_a[var4_intLifetime1].field_f == -1) {
-                p.field_a[var4_intLifetime1].field_f = p.field_a[var4_intLifetime1].field_g;
-                p.field_a[var4_intLifetime1].field_e = p.field_a[var4_intLifetime1].field_a;
+              if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f == -1) {
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g;
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a;
               } else {
-                if (var10 < p.field_a[var4_intLifetime1].field_i) {
-                  p.field_a[var4_intLifetime1].field_i = var10;
+                if (var10 < BattleIndicatorBuffer.field_a[var4_intLifetime1].field_i) {
+                  BattleIndicatorBuffer.field_a[var4_intLifetime1].field_i = var10;
                 }
-                p.field_a[var4_intLifetime1].field_f = (p.field_a[var4_intLifetime1].field_g + p.field_a[var4_intLifetime1].field_f) / 2;
-                p.field_a[var4_intLifetime1].field_e = (p.field_a[var4_intLifetime1].field_a + p.field_a[var4_intLifetime1].field_e) / 2;
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f = (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f) / 2;
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e = (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e) / 2;
               }
-              if (p.field_a[var4_intLifetime1].field_g - 31 <= 0) {
+              if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g - 31 <= 0) {
                 stackIn_61_0 = 0;
               } else {
-                stackIn_61_0 = -31 + p.field_a[var4_intLifetime1].field_g;
+                stackIn_61_0 = -31 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g;
               }
               var11Lifetime2 = stackIn_61_0;
-              if (param1 <= 31 + p.field_a[var4_intLifetime1].field_a) {
+              if (param1 <= 31 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a) {
                 stackIn_64_0 = param1;
               } else {
-                stackIn_64_0 = p.field_a[var4_intLifetime1].field_a + 31;
+                stackIn_64_0 = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a + 31;
               }
               var14Lifetime2 = stackIn_64_0;
-              if (param2 > p.field_a[var4_intLifetime1].field_g + 31) {
-                stackIn_67_0 = 31 + p.field_a[var4_intLifetime1].field_g;
+              if (param2 > BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g + 31) {
+                stackIn_67_0 = 31 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g;
               } else {
                 stackIn_67_0 = param2;
               }
               var12Lifetime2 = stackIn_67_0;
-              if (p.field_a[var4_intLifetime1].field_a - 31 <= 40) {
+              if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a - 31 <= 40) {
                 stackIn_70_0 = 40;
               } else {
-                stackIn_70_0 = p.field_a[var4_intLifetime1].field_a - 31;
+                stackIn_70_0 = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a - 31;
               }
               var13Lifetime2 = stackIn_70_0;
               for (var15Lifetime2 = var11Lifetime2; var15Lifetime2 <= var12Lifetime2; var15Lifetime2++) {
@@ -184,29 +184,29 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                 }
               }
             } else {
-              if (-1 != p.field_a[var4_intLifetime1].field_f) {
-                p.field_a[var4_intLifetime1].field_f = (p.field_a[var4_intLifetime1].field_f + p.field_a[var4_intLifetime1].field_g) / 2;
-                p.field_a[var4_intLifetime1].field_e = (p.field_a[var4_intLifetime1].field_e + p.field_a[var4_intLifetime1].field_a) / 2;
+              if (-1 != BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f) {
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f = (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g) / 2;
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e = (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a) / 2;
               } else {
-                p.field_a[var4_intLifetime1].field_f = p.field_a[var4_intLifetime1].field_g;
-                p.field_a[var4_intLifetime1].field_e = p.field_a[var4_intLifetime1].field_a;
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_g;
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_a;
               }
             }
             regionExit1: {
               var8Lifetime1 = 0;
-              if (p.field_a[var4_intLifetime1].field_b != 1 &&
-                p.field_a[var4_intLifetime1].field_b != 2 &&
-                p.field_a[var4_intLifetime1].field_b != 5 &&
-                p.field_a[var4_intLifetime1].field_b != 12) {
-                if (p.field_a[var4_intLifetime1].field_d != null) {
-                  if (p.field_a[var4_intLifetime1].field_d.field_E > AchievementUpdateRequest.field_p) {
+              if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b != 1 &&
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b != 2 &&
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b != 5 &&
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b != 12) {
+                if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d != null) {
+                  if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_E > AchievementUpdateRequest.field_p) {
                     var8Lifetime1 = 1;
                   }
-                  if (p.field_a[var4_intLifetime1].field_d.field_E < AchievementUpdateRequest.field_p) {
+                  if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_E < AchievementUpdateRequest.field_p) {
                     var8Lifetime1 = -1;
                   }
                 }
-                var9Lifetime1 = p.field_a[var4_intLifetime1].field_b;
+                var9Lifetime1 = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b;
                 if (var9Lifetime1 == 4) {
                   var9Lifetime1 = ValidationStatusIcon.field_M;
                 }
@@ -214,7 +214,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                   if (DefaultTextWidgetRenderer.field_o) {
                     regionExit3: {
                       if (var5Lifetime1 != 0) {
-                        if (p.field_a[var4_intLifetime1].field_d == param0.field_q) {
+                        if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d == param0.field_q) {
                           stackIn_98_0 = null;
                           stackIn_98_1 = param0.field_q;
                           if (stackIn_98_0 != stackIn_98_1) {
@@ -224,18 +224,18 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                         if (var9Lifetime1 != 4 &&
                           7 != var9Lifetime1 &&
                           var9Lifetime1 != 8) {
-                          QuickChatParameterType.field_b[var9Lifetime1].drawAdditive(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e, 128);
+                          QuickChatParameterType.field_b[var9Lifetime1].drawAdditive(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e, 128);
                           break regionExit2;
                         }
                       }
                     }
-                    QuickChatParameterType.field_b[var9Lifetime1].draw(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e);
+                    QuickChatParameterType.field_b[var9Lifetime1].draw(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e);
                   }
                 }
-                if (((p.field_a[var4_intLifetime1].field_d == param0.field_q)) &&
+                if (((BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d == param0.field_q)) &&
                   (!(!DefaultTextWidgetRenderer.field_o))) {
-                  SoftwareRasterizer.drawCircleOutline(16 + p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e + 16, 16, 16777215);
-                  SoftwareRasterizer.drawCircleOutline(16 + p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e + 16, 17, 255);
+                  SoftwareRasterizer.drawCircleOutline(16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + 16, 16, 16777215);
+                  SoftwareRasterizer.drawCircleOutline(16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + 16, 17, 255);
                 }
                 break regionExit1;
               }
@@ -244,111 +244,111 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                   param0.units[var9Lifetime1Lifetime1].field_Z != null) {
                   stackIn_119_0 = (param0.units[var9Lifetime1Lifetime1].field_ob) ? 0 : 1;
                   if (stackIn_119_0 == 1 &&
-                    param0.map.hasUnitLineOfSight((byte) -93, param0.units[var9Lifetime1Lifetime1], p.field_a[var4_intLifetime1].field_d)) {
+                    param0.map.hasUnitLineOfSight((byte) -93, param0.units[var9Lifetime1Lifetime1], BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d)) {
                     param0.units[var9Lifetime1Lifetime1].field_ob = true;
                   }
                 }
               }
-              if (p.field_a[var4_intLifetime1].field_d != null) {
-                if (AchievementUpdateRequest.field_p < p.field_a[var4_intLifetime1].field_d.field_E) {
+              if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d != null) {
+                if (AchievementUpdateRequest.field_p < BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_E) {
                   var8Lifetime1 = 1;
                 }
-                if (p.field_a[var4_intLifetime1].field_d.field_E < AchievementUpdateRequest.field_p) {
+                if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_E < AchievementUpdateRequest.field_p) {
                   var8Lifetime1 = -1;
                 }
               }
               if (DefaultTextWidgetRenderer.field_o) {
                 if (var5Lifetime1 != 0 && (param0.field_q == null ||
-                  !param0.map.hasUnitLineOfSight((byte) -93, param0.field_q, p.field_a[var4_intLifetime1].field_d))) {
-                  QuickChatParameterType.field_b[p.field_a[var4_intLifetime1].field_b].drawAdditive(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e, 128);
+                  !param0.map.hasUnitLineOfSight((byte) -93, param0.field_q, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d))) {
+                  QuickChatParameterType.field_b[BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b].drawAdditive(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e, 128);
                   break regionExit1;
                 }
-                QuickChatParameterType.field_b[p.field_a[var4_intLifetime1].field_b].draw(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e);
+                QuickChatParameterType.field_b[BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b].draw(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e);
                 if (param0.field_q != null &&
-                  param0.map.hasUnitLineOfSight((byte) -93, param0.field_q, p.field_a[var4_intLifetime1].field_d)) {
-                  SoftwareRasterizer.drawCircleOutline(16 + p.field_a[var4_intLifetime1].field_f, 16 + p.field_a[var4_intLifetime1].field_e, 16, 16711680);
-                  SoftwareRasterizer.drawCircleOutline(p.field_a[var4_intLifetime1].field_f + 16, 16 + p.field_a[var4_intLifetime1].field_e, 17, 8388608);
+                  param0.map.hasUnitLineOfSight((byte) -93, param0.field_q, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d)) {
+                  SoftwareRasterizer.drawCircleOutline(16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, 16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e, 16, 16711680);
+                  SoftwareRasterizer.drawCircleOutline(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + 16, 16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e, 17, 8388608);
                 }
               }
             }
             if (DefaultTextWidgetRenderer.field_o) {
               if (var8Lifetime1 == 1) {
-                QuickChatParameterType.field_b[9].draw(p.field_a[var4_intLifetime1].field_f, -8 + p.field_a[var4_intLifetime1].field_e);
+                QuickChatParameterType.field_b[9].draw(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, -8 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e);
               }
               if (var8Lifetime1 == -1) {
-                QuickChatParameterType.field_b[10].draw(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e + 8);
+                QuickChatParameterType.field_b[10].draw(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + 8);
               }
             }
-            if ((!(2 < p.field_a[var4_intLifetime1].field_b) ||
-              p.field_a[var4_intLifetime1].field_b == 5 ||
-              p.field_a[var4_intLifetime1].field_b == 6) && (var5Lifetime1 != 0 &&
+            if ((!(2 < BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b) ||
+              BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b == 5 ||
+              BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b == 6) && (var5Lifetime1 != 0 &&
               DefaultTextWidgetRenderer.field_o &&
-              AchievementUpdateRequest.field_p == p.field_a[var4_intLifetime1].field_d.field_E)) {
+              AchievementUpdateRequest.field_p == BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_E)) {
               var9Lifetime2 = 100;
               var10Lifetime1 = 110;
-              if (9 == p.field_a[var4_intLifetime1].field_d.field_t) {
+              if (9 == BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_t) {
                 var9Lifetime2 = 400;
               }
-              if (null != p.field_a[var4_intLifetime1].field_d.field_Z) {
+              if (null != BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_Z) {
                 var10Lifetime1 = 200;
               }
-              var11Lifetime1 = 31 * p.field_a[var4_intLifetime1].field_d.field_P / var9Lifetime2;
-              var12Lifetime1 = p.field_a[var4_intLifetime1].field_d.field_u * 31 / var10Lifetime1;
-              var13Lifetime1 = (p.field_a[var4_intLifetime1].field_d.field_m + p.field_a[var4_intLifetime1].field_d.field_u) * 31 / var10Lifetime1;
-              var14Lifetime1 = 31 * p.field_a[var4_intLifetime1].field_d.field_mb / var9Lifetime2;
-              var15Lifetime1 = (p.field_a[var4_intLifetime1].field_d.field_fb + p.field_a[var4_intLifetime1].field_d.field_J) * 31 / var10Lifetime1;
+              var11Lifetime1 = 31 * BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_P / var9Lifetime2;
+              var12Lifetime1 = BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_u * 31 / var10Lifetime1;
+              var13Lifetime1 = (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_m + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_u) * 31 / var10Lifetime1;
+              var14Lifetime1 = 31 * BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_mb / var9Lifetime2;
+              var15Lifetime1 = (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_fb + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_J) * 31 / var10Lifetime1;
               for (var16Lifetime1 = 0; var16Lifetime1 < 31; var16Lifetime1++) {
                 var17Lifetime1 = (int)(20.0 * Math.cos((double)(-(var14Lifetime1 / 2) + var16Lifetime1) * 0.07));
                 var18 = -(int)(20.0 * Math.sin(0.07 * (double)(-(var14Lifetime1 / 2) + var16Lifetime1)));
                 if (var16Lifetime1 < var11Lifetime1) {
-                  SoftwareRasterizer.fillCircle(16 - var17Lifetime1 + p.field_a[var4_intLifetime1].field_f, 16 + p.field_a[var4_intLifetime1].field_e + var18, 1, 16711680);
+                  SoftwareRasterizer.fillCircle(16 - var17Lifetime1 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, 16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + var18, 1, 16711680);
                 } else {
                   if (var14Lifetime1 > var16Lifetime1) {
-                    SoftwareRasterizer.fillCircle(p.field_a[var4_intLifetime1].field_f + (-var17Lifetime1 + 16), 16 + var18 + p.field_a[var4_intLifetime1].field_e, 1, 8388608);
+                    SoftwareRasterizer.fillCircle(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + (-var17Lifetime1 + 16), 16 + var18 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e, 1, 8388608);
                   }
                 }
                 var17Lifetime1Lifetime1 = (int)(Math.cos((double)(-(var15Lifetime1 / 2) + var16Lifetime1) * 0.07) * 20.0);
                 var18Lifetime1 = -(int)(Math.sin((double)(-(var15Lifetime1 / 2) + var16Lifetime1) * 0.07) * 20.0);
                 if (var12Lifetime1 > var16Lifetime1) {
-                  SoftwareRasterizer.fillCircle(var17Lifetime1Lifetime1 + (p.field_a[var4_intLifetime1].field_f + 16), 16 + var18Lifetime1 + p.field_a[var4_intLifetime1].field_e, 1, 65280);
+                  SoftwareRasterizer.fillCircle(var17Lifetime1Lifetime1 + (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + 16), 16 + var18Lifetime1 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e, 1, 65280);
                 } else {
                   if (var13Lifetime1 <= var16Lifetime1) {
                     if (var16Lifetime1 < var15Lifetime1) {
-                      SoftwareRasterizer.fillCircle(16 + var17Lifetime1Lifetime1 + p.field_a[var4_intLifetime1].field_f, 16 + var18Lifetime1 + p.field_a[var4_intLifetime1].field_e, 1, 32768);
+                      SoftwareRasterizer.fillCircle(16 + var17Lifetime1Lifetime1 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, 16 + var18Lifetime1 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e, 1, 32768);
                     }
                   } else {
-                    SoftwareRasterizer.fillCircle(16 + (p.field_a[var4_intLifetime1].field_f + var17Lifetime1Lifetime1), var18Lifetime1 + p.field_a[var4_intLifetime1].field_e + 16, 1, 255);
+                    SoftwareRasterizer.fillCircle(16 + (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + var17Lifetime1Lifetime1), var18Lifetime1 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + 16, 1, 255);
                   }
                 }
               }
             }
-            if (p.field_a[var4_intLifetime1].field_b == 0 &&
-              p.field_a[var4_intLifetime1].field_d != null &&
-              p.field_a[var4_intLifetime1].field_d.field_Z != null &&
+            if (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b == 0 &&
+              BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d != null &&
+              BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_Z != null &&
               IterableNodeHashTable.field_e) {
               var9Lifetime3 = 16777215;
               if (!DefaultTextWidgetRenderer.field_o &&
-                p.field_a[var4_intLifetime1].field_d != param0.field_q) {
+                BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d != param0.field_q) {
                 var9Lifetime3 = 9013641;
               }
-              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(1), p.field_a[var4_intLifetime1].field_f + 16, -1 + (6 + (16 + p.field_a[var4_intLifetime1].field_e)), 0, -1);
-              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(param3 + 11670), 16 + p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e + 16 + 6 + 1, 0, -1);
-              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(1), -1 + (p.field_a[var4_intLifetime1].field_f + 16), 6 + (16 + p.field_a[var4_intLifetime1].field_e), 0, -1);
-              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(param3 + 11670), 16 + (p.field_a[var4_intLifetime1].field_f + 1), 16 + p.field_a[var4_intLifetime1].field_e + 6, 0, -1);
-              AccountRequestState.field_f.drawCentred(p.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(param3 + 11670), 16 + p.field_a[var4_intLifetime1].field_f, 22 + p.field_a[var4_intLifetime1].field_e, var9Lifetime3, -1);
+              AccountRequestState.field_f.drawCentred(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(1), BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + 16, -1 + (6 + (16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e)), 0, -1);
+              AccountRequestState.field_f.drawCentred(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(param3 + 11670), 16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + 16 + 6 + 1, 0, -1);
+              AccountRequestState.field_f.drawCentred(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(1), -1 + (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + 16), 6 + (16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e), 0, -1);
+              AccountRequestState.field_f.drawCentred(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(param3 + 11670), 16 + (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + 1), 16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + 6, 0, -1);
+              AccountRequestState.field_f.drawCentred(BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d.field_Z.getRecruitNameWithRank(param3 + 11670), 16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, 22 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e, var9Lifetime3, -1);
             }
-            if (6 == p.field_a[var4_intLifetime1].field_b &&
-              p.field_a[var4_intLifetime1].field_d != null &&
+            if (6 == BattleIndicatorBuffer.field_a[var4_intLifetime1].field_b &&
+              BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d != null &&
               IterableNodeHashTable.field_e) {
               var9Lifetime4 = 255;
-              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, 16 + p.field_a[var4_intLifetime1].field_f, 16 + (p.field_a[var4_intLifetime1].field_e + 6 - 1), 0, -1);
-              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, p.field_a[var4_intLifetime1].field_f + 16, 6 + p.field_a[var4_intLifetime1].field_e + 17, 0, -1);
-              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, -1 + (p.field_a[var4_intLifetime1].field_f + 16), 6 + (16 + p.field_a[var4_intLifetime1].field_e), 0, -1);
-              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, 1 + (16 + p.field_a[var4_intLifetime1].field_f), 22 + p.field_a[var4_intLifetime1].field_e, 0, -1);
-              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, p.field_a[var4_intLifetime1].field_f + 16, 16 + (p.field_a[var4_intLifetime1].field_e + 6), var9Lifetime4, -1);
+              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, 16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f, 16 + (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + 6 - 1), 0, -1);
+              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + 16, 6 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + 17, 0, -1);
+              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, -1 + (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + 16), 6 + (16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e), 0, -1);
+              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, 1 + (16 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f), 22 + BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e, 0, -1);
+              AccountRequestState.field_f.drawCentred(AccountConnectionState.field_c, BattleIndicatorBuffer.field_a[var4_intLifetime1].field_f + 16, 16 + (BattleIndicatorBuffer.field_a[var4_intLifetime1].field_e + 6), var9Lifetime4, -1);
             }
             if (var5Lifetime1 != 0) {
-              p.field_a[var4_intLifetime1].field_d = null;
+              BattleIndicatorBuffer.field_a[var4_intLifetime1].field_d = null;
             }
           }
           return;

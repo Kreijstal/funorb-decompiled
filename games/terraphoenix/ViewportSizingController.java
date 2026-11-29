@@ -84,7 +84,7 @@ final class ViewportSizingController {
           this.field_j.resizeViewport(9887, var3, var2);
         }
         if (this.field_w > 0) {
-          ng.field_v = (this.field_w - ClientScreenState.field_j) / 2;
+          BeveledTextFieldStyle.field_v = (this.field_w - ClientScreenState.field_j) / 2;
         }
     }
 
@@ -111,7 +111,7 @@ final class ViewportSizingController {
             return stackIn_3_0;
           }
           if (var2_int > 63) {
-            stackIn_7_0 = lg.field_j;
+            stackIn_7_0 = ArmorDefinition.field_j;
             return stackIn_7_0;
           }
           var4 = 15 % ((44 - param0) / 54);
@@ -193,10 +193,10 @@ final class ViewportSizingController {
           return;
         }
         if (this.field_w > ClientScreenState.field_j) {
-          ng.field_v = (this.field_w - ClientScreenState.field_j) / 2;
+          BeveledTextFieldStyle.field_v = (this.field_w - ClientScreenState.field_j) / 2;
         } else {
           if (this.field_w > 0) {
-            ng.field_v = 0;
+            BeveledTextFieldStyle.field_v = 0;
           }
         }
         if (ClientScreenState.field_j != this.field_g ||

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dj {
+final class MeshMaterial {
     static boolean field_d;
     int field_b;
     static int field_a;
@@ -9,14 +9,14 @@ final class dj {
     static java.math.BigInteger field_c;
     static int field_e;
 
-    final static void b(int param0) {
+    final static void refreshSelectedClientPane(int param0) {
         if (param0 != -28186) {
-          dj.resetStaticState(86);
+          MeshMaterial.resetStaticState(86);
         }
         ArchiveRequest.field_B[bk.getSelectedVisibleMenuIndex(23196)].a(0, 0, 102);
     }
 
-    final static Sprite[] c(int param0) {
+    final static Sprite[] buildDecodedRgbSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -31,7 +31,7 @@ final class dj {
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = ProxyAuthenticationRequiredException.field_a[dg.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(ah.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[var2], DropTargetWidgetContainer.field_K[var2], MidiNoteMask.field_m[var2], ArchiveRequest.field_p[var2], var5);
+          var1[var2] = new Sprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[var2], DropTargetWidgetContainer.field_K[var2], MidiNoteMask.field_m[var2], ArchiveRequest.field_p[var2], var5);
         }
         if (param0 > -7) {
           field_a = 7;

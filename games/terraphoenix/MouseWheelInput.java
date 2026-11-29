@@ -18,9 +18,9 @@ abstract class MouseWheelInput {
         int var9 = 0;
         int var10 = 0;
         int var3 = bk.sampleFixedPointSine((byte) 92, param1);
-        int var4 = im.a(param1, true);
+        int var4 = im.sampleFixedPointSine(param1, true);
         int var5 = bk.sampleFixedPointSine((byte) 92, param0);
-        int var6 = im.a(param0, true);
+        int var6 = im.sampleFixedPointSine(param0, true);
         if (param2 == 0) {
           var7 = (int)((long)var5 * (long)var3 >> 16);
           var8 = (int)((long)var3 * (long)var6 >> 16);

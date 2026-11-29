@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ArchiveIndex {
-    static pg[] field_q;
+    static EnemyUnitDefinition[] field_q;
     int field_j;
     IntHashTable[] field_f;
     static String[] field_c;
@@ -36,7 +36,7 @@ final class ArchiveIndex {
         if (param0 < 111) {
           ArchiveIndex.resetStaticState((byte) 11);
         }
-        IndexedSprite var1 = new IndexedSprite(ah.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[0], DropTargetWidgetContainer.field_K[0], MidiNoteMask.field_m[0], ArchiveRequest.field_p[0], qc.field_b[0], ProxyAuthenticationRequiredException.field_a);
+        IndexedSprite var1 = new IndexedSprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[0], DropTargetWidgetContainer.field_K[0], MidiNoteMask.field_m[0], ArchiveRequest.field_p[0], qc.field_b[0], ProxyAuthenticationRequiredException.field_a);
         SocketConnector.a((byte) 79);
         return var1;
     }
@@ -285,7 +285,7 @@ final class ArchiveIndex {
 
     static {
         field_m = "Names should contain a maximum of 12 characters";
-        field_q = new pg[10];
+        field_q = new EnemyUnitDefinition[10];
         field_e = 1600;
     }
 }

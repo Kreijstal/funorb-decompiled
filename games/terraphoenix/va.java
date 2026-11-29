@@ -37,15 +37,15 @@ final class va {
         return ProxySocketConnector.isAppletStartupMarkerSet(dg.a(false), -15);
     }
 
-    final static Archive a(int param0, int param1) {
+    final static Archive openGameAssetArchive(int param0, int param1) {
         if (param1 < -114) {
           return StandardContentDialog.a(30, 1, false, false, param0, true);
         }
-        va.a(32, 78);
+        va.openGameAssetArchive(32, 78);
         return StandardContentDialog.a(30, 1, false, false, param0, true);
     }
 
-    final static void a(int param0, int param1, int param2, Sprite param3, BitmapFont param4, int param5, int param6, int param7, boolean param8, int param9, int param10) {
+    final static void configureMembershipNoticeFrame(int param0, int param1, int param2, Sprite param3, BitmapFont param4, int param5, int param6, int param7, boolean param8, int param9, int param10) {
         nl.field_a = param9;
         lm.field_b = param7;
         if (param8) {
@@ -57,7 +57,7 @@ final class va {
           StartupMesh.field_h = param1;
           fg.field_a = param5;
           TutorialController.field_h = param6;
-          p.field_e = param3;
+          BattleIndicatorBuffer.field_e = param3;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "va.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ',' + param10 + ')');
         }

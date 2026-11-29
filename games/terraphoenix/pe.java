@@ -9,16 +9,16 @@ final class pe {
     static AccountRequestState field_a;
     static int field_e;
 
-    final static void a(int param0, String param1, int param2, int param3, int param4, int param5, int param6, PlatformTaskDispatcher param7, int param8) {
+    final static void initializeArchiveServices(int param0, String param1, int param2, int param3, int param4, int param5, int param6, PlatformTaskDispatcher param7, int param8) {
         try {
           ArchiveRequest.field_v = param0;
           mc.field_b = param7;
           AlternateNumericNameCredentials.field_s = param3;
-          ng.field_y = param2;
+          BeveledTextFieldStyle.field_y = param2;
           ai.field_c = param8;
           InteractiveWidget.field_B = param1;
           AccountCreationResultPanel.field_wb = param5;
-          lg.field_h = param4;
+          ArmorDefinition.field_h = param4;
           if (param6 != 128) {
             field_d = (long[]) null;
           }
@@ -41,7 +41,7 @@ final class pe {
         }
     }
 
-    final static void a(int param0, BitmapFont param1, int param2, BitmapFont param3) {
+    final static void configureNoticeFonts(int param0, BitmapFont param1, int param2, BitmapFont param3) {
         if (param2 != 48) {
           return;
         }
@@ -50,7 +50,7 @@ final class pe {
           WeightedObjectCache.field_a = param3;
           ResearchScreen.field_c = param0;
           CachedArchiveSource.setNoticeCenter(SoftwareRasterizer.field_k / 2, 21361, SoftwareRasterizer.field_j / 2);
-          aj.a(param3.field_p + param3.field_u, param2 - 19653, param1.field_p + param1.field_u, param3.field_u, param1.field_u);
+          aj.configureNoticeTextMetrics(param3.field_p + param3.field_u, param2 - 19653, param1.field_p + param1.field_u, param3.field_u, param1.field_u);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "pe.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

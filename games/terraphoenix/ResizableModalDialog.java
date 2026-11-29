@@ -68,8 +68,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           var2_int = -1;
           if (SquadInventory.field_f == null) {
-            if (wg.field_l != null) {
-              var2_int = wg.field_l.length;
+            if (ArchiveLoadProgress.field_l != null) {
+              var2_int = ArchiveLoadProgress.field_l.length;
             }
           } else {
             var2_int = SquadInventory.field_f.length;
@@ -323,8 +323,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         AchievementNotification.field_o.draw(this.width + param0 - 90, 10 + param1);
-        gd.a(param1 + 35, BattleState.field_p, 5 + param0, 121, this.width - 10);
-        gd.a(-22 + (this.height + param1), qb.field_f, param0, 126, this.width);
+        gd.drawHorizontalThreeSlice(param1 + 35, BattleState.field_p, 5 + param0, 121, this.width - 10);
+        gd.drawHorizontalThreeSlice(-22 + (this.height + param1), qb.field_f, param0, 126, this.width);
         var4Lifetime2 = this.height - 79;
         var5Lifetime2 = 169;
         var6Lifetime2 = 127;
@@ -506,8 +506,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           var2_int = -1;
           if (SquadInventory.field_f == null) {
-            if (wg.field_l != null) {
-              var2_int = wg.field_l.length;
+            if (ArchiveLoadProgress.field_l != null) {
+              var2_int = ArchiveLoadProgress.field_l.length;
             }
           } else {
             var2_int = SquadInventory.field_f.length;

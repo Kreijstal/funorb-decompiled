@@ -219,7 +219,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             return stackIn_4_0;
           }
           if (255 < var2_int) {
-            stackIn_8_0 = lg.field_j;
+            stackIn_8_0 = ArmorDefinition.field_j;
             return stackIn_8_0;
           }
           var3 = nc.a(14352, param0, (char)param1);

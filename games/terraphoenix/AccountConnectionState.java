@@ -8,17 +8,17 @@ final class AccountConnectionState {
     static BufferedSocket field_e;
     static String field_d;
 
-    final static dj[] readLogoMaterials(int param0, BitPacketBuffer param1) {
+    final static MeshMaterial[] readLogoMaterials(int param0, BitPacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         int var3 = 0;
-        dj[] var4 = null;
-        dj var6_ref_dj = null;
+        MeshMaterial[] var4 = null;
+        MeshMaterial var6_ref_dj = null;
         int var6 = 0;
         int var7 = 0;
         Object stackIn_3_0 = null;
-        dj[] stackIn_6_0 = null;
-        dj[] stackIn_15_0 = null;
+        MeshMaterial[] stackIn_6_0 = null;
+        MeshMaterial[] stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -29,12 +29,12 @@ final class AccountConnectionState {
           var2_int = param1.readBits(false, 8);
           if (0 < var2_int) {
             stackIn_3_0 = null;
-            return (dj[]) (stackIn_3_0);
+            return (MeshMaterial[]) (stackIn_3_0);
           }
           var3 = param1.readBits(false, 12);
-          var4 = new dj[var3];
+          var4 = new MeshMaterial[var3];
           if (param0 != -25831) {
-            stackIn_6_0 = (dj[]) null;
+            stackIn_6_0 = (MeshMaterial[]) null;
             return stackIn_6_0;
           }
           for (var5 = 0; var3 > var5; var5++) {
@@ -42,7 +42,7 @@ final class AccountConnectionState {
               var6 = param1.readBits(false, ScoreSubmission.b(2, var5 - 1));
               var4[var5] = var4[var6];
             } else {
-              var6_ref_dj = new dj();
+              var6_ref_dj = new MeshMaterial();
               param1.readBits(false, 24);
               param1.readBits(false, 24);
               var6_ref_dj.field_b = param1.readBits(false, 24);

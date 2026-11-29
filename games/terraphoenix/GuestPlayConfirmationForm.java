@@ -3,7 +3,7 @@
  */
 final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetActivationListener {
     private InteractiveWidget field_J;
-    static ok field_K;
+    static AchievementProgressRequest field_K;
     private InteractiveWidget field_G;
     static String field_H;
     private InteractiveWidget field_F;
@@ -139,7 +139,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_F = new InteractiveWidget(IndexedSpriteState.field_j, (WidgetEventListener) null);
         this.field_G = new InteractiveWidget(sl.field_f, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(aj.field_c, (WidgetEventListener) null);
-        ic var1 = new ic();
+        ActionButtonStyle var1 = new ActionButtonStyle();
         this.field_F.listener = (WidgetActionListener) ((Object) var1);
         this.field_G.listener = (WidgetActionListener) ((Object) var1);
         this.field_J.listener = (WidgetActionListener) ((Object) var1);

@@ -8,7 +8,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (ClientSharedState.mouseHandler != null) {
-            ng.field_t = 0;
+            BeveledTextFieldStyle.field_t = 0;
             ie.mouseX = -1;
             ResearchScreen.mouseY = -1;
             sj.field_c = true;
@@ -21,7 +21,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
           if (null != ClientSharedState.mouseHandler) {
-            ng.field_t = 0;
+            BeveledTextFieldStyle.field_t = 0;
             ie.mouseX = param0.getX();
             ResearchScreen.mouseY = param0.getY();
             sj.field_c = true;
@@ -66,7 +66,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (null != ClientSharedState.mouseHandler) {
-            ng.field_t = 0;
+            BeveledTextFieldStyle.field_t = 0;
             IsaacCipher.field_l = param0.getX();
             MusicPatch.field_i = param0.getY();
             BrowserCookieSupport.correctedCurrentTimeMillis(1000);
@@ -124,7 +124,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           if (ClientSharedState.mouseHandler != null) {
-            ng.field_t = 0;
+            BeveledTextFieldStyle.field_t = 0;
             wa.field_p = 0;
             sj.field_c = true;
             var2_int = param0.getModifiers();
@@ -160,7 +160,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (null != ClientSharedState.mouseHandler) {
-            ng.field_t = 0;
+            BeveledTextFieldStyle.field_t = 0;
             ie.mouseX = param0.getX();
             ResearchScreen.mouseY = param0.getY();
             sj.field_c = true;
@@ -173,7 +173,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
           if (ClientSharedState.mouseHandler != null) {
-            ng.field_t = 0;
+            BeveledTextFieldStyle.field_t = 0;
             ie.mouseX = param0.getX();
             ResearchScreen.mouseY = param0.getY();
             sj.field_c = true;

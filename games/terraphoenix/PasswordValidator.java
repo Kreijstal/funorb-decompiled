@@ -8,7 +8,7 @@ final class PasswordValidator extends TextFieldValidator {
     static String[] field_n;
     static int field_o;
     static Archive field_q;
-    static wg field_v;
+    static ArchiveLoadProgress field_v;
     static String[] field_r;
     static String field_u;
     static int[] field_m;

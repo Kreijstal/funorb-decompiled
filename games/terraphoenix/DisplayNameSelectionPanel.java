@@ -165,16 +165,16 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetActionListener) null);
         this.field_J = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ra.field_l, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedObjectCache.field_e.field_s, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(DelayedGamePacket.field_l, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedObjectCache.field_e.field_s, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(GameLoginFlow.field_f, var1, (WidgetEventListener) null);
         this.field_K = new InteractiveWidget(BattleUnit.field_lb, (WidgetEventListener) null);
         this.field_O = new InteractiveWidget(lf.field_d, (WidgetEventListener) null);
-        this.field_J.field_x = p.field_g;
+        this.field_J.field_x = BattleIndicatorBuffer.field_g;
         this.field_J.setFieldValidator(new AccountNameAvailabilityValidator(this.field_J), 5859);
         this.field_K.field_A = false;
-        this.field_K.listener = (WidgetActionListener) ((Object) new ic());
+        this.field_K.listener = (WidgetActionListener) ((Object) new ActionButtonStyle());
         this.field_O.listener = (WidgetActionListener) ((Object) new qh());
-        this.field_J.listener = (WidgetActionListener) ((Object) new ng(10000536));
+        this.field_J.listener = (WidgetActionListener) ((Object) new BeveledTextFieldStyle(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;

@@ -256,7 +256,7 @@ final class NanoFrameTimer extends FrameTimer {
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder1 = true;
             if (var2_int < NameSuggestionsPanel.field_J) {
-              stackIn_11_0 = ra.field_i[var2_int].field_l;
+              stackIn_11_0 = DelayedGamePacket.field_i[var2_int].field_l;
               stackIn_11_1 = param0.field_l;
               if (var5 != 0) {
                 if (stackIn_11_0 <= stackIn_11_1) {
@@ -266,7 +266,7 @@ final class NanoFrameTimer extends FrameTimer {
               }
               else {
                 if (stackIn_11_0 == stackIn_11_1) {
-                  dupTemp$0 = ra.field_i[var2_int].a(2);
+                  dupTemp$0 = DelayedGamePacket.field_i[var2_int].a(2);
                   je.field_a[dupTemp$0] = je.field_a[dupTemp$0] + 1;
                 }
                 var2_int++;
@@ -289,8 +289,8 @@ final class NanoFrameTimer extends FrameTimer {
             stackIn_27_0 = ~param0.field_l;
             if (var5 == 0) {
               boolean decompiledFrameRemainder0 = true;
-              if (stackIn_27_0 == ~ra.field_i[var3].field_l) {
-                var4 = ra.field_i[var3].a(2);
+              if (stackIn_27_0 == ~DelayedGamePacket.field_i[var3].field_l) {
+                var4 = DelayedGamePacket.field_i[var3].a(2);
                 if (bl.field_f < je.field_a[var4]) {
                   je.field_a[var4] = je.field_a[var4] - 1;
                   decompiledFrameRemainder0 = false;
@@ -299,7 +299,7 @@ final class NanoFrameTimer extends FrameTimer {
               if (decompiledFrameRemainder0) {
                 incrementValue$2 = var2_int;
                 var2_int++;
-                ra.field_i[incrementValue$2] = ra.field_i[var3];
+                DelayedGamePacket.field_i[incrementValue$2] = DelayedGamePacket.field_i[var3];
               }
               var3++;
               continue;
@@ -312,7 +312,7 @@ final class NanoFrameTimer extends FrameTimer {
           NameSuggestionsPanel.field_J = stackIn_27_0;
           fieldTemp$3 = NameSuggestionsPanel.field_J;
           NameSuggestionsPanel.field_J = NameSuggestionsPanel.field_J + 1;
-          ra.field_i[fieldTemp$3] = param0;
+          DelayedGamePacket.field_i[fieldTemp$3] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

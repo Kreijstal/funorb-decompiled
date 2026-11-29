@@ -94,7 +94,7 @@ final class gj {
           if (AccountRequestState.field_e != null) {
             TextFieldValidator.field_l.writePrefixedString(AccountRequestState.field_e, -108);
           }
-          ea.a(SquadMemberProfile.field_o, nc.field_c, 0, dj.field_c, TextFieldValidator.field_l);
+          ea.a(SquadMemberProfile.field_o, nc.field_c, 0, MeshMaterial.field_c, TextFieldValidator.field_l);
           TextFieldValidator.field_l.backpatchShortLength(-var5_int + TextFieldValidator.field_l.position, -20125);
           IntHashTable.a(-1, param2 - 1);
           return;
@@ -126,20 +126,20 @@ final class gj {
             field_a = -15;
           }
           for (var4_int = 0; RichTextLayout.field_t > var4_int; var4_int++) {
-            if (param1 >= p.field_a[var4_int].field_f &&
-              p.field_a[var4_int].field_f + 32 >= param1 &&
-              param3 >= p.field_a[var4_int].field_e &&
-              p.field_a[var4_int].field_e + 32 >= param3 &&
-              null != p.field_a[var4_int].field_d) {
-              if (!p.field_a[var4_int].field_d.field_k &&
-                p.field_a[var4_int].field_d.field_C != 0) {
-                sj.field_b = (p.field_a[var4_int].field_d.field_i - p.field_a[var4_int].field_d.field_gb) * 32;
-                lg.field_c = (p.field_a[var4_int].field_d.field_i + p.field_a[var4_int].field_d.field_gb) * 16;
-                AchievementUpdateRequest.field_p = p.field_a[var4_int].field_d.field_R;
+            if (param1 >= BattleIndicatorBuffer.field_a[var4_int].field_f &&
+              BattleIndicatorBuffer.field_a[var4_int].field_f + 32 >= param1 &&
+              param3 >= BattleIndicatorBuffer.field_a[var4_int].field_e &&
+              BattleIndicatorBuffer.field_a[var4_int].field_e + 32 >= param3 &&
+              null != BattleIndicatorBuffer.field_a[var4_int].field_d) {
+              if (!BattleIndicatorBuffer.field_a[var4_int].field_d.field_k &&
+                BattleIndicatorBuffer.field_a[var4_int].field_d.field_C != 0) {
+                sj.field_b = (BattleIndicatorBuffer.field_a[var4_int].field_d.field_i - BattleIndicatorBuffer.field_a[var4_int].field_d.field_gb) * 32;
+                ArmorDefinition.field_c = (BattleIndicatorBuffer.field_a[var4_int].field_d.field_i + BattleIndicatorBuffer.field_a[var4_int].field_d.field_gb) * 16;
+                AchievementUpdateRequest.field_p = BattleIndicatorBuffer.field_a[var4_int].field_d.field_R;
               } else {
-                sj.field_b = (-p.field_a[var4_int].field_d.field_H + p.field_a[var4_int].field_d.field_F) * 32;
-                lg.field_c = 16 * (p.field_a[var4_int].field_d.field_H + p.field_a[var4_int].field_d.field_F);
-                AchievementUpdateRequest.field_p = p.field_a[var4_int].field_d.field_E;
+                sj.field_b = (-BattleIndicatorBuffer.field_a[var4_int].field_d.field_H + BattleIndicatorBuffer.field_a[var4_int].field_d.field_F) * 32;
+                ArmorDefinition.field_c = 16 * (BattleIndicatorBuffer.field_a[var4_int].field_d.field_H + BattleIndicatorBuffer.field_a[var4_int].field_d.field_F);
+                AchievementUpdateRequest.field_p = BattleIndicatorBuffer.field_a[var4_int].field_d.field_E;
               }
               MusicPatch.playIndexedSoundEffectWithIntGuard(69, 33);
               return true;
@@ -175,8 +175,8 @@ final class gj {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          pe.a(param3, param4, 48, param17);
-          aj.a(param7, -19605, param5, param15, param12);
+          pe.configureNoticeFonts(param3, param4, 48, param17);
+          aj.configureNoticeTextMetrics(param7, -19605, param5, param15, param12);
           CachedArchiveSource.setNoticeCenter(param8, param2 ^ 21361, param19);
           LoginPanel.a(param0, param1, param13, param9, -128, param11);
           PasswordValidator.configureNoticePanelFrame(param10, param14, param16, -1);

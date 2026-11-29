@@ -55,7 +55,7 @@ final class SquadMemberProfile {
           }
           try {
             if (StripedProgressWidget.field_N == 0) {
-              bj.field_c = mc.field_b.requestDirectSocket(lg.field_h, InteractiveWidget.field_B, (byte) 60);
+              bj.field_c = mc.field_b.requestDirectSocket(ArmorDefinition.field_h, InteractiveWidget.field_B, (byte) 60);
               StripedProgressWidget.field_N = StripedProgressWidget.field_N + 1;
             }
             if (1 == StripedProgressWidget.field_N) {
@@ -70,7 +70,7 @@ final class SquadMemberProfile {
             if (StripedProgressWidget.field_N == 2) {
               BattleProjectile.field_l = new BufferedSocket((java.net.Socket) (bj.field_c.result), mc.field_b);
               var2 = new PacketBuffer(13);
-              EditableTextField.writeClientVersionHeader(ng.field_y, -25563, var2, AccountCreationResultPanel.field_wb, ai.field_c);
+              EditableTextField.writeClientVersionHeader(BeveledTextFieldStyle.field_y, -25563, var2, AccountCreationResultPanel.field_wb, ai.field_c);
               var2.writeByte(15, -121);
               var2.writeInt(ArchiveRequest.field_v, 8959);
               BattleProjectile.field_l.enqueueWrite(13, 0, (byte) -97, var2.payload);
@@ -245,7 +245,7 @@ final class SquadMemberProfile {
 
     final static void drawSharedPanelFrame(int param0) {
         int var1 = LevelEditor.getSharedPanelWidth(-1);
-        int var2 = mc.a(55);
+        int var2 = mc.getSharedPanelHeight(55);
         FullscreenFocusCanvas.field_a.drawFrame(var1 + (LoginCredentials.field_e << 1), vi.field_o - LoginCredentials.field_e, var2 + (InteractiveWidget.field_D << 1), 0, -InteractiveWidget.field_D + jh.field_m);
         if (param0 != -6513) {
           field_p = (String) null;

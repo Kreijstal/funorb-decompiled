@@ -90,7 +90,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var11 = new Sprite(4 + AccountConnectionState.field_a.field_r, 4 + AccountConnectionState.field_a.field_t);
             var11.bindAsRenderTarget();
             AccountConnectionState.field_a.drawGrayModulated(2, 2, me.field_k);
-            wa.a(var11, 0, var11.field_t, 93, 1, 0, 2, var11.field_r);
+            wa.expandSpriteOutline(var11, 0, var11.field_t, 93, 1, 0, 2, var11.field_r);
             AccountConnectionState.field_a = var11;
             ve.field_a = AccountConnectionState.field_a.copyMirroredHorizontally();
             var12 = new Sprite(195, 221);
@@ -102,13 +102,13 @@ final class ValidationStatusWidget extends RichTextWidget {
             ClientScreenState.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, param0 - 28419, WidgetStyleLayer.field_j), var6, 130, 16777215, -1);
             Archive.field_i.drawCentred(sl.field_c, var6, 180, 16777215, -1);
             ClientScreenState.field_m.drawCentred(DirectByteStorage.field_k, var6, 200, 16777215, -1);
-            wa.a(var12, 0, var12.field_t, param0 - 28307, 1, 0, 3, var12.field_r);
+            wa.expandSpriteOutline(var12, 0, var12.field_t, param0 - 28307, 1, 0, 3, var12.field_r);
             NumericNameCredentials.field_m.bindAsRenderTarget();
             var12.draw(18 - NumericNameCredentials.field_m.field_p, 241 - NumericNameCredentials.field_m.field_v);
             for (var7 = 0; var7 < vi.field_j.length; var7++) {
-              wg.field_l[var7].bindAsRenderTarget();
-              ClientScreenState.field_m.drawParagraph(vi.field_j[var7], 3, 3, -6 + wg.field_l[var7].field_r, wg.field_l[var7].field_t - 6, me.field_k, -1, 1, 1, ClientScreenState.field_m.field_s + ClientScreenState.field_m.field_p);
-              wa.a(wg.field_l[var7], 0, wg.field_l[var7].field_t, 69, 1, 0, 3, wg.field_l[var7].field_r);
+              ArchiveLoadProgress.field_l[var7].bindAsRenderTarget();
+              ClientScreenState.field_m.drawParagraph(vi.field_j[var7], 3, 3, -6 + ArchiveLoadProgress.field_l[var7].field_r, ArchiveLoadProgress.field_l[var7].field_t - 6, me.field_k, -1, 1, 1, ClientScreenState.field_m.field_s + ClientScreenState.field_m.field_p);
+              wa.expandSpriteOutline(ArchiveLoadProgress.field_l[var7], 0, ArchiveLoadProgress.field_l[var7].field_t, 69, 1, 0, 3, ArchiveLoadProgress.field_l[var7].field_r);
             }
             vi.field_j = null;
             Bzip2State.field_s = MidiNoteMask.field_p.copy();
@@ -125,7 +125,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (Archive.field_d == null) {
             return;
           }
-          if (null != p.field_e &&
+          if (null != BattleIndicatorBuffer.field_e &&
             null != Archive.field_i) {
             var28 = SoftwareRasterizer.field_i;
             var2Lifetime1 = SoftwareRasterizer.field_k;
@@ -143,50 +143,50 @@ final class ValidationStatusWidget extends RichTextWidget {
               lm.field_b = lm.field_b + var9_int;
               EmailFormatValidator.field_q = EmailFormatValidator.field_q - var9_int;
               var7Lifetime1 = var7Lifetime1 + var9_int;
-              p.field_e.field_p = p.field_e.field_p + var9_int;
+              BattleIndicatorBuffer.field_e.field_p = BattleIndicatorBuffer.field_e.field_p + var9_int;
               var5 = var5 + var9_int * 2;
-              p.field_e.field_q = p.field_e.field_q + 2 * var9_int;
+              BattleIndicatorBuffer.field_e.field_q = BattleIndicatorBuffer.field_e.field_q + 2 * var9_int;
             }
             var8 -= 3;
             var6Lifetime1 += 6;
-            if (var5 + var7Lifetime1 > p.field_e.field_q) {
-              var9_intLifetime1 = var5 + var7Lifetime1 - p.field_e.field_q;
+            if (var5 + var7Lifetime1 > BattleIndicatorBuffer.field_e.field_q) {
+              var9_intLifetime1 = var5 + var7Lifetime1 - BattleIndicatorBuffer.field_e.field_q;
               var5 = var5 + 2 * var9_intLifetime1;
               EmailFormatValidator.field_q = EmailFormatValidator.field_q - var9_intLifetime1;
               lm.field_b = lm.field_b + var9_intLifetime1;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
-              p.field_e.field_p = p.field_e.field_p + var9_intLifetime1;
-              p.field_e.field_q = p.field_e.field_q + var9_intLifetime1 * 2;
+              BattleIndicatorBuffer.field_e.field_p = BattleIndicatorBuffer.field_e.field_p + var9_intLifetime1;
+              BattleIndicatorBuffer.field_e.field_q = BattleIndicatorBuffer.field_e.field_q + var9_intLifetime1 * 2;
             }
             if (var8 < 0) {
               var9_intLifetime2 = -var8;
               StartupMesh.field_h = StartupMesh.field_h + var9_intLifetime2;
-              p.field_e.field_u = p.field_e.field_u + var9_intLifetime2 * 2;
+              BattleIndicatorBuffer.field_e.field_u = BattleIndicatorBuffer.field_e.field_u + var9_intLifetime2 * 2;
               TutorialController.field_h = TutorialController.field_h - var9_intLifetime2;
               var6Lifetime1 = var6Lifetime1 + var9_intLifetime2 * 2;
-              p.field_e.field_v = p.field_e.field_v + var9_intLifetime2;
+              BattleIndicatorBuffer.field_e.field_v = BattleIndicatorBuffer.field_e.field_v + var9_intLifetime2;
               var8 = var8 + var9_intLifetime2;
             }
-            if (var8 + var6Lifetime1 > p.field_e.field_u) {
-              var9_intLifetime3 = -p.field_e.field_u + (var6Lifetime1 + var8);
+            if (var8 + var6Lifetime1 > BattleIndicatorBuffer.field_e.field_u) {
+              var9_intLifetime3 = -BattleIndicatorBuffer.field_e.field_u + (var6Lifetime1 + var8);
               var8 = var8 + var9_intLifetime3;
-              p.field_e.field_u = p.field_e.field_u + var9_intLifetime3 * 2;
+              BattleIndicatorBuffer.field_e.field_u = BattleIndicatorBuffer.field_e.field_u + var9_intLifetime3 * 2;
               StartupMesh.field_h = StartupMesh.field_h + var9_intLifetime3;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime3;
-              p.field_e.field_v = p.field_e.field_v + var9_intLifetime3;
+              BattleIndicatorBuffer.field_e.field_v = BattleIndicatorBuffer.field_e.field_v + var9_intLifetime3;
               TutorialController.field_h = TutorialController.field_h - var9_intLifetime3;
             }
-            p.field_e.normalizeCanvas();
-            var9 = new Sprite(p.field_e.field_q, p.field_e.field_u);
+            BattleIndicatorBuffer.field_e.normalizeCanvas();
+            var9 = new Sprite(BattleIndicatorBuffer.field_e.field_q, BattleIndicatorBuffer.field_e.field_u);
             var9.bindAsRenderTarget();
             Archive.field_i.drawParagraph(var14, lm.field_b, StartupMesh.field_h, nl.field_a, fg.field_a, 16777215, -1, 1, 1, Archive.field_i.field_p + Archive.field_i.field_s);
-            wa.a(var9, 0, var9.field_u, -86, 1, 0, 3, var9.field_q);
-            p.field_e.bindAsRenderTarget();
+            wa.expandSpriteOutline(var9, 0, var9.field_u, -86, 1, 0, 3, var9.field_q);
+            BattleIndicatorBuffer.field_e.bindAsRenderTarget();
             var9.draw(0, 0);
             GameApplet.field_b = new Sprite(640, 480);
             GameApplet.field_b.bindAsRenderTarget();
-            p.field_e.drawRotated(EmailFormatValidator.field_q + (p.field_e.field_q >> 1), TutorialController.field_h + (p.field_e.field_u >> 1), ConfirmedEmailAvailabilityValidator.field_p, 4096);
-            p.field_e = null;
+            BattleIndicatorBuffer.field_e.drawRotated(EmailFormatValidator.field_q + (BattleIndicatorBuffer.field_e.field_q >> 1), TutorialController.field_h + (BattleIndicatorBuffer.field_e.field_u >> 1), ConfirmedEmailAvailabilityValidator.field_p, 4096);
+            BattleIndicatorBuffer.field_e = null;
             GameApplet.field_b.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(rb.field_a);
@@ -202,7 +202,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             jh.field_p = null;
             var16.bindAsRenderTarget();
             ClientScreenState.field_m.drawParagraph(var5_ref_String, 3, 3, -6 + var16.field_r, -6 + var16.field_t, 16777215, -1, 0, 1, ClientScreenState.field_m.field_s + ClientScreenState.field_m.field_p);
-            wa.a(var16, 0, var16.field_t, -101, 1, 0, 3, var16.field_r);
+            wa.expandSpriteOutline(var16, 0, var16.field_t, -101, 1, 0, 3, var16.field_r);
             Archive.field_d.bindAsRenderTarget();
             var16.draw(199 - Archive.field_d.field_p, 83 - Archive.field_d.field_v);
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
@@ -220,7 +220,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var7Lifetime2 = var6Lifetime2 - (-vi.field_h.field_q - 20);
             Archive.field_d.bindAsRenderTarget();
             ClientScreenState.field_m.drawString(MidiNoteMask.field_l, var7Lifetime2 - Archive.field_d.field_p, ClientScreenState.field_m.field_p + 155 - (Archive.field_d.field_v - ClientScreenState.field_m.field_s), 16777215, -1);
-            wa.a(Archive.field_d, -4 + var7Lifetime2 - Archive.field_d.field_p, 50, 58, 1, 155 - Archive.field_d.field_v, 3, var4);
+            wa.expandSpriteOutline(Archive.field_d, -4 + var7Lifetime2 - Archive.field_d.field_p, 50, 58, 1, 155 - Archive.field_d.field_v, 3, var4);
             var8Lifetime1 = -Archive.field_d.field_v + (155 - (-ClientScreenState.field_m.field_p + (-ClientScreenState.field_m.field_s - 3 + vi.field_h.field_u)) / 2);
             vi.field_h.draw(var6Lifetime2 - Archive.field_d.field_p, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);
@@ -302,7 +302,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                   if (DisplayMode.field_j > 586) {
                     if (DisplayMode.field_j >= AccountConnectionState.field_a.field_r + 586) {
                       mh.drawBenefitsScreenshotPreview((byte) -85);
-                      wg.field_l[vi.field_q].draw(269, 340);
+                      ArchiveLoadProgress.field_l[vi.field_q].draw(269, 340);
                       return;
                     }
                     ve.field_a.drawAdditive(585, -1 + var1_int, var2Lifetime5);
@@ -315,7 +315,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           mh.drawBenefitsScreenshotPreview((byte) -85);
-          wg.field_l[vi.field_q].draw(269, 340);
+          ArchiveLoadProgress.field_l[vi.field_q].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

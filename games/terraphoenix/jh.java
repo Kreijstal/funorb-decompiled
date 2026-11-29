@@ -34,7 +34,7 @@ final class jh extends IntrusiveNode {
           jh.a((byte) 14, (String) null);
         }
         ProgressDialog.a(true, oe.field_a, 89, GuestPlayConfirmationForm.field_H);
-        ok.field_h = true;
+        AchievementProgressRequest.field_h = true;
     }
 
     final static void b(int param0, int param1) {
@@ -96,7 +96,7 @@ final class jh extends IntrusiveNode {
             return stackIn_3_0;
           }
           if (64 < var2_int) {
-            stackIn_6_0 = lg.field_j;
+            stackIn_6_0 = ArmorDefinition.field_j;
             return stackIn_6_0;
           }
           if (param1.charAt(0) == 34) {

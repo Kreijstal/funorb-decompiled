@@ -27,7 +27,7 @@ final class lm {
         int stackIn_25_0 = 0;
         int stackIn_28_0 = 0;
         int stackIn_31_0 = 0;
-        dj stackIn_38_0 = null;
+        MeshMaterial stackIn_38_0 = null;
         int stackIn_44_0 = 0;
         int stackIn_48_0 = 0;
         RuntimeException stackIn_53_0 = null;
@@ -44,7 +44,7 @@ final class lm {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        dj var21 = null;
+        MeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -179,7 +179,7 @@ final class lm {
               var32 = var30 & 65280;
               var33 = (var28 * var31 & -16711701) >>> 8 | (16711762 & var32 * var28) >>> 8;
               var33 = var33 + 65793 * var29;
-              ag.a(var24, var25, var22, var23, 29842, var33 >> 1 & 8355711, var27, var26);
+              ag.drawHalfBlendedTriangle(var24, var25, var22, var23, 29842, var33 >> 1 & 8355711, var27, var26);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];

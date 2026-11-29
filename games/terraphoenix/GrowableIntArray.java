@@ -106,7 +106,7 @@ final class GrowableIntArray {
                 GrowableIntArray.writeUnitSilhouetteDepthMask(-76, (Sprite) null, -49, -91, 0);
               }
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(bb.applyAppletSessionSettingsToUrl((byte) 112, var2, param0), "_top");
+              param0.getAppletContext().showDocument(ArchiveLoadRequirement.applyAppletSessionSettingsToUrl((byte) 112, var2, param0), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;
@@ -326,7 +326,7 @@ final class GrowableIntArray {
         var1 = ClientSharedState.mouseHandler;
         synchronized (var1) {
           EquipmentInstance.field_f = wa.field_p;
-          ng.field_t = ng.field_t + 1;
+          BeveledTextFieldStyle.field_t = BeveledTextFieldStyle.field_t + 1;
           DisplayMode.field_j = ie.mouseX;
           if (param0 != 43) {
             field_h = (String) null;

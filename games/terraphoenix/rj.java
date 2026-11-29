@@ -35,9 +35,9 @@ final class rj {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        ra var4_ref_ra = null;
+        DelayedGamePacket var4_ref_ra = null;
         int var4 = 0;
-        ra var5 = null;
+        DelayedGamePacket var5 = null;
         int var7 = 0;
         var7 = Terraphoenix.field_V;
         try {
@@ -47,7 +47,7 @@ final class rj {
           var2_long = BrowserCookieSupport.correctedCurrentTimeMillis(param0 ^ -1491051318);
           if (GameApplet.field_d != 0 &&
             fg.field_d < 0) {
-            var4_ref_ra = (ra) (NameSuggestionsPanel.field_F.beginBackward(9272));
+            var4_ref_ra = (DelayedGamePacket) (NameSuggestionsPanel.field_F.beginBackward(9272));
             if (var4_ref_ra != null &&
               var4_ref_ra.field_o < var2_long) {
               var4_ref_ra.unlink((byte) 12);
@@ -94,7 +94,7 @@ final class rj {
                 var4 = 0;
               }
             }
-            var5 = new ra(var2_long + (long)var4, fg.field_d, new byte[qh.field_d]);
+            var5 = new DelayedGamePacket(var2_long + (long)var4, fg.field_d, new byte[qh.field_d]);
             for (var6 = 0; qh.field_d > var6; var6++) {
               var5.field_k[var6] = LevelEditor.field_j.payload[var6];
             }

@@ -180,7 +180,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               TextFieldValidator.field_l.writeByte(16, 59);
               TextFieldValidator.field_l.position = TextFieldValidator.field_l.position + 1;
               var9 = TextFieldValidator.field_l.position;
-              ea.a(SquadMemberProfile.field_o, nc.field_c, 0, dj.field_c, TextFieldValidator.field_l);
+              ea.a(SquadMemberProfile.field_o, nc.field_c, 0, MeshMaterial.field_c, TextFieldValidator.field_l);
               TextFieldValidator.field_l.backpatchByteLength(TextFieldValidator.field_l.position - var9, param5 - 215);
             } else {
               var9 = 0;
@@ -205,7 +205,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 var11_ref_String = "";
               }
               TextFieldValidator.field_l.writeString(var11_ref_String, 2295);
-              ea.a(SquadMemberProfile.field_o, nc.field_c, param5 - 96, dj.field_c, TextFieldValidator.field_l);
+              ea.a(SquadMemberProfile.field_o, nc.field_c, param5 - 96, MeshMaterial.field_c, TextFieldValidator.field_l);
               TextFieldValidator.field_l.backpatchShortLength(-var10 + TextFieldValidator.field_l.position, -20125);
             }
             IntHashTable.a(-1, param5 - 96);
@@ -283,8 +283,8 @@ final class CachedArchiveSource extends ArchiveProvider {
               return stackIn_68_0;
             }
             var9Lifetime3 = MidiNoteMask.field_i;
-            MidiNoteMask.field_i = pg.field_f;
-            pg.field_f = var9Lifetime3;
+            MidiNoteMask.field_i = EnemyUnitDefinition.field_f;
+            EnemyUnitDefinition.field_f = var9Lifetime3;
             RichTextWidget.field_Q = true;
           }
           stackIn_70_0 = -1;

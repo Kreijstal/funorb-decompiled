@@ -71,7 +71,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         if (param0 != 31996) {
           ReflectionCheckRequest.isMainUiReady(-109);
         }
-        stackIn_6_0 = (q.field_Jb >= 10) && (LoginPanel.field_H >= 13);
+        stackIn_6_0 = (ContactListEntry.field_Jb >= 10) && (LoginPanel.field_H >= 13);
         return stackIn_6_0;
     }
 

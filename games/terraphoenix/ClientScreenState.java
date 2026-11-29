@@ -162,7 +162,7 @@ final class ClientScreenState extends IntrusiveNode {
               if (DirectByteStorage.field_l.privilegedTasksEnabled) {
                 var4 = DebouncedFieldValidator.wrapNoticeText(SecondaryNodeDeque.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
               } else {
-                var4 = DebouncedFieldValidator.wrapNoticeText(ra.field_h, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+                var4 = DebouncedFieldValidator.wrapNoticeText(DelayedGamePacket.field_h, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
               }
               var5 = 2 + var4;
               rb.field_d = new String[var5];
@@ -268,7 +268,7 @@ final class ClientScreenState extends IntrusiveNode {
             for (var9 = 0; var8 > var9; var9++) {
               f.field_a[var9] = -1;
             }
-            rb.field_d[0] = p.field_c;
+            rb.field_d[0] = BattleIndicatorBuffer.field_c;
             ViewportSizingController.field_l = new int[2];
             rb.field_d[1] = BattleUnit.field_o;
             f.field_a[1] = 0;
@@ -276,7 +276,7 @@ final class ClientScreenState extends IntrusiveNode {
             rb.field_d[5] = "";
             ViewportSizingController.field_l[1] = 2;
             rb.field_d[4] = ProxySocketConnector.field_h;
-            rb.field_d[3] = q.field_Ob;
+            rb.field_d[3] = ContactListEntry.field_Ob;
             rb.field_d[2] = SquadMemberProfile.field_l;
             ViewportSizingController.field_l[0] = 5;
             for (var9Lifetime2 = 0; var9Lifetime2 < var6; var9Lifetime2++) {
@@ -310,7 +310,7 @@ final class ClientScreenState extends IntrusiveNode {
           for (var5Lifetime1 = 0; rb.field_d.length > var5Lifetime1; var5Lifetime1++) {
             stackIn_89_0 = 87;
             stackIn_90_1 = !(0 > f.field_a[var5Lifetime1]);
-            var6Lifetime1 = bb.measureSelectedFontTextWidthWithIntGuard(stackIn_89_0, stackIn_90_1, rb.field_d[var5Lifetime1]);
+            var6Lifetime1 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(stackIn_89_0, stackIn_90_1, rb.field_d[var5Lifetime1]);
             if (var4Lifetime1 < var6Lifetime1) {
               var4Lifetime1 = var6Lifetime1;
             }
@@ -320,7 +320,7 @@ final class ClientScreenState extends IntrusiveNode {
             var5_ref_String__ = var11;
             for (var6Lifetime2 = 0; var11.length > var6Lifetime2; var6Lifetime2++) {
               var12 = var11[var6Lifetime2];
-              var8Lifetime1 = bb.measureSelectedFontTextWidthWithIntGuard(87, false, var12);
+              var8Lifetime1 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, false, var12);
               if (var8Lifetime1 > var4Lifetime1) {
                 var4Lifetime1 = var8Lifetime1;
               }
@@ -328,7 +328,7 @@ final class ClientScreenState extends IntrusiveNode {
             var5_ref_String__Lifetime1 = kj.field_c;
             for (var6Lifetime2Lifetime1 = 0; var6Lifetime2Lifetime1 < var5_ref_String__Lifetime1.length; var6Lifetime2Lifetime1++) {
               var13 = var5_ref_String__Lifetime1[var6Lifetime2Lifetime1];
-              var8Lifetime1Lifetime1 = bb.measureSelectedFontTextWidthWithIntGuard(87, false, var13);
+              var8Lifetime1Lifetime1 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, false, var13);
               if (var4Lifetime1 < var8Lifetime1Lifetime1) {
                 var4Lifetime1 = var8Lifetime1Lifetime1;
               }
@@ -353,7 +353,7 @@ final class ClientScreenState extends IntrusiveNode {
           while (rb.field_d.length > var5Lifetime3) {
             var7Lifetime1 = f.field_a[var5Lifetime3];
             if (var7Lifetime1 >= 0) {
-              var8Lifetime2 = bb.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var5Lifetime3]);
+              var8Lifetime2 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var5Lifetime3]);
               var9Lifetime1 = -(var8Lifetime2 >> 1) + HighscoreQuery.field_r;
               var6Lifetime3 = var6Lifetime3 + FullscreenStatusDialog.field_ab;
               BrowserCookieSupport.field_d[var5Lifetime3] = new int[4];
@@ -370,7 +370,7 @@ final class ClientScreenState extends IntrusiveNode {
           if (pe.field_e == 2) {
             ai.field_i.initializeMenuSelection(-1, param1, -1, -85);
           } else {
-            ai.field_i.initializeMenuSelection(0, param1, bb.findNoticeMenuItemAt(-93, MouseWheelInput.field_b, DisplayMode.field_j), -85);
+            ai.field_i.initializeMenuSelection(0, param1, ArchiveLoadRequirement.findNoticeMenuItemAt(-93, MouseWheelInput.field_b, DisplayMode.field_j), -85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

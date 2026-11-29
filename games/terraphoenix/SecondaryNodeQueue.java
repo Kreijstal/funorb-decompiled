@@ -102,7 +102,7 @@ final class SecondaryNodeQueue {
         try {
           var4_int = -49 % ((param2 - 44) / 37);
           if (DualLinkNode.a(param3, param1, param0, true)) {
-            return mc.a((byte) 113);
+            return mc.buildFirstDecodedRgbSprite((byte) 113);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

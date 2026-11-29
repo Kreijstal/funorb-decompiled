@@ -53,13 +53,13 @@ final class SecondaryNodeDeque implements Iterable {
           synchronized (var1) {
             InteractiveWidget.field_F = InteractiveWidget.field_F + 1;
             BattleUnit.field_V = ModalDialogHost.field_M;
-            if (0 > dj.field_e) {
+            if (0 > MeshMaterial.field_e) {
               for (var2 = 0; var2 < 112; var2++) {
                 AsyncUrlDownload.field_e[var2] = false;
               }
-              dj.field_e = SquadEquipmentScreen.field_h;
+              MeshMaterial.field_e = SquadEquipmentScreen.field_h;
             } else {
-              while (SquadEquipmentScreen.field_h != dj.field_e) {
+              while (SquadEquipmentScreen.field_h != MeshMaterial.field_e) {
                 var2 = sj.field_g[SquadEquipmentScreen.field_h];
                 SquadEquipmentScreen.field_h = SquadEquipmentScreen.field_h + 1 & 127;
                 if (var2 >= 0) {

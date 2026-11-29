@@ -125,7 +125,7 @@ final class dc {
         } else {
           this.field_i = AdminCheatOverlay.field_e;
         }
-        this.field_g = ng.field_s;
+        this.field_g = BeveledTextFieldStyle.field_s;
         this.field_m = SoundCache.field_d;
         this.field_l = im.field_c;
     }

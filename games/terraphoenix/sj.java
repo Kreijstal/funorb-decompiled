@@ -5,7 +5,7 @@ final class sj {
     static Archive field_f;
     static int field_b;
     static Sprite[] field_e;
-    static lg[] field_a;
+    static ArmorDefinition[] field_a;
     static volatile boolean field_c;
     static int[] field_g;
     static String field_d;
@@ -33,7 +33,7 @@ final class sj {
           bj.field_f = new StandardContentDialog(AlphaWidgetContainer.field_I, QuickChatPhrase.field_s);
           AlphaWidgetContainer.field_I.showDialog((UiWidget) (bj.field_f), (byte) -1);
           if (param1 != 68) {
-            field_a = (lg[]) null;
+            field_a = (ArmorDefinition[]) null;
           }
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "sj.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -71,7 +71,7 @@ final class sj {
 
     static {
         field_c = false;
-        field_a = new lg[4];
+        field_a = new ArmorDefinition[4];
         field_d = "Create your own free Jagex account";
         field_g = new int[128];
     }
@@ -85,7 +85,7 @@ final class sj {
           bj.field_f = new StandardContentDialog(AlphaWidgetContainer.field_I, QuickChatPhrase.field_s);
           AlphaWidgetContainer.field_I.showDialog((UiWidget) (bj.field_f), (byte) -1);
           if (param1 != 68) {
-            field_a = (lg[]) null;
+            field_a = (ArmorDefinition[]) null;
           }
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "sj.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

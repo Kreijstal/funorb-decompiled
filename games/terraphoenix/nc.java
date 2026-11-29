@@ -66,13 +66,13 @@ final class nc {
         wd.field_b = true;
         if (param0 == 0) {
           LoginCredentials.a(false, (byte) -126);
-          q.field_Jb = 0;
+          ContactListEntry.field_Jb = 0;
           return;
         }
         ji var2 = (ji) null;
         nc.a((ji) null, -19, -66);
         LoginCredentials.a(false, (byte) -126);
-        q.field_Jb = 0;
+        ContactListEntry.field_Jb = 0;
     }
 
     final static void a(ji param0, int param1, int param2) {

@@ -5,7 +5,7 @@ final class fm {
     static AsyncUrlDownload field_b;
     static String field_a;
 
-    final static BinaryBitmapFont a(byte[] param0, int param1) {
+    final static BinaryBitmapFont createBitmapFontFromDecodedGlyphs(byte[] param0, int param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;

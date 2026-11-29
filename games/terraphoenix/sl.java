@@ -9,7 +9,7 @@ final class sl {
     static String field_f;
     static String field_a;
 
-    final static void a(java.awt.Canvas param0, boolean param1, byte param2) {
+    final static void drawStartupFrame(java.awt.Canvas param0, boolean param1, byte param2) {
         int var4 = 0;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
@@ -27,12 +27,12 @@ final class sl {
             }
             sa.drawStartupProgressBar(-26, SecondaryNodeHashTable.getStartupLoadingMessage((byte) -27), GrowableIntArray.getStartupLoadingPercent(-1), DialogMessagePane.field_H, var3_int != 0);
           } else {
-            if (!sl.a((byte) -40)) {
+            if (!sl.isStartupLogoAnimationFinished((byte) -40)) {
               SoftwareRasterizer.clearRaster();
               ResearchScreen.drawStartupLogoAnimation((byte) -79, 240, 320);
               AccountNameAvailabilityValidator.drawRasterToCanvas(0, param0, 0, (byte) 113);
             } else {
-              if (q.field_Jb != 0) {
+              if (ContactListEntry.field_Jb != 0) {
                 EditableTextField.drawLoadingFrame(-12966, param0);
               } else {
                 TutorialController.drawIntroOverlay(param1, 0, false);
@@ -76,7 +76,7 @@ final class sl {
         field_a = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isStartupLogoAnimationFinished(byte param0) {
         if (param0 >= -12) {
           return false;
         }

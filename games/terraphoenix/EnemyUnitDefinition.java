@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pg {
+final class EnemyUnitDefinition {
     int[] field_c;
     static int field_f;
     int[] field_a;
@@ -10,7 +10,7 @@ final class pg {
     String field_d;
     int[] field_g;
 
-    final static void a(float param0, boolean param1, String param2, int param3) {
+    final static void drawLoadingDialog(float param0, boolean param1, String param2, int param3) {
         if (vi.field_n == null) {
           vi.field_n = new ProgressDialog(AlphaWidgetContainer.field_I, PcmResampler.field_e);
           AlphaWidgetContainer.field_I.showDialog((UiWidget) (vi.field_n), (byte) -1);
@@ -27,7 +27,7 @@ final class pg {
         }
     }
 
-    pg(int param0) {
+    EnemyUnitDefinition(int param0) {
         int var2;
         this.field_c = new int[3];
         this.field_e = new int[3];

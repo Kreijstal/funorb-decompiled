@@ -26,7 +26,7 @@ final class DequeCursor {
     final static void showLoginResult(int param0, String param1, boolean param2) {
         int var3_int = 0;
         try {
-          dj.field_d = false;
+          MeshMaterial.field_d = false;
           DefaultTextWidgetRenderer.field_k = param2 ? true : false;
           if (null != LoginCredentials.field_b) {
             if (!LoginCredentials.field_b.field_J) {
@@ -47,10 +47,10 @@ final class DequeCursor {
               var3_int = 0;
             }
             if (var3_int != 0) {
-              if (dj.field_d) {
+              if (MeshMaterial.field_d) {
                 param1 = MessageKeys.substituteIndexedPlaceholders(new String[]{param1}, -1, DefaultTextWidgetRenderer.field_q);
               }
-              if (ok.field_h) {
+              if (AchievementProgressRequest.field_h) {
                 param1 = TextLayout.field_g;
               }
               LoginCredentials.field_b.showResult(true, param1, param0);
@@ -128,7 +128,7 @@ final class DequeCursor {
 
     final static DefaultTextWidgetRenderer getDefaultLabelPainter(int param0) {
         if (qb.field_b == null) {
-          qb.field_b = new DefaultTextWidgetRenderer(ra.field_l, 20, 0, 0, 0, 11579568, -1, 0, 0, ra.field_l.field_s, -1, 2147483647, true);
+          qb.field_b = new DefaultTextWidgetRenderer(DelayedGamePacket.field_l, 20, 0, 0, 0, 11579568, -1, 0, 0, DelayedGamePacket.field_l.field_s, -1, 2147483647, true);
           if (param0 < 26) {
             field_a = (String) null;
             return qb.field_b;

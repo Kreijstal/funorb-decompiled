@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi extends InteractiveWidget {
+final class MarkerScaleWidget extends InteractiveWidget {
     private GrowableIntArray field_N;
     int field_K;
     private int field_L;
     int field_M;
 
-    final int a(int param0) {
+    final int getScaleMaximum(int param0) {
         if (param0 != 0) {
           this.field_L = -92;
         }
         return this.field_L;
     }
 
-    final static void a(byte param0, BattleState param1, int param2, int param3) {
+    final static void drawMapBoundaryScenery(byte param0, BattleState param1, int param2, int param3) {
         try {
           int var4_int = 26 % ((param0 + 37) / 38);
           if (param1 != null) {
@@ -26,7 +26,7 @@ final class wi extends InteractiveWidget {
         }
     }
 
-    final int b(int param0, int param1) {
+    final int getMarkerPosition(int param0, int param1) {
         if (param1 <= param0 &&
           param0 < this.field_N.size(-16952)) {
           return this.field_N.get((byte) -68, param0);
@@ -34,7 +34,7 @@ final class wi extends InteractiveWidget {
         return -1;
     }
 
-    final int g(int param0) {
+    final int getMarkerCount(int param0) {
         if (param0 != 1) {
           this.field_K = 39;
         }
@@ -103,7 +103,7 @@ final class wi extends InteractiveWidget {
         }
     }
 
-    final static void h(int param0) {
+    final static void initializeEnemyUnitDefinitions(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -111,7 +111,7 @@ final class wi extends InteractiveWidget {
         var2 = Terraphoenix.field_V;
         try {
           for (var1_int = 0; 10 > var1_int; var1_int++) {
-            ArchiveIndex.field_q[var1_int] = new pg(var1_int);
+            ArchiveIndex.field_q[var1_int] = new EnemyUnitDefinition(var1_int);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -121,7 +121,7 @@ final class wi extends InteractiveWidget {
         }
     }
 
-    private wi() throws Throwable {
+    private MarkerScaleWidget() throws Throwable {
         throw new Error();
     }
 

@@ -17,7 +17,7 @@ final class ag {
         if (param0 == 8468) {
           PacketBuffer.g((byte) -124);
           ArchiveSourceManager.field_b = true;
-          dj.field_d = true;
+          MeshMaterial.field_d = true;
           AlphaWidgetContainer.field_I.closeAllDialogs(false);
           ta.showAccountLoginDialog(jh.field_o, false, 10);
           return;
@@ -25,12 +25,12 @@ final class ag {
         ag.clearStaticReferences((byte) -118);
         PacketBuffer.g((byte) -124);
         ArchiveSourceManager.field_b = true;
-        dj.field_d = true;
+        MeshMaterial.field_d = true;
         AlphaWidgetContainer.field_I.closeAllDialogs(false);
         ta.showAccountLoginDialog(jh.field_o, false, 10);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9 = Terraphoenix.field_V;
         if (param4 == 29842) {
           if (param1 > param3) {

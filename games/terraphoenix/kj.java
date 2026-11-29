@@ -21,7 +21,7 @@ final class kj implements WidgetActionListener {
         try {
           var6_int = param2 + param1.x;
           var7 = param1.y + param0;
-          ah.a(param1.height, 128, param1.width, var6_int, var7);
+          PasswordFieldStyle.drawTextFieldBevel(param1.height, 128, param1.width, var6_int, var7);
           if (param3 != -24381) {
             return;
           }

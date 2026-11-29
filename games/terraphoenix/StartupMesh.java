@@ -249,10 +249,10 @@ final class StartupMesh {
         int var4 = 0;
         String var4_ref_String = null;
         String var5 = null;
-        q var5_ref = null;
-        q var6 = null;
+        ContactListEntry var5_ref = null;
+        ContactListEntry var6 = null;
         String var6_ref = null;
-        q var7 = null;
+        ContactListEntry var7 = null;
         String var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
@@ -285,7 +285,7 @@ final class StartupMesh {
               }
             }
             if (var5_ref == null) {
-              var5_ref = new q();
+              var5_ref = new ContactListEntry();
               ai.field_f.put(false, var5_ref, (long)var7_ref.hashCode());
               fieldTemp$1 = DraggableWidgetContainer.field_I;
               DraggableWidgetContainer.field_I = DraggableWidgetContainer.field_I + 1;
@@ -341,7 +341,7 @@ final class StartupMesh {
             }
           }
           if (var6 == null) {
-            var6 = new q();
+            var6 = new ContactListEntry();
             WidgetContainer.field_z.put(false, var6, (long)StripedProgressWidget.a((byte) -121, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$0 = gj.field_a;
             gj.field_a = gj.field_a + 1;
@@ -354,7 +354,7 @@ final class StartupMesh {
           var6.field_Eb = (String) (var3Lifetime1);
           var6.field_Lb = var4_ref_StringLifetime1;
           var6.unlink((byte) 12);
-          var7 = (q) (MidiNoteMask.field_h.beginBackward(9272));
+          var7 = (ContactListEntry) (MidiNoteMask.field_h.beginBackward(9272));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7 != null) {
@@ -364,7 +364,7 @@ final class StartupMesh {
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
                 (stackIn_49_0)) {
-                var7 = (q) (MidiNoteMask.field_h.nextBackward((byte) -119));
+                var7 = (ContactListEntry) (MidiNoteMask.field_h.nextBackward((byte) -119));
                 continue;
               }
             }

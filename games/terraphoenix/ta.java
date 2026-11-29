@@ -8,8 +8,8 @@ final class ta {
     final static void showAccountLoginDialog(String param0, boolean param1, int param2) {
         try {
           DefaultTextWidgetRenderer.field_k = true;
-          ok.field_h = param1 ? true : false;
-          LoginCredentials.field_b = new ProgressMessageDialog(AlphaWidgetContainer.field_I, StrongCacheEntry.field_x, param0, ArchiveSourceManager.field_b, ok.field_h);
+          AchievementProgressRequest.field_h = param1 ? true : false;
+          LoginCredentials.field_b = new ProgressMessageDialog(AlphaWidgetContainer.field_I, StrongCacheEntry.field_x, param0, ArchiveSourceManager.field_b, AchievementProgressRequest.field_h);
           if (param2 != 10) {
             CharSequence var4 = (CharSequence) null;
             ta.parseDecimalInt((CharSequence) null, 126);

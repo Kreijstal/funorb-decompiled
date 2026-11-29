@@ -24,16 +24,16 @@ final class dm {
         field_b = null;
     }
 
-    final static q findPrimaryContactByName(byte param0, String param1) {
+    final static ContactListEntry findPrimaryContactByName(byte param0, String param1) {
         String var2 = null;
-        q var3 = null;
+        ContactListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         String var6 = null;
         CharSequence var7 = null;
         CharSequence var8 = null;
         Object stackIn_5_0 = null;
-        q stackIn_16_0 = null;
+        ContactListEntry stackIn_16_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -47,14 +47,14 @@ final class dm {
           }
           if (ai.field_f == null) {
             stackIn_5_0 = null;
-            return (q) (stackIn_5_0);
+            return (ContactListEntry) (stackIn_5_0);
           }
           var7 = (CharSequence) ((Object) param1);
           var2 = StripedProgressWidget.a((byte) 126, var7);
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (q) (ai.field_f.get(param0 + 203, (long)var2.hashCode()));
+          var3 = (ContactListEntry) (ai.field_f.get(param0 + 203, (long)var2.hashCode()));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_Lb);
             var4 = StripedProgressWidget.a((byte) 65, var8);
@@ -65,7 +65,7 @@ final class dm {
               stackIn_16_0 = var3;
               return stackIn_16_0;
             }
-            var3 = (q) (ai.field_f.findNextByKey((byte) -92));
+            var3 = (ContactListEntry) (ai.field_f.findNextByKey((byte) -92));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

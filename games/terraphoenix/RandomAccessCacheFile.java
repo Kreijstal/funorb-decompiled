@@ -304,7 +304,7 @@ final class RandomAccessCacheFile {
           qc.field_b = new byte[kf.field_b][];
           ArchiveRequest.field_p = new int[kf.field_b];
           var18.position = param0.length + (-7 - kf.field_b * 8);
-          ah.field_A = var18.readUnsignedShort(-25578);
+          PasswordFieldStyle.field_A = var18.readUnsignedShort(-25578);
           MidiNoteMask.field_j = var18.readUnsignedShort(-25578);
           if (param1 > -58) {
             var16 = (String) null;

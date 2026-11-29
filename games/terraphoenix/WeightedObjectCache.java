@@ -8,7 +8,7 @@ final class WeightedObjectCache {
     private SecondaryNodeDeque field_d;
     static String field_g;
     static int field_i;
-    static dj[] field_l;
+    static MeshMaterial[] field_l;
     private IterableNodeHashTable field_c;
     static String field_k;
     static String field_f;

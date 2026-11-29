@@ -17,7 +17,7 @@ class wa extends DualLinkNode {
         }
     }
 
-    final static void a(Sprite param0, byte param1, String param2) {
+    final static void setMembershipPanelArtworkAndText(Sprite param0, byte param1, String param2) {
         try {
           Archive.field_d = param0;
           if (param1 < 19) {
@@ -29,7 +29,7 @@ class wa extends DualLinkNode {
         }
     }
 
-    final static void a(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void expandSpriteOutline(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var17 = 0;
         RuntimeException stackIn_42_0 = null;
         StringBuilder stackIn_42_1 = null;
@@ -119,7 +119,7 @@ class wa extends DualLinkNode {
         }
     }
 
-    final static String a(byte param0, String param1) {
+    final static String reverseString(byte param0, String param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -137,7 +137,7 @@ class wa extends DualLinkNode {
           var3 = new char[var2_int];
           if (param0 != -117) {
             var6 = (String) null;
-            wa.a((Sprite) null, (byte) 117, (String) null);
+            wa.setMembershipPanelArtworkAndText((Sprite) null, (byte) 117, (String) null);
           }
           for (var4 = 0; var4 < var2_int; var4++) {
             var3[-1 + (var2_int - var4)] = param1.charAt(var4);

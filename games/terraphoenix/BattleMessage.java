@@ -19,7 +19,7 @@ final class BattleMessage {
         if (!(param4 >= StripedProgressWidget.field_L)) {
           WidgetStyleLayer.field_a = param4;
         }
-        if (!(param4 <= ok.field_j)) {
+        if (!(param4 <= AchievementProgressRequest.field_j)) {
           ClientException.field_d = param4;
         }
         oa.field_a[pb.field_b] = param3;

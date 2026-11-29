@@ -118,8 +118,8 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static ok a(int param0, byte param1) {
-        ok var2 = new ok();
+    final static AchievementProgressRequest a(int param0, byte param1) {
+        AchievementProgressRequest var2 = new AchievementProgressRequest();
         FrameTimer.field_g.addFirst(var2, -16611);
         InteractiveWidget.a(param0, (byte) 126);
         int var3 = 116 % ((param1 + 59) / 35);

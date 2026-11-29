@@ -24,9 +24,9 @@ abstract class RasterBuffer {
         int[] var10 = null;
         AchievementUpdateRequest var11 = null;
         BitPacketBuffer var12 = null;
-        ok var13 = null;
+        AchievementProgressRequest var13 = null;
         int[] var14 = null;
-        ok var15 = null;
+        AchievementProgressRequest var15 = null;
         int[] var16 = null;
         var8 = Terraphoenix.field_V;
         try {
@@ -47,7 +47,7 @@ abstract class RasterBuffer {
             for (var7 = 0; var6 > var7; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) -107);
             }
-            var15 = (ok) (FrameTimer.field_g.beginBackward(9272));
+            var15 = (AchievementProgressRequest) (FrameTimer.field_g.beginBackward(9272));
             if (var15 == null) {
               WidgetContainer.closeAccountConnection(-17464);
               return;
@@ -59,7 +59,7 @@ abstract class RasterBuffer {
             return;
           }
           if (var2 == 1) {
-            var11 = (AchievementUpdateRequest) (ic.field_s.beginBackward(9272));
+            var11 = (AchievementUpdateRequest) (ActionButtonStyle.field_s.beginBackward(9272));
             if (var11 == null) {
               WidgetContainer.closeAccountConnection(-17464);
               return;
@@ -70,7 +70,7 @@ abstract class RasterBuffer {
               WidgetStyleLayer.reportClientError((Throwable) null, "A1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -87);
               WidgetContainer.closeAccountConnection(-17464);
             } else {
-              var13 = (ok) (FrameTimer.field_g.beginBackward(9272));
+              var13 = (AchievementProgressRequest) (FrameTimer.field_g.beginBackward(9272));
               if (var13 == null) {
                 WidgetContainer.closeAccountConnection(param0 - 17531);
                 return;

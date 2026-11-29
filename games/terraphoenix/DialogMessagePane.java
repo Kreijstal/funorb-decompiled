@@ -120,7 +120,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
             this.addActionButton(-103, (String) null, (byte) -64);
           }
           var4 = new InteractiveWidget(param2, param1);
-          var4.listener = (WidgetActionListener) ((Object) new ic());
+          var4.listener = (WidgetActionListener) ((Object) new ActionButtonStyle());
           var5 = -2 + this.height;
           this.setBounds(0, (byte) 107, this.width, 0, 34 + this.height);
           var4.setBounds(var5, (byte) 85, this.width - 14, 7, 30);

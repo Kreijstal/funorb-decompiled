@@ -105,7 +105,7 @@ final class ea implements WidgetActionListener {
         try {
           field_k.resetTiming(0);
           for (var1_int = 0; var1_int < 32; var1_int++) {
-            bb.field_f[var1_int] = 0L;
+            ArchiveLoadRequirement.field_f[var1_int] = 0L;
           }
           if (param0 != 47) {
             field_j = true;
@@ -113,7 +113,7 @@ final class ea implements WidgetActionListener {
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             MouseWheelInput.field_d[var1_intLifetime1] = 0L;
           }
-          bb.field_d = 0;
+          ArchiveLoadRequirement.field_d = 0;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ea.D(" + param0 + ')');
         }

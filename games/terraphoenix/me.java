@@ -15,7 +15,7 @@ final class me extends IntrusiveNode {
         try {
           param0.removeKeyListener(BattleMessage.field_g);
           param0.removeFocusListener(BattleMessage.field_g);
-          dj.field_e = -1;
+          MeshMaterial.field_e = -1;
           if (param1 < 110) {
             String var3 = (String) null;
             me.a(54, (String) null);

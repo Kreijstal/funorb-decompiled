@@ -324,7 +324,7 @@ final class BufferedRandomAccessFile {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = wa.a((byte) -117, param1);
+          var3 = wa.reverseString((byte) -117, param1);
           if (param2) {
             return true;
           }

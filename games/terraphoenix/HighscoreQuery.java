@@ -267,7 +267,7 @@ final class HighscoreQuery extends IntrusiveNode {
     }
 
     final static void initializeClientDialogRoot(byte param0) {
-        FrameTimer.field_c = je.a(param0 ^ -16);
+        FrameTimer.field_c = je.getDefaultWidgetTheme(param0 ^ -16);
         AlphaWidgetContainer.field_I = new ModalDialogHost();
         if (param0 != -11) {
           return;

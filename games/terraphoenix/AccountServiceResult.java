@@ -134,7 +134,7 @@ final class AccountServiceResult {
             }
             var2 = 1;
           }
-          ai.field_i.updatePointerSelection(bb.findNoticeMenuItemAt(-88, MouseWheelInput.field_b, DisplayMode.field_j), 127, bb.findNoticeMenuItemAt(-110, lm.field_c, mm.field_c));
+          ai.field_i.updatePointerSelection(ArchiveLoadRequirement.findNoticeMenuItemAt(-88, MouseWheelInput.field_b, DisplayMode.field_j), 127, ArchiveLoadRequirement.findNoticeMenuItemAt(-110, lm.field_c, mm.field_c));
           if (ai.field_i.isClickOrConfirmRequested((byte) -118)) {
             var1_int = 1;
           }

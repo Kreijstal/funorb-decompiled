@@ -18,7 +18,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         try {
           this.field_H = param0;
           this.field_G = new InteractiveWidget(rj.field_e, (WidgetEventListener) null);
-          this.field_G.listener = (WidgetActionListener) ((Object) new ic());
+          this.field_G.listener = (WidgetActionListener) ((Object) new ActionButtonStyle());
           var7 = MessageKeys.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag((byte) -69), this.getAgreementLinkClosingTag(false)}, -1, ArchiveRequest.field_y);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(WeightedObjectCache.field_e, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedObjectCache.field_e.field_s, -1, 2147483647, true);
@@ -99,7 +99,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           RegistrationAgreementPane.a(-72, 87, (byte) 30, (Sprite) null, -31, 97);
         }
         AchievementUpdateRequest var8 = new AchievementUpdateRequest(param3, param6, param1, param4, param2, param5);
-        ic.field_s.addFirst(var8, -16611);
+        ActionButtonStyle.field_s.addFirst(var8, -16611);
         qc.writeAchievementUpdate(param0, var8, (byte) -7);
         return var8;
     }

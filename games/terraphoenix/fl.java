@@ -22,7 +22,7 @@ final class fl {
         field_a = null;
     }
 
-    final static void a(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void fillHalfBlendGouraudSpan(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int[] var10 = null;
         int var11 = 0;
         int var12 = 0;
@@ -111,7 +111,7 @@ final class fl {
           if (!param1) {
             return;
           }
-          fl.a(108, (int[]) null, 127, -106, -84, -57, 125, 57, 52, 88);
+          fl.fillHalfBlendGouraudSpan(108, (int[]) null, 127, -106, -84, -57, 125, 57, 52, 88);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

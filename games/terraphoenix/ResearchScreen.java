@@ -199,7 +199,7 @@ final class ResearchScreen {
         if (param0 > -35) {
           return (QuickChatParameterType[]) null;
         }
-        return new QuickChatParameterType[]{RichTextWidget.field_K, ArchiveRequest.field_z, lf.field_f, ArchiveRequest.field_u, fl.field_e, BitPacketBuffer.field_p, BitPacketBuffer.field_n, oe.field_d, GameApplet.field_f, EmailFormatValidator.field_p, ai.field_b, BattleState.field_l, AgeValidator.field_n, wg.field_b};
+        return new QuickChatParameterType[]{RichTextWidget.field_K, ArchiveRequest.field_z, lf.field_f, ArchiveRequest.field_u, fl.field_e, BitPacketBuffer.field_p, BitPacketBuffer.field_n, oe.field_d, GameApplet.field_f, EmailFormatValidator.field_p, ai.field_b, BattleState.field_l, AgeValidator.field_n, ArchiveLoadProgress.field_b};
     }
 
     final void drawResearchScreen(int param0, Terraphoenix param1) {

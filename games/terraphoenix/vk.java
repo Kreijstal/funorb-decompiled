@@ -21,7 +21,7 @@ final class vk {
             }
             return;
           }
-          RegistrationAgreementPane.field_J.processPointerInput(true, q.field_Hb, dm.field_g, 120);
+          RegistrationAgreementPane.field_J.processPointerInput(true, ContactListEntry.field_Hb, dm.field_g, 120);
           if (param0 != -8177) {
             vk.a(87);
           }

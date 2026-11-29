@@ -97,7 +97,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           return;
         }
         try {
-          ic.field_s.addFirst(param0, -16611);
+          ActionButtonStyle.field_s.addFirst(param0, -16611);
           qc.writeAchievementUpdate(param1, param0, (byte) 118);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ha.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

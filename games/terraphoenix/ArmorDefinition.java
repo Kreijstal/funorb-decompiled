@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lg {
+final class ArmorDefinition {
     static oa field_j;
     String field_b;
     int field_f;
@@ -23,7 +23,7 @@ final class lg {
         }
     }
 
-    lg(int param0) {
+    ArmorDefinition(int param0) {
         int var2;
         this.field_b = "";
         this.field_l = false;
@@ -40,7 +40,7 @@ final class lg {
         var2 = param0;
         if (var2 == 0) {
           this.field_l = true;
-          this.field_i = ah.field_C;
+          this.field_i = PasswordFieldStyle.field_C;
           this.field_g = 5;
         } else {
           if (var2 == 1) {
