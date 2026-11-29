@@ -1987,7 +1987,7 @@ final class GameMenuController {
                   MenuWidgetNode.field_s = 0;
                 }
                 IntHashTable.hasRecordedAchievements((byte) -21);
-                StandardContentDialog.a((byte) -117, MissionSelectionAndResourceAccess.field_c);
+                StandardContentDialog.initializeMission((byte) -117, MissionSelectionAndResourceAccess.field_c);
                 decompiledFrameRemainder0 = (var7 != 0);
               }
               if ((decompiledFrameRemainder0) &&
@@ -2011,7 +2011,7 @@ final class GameMenuController {
                 LogoMeshMaterial.field_f[7] = MissionSelectAndCp1252Support.field_f;
                 this.field_s = 8;
                 this.field_j = 1;
-                StandardContentDialog.a((byte) -126, MissionSelectionAndResourceAccess.field_c);
+                StandardContentDialog.initializeMission((byte) -126, MissionSelectionAndResourceAccess.field_c);
               }
               var3_ref_ic__ = WorldObject.field_m;
               WorldObject.field_m[1] = null;
@@ -4737,7 +4737,7 @@ final class GameMenuController {
               if (MissionSelectionAndResourceAccess.field_c < 0) {
                 MissionSelectionAndResourceAccess.field_c = 0;
               }
-              StandardContentDialog.a((byte) 2, MissionSelectionAndResourceAccess.field_c);
+              StandardContentDialog.initializeMission((byte) 2, MissionSelectionAndResourceAccess.field_c);
             }
             if (this.field_d == 4) {
               CredentialPayloadWriter.field_e = 0;

@@ -71,10 +71,10 @@ abstract class ArchiveProvider {
 
     final static RgbSprite[] createBeveledButtonFrameSprites(int param0, int param1, byte param2, int param3, int param4) {
         if (param2 >= 126) {
-          return DropTargetWidgetContainer.a(3, 105, 1, param0, 1, param4, param3, 1, param1);
+          return DropTargetWidgetContainer.buildBeveledNineSliceFrame(3, 105, 1, param0, 1, param4, param3, 1, param1);
         }
         ArchiveProvider.hasStartupIntroFinished(-106);
-        return DropTargetWidgetContainer.a(3, 105, 1, param0, 1, param4, param3, 1, param1);
+        return DropTargetWidgetContainer.buildBeveledNineSliceFrame(3, 105, 1, param0, 1, param4, param3, 1, param1);
     }
 
     final static boolean hasNonzeroBits(int[] param0, int param1) {

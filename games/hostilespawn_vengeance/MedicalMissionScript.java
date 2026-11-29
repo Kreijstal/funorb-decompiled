@@ -178,7 +178,7 @@ final class MedicalMissionScript extends MissionScript {
     public MedicalMissionScript() {
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
+    final static void sortRankingRowRange(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_24_0 = 0;
@@ -231,8 +231,8 @@ final class MedicalMissionScript extends MissionScript {
                 }
               }
             }
-            MedicalMissionScript.a(param0, var8, param2, param3, param4, param5, var9);
-            MedicalMissionScript.a(var10, param1, param2 ^ 0, param3, param4, var8, param6);
+            MedicalMissionScript.sortRankingRowRange(param0, var8, param2, param3, param4, param5, var9);
+            MedicalMissionScript.sortRankingRowRange(var10, param1, param2 ^ 0, param3, param4, var8, param6);
             return;
           }
           for (var7_intLifetime1 = param1 - 1; param5 < var7_intLifetime1; var7_intLifetime1--) {

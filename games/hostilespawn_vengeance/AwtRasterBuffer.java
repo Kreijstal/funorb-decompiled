@@ -31,7 +31,7 @@ abstract class AwtRasterBuffer {
         field_d = null;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawHealthGauge(int param0, int param1, int param2) {
         int stackIn_13_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;

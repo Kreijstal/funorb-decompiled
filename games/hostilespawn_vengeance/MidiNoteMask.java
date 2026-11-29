@@ -120,10 +120,10 @@ final class MidiNoteMask extends IntrusiveNode {
               var20++;
             }
           }
-          ArchiveSourceManager.a(true);
+          ArchiveSourceManager.advanceWorldEffects(true);
           QuickChatPhraseArchive.collectNearbyPickups(param3, param8, param6, param4 - 5176, param9, param5);
-          ConfirmedEmailAvailabilityValidator.a((byte) 61, EmailAvailabilityRequest.field_d);
-          ConfirmedEmailAvailabilityValidator.a(param3, param6, param0, param5, 0);
+          ConfirmedEmailAvailabilityValidator.updateMissionEntities((byte) 61, EmailAvailabilityRequest.field_d);
+          ConfirmedEmailAvailabilityValidator.updateEntityMovementAndInteractions(param3, param6, param0, param5, 0);
           if (null != ActiveMissionAndAudioState.field_g) {
             ActiveMissionAndAudioState.field_g.updateMission(-1);
           }

@@ -28,7 +28,7 @@ final class MusicPatchNode extends IntrusiveNode {
     static int field_v;
     static String field_s;
 
-    final static void a(int param0, int param1, int param2, boolean param3) {
+    final static void setFullscreenMenuTextColors(int param0, int param1, int param2, boolean param3) {
         TextLayout.field_c = param0;
         OverlayMenuAndArchiveSetup.field_e = param1;
         MusicPatch.field_m = param2;

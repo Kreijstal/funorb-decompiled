@@ -464,7 +464,7 @@ final class OverlayMenuAndArchiveSetup {
                     if (var13Lifetime1 == var9) {
                       var12Lifetime1 = 1;
                     } else {
-                      if (DiskArchiveRequest.a(var11.field_i, true)) {
+                      if (DiskArchiveRequest.isDoorSegmentType(var11.field_i, true)) {
                         if ((var9 == -AccountSessionSnapshot.field_a.field_d + var13Lifetime1)) {
                           var12Lifetime1 = 1;
                         }

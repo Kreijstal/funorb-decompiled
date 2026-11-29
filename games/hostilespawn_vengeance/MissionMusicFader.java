@@ -123,7 +123,7 @@ final class MissionMusicFader extends AudioPresetFader {
         }
     }
 
-    final static void a(WorldObject param0, WorldEntity param1, byte param2, double param3, double param4) {
+    final static void applyCloseRangeImpact(WorldObject param0, WorldEntity param1, byte param2, double param3, double param4) {
         int var7_int = 0;
         int var8 = 0;
         RuntimeException stackIn_13_0 = null;

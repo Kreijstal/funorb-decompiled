@@ -368,7 +368,7 @@ final class PcmResampler {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1, int param2, PcmStreamMixer param3) {
+    final static void initializeStartupLogoAnimation(int param0, ResourceArchive param1, int param2, PcmStreamMixer param3) {
         if (param2 > -118) {
           return;
         }
@@ -411,7 +411,7 @@ final class PcmResampler {
         }
         if (param1 != -59) {
           PcmStreamMixer var4 = (PcmStreamMixer) null;
-          PcmResampler.a(-73, (ResourceArchive) null, 7, (PcmStreamMixer) null);
+          PcmResampler.initializeStartupLogoAnimation(-73, (ResourceArchive) null, 7, (PcmStreamMixer) null);
         }
         return param0;
     }

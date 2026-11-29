@@ -93,7 +93,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void update(java.awt.Graphics param0) {
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void addMissionScoreAndAdjustBaseline(int param0, boolean param1) {
         if (ResizableModalDialog.field_R > 0) {
         }
         if (!param1) {

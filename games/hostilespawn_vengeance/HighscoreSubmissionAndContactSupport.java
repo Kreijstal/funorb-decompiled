@@ -33,7 +33,7 @@ final class HighscoreSubmissionAndContactSupport {
         }
     }
 
-    final static void a(int param0, int param1, WorldObject param2, int param3) {
+    final static void drawFadingBeamTrail(int param0, int param1, WorldObject param2, int param3) {
         int var6 = 0;
         int var7 = 0;
         double var12 = 0.0;
@@ -68,7 +68,7 @@ final class HighscoreSubmissionAndContactSupport {
           var11 = 1;
           var9 = 16;
           var22 = 200 * (-param2.field_e + 32) / 32;
-          PasswordTextWidgetRenderer.a((byte) var10, var7, var5, EntityTypeAndRenderSupport.field_c, var9, var6, (byte) var11, param0 + 17752, var4_int, var22, var8);
+          PasswordTextWidgetRenderer.drawTaperedGradientStroke((byte) var10, var7, var5, EntityTypeAndRenderSupport.field_c, var9, var6, (byte) var11, param0 + 17752, var4_int, var22, var8);
           var23 = (int)((double)var8 / 1.3);
           var24 = (int)((double)var9 / 1.3);
           DualLinkNodeDeque.drawTaperedGradientStroke((byte) var10, HostileSpawn.field_E, (byte) var11, var23, var4_int, var5, var7, var24, var22, var6, 9233);

@@ -24,7 +24,7 @@ final class DestructibleTileSupport {
         int var1 = NetworkArchiveRequest.getFullscreenOverlayWidth(0);
         int var2 = LinkTextWidgetRenderer.getFullscreenOverlayHeight((byte) -1);
         PendingIntegerRecordUpdate.field_j.drawFrame(var1 + (QuickChatPhraseArchive.field_a << 1), AccountRequestIdentifier.field_g - QuickChatPhraseArchive.field_g, var2 + (QuickChatPhraseArchive.field_g << 1), CredentialPayloadWriter.field_f - QuickChatPhraseArchive.field_a, 5);
-        DiskArchiveRequest.d((byte) -93);
+        DiskArchiveRequest.drawFullscreenMenuRows((byte) -93);
         if (param0 <= 99) {
           field_e = (RgbSprite) null;
         }

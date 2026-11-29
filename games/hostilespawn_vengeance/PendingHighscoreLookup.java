@@ -15,7 +15,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
     static int field_n;
     int field_j;
 
-    final static void a(int param0, int param1, WorldObject param2, byte param3) {
+    final static void drawMuzzleFlash(int param0, int param1, WorldObject param2, byte param3) {
         try {
           ProgressDialog.field_fb[4].drawRotatedAroundCenter(true, 128, (int)param2.field_c, param0 + 8, 8 + param1);
           if (param3 != 107) {
@@ -170,7 +170,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
     public static void clearHighscoreLookupStatics(int param0) {
         if (param0 != 128) {
           WorldObject var2 = (WorldObject) null;
-          PendingHighscoreLookup.a(43, 18, (WorldObject) null, (byte) -98);
+          PendingHighscoreLookup.drawMuzzleFlash(43, 18, (WorldObject) null, (byte) -98);
         }
         field_o = null;
         field_k = null;

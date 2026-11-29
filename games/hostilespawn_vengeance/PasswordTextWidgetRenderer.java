@@ -109,7 +109,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
           SoftwareRasterizer.clearRaster();
           if (param3 <= 122) {
             int[] var5 = (int[]) null;
-            PasswordTextWidgetRenderer.a((byte) -37, 35, -17, (int[]) null, 25, -125, (byte) 42, 124, 121, 123, 63);
+            PasswordTextWidgetRenderer.drawTaperedGradientStroke((byte) -37, 35, -17, (int[]) null, 25, -125, (byte) 42, 124, 121, 123, 63);
           }
           AmbientSoundLoop.drawModalDialogLayers((byte) 80, true);
         } catch (RuntimeException runtimeException) {
@@ -150,7 +150,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, int[] param3, int param4, int param5, byte param6, int param7, int param8, int param9, int param10) {
+    final static void drawTaperedGradientStroke(byte param0, int param1, int param2, int[] param3, int param4, int param5, byte param6, int param7, int param8, int param9, int param10) {
         int var15 = 0;
         int var20 = 0;
         RuntimeException stackIn_39_0 = null;

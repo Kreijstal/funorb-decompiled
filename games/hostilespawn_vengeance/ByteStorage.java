@@ -18,18 +18,18 @@ abstract class ByteStorage {
         field_e = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, RgbSprite param4, int param5) {
+    final static void drawRotatedSpriteWithOpacity(int param0, int param1, int param2, int param3, RgbSprite param4, int param5) {
         if (param3 != 22173) {
           return;
         }
         try {
-          AgeValidator.a(param1 << 5, (byte) -84, param5 << 8, param0, param4, param2);
+          AgeValidator.drawRotatedSpriteWithAlpha(param1 << 5, (byte) -84, param5 << 8, param0, param4, param2);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "nj.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }
     }
 
-    final static void a(int param0) {
+    final static void drawWorldEffects(int param0) {
         int var1_int = 0;
         int incrementValue$2 = 0;
         int var8 = 0;
@@ -81,7 +81,7 @@ abstract class ByteStorage {
                     23 != var12) {
                     switch (var12) {
                       case 32:
-                        HighscoreSubmissionAndContactSupport.a(-17652, var3, var8_ref_p, var2);
+                        HighscoreSubmissionAndContactSupport.drawFadingBeamTrail(-17652, var3, var8_ref_p, var2);
                         break regionExit1;
                       case 1:
                         var11 = var8_ref_p.field_e / 2;
@@ -96,7 +96,7 @@ abstract class ByteStorage {
                           break regionExit1;
                         }
                         if (CrossfadingMidiPcmStream.field_t) {
-                          ByteStorage.a(var2 - ContentTransitionDialog.field_ib[var11].field_z / 2, 128, -(ContentTransitionDialog.field_ib[var11].field_A / 2) + var3, 22173, ContentTransitionDialog.field_ib[var11], (int)var8_ref_p.field_c);
+                          ByteStorage.drawRotatedSpriteWithOpacity(var2 - ContentTransitionDialog.field_ib[var11].field_z / 2, 128, -(ContentTransitionDialog.field_ib[var11].field_A / 2) + var3, 22173, ContentTransitionDialog.field_ib[var11], (int)var8_ref_p.field_c);
                           break regionExit1;
                         }
                         if (var11 <= 0) {
@@ -112,7 +112,7 @@ abstract class ByteStorage {
                         PcmResampler.a(var2, var8_ref_p, var3, param0 ^ 11187);
                         break regionExit1;
                       case 21:
-                        PendingHighscoreLookup.a(var2, var3, var8_ref_p, (byte) 107);
+                        PendingHighscoreLookup.drawMuzzleFlash(var2, var3, var8_ref_p, (byte) 107);
                         break regionExit1;
                       case 17:
                       case 29:
@@ -152,7 +152,7 @@ abstract class ByteStorage {
                                   var6[incrementValue$2] = (int)var8_ref_p.field_c;
                                   break regionExit1;
                                 case 24:
-                                  BufferedRandomAccessFile.a(true, var3, var8_ref_p, var2);
+                                  BufferedRandomAccessFile.drawTwinBeamTrail(true, var3, var8_ref_p, var2);
                                   break regionExit1;
                                 case 6:
                                   MusicPatchNode.drawFadingEffectDot((byte) 88, var2, var3, var8_ref_p);
@@ -177,7 +177,7 @@ abstract class ByteStorage {
                                         CheckboxWidgetRenderer.drawTimedPaletteRings(var2, var3, var8_ref_p, param0 ^ 11176);
                                         break regionExit1;
                                       case 33:
-                                        FrameTimer.a(param0 ^ 11182, var8_ref_p, var3, var2);
+                                        FrameTimer.drawTimedEffectFrame(param0 ^ 11182, var8_ref_p, var3, var2);
                                         break regionExit1;
                                       case 12:
                                         var11 = var8_ref_p.field_e * AccountSessionSnapshot.field_m.length / 128;

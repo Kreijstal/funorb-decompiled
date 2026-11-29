@@ -226,7 +226,7 @@ final class AccountValidationAndPacketSupport {
         }
     }
 
-    final static void a(byte param0, double param1, double param2, WorldObject param3, int[] param4, WorldEntity param5, int param6) {
+    final static void advanceProjectileWithImpactSparks(byte param0, double param1, double param2, WorldObject param3, int[] param4, WorldEntity param5, int param6) {
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;

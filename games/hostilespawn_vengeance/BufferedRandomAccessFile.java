@@ -248,7 +248,7 @@ final class BufferedRandomAccessFile {
         field_o = null;
     }
 
-    final static void a(boolean param0, int param1, WorldObject param2, int param3) {
+    final static void drawTwinBeamTrail(boolean param0, int param1, WorldObject param2, int param3) {
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
@@ -306,9 +306,9 @@ final class BufferedRandomAccessFile {
             }
             DefaultTextWidgetRenderer.field_e[var27] = 256 * var27 + var28;
           }
-          PasswordTextWidgetRenderer.a((byte) var10, var26 + var7, var5 + var26, EntityTypeAndRenderSupport.field_c, var9, var25 + var6, (byte) var11, 85, var4_int + var25, var16, var8);
+          PasswordTextWidgetRenderer.drawTaperedGradientStroke((byte) var10, var26 + var7, var5 + var26, EntityTypeAndRenderSupport.field_c, var9, var25 + var6, (byte) var11, 85, var4_int + var25, var16, var8);
           DualLinkNodeDeque.drawTaperedGradientStroke((byte) var10, DefaultTextWidgetRenderer.field_e, (byte) var11, var17, var4_int + var25, var5 + var26, var7 + var26, var18, var16, var6 + var25, 9233);
-          PasswordTextWidgetRenderer.a((byte) var10, -var26 + var7, var5 - var26, EntityTypeAndRenderSupport.field_c, var9, var6 - var25, (byte) var11, 117, -var25 + var4_int, var16, var8);
+          PasswordTextWidgetRenderer.drawTaperedGradientStroke((byte) var10, -var26 + var7, var5 - var26, EntityTypeAndRenderSupport.field_c, var9, var6 - var25, (byte) var11, 117, -var25 + var4_int, var16, var8);
           DualLinkNodeDeque.drawTaperedGradientStroke((byte) var10, DefaultTextWidgetRenderer.field_e, (byte) var11, var17, var4_int - var25, -var26 + var5, -var26 + var7, var18, var16, -var25 + var6, 9233);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "bn.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -329,9 +329,9 @@ final class BufferedRandomAccessFile {
         try {
           if (param0 != 3) {
             WorldObject var3 = (WorldObject) null;
-            BufferedRandomAccessFile.a(false, -123, (WorldObject) null, 64);
+            BufferedRandomAccessFile.drawTwinBeamTrail(false, -123, (WorldObject) null, 64);
           }
-          FullscreenFocusCanvas.a(param1.field_M, false);
+          FullscreenFocusCanvas.addMissionScoreAndAdjustBaseline(param1.field_M, false);
           param1.field_M = 0;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "bn.M(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -344,7 +344,7 @@ final class BufferedRandomAccessFile {
         }
         if (param1 < 83) {
           WorldObject var5 = (WorldObject) null;
-          BufferedRandomAccessFile.a(false, 118, (WorldObject) null, 42);
+          BufferedRandomAccessFile.drawTwinBeamTrail(false, 118, (WorldObject) null, 42);
         }
         this.field_h = param0;
     }

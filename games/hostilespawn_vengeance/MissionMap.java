@@ -199,7 +199,7 @@ final class MissionMap implements Serializable {
         }
         var15 = TextHotspotBounds.field_m[0].field_j;
         var4 = var15.getClampedTileIndex(-4);
-        CheckboxWidget.a(param0 - 83, var4);
+        CheckboxWidget.raiseTileLightLevel(param0 - 83, var4);
         var5 = var15.field_g - 20;
         var6 = 20 + var15.field_g;
         var7 = var15.field_e - 27;

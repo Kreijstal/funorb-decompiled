@@ -45,7 +45,7 @@ final class PowerLinkedEntitySupport {
               RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
             }
             boolean decompiledFrameCompleted0 = true;
-            IntrusiveNode.a(param0.field_j.getClampedTileIndex(-4), (byte) 125);
+            IntrusiveNode.triggerPowerSourceDestruction(param0.field_j.getClampedTileIndex(-4), (byte) 125);
             var3 = AccountSessionSnapshot.field_a.field_g[param0.field_j.getClampedTileIndex(-4)];
             if (var3 > 0) {
               var4 = 0;

@@ -109,7 +109,7 @@ final class DualLinkNodeHashTable {
           } else {
             stackIn_3_2 = Math.max(RasterAndMixerState.field_g, DialogMessagePane.field_J);
           }
-          AwtRasterBuffer.a(stackIn_2_0, stackIn_2_1, stackIn_3_2);
+          AwtRasterBuffer.drawHealthGauge(stackIn_2_0, stackIn_2_1, stackIn_3_2);
           if (MenuWidget.field_D > 0) {
             AccountRegistrationPanel.field_L.drawCentred(FullscreenStatusDialog.formatMinutesAndSeconds((byte) -93, MenuWidget.field_D / 50), 320, 52, 16711680, 0);
           }

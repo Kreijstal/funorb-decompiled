@@ -88,7 +88,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static void a(int param0, WorldObject param1, int param2, int param3) {
+    final static void drawTimedEffectFrame(int param0, WorldObject param1, int param2, int param3) {
         int var4_int = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -117,7 +117,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static void a(double param0, WorldObject param1, byte param2, int[] param3, int param4, double param5) {
+    final static void advanceProjectileUntilContact(double param0, WorldObject param1, byte param2, int[] param3, int param4, double param5) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

@@ -73,7 +73,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     public static void clearNetworkRequestStatics(boolean param0) {
         if (!param0) {
           WorldObject var2 = (WorldObject) null;
-          NetworkArchiveRequest.a((WorldObject) null, (WorldObject) null, 66);
+          NetworkArchiveRequest.hasClearProjectilePath((WorldObject) null, (WorldObject) null, 66);
         }
         field_y = null;
         field_z = null;
@@ -101,7 +101,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     NetworkArchiveRequest() {
     }
 
-    final static boolean a(WorldObject param0, WorldObject param1, int param2) {
+    final static boolean hasClearProjectilePath(WorldObject param0, WorldObject param1, int param2) {
         int var10 = 0;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;

@@ -11,7 +11,7 @@ final class InvalidFieldStatusAndEffectRendering {
     static ResourceArchive field_h;
     static String[] field_c;
 
-    final static void a(int param0, int param1, int[] param2, int param3) {
+    final static void drawRotatedWorldEntities(int param0, int param1, int[] param2, int param3) {
         RuntimeException stackIn_44_0 = null;
         StringBuilder stackIn_44_1 = null;
         String stackIn_45_2 = null;

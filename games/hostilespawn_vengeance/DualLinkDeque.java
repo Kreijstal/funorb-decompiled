@@ -270,7 +270,7 @@ final class DualLinkDeque implements Iterable {
             var5_int = param1 + param2 * AccountSessionSnapshot.field_a.field_d;
             if (param2 >= param0) {
               for (var6 = param2; var6 >= param0; var6--) {
-                if (ClientContextException.a(var5_int, (byte) -120)) {
+                if (ClientContextException.markTileAndTestBlocking(var5_int, (byte) -120)) {
                   return;
                 }
                 var5_int = var5_int - AccountSessionSnapshot.field_a.field_d;
@@ -278,7 +278,7 @@ final class DualLinkDeque implements Iterable {
               return;
             }
             for (var6Lifetime2 = param2; param0 >= var6Lifetime2; var6Lifetime2++) {
-              if (ClientContextException.a(var5_int, (byte) 120)) {
+              if (ClientContextException.markTileAndTestBlocking(var5_int, (byte) 120)) {
                 return;
               }
               var5_int = var5_int + AccountSessionSnapshot.field_a.field_d;
@@ -289,14 +289,14 @@ final class DualLinkDeque implements Iterable {
             var5_intLifetime1 = param2 * AccountSessionSnapshot.field_a.field_d;
             if (param3 > param1) {
               for (var6Lifetime1 = param1; param3 >= var6Lifetime1; var6Lifetime1++) {
-                if (ClientContextException.a(var6Lifetime1 + var5_intLifetime1, (byte) -124)) {
+                if (ClientContextException.markTileAndTestBlocking(var6Lifetime1 + var5_intLifetime1, (byte) -124)) {
                   return;
                 }
               }
               return;
             }
             for (var6Lifetime1Lifetime1 = param1; param3 <= var6Lifetime1Lifetime1; var6Lifetime1Lifetime1--) {
-              if (ClientContextException.a(var5_intLifetime1 + var6Lifetime1Lifetime1, (byte) 77)) {
+              if (ClientContextException.markTileAndTestBlocking(var5_intLifetime1 + var6Lifetime1Lifetime1, (byte) 77)) {
                 return;
               }
             }
@@ -307,7 +307,7 @@ final class DualLinkDeque implements Iterable {
             var6_float = (float)param2;
             if (param3 > param1) {
               for (var7 = param1; var7 <= param3; var7++) {
-                if (!ClientContextException.a(var7 + (int)var6_float * AccountSessionSnapshot.field_a.field_d, (byte) 82)) {
+                if (!ClientContextException.markTileAndTestBlocking(var7 + (int)var6_float * AccountSessionSnapshot.field_a.field_d, (byte) 82)) {
                   var6_float = var6_float + var5_float;
                   continue;
                 }
@@ -316,7 +316,7 @@ final class DualLinkDeque implements Iterable {
               return;
             }
             for (var7Lifetime1 = param1; param3 <= var7Lifetime1; var7Lifetime1--) {
-              if (!ClientContextException.a(var7Lifetime1 + (int)var6_float * AccountSessionSnapshot.field_a.field_d, (byte) 8)) {
+              if (!ClientContextException.markTileAndTestBlocking(var7Lifetime1 + (int)var6_float * AccountSessionSnapshot.field_a.field_d, (byte) 8)) {
                 var6_float = var6_float - var5_float;
                 continue;
               }
@@ -329,7 +329,7 @@ final class DualLinkDeque implements Iterable {
           var7_float = (float)param1;
           if (param2 < param0) {
             for (var8 = param2; param0 >= var8; var8++) {
-              if (!ClientContextException.a(var5_intLifetime2 + (int)var7_float, (byte) -12)) {
+              if (!ClientContextException.markTileAndTestBlocking(var5_intLifetime2 + (int)var7_float, (byte) -12)) {
                 var7_float = var7_float + var6_floatLifetime1;
                 var5_intLifetime2 = var5_intLifetime2 + AccountSessionSnapshot.field_a.field_d;
                 continue;
@@ -339,7 +339,7 @@ final class DualLinkDeque implements Iterable {
             return;
           }
           for (var8Lifetime1 = param2; var8Lifetime1 >= param0; var8Lifetime1--) {
-            if (!ClientContextException.a((int)var7_float + var5_intLifetime2, (byte) -123)) {
+            if (!ClientContextException.markTileAndTestBlocking((int)var7_float + var5_intLifetime2, (byte) -123)) {
               var7_float = var7_float - var6_floatLifetime1;
               var5_intLifetime2 = var5_intLifetime2 - AccountSessionSnapshot.field_a.field_d;
               continue;

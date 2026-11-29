@@ -74,7 +74,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, RgbSprite param4, int param5) {
+    final static void drawRotatedSpriteWithAlpha(int param0, byte param1, int param2, int param3, RgbSprite param4, int param5) {
         int var6_int = 0;
         int var7 = 0;
         try {

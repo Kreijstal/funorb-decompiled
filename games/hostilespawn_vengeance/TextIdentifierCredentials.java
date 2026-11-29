@@ -157,7 +157,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
         StartupCanvasAndEntityShadows.field_b = WidgetStyleLayer.field_k[param1];
     }
 
-    final static void a(int param0, int param1, IndexedSprite param2, int param3, int param4, int param5) {
+    final static void drawIndexedSpriteWithHorizontalAlphaGradient(int param0, int param1, IndexedSprite param2, int param3, int param4, int param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_35_0 = null;
         StringBuilder stackIn_35_1 = null;

@@ -25,7 +25,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         field_k = null;
     }
 
-    final static void a(MissionMap param0, boolean param1) {
+    final static void populateMissionEntitiesFromMap(MissionMap param0, boolean param1) {
         GridPoint dupTemp$0 = null;
         SubtilePosition dupTemp$1 = null;
         SubtilePosition dupTemp$2 = null;

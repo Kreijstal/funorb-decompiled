@@ -281,9 +281,9 @@ final class MembershipExpansionPanel {
             var3 = this.field_f * (var7.field_i + 60) / ActiveMissionAndAudioState.field_k;
             var4 = var3 - 30;
             if (!this.field_j) {
-              TextIdentifierCredentials.a(256 * (-var4 + var7.field_i) / 30, param0 + 108, var7, 9, var4 * -256 / 30, 58);
+              TextIdentifierCredentials.drawIndexedSpriteWithHorizontalAlphaGradient(256 * (-var4 + var7.field_i) / 30, param0 + 108, var7, 9, var4 * -256 / 30, 58);
             } else {
-              TextIdentifierCredentials.a(var4 * -256 / 30, 126, var2Lifetime1, 9, 256 * (-var4 + var7.field_i) / 30, 58);
+              TextIdentifierCredentials.drawIndexedSpriteWithHorizontalAlphaGradient(var4 * -256 / 30, 126, var2Lifetime1, 9, 256 * (-var4 + var7.field_i) / 30, 58);
             }
           }
         }

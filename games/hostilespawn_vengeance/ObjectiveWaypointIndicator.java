@@ -102,7 +102,7 @@ final class ObjectiveWaypointIndicator {
         var13 = this.field_f - (int)(Math.cos((96.0 + var8) * 3.141592653589793 / 128.0) * 10.0);
         var14 = this.field_a - (int)(10.0 * Math.sin(3.141592653589793 * (-96.0 + var8) / 128.0));
         var15 = this.field_f - (int)(Math.cos((-96.0 + var8) * 3.141592653589793 / 128.0) * 10.0);
-        MatchingFieldValidator.a(var13, -1, var11, var15, var10, var14, 13684736, var12);
+        MatchingFieldValidator.drawFilledTriangleWithOutline(var13, -1, var11, var15, var10, var14, 13684736, var12);
         SoftwareRasterizer.fillCircle(this.field_a, this.field_f, 1, 0);
         SoftwareRasterizer.drawCircleOutline(this.field_a, this.field_f, 2, 7368704);
         var16 = Math.max(this.field_f - 10, 1);

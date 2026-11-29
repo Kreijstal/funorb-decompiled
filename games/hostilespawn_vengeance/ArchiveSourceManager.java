@@ -108,7 +108,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void advanceWorldEffects(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         GridPoint var2 = null;
@@ -284,13 +284,13 @@ final class ArchiveSourceManager {
                                             var19.field_i = -1;
                                             break regionExit1;
                                           case 13:
-                                            AccountValidationAndPacketSupport.a((byte) -128, var14, var16, var19, var29, var25, var3);
+                                            AccountValidationAndPacketSupport.advanceProjectileWithImpactSparks((byte) -128, var14, var16, var19, var29, var25, var3);
                                             break regionExit1;
                                           case 14:
-                                            MissionMusicFader.a(var19, var25, (byte) 110, var16, var14);
+                                            MissionMusicFader.applyCloseRangeImpact(var19, var25, (byte) 110, var16, var14);
                                             break regionExit1;
                                           case 15:
-                                            FrameTimer.a(var14, var19, (byte) 29, var29, var3, var16);
+                                            FrameTimer.advanceProjectileUntilContact(var14, var19, (byte) 29, var29, var3, var16);
                                             break regionExit1;
                                           case 16:
                                             DelayedPacket.a(var19, (byte) -116, var33, var3, var29, var31);

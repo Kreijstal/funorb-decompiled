@@ -139,7 +139,7 @@ class IntrusiveNode {
         field_a = null;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void triggerPowerSourceDestruction(int param0, byte param1) {
         int stackIn_32_0 = 0;
         int stackIn_32_1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -180,7 +180,7 @@ class IntrusiveNode {
           }
           MissionTrackAndProjectileSupport.field_a = 0;
           if (StatefulWidgetRenderer.field_t == 1) {
-            FullscreenFocusCanvas.a(250, false);
+            FullscreenFocusCanvas.addMissionScoreAndAdjustBaseline(250, false);
             var3Lifetime1 = 1;
             for (var4_int = 0; var4_int < ProxySocketFactory.field_j; var4_int++) {
               if (125 != TextHotspotBounds.field_m[var4_int].field_i) {
@@ -212,9 +212,9 @@ class IntrusiveNode {
               }
             }
           }
-          FullscreenFocusCanvas.a(250, false);
+          FullscreenFocusCanvas.addMissionScoreAndAdjustBaseline(250, false);
           if (param1 <= 89) {
-            IntrusiveNode.a(-56, (byte) -41);
+            IntrusiveNode.triggerPowerSourceDestruction(-56, (byte) -41);
           }
           for (var3Lifetime2 = 1; var3Lifetime2 < 5; var3Lifetime2++) {
             for (var4_intLifetime1 = 0; var4_intLifetime1 <= 256; var4_intLifetime1 += 16) {

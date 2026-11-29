@@ -73,13 +73,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     public static void clearEmailAndEntityStatics(int param0) {
         if (param0 != -1) {
           WorldEntity var2 = (WorldEntity) null;
-          ConfirmedEmailAvailabilityValidator.a(-95, -103, (WorldEntity) null, -61, 40);
+          ConfirmedEmailAvailabilityValidator.updateEntityMovementAndInteractions(-95, -103, (WorldEntity) null, -61, 40);
         }
         field_q = null;
         field_r = null;
     }
 
-    final static void a(byte param0, GridPoint param1) {
+    final static void updateMissionEntities(byte param0, GridPoint param1) {
         SubtilePosition dupTemp$2 = null;
         WorldEntity dupTemp$0 = null;
         WorldEntity dupTemp$1 = null;
@@ -842,7 +842,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, WorldEntity param2, int param3, int param4) {
+    final static void updateEntityMovementAndInteractions(int param0, int param1, WorldEntity param2, int param3, int param4) {
         int var5_int = 0;
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;

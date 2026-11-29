@@ -377,7 +377,7 @@ final class LockdownMissionScript extends MissionScript {
         field_i = (RgbSprite[][]) null;
         if (param0 <= 118) {
           CipherPacketBuffer var2 = (CipherPacketBuffer) null;
-          LockdownMissionScript.a((byte) 6, (short[]) null, 99, (CipherPacketBuffer) null);
+          LockdownMissionScript.readPackedShortArray((byte) 6, (short[]) null, 99, (CipherPacketBuffer) null);
         }
     }
 
@@ -565,7 +565,7 @@ final class LockdownMissionScript extends MissionScript {
                   } else {
                     var4Lifetime1 = SocketArchiveNetworkClient.manhattanDistance(var3, (byte) -115, var7.field_j);
                     if (var4Lifetime1 < 4) {
-                      if (DiskArchiveRequest.a(var7.field_i, true)) {
+                      if (DiskArchiveRequest.isDoorSegmentType(var7.field_i, true)) {
                         if (var7.field_j.field_e < var3.field_e) {
                           this.field_g[var8].field_l = -this.field_g[var8].field_m - 24 + var7.field_j.field_e * 24;
                         } else {
@@ -667,7 +667,7 @@ final class LockdownMissionScript extends MissionScript {
         }
     }
 
-    final static short[] a(byte param0, short[] param1, int param2, CipherPacketBuffer param3) {
+    final static short[] readPackedShortArray(byte param0, short[] param1, int param2, CipherPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

@@ -15,12 +15,12 @@ final class LeaderboardRankingState {
         RuntimeException var2 = null;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
-          MedicalMissionScript.a(LabeledCheckboxRenderer.field_c, SingleChildWidgetContainer.field_z, 1512033985, true, param1, 0, ReflectionCheckPacketReader.field_f);
+          MedicalMissionScript.sortRankingRowRange(LabeledCheckboxRenderer.field_c, SingleChildWidgetContainer.field_z, 1512033985, true, param1, 0, ReflectionCheckPacketReader.field_f);
           for (var2_int = 0; var2_int < SingleChildWidgetContainer.field_z; var2_int++) {
             PasswordValidator.field_s[var2_int + param1] = var2_int;
           }
           var3 = -108 % ((param0 - 73) / 39);
-          MedicalMissionScript.a(ConnectionAndRoutefindingState.field_a, param1 + SingleChildWidgetContainer.field_z, 1512033985, false, param1 + param1, param1, DualLinkNodeDeque.field_e);
+          MedicalMissionScript.sortRankingRowRange(ConnectionAndRoutefindingState.field_a, param1 + SingleChildWidgetContainer.field_z, 1512033985, false, param1 + param1, param1, DualLinkNodeDeque.field_e);
           if (SingleChildWidgetContainer.field_z > param1) {
             SingleChildWidgetContainer.field_z = param1;
           }

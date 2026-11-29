@@ -13,7 +13,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final int getProgressPercent(int param0) {
         if (param0 >= -72) {
-          DiskArchiveRequest.a(-71, false);
+          DiskArchiveRequest.isDoorSegmentType(-71, false);
         }
         if (this.field_v) {
           return 0;
@@ -31,7 +31,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         field_z = null;
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean isDoorSegmentType(int param0, boolean param1) {
         int var2;
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
@@ -50,7 +50,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return true;
     }
 
-    final static void d(byte param0) {
+    final static void drawFullscreenMenuRows(byte param0) {
         int var4 = 0;
         int stackIn_17_0 = 0;
         String stackIn_23_0 = null;

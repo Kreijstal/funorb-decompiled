@@ -534,7 +534,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ArchiveIndex.setOverlayAnchor(param14, param19, -1);
           GameMenuController.configureSessionOptionFrames(param15 - 3996, param6, param7, param1, param11, param3);
           MouseWheelInput.configureFullscreenDialogFrame(param20, 126, param5, param16);
-          MusicPatchNode.a(param8, param18, param4, true);
+          MusicPatchNode.setFullscreenMenuTextColors(param8, param18, param4, true);
           if (param15 != 4000) {
             field_c = (String) null;
           }

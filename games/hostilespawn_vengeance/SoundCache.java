@@ -438,7 +438,7 @@ final class SoundCache {
               var6_ref_oc.field_e = var11Lifetime1;
               while (var13Lifetime1 >= var6_ref_oc.field_e) {
                 var7Lifetime2 = var6_ref_oc.getClampedTileIndex(-4);
-                CheckboxWidget.a(-63, var7Lifetime2);
+                CheckboxWidget.raiseTileLightLevel(-63, var7Lifetime2);
                 if (18 <= var40[var7Lifetime2] &&
                   21 >= var40[var7Lifetime2] &&
                   16 > var41[var7Lifetime2]) {
@@ -449,7 +449,7 @@ final class SoundCache {
               var6_ref_oc.field_g = var6_ref_oc.field_g + 1;
             }
             NanoFrameTimer.drawSceneryLayer(var4, 0, 0, var3);
-            InvalidFieldStatusAndEffectRendering.a(var4, -457, var41, var3);
+            InvalidFieldStatusAndEffectRendering.drawRotatedWorldEntities(var4, -457, var41, var3);
             ViewportSizingController.drawHighlightedMapMarkers(var4, var8Lifetime1, var3, 101, var9Lifetime1, var42, var34);
             if (14 == ModalDialog.field_L ||
               TriangleRasterizer.field_a &&
@@ -502,7 +502,7 @@ final class SoundCache {
             CheckboxWidget.a(var1_int, var2, var11Lifetime1, 28, var12Lifetime1, var14Lifetime1, var13Lifetime1);
             NanoFrameTimer.drawSceneryLayer(var4, 0, 1, var3);
             SocketArchiveNetworkClient.drawAnimatedScenery(-15587, var1_int);
-            ByteStorage.a(11178);
+            ByteStorage.drawWorldEffects(11178);
             PcmResampler.a(var1_int, 3);
             TextFieldValidator.drawSpawnSpatterEffects(false);
             TileLightingAndSpriteDecoding.drawTerrainLighting(var11Lifetime1, 18, var12Lifetime1, var13Lifetime1, var14Lifetime1, var1_int, var2);

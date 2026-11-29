@@ -115,7 +115,7 @@ final class AchievementNotification extends IntrusiveNode {
         }
     }
 
-    final static void a(int[] param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void rasterizeHalfBlendedFlatTriangle(int[] param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         RuntimeException stackIn_78_0 = null;
         StringBuilder stackIn_78_1 = null;
         String stackIn_79_2 = null;

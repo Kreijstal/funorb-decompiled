@@ -203,7 +203,7 @@ final class CheckboxWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void raiseTileLightLevel(int param0, int param1) {
         int var2 = 0;
         if (MissionTrackAndProjectileSupport.field_a >= 1) {
           var2 = TextLineMetrics.field_d;

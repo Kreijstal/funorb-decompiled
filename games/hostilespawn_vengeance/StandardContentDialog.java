@@ -22,7 +22,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void initializeMission(byte param0, int param1) {
         int incrementValue$0 = 0;
         boolean stackIn_5_0 = false;
         boolean stackIn_12_0 = false;
@@ -169,7 +169,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           LinkTextWidgetRenderer.field_f.setCoordinates(-1, 8360, -1);
           AccountSessionSnapshot.field_a = null;
           AccountSessionSnapshot.field_a = new MissionMap(GridPoint.field_h[FieldValidationStatus.field_c][MissionSelectionAndResourceAccess.field_c]);
-          TextHotspotBounds.a(AccountSessionSnapshot.field_a, true);
+          TextHotspotBounds.populateMissionEntitiesFromMap(AccountSessionSnapshot.field_a, true);
           if (0 > LinkTextWidgetRenderer.field_f.field_e) {
             System.err.println("Map failed to set player position.");
             LinkTextWidgetRenderer.field_f.setCoordinates(100, 8360, 100);
@@ -423,7 +423,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           java.net.URL var3 = null;
           if (param0 != -320) {
-            StandardContentDialog.a((byte) 125, -53);
+            StandardContentDialog.initializeMission((byte) 125, -53);
           }
           try {
             var3 = new java.net.URL(param2.getCodeBase(), param1);

@@ -1197,7 +1197,7 @@ class WorldEntity extends WorldObject {
     }
 
     final void switchToDeathSprite(byte param0) {
-        int var2 = DequeWidgetContainer.a(18475, this.field_i);
+        int var2 = DequeWidgetContainer.getDefeatedEntityType(18475, this.field_i);
         if (var2 >= 0) {
           this.field_e = 250;
           this.field_b = false;
@@ -1407,7 +1407,7 @@ class WorldEntity extends WorldObject {
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_l.setCoordinates(0.9, 0.9, 1);
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
-            FullscreenFocusCanvas.a(25, false);
+            FullscreenFocusCanvas.addMissionScoreAndAdjustBaseline(25, false);
             if (StatefulWidgetRenderer.field_t != 2) {
               return;
             }

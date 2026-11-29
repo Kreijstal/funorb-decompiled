@@ -683,7 +683,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 if (CredentialPayloadWriter.field_e == 1) {
                   MenuWidget.field_D = 0;
-                  StandardContentDialog.a((byte) -95, MissionSelectionAndResourceAccess.field_c);
+                  StandardContentDialog.initializeMission((byte) -95, MissionSelectionAndResourceAccess.field_c);
                   ClientLookupTables.field_h = new GameMenuController(8);
                   return;
                 }
@@ -691,7 +691,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               if (NameSuggestionsPanel.field_I == 2) {
                 ScoreLookupAndRoutefindingState.queueIntegerRecordUpdate(FieldValidationStatus.field_c, 0, MissionSelectionAndResourceAccess.field_c);
                 MenuWidget.field_D = 0;
-                StandardContentDialog.a((byte) 127, MissionSelectionAndResourceAccess.field_c + 1);
+                StandardContentDialog.initializeMission((byte) 127, MissionSelectionAndResourceAccess.field_c + 1);
                 AccountNameAvailabilityValidator.fadeForMissionMenuTransition(false, (byte) -97);
                 ClientLookupTables.field_h = new GameMenuController(11);
                 return;
@@ -713,7 +713,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   MissionSelectionAndResourceAccess.field_c <= 2) {
                   FullscreenNoticeType.field_d = 50;
                   MenuWidget.field_D = 0;
-                  StandardContentDialog.a((byte) -100, 3);
+                  StandardContentDialog.initializeMission((byte) -100, 3);
                   ClientLookupTables.field_h = new GameMenuController(12);
                   ArchiveProvider.field_e = 0;
                   AccountNameAvailabilityValidator.fadeForMissionMenuTransition(false, (byte) -114);

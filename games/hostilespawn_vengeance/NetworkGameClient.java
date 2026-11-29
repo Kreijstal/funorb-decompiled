@@ -700,7 +700,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ByteArrayPoolSupport.field_c = ValidationStatusIcon.getSharedPcmMixer((byte) -98);
             GameCanvas.field_b = PendingByteArrayRead.getConfiguredAudioBufferSize(1);
           }
-          PcmResampler.a(GameCanvas.field_b, AccountValidationError.field_b, param1 - 9887, ByteArrayPoolSupport.field_c);
+          PcmResampler.initializeStartupLogoAnimation(GameCanvas.field_b, AccountValidationError.field_b, param1 - 9887, ByteArrayPoolSupport.field_c);
           RichTextLayout.field_m = null;
           ModalDialogUiState.field_c = null;
           AccountValidationError.field_b = null;

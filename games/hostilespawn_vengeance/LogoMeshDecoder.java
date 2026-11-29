@@ -43,36 +43,36 @@ final class LogoMeshDecoder {
           var4 = PacketBuffer.readBooleanBit((byte) 126, param1) ? 1 : 0;
           var5 = new LogoMesh();
           var5.field_c = (short)param1.readBits(16, true);
-          var5.field_n = LockdownMissionScript.a((byte) 87, var5.field_n, 16, param1);
-          var5.field_E = LockdownMissionScript.a((byte) 87, var5.field_E, 16, param1);
+          var5.field_n = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_n, 16, param1);
+          var5.field_E = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_E, 16, param1);
           if (param0 != 4) {
             stackIn_5_0 = (LogoMesh) null;
             return stackIn_5_0;
           }
-          var5.field_H = LockdownMissionScript.a((byte) 87, var5.field_H, 16, param1);
+          var5.field_H = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_H, 16, param1);
           var5.field_k = (short)param1.readBits(16, true);
-          var5.field_i = LockdownMissionScript.a((byte) 87, var5.field_i, 16, param1);
-          var5.field_P = LockdownMissionScript.a((byte) 87, var5.field_P, 16, param1);
-          var5.field_z = LockdownMissionScript.a((byte) 87, var5.field_z, 16, param1);
+          var5.field_i = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_i, 16, param1);
+          var5.field_P = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_P, 16, param1);
+          var5.field_z = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_z, 16, param1);
           if (var3 != 0) {
             var5.field_L = (short)param1.readBits(16, true);
-            var5.field_u = LockdownMissionScript.a((byte) 87, var5.field_u, 16, param1);
-            var5.field_w = LockdownMissionScript.a((byte) 87, var5.field_w, 16, param1);
-            var5.field_r = LockdownMissionScript.a((byte) 87, var5.field_r, 16, param1);
-            var5.field_m = LockdownMissionScript.a((byte) 87, var5.field_m, 16, param1);
-            var5.field_y = LockdownMissionScript.a((byte) 87, var5.field_y, 16, param1);
-            var5.field_q = LockdownMissionScript.a((byte) 87, var5.field_q, 16, param1);
+            var5.field_u = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_u, 16, param1);
+            var5.field_w = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_w, 16, param1);
+            var5.field_r = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_r, 16, param1);
+            var5.field_m = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_m, 16, param1);
+            var5.field_y = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_y, 16, param1);
+            var5.field_q = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_q, 16, param1);
           }
           if (var4 != 0) {
             param1.readBits(16, true);
-            var5.field_b = LockdownMissionScript.a((byte) 87, var5.field_b, 16, param1);
-            var5.field_K = LockdownMissionScript.a((byte) 87, var5.field_K, 16, param1);
-            var5.field_O = LockdownMissionScript.a((byte) 87, var5.field_O, 16, param1);
-            var5.field_s = LockdownMissionScript.a((byte) 87, var5.field_s, 16, param1);
-            var5.field_G = LockdownMissionScript.a((byte) 87, var5.field_G, 16, param1);
+            var5.field_b = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_b, 16, param1);
+            var5.field_K = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_K, 16, param1);
+            var5.field_O = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_O, 16, param1);
+            var5.field_s = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_s, 16, param1);
+            var5.field_G = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_G, 16, param1);
           }
           if (PacketBuffer.readBooleanBit((byte) 105, param1)) {
-            var5.field_g = LockdownMissionScript.a((byte) 87, var5.field_g, 16, param1);
+            var5.field_g = LockdownMissionScript.readPackedShortArray((byte) 87, var5.field_g, 16, param1);
           }
           if (PacketBuffer.readBooleanBit((byte) 104, param1)) {
             var5.field_x = PackedByteArrayReader.readBaseOffsetByteArray(104, param1, var5.field_x, 16);
