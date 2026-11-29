@@ -16,12 +16,12 @@ final class VolumeSlider extends MenuControl {
     int field_A;
     int field_t;
 
-    final static void a(String param0, byte param1) {
+    final static void submitLoginWithOptionalText(String param0, byte param1) {
         try {
           if (param1 != 126) {
             VolumeSlider.isGameSocketLoggedIn((byte) 28);
           }
-          AccountRequestState.a(109, param0);
+          AccountRequestState.setOptionalLoginText(109, param0);
           SecondaryNodeDeque.a(HighscoreTableRequest.field_o, false, false);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "el.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -71,12 +71,12 @@ final class VolumeSlider extends MenuControl {
           }
           var6 = param0.getParameter("currency");
           if (var6 == null) {
-            di.field_d = 2;
+            FriendNameIndex.field_d = 2;
           } else {
             if (ii.isDecimalInteger(12969, (CharSequence) ((Object) var6))) {
-              di.field_d = MenuSelectionInput.parseDecimalInt((CharSequence) ((Object) var6), -9816);
+              FriendNameIndex.field_d = MenuSelectionInput.parseDecimalInt((CharSequence) ((Object) var6), -9816);
             } else {
-              di.field_d = 2;
+              FriendNameIndex.field_d = 2;
             }
           }
           LevelProgressRequest.field_j = param5;

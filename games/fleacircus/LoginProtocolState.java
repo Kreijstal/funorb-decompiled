@@ -73,14 +73,14 @@ final class LoginProtocolState {
             GameScoreTracker.field_c = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "button");
             ChatMessage.field_f = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "signup_text");
             LoginBufferState.field_c = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "menu_text");
-            df.field_b = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "button_frame");
+            TooltipState.field_b = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "button_frame");
             MouseWheelInput.field_f = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "arrow");
-            LevelProgressUpdate.field_k = (BitmapFont) ((Object) ub.a("benefits", ub.field_b, "large_font", SecondaryNodeDeque.field_b, 32));
-            DropTargetWidgetContainer.field_H = (BitmapFont) ((Object) ub.a("benefits", ub.field_b, "small_font", SecondaryNodeDeque.field_b, 32));
+            LevelProgressUpdate.field_k = (BitmapFont) ((Object) ub.loadBinaryBitmapFontByName("benefits", ub.field_b, "large_font", SecondaryNodeDeque.field_b, 32));
+            DropTargetWidgetContainer.field_H = (BitmapFont) ((Object) ub.loadBinaryBitmapFontByName("benefits", ub.field_b, "small_font", SecondaryNodeDeque.field_b, 32));
             var27 = SoftwareRasterizer.field_a;
             var2 = SoftwareRasterizer.field_d;
             var3 = SoftwareRasterizer.field_k;
-            SoftwareRasterizer.saveClip(ab.field_c);
+            SoftwareRasterizer.saveClip(Cp1252TextDecoder.field_c);
             var11 = new RgbSprite(4 + MouseWheelInput.field_f.field_w, 4 + MouseWheelInput.field_f.field_t);
             var11.bindAsRenderTarget();
             MouseWheelInput.field_f.drawGrayModulated(2, 2, SecondaryNodeDequeIterator.field_e);
@@ -105,16 +105,16 @@ final class LoginProtocolState {
               AlternateUsernameLoginCredentials.expandSpriteOutline(0, ArchiveLoadProgress.field_h[var7], ArchiveLoadProgress.field_h[var7].field_w, ArchiveLoadProgress.field_h[var7].field_t, 1, -121, 3, 0);
             }
             BeveledMenuButton.field_u = null;
-            kf.field_i = ChatMessage.field_f.copy();
-            kf.field_i.bindAsRenderTarget();
+            PendingGameDataQuery.field_i = ChatMessage.field_f.copy();
+            PendingGameDataQuery.field_i.bindAsRenderTarget();
             FireworkBurst.tintGreenPixelsAmber(0, 64, SoftwareRasterizer.field_d, 0, SoftwareRasterizer.field_k * 2 / 3, 1067);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
-            SoftwareRasterizer.restoreClip(ab.field_c);
+            SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
             ub.field_b = null;
-            GzipDecompressor.field_e = (GameScoreTracker.field_c.field_t - df.field_b.field_t) / 2 + 390;
-            mh.field_w = (GameScoreTracker.field_c.field_w - df.field_b.field_w) / 2 + 434;
-            DelayedInboundPacket.field_l = (-df.field_b.field_w + GameScoreTracker.field_c.field_w) / 2 + 231;
-            EmailLoginCredentials.field_o = 390 + (GameScoreTracker.field_c.field_t - df.field_b.field_t) / 2;
+            GzipDecompressor.field_e = (GameScoreTracker.field_c.field_t - TooltipState.field_b.field_t) / 2 + 390;
+            mh.field_w = (GameScoreTracker.field_c.field_w - TooltipState.field_b.field_w) / 2 + 434;
+            DelayedInboundPacket.field_l = (-TooltipState.field_b.field_w + GameScoreTracker.field_c.field_w) / 2 + 231;
+            EmailLoginCredentials.field_o = 390 + (GameScoreTracker.field_c.field_t - TooltipState.field_b.field_t) / 2;
           }
           if (null == GameAppletShell.field_b) {
             return;
@@ -124,8 +124,8 @@ final class LoginProtocolState {
             var28 = SoftwareRasterizer.field_a;
             var2Lifetime1 = SoftwareRasterizer.field_d;
             var3Lifetime1 = SoftwareRasterizer.field_k;
-            SoftwareRasterizer.saveClip(ab.field_c);
-            var14 = ModalDialog.substituteIndexedPlaceholders(StatefulWidgetPainter.field_q, new String[]{SoundCache.field_g[di.field_d]}, true);
+            SoftwareRasterizer.saveClip(Cp1252TextDecoder.field_c);
+            var14 = ModalDialog.substituteIndexedPlaceholders(StatefulWidgetPainter.field_q, new String[]{SoundCache.field_g[FriendNameIndex.field_d]}, true);
             var5 = LevelProgressUpdate.field_k.maxLineWidth(var14, WhirlpoolHasher.field_m);
             var6Lifetime1 = LevelProgressUpdate.field_k.textHeight(var14, WhirlpoolHasher.field_m, LevelProgressUpdate.field_k.field_K + LevelProgressUpdate.field_k.field_H);
             var7Lifetime1 = MidiPcmStream.field_V + (WhirlpoolHasher.field_m - var5) / 2;
@@ -183,14 +183,14 @@ final class LoginProtocolState {
             pb.field_g = null;
             ArchiveSourceManager.field_f.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
-            SoftwareRasterizer.restoreClip(ab.field_c);
+            SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
           }
           if (DualLinkNode.field_k != null &&
             DropTargetWidgetContainer.field_H != null) {
             var29 = SoftwareRasterizer.field_a;
             var2Lifetime2 = SoftwareRasterizer.field_d;
             var3Lifetime2 = SoftwareRasterizer.field_k;
-            SoftwareRasterizer.saveClip(ab.field_c);
+            SoftwareRasterizer.saveClip(Cp1252TextDecoder.field_c);
             var16 = new RgbSprite(412, 43);
             var5_ref_String = ModalDialog.substituteIndexedPlaceholders(NetworkArchiveRequest.field_B, new String[]{DualLinkNode.field_k}, true);
             DualLinkNode.field_k = null;
@@ -200,14 +200,14 @@ final class LoginProtocolState {
             GameAppletShell.field_b.bindAsRenderTarget();
             var16.draw(199 - GameAppletShell.field_b.field_q, 83 - GameAppletShell.field_b.field_v);
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
-            SoftwareRasterizer.restoreClip(ab.field_c);
+            SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
           }
           if (ArchiveRequest.field_s != null &&
             DropTargetWidgetContainer.field_H != null) {
             var30 = SoftwareRasterizer.field_a;
             var2Lifetime3 = SoftwareRasterizer.field_d;
             var3Lifetime3 = SoftwareRasterizer.field_k;
-            SoftwareRasterizer.saveClip(ab.field_c);
+            SoftwareRasterizer.saveClip(Cp1252TextDecoder.field_c);
             var4 = DropTargetWidgetContainer.field_H.maxLineWidth(ContextualRuntimeException.field_d, 640) + 6;
             var5Lifetime1 = var4 + ArchiveRequest.field_s.field_x + 20;
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
@@ -218,10 +218,10 @@ final class LoginProtocolState {
             var8Lifetime1 = -((-DropTargetWidgetContainer.field_H.field_K + (-DropTargetWidgetContainer.field_H.field_H - 3) + ArchiveRequest.field_s.field_r) / 2) + 155 - GameAppletShell.field_b.field_v;
             ArchiveRequest.field_s.draw(var6Lifetime2 - GameAppletShell.field_b.field_q, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);
-            SoftwareRasterizer.restoreClip(ab.field_c);
+            SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
             ArchiveRequest.field_s = null;
           }
-          SoftwareRasterizer.saveClip(ab.field_c);
+          SoftwareRasterizer.saveClip(Cp1252TextDecoder.field_c);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, LevelProgressRequest.field_j, pb.field_i);
           SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, LevelProgressRequest.field_j, pb.field_i);
           if (null != FireworkEmitter.field_b) {
@@ -235,11 +235,11 @@ final class LoginProtocolState {
             ArchiveSourceManager.field_f.draw(0, 0);
           }
           if (null != GameScoreTracker.field_c &&
-            df.field_b != null) {
+            TooltipState.field_b != null) {
             GameScoreTracker.field_c.draw(231, 390);
             var1 = ChatMessage.field_f;
             if (LoginPanel.field_G.field_k == 0) {
-              var1 = kf.field_i;
+              var1 = PendingGameDataQuery.field_i;
             }
             var1.draw(0, 0);
             stackIn_46_0 = 40;
@@ -266,10 +266,10 @@ final class LoginProtocolState {
             stackIn_52_1 = GzipDecompressor.field_e;
             stackIn_52_2 = DelayedInboundPacket.field_l;
             stackIn_53_3 = (LoginPanel.field_G.field_k == 0);
-            BufferedRandomAccessFile.a(stackIn_52_0, stackIn_52_1, stackIn_52_2, stackIn_53_3);
+            BufferedRandomAccessFile.drawMembershipButton(stackIn_52_0, stackIn_52_1, stackIn_52_2, stackIn_53_3);
           }
           if (null != GameScoreTracker.field_c &&
-            null != df.field_b) {
+            null != TooltipState.field_b) {
             GameScoreTracker.field_c.draw(434, 390);
             LoginBufferState.field_c.draw(0, 0);
             if (LoginPanel.field_G.field_k == 1) {
@@ -279,7 +279,7 @@ final class LoginProtocolState {
             stackIn_61_1 = EmailLoginCredentials.field_o;
             stackIn_61_2 = mh.field_w;
             stackIn_62_3 = (LoginPanel.field_G.field_k == 1);
-            BufferedRandomAccessFile.a(stackIn_61_0, stackIn_61_1, stackIn_61_2, stackIn_62_3);
+            BufferedRandomAccessFile.drawMembershipButton(stackIn_61_0, stackIn_61_1, stackIn_61_2, stackIn_62_3);
           }
           if (MouseWheelInput.field_f != null) {
             var1_int = 357 - MouseWheelInput.field_f.field_r / 2;
@@ -307,7 +307,7 @@ final class LoginProtocolState {
               }
             }
           }
-          il.drawBenefitsScreenshotPreview(198);
+          HighscorePlayerEntry.drawBenefitsScreenshotPreview(198);
           if (param0 > -110) {
             return;
           }
@@ -326,7 +326,7 @@ final class LoginProtocolState {
           LoginProtocolState.drawMembershipBenefitsScreen(18);
         }
         EmailLoginCredentials.field_i.addLast(false, var2);
-        ki.a(param1, 1);
+        ki.writeAwardListRequest(param1, 1);
         return var2;
     }
 

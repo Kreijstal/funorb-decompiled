@@ -92,7 +92,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         RgbSprite var6 = new RgbSprite(this.field_A.field_u, this.field_A.field_j);
-        TextFieldValidator.a(var6, 45);
+        TextFieldValidator.pushSpriteRasterTarget(var6, 45);
         this.field_A.drawWidget(0, 0, param2, param3);
         AwardListRequest.restoreSavedRasterState(-107);
         var6.drawWithOpacity(this.field_y + param1, param0 + this.field_z, this.field_F);

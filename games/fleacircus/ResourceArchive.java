@@ -702,7 +702,7 @@ final class ResourceArchive {
         try {
           QuickChatParameterType.field_g = param5;
           FrameTimer.field_d = param1;
-          il.field_g = param4;
+          HighscorePlayerEntry.field_g = param4;
           ArchiveLoadProgress.field_b = param3;
           pg.field_c = param6;
           if (param2 != 8737) {

@@ -241,9 +241,9 @@ final class WidgetTheme {
           this.field_b = 15658734;
           var4.field_c = 15658734;
           this.field_m = 15658734;
-          var4.createStateStyle(0, -17562).setTextColor(15658734, (byte) -75).setFrameSprites(true, IntrusiveNode.a(7829367, 8947848, (byte) -90, 10066329));
-          var4.createStateStyle(1, -17562).setFrameSprites(true, IntrusiveNode.a(13421772, 11184810, (byte) 66, 10066329));
-          var4.createStateStyle(3, -17562).setFrameSprites(param1, IntrusiveNode.a(10066329, 8947848, (byte) -99, 7829367)).setHorizontalContentOffset(param1, 1).setVerticalContentOffset(124, 1);
+          var4.createStateStyle(0, -17562).setTextColor(15658734, (byte) -75).setFrameSprites(true, IntrusiveNode.buildSolidWidgetFrame(7829367, 8947848, (byte) -90, 10066329));
+          var4.createStateStyle(1, -17562).setFrameSprites(true, IntrusiveNode.buildSolidWidgetFrame(13421772, 11184810, (byte) 66, 10066329));
+          var4.createStateStyle(3, -17562).setFrameSprites(param1, IntrusiveNode.buildSolidWidgetFrame(10066329, 8947848, (byte) -99, 7829367)).setHorizontalContentOffset(param1, 1).setVerticalContentOffset(124, 1);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -265,7 +265,7 @@ final class WidgetTheme {
           discarded$1 = new MarkerSliderPainter(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetPainter();
           var17.copyStyleTo(2, var8);
-          var8.createStateStyle(0, -17562).setFrameSprites(param1, IntrusiveNode.a(10066329, 15658734, (byte) -107, 7829367)).setTextColor(1118481, (byte) -75).setTextShadowColor(-1, 127);
+          var8.createStateStyle(0, -17562).setFrameSprites(param1, IntrusiveNode.buildSolidWidgetFrame(10066329, 15658734, (byte) -107, 7829367)).setTextColor(1118481, (byte) -75).setTextShadowColor(-1, 127);
           var8.createStateStyle(4, -17562).setDrawPreviousLayer(true, (byte) -115).setFrameSprites(true, var5);
           this.field_l = (ComponentLayout) ((Object) var8);
           var9 = new RgbSprite[9];
@@ -299,7 +299,7 @@ final class WidgetTheme {
 
     final static void switchMusicTrack(boolean param0, int param1, byte param2, MusicTrack param3, int param4) {
         try {
-          hh.field_b.switchTrack(param3, 1000000, -524289, !param0 ? true : false, param1, param4);
+          ClientShutdownSupport.field_b.switchTrack(param3, 1000000, -524289, !param0 ? true : false, param1, param4);
           int var5_int = -72 % ((param2 - 58) / 33);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "jd.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');

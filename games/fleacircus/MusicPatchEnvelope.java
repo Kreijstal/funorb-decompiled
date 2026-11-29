@@ -12,7 +12,7 @@ final class MusicPatchEnvelope {
     int field_e;
     byte[] field_i;
     int field_m;
-    static il[] field_n;
+    static HighscorePlayerEntry[] field_n;
     static String field_o;
     int field_l;
     static String field_j;
@@ -46,10 +46,10 @@ final class MusicPatchEnvelope {
 
     static {
         int var0 = 0;
-        field_n = new il[255];
+        field_n = new HighscorePlayerEntry[255];
         field_o = "That name is not available";
         for (var0 = 0; var0 < field_n.length; var0++) {
-          field_n[var0] = new il();
+          field_n[var0] = new HighscorePlayerEntry();
         }
         field_j = "Waiting for fonts";
         field_k = new java.math.BigInteger("65537");

@@ -88,7 +88,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             var4 = (CharSequence) null;
             AccountNameAvailabilityValidator.parseSignedIntegerInRadix(-32, (byte) -88, (CharSequence) null);
           }
-          stackIn_3_0 = jc.parseIntInRadix(param0, 119, true, param2);
+          stackIn_3_0 = FramedCheckboxPainter.parseIntInRadix(param0, 119, true, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -39,7 +39,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           RecentAwardUnlock.field_i = 0;
           DualLinkNode.field_o = 0;
           PasswordValidator.field_q = 0;
-          jc.field_f = 0;
+          FramedCheckboxPainter.field_f = 0;
           RadialSelectorWidget.field_L = 1;
           MenuSelectionInput.field_g = 0;
           ModalDialog.field_H = 0;
@@ -78,12 +78,12 @@ final class ReflectionCheckRequest extends IntrusiveNode {
               }
               if (16 == var4 ||
                 var4 == 29) {
-                if (jc.field_f != 0) {
+                if (FramedCheckboxPainter.field_f != 0) {
                   DisplayMode.field_b = var3;
                   tg.field_d = var2;
-                  jc.field_f = 2;
+                  FramedCheckboxPainter.field_f = 2;
                 } else {
-                  jc.field_f = 1;
+                  FramedCheckboxPainter.field_f = 1;
                   IsaacRandom.field_b = var2;
                   CheckboxPainter.field_m = var3;
                 }

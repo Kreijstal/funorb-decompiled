@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class l {
+final class SpriteSheetDecoder {
     static FrameTimer field_b;
     static int[] field_c;
     static String field_a;
 
-    final static void a(byte[] param0, byte param1) {
+    final static void decodeIndexedSpriteSheet(byte[] param0, byte param1) {
         byte dupTemp$0 = 0;
         byte dupTemp$1 = 0;
         int stackIn_36_0 = 0;
@@ -103,7 +103,7 @@ final class l {
               }
               if ((var11 & 2) != 0) {
                 for (var12 = 0; var7 > var12; var12++) {
-                  dupTemp$0 = var17.readByte(df.bitwiseXor((int) param1, 31));
+                  dupTemp$0 = var17.readByte(TooltipState.bitwiseXor((int) param1, 31));
                   var9[var12] = dupTemp$0;
                   var13 = dupTemp$0;
                   stackIn_47_0 = var10;
@@ -155,7 +155,7 @@ final class l {
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearStartupDialogPainterReferences(byte param0) {
         ProgressMessageDialog.field_kb = null;
         FullscreenStatusDialog.field_bb = null;
         int var1 = -5 % ((param0 - 44) / 58);
@@ -170,7 +170,7 @@ final class l {
         field_c = null;
     }
 
-    final static void a(int param0) {
+    final static void showAccountNameDialog(int param0) {
         if (FadingTooltip.field_x != null) {
           FadingTooltip.field_x.closeDialog(param0 - 22645);
         }

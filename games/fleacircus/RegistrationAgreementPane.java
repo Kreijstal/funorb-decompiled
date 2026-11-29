@@ -117,26 +117,26 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               var20 = param4 * var8 / (var8 + var9) + param0;
               var19 = param4 * var8 / (var8 + var9) + param0;
             }
-            SoftwareRasterizer.saveClip(il.field_f);
+            SoftwareRasterizer.saveClip(HighscorePlayerEntry.field_f);
             if (null != param1[0]) {
               SoftwareRasterizer.intersectClip(param3, param0, var17, var19);
               param1[0].draw(param3, param0);
-              SoftwareRasterizer.restoreClip(il.field_f);
+              SoftwareRasterizer.restoreClip(HighscorePlayerEntry.field_f);
             }
             if (null != param1[2]) {
               SoftwareRasterizer.intersectClip(var18, param0, var10, var19);
               param1[2].draw(var14, param0);
-              SoftwareRasterizer.restoreClip(il.field_f);
+              SoftwareRasterizer.restoreClip(HighscorePlayerEntry.field_f);
             }
             if (param1[6] != null) {
               SoftwareRasterizer.intersectClip(param3, var20, var17, var11);
               param1[6].draw(param3, var16);
-              SoftwareRasterizer.restoreClip(il.field_f);
+              SoftwareRasterizer.restoreClip(HighscorePlayerEntry.field_f);
             }
             if (null != param1[8]) {
               SoftwareRasterizer.intersectClip(var18, var20, var10, var11);
               param1[8].draw(var14, var16);
-              SoftwareRasterizer.restoreClip(il.field_f);
+              SoftwareRasterizer.restoreClip(HighscorePlayerEntry.field_f);
             }
             if (null != param1[1] &&
               param1[1].field_x != 0) {
@@ -144,7 +144,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               for (var21 = var12; var21 < var14; var21 = var21 + param1[1].field_x) {
                 param1[1].draw(var21, param0);
               }
-              SoftwareRasterizer.restoreClip(il.field_f);
+              SoftwareRasterizer.restoreClip(HighscorePlayerEntry.field_f);
             }
             if (param1[7] != null &&
               param1[7].field_x != 0) {
@@ -152,7 +152,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               for (var21Lifetime1 = var12; var14 > var21Lifetime1; var21Lifetime1 = var21Lifetime1 + param1[7].field_x) {
                 param1[7].draw(var21Lifetime1, var16);
               }
-              SoftwareRasterizer.restoreClip(il.field_f);
+              SoftwareRasterizer.restoreClip(HighscorePlayerEntry.field_f);
             }
             if (null != param1[3] &&
               param1[3].field_r != 0) {
@@ -160,7 +160,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               for (var21Lifetime2 = var15; var21Lifetime2 < var16; var21Lifetime2 = var21Lifetime2 + param1[3].field_r) {
                 param1[3].draw(param3, var21Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(il.field_f);
+              SoftwareRasterizer.restoreClip(HighscorePlayerEntry.field_f);
             }
             if (param1[5] != null &&
               param1[5].field_r != 0) {
@@ -168,7 +168,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               for (var21Lifetime3 = var15; var21Lifetime3 < var16; var21Lifetime3 = var21Lifetime3 + param1[5].field_r) {
                 param1[5].draw(var14, var21Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(il.field_f);
+              SoftwareRasterizer.restoreClip(HighscorePlayerEntry.field_f);
             }
             if (null != param1[4] &&
               param1[4].field_x != 0) {
@@ -181,7 +181,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                   param1[4].draw(var22, var21Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(il.field_f);
+              SoftwareRasterizer.restoreClip(HighscorePlayerEntry.field_f);
             }
             return;
           }

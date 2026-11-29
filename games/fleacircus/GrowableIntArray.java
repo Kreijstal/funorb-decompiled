@@ -68,7 +68,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void enterConnectionLostState(boolean param0) {
         if (HighscoreSubmission.field_t == 10) {
           MeshMaterial.showConnectionLostNotice(-17634);
           HighscoreSubmission.field_t = 11;
@@ -263,13 +263,13 @@ final class GrowableIntArray {
 
     final int size(int param0) {
         if (param0 != 0) {
-          GrowableIntArray.a(true);
+          GrowableIntArray.enterConnectionLostState(true);
           return 1 + this.field_e;
         }
         return 1 + this.field_e;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isAccountServiceNameLookupPending(int param0) {
         if (param0 != -5935) {
           return false;
         }

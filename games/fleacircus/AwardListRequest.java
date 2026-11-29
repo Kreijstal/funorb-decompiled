@@ -28,7 +28,7 @@ final class AwardListRequest extends IntrusiveNode {
           var4 = var3.field_l;
           var5 = 6.283185307179586 * (double)param1 / 22050.0;
           for (var7 = param0 - 1; 0 <= var7; var7--) {
-            var4[var7] = (byte)(int)(ma.a(var5 * (double)var7, 97) * 127.0);
+            var4[var7] = (byte)(int)(LocalPlayerNameState.lookupSineRadians(var5 * (double)var7, 97) * 127.0);
           }
           return var3;
         }
@@ -36,7 +36,7 @@ final class AwardListRequest extends IntrusiveNode {
         var4Lifetime1 = var3.field_l;
         var5Lifetime1 = 6.283185307179586 * (double)param1 / 22050.0;
         for (var7Lifetime1 = param0 - 1; 0 <= var7Lifetime1; var7Lifetime1--) {
-          var4Lifetime1[var7Lifetime1] = (byte)(int)(ma.a(var5Lifetime1 * (double)var7Lifetime1, 97) * 127.0);
+          var4Lifetime1[var7Lifetime1] = (byte)(int)(LocalPlayerNameState.lookupSineRadians(var5Lifetime1 * (double)var7Lifetime1, 97) * 127.0);
         }
         return var3;
     }
@@ -110,10 +110,10 @@ final class AwardListRequest extends IntrusiveNode {
             }
             var2 = (SoundEffectPlayback) (TutorialAndNoticeDrawing.field_d.nextForward((byte) -105));
           }
-          if (jc.field_c == null) {
+          if (FramedCheckboxPainter.field_c == null) {
             return;
           }
-          var2Lifetime1 = (SoundEffectPlayback) (jc.field_c.beginForward((byte) 47));
+          var2Lifetime1 = (SoundEffectPlayback) (FramedCheckboxPainter.field_c.beginForward((byte) 47));
           while (var2Lifetime1 != null) {
             stackIn_15_0 = var2Lifetime1.field_n.isLinked((byte) -54);
             if (stackIn_15_0) {
@@ -121,7 +121,7 @@ final class AwardListRequest extends IntrusiveNode {
             } else {
               var2Lifetime1.unlink(-1);
             }
-            var2Lifetime1 = (SoundEffectPlayback) (jc.field_c.nextForward((byte) -105));
+            var2Lifetime1 = (SoundEffectPlayback) (FramedCheckboxPainter.field_c.nextForward((byte) -105));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

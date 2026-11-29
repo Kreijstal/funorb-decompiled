@@ -216,11 +216,11 @@ final class ArchiveLoadStep {
             }
             var21 = stackIn_38_0;
             var22 = RecentAwardUnlock.field_o[var15Lifetime1];
-            var23 = il.field_c[var15Lifetime1];
+            var23 = HighscorePlayerEntry.field_c[var15Lifetime1];
             var24 = RecentAwardUnlock.field_o[var16];
-            var25 = il.field_c[var16];
+            var25 = HighscorePlayerEntry.field_c[var16];
             var26 = RecentAwardUnlock.field_o[var17];
-            var27 = il.field_c[var17];
+            var27 = HighscorePlayerEntry.field_c[var17];
             if (var19 == var18 &&
               var20 == var19) {
               var28 = var54[var18];

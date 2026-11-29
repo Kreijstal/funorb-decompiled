@@ -25,7 +25,7 @@ abstract class IndexedSpriteState {
         GameAppletSupport.showClientNotice(4, 1, false);
     }
 
-    public static void a(int param0) {
+    public static void clearRankingSupportReferences(int param0) {
         field_i = null;
         if (param0 < 44) {
           IndexedSpriteState.b(91);
@@ -44,7 +44,7 @@ abstract class IndexedSpriteState {
         return 1;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void prepareSortedRankingRows(int param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

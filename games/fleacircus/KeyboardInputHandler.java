@@ -99,7 +99,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                   ContextualRuntimeException.field_c[var23Lifetime2] = -2147483648;
                 } else {
                   RecentAwardUnlock.field_o[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
-                  il.field_c[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
+                  HighscorePlayerEntry.field_c[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var29Lifetime1 > var8) {
                     var8 = var29Lifetime1;
                   }
@@ -143,7 +143,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                   var24Lifetime1 = param1.field_g[var23Lifetime2];
                   var25Lifetime1 = param1.field_d[var23Lifetime2];
                   var26Lifetime1 = param1.field_v[var23Lifetime2];
-                  di.field_a[var23Lifetime2] = (var18 * var26Lifetime1 + (var24Lifetime1 * var12 + var15 * var25Lifetime1) >> 16) + var9;
+                  FriendNameIndex.field_a[var23Lifetime2] = (var18 * var26Lifetime1 + (var24Lifetime1 * var12 + var15 * var25Lifetime1) >> 16) + var9;
                   TutorialHintText.field_c[var23Lifetime2] = var10 + (var16 * var25Lifetime1 + (var13 * var24Lifetime1 + var26Lifetime1 * var19) >> 16);
                   GameDataReplySupport.field_a[var23Lifetime2] = var11 + (var14 * var24Lifetime1 - (-(var25Lifetime1 * var17) - var26Lifetime1 * var20) >> 16);
                   var23Lifetime2++;
@@ -358,7 +358,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           var5 = ResizableModalDialog.field_Z[11] >> 8;
           var6 = BeveledMenuButton.field_z << 4;
           var7 = 0;
-          var8 = jc.sampleFixedPointSine(var6, 125) >> 8;
+          var8 = FramedCheckboxPainter.sampleFixedPointSine(var6, 125) >> 8;
           var9 = IntrusiveDequeCursor.lookupFixedPointCosine8192((byte) -87, var6) >> 8;
           if (WeightedLruCache.field_f != -1 &&
             -1 != LoginCredentials.field_b) {

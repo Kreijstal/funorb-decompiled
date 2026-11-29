@@ -228,7 +228,7 @@ class UiComponent extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void notifyBrowserOfResize(byte param0, int param1) {
         try {
           try {
             JavaScriptBridge.callWithArguments("resizing", new Object[]{new Integer(param1)}, -11745, BoundedRandomAccessFile.getApplet((byte) -116));
@@ -309,7 +309,7 @@ class UiComponent extends IntrusiveNode {
                   if (param1 < 38) {
                     return false;
                   }
-                  df.updateTooltipState(0, this.getTooltipText(4));
+                  TooltipState.updateTooltipState(0, this.getTooltipText(4));
                   return param2;
                 }
               }
@@ -343,7 +343,7 @@ class UiComponent extends IntrusiveNode {
                     if (param1 < 38) {
                       return false;
                     }
-                    df.updateTooltipState(0, this.getTooltipText(4));
+                    TooltipState.updateTooltipState(0, this.getTooltipText(4));
                     return param2;
                   }
                 }
@@ -353,7 +353,7 @@ class UiComponent extends IntrusiveNode {
                 if (param1 < 38) {
                   return false;
                 }
-                df.updateTooltipState(0, this.getTooltipText(4));
+                TooltipState.updateTooltipState(0, this.getTooltipText(4));
                 return param2;
               }
               if (SpriteGeometry.field_u == 0) {
@@ -361,7 +361,7 @@ class UiComponent extends IntrusiveNode {
                 if (param1 < 38) {
                   return false;
                 }
-                df.updateTooltipState(0, this.getTooltipText(4));
+                TooltipState.updateTooltipState(0, this.getTooltipText(4));
                 return param2;
               }
               this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, LoginCredentials.field_b, param0);
@@ -381,7 +381,7 @@ class UiComponent extends IntrusiveNode {
               if (param1 < 38) {
                 return false;
               }
-              df.updateTooltipState(0, this.getTooltipText(4));
+              TooltipState.updateTooltipState(0, this.getTooltipText(4));
               return param2;
             }
             if (ProxySocketConnector.field_r != 0) {
@@ -396,7 +396,7 @@ class UiComponent extends IntrusiveNode {
                 if (param1 < 38) {
                   return false;
                 }
-                df.updateTooltipState(0, this.getTooltipText(4));
+                TooltipState.updateTooltipState(0, this.getTooltipText(4));
                 return param2;
               }
               this.pointerReleased((byte) 5, this, param3, WeightedLruCache.field_f, LoginCredentials.field_b, param0);
@@ -415,7 +415,7 @@ class UiComponent extends IntrusiveNode {
                 if (param1 < 38) {
                   return false;
                 }
-                df.updateTooltipState(0, this.getTooltipText(4));
+                TooltipState.updateTooltipState(0, this.getTooltipText(4));
                 return param2;
               }
             }
@@ -425,7 +425,7 @@ class UiComponent extends IntrusiveNode {
         if (param1 < 38) {
           return false;
         }
-        df.updateTooltipState(0, this.getTooltipText(4));
+        TooltipState.updateTooltipState(0, this.getTooltipText(4));
         return param2;
     }
 

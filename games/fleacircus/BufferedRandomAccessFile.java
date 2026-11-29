@@ -174,26 +174,26 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3) {
+    final static void drawMembershipButton(int param0, int param1, int param2, boolean param3) {
         int var4 = 0;
         if (param0 != -40) {
           field_a = 108;
         }
-        df.field_b.draw(param2, param1);
+        TooltipState.field_b.draw(param2, param1);
         if (!param3) {
         } else {
-          var4 = 2 * (SecondaryNodeQueue.field_b % df.field_b.field_w);
-          if (df.field_b.field_w <= var4) {
-            var4 = -var4 - (-df.field_b.field_w - df.field_b.field_w);
+          var4 = 2 * (SecondaryNodeQueue.field_b % TooltipState.field_b.field_w);
+          if (TooltipState.field_b.field_w <= var4) {
+            var4 = -var4 - (-TooltipState.field_b.field_w - TooltipState.field_b.field_w);
           }
           if (var4 < 10) {
             var4 = 10;
           } else {
-            if (!(-40 + df.field_b.field_w >= var4)) {
-              var4 = -40 + df.field_b.field_w;
+            if (!(-40 + TooltipState.field_b.field_w >= var4)) {
+              var4 = -40 + TooltipState.field_b.field_w;
             }
           }
-          DirectByteStorage.a(0, 30, df.field_b, 0, var4, param1, 80, 5120, param2);
+          DirectByteStorage.a(0, 30, TooltipState.field_b, 0, var4, param1, 80, 5120, param2);
         }
     }
 
@@ -301,7 +301,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static void c(int param0) {
+    final static void closeGameSocket(int param0) {
         if (param0 != -28354) {
           return;
         }
@@ -311,9 +311,9 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearCacheFileReferences(int param0) {
         if (param0 != -40) {
-          BufferedRandomAccessFile.c(70);
+          BufferedRandomAccessFile.closeGameSocket(70);
         }
         field_e = null;
         field_l = null;
@@ -373,7 +373,7 @@ final class BufferedRandomAccessFile {
         int var3 = 0;
         int var4 = fleas.field_A ? 1 : 0;
         if (param0 < 47) {
-          BufferedRandomAccessFile.a(92, 3, 126, true);
+          BufferedRandomAccessFile.drawMembershipButton(92, 3, 126, true);
         }
         this.field_i = 0;
         if (~this.field_d != ~this.field_k) {
@@ -395,11 +395,11 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static void a(int param0, MusicTrack param1) {
+    final static void playBackgroundMusic(int param0, MusicTrack param1) {
         try {
-          AwtRasterBuffer.a((byte) 5, true, param1);
+          AwtRasterBuffer.playTrackAtFullVolume((byte) 5, true, param1);
           if (param0 != 0) {
-            BufferedRandomAccessFile.a(-15, -38, 84, true);
+            BufferedRandomAccessFile.drawMembershipButton(-15, -38, 84, true);
           }
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "k.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -446,7 +446,7 @@ final class BufferedRandomAccessFile {
     final void close(byte param0) throws IOException {
         this.flush((byte) 74);
         if (param0 != -70) {
-          BufferedRandomAccessFile.a(-30, -73, -71, false);
+          BufferedRandomAccessFile.drawMembershipButton(-30, -73, -71, false);
         }
         this.field_m.close(-1);
     }

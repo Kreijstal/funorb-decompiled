@@ -313,7 +313,7 @@ final class MarkerSlider extends InteractiveWidget {
           TutorialAndNoticeDrawing.configureOverlayFontsAndLayout(-5237, param15, param7, param8);
           RankingRequest.setTextLayoutMetrics(0, param17, param0, param14, param16);
           GuestPlayConfirmationForm.setNoticeCenter(param6, param4, (byte) 83);
-          AsyncUrlDownload.a(param11, param2, param5, 443, param3, param19);
+          AsyncUrlDownload.configureNoticeChoiceFrames(param11, param2, param5, 443, param3, param19);
           if (param20 != 255) {
             field_Q = false;
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vh extends IntrusiveNode {
+final class PendingControlRequest extends IntrusiveNode {
     int field_m;
     static int field_o;
     static String field_k;
@@ -17,13 +17,13 @@ final class vh extends IntrusiveNode {
           field_i = null;
           return;
         }
-        vh.sleepMillis(-16L, -34);
+        PendingControlRequest.sleepMillis(-16L, -34);
         field_j = (int[][]) null;
         field_k = null;
         field_i = null;
     }
 
-    private vh() throws Throwable {
+    private PendingControlRequest() throws Throwable {
         throw new Error();
     }
 
@@ -38,11 +38,11 @@ final class vh extends IntrusiveNode {
           return;
         }
         if (param0 % 10L != 0L) {
-          df.sleepIgnoringInterrupts(-119, param0);
+          TooltipState.sleepIgnoringInterrupts(-119, param0);
           return;
         }
-        df.sleepIgnoringInterrupts(-122, -1L + param0);
-        df.sleepIgnoringInterrupts(71, 1L);
+        TooltipState.sleepIgnoringInterrupts(-122, -1L + param0);
+        TooltipState.sleepIgnoringInterrupts(71, 1L);
     }
 
     static {

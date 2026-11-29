@@ -73,7 +73,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           if (param0 != 12) {
             TextHotspotBounds.saveRasterStateAndIntersectClip((byte) 55, -95, -74, 14, 24);
           }
-          if (null != hh.field_b) {
+          if (null != ClientShutdownSupport.field_b) {
             WidgetTheme.switchMusicTrack(param2, 1048576, (byte) 102, param3, param1);
           }
           if (DebouncedFieldValidator.field_h == null) {

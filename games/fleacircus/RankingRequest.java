@@ -52,7 +52,7 @@ final class RankingRequest extends IntrusiveNode {
 
     final static void updateScoreVerificationCounters(int param0) {
         int fieldTemp$0 = 0;
-        vh.field_o = vh.field_o ^ PacketBuffer.field_j;
+        PendingControlRequest.field_o = PendingControlRequest.field_o ^ PacketBuffer.field_j;
         pg.field_d = pg.field_d ^ PacketBuffer.field_j;
         if (null != pb.field_f.beginForward((byte) 47)) {
           fieldTemp$0 = AchievementUnlockRequest.field_q + 1;

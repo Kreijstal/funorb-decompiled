@@ -53,7 +53,7 @@ final class NoticeFrameSetup {
             PlatformTaskDispatcher var5 = (PlatformTaskDispatcher) null;
             NoticeFrameSetup.isPlatformFullscreenAvailable((PlatformTaskDispatcher) null, 38);
           }
-          di.b(-20667);
+          FriendNameIndex.drawClientNoticeFrame(-20667);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "lf.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

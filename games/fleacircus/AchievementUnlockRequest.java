@@ -26,7 +26,7 @@ final class AchievementUnlockRequest extends IntrusiveNode {
             AchievementUnlockRequest.clearStaticReferences((byte) -59);
           }
           WeightedCacheEntry.writeAppletSessionCookie(-105, "", param1);
-          df.reloadAppletPage(param1, 10245);
+          TooltipState.reloadAppletPage(param1, 10245);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "hi.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -47,10 +47,10 @@ final class AchievementUnlockRequest extends IntrusiveNode {
           while (true) {
             var3 = param0.requestFullscreenExit(param1, (byte) -34);
             while (var3.status == 0) {
-              vh.sleepMillis(10L, 120);
+              PendingControlRequest.sleepMillis(10L, 120);
             }
             if (var3.status != 1) {
-              vh.sleepMillis(100L, 101);
+              PendingControlRequest.sleepMillis(100L, 101);
               continue;
             }
             break;

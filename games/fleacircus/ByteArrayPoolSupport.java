@@ -167,12 +167,12 @@ final class ByteArrayPoolSupport {
 
     final static void a(int param0) {
         BitPacketBuffer var2 = null;
-        vh var1 = (vh) (al.field_e.beginForward((byte) 47));
+        PendingControlRequest var1 = (PendingControlRequest) (al.field_e.beginForward((byte) 47));
         BitPacketBuffer var2Lifetime1;
         if (param0 > -5) {
           ByteArrayPoolSupport.clearStaticReferences(126);
           if (var1 == null) {
-            BufferedRandomAccessFile.c(-28354);
+            BufferedRandomAccessFile.closeGameSocket(-28354);
             return;
           }
           var2 = AccountRequestState.field_a;
@@ -184,7 +184,7 @@ final class ByteArrayPoolSupport {
           return;
         }
         if (var1 == null) {
-          BufferedRandomAccessFile.c(-28354);
+          BufferedRandomAccessFile.closeGameSocket(-28354);
           return;
         }
         var2Lifetime1 = AccountRequestState.field_a;

@@ -33,7 +33,7 @@ final class AccountDialogSupport {
               var6 = TerrainBackdropSprites.measureMenuTextWidth(3, fb.field_d[var3_int], true);
               var7 = DiskCacheWorker.field_b - (var6 >> 1);
               var4 = var4 + GrowableIntArray.field_c;
-              if (IntrusiveNode.a(var4, StatefulWidgetPainter.field_t + (ge.field_h << 1), var6 + (AccountRequestState.field_c << 1), true, var7 - AccountRequestState.field_c, param0, param1)) {
+              if (IntrusiveNode.containsPointInRectangle(var4, StatefulWidgetPainter.field_t + (ge.field_h << 1), var6 + (AccountRequestState.field_c << 1), true, var7 - AccountRequestState.field_c, param0, param1)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class il {
+final class HighscorePlayerEntry {
     static RgbSprite[] field_d;
     static ResourceArchive field_a;
     String field_e;
@@ -96,7 +96,7 @@ final class il {
         field_f = null;
         if (param0 > -68) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          il.openSubscriptionPage((byte) 45, (java.applet.Applet) null);
+          HighscorePlayerEntry.openSubscriptionPage((byte) 45, (java.applet.Applet) null);
         }
     }
 

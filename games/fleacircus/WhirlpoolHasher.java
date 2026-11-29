@@ -47,7 +47,7 @@ final class WhirlpoolHasher {
         }
         var1 = var1 / 50;
         if (param0) {
-          WhirlpoolHasher.a(false, false, -70);
+          WhirlpoolHasher.openLoginForm(false, false, -70);
         }
         String var2 = 0 == (1 & PacketBuffer.field_j * 2 / 50) ? ":" : "<col=<%0>>:</col>";
         String var3 = var2;
@@ -224,7 +224,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void openLoginForm(boolean param0, boolean param1, int param2) {
         int var3 = -32 / ((-43 - param2) / 32);
         String var4 = (String) null;
         IntHashTable.openLoginDialog(param1, param0, (String) null, -22175);

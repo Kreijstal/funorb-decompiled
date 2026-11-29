@@ -42,7 +42,7 @@ final class ub {
         }
     }
 
-    final static BinaryBitmapFont a(String param0, ResourceArchive param1, String param2, ResourceArchive param3, int param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontByName(String param0, ResourceArchive param1, String param2, ResourceArchive param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;

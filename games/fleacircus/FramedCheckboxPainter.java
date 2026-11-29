@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jc implements ComponentLayout {
+final class FramedCheckboxPainter implements ComponentLayout {
     static String field_d;
     static int field_f;
     static ResourceArchive field_e;
@@ -20,10 +20,10 @@ final class jc implements ComponentLayout {
         return param0 < 6144 ? -SingleChildWidgetContainer.field_D[-4096 + param0] : -SingleChildWidgetContainer.field_D[8192 - param0];
     }
 
-    public static void a(int param0) {
+    public static void clearCheckboxPainterReferences(int param0) {
         field_d = null;
         if (param0 != -37) {
-          jc.sampleFixedPointSine(84, 50);
+          FramedCheckboxPainter.sampleFixedPointSine(84, 50);
         }
         field_e = null;
         field_c = null;

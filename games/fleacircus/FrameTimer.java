@@ -14,7 +14,7 @@ abstract class FrameTimer {
           field_b = (PcmSample[]) null;
           var4 = this.getDelayMillis(-31887);
           if (var4 > 0L) {
-            vh.sleepMillis(var4, param0 + 87);
+            PendingControlRequest.sleepMillis(var4, param0 + 87);
             return this.advanceTicks(-23124, param1);
           }
           return this.advanceTicks(-23124, param1);
@@ -23,7 +23,7 @@ abstract class FrameTimer {
         if (var4Lifetime1 <= 0L) {
           return this.advanceTicks(-23124, param1);
         }
-        vh.sleepMillis(var4Lifetime1, param0 + 87);
+        PendingControlRequest.sleepMillis(var4Lifetime1, param0 + 87);
         return this.advanceTicks(-23124, param1);
     }
 

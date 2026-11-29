@@ -113,7 +113,7 @@ final class AsyncUrlDownload implements Runnable {
         return false;
     }
 
-    final static void a(int param0, String param1) {
+    final static void printClientError(int param0, String param1) {
         if (param0 != 0) {
           return;
         }
@@ -137,7 +137,7 @@ final class AsyncUrlDownload implements Runnable {
           var3 = var6.length;
           if (param0 > -75) {
             var5 = (String) null;
-            AsyncUrlDownload.a(-77, (String) null);
+            AsyncUrlDownload.printClientError(-77, (String) null);
           }
           while (var3 > var2) {
             var1[var2++] = 0;
@@ -201,7 +201,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static java.awt.Container a(byte param0) {
+    final static java.awt.Container getActiveFrameOrAppletContainer(byte param0) {
         if (WeightedCacheEntry.field_t != null) {
           return (java.awt.Container) ((Object) WeightedCacheEntry.field_t);
         }
@@ -221,7 +221,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static void a(int param0, NineSliceFrame param1, int param2, int param3, NineSliceFrame param4, int param5) {
+    final static void configureNoticeChoiceFrames(int param0, NineSliceFrame param1, int param2, int param3, NineSliceFrame param4, int param5) {
         GrowableIntArray.field_c = param5;
         if (param3 != 443) {
           return;

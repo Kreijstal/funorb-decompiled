@@ -34,7 +34,7 @@ final class StripedProgressWidget extends UiComponent {
         int var9Lifetime1;
         int var12Lifetime1;
         int var6Lifetime1;
-        TextFieldValidator.a(var14, 45);
+        TextFieldValidator.pushSpriteRasterTarget(var14, 45);
         int var5 = this.field_j >> 1;
         for (var6 = 0; this.field_j > var6; var6++) {
           var7 = (this.field_N * 2 - 1) * (var6 >> 1) % (2 * this.field_N);
@@ -237,7 +237,7 @@ final class StripedProgressWidget extends UiComponent {
         int var9 = fleas.field_A ? 1 : 0;
         int var2 = this.field_j >> 1;
         RgbSprite var3 = new RgbSprite(var2, this.field_j);
-        TextFieldValidator.a(var3, 45);
+        TextFieldValidator.pushSpriteRasterTarget(var3, 45);
         if (param0 != -15) {
           field_D = (BeveledMenuButton) null;
         }
@@ -289,7 +289,7 @@ final class StripedProgressWidget extends UiComponent {
           }
           AwardListRequest.restoreSavedRasterState(param2 ^ -81);
           if (SoftwareRasterizer.field_l <= this.field_P.field_w + param3) {
-            TextFieldValidator.a(this.field_M, 45);
+            TextFieldValidator.pushSpriteRasterTarget(this.field_M, 45);
             param0.draw(-this.field_B, 0);
             param0.draw(this.field_N * 2 - this.field_B, 0);
             this.field_F.drawMultiply(0, 0);
@@ -297,7 +297,7 @@ final class StripedProgressWidget extends UiComponent {
             this.field_M.draw(param3, param1);
           }
           if (var5_int - this.field_P.field_w <= SoftwareRasterizer.field_h) {
-            TextFieldValidator.a(this.field_M, 45);
+            TextFieldValidator.pushSpriteRasterTarget(this.field_M, 45);
             for (var7 = this.field_B + (-this.field_P.field_w + this.field_u); var7 > this.field_N * 2; var7 = var7 - 2 * this.field_N) {
             }
             param0.draw(-var7, 0);

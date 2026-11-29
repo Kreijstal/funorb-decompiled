@@ -79,7 +79,7 @@ public final class fleas extends NetworkGameClient {
         try {
           boolean decompiledFrameCompleted4 = true;
           if (10 == IntHashTable.field_c[param3][param0]) {
-            QuickChatParameterType.startPcmSamplePlaybackWithIntGuard(105, ab.field_a, 100, 63);
+            QuickChatParameterType.startPcmSamplePlaybackWithIntGuard(105, Cp1252TextDecoder.field_a, 100, 63);
             lj.field_c[ArchiveSourceManager.field_h] = param3;
             fb.field_e[ArchiveSourceManager.field_h] = param0;
             nc.field_a[ArchiveSourceManager.field_h] = PacketBuffer.field_j;
@@ -438,13 +438,13 @@ public final class fleas extends NetworkGameClient {
     final void disposeClient(byte param0) {
         hl.g(0);
         if (null != ResourceArchive.field_p) {
-          IntrusiveNode.a(false);
+          IntrusiveNode.exitFullscreenMode(false);
         }
         if (param0 != -61) {
           return;
         }
         try {
-          hh.a(param0 ^ -62);
+          ClientShutdownSupport.shutdownClientServices(param0 ^ -62);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "fleas.F(" + param0 + ')');
         }
@@ -634,7 +634,7 @@ public final class fleas extends NetworkGameClient {
               qi.field_c = var8;
               SoftwareRasterizer.setRasterBuffer(var7, var5, var6Lifetime1);
               AccountRegistrationPanel.field_P = TutorialHintText.loadFirstBitmapSpriteByName(252, SocketConnector.field_g, "", "explosion");
-              il.field_d = ArchiveLoadProgress.loadBitmapSpriteFramesByName("achievementicons", "", SocketConnector.field_g, 103);
+              HighscorePlayerEntry.field_d = ArchiveLoadProgress.loadBitmapSpriteFramesByName("achievementicons", "", SocketConnector.field_g, 103);
               var9 = new RgbSprite[3];
               var10 = new RgbSprite[3];
               var9[0] = TutorialHintText.loadFirstBitmapSpriteByName(252, SocketConnector.field_g, "", "ingame_background_1");
@@ -774,7 +774,7 @@ public final class fleas extends NetworkGameClient {
                   StripedProgressWidget.field_D.field_d = 30;
                   StripedProgressWidget.field_D.field_D = 2;
                   StripedProgressWidget.field_D.field_F = 0;
-                  TriangleMesh.field_y = new BeveledMenuButton(kf.field_l.toLowerCase(), StripedProgressWidget.field_D.field_a, StripedProgressWidget.field_D.field_l, MatchingFieldValidator.field_p);
+                  TriangleMesh.field_y = new BeveledMenuButton(PendingGameDataQuery.field_l.toLowerCase(), StripedProgressWidget.field_D.field_a, StripedProgressWidget.field_D.field_l, MatchingFieldValidator.field_p);
                   TriangleMesh.field_y.field_C = StripedProgressWidget.field_D.field_C;
                   TriangleMesh.field_y.field_B = StripedProgressWidget.field_D.field_B;
                   TriangleMesh.field_y.field_A = StripedProgressWidget.field_D.field_A;
@@ -833,14 +833,14 @@ public final class fleas extends NetworkGameClient {
             stackIn_5_0 = AppletCanvasState.field_e;
           }
           var2 = stackIn_5_0;
-          if (mc.shouldShowStartupOrConnectionScreen((byte) 123)) {
+          if (StartupScreenState.shouldShowStartupOrConnectionScreen((byte) 123)) {
             stackIn_11_0 = var2;
             if (null == ResourceArchive.field_p) {
               stackIn_12_1 = DelayedInboundPacket.field_k;
             } else {
               stackIn_12_1 = true;
             }
-            DiskCacheWorker.a((java.awt.Canvas) (stackIn_11_0), stackIn_12_1, param0);
+            DiskCacheWorker.drawStartupOrLoginFrame((java.awt.Canvas) (stackIn_11_0), stackIn_12_1, param0);
             return;
           }
           if (!RadialSelectorWidget.field_T) {
@@ -853,13 +853,13 @@ public final class fleas extends NetworkGameClient {
             return;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (~ValidatedTextField.field_V != ~ab.field_b) {
+          if (~ValidatedTextField.field_V != ~Cp1252TextDecoder.field_b) {
             if (DiskCacheWorker.field_g >= 16) {
               if (DiskCacheWorker.field_g == 16 &&
                 ValidatedTextField.field_V == 10) {
                 QuickChatParameterType.startPcmSamplePlaybackWithIntGuard(114, WidgetTheme.field_q, 100, 63);
               }
-              if (3 != ab.field_b) {
+              if (3 != Cp1252TextDecoder.field_b) {
               }
               if (-1 == ValidatedTextField.field_V) {
                 FullscreenNoticeType.drawGameplayBoard(126);
@@ -878,13 +878,13 @@ public final class fleas extends NetworkGameClient {
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
-              if (ab.field_b == -1) {
+              if (Cp1252TextDecoder.field_b == -1) {
                 FullscreenNoticeType.drawGameplayBoard(-21);
                 if (var4 != 0) {
-                  TextLineMetrics.field_b[ab.field_b].drawMenuScreen(2);
+                  TextLineMetrics.field_b[Cp1252TextDecoder.field_b].drawMenuScreen(2);
                 }
               } else {
-                TextLineMetrics.field_b[ab.field_b].drawMenuScreen(2);
+                TextLineMetrics.field_b[Cp1252TextDecoder.field_b].drawMenuScreen(2);
               }
               var3Lifetime2 = 1 + DiskCacheWorker.field_g;
               var3Lifetime2 = var3Lifetime2 * 16;
@@ -893,22 +893,22 @@ public final class fleas extends NetworkGameClient {
               }
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 1, var3Lifetime2);
               if (var4 != 0) {
-                if (-1 == ab.field_b) {
+                if (-1 == Cp1252TextDecoder.field_b) {
                   FullscreenNoticeType.drawGameplayBoard(126);
-                  TextLineMetrics.field_b[ab.field_b].drawMenuScreen(2);
+                  TextLineMetrics.field_b[Cp1252TextDecoder.field_b].drawMenuScreen(2);
                 } else {
-                  TextLineMetrics.field_b[ab.field_b].drawMenuScreen(2);
+                  TextLineMetrics.field_b[Cp1252TextDecoder.field_b].drawMenuScreen(2);
                 }
               }
             }
           } else {
-            if (-1 == ab.field_b) {
+            if (-1 == Cp1252TextDecoder.field_b) {
               FullscreenNoticeType.drawGameplayBoard(126);
               if (var4 != 0) {
-                TextLineMetrics.field_b[ab.field_b].drawMenuScreen(2);
+                TextLineMetrics.field_b[Cp1252TextDecoder.field_b].drawMenuScreen(2);
               }
             } else {
-              TextLineMetrics.field_b[ab.field_b].drawMenuScreen(2);
+              TextLineMetrics.field_b[Cp1252TextDecoder.field_b].drawMenuScreen(2);
             }
           }
           if (!AchievementUnlockRequest.isGameOverlayOpen((byte) -72)) {
@@ -937,7 +937,7 @@ public final class fleas extends NetworkGameClient {
           if (DirectByteStorage.field_k >= 2) {
             AccountNameCheck.field_d.drawRightAligned("FPS: " + AccountCreationStage.field_c, 640, 480, 255, 16776960);
           }
-          LoginPanel.c(param0);
+          LoginPanel.drawRecentAwardNotification(param0);
           CanvasRasterSupport.drawRasterToCanvas(0, (java.awt.Canvas) (var2), (byte) -127, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -951,15 +951,15 @@ public final class fleas extends NetworkGameClient {
         try {
           fleas.clearGameStaticReferences(param0 + 0);
           nb.clearStaticReferences((byte) 69);
-          cf.clearStaticReferences(21230);
+          GameLoginRequestState.clearStaticReferences(21230);
           lc.clearStaticReferences((byte) 99);
           pg.clearStaticReferences(-12);
           IntrusiveDeque.clearStaticReferences(-29943);
           MidiPcmStream.clearDeclaredStaticReferences(-16257);
           cl.clearAwardServiceStaticReferences(-2);
-          l.clearStaticReferences(-29049);
+          SpriteSheetDecoder.clearStaticReferences(-29049);
           qi.clearStaticReferences((byte) -113);
-          NetworkGameClient.i(param0 + 0);
+          NetworkGameClient.clearAppletClientStaticReferences(param0 + 0);
           ContextualRuntimeException.clearStaticReferences(param0 ^ 55);
           GameAppletShell.c(true);
           MouseInputHandler.clearStaticReferences((byte) -19);
@@ -970,12 +970,12 @@ public final class fleas extends NetworkGameClient {
           qg.clearStaticReferences(false);
           IncomingPacketSupport.clearStaticReferences((byte) -72);
           lj.clearStaticReferences(param0 + 1);
-          ki.a((byte) -92);
+          ki.clearAwardListSupportReferences((byte) -92);
           CanvasRasterSupport.clearStaticReferences(false);
           vi.clearStaticReferences((byte) 81);
           oe.clearStaticReferences((byte) 71);
           TerrainBackdropSprites.clearStaticReferences(true);
-          ma.a((byte) -127);
+          LocalPlayerNameState.clearLocalNameReference((byte) -127);
           ChatMessage.clearStaticReferences(param0 ^ 2);
           fb.clearStaticReferences(3);
           b.clearStaticReferences(2);
@@ -987,9 +987,9 @@ public final class fleas extends NetworkGameClient {
           ViewportSizingController.clearViewportStaticReferences((byte) 126);
           SoundCache.clearStaticReferences(0);
           ArchiveNetworkClient.clearStaticReferences(5);
-          DiskCacheWorker.a(105);
+          DiskCacheWorker.clearClientRuntimeReferences(105);
           ArchiveSourceManager.resetStaticState(true);
-          BufferedRandomAccessFile.a(-40);
+          BufferedRandomAccessFile.clearCacheFileReferences(-40);
           BufferedSocket.clearStaticReferences(123167272);
           LevelDefinition.clearStaticReferences((byte) -97);
           LevelSelectionList.releaseLevelListText(false);
@@ -999,7 +999,7 @@ public final class fleas extends NetworkGameClient {
           FadingTooltip.clearDeclaredStaticReferences(false);
           GameMenuController.clearStaticReferences(9973);
           GameScoreTracker.clearStaticReferences(true);
-          df.clearStaticReferences((byte) 71);
+          TooltipState.clearStaticReferences((byte) 71);
           TutorialAndNoticeDrawing.clearStaticReferences(param0 ^ -6565);
           IntrusiveNode.clearStaticReferences(1);
           IntrusiveNodeHashTable.clearStaticReferences((byte) 87);
@@ -1018,7 +1018,7 @@ public final class fleas extends NetworkGameClient {
           ArchiveIndex.clearStaticReferences((byte) 119);
           GzipDecompressor.clearStaticReferences((byte) -3);
           ArchiveProvider.clearStaticReferences((byte) 96);
-          fj.clearStaticReferences((byte) -127);
+          LoginRsaModulus.clearStaticReferences((byte) -127);
           jl.clearStaticReferences(32768);
           LevelBackgroundSprites.clearStaticReferences((byte) -33);
           ModalDialogHost.releaseDeclaredStaticReferences(-7409);
@@ -1036,7 +1036,7 @@ public final class fleas extends NetworkGameClient {
           RetainedLoginText.clearStaticReferences(-23740);
           nc.clearStaticReferences(param0 ^ -99);
           DualLinkNode.clearDeclaredStaticReferences(-6);
-          IndexedSpriteState.a(param0 ^ -91);
+          IndexedSpriteState.clearRankingSupportReferences(param0 ^ -91);
           SpriteGeometry.clearStaticReferences((byte) 62);
           ea.clearStaticReferences((byte) -95);
           GameSubmissionPackets.clearStaticReferences((byte) 123);
@@ -1055,7 +1055,7 @@ public final class fleas extends NetworkGameClient {
           LoginCredentialType.clearStaticReferences((byte) 126);
           LoginCredentials.clearStaticReferences(param0 ^ -2);
           ug.resetStaticState((byte) -73);
-          hh.a(true);
+          ClientShutdownSupport.clearShutdownSupportReferences(true);
           IsaacRandom.clearStaticReferences(param0 - 119);
           MidiNoteMask.clearDeclaredStaticReferences(param0 ^ -100);
           MusicPatch.a(-24464);
@@ -1071,7 +1071,7 @@ public final class fleas extends NetworkGameClient {
           ArchiveRequest.releaseDeclaredStaticReferences(2);
           ek.clearStaticReferences((byte) -42);
           FullscreenStatusDialog.discardDeclaredStaticReferences(-101);
-          mc.clearStaticReferences((byte) 87);
+          StartupScreenState.clearStaticReferences((byte) 87);
           DefaultTextWidgetRenderer.clearStaticReferences((byte) -92);
           MeshRasterViewport.clearStaticReferences();
           LoginBufferState.clearLoginBufferState(9330);
@@ -1079,7 +1079,7 @@ public final class fleas extends NetworkGameClient {
           TriangleMesh.clearStaticReferences(param0 ^ -66);
           tg.clearStaticReferences(true);
           cj.resetStaticState(false);
-          di.resetStaticState(26189);
+          FriendNameIndex.resetStaticState(26189);
           GameDataReplySupport.clearGameDataSupportReferences((byte) -127);
           m.clearStaticReferences(118);
           TutorialHintText.clearStaticReferences((byte) -24);
@@ -1104,7 +1104,7 @@ public final class fleas extends NetworkGameClient {
           ResizableModalDialog.clearStaticReferences(true);
           ModalDialog.releaseDeclaredStaticReferences(0);
           DequeWidgetContainer.clearStaticReferences((byte) -112);
-          ab.clearStaticReferences(param0 + 1);
+          Cp1252TextDecoder.clearStaticReferences(param0 + 1);
           ii.resetStaticState(param0 + 6);
           QuickChatPhraseDefinition.releaseDeclaredStaticReferences(113);
           AppletCanvasState.clearStaticReferences(true);
@@ -1150,14 +1150,14 @@ public final class fleas extends NetworkGameClient {
           SecondaryNodeDequeIterator.clearStaticReferences((byte) 58);
           HighscoreTableRequest.resetStaticState(61);
           HighscoreSubmission.clearDeclaredStaticReferences(param0 ^ 125);
-          il.clearMembershipBenefitsReferences(-70);
+          HighscorePlayerEntry.clearMembershipBenefitsReferences(-70);
           SoundEffectPlayback.clearStaticReferences((byte) -89);
-          vh.clearControlRequestStaticReferences(-889323520);
+          PendingControlRequest.clearControlRequestStaticReferences(-889323520);
           TintedButtonPainter.clearDeclaredStaticReferences((byte) -97);
           LinkTextPainter.clearStaticReferences(param0 ^ -4284);
           OutlinedTextPainter.clearStaticReferences(-122);
           mh.resetStaticState(705);
-          jc.a(param0 - 36);
+          FramedCheckboxPainter.clearCheckboxPainterReferences(param0 - 36);
           AlphaWidgetContainer.clearDialogStatusReferences(0);
           ContactEntry.clearDeclaredStaticReferences(false);
           RankingRequest.clearStaticReferences((byte) 108);
@@ -1180,7 +1180,7 @@ public final class fleas extends NetworkGameClient {
           EmailLoginCredentials.clearStaticReferences((byte) 75);
           FullscreenNoticeType.a(-100);
           RasterStateSnapshot.clearRasterAndTextReferences(8);
-          kf.clearDeclaredStaticReferences(param0 ^ 116);
+          PendingGameDataQuery.clearDeclaredStaticReferences(param0 ^ 116);
           PendingBinarySubmission.clearStaticReferences((byte) -88);
           WidgetStyleLayer.clearStaticReferences(false);
           TextLineMetrics.clearStaticReferences((byte) 11);
@@ -1212,7 +1212,7 @@ public final class fleas extends NetworkGameClient {
         int var1_intLifetime1;
         var3 = field_A ? 1 : 0;
         try {
-          l.field_b.resetTiming(12445);
+          SpriteSheetDecoder.field_b.resetTiming(12445);
           var1_int = 0;
           while (var1_int < 32) {
             HighscoreSubmission.field_q[var1_int] = 0L;
@@ -1264,7 +1264,7 @@ public final class fleas extends NetworkGameClient {
         String var4_ref_StringLifetime1;
         var10 = field_A ? 1 : 0;
         try {
-          MidiPcmStream.b(true);
+          MidiPcmStream.initializeGameTutorialText(true);
           if (null != pb.field_a) {
             if (a.field_a.ensureIndexLoaded((byte) -100) &&
               a.field_a.tryLoadGroupByName("basic", -116) &&
@@ -1278,8 +1278,8 @@ public final class fleas extends NetworkGameClient {
                     DualLinkNode.field_l.tryLoadAllGroups(-22)) {
                     if (ob.field_d.ensureIndexLoaded((byte) -108) &&
                       ob.field_d.tryLoadAllGroups(-72)) {
-                      if (jc.field_e.ensureIndexLoaded((byte) -104) &&
-                        jc.field_e.tryLoadAllGroups(-36)) {
+                      if (FramedCheckboxPainter.field_e.ensureIndexLoaded((byte) -104) &&
+                        FramedCheckboxPainter.field_e.tryLoadAllGroups(-36)) {
                         if (SocketConnector.field_g.ensureIndexLoaded((byte) -124) &&
                           SocketConnector.field_g.tryLoadAllGroups(-76)) {
                           if (MusicPatchEnvelope.field_h.ensureIndexLoaded((byte) -122) &&
@@ -1310,10 +1310,10 @@ public final class fleas extends NetworkGameClient {
                         ResizableModalDialog.setStartupProgress(25.0f, LoadingMessageSupport.formatNamedArchiveGroupProgress(SocketConnector.field_g, "", SecondaryNodeQueue.field_f, IterableNodeHashTable.field_e, (byte) 46), true);
                         return false;
                       }
-                      ResizableModalDialog.setStartupProgress(20.0f, LoadingMessageSupport.formatNamedArchiveGroupProgress(jc.field_e, "", tj.field_b, TextHotspotBounds.field_p, (byte) 46), true);
+                      ResizableModalDialog.setStartupProgress(20.0f, LoadingMessageSupport.formatNamedArchiveGroupProgress(FramedCheckboxPainter.field_e, "", tj.field_b, TextHotspotBounds.field_p, (byte) 46), true);
                       return false;
                     }
-                    ResizableModalDialog.setStartupProgress(18.0f, MeshMaterial.formatArchiveGroupProgressById((byte) 127, 0, ob.field_d, kk.field_c, cf.field_b), true);
+                    ResizableModalDialog.setStartupProgress(18.0f, MeshMaterial.formatArchiveGroupProgressById((byte) 127, 0, ob.field_d, kk.field_c, GameLoginRequestState.field_b), true);
                     return false;
                   }
                   ResizableModalDialog.setStartupProgress(15.0f, LoadingMessageSupport.formatNamedArchiveGroupProgress(DualLinkNode.field_l, "", Bzip2State.field_G, sc.field_c, (byte) 46), true);
@@ -1336,20 +1336,20 @@ public final class fleas extends NetworkGameClient {
             fleas.resetFrameTiming((byte) 76);
             return false;
           }
-          if (jc.field_e != null) {
+          if (FramedCheckboxPainter.field_e != null) {
             ResizableModalDialog.setStartupProgress(65.0f, WeightedCacheEntry.field_q, true);
             this.renderClientFrame(true);
-            BufferedSocket.field_j = MusicTrack.load(jc.field_e, "", "Flea Circus Titlescreen");
+            BufferedSocket.field_j = MusicTrack.load(FramedCheckboxPainter.field_e, "", "Flea Circus Titlescreen");
             DebouncedFieldValidator.field_h.prepareTrackSamples(field_K, ob.field_d, 11498, 0, BufferedSocket.field_j);
-            DisplayMode.field_e[0] = MusicTrack.load(jc.field_e, "", "Flea Circus 1");
-            DisplayMode.field_e[1] = MusicTrack.load(jc.field_e, "", "Flea Circus 2");
-            DisplayMode.field_e[2] = MusicTrack.load(jc.field_e, "", "Flea Circus 3");
+            DisplayMode.field_e[0] = MusicTrack.load(FramedCheckboxPainter.field_e, "", "Flea Circus 1");
+            DisplayMode.field_e[1] = MusicTrack.load(FramedCheckboxPainter.field_e, "", "Flea Circus 2");
+            DisplayMode.field_e[2] = MusicTrack.load(FramedCheckboxPainter.field_e, "", "Flea Circus 3");
             var3_int = 0;
             do {
               if (var3_int >= 3) {
                 field_K = null;
                 ob.field_d = null;
-                jc.field_e = null;
+                FramedCheckboxPainter.field_e = null;
                 fleas.resetFrameTiming((byte) -114);
                 break;
               }
@@ -1365,8 +1365,8 @@ public final class fleas extends NetworkGameClient {
             BufferedSocket.field_m = TutorialHintText.loadFirstBitmapSpriteByName(252, a.field_a, "basic", "orbcoin");
             ProxyAuthenticationRequiredException.padSpriteToFourPixelGrid(BufferedSocket.field_m, (byte) -85);
             FireworkEmitter.field_g = TutorialHintText.loadFirstBitmapSpriteByName(252, a.field_a, "basic", "locked");
-            AccountNameCheck.field_d = (BitmapFont) ((Object) ub.a("roman12", a.field_a, "", GameAppletSupport.field_b, 32));
-            StripedProgressWidget.field_Q = (BitmapFont) ((Object) ub.a("roman20", a.field_a, "", GameAppletSupport.field_b, 32));
+            AccountNameCheck.field_d = (BitmapFont) ((Object) ub.loadBinaryBitmapFontByName("roman12", a.field_a, "", GameAppletSupport.field_b, 32));
+            StripedProgressWidget.field_Q = (BitmapFont) ((Object) ub.loadBinaryBitmapFontByName("roman20", a.field_a, "", GameAppletSupport.field_b, 32));
             a.field_a = null;
             fleas.resetFrameTiming((byte) 33);
             return false;
@@ -1384,8 +1384,8 @@ public final class fleas extends NetworkGameClient {
             var3_int = 0;
             do {
               if (var3_int >= 11) {
-                ab.field_b = 0;
-                BufferedRandomAccessFile.a(0, BufferedSocket.field_j);
+                Cp1252TextDecoder.field_b = 0;
+                BufferedRandomAccessFile.playBackgroundMusic(0, BufferedSocket.field_j);
                 var3_int = 3072;
                 break;
               }
@@ -1403,7 +1403,7 @@ public final class fleas extends NetworkGameClient {
             var9 = this.field_C.field_t - 20;
             GuestPlayConfirmationForm.configureGameNoticeLayout(var5, var6, var9, this.field_C, var8, var3_int, (byte) 125, var4, var7);
             ue.a((byte) -122, this.field_N);
-            mc.setMenuTitleArtwork(this.field_D, BitPacketBuffer.field_m, 0);
+            StartupScreenState.setMenuTitleArtwork(this.field_D, BitPacketBuffer.field_m, 0);
             DualLinkNode.setMembershipGameLogo(false, ResizableModalDialog.field_P);
             VolumeSlider.configureMembershipOffers((java.applet.Applet) (this), 150, (byte) 44, 15488514, WidgetTheme.field_g, 1052688);
             IntrusiveDequeCursor.setSlideshowTiming(50, 106);
@@ -1508,7 +1508,7 @@ public final class fleas extends NetworkGameClient {
           EmailFormatValidator.e(-20846);
           if (ResourceArchive.field_p != null &&
             ResourceArchive.field_p.focusLost) {
-            IntrusiveNode.a(false);
+            IntrusiveNode.exitFullscreenMode(false);
             IndexedSpriteState.a((byte) -28);
           }
           stackIn_11_1 = (ResourceArchive.field_p != null);
@@ -1531,7 +1531,7 @@ public final class fleas extends NetworkGameClient {
               }
             }
             if ((decompiledFrameCompleted0) && (MidiPcmStream.field_H[2] &&
-              ab.field_b == -1)) {
+              Cp1252TextDecoder.field_b == -1)) {
               BufferedSocket.advanceToNextLevel(120);
             }
             if (MidiPcmStream.field_H[86]) {
@@ -1585,9 +1585,9 @@ public final class fleas extends NetworkGameClient {
               }
             }
           }
-          if (mc.shouldShowStartupOrConnectionScreen((byte) 80)) {
+          if (StartupScreenState.shouldShowStartupOrConnectionScreen((byte) 80)) {
             this.updateLoginFlow((byte) -124);
-            if (mc.shouldShowStartupOrConnectionScreen((byte) -112)) {
+            if (StartupScreenState.shouldShowStartupOrConnectionScreen((byte) -112)) {
               if (LevelBackgroundSprites.a(52)) {
                 discarded$0 = this.loadGameResources(false, 47);
               }
@@ -1605,13 +1605,13 @@ public final class fleas extends NetworkGameClient {
               if (decompiledFrameRemainder0) {
                 LoginMethodCookie.dismissProgressDialog(-98);
                 ProxyAuthenticationRequiredException.configureGameMenuScreens(param0 - 21512);
-                if (8 == ab.field_b) {
+                if (8 == Cp1252TextDecoder.field_b) {
                   AccountNameAvailabilityValidator.refreshLevelSelectionEntries(-6359);
                 }
-                decompiledFrameRemainder0 = (ab.field_b == 5);
+                decompiledFrameRemainder0 = (Cp1252TextDecoder.field_b == 5);
                 if ((decompiledFrameRemainder0) &&
                   (decompiledFrameRemainder0 = (field_L == 0))) {
-                  ab.field_b = 2;
+                  Cp1252TextDecoder.field_b = 2;
                   PendingBinarySubmission.switchMenuScreen(2, false, param0 ^ -21496);
                   decompiledFrameRemainder0 = (var3 != 0);
                 }
@@ -1632,7 +1632,7 @@ public final class fleas extends NetworkGameClient {
                         break;
                       }
                     case 2:
-                      IntrusiveNode.a(false);
+                      IntrusiveNode.exitFullscreenMode(false);
                       break;
                   }
                   if (var3 != 0) {
@@ -1643,7 +1643,7 @@ public final class fleas extends NetworkGameClient {
                 }
                 decompiledFrameRemainder0 = !(AchievementUnlockRequest.isGameOverlayOpen((byte) -72));
                 if (decompiledFrameRemainder0) {
-                  TextLineMetrics.field_b[ab.field_b].initializeMenuSelection(true, true);
+                  TextLineMetrics.field_b[Cp1252TextDecoder.field_b].initializeMenuSelection(true, true);
                   decompiledFrameRemainder0 = (var3 != 0);
                 }
               }
@@ -1655,7 +1655,7 @@ public final class fleas extends NetworkGameClient {
                   if (1 == var2_int ||
                     2 == var2_int) {
                     if (null != ResourceArchive.field_p) {
-                      IntrusiveNode.a(false);
+                      IntrusiveNode.exitFullscreenMode(false);
                     }
                     if (var2_int == 2) {
                       DisplayMode.openQuitPage(BoundedRandomAccessFile.getApplet((byte) -110), -52);
@@ -1707,7 +1707,7 @@ public final class fleas extends NetworkGameClient {
           if (StripedProgressWidget.shouldPollGameLogin(param0 ^ 21424)) {
             var2_int = this.reconnectAndResendRequests(false);
             if (var2_int == 2) {
-              GrowableIntArray.a(false);
+              GrowableIntArray.enterConnectionLostState(false);
             }
           }
           RankingRequest.updateScoreVerificationCounters(-79);
@@ -1727,31 +1727,31 @@ public final class fleas extends NetworkGameClient {
         try {
           boolean decompiledFrameRemainder0 = true;
           if (0 == vk.field_L) {
-            if (ValidatedTextField.field_V == ab.field_b) {
-              if (ab.field_b == -1) {
+            if (ValidatedTextField.field_V == Cp1252TextDecoder.field_b) {
+              if (Cp1252TextDecoder.field_b == -1) {
                 this.updateGameplay(param0 + 212);
                 decompiledFrameRemainder0 = (var3 != 0);
               }
               if (decompiledFrameRemainder0) {
-                TextLineMetrics.field_b[ab.field_b].updateMenuInput((byte) 26);
+                TextLineMetrics.field_b[Cp1252TextDecoder.field_b].updateMenuInput((byte) 26);
                 decompiledFrameRemainder0 = (var3 != 0);
               }
             }
             if (decompiledFrameRemainder0) {
               DiskCacheWorker.field_g = DiskCacheWorker.field_g + 1;
               if (DiskCacheWorker.field_g == 16 &&
-                ab.field_b == 10) {
+                Cp1252TextDecoder.field_b == 10) {
                 BufferedSocket.advanceToNextLevel(94);
               }
-              if (ab.field_b >= 0) {
-                TextLineMetrics.field_b[ab.field_b].advanceScrollingMenuSprites(-400);
+              if (Cp1252TextDecoder.field_b >= 0) {
+                TextLineMetrics.field_b[Cp1252TextDecoder.field_b].advanceScrollingMenuSprites(-400);
               }
               decompiledFrameRemainder0 = (DiskCacheWorker.field_g == 32);
               if (decompiledFrameRemainder0) {
-                if (ab.field_b == 2) {
+                if (Cp1252TextDecoder.field_b == 2) {
                   m.field_b = null;
                 }
-                ab.field_b = ValidatedTextField.field_V;
+                Cp1252TextDecoder.field_b = ValidatedTextField.field_V;
                 DiskCacheWorker.field_g = 0;
                 decompiledFrameRemainder0 = (var3 != 0);
               }
@@ -1763,7 +1763,7 @@ public final class fleas extends NetworkGameClient {
               decompiledFrameRemainder0 = (32 == DiskCacheWorker.field_g);
               if (decompiledFrameRemainder0) {
                 if (AchievementUnlockRequest.isGameOverlayOpen((byte) -72)) {
-                  LabeledWidgetContainer.d((byte) 106);
+                  LabeledWidgetContainer.showLoginAfterOfflinePlay((byte) 106);
                   if (var3 != 0) {
                     NineSliceFrame.showOnlineLoginFromOfflineMode(500);
                   }
@@ -1789,20 +1789,20 @@ public final class fleas extends NetworkGameClient {
                   if (null != MenuControl.field_p) {
                     MenuControl.field_p.queueHighscoreSubmission(param0 + 84);
                   }
-                  ab.field_b = ArchiveNetworkClient.field_l;
+                  Cp1252TextDecoder.field_b = ArchiveNetworkClient.field_l;
                   LabeledWidgetContainer.submitDeferredLevelProgress(param0 + 14);
-                  if (ab.field_b == -2) {
-                    ab.field_b = 0;
+                  if (Cp1252TextDecoder.field_b == -2) {
+                    Cp1252TextDecoder.field_b = 0;
                     EditableTextField.a(320, (byte) 111, MatchingFieldValidator.field_p.field_y + MatchingFieldValidator.field_p.field_K, a.field_b, 8, 2, MatchingFieldValidator.field_p, SpriteGeometry.field_z, 240, MatchingFieldValidator.field_p.field_y, false, 8);
                     if (var3 != 0) {
-                      ab.field_b = FireworkEmitter.field_c;
+                      Cp1252TextDecoder.field_b = FireworkEmitter.field_c;
                     }
                   }
                 } else {
-                  ab.field_b = FireworkEmitter.field_c;
+                  Cp1252TextDecoder.field_b = FireworkEmitter.field_c;
                 }
                 vk.field_L = 3;
-                ValidatedTextField.field_V = ab.field_b;
+                ValidatedTextField.field_V = Cp1252TextDecoder.field_b;
               }
             }
           }
@@ -1834,10 +1834,10 @@ public final class fleas extends NetworkGameClient {
           DualLinkNode.field_l = GameDataReplySupport.openGameResourceArchive(8192, 3);
           MarkerSliderPainter.field_f = GameDataReplySupport.openGameResourceArchive(8192, 4);
           ob.field_d = GameDataReplySupport.openGameResourceArchive(8192, 5);
-          jc.field_e = GameDataReplySupport.openGameResourceArchive(8192, 6);
+          FramedCheckboxPainter.field_e = GameDataReplySupport.openGameResourceArchive(8192, 6);
           MusicPatchEnvelope.field_h = GameDataReplySupport.openGameResourceArchive(8192, 7);
           if (0 == CachedArchiveSource.field_y) {
-            MidiPcmStream.b(true);
+            MidiPcmStream.initializeGameTutorialText(true);
           }
           ValidatedTextField.a(GameAppletSupport.field_b, 1, a.field_a);
           return;
@@ -1859,7 +1859,7 @@ public final class fleas extends NetworkGameClient {
         }
     }
 
-    final static void writePendingControlRequest(int param0, vh param1, int param2) {
+    final static void writePendingControlRequest(int param0, PendingControlRequest param1, int param2) {
         RuntimeException runtimeException = null;
         BitPacketBuffer var3 = null;
         RuntimeException stackIn_7_0 = null;
@@ -1903,7 +1903,7 @@ public final class fleas extends NetworkGameClient {
           RankingRequest.field_n = SynthesizedSoundEffect.loadByName(pb.field_a, "", "FLEA_land").toPcmSample().resample(var2);
           LinkTextPainter.field_k = SynthesizedSoundEffect.loadByName(pb.field_a, "", "FLEA_spring").toPcmSample().resample(var2);
           SecondaryNodeQueue.field_d = SynthesizedSoundEffect.loadByName(pb.field_a, "", "FLEA_spinplatform").toPcmSample().resample(var2);
-          ab.field_a = SynthesizedSoundEffect.loadByName(pb.field_a, "", "FLEA_bomb").toPcmSample().resample(var2);
+          Cp1252TextDecoder.field_a = SynthesizedSoundEffect.loadByName(pb.field_a, "", "FLEA_bomb").toPcmSample().resample(var2);
           SectorCacheStore.field_a = SynthesizedSoundEffect.loadByName(pb.field_a, "", "FLEA_drowning").toPcmSample().resample(var2);
           ResourceArchive.field_n = SynthesizedSoundEffect.loadByName(pb.field_a, "", "FLEA_fanloop").toPcmSample().resample(var2);
           AchievementUnlockRequest.field_p = SynthesizedSoundEffect.loadByName(pb.field_a, "", "FLEA_spider").toPcmSample().resample(var2);
@@ -1937,7 +1937,7 @@ public final class fleas extends NetworkGameClient {
           return;
         }
         try {
-          MidiPcmStream.b(true);
+          MidiPcmStream.initializeGameTutorialText(true);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "fleas.H(" + param0 + ')');
         }
@@ -2225,7 +2225,7 @@ public final class fleas extends NetworkGameClient {
           if (GzipDecompressor.field_d >= 0) {
             GzipDecompressor.field_d = GzipDecompressor.field_d + 1;
           }
-          this.field_M = 1.0 + ma.a((double)PacketBuffer.field_j / 10.0, 109);
+          this.field_M = 1.0 + LocalPlayerNameState.lookupSineRadians((double)PacketBuffer.field_j / 10.0, 109);
           if (!StripedProgressWidget.field_D.field_k) {
             if (!(GzipDecompressor.field_d < 0)) {
               TriangleMesh.field_y.field_a = (int)(415.0 - 2.0 * this.field_M);
@@ -2468,7 +2468,7 @@ public final class fleas extends NetworkGameClient {
           }
           if (TriangleMesh.field_y.field_g && (!(0 < qg.field_c) ||
             0 != nb.field_b)) {
-            cf.a(-25319);
+            GameLoginRequestState.resumeLevelAfterPrompt(-25319);
             LevelSelectionList.playSoundEffect(FrameTimer.field_b[0], (byte) -84);
           }
           if (var17 != 0) {

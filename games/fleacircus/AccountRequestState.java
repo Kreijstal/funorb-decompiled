@@ -8,7 +8,7 @@ final class AccountRequestState {
     static int field_e;
     static BitPacketBuffer field_a;
 
-    final static void a(int param0, String param1) {
+    final static void setOptionalLoginText(int param0, String param1) {
         if (param0 < 107) {
           return;
         }
@@ -19,13 +19,13 @@ final class AccountRequestState {
         }
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void openLoginDialogWithMode(boolean param0, byte param1) {
         if (param1 < 86) {
           field_a = (BitPacketBuffer) null;
-          WhirlpoolHasher.a(param0, false, -96);
+          WhirlpoolHasher.openLoginForm(param0, false, -96);
           return;
         }
-        WhirlpoolHasher.a(param0, false, -96);
+        WhirlpoolHasher.openLoginForm(param0, false, -96);
     }
 
     public static void releaseStatics(byte param0) {

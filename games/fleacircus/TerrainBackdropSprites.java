@@ -84,7 +84,7 @@ final class TerrainBackdropSprites {
           if (var2 == 0) {
             var4_ref_fi = (LevelProgressRequest) (StripedProgressWidget.field_O.beginForward((byte) 47));
             if (var4_ref_fi == null) {
-              BufferedRandomAccessFile.c(-28354);
+              BufferedRandomAccessFile.closeGameSocket(-28354);
               return;
             }
             var5_int = -var10.position + SoundEffectPlayback.field_l;
@@ -113,14 +113,14 @@ final class TerrainBackdropSprites {
               break;
             }
             if (var5 == null) {
-              BufferedRandomAccessFile.c(-28354);
+              BufferedRandomAccessFile.closeGameSocket(-28354);
               return;
             }
             var5.unlink(-1);
             return;
           }
           OutgoingPacketState.reportClientError("LR1: " + AccountCreationStage.formatPacketDiagnostic(true), (Throwable) null, 0);
-          BufferedRandomAccessFile.c(-28354);
+          BufferedRandomAccessFile.closeGameSocket(-28354);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

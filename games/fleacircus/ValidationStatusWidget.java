@@ -123,11 +123,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (this.field_Q != null &&
               var11 <= this.field_Q.field_w &&
               this.field_Q.field_t >= var12) {
-              TextFieldValidator.a(this.field_Q, 45);
+              TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_Q = new RgbSprite(var11, var12);
-              TextFieldValidator.a(this.field_Q, 45);
+              TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
             }
             var21.drawRotatedAbout(112, 144, var21.field_x << 4, var21.field_r << 4, -this.field_T << 10, 4096);
             AwardListRequest.restoreSavedRasterState(-66);
@@ -158,18 +158,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime4 = var25.field_r << 1;
           if (this.field_Q == null) {
             this.field_Q = new RgbSprite(var11Lifetime4, var12Lifetime4);
-            TextFieldValidator.a(this.field_Q, 45);
+            TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
           } else {
             if (var11Lifetime4 > this.field_Q.field_w) {
               this.field_Q = new RgbSprite(var11Lifetime4, var12Lifetime4);
-              TextFieldValidator.a(this.field_Q, 45);
+              TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
             } else {
               if (this.field_Q.field_t >= var12Lifetime4) {
-                TextFieldValidator.a(this.field_Q, 45);
+                TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_Q = new RgbSprite(var11Lifetime4, var12Lifetime4);
-                TextFieldValidator.a(this.field_Q, 45);
+                TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
               }
             }
           }
@@ -211,17 +211,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime1 = var39.field_r << 1;
           if (this.field_Q == null) {
             this.field_Q = new RgbSprite(var11Lifetime1, var12Lifetime1);
-            TextFieldValidator.a(this.field_Q, 45);
+            TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
           } else {
             if (var11Lifetime1 > this.field_Q.field_w) {
               this.field_Q = new RgbSprite(var11Lifetime1, var12Lifetime1);
-              TextFieldValidator.a(this.field_Q, 45);
+              TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
             } else {
               if (this.field_Q.field_t < var12Lifetime1) {
                 this.field_Q = new RgbSprite(var11Lifetime1, var12Lifetime1);
-                TextFieldValidator.a(this.field_Q, 45);
+                TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
               } else {
-                TextFieldValidator.a(this.field_Q, 45);
+                TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -245,11 +245,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (this.field_Q != null &&
             var11Lifetime2 <= this.field_Q.field_w &&
             this.field_Q.field_t >= var12Lifetime2) {
-            TextFieldValidator.a(this.field_Q, 45);
+            TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_Q = new RgbSprite(var11Lifetime2, var12Lifetime2);
-            TextFieldValidator.a(this.field_Q, 45);
+            TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
           }
           var27.drawRotatedAbout(112, 144, var27.field_x << 4, var27.field_r << 4, -this.field_T << 10, 4096);
           AwardListRequest.restoreSavedRasterState(-66);
@@ -275,18 +275,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         var12Lifetime3 = var30.field_r << 1;
         if (this.field_Q == null) {
           this.field_Q = new RgbSprite(var11Lifetime3, var12Lifetime3);
-          TextFieldValidator.a(this.field_Q, 45);
+          TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
         } else {
           if (var11Lifetime3 > this.field_Q.field_w) {
             this.field_Q = new RgbSprite(var11Lifetime3, var12Lifetime3);
-            TextFieldValidator.a(this.field_Q, 45);
+            TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
           } else {
             if (this.field_Q.field_t >= var12Lifetime3) {
-              TextFieldValidator.a(this.field_Q, 45);
+              TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_Q = new RgbSprite(var11Lifetime3, var12Lifetime3);
-              TextFieldValidator.a(this.field_Q, 45);
+              TextFieldValidator.pushSpriteRasterTarget(this.field_Q, 45);
             }
           }
         }

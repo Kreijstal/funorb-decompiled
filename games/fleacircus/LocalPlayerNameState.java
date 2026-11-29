@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ma {
+final class LocalPlayerNameState {
     static String field_a;
 
-    public static void a(byte param0) {
+    public static void clearLocalNameReference(byte param0) {
         if (param0 >= -36) {
-          ma.a(1.5420202648877515, 77);
+          LocalPlayerNameState.lookupSineRadians(1.5420202648877515, 77);
         }
         field_a = null;
     }
@@ -69,9 +69,9 @@ final class ma {
         }
     }
 
-    final static double a(double param0, int param1) {
+    final static double lookupSineRadians(double param0, int param1) {
         if (param1 <= 54) {
-          ma.a(-0.36173003999453074, 40);
+          LocalPlayerNameState.lookupSineRadians(-0.36173003999453074, 40);
         }
         return tg.field_b[65535 & (int)(param0 * 32768.0 / 3.141592653589793)];
     }

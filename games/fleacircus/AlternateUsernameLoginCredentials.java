@@ -36,7 +36,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         RuntimeException var2_ref = null;
         var6 = fleas.field_A ? 1 : 0;
         try {
-          if (null == di.field_b) {
+          if (null == FriendNameIndex.field_b) {
             return null;
           }
           if (param1 == null) {
@@ -51,7 +51,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
             stackIn_10_0 = null;
             return (ContactEntry) (stackIn_10_0);
           }
-          var3 = (ContactEntry) (di.field_b.findFirstByKey((long)var2.hashCode(), 16571));
+          var3 = (ContactEntry) (FriendNameIndex.field_b.findFirstByKey((long)var2.hashCode(), 16571));
           var4 = 98 % ((-92 - param0) / 33);
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_jb);
@@ -60,7 +60,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (ContactEntry) (di.field_b.findNextByKey(-111));
+            var3 = (ContactEntry) (FriendNameIndex.field_b.findNextByKey(-111));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

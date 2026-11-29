@@ -139,7 +139,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void c(boolean param0) {
+    final static void drawRecentAwardNotification(boolean param0) {
         RecentAwardUnlock var2 = null;
         int var4 = 0;
         int var3 = 0;
@@ -162,7 +162,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             SoftwareRasterizer.fillRectangleAlpha(0, -4 + var3, var6.stringWidth(WhirlpoolHasher.field_f[var2.field_q]) + 64, 40, 16755200, 128);
             SoftwareRasterizer.drawRectangleOutlineAlpha(0, var3 - 4, var6.stringWidth(WhirlpoolHasher.field_f[var2.field_q]) + 64, 40, 16746496, 128);
-            il.field_d[var2.field_q].drawQuarterSizeAveraged(8, var3);
+            HighscorePlayerEntry.field_d[var2.field_q].drawQuarterSizeAveraged(8, var3);
             var6.drawString(WhirlpoolHasher.field_f[var2.field_q], 48, var3 + var7.field_H, 0, -1);
           }
           return;
@@ -339,7 +339,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var9 = ByteStorage.readRememberedLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -107));
           if (LabeledWidgetContainer.field_F != var9) {
             if (LoginPacketSupport.field_b == var9) {
-              var8 = l.field_a;
+              var8 = SpriteSheetDecoder.field_a;
             }
           } else {
             var8 = ConfirmedEmailAvailabilityValidator.field_q;

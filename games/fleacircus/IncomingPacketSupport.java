@@ -30,7 +30,7 @@ final class IncomingPacketSupport {
           }
           var2_long = lj.correctedCurrentTimeMillis((byte) -83);
           if (RichTextWidget.field_P != 0 &&
-            0 > il.field_h) {
+            0 > HighscorePlayerEntry.field_h) {
             var4_ref_ha = (DelayedInboundPacket) (ImageProducerRasterBuffer.field_n.beginForward((byte) 47));
             if (var4_ref_ha != null &&
               var4_ref_ha.field_q < var2_long) {
@@ -52,14 +52,14 @@ final class IncomingPacketSupport {
             IncomingPacketSupport.hashCp1252Text((CharSequence) null, false);
           }
           while (true) {
-            if (il.field_h < 0) {
+            if (HighscorePlayerEntry.field_h < 0) {
               AccountRequestState.field_a.position = 0;
               if (!ArchiveProvider.ensureIncomingBytes(1, true)) {
                 return false;
               }
-              il.field_h = AccountRequestState.field_a.readCipheredUnsignedByte((byte) 47);
+              HighscorePlayerEntry.field_h = AccountRequestState.field_a.readCipheredUnsignedByte((byte) 47);
               AccountRequestState.field_a.position = 0;
-              SoundEffectPlayback.field_l = param1[il.field_h];
+              SoundEffectPlayback.field_l = param1[HighscorePlayerEntry.field_h];
             }
             if (!ByteArrayPoolSupport.hasCompleteIncomingPacket(-9)) {
               return false;
@@ -68,8 +68,8 @@ final class IncomingPacketSupport {
               IntrusiveNodeHashTable.field_j = EmailLoginCredentials.field_k;
               EmailLoginCredentials.field_k = vi.field_a;
               vi.field_a = CanvasRasterSupport.field_a;
-              CanvasRasterSupport.field_a = il.field_h;
-              il.field_h = -1;
+              CanvasRasterSupport.field_a = HighscorePlayerEntry.field_h;
+              HighscorePlayerEntry.field_h = -1;
               return true;
             }
             var4 = RichTextWidget.field_P;
@@ -79,12 +79,12 @@ final class IncomingPacketSupport {
                 var4 = 0;
               }
             }
-            var5 = new DelayedInboundPacket((long)var4 + var2_long, il.field_h, new byte[SoundEffectPlayback.field_l]);
+            var5 = new DelayedInboundPacket((long)var4 + var2_long, HighscorePlayerEntry.field_h, new byte[SoundEffectPlayback.field_l]);
             for (var6 = 0; SoundEffectPlayback.field_l > var6; var6++) {
               var5.field_r[var6] = AccountRequestState.field_a.payload[var6];
             }
             ImageProducerRasterBuffer.field_n.addLast(false, var5);
-            il.field_h = -1;
+            HighscorePlayerEntry.field_h = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -101,7 +101,7 @@ final class MusicPatch extends IntrusiveNode {
         field_p = null;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, PlatformTaskDispatcher param4, int param5, String param6, boolean param7, int param8, int param9, int param10, long param11, int param12, int param13) {
+    final static void configureClientNetwork(int param0, int param1, int param2, boolean param3, PlatformTaskDispatcher param4, int param5, String param6, boolean param7, int param8, int param9, int param10, long param11, int param12, int param13) {
         try {
           RuntimeException stackIn_15_0 = null;
           StringBuilder stackIn_15_1 = null;
@@ -125,7 +125,7 @@ final class MusicPatch extends IntrusiveNode {
             a.field_d = param6;
             ViewportSizingController.field_m = param7;
             InteractiveWidget.field_E = param2;
-            ab.field_d = param5;
+            Cp1252TextDecoder.field_d = param5;
             EditableTextField.field_P = param11;
             cj.field_b = param10;
             if (null != DiskCacheWorker.field_f.field_k) {

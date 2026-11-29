@@ -50,7 +50,7 @@ final class GameDataReplySupport {
         PendingBinarySubmission var4_ref_oa = null;
         Object var5 = null;
         int var6 = 0;
-        kf var9 = null;
+        PendingGameDataQuery var9 = null;
         BitPacketBuffer var10 = null;
         byte[] var14 = null;
         var6 = fleas.field_A ? 1 : 0;
@@ -61,9 +61,9 @@ final class GameDataReplySupport {
           }
           var2 = var10.readUnsignedByte(false);
           if (var2 == 0) {
-            var9 = (kf) (ByteStorage.field_a.beginForward((byte) 47));
+            var9 = (PendingGameDataQuery) (ByteStorage.field_a.beginForward((byte) 47));
             if (var9 == null) {
-              BufferedRandomAccessFile.c(-28354);
+              BufferedRandomAccessFile.closeGameSocket(-28354);
               return;
             }
             var4 = var10.readUnsignedByte(false);
@@ -78,25 +78,25 @@ final class GameDataReplySupport {
               var9.unlink(-1);
               return;
             }
-            BufferedRandomAccessFile.c(-28354);
+            BufferedRandomAccessFile.closeGameSocket(-28354);
             return;
           }
           if (1 != var2) {
             OutgoingPacketState.reportClientError("A1: " + AccountCreationStage.formatPacketDiagnostic(true), (Throwable) null, 0);
-            BufferedRandomAccessFile.c(-28354);
+            BufferedRandomAccessFile.closeGameSocket(-28354);
             return;
           }
           var3 = var10.readInt((byte) 122);
-          var4_ref_oa = (PendingBinarySubmission) (cf.field_d.beginForward((byte) 47));
+          var4_ref_oa = (PendingBinarySubmission) (GameLoginRequestState.field_d.beginForward((byte) 47));
           while (var4_ref_oa != null) {
             if (var3 != var4_ref_oa.field_i) {
-              var4_ref_oa = (PendingBinarySubmission) (cf.field_d.nextForward((byte) -105));
+              var4_ref_oa = (PendingBinarySubmission) (GameLoginRequestState.field_d.nextForward((byte) -105));
               continue;
             }
             break;
           }
           if (var4_ref_oa == null) {
-            BufferedRandomAccessFile.c(-28354);
+            BufferedRandomAccessFile.closeGameSocket(-28354);
             return;
           }
           var4_ref_oa.unlink(-1);

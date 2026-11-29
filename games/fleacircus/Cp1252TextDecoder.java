@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ab {
+final class Cp1252TextDecoder {
     static int field_b;
     static int field_d;
     static PcmSample field_a;
@@ -16,7 +16,7 @@ final class ab {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            ab.clearStaticReferences(125);
+            Cp1252TextDecoder.clearStaticReferences(125);
           }
           stackIn_3_0 = pg.decodeCp1252String(param1.length, 0, param1, param0 + 0);
           return stackIn_3_0;

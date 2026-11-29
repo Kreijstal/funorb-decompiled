@@ -78,11 +78,11 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           return;
         }
         if (param0 == 3) {
-          VolumeSlider.a(this.field_I.field_i, (byte) 126);
+          VolumeSlider.submitLoginWithOptionalText(this.field_I.field_i, (byte) 126);
           return;
         }
         DisplayNameSelectionPanel.clearDeclaredStaticReferences((byte) 10);
-        VolumeSlider.a(this.field_I.field_i, (byte) 126);
+        VolumeSlider.submitLoginWithOptionalText(this.field_I.field_i, (byte) 126);
     }
 
     public final void onNameSuggestionsRefreshRequested(int param0) {
@@ -115,7 +115,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         UiComponent var2 = new UiComponent(GameMenuController.field_c, var1, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(DefaultTextWidgetRenderer.field_g, (WidgetEventListener) null);
         this.field_L = new InteractiveWidget(gd.field_d, (WidgetEventListener) null);
-        this.field_I.field_m = df.field_c;
+        this.field_I.field_m = TooltipState.field_c;
         this.field_I.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_I));
         this.field_J.field_D = false;
         this.field_J.field_p = (ComponentLayout) ((Object) new TintedButtonPainter());

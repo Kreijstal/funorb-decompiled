@@ -40,7 +40,7 @@ final class ClientMusicAndChatSupport {
         }
         kk.field_b[DiskArchiveRequest.field_D] = param0;
         RankingRequest.field_q[DiskArchiveRequest.field_D] = param3;
-        vh.field_i[DiskArchiveRequest.field_D] = param5;
+        PendingControlRequest.field_i[DiskArchiveRequest.field_D] = param5;
         int var6 = param5 + param0 + param3;
         int var7 = var6 != 0 ? param0 * 1000 / var6 : 0;
         LoginCredentialType.field_a[DiskArchiveRequest.field_D] = var7;
@@ -99,10 +99,10 @@ final class ClientMusicAndChatSupport {
     final static void setMusicVolume(int param0, int param1) {
         CrossfadingMidiPcmStream.field_D = param1;
         if (DebouncedFieldValidator.field_h != null) {
-          DebouncedFieldValidator.field_h.b(-114, param1);
+          DebouncedFieldValidator.field_h.setMusicMasterVolume(-114, param1);
         }
-        if (null != hh.field_b) {
-          hh.field_b.setVolume(param1, (byte) 63);
+        if (null != ClientShutdownSupport.field_b) {
+          ClientShutdownSupport.field_b.setVolume(param1, (byte) 63);
         }
         if (param0 >= -82) {
           ClientMusicAndChatSupport.clearStaticReferences(-113);

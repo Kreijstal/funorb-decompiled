@@ -100,10 +100,10 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var6 = var4;
           if (NanoFrameTimer.a(false, var6)) {
-            stackIn_6_0 = vh.field_k;
+            stackIn_6_0 = PendingControlRequest.field_k;
             return stackIn_6_0;
           }
-          if (fm.a(true, var6)) {
+          if (fm.containsNonAsciiAlphanumeric(true, var6)) {
             stackIn_10_0 = UiComponent.field_t;
             return stackIn_10_0;
           }
@@ -128,7 +128,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_25_0;
           }
           if (!MusicPatchPcmStream.a(var7, -1, var6)) {
-            stackIn_30_0 = vh.field_k;
+            stackIn_30_0 = PendingControlRequest.field_k;
             return stackIn_30_0;
           }
           stackIn_28_0 = WidgetStyleLayer.field_i;
@@ -297,7 +297,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (param0 != 160) {
             this.field_n = (EditableTextField) null;
           }
-          if (!IntrusiveNode.a(var4, var3, -1)) {
+          if (!IntrusiveNode.isAcceptableAccountPassword(var4, var3, -1)) {
             stackIn_7_0 = LabeledWidgetContainer.field_K;
             return stackIn_7_0;
           }

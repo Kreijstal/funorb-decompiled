@@ -60,7 +60,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static int a(int param0) {
+    final static int pollArchiveConnectionHandshake(int param0) {
         try {
           int stackIn_14_0 = 0;
           int stackIn_24_0 = 0;
@@ -82,12 +82,12 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           }
           try {
             if (lc.field_r == 0) {
-              FireworkBurst.field_a = mh.field_x.requestDirectSocket(il.field_g, (byte) 32, QuickChatParameterType.field_g);
+              FireworkBurst.field_a = mh.field_x.requestDirectSocket(HighscorePlayerEntry.field_g, (byte) 32, QuickChatParameterType.field_g);
               lc.field_r = lc.field_r + 1;
             }
             if (lc.field_r == 1) {
               if (2 == FireworkBurst.field_a.status) {
-                stackIn_14_0 = NetworkGameClient.a(-1, 5);
+                stackIn_14_0 = NetworkGameClient.recordArchiveConnectionFailure(-1, 5);
                 return stackIn_14_0;
               }
               if (FireworkBurst.field_a.status == 1) {
@@ -107,13 +107,13 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             if (3 == lc.field_r) {
               if (0 >= ResizableModalDialog.field_M.availableBytes(-110)) {
                 if (lj.correctedCurrentTimeMillis((byte) -25) > AccountServiceResult.field_e) {
-                  stackIn_29_0 = NetworkGameClient.a(-2, 5);
+                  stackIn_29_0 = NetworkGameClient.recordArchiveConnectionFailure(-2, 5);
                   return stackIn_29_0;
                 }
               } else {
                 var1_int = ResizableModalDialog.field_M.readByteOrEof(1605772320);
                 if (var1_int != 0) {
-                  stackIn_24_0 = NetworkGameClient.a(var1_int, 5);
+                  stackIn_24_0 = NetworkGameClient.recordArchiveConnectionFailure(var1_int, 5);
                   return stackIn_24_0;
                 }
                 lc.field_r = lc.field_r + 1;
@@ -135,7 +135,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return NetworkGameClient.a(-3, 5);
+            return NetworkGameClient.recordArchiveConnectionFailure(-3, 5);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -144,7 +144,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static void a(int param0, String param1, String param2) {
+    final static void replaceAccountContentWithLoginForm(int param0, String param1, String param2) {
         try {
           if (param0 != -1) {
             NameSuggestionsPanel.clearDeclaredStaticReferences((byte) 47);

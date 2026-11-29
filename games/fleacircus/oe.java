@@ -109,7 +109,7 @@ final class oe {
           }
           return null;
         }
-        if (EditableTextField.field_S < ContentTransitionDialog.field_db + fj.field_b) {
+        if (EditableTextField.field_S < ContentTransitionDialog.field_db + LoginRsaModulus.field_b) {
           return ByteArrayPoolSupport.field_b;
         }
         if (param0 != 19007) {

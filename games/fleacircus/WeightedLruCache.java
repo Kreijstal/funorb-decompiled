@@ -75,14 +75,14 @@ final class WeightedLruCache {
               var6 = new SectorCacheStore(255, MouseInputHandler.field_c, new BufferedRandomAccessFile(mh.field_x.field_t, 12000, 0), 2097152);
             }
             if (MouseInputHandler.field_c != null) {
-              if (mc.field_c == null) {
-                mc.field_c = new BufferedRandomAccessFile[mh.field_x.field_l.length];
+              if (StartupScreenState.field_c == null) {
+                StartupScreenState.field_c = new BufferedRandomAccessFile[mh.field_x.field_l.length];
               }
-              if (mc.field_c[param1] == null) {
-                mc.field_c[param1] = new BufferedRandomAccessFile(mh.field_x.field_l[param1], 12000, 0);
+              if (StartupScreenState.field_c[param1] == null) {
+                StartupScreenState.field_c[param1] = new BufferedRandomAccessFile(mh.field_x.field_l[param1], 12000, 0);
                 mh.field_x.field_l[param1] = null;
               }
-              var7 = new SectorCacheStore(param1, MouseInputHandler.field_c, mc.field_c[param1], 2097152);
+              var7 = new SectorCacheStore(param1, MouseInputHandler.field_c, StartupScreenState.field_c[param1], 2097152);
             }
             if (param5 != 1) {
               WeightedLruCache.resetStaticState(7);

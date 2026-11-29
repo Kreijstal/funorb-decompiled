@@ -124,13 +124,13 @@ final class EmailFormatValidator extends TextFieldValidator {
               }
               var1 = (SoundEffectPlayback) (TutorialAndNoticeDrawing.field_d.nextForward((byte) -105));
             }
-            if (jc.field_c != null) {
-              var1Lifetime1 = (SoundEffectPlayback) (jc.field_c.beginForward((byte) 47));
+            if (FramedCheckboxPainter.field_c != null) {
+              var1Lifetime1 = (SoundEffectPlayback) (FramedCheckboxPainter.field_c.beginForward((byte) 47));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_n.isLinked((byte) -54)) {
                   var1Lifetime1.unlink(-1);
                 }
-                var1Lifetime1 = (SoundEffectPlayback) (jc.field_c.nextForward((byte) -105));
+                var1Lifetime1 = (SoundEffectPlayback) (FramedCheckboxPainter.field_c.nextForward((byte) -105));
               }
             }
           }

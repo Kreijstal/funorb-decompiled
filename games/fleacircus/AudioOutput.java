@@ -358,7 +358,7 @@ class AudioOutput {
           if (var1 != 0) {
             field_n.field_g = true;
             while (field_n.field_h) {
-              vh.sleepMillis(50L, 73);
+              PendingControlRequest.sleepMillis(50L, 73);
             }
             field_n = null;
           }

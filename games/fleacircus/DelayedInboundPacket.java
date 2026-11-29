@@ -63,7 +63,7 @@ final class DelayedInboundPacket extends IntrusiveNode {
           if (var6 == null) {
             return false;
           }
-          l.a(var6, (byte) -91);
+          SpriteSheetDecoder.decodeIndexedSpriteSheet(var6, (byte) -91);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

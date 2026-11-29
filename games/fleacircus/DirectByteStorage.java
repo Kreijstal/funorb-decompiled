@@ -25,21 +25,21 @@ final class DirectByteStorage extends ByteStorage {
           SoftwareRasterizer.intersectClip(var9_int, 0, var10, var11 + param0);
           param2.drawAdditive(-1 + param8, param5 - 1, param6);
           param2.drawAdditive(param8 - 1, param5 + 1, param6);
-          SoftwareRasterizer.restoreClip(ab.field_c);
+          SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
           SoftwareRasterizer.intersectClip(1 + var9_int, 0, var10 + 1, var11 + param0);
           param2.drawAdditive(1 + param8, param5 - 1, param6);
           param2.drawAdditive(1 + param8, param5 + 1, param6);
-          SoftwareRasterizer.restoreClip(ab.field_c);
+          SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
           var10Lifetime1 = -param3 + param8 + param2.field_q + (param2.field_w - param4);
           var9_intLifetime1 = param8 + param2.field_w + (param2.field_q - param4 - param1);
           SoftwareRasterizer.intersectClip(var9_intLifetime1, var11 - param0, var10Lifetime1, 480);
           param2.drawAdditive(param8 - 1, param5 - 1, param6);
           param2.drawAdditive(param8 - 1, 1 + param5, param6);
-          SoftwareRasterizer.restoreClip(ab.field_c);
+          SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
           SoftwareRasterizer.intersectClip(1 + var9_intLifetime1, var11 - param0, 1 + var10Lifetime1, 480);
           param2.drawAdditive(param8 + 1, param5 - 1, param6);
           param2.drawAdditive(1 + param8, 1 + param5, param6);
-          SoftwareRasterizer.restoreClip(ab.field_c);
+          SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "qe.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

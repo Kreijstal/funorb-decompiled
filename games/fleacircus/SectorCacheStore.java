@@ -402,7 +402,7 @@ final class SectorCacheStore {
           }
           if (null != ResourceArchive.field_p &&
             ResourceArchive.field_p.focusLost) {
-            IntrusiveNode.a(false);
+            IntrusiveNode.exitFullscreenMode(false);
             GzipDecompressor.field_a.showDialog(new FullscreenStatusDialog(GzipDecompressor.field_a, fb.field_g), (byte) -35);
           }
           return;

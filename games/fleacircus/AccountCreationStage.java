@@ -167,7 +167,7 @@ final class AccountCreationStage {
               OutgoingPacketState.field_b.writeByte(-11, 16);
               OutgoingPacketState.field_b.position = OutgoingPacketState.field_b.position + 1;
               var9 = OutgoingPacketState.field_b.position;
-              CachedArchiveSource.a(fj.field_c, -120, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
+              CachedArchiveSource.a(LoginRsaModulus.field_c, -120, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
               OutgoingPacketState.field_b.backpatchByteLength((byte) -31, OutgoingPacketState.field_b.position - var9);
             } else {
               var9 = 0;
@@ -192,7 +192,7 @@ final class AccountCreationStage {
                 var11_ref_StringLifetime4 = "";
               }
               OutgoingPacketState.field_b.writeString(param1 - 15147, var11_ref_StringLifetime4);
-              CachedArchiveSource.a(fj.field_c, -126, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
+              CachedArchiveSource.a(LoginRsaModulus.field_c, -126, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
               OutgoingPacketState.field_b.backpatchShortLength((byte) 121, -var10 + OutgoingPacketState.field_b.position);
             }
             SingleChildWidgetContainer.b((byte) 41, -1);
@@ -210,7 +210,7 @@ final class AccountCreationStage {
               if (248 == var9Lifetime1) {
                 ImageProducerRasterBuffer.setAppletStartupMarker(14, BoundedRandomAccessFile.getApplet((byte) -80));
                 QuickChatParameterType.field_a = ArchiveIndex.field_q;
-                BufferedRandomAccessFile.c(-28354);
+                BufferedRandomAccessFile.closeGameSocket(-28354);
                 OutlinedTextPainter.field_q = false;
                 stackIn_35_0 = var9Lifetime1;
                 return stackIn_35_0;
@@ -236,7 +236,7 @@ final class AccountCreationStage {
                 for (var12 = 0; var12 < var11; var12++) {
                   ArchiveLoadStep.field_e[var12] = AccountRequestState.field_a.readPrefixedString(-84);
                 }
-                BufferedRandomAccessFile.c(-28354);
+                BufferedRandomAccessFile.closeGameSocket(-28354);
                 OutlinedTextPainter.field_q = false;
                 stackIn_46_0 = 100 + var11;
                 return stackIn_46_0;
@@ -253,7 +253,7 @@ final class AccountCreationStage {
                 ea.writeAppletSettingsCookie(376, BoundedRandomAccessFile.getApplet((byte) -93), var9_ref_String);
               }
             }
-            BufferedRandomAccessFile.c(param1 ^ -21613);
+            BufferedRandomAccessFile.closeGameSocket(param1 ^ -21613);
             OutlinedTextPainter.field_q = false;
             stackIn_57_0 = CanvasRasterSupport.field_a;
             return stackIn_57_0;
@@ -261,7 +261,7 @@ final class AccountCreationStage {
           if (ChatMessage.field_h == null) {
             if (OutlinedTextPainter.field_q) {
               if (ContextualRuntimeException.b(param1 ^ 15050) <= 30000L) {
-                QuickChatParameterType.field_a = jc.field_d;
+                QuickChatParameterType.field_a = FramedCheckboxPainter.field_d;
               } else {
                 QuickChatParameterType.field_a = FadingTooltip.field_B;
               }
@@ -270,8 +270,8 @@ final class AccountCreationStage {
               return stackIn_65_0;
             }
             var9Lifetime3 = CanvasRasterSupport.field_b;
-            CanvasRasterSupport.field_b = ab.field_d;
-            ab.field_d = var9Lifetime3;
+            CanvasRasterSupport.field_b = Cp1252TextDecoder.field_d;
+            Cp1252TextDecoder.field_d = var9Lifetime3;
             OutlinedTextPainter.field_q = true;
           }
           stackIn_68_0 = -1;

@@ -75,7 +75,7 @@ final class QuickChatPhraseRepository {
           if (param0 != -39) {
             return;
           }
-          BufferedRandomAccessFile.a(0, DisplayMode.field_e[var2]);
+          BufferedRandomAccessFile.playBackgroundMusic(0, DisplayMode.field_e[var2]);
           StripedProgressWidget.field_D.field_k = false;
           TriangleMesh.field_y.field_k = true;
           EditableTextField.field_U = false;

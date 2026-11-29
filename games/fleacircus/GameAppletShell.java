@@ -342,7 +342,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.startApplet(-29, 46, -49, 56, (String) null, -7, 122);
               }
               ContactEntry.field_nb = param2;
-              di.field_c = param2;
+              FriendNameIndex.field_c = param2;
               AlternateUsernameLoginCredentials.field_p = 0;
               ki.field_a = param0;
               NanoFrameTimer.field_m = param0;
@@ -355,7 +355,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               var8 = ReflectionCheckRequest.field_q.requestThreadStart(param6 ^ 4535, (Runnable) (this), 1);
               while (true) {
                 if (var8.status == 0) {
-                  vh.sleepMillis(10L, param6 ^ 67);
+                  PendingControlRequest.sleepMillis(10L, param6 ^ 67);
                   if (var9 == 0) {
                     continue;
                   }
@@ -679,7 +679,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.recreateGameCanvas(116);
                 ArchiveProvider.field_b = RecentAwardUnlock.createComponentRasterBuffer((java.awt.Component) ((Object) AppletCanvasState.field_e), ki.field_a, ContactEntry.field_nb, 1024);
                 this.initializeClient((byte) -14);
-                l.field_b = SecondaryNodeDeque.c(0);
+                SpriteSheetDecoder.field_b = SecondaryNodeDeque.c(0);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != ReconnectOverlaySupport.field_a) {
@@ -691,7 +691,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ArchiveNetworkClient.field_r = l.field_b.waitAndCountTicks(0, NodeHashTableIterator.field_f);
+                    ArchiveNetworkClient.field_r = SpriteSheetDecoder.field_b.waitAndCountTicks(0, NodeHashTableIterator.field_f);
                     stackIn_101_0 = 0;
                   }
                   var3 = stackIn_101_0;
@@ -827,7 +827,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 if (NanoFrameTimer.field_m > var2.width) {
                   return;
                 }
-                if (var2.height < di.field_c) {
+                if (var2.height < FriendNameIndex.field_c) {
                   return;
                 }
               }
@@ -893,7 +893,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (GameAppletSupport.field_c == this &&
             !NanoFrameTimer.field_l) {
             ReconnectOverlaySupport.field_a = lj.correctedCurrentTimeMillis((byte) -20);
-            vh.sleepMillis(5000L, -112);
+            PendingControlRequest.sleepMillis(5000L, -112);
             ReflectionCheckRequest.field_i = null;
             this.shutdownApplet(false, (byte) 122);
             return;

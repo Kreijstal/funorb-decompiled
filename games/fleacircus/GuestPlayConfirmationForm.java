@@ -93,14 +93,14 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
             if (ResourceArchive.field_k == MarkerSlider.field_O) {
               if (!param2) {
-                cf.field_c = StripedProgressWidget.createLoginCredentials(param1, false, (byte) -35, param3);
+                GameLoginRequestState.field_c = StripedProgressWidget.createLoginCredentials(param1, false, (byte) -35, param3);
               } else {
                 var10 = (String) null;
-                cf.field_c = TextFieldValidator.createCredentialsForLoginType(false, QuickChatPhraseDefinition.field_w, (byte) 84, (String) null, param1);
+                GameLoginRequestState.field_c = TextFieldValidator.createCredentialsForLoginType(false, QuickChatPhraseDefinition.field_w, (byte) 84, (String) null, param1);
               }
               OutgoingPacketState.field_b.position = 0;
               OutgoingPacketState.field_b.writeByte(-11, 14);
-              OutgoingPacketState.field_b.writeByte(-11, cf.field_c.getCredentialType(true).field_c);
+              OutgoingPacketState.field_b.writeByte(-11, GameLoginRequestState.field_c.getCredentialType(true).field_c);
               SingleChildWidgetContainer.b((byte) 41, -1);
               ResourceArchive.field_k = ValidationStatusIcon.field_P;
             }
@@ -120,7 +120,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               ArchiveProvider.ensureIncomingBytes(8, true)) {
               ug.field_a = AccountRequestState.field_a.readLong(-71);
               AccountRequestState.field_a.position = 0;
-              LoginPacketSupport.writeLoginHandshakePacket(param2, -120, cf.field_c, param4, param0);
+              LoginPacketSupport.writeLoginHandshakePacket(param2, -120, GameLoginRequestState.field_c, param4, param0);
               ResourceArchive.field_k = ArchiveRequest.field_w;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -138,7 +138,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  BufferedRandomAccessFile.c(-28354);
+                  BufferedRandomAccessFile.closeGameSocket(-28354);
                   OutlinedTextPainter.field_q = false;
                   stackIn_32_0 = var6_intLifetime1;
                   return stackIn_32_0;
@@ -180,13 +180,13 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
               b.field_e = AccountRequestState.field_a.readString(0);
               var12 = (CharSequence) ((Object) b.field_e);
-              ma.field_a = uk.normalizeAccountName(92, var12);
+              LocalPlayerNameState.field_a = uk.normalizeAccountName(92, var12);
               nb.field_h = AccountRequestState.field_a.readUnsignedByte(false);
               ResourceArchive.field_k = QuickChatParameterType.field_b;
-              if (cf.field_c.getCredentialType(true) == WhirlpoolHasher.field_g) {
+              if (GameLoginRequestState.field_c.getCredentialType(true) == WhirlpoolHasher.field_g) {
                 LabeledWidgetContainer.field_F.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -111));
               } else {
-                if (cf.field_c.getCredentialType(true) == AccountServiceResult.field_i) {
+                if (GameLoginRequestState.field_c.getCredentialType(true) == AccountServiceResult.field_i) {
                   LoginPacketSupport.field_b.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -116));
                 }
               }
@@ -227,7 +227,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
             if (TextLineMetrics.field_g == ResourceArchive.field_k &&
               ByteArrayPoolSupport.hasCompleteIncomingPacket(115)) {
-              BufferedRandomAccessFile.c(-28354);
+              BufferedRandomAccessFile.closeGameSocket(-28354);
               if (7 == CanvasRasterSupport.field_a &&
                 !OutlinedTextPainter.field_q) {
                 OutlinedTextPainter.field_q = true;
@@ -245,7 +245,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             if (ChatMessage.field_h == null) {
               if (OutlinedTextPainter.field_q) {
                 if (ContextualRuntimeException.b(102) <= 30000L) {
-                  QuickChatParameterType.field_a = jc.field_d;
+                  QuickChatParameterType.field_a = FramedCheckboxPainter.field_d;
                 } else {
                   QuickChatParameterType.field_a = FadingTooltip.field_B;
                 }
@@ -254,8 +254,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 return stackIn_98_0;
               }
               var6_intLifetime2 = CanvasRasterSupport.field_b;
-              CanvasRasterSupport.field_b = ab.field_d;
-              ab.field_d = var6_intLifetime2;
+              CanvasRasterSupport.field_b = Cp1252TextDecoder.field_d;
+              Cp1252TextDecoder.field_d = var6_intLifetime2;
               OutlinedTextPainter.field_q = true;
             }
             stackIn_100_0 = -1;

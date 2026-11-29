@@ -87,7 +87,7 @@ final class MarkerSliderPainter implements ComponentLayout {
         RuntimeException decompiledCaughtException = null;
         try {
           TintedButtonPainter.configureNoticeThemeFromSprites(param3, param12, param14, param8, param6, true, param7, param5, param2, param0, param10, AlternateUsernameLoginCredentials.field_n, fb.field_c, 0, param9, 480, (RgbSprite[]) null, param4, param11, param1, IndexedSpriteState.field_j);
-          IterableNodeHashTable.a(param13, (byte) -74);
+          IterableNodeHashTable.enterFullscreenMode(param13, (byte) -74);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -201,7 +201,7 @@ final class MarkerSliderPainter implements ComponentLayout {
                 field_f = (ResourceArchive) null;
               }
               OutgoingPacketState.reportClientError("F1: " + AccountCreationStage.formatPacketDiagnostic(true), (Throwable) null, 0);
-              BufferedRandomAccessFile.c(-28354);
+              BufferedRandomAccessFile.closeGameSocket(-28354);
               return;
             }
             nb.field_i = 1;
@@ -211,8 +211,8 @@ final class MarkerSliderPainter implements ComponentLayout {
             LoginPanel.a(18398, var4);
             return;
           }
-          if (null == di.field_b) {
-            di.field_b = new SecondaryNodeHashTable(128);
+          if (null == FriendNameIndex.field_b) {
+            FriendNameIndex.field_b = new SecondaryNodeHashTable(128);
             Bzip2State.field_A = 0;
           }
           var3Lifetime1 = var1.readString(0);
@@ -225,12 +225,12 @@ final class MarkerSliderPainter implements ComponentLayout {
           if (var6 == null) {
             var6 = AlternateUsernameLoginCredentials.findFriendByName((byte) -126, var5);
             if (null != var6) {
-              di.field_b.put(var6, -1, (long)uk.normalizeAccountName(-127, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+              FriendNameIndex.field_b.put(var6, -1, (long)uk.normalizeAccountName(-127, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }
           }
           if (null == var6) {
             var6 = new ContactEntry();
-            di.field_b.put(var6, -1, (long)uk.normalizeAccountName(41, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+            FriendNameIndex.field_b.put(var6, -1, (long)uk.normalizeAccountName(41, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$0 = Bzip2State.field_A;
             Bzip2State.field_A = Bzip2State.field_A + 1;
             var6.field_mb = fieldTemp$0;

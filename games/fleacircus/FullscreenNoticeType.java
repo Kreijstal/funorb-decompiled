@@ -256,7 +256,7 @@ final class FullscreenNoticeType {
               VolumeSlider.field_s[ViewportSizingController.field_t[var9Lifetime3]].draw(qg.field_a[var9Lifetime3] - 2, ReconnectOverlaySupport.field_b[var9Lifetime3] - 2);
             }
           }
-          if (ab.field_b == -1) {
+          if (Cp1252TextDecoder.field_b == -1) {
             var9Lifetime4 = WeightedLruCache.field_f / 16;
             var10_int = LoginCredentials.field_b / 16;
             if (var9Lifetime4 >= 0 &&
@@ -305,7 +305,7 @@ final class FullscreenNoticeType {
           stackIn_88_2 = 7 + (SingleChildWidgetContainer.field_C.field_l + 5);
           stackIn_88_3 = var9Lifetime6;
           stackIn_88_4 = SingleChildWidgetContainer.field_C.containsPointer((byte) 114);
-          stackIn_89_5 = (1 != ab.field_b);
+          stackIn_89_5 = (1 != Cp1252TextDecoder.field_b);
           if (stackIn_88_4 & !stackIn_89_5) {
             stackIn_92_4 = 0;
           } else {
@@ -325,7 +325,7 @@ final class FullscreenNoticeType {
           stackIn_97_2 = 7 + (LoginPacketSupport.field_a.field_l + 5);
           stackIn_97_3 = var9Lifetime6;
           stackIn_97_4 = LoginPacketSupport.field_a.containsPointer((byte) 71);
-          stackIn_98_5 = (1 != ab.field_b);
+          stackIn_98_5 = (1 != Cp1252TextDecoder.field_b);
           if (stackIn_97_4 & stackIn_98_5) {
             stackIn_101_4 = 1;
           } else {
@@ -345,7 +345,7 @@ final class FullscreenNoticeType {
           stackIn_106_2 = 5 + (7 + MusicPatchEnvelope.field_b.field_l);
           stackIn_106_3 = var9Lifetime6;
           stackIn_106_4 = MusicPatchEnvelope.field_b.containsPointer((byte) 127);
-          stackIn_107_5 = (ab.field_b != 1);
+          stackIn_107_5 = (Cp1252TextDecoder.field_b != 1);
           if (stackIn_106_4 & !stackIn_107_5) {
             stackIn_110_4 = 0;
           } else {
@@ -379,7 +379,7 @@ final class FullscreenNoticeType {
             stackIn_114_0 = StripedProgressWidget.field_D.containsPointer((byte) 87);
             stackIn_115_1 = (LoginCredentials.field_f != 0);
             stackIn_117_0 = stackIn_114_0 & stackIn_115_1;
-            stackIn_118_1 = (ab.field_b != 1);
+            stackIn_118_1 = (Cp1252TextDecoder.field_b != 1);
             var22 = stackIn_117_0 & stackIn_118_1 ? 1 : 0;
             stackIn_120_0 = StripedProgressWidget.field_D.field_a - 3;
             if (var22 == 0) {
@@ -390,7 +390,7 @@ final class FullscreenNoticeType {
             RegistrationAgreementPane.drawNineSliceFrame(stackIn_120_0, stackIn_121_1, 84, StripedProgressWidget.field_D.field_l, StripedProgressWidget.field_D.field_d + 6, 1 + StripedProgressWidget.field_D.field_n);
             stackIn_123_0 = StripedProgressWidget.field_D;
             stackIn_123_1 = StripedProgressWidget.field_D.containsPointer((byte) 82);
-            stackIn_124_2 = (ab.field_b != 1);
+            stackIn_124_2 = (Cp1252TextDecoder.field_b != 1);
             if (stackIn_123_1 & !stackIn_124_2) {
               stackIn_127_1 = 0;
             } else {
@@ -398,7 +398,7 @@ final class FullscreenNoticeType {
             }
             stackIn_123_0.field_F = stackIn_127_1;
             StripedProgressWidget.field_D.drawBeveledButton(-1);
-            var23 = (int)(ma.a((double)PacketBuffer.field_j / 25.0, 116) * 64.0 + 64.0);
+            var23 = (int)(LocalPlayerNameState.lookupSineRadians((double)PacketBuffer.field_j / 25.0, 116) * 64.0 + 64.0);
             var24_int = (int)(64.0 + nb.lookupCosineRadians((double)PacketBuffer.field_j / 25.0, -128) * 64.0);
             SoftwareRasterizer.addRectangleVerticalGradient(4 + StripedProgressWidget.field_D.field_l, StripedProgressWidget.field_D.field_a + 1, StripedProgressWidget.field_D.field_n - 7, StripedProgressWidget.field_D.field_d - 2, 65793 * var23, var24_int * 65793);
             if (DiskArchiveRequest.field_z == 0) {
@@ -419,7 +419,7 @@ final class FullscreenNoticeType {
             stackIn_137_0 = TriangleMesh.field_y.containsPointer((byte) 125);
             stackIn_138_1 = (0 != LoginCredentials.field_f);
             stackIn_140_0 = stackIn_137_0 & stackIn_138_1;
-            stackIn_141_1 = (ab.field_b != 1);
+            stackIn_141_1 = (Cp1252TextDecoder.field_b != 1);
             var22Lifetime1 = stackIn_140_0 & stackIn_141_1 ? 1 : 0;
             stackIn_143_0 = -3 + TriangleMesh.field_y.field_a;
             if (var22Lifetime1 != 0) {
@@ -430,7 +430,7 @@ final class FullscreenNoticeType {
             RegistrationAgreementPane.drawNineSliceFrame(stackIn_143_0, stackIn_144_1, -45, TriangleMesh.field_y.field_l, TriangleMesh.field_y.field_d + 6, TriangleMesh.field_y.field_n + 1);
             stackIn_146_0 = TriangleMesh.field_y;
             stackIn_146_1 = TriangleMesh.field_y.containsPointer((byte) 121);
-            stackIn_147_2 = (ab.field_b != 1);
+            stackIn_147_2 = (Cp1252TextDecoder.field_b != 1);
             if (stackIn_146_1 & !stackIn_147_2) {
               stackIn_150_1 = 0;
             } else {
@@ -439,7 +439,7 @@ final class FullscreenNoticeType {
             stackIn_146_0.field_F = stackIn_150_1;
             TriangleMesh.field_y.drawBeveledButton(-1);
             if (0 < GzipDecompressor.field_d) {
-              var23Lifetime1 = (int)(64.0 + ma.a((double)PacketBuffer.field_j / 25.0, 123) * 64.0);
+              var23Lifetime1 = (int)(64.0 + LocalPlayerNameState.lookupSineRadians((double)PacketBuffer.field_j / 25.0, 123) * 64.0);
               var24_intLifetime1 = (int)(64.0 + 64.0 * nb.lookupCosineRadians((double)PacketBuffer.field_j / 25.0, -122));
               SoftwareRasterizer.addRectangleVerticalGradient(4 + TriangleMesh.field_y.field_l, 1 + TriangleMesh.field_y.field_a, TriangleMesh.field_y.field_n - 7, TriangleMesh.field_y.field_d - 2, 65793 * var23Lifetime1, var24_intLifetime1 * 65793);
             }
@@ -559,7 +559,7 @@ final class FullscreenNoticeType {
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new LoginHandshakeValue(vi.getAccountServiceIdentifier((byte) -55), GrowableIntArray.a(param0 - 5999));
+        return new LoginHandshakeValue(vi.getAccountServiceIdentifier((byte) -55), GrowableIntArray.isAccountServiceNameLookupPending(param0 - 5999));
     }
 
     static {

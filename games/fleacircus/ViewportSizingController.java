@@ -179,7 +179,7 @@ final class ViewportSizingController {
             return;
           }
           this.field_n = this.field_d;
-          if (this.field_j > kf.field_k) {
+          if (this.field_j > PendingGameDataQuery.field_k) {
             this.field_r = false;
             return;
           }
@@ -243,7 +243,7 @@ final class ViewportSizingController {
 
     final boolean canUseAdaptiveSize(byte param0) {
         int var2 = -30 / ((-74 - param0) / 38);
-        if (kf.field_k < this.field_j) {
+        if (PendingGameDataQuery.field_k < this.field_j) {
           return false;
         }
         if (MusicPatch.field_q > 0) {

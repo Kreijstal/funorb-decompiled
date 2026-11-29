@@ -17,11 +17,11 @@ final class BoundedRandomAccessFile {
         this.field_f = param0;
         if (param1 > -112) {
           ResourceArchive var5 = (ResourceArchive) null;
-          BoundedRandomAccessFile.a((ResourceArchive) null, -27);
+          BoundedRandomAccessFile.tryLoadAllArchiveGroups((ResourceArchive) null, -27);
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isAccountNameCheckPending(boolean param0) {
         if (!param0) {
           field_g = (PcmSample) null;
         }
@@ -35,7 +35,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static void a(String param0, int param1, int param2) {
+    final static void handleGameLoginResult(String param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
@@ -63,7 +63,7 @@ final class BoundedRandomAccessFile {
               ClientMusicAndChatSupport.field_b.setAccountAndClearPassword((byte) -102, OutlinedTextPainter.field_s);
             }
             if (param1 == 10) {
-              l.a(0);
+              SpriteSheetDecoder.showAccountNameDialog(0);
               var3_int = 0;
             }
             if (var3_int != 0) {
@@ -132,7 +132,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static boolean a(ResourceArchive param0, int param1) {
+    final static boolean tryLoadAllArchiveGroups(ResourceArchive param0, int param1) {
         RuntimeException var2 = null;
         int[] var3 = null;
         boolean stackIn_3_0 = false;
@@ -143,7 +143,7 @@ final class BoundedRandomAccessFile {
         try {
           if (param1 != 0) {
             var3 = (int[]) null;
-            BoundedRandomAccessFile.a(21, -126, (int[]) null, -68, -71, 30, -52, -14, (byte) 65);
+            BoundedRandomAccessFile.rasterizeHalfBlendTriangle(21, -126, (int[]) null, -68, -71, 30, -52, -14, (byte) 65);
           }
           stackIn_3_0 = param0.tryLoadAllGroups(-77);
           return stackIn_3_0;
@@ -166,7 +166,7 @@ final class BoundedRandomAccessFile {
         field_e = null;
         if (param0 != -930374320) {
           int[] var2 = (int[]) null;
-          BoundedRandomAccessFile.a(111, -12, (int[]) null, 28, 28, 35, 6, -36, (byte) -75);
+          BoundedRandomAccessFile.rasterizeHalfBlendTriangle(111, -12, (int[]) null, 28, 28, 35, 6, -36, (byte) -75);
         }
         field_b = null;
         field_d = null;
@@ -246,12 +246,12 @@ final class BoundedRandomAccessFile {
     final long length(int param0) throws IOException {
         if (param0 != 2049105808) {
           ResourceArchive var3 = (ResourceArchive) null;
-          BoundedRandomAccessFile.a((ResourceArchive) null, -61);
+          BoundedRandomAccessFile.tryLoadAllArchiveGroups((ResourceArchive) null, -61);
         }
         return this.field_c.length();
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
+    final static void rasterizeHalfBlendTriangle(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
         RuntimeException stackIn_75_0 = null;
         StringBuilder stackIn_75_1 = null;
         String stackIn_76_2 = null;

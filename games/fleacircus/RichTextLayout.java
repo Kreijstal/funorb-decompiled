@@ -137,8 +137,8 @@ final class RichTextLayout extends TextLayout {
           var5 = fb.loadIndexedSpriteFramesByName(param0, (byte) 45, "commonui", "screen_options");
           BufferedRandomAccessFile.field_c = new IndexedSprite[4];
           ClientMusicAndChatSupport.field_c = new IndexedSprite[4];
-          hh.field_a = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{ClientMusicAndChatSupport.field_c, BufferedRandomAccessFile.field_c, hh.field_a};
+          ClientShutdownSupport.field_a = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{ClientMusicAndChatSupport.field_c, BufferedRandomAccessFile.field_c, ClientShutdownSupport.field_a};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;

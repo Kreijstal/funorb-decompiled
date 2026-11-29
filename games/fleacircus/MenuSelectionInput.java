@@ -627,7 +627,7 @@ final class MenuSelectionInput {
           if (param1 != -9816) {
             MenuSelectionInput.drawAnimatedTileMarker(83, 14, 100);
           }
-          stackIn_3_0 = jc.parseIntInRadix(10, 110, true, param0);
+          stackIn_3_0 = FramedCheckboxPainter.parseIntInRadix(10, 110, true, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

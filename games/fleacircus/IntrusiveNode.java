@@ -18,15 +18,15 @@ class IntrusiveNode {
         if (param0 == -54) {
           return true;
         }
-        IntrusiveNode.a(-118, -117, -87, false, -11, -87, -1);
+        IntrusiveNode.containsPointInRectangle(-118, -117, -87, false, -11, -87, -1);
         return true;
     }
 
-    final static void a(boolean param0) {
+    final static void exitFullscreenMode(boolean param0) {
         if (ResourceArchive.field_p == null) {
           return;
         }
-        IntrusiveNode.a((byte) -97, ResourceArchive.field_p);
+        IntrusiveNode.detachCanvasInputListeners((byte) -97, ResourceArchive.field_p);
         ResourceArchive.field_p.exitFullscreen(ReflectionCheckRequest.field_q, 20401);
         ResourceArchive.field_p = null;
         if (OutlinedTextPainter.field_r != null) {
@@ -68,12 +68,12 @@ class IntrusiveNode {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, byte param2, int param3) {
+    final static RgbSprite[] buildSolidWidgetFrame(int param0, int param1, byte param2, int param3) {
         int var4 = 22 % ((-22 - param2) / 59);
         return WeightedCacheEntry.buildSolidNineSliceFrame(1, param0, 0, param3, param1);
     }
 
-    final static void a(byte param0, java.awt.Canvas param1) {
+    final static void detachCanvasInputListeners(byte param0, java.awt.Canvas param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -104,7 +104,7 @@ class IntrusiveNode {
         }
     }
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean isAcceptableAccountPassword(String param0, String param1, int param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
@@ -113,7 +113,7 @@ class IntrusiveNode {
         String stackIn_31_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (fm.a(true, param0)) {
+          if (fm.containsNonAsciiAlphanumeric(true, param0)) {
             return false;
           }
           if (RankingRequest.hasUniformCharactersFromOffset(param0, 1)) {
@@ -155,9 +155,9 @@ class IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
         if (!param3) {
-          IntrusiveNode.a(-73, 30, -70, true, -43, 84, 103);
+          IntrusiveNode.containsPointInRectangle(-73, 30, -70, true, -43, 84, 103);
           if (param5 < param4) {
             return false;
           }

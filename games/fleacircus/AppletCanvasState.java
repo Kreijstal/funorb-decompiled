@@ -13,7 +13,7 @@ final class AppletCanvasState {
         if (param0 >= -98) {
           return (LoginHandshakeValue) null;
         }
-        return new LoginHandshakeValue(RetainedLoginText.getRetainedLoginText((byte) -120), BoundedRandomAccessFile.a(true));
+        return new LoginHandshakeValue(RetainedLoginText.getRetainedLoginText((byte) -120), BoundedRandomAccessFile.isAccountNameCheckPending(true));
     }
 
     public static void clearStaticReferences(boolean param0) {

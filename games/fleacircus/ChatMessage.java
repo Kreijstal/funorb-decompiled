@@ -154,17 +154,17 @@ final class ChatMessage {
             } else {
               stackIn_24_0 = var9.field_z;
             }
-            l.field_c = stackIn_24_0;
+            SpriteSheetDecoder.field_c = stackIn_24_0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6 = (Exception) (Object) decompiledCaughtException;
             OutgoingPacketState.reportClientError("CC1", (Throwable) ((Object) var6), 0);
-            l.field_c = null;
+            SpriteSheetDecoder.field_c = null;
             SecondaryNodeDeque.field_d = null;
           }
         } else {
           SecondaryNodeDeque.field_d = AlphaWidgetContainer.readHuffmanCompressedText(var8, 0, 80);
-          l.field_c = null;
+          SpriteSheetDecoder.field_c = null;
         }
         return new ChatMessage(param0);
     }
@@ -172,7 +172,7 @@ final class ChatMessage {
     final int getChatHistoryCategory(int param0) {
         if (!this.field_k && (this.field_j != 2 ||
           0 >= this.field_d)) {
-          if (jc.field_b == this.field_g) {
+          if (FramedCheckboxPainter.field_b == this.field_g) {
             return 1;
           }
           if (nb.field_i == 2 &&
@@ -202,7 +202,7 @@ final class ChatMessage {
         if (!param0) {
           this.field_c = null;
         } else {
-          this.field_c = l.field_c;
+          this.field_c = SpriteSheetDecoder.field_c;
         }
         this.field_j = MarkerSlider.field_N;
         this.field_e = WidgetTheme.field_t;

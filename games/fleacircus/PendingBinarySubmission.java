@@ -39,7 +39,7 @@ final class PendingBinarySubmission extends IntrusiveNode {
         DiskCacheWorker.field_g = 0;
         if (ValidatedTextField.field_V == 0) {
           ImageProducerRasterBuffer.field_m = ValidatedTextField.field_V;
-          BufferedRandomAccessFile.a(0, BufferedSocket.field_j);
+          BufferedRandomAccessFile.playBackgroundMusic(0, BufferedSocket.field_j);
           if (ValidatedTextField.field_V >= 0) {
             TextLineMetrics.field_b[ValidatedTextField.field_V].initializeMenuSelection(param1, true);
           }
@@ -52,7 +52,7 @@ final class PendingBinarySubmission extends IntrusiveNode {
         }
         if (-2 == ValidatedTextField.field_V) {
           ImageProducerRasterBuffer.field_m = ValidatedTextField.field_V;
-          BufferedRandomAccessFile.a(0, BufferedSocket.field_j);
+          BufferedRandomAccessFile.playBackgroundMusic(0, BufferedSocket.field_j);
         }
         if (ValidatedTextField.field_V >= 0) {
           TextLineMetrics.field_b[ValidatedTextField.field_V].initializeMenuSelection(param1, true);

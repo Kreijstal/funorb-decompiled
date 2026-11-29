@@ -46,7 +46,7 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void enterFullscreenMode(boolean param0, byte param1) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -57,7 +57,7 @@ final class IterableNodeHashTable implements Iterable {
             ResourceArchive.field_p = SecondaryNodeDeque.createFullscreenCanvas(0, 640, 0, ReflectionCheckRequest.field_q, 0, 480);
           } else {
             ResourceArchive.field_p = OutlinedTextPainter.field_r.enterFullscreen(param1 - 7862);
-            UiComponent.a((byte) 116, 2);
+            UiComponent.notifyBrowserOfResize((byte) 116, 2);
           }
           if (ResourceArchive.field_p == null) {
             var2 = 3;

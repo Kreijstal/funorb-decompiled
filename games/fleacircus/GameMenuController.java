@@ -75,7 +75,7 @@ final class GameMenuController {
         }
         if (1 == this.field_i &&
           this.field_b.field_k != -1 &&
-          -1 != ab.field_b) {
+          -1 != Cp1252TextDecoder.field_b) {
           var3 = this.field_b.field_k;
         }
         if (this.field_i == 3) {
@@ -197,7 +197,7 @@ final class GameMenuController {
           ByteStorage.field_h[var2] = dupTemp$2;
           if (dupTemp$2 < -400) {
             ByteStorage.field_h[var2] = 1040;
-            AccountCreationResultPanel.field_tb[var2] = ValidationStatusIcon.field_O[this.pickUnusedMenuSpriteIndex(df.bitwiseXor(param0, 399))];
+            AccountCreationResultPanel.field_tb[var2] = ValidationStatusIcon.field_O[this.pickUnusedMenuSpriteIndex(TooltipState.bitwiseXor(param0, 399))];
           }
         }
         if (param0 != -400) {
@@ -281,7 +281,7 @@ final class GameMenuController {
           }
           var9 = ResizableModalDialog.field_X + " " + var8;
           var10.drawParagraph(var9, 165, -100 + var3, 310, 215, 0, -1, 1, 2, var10.field_N);
-          var10.drawCentred(kf.a(var6 != 0, -121, var7 != 0, var5 != 0), 320, 90 + (var3 + 3 * var4 + 10), 0, -1);
+          var10.drawCentred(PendingGameDataQuery.getGuestProgressActionLabel(var6 != 0, -121, var7 != 0, var5 != 0), 320, 90 + (var3 + 3 * var4 + 10), 0, -1);
           var10.drawParagraph(FullscreenStatusDialog.getGuestProgressSignInPrompt(param0 - 2634, var6 != 0, var7 != 0, var5 != 0), 160, 90 + var4 * 4 + (var3 + 10), 320, 100, 0, -1, 1, 0, var10.field_N);
         } else {
           var10.drawCentred(nc.field_b, 320, 240, 0, -1);
@@ -347,7 +347,7 @@ final class GameMenuController {
         for (var9 = 0; var9 < WhirlpoolHasher.field_f.length; var9++) {
           regionExit1: {
             if ((var6 & 1 << var9) != 0) {
-              il.field_d[var9].drawQuarterSizeAveraged(var4, var5);
+              HighscorePlayerEntry.field_d[var9].drawQuarterSizeAveraged(var4, var5);
             } else {
               if (param0) {
                 break regionExit1;
@@ -431,7 +431,7 @@ final class GameMenuController {
             var4Lifetime1 = var4Lifetime1 + FullscreenFocusCanvas.field_a.field_w / 3;
           }
           if (var10 != 0) {
-            il.field_d[var8].draw(420, 252);
+            HighscorePlayerEntry.field_d[var8].draw(420, 252);
           } else if (0 < MusicPatch.field_q) {
             WeightedCacheEntry.field_u.draw(420, 252);
           } else {
@@ -900,7 +900,7 @@ final class GameMenuController {
                             if (4 == var6) {
                               if (this.field_b.isActivationRequested(119)) {
                                 if (ResourceArchive.field_p != null) {
-                                  IntrusiveNode.a(false);
+                                  IntrusiveNode.exitFullscreenMode(false);
                                 } else {
                                   var6 = param0 ? 1 : 0;
                                   EditableTextField.a(320, (byte) 78, MatchingFieldValidator.field_p.field_K + MatchingFieldValidator.field_p.field_y, a.field_b, 8, 2, MatchingFieldValidator.field_p, SpriteGeometry.field_z, 240, MatchingFieldValidator.field_p.field_y, var6 != 0, 8);
@@ -929,7 +929,7 @@ final class GameMenuController {
                                         if (this.field_i != 7) {
                                           break;
                                         }
-                                        il.openSubscriptionPage((byte) 77, BoundedRandomAccessFile.getApplet((byte) -66));
+                                        HighscorePlayerEntry.openSubscriptionPage((byte) 77, BoundedRandomAccessFile.getApplet((byte) -66));
                                       }
                                     } else {
                                       stackIn_150_0 = (fleas.field_L == 0) ? 2 : 5;
@@ -944,14 +944,14 @@ final class GameMenuController {
                                     break regionExit1;
                                   }
                                   if (ResourceArchive.field_p != null) {
-                                    IntrusiveNode.a(false);
+                                    IntrusiveNode.exitFullscreenMode(false);
                                   }
                                   DisplayMode.openQuitPage(BoundedRandomAccessFile.getApplet((byte) -51), -80);
                                   break regionExit1;
                                 case 19:
                                   if (this.field_b.isActivationRequested(106)) {
                                     if (!(StripedProgressWidget.field_D.field_k)) {
-                                      cf.a(-25319);
+                                      GameLoginRequestState.resumeLevelAfterPrompt(-25319);
                                       PendingBinarySubmission.switchMenuScreen(-1, param0, -126);
                                       stackIn_175_0 = (MusicPatch.field_q > 0) ? 0 : 7;
                                       ImageProducerRasterBuffer.field_m = stackIn_175_0;
@@ -1156,13 +1156,13 @@ final class GameMenuController {
         this.advanceScrollingMenuSprites(-400);
         if (this.field_i == 7) {
           stackIn_4_0 = 26;
-          stackIn_5_1 = (il.a((byte) 78)) ? false : true;
+          stackIn_5_1 = (HighscorePlayerEntry.a((byte) 78)) ? false : true;
           var2 = TriangleMesh.updateMembershipSlides(stackIn_4_0, stackIn_5_1);
           if (var2 == 3) {
             if (null != ResourceArchive.field_p) {
-              IntrusiveNode.a(false);
+              IntrusiveNode.exitFullscreenMode(false);
             }
-            il.openSubscriptionPage((byte) 77, BoundedRandomAccessFile.getApplet((byte) -99));
+            HighscorePlayerEntry.openSubscriptionPage((byte) 77, BoundedRandomAccessFile.getApplet((byte) -99));
           }
           if (var2 == 1) {
             PendingBinarySubmission.switchMenuScreen(0, false, 40);

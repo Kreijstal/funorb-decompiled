@@ -163,7 +163,7 @@ final class FireworkParticle {
             var6[var7] = -1000.0;
           }
           var5_double = (double)(ModalDialog.a((byte) -115, NodeHashTableIterator.field_c, 10) + 15) / 10.0;
-          this.field_j = ma.a((double)param2 * 3.141592653589793 / 512.0, 70) * var5_double;
+          this.field_j = LocalPlayerNameState.lookupSineRadians((double)param2 * 3.141592653589793 / 512.0, 70) * var5_double;
           this.field_h = nb.lookupCosineRadians(3.141592653589793 * (double)param2 / 512.0, -127) * var5_double;
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ji.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

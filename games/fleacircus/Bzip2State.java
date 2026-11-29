@@ -74,8 +74,8 @@ final class Bzip2State {
         if (MarkerSliderPainter.field_k < 2) {
           return cl.field_a;
         }
-        if (il.field_a != null) {
-          if (!il.field_a.ensureIndexLoaded((byte) -98)) {
+        if (HighscorePlayerEntry.field_a != null) {
+          if (!HighscorePlayerEntry.field_a.ensureIndexLoaded((byte) -98)) {
             return ChatMessage.field_a;
           }
           return AccountServiceResult.field_a;

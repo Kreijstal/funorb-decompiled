@@ -107,7 +107,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var2 = (IOException) (Object) decompiledCaughtException;
-                  BufferedRandomAccessFile.c(-28354);
+                  BufferedRandomAccessFile.closeGameSocket(-28354);
                 }
                 OutgoingPacketState.field_b.position = 0;
               }

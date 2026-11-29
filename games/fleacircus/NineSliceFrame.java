@@ -17,7 +17,7 @@ final class NineSliceFrame {
           throw new IllegalStateException();
         }
         IncomingPacketSupport.field_c = true;
-        AccountRequestState.a(true, (byte) 119);
+        AccountRequestState.openLoginDialogWithMode(true, (byte) 119);
         if (param0 == 500) {
           HighscoreSubmission.field_t = 0;
           return;

@@ -22,9 +22,9 @@ final class RetainedLoginText {
     final static boolean isAppletStartupMarked(int param0) {
         if (param0 != 10618) {
           RetainedLoginText.getRetainedLoginText((byte) -1);
-          return ma.isAppletStartupMarkerSet(-120, BoundedRandomAccessFile.getApplet((byte) -77));
+          return LocalPlayerNameState.isAppletStartupMarkerSet(-120, BoundedRandomAccessFile.getApplet((byte) -77));
         }
-        return ma.isAppletStartupMarkerSet(-120, BoundedRandomAccessFile.getApplet((byte) -77));
+        return LocalPlayerNameState.isAppletStartupMarkerSet(-120, BoundedRandomAccessFile.getApplet((byte) -77));
     }
 
     public static void clearStaticReferences(int param0) {

@@ -178,9 +178,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     }
 
     final static int[] a(byte param0, int param1, int param2) {
-        int var3 = jc.sampleFixedPointSine(param2, 116);
+        int var3 = FramedCheckboxPainter.sampleFixedPointSine(param2, 116);
         int var4 = IntrusiveDequeCursor.lookupFixedPointCosine8192((byte) 75, param2);
-        int var5 = jc.sampleFixedPointSine(param1, 117);
+        int var5 = FramedCheckboxPainter.sampleFixedPointSine(param1, 117);
         int var6 = 104 % ((53 - param0) / 58);
         int var7 = IntrusiveDequeCursor.lookupFixedPointCosine8192((byte) 101, param1);
         int var8 = (int)((long)var5 * (long)var3 >> 16);
@@ -331,7 +331,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   this.field_v.readFully(var6, this.field_p.field_A.payload, this.field_p.field_A.position, false);
                   if (0 != this.field_g) {
                     for (var7 = 0; var7 < var6; var7++) {
-                      this.field_p.field_A.payload[var7 + this.field_p.field_A.position] = (byte)df.bitwiseXor((int) this.field_p.field_A.payload[var7 + this.field_p.field_A.position], (int) this.field_g);
+                      this.field_p.field_A.payload[var7 + this.field_p.field_A.position] = (byte)TooltipState.bitwiseXor((int) this.field_p.field_A.payload[var7 + this.field_p.field_A.position], (int) this.field_g);
                     }
                   }
                   this.field_p.field_y = this.field_p.field_y + var6;
@@ -353,7 +353,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   this.field_v.readFully(var5, this.field_f.payload, this.field_f.position, false);
                   if (this.field_g != 0) {
                     for (var6 = 0; var6 < var5; var6++) {
-                      this.field_f.payload[var6 + this.field_f.position] = (byte)df.bitwiseXor((int) this.field_f.payload[var6 + this.field_f.position], (int) this.field_g);
+                      this.field_f.payload[var6 + this.field_f.position] = (byte)TooltipState.bitwiseXor((int) this.field_f.payload[var6 + this.field_f.position], (int) this.field_g);
                     }
                   }
                   this.field_f.position = this.field_f.position + var5;

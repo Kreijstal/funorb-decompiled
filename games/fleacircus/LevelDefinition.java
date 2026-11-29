@@ -109,9 +109,9 @@ final class LevelDefinition {
           !(param1 <= RankingRequest.field_q.length)) {
           RankingRequest.field_q = new int[param1 * 2];
         }
-        if (vh.field_i == null ||
-          !(vh.field_i.length >= param1)) {
-          vh.field_i = new int[2 * param1];
+        if (PendingControlRequest.field_i == null ||
+          !(PendingControlRequest.field_i.length >= param1)) {
+          PendingControlRequest.field_i = new int[2 * param1];
         }
         if (null == LoginCredentialType.field_a ||
           !(LoginCredentialType.field_a.length >= param1)) {

@@ -110,7 +110,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void b(int param0, int param1) {
+    final synchronized void setMusicMasterVolume(int param0, int param1) {
         int var3 = 23 / ((-52 - param0) / 32);
         this.field_W = param1;
     }
@@ -416,9 +416,9 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void b(boolean param0) {
-        ValidationStatusWidget.field_R = new String[]{fj.field_a, pb.field_h, IncomingPacketSupport.field_b, mh.field_v, NodeHashTableIterator.field_b, PcmOutputWorker.field_d, GameScoreTracker.field_a};
-        RecentAwardUnlock.field_k = new String[][]{new String[]{ProxyAuthenticationRequiredException.field_a, DisplayMode.field_f, MidiNoteMask.field_j}, new String[]{IntrusiveNodeHashTable.field_f, ModalDialog.substituteIndexedPlaceholders(TriangleMesh.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(AwardListRequest.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), BeveledMenuButton.field_v, UiComponent.field_q, ea.field_c, cl.field_c, WhirlpoolHasher.field_d}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntHashTable.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(HuffmanDecoder.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(DiskCacheWorker.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ArchiveRequest.field_u, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(TutorialHintText.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(ArchiveNetworkClient.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntrusiveNodeHashTable.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(MenuSelectionInput.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(oe.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ProxyAuthenticationRequiredException.field_h, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(MeshMaterial.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(kf.field_j, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ClientMusicAndChatSupport.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(MouseWheelInput.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_f, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(StandardContentDialog.field_lb, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ContactEntry.field_ib, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(RichTextLayout.field_l, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(cj.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{ResizableModalDialog.field_V, SocketArchiveNetworkClient.field_t, DropTargetWidgetContainer.field_E}, new String[]{AgeValidator.field_q, RecentAwardUnlock.field_n, IntrusiveDeque.field_g, EmailFormatValidator.field_o}};
+    final static void initializeGameTutorialText(boolean param0) {
+        ValidationStatusWidget.field_R = new String[]{LoginRsaModulus.field_a, pb.field_h, IncomingPacketSupport.field_b, mh.field_v, NodeHashTableIterator.field_b, PcmOutputWorker.field_d, GameScoreTracker.field_a};
+        RecentAwardUnlock.field_k = new String[][]{new String[]{ProxyAuthenticationRequiredException.field_a, DisplayMode.field_f, MidiNoteMask.field_j}, new String[]{IntrusiveNodeHashTable.field_f, ModalDialog.substituteIndexedPlaceholders(TriangleMesh.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(AwardListRequest.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), BeveledMenuButton.field_v, UiComponent.field_q, ea.field_c, cl.field_c, WhirlpoolHasher.field_d}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntHashTable.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(HuffmanDecoder.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(DiskCacheWorker.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ArchiveRequest.field_u, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(TutorialHintText.field_d, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(ArchiveNetworkClient.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(IntrusiveNodeHashTable.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(MenuSelectionInput.field_i, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(oe.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ProxyAuthenticationRequiredException.field_h, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(MeshMaterial.field_b, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(PendingGameDataQuery.field_j, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ClientMusicAndChatSupport.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.substituteIndexedPlaceholders(MouseWheelInput.field_c, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_f, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(StandardContentDialog.field_lb, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.substituteIndexedPlaceholders(ContactEntry.field_ib, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(RichTextLayout.field_l, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.substituteIndexedPlaceholders(cj.field_a, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{ResizableModalDialog.field_V, SocketArchiveNetworkClient.field_t, DropTargetWidgetContainer.field_E}, new String[]{AgeValidator.field_q, RecentAwardUnlock.field_n, IntrusiveDeque.field_g, EmailFormatValidator.field_o}};
         String var21 = ModalDialog.substituteIndexedPlaceholders(ProxySocketConnector.field_o, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true);
         String var1 = var21;
         String var2 = ModalDialog.substituteIndexedPlaceholders(AccountCreationStage.field_g, new String[]{RetainedLoginText.field_a, AccountCreationResultPanel.field_xb}, true);
@@ -461,7 +461,7 @@ final class MidiPcmStream extends PcmStream {
         DualLinkNode.field_i[17] = ResourceArchive.field_b;
         DualLinkNode.field_i[18] = InteractiveWidget.field_I;
         DualLinkNode.field_i[9] = GameDataReplySupport.field_b[1];
-        DualLinkNode.field_i[19] = kf.field_l;
+        DualLinkNode.field_i[19] = PendingGameDataQuery.field_l;
         DualLinkNode.field_i[8] = GameDataReplySupport.field_b[0];
         DualLinkNode.field_i[22] = TextFieldValidator.field_k;
         DualLinkNode.field_i[10] = GameDataReplySupport.field_b[2];
@@ -842,7 +842,7 @@ final class MidiPcmStream extends PcmStream {
           var3 = (MusicPatchNode) (this.field_O.field_n.nextForward((byte) -105));
         }
         if (param0 > -87) {
-          this.b(100, -119);
+          this.setMusicMasterVolume(100, -119);
         }
     }
 
@@ -953,7 +953,7 @@ final class MidiPcmStream extends PcmStream {
     private final synchronized void clearMidiPlayback(int param0, boolean param1) {
         this.field_G.release();
         if (param0 < 31) {
-          MidiPcmStream.b(false);
+          MidiPcmStream.initializeGameTutorialText(false);
         }
         this.field_Q = null;
         this.resetPlaybackChannels(-1, param1);
@@ -1016,7 +1016,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void a(byte param0, int param1) {
+    final synchronized void setTempoScale(byte param0, int param1) {
         this.field_w = param1;
         int var3 = 115 % ((61 - param0) / 35);
     }

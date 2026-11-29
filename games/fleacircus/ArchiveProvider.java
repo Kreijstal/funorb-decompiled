@@ -58,9 +58,9 @@ abstract class ArchiveProvider {
               ContextualRuntimeException.b(115) <= 30000L) {
               return false;
             }
-            BufferedRandomAccessFile.c(-28354);
+            BufferedRandomAccessFile.closeGameSocket(-28354);
           } catch (IOException iOException) {
-            BufferedRandomAccessFile.c(-28354);
+            BufferedRandomAccessFile.closeGameSocket(-28354);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

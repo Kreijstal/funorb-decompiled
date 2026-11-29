@@ -109,7 +109,7 @@ final class TutorialAndNoticeDrawing {
         int var4Lifetime20Lifetime2;
         if (fleas.field_E == 0 &&
           IntHashTable.field_f) {
-          var1 = (int)(ma.a((double)PacketBuffer.field_j / 50.0, param0 + 58) * 32.0);
+          var1 = (int)(LocalPlayerNameState.lookupSineRadians((double)PacketBuffer.field_j / 50.0, param0 + 58) * 32.0);
           var2 = 1;
           if (tj.field_a != 0) {
             if (tj.field_a == 2) {
@@ -362,7 +362,7 @@ final class TutorialAndNoticeDrawing {
             field_b = -126;
           }
           lj.field_a = param2;
-          vh.field_l = param1;
+          PendingControlRequest.field_l = param1;
           GuestPlayConfirmationForm.setNoticeCenter(SoftwareRasterizer.field_d / 2, SoftwareRasterizer.field_k / 2, (byte) 70);
           RankingRequest.setTextLayoutMetrics(0, param2.field_K + param2.field_y, param2.field_y, param3.field_y + param3.field_K, param3.field_y);
         } catch (RuntimeException runtimeException) {

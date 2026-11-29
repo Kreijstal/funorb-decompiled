@@ -34,7 +34,7 @@ abstract class ByteStorage {
         if (200 < BeveledMenuButton.field_z) {
           var5 = (250 - BeveledMenuButton.field_z << 8) / 50;
         }
-        TextFieldValidator.a(FireworkBurst.field_b, 45);
+        TextFieldValidator.pushSpriteRasterTarget(FireworkBurst.field_b, 45);
         MeshRasterViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         KeyboardInputHandler.renderStartupLogoModel(-515966495);
@@ -194,7 +194,7 @@ abstract class ByteStorage {
           SoundCache.field_c = param0 * 1000 / param4;
           tg.field_i.setRootStream(qg.field_f);
           DebouncedFieldValidator.field_h = param1;
-          DebouncedFieldValidator.field_h.b(17, CrossfadingMidiPcmStream.field_D);
+          DebouncedFieldValidator.field_h.setMusicMasterVolume(17, CrossfadingMidiPcmStream.field_D);
           ModalDialog.field_J.setRootStream(DebouncedFieldValidator.field_h);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "hd.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');

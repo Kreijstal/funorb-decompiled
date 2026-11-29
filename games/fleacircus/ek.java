@@ -135,7 +135,7 @@ final class ek {
         }
     }
 
-    final static void a(byte param0) {
+    final static void showReconnectLoginDialog(byte param0) {
         String var1 = null;
         String var1Lifetime1;
         if (!MouseWheelInput.field_d) {
@@ -147,7 +147,7 @@ final class ek {
           ClientMusicAndChatSupport.field_b = new LoginPanel(var1, (String) null, true, false, false);
           nb.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
           if (param0 != -6) {
-            ek.a((byte) 6);
+            ek.showReconnectLoginDialog((byte) 6);
             AccountCreationStage.field_a.replaceContent(ClientMusicAndChatSupport.field_b, 26034);
             AccountCreationStage.field_a.finishResize(param0 ^ 5);
             return;
@@ -164,12 +164,12 @@ final class ek {
           AccountCreationStage.field_a.finishResize(param0 ^ 5);
           return;
         }
-        ek.a((byte) 6);
+        ek.showReconnectLoginDialog((byte) 6);
         AccountCreationStage.field_a.replaceContent(ClientMusicAndChatSupport.field_b, 26034);
         AccountCreationStage.field_a.finishResize(param0 ^ 5);
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectLocalizedStartupMessages(int param0, int param1) {
         cl.field_a = AppletCanvasState.field_b[param1];
         if (param0 != 10) {
           return;

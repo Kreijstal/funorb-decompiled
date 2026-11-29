@@ -17,7 +17,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static void a(RgbSprite param0, int param1) {
+    final static void pushSpriteRasterTarget(RgbSprite param0, int param1) {
         try {
           IntrusiveDequeCursor.saveCurrentRasterState(-68);
           if (param1 != 45) {
@@ -34,7 +34,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_j = null;
         if (param0 != 0) {
           RgbSprite var2 = (RgbSprite) null;
-          TextFieldValidator.a((RgbSprite) null, -96);
+          TextFieldValidator.pushSpriteRasterTarget((RgbSprite) null, -96);
         }
     }
 
@@ -90,7 +90,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           }
           if (param2 != 84) {
             var7 = (RgbSprite) null;
-            TextFieldValidator.a((RgbSprite) null, -52);
+            TextFieldValidator.pushSpriteRasterTarget((RgbSprite) null, -52);
           }
           stackIn_11_0 = new UsernameLoginCredentials(param1, param4);
           return (LoginCredentials) ((Object) stackIn_11_0);

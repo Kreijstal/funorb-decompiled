@@ -55,7 +55,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             break;
           }
           if (var3 == null) {
-            BufferedRandomAccessFile.c(-28354);
+            BufferedRandomAccessFile.closeGameSocket(-28354);
             return;
           }
           var4 = var15.readUnsignedByte(false);
@@ -74,7 +74,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                 ClientMusicAndChatSupport.appendRankingRow(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, LoginPacketSupport.field_c, -113, SingleChildWidgetContainer.field_B);
               }
             }
-            IndexedSpriteState.a(var5, (byte) 118);
+            IndexedSpriteState.prepareSortedRankingRows(var5, (byte) 118);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = DiskArchiveRequest.field_D;
@@ -86,9 +86,9 @@ final class StrongCacheEntry extends WeightedCacheEntry {
               var19[0][var10 * 4] = jl.field_b[var11];
               var19[0][1 + var10 * 4] = kk.field_b[var11];
               var19[0][4 * var10 + 2] = RankingRequest.field_q[var11];
-              var19[0][4 * var10 + 3] = vh.field_i[var11];
+              var19[0][4 * var10 + 3] = PendingControlRequest.field_i[var11];
               if (SoundCache.matchesLocalDisplayName(SocketConnector.field_c[var11], (byte) 7) &&
-                kk.field_b[var11] + RankingRequest.field_q[var11] + vh.field_i[var11] == 0) {
+                kk.field_b[var11] + RankingRequest.field_q[var11] + PendingControlRequest.field_i[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -104,9 +104,9 @@ final class StrongCacheEntry extends WeightedCacheEntry {
               var19[1][var14 * 4] = jl.field_b[var11Lifetime1];
               var19[1][var14 * 4 + 1] = kk.field_b[var11Lifetime1];
               var19[1][4 * var14 + 2] = RankingRequest.field_q[var11Lifetime1];
-              var19[1][3 + 4 * var14] = vh.field_i[var11Lifetime1];
+              var19[1][3 + 4 * var14] = PendingControlRequest.field_i[var11Lifetime1];
               if (SoundCache.matchesLocalDisplayName(SocketConnector.field_c[var11Lifetime1], (byte) 7) &&
-                0 == vh.field_i[var11Lifetime1] + (RankingRequest.field_q[var11Lifetime1] + kk.field_b[var11Lifetime1])) {
+                0 == PendingControlRequest.field_i[var11Lifetime1] + (RankingRequest.field_q[var11Lifetime1] + kk.field_b[var11Lifetime1])) {
                 var6[1][var14] = null;
                 var14--;
               }
@@ -206,11 +206,11 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                 iOException = (IOException) (Object) decompiledCaughtException;
               }
             }
-            if (null != mc.field_c) {
-              for (var1_int = 0; var1_int < mc.field_c.length; var1_int++) {
-                if (mc.field_c[var1_int] != null) {
+            if (null != StartupScreenState.field_c) {
+              for (var1_int = 0; var1_int < StartupScreenState.field_c.length; var1_int++) {
+                if (StartupScreenState.field_c[var1_int] != null) {
                   try {
-                    mc.field_c[var1_int].close((byte) -70);
+                    StartupScreenState.field_c[var1_int].close((byte) -70);
                   } catch (java.io.IOException decompiledCaughtParameter1) {
                     decompiledCaughtException = decompiledCaughtParameter1;
                     var2_ref = (IOException) (Object) decompiledCaughtException;

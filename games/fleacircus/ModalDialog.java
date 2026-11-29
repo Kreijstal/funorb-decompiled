@@ -65,7 +65,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           !(FadingTooltip.field_y.field_t >= this.field_j)) {
           FadingTooltip.field_y = new RgbSprite(this.field_u, this.field_j);
         }
-        TextFieldValidator.a(FadingTooltip.field_y, 45);
+        TextFieldValidator.pushSpriteRasterTarget(FadingTooltip.field_y, 45);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, 17344);
         super.drawWidget(-param0 - this.field_z, -param1 - this.field_y, param2, param3);
@@ -233,7 +233,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           if (param2 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (mc.hasAtMostOneSetBit(param2, (byte) -124)) {
+          if (StartupScreenState.hasAtMostOneSetBit(param2, (byte) -124)) {
             stackIn_6_0 = (int)(((long)param1.nextInt() & 4294967295L) * (long)param2 >> 32);
             return stackIn_6_0;
           }

@@ -39,7 +39,7 @@ class OutlinedTextPainter extends DefaultTextWidgetRenderer {
         }
         try {
           var1 = new RgbSprite(540, 140);
-          TextFieldValidator.a(var1, 45);
+          TextFieldValidator.pushSpriteRasterTarget(var1, 45);
           MeshRasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           BeveledMenuButton.field_z = 0;

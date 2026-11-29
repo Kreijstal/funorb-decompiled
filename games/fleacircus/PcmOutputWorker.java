@@ -255,7 +255,7 @@ final class PcmOutputWorker implements Runnable {
                 var2.serviceOutput();
               }
             }
-            vh.sleepMillis(10L, -108);
+            PendingControlRequest.sleepMillis(10L, -108);
             QuickChatPhraseDefinition.postAwtWakeupEvent((byte) -60, (Object) null, this.field_f);
           }
         } catch (Exception exception) {

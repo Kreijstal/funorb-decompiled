@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kf extends IntrusiveNode {
+final class PendingGameDataQuery extends IntrusiveNode {
     static int field_k;
     static String field_l;
     static RgbSprite field_i;
     static String field_j;
 
-    private kf() throws Throwable {
+    private PendingGameDataQuery() throws Throwable {
         throw new Error();
     }
 
-    final static String a(boolean param0, int param1, boolean param2, boolean param3) {
+    final static String getGuestProgressActionLabel(boolean param0, int param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param3) {
           var4 += 4;
@@ -28,7 +28,7 @@ final class kf extends IntrusiveNode {
         return GameSubmissionPackets.field_c[var4];
     }
 
-    final static void a(PacketBuffer param0, int param1, int param2, PlatformTaskDispatcher param3) {
+    final static void readReflectionCheckRequest(PacketBuffer param0, int param1, int param2, PlatformTaskDispatcher param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -75,7 +75,7 @@ final class kf extends IntrusiveNode {
             var18.field_r = new int[var18.field_k];
             var18.field_s = new PlatformTask[var18.field_k];
             if (param1 != -3) {
-              kf.clearDeclaredStaticReferences(-63);
+              PendingGameDataQuery.clearDeclaredStaticReferences(-63);
             }
             for (var5 = 0; var18.field_k > var5; var5++) {
               try {
@@ -90,7 +90,7 @@ final class kf extends IntrusiveNode {
                     var9 = param0.readUnsignedByte(false);
                     var10 = new String[var9];
                     for (var11_int = 0; var9 > var11_int; var11_int++) {
-                      var10[var11_int] = param0.readString(df.bitwiseXor(param1, -3));
+                      var10[var11_int] = param0.readString(TooltipState.bitwiseXor(param1, -3));
                     }
                     var21 = new byte[var9][];
                     var19 = var21;

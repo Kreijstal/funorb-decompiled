@@ -44,7 +44,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(java.awt.Canvas param0, boolean param1, boolean param2) {
+    final static void drawStartupOrLoginFrame(java.awt.Canvas param0, boolean param1, boolean param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_16_0 = null;
@@ -248,7 +248,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearClientRuntimeReferences(int param0) {
         field_a = null;
         if (param0 < 89) {
           CharSequence var2 = (CharSequence) null;
@@ -512,7 +512,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var2 = param0.requestThreadStart(4532, (Runnable) (this), 5);
           while (var2.status == 0) {
-            vh.sleepMillis(10L, -101);
+            PendingControlRequest.sleepMillis(10L, -101);
           }
           if (var2.status == 2) {
             throw new RuntimeException();

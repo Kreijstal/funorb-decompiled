@@ -62,7 +62,7 @@ final class GameAppletSupport {
           }
           var11 = param3.requestFullscreenEnter(param4, (byte) -50, param2, param5, param1);
           while (var11.status == 0) {
-            vh.sleepMillis(10L, -88);
+            PendingControlRequest.sleepMillis(10L, -88);
           }
           var7 = (java.awt.Frame) (var11.result);
           if (var7 == null) {
@@ -155,7 +155,7 @@ final class GameAppletSupport {
           IntrusiveDeque.field_a = param0;
           MarkerSlider.field_L = true;
           if (IntrusiveDeque.field_a == 0) {
-            var3_int = nb.wrapTextToWidth(ResourceArchive.field_o, vh.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = nb.wrapTextToWidth(ResourceArchive.field_o, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
             var4 = var3_int + 3;
             m.field_c = new int[var4];
             fb.field_d = new String[var4];
@@ -174,7 +174,7 @@ final class GameAppletSupport {
             m.field_c[-1 + var4] = 1;
             ProxyAuthenticationRequiredException.field_e[1] = 5;
           } else if (IntrusiveDeque.field_a == 1) {
-            var3_int = nb.wrapTextToWidth(ResourceArchive.field_o, vh.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = nb.wrapTextToWidth(ResourceArchive.field_o, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
             var4 = 2 + var3_int;
             fb.field_d = new String[var4];
             m.field_c = new int[var4];
@@ -192,9 +192,9 @@ final class GameAppletSupport {
           } else if (IntrusiveDeque.field_a != 2) {
             if (IntrusiveDeque.field_a == 3) {
               if (!ReflectionCheckRequest.field_q.privilegedTasksEnabled) {
-                var3_int = nb.wrapTextToWidth(LoadingMessageSupport.field_b, vh.field_l, pb.field_e, sc.field_d, 1);
+                var3_int = nb.wrapTextToWidth(LoadingMessageSupport.field_b, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
               } else {
-                var3_int = nb.wrapTextToWidth(QuickChatPhraseDefinition.field_x, vh.field_l, pb.field_e, sc.field_d, 1);
+                var3_int = nb.wrapTextToWidth(QuickChatPhraseDefinition.field_x, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
               }
               var4 = 2 + var3_int;
               m.field_c = new int[var4];
@@ -211,7 +211,7 @@ final class GameAppletSupport {
               m.field_c[-1 + var4] = 0;
               ProxyAuthenticationRequiredException.field_e[0] = 5;
             } else if (IntrusiveDeque.field_a == 4) {
-              var3_int = nb.wrapTextToWidth(HuffmanDecoder.field_c, vh.field_l, pb.field_e, sc.field_d, 1);
+              var3_int = nb.wrapTextToWidth(HuffmanDecoder.field_c, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
               var4 = var3_int + 2;
               fb.field_d = new String[var4];
               m.field_c = new int[var4];
@@ -230,7 +230,7 @@ final class GameAppletSupport {
               if (IntrusiveDeque.field_a != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = nb.wrapTextToWidth(tg.field_a, vh.field_l, pb.field_e, sc.field_d, 1);
+              var3_int = nb.wrapTextToWidth(tg.field_a, PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
               var4 = var3_int + 3;
               m.field_c = new int[var4];
               fb.field_d = new String[var4];
@@ -250,7 +250,7 @@ final class GameAppletSupport {
               ProxyAuthenticationRequiredException.field_e[1] = 5;
             }
           } else {
-            var3_int = nb.wrapTextToWidth(ModalDialog.substituteIndexedPlaceholders(WhirlpoolHasher.field_q, new String[]{"<br><%0><br>"}, true), vh.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = nb.wrapTextToWidth(ModalDialog.substituteIndexedPlaceholders(WhirlpoolHasher.field_q, new String[]{"<br><%0><br>"}, true), PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(sc.field_d[var5])) {
@@ -267,7 +267,7 @@ final class GameAppletSupport {
             oe.field_c = new String[var3_int - (var4 + 1)];
             ArrayBlockSupport.copyObjectRange(sc.field_d, var4 + 1, oe.field_c, 0, -var4 + (var3_int - 1));
             var4 = -1;
-            var3_int = nb.wrapTextToWidth(ModalDialog.substituteIndexedPlaceholders(GameAppletShell.field_g, new String[]{"<br><%0><br>"}, true), vh.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = nb.wrapTextToWidth(ModalDialog.substituteIndexedPlaceholders(GameAppletShell.field_g, new String[]{"<br><%0><br>"}, true), PendingControlRequest.field_l, pb.field_e, sc.field_d, 1);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(sc.field_d[var5])) {
                 continue;
@@ -306,7 +306,7 @@ final class GameAppletSupport {
             fb.field_d[0] = ki.field_e;
             fb.field_d[5] = "";
             m.field_c[3] = 1;
-            fb.field_d[2] = cf.field_a;
+            fb.field_d[2] = GameLoginRequestState.field_a;
             fb.field_d[3] = SecondaryNodeDequeIterator.field_h;
             ProxyAuthenticationRequiredException.field_e[0] = 5;
             ProxyAuthenticationRequiredException.field_e[1] = 2;
@@ -383,7 +383,7 @@ final class GameAppletSupport {
             ProxyAuthenticationRequiredException.field_d = stackIn_115_0 + stackIn_116_1;
           }
           GuestPlayConfirmationForm.field_H = IntrusiveDeque.field_f - (ProxyAuthenticationRequiredException.field_d >> 1);
-          vh.field_j = new int[fb.field_d.length][];
+          PendingControlRequest.field_j = new int[fb.field_d.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = GuestPlayConfirmationForm.field_H;
           while (fb.field_d.length > var4Lifetime3) {
@@ -392,12 +392,12 @@ final class GameAppletSupport {
               var7Lifetime2 = TerrainBackdropSprites.measureMenuTextWidth(3, fb.field_d[var4Lifetime3], true);
               var5Lifetime3 = var5Lifetime3 + GrowableIntArray.field_c;
               var8Lifetime1 = DiskCacheWorker.field_b - (var7Lifetime2 >> 1);
-              vh.field_j[var4Lifetime3] = new int[4];
-              vh.field_j[var4Lifetime3][0] = -AccountRequestState.field_c + var8Lifetime1;
-              vh.field_j[var4Lifetime3][1] = var5Lifetime3;
-              vh.field_j[var4Lifetime3][2] = (AccountRequestState.field_c << 1) + var7Lifetime2;
+              PendingControlRequest.field_j[var4Lifetime3] = new int[4];
+              PendingControlRequest.field_j[var4Lifetime3][0] = -AccountRequestState.field_c + var8Lifetime1;
+              PendingControlRequest.field_j[var4Lifetime3][1] = var5Lifetime3;
+              PendingControlRequest.field_j[var4Lifetime3][2] = (AccountRequestState.field_c << 1) + var7Lifetime2;
               var5Lifetime3 = var5Lifetime3 + ((ge.field_h << 1) + (GrowableIntArray.field_c + StatefulWidgetPainter.field_t));
-              vh.field_j[var4Lifetime3][3] = StatefulWidgetPainter.field_t + (ge.field_h << 1);
+              PendingControlRequest.field_j[var4Lifetime3][3] = StatefulWidgetPainter.field_t + (ge.field_h << 1);
             } else {
               var5Lifetime3 = var5Lifetime3 + IndexedSpriteState.field_f;
             }

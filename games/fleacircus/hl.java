@@ -81,14 +81,14 @@ class hl extends lc {
             return 80;
           }
         } else {
-          if (null != il.field_a) {
-            if (!il.field_a.ensureIndexLoaded((byte) -103)) {
+          if (null != HighscorePlayerEntry.field_a) {
+            if (!HighscorePlayerEntry.field_a.ensureIndexLoaded((byte) -103)) {
               return 14;
             }
-            if (!il.field_a.hasGroupName("", 37)) {
+            if (!HighscorePlayerEntry.field_a.hasGroupName("", 37)) {
               return 29;
             }
-            if (!il.field_a.tryLoadGroupByName("", -128)) {
+            if (!HighscorePlayerEntry.field_a.tryLoadGroupByName("", -128)) {
               return 29;
             }
           }

@@ -30,7 +30,7 @@ final class LoginPacketSupport {
           }
           var2 = EmailLoginCredentials.field_i.beginForward((byte) 47);
           while (var2 != null) {
-            ki.a(param1, 1);
+            ki.writeAwardListRequest(param1, 1);
             var2 = EmailLoginCredentials.field_i.nextForward((byte) -105);
           }
           return;
@@ -97,7 +97,7 @@ final class LoginPacketSupport {
           if (null != MusicPatch.field_p) {
             OutgoingPacketState.field_b.writePrefixedString(MusicPatch.field_p, (byte) -87);
           }
-          CachedArchiveSource.a(fj.field_c, -111, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
+          CachedArchiveSource.a(LoginRsaModulus.field_c, -111, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
           OutgoingPacketState.field_b.backpatchShortLength((byte) 119, -var6 + OutgoingPacketState.field_b.position);
           SingleChildWidgetContainer.b((byte) 41, -1);
           return;
@@ -133,15 +133,15 @@ final class LoginPacketSupport {
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
-        hh.field_c.setTime(new Date(param1));
-        int var3 = hh.field_c.get(7);
+        ClientShutdownSupport.field_c.setTime(new Date(param1));
+        int var3 = ClientShutdownSupport.field_c.get(7);
         if (param0 <= -7) {
-          var4 = hh.field_c.get(5);
-          var5 = hh.field_c.get(2);
-          var6 = hh.field_c.get(1);
-          var7 = hh.field_c.get(11);
-          var8 = hh.field_c.get(12);
-          var9 = hh.field_c.get(13);
+          var4 = ClientShutdownSupport.field_c.get(5);
+          var5 = ClientShutdownSupport.field_c.get(2);
+          var6 = ClientShutdownSupport.field_c.get(1);
+          var7 = ClientShutdownSupport.field_c.get(11);
+          var8 = ClientShutdownSupport.field_c.get(12);
+          var9 = ClientShutdownSupport.field_c.get(13);
           return CrossfadingMidiPcmStream.field_m[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + RadialSelectorWidget.field_P[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
         }
         return (String) null;

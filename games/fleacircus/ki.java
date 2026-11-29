@@ -8,17 +8,17 @@ final class ki {
     static RgbSprite[] field_c;
     static int field_d;
 
-    final static void a(int param0, int param1) {
+    final static void writeAwardListRequest(int param0, int param1) {
         BitPacketBuffer var2 = OutgoingPacketState.field_b;
         var2.writeCipheredByte(8, param0);
         var2.writeByte(-11, param1);
         var2.writeByte(-11, 2);
     }
 
-    public static void a(byte param0) {
+    public static void clearAwardListSupportReferences(byte param0) {
         field_c = null;
         if (param0 >= -70) {
-          ki.a(-51, 44);
+          ki.writeAwardListRequest(-51, 44);
           field_e = null;
           return;
         }

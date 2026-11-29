@@ -36,19 +36,19 @@ final class ProxyAuthenticationRequiredException extends IOException {
     }
 
     final static int findMembershipButtonAt(int param0, boolean param1, int param2) {
-        if (df.field_b == null) {
+        if (TooltipState.field_b == null) {
           return -1;
         }
         if (DelayedInboundPacket.field_l <= param2 &&
-          param2 < DelayedInboundPacket.field_l + df.field_b.field_w &&
+          param2 < DelayedInboundPacket.field_l + TooltipState.field_b.field_w &&
           GzipDecompressor.field_e <= param0 &&
-          param0 < df.field_b.field_t + GzipDecompressor.field_e) {
+          param0 < TooltipState.field_b.field_t + GzipDecompressor.field_e) {
           return 0;
         }
         if (param2 >= mh.field_w &&
-          param2 < mh.field_w + df.field_b.field_w &&
+          param2 < mh.field_w + TooltipState.field_b.field_w &&
           EmailLoginCredentials.field_o <= param0 &&
-          df.field_b.field_t + EmailLoginCredentials.field_o > param0) {
+          TooltipState.field_b.field_t + EmailLoginCredentials.field_o > param0) {
           return 1;
         }
         if (param1) {

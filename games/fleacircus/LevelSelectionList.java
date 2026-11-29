@@ -62,7 +62,7 @@ final class LevelSelectionList extends MenuControl {
     }
 
     final static void resendPendingControlRequests(int param0, byte param1) {
-        vh var2 = null;
+        PendingControlRequest var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
@@ -71,10 +71,10 @@ final class LevelSelectionList extends MenuControl {
           if (param1 != 110) {
             LevelSelectionList.resendPendingControlRequests(-105, (byte) 117);
           }
-          var2 = (vh) (al.field_e.beginForward((byte) 47));
+          var2 = (PendingControlRequest) (al.field_e.beginForward((byte) 47));
           while (var2 != null) {
             fleas.writePendingControlRequest(param0, var2, param1 ^ 108);
-            var2 = (vh) (al.field_e.nextForward((byte) -105));
+            var2 = (PendingControlRequest) (al.field_e.nextForward((byte) -105));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -89,13 +89,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         return var3;
     }
 
-    final static void d(byte param0) {
+    final static void showLoginAfterOfflinePlay(byte param0) {
         if (!PcmResampler.field_f) {
           throw new IllegalStateException();
         }
         IncomingPacketSupport.field_c = true;
         if (param0 > 38) {
-          AccountRequestState.a(false, (byte) 96);
+          AccountRequestState.openLoginDialogWithMode(false, (byte) 96);
           HighscoreSubmission.field_t = 0;
           return;
         }

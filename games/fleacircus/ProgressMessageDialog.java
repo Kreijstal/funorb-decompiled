@@ -20,7 +20,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_G = false;
         if (this.field_pb) {
-          ek.a((byte) -6);
+          ek.showReconnectLoginDialog((byte) -6);
         } else {
           if (this.field_mb) {
             cj.a(param0 + 22645);
@@ -179,7 +179,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               break;
             }
             if (var4 == null) {
-              BufferedRandomAccessFile.c(param0 ^ 13077);
+              BufferedRandomAccessFile.closeGameSocket(param0 ^ 13077);
               return;
             }
             var5 = var28.readUnsignedByte(false);
@@ -276,14 +276,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               break;
             }
             if (var6_ref_bh == null) {
-              BufferedRandomAccessFile.c(param0 ^ 13077);
+              BufferedRandomAccessFile.closeGameSocket(param0 ^ 13077);
               return;
             }
             var6_ref_bh.field_k = var4_long;
             var6_ref_bh.unlink(-1);
           } else {
             OutgoingPacketState.reportClientError("HS1: " + AccountCreationStage.formatPacketDiagnostic(true), (Throwable) null, 0);
-            BufferedRandomAccessFile.c(-28354);
+            BufferedRandomAccessFile.closeGameSocket(-28354);
           }
           if (param0 != -24021) {
             ProgressMessageDialog.o(-33);

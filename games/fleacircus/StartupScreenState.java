@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc {
+final class StartupScreenState {
     static int field_b;
     static BufferedRandomAccessFile[] field_c;
     static int field_a;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 <= 82) {
-          mc.clearStaticReferences((byte) 110);
+          StartupScreenState.clearStaticReferences((byte) 110);
           field_c = null;
           return;
         }

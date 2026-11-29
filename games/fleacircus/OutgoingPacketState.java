@@ -119,7 +119,7 @@ final class OutgoingPacketState {
               }
               var3 = var3 + param0;
             }
-            AsyncUrlDownload.a(param2 ^ param2, var3);
+            AsyncUrlDownload.printClientError(param2 ^ param2, var3);
             var7 = tj.replaceAllOccurrences(":", var3, "%3a", (byte) -66);
             var8 = tj.replaceAllOccurrences("@", var7, "%40", (byte) -66);
             var9 = tj.replaceAllOccurrences("&", var8, "%26", (byte) -66);
@@ -143,7 +143,7 @@ final class OutgoingPacketState {
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_13_0).requestUrlStream(new java.net.URL(stackIn_13_3, ((StringBuilder) (Object) stackIn_13_4).append(stackIn_14_5).append("&v1=").append(PlatformTaskDispatcher.field_r).append("&v2=").append(PlatformTaskDispatcher.field_n).append("&e=").append(var10).toString()), -34);
             while (0 == var4.status) {
-              vh.sleepMillis(1L, param2 - 100);
+              PendingControlRequest.sleepMillis(1L, param2 - 100);
             }
             if (var4.status == 1) {
               var5 = (DataInputStream) (var4.result);

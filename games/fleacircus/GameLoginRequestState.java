@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cf {
+final class GameLoginRequestState {
     static IntrusiveDeque field_d;
     static String field_b;
     static LoginCredentials field_c;
@@ -20,11 +20,11 @@ final class cf {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void resumeLevelAfterPrompt(int param0) {
         QuickChatPhraseRepository.startSelectedLevel((byte) -39);
         tg.field_g = false;
         if (param0 != -25319) {
-          cf.a(-108);
+          GameLoginRequestState.resumeLevelAfterPrompt(-108);
         }
     }
 

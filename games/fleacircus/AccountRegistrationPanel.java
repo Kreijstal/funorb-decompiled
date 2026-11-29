@@ -483,11 +483,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             if (var19 == 0) {
               if (stackIn_12_0) {
                 var12 = RecentAwardUnlock.field_o[var9];
-                var13 = il.field_c[var9];
+                var13 = HighscorePlayerEntry.field_c[var9];
                 var14 = -var12 + RecentAwardUnlock.field_o[var10];
                 var15 = -var12 + RecentAwardUnlock.field_o[var11];
-                var16 = il.field_c[var10] - var13;
-                var17 = -var13 + il.field_c[var11];
+                var16 = HighscorePlayerEntry.field_c[var10] - var13;
+                var17 = -var13 + HighscorePlayerEntry.field_c[var11];
               }
               if (!stackIn_12_0 ||
                 var14 * var17 - var15 * var16 < 0) {
@@ -591,7 +591,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           this.field_T = new vk("", (WidgetEventListener) null, var1_int != 0);
           this.field_I = new InteractiveWidget(MusicPatchNode.field_y, (WidgetEventListener) null);
           this.field_R = new InteractiveWidget(DropTargetWidgetContainer.field_J, (WidgetEventListener) null);
-          this.field_K.field_m = df.field_c;
+          this.field_K.field_m = TooltipState.field_c;
           this.field_U.field_m = ImageProducerRasterBuffer.field_i;
           this.field_H.field_m = CachedArchiveSource.field_v;
           this.field_F.field_m = nc.field_c;
@@ -612,7 +612,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           this.field_H.field_p = (ComponentLayout) ((Object) dupTemp$0);
           this.field_U.field_p = (ComponentLayout) ((Object) dupTemp$0);
           this.field_S.field_p = (ComponentLayout) ((Object) new OutlinedTextPainter(10000536));
-          this.field_T.field_p = (ComponentLayout) ((Object) new jc());
+          this.field_T.field_p = (ComponentLayout) ((Object) new FramedCheckboxPainter());
           dupTemp$1 = new mh(10000536);
           this.field_M.field_p = (ComponentLayout) ((Object) dupTemp$1);
           this.field_F.field_p = (ComponentLayout) ((Object) dupTemp$1);

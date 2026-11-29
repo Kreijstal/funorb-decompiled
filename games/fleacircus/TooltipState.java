@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class df {
+final class TooltipState {
     static RgbSprite field_b;
     static String field_c;
     static int field_a;
@@ -32,7 +32,7 @@ final class df {
           if (decompiledFrameRemainder0) {
             if (!FadingTooltip.field_w) {
               if (EditableTextField.field_S >= ContentTransitionDialog.field_db) {
-                stackIn_17_0 = (fj.field_b + ContentTransitionDialog.field_db > EditableTextField.field_S) ? 1 : 0;
+                stackIn_17_0 = (LoginRsaModulus.field_b + ContentTransitionDialog.field_db > EditableTextField.field_S) ? 1 : 0;
               } else {
                 stackIn_17_0 = 0;
               }
@@ -146,7 +146,7 @@ final class df {
               if (param1 == 10245) {
                 return;
               }
-              df.clearStaticReferences((byte) 57);
+              TooltipState.clearStaticReferences((byte) 57);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

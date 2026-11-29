@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class fm {
-    final static void a(int param0) {
+    final static void clearInputHandlerReference(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         if (ResourceArchive.field_f != null) {
@@ -12,11 +12,11 @@ final class fm {
           }
         }
         if (param0 != 0) {
-          fm.a(14);
+          fm.clearInputHandlerReference(14);
         }
     }
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean containsNonAsciiAlphanumeric(boolean param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

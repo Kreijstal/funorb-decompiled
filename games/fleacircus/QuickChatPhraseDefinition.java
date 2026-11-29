@@ -83,7 +83,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
         try {
           ea.attachKeyboardListeners(120, (java.awt.Component) ((Object) param1));
-          il.attachMouseListeners(false, (java.awt.Component) ((Object) param1));
+          HighscorePlayerEntry.attachMouseListeners(false, (java.awt.Component) ((Object) param1));
           if (null != StandardContentDialog.field_pb) {
             StandardContentDialog.field_pb.attach(0, (java.awt.Component) ((Object) param1));
           }
@@ -135,7 +135,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           }
           for (var3_int = 0; var3_int < 50; var3_int++) {
             if (null != param2.field_a.peekEvent()) {
-              vh.sleepMillis(1L, 49);
+              PendingControlRequest.sleepMillis(1L, 49);
               continue;
             }
             break;

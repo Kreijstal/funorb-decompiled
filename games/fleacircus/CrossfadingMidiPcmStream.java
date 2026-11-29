@@ -29,7 +29,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           return;
         }
         try {
-          param3.a((byte) -49, param1);
+          param3.setTempoScale((byte) -49, param1);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "th.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
