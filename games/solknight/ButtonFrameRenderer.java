@@ -10,7 +10,7 @@ final class ButtonFrameRenderer extends DefaultTextWidgetRenderer {
 
     public static void d(int param0) {
         if (param0 != -1) {
-          ButtonFrameRenderer.a(9, 116);
+          ButtonFrameRenderer.writeQueuedClientRecords(9, 116);
           field_r = null;
           return;
         }
@@ -90,7 +90,7 @@ final class ButtonFrameRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeQueuedClientRecords(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         AchievementSubmissionQueueSupport var4 = null;
@@ -99,7 +99,7 @@ final class ButtonFrameRenderer extends DefaultTextWidgetRenderer {
         try {
           var4 = (AchievementSubmissionQueueSupport) (IntrusiveNode.field_b.beginBackward((byte) 51));
           while (var4 != null) {
-            SoundLoadingAndRankingState.a(param0, param1 ^ -9489, var4);
+            SoundLoadingAndRankingState.writeClientRecord(param0, param1 ^ -9489, var4);
             var4 = (AchievementSubmissionQueueSupport) (IntrusiveNode.field_b.nextBackward(-121));
           }
           if (param1 == 9543) {

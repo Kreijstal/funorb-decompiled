@@ -266,7 +266,7 @@ abstract class SpriteState extends DualLinkNode {
             }
             var15 = (AppletInputAndLoginRandomState) (ReconnectAndVictoryState.field_a.beginBackward((byte) 51));
             if (var15 == null) {
-              ClientClockAndMusicLoadingText.a(false);
+              ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               return;
             }
             var15.field_k = true;
@@ -277,7 +277,7 @@ abstract class SpriteState extends DualLinkNode {
             if (1 == var2) {
               var13 = (PendingAchievementSubmission) (AchievementSubmissionQueueSupport.field_h.beginBackward((byte) 51));
               if (var13 == null) {
-                ClientClockAndMusicLoadingText.a(false);
+                ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
                 return;
               }
               var13.unlink(param0 ^ 10);
@@ -285,7 +285,7 @@ abstract class SpriteState extends DualLinkNode {
               if (var2 == 2) {
                 var12 = (AppletInputAndLoginRandomState) (ReconnectAndVictoryState.field_a.beginBackward((byte) 51));
                 if (var12 == null) {
-                  ClientClockAndMusicLoadingText.a(false);
+                  ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
                   return;
                 }
                 var12.field_n = PasswordValidator.i(-1);
@@ -293,8 +293,8 @@ abstract class SpriteState extends DualLinkNode {
                 var12.field_m = var12.field_n[0];
                 var12.unlink(10);
               } else {
-                ThreePieceFrameSprites.reportClientError((Throwable) null, "A1: " + QuickChatPhraseLoader.a(false), 1);
-                ClientClockAndMusicLoadingText.a(false);
+                ThreePieceFrameSprites.reportClientError((Throwable) null, "A1: " + QuickChatPhraseLoader.formatNetworkPacketDiagnostics(false), 1);
+                ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               }
             }
           }

@@ -15,7 +15,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private boolean field_L;
     private int field_R;
 
-    public static void d(byte param0) {
+    public static void clearLabeledWidgetResources(byte param0) {
         if (param0 == -61) {
           field_K = null;
           field_O = null;

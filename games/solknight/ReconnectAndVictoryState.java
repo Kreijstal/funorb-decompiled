@@ -18,7 +18,7 @@ final class ReconnectAndVictoryState {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearReconnectAndVictoryState(int param0) {
         ConfirmedEmailAvailabilityValidator.field_o = null;
         FullscreenFocusCanvas.field_d = false;
         PendingScoreSubmission.field_h = null;

@@ -349,7 +349,7 @@ class InteractiveWidget extends UiWidget {
           var2 = new Sprite(param1.getFileByName(4, "final_frame.jpg", ""), (java.awt.Component) ((Object) EmailFormatValidator.field_q));
           var3 = var2.field_p;
           var4 = var2.field_t;
-          ByteArrayPoolSupport.b((byte) 91);
+          ByteArrayPoolSupport.pushRasterState((byte) 91);
           IntrusiveNode.field_e = new Sprite(var3, var4 * param0 / 4);
           IntrusiveNode.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, 0);

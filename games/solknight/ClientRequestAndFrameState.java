@@ -58,7 +58,7 @@ final class ClientRequestAndFrameState extends IntrusiveNode {
         return FullscreenAndAccountMenuResources.field_b;
     }
 
-    public static void a(int param0) {
+    public static void clearClientRequestResources(int param0) {
         if (param0 < -44) {
           field_t = null;
           field_l = null;
@@ -91,7 +91,7 @@ final class ClientRequestAndFrameState extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 1) {
-            ClientRequestAndFrameState.a(113);
+            ClientRequestAndFrameState.clearClientRequestResources(113);
           }
           var5_int = param0.getGroupIdByName(74, param3);
           var6 = param0.getFileIdByName(param2, -1, var5_int);

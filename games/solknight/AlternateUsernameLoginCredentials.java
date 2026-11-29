@@ -136,7 +136,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
               if (var9Lifetime1 == 248) {
                 LoginCredentialType.setAppletStartupMarker(ContactListEntry.getActiveApplet(-103), (byte) -79);
                 DiskArchiveRequest.field_v = WhirlpoolHasher.field_j;
-                ClientClockAndMusicLoadingText.a(false);
+                ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
                 ClientClockAndMusicLoadingText.field_c = false;
                 stackIn_32_0 = var9Lifetime1;
                 return stackIn_32_0;
@@ -162,7 +162,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
                 for (var12 = 0; var11 > var12; var12++) {
                   LabeledWidgetContainer.field_O[var12] = AlphaWidgetContainer.field_N.readPrefixedString(false);
                 }
-                ClientClockAndMusicLoadingText.a(false);
+                ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
                 ClientClockAndMusicLoadingText.field_c = false;
                 stackIn_41_0 = 100 + var11;
                 return stackIn_41_0;
@@ -179,7 +179,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
                 MouseInputHandler.writeAppletSettingsCookie(ContactListEntry.getActiveApplet(param6 + 21721), var9_ref_String, 13536);
               }
             }
-            ClientClockAndMusicLoadingText.a(false);
+            ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
             ClientClockAndMusicLoadingText.field_c = false;
             stackIn_50_0 = ComboAndFullscreenStatusState.field_h;
             return stackIn_50_0;

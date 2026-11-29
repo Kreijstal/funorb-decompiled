@@ -18,7 +18,7 @@ final class ContactLookupAndLoadingProgress {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -18884) {
-            ContactLookupAndLoadingProgress.a((byte) -15);
+            ContactLookupAndLoadingProgress.showBlankLoginPanel((byte) -15);
           }
           if (param3.ensureIndexLoaded((byte) -121)) {
             stackIn_6_0 = param4 + " - " + param3.getGroupLoadPercent((byte) 80, param0) + "%";
@@ -52,17 +52,17 @@ final class ContactLookupAndLoadingProgress {
         }
     }
 
-    final static void a(byte param0) {
+    final static void showBlankLoginPanel(byte param0) {
         String var2 = null;
         String var2Lifetime1;
         if (param0 > 73) {
           var2 = (String) null;
-          TextLineMetrics.a(-35, "", (String) null);
+          TextLineMetrics.replaceLoginPanel(-35, "", (String) null);
           return;
         }
         field_a = (SecondaryNodeHashTable) null;
         var2Lifetime1 = (String) null;
-        TextLineMetrics.a(-35, "", (String) null);
+        TextLineMetrics.replaceLoginPanel(-35, "", (String) null);
     }
 
     public static void clearStaticReferences(int param0) {

@@ -116,7 +116,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearInputAndConnectionReferences(int param0) {
         if (param0 != 18609) {
           java.applet.Applet var2 = (java.applet.Applet) null;
           MouseWheelInput.readRememberedLoginMethod((byte) -36, (java.applet.Applet) null);

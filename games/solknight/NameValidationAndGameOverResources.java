@@ -137,7 +137,7 @@ final class NameValidationAndGameOverResources {
         if (PacketBuffer.field_i == ContentTransitionDialog.field_Z) {
           return StarSpritesAndAccountText.field_r;
         }
-        if (!MenuPainterAndWeaponResources.field_h.a(false)) {
+        if (!MenuPainterAndWeaponResources.field_h.hasValidationResponse(false)) {
           return StarSpritesAndAccountText.field_r;
         }
         return SoundCache.field_h;

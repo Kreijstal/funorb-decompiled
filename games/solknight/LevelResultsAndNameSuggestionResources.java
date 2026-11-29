@@ -9,7 +9,7 @@ final class LevelResultsAndNameSuggestionResources {
     static ThreePieceFrameSprites field_c;
     static String field_f;
 
-    public static void a(boolean param0) {
+    public static void clearLevelResultsResources(boolean param0) {
         field_e = null;
         field_f = null;
         if (!param0) {
@@ -27,7 +27,7 @@ final class LevelResultsAndNameSuggestionResources {
 
     final static boolean a(int param0) {
         int var1 = -4 % ((param0 - 8) / 48);
-        return !MenuPainterAndWeaponResources.field_h.a(false) ? true : false;
+        return !MenuPainterAndWeaponResources.field_h.hasValidationResponse(false) ? true : false;
     }
 
     final static void openQuitPage(int param0, java.applet.Applet param1) {

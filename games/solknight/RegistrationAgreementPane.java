@@ -150,7 +150,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
 
     public static void clearAgreementPaneStaticReferences(int param0) {
         if (param0 != -28528) {
-          RegistrationAgreementPane.a((byte) 127);
+          RegistrationAgreementPane.getRegistrationAgreementText((byte) 127);
           field_G = null;
           field_F = null;
           return;
@@ -159,7 +159,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         field_F = null;
     }
 
-    final static String a(byte param0) {
+    final static String getRegistrationAgreementText(byte param0) {
         if (ArchiveSourceManager.field_g == null) {
           return "";
         }

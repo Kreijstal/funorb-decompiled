@@ -100,8 +100,8 @@ final class TextHotspotBounds extends IntrusiveNode {
               return;
             }
             if (var2 != 4) {
-              ThreePieceFrameSprites.reportClientError((Throwable) null, "F1: " + QuickChatPhraseLoader.a(false), 1);
-              ClientClockAndMusicLoadingText.a(false);
+              ThreePieceFrameSprites.reportClientError((Throwable) null, "F1: " + QuickChatPhraseLoader.formatNetworkPacketDiagnostics(false), 1);
+              ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               return;
             }
             MusicPatchPcmStream.field_p = 1;

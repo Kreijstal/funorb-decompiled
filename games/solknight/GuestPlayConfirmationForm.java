@@ -152,7 +152,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               DebouncedFieldValidator.d(350);
             }
           } else {
-            ContactLookupAndLoadingProgress.a((byte) 96);
+            ContactLookupAndLoadingProgress.showBlankLoginPanel((byte) 96);
           }
           if (param4) {
             return;

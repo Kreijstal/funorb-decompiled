@@ -119,7 +119,7 @@ final class SecondaryNodeHashTable {
         }
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode nextNodeWithMatchingKey(byte param0) {
         DualLinkNode var3 = null;
         int var4 = SolKnight.field_L ? 1 : 0;
         if (param0 != -9) {
@@ -141,7 +141,7 @@ final class SecondaryNodeHashTable {
         return null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void notifyAppletResize(int param0, int param1) {
         try {
           try {
             JavaScriptBridge.callWithArguments(-4476, ContactListEntry.getActiveApplet(-115), "resizing", new Object[]{new Integer(param0)});
@@ -184,7 +184,7 @@ final class SecondaryNodeHashTable {
           this.field_c = this.field_c.secondaryPrevious;
           return var5;
         }
-        SecondaryNodeHashTable.a(-76, -128);
+        SecondaryNodeHashTable.notifyAppletResize(-76, -128);
         var4Lifetime1 = this.field_d[(int)(param0 & (long)(-1 + this.field_a))];
         this.field_c = var4Lifetime1.secondaryPrevious;
         while (true) {

@@ -99,7 +99,7 @@ final class MusicPatch extends IntrusiveNode {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  ClientClockAndMusicLoadingText.a(false);
+                  ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
                   ClientClockAndMusicLoadingText.field_c = false;
                   stackIn_31_0 = var6_intLifetime1;
                   return stackIn_31_0;
@@ -184,7 +184,7 @@ final class MusicPatch extends IntrusiveNode {
             }
             if (SecondaryNodeDeque.field_e == AccountRequestState.field_e &&
               IntrusiveNodeHashTable.b((byte) 125)) {
-              ClientClockAndMusicLoadingText.a(false);
+              ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               if (ComboAndFullscreenStatusState.field_h == 7 &&
                 !ClientClockAndMusicLoadingText.field_c) {
                 ClientClockAndMusicLoadingText.field_c = true;

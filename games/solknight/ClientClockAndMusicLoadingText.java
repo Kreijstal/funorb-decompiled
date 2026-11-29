@@ -140,7 +140,7 @@ final class ClientClockAndMusicLoadingText {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void updateRegisteredDialogBounds(int param0, int param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -166,7 +166,7 @@ final class ClientClockAndMusicLoadingText {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void closeActiveGameConnection(boolean param0) {
         if (!param0) {
           if (MouseWheelInput.field_d != null) {
             MouseWheelInput.field_d.close(2);
@@ -174,7 +174,7 @@ final class ClientClockAndMusicLoadingText {
           }
           return;
         }
-        ClientClockAndMusicLoadingText.a(false);
+        ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
         if (MouseWheelInput.field_d != null) {
           MouseWheelInput.field_d.close(2);
           MouseWheelInput.field_d = null;

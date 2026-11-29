@@ -29,7 +29,7 @@ final class PendingScoreSubmission extends IntrusiveNode {
     }
 
     final static void a(boolean param0, int param1) {
-        MenuPainterAndWeaponResources.field_h.a(param0, (byte) -75);
+        MenuPainterAndWeaponResources.field_h.recordValidationResponse(param0, (byte) -75);
         if (param1 > -104) {
           PendingScoreSubmission.clearStaticReferences(false);
         }

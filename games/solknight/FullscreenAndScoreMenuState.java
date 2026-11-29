@@ -76,7 +76,7 @@ final class FullscreenAndScoreMenuState {
         }
     }
 
-    final static void a(byte param0) {
+    final static void resetReflectionCheckQueue(byte param0) {
         int var1 = 107 / ((param0 - 10) / 41);
         DisplayNameSelectionPanel.field_E = new IntrusiveDeque();
     }

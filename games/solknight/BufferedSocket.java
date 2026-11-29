@@ -483,14 +483,14 @@ final class BufferedSocket implements Runnable {
             DraggableWidgetContainer.field_K.field_f >= 0) {
             var3 = ByteArrayPoolSupport.field_b[DraggableWidgetContainer.field_K.field_f];
             if (var3 == 2) {
-              ReconnectAndVictoryState.a(-78);
+              ReconnectAndVictoryState.clearReconnectAndVictoryState(-78);
             } else if (5 == var3) {
-              ReconnectAndVictoryState.a(-78);
+              ReconnectAndVictoryState.clearReconnectAndVictoryState(-78);
             }
           } else {
             if (var2 != 0 &&
               AlphaWidgetContainer.field_M != 2) {
-              ReconnectAndVictoryState.a(-89);
+              ReconnectAndVictoryState.clearReconnectAndVictoryState(-89);
             }
           }
           if (0 == var3 &&

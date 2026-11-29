@@ -22,7 +22,7 @@ final class GzipDecompressor {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void applyGzipCompatibilityGuard(int param0) {
         if (param0 != -15617) {
           field_c = 24;
         }

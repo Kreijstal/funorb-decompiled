@@ -113,7 +113,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static Sprite a(int param0, Sprite param1, int param2, int param3, int param4, int param5) {
+    final static Sprite copySpriteWithAdjustedBounds(int param0, Sprite param1, int param2, int param3, int param4, int param5) {
         Sprite var6 = null;
         RuntimeException var6_ref = null;
         Sprite stackIn_1_0 = null;

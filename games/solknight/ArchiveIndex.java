@@ -267,7 +267,7 @@ final class ArchiveIndex {
         int var3 = 115 / ((param1 - 7) / 63);
         Sprite[] var4 = new Sprite[9];
         Sprite[] var2 = var4;
-        var4[4] = AppletInputAndLoginRandomState.a(64, true, param0);
+        var4[4] = AppletInputAndLoginRandomState.createSolidSquareSprite(64, true, param0);
         return var2;
     }
 

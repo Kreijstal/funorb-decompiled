@@ -44,7 +44,7 @@ abstract class ModalDialog extends WidgetContainer {
     }
 
     final static void a(byte param0, int param1, int param2, int param3, int param4) {
-        ByteArrayPoolSupport.b((byte) 91);
+        ByteArrayPoolSupport.pushRasterState((byte) 91);
         if (param0 == 97) {
           SoftwareRasterizer.intersectClip(param1, param2, param3, param4);
           return;

@@ -4,17 +4,17 @@
 final class LoginCipherSeedState {
     static int[] field_a;
 
-    final static void a(byte param0) {
+    final static void applyScaledAudioVolume(byte param0) {
         SoundLoadingAndRankingState.a((byte) 98, MenuPainterAndWeaponResources.field_l * RadialSelectorWidget.field_K >> 8);
         if (param0 >= -114) {
-          LoginCipherSeedState.a((byte) 111);
+          LoginCipherSeedState.applyScaledAudioVolume((byte) 111);
         }
     }
 
-    public static void a(int param0) {
+    public static void clearLoginCipherSeedReference(int param0) {
         field_a = null;
         if (param0 != 4) {
-          LoginCipherSeedState.a((byte) -107);
+          LoginCipherSeedState.applyScaledAudioVolume((byte) -107);
         }
     }
 

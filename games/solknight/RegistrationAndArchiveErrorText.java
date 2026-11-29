@@ -7,7 +7,7 @@ final class RegistrationAndArchiveErrorText {
     static String field_a;
     static String field_c;
 
-    public static void a(byte param0) {
+    public static void clearRegistrationAndArchiveText(byte param0) {
         if (param0 != 113) {
           Sprite var2 = (Sprite) null;
           RegistrationAndArchiveErrorText.a(false, (Sprite) null, 11);

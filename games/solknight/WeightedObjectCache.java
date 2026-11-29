@@ -109,7 +109,7 @@ final class WeightedObjectCache {
           if (this.field_b < param0) {
             throw new IllegalStateException();
           }
-          this.a((byte) -6, param3);
+          this.removeCachedValueByKey((byte) -6, param3);
           this.field_e = this.field_e - param0;
           while (0 > this.field_e) {
             var6 = (WeightedCacheEntry) (this.field_c.removeLast((byte) -115));
@@ -181,13 +181,13 @@ final class WeightedObjectCache {
         var2.writeByte(-126, param0);
     }
 
-    private final void a(byte param0, long param1) {
+    private final void removeCachedValueByKey(byte param0, long param1) {
         int var4 = -115 / ((-83 - param0) / 41);
         WeightedCacheEntry var5 = (WeightedCacheEntry) (this.field_f.get(param1, -85));
         this.removeEntry(var5, (byte) -95);
     }
 
-    final Object a(int param0, long param1) {
+    final Object getCachedValue(int param0, long param1) {
         StrongCacheEntry var6 = null;
         WeightedCacheEntry var7 = (WeightedCacheEntry) (this.field_f.get(param1, param0 ^ -90));
         if (var7 == null) {
@@ -229,7 +229,7 @@ final class WeightedObjectCache {
         }
     }
 
-    final void a(int param0, Object param1, long param2) {
+    final void putUnitWeightValue(int param0, Object param1, long param2) {
         try {
           if (param0 < 67) {
             Sprite var6 = (Sprite) null;

@@ -183,7 +183,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (var2 == 0 ||
           var2 == 1) {
           if (AccountRequestState.field_c[1]) {
-            ButtonFrameRenderer.a(2, 9543);
+            ButtonFrameRenderer.writeQueuedClientRecords(2, 9543);
           }
           if (AccountRequestState.field_c[2]) {
             FullscreenFocusCanvas.a(3, (byte) -100);
@@ -201,7 +201,7 @@ abstract class NetworkGameClient extends GameApplet {
             SpriteState.b(36951, 7);
           }
           if (AccountRequestState.field_c[8]) {
-            FullscreenAndScoreMenuState.a((byte) -89);
+            FullscreenAndScoreMenuState.resetReflectionCheckQueue((byte) -89);
           }
         }
         return var2;
@@ -251,8 +251,8 @@ abstract class NetworkGameClient extends GameApplet {
                       AccountControlsAndOrbCoinResources.a(2);
                       break regionExit1;
                     default:
-                      ThreePieceFrameSprites.reportClientError((Throwable) null, "MGS1: " + QuickChatPhraseLoader.a(false), 1);
-                      ClientClockAndMusicLoadingText.a(false);
+                      ThreePieceFrameSprites.reportClientError((Throwable) null, "MGS1: " + QuickChatPhraseLoader.formatNetworkPacketDiagnostics(false), 1);
+                      ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
                       break regionExit1;
                   }
                 }
@@ -280,8 +280,8 @@ abstract class NetworkGameClient extends GameApplet {
           }
           return;
         }
-        ThreePieceFrameSprites.reportClientError((Throwable) null, "MGS2: " + QuickChatPhraseLoader.a(false), 1);
-        ClientClockAndMusicLoadingText.a(!param0);
+        ThreePieceFrameSprites.reportClientError((Throwable) null, "MGS2: " + QuickChatPhraseLoader.formatNetworkPacketDiagnostics(false), 1);
+        ClientClockAndMusicLoadingText.closeActiveGameConnection(!param0);
     }
 
     final static String formatArchiveGroupProgress(Archive param0, String param1, String param2, String param3, boolean param4) {
@@ -625,7 +625,7 @@ abstract class NetworkGameClient extends GameApplet {
         var5 = SolKnight.field_L ? 1 : 0;
         if (null != MusicPatch.field_l) {
           if (null == FullscreenCanvasState.field_k) {
-            var6 = GameKeyHandler.a((byte) 60);
+            var6 = GameKeyHandler.getAppletHostContainer((byte) 60);
             var4 = var6.getSize();
             MusicPatch.field_l.setRequestedSize(var4.height, var4.width, param0 ^ 25192);
           }
@@ -646,7 +646,7 @@ abstract class NetworkGameClient extends GameApplet {
             !(var3 >= DelegatingCanvas.getKeyboardIdleTicks(param0 ^ -3)) &&
             !(FullscreenAndAppletSupport.a(-122) <= var3)) {
             this.field_B = false;
-            ClientClockAndMusicLoadingText.a(false);
+            ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
             AccountServiceAndBytePoolSupport.b(false);
             DialogNoticeAndContinueResources.a((byte) 27, MatchingFieldValidator.field_k, 2);
             ValidationStatusWidget.d(true);
@@ -765,7 +765,7 @@ abstract class NetworkGameClient extends GameApplet {
           InteractiveWidget.areStartupUiAssetsReady(DelegatingCanvas.field_c, -16925, MusicPatchPcmStream.field_o, AccountCreationResultPanel.field_ub) &&
           MenuPainterAndWeaponResources.tryLoadAllArchiveGroups(-3, AccountCreationResultPanel.field_ub)) {
           ProxyAuthenticationRequiredException.b(32);
-          GzipDecompressor.a(-15617);
+          GzipDecompressor.applyGzipCompatibilityGuard(-15617);
           WeightedCacheEntry.field_m = AlphaWidgetContainer.field_J;
           AppletSessionAndPoolState.field_c = false;
           PlayfieldHudAndArchiveSupport.a(DelegatingCanvas.field_c, AgeValidator.field_m, (byte) -110, AccountCreationResultPanel.field_ub, MusicPatchPcmStream.field_o);

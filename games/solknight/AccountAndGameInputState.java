@@ -13,7 +13,7 @@ final class AccountAndGameInputState {
     static CrossfadingMidiPcmStream field_a;
     static String field_b;
 
-    final static void a(byte param0, int param1) {
+    final static void setSoundVolume(byte param0, int param1) {
         FinalScoreAndPlayfieldState var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -54,7 +54,7 @@ final class AccountAndGameInputState {
         }
     }
 
-    final static void a(Sprite param0, boolean param1) {
+    final static void setMenuTitleSprite(Sprite param0, boolean param1) {
         try {
           if (param1) {
             field_i = (int[]) null;
@@ -76,7 +76,7 @@ final class AccountAndGameInputState {
         field_j = null;
         if (!param0) {
           Sprite var2 = (Sprite) null;
-          AccountAndGameInputState.a((Sprite) null, false);
+          AccountAndGameInputState.setMenuTitleSprite((Sprite) null, false);
         }
     }
 
@@ -294,7 +294,7 @@ final class AccountAndGameInputState {
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int roundUpToMultipleOfEight(int param0, byte param1) {
         int var2 = 0;
         int var3 = 0;
         int var2Lifetime1;
@@ -307,7 +307,7 @@ final class AccountAndGameInputState {
           var3 = param0 + var2;
           return var3;
         }
-        AccountAndGameInputState.a(-61, (byte) -98);
+        AccountAndGameInputState.roundUpToMultipleOfEight(-61, (byte) -98);
         var2Lifetime1 = 0;
         if ((param0 & 7) != 0) {
           var2Lifetime1 = 8 - (7 & param0);

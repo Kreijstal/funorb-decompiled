@@ -58,7 +58,7 @@ final class DialogTextMetricsAndLoginReply {
           if (param0 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (MenuPainterAndFontLoadingState.a(-6873, param0)) {
+          if (MenuPainterAndFontLoadingState.hasAtMostOneSetBit(-6873, param0)) {
             stackIn_6_0 = (int)(((long)param1.nextInt() & 4294967295L) * (long)param0 >> 32);
             return stackIn_6_0;
           }

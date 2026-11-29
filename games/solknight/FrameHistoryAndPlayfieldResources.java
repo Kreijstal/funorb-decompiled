@@ -68,7 +68,7 @@ final class FrameHistoryAndPlayfieldResources {
               break;
             }
             if (var4_ref_sd == null) {
-              ClientClockAndMusicLoadingText.a(false);
+              ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               return;
             }
             var5 = var27.readUnsignedByte(255);
@@ -167,15 +167,15 @@ final class FrameHistoryAndPlayfieldResources {
               break;
             }
             if (var6 == null) {
-              ClientClockAndMusicLoadingText.a(false);
+              ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               return;
             }
             var6.field_n = var4;
             var6.unlink(10);
             return;
           }
-          ThreePieceFrameSprites.reportClientError((Throwable) null, "HS1: " + QuickChatPhraseLoader.a(false), 1);
-          ClientClockAndMusicLoadingText.a(false);
+          ThreePieceFrameSprites.reportClientError((Throwable) null, "HS1: " + QuickChatPhraseLoader.formatNetworkPacketDiagnostics(false), 1);
+          ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

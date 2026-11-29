@@ -20,7 +20,7 @@ final class AppletInputAndLoginRandomState extends IntrusiveNode {
         }
     }
 
-    final static Sprite a(int param0, boolean param1, int param2) {
+    final static Sprite createSolidSquareSprite(int param0, boolean param1, int param2) {
         int var5 = SolKnight.field_L ? 1 : 0;
         Sprite var3 = new Sprite(param0, param0);
         int var4 = 0;

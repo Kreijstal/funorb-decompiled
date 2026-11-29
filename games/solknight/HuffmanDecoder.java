@@ -292,7 +292,7 @@ final class HuffmanDecoder {
             var7 = (CharSequence) ((Object) var3.field_ib);
             var4 = FullscreenFocusCanvas.normalizeAccountName(var7, param1 ^ -105);
             if (!var4.equals(var2)) {
-              var3 = (ContactListEntry) (ContactLookupAndLoadingProgress.field_a.a((byte) -9));
+              var3 = (ContactListEntry) (ContactLookupAndLoadingProgress.field_a.nextNodeWithMatchingKey((byte) -9));
               continue;
             }
             break;

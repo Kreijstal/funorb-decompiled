@@ -237,7 +237,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int var9Lifetime1;
         var10 = SolKnight.field_L ? 1 : 0;
         try {
-          var7_int = AccountAndGameInputState.a(param1, (byte) -122);
+          var7_int = AccountAndGameInputState.roundUpToMultipleOfEight(param1, (byte) -122);
           if (null == DirectByteStorage.field_e) {
             DirectByteStorage.field_e = new java.security.SecureRandom();
           }
@@ -385,7 +385,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             ProgressMessageDialog.a((Archive) null, false, (Archive) null, (Archive) null);
           }
           var9Lifetime1 = var18.field_t;
-          ByteArrayPoolSupport.b((byte) 91);
+          ByteArrayPoolSupport.pushRasterState((byte) 91);
           var18.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_a, SoftwareRasterizer.field_d);
           var16 = new Sprite(var9Lifetime1, var9Lifetime1);

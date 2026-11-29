@@ -468,7 +468,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     }
 
     private final void submitLogin(int param0) {
-        if (SharedWidgetThemeAndValidationText.a(-19688) ||
+        if (SharedWidgetThemeAndValidationText.isAccountFlowFlagSet(-19688) ||
           !(0 >= this.field_O.field_i.length()) &&
           !(this.field_L.field_i.length() <= 0)) {
           MusicPatchNode.a(8192, this.field_O.field_i, this.field_L.field_i);

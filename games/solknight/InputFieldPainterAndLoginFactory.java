@@ -40,11 +40,11 @@ final class InputFieldPainterAndLoginFactory implements WidgetRenderer {
           var4Lifetime1 = var9;
           while (var3 > var9) {
             var5 = DelegatingCanvas.field_d[var9];
-            var5.a(8292, 1, 6, 6, 6);
-            var5.b(32767);
+            var5.scaleMeshVertices(8292, 1, 6, 6, 6);
+            var5.computeMeshBoundsIfNeeded(32767);
             var6 = new int[]{var5.field_Q + var5.field_E >> 1, var5.field_m + var5.field_t >> 1, var5.field_G + var5.field_N >> 1};
             LoginFieldRenderer.field_v[var9] = var6;
-            var5.a(-var6[0], -32768, -var6[1], -var6[2]);
+            var5.translateMeshVertices(-var6[0], -32768, -var6[1], -var6[2]);
             var9++;
           }
           return;

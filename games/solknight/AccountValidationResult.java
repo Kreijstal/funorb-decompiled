@@ -10,7 +10,7 @@ final class AccountValidationResult {
     static PcmStreamMixer field_c;
     static boolean field_b;
 
-    final boolean a(boolean param0) {
+    final boolean hasValidationResponse(boolean param0) {
         if (param0) {
           return true;
         }
@@ -26,7 +26,7 @@ final class AccountValidationResult {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean isValidationAccepted(int param0) {
         if (param0 != -15004) {
           this.field_e = (String) null;
           return this.field_g;
@@ -51,7 +51,7 @@ final class AccountValidationResult {
         }
     }
 
-    final void a(boolean param0, byte param1) {
+    final void recordValidationResponse(boolean param0, byte param1) {
         this.field_d = true;
         this.field_g = param0 ? true : false;
         if (param1 != -75) {

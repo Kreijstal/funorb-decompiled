@@ -39,7 +39,7 @@ final class SoundLoadingAndRankingState {
         }
     }
 
-    final static void a(int param0, int param1, AchievementSubmissionQueueSupport param2) {
+    final static void writeClientRecord(int param0, int param1, AchievementSubmissionQueueSupport param2) {
         BitPacketBuffer var3 = null;
         try {
           int var4 = 89 / ((-22 - param1) / 49);

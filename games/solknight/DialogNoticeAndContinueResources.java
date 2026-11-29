@@ -42,7 +42,7 @@ final class DialogNoticeAndContinueResources {
           if (0 == var2) {
             var3_ref_wi = (AsteroidSpritesAndRegistrationHints) (DraggableWidgetContainer.field_J.beginBackward((byte) 51));
             if (var3_ref_wi == null) {
-              ClientClockAndMusicLoadingText.a(!param0);
+              ClientClockAndMusicLoadingText.closeActiveGameConnection(!param0);
               return;
             }
             var4_int = var9.readUnsignedByte(255);
@@ -54,15 +54,15 @@ final class DialogNoticeAndContinueResources {
             }
             var9.position = var9.position + 4;
             if (!var9.verifyCrc32(4)) {
-              ClientClockAndMusicLoadingText.a(false);
+              ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               return;
             }
             var3_ref_wi.unlink(10);
             return;
           }
           if (var2 != 1) {
-            ThreePieceFrameSprites.reportClientError((Throwable) null, "A1: " + QuickChatPhraseLoader.a(false), 1);
-            ClientClockAndMusicLoadingText.a(false);
+            ThreePieceFrameSprites.reportClientError((Throwable) null, "A1: " + QuickChatPhraseLoader.formatNetworkPacketDiagnostics(false), 1);
+            ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
             return;
           }
           var3 = var9.readInt(true);
@@ -75,7 +75,7 @@ final class DialogNoticeAndContinueResources {
             break;
           }
           if (var4 == null) {
-            ClientClockAndMusicLoadingText.a(false);
+            ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
             return;
           }
           var4.unlink(10);

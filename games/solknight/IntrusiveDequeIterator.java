@@ -19,7 +19,7 @@ final class IntrusiveDequeIterator {
             FullscreenCanvasState.field_k = MusicPatchEnvelope.a(480, 0, DialogPhaseAndAppletAudioState.field_c, 640, (byte) -81, 0);
           } else {
             FullscreenCanvasState.field_k = MusicPatch.field_l.enterFullscreen(false);
-            SecondaryNodeHashTable.a(2, param1 + 1);
+            SecondaryNodeHashTable.notifyAppletResize(2, param1 + 1);
           }
           if (null == FullscreenCanvasState.field_k) {
             var2 = 3;
@@ -117,7 +117,7 @@ final class IntrusiveDequeIterator {
         if (param0 == 640) {
           return var2;
         }
-        this.c(19);
+        this.nextDequeNode(19);
         return var2;
     }
 
@@ -223,7 +223,7 @@ final class IntrusiveDequeIterator {
         }
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode nextDequeNode(int param0) {
         IntrusiveNode var2 = this.field_a;
         if (this.field_b.sentinel == var2) {
           this.field_a = null;

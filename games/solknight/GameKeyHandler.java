@@ -151,7 +151,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         }
     }
 
-    final static java.awt.Container a(byte param0) {
+    final static java.awt.Container getAppletHostContainer(byte param0) {
         if (null != QuickChatPhraseLoader.field_a) {
           return (java.awt.Container) ((Object) QuickChatPhraseLoader.field_a);
         }
@@ -218,7 +218,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         return NameSuggestionsPanel.field_M[var4Lifetime1];
     }
 
-    public static void b(int param0) {
+    public static void clearKeyHandlerSupportReferences(int param0) {
         field_e = null;
         if (param0 == 1) {
           field_b = null;

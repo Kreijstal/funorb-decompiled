@@ -64,7 +64,7 @@ final class RegistrationAndAchievementState {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearRegistrationResources(int param0) {
         if (param0 == -23354) {
           field_a = null;
           field_d = null;

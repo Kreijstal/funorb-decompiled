@@ -8,7 +8,7 @@ final class MidiNoteMask extends IntrusiveNode {
     static boolean field_i;
     static PacketBuffer field_h;
 
-    final static FrameTimer e(int param0) {
+    final static FrameTimer createFrameTimer(int param0) {
         if (param0 != -1) {
           field_l = -11;
         }
@@ -216,7 +216,7 @@ final class MidiNoteMask extends IntrusiveNode {
             var4_ref_uh = DelegatingCanvas.field_d[var3];
             var17 = var4_ref_uh;
             var17Lifetime2 = var4_ref_uh;
-            var4_ref_uh.b(32767);
+            var4_ref_uh.computeMeshBoundsIfNeeded(32767);
             SecondaryNodeHashTable.a((byte) 126, var3);
             var5 = var4_ref_uh.field_E + var4_ref_uh.field_Q >> 1;
             var6 = var4_ref_uh.field_t + var4_ref_uh.field_m >> 1;

@@ -17,7 +17,7 @@ final class RandomAccessCacheFile {
         if (ComboAndScoreRowState.field_o == ContentTransitionDialog.field_Z) {
           return SocketConnector.field_d;
         }
-        if (!MenuPainterAndWeaponResources.field_h.a(false)) {
+        if (!MenuPainterAndWeaponResources.field_h.hasValidationResponse(false)) {
           return MenuPainterAndWeaponResources.field_h.getRequestedName(28903);
         }
         if (ContentTransitionDialog.field_Z == PacketBuffer.field_i) {

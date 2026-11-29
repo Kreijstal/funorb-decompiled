@@ -52,7 +52,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           if (var2 == 0) {
             var4_ref_fj = (LevelIntroAndArchiveRecord) (HighscoreMenuResources.field_b.beginBackward((byte) 51));
             if (var4_ref_fj == null) {
-              ClientClockAndMusicLoadingText.a(false);
+              ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               return;
             }
             var5_int = AlphaWidgetContainer.field_O - var9.position;
@@ -80,14 +80,14 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               break;
             }
             if (var5 == null) {
-              ClientClockAndMusicLoadingText.a(false);
+              ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               return;
             }
             var5.unlink(10);
             return;
           }
-          ThreePieceFrameSprites.reportClientError((Throwable) null, "LR1: " + QuickChatPhraseLoader.a(false), 1);
-          ClientClockAndMusicLoadingText.a(false);
+          ThreePieceFrameSprites.reportClientError((Throwable) null, "LR1: " + QuickChatPhraseLoader.formatNetworkPacketDiagnostics(false), 1);
+          ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -186,7 +186,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    public static void b(int param0) {
+    public static void clearImageProducerResources(int param0) {
         if (param0 != 768) {
           Archive var2 = (Archive) null;
           ImageProducerRasterBuffer.loadMusicPatch(-87, 28, (Archive) null);

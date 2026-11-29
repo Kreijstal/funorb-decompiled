@@ -71,7 +71,7 @@ final class ClientProtocolPhaseAndLevelState {
         throw new IllegalStateException();
     }
 
-    final static void b(byte param0) {
+    final static void initializeMenuLabels(byte param0) {
         if (AlphaWidgetContainer.field_I != null) {
           return;
         }

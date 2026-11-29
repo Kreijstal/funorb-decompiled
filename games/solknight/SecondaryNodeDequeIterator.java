@@ -14,7 +14,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     private DualLinkNode field_a;
     private SecondaryNodeDeque field_i;
 
-    public static void a(int param0) {
+    public static void clearDequeIteratorResources(int param0) {
         field_c = null;
         field_g = null;
         field_h = null;

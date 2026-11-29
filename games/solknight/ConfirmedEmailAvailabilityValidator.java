@@ -100,12 +100,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param0.equals(this.field_j)) {
             var3 = ActionLinkButton.getOrStartEmailValidation(param0, -44);
-            if (!var3.a(false)) {
+            if (!var3.hasValidationResponse(false)) {
               stackIn_9_0 = SpriteState.field_u;
               return stackIn_9_0;
             }
             this.field_j = param0;
-            this.field_l = var3.a(-15004);
+            this.field_l = var3.isValidationAccepted(-15004);
           }
           if (!this.field_l) {
             stackIn_14_0 = NameValidationAndGameOverResources.field_f;

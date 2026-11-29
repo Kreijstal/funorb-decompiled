@@ -66,7 +66,7 @@ final class AsyncUrlDownload implements Runnable {
         if (param0) {
           return null;
         }
-        AsyncUrlDownload.a(110);
+        AsyncUrlDownload.clearDownloadSupportReference(110);
         return null;
     }
 
@@ -101,7 +101,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearDownloadSupportReference(int param0) {
         field_j = null;
         if (param0 != -13357) {
           java.applet.Applet var2 = (java.applet.Applet) null;

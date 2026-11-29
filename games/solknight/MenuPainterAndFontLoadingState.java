@@ -9,7 +9,7 @@ final class MenuPainterAndFontLoadingState implements WidgetRenderer {
     private int field_c;
     private BitmapFont field_e;
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasAtMostOneSetBit(int param0, int param1) {
         if (param0 != -6873) {
           field_f = -71;
         }

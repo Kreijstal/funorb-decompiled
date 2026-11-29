@@ -57,7 +57,7 @@ final class MenuPainterAndWeaponResources implements WidgetRenderer {
             break;
           }
           if (var3 == null) {
-            ClientClockAndMusicLoadingText.a(false);
+            ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
             return;
           }
           var4 = var16.readUnsignedByte(255);

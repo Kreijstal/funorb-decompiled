@@ -459,7 +459,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.rebuildGameCanvas(true);
                 Bzip2State.field_e = IntrusiveDeque.createAwtRasterBuffer(DualLinkNode.field_h, BitCountAndViewportState.field_d, (byte) -35, (java.awt.Component) ((Object) EmailFormatValidator.field_q));
                 this.initializeClient(-31680);
-                GameAssetsAndFrameTimerState.field_e = MidiNoteMask.e(-1);
+                GameAssetsAndFrameTimerState.field_e = MidiNoteMask.createFrameTimer(-1);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != DialogMessagePane.field_G) {

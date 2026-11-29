@@ -14,10 +14,10 @@ class IntrusiveNode {
         MenuPainterAndWeaponResources.field_l = param0;
         if (param1 != 10) {
           IntrusiveNode.b((byte) -29);
-          LoginCipherSeedState.a((byte) -120);
+          LoginCipherSeedState.applyScaledAudioVolume((byte) -120);
           return;
         }
-        LoginCipherSeedState.a((byte) -120);
+        LoginCipherSeedState.applyScaledAudioVolume((byte) -120);
     }
 
     public static void clearStaticReferences(int param0) {

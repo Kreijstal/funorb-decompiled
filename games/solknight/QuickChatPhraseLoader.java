@@ -10,7 +10,7 @@ final class QuickChatPhraseLoader {
 
     final QuickChatPhraseDefinition loadQuickChatPhrase(byte param0, int param1) {
         byte[] var4 = null;
-        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_d.a(0, (long)param1));
+        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_d.getCachedValue(0, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -27,18 +27,18 @@ final class QuickChatPhraseLoader {
           var5.decode(new PacketBuffer(var4), false);
           if (32768 <= param1) {
             var5.markExtendedPhraseIds(39);
-            this.field_d.a(87, var5, (long)param1);
+            this.field_d.putUnitWeightValue(87, var5, (long)param1);
             return var5;
           }
-          this.field_d.a(87, var5, (long)param1);
+          this.field_d.putUnitWeightValue(87, var5, (long)param1);
           return var5;
         }
         if (32768 > param1) {
-          this.field_d.a(87, var5, (long)param1);
+          this.field_d.putUnitWeightValue(87, var5, (long)param1);
           return var5;
         }
         var5.markExtendedPhraseIds(39);
-        this.field_d.a(87, var5, (long)param1);
+        this.field_d.putUnitWeightValue(87, var5, (long)param1);
         return var5;
     }
 
@@ -52,7 +52,7 @@ final class QuickChatPhraseLoader {
         field_a = null;
     }
 
-    final static String a(boolean param0) {
+    final static String formatNetworkPacketDiagnostics(boolean param0) {
         String var1;
         int var2;
         int var3;

@@ -49,13 +49,13 @@ abstract class SocketConnector {
     final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
         Sprite[] var6 = new Sprite[9];
         Sprite[] var5 = var6;
-        Sprite dupTemp$0 = AppletInputAndLoginRandomState.a(param2, true, param4);
+        Sprite dupTemp$0 = AppletInputAndLoginRandomState.createSolidSquareSprite(param2, true, param4);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        Sprite dupTemp$1 = AppletInputAndLoginRandomState.a(param2, true, param3);
+        Sprite dupTemp$1 = AppletInputAndLoginRandomState.createSolidSquareSprite(param2, true, param3);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
@@ -65,7 +65,7 @@ abstract class SocketConnector {
         if (param0 == 0) {
           return var5;
         }
-        var6[4] = AppletInputAndLoginRandomState.a(64, true, param0);
+        var6[4] = AppletInputAndLoginRandomState.createSolidSquareSprite(64, true, param0);
         return var5;
     }
 
@@ -135,7 +135,7 @@ abstract class SocketConnector {
               var4 = var3.field_ib;
             }
             if (!var4.equals(var2)) {
-              var3 = (ContactListEntry) (ClientRequestAndFrameState.field_m.a((byte) -9));
+              var3 = (ContactListEntry) (ClientRequestAndFrameState.field_m.nextNodeWithMatchingKey((byte) -9));
               continue;
             }
             break;

@@ -64,7 +64,7 @@ final class StartupMessagesAndFaceOrdering {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStartupSupportReference(int param0) {
         field_a = null;
         if (param0 >= -100) {
           int[] var2 = (int[]) null;

@@ -34,7 +34,7 @@ final class SpriteBackedWidgetStyle {
           this.field_c = param1 ? true : false;
           return this;
         }
-        this.d(-88, 84);
+        this.withStyleColor(-88, 84);
         this.field_c = param1 ? true : false;
         return this;
     }
@@ -63,13 +63,13 @@ final class SpriteBackedWidgetStyle {
             var2_int = MouseWheelInput.field_d.availableBytes(-30119);
             if (var2_int <= 0) {
               if (0 > var2_int) {
-                ClientClockAndMusicLoadingText.a(false);
+                ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
                 return false;
               }
               if (30000L >= GameApplet.b(-1)) {
                 return false;
               }
-              ClientClockAndMusicLoadingText.a(false);
+              ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               return false;
             }
             if (param1 - AlphaWidgetContainer.field_N.position < var2_int) {
@@ -86,7 +86,7 @@ final class SpriteBackedWidgetStyle {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            ClientClockAndMusicLoadingText.a(false);
+            ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
             return false;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -176,7 +176,7 @@ final class SpriteBackedWidgetStyle {
         return -ValidationStatusWidget.field_ab + GameApplet.field_h;
     }
 
-    final SpriteBackedWidgetStyle d(int param0, int param1) {
+    final SpriteBackedWidgetStyle withStyleColor(int param0, int param1) {
         this.field_d = param1;
         if (param0 > -114) {
           SpriteBackedWidgetStyle var4 = (SpriteBackedWidgetStyle) null;

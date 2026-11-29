@@ -74,7 +74,7 @@ final class ActionLinkButton extends InteractiveWidget {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (MenuPainterAndWeaponResources.field_h.a(false) &&
+          if (MenuPainterAndWeaponResources.field_h.hasValidationResponse(false) &&
             !param0.equals(MenuPainterAndWeaponResources.field_h.getRequestedName(28903))) {
             MenuPainterAndWeaponResources.field_h = AccountLinkButton.a(param0, false);
           }

@@ -339,7 +339,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         synchronized (var3) {
           FullscreenFocusCanvas.a(StripedProgressWidget.field_M[param1], param0 + 182, param2);
           RadialSelectorWidget.field_K = PendingScoreSubmission.field_o[param1];
-          LoginCipherSeedState.a((byte) -122);
+          LoginCipherSeedState.applyScaledAudioVolume((byte) -122);
         }
         if (param0 == -96) {
           return;
@@ -490,7 +490,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             OutgoingPacketAndAccountPromptState.field_c.writeCipheredByte(1, -2147483648);
             AccountFeedbackAndFrameHistory.a(0, 0);
           }
-          ClientClockAndMusicLoadingText.a(param0);
+          ClientClockAndMusicLoadingText.closeActiveGameConnection(param0);
           return;
         }
         IntrusiveDeque.detachCanvasInputListeners((byte) 86, EmailFormatValidator.field_q);
@@ -501,7 +501,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           OutgoingPacketAndAccountPromptState.field_c.writeCipheredByte(1, -2147483648);
           AccountFeedbackAndFrameHistory.a(0, 0);
         }
-        ClientClockAndMusicLoadingText.a(param0);
+        ClientClockAndMusicLoadingText.closeActiveGameConnection(param0);
     }
 
     final void updatePointer(int param0, int param1, int param2, UiWidget param3) {

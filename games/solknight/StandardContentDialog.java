@@ -39,7 +39,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
         int var2 = -90 % ((param0 - 58) / 51);
         if (var1.length() == 0) {
-          var1 = RegistrationAgreementPane.a((byte) 127);
+          var1 = RegistrationAgreementPane.getRegistrationAgreementText((byte) 127);
         }
         if (var1.length() == 0) {
           var1 = ClientClockAndMusicLoadingText.field_a;

@@ -48,7 +48,7 @@ final class AccountTimeoutAndPooledRecords {
             stackIn_13_0 = 1;
             return stackIn_13_0;
           }
-          if (!MenuPainterAndWeaponResources.field_h.a(false)) {
+          if (!MenuPainterAndWeaponResources.field_h.hasValidationResponse(false)) {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }

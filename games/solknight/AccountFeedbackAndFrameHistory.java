@@ -47,7 +47,7 @@ final class AccountFeedbackAndFrameHistory {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                ClientClockAndMusicLoadingText.a(false);
+                ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
               }
               OutgoingPacketAndAccountPromptState.field_c.position = 0;
             }

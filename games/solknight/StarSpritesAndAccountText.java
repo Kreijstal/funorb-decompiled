@@ -46,11 +46,11 @@ final class StarSpritesAndAccountText {
     short[] field_H;
     static int field_d;
 
-    private final void a(boolean param0) {
+    private final void setMeshBoundsValid(boolean param0) {
         this.field_f = param0 ? true : false;
     }
 
-    final void b(int param0) {
+    final void computeMeshBoundsIfNeeded(int param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -113,25 +113,25 @@ final class StarSpritesAndAccountText {
         field_P = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void scaleMeshVertices(int param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var7 = SolKnight.field_L ? 1 : 0;
         if (param0 != 8292) {
-          this.a(false);
+          this.setMeshBoundsValid(false);
         }
         for (var6 = 0; var6 < this.field_y; var6++) {
           this.field_n[var6] = (short)(param2 * this.field_n[var6] / param1);
           this.field_q[var6] = (short)(param4 * this.field_q[var6] / param1);
           this.field_z[var6] = (short)(param3 * this.field_z[var6] / param1);
         }
-        this.a(false);
+        this.setMeshBoundsValid(false);
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void translateMeshVertices(int param0, int param1, int param2, int param3) {
         int var6 = SolKnight.field_L ? 1 : 0;
         int var5 = 0;
         if (param1 != -32768) {
-          this.a(56, -36, 64, 112, -90);
+          this.scaleMeshVertices(56, -36, 64, 112, -90);
         }
         while (this.field_y > var5) {
           this.field_n[var5] = (short)(this.field_n[var5] + param0);
@@ -139,7 +139,7 @@ final class StarSpritesAndAccountText {
           this.field_z[var5] = (short)(this.field_z[var5] + param3);
           var5++;
         }
-        this.a(false);
+        this.setMeshBoundsValid(false);
     }
 
     StarSpritesAndAccountText() {

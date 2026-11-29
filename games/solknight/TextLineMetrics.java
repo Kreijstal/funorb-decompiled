@@ -10,7 +10,7 @@ final class TextLineMetrics {
     int field_e;
     static Sprite[] field_d;
 
-    final static void a(int param0, String param1, String param2) {
+    final static void replaceLoginPanel(int param0, String param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -110,7 +110,7 @@ final class TextLineMetrics {
     final static void b(int param0) {
         AchievementSubmissionQueueSupport var1 = (AchievementSubmissionQueueSupport) (IntrusiveNode.field_b.beginBackward((byte) 51));
         if (var1 == null) {
-          ClientClockAndMusicLoadingText.a(false);
+          ClientClockAndMusicLoadingText.closeActiveGameConnection(false);
           return;
         }
         BitPacketBuffer var2 = AlphaWidgetContainer.field_N;

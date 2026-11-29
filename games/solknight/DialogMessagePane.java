@@ -3218,7 +3218,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearDialogMessageResources(byte param0) {
         try {
           field_D = null;
           if (param0 >= -77) {

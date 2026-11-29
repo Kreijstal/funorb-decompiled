@@ -171,7 +171,7 @@ final class ByteArrayPoolSupport {
         return new byte[param0];
     }
 
-    final static void b(byte param0) {
+    final static void pushRasterState(byte param0) {
         if (param0 != 91) {
           ByteArrayPoolSupport.acquireByteArray(112, -6);
         }
@@ -183,7 +183,7 @@ final class ByteArrayPoolSupport {
         AccountTimeoutAndPooledRecords.field_a.addFirst(var1, param0 - 7135);
     }
 
-    public static void a(byte param0) {
+    public static void clearBytePoolReferences(byte param0) {
         if (param0 != -108) {
           Sprite var2 = (Sprite) null;
           ByteArrayPoolSupport.a(88, 111, 27, -112, 11, (Sprite) null);

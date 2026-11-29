@@ -19,7 +19,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.advanceDialogAnimation(1784)) {
             var3.unlink(10);
           }
-          var3 = (ModalDialog) (var2.c(122));
+          var3 = (ModalDialog) (var2.nextDequeNode(122));
         }
         this.field_G = (UiWidget) ((Object) this.getTopOpenDialog((byte) 115));
     }
@@ -46,7 +46,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.field_J) {
             return var3.getFocusedChild((byte) -48);
           }
-          var3 = (ModalDialog) (var2.c(param0 ^ 113));
+          var3 = (ModalDialog) (var2.nextDequeNode(param0 ^ 113));
         }
         return null;
     }
@@ -73,7 +73,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         ModalDialog var3 = (ModalDialog) (var2.beginBackward((byte) 109));
         while (var3 != null) {
           var3.field_J = false;
-          var3 = (ModalDialog) (var2.c(117));
+          var3 = (ModalDialog) (var2.nextDequeNode(117));
         }
         if (param0 != 1) {
           field_I = (String[]) null;
@@ -111,7 +111,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.field_J) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.c(121));
+          var3 = (ModalDialog) (var2.nextDequeNode(121));
         }
         return null;
     }
@@ -124,7 +124,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.snapDialogAnimation((byte) 124)) {
             var3.unlink(10);
           }
-          var3 = (ModalDialog) (var2.c(119));
+          var3 = (ModalDialog) (var2.nextDequeNode(119));
         }
         if (!param0) {
           this.field_L = (IntrusiveDeque) null;

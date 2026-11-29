@@ -199,15 +199,15 @@ public final class SolKnight extends NetworkGameClient {
           SolKnight.clearGameStaticResources(2325);
           MenuAndCacheResources.clearStaticReferences(25850);
           FullscreenAndPlanetResources.clearStaticReferences(3327);
-          GameKeyHandler.b(1);
+          GameKeyHandler.clearKeyHandlerSupportReferences(1);
           AchievementArchiveAndSessionState.clearStaticReferences(-5045);
-          RegistrationAndArchiveErrorText.a((byte) 113);
+          RegistrationAndArchiveErrorText.clearRegistrationAndArchiveText((byte) 113);
           NameValidationAndGameOverResources.clearStaticReferences((byte) -40);
           NetworkGameClient.clearStaticReferences((byte) -99);
           ClientException.resetStaticState((byte) 125);
           GameApplet.d((byte) -41);
-          AsyncUrlDownload.a(-13357);
-          MouseWheelInput.b(18609);
+          AsyncUrlDownload.clearDownloadSupportReference(-13357);
+          MouseWheelInput.clearInputAndConnectionReferences(18609);
           SoftwareRasterizer.clearStaticReferences();
           Archive.clearStaticReferences(-127);
           BitmapFont.clearStaticReferences();
@@ -222,7 +222,7 @@ public final class SolKnight extends NetworkGameClient {
           ReconnectAndVictoryState.resetStaticState(true);
           LoginOptionsAndTextSupport.resetStaticState(-11709);
           AccountReplyAndRasterState.clearStaticReferences(0);
-          RegistrationAndAchievementState.a(-23354);
+          RegistrationAndAchievementState.clearRegistrationResources(-23354);
           RegistrationTextAndFrameState.clearStaticReferences(99);
           DialogLayoutAndTextState.clearStaticReferences(false);
           FrameTimer.clearDeclaredStaticReferences(0);
@@ -257,7 +257,7 @@ public final class SolKnight extends NetworkGameClient {
           GzipDecompressor.clearStaticReferences(false);
           ArchiveSource.resetStaticState(8355711);
           FrameHistoryAndPlayfieldResources.resetStaticState((byte) 127);
-          LevelResultsAndNameSuggestionResources.a(false);
+          LevelResultsAndNameSuggestionResources.clearLevelResultsResources(false);
           ConnectionLostAndAchievementResources.clearStaticReferences(1731);
           ModalDialogHost.clearStaticReferences((byte) 30);
           AccountCreationResultPanel.discardDeclaredStaticReferences(6);
@@ -282,7 +282,7 @@ public final class SolKnight extends NetworkGameClient {
           AudioSetupAndPasswordText.clearStaticReferences(37);
           ResultsAndAccountStatusState.clearStaticReferences(true);
           FiringInstructions.clearFiringInstructionText(-15180);
-          LoginCipherSeedState.a(4);
+          LoginCipherSeedState.clearLoginCipherSeedReference(4);
           AppletFocusAndLocalizedStatus.clearStaticReferences(-2);
           LoginCredentialType.clearStaticReferences(-55);
           PendingAchievementNotice.resetStaticState((byte) 74);
@@ -296,7 +296,7 @@ public final class SolKnight extends NetworkGameClient {
           DiskArchiveRequest.releaseDeclaredStaticReferences(80);
           CachedArchiveSource.clearStaticReferences((byte) 0);
           RandomAccessCacheFile.resetStaticState(119);
-          StartupMessagesAndFaceOrdering.a(-126);
+          StartupMessagesAndFaceOrdering.clearStartupSupportReference(-126);
           ArchiveRequest.clearDeclaredStaticReferences(-106);
           ArchiveDiskAndBenefitsResources.clearStaticReferences((byte) -104);
           FullscreenStatusDialog.discardDeclaredStaticReferences(-1);
@@ -307,7 +307,7 @@ public final class SolKnight extends NetworkGameClient {
           StarSpritesAndAccountText.resetStaticState(-18662);
           FullscreenTimeoutAndFrameRate.clearFullscreenAndQuitText(false);
           ScoreRowAndAchievementSprites.clearStaticReferences((byte) 58);
-          SharedWidgetThemeAndValidationText.a((byte) -102);
+          SharedWidgetThemeAndValidationText.clearWidgetValidationResources((byte) -102);
           AccountNameAlphabetAndSuggestions.clearStaticReferences(-24856);
           MenuSelectionAndLevelParameters.clearStaticReferences((byte) -95);
           SoundLoadingAndRankingState.clearStaticReferences(95);
@@ -321,7 +321,7 @@ public final class SolKnight extends NetworkGameClient {
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences((byte) -37);
           AccountResponseAndMenuMessages.clearDeclaredStaticReferences(7);
-          ByteArrayPoolSupport.a((byte) -108);
+          ByteArrayPoolSupport.clearBytePoolReferences((byte) -108);
           AccountRequestPhaseState.clearStaticReferences(50);
           MenuPainterAndWeaponResources.clearStaticReferences(false);
           StatefulWidgetTheme.clearDeclaredStaticReferences(1);
@@ -345,13 +345,13 @@ public final class SolKnight extends NetworkGameClient {
           SocketConnector.b(100);
           ProxyAuthenticationRequiredException.clearStaticReferences(-107);
           NanoFrameTimer.clearStaticReferences(-108);
-          ImageProducerRasterBuffer.b(768);
+          ImageProducerRasterBuffer.clearImageProducerResources(768);
           DisplayMode.clearStaticReferences(1);
           MidiNoteMask.clearDeclaredStaticReferences(-120);
           WhirlpoolHasher.clearStaticReferences(-18120);
           MusicPatch.a((byte) 124);
           MusicPatchEnvelope.a(-6960);
-          LabeledWidgetContainer.d((byte) -61);
+          LabeledWidgetContainer.clearLabeledWidgetResources((byte) -61);
           ValidatedTextField.clearStaticReferences((byte) -80);
           EditableTextField.releaseDeclaredStaticReferences(106);
           ContentTransitionDialog.clearStaticReferences((byte) 87);
@@ -381,7 +381,7 @@ public final class SolKnight extends NetworkGameClient {
           ProxySocketConnector.clearStaticReferences(-25904);
           ContactLookupAndLoadingProgress.clearStaticReferences(-15739);
           NodeHashTableIterator.clearStaticReferences(5);
-          SecondaryNodeDequeIterator.a(0);
+          SecondaryNodeDequeIterator.clearDequeIteratorResources(0);
           LeaderboardTable.clearStaticReferences((byte) -114);
           PendingScoreSubmission.clearStaticReferences(false);
           LogoSpriteAndProjectionState.resetStaticState(true);
@@ -402,14 +402,14 @@ public final class SolKnight extends NetworkGameClient {
           AccountValidationResult.clearStaticReferences(true);
           ClientProtocolPhaseAndLevelState.clearStaticReferences((byte) 15);
           NameSuggestionAndMenuLayoutState.clearStaticReferences((byte) -116);
-          DialogMessagePane.a((byte) -127);
+          DialogMessagePane.clearDialogMessageResources((byte) -127);
           LoginRetryAndKeyboardState.clearStaticReferences((byte) -115);
           UsernameLoginCredentials.clearStaticReferences(2113536);
           AlternateUsernameLoginCredentials.d(20364);
           EmailLoginCredentials.clearStaticReferences(22174);
           FullscreenNoticeType.clearStaticReferences(0);
           LevelIntroAndArchiveRecord.clearDeclaredStaticReferences(-13);
-          ClientRequestAndFrameState.a(-53);
+          ClientRequestAndFrameState.clearClientRequestResources(-53);
           AsteroidSpritesAndRegistrationHints.clearStaticGameAndAccountResources(-26923);
           ComboAndFullscreenStatusState.clearStaticReferences(false);
           SpriteBackedWidgetStyle.clearStaticReferences((byte) 119);
@@ -481,7 +481,7 @@ public final class SolKnight extends NetworkGameClient {
         int var3_intLifetime1Lifetime1;
         var16 = field_L ? 1 : 0;
         try {
-          ClientProtocolPhaseAndLevelState.b((byte) -128);
+          ClientProtocolPhaseAndLevelState.initializeMenuLabels((byte) -128);
           if (null != AccountServiceResult.field_g) {
             if (AchievementArchiveAndSessionState.field_d.ensureIndexLoaded((byte) -121) &&
               AchievementArchiveAndSessionState.field_d.tryLoadGroupByName(2, "basic")) {
@@ -691,7 +691,7 @@ public final class SolKnight extends NetworkGameClient {
           var7.drawScaledAveraged(0, 0, var8 * var7.field_q / var7.field_r, var8);
           var12 = var10 * IntrusiveNodeHashTable.field_f[0].field_r / IntrusiveNodeHashTable.field_f[0].field_q;
           IntrusiveNodeHashTable.field_f[0].drawScaledAveraged(var7.field_q * var8 / var7.field_r + 8, -var12 + var8 >> 1, var10, var12);
-          AccountAndGameInputState.a(var11, false);
+          AccountAndGameInputState.setMenuTitleSprite(var11, false);
           var13 = BufferedSocket.field_b.field_m;
           FrameHistoryAndPlayfieldResources.field_a = new Sprite(var13, var13);
           FrameHistoryAndPlayfieldResources.field_a.bindAsRenderTarget();
@@ -1181,10 +1181,10 @@ public final class SolKnight extends NetworkGameClient {
           var21 = DialogLayoutAndTextState.a(var20, 0);
           var22 = DialogLayoutAndTextState.a(var21, 0);
           var23 = DialogLayoutAndTextState.a(var22, 0);
-          var24 = ProgressDialog.a(var12.field_r - var20.field_r, var20, 0, 0, 0, 0);
-          var25 = ProgressDialog.a(0, var21, var41.field_q - var21.field_q, 0, 0, 0);
-          var26 = ProgressDialog.a(0, var22, 0, 0, 0, var42.field_r - var22.field_r);
-          var27 = ProgressDialog.a(0, var23, 0, var43.field_q - var23.field_q, 0, 0);
+          var24 = ProgressDialog.copySpriteWithAdjustedBounds(var12.field_r - var20.field_r, var20, 0, 0, 0, 0);
+          var25 = ProgressDialog.copySpriteWithAdjustedBounds(0, var21, var41.field_q - var21.field_q, 0, 0, 0);
+          var26 = ProgressDialog.copySpriteWithAdjustedBounds(0, var22, 0, 0, 0, var42.field_r - var22.field_r);
+          var27 = ProgressDialog.copySpriteWithAdjustedBounds(0, var23, 0, var43.field_q - var23.field_q, 0, 0);
           var28 = GuestPlayConfirmationForm.copySpriteRegion(var16, 30, 0, 0, var40[1].field_t, var40[1].field_t);
           var29 = DialogLayoutAndTextState.a(var28, 0);
           var30 = DialogLayoutAndTextState.a(var29, 0);

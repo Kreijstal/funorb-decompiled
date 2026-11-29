@@ -43,14 +43,14 @@ final class SharedWidgetThemeAndValidationText {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isAccountFlowFlagSet(int param0) {
         if (param0 != -19688) {
           field_c = (String) null;
         }
         return RegistrationAndAchievementState.field_b;
     }
 
-    public static void a(byte param0) {
+    public static void clearWidgetValidationResources(byte param0) {
         if (param0 != -102) {
           String var2 = (String) null;
           SharedWidgetThemeAndValidationText.reverseString(-97, (String) null);

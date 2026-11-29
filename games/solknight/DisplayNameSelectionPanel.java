@@ -245,7 +245,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             return;
           }
           if (param3 == this.field_I) {
-            ContactLookupAndLoadingProgress.a((byte) 119);
+            ContactLookupAndLoadingProgress.showBlankLoginPanel((byte) 119);
             return;
           }
           if (param3 != this.field_J) {

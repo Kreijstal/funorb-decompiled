@@ -289,30 +289,30 @@ final class MenuScreen {
                         }
                       } else {
                         if (this.field_f.c((byte) 11)) {
-                          AccountAndGameInputState.a((byte) -88, 0);
+                          AccountAndGameInputState.setSoundVolume((byte) -88, 0);
                         }
                         if (this.field_f.e(12542)) {
-                          AccountAndGameInputState.a((byte) -52, 256);
+                          AccountAndGameInputState.setSoundVolume((byte) -52, 256);
                         }
                         if (this.field_f.a(65)) {
                           var5 = 64 + (LoginCredentialType.field_a + 9);
                           var6 = 8 + (-var5 + (this.a(param2, -3) + this.a(param2, (byte) 55)) >> 1) + LoginCredentialType.field_a;
                           var7 = -var6 + PacketBuffer.field_j << 2;
                           if (0 >= var7) {
-                            AccountAndGameInputState.a((byte) -86, 0);
+                            AccountAndGameInputState.setSoundVolume((byte) -86, 0);
                           } else {
                             if (256 <= var7) {
-                              AccountAndGameInputState.a((byte) -82, 256);
+                              AccountAndGameInputState.setSoundVolume((byte) -82, 256);
                             } else {
-                              AccountAndGameInputState.a((byte) -97, var7);
+                              AccountAndGameInputState.setSoundVolume((byte) -97, var7);
                             }
                           }
                         }
                         if (this.field_f.c(0)) {
-                          EmailValidationError.a(121);
+                          EmailValidationError.decreaseSoundVolumeStep(121);
                         }
                         if (this.field_f.e((byte) -57)) {
-                          ProxyAuthenticationRequiredException.b((byte) -39);
+                          ProxyAuthenticationRequiredException.increaseSoundVolumeStep((byte) -39);
                         }
                       }
                     }
@@ -781,7 +781,7 @@ final class MenuScreen {
         if (this.field_d == 0 ||
           this.field_d == 1) {
           AccountAndGameInputState.a(false, param0 ^ 577);
-          ClientClockAndMusicLoadingText.a(-75, -128, PacketBuffer.field_j);
+          ClientClockAndMusicLoadingText.updateRegisteredDialogBounds(-75, -128, PacketBuffer.field_j);
         }
         if (!FrameHistoryAndPlayfieldResources.field_e &&
           PacketBuffer.field_j != -1) {
@@ -1221,7 +1221,7 @@ final class MenuScreen {
 
     final static void b(int param0) {
         String var2 = (String) null;
-        TextLineMetrics.a(-88, SocketConnector.field_d, (String) null);
+        TextLineMetrics.replaceLoginPanel(-88, SocketConnector.field_d, (String) null);
         if (param0 > -98) {
           MenuScreen.a(-121, 32, 65);
         }
