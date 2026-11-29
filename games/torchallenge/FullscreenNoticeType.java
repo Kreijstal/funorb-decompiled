@@ -14,7 +14,7 @@ final class FullscreenNoticeType {
     static boolean[][][] field_j;
     static int[][] field_k;
 
-    final static int b(int param0) {
+    final static int getMouseIdleTicks(int param0) {
         if (param0 != -10365) {
           field_h = (LogoMeshMaterial[]) null;
           return DialogMessagePane.field_L;
@@ -114,7 +114,7 @@ final class FullscreenNoticeType {
             SectorCacheStore.field_f.bindAsTarget(119);
             WeightedLruCache.field_i = true;
           }
-          SoftwareRasterizer.saveClip(vd.field_e);
+          SoftwareRasterizer.saveClip(PreviewAndSpriteDecodeState.field_e);
           SoftwareRasterizer.intersectClip(var21, param0, var22, param9);
           if (2 != param1) {
             var16.drawScaled(var20, param7, var18, var16.fullHeight);
@@ -138,7 +138,7 @@ final class FullscreenNoticeType {
               }
             }
           }
-          SoftwareRasterizer.restoreClip(vd.field_e);
+          SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
           return;
         }
         if (!param6) {
@@ -191,7 +191,7 @@ final class FullscreenNoticeType {
             SectorCacheStore.field_f.bindAsTarget(119);
             WeightedLruCache.field_i = true;
           }
-          SoftwareRasterizer.saveClip(vd.field_e);
+          SoftwareRasterizer.saveClip(PreviewAndSpriteDecodeState.field_e);
           SoftwareRasterizer.intersectClip(var21Lifetime1, param0, var22Lifetime1, param9);
           if (2 != param1) {
             var16.drawScaled(var20Lifetime1, param7, var18Lifetime1, var16.fullHeight);
@@ -215,7 +215,7 @@ final class FullscreenNoticeType {
               }
             }
           }
-          SoftwareRasterizer.restoreClip(vd.field_e);
+          SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
           return;
         }
         if (param6) {
@@ -268,7 +268,7 @@ final class FullscreenNoticeType {
           SectorCacheStore.field_f.bindAsTarget(119);
           WeightedLruCache.field_i = true;
         }
-        SoftwareRasterizer.saveClip(vd.field_e);
+        SoftwareRasterizer.saveClip(PreviewAndSpriteDecodeState.field_e);
         SoftwareRasterizer.intersectClip(var21Lifetime2, param0, var22Lifetime2, param9);
         if (2 != param1) {
           var16.drawScaled(var20Lifetime2, param7, var18Lifetime2, var16.fullHeight);
@@ -292,7 +292,7 @@ final class FullscreenNoticeType {
             }
           }
         }
-        SoftwareRasterizer.restoreClip(vd.field_e);
+        SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
         return;
     }
 
@@ -315,11 +315,11 @@ final class FullscreenNoticeType {
         return 1 + param1;
     }
 
-    final static void a(int param0, boolean param1, boolean param2) {
+    final static void drawDialogsOverStartupBackground(int param0, boolean param1, boolean param2) {
         if (param1) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.width, SoftwareRasterizer.height, 0, 192);
           if (param0 != 0) {
-            FullscreenNoticeType.a(80, true, false);
+            FullscreenNoticeType.drawDialogsOverStartupBackground(80, true, false);
             LoadingDialogAndSpriteEffects.drawDialogLayers(param1, false);
             return;
           }
@@ -328,7 +328,7 @@ final class FullscreenNoticeType {
         }
         SoftwareRasterizer.clearRaster();
         if (param0 != 0) {
-          FullscreenNoticeType.a(80, true, false);
+          FullscreenNoticeType.drawDialogsOverStartupBackground(80, true, false);
           LoadingDialogAndSpriteEffects.drawDialogLayers(param1, false);
           return;
         }

@@ -10,7 +10,7 @@ final class RasterStateAndInterfaceResources {
     static Sprite[][] field_f;
     static QuickChatPhraseArchive field_a;
 
-    final static void b(byte param0) {
+    final static void popRasterState(byte param0) {
         SavedRasterState var1 = (SavedRasterState) (ValidatedTextField.field_db.pollLast((byte) -112));
         if (var1 == null) {
           throw new IllegalStateException();
@@ -24,7 +24,7 @@ final class RasterStateAndInterfaceResources {
         CheckboxRenderer.field_k.addLast(var1, param0 - 26);
     }
 
-    public static void a(byte param0) {
+    public static void clearInterfaceResources(byte param0) {
         field_a = null;
         field_b = (int[][][]) null;
         field_e = null;

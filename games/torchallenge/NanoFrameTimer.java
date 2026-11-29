@@ -131,13 +131,13 @@ final class NanoFrameTimer extends FrameTimer {
         if (param0 != 0) {
           NanoFrameTimer.pollArchiveConnections(0);
           wf.field_i.pollArchiveSources((byte) -120);
-          if (!gb.field_d.pollNetwork(-59)) {
+          if (!ArchiveAndInterfaceSupport.field_d.pollNetwork(-59)) {
             return RichTextWidget.pollArchiveConnection((byte) 35);
           }
           return 0;
         }
         wf.field_i.pollArchiveSources((byte) -120);
-        if (!gb.field_d.pollNetwork(-59)) {
+        if (!ArchiveAndInterfaceSupport.field_d.pollNetwork(-59)) {
           return RichTextWidget.pollArchiveConnection((byte) 35);
         }
         return 0;

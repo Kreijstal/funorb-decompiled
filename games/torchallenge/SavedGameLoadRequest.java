@@ -14,7 +14,7 @@ final class SavedGameLoadRequest extends IntrusiveNode {
     static SavedGameLoadRequest field_l;
     static boolean field_m;
 
-    final static boolean a(String param0, boolean param1, String param2, int param3, AccountRegistrationPanel param4, int param5, String param6) {
+    final static boolean beginAccountRegistration(String param0, boolean param1, String param2, int param3, AccountRegistrationPanel param4, int param5, String param6) {
         AccountCreationResultPanel var7 = null;
         RuntimeException var7_ref = null;
         String var8 = null;
@@ -35,7 +35,7 @@ final class SavedGameLoadRequest extends IntrusiveNode {
           }
           if (param3 != 193) {
             var8 = (String) null;
-            SavedGameLoadRequest.a((String) null, false, (String) null, -40, (AccountRegistrationPanel) null, -123, (String) null);
+            SavedGameLoadRequest.beginAccountRegistration((String) null, false, (String) null, -40, (AccountRegistrationPanel) null, -123, (String) null);
           }
           var9 = new AccountCreationResultPanel(LoginCredentials.field_b, param4);
           var7 = var9;
@@ -49,7 +49,7 @@ final class SavedGameLoadRequest extends IntrusiveNode {
           PacketBuffer.field_j = param2;
           cj.field_d = param1;
           GameScreen.field_h = null;
-          WidgetStyleLayer.field_a = qc.field_i;
+          WidgetStyleLayer.field_a = InterfaceAndGamePacketState.field_i;
           ArchiveNetworkClient.field_m = param0;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

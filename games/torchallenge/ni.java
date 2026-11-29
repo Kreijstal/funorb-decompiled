@@ -329,7 +329,7 @@ final class ni {
         try {
           var5 = (HighscoreSubmission) (wf.field_g.first((byte) 113));
           while (var5 != null) {
-            ul.writeHighscoreSubmission(-18261, var5, param0);
+            AchievementPopupEntry.writeHighscoreSubmission(-18261, var5, param0);
             var5 = (HighscoreSubmission) (wf.field_g.next(-270));
           }
           var6 = (HighscoreQuery) (LevelResultSubmission.field_t.first((byte) 122));

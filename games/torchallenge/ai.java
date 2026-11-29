@@ -3,7 +3,7 @@
  */
 final class ai {
     static int field_a;
-    static ca field_b;
+    static HuffmanDecoder field_b;
     static int field_c;
     static int field_d;
 
@@ -16,16 +16,16 @@ final class ai {
           param1 = param1 & 8191;
           if (4096 <= param1) {
             if (param1 < 6144) {
-              stackIn_19_0 = -k.field_d[-4096 + param1];
+              stackIn_19_0 = -QuickChatFieldType.field_d[-4096 + param1];
             } else {
-              stackIn_19_0 = -k.field_d[-param1 + 8192];
+              stackIn_19_0 = -QuickChatFieldType.field_d[-param1 + 8192];
             }
             return stackIn_19_0;
           }
           if (2048 > param1) {
-            stackIn_15_0 = k.field_d[param1];
+            stackIn_15_0 = QuickChatFieldType.field_d[param1];
           } else {
-            stackIn_15_0 = k.field_d[4096 - param1];
+            stackIn_15_0 = QuickChatFieldType.field_d[4096 - param1];
           }
           return stackIn_15_0;
         }
@@ -33,16 +33,16 @@ final class ai {
         param1 = param1 & 8191;
         if (4096 <= param1) {
           if (param1 < 6144) {
-            stackIn_9_0 = -k.field_d[-4096 + param1];
+            stackIn_9_0 = -QuickChatFieldType.field_d[-4096 + param1];
           } else {
-            stackIn_9_0 = -k.field_d[-param1 + 8192];
+            stackIn_9_0 = -QuickChatFieldType.field_d[-param1 + 8192];
           }
           return stackIn_9_0;
         }
         if (2048 > param1) {
-          stackIn_5_0 = k.field_d[param1];
+          stackIn_5_0 = QuickChatFieldType.field_d[param1];
         } else {
-          stackIn_5_0 = k.field_d[4096 - param1];
+          stackIn_5_0 = QuickChatFieldType.field_d[4096 - param1];
         }
         return stackIn_5_0;
     }

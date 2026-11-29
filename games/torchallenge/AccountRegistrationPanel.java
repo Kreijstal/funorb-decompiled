@@ -5,7 +5,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private InteractiveWidget field_Z;
     private ValidatedTextField field_K;
     static int[] field_T;
-    static k field_O;
+    static QuickChatFieldType field_O;
     NameSuggestionsPanel field_L;
     private ValidatedTextField field_X;
     static String[][] field_bb;
@@ -78,10 +78,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_S.field_v);
         } catch (NumberFormatException numberFormatException) {
         }
-        return SavedGameLoadRequest.a(this.field_Q.field_v, this.field_W.field_D, this.field_X.field_v, 193, this, var2, this.field_cb.field_v);
+        return SavedGameLoadRequest.beginAccountRegistration(this.field_Q.field_v, this.field_W.field_D, this.field_X.field_v, 193, this, var2, this.field_cb.field_v);
     }
 
-    final static CoverageBitmapFont a(int param0, ResourceArchive param1, int param2, ResourceArchive param3, byte param4) {
+    final static CoverageBitmapFont loadDecodedGlyphFontById(int param0, ResourceArchive param1, int param2, ResourceArchive param3, byte param4) {
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_2_0 = null;
         Object stackIn_5_0 = null;
@@ -98,7 +98,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             return stackIn_2_0;
           }
           if (SpriteLoader.decodeSpriteSheetFromArchive(param4 ^ 229, param1, param0, param2)) {
-            stackIn_7_0 = gb.createBitmapFontFromDecodedGlyphs(param4 ^ -28934, param3.getFile(param0, param2, param4 - 69));
+            stackIn_7_0 = ArchiveAndInterfaceSupport.createBitmapFontFromDecodedGlyphs(param4 ^ -28934, param3.getFile(param0, param2, param4 - 69));
             return stackIn_7_0;
           }
           stackIn_5_0 = null;
@@ -136,13 +136,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         field_O = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8, int param9) {
+    final static void repositionActiveSoundLoop(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8, int param9) {
         if (!(ub.field_n < 0)) {
           return;
         }
         ub.field_n = param4;
         if (param8 != -72) {
-          AccountRegistrationPanel.a(-29, 81, -13, -54, 74, -112, 103, -2, (byte) -114, 60);
+          AccountRegistrationPanel.repositionActiveSoundLoop(-29, 81, -13, -54, 74, -112, 103, -2, (byte) -114, 60);
         }
         int var10 = ContactEntry.getDistanceAttenuatedVolume(param3, param0, param6, param2, -65, param7, param1, param9);
         int var11 = ProxyAuthenticationRequiredException.computeTowerStereoPan(param9, false, param7, param6, param0);
@@ -169,7 +169,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           if (param0) {
             var8 = (ResourceArchive) null;
-            AccountRegistrationPanel.a(88, (ResourceArchive) null, -8, (ResourceArchive) null, (byte) -28);
+            AccountRegistrationPanel.loadDecodedGlyphFontById(88, (ResourceArchive) null, -8, (ResourceArchive) null, (byte) -28);
           }
           stackIn_3_0 = this.addLabeledFieldWithValidationMessage(35, 125, param5, param2, param1, param4, param3);
           return stackIn_3_0;
@@ -316,11 +316,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static hb[] j(int param0) {
+    final static LoginMethodPreference[] getLoginMethodPreferences(int param0) {
         if (param0 != 1) {
-          return (hb[]) null;
+          return (LoginMethodPreference[]) null;
         }
-        return new hb[]{LoopingSoundAndInputSupport.field_e, UiComponent.field_x, ki.field_b};
+        return new LoginMethodPreference[]{LoopingSoundAndInputSupport.field_e, UiComponent.field_x, ki.field_b};
     }
 
     private final String getLinkCloseMarkup(byte param0) {
@@ -474,7 +474,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_cb.field_r = SecondaryNodeDeque.field_c;
         this.field_P.field_r = GameScreen.field_d;
         this.field_X.field_r = vl.field_c;
-        this.field_K.field_r = bi.field_c;
+        this.field_K.field_r = TowerEntityRenderState.field_c;
         this.field_S.field_r = SecondaryNodeDeque.field_d;
         this.field_W.field_r = AccountInputValue.field_c;
         this.field_Q.setFieldValidator(-27997, new AccountNameAvailabilityValidator(this.field_Q));
@@ -529,7 +529,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.setBounds((byte) 122, 0, var3 - (-55 - var6), 496, 0);
     }
 
-    final static void k(int param0) {
+    final static void initializeLogoShadingTable(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -615,7 +615,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void scaleRasterBrightness(int param0, boolean param1) {
         if (null == RichTextLayout.field_q) {
           RichTextLayout.field_q = new Sprite(1, 1);
         }
@@ -639,6 +639,6 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         field_M = new int[][][]{new int[][]{new int[]{-175, 100, 1}, new int[]{395, 100, -1}}, new int[][]{new int[]{-75, 55, -1}, new int[]{465, 55, 1}}, new int[][]{new int[]{-75, 90, -1}, new int[]{430, 90, 1}}};
         field_bb = new String[][]{new String[]{"In a monastery..."}, new String[]{"Three young trainee monks listen to their master.", "To complete their training,"}, new String[]{"each must ascend six towers.", "The towers are guarded"}, new String[]{"by mythical creatures,", "and three master monks", "who must be fought in turn."}, new String[]{"And so, our three young heroes set out on their journey..."}};
         field_Y = "Suggested names: ";
-        field_O = new k(1, 2, 2, 0);
+        field_O = new QuickChatFieldType(1, 2, 2, 0);
     }
 }

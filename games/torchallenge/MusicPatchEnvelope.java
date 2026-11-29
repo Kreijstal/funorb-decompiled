@@ -19,10 +19,10 @@ final class MusicPatchEnvelope {
 
     final static java.awt.Canvas getActiveCanvas(int param0) {
         if (param0 > 26) {
-          return null != gi.field_d ? (java.awt.Canvas) ((Object) gi.field_d) : LabeledWidgetContainer.field_P;
+          return null != AppletAndFullscreenState.field_d ? (java.awt.Canvas) ((Object) AppletAndFullscreenState.field_d) : LabeledWidgetContainer.field_P;
         }
         MusicPatchEnvelope.getActiveCanvas(81);
-        return null != gi.field_d ? (java.awt.Canvas) ((Object) gi.field_d) : LabeledWidgetContainer.field_P;
+        return null != AppletAndFullscreenState.field_d ? (java.awt.Canvas) ((Object) AppletAndFullscreenState.field_d) : LabeledWidgetContainer.field_P;
     }
 
     public static void a(boolean param0) {

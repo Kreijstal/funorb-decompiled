@@ -101,7 +101,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             ResizableModalDialog.field_Z = param3;
           }
           if (param3 < ClientTimingAndPlayback.field_d) {
-            pi.field_e = param3;
+            GameProgressAndPlayerNameSupport.field_e = param3;
           }
           BufferedCacheFile.field_p[PcmOutputWorker.field_c] = param0;
           if (param2 != 27715) {
@@ -117,8 +117,8 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           }
           var7 = stackIn_13_0;
           ProxyAuthenticationRequiredException.field_b[PcmOutputWorker.field_c] = var7;
-          if (var7 < pi.field_e) {
-            pi.field_e = var7;
+          if (var7 < GameProgressAndPlayerNameSupport.field_e) {
+            GameProgressAndPlayerNameSupport.field_e = var7;
           }
           PcmOutputWorker.field_c = PcmOutputWorker.field_c + 1;
           if (ResizableModalDialog.field_Z < var7) {

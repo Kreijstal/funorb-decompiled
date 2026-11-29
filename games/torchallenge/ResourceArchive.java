@@ -530,7 +530,7 @@ final class ResourceArchive {
             stackIn_34_0 = var11_ref_RuntimeException;
             stackIn_34_1 = new StringBuilder();
             stackIn_35_2 = (param2 != null);
-            throw oj.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param3).append(" ").append(var9.length).append(" ").append(k.computeCrc32Prefix(var9, var9.length, 0)).append(" ").append(k.computeCrc32Prefix(var9, -2 + var9.length, 0)).append(" ").append(this.field_l.field_t[param3]).append(" ").append(this.field_l.field_k).toString());
+            throw oj.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param3).append(" ").append(var9.length).append(" ").append(QuickChatFieldType.computeCrc32Prefix(var9, var9.length, 0)).append(" ").append(QuickChatFieldType.computeCrc32Prefix(var9, -2 + var9.length, 0)).append(" ").append(this.field_l.field_t[param3]).append(" ").append(this.field_l.field_k).toString());
           }
           if (this.field_i) {
             this.field_c[param3] = null;

@@ -54,7 +54,7 @@ final class pl {
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {
-              stackIn_22_0 = gb.rejectNumericEmailDomainLabel(param1 - 209, var3[-1 + var3.length]);
+              stackIn_22_0 = ArchiveAndInterfaceSupport.rejectNumericEmailDomainLabel(param1 - 209, var3[-1 + var3.length]);
               return stackIn_22_0;
             }
             var6 = var4[var5];

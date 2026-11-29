@@ -20,7 +20,7 @@ class UiComponent extends IntrusiveNode {
     TextLayout field_t;
     int field_l;
     WidgetEventListener field_k;
-    static hb field_x;
+    static LoginMethodPreference field_x;
     static int[] field_n;
 
     final boolean processPointerInput(int param0, boolean param1, int param2, boolean param3) {
@@ -46,12 +46,12 @@ class UiComponent extends IntrusiveNode {
             if (var5 == 0) {
               if (ArchiveNetworkClient.field_n == 0) {
                 if (0 != wh.field_e) {
-                  ok.field_f = wh.field_e;
+                  OverlayLayoutState.field_f = wh.field_e;
                   WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                   return param3;
                 }
-                if (ok.field_f == 0) {
-                  ok.field_f = wh.field_e;
+                if (OverlayLayoutState.field_f == 0) {
+                  OverlayLayoutState.field_f = wh.field_e;
                   WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                   return param3;
                 }
@@ -68,7 +68,7 @@ class UiComponent extends IntrusiveNode {
                   ArchiveNetworkClient.field_n != 0) {
                   this.blur(6064);
                 }
-                ok.field_f = wh.field_e;
+                OverlayLayoutState.field_f = wh.field_e;
                 WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
@@ -76,12 +76,12 @@ class UiComponent extends IntrusiveNode {
                 param3 = false;
                 if (var7 == 0) {
                   if (0 != wh.field_e) {
-                    ok.field_f = wh.field_e;
+                    OverlayLayoutState.field_f = wh.field_e;
                     WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                     return param3;
                   }
-                  if (ok.field_f == 0) {
-                    ok.field_f = wh.field_e;
+                  if (OverlayLayoutState.field_f == 0) {
+                    OverlayLayoutState.field_f = wh.field_e;
                     WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                     return param3;
                   }
@@ -98,18 +98,18 @@ class UiComponent extends IntrusiveNode {
                     ArchiveNetworkClient.field_n != 0) {
                     this.blur(6064);
                   }
-                  ok.field_f = wh.field_e;
+                  OverlayLayoutState.field_f = wh.field_e;
                   WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                   return param3;
                 }
               }
               if (0 != wh.field_e) {
-                ok.field_f = wh.field_e;
+                OverlayLayoutState.field_f = wh.field_e;
                 WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
-              if (ok.field_f == 0) {
-                ok.field_f = wh.field_e;
+              if (OverlayLayoutState.field_f == 0) {
+                OverlayLayoutState.field_f = wh.field_e;
                 WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
@@ -126,7 +126,7 @@ class UiComponent extends IntrusiveNode {
                 ArchiveNetworkClient.field_n != 0) {
                 this.blur(6064);
               }
-              ok.field_f = wh.field_e;
+              OverlayLayoutState.field_f = wh.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
@@ -134,12 +134,12 @@ class UiComponent extends IntrusiveNode {
           }
           if (ArchiveNetworkClient.field_n == 0) {
             if (0 != wh.field_e) {
-              ok.field_f = wh.field_e;
+              OverlayLayoutState.field_f = wh.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
-            if (ok.field_f == 0) {
-              ok.field_f = wh.field_e;
+            if (OverlayLayoutState.field_f == 0) {
+              OverlayLayoutState.field_f = wh.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
@@ -156,7 +156,7 @@ class UiComponent extends IntrusiveNode {
               ArchiveNetworkClient.field_n != 0) {
               this.blur(6064);
             }
-            ok.field_f = wh.field_e;
+            OverlayLayoutState.field_f = wh.field_e;
             WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
             return param3;
           }
@@ -164,12 +164,12 @@ class UiComponent extends IntrusiveNode {
             param3 = false;
             if (var7 == 0) {
               if (0 != wh.field_e) {
-                ok.field_f = wh.field_e;
+                OverlayLayoutState.field_f = wh.field_e;
                 WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
-              if (ok.field_f == 0) {
-                ok.field_f = wh.field_e;
+              if (OverlayLayoutState.field_f == 0) {
+                OverlayLayoutState.field_f = wh.field_e;
                 WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
@@ -186,7 +186,7 @@ class UiComponent extends IntrusiveNode {
                 ArchiveNetworkClient.field_n != 0) {
                 this.blur(6064);
               }
-              ok.field_f = wh.field_e;
+              OverlayLayoutState.field_f = wh.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
@@ -194,12 +194,12 @@ class UiComponent extends IntrusiveNode {
           if (var5 != 0) {
             this.blur(6064);
             if (0 != wh.field_e) {
-              ok.field_f = wh.field_e;
+              OverlayLayoutState.field_f = wh.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
-            if (ok.field_f == 0) {
-              ok.field_f = wh.field_e;
+            if (OverlayLayoutState.field_f == 0) {
+              OverlayLayoutState.field_f = wh.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
@@ -215,12 +215,12 @@ class UiComponent extends IntrusiveNode {
               ArchiveNetworkClient.field_n != 0) {
               this.blur(6064);
             }
-            ok.field_f = wh.field_e;
+            OverlayLayoutState.field_f = wh.field_e;
             WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
             return param3;
           }
           if (0 == wh.field_e &&
-            ok.field_f != 0) {
+            OverlayLayoutState.field_f != 0) {
             this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
             var13 = SocketConnector.field_b;
             if (var13 != null) {
@@ -233,7 +233,7 @@ class UiComponent extends IntrusiveNode {
                 ArchiveNetworkClient.field_n != 0) {
                 this.blur(6064);
               }
-              ok.field_f = wh.field_e;
+              OverlayLayoutState.field_f = wh.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
@@ -241,13 +241,13 @@ class UiComponent extends IntrusiveNode {
               var5 != 0 &&
               ArchiveNetworkClient.field_n != 0) {
               this.blur(6064);
-              ok.field_f = wh.field_e;
+              OverlayLayoutState.field_f = wh.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
           }
         }
-        ok.field_f = wh.field_e;
+        OverlayLayoutState.field_f = wh.field_e;
         WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
         return param3;
     }
@@ -590,7 +590,7 @@ class UiComponent extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        ArchiveProvider.field_e.drawTooltip(ul.field_n, var5, bi.field_h, -45);
+        ArchiveProvider.field_e.drawTooltip(AchievementPopupEntry.field_n, var5, TowerEntityRenderState.field_h, -45);
     }
 
     boolean takeFocus(UiComponent param0, int param1) {
@@ -636,7 +636,7 @@ class UiComponent extends IntrusiveNode {
         return 0;
     }
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void showLoginDialog(boolean param0, int param1, boolean param2) {
         if (param1 == 1) {
           ResizableModalDialog.showLoginDialogWithIntGuard(param2, -24, param0, (String) null);
           return;
@@ -645,7 +645,7 @@ class UiComponent extends IntrusiveNode {
         ResizableModalDialog.showLoginDialogWithIntGuard(param2, -24, param0, (String) null);
     }
 
-    final static void a(int param0, int param1, NineSliceFrame param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, BitmapFont param12, int param13, BitmapFont param14, int param15, int param16, NineSliceFrame param17, int param18, NineSliceFrame param19, int param20) {
+    final static void configureClientNoticeTheme(int param0, int param1, NineSliceFrame param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, BitmapFont param12, int param13, BitmapFont param14, int param15, int param16, NineSliceFrame param17, int param18, NineSliceFrame param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -664,8 +664,8 @@ class UiComponent extends IntrusiveNode {
             return;
           }
           ClientClockAndInterfaceSupport.configureOverlayFonts(param14, param12, 67, param11);
-          qc.a((byte) -118, param5, param18, param15, param16);
-          ok.a(param9, param7, (byte) -126);
+          InterfaceAndGamePacketState.configureOverlayFontMetrics((byte) -118, param5, param18, param15, param16);
+          OverlayLayoutState.setOverlayCenter(param9, param7, (byte) -126);
           LevelProgressRequest.configureDialogFrameBorders(param19, param17, (byte) 27, param20, param0, param8);
           AccountServiceResult.a(param4, param2, (byte) 69, param10);
           DirectByteStorage.a(param3, param13, true, param1);
@@ -876,7 +876,7 @@ class UiComponent extends IntrusiveNode {
 
     static {
         field_y = "More suggestions";
-        field_x = new hb("usename");
+        field_x = new LoginMethodPreference("usename");
         field_n = new int[]{5, 5, 5};
     }
 }

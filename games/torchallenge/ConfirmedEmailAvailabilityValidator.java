@@ -573,19 +573,19 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime80 = MouseInputHandler.readLocalizedTextResource(95, "COIN_NAMES,0");
           if (var2Lifetime80 != null) {
-            k.field_a[0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime80);
+            QuickChatFieldType.field_a[0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime80);
           }
           var2Lifetime81 = MouseInputHandler.readLocalizedTextResource(95, "COIN_NAMES,1");
           if (var2Lifetime81 != null) {
-            k.field_a[1] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime81);
+            QuickChatFieldType.field_a[1] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime81);
           }
           var2Lifetime82 = MouseInputHandler.readLocalizedTextResource(95, "COIN_NAMES,2");
           if (null != var2Lifetime82) {
-            k.field_a[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime82);
+            QuickChatFieldType.field_a[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime82);
           }
           var2Lifetime83 = MouseInputHandler.readLocalizedTextResource(95, "COIN_NAMES,3");
           if (var2Lifetime83 != null) {
-            k.field_a[3] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime83);
+            QuickChatFieldType.field_a[3] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime83);
           }
           var2Lifetime84 = MouseInputHandler.readLocalizedTextResource(95, "POWER_UP_NAMES,0");
           if (null != var2Lifetime84) {
@@ -932,7 +932,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime169 = MouseInputHandler.readLocalizedTextResource(95, "HELP_TEXT_ENTER_DOOR");
           if (var2Lifetime169 != null) {
-            k.field_h = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime169);
+            QuickChatFieldType.field_h = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime169);
           }
           var2Lifetime170 = MouseInputHandler.readLocalizedTextResource(95, "OPTION_TEXT_MISSING_ERROR");
           if (null != var2Lifetime170) {

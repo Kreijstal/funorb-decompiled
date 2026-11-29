@@ -25,7 +25,7 @@ final class SavedRasterState extends IntrusiveNode {
         field_k = null;
     }
 
-    final void a(int param0, int param1, int[] param2, int param3, byte param4, int param5, int param6, int param7) {
+    final void captureRasterState(int param0, int param1, int[] param2, int param3, byte param4, int param5, int param6, int param7) {
         if (param4 != -8) {
           return;
         }

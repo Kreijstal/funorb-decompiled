@@ -10,7 +10,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static int[] field_a;
 
     final static void a(int param0) {
-        SocketArchiveNetworkClient.a(-128, true, GameKeyHandler.field_d, PacketBuffer.field_j);
+        SocketArchiveNetworkClient.setLoginCredentialsAndContinue(-128, true, GameKeyHandler.field_d, PacketBuffer.field_j);
         int var1 = 25 / ((param0 + 28) / 48);
         HighscoreQuery.field_C = true;
     }
@@ -30,9 +30,9 @@ final class ProxyAuthenticationRequiredException extends IOException {
             ProgressMessageDialog.field_pb[var1_int] = false;
           }
           gh.field_m = false;
-          bi.field_f = false;
+          TowerEntityRenderState.field_f = false;
           vi.field_a = 0;
-          jj.field_d = false;
+          CollectedSealAndAchievementState.field_d = false;
           ContactEntry.field_lb = 0;
           wj.field_a = 0;
           GuestPlayConfirmationForm.a(param0 ^ 55);

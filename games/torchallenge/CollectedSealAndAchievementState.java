@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jj {
+final class CollectedSealAndAchievementState {
     static BufferedCacheFile field_b;
     static Sprite field_e;
     static boolean field_d;
@@ -92,7 +92,7 @@ final class jj {
         return new int[8];
     }
 
-    final static int a(int param0) {
+    final static int countCollectedSeals(int param0) {
         int var4 = 0;
         int var5 = 0;
         int var1_int = 0;
@@ -112,7 +112,7 @@ final class jj {
             field_a = (Sprite[]) null;
           }
           for (var4 = 0; var4 < 6; var4++) {
-            var3Lifetime1 = pi.field_d[CommonInterfaceAssets.field_c][var4];
+            var3Lifetime1 = GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][var4];
             if (var4 == ea.field_e) {
               var3Lifetime1 = var3Lifetime1 | vi.field_a;
             }

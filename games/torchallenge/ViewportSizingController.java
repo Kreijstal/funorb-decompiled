@@ -122,7 +122,7 @@ final class ViewportSizingController {
         }
         if (0 <= param0 &&
           param0 < 256) {
-          AccountRegistrationPanel.a(param0, true);
+          AccountRegistrationPanel.scaleRasterBrightness(param0, true);
         }
         if (!param2) {
           ub.field_i = var6 != 0;
@@ -139,7 +139,7 @@ final class ViewportSizingController {
     final boolean canUseAdaptiveSize(int param0) {
         if (param0 != -1) {
           this.field_q = 84;
-          if (this.field_m > ul.field_l) {
+          if (this.field_m > AchievementPopupEntry.field_l) {
             return false;
           }
           if (UiComponent.field_o > 0) {
@@ -147,7 +147,7 @@ final class ViewportSizingController {
           }
           return false;
         }
-        if (this.field_m > ul.field_l) {
+        if (this.field_m > AchievementPopupEntry.field_l) {
           return false;
         }
         if (UiComponent.field_o > 0) {
@@ -340,7 +340,7 @@ final class ViewportSizingController {
     final void updateViewport(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
-        if (gi.field_d != null) {
+        if (AppletAndFullscreenState.field_d != null) {
           return;
         }
         if (UiComponent.field_o > 0) {
@@ -351,7 +351,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_w = this.field_g;
-            if (this.field_m > ul.field_l) {
+            if (this.field_m > AchievementPopupEntry.field_l) {
               this.field_k = false;
             } else {
               if (param0 != 2) {
@@ -377,7 +377,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_w = this.field_g;
-            if (this.field_m > ul.field_l) {
+            if (this.field_m > AchievementPopupEntry.field_l) {
               this.field_k = false;
             } else {
               if (param0 != 2) {

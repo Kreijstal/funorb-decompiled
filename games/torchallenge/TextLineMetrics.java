@@ -60,7 +60,7 @@ final class TextLineMetrics {
           var3 = 1;
         }
         if (var3 != 0) {
-          ob.a(var2, var1, -7756);
+          GameSocketAndScoreSupport.a(var2, var1, -7756);
         }
     }
 
@@ -87,7 +87,7 @@ final class TextLineMetrics {
             TextLineMetrics.loadBitmapFontByName((ResourceArchive) null, (String) null, (ResourceArchive) null, (String) null, 9);
           }
           var6 = param2.getFileIdByName(var5_int, param3, (byte) 123);
-          stackIn_3_0 = AccountRegistrationPanel.a(var5_int, param2, var6, param0, (byte) 69);
+          stackIn_3_0 = AccountRegistrationPanel.loadDecodedGlyphFontById(var5_int, param2, var6, param0, (byte) 69);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

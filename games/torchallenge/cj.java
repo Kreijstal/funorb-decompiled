@@ -49,13 +49,13 @@ final class cj {
             return stackIn_3_0;
           }
           for (var2 = 1; 6 > var2; var2++) {
-            if (IsaacPacketBuffer.field_s[ok.field_b][var2]) {
+            if (IsaacPacketBuffer.field_s[OverlayLayoutState.field_b][var2]) {
               var1_int = var2;
             }
           }
           if (PasswordValidator.field_p &&
             AccountAndRankingSupport.field_h) {
-            pi.field_f = pi.field_f + 128;
+            GameProgressAndPlayerNameSupport.field_f = GameProgressAndPlayerNameSupport.field_f + 128;
             var1_int = 5;
             HighscoreQuery.field_z = HighscoreQuery.field_z + 64;
           }

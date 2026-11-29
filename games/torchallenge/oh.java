@@ -6,13 +6,13 @@ final class oh {
     static String field_a;
     static long[] field_f;
     static String field_c;
-    static k field_d;
+    static QuickChatFieldType field_d;
     static int field_e;
 
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != -4) {
-          field_d = (k) null;
+          field_d = (QuickChatFieldType) null;
         }
         field_f = null;
         field_b = (long[][]) null;
@@ -89,12 +89,12 @@ final class oh {
         }
     }
 
-    final static k findShortValueTypeById(byte param0, int param1) {
+    final static QuickChatFieldType findShortValueTypeById(byte param0, int param1) {
         int var3 = 0;
-        k[] var2;
+        QuickChatFieldType[] var2;
         int var4;
         String var5;
-        k[] var6;
+        QuickChatFieldType[] var6;
         var4 = TorChallenge.field_F ? 1 : 0;
         var6 = IntrusiveDequeCursor.getShortValueTypes((byte) 104);
         var2 = var6;
@@ -156,6 +156,6 @@ final class oh {
             var15++;
         }
         field_e = 0;
-        field_d = new k(6, 0, 4, 2);
+        field_d = new QuickChatFieldType(6, 0, 4, 2);
     }
 }

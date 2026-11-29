@@ -80,20 +80,20 @@ final class NodeHashTableIterator implements Iterator {
             NodeHashTableIterator.b(109);
           }
           if (PcmOutputWorker.field_i == -1) {
-            if (!ProgressDialog.a((byte) 81, 1)) {
+            if (!ProgressDialog.fillIncomingPacketBuffer((byte) 81, 1)) {
               return false;
             }
             PcmOutputWorker.field_i = ClientTimingAndPacketState.field_b.readUnsignedByte(-116);
             ClientTimingAndPacketState.field_b.position = 0;
           }
           if (PcmOutputWorker.field_i == -2) {
-            if (!ProgressDialog.a((byte) 102, 2)) {
+            if (!ProgressDialog.fillIncomingPacketBuffer((byte) 102, 2)) {
               return false;
             }
             PcmOutputWorker.field_i = ClientTimingAndPacketState.field_b.readUnsignedShort(false);
             ClientTimingAndPacketState.field_b.position = 0;
           }
-          stackIn_18_0 = ProgressDialog.a((byte) 75, PcmOutputWorker.field_i);
+          stackIn_18_0 = ProgressDialog.fillIncomingPacketBuffer((byte) 75, PcmOutputWorker.field_i);
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -157,7 +157,7 @@ final class NodeHashTableIterator implements Iterator {
           var5_int = LoadingStatusAndSavePackets.bitLength((byte) 119, 3 * (param3 - param2));
           var6 = param2 * 3;
           var7 = -10 + var5_int;
-          qc.clearMeshFaceBucketCounts(0);
+          InterfaceAndGamePacketState.clearMeshFaceBucketCounts(0);
           if (0 < param4.field_s &&
             null != param4.field_z) {
             AccountServiceResult.clearMeshPriorityBucketCounts(-13730);
@@ -215,7 +215,7 @@ final class NodeHashTableIterator implements Iterator {
                         stackIn_35_0Lifetime1 = var17 << 4;
                         stackIn_35_1Lifetime1 = var18;
                         var19 = stackIn_35_0Lifetime1 + stackIn_35_1Lifetime1;
-                        k.field_e[var19] = var8;
+                        QuickChatFieldType.field_e[var19] = var8;
                         MouseInputHandler.field_b[var17] = 1 + var18;
                         if (0 < param4.field_s &&
                           param4.field_z != null) {

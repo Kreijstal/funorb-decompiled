@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ij extends fk {
-    static k field_w;
+    static QuickChatFieldType field_w;
     static boolean field_z;
     static long[] field_A;
     static String field_x;
@@ -18,7 +18,7 @@ final class ij extends fk {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -6782) {
-            ij.c((byte) -111);
+            ij.leaveFullscreenAndRestoreCanvas((byte) -111);
           }
           stackIn_3_0 = SectorCacheStore.repeatCharacter((byte) 123, param0.field_v.length(), '*');
           return stackIn_3_0;
@@ -44,23 +44,23 @@ final class ij extends fk {
         super(param0, param1);
     }
 
-    final static void c(byte param0) {
-        if (gi.field_d == null) {
+    final static void leaveFullscreenAndRestoreCanvas(byte param0) {
+        if (AppletAndFullscreenState.field_d == null) {
           return;
         }
-        BufferedCacheFile.detachCanvasInputListeners((byte) 116, gi.field_d);
+        BufferedCacheFile.detachCanvasInputListeners((byte) 116, AppletAndFullscreenState.field_d);
         if (param0 < -77) {
-          gi.field_d.exitFullscreen(ArchiveRequest.field_u, -69);
-          gi.field_d = null;
+          AppletAndFullscreenState.field_d.exitFullscreen(ArchiveRequest.field_u, -69);
+          AppletAndFullscreenState.field_d = null;
           if (ArchiveIndex.field_h != null) {
             ArchiveIndex.field_h.restoreWindowedSize(-1);
           }
           LabeledWidgetContainer.field_P.requestFocus();
           return;
         }
-        field_w = (k) null;
-        gi.field_d.exitFullscreen(ArchiveRequest.field_u, -69);
-        gi.field_d = null;
+        field_w = (QuickChatFieldType) null;
+        AppletAndFullscreenState.field_d.exitFullscreen(ArchiveRequest.field_u, -69);
+        AppletAndFullscreenState.field_d = null;
         if (ArchiveIndex.field_h != null) {
           ArchiveIndex.field_h.restoreWindowedSize(-1);
         }
@@ -83,7 +83,7 @@ final class ij extends fk {
     }
 
     static {
-        field_w = new k(0, 2, 2, 1);
+        field_w = new QuickChatFieldType(0, 2, 2, 1);
         field_x = "Loading fonts";
         field_A = new long[32];
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gb {
+final class ArchiveAndInterfaceSupport {
     static String field_e;
     static int field_b;
     static ArchiveNetworkClient field_d;
@@ -9,12 +9,12 @@ final class gb {
     static double field_a;
     static NineSliceFrame field_f;
 
-    final static void a(int param0, int param1, BitmapFont param2, int param3, Sprite[] param4, Sprite[] param5, boolean param6, int param7, BitmapFont param8, int param9, int param10, int param11, int param12, int param13, int param14) {
+    final static void configureAndOpenNoticeOverlay(int param0, int param1, BitmapFont param2, int param3, Sprite[] param4, Sprite[] param5, boolean param6, int param7, BitmapFont param8, int param9, int param10, int param11, int param12, int param13, int param14) {
         try {
           Sprite[] var16 = (Sprite[]) null;
-          PasswordValidator.a(param10, param14, ai.field_d, 0, param4, AccountInputValue.field_f, param9, param5, param7, param12, param3, param13, 0, param0, param8, param11, -96, 480, (Sprite[]) null, TextLayout.field_f, param2);
+          PasswordValidator.configureNoticeThemeFromSprites(param10, param14, ai.field_d, 0, param4, AccountInputValue.field_f, param9, param5, param7, param12, param3, param13, 0, param0, param8, param11, -96, 480, (Sprite[]) null, TextLayout.field_f, param2);
           int var15_int = -62 % ((param1 - 1) / 55);
-          ik.a(param6, -27055);
+          ik.openInitialGameOverlay(param6, -27055);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "gb.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ',' + param9 + ',' + param10 + ',' + param11 + ',' + param12 + ',' + param13 + ',' + param14 + ')');
         }
@@ -35,7 +35,7 @@ final class gb {
             return (CoverageBitmapFont) (stackIn_2_0);
           }
           if (param0 != -28993) {
-            gb.clearStaticReferences(16);
+            ArchiveAndInterfaceSupport.clearStaticReferences(16);
           }
           var2 = new CoverageBitmapFont(param1, GameApplet.field_e, ImageProducerRasterBuffer.field_t, MusicPatchPcmStream.field_r, TextLayout.field_e, WhirlpoolHasher.field_m, NineSliceFrame.field_a);
           TowerProjectionAndSpriteState.clearDecodedSpriteData(0);

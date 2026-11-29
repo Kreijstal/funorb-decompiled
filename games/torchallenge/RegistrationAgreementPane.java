@@ -73,10 +73,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             QuickChatPhraseArchive.drawNineSliceIntoSprite(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3Lifetime1, var5Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -55);
           }
         } else {
-          var4Lifetime1 = ob.field_b[2];
-          var3Lifetime1 = ob.field_b[1];
-          var2Lifetime1 = ob.field_b[0];
-          var5Lifetime1 = ob.field_b[3];
+          var4Lifetime1 = GameSocketAndScoreSupport.field_b[2];
+          var3Lifetime1 = GameSocketAndScoreSupport.field_b[1];
+          var2Lifetime1 = GameSocketAndScoreSupport.field_b[0];
+          var5Lifetime1 = GameSocketAndScoreSupport.field_b[3];
           QuickChatPhraseArchive.drawNineSliceIntoSprite(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3Lifetime1, var5Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -55);
         }
         var4Lifetime2 = oj.field_e[2];

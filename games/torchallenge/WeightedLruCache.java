@@ -119,62 +119,62 @@ final class WeightedLruCache {
         var2 = BufferedSocket.field_d;
         BufferedSocket.field_d = MusicPatchPcmStream.field_m;
         if (param0 == 51) {
-          gb.field_d.field_b = 2;
-          gb.field_d.field_h = gb.field_d.field_h + 1;
+          ArchiveAndInterfaceSupport.field_d.field_b = 2;
+          ArchiveAndInterfaceSupport.field_d.field_h = ArchiveAndInterfaceSupport.field_d.field_h + 1;
           MusicPatchPcmStream.field_m = var2;
           if (!param1) {
             return 25;
           }
-          if (gb.field_d.field_h >= 2 &&
+          if (ArchiveAndInterfaceSupport.field_d.field_h >= 2 &&
             param0 == 51) {
             return 2;
           }
-          if (gb.field_d.field_h >= 2 &&
+          if (ArchiveAndInterfaceSupport.field_d.field_h >= 2 &&
             50 == param0) {
             return 5;
           }
         } else {
           if (param0 != 50) {
-            gb.field_d.field_b = 1;
-            gb.field_d.field_h = gb.field_d.field_h + 1;
+            ArchiveAndInterfaceSupport.field_d.field_b = 1;
+            ArchiveAndInterfaceSupport.field_d.field_h = ArchiveAndInterfaceSupport.field_d.field_h + 1;
             MusicPatchPcmStream.field_m = var2;
             if (!param1) {
               return 25;
             }
-            if (gb.field_d.field_h >= 2 &&
+            if (ArchiveAndInterfaceSupport.field_d.field_h >= 2 &&
               param0 == 51) {
               return 2;
             }
-            if (gb.field_d.field_h >= 2 &&
+            if (ArchiveAndInterfaceSupport.field_d.field_h >= 2 &&
               50 == param0) {
               return 5;
             }
-            if (4 <= gb.field_d.field_h) {
+            if (4 <= ArchiveAndInterfaceSupport.field_d.field_h) {
               return 1;
             }
             return -1;
           }
-          gb.field_d.field_b = 5;
-          gb.field_d.field_h = gb.field_d.field_h + 1;
+          ArchiveAndInterfaceSupport.field_d.field_b = 5;
+          ArchiveAndInterfaceSupport.field_d.field_h = ArchiveAndInterfaceSupport.field_d.field_h + 1;
           MusicPatchPcmStream.field_m = var2;
           if (!param1) {
             return 25;
           }
-          if (gb.field_d.field_h >= 2) {
+          if (ArchiveAndInterfaceSupport.field_d.field_h >= 2) {
             if (param0 == 51) {
               return 2;
             }
-            if (gb.field_d.field_h >= 2 &&
+            if (ArchiveAndInterfaceSupport.field_d.field_h >= 2 &&
               50 == param0) {
               return 5;
             }
-            if (4 <= gb.field_d.field_h) {
+            if (4 <= ArchiveAndInterfaceSupport.field_d.field_h) {
               return 1;
             }
             return -1;
           }
-          if (gb.field_d.field_h < 2) {
-            if (4 <= gb.field_d.field_h) {
+          if (ArchiveAndInterfaceSupport.field_d.field_h < 2) {
+            if (4 <= ArchiveAndInterfaceSupport.field_d.field_h) {
               return 1;
             }
             return -1;
@@ -183,7 +183,7 @@ final class WeightedLruCache {
             return 5;
           }
         }
-        if (4 > gb.field_d.field_h) {
+        if (4 > ArchiveAndInterfaceSupport.field_d.field_h) {
           return -1;
         }
         return 1;
@@ -250,21 +250,21 @@ final class WeightedLruCache {
                 DialogMessagePane.field_R = true;
               }
             }
-            ul.field_n = LoopingSoundAndInputSupport.field_b;
-            bi.field_h = DequeWidgetContainer.field_G;
+            AchievementPopupEntry.field_n = LoopingSoundAndInputSupport.field_b;
+            TowerEntityRenderState.field_h = DequeWidgetContainer.field_G;
           }
           if (!DialogMessagePane.field_R &&
             GameConnectionState.field_a > LevelResultSubmission.field_p &&
             StripedProgressWidget.field_P) {
-            bi.field_h = DequeWidgetContainer.field_G;
-            ul.field_n = LoopingSoundAndInputSupport.field_b;
+            TowerEntityRenderState.field_h = DequeWidgetContainer.field_G;
+            AchievementPopupEntry.field_n = LoopingSoundAndInputSupport.field_b;
             LevelResultSubmission.field_p = 0;
           }
           RasterStateAndInterfaceResources.field_g = param1;
           DequeWidgetContainer.field_G = -1;
           LoopingSoundAndInputSupport.field_b = -1;
           if (DialogMessagePane.field_R) {
-            if (LevelResultSubmission.field_p != gi.field_e) {
+            if (LevelResultSubmission.field_p != AppletAndFullscreenState.field_e) {
               return;
             }
             LevelResultSubmission.field_p = 0;

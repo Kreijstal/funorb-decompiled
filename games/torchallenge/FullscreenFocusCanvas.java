@@ -15,7 +15,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
 
     final static void pushSpriteRasterTarget(int param0, Sprite param1) {
         try {
-          BufferedSocket.b((byte) -91);
+          BufferedSocket.pushRasterState((byte) -91);
           int var2_int = 53 % ((73 - param0) / 47);
           SoftwareRasterizer.setTarget(param1.pixels, param1.fullWidth, param1.fullHeight);
         } catch (RuntimeException runtimeException) {

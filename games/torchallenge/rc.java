@@ -269,7 +269,7 @@ class rc extends DualLinkNode {
             }
             if (var2 != 4) {
               WhirlpoolHasher.a("F1: " + ck.a(-13299), (Throwable) null, (byte) -70);
-              ob.closeGameSocket(-128);
+              GameSocketAndScoreSupport.closeGameSocket(-128);
               return;
             }
             oj.field_f = 1;
@@ -381,10 +381,10 @@ class rc extends DualLinkNode {
           if (GameClientBase.isOfflineMode(-115)) {
             var4 = SavedGameUpdate.field_l;
             if (var7 != 0) {
-              var4 = jj.field_c;
+              var4 = CollectedSealAndAchievementState.field_c;
             }
           } else {
-            var4 = jj.field_c;
+            var4 = CollectedSealAndAchievementState.field_c;
           }
           HighscoreQuery.field_z = HighscoreQuery.field_z ^ 32;
           LoginAndClientSupport.field_d = LoginAndClientSupport.field_d ^ 32;
@@ -554,18 +554,18 @@ class rc extends DualLinkNode {
             }
           }
           if (!LoginCredentials.isBitSet(12, var4, 117) &&
-            BufferedCacheFile.a((byte) -119, pi.field_d[CommonInterfaceAssets.field_c]) >= 20) {
+            BufferedCacheFile.a((byte) -119, GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c]) >= 20) {
             hf.unlockAchievement(243, param0 + 172, 12);
           }
           if (!LoginCredentials.isBitSet(13, var4, 113) &&
-            30 <= BufferedCacheFile.a((byte) 118, pi.field_d[CommonInterfaceAssets.field_c])) {
+            30 <= BufferedCacheFile.a((byte) 118, GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c])) {
             hf.unlockAchievement(242, 101, 13);
           }
           if (!LoginCredentials.isBitSet(14, var4, 121)) {
             var5Lifetime5 = 0;
             while (true) {
               if (var5Lifetime5 < 3) {
-                var3 = var3 + BufferedCacheFile.a((byte) 49, pi.field_d[var5Lifetime5]);
+                var3 = var3 + BufferedCacheFile.a((byte) 49, GameProgressAndPlayerNameSupport.field_d[var5Lifetime5]);
                 var5Lifetime5++;
                 if (var7 == 0) {
                   continue;

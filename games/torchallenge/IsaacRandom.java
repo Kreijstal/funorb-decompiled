@@ -192,11 +192,11 @@ final class IsaacRandom {
             GameApplet.field_o = 0;
           }
           if (ShortValueRequest.field_l == 0 &&
-            ok.field_a != null) {
+            OverlayLayoutState.field_a != null) {
             AlternateNumericLoginCredentials.finishTimedSoundLoop(127);
           }
-          if (hb.field_f > 0) {
-            hb.field_f = hb.field_f - 1;
+          if (LoginMethodPreference.field_f > 0) {
+            LoginMethodPreference.field_f = LoginMethodPreference.field_f - 1;
           }
           if (param0 <= 67) {
             IsaacRandom.resetStaticState(-124);

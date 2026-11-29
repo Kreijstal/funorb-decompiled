@@ -71,7 +71,7 @@ final class CommonInterfaceAssets {
             }
           }
           var9Lifetime1 = var17.storedHeight;
-          BufferedSocket.b((byte) -128);
+          BufferedSocket.pushRasterState((byte) -128);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.width, SoftwareRasterizer.height);
           var15 = new Sprite(var9Lifetime1, var9Lifetime1);
@@ -84,7 +84,7 @@ final class CommonInterfaceAssets {
           var12 = new Sprite(-(2 * var9Lifetime1) + var17.storedWidth, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          RasterStateAndInterfaceResources.b((byte) -9);
+          RasterStateAndInterfaceResources.popRasterState((byte) -9);
           HighscoreQuery.field_v = new Sprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "vj.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

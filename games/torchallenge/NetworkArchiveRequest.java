@@ -34,7 +34,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var1_int = MouseInputHandler.field_b[0];
           for (var2 = 1; MouseInputHandler.field_b.length > var2; var2++) {
             var3 = MouseInputHandler.field_b[var2];
-            ArrayBlockSupport.copyIntRange(k.field_e, var2 << 4, k.field_e, var1_int, var3);
+            ArrayBlockSupport.copyIntRange(QuickChatFieldType.field_e, var2 << 4, QuickChatFieldType.field_e, var1_int, var3);
             var1_int = var1_int + var3;
           }
           if (param0 != 2) {
@@ -71,7 +71,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (var2 == 0) {
             var9 = (SavedGameLoadRequest) (StatefulWidgetStyle.field_w.first((byte) -71));
             if (var9 == null) {
-              ob.closeGameSocket(-128);
+              GameSocketAndScoreSupport.closeGameSocket(-128);
               return;
             }
             var4 = var10.readUnsignedByte(-119);
@@ -86,7 +86,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             }
             var10.position = var10.position + 4;
             if (!var10.verifyCrc32(0)) {
-              ob.closeGameSocket(-90);
+              GameSocketAndScoreSupport.closeGameSocket(-90);
               return;
             }
             var9.field_j = true;
@@ -108,13 +108,13 @@ final class NetworkArchiveRequest extends ArchiveRequest {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                ob.closeGameSocket(-114);
+                GameSocketAndScoreSupport.closeGameSocket(-114);
                 return;
               }
             }
             if (decompiledFrameRemainder0) {
               WhirlpoolHasher.a("A1: " + ck.a(-13299), (Throwable) null, (byte) -85);
-              ob.closeGameSocket(-96);
+              GameSocketAndScoreSupport.closeGameSocket(-96);
             }
           }
           var3Lifetime1 = -65 % ((param0 + 75) / 32);

@@ -46,7 +46,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           if (param0 != this.field_P) {
             if (param0 == this.field_M) {
-              k.a(-14956);
+              QuickChatFieldType.a(-14956);
             } else {
               if (param0 == this.field_L) {
                 hf.a((byte) -111);
@@ -85,7 +85,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final static void a(int param0) {
         ArchiveSourceManager.field_g = 0;
         IntrusiveNodeHashTable.field_d = 0;
-        jj.field_d = false;
+        CollectedSealAndAchievementState.field_d = false;
         ButtonSpriteRenderer.field_z = false;
         MidiNoteMask.field_m = false;
         NetworkArchiveRequest.field_B = 0;
@@ -123,7 +123,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PacketBuffer.field_k = false;
         hf.field_c = 0;
         SocketConnector.field_f = false;
-        pi.field_c = null;
+        GameProgressAndPlayerNameSupport.field_c = null;
         ClientTimingAndPacketState.field_d = (int[][]) null;
         wj.field_a = 0;
         SavedGameLoadRequest.field_n = false;
@@ -133,9 +133,9 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         AchievementStateRequest.field_j = false;
         WhirlpoolHasher.field_e = 0;
         LevelResultSubmission.field_w = false;
-        hb.field_f = 0;
+        LoginMethodPreference.field_f = 0;
         LogoMeshMaterial.field_d = 0;
-        vd.field_b = true;
+        PreviewAndSpriteDecodeState.field_b = true;
         kf.field_d = 0;
         ea.field_h = null;
         QuickChatPhraseArchive.field_c = 0;

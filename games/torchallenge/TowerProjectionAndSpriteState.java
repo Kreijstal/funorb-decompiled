@@ -103,7 +103,7 @@ final class TowerProjectionAndSpriteState {
         int var7 = 0;
         var7 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (qc.field_d != AccountAndRankingSupport.field_c) {
+          if (InterfaceAndGamePacketState.field_d != AccountAndRankingSupport.field_c) {
             return false;
           }
           if (param0 != 16) {
@@ -121,7 +121,7 @@ final class TowerProjectionAndSpriteState {
               for (var5_int = 0; var5_int < PcmOutputWorker.field_i; var5_int++) {
                 ClientTimingAndPacketState.field_b.payload[var5_int] = var4_ref_lc.field_q[var5_int];
               }
-              ul.field_j = RadialSelectorWidget.field_X;
+              AchievementPopupEntry.field_j = RadialSelectorWidget.field_X;
               RadialSelectorWidget.field_X = NodeHashTableIterator.field_i;
               NodeHashTableIterator.field_i = TowerPassageAndCombatState.field_g;
               TowerPassageAndCombatState.field_g = var4_ref_lc.field_i;
@@ -131,7 +131,7 @@ final class TowerProjectionAndSpriteState {
           while (true) {
             if (StandardContentDialog.field_tb < 0) {
               ClientTimingAndPacketState.field_b.position = 0;
-              if (!ProgressDialog.a((byte) 119, 1)) {
+              if (!ProgressDialog.fillIncomingPacketBuffer((byte) 119, 1)) {
                 return false;
               }
               StandardContentDialog.field_tb = ClientTimingAndPacketState.field_b.readCipheredOpcode(11650);
@@ -142,7 +142,7 @@ final class TowerProjectionAndSpriteState {
               return false;
             }
             if (IntrusiveDeque.field_b == 0) {
-              ul.field_j = RadialSelectorWidget.field_X;
+              AchievementPopupEntry.field_j = RadialSelectorWidget.field_X;
               RadialSelectorWidget.field_X = NodeHashTableIterator.field_i;
               NodeHashTableIterator.field_i = TowerPassageAndCombatState.field_g;
               TowerPassageAndCombatState.field_g = StandardContentDialog.field_tb;

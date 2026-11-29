@@ -302,16 +302,16 @@ abstract class TextLayout {
         return this.field_a.length;
     }
 
-    final static hb readRememberedLoginMethod(java.applet.Applet param0, int param1) {
+    final static LoginMethodPreference readRememberedLoginMethod(java.applet.Applet param0, int param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
-        hb[] var3 = null;
-        hb var5 = null;
+        LoginMethodPreference[] var3 = null;
+        LoginMethodPreference var5 = null;
         int var6 = 0;
-        hb stackIn_3_0 = null;
-        hb stackIn_9_0 = null;
-        hb stackIn_14_0 = null;
+        LoginMethodPreference stackIn_3_0 = null;
+        LoginMethodPreference stackIn_9_0 = null;
+        LoginMethodPreference stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -323,10 +323,10 @@ abstract class TextLayout {
             stackIn_3_0 = ki.field_b;
             return stackIn_3_0;
           }
-          var3 = AccountRegistrationPanel.j(1);
+          var3 = AccountRegistrationPanel.getLoginMethodPreferences(1);
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
-            if (var5.a(var2, 0)) {
+            if (var5.matchesLoginMethodToken(var2, 0)) {
               stackIn_9_0 = var5;
               return stackIn_9_0;
             }

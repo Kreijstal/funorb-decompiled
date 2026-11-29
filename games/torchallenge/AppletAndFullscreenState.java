@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gi {
+final class AppletAndFullscreenState {
     static boolean field_c;
     static java.awt.Frame field_b;
     static int field_e;
@@ -9,7 +9,7 @@ final class gi {
     static Sprite[] field_f;
     static FullscreenFocusCanvas field_d;
 
-    final static java.applet.Applet b(int param0) {
+    final static java.applet.Applet getActiveApplet(int param0) {
         if (null != AccountAndRankingSupport.field_g) {
           return AccountAndRankingSupport.field_g;
         }
@@ -30,7 +30,7 @@ final class gi {
         field_d = null;
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean hasInvalidPasswordLength(byte param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -39,11 +39,11 @@ final class gi {
         try {
           if (param1 != null &&
             param1.length() >= FullscreenStatusDialog.field_bb &&
-            param1.length() <= gb.field_b) {
+            param1.length() <= ArchiveAndInterfaceSupport.field_b) {
             if (param0 > 40) {
               return false;
             }
-            gi.b(-79);
+            AppletAndFullscreenState.getActiveApplet(-79);
             return false;
           }
           return true;

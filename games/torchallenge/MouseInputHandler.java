@@ -165,14 +165,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             for (var8 = 1 + var1_int; var8 < 6; var8++) {
               var2 = 0;
               var2 = 1 << var8 | var2;
-              if ((var2 & k.field_b[var6]) > 0) {
-                k.field_b[var6] = TorChallenge.bitwiseXor(var2, k.field_b[var6]);
+              if ((var2 & QuickChatFieldType.field_b[var6]) > 0) {
+                QuickChatFieldType.field_b[var6] = TorChallenge.bitwiseXor(var2, QuickChatFieldType.field_b[var6]);
               }
               for (var9 = 0; var3 > var9; var9++) {
                 var2Lifetime3 = 0;
                 var2Lifetime3 = 1 << var9 | var2Lifetime3;
-                if ((var2Lifetime3 & pi.field_d[var6][var8]) > 0) {
-                  pi.field_d[var6][var8] = TorChallenge.bitwiseXor(var2Lifetime3, pi.field_d[var6][var8]);
+                if ((var2Lifetime3 & GameProgressAndPlayerNameSupport.field_d[var6][var8]) > 0) {
+                  GameProgressAndPlayerNameSupport.field_d[var6][var8] = TorChallenge.bitwiseXor(var2Lifetime3, GameProgressAndPlayerNameSupport.field_d[var6][var8]);
                 }
               }
             }

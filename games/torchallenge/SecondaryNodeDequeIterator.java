@@ -11,7 +11,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     static BinaryBitmapFont field_e;
     private SecondaryNodeDeque field_b;
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_e = null;
         field_c = null;
         if (param0 != 640) {

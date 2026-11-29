@@ -122,13 +122,13 @@ class DualLinkNode extends IntrusiveNode {
         try {
           SoftwareRasterizer.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
-          if (null == gi.field_f) {
+          if (null == AppletAndFullscreenState.field_f) {
             if (StripedProgressWidget.field_G != null) {
               StripedProgressWidget.field_G.drawParagraph(BufferedSocket.field_m, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
-          var6 = gi.field_f[DirectByteStorage.field_j];
+          var6 = AppletAndFullscreenState.field_f[DirectByteStorage.field_j];
           var7 = var6;
           var7Lifetime1 = var6;
           var1 = var6;
@@ -140,7 +140,7 @@ class DualLinkNode extends IntrusiveNode {
             }
           }
           if (SavedGameUpdate.field_k > FullscreenNoticeType.field_d) {
-            var7Lifetime2 = gi.field_f[TowerProjectionAndSpriteState.field_b];
+            var7Lifetime2 = AppletAndFullscreenState.field_f[TowerProjectionAndSpriteState.field_b];
             if (var7Lifetime2 != null) {
               var2 = (60 + var7Lifetime2.fullWidth) * FullscreenNoticeType.field_d / SavedGameUpdate.field_k;
               var3 = var2 - 30;
@@ -155,8 +155,8 @@ class DualLinkNode extends IntrusiveNode {
             var2_ref = null;
             var5 = 0;
             var3Lifetime1 = var5;
-            while (var5 < gi.field_f.length) {
-              var8 = gi.field_f[var5];
+            while (var5 < AppletAndFullscreenState.field_f.length) {
+              var8 = AppletAndFullscreenState.field_f[var5];
               if (var8 != null && (365 != var8.fullWidth ||
                 var8.fullHeight != 139)) {
                 if (var2_ref != null) {

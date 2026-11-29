@@ -31,8 +31,8 @@ final class LoginAndClientSupport {
         if (param0 >= -106) {
           return;
         }
-        gb.field_d.field_h = 0;
-        gb.field_d.field_b = 0;
+        ArchiveAndInterfaceSupport.field_d.field_h = 0;
+        ArchiveAndInterfaceSupport.field_d.field_b = 0;
     }
 
     final static void transitionToMusicTrack(boolean param0, int param1, MusicTrack param2, boolean param3, int param4) {

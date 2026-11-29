@@ -24,7 +24,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            hb.a(var1, -95);
+            LoginMethodPreference.a(var1, -95);
             TooltipAndWidgetTheme.field_s.patchByteLength(var1.position - var2, -111);
           }
           return;

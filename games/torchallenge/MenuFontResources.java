@@ -9,7 +9,7 @@ final class MenuFontResources {
     static int field_f;
     static IndexedSprite[] field_e;
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasUniformCharacters(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;

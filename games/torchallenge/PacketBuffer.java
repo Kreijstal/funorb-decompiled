@@ -220,12 +220,12 @@ class PacketBuffer extends IntrusiveNode {
               AccountAndRankingSupport.field_c = TextLineMetrics.field_a;
             }
             if (TextLineMetrics.field_a == AccountAndRankingSupport.field_c &&
-              ProgressDialog.a((byte) 124, 1)) {
+              ProgressDialog.fillIncomingPacketBuffer((byte) 124, 1)) {
               var6_int = ClientTimingAndPacketState.field_b.readUnsignedByte(-115);
               if (var6_int != 0) {
                 TowerPassageAndCombatState.field_g = var6_int;
                 PcmOutputWorker.field_i = -1;
-                AccountAndRankingSupport.field_c = qc.field_f;
+                AccountAndRankingSupport.field_c = InterfaceAndGamePacketState.field_f;
               } else {
                 AccountAndRankingSupport.field_c = BufferedCacheFile.field_n;
               }
@@ -236,7 +236,7 @@ class PacketBuffer extends IntrusiveNode {
               return stackIn_20_0;
             }
             if (AccountAndRankingSupport.field_c == BufferedCacheFile.field_n &&
-              ProgressDialog.a((byte) 105, 8)) {
+              ProgressDialog.fillIncomingPacketBuffer((byte) 105, 8)) {
               QuickChatPhrase.field_u = ClientTimingAndPacketState.field_b.readLong(-125);
               ClientTimingAndPacketState.field_b.position = 0;
               DisplayNameSelectionPanel.a(param2, false, param1, TextLineMetrics.field_c, param0);
@@ -244,7 +244,7 @@ class PacketBuffer extends IntrusiveNode {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ViewportSizingController.field_s == AccountAndRankingSupport.field_c &&
-              ProgressDialog.a((byte) 80, 1)) {
+              ProgressDialog.fillIncomingPacketBuffer((byte) 80, 1)) {
               var6_intLifetime1 = ClientTimingAndPacketState.field_b.readUnsignedByte(-97);
               le.field_c = null;
               TowerPassageAndCombatState.field_g = var6_intLifetime1;
@@ -253,11 +253,11 @@ class PacketBuffer extends IntrusiveNode {
                 1 != var6_intLifetime1) {
                 if (8 != var6_intLifetime1) {
                   PcmOutputWorker.field_i = -1;
-                  AccountAndRankingSupport.field_c = qc.field_f;
+                  AccountAndRankingSupport.field_c = InterfaceAndGamePacketState.field_f;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  ob.closeGameSocket(-86);
+                  GameSocketAndScoreSupport.closeGameSocket(-86);
                   ck.field_b = false;
                   stackIn_34_0 = var6_intLifetime1;
                   return stackIn_34_0;
@@ -301,29 +301,29 @@ class PacketBuffer extends IntrusiveNode {
               var12 = (CharSequence) ((Object) LevelDecoder.field_a);
               WhirlpoolHasher.field_i = EmailFormatValidator.normalizeAccountName(var12, (byte) 21);
               DraggableWidgetContainer.field_H = ClientTimingAndPacketState.field_b.readUnsignedByte(-89);
-              AccountAndRankingSupport.field_c = qc.field_d;
+              AccountAndRankingSupport.field_c = InterfaceAndGamePacketState.field_d;
               if (TextLineMetrics.field_c.getCredentialKind(true) == AccountCreationResultPanel.field_Db) {
-                LoopingSoundAndInputSupport.field_e.rememberLoginMethod(gi.b(12476), param5);
+                LoopingSoundAndInputSupport.field_e.rememberLoginMethod(AppletAndFullscreenState.getActiveApplet(12476), param5);
               } else {
                 if (TextLineMetrics.field_c.getCredentialKind(true) == DisplayMode.field_g) {
-                  UiComponent.field_x.rememberLoginMethod(gi.b(12476), false);
+                  UiComponent.field_x.rememberLoginMethod(AppletAndFullscreenState.getActiveApplet(12476), false);
                 }
               }
               ck.field_b = false;
               if (var11 != null) {
-                ClientClockAndInterfaceSupport.writeAppletSettingsCookie(110, gi.b(12476), var11);
+                ClientClockAndInterfaceSupport.writeAppletSettingsCookie(110, AppletAndFullscreenState.getActiveApplet(12476), var11);
               }
               if (0 >= UiComponent.field_o &&
                 !me.field_b) {
                 try {
-                  JavaScriptBridge.callWithoutArguments("unzap", gi.b(12476), 20511);
+                  JavaScriptBridge.callWithoutArguments("unzap", AppletAndFullscreenState.getActiveApplet(12476), 20511);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", new Object[]{MouseInputHandler.decodeBase37DisplayName(-113, IsaacRandom.field_j)}, gi.b(12476), -29585);
+                  JavaScriptBridge.callWithArguments("zap", new Object[]{MouseInputHandler.decodeBase37DisplayName(-113, IsaacRandom.field_j)}, AppletAndFullscreenState.getActiveApplet(12476), -29585);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -340,9 +340,9 @@ class PacketBuffer extends IntrusiveNode {
               stackIn_79_0 = TowerPassageAndCombatState.field_g;
               return stackIn_79_0;
             }
-            if (AccountAndRankingSupport.field_c == qc.field_f &&
+            if (AccountAndRankingSupport.field_c == InterfaceAndGamePacketState.field_f &&
               NodeHashTableIterator.readIncomingPacketPayloadIfReady((byte) 90)) {
-              ob.closeGameSocket(-92);
+              GameSocketAndScoreSupport.closeGameSocket(-92);
               if (7 == TowerPassageAndCombatState.field_g &&
                 !ck.field_b) {
                 ck.field_b = true;

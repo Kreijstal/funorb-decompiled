@@ -68,7 +68,7 @@ final class IntrusiveDeque {
         return null;
     }
 
-    final static void a(boolean param0) {
+    final static void drawMembershipBenefits(boolean param0) {
         Sprite var1 = null;
         int var1_int = 0;
         int var2 = 0;
@@ -157,12 +157,12 @@ final class IntrusiveDeque {
             GuestPlayConfirmationForm.expandSpriteOutline(var12.storedWidth, 0, 4, var12.storedHeight, 3, var12, 0, 1);
             me.field_e.bindAsRenderTarget();
             var12.drawTransparent(-me.field_e.offsetX + 18, -me.field_e.offsetY + 241);
-            for (var7 = 0; hb.field_g.length > var7; var7++) {
+            for (var7 = 0; LoginMethodPreference.field_g.length > var7; var7++) {
               SecondaryNodeDeque.field_i[var7].bindAsRenderTarget();
-              StripedProgressWidget.field_G.drawParagraph(hb.field_g[var7], 3, 3, SecondaryNodeDeque.field_i[var7].storedWidth - 6, SecondaryNodeDeque.field_i[var7].storedHeight - 6, EmailAvailabilityResult.field_h, -1, 1, 1, StripedProgressWidget.field_G.field_x + StripedProgressWidget.field_G.field_K);
+              StripedProgressWidget.field_G.drawParagraph(LoginMethodPreference.field_g[var7], 3, 3, SecondaryNodeDeque.field_i[var7].storedWidth - 6, SecondaryNodeDeque.field_i[var7].storedHeight - 6, EmailAvailabilityResult.field_h, -1, 1, 1, StripedProgressWidget.field_G.field_x + StripedProgressWidget.field_G.field_K);
               GuestPlayConfirmationForm.expandSpriteOutline(SecondaryNodeDeque.field_i[var7].storedWidth, 0, 4, SecondaryNodeDeque.field_i[var7].storedHeight, 3, SecondaryNodeDeque.field_i[var7], 0, 1);
             }
-            hb.field_g = null;
+            LoginMethodPreference.field_g = null;
             AccountRegistrationPanel.field_R = GzipDecoder.field_b.copy();
             AccountRegistrationPanel.field_R.bindAsRenderTarget();
             DualLinkNodeDeque.recolorGreenDominantPixels(SoftwareRasterizer.width, 2 * SoftwareRasterizer.height / 3, 64, 4, 0, 0);
@@ -172,7 +172,7 @@ final class IntrusiveDeque {
             RankingAndTowerRenderState.field_b = (NodeHashTableIterator.field_b.storedWidth - ub.field_e.storedWidth) / 2 + 231;
             IterableNodeHashTable.field_c = null;
             pf.field_e = (-ub.field_e.storedWidth + NodeHashTableIterator.field_b.storedWidth) / 2 + 434;
-            bi.field_i = 390 + (NodeHashTableIterator.field_b.storedHeight - ub.field_e.storedHeight) / 2;
+            TowerEntityRenderState.field_i = 390 + (NodeHashTableIterator.field_b.storedHeight - ub.field_e.storedHeight) / 2;
           }
           if (ResourceArchive.field_f == null) {
             return;
@@ -189,7 +189,7 @@ final class IntrusiveDeque {
             var7Lifetime1 = (IterableNodeHashTable.field_f - var5) / 2 + ModalDialogHost.field_J;
             var5 += 6;
             var7Lifetime1 -= 3;
-            var8 = vk.field_k + (pi.field_b - var6Lifetime1) / 2;
+            var8 = vk.field_k + (GameProgressAndPlayerNameSupport.field_b - var6Lifetime1) / 2;
             if (var7Lifetime1 < 0) {
               var9_int = -var7Lifetime1;
               vk.field_d.fullWidth = vk.field_d.fullWidth + var9_int * 2;
@@ -231,7 +231,7 @@ final class IntrusiveDeque {
             vk.field_d.normalizeCanvas();
             var9 = new Sprite(vk.field_d.fullWidth, vk.field_d.fullHeight);
             var9.bindAsRenderTarget();
-            ValidationStatusIcon.field_R.drawParagraph(var14, ModalDialogHost.field_J, vk.field_k, IterableNodeHashTable.field_f, pi.field_b, 16777215, -1, 1, 1, ValidationStatusIcon.field_R.field_x + ValidationStatusIcon.field_R.field_K);
+            ValidationStatusIcon.field_R.drawParagraph(var14, ModalDialogHost.field_J, vk.field_k, IterableNodeHashTable.field_f, GameProgressAndPlayerNameSupport.field_b, 16777215, -1, 1, 1, ValidationStatusIcon.field_R.field_x + ValidationStatusIcon.field_R.field_K);
             GuestPlayConfirmationForm.expandSpriteOutline(var9.fullWidth, 0, 4, var9.fullHeight, 3, var9, 0, 1);
             vk.field_d.bindAsRenderTarget();
             var9.drawTransparent(0, 0);
@@ -320,7 +320,7 @@ final class IntrusiveDeque {
               var1.drawAdditiveWithIntensity(-1, -1, var2Lifetime4);
             }
             stackIn_59_0 = (ByteStorage.field_c.field_j == 0);
-            tj.a(stackIn_59_0, 5106, bi.field_i, RankingAndTowerRenderState.field_b);
+            tj.a(stackIn_59_0, 5106, TowerEntityRenderState.field_i, RankingAndTowerRenderState.field_b);
           }
           if (null != NodeHashTableIterator.field_b &&
             ub.field_e != null) {
@@ -443,7 +443,7 @@ final class IntrusiveDeque {
         }
         var5 = stackIn_13_0;
         if (param3 != -22981) {
-          IntrusiveDeque.a(false);
+          IntrusiveDeque.drawMembershipBenefits(false);
         }
         if (var5 == 0) {
           return false;
@@ -461,7 +461,7 @@ final class IntrusiveDeque {
         IntrusiveNode var2 = this.sentinel.previous;
         if (var2 != this.sentinel) {
           if (param0 >= -103) {
-            IntrusiveDeque.a(false);
+            IntrusiveDeque.drawMembershipBenefits(false);
           }
           var2.unlink(true);
           return var2;

@@ -105,7 +105,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        hb var9 = null;
+        LoginMethodPreference var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -174,7 +174,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_i = this.field_i + (5 + var7.textHeight(this.field_U, -40 + this.field_p, var7.field_x));
           }
           var8 = ea.field_b;
-          var9 = TextLayout.readRememberedLoginMethod(gi.b(12476), 126);
+          var9 = TextLayout.readRememberedLoginMethod(AppletAndFullscreenState.getActiveApplet(12476), 126);
           if (LoopingSoundAndInputSupport.field_e == var9) {
             var8 = TowerLevelSession.field_d;
           } else {
@@ -252,7 +252,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (TorChallenge.isGuestMode(-1592) ||
           !(0 >= this.field_T.field_v.length()) &&
           !(this.field_Q.field_v.length() <= 0)) {
-          MidiPcmStream.a(this.field_T.field_v, this.field_Q.field_v, (byte) 44);
+          MidiPcmStream.submitLoginCredentials(this.field_T.field_v, this.field_Q.field_v, (byte) 44);
         }
         var2 = 83 % ((46 - param0) / 56);
     }
@@ -370,7 +370,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         try {
           if (param0 != this.field_J) {
             if (this.field_O == param0) {
-              k.a(-14956);
+              QuickChatFieldType.a(-14956);
             } else {
               if (this.field_R == param0) {
                 if (this.field_P) {

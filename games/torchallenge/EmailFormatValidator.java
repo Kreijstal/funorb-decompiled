@@ -3,7 +3,7 @@
  */
 final class EmailFormatValidator extends TextFieldValidator {
     static String[] field_s;
-    static k field_n;
+    static QuickChatFieldType field_n;
     static String[] field_p;
     static int[] field_o;
     static int[] field_r;
@@ -51,13 +51,13 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     final static String getAccountEmailInput(int param0) {
-        if (qc.field_i == WidgetStyleLayer.field_a) {
+        if (InterfaceAndGamePacketState.field_i == WidgetStyleLayer.field_a) {
           return GameKeyHandler.field_d;
         }
         if (!HighscoreSubmission.field_k.hasAvailabilityReply(param0 ^ param0)) {
           return HighscoreSubmission.field_k.getEmailAddress(0);
         }
-        if (qc.field_i == SavedGameUpdate.field_p) {
+        if (InterfaceAndGamePacketState.field_i == SavedGameUpdate.field_p) {
           return HighscoreSubmission.field_k.getEmailAddress(0);
         }
         return TextLayout.field_b;
@@ -104,7 +104,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (param1 != 0) {
           return;
         }
-        gb.a(2, -66, SecondaryNodeDequeIterator.field_e, 32, HighscoreSubmission.field_p, HighscoreSubmission.field_p, param0, SecondaryNodeDequeIterator.field_e.field_x, ArchiveIndex.field_x, 24, 24, 8, 18, 320, 240);
+        ArchiveAndInterfaceSupport.configureAndOpenNoticeOverlay(2, -66, SecondaryNodeDequeIterator.field_e, 32, HighscoreSubmission.field_p, HighscoreSubmission.field_p, param0, SecondaryNodeDequeIterator.field_e.field_x, ArchiveIndex.field_x, 24, 24, 8, 18, 320, 240);
     }
 
     final static String normalizeAccountName(CharSequence param0, byte param1) {
@@ -212,7 +212,7 @@ final class EmailFormatValidator extends TextFieldValidator {
 
     static {
         field_s = new String[]{"Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"};
-        field_n = new k(2, 4, 4, 0);
+        field_n = new QuickChatFieldType(2, 4, 4, 0);
         field_o = new int[]{3, 4, 5};
         field_p = new String[]{"4 more towers.", "2 more master monks.", "Many more seals and riches to collect."};
         field_q = new int[16];

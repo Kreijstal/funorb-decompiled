@@ -219,7 +219,7 @@ final class MenuSelectionInput {
     final static void releaseGameResources(int param0) {
         int var1 = 0;
         int var1Lifetime1;
-        ij.c((byte) -98);
+        ij.leaveFullscreenAndRestoreCanvas((byte) -98);
         if (null == LabeledWidgetContainer.field_P) {
           var1 = 0 / ((-30 - param0) / 53);
           cg.clearKeyboardListenerReference((byte) -102);
@@ -229,7 +229,7 @@ final class MenuSelectionInput {
             TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, 1);
             ConnectionAndVolumeSupport.flushOutgoingGamePackets(0, -1);
           }
-          ob.closeGameSocket(-95);
+          GameSocketAndScoreSupport.closeGameSocket(-95);
           return;
         }
         BufferedCacheFile.detachCanvasInputListeners((byte) -100, LabeledWidgetContainer.field_P);
@@ -241,7 +241,7 @@ final class MenuSelectionInput {
           TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, 1);
           ConnectionAndVolumeSupport.flushOutgoingGamePackets(0, -1);
         }
-        ob.closeGameSocket(-95);
+        GameSocketAndScoreSupport.closeGameSocket(-95);
     }
 
     final void captureCurrentKey(int param0) {

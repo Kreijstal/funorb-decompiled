@@ -149,8 +149,8 @@ final class GrowableIntArray {
               ec.field_c.drawString(var6, var8Lifetime1, StrongCacheEntry.field_A + var1_int, var5, -1);
               var1_int = var1_int + (IntrusiveDeque.field_f + (ai.field_a + RadialSelectorWidget.field_Y));
             } else {
-              pf.field_c.drawString(var6, var8Lifetime1, var1_int + hb.field_d, var5, -1);
-              var1_int = var1_int + ok.field_e;
+              pf.field_c.drawString(var6, var8Lifetime1, var1_int + LoginMethodPreference.field_d, var5, -1);
+              var1_int = var1_int + OverlayLayoutState.field_e;
             }
           }
           if (param0 < 12) {
@@ -303,7 +303,7 @@ final class GrowableIntArray {
         return this.field_b[param0];
     }
 
-    final static void a(int param0, String param1, boolean param2, String[] param3) {
+    final static void completeAccountValidationRequest(int param0, String param1, boolean param2, String[] param3) {
         int var5 = 0;
         String[] var6 = null;
         String[] var7 = null;
@@ -322,7 +322,7 @@ final class GrowableIntArray {
           SavedGameUpdate.field_p = hf.field_b;
           if (param2) {
             var6 = (String[]) null;
-            GrowableIntArray.a(120, (String) null, true, (String[]) null);
+            GrowableIntArray.completeAccountValidationRequest(120, (String) null, true, (String[]) null);
           }
           if (255 != param0) {
             if (param0 >= 100 &&

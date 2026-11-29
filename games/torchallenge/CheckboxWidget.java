@@ -8,7 +8,7 @@ final class CheckboxWidget extends InteractiveWidget {
     static boolean field_Q;
     static volatile long field_R;
     static int field_S;
-    static k field_P;
+    static QuickChatFieldType field_P;
     static int field_O;
 
     CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
@@ -99,11 +99,11 @@ final class CheckboxWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, Sprite param8) {
+    final static void configureMembershipPricingLayout(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, Sprite param8) {
         ImageProducerRasterBuffer.field_u = param5;
         vk.field_d = param8;
         MenuSelectionInput.field_f = param3;
-        pi.field_b = param6;
+        GameProgressAndPlayerNameSupport.field_b = param6;
         if (param1 < 86) {
           return;
         }
@@ -162,7 +162,7 @@ final class CheckboxWidget extends InteractiveWidget {
           var28 = ClientTimingAndPacketState.field_b;
           var2 = var28.readUnsignedByte(-105);
           if (param0 != -117) {
-            CheckboxWidget.c((byte) -46);
+            CheckboxWidget.shouldDrawStartupScreen((byte) -46);
           }
           if (var2 == 0) {
             var3 = var28.readUnsignedShort(false);
@@ -175,7 +175,7 @@ final class CheckboxWidget extends InteractiveWidget {
               break;
             }
             if (var4_ref_ae == null) {
-              ob.closeGameSocket(-127);
+              GameSocketAndScoreSupport.closeGameSocket(-127);
               return;
             }
             var5 = var28.readUnsignedByte(-127);
@@ -274,7 +274,7 @@ final class CheckboxWidget extends InteractiveWidget {
               break;
             }
             if (var6 == null) {
-              ob.closeGameSocket(-99);
+              GameSocketAndScoreSupport.closeGameSocket(-99);
               return;
             }
             var6.field_x = var4;
@@ -282,7 +282,7 @@ final class CheckboxWidget extends InteractiveWidget {
             return;
           }
           WhirlpoolHasher.a("HS1: " + ck.a(param0 - 13182), (Throwable) null, (byte) -92);
-          ob.closeGameSocket(-89);
+          GameSocketAndScoreSupport.closeGameSocket(-89);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -304,11 +304,11 @@ final class CheckboxWidget extends InteractiveWidget {
         field_T = null;
         field_P = null;
         if (param0 > -23) {
-          field_P = (k) null;
+          field_P = (QuickChatFieldType) null;
         }
     }
 
-    final static boolean c(byte param0) {
+    final static boolean shouldDrawStartupScreen(byte param0) {
         int var1;
         boolean stackIn_7_0 = false;
         boolean decompiledFrameRemainder0 = true;
@@ -345,6 +345,6 @@ final class CheckboxWidget extends InteractiveWidget {
     static {
         field_Q = false;
         field_R = 0L;
-        field_P = new k(7, 0, 1, 1);
+        field_P = new QuickChatFieldType(7, 0, 1, 1);
     }
 }

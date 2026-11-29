@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vd {
+final class PreviewAndSpriteDecodeState {
     static int[] field_e;
     static Sprite[] field_d;
     static boolean[] field_c;
@@ -16,7 +16,7 @@ final class vd {
         int var1 = 35 % ((param0 - 46) / 56);
     }
 
-    final static void b(int param0) {
+    final static void clearCharacterPreviewSprites(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -29,7 +29,7 @@ final class vd {
             }
           }
           if (param0 != 0) {
-            vd.getRegistrationAge(-60);
+            PreviewAndSpriteDecodeState.getRegistrationAge(-60);
           }
           CommonInterfaceAssets.field_d = null;
           cg.field_g = null;

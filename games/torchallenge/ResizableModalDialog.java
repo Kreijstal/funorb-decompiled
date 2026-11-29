@@ -195,7 +195,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.width, SoftwareRasterizer.height, 0, -var5 + 256);
         }
-        RasterStateAndInterfaceResources.b((byte) -9);
+        RasterStateAndInterfaceResources.popRasterState((byte) -9);
         if (param2 < 40) {
           var9 = (ResourceArchive) null;
           ResizableModalDialog.loadTrimmedNineSliceFramesByName((String) null, 32, (String) null, (ResourceArchive) null);
@@ -210,13 +210,13 @@ abstract class ResizableModalDialog extends ModalDialog {
           var6 < 50) {
           if (var6 < 20) {
             var7 = 256 * var6 / 20;
-            ul.field_k.drawAdditiveWithIntensity(var3, var4, var7);
+            AchievementPopupEntry.field_k.drawAdditiveWithIntensity(var3, var4, var7);
           } else {
             if (var6 >= 30) {
               var7 = (12800 - var6 * 256) / 20;
-              ul.field_k.drawAdditiveWithIntensity(var3, var4, var7);
+              AchievementPopupEntry.field_k.drawAdditiveWithIntensity(var3, var4, var7);
             } else {
-              ul.field_k.drawAdditiveWithIntensity(var3, var4, 256);
+              AchievementPopupEntry.field_k.drawAdditiveWithIntensity(var3, var4, 256);
             }
           }
         }
@@ -421,7 +421,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           GameApplet.decodeStartupLogoAudio(0, param3);
           TowerLevelSession.loadStartupLogoMeshesAndMaterials(-2681, param3);
           SoundCache.splitSpriteIntoVerticalPanels(true, param3);
-          AccountRegistrationPanel.k(-50);
+          AccountRegistrationPanel.initializeLogoShadingTable(-50);
           WhirlpoolHasher.buildStartupLogoGlowSprite((byte) 112);
           if (param0 != 127) {
             ResizableModalDialog.createSolidPanelSprites(30, -88, 66, -60);

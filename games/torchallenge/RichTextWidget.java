@@ -98,11 +98,11 @@ class RichTextWidget extends InteractiveWidget {
           int var1_int = 0;
           IOException var1 = null;
           PacketBuffer var2 = null;
-          if (gb.field_d.field_h >= 4) {
-            if (gb.field_d.field_b == -1) {
+          if (ArchiveAndInterfaceSupport.field_d.field_h >= 4) {
+            if (ArchiveAndInterfaceSupport.field_d.field_b == -1) {
               return 3;
             }
-            if (gb.field_d.field_b == -2) {
+            if (ArchiveAndInterfaceSupport.field_d.field_b == -2) {
               return 4;
             }
             return 1;
@@ -153,7 +153,7 @@ class RichTextWidget extends InteractiveWidget {
             if (FullscreenStatusDialog.field_jb != 4) {
               return -1;
             }
-            gb.field_d.attachSocket(NodeHashTableIterator.field_f, MarkerSliderWidget.field_V, (byte) 115);
+            ArchiveAndInterfaceSupport.field_d.attachSocket(NodeHashTableIterator.field_f, MarkerSliderWidget.field_V, (byte) 115);
             MarkerSliderWidget.field_V = null;
             FullscreenStatusDialog.field_jb = 0;
             ContentTransitionDialog.field_cb = null;

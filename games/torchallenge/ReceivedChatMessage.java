@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ReceivedChatMessage {
-    static k field_g;
+    static QuickChatFieldType field_g;
     static int[][] field_o;
     int field_b;
     private boolean field_i;
@@ -124,6 +124,6 @@ final class ReceivedChatMessage {
         field_f = new int[]{40, 60, 35};
         field_d = new int[][]{new int[]{256, 256, 256}, new int[]{256, 256, 256}, new int[]{256, 256, 256}, new int[]{256, 256, 256}, new int[]{256, 224, 256}, new int[]{256, 256, 256}, new int[]{256, 256, 256}, new int[]{256, 256, 256}, new int[]{256, 256, 256}};
         field_l = new int[4];
-        field_g = new k(9, 0, 4, 1);
+        field_g = new QuickChatFieldType(9, 0, 4, 1);
     }
 }

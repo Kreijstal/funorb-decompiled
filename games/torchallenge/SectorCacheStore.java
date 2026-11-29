@@ -495,7 +495,7 @@ final class SectorCacheStore {
           }
           var2 = var13.readUnsignedByte(-126);
           if (var2 == 0) {
-            var11 = jj.createAchievementStateWords((byte) -24);
+            var11 = CollectedSealAndAchievementState.createAchievementStateWords((byte) -24);
             var17 = var11;
             var14 = var17;
             var3 = var14;
@@ -508,7 +508,7 @@ final class SectorCacheStore {
             }
             var15 = (AchievementStateRequest) (HighscoreSubmission.field_q.first((byte) 119));
             if (var15 == null) {
-              ob.closeGameSocket(-100);
+              GameSocketAndScoreSupport.closeGameSocket(-100);
               return;
             }
             var15.field_m = var17[0];
@@ -520,14 +520,14 @@ final class SectorCacheStore {
           if (1 != var2) {
             if (var2 != 2) {
               WhirlpoolHasher.a("A1: " + ck.a(-13299), (Throwable) null, (byte) -74);
-              ob.closeGameSocket(-87);
+              GameSocketAndScoreSupport.closeGameSocket(-87);
             } else {
               var16_ref = (AchievementStateRequest) (HighscoreSubmission.field_q.first((byte) 125));
               if (var16_ref == null) {
-                ob.closeGameSocket(-107);
+                GameSocketAndScoreSupport.closeGameSocket(-107);
                 return;
               }
-              var16_ref.field_o = jj.createAchievementStateWords((byte) -24);
+              var16_ref.field_o = CollectedSealAndAchievementState.createAchievementStateWords((byte) -24);
               var16_ref.field_i = true;
               var16_ref.field_m = var16_ref.field_o[0];
               var16_ref.unlink(true);
@@ -535,7 +535,7 @@ final class SectorCacheStore {
           } else {
             var12 = (AchievementSubmission) (PcmOutputWorker.field_d.first((byte) 113));
             if (var12 == null) {
-              ob.closeGameSocket(-93);
+              GameSocketAndScoreSupport.closeGameSocket(-93);
               return;
             }
             var12.unlink(true);

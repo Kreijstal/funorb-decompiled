@@ -169,21 +169,21 @@ final class LoadingDialogAndSpriteEffects {
             for (var4 = 0; var4 < var1_int; var4++) {
               if ((var2 == 0 ||
                 var3Lifetime1 <= 1) &&
-                (1 << var3Lifetime1 & pi.field_d[ok.field_b][SecondaryNodeDeque.field_h]) <= 0) {
+                (1 << var3Lifetime1 & GameProgressAndPlayerNameSupport.field_d[OverlayLayoutState.field_b][SecondaryNodeDeque.field_h]) <= 0) {
               }
             }
             if (var3Lifetime1 != 5) {
-              if ((1 << var3Lifetime1 & k.field_b[ok.field_b]) <= 0) {
-                IsaacPacketBuffer.field_s[ok.field_b][1 + var3Lifetime1] = false;
+              if ((1 << var3Lifetime1 & QuickChatFieldType.field_b[OverlayLayoutState.field_b]) <= 0) {
+                IsaacPacketBuffer.field_s[OverlayLayoutState.field_b][1 + var3Lifetime1] = false;
               } else {
-                IsaacPacketBuffer.field_s[ok.field_b][1 + var3Lifetime1] = true;
+                IsaacPacketBuffer.field_s[OverlayLayoutState.field_b][1 + var3Lifetime1] = true;
               }
               if (var2 != 0 &&
                 var3Lifetime1 > 0) {
-                IsaacPacketBuffer.field_s[ok.field_b][1 + var3Lifetime1] = false;
+                IsaacPacketBuffer.field_s[OverlayLayoutState.field_b][1 + var3Lifetime1] = false;
               }
               if (AccountAndRankingSupport.field_h) {
-                IsaacPacketBuffer.field_s[ok.field_b][var3Lifetime1 + 1] = true;
+                IsaacPacketBuffer.field_s[OverlayLayoutState.field_b][var3Lifetime1 + 1] = true;
               }
             }
             var3Lifetime1++;
@@ -197,7 +197,7 @@ final class LoadingDialogAndSpriteEffects {
             if (PasswordValidator.field_p &&
               AccountAndRankingSupport.field_h) {
               LoginAndClientSupport.field_d = LoginAndClientSupport.field_d + 64;
-              pi.field_a = pi.field_a + 128;
+              GameProgressAndPlayerNameSupport.field_a = GameProgressAndPlayerNameSupport.field_a + 128;
               DequeWidgetContainer.field_I[var3Lifetime2] = false;
             }
           }

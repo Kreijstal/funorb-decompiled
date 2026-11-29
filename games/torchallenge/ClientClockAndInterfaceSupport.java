@@ -121,7 +121,7 @@ final class ClientClockAndInterfaceSupport {
               JavaScriptBridge.evaluate(param1, "document.cookie=\"" + var5Lifetime6 + "\"", (byte) 1);
             } catch (Throwable throwable) {
             }
-            ok.updatePageLinks(param1, -1);
+            OverlayLayoutState.updatePageLinks(param1, -1);
           } catch (RuntimeException runtimeException) {
             throw oj.wrapException((Throwable) ((Object) runtimeException), "hl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
@@ -158,7 +158,7 @@ final class ClientClockAndInterfaceSupport {
             AlphaWidgetContainer.field_G[param1 + var2_int] = var2_int;
             var2_int++;
           }
-          RankingAndTowerRenderState.sortRankingRowIndices(false, true, ResizableModalDialog.field_Z, param1, pi.field_e, param1 + param1, param1 + PcmOutputWorker.field_c);
+          RankingAndTowerRenderState.sortRankingRowIndices(false, true, ResizableModalDialog.field_Z, param1, GameProgressAndPlayerNameSupport.field_e, param1 + param1, param1 + PcmOutputWorker.field_c);
           if (PcmOutputWorker.field_c > param1) {
             PcmOutputWorker.field_c = param1;
           }
@@ -240,8 +240,8 @@ final class ClientClockAndInterfaceSupport {
           ec.field_c = param1;
           pf.field_c = param0;
           AccountAndRankingSupport.field_b = param3;
-          ok.a(SoftwareRasterizer.width / 2, SoftwareRasterizer.height / 2, (byte) -128);
-          qc.a((byte) -48, param0.field_t + param0.field_K, param0.field_t, param1.field_K + param1.field_t, param1.field_t);
+          OverlayLayoutState.setOverlayCenter(SoftwareRasterizer.width / 2, SoftwareRasterizer.height / 2, (byte) -128);
+          InterfaceAndGamePacketState.configureOverlayFontMetrics((byte) -48, param0.field_t + param0.field_K, param0.field_t, param1.field_K + param1.field_t, param1.field_t);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "hl.F(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

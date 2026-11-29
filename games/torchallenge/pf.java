@@ -76,8 +76,8 @@ final class pf {
           }
           return -1;
         }
-        if (bi.field_i <= param0 &&
-          param0 < ub.field_e.storedHeight + bi.field_i) {
+        if (TowerEntityRenderState.field_i <= param0 &&
+          param0 < ub.field_e.storedHeight + TowerEntityRenderState.field_i) {
           return 0;
         }
         if (field_e <= param2 &&

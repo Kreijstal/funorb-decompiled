@@ -113,7 +113,7 @@ final class TowerPassageAndCombatState {
           var4 = ea.field_g[QuickChatPhrase.field_s];
           if (var4 != null &&
             ((LevelEntity) (var4)).type == 4) {
-            AccountRegistrationPanel.a(((LevelEntity) (var4)).x, AccountRegistrationPanel.field_T[((LevelEntity) (var4)).type], ((LevelEntity) (var4)).variant, 1, param0, ((LevelEntity) (var4)).field_y, ((LevelEntity) (var4)).y, param1, (byte) -72, param3);
+            AccountRegistrationPanel.repositionActiveSoundLoop(((LevelEntity) (var4)).x, AccountRegistrationPanel.field_T[((LevelEntity) (var4)).type], ((LevelEntity) (var4)).variant, 1, param0, ((LevelEntity) (var4)).field_y, ((LevelEntity) (var4)).y, param1, (byte) -72, param3);
             if (IntrusiveDequeCursor.field_g == 0) {
               LoopingSoundAndInputSupport.stopPositionalSoundLoop(121);
             }

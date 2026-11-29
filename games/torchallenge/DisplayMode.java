@@ -34,7 +34,7 @@ final class DisplayMode {
         field_b = null;
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsTextOrReverseIgnoringUnderscores(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;

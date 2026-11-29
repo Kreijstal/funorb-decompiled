@@ -14,7 +14,7 @@ final class hf implements WidgetRenderer {
         if (param0 != 4) {
           return true;
         }
-        stackIn_6_0 = (MenuFontResources.field_a != null) && (qc.field_d == AccountAndRankingSupport.field_c);
+        stackIn_6_0 = (MenuFontResources.field_a != null) && (InterfaceAndGamePacketState.field_d == AccountAndRankingSupport.field_c);
         return stackIn_6_0;
     }
 
@@ -55,7 +55,7 @@ final class hf implements WidgetRenderer {
             AgeValidator.field_q = param3;
             MatchingFieldValidator.field_v = param4;
           } else {
-            pi.field_c = param3;
+            GameProgressAndPlayerNameSupport.field_c = param3;
             InteractiveWidget.field_I = param2;
             FieldValidationStatus.field_d = param4;
           }
@@ -85,16 +85,16 @@ final class hf implements WidgetRenderer {
           return;
         }
         int var3 = 1 << param2;
-        if (0 != (var3 & jj.field_c)) {
+        if (0 != (var3 & CollectedSealAndAchievementState.field_c)) {
           return;
         }
         LoginAndClientSupport.field_d = LoginAndClientSupport.field_d ^ 4;
         HighscoreQuery.field_z = HighscoreQuery.field_z ^ 4;
-        jj.field_c = jj.field_c | var3;
+        CollectedSealAndAchievementState.field_c = CollectedSealAndAchievementState.field_c | var3;
         SavedGameUpdate.field_l = SavedGameUpdate.field_l | var3;
-        NetworkArchiveRequest.field_D.addLast(new ul(param2), -83);
+        NetworkArchiveRequest.field_D.addLast(new AchievementPopupEntry(param2), -83);
         if (!PasswordValidator.field_p) {
-          RankingAndTowerRenderState.field_g.addLast(new AchievementSubmission(param2, param0, DiskArchiveRequest.field_z, pi.field_a, pi.field_f, ub.field_j), -53);
+          RankingAndTowerRenderState.field_g.addLast(new AchievementSubmission(param2, param0, DiskArchiveRequest.field_z, GameProgressAndPlayerNameSupport.field_a, GameProgressAndPlayerNameSupport.field_f, ub.field_j), -53);
         }
     }
 
@@ -258,7 +258,7 @@ final class hf implements WidgetRenderer {
             AgeValidator.field_q = param3;
             MatchingFieldValidator.field_v = param4;
           } else {
-            pi.field_c = param3;
+            GameProgressAndPlayerNameSupport.field_c = param3;
             InteractiveWidget.field_I = param2;
             FieldValidationStatus.field_d = param4;
           }

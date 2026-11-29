@@ -23,7 +23,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private IntrusiveDeque field_D;
     private boolean field_h;
     private int field_r;
-    static k field_F;
+    static QuickChatFieldType field_F;
     static String field_B;
     static String field_n;
     private IntrusiveDeque field_w;
@@ -193,7 +193,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (this.field_C.field_n != null &&
                 null != this.field_C.field_n[param0]) {
                 var27 = this.field_C.field_n[param0];
-                var28 = qc.whirlpoolDigest(var5, var18.length - 2, (byte) -117, 0);
+                var28 = InterfaceAndGamePacketState.whirlpoolDigest(var5, var18.length - 2, (byte) -117, 0);
                 for (var9 = 0; var9 < 64; var9++) {
                   if (var27[var9] != var28[var9]) {
                     throw new RuntimeException();
@@ -243,7 +243,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (null != this.field_C.field_n &&
               null != this.field_C.field_n[param0]) {
               var29 = this.field_C.field_n[param0];
-              var30 = qc.whirlpoolDigest(var5, -2 + var18.length, (byte) -82, 0);
+              var30 = InterfaceAndGamePacketState.whirlpoolDigest(var5, -2 + var18.length, (byte) -82, 0);
               var11 = 0;
               var9 = var11;
               while (var11 < 64) {
@@ -595,7 +595,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     static {
         field_E = new byte[1000][];
         field_g = new vi();
-        field_F = new k(14, 0, 4, 1);
+        field_F = new QuickChatFieldType(14, 0, 4, 1);
         field_B = " - Not available to this monk.";
         field_n = "achievements to collect";
     }

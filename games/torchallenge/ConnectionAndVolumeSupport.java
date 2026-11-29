@@ -14,7 +14,7 @@ final class ConnectionAndVolumeSupport {
             if (!param1) {
               field_a = (Sprite) null;
             }
-            JavaScriptBridge.callWithArguments("resizing", new Object[]{new Integer(param0)}, gi.b(12476), -29585);
+            JavaScriptBridge.callWithArguments("resizing", new Object[]{new Integer(param0)}, AppletAndFullscreenState.getActiveApplet(12476), -29585);
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = decompiledCaughtException;
@@ -80,8 +80,8 @@ final class ConnectionAndVolumeSupport {
           for (var11 = 0; 64 > var11; var11++) {
             for (var12 = 0; var12 < ClientTimingAndPlayback.field_g.field_a; var12++) {
               for (var9 = 0; var9 < 3; var9++) {
-                if (null != bi.field_g[var11][var12][var9]) {
-                  bi.field_g[var11][var12][var9][var6] = 0;
+                if (null != TowerEntityRenderState.field_g[var11][var12][var9]) {
+                  TowerEntityRenderState.field_g[var11][var12][var9][var6] = 0;
                 }
               }
             }
@@ -143,17 +143,17 @@ final class ConnectionAndVolumeSupport {
                     }
                     if (0 <= var15.y &&
                       var15.y < ClientTimingAndPlayback.field_g.field_a &&
-                      bi.field_g[var15.x][var15.y][var9Lifetime1] == null) {
-                      bi.field_g[var15.x][var15.y][var9Lifetime1] = new int[9];
-                      bi.field_g[var15.x][var15.y][var9Lifetime1][var6] = 0;
+                      TowerEntityRenderState.field_g[var15.x][var15.y][var9Lifetime1] == null) {
+                      TowerEntityRenderState.field_g[var15.x][var15.y][var9Lifetime1] = new int[9];
+                      TowerEntityRenderState.field_g[var15.x][var15.y][var9Lifetime1][var6] = 0;
                     }
                     if (var15.y >= 0 &&
                       var15.y < ClientTimingAndPlayback.field_g.field_a &&
-                      8 > bi.field_g[var15.x][var15.y][var9Lifetime1][var6]) {
-                      dupTemp$0 = bi.field_g[var15.x][var15.y][var9Lifetime1];
+                      8 > TowerEntityRenderState.field_g[var15.x][var15.y][var9Lifetime1][var6]) {
+                      dupTemp$0 = TowerEntityRenderState.field_g[var15.x][var15.y][var9Lifetime1];
                       dupTemp$0[var6] = dupTemp$0[var6] + 1;
-                      var10 = bi.field_g[var15.x][var15.y][var9Lifetime1][var6];
-                      bi.field_g[var15.x][var15.y][var9Lifetime1][var10] = var14;
+                      var10 = TowerEntityRenderState.field_g[var15.x][var15.y][var9Lifetime1][var6];
+                      TowerEntityRenderState.field_g[var15.x][var15.y][var9Lifetime1][var10] = var14;
                     }
                   }
                 }
@@ -194,7 +194,7 @@ final class ConnectionAndVolumeSupport {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (MenuFontResources.field_a != null && (param0 < 0 ||
-            qc.field_d == AccountAndRankingSupport.field_c)) {
+            InterfaceAndGamePacketState.field_d == AccountAndRankingSupport.field_c)) {
             if (param1 == ~TooltipAndWidgetTheme.field_s.position &&
               ClientTimingAndPlayback.correctedCurrentTimeMillis(param1 + 257) > (AccountNameAvailabilityValidator.field_q + 10000L)) {
               TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, param0);
@@ -206,7 +206,7 @@ final class ConnectionAndVolumeSupport {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                ob.closeGameSocket(-125);
+                GameSocketAndScoreSupport.closeGameSocket(-125);
               }
               TooltipAndWidgetTheme.field_s.position = 0;
             }

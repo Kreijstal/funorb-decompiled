@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ca {
+final class HuffmanDecoder {
     static String field_c;
     static int[][] field_a;
     private int[] field_b;
@@ -9,14 +9,14 @@ final class ca {
     public static void clearStaticReferences(int param0) {
         field_a = (int[][]) null;
         if (param0 != 32) {
-          ca.clearStaticReferences(-32);
+          HuffmanDecoder.clearStaticReferences(-32);
           field_c = null;
           return;
         }
         field_c = null;
     }
 
-    final int a(int param0, int param1, int param2, int param3, byte[] param4, byte[] param5) {
+    final int decodeHuffmanBytes(int param0, int param1, int param2, int param3, byte[] param4, byte[] param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -224,7 +224,7 @@ final class ca {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, int param1) {
         RuntimeException runtimeException = null;
         String var2 = null;
         CharSequence var3 = null;
@@ -238,7 +238,7 @@ final class ca {
             var3 = (CharSequence) ((Object) var2);
             if (TextLayout.encodeBase37AccountName(var3, -1) != 0L) {
               if (param1 > -101) {
-                ca.clearStaticReferences(1);
+                HuffmanDecoder.clearStaticReferences(1);
               }
               return;
             }
@@ -258,7 +258,7 @@ final class ca {
         }
     }
 
-    private ca() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 

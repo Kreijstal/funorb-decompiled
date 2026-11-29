@@ -199,7 +199,7 @@ final class GzipDecoder {
             }
             var19 = var15;
             var20 = var16;
-            SoftwareRasterizer.saveClip(hb.field_a);
+            SoftwareRasterizer.saveClip(LoginMethodPreference.field_a);
             if (var19 > var20) {
               var20 = param4 + param1 * var9 / (var9 + var10);
               var19 = param4 + param1 * var9 / (var9 + var10);
@@ -207,22 +207,22 @@ final class GzipDecoder {
             if (param0[0] != null) {
               SoftwareRasterizer.intersectClip(param5, param4, var17, var19);
               param0[0].drawTransparent(param5, param4);
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (param0[2] != null) {
               SoftwareRasterizer.intersectClip(var18, param4, var11, var19);
               param0[2].drawTransparent(var14, param4);
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (null != param0[6]) {
               SoftwareRasterizer.intersectClip(param5, var20, var17, var12);
               param0[6].drawTransparent(param5, var16);
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (param0[8] != null) {
               SoftwareRasterizer.intersectClip(var18, var20, var11, var12);
               param0[8].drawTransparent(var14, var16);
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (null != param0[1] &&
               0 != param0[1].fullWidth) {
@@ -230,7 +230,7 @@ final class GzipDecoder {
               for (var21 = var13; var14 > var21; var21 = var21 + param0[1].fullWidth) {
                 param0[1].drawTransparent(var21, param4);
               }
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (param0[7] != null &&
               param0[7].fullWidth != 0) {
@@ -238,7 +238,7 @@ final class GzipDecoder {
               for (var21Lifetime1 = var13; var14 > var21Lifetime1; var21Lifetime1 = var21Lifetime1 + param0[7].fullWidth) {
                 param0[7].drawTransparent(var21Lifetime1, var16);
               }
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (param0[3] != null &&
               param0[3].fullHeight != 0) {
@@ -246,7 +246,7 @@ final class GzipDecoder {
               for (var21Lifetime2 = var15; var21Lifetime2 < var16; var21Lifetime2 = var21Lifetime2 + param0[3].fullHeight) {
                 param0[3].drawTransparent(param5, var21Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (null != param0[5] &&
               0 != param0[5].fullHeight) {
@@ -254,7 +254,7 @@ final class GzipDecoder {
               for (var21Lifetime3 = var15; var21Lifetime3 < var16; var21Lifetime3 = var21Lifetime3 + param0[5].fullHeight) {
                 param0[5].drawTransparent(var14, var21Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (null != param0[4] &&
               0 != param0[4].fullWidth) {
@@ -267,7 +267,7 @@ final class GzipDecoder {
                   param0[4].drawTransparent(var22, var21Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             return;
           }
@@ -335,13 +335,13 @@ final class GzipDecoder {
         CheckboxRenderer.field_o = param1;
         MouseInputHandler.field_d = param7;
         BufferedSocket.field_d = param4;
-        gb.field_d = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+        ArchiveAndInterfaceSupport.field_d = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
         if (param0 != 7) {
           return;
         }
         try {
-          gi.field_a = new DiskCacheWorker(param8);
-          wf.field_i = new ArchiveSourceManager(gb.field_d, gi.field_a);
+          AppletAndFullscreenState.field_a = new DiskCacheWorker(param8);
+          wf.field_i = new ArchiveSourceManager(ArchiveAndInterfaceSupport.field_d, AppletAndFullscreenState.field_a);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "hd.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }

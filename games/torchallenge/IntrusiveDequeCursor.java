@@ -6,7 +6,7 @@ final class IntrusiveDequeCursor {
     static Sprite[][] field_e;
     private IntrusiveDeque field_d;
     static int field_g;
-    private static k field_h;
+    private static QuickChatFieldType field_h;
     private IntrusiveNode field_f;
     static int[][] field_b;
     static boolean field_a;
@@ -183,12 +183,12 @@ final class IntrusiveDequeCursor {
         return var2Lifetime1;
     }
 
-    final static k[] getShortValueTypes(byte param0) {
+    final static QuickChatFieldType[] getShortValueTypes(byte param0) {
         if (param0 >= 86) {
-          return new k[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, oh.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
+          return new QuickChatFieldType[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, oh.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
         }
         IntrusiveDequeCursor.getShortValueTypes((byte) 105);
-        return new k[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, oh.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
+        return new QuickChatFieldType[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, oh.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
     }
 
     IntrusiveDequeCursor(IntrusiveDeque param0) {
@@ -313,7 +313,7 @@ final class IntrusiveDequeCursor {
         field_e = new Sprite[2][64];
         field_c = new boolean[112];
         field_b = new int[64][2];
-        field_h = new k(15, 0, 1, 0);
+        field_h = new QuickChatFieldType(15, 0, 1, 0);
         field_a = false;
     }
 }

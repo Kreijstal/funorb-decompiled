@@ -43,7 +43,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_g[0] = param2 - param0.stringWidth(param1);
           var9.field_g[param1.length()] = param2;
-          ua.a(0, (byte) -113, param0, param1, var9);
+          ua.computeJustifiedCharacterOffsets(0, (byte) -113, param0, param1, var9);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "fa.Q(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
@@ -195,7 +195,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_41_0 = this.computeJustificationStep(var13, param0, (byte) 19, param4.stringWidth(var13));
               }
-              ua.a(stackIn_41_0, (byte) -113, param4, var13, var14);
+              ua.computeJustifiedCharacterOffsets(stackIn_41_0, (byte) -113, param4, var13, var14);
             }
             this.field_a[var12Lifetime1] = var14;
             var11 = var11 + param1;
@@ -253,7 +253,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var8.field_g[0] = param4;
           var9.field_g[param1.length()] = param0.stringWidth(param1) + param4;
-          ua.a(0, (byte) -113, param0, param1, var9);
+          ua.computeJustifiedCharacterOffsets(0, (byte) -113, param0, param1, var9);
           if (param3 > -62) {
             var7 = (BitmapFont) null;
             discarded$1 = this.initializeSingleLineMetrics(107, (String) null, -69, (BitmapFont) null);
@@ -313,7 +313,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param0.stringWidth(param1);
           var8.field_g[0] = param2 - (var7 >> 1);
           var8.field_g[param1.length()] = param2 + (var7 >> 1);
-          ua.a(0, (byte) -113, param0, param1, var8);
+          ua.computeJustifiedCharacterOffsets(0, (byte) -113, param0, param1, var8);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "fa.N(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }

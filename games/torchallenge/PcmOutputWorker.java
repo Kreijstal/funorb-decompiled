@@ -37,11 +37,11 @@ final class PcmOutputWorker implements Runnable {
             var6 = null;
             var7 = null;
             if (null != rc.field_t.field_x) {
-              jj.field_b = new BufferedCacheFile(rc.field_t.field_x, 5200, 0);
+              CollectedSealAndAchievementState.field_b = new BufferedCacheFile(rc.field_t.field_x, 5200, 0);
               rc.field_t.field_x = null;
-              var6 = new SectorCacheStore(255, jj.field_b, new BufferedCacheFile(rc.field_t.field_i, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, CollectedSealAndAchievementState.field_b, new BufferedCacheFile(rc.field_t.field_i, 12000, 0), 2097152);
             }
-            if (jj.field_b != null) {
+            if (CollectedSealAndAchievementState.field_b != null) {
               if (ij.field_y == null) {
                 ij.field_y = new BufferedCacheFile[rc.field_t.field_r.length];
               }
@@ -49,7 +49,7 @@ final class PcmOutputWorker implements Runnable {
                 ij.field_y[param0] = new BufferedCacheFile(rc.field_t.field_r[param0], 12000, 0);
                 rc.field_t.field_r[param0] = null;
               }
-              var7 = new SectorCacheStore(param0, jj.field_b, ij.field_y[param0], 2097152);
+              var7 = new SectorCacheStore(param0, CollectedSealAndAchievementState.field_b, ij.field_y[param0], 2097152);
             }
             var8 = wf.field_i.getOrCreateArchiveSource(param0, (SectorCacheStore) (var7), param4, (byte) 15, (SectorCacheStore) (var6));
             if (param5) {

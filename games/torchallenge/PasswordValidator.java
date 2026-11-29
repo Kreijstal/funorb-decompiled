@@ -66,7 +66,7 @@ final class PasswordValidator extends TextFieldValidator {
         field_m = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite[] param4, int param5, int param6, Sprite[] param7, int param8, int param9, int param10, int param11, int param12, int param13, BitmapFont param14, int param15, int param16, int param17, Sprite[] param18, int param19, BitmapFont param20) {
+    final static void configureNoticeThemeFromSprites(int param0, int param1, int param2, int param3, Sprite[] param4, int param5, int param6, Sprite[] param7, int param8, int param9, int param10, int param11, int param12, int param13, BitmapFont param14, int param15, int param16, int param17, Sprite[] param18, int param19, BitmapFont param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -82,7 +82,7 @@ final class PasswordValidator extends TextFieldValidator {
         int var21_int = 0;
         RuntimeException var21 = null;
         try {
-          UiComponent.a(param10, param19, new NineSliceFrame(param18), param2, param3, param0, 0, param1, param13, param11, param12, param17, param14, param5, param20, param6, param9, new NineSliceFrame(param4), param8, new NineSliceFrame(param7), param15);
+          UiComponent.configureClientNoticeTheme(param10, param19, new NineSliceFrame(param18), param2, param3, param0, 0, param1, param13, param11, param12, param17, param14, param5, param20, param6, param9, new NineSliceFrame(param4), param8, new NineSliceFrame(param7), param15);
           var21_int = -19 / ((-15 - param16) / 38);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -266,7 +266,7 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           var5 = var4;
-          if (gi.a((byte) 89, var5)) {
+          if (AppletAndFullscreenState.hasInvalidPasswordLength((byte) 89, var5)) {
             stackIn_6_0 = oh.field_c;
             return stackIn_6_0;
           }
@@ -278,7 +278,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_13_0 = (String) null;
             return stackIn_13_0;
           }
-          if (MenuFontResources.a(-8503, var5)) {
+          if (MenuFontResources.hasUniformCharacters(-8503, var5)) {
             stackIn_17_0 = ah.field_c;
             return stackIn_17_0;
           }
@@ -295,10 +295,10 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_25_0;
           }
           if (DefaultTextWidgetRenderer.containsNameOrReverseWithoutUnderscores((byte) -127, var5, var6)) {
-            stackIn_28_0 = k.field_k;
+            stackIn_28_0 = QuickChatFieldType.field_k;
             return stackIn_28_0;
           }
-          if (!DisplayMode.a(var5, 94, var6)) {
+          if (!DisplayMode.containsTextOrReverseIgnoringUnderscores(var5, 94, var6)) {
             stackIn_33_0 = oh.field_c;
             return stackIn_33_0;
           }

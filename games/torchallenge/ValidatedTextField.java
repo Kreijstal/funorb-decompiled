@@ -37,24 +37,24 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
 
     final static void n(int param0) {
         RasterStateAndInterfaceResources.field_g = null;
-        ul.field_n = -1;
+        AchievementPopupEntry.field_n = -1;
         LevelResultSubmission.field_p = 0;
         DialogMessagePane.field_R = false;
-        bi.field_h = -1;
+        TowerEntityRenderState.field_h = -1;
         if (param0 != 19630) {
           ValidatedTextField.m(119);
         }
     }
 
-    final static void a(ResourceArchive param0, byte param1, boolean param2, ResourceArchive param3, ResourceArchive param4) {
+    final static void initializeAccountInterface(ResourceArchive param0, byte param1, boolean param2, ResourceArchive param3, ResourceArchive param4) {
         try {
           HighscoreSubmission.field_k = MouseWheelInput.createEmailAvailabilityResult("", true);
           HighscoreSubmission.field_k.completeAvailabilityCheck((byte) 56, false);
           CommonInterfaceAssets.loadCommonInterfaceAssets(param4, param3, param1 + 23104, param0);
-          ul.c(-1247);
+          AchievementPopupEntry.initializeDialogHost(-1247);
           if (param1 != -23) {
             ResourceArchive var6 = (ResourceArchive) null;
-            ValidatedTextField.a((ResourceArchive) null, (byte) 35, false, (ResourceArchive) null, (ResourceArchive) null);
+            ValidatedTextField.initializeAccountInterface((ResourceArchive) null, (byte) 35, false, (ResourceArchive) null, (ResourceArchive) null);
           }
           WidgetStyleLayer.field_a = AchievementAndSoundSupport.field_c;
           SavedGameUpdate.field_p = AchievementAndSoundSupport.field_c;
@@ -118,7 +118,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (param0 == 62) {
           var1 = SocketArchiveNetworkClient.f(param0 - 62);
           var2 = ShortValueRequest.getInterfaceContentHeight(18);
-          gb.field_f.drawNineSlice(var2 + (AchievementAndSoundSupport.field_d << 1), FrameTimer.field_e - AchievementAndSoundSupport.field_d, -1, -AccountNameAvailabilityValidator.field_m + LevelEntity.field_R, var1 + (AccountNameAvailabilityValidator.field_m << 1));
+          ArchiveAndInterfaceSupport.field_f.drawNineSlice(var2 + (AchievementAndSoundSupport.field_d << 1), FrameTimer.field_e - AchievementAndSoundSupport.field_d, -1, -AccountNameAvailabilityValidator.field_m + LevelEntity.field_R, var1 + (AccountNameAvailabilityValidator.field_m << 1));
           GrowableIntArray.a((byte) 118);
           return;
         }

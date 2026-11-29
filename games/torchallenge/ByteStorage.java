@@ -292,7 +292,7 @@ abstract class ByteStorage {
             if (param3) {
               var21Lifetime3 = BufferedSocket.field_p.field_d;
               var20Lifetime2Lifetime1 = BufferedSocket.field_p.field_db;
-              var22Lifetime3 = jj.a(255);
+              var22Lifetime3 = CollectedSealAndAchievementState.countCollectedSeals(255);
               if (DualLinkNodeDeque.field_i > 0) {
                 var23 = 255 * DualLinkNodeDeque.field_i / 50;
               }
@@ -302,11 +302,11 @@ abstract class ByteStorage {
               var22Lifetime3 = AccountServiceResult.field_k % 300 / 50;
               var20Lifetime2Lifetime1 = var21Lifetime3 - var20Lifetime2Lifetime1;
             }
-            var10Lifetime1 = 10 + ob.field_b[0];
-            var11Lifetime1 = 10 + ob.field_b[1];
-            var12Lifetime1 = (-8 + ob.field_b[2] - 20) / 9;
-            var10Lifetime1 = var10Lifetime1 + (-(9 * var12Lifetime1) + (-28 + ob.field_b[2])) / 2;
-            var13 = ob.field_b[3] - 20;
+            var10Lifetime1 = 10 + GameSocketAndScoreSupport.field_b[0];
+            var11Lifetime1 = 10 + GameSocketAndScoreSupport.field_b[1];
+            var12Lifetime1 = (-8 + GameSocketAndScoreSupport.field_b[2] - 20) / 9;
+            var10Lifetime1 = var10Lifetime1 + (-(9 * var12Lifetime1) + (-28 + GameSocketAndScoreSupport.field_b[2])) / 2;
+            var13 = GameSocketAndScoreSupport.field_b[3] - 20;
             for (var24 = 0; var24 < var20Lifetime2Lifetime1; var24++) {
               if (FullscreenFocusCanvas.field_b.length > var24) {
                 if (0 < var23 &&
@@ -338,7 +338,7 @@ abstract class ByteStorage {
             var13Lifetime4 = mb.field_d[0].fullHeight;
             var12Lifetime1Lifetime1 = mb.field_d[0].fullWidth;
             if (var22Lifetime3 % 5 > 0) {
-              mb.field_d[0].drawDownscaledAreaAveraged(-var12Lifetime1Lifetime1 + (-10 + ob.field_b[2] + (ob.field_b[0] - (-param0 - var24Lifetime3))), var24Lifetime3 + (var11Lifetime1 + param1), -(2 * var24Lifetime3) + var12Lifetime1Lifetime1, -(var24Lifetime3 * 2) + var13Lifetime4);
+              mb.field_d[0].drawDownscaledAreaAveraged(-var12Lifetime1Lifetime1 + (-10 + GameSocketAndScoreSupport.field_b[2] + (GameSocketAndScoreSupport.field_b[0] - (-param0 - var24Lifetime3))), var24Lifetime3 + (var11Lifetime1 + param1), -(2 * var24Lifetime3) + var12Lifetime1Lifetime1, -(var24Lifetime3 * 2) + var13Lifetime4);
             }
           }
           if (param4 == 2 &&

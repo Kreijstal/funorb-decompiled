@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class k {
+final class QuickChatFieldType {
     static int[] field_e;
     int field_i;
     static String[] field_a;
@@ -37,7 +37,7 @@ final class k {
         LabeledWidgetContainer.field_K.replaceContent(0, GameApplet.field_n);
         if (param0 != -14956) {
           byte[] var2 = (byte[]) null;
-          k.computeCrc32Prefix((byte[]) null, 40, -82);
+          QuickChatFieldType.computeCrc32Prefix((byte[]) null, 40, -82);
         }
     }
 
@@ -68,7 +68,7 @@ final class k {
         }
     }
 
-    k(int param0, int param1, int param2, int param3) {
+    QuickChatFieldType(int param0, int param1, int param2, int param3) {
         this.field_j = param3;
         this.field_i = param0;
     }

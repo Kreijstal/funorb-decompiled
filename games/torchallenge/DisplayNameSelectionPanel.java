@@ -10,7 +10,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private InteractiveWidget field_K;
     private ValidatedTextField field_P;
 
-    final static void a(java.awt.Canvas param0, int param1, boolean param2) {
+    final static void drawStartupScreen(java.awt.Canvas param0, int param1, boolean param2) {
         int var3_int = 0;
         int var4 = 0;
         ReceivedChatMessage var5 = null;
@@ -34,7 +34,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               if (WidgetStyleLayer.field_c != 0) {
                 EmailFormatValidator.a(-20895, param0);
               } else {
-                FullscreenNoticeType.a(0, false, param2);
+                FullscreenNoticeType.drawDialogsOverStartupBackground(0, false, param2);
                 IntrusiveDequeCursor.drawRasterToCanvas(0, 0, param0, 0);
               }
             }
@@ -131,7 +131,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (!param0) {
             field_O = (int[]) null;
           }
-          while (var2_intLifetime1 < vd.field_f) {
+          while (var2_intLifetime1 < PreviewAndSpriteDecodeState.field_f) {
             if (param1.field_b == AsyncUrlDownload.field_i[var2_intLifetime1].field_b) {
               dupTemp$3 = AsyncUrlDownload.field_i[var2_intLifetime1].a((byte) -116);
               ShortValueRequest.field_j[dupTemp$3] = ShortValueRequest.field_j[dupTemp$3] + 1;
@@ -141,7 +141,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           dupTemp$0 = param1.a((byte) -116);
           ShortValueRequest.field_j[dupTemp$0] = ShortValueRequest.field_j[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
-          for (var3 = 0; vd.field_f > var3; var3++) {
+          for (var3 = 0; PreviewAndSpriteDecodeState.field_f > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param1.field_b == AsyncUrlDownload.field_i[var3].field_b) {
               var4 = AsyncUrlDownload.field_i[var3].a((byte) -116);
@@ -156,9 +156,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               AsyncUrlDownload.field_i[incrementValue$2] = AsyncUrlDownload.field_i[var3];
             }
           }
-          vd.field_f = var2_intLifetime2;
-          fieldTemp$1 = vd.field_f;
-          vd.field_f = vd.field_f + 1;
+          PreviewAndSpriteDecodeState.field_f = var2_intLifetime2;
+          fieldTemp$1 = PreviewAndSpriteDecodeState.field_f;
+          PreviewAndSpriteDecodeState.field_f = PreviewAndSpriteDecodeState.field_f + 1;
           AsyncUrlDownload.field_i[fieldTemp$1] = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -265,7 +265,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             try {
               if (param0 < 76) {
                 var8 = (java.awt.Canvas) null;
-                DisplayNameSelectionPanel.a((java.awt.Canvas) null, -77, false);
+                DisplayNameSelectionPanel.drawStartupScreen((java.awt.Canvas) null, -77, false);
               }
               var9 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param1, 20511));
@@ -543,7 +543,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             var6 = var6 | 16;
           }
           TooltipAndWidgetTheme.field_s.writeByte(var6, (byte) 122);
-          var7 = GameKeyHandler.readSavedAppletSettings(gi.b(12476), 121);
+          var7 = GameKeyHandler.readSavedAppletSettings(AppletAndFullscreenState.getActiveApplet(12476), 121);
           if (var7 == null) {
             var7 = "";
           }

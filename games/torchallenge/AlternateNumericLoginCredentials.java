@@ -92,7 +92,7 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
           WeightedLruCache.removeChildAudioStream((byte) 15, MusicPatchPcmStream.field_p);
         }
         MusicPatchPcmStream.field_p = null;
-        ok.field_a = null;
+        OverlayLayoutState.field_a = null;
         PcmSample var1 = cj.field_h[10];
         if (param0 >= 122) {
           var2 = MusicPatchEnvelope.field_g[10];

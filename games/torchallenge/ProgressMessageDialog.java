@@ -98,7 +98,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.onWidgetActivated((InteractiveWidget) null, -14, -19, -46, true);
           }
           if (!this.field_wb) {
-            ob.openAppletRelativePage("tochangedisplayname.ws", gi.b(12476), (byte) 43);
+            GameSocketAndScoreSupport.openAppletRelativePage("tochangedisplayname.ws", AppletAndFullscreenState.getActiveApplet(12476), (byte) 43);
             return;
           }
           fk.a(true, 3);
@@ -175,7 +175,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (param2 != 3) {
             if (param2 != 4) {
               if (param2 == 6) {
-                var6.addActionButton(9, 2083, qc.field_b);
+                var6.addActionButton(9, 2083, InterfaceAndGamePacketState.field_b);
               } else {
                 if (param2 == 9) {
                   var6.addListenerButton((byte) 46, (WidgetEventListener) (this), CommonInterfaceAssets.field_e);

@@ -11,7 +11,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(InteractiveWidget param0, int param1, int param2, int param3, boolean param4) {
         if (this.field_Eb) {
-          UiComponent.a(false, 1, true);
+          UiComponent.showLoginDialog(false, 1, true);
           return;
         }
         try {
@@ -119,7 +119,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param1.message;
               if (param1.statusCode == 248) {
                 if (!param0) {
-                  qc.a(0);
+                  InterfaceAndGamePacketState.setAppletStartupMarker(0);
                 }
                 this.field_Eb = true;
                 var4 = IsaacPacketBuffer.field_u;
@@ -150,7 +150,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             }
             if (param1.statusCode != 3) {
               if (6 == param1.statusCode) {
-                var5.addActionButton(9, 2083, qc.field_b);
+                var5.addActionButton(9, 2083, InterfaceAndGamePacketState.field_b);
               }
             } else {
               var5.addActionButton(7, 2083, AccountAndRankingSupport.field_a);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bi {
+final class TowerEntityRenderState {
     static String[] field_b;
     static int field_i;
     static PacketBuffer field_d;
@@ -32,7 +32,7 @@ final class bi {
 
     final static void a(int param0) {
         if (param0 <= 123) {
-          bi.clearStaticReferences(99);
+          TowerEntityRenderState.clearStaticReferences(99);
           IntrusiveDequeCursor.b(-124);
           return;
         }

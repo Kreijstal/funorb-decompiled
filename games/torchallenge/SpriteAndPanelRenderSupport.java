@@ -13,7 +13,7 @@ final class SpriteAndPanelRenderSupport {
     static int[] field_h;
     static TowerSceneRenderer field_i;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawSlidingMenuTitlePanel(int param0, int param1, int param2, int param3, int param4) {
         int var5;
         int var6;
         int var7;
@@ -163,7 +163,7 @@ final class SpriteAndPanelRenderSupport {
           var17.position = param0.length - 2;
           vl.field_b = var17.readUnsignedShort(false);
           GameApplet.field_e = new int[vl.field_b];
-          vd.field_c = new boolean[vl.field_b];
+          PreviewAndSpriteDecodeState.field_c = new boolean[vl.field_b];
           MatchingFieldValidator.field_t = new byte[vl.field_b][];
           NineSliceFrame.field_a = new byte[vl.field_b][];
           TextLayout.field_e = new int[vl.field_b];
@@ -251,7 +251,7 @@ final class SpriteAndPanelRenderSupport {
                 }
               }
             }
-            vd.field_c[var4Lifetime5] = var10 != 0;
+            PreviewAndSpriteDecodeState.field_c[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -275,7 +275,7 @@ final class SpriteAndPanelRenderSupport {
         }
         LoginCredentials.field_b.showDialog((byte) 53, (UiComponent) (ArchiveSourceManager.field_k));
         if (param0 != 15) {
-          SpriteAndPanelRenderSupport.a(-4, 102, 101, -116, -9);
+          SpriteAndPanelRenderSupport.drawSlidingMenuTitlePanel(-4, 102, 101, -116, -9);
         }
     }
 

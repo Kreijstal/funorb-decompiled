@@ -46,9 +46,9 @@ final class SecondaryNodeDeque implements Iterable {
             }
             return;
           }
-          if (null != gi.field_d &&
-            gi.field_d.field_i) {
-            ij.c((byte) -109);
+          if (null != AppletAndFullscreenState.field_d &&
+            AppletAndFullscreenState.field_d.field_i) {
+            ij.leaveFullscreenAndRestoreCanvas((byte) -109);
             TorChallenge.field_H.showDialog((byte) 123, (UiComponent) (new FullscreenStatusDialog(TorChallenge.field_H, SpriteDecodeAndPreviewSupport.field_b)));
           }
           return;
@@ -151,15 +151,15 @@ final class SecondaryNodeDeque implements Iterable {
     }
 
     final static java.awt.Container b(int param0) {
-        if (gi.field_b != null) {
-          return (java.awt.Container) ((Object) gi.field_b);
+        if (AppletAndFullscreenState.field_b != null) {
+          return (java.awt.Container) ((Object) AppletAndFullscreenState.field_b);
         }
         if (param0 == 4) {
-          return (java.awt.Container) ((Object) gi.b(param0 + 12472));
+          return (java.awt.Container) ((Object) AppletAndFullscreenState.getActiveApplet(param0 + 12472));
         }
         Sprite[] var2 = (Sprite[]) null;
         SecondaryNodeDeque.a(12, -9, 70, 32, (Sprite[]) null);
-        return (java.awt.Container) ((Object) gi.b(param0 + 12472));
+        return (java.awt.Container) ((Object) AppletAndFullscreenState.getActiveApplet(param0 + 12472));
     }
 
     final static boolean isAccountNameSeparator(int param0, char param1) {

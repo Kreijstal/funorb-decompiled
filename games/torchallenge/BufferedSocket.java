@@ -77,7 +77,7 @@ final class BufferedSocket implements Runnable {
     }
 
     final static void a(boolean param0, byte param1) {
-        UiComponent.a(param0, 1, false);
+        UiComponent.showLoginDialog(param0, 1, false);
         if (param1 <= -66) {
           return;
         }
@@ -88,12 +88,12 @@ final class BufferedSocket implements Runnable {
         this.close((byte) -90);
     }
 
-    final static void b(byte param0) {
+    final static void pushRasterState(byte param0) {
         SavedRasterState var1 = (SavedRasterState) (CheckboxRenderer.field_k.pollLast((byte) -119));
         if (var1 == null) {
           var1 = new SavedRasterState();
         }
-        var1.a(SoftwareRasterizer.width, SoftwareRasterizer.field_a, SoftwareRasterizer.pixels, SoftwareRasterizer.height, (byte) -8, SoftwareRasterizer.field_l, SoftwareRasterizer.field_c, SoftwareRasterizer.field_k);
+        var1.captureRasterState(SoftwareRasterizer.width, SoftwareRasterizer.field_a, SoftwareRasterizer.pixels, SoftwareRasterizer.height, (byte) -8, SoftwareRasterizer.field_l, SoftwareRasterizer.field_c, SoftwareRasterizer.field_k);
         ValidatedTextField.field_db.addLast(var1, -84);
         int var2 = 126 / ((param0 + 23) / 54);
     }
@@ -252,7 +252,7 @@ final class BufferedSocket implements Runnable {
 
     final int readByteOrEof(int param0) throws IOException {
         if (param0 != 0) {
-          BufferedSocket.b((byte) 122);
+          BufferedSocket.pushRasterState((byte) 122);
           if (!this.field_k) {
             return this.field_b.read();
           }

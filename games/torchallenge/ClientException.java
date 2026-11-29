@@ -86,7 +86,7 @@ final class ClientException extends RuntimeException {
           }
           SoftwareRasterizer.restoreClip(pf.field_g);
           if (var4 != 0) {
-            AccountRegistrationPanel.a(var5, true);
+            AccountRegistrationPanel.scaleRasterBrightness(var5, true);
           }
           if (ValidatedTextField.field_ib < 5) {
             var8Lifetime1 = -1;

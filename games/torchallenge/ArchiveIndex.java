@@ -266,7 +266,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_k = k.computeCrc32Prefix(param0, param0.length, 0);
+          this.field_k = QuickChatFieldType.computeCrc32Prefix(param0, param0.length, 0);
           if (this.field_k != param1) {
             throw new RuntimeException();
           }
@@ -274,7 +274,7 @@ final class ArchiveIndex {
             if (param2.length != 64) {
               throw new RuntimeException();
             }
-            this.field_q = qc.whirlpoolDigest(param0, param0.length, (byte) -126, 0);
+            this.field_q = InterfaceAndGamePacketState.whirlpoolDigest(param0, param0.length, (byte) -126, 0);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (param2[var4_int] != this.field_q[var4_int]) {
                 throw new RuntimeException();

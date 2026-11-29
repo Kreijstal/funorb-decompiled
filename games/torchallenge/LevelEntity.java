@@ -301,8 +301,8 @@ final class LevelEntity {
           if (this.field_G > 0) {
             this.field_G = this.field_G - 1;
           }
-          if (0 < hb.field_f) {
-            hb.field_f = hb.field_f - 1;
+          if (0 < LoginMethodPreference.field_f) {
+            LoginMethodPreference.field_f = LoginMethodPreference.field_f - 1;
           }
           stackIn_25_0 = (ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_w, BufferedSocket.field_p.field_I, 1 - BufferedSocket.field_p.field_w + BufferedSocket.field_p.field_z)) ? 0 : 1;
           var2_int = stackIn_25_0;
@@ -374,9 +374,9 @@ final class LevelEntity {
               }
               if (this.field_lb == 0 &&
                 !this.field_ib &&
-                hb.field_f == 0) {
+                LoginMethodPreference.field_f == 0) {
                 this.field_ib = true;
-                hb.field_f = 200;
+                LoginMethodPreference.field_f = 200;
                 this.field_L = 8;
                 FullscreenFocusCanvas.field_a = false;
                 this.resetBossAttackFrame((byte) -126);
@@ -1230,7 +1230,7 @@ final class LevelEntity {
                       ResourceArchive.field_b = 0;
                       hf.field_c = 0;
                       fh.field_d = 0;
-                      vd.field_b = true;
+                      PreviewAndSpriteDecodeState.field_b = true;
                       TooltipAndWidgetTheme.field_a = 0;
                       GameKeyHandler.field_b = false;
                     }
@@ -1245,7 +1245,7 @@ final class LevelEntity {
                     } else {
                       Bzip2State.a((byte) 66, BufferedSocket.field_p.field_db % 3 + 11, CommonInterfaceAssets.field_c);
                     }
-                    jj.field_d = false;
+                    CollectedSealAndAchievementState.field_d = false;
                     BufferedSocket.field_p.field_L = 12;
                     if (BufferedSocket.field_p.field_db > 0 &&
                       this.type == 3) {
@@ -1613,8 +1613,8 @@ final class LevelEntity {
         LevelEntity var7 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2_int = ca.field_a.length;
-          var3 = ca.field_a[param0 + var2_int];
+          var2_int = HuffmanDecoder.field_a.length;
+          var3 = HuffmanDecoder.field_a[param0 + var2_int];
           var4 = var3[0] << 3;
           var5 = var3[1] << 3;
           var6 = ki.field_e[AccountRegistrationPanel.field_T[23]];
@@ -1862,7 +1862,7 @@ final class LevelEntity {
           if (TooltipAndWidgetTheme.field_a >= 4) {
             if (hf.field_c == 0) {
               GameKeyHandler.field_b = true;
-              vd.field_b = true;
+              PreviewAndSpriteDecodeState.field_b = true;
               hf.field_c = 250;
             }
             fh.field_d = 0;
@@ -1873,7 +1873,7 @@ final class LevelEntity {
             if (hf.field_c == 0) {
               GameKeyHandler.field_b = false;
               ResourceArchive.field_b = 0;
-              vd.field_b = true;
+              PreviewAndSpriteDecodeState.field_b = true;
               if (ConfirmedEmailAvailabilityValidator.field_w != null) {
                 ConfirmedEmailAvailabilityValidator.field_w[0][0] = 0;
               }
@@ -2586,10 +2586,10 @@ final class LevelEntity {
           if (var3 != 0 &&
             var9 != 0 &&
             kf.field_d == 1 &&
-            0 >= hb.field_f) {
+            0 >= LoginMethodPreference.field_f) {
             FullscreenFocusCanvas.field_a = false;
             this.field_kb = 0;
-            hb.field_f = 500;
+            LoginMethodPreference.field_f = 500;
             this.field_L = 8;
             this.field_D = 0;
             BufferedSocket.field_p.field_Y = false;
@@ -2757,7 +2757,7 @@ final class LevelEntity {
             2 != this.variant) && this.field_L != 13) {
             if (BufferedSocket.field_p == this) {
               if (GameKeyHandler.field_b) {
-                vd.field_b = true;
+                PreviewAndSpriteDecodeState.field_b = true;
                 if (ConfirmedEmailAvailabilityValidator.field_w != null) {
                   ConfirmedEmailAvailabilityValidator.field_w[0][0] = 0;
                 }
@@ -3185,11 +3185,11 @@ final class LevelEntity {
               }
             }
           }
-          if (vd.field_b) {
+          if (PreviewAndSpriteDecodeState.field_b) {
             boolean decompiledFrameCompleted0 = true;
             boolean decompiledFrameRemainder0 = true;
             boolean decompiledFrameCompleted1 = true;
-            vd.field_b = false;
+            PreviewAndSpriteDecodeState.field_b = false;
             var4 = 4;
             if (null != ClientTimingAndPacketState.field_d) {
               var5 = 0;
@@ -3229,7 +3229,7 @@ final class LevelEntity {
             }
             if (decompiledFrameCompleted0) {
               RichTextLayout.field_t = -1;
-              ul.field_m = 0;
+              AchievementPopupEntry.field_m = 0;
               stackIn_273_0 = -1;
             }
             ec.field_b = stackIn_273_0;
@@ -4793,15 +4793,15 @@ final class LevelEntity {
                           }
                           this.field_nb = false;
                           GzipDecoder.field_d = GzipDecoder.field_d + 1;
-                          var4Lifetime2 = jj.a(255);
+                          var4Lifetime2 = CollectedSealAndAchievementState.countCollectedSeals(255);
                           BufferedSocket.field_p.field_d = 3 + var4Lifetime2 / var2_int;
-                          if (jj.field_d) {
+                          if (CollectedSealAndAchievementState.field_d) {
                             gh.field_m = true;
                             if (var5 != 0) {
-                              jj.field_d = true;
+                              CollectedSealAndAchievementState.field_d = true;
                             }
                           } else {
-                            jj.field_d = true;
+                            CollectedSealAndAchievementState.field_d = true;
                           }
                           this.field_D = 0;
                         }
@@ -6110,7 +6110,7 @@ final class LevelEntity {
           var3 = AccountServiceResult.field_i[this.field_L][fh.field_e];
           var4 = ImageProducerRasterBuffer.field_l[fh.field_e][var3][this.field_kb] ? 1 : 0;
           var5 = TowerPassageAndCombatState.field_b[fh.field_e][var3][this.field_kb] ? 1 : 0;
-          var6 = bi.field_e[fh.field_e][var3][this.field_kb];
+          var6 = TowerEntityRenderState.field_e[fh.field_e][var3][this.field_kb];
           if (BufferedSocket.field_p == null) {
             return false;
           }
@@ -6425,7 +6425,7 @@ final class LevelEntity {
             }
           }
           if (AsyncUrlDownload.field_j == 1) {
-            var3 = pi.field_g[fh.field_e][ArchiveSourceManager.field_g] ? 1 : 0;
+            var3 = GameProgressAndPlayerNameSupport.field_g[fh.field_e][ArchiveSourceManager.field_g] ? 1 : 0;
             if (var3 != 0 &&
               0 == (-this.field_p + AccountServiceResult.field_k) % TextLineMetrics.field_f[AsyncUrlDownload.field_j][fh.field_e]) {
               IndexedSpriteState.b(fh.field_e, 1, 3);
@@ -6606,7 +6606,7 @@ final class LevelEntity {
           ArchiveIndex.field_o = ArchiveIndex.field_o + var3_int;
           GameScreen.field_c = GameScreen.field_c - var3_int;
           ub.field_j = ub.field_j - 1;
-          pi.field_f = pi.field_f - DiskArchiveRequest.field_z;
+          GameProgressAndPlayerNameSupport.field_f = GameProgressAndPlayerNameSupport.field_f - DiskArchiveRequest.field_z;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -6693,7 +6693,7 @@ final class LevelEntity {
                     mb.field_e.bindAsRenderTarget();
                     SoftwareRasterizer.clearRaster();
                     ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(0, 0, param5 - param2, var10);
-                    jj.field_e.bindAsRenderTarget();
+                    CollectedSealAndAchievementState.field_e.bindAsRenderTarget();
                     SoftwareRasterizer.clearRaster();
                     if (5 != this.type ||
                       this.field_D != 0) {
@@ -6757,7 +6757,7 @@ final class LevelEntity {
                         }
                         if (var9 != 0 ||
                           var15 != 0) {
-                          jj.field_e.drawTransparentWithOpacity(-96 + (-param2 + param5 + param2), param3, var13);
+                          CollectedSealAndAchievementState.field_e.drawTransparentWithOpacity(-96 + (-param2 + param5 + param2), param3, var13);
                         }
                         if (var15 == 0) {
                           break regionExit1;
@@ -6820,17 +6820,17 @@ final class LevelEntity {
                             var7_intLifetime1 = -96 + param5 + (-param2 + param2);
                             if (4 == this.field_g &&
                               var12 == 0) {
-                              this.drawRotatingDefeatedSprite(jj.field_e, var8Lifetime1, var7_intLifetime1, 103);
+                              this.drawRotatingDefeatedSprite(CollectedSealAndAchievementState.field_e, var8Lifetime1, var7_intLifetime1, 103);
                               if (var15 == 0) {
                                 break regionExit1;
                               }
                             }
-                            jj.field_e.drawTransparent(var7_intLifetime1, var8Lifetime1);
+                            CollectedSealAndAchievementState.field_e.drawTransparent(var7_intLifetime1, var8Lifetime1);
                             if (var15 == 0) {
                               break regionExit1;
                             }
                           }
-                          jj.field_e.drawTransparent(param2 + (-param2 + param5) - 96, param3);
+                          CollectedSealAndAchievementState.field_e.drawTransparent(param2 + (-param2 + param5) - 96, param3);
                           if (var15 == 0) {
                             break regionExit1;
                           }
@@ -6839,12 +6839,12 @@ final class LevelEntity {
                         var7_intLifetime1 = param5 + (-param2 - 96) + param2;
                         if (4 == this.field_g &&
                           var12 == 0) {
-                          this.drawRotatingDefeatedSprite(jj.field_e, var8Lifetime1, var7_intLifetime1, 74);
+                          this.drawRotatingDefeatedSprite(CollectedSealAndAchievementState.field_e, var8Lifetime1, var7_intLifetime1, 74);
                           if (var15 == 0) {
                             break regionExit1;
                           }
                         }
-                        jj.field_e.drawTransparent(var7_intLifetime1, var8Lifetime1);
+                        CollectedSealAndAchievementState.field_e.drawTransparent(var7_intLifetime1, var8Lifetime1);
                         if (var15 == 0) {
                           break regionExit1;
                         }
@@ -6900,16 +6900,16 @@ final class LevelEntity {
                           if (this.type == 5) {
                             var8Lifetime1Lifetime1 = -(-this.field_w + var10 >> 1) + var8Lifetime1Lifetime1;
                           }
-                          jj.field_e.drawBlendedTowardColor(var7_intLifetime1Lifetime1, var8Lifetime1Lifetime1, var13Lifetime1, 16711680);
+                          CollectedSealAndAchievementState.field_e.drawBlendedTowardColor(var7_intLifetime1Lifetime1, var8Lifetime1Lifetime1, var13Lifetime1, 16711680);
                           if (var15 != 0) {
                             var8Lifetime1Lifetime1 = param3 - 96 + var10;
                             var7_intLifetime1Lifetime1 = -param2 + param5 - 96 + param2;
-                            jj.field_e.drawBlendedTowardColor(var7_intLifetime1Lifetime1, var8Lifetime1Lifetime1, var13Lifetime1, 16711680);
+                            CollectedSealAndAchievementState.field_e.drawBlendedTowardColor(var7_intLifetime1Lifetime1, var8Lifetime1Lifetime1, var13Lifetime1, 16711680);
                           }
                         } else {
                           var8Lifetime1Lifetime1 = param3 - 96 + var10;
                           var7_intLifetime1Lifetime1 = -param2 + param5 - 96 + param2;
-                          jj.field_e.drawBlendedTowardColor(var7_intLifetime1Lifetime1, var8Lifetime1Lifetime1, var13Lifetime1, 16711680);
+                          CollectedSealAndAchievementState.field_e.drawBlendedTowardColor(var7_intLifetime1Lifetime1, var8Lifetime1Lifetime1, var13Lifetime1, 16711680);
                         }
                       }
                       if (var15 != 0) {
@@ -7190,7 +7190,7 @@ final class LevelEntity {
                       if (var19 != 0) {
                         ((Sprite) (var11)).drawTransparent(var4_int, var6);
                         SoftwareRasterizer.restoreClip(ReceivedChatMessage.field_l);
-                        stackIn_132_0 = ob.field_c;
+                        stackIn_132_0 = GameSocketAndScoreSupport.field_c;
                         stackIn_132_1 = var6;
                         stackIn_132_2 = ((Sprite) (var11)).fullHeight;
                         stackIn_132_3 = 4;
@@ -7201,7 +7201,7 @@ final class LevelEntity {
                   } else {
                     ((Sprite) (var11)).drawTransparent(var4_int, var6);
                     SoftwareRasterizer.restoreClip(ReceivedChatMessage.field_l);
-                    stackIn_132_0 = ob.field_c;
+                    stackIn_132_0 = GameSocketAndScoreSupport.field_c;
                     stackIn_132_1 = var6;
                     stackIn_132_2 = ((Sprite) (var11)).fullHeight;
                     stackIn_132_3 = 4;
@@ -8015,7 +8015,7 @@ final class LevelEntity {
           var2_int = AccountServiceResult.field_i[this.field_L][fh.field_e];
           var3 = RasterStateAndInterfaceResources.field_b[fh.field_e][var2_int][this.field_kb];
           var4 = ah.field_j[fh.field_e][var2_int][this.field_kb];
-          var5 = k.field_c[fh.field_e][var2_int][this.field_kb];
+          var5 = QuickChatFieldType.field_c[fh.field_e][var2_int][this.field_kb];
           stackIn_5_0 = (0 >= var3) ? 0 : 1;
           var6 = stackIn_5_0;
           if (param0 != -42) {
@@ -8575,7 +8575,7 @@ final class LevelEntity {
                   continue;
                 }
               } else {
-                ul.field_m = 0;
+                AchievementPopupEntry.field_m = 0;
                 ec.field_b = -1;
               }
               break;
@@ -8603,15 +8603,15 @@ final class LevelEntity {
           }
           if (stackIn_24_0 != stackIn_24_1 ||
             ContentTransitionDialog.field_jb != RichTextLayout.field_t ||
-            ul.field_m != this.field_a ||
-            ul.field_m == 0) {
+            AchievementPopupEntry.field_m != this.field_a ||
+            AchievementPopupEntry.field_m == 0) {
             MusicPatchNode.field_n[2] = 0;
             MusicPatchNode.field_n[0] = 0;
             this.drawPlayerAnimationFrame(ea.field_h, param2, param4, new int[]{this.field_a, AccountNameAvailabilityValidator.field_r, ContentTransitionDialog.field_jb, 16777215}, param0, -20861, param3, 1);
             ea.field_h.bindAsRenderTarget();
             SoftwareRasterizer.blurRectangle(2, 2, 0, 0, ea.field_h.storedWidth, ea.field_h.storedHeight);
             SectorCacheStore.field_f.bindAsTarget(124);
-            ul.field_m = this.field_a;
+            AchievementPopupEntry.field_m = this.field_a;
             ec.field_b = AccountNameAvailabilityValidator.field_r;
             RichTextLayout.field_t = ContentTransitionDialog.field_jb;
           }
@@ -8777,12 +8777,12 @@ final class LevelEntity {
           }
           this.field_D = this.field_D + 1;
           if (this.field_D <= 100) {
-            bi.field_f = false;
+            TowerEntityRenderState.field_f = false;
             if (TorChallenge.field_F) {
-              bi.field_f = true;
+              TowerEntityRenderState.field_f = true;
             }
           } else {
-            bi.field_f = true;
+            TowerEntityRenderState.field_f = true;
           }
           AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -105, this, this.field_y);
           discarded$2 = this.moveVerticallyWithRockCollision(-125, 1);
@@ -9831,7 +9831,7 @@ final class LevelEntity {
         try {
           this.field_w = 96;
           this.field_I = 64;
-          var2_int = jj.a(255);
+          var2_int = CollectedSealAndAchievementState.countCollectedSeals(255);
           var3 = 5;
           if (param0 <= 22) {
             this.field_a = 95;
@@ -10099,7 +10099,7 @@ final class LevelEntity {
                 }
               }
               ij.field_z = true;
-              FieldValidationStatus.field_d = k.field_h;
+              FieldValidationStatus.field_d = QuickChatFieldType.field_h;
               if (var4 == 0) {
                 return;
               }
@@ -10198,7 +10198,7 @@ final class LevelEntity {
             ArchiveSourceManager.field_g = 0;
           }
           param0 = -(var8 - this.field_I >> 1);
-          var9 = ok.field_c[AsyncUrlDownload.field_j][fh.field_e];
+          var9 = OverlayLayoutState.field_c[AsyncUrlDownload.field_j][fh.field_e];
           if (AsyncUrlDownload.field_j == 15) {
             var11 = AccountServiceResult.field_i[this.field_L][fh.field_e];
             var12_int = StatefulWidgetStyle.field_s[fh.field_e][var11];
@@ -10235,7 +10235,7 @@ final class LevelEntity {
           var10 = stackIn_33_0;
           if (var6_int != 0) {
             SoftwareRasterizer.saveClip(ReceivedChatMessage.field_l);
-            vd.field_d[fh.field_e].bindAsRenderTarget();
+            PreviewAndSpriteDecodeState.field_d[fh.field_e].bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             RadialSelectorRenderer.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawFlippedHorizontal(0, 0);
             SectorCacheStore.field_f.bindAsTarget(123);
@@ -10248,7 +10248,7 @@ final class LevelEntity {
               FrameTimer.field_a[fh.field_e].bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
               if (var6_int != 0) {
-                vd.field_d[fh.field_e].drawScaled(0, 0, var8, var7);
+                PreviewAndSpriteDecodeState.field_d[fh.field_e].drawScaled(0, 0, var8, var7);
               }
               if (var6_int == 0 ||
                 var17 != 0) {
@@ -10260,7 +10260,7 @@ final class LevelEntity {
             }
             if (decompiledFrameRemainder0) {
               if (var6_int != 0) {
-                vd.field_d[fh.field_e].drawScaled(param0 + param4, param1, var8, var7);
+                PreviewAndSpriteDecodeState.field_d[fh.field_e].drawScaled(param0 + param4, param1, var8, var7);
                 decompiledFrameRemainder0 = (var17 != 0);
               }
               if (decompiledFrameRemainder0) {
@@ -10298,7 +10298,7 @@ final class LevelEntity {
             }
             if (var6_int != 0 ||
               var17 != 0) {
-              vd.field_d[fh.field_e].drawScaled(0, 0, var8, var7);
+              PreviewAndSpriteDecodeState.field_d[fh.field_e].drawScaled(0, 0, var8, var7);
             }
             SectorCacheStore.field_f.bindAsTarget(106);
             SoftwareRasterizer.restoreClip(ReceivedChatMessage.field_l);
@@ -10339,7 +10339,7 @@ final class LevelEntity {
           }
           var11Lifetime3 = 37 % ((param3 - 34) / 35);
           if (AsyncUrlDownload.field_j == 14) {
-            var12 = ca.field_a[ArchiveSourceManager.field_g];
+            var12 = HuffmanDecoder.field_a[ArchiveSourceManager.field_g];
             if (var12 == null) {
               return;
             }

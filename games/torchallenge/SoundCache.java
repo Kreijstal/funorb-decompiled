@@ -180,7 +180,7 @@ final class SoundCache {
         Sprite var2 = new Sprite(param1.getFileByName(-2, "", "final_frame.jpg"), (java.awt.Component) ((Object) LabeledWidgetContainer.field_P));
         int var3 = var2.storedWidth;
         int var4 = var2.storedHeight;
-        BufferedSocket.b((byte) 66);
+        BufferedSocket.pushRasterState((byte) 66);
         hf.field_a = new Sprite(var3, 3 * var4 / 4);
         hf.field_a.bindAsRenderTarget();
         var2.drawOpaque(0, 0);
@@ -192,7 +192,7 @@ final class SoundCache {
         }
         try {
           WhirlpoolHasher.field_o.offsetY = hf.field_a.storedHeight;
-          RasterStateAndInterfaceResources.b((byte) -9);
+          RasterStateAndInterfaceResources.popRasterState((byte) -9);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "u.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

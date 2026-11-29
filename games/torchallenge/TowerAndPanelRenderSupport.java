@@ -11,7 +11,7 @@ final class TowerAndPanelRenderSupport {
         if (param0 < 57) {
           TowerAndPanelRenderSupport.clearTowerSceneCaches(true);
         }
-        hh.field_a = null;
+        RankingBufferAndRotationSupport.field_a = null;
         PacketBuffer.field_i = null;
     }
 
@@ -30,16 +30,16 @@ final class TowerAndPanelRenderSupport {
         int var2Lifetime2;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (null != hh.field_c) {
-            for (var1_int = 0; var1_int < hh.field_c.length; var1_int++) {
-              if (null != hh.field_c[var1_int]) {
-                for (var2 = 0; var2 < hh.field_c[var1_int].length; var2++) {
-                  hh.field_c[var1_int][var2] = null;
+          if (null != RankingBufferAndRotationSupport.field_c) {
+            for (var1_int = 0; var1_int < RankingBufferAndRotationSupport.field_c.length; var1_int++) {
+              if (null != RankingBufferAndRotationSupport.field_c[var1_int]) {
+                for (var2 = 0; var2 < RankingBufferAndRotationSupport.field_c[var1_int].length; var2++) {
+                  RankingBufferAndRotationSupport.field_c[var1_int][var2] = null;
                 }
-                hh.field_c[var1_int] = (int[][]) null;
+                RankingBufferAndRotationSupport.field_c[var1_int] = (int[][]) null;
               }
             }
-            hh.field_c = (int[][][]) null;
+            RankingBufferAndRotationSupport.field_c = (int[][][]) null;
           }
           if (am.field_b != null) {
             for (var1_intLifetime1 = 0; am.field_b.length > var1_intLifetime1; var1_intLifetime1++) {
@@ -74,14 +74,14 @@ final class TowerAndPanelRenderSupport {
             }
             SpriteAndPanelRenderSupport.field_j = (int[][]) null;
           }
-          if (jj.field_a != null) {
-            for (var1_intLifetime4 = 0; jj.field_a.length > var1_intLifetime4; var1_intLifetime4++) {
-              jj.field_a[var1_intLifetime4] = null;
+          if (CollectedSealAndAchievementState.field_a != null) {
+            for (var1_intLifetime4 = 0; CollectedSealAndAchievementState.field_a.length > var1_intLifetime4; var1_intLifetime4++) {
+              CollectedSealAndAchievementState.field_a[var1_intLifetime4] = null;
             }
           }
           oj.field_d = null;
           RichTextLayout.field_q = null;
-          jj.field_a = null;
+          CollectedSealAndAchievementState.field_a = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -174,26 +174,26 @@ final class TowerAndPanelRenderSupport {
               var20 = param3 * var9 / (var9 + var10) + param2;
               var19 = param3 * var9 / (var9 + var10) + param2;
             }
-            SoftwareRasterizer.saveClip(hb.field_a);
+            SoftwareRasterizer.saveClip(LoginMethodPreference.field_a);
             if (param6[0] != null) {
               SoftwareRasterizer.intersectClip(param1, param2, var17, var19);
               param6[0].drawTransparentWithOpacity(param1, param2, param0);
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (null != param6[2]) {
               SoftwareRasterizer.intersectClip(var18, param2, var11, var19);
               param6[2].drawTransparentWithOpacity(var14, param2, param0);
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (param6[6] != null) {
               SoftwareRasterizer.intersectClip(param1, var20, var17, var12);
               param6[6].drawTransparentWithOpacity(param1, var16, param0);
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (param6[8] != null) {
               SoftwareRasterizer.intersectClip(var18, var20, var11, var12);
               param6[8].drawTransparentWithOpacity(var14, var16, param0);
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (param6[1] != null &&
               0 != param6[1].fullWidth) {
@@ -201,7 +201,7 @@ final class TowerAndPanelRenderSupport {
               for (var21 = var13; var21 < var14; var21 = var21 + param6[1].fullWidth) {
                 param6[1].drawTransparentWithOpacity(var21, param2, param0);
               }
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (null != param6[7] &&
               param6[7].fullWidth != 0) {
@@ -209,7 +209,7 @@ final class TowerAndPanelRenderSupport {
               for (var21Lifetime1 = var13; var14 > var21Lifetime1; var21Lifetime1 = var21Lifetime1 + param6[7].fullWidth) {
                 param6[7].drawTransparentWithOpacity(var21Lifetime1, var16, param0);
               }
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (param6[3] != null &&
               0 != param6[3].fullHeight) {
@@ -217,7 +217,7 @@ final class TowerAndPanelRenderSupport {
               for (var21Lifetime2 = var15; var21Lifetime2 < var16; var21Lifetime2 = var21Lifetime2 + param6[3].fullHeight) {
                 param6[3].drawTransparentWithOpacity(param1, var21Lifetime2, param0);
               }
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (null != param6[5] &&
               0 != param6[5].fullHeight) {
@@ -225,7 +225,7 @@ final class TowerAndPanelRenderSupport {
               for (var21Lifetime3 = var15; var21Lifetime3 < var16; var21Lifetime3 = var21Lifetime3 + param6[5].fullHeight) {
                 param6[5].drawTransparentWithOpacity(var14, var21Lifetime3, param0);
               }
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             if (param6[4] != null &&
               param6[4].fullWidth != 0) {
@@ -238,7 +238,7 @@ final class TowerAndPanelRenderSupport {
                   param6[4].drawTransparentWithOpacity(var22, var21Lifetime4, param0);
                 }
               }
-              SoftwareRasterizer.restoreClip(hb.field_a);
+              SoftwareRasterizer.restoreClip(LoginMethodPreference.field_a);
             }
             return;
           }

@@ -92,7 +92,7 @@ final class MidiNoteMask extends IntrusiveNode {
               AccountAndRankingSupport.field_c = InteractiveWidget.field_A;
               var5.position = 0;
               stackIn_11_0 = (param1) ? -2 : -1;
-              ul.field_j = stackIn_11_0;
+              AchievementPopupEntry.field_j = stackIn_11_0;
               RadialSelectorWidget.field_X = stackIn_11_0;
               NodeHashTableIterator.field_i = stackIn_11_0;
               ClientClockAndInterfaceSupport.writeUpdateServerHandshake(TooltipAndWidgetTheme.field_s, 12, ph.field_e, NetworkArchiveRequest.field_y, mh.field_a);

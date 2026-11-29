@@ -19,9 +19,9 @@ final class lc extends IntrusiveNode {
         }
         param1 = param1 & 8191;
         if (param1 >= 4096) {
-          return param1 < 6144 ? -k.field_d[-param1 + 6144] : k.field_d[-6144 + param1];
+          return param1 < 6144 ? -QuickChatFieldType.field_d[-param1 + 6144] : QuickChatFieldType.field_d[-6144 + param1];
         }
-        return param1 < 2048 ? k.field_d[-param1 + 2048] : -k.field_d[-2048 + param1];
+        return param1 < 2048 ? QuickChatFieldType.field_d[-param1 + 2048] : -QuickChatFieldType.field_d[-2048 + param1];
     }
 
     final static boolean a(int param0) {
@@ -74,21 +74,21 @@ final class lc extends IntrusiveNode {
           FullscreenStatusDialog.field_eb.writeBytes(param4, param0, param3, -16384);
           FullscreenStatusDialog.field_eb.padZerosTo(var7_int, (byte) 36);
           FullscreenStatusDialog.field_eb.encryptXtea(var13, (byte) -124);
-          if (null == bi.field_d ||
-            !(bi.field_d.payload.length >= 100)) {
-            bi.field_d = new PacketBuffer(100);
+          if (null == TowerEntityRenderState.field_d ||
+            !(TowerEntityRenderState.field_d.payload.length >= 100)) {
+            TowerEntityRenderState.field_d = new PacketBuffer(100);
           }
-          bi.field_d.position = 0;
-          bi.field_d.writeByte(10, (byte) 122);
+          TowerEntityRenderState.field_d.position = 0;
+          TowerEntityRenderState.field_d.writeByte(10, (byte) 122);
           var11 = 0;
           var9Lifetime1 = var11;
           while (var11 < 4) {
-            bi.field_d.writeInt(var13[var11], false);
+            TowerEntityRenderState.field_d.writeInt(var13[var11], false);
             var11++;
           }
-          bi.field_d.writeShort(param4, (byte) 106);
-          bi.field_d.applyRsa(param6, true, param5);
-          param1.writeBytes(bi.field_d.position, param2, bi.field_d.payload, param2 ^ -16384);
+          TowerEntityRenderState.field_d.writeShort(param4, (byte) 106);
+          TowerEntityRenderState.field_d.applyRsa(param6, true, param5);
+          param1.writeBytes(TowerEntityRenderState.field_d.position, param2, TowerEntityRenderState.field_d.payload, param2 ^ -16384);
           param1.writeBytes(FullscreenStatusDialog.field_eb.position, 0, FullscreenStatusDialog.field_eb.payload, -16384);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

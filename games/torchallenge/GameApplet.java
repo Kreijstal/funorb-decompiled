@@ -36,8 +36,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           boolean decompiledFrameRemainder0 = true;
           if (null == nk.field_d) {
-            if (gi.field_b != null) {
-              var2 = gi.field_b;
+            if (AppletAndFullscreenState.field_b != null) {
+              var2 = AppletAndFullscreenState.field_b;
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
@@ -62,8 +62,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) LabeledWidgetContainer.field_P));
           LabeledWidgetContainer.field_P.setSize(LoopingSoundAndInputSupport.field_c, SocketArchiveNetworkClient.field_v);
           LabeledWidgetContainer.field_P.setVisible(true);
-          if (var2 == gi.field_b) {
-            var3 = gi.field_b.getInsets();
+          if (var2 == AppletAndFullscreenState.field_b) {
+            var3 = AppletAndFullscreenState.field_b.getInsets();
             LabeledWidgetContainer.field_P.setLocation(TowerSceneRenderer.field_g + var3.left, DefaultTextWidgetRenderer.field_d + var3.top);
             if (var4 != 0) {
               LabeledWidgetContainer.field_P.setLocation(TowerSceneRenderer.field_g, DefaultTextWidgetRenderer.field_d);
@@ -218,8 +218,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 ClientClockAndInterfaceSupport.field_b = LoginAndClientSupport.createGameClock(true);
                 do {
                   boolean decompiledFrameRemainder0 = true;
-                  if (vd.field_a != 0L) {
-                    stackIn_100_0 = compareLongs(~vd.field_a, ~ClientTimingAndPlayback.correctedCurrentTimeMillis(256));
+                  if (PreviewAndSpriteDecodeState.field_a != 0L) {
+                    stackIn_100_0 = compareLongs(~PreviewAndSpriteDecodeState.field_a, ~ClientTimingAndPlayback.correctedCurrentTimeMillis(256));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_100_0 >= 0)) {
@@ -227,12 +227,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    k.field_g = ClientClockAndInterfaceSupport.field_b.waitAndCountTicks((byte) -12, cj.field_i);
+                    QuickChatFieldType.field_g = ClientClockAndInterfaceSupport.field_b.waitAndCountTicks((byte) -12, cj.field_i);
                     stackIn_100_0 = 0;
                   }
                   var3 = stackIn_100_0;
                   do {
-                    if (!(k.field_g > var3)) {
+                    if (!(QuickChatFieldType.field_g > var3)) {
                       this.runFrame(-30261);
                       GzipDecoder.postEventQueueWakeup(119, ArchiveRequest.field_u, LabeledWidgetContainer.field_P);
                       break;
@@ -290,9 +290,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             TextLayout.field_c = TextLayout.field_c - 50;
             LabeledWidgetContainer.field_P.setSize(LoopingSoundAndInputSupport.field_c, SocketArchiveNetworkClient.field_v);
             LabeledWidgetContainer.field_P.setVisible(true);
-            if (null != gi.field_b &&
+            if (null != AppletAndFullscreenState.field_b &&
               nk.field_d == null) {
-              var6 = gi.field_b.getInsets();
+              var6 = AppletAndFullscreenState.field_b.getInsets();
               LabeledWidgetContainer.field_P.setLocation(var6.left + TowerSceneRenderer.field_g, DefaultTextWidgetRenderer.field_d + var6.top);
               if (TorChallenge.field_F) {
                 LabeledWidgetContainer.field_P.setLocation(TowerSceneRenderer.field_g, DefaultTextWidgetRenderer.field_d);
@@ -413,7 +413,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.net.URL stackIn_10_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != gi.field_b) {
+          if (null != AppletAndFullscreenState.field_b) {
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
@@ -449,7 +449,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             this.field_g = true;
             System.out.println("error_game_" + param1);
             try {
-              JavaScriptBridge.callWithoutArguments("loggedout", gi.b(12476), 20511);
+              JavaScriptBridge.callWithoutArguments("loggedout", AppletAndFullscreenState.getActiveApplet(12476), 20511);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               throwable = decompiledCaughtException;
@@ -547,7 +547,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var8_int = 111 / ((-79 - param2) / 46);
               GameKeyHandler.field_c = this;
               DefaultTextWidgetRenderer.field_d = 0;
-              NameSuggestionsPanel.field_O = gi.b(12476);
+              NameSuggestionsPanel.field_O = AppletAndFullscreenState.getActiveApplet(12476);
               dupTemp$0 = new PlatformTaskDispatcher(param4, param1, param6, true);
               ArchiveRequest.field_u = dupTemp$0;
               SoundCache.field_a = dupTemp$0;
@@ -658,7 +658,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.applet.AppletContext stackIn_14_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (gi.field_b != null) {
+          if (AppletAndFullscreenState.field_b != null) {
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
@@ -678,7 +678,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     public final java.net.URL getCodeBase() {
         RuntimeException var1;
-        if (gi.field_b != null) {
+        if (AppletAndFullscreenState.field_b != null) {
           return null;
         }
         if (null != AccountAndRankingSupport.field_g &&
@@ -733,7 +733,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             }
           }
           this.clearClientResources((byte) 114);
-          if (null != gi.field_b) {
+          if (null != AppletAndFullscreenState.field_b) {
             try {
               System.exit(0);
             } catch (java.lang.Throwable decompiledCaughtParameter3) {
@@ -837,7 +837,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (gi.field_b != null) {
+          if (AppletAndFullscreenState.field_b != null) {
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }
@@ -868,7 +868,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (GameKeyHandler.field_c == this &&
             !StandardContentDialog.field_rb) {
-            vd.field_a = 0L;
+            PreviewAndSpriteDecodeState.field_a = 0L;
             return;
           }
           return;
@@ -924,7 +924,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (this == GameKeyHandler.field_c &&
             !StandardContentDialog.field_rb) {
-            vd.field_a = ClientTimingAndPlayback.correctedCurrentTimeMillis(256) + 4000L;
+            PreviewAndSpriteDecodeState.field_a = ClientTimingAndPlayback.correctedCurrentTimeMillis(256) + 4000L;
             return;
           }
           return;
@@ -941,7 +941,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (GameKeyHandler.field_c == this &&
             !StandardContentDialog.field_rb) {
-            vd.field_a = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
+            PreviewAndSpriteDecodeState.field_a = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
             LoadingDialogAndSpriteEffects.sleepMillis(79, 5000L);
             SoundCache.field_a = null;
             this.shutdownApplet(0, false);

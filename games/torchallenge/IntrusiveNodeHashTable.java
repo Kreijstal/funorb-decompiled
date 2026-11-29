@@ -30,7 +30,7 @@ final class IntrusiveNodeHashTable {
           while (MatchingFieldValidator.field_s.length > var3_int) {
             var5 = MusicPatchNode.field_s[var3_int];
             if (var5 < 0) {
-              var4 = var4 + ok.field_e;
+              var4 = var4 + OverlayLayoutState.field_e;
             } else {
               var6 = ki.measureSelectedFontTextWidthWithIntGuard(-18, true, MatchingFieldValidator.field_s[var3_int]);
               var7 = -(var6 >> 1) + AccountRegistrationPanel.field_ab;

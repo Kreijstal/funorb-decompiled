@@ -31,7 +31,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(103, 0, 0);
           super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
-          RasterStateAndInterfaceResources.b((byte) -9);
+          RasterStateAndInterfaceResources.popRasterState((byte) -9);
           ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
           return;
         }
@@ -41,7 +41,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(103, 0, 0);
           super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
-          RasterStateAndInterfaceResources.b((byte) -9);
+          RasterStateAndInterfaceResources.popRasterState((byte) -9);
           ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
           return;
         }
@@ -50,7 +50,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(103, 0, 0);
           super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
-          RasterStateAndInterfaceResources.b((byte) -9);
+          RasterStateAndInterfaceResources.popRasterState((byte) -9);
           ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
           return;
         }
@@ -59,7 +59,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(103, 0, 0);
         super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
-        RasterStateAndInterfaceResources.b((byte) -9);
+        RasterStateAndInterfaceResources.popRasterState((byte) -9);
         ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
     }
 

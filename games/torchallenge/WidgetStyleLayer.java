@@ -136,7 +136,7 @@ final class WidgetStyleLayer {
         int var7Lifetime1Lifetime1;
         var9 = TorChallenge.field_F ? 1 : 0;
         try {
-          gi.field_c = true;
+          AppletAndFullscreenState.field_c = true;
           RandomAccessCacheFile.field_c = param1;
           if (param0 == ~RandomAccessCacheFile.field_c) {
             var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, FullscreenNoticeType.field_c);
@@ -358,7 +358,7 @@ final class WidgetStyleLayer {
             if (MusicPatchNode.field_s[var4Lifetime2] >= 0) {
               stackIn_113_1 = IntrusiveDeque.field_f;
             } else {
-              stackIn_113_1 = ok.field_e;
+              stackIn_113_1 = OverlayLayoutState.field_e;
             }
             fh.field_c = stackIn_112_0 + stackIn_113_1;
           }
@@ -369,7 +369,7 @@ final class WidgetStyleLayer {
           while (MatchingFieldValidator.field_s.length > var4Lifetime3) {
             var6Lifetime1 = MusicPatchNode.field_s[var4Lifetime3];
             if (0 > var6Lifetime1) {
-              var5Lifetime3 = var5Lifetime3 + ok.field_e;
+              var5Lifetime3 = var5Lifetime3 + OverlayLayoutState.field_e;
             } else {
               var7Lifetime2 = ki.measureSelectedFontTextWidthWithIntGuard(-18, true, MatchingFieldValidator.field_s[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + RadialSelectorWidget.field_Y;

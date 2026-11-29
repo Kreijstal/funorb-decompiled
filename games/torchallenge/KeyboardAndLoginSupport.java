@@ -43,7 +43,7 @@ final class KeyboardAndLoginSupport {
               if (SavedGameLoadRequest.field_m) {
                 param2 = ContentTransitionDialog.field_fb;
               } else {
-                param2 = k.field_f;
+                param2 = QuickChatFieldType.field_f;
               }
               MidiPcmStream.field_O.setAccountAndClearPassword(TextLayout.field_b, 10);
             }

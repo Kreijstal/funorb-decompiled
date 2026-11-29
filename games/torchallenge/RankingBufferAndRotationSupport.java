@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hh {
+final class RankingBufferAndRotationSupport {
     static java.awt.Font field_a;
     static Sprite field_b;
     static int[][][] field_c;
 
     final static int[] buildRotationTransform(int param0, int param1, int param2) {
         if (param1 != 7429) {
-          hh.buildRotationTransform(-62, -101, 108);
+          RankingBufferAndRotationSupport.buildRotationTransform(-62, -101, 108);
         }
         int var3 = ai.sampleFixedPointSine(true, param0);
         int var4 = lc.lookupFixedPointCosine(-88, param0);
@@ -100,7 +100,7 @@ final class hh {
             TextHotspotBounds.field_q = -2147483648;
             ResizableModalDialog.field_Z = -2147483648;
             ClientTimingAndPlayback.field_d = 2147483647;
-            pi.field_e = 2147483647;
+            GameProgressAndPlayerNameSupport.field_e = 2147483647;
             return;
           }
           ea.field_a = new int[param2 * 2];
@@ -197,7 +197,7 @@ final class hh {
               TextHotspotBounds.field_q = -2147483648;
               ResizableModalDialog.field_Z = -2147483648;
               ClientTimingAndPlayback.field_d = 2147483647;
-              pi.field_e = 2147483647;
+              GameProgressAndPlayerNameSupport.field_e = 2147483647;
               return;
             }
             ea.field_a = new int[param2 * 2];
@@ -292,7 +292,7 @@ final class hh {
               TextHotspotBounds.field_q = -2147483648;
               ResizableModalDialog.field_Z = -2147483648;
               ClientTimingAndPlayback.field_d = 2147483647;
-              pi.field_e = 2147483647;
+              GameProgressAndPlayerNameSupport.field_e = 2147483647;
               return;
             }
             ea.field_a = new int[param2 * 2];
@@ -314,7 +314,7 @@ final class hh {
               TextHotspotBounds.field_q = -2147483648;
               ResizableModalDialog.field_Z = -2147483648;
               ClientTimingAndPlayback.field_d = 2147483647;
-              pi.field_e = 2147483647;
+              GameProgressAndPlayerNameSupport.field_e = 2147483647;
               return;
             }
             AccountInputValue.field_i = new boolean[param2 * 2];
@@ -324,7 +324,7 @@ final class hh {
         TextHotspotBounds.field_q = -2147483648;
         ResizableModalDialog.field_Z = -2147483648;
         ClientTimingAndPlayback.field_d = 2147483647;
-        pi.field_e = 2147483647;
+        GameProgressAndPlayerNameSupport.field_e = 2147483647;
     }
 
     public static void clearStaticReferences(byte param0) {

@@ -21,7 +21,7 @@ final class AccountServiceResult {
         try {
           AchievementAndSoundSupport.field_d = param0;
           AccountNameAvailabilityValidator.field_m = param3;
-          gb.field_f = param1;
+          ArchiveAndInterfaceSupport.field_f = param1;
           int var4_int = 124 % ((-49 - param2) / 36);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ef.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -202,12 +202,12 @@ final class AccountServiceResult {
         var19 = TorChallenge.field_F ? 1 : 0;
         try {
           QuickChatPhraseArchive.field_b = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
-          var1_int = qc.field_a.length;
+          var1_int = InterfaceAndGamePacketState.field_a.length;
           var21 = new int[var1_int];
           var20 = var21;
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
-            var4_ref_vg = qc.field_a[var3];
+            var4_ref_vg = InterfaceAndGamePacketState.field_a[var3];
             var17 = var4_ref_vg;
             var17Lifetime2 = var4_ref_vg;
             var4_ref_vg.computeBoundsIfNeeded(-105);
@@ -250,21 +250,21 @@ final class AccountServiceResult {
           var13Lifetime1 = (int)((double)var13Lifetime1 * var10Lifetime1);
           var14 = (int)((double)var14 * var10Lifetime1);
           var12Lifetime1 = (int)((double)var12Lifetime1 * var10Lifetime1);
-          for (var15 = 0; qc.field_a.length > var15; var15++) {
+          for (var15 = 0; InterfaceAndGamePacketState.field_a.length > var15; var15++) {
             var16 = 0;
-            for (var17_int = 1; qc.field_a.length > var17_int; var17_int++) {
+            for (var17_int = 1; InterfaceAndGamePacketState.field_a.length > var17_int; var17_int++) {
               if (var21[var17_int] > var21[var16]) {
                 var16 = var17_int;
               }
             }
             var21[var16] = -2147483648;
-            var17Lifetime1 = qc.field_a[var16];
+            var17Lifetime1 = InterfaceAndGamePacketState.field_a[var16];
             RankingQuery.a(var16, false);
             for (var18 = 0; var18 < 3; var18++) {
-              PacketBuffer.field_n[var18] = PacketBuffer.field_n[var18] + ok.field_d[var15][var18];
+              PacketBuffer.field_n[var18] = PacketBuffer.field_n[var18] + OverlayLayoutState.field_d[var15][var18];
             }
             FieldValidationStatus.projectMeshAndBucketFaces((byte) -77, false, PacketBuffer.field_n, var17Lifetime1, true, false, QuickChatPhraseArchive.field_b);
-            ul.drawLitMeshFaces(var7Lifetime1, var8Lifetime1, var13Lifetime1, var14, var12Lifetime1, var17Lifetime1, var9Lifetime1, -16711780);
+            AchievementPopupEntry.drawLitMeshFaces(var7Lifetime1, var8Lifetime1, var13Lifetime1, var14, var12Lifetime1, var17Lifetime1, var9Lifetime1, -16711780);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -293,7 +293,7 @@ final class AccountServiceResult {
                 var2 = Runtime.getRuntime();
                 var4 = (Object[]) null;
                 var3 = (Long) (var1.invoke((Object) (var2), (Object[]) null));
-                ul.field_l = 1 + (int)(var3.longValue() / 1048576L);
+                AchievementPopupEntry.field_l = 1 + (int)(var3.longValue() / 1048576L);
               } catch (java.lang.Throwable decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var2_ref = decompiledCaughtException;

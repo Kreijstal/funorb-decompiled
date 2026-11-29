@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob {
+final class GameSocketAndScoreSupport {
     static String[] field_a;
     static int[][] field_c;
     static int[] field_b;
@@ -98,7 +98,7 @@ final class ob {
           var2_int = param1.readUnsignedByte(-109);
           LogoMeshMaterial.field_e = 1835008 & var2_int << 18;
           if (param0 >= -30) {
-            ob.a(127, -50, -88);
+            GameSocketAndScoreSupport.a(127, -50, -88);
           }
           TextHotspotBounds.field_j = TextHotspotBounds.field_j + (var2_int >> 3);
           LogoMeshMaterial.field_e = LogoMeshMaterial.field_e + (param1.readUnsignedShort(false) << 2);

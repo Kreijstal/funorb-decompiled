@@ -145,7 +145,7 @@ final class RandomAccessCacheFile {
           if (!param0) {
             field_a = (String) null;
           }
-          gh.a((byte) -116, nk.field_c, false);
+          gh.showLoginProgressDialog((byte) -116, nk.field_c, false);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "nd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

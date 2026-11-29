@@ -13,7 +13,7 @@ final class AchievementSubmission extends IntrusiveNode {
     int field_o;
 
     final static void selectLocalizedLoadingMessages(int param0, byte param1) {
-        AccountCreationResultPanel.field_Ab = ob.field_a[param0];
+        AccountCreationResultPanel.field_Ab = GameSocketAndScoreSupport.field_a[param0];
         ClientTimingAndPlayback.field_f = ik.field_c[param0];
         LoopingSoundAndInputSupport.field_g = DelegatingCanvas.field_c[param0];
         if (param1 < 85) {

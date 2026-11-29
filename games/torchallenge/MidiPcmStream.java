@@ -35,12 +35,12 @@ final class MidiPcmStream extends PcmStream {
     private boolean field_Q;
     private int field_z;
 
-    final static void a(String param0, String param1, byte param2) {
+    final static void submitLoginCredentials(String param0, String param1, byte param2) {
         if (param2 < 11) {
           return;
         }
         try {
-          SocketArchiveNetworkClient.a(-125, false, param0, param1);
+          SocketArchiveNetworkClient.setLoginCredentialsAndContinue(-125, false, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "kb.LA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

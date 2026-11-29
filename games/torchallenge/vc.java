@@ -27,7 +27,7 @@ final class vc {
         if (param0 != 0) {
           return true;
         }
-        return gi.field_c;
+        return AppletAndFullscreenState.field_c;
     }
 
     static {

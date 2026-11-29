@@ -236,7 +236,7 @@ final class TowerSceneRenderer {
           var16 = null;
           var17 = null;
           WeightedLruCache.field_i = false;
-          SoftwareRasterizer.saveClip(vd.field_e);
+          SoftwareRasterizer.saveClip(PreviewAndSpriteDecodeState.field_e);
           if (var10_int < 0) {
             var11 = var11 - var10_int;
             var10_int = 0;
@@ -256,16 +256,16 @@ final class TowerSceneRenderer {
             SoftwareRasterizer.fillRectangleVerticalGradient(615, 0, 25, 64 * this.field_a, 14022908, 10533565);
             MouseWheelInput.drawScrollingBackgroundClouds(param5, param6, -15516);
             if (ub.field_i) {
-              SoftwareRasterizer.restoreClip(vd.field_e);
+              SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
             }
           }
           for (var18 = -24; 0 >= var18; var18++) {
             if (var18 < -16) {
-              SoftwareRasterizer.restoreClip(vd.field_e);
+              SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
               SoftwareRasterizer.intersectClip(0, 0, 25, 480);
             } else {
               if (var18 == -16) {
-                SoftwareRasterizer.restoreClip(vd.field_e);
+                SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
               }
             }
             regionExit1: {
@@ -344,7 +344,7 @@ final class TowerSceneRenderer {
                         }
                       } else {
                         if (-16 > var18) {
-                          SoftwareRasterizer.restoreClip(vd.field_e);
+                          SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                           stackIn_68_0 = (var21 == 0) ? 0 : 615;
                           stackIn_70_1 = 0;
                           if (0 == var21) {
@@ -355,7 +355,7 @@ final class TowerSceneRenderer {
                           SoftwareRasterizer.intersectClip(stackIn_68_0, stackIn_70_1, stackIn_71_2, 480);
                         } else {
                           if (var18 == -16) {
-                            SoftwareRasterizer.restoreClip(vd.field_e);
+                            SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                           }
                         }
                         var14 = SocketConnector.field_l[var19][var21][1][1] - SocketConnector.field_l[var19][var21][1][0];
@@ -407,7 +407,7 @@ final class TowerSceneRenderer {
                             this.field_i == var20 &&
                             ClientTimingAndPlayback.field_a) {
                             SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                            SoftwareRasterizer.restoreClip(vd.field_e);
+                            SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                             SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21][0][0] + SocketConnector.field_l[var19][var21][0][1], 64, 16777215);
                             SoftwareRasterizer.intersectClip(HighscoreQuery.field_y[0], HighscoreQuery.field_y[1], HighscoreQuery.field_y[2], HighscoreQuery.field_y[3]);
                             if (var16 != null &&
@@ -449,7 +449,7 @@ final class TowerSceneRenderer {
                           break;
                         }
                         if (-16 > var18) {
-                          SoftwareRasterizer.restoreClip(vd.field_e);
+                          SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                           stackIn_68_0Lifetime2 = (var21 == 0) ? 0 : 615;
                           stackIn_70_1Lifetime2 = 0;
                           if (0 == var21) {
@@ -460,7 +460,7 @@ final class TowerSceneRenderer {
                           SoftwareRasterizer.intersectClip(stackIn_68_0Lifetime2, stackIn_70_1Lifetime2, stackIn_71_2Lifetime2, 480);
                         } else {
                           if (var18 == -16) {
-                            SoftwareRasterizer.restoreClip(vd.field_e);
+                            SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                           }
                         }
                         var14 = SocketConnector.field_l[var19][var21][1][1] - SocketConnector.field_l[var19][var21][1][0];
@@ -520,7 +520,7 @@ final class TowerSceneRenderer {
                           continue;
                         }
                         SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                        SoftwareRasterizer.restoreClip(vd.field_e);
+                        SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                         SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21][0][0] + SocketConnector.field_l[var19][var21][0][1], 64, 16777215);
                         SoftwareRasterizer.intersectClip(HighscoreQuery.field_y[0], HighscoreQuery.field_y[1], HighscoreQuery.field_y[2], HighscoreQuery.field_y[3]);
                         if (var16 != null &&
@@ -540,7 +540,7 @@ final class TowerSceneRenderer {
                   }
                   while (true) {
                     if (-16 > var18) {
-                      SoftwareRasterizer.restoreClip(vd.field_e);
+                      SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                       stackIn_68_0Lifetime2 = (var21 == 0) ? 0 : 615;
                       stackIn_70_1Lifetime2 = 0;
                       if (0 == var21) {
@@ -551,7 +551,7 @@ final class TowerSceneRenderer {
                       SoftwareRasterizer.intersectClip(stackIn_68_0Lifetime2, stackIn_70_1Lifetime2, stackIn_71_2Lifetime2, 480);
                     } else {
                       if (var18 == -16) {
-                        SoftwareRasterizer.restoreClip(vd.field_e);
+                        SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                       }
                     }
                     var14 = SocketConnector.field_l[var19][var21][1][1] - SocketConnector.field_l[var19][var21][1][0];
@@ -603,7 +603,7 @@ final class TowerSceneRenderer {
                         this.field_i == var20 &&
                         ClientTimingAndPlayback.field_a) {
                         SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                        SoftwareRasterizer.restoreClip(vd.field_e);
+                        SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                         SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21][0][0] + SocketConnector.field_l[var19][var21][0][1], 64, 16777215);
                         SoftwareRasterizer.intersectClip(HighscoreQuery.field_y[0], HighscoreQuery.field_y[1], HighscoreQuery.field_y[2], HighscoreQuery.field_y[3]);
                         if (var16 != null &&
@@ -657,7 +657,7 @@ final class TowerSceneRenderer {
                       }
                     } else {
                       if (-16 > var18) {
-                        SoftwareRasterizer.restoreClip(vd.field_e);
+                        SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                         stackIn_68_0Lifetime1 = (var21Lifetime1 == 0) ? 0 : 615;
                         stackIn_70_1Lifetime1 = 0;
                         if (0 == var21Lifetime1) {
@@ -668,7 +668,7 @@ final class TowerSceneRenderer {
                         SoftwareRasterizer.intersectClip(stackIn_68_0Lifetime1, stackIn_70_1Lifetime1, stackIn_71_2Lifetime1, 480);
                       } else {
                         if (var18 == -16) {
-                          SoftwareRasterizer.restoreClip(vd.field_e);
+                          SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                         }
                       }
                       var14Lifetime1 = SocketConnector.field_l[var19][var21Lifetime1][1][1] - SocketConnector.field_l[var19][var21Lifetime1][1][0];
@@ -720,7 +720,7 @@ final class TowerSceneRenderer {
                           this.field_i == var20Lifetime2 &&
                           ClientTimingAndPlayback.field_a) {
                           SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                          SoftwareRasterizer.restoreClip(vd.field_e);
+                          SoftwareRasterizer.restoreClip(PreviewAndSpriteDecodeState.field_e);
                           SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21Lifetime1][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21Lifetime1][0][0] + SocketConnector.field_l[var19][var21Lifetime1][0][1], 64, 16777215);
                           SoftwareRasterizer.intersectClip(HighscoreQuery.field_y[0], HighscoreQuery.field_y[1], HighscoreQuery.field_y[2], HighscoreQuery.field_y[3]);
                           if (var16 != null &&
@@ -1135,7 +1135,7 @@ final class TowerSceneRenderer {
         Math.tan(var3);
         MenuAndAccountSupport.field_b = false;
         RichTextWidget.field_O = false;
-        bi.field_g = new int[64][this.field_a][3][];
+        TowerEntityRenderState.field_g = new int[64][this.field_a][3][];
         this.generateCloudPlacements(28026);
     }
 

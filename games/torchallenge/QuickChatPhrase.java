@@ -13,7 +13,7 @@ final class QuickChatPhrase extends DualLinkNode {
     private int[][] field_A;
     static int[][][][][] field_r;
     static int[] field_B;
-    static k field_w;
+    static QuickChatFieldType field_w;
     static Sprite field_v;
     static String field_y;
 
@@ -45,7 +45,7 @@ final class QuickChatPhrase extends DualLinkNode {
             stackIn_11_0 = 3;
             return stackIn_11_0;
           }
-          if (SavedGameUpdate.field_p == qc.field_i) {
+          if (SavedGameUpdate.field_p == InterfaceAndGamePacketState.field_i) {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
@@ -53,7 +53,7 @@ final class QuickChatPhrase extends DualLinkNode {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (qc.field_i != WidgetStyleLayer.field_a) {
+          if (InterfaceAndGamePacketState.field_i != WidgetStyleLayer.field_a) {
             stackIn_23_0 = -1;
             return stackIn_23_0;
           }
@@ -120,7 +120,7 @@ final class QuickChatPhrase extends DualLinkNode {
     private final void decodePhraseField(int param0, PacketBuffer param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
-        k stackIn_19_0 = null;
+        QuickChatFieldType stackIn_19_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -129,7 +129,7 @@ final class QuickChatPhrase extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        k var7 = null;
+        QuickChatFieldType var7 = null;
         int var9 = 0;
         var9 = TorChallenge.field_F ? 1 : 0;
         try {
@@ -166,7 +166,7 @@ final class QuickChatPhrase extends DualLinkNode {
             this.field_z = MusicPatchNode.splitOnCharacter(param1.readString(false), '<', -33);
           }
           if (param2 != -817) {
-            stackIn_19_0 = (k) null;
+            stackIn_19_0 = (QuickChatFieldType) null;
             field_w = stackIn_19_0;
           }
           return;
@@ -190,7 +190,7 @@ final class QuickChatPhrase extends DualLinkNode {
         }
         ShortValueRequest var1 = (ShortValueRequest) (AudioVolumeControls.field_c.first((byte) 116));
         if (var1 == null) {
-          ob.closeGameSocket(-103);
+          GameSocketAndScoreSupport.closeGameSocket(-103);
           return;
         }
         IsaacPacketBuffer var2 = ClientTimingAndPacketState.field_b;
@@ -243,6 +243,6 @@ final class QuickChatPhrase extends DualLinkNode {
         field_p = new int[]{128, 128, 144};
         field_y = "Please wait...";
         field_r = new int[][][][][]{new int[][][][]{new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, -field_p[0] / 2, field_C[0] / 2, field_p[0]}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, -field_p[0] / 2, field_C[0] / 2, field_p[0]}}, new int[][]{new int[]{-field_B[0] / 2, -field_q[0] / 2, field_B[0] / 2, field_q[0] / 2}, new int[]{0, -field_q[0] / 2, field_C[0] / 2, field_q[0] / 2}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, -field_p[0] / 2, field_C[0] / 2, field_p[0]}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{-field_B[0] / 2, -field_q[0] / 2, field_B[0] / 2, 96}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{-field_C[0] / 2, -field_q[0] / 2, field_C[0] / 2, field_q[0] / 2}, new int[]{0, -field_q[0] / 2, field_B[0] / 2, field_q[0] / 2}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, -field_p[0] / 2, field_C[0] / 2, field_p[0] / 2 + field_q[0] / 2}}, new int[][]{new int[]{-field_C[0] / 2, 0, field_C[0] / 2, field_q[0] / 2}, new int[]{0, 0, field_B[0] / 2, field_q[0] / 2}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}}, new int[][][][]{new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, field_B[1] / 2, field_p[1]}, new int[]{0, -field_p[1] / 2, field_B[1] / 2, field_p[1]}}, new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, field_B[1] / 2, field_p[1]}, new int[]{0, -field_p[1] / 2, field_B[1] / 2, field_p[1]}}, new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, -field_B[1] / 2, field_p[1]}, new int[]{0, -field_p[1] / 2, field_C[1] / 2, field_p[1]}}, new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, field_B[1] / 2, field_p[1]}, new int[]{0, -field_p[1] / 2, field_B[1] / 2, field_p[1]}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, -field_p[1] / 2, field_B[1] / 2, field_p[1] / 2}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, -field_p[1] / 2, field_C[1] / 2, field_p[1] / 2}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, -field_p[1] / 2, field_B[1] / 2, field_p[1] / 2}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, -field_p[1] / 2, field_C[1] / 2, field_p[1] / 2}}}, new int[][][]{new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, -field_B[1] / 2, field_p[1]}, new int[]{0, -field_p[1] / 2, field_C[1] / 2, field_p[1]}}, new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, field_B[1] / 2, field_p[1]}, new int[]{0, -field_p[1] / 2, field_B[1] / 2, field_p[1]}}, new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, field_B[1] / 2, field_p[1]}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, field_B[1] / 2, field_p[1]}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, field_B[1] / 2, field_p[1]}, new int[]{0, -field_p[1] / 2, field_B[1] / 2, field_p[1]}}, new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, field_B[1] / 2, field_p[1]}, new int[]{0, -field_p[1] / 2, field_B[1] / 2, field_p[1]}}, new int[][]{new int[]{-field_B[1] / 2, -field_p[1] / 2, field_B[1] / 2, field_p[1]}, new int[]{0, -field_p[1] / 2, field_B[1] / 2, field_p[1]}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}}, new int[][][][]{new int[][][]{new int[][]{new int[]{-128, -64, 128, 64}, new int[]{0, -128, 64, 128}}, new int[][]{new int[]{-128, 0, 128, 64}, new int[]{0, -128, 64, 128}}, new int[][]{new int[]{-128, -64, 128, 64}, new int[]{0, -96, 64, 96}}, new int[][]{new int[]{-64, -96, 64, 96}, new int[]{0, -64, 128, 64}}, new int[][]{new int[]{-96, -64, 96, 64}, new int[]{0, -64, 128, 64}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{-128, -64, 128, 64}, new int[]{0, -64, 32, 64}}, new int[][]{new int[]{-64, -96, 64, 96}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, -96, 64, 96}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, -64, 128, 64}}, new int[][]{new int[]{-128, -64, 128, 64}, new int[]{0, -64, 128, 64}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}}, new int[][][]{new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{0, 0, 0, 0}, new int[]{0, 0, 0, 0}}, new int[][]{new int[]{-field_B[2] / 2, -field_p[2] / 2, field_B[2] / 2, field_p[2]}, new int[]{0, -field_p[2] / 2, field_B[2] / 2, field_p[2]}}, new int[][]{new int[]{-field_B[2] / 2, -field_p[2] / 2, field_B[2] / 2, field_p[2]}, new int[]{0, -field_p[2] / 2, field_B[2] / 2, field_p[2]}}, new int[][]{new int[]{-field_B[2] / 2, -field_p[2] / 2, field_B[2] / 2, field_p[2]}, new int[]{0, -field_p[2] / 2, field_B[2] / 2, field_p[2]}}}}};
-        field_w = new k(4, 1, 1, 1);
+        field_w = new QuickChatFieldType(4, 1, 1, 1);
     }
 }

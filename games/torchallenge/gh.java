@@ -38,7 +38,7 @@ final class gh extends IntrusiveNode {
         field_v = null;
     }
 
-    final static void a(byte param0, String param1, boolean param2) {
+    final static void showLoginProgressDialog(byte param0, String param1, boolean param2) {
         try {
           HighscoreQuery.field_C = param2;
           ClientClockAndInterfaceSupport.field_e = true;

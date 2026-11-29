@@ -23,7 +23,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
 
     final static void b(byte param0) {
         PointerAndTowerProjectionSupport.field_c = null;
-        gi.field_c = false;
+        AppletAndFullscreenState.field_c = false;
         if (param0 >= -102) {
           field_C = (int[]) null;
         }

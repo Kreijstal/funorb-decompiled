@@ -148,7 +148,7 @@ final class AccountAndRankingSupport {
             break;
           }
           if (var3 == null) {
-            ob.closeGameSocket(param0 ^ -5466);
+            GameSocketAndScoreSupport.closeGameSocket(param0 ^ -5466);
             return;
           }
           var4 = var15.readUnsignedByte(-90);
@@ -158,9 +158,9 @@ final class AccountAndRankingSupport {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               LevelDecoder.field_b[var6_int] = var13.readString(false);
             }
-            hh.allocateRankingRowBuffers(param0 ^ 5425, var5, var4);
+            RankingBufferAndRotationSupport.allocateRankingRowBuffers(param0 ^ 5425, var5, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              ob.readPackedScoreRow(-33, var15);
+              GameSocketAndScoreSupport.readPackedScoreRow(-33, var15);
               if (var6_intLifetime1 == 0) {
                 ImageProducerRasterBuffer.appendDecodedRankingRow(TextHotspotBounds.field_j, var6_intLifetime1, 27715, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, LogoMeshMaterial.field_e);
               } else {
@@ -251,7 +251,7 @@ final class AccountAndRankingSupport {
               }
               if (AccountInputValue.field_g.field_i) {
                 SavedGameUpdate.field_l = SavedGameUpdate.field_l & ~AccountInputValue.field_g.field_m;
-                jj.field_c = jj.field_c | AccountInputValue.field_g.field_m;
+                CollectedSealAndAchievementState.field_c = CollectedSealAndAchievementState.field_c | AccountInputValue.field_g.field_m;
                 AccountInputValue.field_g = null;
                 NameSuggestionsPanel.field_N = true;
               }

@@ -80,7 +80,7 @@ final class NineSliceFrame {
           return;
         }
         PcmSample var2 = cg.field_a[param0];
-        int var3 = hb.field_b[param0];
+        int var3 = LoginMethodPreference.field_b[param0];
         ClientTimingAndPlayback.playSoundEffectAtRate(-127, var2, var3);
     }
 

@@ -237,7 +237,7 @@ final class ArchiveSourceManager {
           if (var5.length != 65) {
             throw new RuntimeException();
           }
-          var14 = qc.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
+          var14 = InterfaceAndGamePacketState.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
           var9 = var14;
           var7 = 0;
           if (param0 != -11982) {
@@ -258,7 +258,7 @@ final class ArchiveSourceManager {
           if (var5Lifetime1.length != 65) {
             throw new RuntimeException();
           }
-          var15 = qc.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
+          var15 = InterfaceAndGamePacketState.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
           var9Lifetime1 = var15;
           var7Lifetime1 = 0;
           if (param0 != -11982) {
@@ -280,7 +280,7 @@ final class ArchiveSourceManager {
         if (var5Lifetime2.length != 65) {
           throw new RuntimeException();
         }
-        var17 = qc.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
+        var17 = InterfaceAndGamePacketState.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
         var7Lifetime2 = 0;
         if (param0 != -11982) {
           return false;

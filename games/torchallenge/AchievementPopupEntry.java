@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ul extends IntrusiveNode {
+final class AchievementPopupEntry extends IntrusiveNode {
     static Sprite field_k;
     static int field_j;
     static int field_l;
@@ -116,7 +116,7 @@ final class ul extends IntrusiveNode {
           var44 = 0;
           var13Lifetime1 = var44;
           while (var44 < ni.field_f) {
-            var14Lifetime1 = k.field_e[var44];
+            var14Lifetime1 = QuickChatFieldType.field_e[var44];
             var15Lifetime1 = param5.field_i[var14Lifetime1];
             var16 = param5.field_w[var14Lifetime1];
             var17 = param5.field_F[var14Lifetime1];
@@ -250,13 +250,13 @@ final class ul extends IntrusiveNode {
         }
     }
 
-    final static void c(int param0) {
+    final static void initializeDialogHost(int param0) {
         ArchiveProvider.field_e = ByteStorage.getDefaultWidgetTheme(param0 ^ 1259);
         LoginCredentials.field_b = new ModalDialogHost();
         if (param0 != -1247) {
           return;
         }
-        UiComponent.a(true, 1, true);
+        UiComponent.showLoginDialog(true, 1, true);
     }
 
     final static boolean loadArchiveMasterIndex(int param0) {
@@ -266,20 +266,20 @@ final class ul extends IntrusiveNode {
         return wf.field_i.loadMasterIndex(-11982);
     }
 
-    final static void a(ResourceArchive param0, int param1, ResourceArchive param2) {
+    final static void setMembershipAnimationArchives(ResourceArchive param0, int param1, ResourceArchive param2) {
         try {
           QuickChatPhraseArchive.field_a = param2;
           IterableNodeHashTable.field_c = param0;
           if (param1 != -1656370552) {
             TriangleMesh var4 = (TriangleMesh) null;
-            ul.drawLitMeshFaces(-64, -22, 5, -39, 95, (TriangleMesh) null, -87, -81);
+            AchievementPopupEntry.drawLitMeshFaces(-64, -22, 5, -39, 95, (TriangleMesh) null, -87, -81);
           }
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ul.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
-    ul(int param0) {
+    AchievementPopupEntry(int param0) {
         this.field_i = param0;
     }
 

@@ -111,7 +111,7 @@ final class EmailLoginCredentials extends LoginCredentials {
               var3_int = param2;
             }
             var4 = new byte[var3_int];
-            param0.position = param0.position + ai.field_b.a(25790, param0.position, 0, var3_int, var4, param0.payload);
+            param0.position = param0.position + ai.field_b.decodeHuffmanBytes(25790, param0.position, 0, var3_int, var4, param0.payload);
             if (param1 > -70) {
               stackIn_5_0 = (String) null;
               return stackIn_5_0;

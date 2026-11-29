@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qc {
+final class InterfaceAndGamePacketState {
     static GameConnectionState field_f;
     static int[] field_g;
     static AccountRequestState field_i;
@@ -13,14 +13,14 @@ final class qc {
     static String field_b;
     static TriangleMesh[] field_a;
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4) {
-        hb.field_d = param2;
+    final static void configureOverlayFontMetrics(byte param0, int param1, int param2, int param3, int param4) {
+        LoginMethodPreference.field_d = param2;
         IntrusiveDeque.field_f = param3;
         if (param0 >= -21) {
           return;
         }
         StrongCacheEntry.field_A = param4;
-        ok.field_e = param1;
+        OverlayLayoutState.field_e = param1;
     }
 
     final static void clearMeshFaceBucketCounts(int param0) {
@@ -55,14 +55,14 @@ final class qc {
         }
     }
 
-    final static void a(int param0) {
-        cj.setAppletStartupMarker((byte) 118, gi.b(param0 ^ 12476));
+    final static void setAppletStartupMarker(int param0) {
+        cj.setAppletStartupMarker((byte) 118, AppletAndFullscreenState.getActiveApplet(param0 ^ 12476));
         if (param0 != 0) {
           field_i = (AccountRequestState) null;
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_a = null;
         field_d = null;
         field_g = null;
@@ -75,7 +75,7 @@ final class qc {
           field_f = null;
           return;
         }
-        qc.a((byte) 37, 124, -19, 37, -63);
+        InterfaceAndGamePacketState.configureOverlayFontMetrics((byte) 37, 124, -19, 37, -63);
         field_h = null;
         field_b = null;
         field_e = null;
@@ -108,7 +108,7 @@ final class qc {
             var4 = param0;
           }
           if (param2 >= -39) {
-            qc.a(-60);
+            InterfaceAndGamePacketState.setAppletStartupMarker(-60);
           }
           var5 = new WhirlpoolHasher();
           var5.reset((byte) 0);

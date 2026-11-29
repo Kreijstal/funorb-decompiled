@@ -117,12 +117,12 @@ final class WhirlpoolHasher {
             var2.drawMask(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          ul.field_k.bindAsRenderTarget();
+          AchievementPopupEntry.field_k.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           if (param0 < 105) {
             field_q = (String) null;
           }
-          RasterStateAndInterfaceResources.b((byte) -9);
+          RasterStateAndInterfaceResources.popRasterState((byte) -9);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "td.A(" + param0 + ')');
         }

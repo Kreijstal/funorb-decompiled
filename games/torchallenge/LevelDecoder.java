@@ -202,7 +202,7 @@ final class LevelDecoder {
                 MarkerSliderWidget.field_O[0][var14] = var12;
                 MarkerSliderWidget.field_O[1][var14] = var5Lifetime2Lifetime1;
                 ea.field_g[var5Lifetime2Lifetime1].variant = var15;
-                if (0 < (pi.field_d[CommonInterfaceAssets.field_c][ea.field_e] & 1 << -(var6 * ea.field_e) + var15)) {
+                if (0 < (GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][ea.field_e] & 1 << -(var6 * ea.field_e) + var15)) {
                   ea.field_g[var5Lifetime2Lifetime1].field_nb = true;
                   if (var15 == AgeValidator.field_n) {
                     var16 = ea.field_g[var5Lifetime2Lifetime1];

@@ -75,7 +75,7 @@ final class ProgressDialog extends ResizableModalDialog {
           if (!param3) {
             return;
           }
-          ProgressDialog.a((byte) 25, -36);
+          ProgressDialog.fillIncomingPacketBuffer((byte) 25, -36);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -100,14 +100,14 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static ResourceArchive b(int param0, int param1) {
+    final static ResourceArchive openCachedGameArchive(int param0, int param1) {
         if (param1 != -1) {
           return (ResourceArchive) null;
         }
         return PcmOutputWorker.createResourceArchiveWithDiskCache(param0, true, 1, (byte) 95, false, false);
     }
 
-    final static boolean a(byte param0, int param1) {
+    final static boolean fillIncomingPacketBuffer(byte param0, int param1) {
         try {
           if (!(ClientTimingAndPacketState.field_b.position < param1)) {
             return true;
@@ -138,9 +138,9 @@ final class ProgressDialog extends ResizableModalDialog {
               ProxySocketConnector.e(106) <= 30000L) {
               return false;
             }
-            ob.closeGameSocket(-111);
+            GameSocketAndScoreSupport.closeGameSocket(-111);
           } catch (IOException iOException) {
-            ob.closeGameSocket(-93);
+            GameSocketAndScoreSupport.closeGameSocket(-93);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

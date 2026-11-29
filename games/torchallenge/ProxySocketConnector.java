@@ -113,7 +113,7 @@ final class ProxySocketConnector extends SocketConnector {
         if (param0 <= 121) {
           return true;
         }
-        return SavedGameUpdate.field_p == qc.field_i ? true : false;
+        return SavedGameUpdate.field_p == InterfaceAndGamePacketState.field_i ? true : false;
     }
 
     private final java.net.Socket openHttpProxyTunnel(int param0, int param1, String param2, String param3) throws IOException {

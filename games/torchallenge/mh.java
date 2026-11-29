@@ -106,11 +106,11 @@ final class mh {
               }
               incrementValue$1 = var6;
               var6++;
-              param0 = k.field_e[incrementValue$1];
+              param0 = QuickChatFieldType.field_e[incrementValue$1];
               dupTemp$2 = param1[param0];
               dupTemp$3 = param2[dupTemp$2];
               param2[dupTemp$2] = dupTemp$3 + 1;
-              k.field_e[dupTemp$3] = param0;
+              QuickChatFieldType.field_e[dupTemp$3] = param0;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -146,10 +146,10 @@ final class mh {
           if (NameSuggestionsPanel.containsNonAsciiAlphanumeric((byte) -82, param2)) {
             return false;
           }
-          if (MenuFontResources.a(-8503, param2)) {
+          if (MenuFontResources.hasUniformCharacters(-8503, param2)) {
             return false;
           }
-          if (gi.a((byte) 57, param2)) {
+          if (AppletAndFullscreenState.hasInvalidPasswordLength((byte) 57, param2)) {
             return false;
           }
           if (param0.length() == 0) {
@@ -165,7 +165,7 @@ final class mh {
           if (DefaultTextWidgetRenderer.containsNameOrReverseWithoutUnderscores((byte) -128, param2, param0)) {
             return false;
           }
-          if (!DisplayMode.a(param2, 119, param0)) {
+          if (!DisplayMode.containsTextOrReverseIgnoringUnderscores(param2, 119, param0)) {
             return true;
           }
           return false;

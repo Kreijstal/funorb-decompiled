@@ -37,11 +37,11 @@ final class DirectByteStorage extends ByteStorage {
         var15 = TorChallenge.field_F ? 1 : 0;
         try {
           if (!gh.field_x) {
-            pi.field_d[CommonInterfaceAssets.field_c][ea.field_e] = TowerProjectionAndSpriteState.bitwiseOr(pi.field_d[CommonInterfaceAssets.field_c][ea.field_e], vi.field_a);
+            GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][ea.field_e] = TowerProjectionAndSpriteState.bitwiseOr(GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][ea.field_e], vi.field_a);
           }
           if (!gh.field_x &&
             !param0) {
-            k.field_b[CommonInterfaceAssets.field_c] = TowerProjectionAndSpriteState.bitwiseOr(k.field_b[CommonInterfaceAssets.field_c], 1 << ea.field_e);
+            QuickChatFieldType.field_b[CommonInterfaceAssets.field_c] = TowerProjectionAndSpriteState.bitwiseOr(QuickChatFieldType.field_b[CommonInterfaceAssets.field_c], 1 << ea.field_e);
             TextLineMetrics.a(false);
           }
           if (gh.field_x &&
@@ -114,7 +114,7 @@ final class DirectByteStorage extends ByteStorage {
           var13 = ea.field_e - 6;
           if (!gh.field_x) {
             for (var14 = 0; TowerLevelSession.field_l[ea.field_e] > var14; var14++) {
-              var12 = pi.field_d[var4][ea.field_e];
+              var12 = GameProgressAndPlayerNameSupport.field_d[var4][ea.field_e];
               if (TowerSceneRenderer.field_p[ea.field_e][var14] < 0) {
                 var12 = var12 >> -TowerSceneRenderer.field_p[ea.field_e][var14];
               } else {
@@ -137,7 +137,7 @@ final class DirectByteStorage extends ByteStorage {
             }
             if (!param0) {
               var11 = 0;
-              var12 = k.field_b[var4];
+              var12 = QuickChatFieldType.field_b[var4];
               if (DraggableWidgetContainer.field_U[ea.field_e] >= 0) {
                 var12 = var12 << DraggableWidgetContainer.field_U[ea.field_e];
               } else {
@@ -166,10 +166,10 @@ final class DirectByteStorage extends ByteStorage {
             !param0) {
             var12 = AmbientSoundController.field_c[var4];
             var11 = 0;
-            if (gb.field_c[var13] >= 0) {
-              var12 = var12 << gb.field_c[var13];
+            if (ArchiveAndInterfaceSupport.field_c[var13] >= 0) {
+              var12 = var12 << ArchiveAndInterfaceSupport.field_c[var13];
             } else {
-              var12 = var12 >> -gb.field_c[var13];
+              var12 = var12 >> -ArchiveAndInterfaceSupport.field_c[var13];
             }
             var10 = (GameScreen.field_f[var13] == 0) ? var6 : var7;
             var12 = var12 & ValidatedTextField.field_jb[var13];

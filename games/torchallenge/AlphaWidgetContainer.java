@@ -264,10 +264,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         var7 = null;
         var8 = 0;
-        if (bi.field_g[param1][param5][param3] == null) {
+        if (TowerEntityRenderState.field_g[param1][param5][param3] == null) {
           return null;
         }
-        var8Lifetime1 = bi.field_g[param1][param5][param3][0];
+        var8Lifetime1 = TowerEntityRenderState.field_g[param1][param5][param3][0];
         if (0 >= var8Lifetime1) {
           return null;
         }
@@ -279,13 +279,13 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           if (var12 >= var8Lifetime1) {
             return (LevelEntity) (var7);
           }
-          if (bi.field_g[param1][param5][param3][1 + var12] < 0) {
+          if (TowerEntityRenderState.field_g[param1][param5][param3][1 + var12] < 0) {
             return null;
           }
-          if (ea.field_g.length <= bi.field_g[param1][param5][param3][var12 + 1]) {
+          if (ea.field_g.length <= TowerEntityRenderState.field_g[param1][param5][param3][var12 + 1]) {
             return null;
           }
-          var14 = ea.field_g[bi.field_g[param1][param5][param3][var12 + 1]];
+          var14 = ea.field_g[TowerEntityRenderState.field_g[param1][param5][param3][var12 + 1]];
           var6_ref = var14;
           if (var6_ref == null) {
             return null;
@@ -351,7 +351,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         Sprite var5 = new Sprite(this.field_A.field_p, this.field_A.field_l);
         FullscreenFocusCanvas.pushSpriteRasterTarget(-13, var5);
         this.field_A.drawWidget(0, 0, param2, param3);
-        RasterStateAndInterfaceResources.b((byte) -9);
+        RasterStateAndInterfaceResources.popRasterState((byte) -9);
         var5.drawTransparentWithOpacity(param1 + this.field_m, param0 + this.field_i, this.field_H);
     }
 

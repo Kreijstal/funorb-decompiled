@@ -10,7 +10,7 @@ final class oj {
     static int field_c;
     static int[][] field_g;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         try {
           field_g = (int[][]) null;
           int var1_int = -32 % ((17 - param0) / 56);
@@ -1035,7 +1035,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("invaliduserorpass", false);
                 if (null != var2) {
-                  k.field_f = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  QuickChatFieldType.field_f = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("pleasetryagain", false);
                 if (null != var2) {
@@ -1061,7 +1061,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("tocustomersupport", false);
                 if (var2 != null) {
-                  qc.field_b = StrongCacheEntry.decodeCp1252Bytes(param0 + 22788, var2);
+                  InterfaceAndGamePacketState.field_b = StrongCacheEntry.decodeCp1252Bytes(param0 + 22788, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("changedisplayname", false);
                 if (var2 != null) {
@@ -1249,7 +1249,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("checking", false);
                 if (null != var2) {
-                  hb.field_h = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  LoginMethodPreference.field_h = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_namealreadytaken", false);
                 if (null != var2) {
@@ -1549,7 +1549,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_password_confirm_tooltip", false);
                 if (null != var2) {
-                  bi.field_c = StrongCacheEntry.decodeCp1252Bytes(param0 + 22788, var2);
+                  TowerEntityRenderState.field_c = StrongCacheEntry.decodeCp1252Bytes(param0 + 22788, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_email_tooltip", false);
                 if (null != var2) {
@@ -1637,7 +1637,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_alert_passcontainsname_partial", false);
                 if (null != var2) {
-                  k.field_k = StrongCacheEntry.decodeCp1252Bytes(param0 + 22788, var2);
+                  QuickChatFieldType.field_k = StrongCacheEntry.decodeCp1252Bytes(param0 + 22788, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_alert_checkname", false);
                 if (var2 != null) {
@@ -2287,7 +2287,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("orbcoins", false);
                 if (null != var2) {
-                  ca.field_c = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  HuffmanDecoder.field_c = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("orbpoints_colon", false);
                 if (null != var2) {
@@ -2575,15 +2575,15 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("members_expansion_benefits,0", false);
                 if (var2 != null) {
-                  bi.field_b[0] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param0, -17660), var2);
+                  TowerEntityRenderState.field_b[0] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("members_expansion_benefits,1", false);
                 if (var2 != null) {
-                  bi.field_b[1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  TowerEntityRenderState.field_b[1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("members_expansion_benefits,2", false);
                 if (null != var2) {
-                  bi.field_b[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  TowerEntityRenderState.field_b[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("members_expansion_price_top", false);
                 if (var2 != null) {
@@ -2839,7 +2839,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("createtouse", false);
                 if (null != var2) {
-                  gb.field_e = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  ArchiveAndInterfaceSupport.field_e = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("achievementsoffline", false);
                 if (var2 != null) {
@@ -2855,7 +2855,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin1", false);
                 if (null != var2) {
-                  qc.field_e = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  InterfaceAndGamePacketState.field_e = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin2,1", false);
                 if (var2 != null) {
@@ -3071,7 +3071,7 @@ final class oj {
         decompiledBody.run();
     }
 
-    final static void a(java.applet.Applet param0, int param1, int param2, boolean param3, String[] param4, int param5) {
+    final static void loadMembershipAppletSettings(java.applet.Applet param0, int param1, int param2, boolean param3, String[] param4, int param5) {
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
         String stackIn_32_2 = null;
@@ -3117,7 +3117,7 @@ final class oj {
               return;
             }
           }
-          hb.field_g = param4;
+          LoginMethodPreference.field_g = param4;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -7,7 +7,7 @@ final class le {
     static int field_g;
     static Sprite field_e;
     static GameConnectionState field_a;
-    static k field_f;
+    static QuickChatFieldType field_f;
     static String field_c;
     private static String field_z;
 
@@ -33,6 +33,6 @@ final class le {
         field_d = "Play free version";
         field_b = "Names should contain a maximum of 12 characters";
         field_a = new GameConnectionState();
-        field_f = new k(10, 2, 2, 0);
+        field_f = new QuickChatFieldType(10, 2, 2, 0);
     }
 }

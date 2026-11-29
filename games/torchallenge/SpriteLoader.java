@@ -5,8 +5,8 @@ final class SpriteLoader {
     static FieldValidationStatus field_c;
     static Sprite field_e;
     static ResourceArchive field_f;
-    static k field_a;
-    static k field_d;
+    static QuickChatFieldType field_a;
+    static QuickChatFieldType field_d;
     static String field_b;
     static int field_g;
 
@@ -55,7 +55,7 @@ final class SpriteLoader {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -126) {
-            field_a = (k) null;
+            field_a = (QuickChatFieldType) null;
           }
           var4_int = param3.getGroupIdByName(param2, 115);
           var5 = param3.getFileIdByName(var4_int, param1, (byte) 82);
@@ -160,7 +160,7 @@ final class SpriteLoader {
     static {
         field_c = new FieldValidationStatus();
         field_e = new Sprite(160, 160);
-        field_a = new k(12, 0, 1, 0);
-        field_d = new k(11, 0, 1, 2);
+        field_a = new QuickChatFieldType(12, 0, 1, 0);
+        field_d = new QuickChatFieldType(11, 0, 1, 2);
     }
 }

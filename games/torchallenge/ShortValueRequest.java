@@ -448,8 +448,8 @@ final class ShortValueRequest extends IntrusiveNode {
         try {
           try {
             var9 = LabeledWidgetContainer.field_P.getGraphics();
-            if (hh.field_a == null) {
-              hh.field_a = new java.awt.Font("Helvetica", 1, 13);
+            if (RankingBufferAndRotationSupport.field_a == null) {
+              RankingBufferAndRotationSupport.field_a = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param2) {
               var9.setColor(java.awt.Color.black);
@@ -469,7 +469,7 @@ final class ShortValueRequest extends IntrusiveNode {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(param0 * 3 + 2, 2, 300 - param0 * 3, 30);
-              var10.setFont(hh.field_a);
+              var10.setFont(RankingBufferAndRotationSupport.field_a);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param4, (304 - param4.length() * 6) / 2, 22);
               var9.drawImage(PacketBuffer.field_i, LoopingSoundAndInputSupport.field_c / 2 - 152, SocketArchiveNetworkClient.field_v / 2 - 18, (java.awt.image.ImageObserver) null);
@@ -484,12 +484,12 @@ final class ShortValueRequest extends IntrusiveNode {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(var7 + 1, 1 + var8, 301, 31);
               var9.fillRect(3 * param0 + (var7 + 2), 2 + var8, 300 - 3 * param0, 30);
-              var9.setFont(hh.field_a);
+              var9.setFont(RankingBufferAndRotationSupport.field_a);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param4, (304 - 6 * param4.length()) / 2 + var7, var8 + 22);
             }
             if (TooltipAndWidgetTheme.field_d != null) {
-              var9.setFont(hh.field_a);
+              var9.setFont(RankingBufferAndRotationSupport.field_a);
               var9.setColor(java.awt.Color.white);
               var9.drawString(TooltipAndWidgetTheme.field_d, LoopingSoundAndInputSupport.field_c / 2 - TooltipAndWidgetTheme.field_d.length() * 6 / 2, SocketArchiveNetworkClient.field_v / 2 - 26);
             }

@@ -166,14 +166,14 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     public SocketArchiveNetworkClient() {
     }
 
-    final static void a(int param0, boolean param1, String param2, String param3) {
+    final static void setLoginCredentialsAndContinue(int param0, boolean param1, String param2, String param3) {
         try {
           TextLayout.field_b = param2;
           DisplayMode.field_b = param3;
           if (param0 >= -57) {
             field_s = (Sprite[]) null;
           }
-          gh.a((byte) -116, nk.field_c, param1);
+          gh.showLoginProgressDialog((byte) -116, nk.field_c, param1);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "fl.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

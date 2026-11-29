@@ -8,7 +8,7 @@ final class ik {
     static String field_e;
     static long field_b;
 
-    final static void a(boolean param0, int param1) {
+    final static void openInitialGameOverlay(boolean param0, int param1) {
         int var2;
         int var3;
         var3 = TorChallenge.field_F ? 1 : 0;
@@ -29,15 +29,15 @@ final class ik {
           var2 = 1;
         } else {
           if (ArchiveIndex.field_h == null) {
-            gi.field_d = ImageProducerRasterBuffer.openFullscreenCanvas(0, ArchiveRequest.field_u, param1 + 27137, 640, 0, 480);
+            AppletAndFullscreenState.field_d = ImageProducerRasterBuffer.openFullscreenCanvas(0, ArchiveRequest.field_u, param1 + 27137, 640, 0, 480);
           } else {
-            gi.field_d = ArchiveIndex.field_h.enterFullscreen((byte) -88);
+            AppletAndFullscreenState.field_d = ArchiveIndex.field_h.enterFullscreen((byte) -88);
             ConnectionAndVolumeSupport.notifyBrowserResizing(2, true);
           }
-          if (null == gi.field_d) {
+          if (null == AppletAndFullscreenState.field_d) {
             var2 = 3;
           } else {
-            SpriteLoader.attachCanvasInputListeners(gi.field_d, false);
+            SpriteLoader.attachCanvasInputListeners(AppletAndFullscreenState.field_d, false);
             var2 = 2;
           }
         }
@@ -86,25 +86,25 @@ final class ik {
             EmailLoginCredentials.field_i = EmailLoginCredentials.field_i - SavedGameUpdate.field_o;
           }
           var2_int = -1;
-          if (gi.field_f == null) {
+          if (AppletAndFullscreenState.field_f == null) {
             if (null != SecondaryNodeDeque.field_i) {
               var2_int = SecondaryNodeDeque.field_i.length;
             }
           } else {
-            var2_int = gi.field_f.length;
+            var2_int = AppletAndFullscreenState.field_f.length;
           }
           if (-1 != var2_int) {
             boolean decompiledFrameRemainder0 = true;
             if (SavedGameUpdate.field_m > FullscreenNoticeType.field_d) {
               FullscreenNoticeType.field_d = FullscreenNoticeType.field_d + 1;
-              if (FullscreenNoticeType.field_d > SavedGameUpdate.field_k && (null == gi.field_f ||
-                gi.field_f[DirectByteStorage.field_j] == null)) {
+              if (FullscreenNoticeType.field_d > SavedGameUpdate.field_k && (null == AppletAndFullscreenState.field_f ||
+                AppletAndFullscreenState.field_f[DirectByteStorage.field_j] == null)) {
                 FullscreenNoticeType.field_d = FullscreenNoticeType.field_d - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (FullscreenNoticeType.field_d >= SavedGameUpdate.field_m &&
-                  null == gi.field_f[(DirectByteStorage.field_j + 1) % var2_int]) {
+                  null == AppletAndFullscreenState.field_f[(DirectByteStorage.field_j + 1) % var2_int]) {
                   FullscreenNoticeType.field_d = FullscreenNoticeType.field_d - 1;
                 }
               }
@@ -233,25 +233,25 @@ final class ik {
             EmailLoginCredentials.field_i = EmailLoginCredentials.field_i - SavedGameUpdate.field_o;
           }
           var2_int = -1;
-          if (gi.field_f == null) {
+          if (AppletAndFullscreenState.field_f == null) {
             if (null != SecondaryNodeDeque.field_i) {
               var2_int = SecondaryNodeDeque.field_i.length;
             }
           } else {
-            var2_int = gi.field_f.length;
+            var2_int = AppletAndFullscreenState.field_f.length;
           }
           if (-1 != var2_int) {
             boolean decompiledFrameRemainder0 = true;
             if (SavedGameUpdate.field_m > FullscreenNoticeType.field_d) {
               FullscreenNoticeType.field_d = FullscreenNoticeType.field_d + 1;
-              if (FullscreenNoticeType.field_d > SavedGameUpdate.field_k && (null == gi.field_f ||
-                gi.field_f[DirectByteStorage.field_j] == null)) {
+              if (FullscreenNoticeType.field_d > SavedGameUpdate.field_k && (null == AppletAndFullscreenState.field_f ||
+                AppletAndFullscreenState.field_f[DirectByteStorage.field_j] == null)) {
                 FullscreenNoticeType.field_d = FullscreenNoticeType.field_d - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (FullscreenNoticeType.field_d >= SavedGameUpdate.field_m &&
-                  null == gi.field_f[(DirectByteStorage.field_j + 1) % var2_int]) {
+                  null == AppletAndFullscreenState.field_f[(DirectByteStorage.field_j + 1) % var2_int]) {
                   FullscreenNoticeType.field_d = FullscreenNoticeType.field_d - 1;
                 }
               }

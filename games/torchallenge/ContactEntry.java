@@ -97,7 +97,7 @@ final class ContactEntry extends kg {
             ContactEntry.showDisplayNameSelection((byte) -119);
           }
           var5 = param2.getFileIdByName(var4_int, param1, (byte) 115);
-          stackIn_3_0 = jj.loadFirstRgbSpriteById((byte) 62, param2, var4_int, var5);
+          stackIn_3_0 = CollectedSealAndAchievementState.loadFirstRgbSpriteById((byte) 62, param2, var4_int, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -137,7 +137,7 @@ final class ContactEntry extends kg {
     }
 
     final static void a(boolean param0, int param1) {
-        FullscreenNoticeType.a(param1, true, param0);
+        FullscreenNoticeType.drawDialogsOverStartupBackground(param1, true, param0);
     }
 
     public static void clearStaticReferences(boolean param0) {

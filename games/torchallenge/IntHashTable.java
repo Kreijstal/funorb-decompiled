@@ -34,7 +34,7 @@ final class IntHashTable {
             IntHashTable.submitHighscore(85, 87, (int[]) null, (byte) -123, -94, 96, 7, -66, 33);
           }
           wf.field_g.addLast(var9, param3 - 188);
-          ul.writeHighscoreSubmission(-18261, var9, param8);
+          AchievementPopupEntry.writeHighscoreSubmission(-18261, var9, param8);
           stackIn_3_0 = var9;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -61,7 +61,7 @@ final class IntHashTable {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (qc.field_i == SavedGameUpdate.field_p) {
+          if (InterfaceAndGamePacketState.field_i == SavedGameUpdate.field_p) {
             stackIn_2_0 = null;
             return (AccountServiceResult) (stackIn_2_0);
           }
@@ -75,7 +75,7 @@ final class IntHashTable {
             return stackIn_11_0;
           }
           AccountCreationResultPanel.field_zb = param0;
-          SavedGameUpdate.field_p = qc.field_i;
+          SavedGameUpdate.field_p = InterfaceAndGamePacketState.field_i;
           MatchingFieldValidator.field_w = null;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
@@ -97,7 +97,7 @@ final class IntHashTable {
         if (param0 != 0) {
           return true;
         }
-        return DisplayNameSelectionPanel.isAppletStartupMarkerSet(88, gi.b(param0 ^ 12476));
+        return DisplayNameSelectionPanel.isAppletStartupMarkerSet(88, AppletAndFullscreenState.getActiveApplet(param0 ^ 12476));
     }
 
     IntHashTable(int[] param0) {

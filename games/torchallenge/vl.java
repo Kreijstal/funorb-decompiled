@@ -25,7 +25,7 @@ final class vl {
         StatefulWidgetStyle.field_y = true;
         int var1 = 45 / ((-48 - param0) / 48);
         LoginCredentials.field_b.closeAllDialogs(8389905);
-        gh.a((byte) -116, ub.field_g, false);
+        gh.showLoginProgressDialog((byte) -116, ub.field_g, false);
     }
 
     final static void mergeSavedGameState(byte[] param0, int param1) {

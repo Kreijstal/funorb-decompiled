@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pi {
+final class GameProgressAndPlayerNameSupport {
     static int field_b;
     static boolean[][] field_g;
     static String field_c;
@@ -10,7 +10,7 @@ final class pi {
     static int field_a;
     static int field_e;
 
-    public static void b(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_c = null;
         field_g = (boolean[][]) null;
         if (param0 == -119) {
@@ -18,7 +18,7 @@ final class pi {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        pi.encodeCp1252Bytes((CharSequence) null, -85);
+        GameProgressAndPlayerNameSupport.encodeCp1252Bytes((CharSequence) null, -85);
         field_d = (int[][]) null;
     }
 
@@ -48,7 +48,7 @@ final class pi {
           var2_int = param0.length();
           var3 = new byte[var2_int];
           if (param1 != 353) {
-            pi.b((byte) 125);
+            GameProgressAndPlayerNameSupport.clearStaticReferences((byte) 125);
           }
           for (var4 = 0; var2_int > var4; var4++) {
             {

@@ -138,7 +138,7 @@ final class ClientTimingAndPacketState {
           if (param0 < 45) {
             field_c = (String) null;
           }
-          k.field_g = 0;
+          QuickChatFieldType.field_g = 0;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "id.D(" + param0 + ')');
         }

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class hb {
+final class LoginMethodPreference {
     static int[] field_b;
     static int field_d;
     static int[] field_a;
@@ -13,7 +13,7 @@ final class hb {
     private String field_e;
     static String[] field_g;
 
-    final boolean a(String param0, int param1) {
+    final boolean matchesLoginMethodToken(String param0, int param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -56,7 +56,7 @@ final class hb {
           param2.setLength(param0);
           var5 = var4_int;
           if (param1 != 30) {
-            hb.clearStaticReferences(false);
+            LoginMethodPreference.clearStaticReferences(false);
           }
           while (param0 > var5) {
             param2.setCharAt(var5, param3);
@@ -313,7 +313,7 @@ final class hb {
         throw new IllegalStateException();
     }
 
-    hb(String param0) {
+    LoginMethodPreference(String param0) {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {

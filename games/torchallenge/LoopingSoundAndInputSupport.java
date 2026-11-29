@@ -3,7 +3,7 @@
  */
 final class LoopingSoundAndInputSupport {
     static String field_g;
-    static hb field_e;
+    static LoginMethodPreference field_e;
     static String field_f;
     static int field_a;
     static int field_c;
@@ -60,7 +60,7 @@ final class LoopingSoundAndInputSupport {
         }
         int var1 = 50 % ((param0 - 45) / 48);
         MusicPatchPcmStream.field_p = null;
-        ok.field_a = null;
+        OverlayLayoutState.field_a = null;
     }
 
     final static void detachKeyboardListeners(byte param0, java.awt.Component param1) {
@@ -79,7 +79,7 @@ final class LoopingSoundAndInputSupport {
 
     static {
         field_f = "Music: ";
-        field_e = new hb("email");
+        field_e = new LoginMethodPreference("email");
         field_d = 0;
         field_b = -1;
     }

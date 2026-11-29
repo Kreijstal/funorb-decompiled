@@ -3,7 +3,7 @@
  */
 final class kf {
     static int field_b;
-    static k field_e;
+    static QuickChatFieldType field_e;
     static int field_c;
     static HighscoreSubmission field_a;
     static int field_d;
@@ -17,7 +17,7 @@ final class kf {
         }
         if (param1.field_k != 0 ||
           param1.field_m != 0) {
-          for (var2_int = 0; vd.field_f > var2_int; var2_int++) {
+          for (var2_int = 0; PreviewAndSpriteDecodeState.field_f > var2_int; var2_int++) {
             var3 = AsyncUrlDownload.field_i[var2_int];
             if (var3.field_b == 2 &&
               param1.field_k == var3.field_k &&
@@ -130,7 +130,7 @@ final class kf {
     }
 
     static {
-        field_e = new k(13, 0, 1, 0);
+        field_e = new QuickChatFieldType(13, 0, 1, 0);
         field_d = 0;
         field_a = null;
     }

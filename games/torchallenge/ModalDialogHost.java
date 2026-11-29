@@ -169,10 +169,10 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final static String getLoginIdentifier(int param0) {
-        if (qc.field_i == WidgetStyleLayer.field_a) {
+        if (InterfaceAndGamePacketState.field_i == WidgetStyleLayer.field_a) {
           return ArchiveNetworkClient.field_m;
         }
-        if (SavedGameUpdate.field_p == qc.field_i) {
+        if (SavedGameUpdate.field_p == InterfaceAndGamePacketState.field_i) {
           return AccountCreationResultPanel.field_zb;
         }
         if (!HighscoreSubmission.field_k.hasAvailabilityReply(0)) {
@@ -217,7 +217,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final static void a(boolean param0, Sprite[] param1, int param2, int param3) {
         try {
-          gb.field_f = new NineSliceFrame(param1);
+          ArchiveAndInterfaceSupport.field_f = new NineSliceFrame(param1);
           if (!param0) {
             ModalDialogHost.shadeTowerFaceTiles(-13, (int[][]) null, 101, (int[][][]) null, -87, 90);
           }
@@ -341,7 +341,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         return null;
     }
 
-    final static String a(boolean param0, int param1, boolean param2, boolean param3) {
+    final static String getSaveResultsLoginPrompt(boolean param0, int param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param3) {
           var4 += 4;
@@ -353,7 +353,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var4++;
         }
         if (param1 != 8586514) {
-          ModalDialogHost.a(false, 58, false, false);
+          ModalDialogHost.getSaveResultsLoginPrompt(false, 58, false, false);
         }
         return DualLinkNodeDeque.field_g[var4];
     }

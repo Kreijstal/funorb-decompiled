@@ -75,7 +75,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
             JavaScriptBridge.evaluate(param2, "document.cookie=\"" + var5 + "\"", (byte) 1);
           } catch (Throwable throwable) {
           }
-          ok.updatePageLinks(param2, -1);
+          OverlayLayoutState.updatePageLinks(param2, -1);
           if (param1 != 8) {
             Sprite[] var6 = (Sprite[]) null;
             IsaacPacketBuffer.setMembershipSlideshowSprites(-68, (Sprite[]) null);
@@ -97,8 +97,8 @@ final class IsaacPacketBuffer extends PacketBuffer {
           if (param0 >= -98) {
             field_t = (String) null;
           }
-          gi.field_f = param1;
-          if (null != gi.field_f &&
+          AppletAndFullscreenState.field_f = param1;
+          if (null != AppletAndFullscreenState.field_f &&
             3 > param1.length) {
             throw new IllegalArgumentException("");
           }
@@ -198,15 +198,15 @@ final class IsaacPacketBuffer extends PacketBuffer {
           RuntimeException var1 = null;
           var3 = TorChallenge.field_F ? 1 : 0;
           try {
-            if (null != gb.field_d) {
-              gb.field_d.close(param0 - 19424);
+            if (null != ArchiveAndInterfaceSupport.field_d) {
+              ArchiveAndInterfaceSupport.field_d.close(param0 - 19424);
             }
-            if (gi.field_a != null) {
-              gi.field_a.shutdown(4);
+            if (AppletAndFullscreenState.field_a != null) {
+              AppletAndFullscreenState.field_a.shutdown(4);
             }
-            if (null != jj.field_b) {
+            if (null != CollectedSealAndAchievementState.field_b) {
               try {
-                jj.field_b.close((byte) -57);
+                CollectedSealAndAchievementState.field_b.close((byte) -57);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

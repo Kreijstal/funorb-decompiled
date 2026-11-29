@@ -108,7 +108,7 @@ final class QuickChatPhraseArchive {
         }
     }
 
-    final static void a(int param0) {
+    final static void updateSceneMusicTrack(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;

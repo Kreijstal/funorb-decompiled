@@ -288,7 +288,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             FullscreenFocusCanvas.pushSpriteRasterTarget(120, QuickChatPhrase.field_v);
           }
           var12.drawRotatedAbout(112, 144, var12.fullWidth << 4, var12.fullHeight << 4, -this.field_S << 10, 4096);
-          RasterStateAndInterfaceResources.b((byte) -9);
+          RasterStateAndInterfaceResources.popRasterState((byte) -9);
           QuickChatPhrase.field_v.drawAdditiveWithIntensity(var5 - var12.fullWidth, var6 - var12.fullHeight, 256);
         }
     }

@@ -141,7 +141,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var13 = TorChallenge.field_F ? 1 : 0;
         var6 = this.field_bb.getValidationStatus(105);
         if (MarkerSliderWidget.field_S == var6) {
-          var17 = hb.field_h;
+          var17 = LoginMethodPreference.field_h;
           if (!var17.equals(this.field_v)) {
             this.field_v = var17;
             this.rebuildHotspotBounds(false);
@@ -179,7 +179,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             FullscreenFocusCanvas.pushSpriteRasterTarget(-114, this.field_Z);
           }
           var21.drawRotatedAbout(112, 144, var21.fullWidth << 4, var21.fullHeight << 4, -this.field_X << 10, 4096);
-          RasterStateAndInterfaceResources.b((byte) -9);
+          RasterStateAndInterfaceResources.popRasterState((byte) -9);
           this.field_Z.drawAdditiveWithIntensity(-(var21.fullWidth >> 1) + var9, var10 - var21.fullHeight, 256);
           return;
         }
@@ -232,11 +232,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var40.drawRotatedAbout(112, 144, var40.fullWidth << 4, var40.fullHeight << 4, -this.field_X << 10, 4096);
-          RasterStateAndInterfaceResources.b((byte) -9);
+          RasterStateAndInterfaceResources.popRasterState((byte) -9);
           this.field_Z.drawAdditiveWithIntensity(-(var40.fullWidth >> 1) + var9Lifetime1, var10Lifetime1 - var40.fullHeight, 256);
           return;
         }
-        var23 = hb.field_h;
+        var23 = LoginMethodPreference.field_h;
         if (!var23.equals(this.field_v)) {
           this.field_v = var23;
           this.rebuildHotspotBounds(false);
@@ -261,7 +261,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             FullscreenFocusCanvas.pushSpriteRasterTarget(-114, this.field_Z);
           }
           var25.drawRotatedAbout(112, 144, var25.fullWidth << 4, var25.fullHeight << 4, -this.field_X << 10, 4096);
-          RasterStateAndInterfaceResources.b((byte) -9);
+          RasterStateAndInterfaceResources.popRasterState((byte) -9);
           this.field_Z.drawAdditiveWithIntensity(-(var25.fullWidth >> 1) + var9Lifetime2, var10Lifetime2 - var25.fullHeight, 256);
           return;
         }
@@ -300,7 +300,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var32.drawRotatedAbout(112, 144, var32.fullWidth << 4, var32.fullHeight << 4, -this.field_X << 10, 4096);
-        RasterStateAndInterfaceResources.b((byte) -9);
+        RasterStateAndInterfaceResources.popRasterState((byte) -9);
         this.field_Z.drawAdditiveWithIntensity(-(var32.fullWidth >> 1) + var9Lifetime2, var10Lifetime2 - var32.fullHeight, 256);
         return;
     }

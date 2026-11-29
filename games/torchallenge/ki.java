@@ -3,7 +3,7 @@
  */
 final class ki {
     static RawPcmStream field_d;
-    static hb field_b;
+    static LoginMethodPreference field_b;
     static int[] field_e;
     static boolean[] field_a;
     static String field_c;
@@ -13,7 +13,7 @@ final class ki {
           FullscreenStatusDialog.field_cb.addLast(param0, -66);
           LoadingStatusAndSavePackets.writeSaveGameUpdatePacket((byte) 18, param1, param0);
           if (param2 != 160) {
-            field_b = (hb) null;
+            field_b = (LoginMethodPreference) null;
           }
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ki.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
@@ -79,7 +79,7 @@ final class ki {
         field_e = new int[]{64, 96, 96, 64, 96, 96, 64, 96, 64, 160};
         field_d = null;
         field_a = new boolean[64];
-        field_b = new hb("");
+        field_b = new LoginMethodPreference("");
         field_c = "This entry doesn't match";
     }
 
